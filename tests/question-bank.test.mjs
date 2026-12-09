@@ -226,6 +226,18 @@ test("the complete draft bank can fill both certification blueprint simulations"
     const reviewStatuses = ["draft"];
     const practice = buildBlueprintPracticeSet(questions, blueprint, { examId, reviewStatuses });
     assert.equal(practice.length, blueprint.exam.scoredItems, examId + " scored quota");
+    if (examId === "aanpcb-fnp-c") {
+      const ageCounts = Object.fromEntries(blueprint.ageDistribution.map(age => [age.id, 0]));
+      const domainCounts = Object.fromEntries(blueprint.domains.map(domain => [domain.id, 0]));
+      for (const item of practice) {
+        domainCounts[item.question.examMappings.aanpcbFnpC.practiceDomain] += 1;
+        const matchingAges = item.question.taxonomy.ageGroups.filter(age => Object.hasOwn(ageCounts, age));
+        assert.equal(matchingAges.length, 1, item.question.questionId + " must have one AANPCB age group");
+        ageCounts[matchingAges[0]] += 1;
+      }
+      assert.deepEqual(domainCounts, Object.fromEntries(blueprint.domains.map(domain => [domain.id, domain.scoredItems])));
+      assert.deepEqual(ageCounts, Object.fromEntries(blueprint.ageDistribution.map(age => [age.id, age.scoredItems])));
+    }
     const mock = buildMockExam(questions, blueprint, { examId, reviewStatuses });
     assert.equal(mock.items.length, blueprint.exam.totalItems, examId + " total exam length");
     assert.equal(mock.scoredItems, blueprint.exam.scoredItems);

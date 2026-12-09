@@ -16,6 +16,107 @@ export function allocateDomainQuotas(domains, total) {
   return Object.fromEntries(shares.map(({ id, count }) => [id, count]));
 }
 
+function allocateAANPCBMarginals(eligible, blueprint, domainQuotas, ageQuotas, random) {
+  const domainIds = blueprint.domains.map(domain => domain.id);
+  const ageIds = blueprint.ageDistribution.map(age => age.id);
+  const pools = new Map();
+  const domainAvailable = Object.fromEntries(domainIds.map(id => [id, 0]));
+  const ageAvailable = Object.fromEntries(ageIds.map(id => [id, 0]));
+
+  for (const question of eligible) {
+    const domain = question.examMappings?.aanpcbFnpC?.practiceDomain;
+    if (!domainIds.includes(domain)) continue;
+    const matchingAges = (question.taxonomy?.ageGroups || []).filter(age => ageIds.includes(age));
+    // AANPCB age quotas use one explicit age-group classification per question.
+    // Generic "adult" or multi-age tags are not silently assigned to a guessed group.
+    if (matchingAges.length !== 1) continue;
+    const age = matchingAges[0];
+    const key = domain + "::" + age;
+    if (!pools.has(key)) pools.set(key, []);
+    pools.get(key).push(question);
+    domainAvailable[domain] += 1;
+    ageAvailable[age] += 1;
+  }
+
+  const source = 0;
+  const domainStart = 1;
+  const ageStart = domainStart + domainIds.length;
+  const sink = ageStart + ageIds.length;
+  const graph = Array.from({ length: sink + 1 }, () => []);
+  const pairEdges = new Map();
+  const addEdge = (from, to, capacity) => {
+    const forward = { to, rev: graph[to].length, cap: capacity, initialCap: capacity };
+    const reverse = { to: from, rev: graph[from].length, cap: 0, initialCap: 0 };
+    graph[from].push(forward);
+    graph[to].push(reverse);
+    return forward;
+  };
+
+  domainIds.forEach((domain, index) => addEdge(source, domainStart + index, domainQuotas[domain] || 0));
+  for (let d = 0; d < domainIds.length; d++) {
+    for (let a = 0; a < ageIds.length; a++) {
+      const key = domainIds[d] + "::" + ageIds[a];
+      const capacity = (pools.get(key) || []).length;
+      pairEdges.set(key, addEdge(domainStart + d, ageStart + a, capacity));
+    }
+  }
+  ageIds.forEach((age, index) => addEdge(ageStart + index, sink, ageQuotas[age] || 0));
+
+  let flow = 0;
+  while (true) {
+    const parentNode = Array(graph.length).fill(-1);
+    const parentEdge = Array(graph.length).fill(-1);
+    const queue = [source];
+    parentNode[source] = source;
+    for (let cursor = 0; cursor < queue.length && parentNode[sink] === -1; cursor++) {
+      const node = queue[cursor];
+      for (let edgeIndex = 0; edgeIndex < graph[node].length; edgeIndex++) {
+        const edge = graph[node][edgeIndex];
+        if (edge.cap <= 0 || parentNode[edge.to] !== -1) continue;
+        parentNode[edge.to] = node;
+        parentEdge[edge.to] = edgeIndex;
+        queue.push(edge.to);
+        if (edge.to === sink) break;
+      }
+    }
+    if (parentNode[sink] === -1) break;
+    let amount = Infinity;
+    for (let node = sink; node !== source; node = parentNode[node]) {
+      amount = Math.min(amount, graph[parentNode[node]][parentEdge[node]].cap);
+    }
+    for (let node = sink; node !== source; node = parentNode[node]) {
+      const edge = graph[parentNode[node]][parentEdge[node]];
+      edge.cap -= amount;
+      graph[node][edge.rev].cap += amount;
+    }
+    flow += amount;
+  }
+
+  const required = Object.values(domainQuotas).reduce((sum, value) => sum + value, 0);
+  if (flow !== required) {
+    const domainShortages = domainIds
+      .filter(id => domainAvailable[id] < domainQuotas[id])
+      .map(id => ({ domain: id, needed: domainQuotas[id], available: domainAvailable[id] }));
+    const ageShortages = ageIds
+      .filter(id => ageAvailable[id] < ageQuotas[id])
+      .map(id => ({ ageGroup: id, needed: ageQuotas[id], available: ageAvailable[id] }));
+    const error = new Error("AANPCB scored questions cannot satisfy both the published domain and age-group marginal distributions");
+    error.domainShortages = domainShortages;
+    error.ageShortages = ageShortages;
+    error.jointAllocation = { required, allocated: flow };
+    throw error;
+  }
+
+  const selected = [];
+  for (const [key, pool] of pools) {
+    const edge = pairEdges.get(key);
+    const count = edge.initialCap - edge.cap;
+    if (count > 0) selected.push(...shuffle(pool, random).slice(0, count));
+  }
+  if (selected.length !== required) throw new Error("AANPCB marginal allocator returned an unexpected question count");
+  return selected;
+}
+
 export function buildBlueprintPracticeSet(questions, blueprint, {
   examId = blueprint.certificationId,
   scoredItemCount = blueprint.exam.scoredItems,
@@ -26,16 +127,22 @@ export function buildBlueprintPracticeSet(questions, blueprint, {
   const eligible = filterQuestions(questions, { examId, reviewStatuses });
   const mappingKey = examId === "aanpcb-fnp-c" ? "aanpcbFnpC" : "anccFnpBc";
   const domainKey = mappingKey === "aanpcbFnpC" ? "practiceDomain" : "contentDomain";
-  const selected = [], shortages = [];
-  for (const domain of blueprint.domains) {
-    const pool = shuffle(eligible.filter(q => q.examMappings[mappingKey][domainKey] === domain.id), random);
-    selected.push(...pool.slice(0, quotas[domain.id]));
-    if (pool.length < quotas[domain.id]) shortages.push({ domain: domain.id, needed: quotas[domain.id], available: pool.length });
-  }
-  if (shortages.length) {
-    const error = new Error("Not enough approved questions to fill the requested scored blueprint distribution");
-    error.shortages = shortages;
-    throw error;
+  let selected = [];
+  if (mappingKey === "aanpcbFnpC" && Array.isArray(blueprint.ageDistribution) && blueprint.ageDistribution.length) {
+    const ageQuotas = allocateDomainQuotas(blueprint.ageDistribution, scoredItemCount);
+    selected = allocateAANPCBMarginals(eligible, blueprint, quotas, ageQuotas, random);
+  } else {
+    const shortages = [];
+    for (const domain of blueprint.domains) {
+      const pool = shuffle(eligible.filter(q => q.examMappings[mappingKey][domainKey] === domain.id), random);
+      selected.push(...pool.slice(0, quotas[domain.id]));
+      if (pool.length < quotas[domain.id]) shortages.push({ domain: domain.id, needed: quotas[domain.id], available: pool.length });
+    }
+    if (shortages.length) {
+      const error = new Error("Not enough approved questions to fill the requested scored blueprint distribution");
+      error.shortages = shortages;
+      throw error;
+    }
   }
   return shuffle(selected, random).map((question, index) => ({ position: index + 1, question, scoring: "scored" }));
 }
