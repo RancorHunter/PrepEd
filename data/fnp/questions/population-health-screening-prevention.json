@@ -1842,62 +1842,62 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-PH-0026",
-    "stem": "A 66-year-old man has a 25-pack-year smoking history and quit 12 years ago. He has no abdominal or back pain and no known aneurysm. Which screening is recommended?",
+    "stem": "A 58-year-old with a 30-pack-year smoking history currently smokes but has no cough, sputum production, dyspnea, or exercise limitation. The patient asks for spirometry to screen for COPD. What is the most appropriate recommendation?",
     "options": [
       {
         "id": "A",
-        "text": "Annual abdominal CT beginning at age 70"
+        "text": "Perform annual spirometry because smoking history alone establishes high COPD risk"
       },
       {
         "id": "B",
-        "text": "One-time abdominal ultrasonography to screen for an abdominal aortic aneurysm"
+        "text": "Order chest CT as a screening test for COPD"
       },
       {
         "id": "C",
-        "text": "No screening because he quit smoking more than 10 years ago"
+        "text": "Do not screen asymptomatic adults for COPD; evaluate promptly if respiratory symptoms develop"
       },
       {
         "id": "D",
-        "text": "Annual abdominal radiography"
+        "text": "Start a long-acting bronchodilator without diagnostic testing"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "C",
     "rationale": {
-      "correctAnswer": "The USPSTF recommends one-time ultrasonography for abdominal aortic aneurysm in men ages 65 to 75 who have ever smoked. The recommendation applies regardless of how long ago the patient quit smoking.",
+      "correctAnswer": "The USPSTF recommends against screening for COPD in asymptomatic adults. In the absence of respiratory symptoms, spirometry screening has not been shown to improve health outcomes. Patients who develop chronic cough, sputum, dyspnea, or other symptoms should undergo diagnostic evaluation.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "CT is not the recommended screening test, and annual imaging is not indicated after a normal one-time screen."
+          "whyIncorrect": "Smoking increases COPD risk but does not justify spirometry screening in an asymptomatic adult."
         },
         {
-          "optionId": "C",
-          "whyIncorrect": "Ever-smoking history qualifies; the recommendation is not limited to current smokers or recent quitters."
+          "optionId": "B",
+          "whyIncorrect": "Chest CT is not recommended as a screening test for COPD; lung cancer screening is a separate preventive service for eligible patients."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Plain abdominal radiography is not an appropriate screening test for AAA."
+          "whyIncorrect": "Long-acting bronchodilator therapy should not be started without a diagnosis and appropriate clinical indication."
         }
       ]
     },
-    "clinicalPearl": "Offer one-time abdominal ultrasound to men ages 65 to 75 who have ever smoked.",
+    "clinicalPearl": "Do not perform spirometry screening for COPD in asymptomatic adults; evaluate symptoms diagnostically and keep lung cancer screening eligibility separate.",
     "references": [
       {
-        "title": "Abdominal Aortic Aneurysm: Screening",
+        "title": "Chronic Obstructive Pulmonary Disease: Screening",
         "organization": "U.S. Preventive Services Task Force",
-        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/abdominal-aortic-aneurysm-screening",
-        "year": 2019,
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/chronic-obstructive-pulmonary-disease-screening",
+        "year": 2022,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "population-health-screening-prevention",
-      "subtopic": "abdominal aortic aneurysm screening",
+      "subtopic": "COPD screening in asymptomatic adults",
       "bodySystems": [
-        "cardiovascular",
+        "respiratory",
         "preventive"
       ],
       "ageGroups": [
-        "older-adult"
+        "middle-adult"
       ],
       "difficulty": "moderate"
     },
