@@ -365,5 +365,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0006",
+    "stem": "A 76-year-old has progressive memory loss affecting medication management and finances over 18 months, without acute fluctuation. What is an appropriate initial evaluation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assume normal aging and do not evaluate"
+      },
+      {
+        "id": "B",
+        "text": "Obtain patient and informant history, assess function and medications, and evaluate reversible contributors"
+      },
+      {
+        "id": "C",
+        "text": "Diagnose delirium from chronic progression"
+      },
+      {
+        "id": "D",
+        "text": "Begin antipsychotic therapy without assessment"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "A cognitive evaluation includes onset and course, functional impact, collateral history, medication review, mood and sensory assessment, examination, and targeted testing for potentially reversible contributors.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Cognitive decline affecting daily function warrants evaluation."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Delirium is typically acute and fluctuating, not a gradual 18-month decline."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antipsychotics are not routine first-line treatment for cognitive decline and carry important risks."
+        }
+      ]
+    },
+    "clinicalPearl": "Evaluate cognitive symptoms with collateral history, functional assessment, medication review, and targeted testing.",
+    "references": [
+      {
+        "title": "Evaluation of Suspected Dementia",
+        "organization": "Alzheimer's Association",
+        "url": "https://www.alz.org/professionals/health-systems-medical-professionals/clinical-resources",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "initial dementia evaluation",
+      "bodySystems": [
+        "neurological",
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
