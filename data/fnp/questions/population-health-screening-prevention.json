@@ -1838,5 +1838,752 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0026",
+    "stem": "A 66-year-old man has a 25-pack-year smoking history and quit 12 years ago. He has no abdominal or back pain and no known aneurysm. Which screening is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Annual abdominal CT beginning at age 70"
+      },
+      {
+        "id": "B",
+        "text": "One-time abdominal ultrasonography to screen for an abdominal aortic aneurysm"
+      },
+      {
+        "id": "C",
+        "text": "No screening because he quit smoking more than 10 years ago"
+      },
+      {
+        "id": "D",
+        "text": "Annual abdominal radiography"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The USPSTF recommends one-time ultrasonography for abdominal aortic aneurysm in men ages 65 to 75 who have ever smoked. The recommendation applies regardless of how long ago the patient quit smoking.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "CT is not the recommended screening test, and annual imaging is not indicated after a normal one-time screen."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Ever-smoking history qualifies; the recommendation is not limited to current smokers or recent quitters."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Plain abdominal radiography is not an appropriate screening test for AAA."
+        }
+      ]
+    },
+    "clinicalPearl": "Offer one-time abdominal ultrasound to men ages 65 to 75 who have ever smoked.",
+    "references": [
+      {
+        "title": "Abdominal Aortic Aneurysm: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/abdominal-aortic-aneurysm-screening",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "abdominal aortic aneurysm screening",
+      "bodySystems": [
+        "cardiovascular",
+        "preventive"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0027",
+    "stem": "A 74-year-old community-dwelling adult reports two falls in the past year and has impaired gait and balance. Which intervention has the strongest evidence for reducing future falls?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Routine vitamin D supplementation for every older adult, regardless of risk"
+      },
+      {
+        "id": "B",
+        "text": "Avoid all physical activity"
+      },
+      {
+        "id": "C",
+        "text": "Offer a structured exercise intervention focused on balance, gait, and functional strength"
+      },
+      {
+        "id": "D",
+        "text": "Prescribe a sedative to reduce fear of falling"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The USPSTF recommends exercise interventions for community-dwelling adults ages 65 years or older who are at increased risk of falls. Programs commonly include gait, balance, and functional training, often with strength training. Multifactorial interventions may be offered selectively based on individual risk factors and preferences.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Routine vitamin D supplementation is not recommended solely to prevent falls in community-dwelling older adults."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Avoiding activity can worsen deconditioning, strength, and balance."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Sedatives can increase fall risk and do not address gait or balance impairment."
+        }
+      ]
+    },
+    "clinicalPearl": "For older adults at increased fall risk, offer exercise interventions emphasizing balance, gait, and functional strength; individualize additional interventions.",
+    "references": [
+      {
+        "title": "Falls Prevention in Community-Dwelling Older Adults: Interventions",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/falls-prevention-in-community-dwelling-older-adults-interventions",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "fall prevention in community-dwelling older adults",
+      "bodySystems": [
+        "musculoskeletal",
+        "neurological",
+        "preventive"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0028",
+    "stem": "A 56-year-old has no history of cardiovascular disease, a calculated 10-year cardiovascular risk of 12%, and no increased bleeding risk. The patient asks whether to begin low-dose aspirin for primary prevention. What is the most appropriate recommendation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Start aspirin automatically because the 10-year risk exceeds 10%"
+      },
+      {
+        "id": "B",
+        "text": "Avoid aspirin in every adult younger than 60 years"
+      },
+      {
+        "id": "C",
+        "text": "Use high-dose aspirin to obtain greater cardiovascular protection"
+      },
+      {
+        "id": "D",
+        "text": "Use shared decision-making; the net benefit is small for adults ages 40 to 59 with at least 10% 10-year risk"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "The USPSTF recommends an individualized decision about initiating low-dose aspirin for primary prevention in adults ages 40 to 59 with a 10-year cardiovascular risk of at least 10%; the net benefit is small. Consider bleeding risk and patient values. The USPSTF recommends against initiating aspirin for primary prevention in adults ages 60 years or older.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A 10-year risk of at least 10% does not make aspirin automatic; the decision is individualized because the net benefit is small."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "The USPSTF supports individualized decision-making for selected adults ages 40 to 59 with elevated risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The recommendation concerns low-dose aspirin; higher doses increase bleeding risk without established additional primary-prevention benefit."
+        }
+      ]
+    },
+    "clinicalPearl": "For primary prevention, aspirin is not automatic: discuss the small potential net benefit and bleeding risk with adults ages 40 to 59 who have at least 10% 10-year CVD risk.",
+    "references": [
+      {
+        "title": "Aspirin Use to Prevent Cardiovascular Disease: Preventive Medication",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/aspirin-use-to-prevent-cardiovascular-disease-preventive-medication",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "aspirin for primary cardiovascular prevention",
+      "bodySystems": [
+        "cardiovascular",
+        "preventive"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0029",
+    "stem": "A 24-year-old sexually active woman presents for an annual preventive visit. She has no genitourinary symptoms and no known STI exposure. Which screening is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Screen for chlamydia and gonorrhea using an appropriate nucleic acid amplification test"
+      },
+      {
+        "id": "B",
+        "text": "Do not screen unless symptoms develop"
+      },
+      {
+        "id": "C",
+        "text": "Screen only if the patient has multiple partners"
+      },
+      {
+        "id": "D",
+        "text": "Use a urine culture as the primary test for both infections"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The USPSTF recommends screening all sexually active women ages 24 years or younger for chlamydia and gonorrhea, including those without symptoms. Nucleic acid amplification testing is the preferred diagnostic method; specimen selection depends on the anatomic site and exposure history.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Screening is recommended for sexually active women in this age group even when asymptomatic."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The recommendation applies to all sexually active women ages 24 or younger, not only those reporting multiple partners."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Routine urine culture does not detect chlamydia or gonorrhea; use NAAT."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen sexually active women ages 24 or younger for chlamydia and gonorrhea even when asymptomatic; use NAAT.",
+    "references": [
+      {
+        "title": "Chlamydia and Gonorrhea: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/chlamydia-and-gonorrhea-screening",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "chlamydia and gonorrhea screening",
+      "bodySystems": [
+        "reproductive",
+        "infectious",
+        "preventive"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0030",
+    "stem": "A 20-year-old with fair skin and no history of skin cancer asks how to reduce future skin cancer risk. Which preventive intervention is supported by the USPSTF?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Annual total-body skin examinations for every asymptomatic adult"
+      },
+      {
+        "id": "B",
+        "text": "Avoid all outdoor activity"
+      },
+      {
+        "id": "C",
+        "text": "Provide behavioral counseling on reducing ultraviolet exposure, including shade, protective clothing, and sunscreen use"
+      },
+      {
+        "id": "D",
+        "text": "Use indoor tanning only during winter months"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The USPSTF recommends behavioral counseling to minimize ultraviolet exposure for people ages 6 months to 24 years with fair skin. Counseling includes seeking shade, wearing protective clothing and hats, using broad-spectrum sunscreen, and avoiding indoor tanning.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The USPSTF recommendation concerns behavioral counseling, not routine clinician-performed total-body screening in all asymptomatic adults."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Complete avoidance of outdoor activity is unnecessary; practical sun-protection behaviors reduce UV exposure."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Indoor tanning increases ultraviolet exposure and skin cancer risk."
+        }
+      ]
+    },
+    "clinicalPearl": "Counsel fair-skinned patients ages 6 months to 24 years on practical UV-protection behaviors and avoidance of indoor tanning.",
+    "references": [
+      {
+        "title": "Skin Cancer: Behavioral Counseling",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/skin-cancer-counseling",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "sun protection counseling in young adults",
+      "bodySystems": [
+        "dermatologic",
+        "preventive"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0031",
+    "stem": "A 12-week pregnant patient has no urinary symptoms and no history of recurrent urinary tract infection. Which screening is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No screening is indicated in pregnancy if the patient is asymptomatic"
+      },
+      {
+        "id": "B",
+        "text": "Obtain a urine culture once early in pregnancy, at the first prenatal visit or around 12 to 16 weeks"
+      },
+      {
+        "id": "C",
+        "text": "Use urine dipstick testing at every visit as the only screening method"
+      },
+      {
+        "id": "D",
+        "text": "Treat empirically with antibiotics without obtaining a urine specimen"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The USPSTF recommends screening pregnant persons for asymptomatic bacteriuria with a urine culture at the first prenatal visit or at 12 to 16 weeks' gestation. A positive culture should be managed with an appropriate pregnancy-safe antimicrobial regimen.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Screening is recommended during pregnancy because treatment of asymptomatic bacteriuria reduces the risk of pyelonephritis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Dipstick testing is not an adequate substitute for urine culture screening."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Empiric antibiotics are not indicated without evidence of bacteriuria; obtain a culture first."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen for asymptomatic bacteriuria once early in pregnancy with urine culture, ideally at the first prenatal visit or 12 to 16 weeks.",
+    "references": [
+      {
+        "title": "Asymptomatic Bacteriuria in Adults: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/asymptomatic-bacteriuria-in-adults-screening",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "asymptomatic bacteriuria screening in pregnancy",
+      "bodySystems": [
+        "reproductive",
+        "renal",
+        "infectious",
+        "preventive"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0032",
+    "stem": "A 27-year-old average-risk patient has an intact cervix and a normal cervical cytology result from 3 years ago. There is no history of CIN 2 or higher, immunocompromise, or in-utero DES exposure. What is the appropriate screening plan under the current USPSTF recommendation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Repeat cervical cytology now; for ages 21 to 29, cytology every 3 years is recommended"
+      },
+      {
+        "id": "B",
+        "text": "Repeat cytology every year"
+      },
+      {
+        "id": "C",
+        "text": "Stop screening because the previous result was normal"
+      },
+      {
+        "id": "D",
+        "text": "Begin annual HPV testing at age 27"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For average-risk patients ages 21 to 29, the USPSTF recommends cervical cytology alone every 3 years. Routine annual screening is not recommended because it increases harms without improving outcomes. Patients with special risk factors require individualized guidance.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Annual cytology is more frequent than recommended and increases false-positive results and follow-up procedures."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A normal result does not end screening; routine screening continues at the recommended interval."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The USPSTF recommendation for ages 21 to 29 is cytology every 3 years, not annual HPV testing."
+        }
+      ]
+    },
+    "clinicalPearl": "For average-risk patients ages 21 to 29, screen with cervical cytology every 3 years; do not screen annually.",
+    "references": [
+      {
+        "title": "Cervical Cancer: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/cervical-cancer-screening",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "cervical cancer screening ages 21 to 29",
+      "bodySystems": [
+        "reproductive",
+        "preventive"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0033",
+    "stem": "A 67-year-old with hypertension and dyslipidemia has no history of transient ischemic attack, stroke, or focal neurologic symptoms. The patient requests carotid ultrasonography after hearing about carotid artery disease. What is the most appropriate recommendation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Obtain annual carotid ultrasonography because cardiovascular risk factors are present"
+      },
+      {
+        "id": "B",
+        "text": "Order carotid CT angiography as a screening test"
+      },
+      {
+        "id": "C",
+        "text": "Screen only if a carotid bruit is heard on auscultation"
+      },
+      {
+        "id": "D",
+        "text": "Do not screen for asymptomatic carotid artery stenosis in the general adult population"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "The USPSTF recommends against screening the general adult population for asymptomatic carotid artery stenosis. Screening tests can produce false-positive results and lead to unnecessary invasive procedures or treatment. Patients with focal neurologic symptoms require diagnostic evaluation rather than screening.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Cardiovascular risk factors alone do not justify screening asymptomatic adults for carotid stenosis."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "CT angiography is not recommended as a screening test in asymptomatic adults."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A carotid bruit is not a sufficiently accurate screening test and does not change the recommendation for population screening."
+        }
+      ]
+    },
+    "clinicalPearl": "Do not screen asymptomatic adults for carotid artery stenosis; evaluate focal neurologic symptoms diagnostically.",
+    "references": [
+      {
+        "title": "Asymptomatic Carotid Artery Stenosis: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/carotid-artery-stenosis-screening",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "screening for asymptomatic carotid artery stenosis",
+      "bodySystems": [
+        "cardiovascular",
+        "neurological",
+        "preventive"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0034",
+    "stem": "A 62-year-old average-risk patient has no abdominal symptoms, no family history of pancreatic cancer, and no known hereditary cancer syndrome. The patient requests CA 19-9 testing and periodic pancreatic imaging. What is the most appropriate response?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Begin annual CA 19-9 testing"
+      },
+      {
+        "id": "B",
+        "text": "Order annual abdominal ultrasound"
+      },
+      {
+        "id": "C",
+        "text": "Do not screen asymptomatic average-risk adults for pancreatic cancer"
+      },
+      {
+        "id": "D",
+        "text": "Obtain yearly CT scans beginning at age 60"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The USPSTF recommends against screening asymptomatic adults for pancreatic cancer because the potential harms outweigh the benefits in the general population. CA 19-9 and imaging are not appropriate screening tests for average-risk asymptomatic patients. High-risk hereditary populations require specialist-directed surveillance.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "CA 19-9 is not recommended as a screening test in asymptomatic average-risk adults."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Routine ultrasound has not been shown to reduce pancreatic cancer mortality in this population."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Routine CT screening exposes patients to radiation and has no established net benefit for average-risk asymptomatic adults."
+        }
+      ]
+    },
+    "clinicalPearl": "Do not screen asymptomatic average-risk adults for pancreatic cancer with CA 19-9 or imaging; distinguish population screening from specialist surveillance of hereditary high-risk patients.",
+    "references": [
+      {
+        "title": "Pancreatic Cancer: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/pancreatic-cancer-screening",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "pancreatic cancer screening in average-risk adults",
+      "bodySystems": [
+        "gastrointestinal",
+        "oncologic",
+        "preventive"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0035",
+    "stem": "A 60-year-old average-risk man asks whether he should have a prostate-specific antigen (PSA) test. He has no urinary symptoms and no family history of prostate cancer. What is the most appropriate approach?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Order PSA testing annually for every man beginning at age 50"
+      },
+      {
+        "id": "B",
+        "text": "Use shared decision-making about the benefits and harms of PSA screening; if he chooses screening, PSA is the initial test"
+      },
+      {
+        "id": "C",
+        "text": "Screen with digital rectal examination alone"
+      },
+      {
+        "id": "D",
+        "text": "Do not discuss screening until urinary symptoms develop"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The AUA/SUO guideline recommends shared decision-making about prostate cancer early detection, incorporating age, risk factors, life expectancy, and patient preferences. For average-risk men ages 50 to 69 who choose screening, PSA is the first-line screening test; the interval should be individualized rather than automatically annual.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Annual PSA testing for every man is not recommended; screening should be individualized through shared decision-making."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Digital rectal examination alone is not the recommended initial screening test."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Screening decisions are preventive and should be discussed before symptoms develop."
+        }
+      ]
+    },
+    "clinicalPearl": "Discuss PSA screening through shared decision-making; consider patient risk, life expectancy, and preferences rather than ordering annual tests automatically.",
+    "references": [
+      {
+        "title": "Early Detection of Prostate Cancer: AUA/SUO Guideline (2023)",
+        "organization": "American Urological Association and Society of Urologic Oncology",
+        "url": "https://www.auanet.org/guidelines-and-quality/guidelines/early-detection-of-prostate-cancer-guidelines",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "prostate cancer early detection shared decision",
+      "bodySystems": [
+        "genitourinary",
+        "oncologic",
+        "preventive"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
