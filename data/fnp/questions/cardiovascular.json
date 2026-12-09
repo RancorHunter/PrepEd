@@ -1754,5 +1754,77 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0025",
+    "stem": "A 70-year-old has recurrent syncope while walking uphill and a harsh systolic murmur radiating to the carotids. Which diagnostic test is most appropriate to evaluate suspected aortic stenosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Transthoracic echocardiography"
+      },
+      {
+        "id": "B",
+        "text": "Exercise treadmill testing before any imaging"
+      },
+      {
+        "id": "C",
+        "text": "Routine chest radiograph alone"
+      },
+      {
+        "id": "D",
+        "text": "Serum D-dimer"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Transthoracic echocardiography is the primary test to define valve anatomy, quantify aortic stenosis severity, and assess left ventricular function in a patient with a suggestive murmur and exertional symptoms.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Exercise testing may be unsafe in symptomatic severe aortic stenosis and is not the first diagnostic step when the clinical suspicion is high."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Chest radiography cannot quantify valve stenosis or ventricular function."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "D-dimer evaluates fibrin degradation and does not assess valvular disease."
+        }
+      ]
+    },
+    "clinicalPearl": "A systolic ejection murmur radiating to the carotids with exertional syncope warrants echocardiographic assessment for aortic stenosis.",
+    "references": [
+      {
+        "title": "2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease",
+        "organization": "ACC/AHA",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
