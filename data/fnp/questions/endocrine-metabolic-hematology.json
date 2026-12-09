@@ -954,5 +954,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0015",
+    "stem": "A 34-year-old reports fatigue and heavy menstrual bleeding. Hemoglobin is 10.8 g/dL, mean corpuscular volume is 74 fL, and ferritin is low. Which diagnosis is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Iron deficiency anemia"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin B12 deficiency anemia"
+      },
+      {
+        "id": "C",
+        "text": "Anemia of acute blood loss with normal iron stores"
+      },
+      {
+        "id": "D",
+        "text": "Hemolytic anemia"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Microcytosis with low ferritin supports iron deficiency anemia. In a menstruating patient, assess menstrual blood loss and other potential sources, and treat the deficiency while addressing the cause.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Vitamin B12 deficiency typically causes macrocytosis rather than microcytosis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Low ferritin indicates depleted iron stores rather than normal stores."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Hemolytic anemia is not characterized by low ferritin and microcytosis as the typical pattern."
+        }
+      ]
+    },
+    "clinicalPearl": "Low ferritin with microcytosis supports iron deficiency; evaluate the source of blood loss and replace iron.",
+    "references": [
+      {
+        "title": "Iron Deficiency Anemia: Evaluation and Management",
+        "organization": "AAFP",
+        "url": "https://www.aafp.org/pubs/afp/issues/2013/0115/p98.html",
+        "year": 2013,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "iron deficiency anemia laboratory evaluation",
+      "bodySystems": [
+        "hematologic",
+        "reproductive"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
