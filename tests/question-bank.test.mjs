@@ -1123,3 +1123,19 @@ test("new rheumatoid arthritis questions follow the 2025 EULAR treat-to-target r
   assert.match(taper.rationale.correctAnswer, /complete discontinuation often leads to disease flare/);
   for (const question of [monitoring, escalation, taper]) assert.equal(question.reviewStatus, "draft");
 });
+
+
+test("new musculoskeletal questions follow current EULAR imaging, activity, and PsA recommendations", () => {
+  const msk = read("data/fnp/questions/musculoskeletal-rheumatology.json");
+  const byId = id => msk.find(question => question.questionId === id);
+  const imaging = byId("FNP-MSK-0052");
+  assert.equal(imaging.correctOptionId, "A");
+  assert.match(imaging.rationale.correctAnswer, /MRI of the sacroiliac joints/);
+  const activity = byId("FNP-MSK-0053");
+  assert.equal(activity.correctOptionId, "A");
+  assert.match(activity.rationale.correctAnswer, /physical activity/);
+  const enthesitis = byId("FNP-MSK-0054");
+  assert.equal(enthesitis.correctOptionId, "A");
+  assert.match(enthesitis.rationale.correctAnswer, /biologic DMARD/);
+  for (const question of [imaging, activity, enthesitis]) assert.equal(question.reviewStatus, "draft");
+});

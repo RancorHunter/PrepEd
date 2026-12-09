@@ -3784,5 +3784,227 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0052",
+    "stem": "A 32-year-old man has chronic inflammatory back pain, morning stiffness, and alternating buttock pain. Plain sacroiliac joint radiographs are normal, but clinical suspicion for axial spondyloarthritis remains high. Which imaging study is preferred under the 2025 EULAR imaging update?",
+    "options": [
+      {
+        "id": "A",
+        "text": "MRI of the sacroiliac joints; include the spine if symptoms localize there"
+      },
+      {
+        "id": "B",
+        "text": "Repeat plain radiographs every 3 months until erosions appear"
+      },
+      {
+        "id": "C",
+        "text": "CT of the entire spine as the first imaging study in every patient"
+      },
+      {
+        "id": "D",
+        "text": "Bone scintigraphy because it is more sensitive than MRI for active sacroiliitis"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2025 EULAR imaging update recommends MRI of the sacroiliac joints, and of the spine when symptoms are present in that region, as the first imaging modality for diagnosing axial spondyloarthritis. MRI can detect active inflammatory lesions before radiographic structural changes become apparent. Imaging findings must be interpreted with clinical features because MRI abnormalities are not specific in isolation.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Normal radiographs do not exclude early axial spondyloarthritis, and serial radiographs are not the preferred first-line approach when suspicion remains high."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "CT is not the preferred first-line study for active inflammatory sacroiliitis and exposes the patient to ionizing radiation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Bone scintigraphy is not the preferred imaging test for diagnosing axial spondyloarthritis."
+        }
+      ]
+    },
+    "clinicalPearl": "When axial spondyloarthritis is suspected, MRI of the sacroiliac joints is the preferred first imaging modality in the 2025 EULAR update, even when radiographs are normal.",
+    "references": [
+      {
+        "title": "EULAR Recommendations for the Use of Imaging in the Diagnosis and Management of Spondyloarthritis in Clinical Practice: 2025 Update",
+        "organization": "European Alliance of Associations for Rheumatology",
+        "url": "https://www.eular.org/recommendations-management",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "MRI-first imaging strategy for suspected axial spondyloarthritis",
+      "bodySystems": [
+        "musculoskeletal",
+        "immune"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0053",
+    "stem": "A 56-year-old woman with rheumatoid arthritis and knee osteoarthritis asks whether she should avoid exercise because activity may worsen joint damage. Which counseling is most consistent with the 2025 EULAR physical-activity recommendations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Encourage regular, individualized physical activity that includes aerobic and muscle-strengthening exercise, adapted to symptoms and function"
+      },
+      {
+        "id": "B",
+        "text": "Recommend long-term activity restriction and bed rest to prevent cartilage loss"
+      },
+      {
+        "id": "C",
+        "text": "Recommend only passive range-of-motion exercises because resistance exercise is contraindicated"
+      },
+      {
+        "id": "D",
+        "text": "Avoid all weight-bearing activity in anyone with inflammatory arthritis"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2025 EULAR recommendations support physical activity for people with inflammatory arthritis and osteoarthritis, aligned with general WHO physical-activity guidance and individualized to the person's health, disease activity, function, and preferences. Aerobic and muscle-strengthening activity are important components. Activity should be adapted rather than routinely avoided; supervised exercise or physiotherapy may help patients with limitations.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Prolonged bed rest promotes deconditioning and is not recommended as routine management of inflammatory arthritis or osteoarthritis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Muscle-strengthening exercise is an important component of physical activity recommendations when appropriately tailored."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Weight-bearing activity is not universally contraindicated; the type and intensity should be individualized to joint status and symptoms."
+        }
+      ]
+    },
+    "clinicalPearl": "Encourage tailored aerobic and strengthening activity in inflammatory arthritis and OA; routine bed rest and blanket activity avoidance are not recommended.",
+    "references": [
+      {
+        "title": "EULAR Recommendations for Physical Activity in People with Inflammatory Arthritis and Osteoarthritis: 2025 Update",
+        "organization": "European Alliance of Associations for Rheumatology",
+        "url": "https://doi.org/10.1016/j.ard.2026.03.006",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "individualized aerobic and strengthening activity in inflammatory arthritis and osteoarthritis",
+      "bodySystems": [
+        "musculoskeletal",
+        "preventive-care"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0054",
+    "stem": "A 44-year-old man with psoriatic arthritis has persistent Achilles enthesitis and impaired function despite an adequate trial of NSAIDs. Which next treatment approach is most consistent with the EULAR pharmacologic recommendations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Refer for initiation of a biologic DMARD, such as a TNF or IL-17 inhibitor, because persistent active enthesitis warrants biologic therapy"
+      },
+      {
+        "id": "B",
+        "text": "Use methotrexate monotherapy because conventional synthetic DMARDs reliably control isolated enthesitis"
+      },
+      {
+        "id": "C",
+        "text": "Continue NSAIDs indefinitely without reassessing disease activity"
+      },
+      {
+        "id": "D",
+        "text": "Use long-term systemic glucocorticoid monotherapy"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The EULAR psoriatic arthritis recommendations support a biologic DMARD for patients with unequivocal enthesitis that has an inadequate response to NSAIDs or local glucocorticoid injections. Conventional synthetic DMARDs are not reliably effective for predominant enthesitis. Selection among TNF, IL-17, or other biologic pathways depends on comorbidities, extra-articular disease, prior treatment, and specialist assessment.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Methotrexate and other conventional synthetic DMARDs are not reliably effective for predominant enthesitis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Persistent functional limitation despite an adequate NSAID trial warrants escalation and specialist reassessment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Long-term systemic glucocorticoid monotherapy is not an appropriate disease-modifying strategy for psoriatic arthritis."
+        }
+      ]
+    },
+    "clinicalPearl": "Persistent active enthesitis despite NSAIDs/local treatment in PsA warrants consideration of a biologic DMARD; csDMARD monotherapy is not reliably effective for isolated enthesitis.",
+    "references": [
+      {
+        "title": "EULAR Recommendations for the Management of Psoriatic Arthritis with Pharmacological Therapies: 2023 Update",
+        "organization": "European Alliance of Associations for Rheumatology",
+        "url": "https://doi.org/10.1136/ard-2024-225531",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "biologic escalation for persistent enthesitis in psoriatic arthritis",
+      "bodySystems": [
+        "musculoskeletal",
+        "immune"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

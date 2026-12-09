@@ -22,16 +22,16 @@ Audit baseline commit: `7ebbe10bdbaa34bb80c084084a1d52d0d692e6c1`
 | GI / Hepatobiliary | 58 | 80 |
 | Women's Health / Pregnancy / Pediatrics | 72 | 110 |
 | Neurology / Psychiatry | 58 | 80 |
-| Musculoskeletal / Rheumatology | 51 | 65 |
+| Musculoskeletal / Rheumatology | 54 | 65 |
 | Renal / Genitourinary | 47 | 65 |
 | Dermatology / HEENT | 39 | 60 |
 | Geriatrics / Prevention / Professional Practice | 39 | 60 |
 | Advanced Pharmacology / Medication Safety | 39 | 60 |
 | Integrated Multisystem | 34 | 60 |
 | Population Health / Screening / Prevention | 40 | 40 |
-| **Total** | **664** | **1,000** |
+| **Total** | **667** | **1,000** |
 
-The bank is 66.4% complete; 336 questions remain. These are PrepEd content-development targets, not official board-exam percentages. All 664 current questions remain `draft`; none is approved for release.
+The bank is 66.7% complete; 333 questions remain. These are PrepEd content-development targets, not official board-exam percentages. All 667 current questions remain `draft`; none is approved for release.
 
 ## Certification blueprints
 
@@ -43,13 +43,13 @@ The bank is 66.4% complete; 336 questions remain. These are PrepEd content-devel
 ## Structural and automated QA
 
 At the current validation checkpoint:
-- All 664 questions parse from the 13 JSON category files.
+- All 667 questions parse from the 13 JSON category files.
 - All 655 question IDs and all 655 normalized subtopics are unique.
 - Metadata authored counts match the category file counts.
 - The scanned questions have four distinct A-D options and exactly three distractor explanations mapped to the incorrect option IDs.
 - Taxonomy `bodySystems` and `ageGroups` values are non-empty string arrays.
 - All current items are `draft`.
-- AANPCB eligible question pools currently contain Assess 174, Diagnose 85, Plan 323, and Evaluate 73 questions. ANCC eligible pools currently contain Assessment 168, Diagnosis 83, Planning 97, Implementation 263, and Evaluation 54 questions; each pool exceeds its current scored-domain quota.
+- AANPCB eligible question pools currently contain Assess 174, Diagnose 85, Plan 323, and Evaluate 73 questions. ANCC eligible pools currently contain Assessment 169, Diagnosis 83, Planning 99, Implementation 264, and Evaluation 54 questions; each pool exceeds its current scored-domain quota.
 - The validator checks question structure, category mapping, answer/distractor mapping, references, review statuses, exam-domain mappings, and blueprint arithmetic.
 - The overlap screening script flags repeated normalized subtopics across categories as well as similar stems. A broader manual token-overlap review identified high-confidence near-duplicate learning objectives. The following were rewritten into distinct competencies: normal-colonoscopy interval vs starting age; RSV age 75+ vs adults 50–74 at increased risk; RZV routine age 50+ vs immunosuppression; primary aldosteronism screening vs adrenal incidentaloma follow-up; levothyroxine dose adjustment vs pregnancy monitoring; IDA evaluation vs oral iron dosing; nonvalvular AF anticoagulation vs mechanical-valve anticoagulation; AAA screening vs aneurysm surveillance. Related-but-distinct pairs remain under review. Subsequent new items add HCM treatment and maternal RSV vaccination in subsequent pregnancies. This is a screening aid, not proof that semantic duplicates do not exist.
 
@@ -79,7 +79,10 @@ A prior failure exposed a test expectation error: attempt totals count repeat at
 
 Automated validation is not clinical review. No question has been marked clinically reviewed or approved. Each answer, distractor, clinical pearl, and reference must be reviewed against current authoritative guidance before release.
 
-The bank contains 499 distinct reference URLs and 692 reference instances, 205 of which were published before 2022. Since the 558-question baseline, 106 additional original questions have been added across hematology/pituitary, pediatrics, GI, cardiovascular, respiratory, renal, neurology, musculoskeletal, dermatology/HEENT, geriatrics, advanced pharmacology, and integrated multisystem topics. These additions remain `draft`. A number of reference entries cite guidance published before 2022; age alone does not make a guideline obsolete, but each older citation needs an individual currency check. Specific source maintenance performed during this audit:
+The bank contains 502 distinct reference URLs and 695 reference instances, 205 of which were published before 2022. Since the 558-question baseline, 109 additional original questions have been added across hematology/pituitary, pediatrics, GI, cardiovascular, respiratory, renal, neurology, musculoskeletal, dermatology/HEENT, geriatrics, advanced pharmacology, and integrated multisystem topics. These additions remain `draft`. A number of reference entries cite guidance published before 2022; age alone does not make a guideline obsolete, but each older citation needs an individual currency check. Specific source maintenance performed during this audit:
+- `FNP-MSK-0052`: MRI-first imaging for suspected axial spondyloarthritis checked against the 2025 EULAR imaging update published in 2026.
+- `FNP-MSK-0053`: individualized aerobic and strengthening activity checked against the 2025 EULAR physical-activity update published in 2026.
+- `FNP-MSK-0054`: biologic escalation for persistent enthesitis in psoriatic arthritis checked against the 2023 EULAR PsA recommendations.
 - `FNP-MSK-0020` and `FNP-MSK-0049` through `FNP-MSK-0051`: initial DMARD selection, treat-to-target monitoring, biologic/JAK escalation, and tapering after remission checked against the 2025 EULAR RA recommendations published in 2026.
 - `FNP-NP-0056` through `FNP-NP-0058`: pre-thrombolysis blood-pressure threshold, permissive hypertension when reperfusion is not planned, and posterior-circulation stroke recognition checked against the 2026 AHA/ASA acute ischemic stroke guideline.
 - `FNP-IMS-0001` and `FNP-IMS-0032` through `FNP-IMS-0034`: sepsis recognition, 30 mL/kg initial fluid strategy, balanced crystalloids, peripheral norepinephrine, and serial perfusion assessment checked against the 2026 Surviving Sepsis Campaign guideline.
@@ -149,7 +152,7 @@ The bank contains 499 distinct reference URLs and 692 reference instances, 205 o
 - `FNP-CV-0031`: updated cardiac tamponade/pericardial disease reference to the 2025 ESC myocarditis and pericarditis guideline.
 - `FNP-EMH-0021`: the 2008 Endocrine Society Cushing syndrome guideline remains listed on the Society's official guideline page; it was not replaced by a narrower 2026 consensus statement.
 
-These targeted checks do not establish that all 664 questions have been clinically validated. Qualified clinical review remains required.
+These targeted checks do not establish that all 667 questions have been clinically validated. Qualified clinical review remains required.
 
 ## Development tool assessment
 
