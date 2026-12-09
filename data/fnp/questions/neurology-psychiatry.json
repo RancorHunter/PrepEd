@@ -732,5 +732,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0011",
+    "stem": "A 29-year-old with major depression says, “My family would be better off without me.” Which next step is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ask directly about suicidal thoughts, intent, plan, access to lethal means, and protective factors, then determine immediate safety needs"
+      },
+      {
+        "id": "B",
+        "text": "Avoid asking about suicide because it may plant the idea"
+      },
+      {
+        "id": "C",
+        "text": "Schedule routine follow-up in three months without further assessment"
+      },
+      {
+        "id": "D",
+        "text": "Assume the statement is figurative and continue the visit"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "A concerning statement requires direct, compassionate suicide-risk assessment, including ideation, intent, plan, access to means, prior attempts, and protective factors. Immediate safety and level of care depend on the findings.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Asking directly about suicide does not increase suicidal ideation and is essential for assessment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A three-month delay is unsafe without clarifying current risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Do not dismiss statements suggesting hopelessness or perceived burdensomeness."
+        }
+      ]
+    },
+    "clinicalPearl": "Ask directly about suicide when warning signs are present and act on the assessed level of imminent risk.",
+    "references": [
+      {
+        "title": "Suicide Prevention Resource for Primary Care",
+        "organization": "SAMHSA",
+        "url": "https://www.samhsa.gov/mental-health/suicidal-behavior",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "suicide risk assessment",
+      "bodySystems": [
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
