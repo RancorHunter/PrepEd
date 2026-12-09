@@ -863,3 +863,19 @@ test("selected legacy clinical references have been refreshed to current guidanc
   assert.equal(tremor.references[0].year, 2025);
   assert.equal(tremor.correctOptionId, "B");
 });
+
+
+test("musculoskeletal, postpartum hemorrhage, and ACE-inhibitor cough items use refreshed sources", () => {
+  const msk = read("data/fnp/questions/musculoskeletal-rheumatology.json");
+  const hip = msk.find(question => question.questionId === "FNP-MSK-0013");
+  assert.ok(hip.references.some(reference => reference.year === 2026));
+  const pmr = msk.find(question => question.questionId === "FNP-MSK-0021");
+  assert.match(pmr.options.find(option => option.id === "D").text, /15 to 25 mg/);
+  assert.equal(pmr.references[0].year, 2026);
+  const women = read("data/fnp/questions/womens-health-pregnancy-pediatrics.json");
+  const pph = women.find(question => question.questionId === "FNP-WHP-0050");
+  assert.ok(pph.references.some(reference => reference.organization === "World Health Organization"));
+  const respiratory = read("data/fnp/questions/respiratory-infectious.json");
+  const ace = respiratory.find(question => question.questionId === "FNP-RI-0041");
+  assert.ok(ace.references.every(reference => reference.year >= 2022));
+});

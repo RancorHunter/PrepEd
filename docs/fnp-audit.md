@@ -81,6 +81,10 @@ A prior failure exposed a test expectation error: attempt totals count repeat at
 Automated validation is not clinical review. No question has been marked clinically reviewed or approved. Each answer, distractor, clinical pearl, and reference must be reviewed against current authoritative guidance before release.
 
 The bank contains 477 distinct reference URLs and 634 reference instances, 214 of which were published before 2022. Since the 558-question baseline, 61 additional original questions have been added across hematology/pituitary, pediatrics, GI, cardiovascular, respiratory, renal, neurology, musculoskeletal, dermatology/HEENT, geriatrics, advanced pharmacology, and integrated multisystem topics. These additions remain `draft`. A number of reference entries cite guidance published before 2022; age alone does not make a guideline obsolete, but each older citation needs an individual currency check. Specific source maintenance performed during this audit:
+- `FNP-MSK-0013`: replaced a 2012 OA citation with NICE 2022 and VA/DoD 2026 guidance on clinical assessment and hip examination.
+- `FNP-MSK-0021`: updated the PMR starting prednisone range from the superseded 2015 recommendation to the 2025 EULAR recommendations published in 2026 (15–25 mg/day).
+- `FNP-WHP-0050`: added the WHO 2025 first-response postpartum hemorrhage bundle to the ACOG references.
+- `FNP-RI-0041`: removed the superseded 2006 ACE-inhibitor cough reference; retained the 2025 German Respiratory Society guideline.
 - `FNP-EMH-0015`: replaced the 2013 iron-deficiency citation with the 2025 AAFP review and specified ferritin 8 ng/mL to remove ambiguity.
 - `FNP-DH-0023`: replaced the 2016 SJS/TEN reference with the 2024 S3 guideline, valid through 2027.
 - `FNP-NP-0025`: updated essential-tremor treatment support to the 2025 International Essential Tremor Foundation advisory.
