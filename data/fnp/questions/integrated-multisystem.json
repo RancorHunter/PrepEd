@@ -1117,5 +1117,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0016",
+    "stem": "A 74-year-old with HFrEF increases furosemide for worsening edema and dyspnea. Three days later, the patient reports dizziness and weakness. Which assessment is most important?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Blood pressure, volume status, renal function, and serum electrolytes"
+      },
+      {
+        "id": "B",
+        "text": "Serum amylase only"
+      },
+      {
+        "id": "C",
+        "text": "Routine allergy testing"
+      },
+      {
+        "id": "D",
+        "text": "No assessment because diuretics cannot affect kidney function"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Increased loop diuretic dosing can cause volume depletion, hypotension, electrolyte abnormalities, and worsening renal function. Assess hemodynamics, volume status, creatinine, and electrolytes.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Amylase does not assess the principal risks of intensified diuresis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Allergy testing is unrelated to the symptoms and medication change."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Loop diuretics can affect renal perfusion and electrolyte balance, especially in older adults with heart failure."
+        }
+      ]
+    },
+    "clinicalPearl": "After diuretic escalation in heart failure, reassess volume status, blood pressure, renal function, and electrolytes.",
+    "references": [
+      {
+        "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+        "organization": "AHA/ACC/HFSA",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001063",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "bodySystems": [
+        "cardiovascular",
+        "renal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
