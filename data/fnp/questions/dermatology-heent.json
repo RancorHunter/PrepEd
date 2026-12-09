@@ -878,5 +878,77 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0013",
+    "stem": "A 63-year-old has a slowly enlarging pearly papule on the nose with telangiectasias and intermittent bleeding. Which diagnosis is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Basal cell carcinoma"
+      },
+      {
+        "id": "B",
+        "text": "Melanoma"
+      },
+      {
+        "id": "C",
+        "text": "Actinic keratosis"
+      },
+      {
+        "id": "D",
+        "text": "Tinea corporis"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "A pearly papule with telangiectasias and recurrent bleeding on a sun-exposed area is characteristic of basal cell carcinoma. Biopsy is needed for diagnosis and treatment planning.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Melanoma more often has asymmetric pigmented features or an evolving atypical lesion, although amelanotic melanoma can occur."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Actinic keratosis is typically a rough scaly lesion rather than a pearly papule with telangiectasias."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Tinea corporis produces an annular scaly plaque, not a pearly bleeding papule."
+        }
+      ]
+    },
+    "clinicalPearl": "A pearly papule with telangiectasias on sun-exposed skin is suspicious for basal cell carcinoma and warrants biopsy.",
+    "references": [
+      {
+        "title": "Basal Cell Carcinoma",
+        "organization": "AAD",
+        "url": "https://www.aad.org/public/diseases/skin-cancer/types/common/bcc",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "bodySystems": [
+        "dermatology"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
