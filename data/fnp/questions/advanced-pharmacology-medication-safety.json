@@ -2467,7 +2467,7 @@
     ],
     "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "Trimethoprim-sulfamethoxazole can substantially increase warfarin anticoagulant effect and INR through metabolic and other interactions. When possible, choose an alternative antibiotic; if used, arrange closer INR monitoring and adjust warfarin based on measured response and clinical risk.",
+      "correctAnswer": "Trimethoprim-sulfamethoxazole can prolong prothrombin time and increase INR in patients taking warfarin. Product labeling recommends monitoring PT/INR and reassessing coagulation time. When an appropriate alternative is available, consider avoiding this interaction; if the combination is used, arrange prompt INR monitoring and adjust warfarin based on measured response and clinical risk.",
       "distractors": [
         {
           "optionId": "A",
@@ -2483,7 +2483,7 @@
         }
       ]
     },
-    "clinicalPearl": "When prescribing trimethoprim-sulfamethoxazole to a patient taking warfarin, anticipate an increased INR and arrange early, closer monitoring.",
+    "clinicalPearl": "Trimethoprim-sulfamethoxazole can prolong PT/INR in patients taking warfarin; arrange closer INR monitoring rather than empirically changing the warfarin dose.",
     "references": [
       {
         "title": "Evidence-Based Management of Anticoagulant Therapy: CHEST Guideline",
@@ -2491,19 +2491,21 @@
         "url": "https://doi.org/10.1378/chest.11-2295",
         "year": 2012,
         "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "Sulfamethoxazole and Trimethoprim Tablets, USP — Drug Interactions",
+        "organization": "National Library of Medicine, DailyMed (FDA-submitted labeling)",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d60c218c-6529-4944-af0b-a9dc720f32e9",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "advanced-pharmacology-medication-safety",
       "subtopic": "warfarin interaction with trimethoprim-sulfamethoxazole",
       "bodySystems": [
-        {
-          "title": "BACTRIM (sulfamethoxazole and trimethoprim): Prescribing Information",
-          "organization": "U.S. Food and Drug Administration",
-          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/018374s029lbl.pdf",
-          "year": 2025,
-          "accessedOn": "2026-12-09"
-        }
+        "cardiovascular",
+        "hematologic"
       ],
       "ageGroups": [
         "older-adult"

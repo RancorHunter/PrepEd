@@ -118,7 +118,11 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
   assert.ok(env.get("results").classList.contains("show"),"skipping through the exam reaches its results");
   assert.match(env.get("resultSummary").textContent,/135 scored questions/);
   assert.equal(env.get("attemptCount").textContent,"145","only the 135 scored unanswered items are added to the ten earlier attempts");
-  assert.equal(env.get("missedCount").textContent,"145","unanswered scored questions appear in missed-question review");
+  const aanpcbAttempts=JSON.parse(env.values.get("preped:fnp:v1:progress")).attempts.filter(attempt=>attempt.examId==="aanpcb-fnp-c");
+  const latestByQuestion=new Map();
+  for(const attempt of aanpcbAttempts)latestByQuestion.set(attempt.questionId,attempt);
+  const expectedMissed=[...latestByQuestion.values()].filter(attempt=>!attempt.correct).length;
+  assert.equal(env.get("missedCount").textContent,String(expectedMissed),"missed-question review counts unique questions, not repeated attempts");
   assert.equal(env.get("examSelect").disabled,false,"certification unlocks after the session");
   env.get("examSelect").value="ancc-fnp-bc";env.get("examSelect").dispatch("change");
   env.modes.find(mode=>mode.dataset.mode==="mock").click();

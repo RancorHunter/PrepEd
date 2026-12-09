@@ -382,3 +382,20 @@ test("AANPCB-eligible questions have one age tag and mock exams match published 
     assert.equal(scored.filter(item => item.question.taxonomy.ageGroups[0] === age.id).length, age.scoredItems, age.id + " age quota");
   }
 });
+
+
+test("all stored taxonomy body-system and age-group tags are non-empty strings", () => {
+  const metadata = read("data/fnp/metadata.json");
+  for (const category of metadata.categories) {
+    for (const question of read(category.file)) {
+      assert.ok(Array.isArray(question.taxonomy.bodySystems) && question.taxonomy.bodySystems.length > 0,
+        question.questionId + " must have body-system tags");
+      assert.ok(question.taxonomy.bodySystems.every(value => typeof value === "string" && value.trim()),
+        question.questionId + " body-system tags must be non-empty strings");
+      assert.ok(Array.isArray(question.taxonomy.ageGroups) && question.taxonomy.ageGroups.length > 0,
+        question.questionId + " must have age-group tags");
+      assert.ok(question.taxonomy.ageGroups.every(value => typeof value === "string" && value.trim()),
+        question.questionId + " age-group tags must be non-empty strings");
+    }
+  }
+});
