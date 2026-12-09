@@ -4905,5 +4905,153 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0068",
+    "stem": "A 71-year-old with heart failure with preserved ejection fraction has increased left ventricular wall thickness without a history of hypertension, low-voltage ECG findings, bilateral carpal tunnel syndrome, and peripheral neuropathy. Echocardiography shows relative apical sparing on strain imaging. Which tests should be obtained first when evaluating for cardiac amyloidosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Serum free light chain assay, serum immunofixation, and urine immunofixation"
+      },
+      {
+        "id": "B",
+        "text": "Technetium-pyrophosphate cardiac scintigraphy alone, without laboratory testing"
+      },
+      {
+        "id": "C",
+        "text": "Serum and urine protein electrophoresis alone"
+      },
+      {
+        "id": "D",
+        "text": "Abdominal fat-pad biopsy alone; a negative result excludes cardiac amyloidosis"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2023 ACC pathway recommends beginning the evaluation with a monoclonal protein screen consisting of serum free light chains, serum immunofixation, and urine immunofixation. If all are negative, AL amyloidosis is essentially excluded and technetium-pyrophosphate scintigraphy can be used to evaluate for ATTR cardiomyopathy. If any component is positive, hematology evaluation and tissue biopsy with amyloid typing are generally needed. Scintigraphy alone cannot reliably distinguish ATTR from AL amyloidosis.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "PYP scintigraphy should not be interpreted without a concomitant monoclonal protein screen because cardiac uptake can also occur in AL amyloidosis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "SPEP and UPEP alone are less sensitive than immunofixation and should not be used to exclude a monoclonal protein in suspected AL amyloidosis."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Fat-pad biopsy has limited sensitivity, particularly for wild-type ATTR, and a negative result does not exclude cardiac amyloidosis."
+        }
+      ]
+    },
+    "clinicalPearl": "Before PYP imaging for suspected ATTR cardiomyopathy, exclude AL amyloidosis with serum free light chains plus serum and urine immunofixation; SPEP/UPEP alone is insufficient.",
+    "references": [
+      {
+        "title": "2023 ACC Expert Consensus Decision Pathway on Comprehensive Multidisciplinary Care for the Patient With Cardiac Amyloidosis",
+        "organization": "American College of Cardiology",
+        "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2022.11.022",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "monoclonal protein screening before PYP scintigraphy in suspected cardiac amyloidosis",
+      "bodySystems": [
+        "cardiovascular",
+        "hematologic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0069",
+    "stem": "A healthy 24-year-old is the asymptomatic first-degree relative of a parent with hypertrophic cardiomyopathy. Genetic testing in the affected parent did not identify a pathogenic variant. What clinical screening is recommended for this adult relative?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No screening is needed unless symptoms develop"
+      },
+      {
+        "id": "B",
+        "text": "Obtain ECG and echocardiography at baseline and repeat clinical screening every 3–5 years, or sooner if symptoms develop"
+      },
+      {
+        "id": "C",
+        "text": "Perform annual coronary angiography"
+      },
+      {
+        "id": "D",
+        "text": "Recommend a prophylactic implantable cardioverter-defibrillator"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2024 AHA/ACC hypertrophic cardiomyopathy guideline recommends clinical screening with ECG and echocardiography for first-degree relatives when a pathogenic familial variant has not been identified. For asymptomatic adults, repeat screening is generally recommended every 3–5 years, with earlier reassessment if symptoms or clinical changes occur. A negative genetic result in the affected parent does not eliminate the need for clinical family screening.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "When no pathogenic variant is identified in the affected family member, clinical screening remains appropriate because genetic testing cannot identify a familial variant for targeted cascade testing."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Coronary angiography does not screen for inherited hypertrophic cardiomyopathy and is not recommended at annual intervals for this purpose."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "An ICD is not indicated for an asymptomatic relative without an established diagnosis and individualized sudden-death risk assessment."
+        }
+      ]
+    },
+    "clinicalPearl": "If no pathogenic HCM variant is identified in the affected proband, first-degree relatives still need ECG and echocardiographic screening; adults are generally reassessed every 3–5 years.",
+    "references": [
+      {
+        "title": "2024 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy",
+        "organization": "American Heart Association and American College of Cardiology",
+        "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2024.02.014",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "clinical screening of adult first-degree relatives when no HCM variant is identified",
+      "bodySystems": [
+        "cardiovascular",
+        "genetic"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
