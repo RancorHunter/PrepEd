@@ -3,7 +3,7 @@
 Audit date: 2026-12-09  
 Repository: `RancorHunter/PrepEd`  
 Working branch: `feat/fnp-question-bank-foundation`  
-Audit baseline commit: `5d27d3b2a0cd25b5012811b4c97e8179c8d456fb`
+Audit baseline commit: `7072adb7f084e34e5c797f256c687075852de8e9`
 
 ## Repository and branch status
 
@@ -77,6 +77,12 @@ The bank contains 413 distinct reference URLs. Two new questions were added in t
 - `FNP-APM-0034`: repaired malformed taxonomy and moved the DailyMed warfarin interaction label into the references array. The oral product labeling specifically recommends PT/INR monitoring with warfarin.
 - `FNP-PH-0003`: updated the tobacco-cessation reference and rationale to the 2021 USPSTF recommendation.
 - `FNP-RI-0041`: clarified the chronic-cough duration and added the 2025 German Respiratory Society cough guideline alongside the ACCP reference.
+- `FNP-GPP-0002`: updated the falls assessment reference to NICE NG249 (2025), which replaces CG161.
+- `FNP-DH-0005`: updated painful red-eye red-flag guidance to the 2026 AAFP review.
+- `FNP-DH-0032`: updated allergic contact dermatitis management to the 2026 EAACI algorithm.
+- `FNP-GI-0005`: updated hepatic encephalopathy precipitants to the 2026 ACG guideline.
+- `FNP-GI-0034`: updated Crohn disease diagnostics to the 2025 ACG guideline and specified MR enterography preference in a patient younger than 35.
+- `FNP-CV-0014`: updated acute pericarditis diagnostic framing to the 2025 ACC consensus.
 - `FNP-EMH-0021`: the 2008 Endocrine Society Cushing syndrome guideline remains listed on the Society's official guideline page; it was not replaced by a narrower 2026 consensus statement.
 
 These targeted checks do not establish that all 546 questions have been clinically validated. Qualified clinical review remains required.
