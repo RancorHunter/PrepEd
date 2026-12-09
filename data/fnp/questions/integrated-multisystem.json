@@ -1343,5 +1343,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0019",
+    "stem": "A 64-year-old returns from a long flight and develops unilateral calf swelling, warmth, and tenderness. The calf circumference is 3 cm greater than the opposite side. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assess clinical probability and arrange prompt venous compression ultrasonography when indicated"
+      },
+      {
+        "id": "B",
+        "text": "Recommend massage and vigorous exercise"
+      },
+      {
+        "id": "C",
+        "text": "Treat with antibiotics without evaluation"
+      },
+      {
+        "id": "D",
+        "text": "Reassure because long flights do not increase thromboembolism risk"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Unilateral swelling, tenderness, and recent prolonged immobility raise concern for DVT. Use a validated clinical prediction rule and D-dimer or compression ultrasonography as indicated by pretest probability.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Massage and vigorous exercise are not appropriate before excluding DVT and could be harmful."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Antibiotics do not treat venous thrombosis and are not indicated without infection."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Prolonged immobility during travel increases venous thromboembolism risk."
+        }
+      ]
+    },
+    "clinicalPearl": "Use clinical probability assessment and appropriate D-dimer or compression ultrasound to evaluate suspected DVT.",
+    "references": [
+      {
+        "title": "Diagnosis of Deep Vein Thrombosis",
+        "organization": "ASH",
+        "url": "https://ashpublications.org/bloodadvances/article/2/22/3226/16094/ASH-guidelines-for-management-of-venous",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "suspected deep vein thrombosis",
+      "bodySystems": [
+        "vascular",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
