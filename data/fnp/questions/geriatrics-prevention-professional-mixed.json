@@ -2389,29 +2389,43 @@
     ],
     "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "Objective cognitive impairment with preserved independence in daily function is consistent with mild cognitive impairment (MCI), not dementia. The AAN practice guideline recommends evaluating modifiable risk factors, discontinuing cognitively impairing medications when feasible, recommending regular exercise, considering cognitive training, and monitoring cognition and function over time. Evidence does not support routine cholinesterase inhibitors or memantine to prevent progression from MCI to dementia.",
+      "correctAnswer": "Objective cognitive impairment with preserved independence in daily function is consistent with mild cognitive impairment (MCI), rather than dementia. Current primary-care guidance supports a structured evaluation that includes patient and informant history, objective cognitive assessment, functional assessment, review of potentially reversible contributors and cognitively impairing medications, and follow-up over time. WHO guidance states that physical activity may be recommended and cognitive training may be offered to older adults with MCI; these are conditional recommendations, not proven cures. Donepezil or memantine should not be started solely because MCI is present; suspected early Alzheimer disease may warrant further etiologic evaluation.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "Dementia requires cognitive impairment that interferes with independence in everyday activities. This patient remains independent, and cholinesterase inhibitors are not routinely recommended for MCI."
+          "whyIncorrect": "MCI does not meet the functional criteria for dementia, and donepezil is not routinely started solely for an MCI diagnosis without an appropriate etiologic evaluation."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "MCI warrants counseling, assessment of modifiable contributors, and longitudinal monitoring because some patients progress to dementia."
+          "whyIncorrect": "Preserved independence distinguishes MCI from dementia but does not remove the need to evaluate contributing factors, counsel the patient, and monitor cognition and function."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Memantine is not an evidence-based treatment to prevent progression from MCI to dementia and is not indicated routinely for MCI."
+          "whyIncorrect": "Memantine is not indicated solely to prevent progression from MCI to dementia; treatment decisions depend on an established underlying diagnosis and its stage."
         }
       ]
     },
-    "clinicalPearl": "MCI involves objective cognitive impairment with preserved independence; address reversible contributors, encourage exercise and cognitive training, and monitor over time rather than routinely prescribing dementia medication.",
+    "clinicalPearl": "MCI is objective cognitive impairment with preserved independence. Evaluate causes and medications, support physical and cognitive activity, and follow cognition and function over time.",
     "references": [
       {
-        "title": "Practice Guideline Update Summary: Mild Cognitive Impairment",
-        "organization": "American Academy of Neurology",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5772157/",
-        "year": 2018,
+        "title": "Alzheimer's Association Clinical Practice Guideline for the Diagnostic Evaluation, Testing, Counseling, and Disclosure of Suspected Alzheimer's Disease and Related Disorders (DETeCD-ADRD): Executive Summary of Recommendations for Primary Care",
+        "organization": "Alzheimer's Association",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12173843/",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "A Practical Approach to Evaluating Cognition in Primary Care",
+        "organization": "American Academy of Family Physicians",
+        "url": "https://www.aafp.org/fpm/2025/0500/evaluating-cognition",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "Risk Reduction of Cognitive Decline and Dementia: WHO Guidelines, Second Edition",
+        "organization": "World Health Organization",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK623908/",
+        "year": 2026,
         "accessedOn": "2026-12-09"
       }
     ],
@@ -2435,6 +2449,236 @@
       "anccFnpBc": {
         "eligible": true,
         "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0034",
+    "stem": "A 79-year-old woman has taken clonazepam nightly for 8 years and now reports daytime sedation and two recent falls. After discussing risks and benefits, she agrees that tapering is appropriate. Which approach is safest?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stop clonazepam immediately because benzodiazepines increase fall risk"
+      },
+      {
+        "id": "B",
+        "text": "Reduce the total daily dose by 50% each week until it is discontinued"
+      },
+      {
+        "id": "C",
+        "text": "Begin an individualized taper, often starting with a 5%–10% dose reduction every 2–4 weeks, and monitor symptoms"
+      },
+      {
+        "id": "D",
+        "text": "Replace clonazepam with zolpidem at an equivalent sedative dose"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The 2025 Joint Clinical Practice Guideline on Benzodiazepine Tapering recommends individualized gradual dose reductions, generally starting with 5%–10% of the total daily dose every 2–4 weeks, with the pace adjusted to the patient's response. Patients who may be physically dependent should not abruptly discontinue benzodiazepines.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Abrupt discontinuation after long-term use can cause serious withdrawal, including seizures or delirium; tapering should be gradual and supervised."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "A 50% weekly reduction is much faster than the guideline's usual starting pace and may provoke significant withdrawal symptoms."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Switching to another sedative-hypnotic does not address the medication-related fall risk and may perpetuate sedation and other harms."
+        }
+      ]
+    },
+    "clinicalPearl": "For long-term benzodiazepine use when risks outweigh benefits, use shared decision-making and an individualized gradual taper; do not abruptly stop the medication.",
+    "references": [
+      {
+        "title": "Joint Clinical Practice Guideline on Benzodiazepine Tapering",
+        "organization": "American Society of Addiction Medicine and Partner Societies",
+        "url": "https://www.asam.org/quality-care/clinical-guidelines/benzodiazepine-tapering/",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "gradual benzodiazepine tapering in an older adult with falls",
+      "bodySystems": [
+        "neurological",
+        "pharmacological",
+        "functional"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0035",
+    "stem": "An 82-year-old man with several chronic conditions is establishing care with a new primary care clinician. He values remaining independent enough to attend weekly religious and community activities. Which action best reflects the 'What Matters' element of the Age-Friendly Health Systems 4Ms framework?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prioritize a medication review to reduce drugs that may impair mobility or cognition"
+      },
+      {
+        "id": "B",
+        "text": "Ask about his personal health goals and care preferences, then align the treatment plan with the activities and outcomes he values"
+      },
+      {
+        "id": "C",
+        "text": "Screen for dementia and delirium using validated assessment tools"
+      },
+      {
+        "id": "D",
+        "text": "Assess gait, balance, and fall risk and recommend safe daily movement"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 'What Matters' element means identifying and aligning care with the older adult's specific health outcome goals and care preferences, including day-to-day activities and end-of-life priorities. The patient's wish to maintain independence for valued community activities should guide shared care planning.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Medication review is the 'Medications' element of the 4Ms, although it should also support the patient's goals."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Assessment and management of dementia, depression, and delirium belong to the 'Mentation' element."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Safe mobility and maintenance of function belong to the 'Mobility' element."
+        }
+      ]
+    },
+    "clinicalPearl": "The 4Ms are What Matters, Medications, Mentation, and Mobility; patient-defined goals should guide decisions across all four elements.",
+    "references": [
+      {
+        "title": "The Age-Friendly Geriatric Assessment",
+        "organization": "American Academy of Family Physicians",
+        "url": "https://www.aafp.org/afp/2026/0100/age-friendly-geriatric-assessment",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "Age-Friendly Health Systems",
+        "organization": "Institute for Healthcare Improvement",
+        "url": "https://www.ihi.org/partner/initiatives/age-friendly-health-systems",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "What Matters element of the Age-Friendly Health Systems 4Ms",
+      "bodySystems": [
+        "functional",
+        "professional-practice"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0036",
+    "stem": "An 81-year-old woman has not fallen in the past year but reports feeling unsteady when standing and says she worries about falling. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Perform a more thorough fall-risk assessment because a positive response to any screening question warrants further evaluation"
+      },
+      {
+        "id": "B",
+        "text": "Reassure her that no assessment is needed unless an actual fall occurs"
+      },
+      {
+        "id": "C",
+        "text": "Order brain imaging before obtaining a fall history or assessing gait"
+      },
+      {
+        "id": "D",
+        "text": "Prescribe a sedative at bedtime to reduce nighttime anxiety"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The three-question fall screen asks whether the patient feels unsteady when standing or walking, has concerns about falling, or has fallen in the past year. An affirmative response to any of these questions should prompt a more thorough fall-risk assessment, including relevant medical, medication, gait, balance, and environmental factors.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A patient does not need a prior fall to screen positive; unsteadiness or concern about falling is sufficient to warrant further assessment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Neuroimaging is not the routine first step for an otherwise stable patient with a positive fall-risk screen; assessment should be guided by history and examination."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Sedatives can worsen balance, cognition, and fall risk, particularly in older adults."
+        }
+      ]
+    },
+    "clinicalPearl": "In older adults, any positive response to the three-question fall screen should lead to a more complete fall-risk assessment.",
+    "references": [
+      {
+        "title": "The Age-Friendly Geriatric Assessment",
+        "organization": "American Academy of Family Physicians",
+        "url": "https://www.aafp.org/afp/2026/0100/age-friendly-geriatric-assessment",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "three-question fall-risk screening in older adults",
+      "bodySystems": [
+        "functional",
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
       }
     },
     "reviewStatus": "draft"

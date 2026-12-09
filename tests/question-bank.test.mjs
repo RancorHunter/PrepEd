@@ -809,3 +809,22 @@ test("renal additions use current nephrology and urolithiasis guidance", () => {
     assert.equal(question.rationale.distractors.length, 3);
   }
 });
+
+
+test("geriatric updates use current cognitive-care, benzodiazepine-taper, and 4Ms guidance", () => {
+  const geriatrics = read("data/fnp/questions/geriatrics-prevention-professional-mixed.json");
+  const byId = id => geriatrics.find(question => question.questionId === id);
+  const mci = byId("FNP-GPP-0033");
+  assert.ok(mci.references.some(reference => reference.year === 2026 && /World Health Organization/.test(reference.organization)));
+  assert.ok(!mci.references.some(reference => /American Academy of Neurology/.test(reference.organization)));
+  const taper = byId("FNP-GPP-0034");
+  assert.equal(taper.correctOptionId, "C");
+  assert.match(taper.rationale.correctAnswer, /5%–10%/);
+  const matters = byId("FNP-GPP-0035");
+  assert.equal(matters.correctOptionId, "B");
+  assert.match(matters.rationale.correctAnswer, /health outcome goals and care preferences/);
+  const falls = byId("FNP-GPP-0036");
+  assert.equal(falls.correctOptionId, "A");
+  assert.match(falls.rationale.correctAnswer, /affirmative response to any/);
+  for (const question of [mci, taper, matters, falls]) assert.equal(question.reviewStatus, "draft");
+});

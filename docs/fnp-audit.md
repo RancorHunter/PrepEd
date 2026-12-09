@@ -26,13 +26,13 @@ Audit baseline commit: `7ebbe10bdbaa34bb80c084084a1d52d0d692e6c1`
 | Musculoskeletal / Rheumatology | 45 | 65 |
 | Renal / Genitourinary | 44 | 65 |
 | Dermatology / HEENT | 36 | 60 |
-| Geriatrics / Prevention / Professional Practice | 33 | 60 |
+| Geriatrics / Prevention / Professional Practice | 36 | 60 |
 | Advanced Pharmacology / Medication Safety | 36 | 60 |
 | Integrated Multisystem | 28 | 60 |
 | Population Health / Screening / Prevention | 40 | 40 |
-| **Total** | **613** | **1,000** |
+| **Total** | **616** | **1,000** |
 
-The bank is 61.3% complete; 387 questions remain. These are PrepEd content-development targets, not official board-exam percentages. All 613 current questions remain `draft`; none is approved for release.
+The bank is 61.6% complete; 384 questions remain. These are PrepEd content-development targets, not official board-exam percentages. All 616 current questions remain `draft`; none is approved for release.
 
 ## Certification blueprints
 
@@ -44,13 +44,13 @@ The bank is 61.3% complete; 387 questions remain. These are PrepEd content-devel
 ## Structural and automated QA
 
 At the current validation checkpoint:
-- All 613 questions parse from the 13 JSON category files.
+- All 616 questions parse from the 13 JSON category files.
 - All 610 question IDs and all 610 normalized subtopics are unique.
 - Metadata authored counts match the category file counts.
 - The scanned questions have four distinct A-D options and exactly three distractor explanations mapped to the incorrect option IDs.
 - Taxonomy `bodySystems` and `ageGroups` values are non-empty string arrays.
 - All current items are `draft`.
-- ANCC eligible question pools currently contain Assessment 156, Diagnosis 81, Planning 84, Implementation 244, and Evaluation 48 questions; each pool exceeds its current scored-domain quota.
+- ANCC eligible question pools currently contain Assessment 157, Diagnosis 81, Planning 86, Implementation 244, and Evaluation 48 questions; each pool exceeds its current scored-domain quota.
 - The validator checks question structure, category mapping, answer/distractor mapping, references, review statuses, exam-domain mappings, and blueprint arithmetic.
 - The overlap screening script flags repeated normalized subtopics across categories as well as similar stems. A broader manual token-overlap review identified high-confidence near-duplicate learning objectives. The following were rewritten into distinct competencies: normal-colonoscopy interval vs starting age; RSV age 75+ vs adults 50–74 at increased risk; RZV routine age 50+ vs immunosuppression; primary aldosteronism screening vs adrenal incidentaloma follow-up; levothyroxine dose adjustment vs pregnancy monitoring; IDA evaluation vs oral iron dosing; nonvalvular AF anticoagulation vs mechanical-valve anticoagulation; AAA screening vs aneurysm surveillance. Related-but-distinct pairs remain under review. Subsequent new items add HCM treatment and maternal RSV vaccination in subsequent pregnancies. This is a screening aid, not proof that semantic duplicates do not exist.
 
@@ -80,7 +80,10 @@ A prior failure exposed a test expectation error: attempt totals count repeat at
 
 Automated validation is not clinical review. No question has been marked clinically reviewed or approved. Each answer, distractor, clinical pearl, and reference must be reviewed against current authoritative guidance before release.
 
-The bank contains 477 distinct reference URLs and 634 reference instances, 214 of which were published before 2022. Since the 558-question baseline, 55 additional original questions have been added across hematology/pituitary, pediatrics, GI, cardiovascular, respiratory, renal, neurology, musculoskeletal, dermatology/HEENT, geriatrics, advanced pharmacology, and integrated multisystem topics. These additions remain `draft`. A number of reference entries cite guidance published before 2022; age alone does not make a guideline obsolete, but each older citation needs an individual currency check. Specific source maintenance performed during this audit:
+The bank contains 477 distinct reference URLs and 634 reference instances, 214 of which were published before 2022. Since the 558-question baseline, 58 additional original questions have been added across hematology/pituitary, pediatrics, GI, cardiovascular, respiratory, renal, neurology, musculoskeletal, dermatology/HEENT, geriatrics, advanced pharmacology, and integrated multisystem topics. These additions remain `draft`. A number of reference entries cite guidance published before 2022; age alone does not make a guideline obsolete, but each older citation needs an individual currency check. Specific source maintenance performed during this audit:
+- `FNP-GPP-0033`: removed the retired 2018 AAN MCI guideline and replaced it with current Alzheimer's Association primary-care evaluation guidance, the 2025 AAFP primary-care review, and WHO 2026 cognitive-health recommendations.
+- `FNP-GPP-0034`: benzodiazepine taper pace and monitoring checked against the 2025 joint ASAM guideline.
+- `FNP-GPP-0035` and `FNP-GPP-0036`: 4Ms and fall-risk-screening content checked against AAFP's 2026 age-friendly geriatric assessment review and IHI's 4Ms framework.
 - `FNP-RGU-0042`: two consecutive 24-hour urine collections and timing of specific metabolic evaluation checked against the 2026 EAU Urolithiasis guideline.
 - `FNP-RGU-0043`: nephrology referral for unexplained AKI with hematuria and proteinuria checked against NICE NG148.
 - `FNP-RGU-0044`: poststreptococcal glomerulonephritis timing and clinical findings checked against CDC 2025 guidance.
@@ -102,7 +105,7 @@ The bank contains 477 distinct reference URLs and 634 reference instances, 214 o
 - `FNP-CV-0031`: updated cardiac tamponade/pericardial disease reference to the 2025 ESC myocarditis and pericarditis guideline.
 - `FNP-EMH-0021`: the 2008 Endocrine Society Cushing syndrome guideline remains listed on the Society's official guideline page; it was not replaced by a narrower 2026 consensus statement.
 
-These targeted checks do not establish that all 613 questions have been clinically validated. Qualified clinical review remains required.
+These targeted checks do not establish that all 616 questions have been clinically validated. Qualified clinical review remains required.
 
 ## Development tool assessment
 
