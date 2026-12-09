@@ -10,18 +10,18 @@ Audit starting commit: `1d80b56b3a68aa60254193cdd6fd5406eeb05b58`
 - `main` and the FNP feature branch are separate; this work is confined to the feature branch.
 - The starting branch contained the question bank, schema, validator, blueprints, engines, tests, and original single-file prototype.
 - Starting CI run `48362205068` completed successfully.
-- Latest integration commit at the time of this audit: `7ea9cad114126e2d618ecdcbd5dd455d43054bbf`.
-- Latest verified CI run on the current feature-branch head: `48385008271` (success). The workflow's `npm run check` step passed; 18 tests passed, 0 failed.
+- Latest verified feature-branch commit at this update: `8731a4da489cfe4bdd92b412263b78a40b3bb35f`.
+- Latest verified CI run on the current feature-branch head: `48387357765` (success). The workflow's `npm run check` step passed; 18 tests passed, 0 failed.
 
 ## Question inventory
 
 | Category | Current | Target |
 |---|---:|---:|
-| Cardiovascular | 45 | 130 |
+| Cardiovascular | 55 | 130 |
 | Respiratory / Infectious | 28 | 90 |
-| Endocrine / Metabolic / Hematology | 22 | 100 |
-| GI / Hepatobiliary | 27 | 80 |
-| Women's Health / Pregnancy / Pediatrics | 38 | 110 |
+| Endocrine / Metabolic / Hematology | 32 | 100 |
+| GI / Hepatobiliary | 37 | 80 |
+| Women's Health / Pregnancy / Pediatrics | 47 | 110 |
 | Neurology / Psychiatry | 30 | 80 |
 | Musculoskeletal / Rheumatology | 22 | 65 |
 | Renal / Genitourinary | 23 | 65 |
@@ -29,13 +29,13 @@ Audit starting commit: `1d80b56b3a68aa60254193cdd6fd5406eeb05b58`
 | Geriatrics / Prevention / Professional Practice | 22 | 60 |
 | Advanced Pharmacology / Medication Safety | 24 | 60 |
 | Integrated Multisystem | 26 | 60 |
-| Population Health / Screening / Prevention | 25 | 40 |
-| **Total** | **364** | **1,000** |
+| Population Health / Screening / Prevention | 40 | 40 |
+| **Total** | **409** | **1,000** |
 
-All 364 items are marked `draft`. No item is approved for release. The category allocations are PrepEd authoring targets, not official board percentages.
+All 409 items are marked `draft`. No item is approved for release. The category allocations are PrepEd authoring targets, not official board percentages.
 
 ## Structural checks performed
-- All 364 questions parsed from their category JSON files.
+- All 409 questions parsed from their category JSON files.
 - Every question had four unique A-D option IDs.
 - Every question had exactly three distractor explanations, each mapped to one of the three incorrect option IDs.
 - No option/distractor mapping anomalies were found by the audit script.
@@ -44,16 +44,16 @@ All 364 items are marked `draft`. No item is approved for release. The category 
 - These checks do not prove clinical correctness, guideline currency, or reference-link availability.
 
 ## Blueprint capacity
-AANPCB question mappings currently available: Assess 58, Diagnose 56, Plan 122, Evaluate 59. These exceed the scored quota counts of 43, 36, 36, and 20 respectively. The bank also has enough additional items by total count for the 15 simulated pretest slots.
+AANPCB question mappings currently available: Assess 108, Diagnose 60, Plan 186, Evaluate 55. These exceed the scored quota counts of 43, 36, 36, and 20 respectively. The bank also has enough additional items by total count for the 15 simulated pretest slots.
 
-ANCC question mappings currently available: Assessment 57, Diagnosis 56, Planning 35, Implementation 115, Evaluation 32. These exceed the scored quota counts of 26, 25, 29, 50, and 20 respectively. The bank also has enough additional items by total count for the 25 simulated pretest slots.
+ANCC question mappings currently available: Assessment 107, Diagnosis 60, Planning 37, Implementation 171, Evaluation 34. These exceed the scored quota counts of 26, 25, 29, 50, and 20 respectively. The bank also has enough additional items by total count for the 25 simulated pretest slots.
 
 This is a count/capacity check; it does not prove that every mapped question is clinically appropriate for its domain.
 
 
 
 ### AANPCB age-marginal allocation
-Current tagged counts are newborn 3/3, infant 4/4, toddler 5/5, child 8/6, adolescent 12/12, young adult 57/30, middle adult 92/35, and older adult 126/40. Items tagged only as generic `adult` remain unassigned to an AANPCB age group and are not selected for scored AANPCB slots until explicitly classified. The exam engine now uses dynamic max-flow allocation to satisfy both published domain and age-group marginals without imposing a fixed domain-by-age cross-tab; the test suite verifies the exact counts.
+Current tagged counts are newborn 3/3, infant 4/4, toddler 5/5, child 8/6, adolescent 12/12, young adult 65/30, middle adult 117/35, and older adult 138/40. Items tagged only as generic `adult` remain unassigned to an AANPCB age group and are not selected for scored AANPCB slots until explicitly classified. The exam engine now uses dynamic max-flow allocation to satisfy both published domain and age-group marginals without imposing a fixed domain-by-age cross-tab; the test suite verifies the exact counts.
 
 ## Findings and changes
 1. The legacy `index.html` interface was not connected to the FNP JSON bank or ES-module engines. It displayed static sample content and generic placeholder questions for other certifications.
@@ -67,19 +67,19 @@ Current tagged counts are newborn 3/3, infant 4/4, toddler 5/5, child 8/6, adole
 9. Kept the work on the FNP feature branch. No changes were made to `main` or Xtool.
 
 ## Answer-position observation
-The stored answer-key positions were highly imbalanced before display randomization (A 182, B 79, C 12, D 3). The FNP interface now shuffles the option order per question session and relabels the displayed options while retaining the stored option IDs for scoring and rationale mapping. This mitigates test-taking position cues in the learner experience; it does not independently validate answer correctness.
+The stored answer-key positions are imbalanced (A 200, B 119, C 58, D 32). The FNP interface shuffles option order per question session and relabels displayed options while retaining stored option IDs for scoring and rationale mapping, so stored-position imbalance does not create a visible answer-position cue. The FNP interface now shuffles the option order per question session and relabels the displayed options while retaining the stored option IDs for scoring and rationale mapping. This mitigates test-taking position cues in the learner experience; it does not independently validate answer correctness.
 
 ## Xtool assessment
 `RancorHunter/xtool` is a fork of `xtool-org/xtool`, a SwiftPM/Xcode replacement used to build, sign, and deploy native iOS apps. At audit time, the personal fork was 45 commits behind upstream. PrepEd is currently a browser-based HTML/JavaScript app, so Xtool is not a suitable build or test dependency for the present FNP work. It was inspected but not modified. It may become relevant only if PrepEd later gains a native iOS app; review and update the fork before any future native integration.
 
 
-- Recent source maintenance: two dyslipidemia questions were refreshed to the 2026 ACC/AHA guideline; the outpatient CAP-duration question was refreshed to the 2025 ATS guideline; three delirium items now cite the NICE CG103 update and include the 4AT assessment context. Nineteen additional pediatric questions were added with AAP, CDC, IDSA, USPSTF, and ACOG references. All remain `draft` and have not been marked clinically reviewed.
+- Recent source maintenance: two dyslipidemia questions were refreshed to the 2026 ACC/AHA guideline; the outpatient CAP-duration question was refreshed to the 2025 ATS guideline; three delirium items now cite the NICE CG103 update and include the 4AT assessment context. Nineteen additional pediatric questions, fifteen population-health questions, ten endocrine/metabolic questions, ten cardiovascular questions, and ten GI/hepatobiliary questions were added. Recent guideline sources include the 2026 ACC/AHA dyslipidemia guideline, 2025 Endocrine Society primary aldosteronism guideline, 2026 ADA Standards of Care, 2026 ATA pregnancy thyroid guideline, 2025 ACG ulcerative colitis guideline, 2025 IAP pancreatitis guideline, and 2025 ACC/AHA ACS guideline. All remain `draft` and have not been marked clinically reviewed.
 
 ## Remaining release blockers
-- The FNP bank is 345/1,000; 655 questions remain. Four additional original neurology/psychiatry questions were added after the initial audit. Four additional original cardiovascular questions were added after the initial audit. Four additional original integrated emergency-care questions were added after the initial audit. Three additional original geriatrics/professional-practice questions were added after the initial audit. Five additional original population-health questions were added after the initial audit. Five additional original advanced pharmacology questions were added after the initial audit. Five additional original dermatology/HEENT questions were added after the initial audit. Five additional original renal/genitourinary questions were added after the initial audit. Four additional original musculoskeletal/rheumatology questions were added after the initial audit. Five additional original gastrointestinal/hepatobiliary questions were added after the initial audit. Five additional original endocrine/metabolic questions were added after the initial audit. Five additional original respiratory/infectious questions were added after the initial audit. Five additional original women's health and pregnancy questions were added after the initial audit. Five additional original neurology questions were added after the initial audit. Five new cardiovascular questions were added after the initial audit, following the same source and mapping requirements. The ANCC blueprint source URL was corrected to the current PDF linked from the official certification page after identifying an older duplicate PDF with conflicting counts.
+- The FNP bank is 409/1,000; 591 questions remain. Content has been expanded in controlled batches across cardiovascular, endocrine/metabolic, GI/hepatobiliary, pediatric, and population-health topics. The population-health category has reached its 40-question target. The ANCC blueprint source URL was corrected to the current PDF linked from the official certification page after identifying an older duplicate PDF with conflicting counts.
 - All existing items remain drafts and require clinical review before release.
-- Reference metadata and URL format are structurally validated. Selected recent guideline and prescribing-label references were independently opened and checked; not all 364 references have yet received an individual live-link and currentness check.
-- The FNP page has passed JavaScript syntax checks and an automated DOM smoke test (18 tests, 0 failures; latest run 48385008271), but a real browser/device end-to-end test is still required.
+- Reference metadata and URL format are structurally validated. Selected recent guideline and prescribing-label references were independently opened and checked; not all 412 reference entries have yet received an individual live-link and currentness check.
+- The FNP page has passed JavaScript syntax checks and an automated DOM smoke test (18 tests, 0 failures; latest run 48387357765), but a real browser/device end-to-end test is still required.
 - The legacy 36-exam library remains a prototype outside the FNP-specific page.
 - Progress is local to one browser; account login and cross-device sync are not implemented.
 
