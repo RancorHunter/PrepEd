@@ -441,5 +441,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0007",
+    "stem": "An 81-year-old reports two falls in the past six months and feels unsteady when walking. Which initial clinical approach is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Perform a multifactorial fall-risk assessment, including gait/balance, medications, vision, orthostatic vitals, and home hazards"
+      },
+      {
+        "id": "B",
+        "text": "Reassure that falls are inevitable with aging"
+      },
+      {
+        "id": "C",
+        "text": "Prescribe a sedative to improve sleep"
+      },
+      {
+        "id": "D",
+        "text": "Recommend strict bed rest"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Recurrent falls and unsteadiness warrant a multifactorial assessment that includes gait and balance, medication review, orthostatic blood pressure, vision, footwear, strength, and environmental hazards.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Falls are not an inevitable or benign part of aging and often have modifiable contributors."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Sedatives increase fall risk and should be reviewed cautiously."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Bed rest worsens deconditioning and can increase future fall risk."
+        }
+      ]
+    },
+    "clinicalPearl": "Recurrent falls require assessment of intrinsic and environmental risks rather than reassurance alone.",
+    "references": [
+      {
+        "title": "Falls Prevention in Older Persons",
+        "organization": "AGS",
+        "url": "https://www.americangeriatrics.org/clinical-practice/clinical-guidelines-recommendations",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "fall risk assessment",
+      "bodySystems": [
+        "geriatrics",
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
