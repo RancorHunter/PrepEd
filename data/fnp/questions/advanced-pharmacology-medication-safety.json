@@ -962,5 +962,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0014",
+    "stem": "A 58-year-old has taken prednisone 20 mg daily for eight months for an inflammatory condition. The underlying disease is now controlled. Which medication-safety principle is most important when discontinuing therapy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Do not stop abruptly; coordinate a gradual taper to reduce adrenal insufficiency risk and monitor disease recurrence"
+      },
+      {
+        "id": "B",
+        "text": "Stop immediately because the disease is controlled"
+      },
+      {
+        "id": "C",
+        "text": "Double the dose for one week and then stop"
+      },
+      {
+        "id": "D",
+        "text": "Replace prednisone with an NSAID without a taper"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Prolonged systemic glucocorticoid therapy can suppress the hypothalamic-pituitary-adrenal axis. When discontinuing after extended use, tapering is generally required, with the schedule individualized to dose, duration, and disease activity.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Abrupt cessation after prolonged therapy can precipitate adrenal insufficiency and disease flare."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Increasing the dose before stopping does not prevent adrenal suppression and is not a standard taper strategy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "NSAIDs do not replace glucocorticoids for adrenal support and may be inappropriate for the underlying condition."
+        }
+      ]
+    },
+    "clinicalPearl": "After prolonged systemic glucocorticoid use, taper rather than abruptly stopping and monitor for adrenal insufficiency and disease flare.",
+    "references": [
+      {
+        "title": "Glucocorticoid-Induced Adrenal Insufficiency",
+        "organization": "Endocrine Society",
+        "url": "https://www.endocrine.org/clinical-practice-guidelines/glucocorticoid-induced-adrenal-insufficiency",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "bodySystems": [
+        "pharmacology",
+        "endocrine"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
