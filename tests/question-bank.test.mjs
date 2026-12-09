@@ -950,3 +950,19 @@ test("new dermatology questions cover DRESS, onychomycosis confirmation, and sca
   assert.match(scabies.rationale.correctAnswer, /at the same time/);
   for (const question of [dress, nail, scabies]) assert.equal(question.reviewStatus, "draft");
 });
+
+
+test("new GI questions follow the 2025 ACG EoE and 2025 AASLD/IDSA HBV guidelines", () => {
+  const gi = read("data/fnp/questions/gastrointestinal-hepatobiliary.json");
+  const byId = id => gi.find(question => question.questionId === id);
+  const hbv = byId("FNP-GI-0056");
+  assert.equal(hbv.correctOptionId, "B");
+  assert.match(hbv.rationale.correctAnswer, /shared decision-making/);
+  const eoeDiagnosis = byId("FNP-GI-0057");
+  assert.equal(eoeDiagnosis.correctOptionId, "C");
+  assert.match(eoeDiagnosis.rationale.correctAnswer, /at least 15 eosinophils per high-power field/);
+  const eoeTreatment = byId("FNP-GI-0058");
+  assert.equal(eoeTreatment.correctOptionId, "A");
+  assert.match(eoeTreatment.rationale.correctAnswer, /swallowed topical corticosteroids/);
+  for (const question of [hbv, eoeDiagnosis, eoeTreatment]) assert.equal(question.reviewStatus, "draft");
+});
