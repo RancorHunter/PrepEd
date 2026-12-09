@@ -437,5 +437,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0008",
+    "stem": "A 74-year-old with suspected community-acquired pneumonia has confusion, respiratory rate 32/min, blood pressure 88/54 mm Hg, and oxygen saturation 89%. What is the most appropriate disposition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Routine outpatient oral antibiotics and follow-up in one week"
+      },
+      {
+        "id": "B",
+        "text": "Urgent emergency transfer for hospital-level evaluation and treatment"
+      },
+      {
+        "id": "C",
+        "text": "Treat with an over-the-counter cough suppressant only"
+      },
+      {
+        "id": "D",
+        "text": "Delay evaluation until sputum culture results"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Hypotension, tachypnea, hypoxemia, and acute confusion indicate severe illness and possible sepsis or severe pneumonia. The patient requires urgent emergency evaluation and likely hospital-level care.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The vital signs and altered mental status are not compatible with routine outpatient management."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Symptomatic cough treatment does not address suspected severe infection or instability."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Treatment and stabilization must not be delayed while awaiting cultures."
+        }
+      ]
+    },
+    "clinicalPearl": "Assess pneumonia severity and instability; hypotension, hypoxemia, tachypnea, or confusion require urgent escalation.",
+    "references": [
+      {
+        "title": "Diagnosis and Treatment of Adults with Community-acquired Pneumonia",
+        "organization": "ATS/IDSA",
+        "url": "https://www.atsjournals.org/doi/10.1164/rccm.201908-1581ST",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "community-acquired pneumonia disposition",
+      "bodySystems": [
+        "respiratory",
+        "infectious"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
