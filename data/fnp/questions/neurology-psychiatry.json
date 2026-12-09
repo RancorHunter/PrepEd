@@ -219,5 +219,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0004",
+    "stem": "A 52-year-old has a new severe headache that reached maximal intensity within one minute. Neurologic examination is normal. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Treat as tension headache and arrange routine follow-up"
+      },
+      {
+        "id": "B",
+        "text": "Urgent emergency evaluation for possible subarachnoid hemorrhage"
+      },
+      {
+        "id": "C",
+        "text": "Start migraine prevention without evaluation"
+      },
+      {
+        "id": "D",
+        "text": "Reassure because examination is normal"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "A thunderclap headache requires emergency evaluation for subarachnoid hemorrhage and other vascular emergencies even when the initial neurologic examination is normal.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Sudden maximal-onset headache is a red flag, not routine tension headache."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Preventive migraine therapy does not address an acute secondary headache emergency."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A normal examination does not exclude subarachnoid hemorrhage."
+        }
+      ]
+    },
+    "clinicalPearl": "Thunderclap headache requires urgent evaluation for secondary vascular causes.",
+    "references": [
+      {
+        "title": "Clinical Policy: Acute Headache",
+        "organization": "ACEP",
+        "url": "https://www.acep.org/patient-care/clinical-policies/headache",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "thunderclap headache",
+      "bodySystems": [
+        "neurological"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
