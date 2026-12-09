@@ -3,7 +3,7 @@
 PrepEd is a nursing exam-preparation app prototype. The existing `index.html` interface is preserved.
 
 ## FNP bank foundation
-- Current authoring milestone: 315/1,000 questions (31.5%); all authored items remain `draft` pending clinical review.
+- Current authoring milestone: 320/1,000 questions (32.0%); all authored items remain `draft` pending clinical review.
 - Automated structural validation and tests run in GitHub Actions. Passing software checks does not establish clinical accuracy or release readiness.
 - Shared original-question architecture with independent AANPCB FNP-C and ANCC FNP-BC mappings.
 - Versioned JSON Schema, certification-specific blueprints, 13 planned subject files, review workflow, modular engines, and validation.
