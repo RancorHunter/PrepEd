@@ -293,5 +293,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0005",
+    "stem": "A 73-year-old with advanced illness asks about advance care planning. Which response best reflects patient-centered practice?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Avoid the topic unless actively dying"
+      },
+      {
+        "id": "B",
+        "text": "Explore values, goals, surrogate decision-maker, and preferences for future care"
+      },
+      {
+        "id": "C",
+        "text": "Ask family to decide without involving the patient"
+      },
+      {
+        "id": "D",
+        "text": "Assume full code status unless a form is signed"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Advance care planning elicits values, identifies a surrogate, and documents preferences for future decisions; it should be offered before a crisis and revisited as circumstances change.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Waiting until active dying may prevent meaningful planning."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A capable patient should lead decisions, with family involvement guided by patient preference."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Code status should be discussed rather than assumed."
+        }
+      ]
+    },
+    "clinicalPearl": "Advance care planning is an ongoing values-based process, not just a form.",
+    "references": [
+      {
+        "title": "Advance Care Planning",
+        "organization": "National Institute on Aging",
+        "url": "https://www.nia.nih.gov/health/advance-care-planning",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "advance care planning",
+      "bodySystems": [
+        "geriatrics",
+        "professional-practice"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
