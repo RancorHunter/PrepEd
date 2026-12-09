@@ -218,5 +218,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0004",
+    "stem": "A 27-year-old nonpregnant woman has dysuria and frequency without fever, flank pain, vaginal symptoms, or complicating conditions. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acute uncomplicated cystitis"
+      },
+      {
+        "id": "B",
+        "text": "Acute pyelonephritis"
+      },
+      {
+        "id": "C",
+        "text": "Pelvic inflammatory disease"
+      },
+      {
+        "id": "D",
+        "text": "Obstructing nephrolithiasis"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Dysuria and frequency without vaginal symptoms or systemic/upper-tract features are typical of acute uncomplicated cystitis in a nonpregnant otherwise healthy woman.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Pyelonephritis is more likely with fever, flank pain, or systemic illness."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "PID usually involves pelvic pain and often vaginal or cervical findings."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Stone disease more often causes colicky flank pain or hematuria."
+        }
+      ]
+    },
+    "clinicalPearl": "Lower urinary symptoms without systemic features in a healthy nonpregnant woman suggest uncomplicated cystitis.",
+    "references": [
+      {
+        "title": "International Clinical Practice Guidelines for Acute Uncomplicated Cystitis and Pyelonephritis",
+        "organization": "IDSA",
+        "url": "https://www.idsociety.org/practice-guideline/acute-uncomplicated-cystitis-and-pyelonephritis-in-women/",
+        "year": 2010,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "acute uncomplicated cystitis",
+      "bodySystems": [
+        "genitourinary",
+        "infectious"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
