@@ -1248,5 +1248,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0018",
+    "stem": "A 49-year-old immunocompetent adult has CT-confirmed uncomplicated diverticulitis, mild pain, no fever, normal vital signs, and can tolerate oral intake. Which management principle is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Selected patients with mild uncomplicated disease can be managed without antibiotics, with close follow-up and clear return precautions"
+      },
+      {
+        "id": "B",
+        "text": "All patients require prolonged IV antibiotics and hospitalization"
+      },
+      {
+        "id": "C",
+        "text": "Immediate colectomy is required"
+      },
+      {
+        "id": "D",
+        "text": "Use laxatives alone without clinical follow-up"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Antibiotics may be used selectively rather than routinely in immunocompetent patients with mild uncomplicated diverticulitis who are clinically stable and can be followed closely. Assess risk factors and ensure return precautions.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Routine IV antibiotics and hospitalization are not required for every stable patient with uncomplicated disease."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Surgery is reserved for complications or selected recurrent/severe cases, not routine uncomplicated presentations."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Close follow-up and reassessment are important; laxatives alone do not address the diagnosis."
+        }
+      ]
+    },
+    "clinicalPearl": "In selected immunocompetent patients with mild uncomplicated diverticulitis, antibiotics can be used selectively rather than automatically.",
+    "references": [
+      {
+        "title": "AGA Clinical Practice Update on Medical Management of Colonic Diverticulitis",
+        "organization": "AGA",
+        "url": "https://gastro.org/clinical-guidance/medical-management-of-colonic-diverticulitis/",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "uncomplicated diverticulitis antibiotic stewardship",
+      "bodySystems": [
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
