@@ -5497,5 +5497,227 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0076",
+    "stem": "A 65-year-old man is hospitalized with an acute NSTEMI and has a hemoglobin level of 8.6 g/dL. He is not actively bleeding and is hemodynamically stable. What transfusion strategy may be reasonable under the 2025 ACC/AHA acute coronary syndrome guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Consider red blood cell transfusion to achieve a hemoglobin level around 10 g/dL, using individualized clinical judgment"
+      },
+      {
+        "id": "B",
+        "text": "Never transfuse unless hemoglobin is below 5 g/dL"
+      },
+      {
+        "id": "C",
+        "text": "Transfuse every patient with ACS to a hemoglobin above 13 g/dL"
+      },
+      {
+        "id": "D",
+        "text": "Use plasma transfusion to increase hemoglobin concentration"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2025 ACC/AHA ACS guideline states that red blood cell transfusion to maintain hemoglobin at or above 10 g/dL may be reasonable in patients with ACS and acute or chronic anemia who are not actively bleeding. This is a Class 2b recommendation, not a mandatory threshold; clinical status, volume overload, ongoing ischemia, and patient-specific risks must be considered.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A restrictive threshold below 5 g/dL is not the recommendation for ACS with anemia; the guideline allows consideration of a more liberal strategy."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The guideline does not recommend transfusing to a hemoglobin above 13 g/dL; unnecessary transfusion can cause harm."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Plasma replaces coagulation factors and does not correct anemia by increasing red blood cell mass."
+        }
+      ]
+    },
+    "clinicalPearl": "In ACS with anemia and no active bleeding, transfusion to maintain hemoglobin ≥10 g/dL may be reasonable, but this is an individualized Class 2b recommendation.",
+    "references": [
+      {
+        "title": "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes",
+        "organization": "American College of Cardiology and American Heart Association",
+        "url": "https://doi.org/10.1161/CIR.0000000000001309",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "red blood cell transfusion strategy in acute coronary syndrome with anemia",
+      "bodySystems": [
+        "cardiovascular",
+        "hematologic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0077",
+    "stem": "A 57-year-old man is admitted with an acute NSTEMI. He is hemodynamically stable, has no acute heart failure, no shock risk, no significant bradycardia or heart block, and no other contraindication to beta-blockade. When should oral beta-blocker therapy be initiated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Early, within 24 hours of presentation"
+      },
+      {
+        "id": "B",
+        "text": "Only after 6 months of follow-up"
+      },
+      {
+        "id": "C",
+        "text": "Never during the hospitalization for acute coronary syndrome"
+      },
+      {
+        "id": "D",
+        "text": "Only as an intravenous high-dose bolus in every patient"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2025 ACC/AHA ACS guideline recommends early initiation of oral beta-blocker therapy within 24 hours in patients without contraindications to reduce reinfarction and ventricular arrhythmias. Avoid or defer initiation in patients with acute heart failure, low-output state, shock risk, significant bradycardia, advanced heart block, or active bronchospasm; reassess as the clinical condition evolves.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Delaying therapy for months misses the guideline-supported early in-hospital opportunity in eligible patients."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Early oral beta-blocker therapy is recommended in eligible ACS patients without contraindications."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The recommendation is for early oral therapy; routine high-dose intravenous boluses are not indicated for every patient."
+        }
+      ]
+    },
+    "clinicalPearl": "Start oral beta-blocker therapy within 24 hours in eligible ACS patients, but avoid early initiation when heart failure, shock risk, bradycardia, heart block, or bronchospasm is present.",
+    "references": [
+      {
+        "title": "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes",
+        "organization": "American College of Cardiology and American Heart Association",
+        "url": "https://doi.org/10.1161/CIR.0000000000001309",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "early oral beta-blocker initiation after acute coronary syndrome",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0078",
+    "stem": "A 58-year-old woman with hypertension, stage 3b chronic kidney disease, and albuminuria takes lisinopril and spironolactone. She asks whether she should switch to a potassium-chloride salt substitute. What is the best counseling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Avoid unsupervised use because CKD and medications that reduce potassium excretion increase hyperkalemia risk; discuss with the clinician and monitor potassium if considered"
+      },
+      {
+        "id": "B",
+        "text": "Use the salt substitute freely because potassium always lowers blood pressure without risk"
+      },
+      {
+        "id": "C",
+        "text": "Stop lisinopril and spironolactone immediately so she can use the salt substitute"
+      },
+      {
+        "id": "D",
+        "text": "Use potassium supplements instead of dietary sodium reduction"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2025 AHA/ACC hypertension guideline states that potassium-based salt substitutes can help prevent or treat hypertension in many adults, but they should be avoided or used only with careful monitoring in patients with CKD or medications that reduce potassium excretion, including ACE inhibitors and mineralocorticoid receptor antagonists. This patient has multiple risk factors for hyperkalemia.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Potassium-based salt substitutes can cause dangerous hyperkalemia in patients with CKD or medications that reduce potassium excretion."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The patient should not independently discontinue kidney- and cardiovascular-protective medications to accommodate a salt substitute."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Potassium supplementation is not a replacement for evidence-based sodium reduction and may be unsafe in this patient."
+        }
+      ]
+    },
+    "clinicalPearl": "Potassium-based salt substitutes may lower BP in many adults, but CKD and ACE inhibitor/MRA therapy increase hyperkalemia risk; individualize and monitor serum potassium.",
+    "references": [
+      {
+        "title": "2025 AHA/ACC Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults",
+        "organization": "American Heart Association and American College of Cardiology",
+        "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.05.007",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "potassium-based salt substitute safety in CKD and RAAS inhibitor use",
+      "bodySystems": [
+        "cardiovascular",
+        "renal",
+        "pharmacological"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

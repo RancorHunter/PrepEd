@@ -1027,3 +1027,19 @@ test("new renal questions follow current lupus nephritis and kidney-stone guidan
   assert.match(thiazide.rationale.correctAnswer, /within 4 weeks/);
   for (const question of [lupus, pregnancy, thiazide]) assert.equal(question.reviewStatus, "draft");
 });
+
+
+test("new cardiovascular questions reflect 2025 ACS and hypertension recommendations", () => {
+  const cv = read("data/fnp/questions/cardiovascular.json");
+  const byId = id => cv.find(question => question.questionId === id);
+  const transfusion = byId("FNP-CV-0076");
+  assert.equal(transfusion.correctOptionId, "A");
+  assert.match(transfusion.rationale.correctAnswer, /10 g\/dL may be reasonable/);
+  const beta = byId("FNP-CV-0077");
+  assert.equal(beta.correctOptionId, "A");
+  assert.match(beta.rationale.correctAnswer, /within 24 hours/);
+  const salt = byId("FNP-CV-0078");
+  assert.equal(salt.correctOptionId, "A");
+  assert.match(salt.rationale.correctAnswer, /hyperkalemia/);
+  for (const question of [transfusion, beta, salt]) assert.equal(question.reviewStatus, "draft");
+});
