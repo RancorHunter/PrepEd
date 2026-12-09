@@ -1646,5 +1646,302 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0023",
+    "stem": "A 70-year-old is found confused after working outdoors in extreme heat. Core temperature is 40.6°C (105.1°F), and the patient is tachycardic with hot skin. What is the most appropriate immediate management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Give acetaminophen and wait for the temperature to fall"
+      },
+      {
+        "id": "B",
+        "text": "Begin rapid active cooling, preferably whole-body cool-water immersion when feasible, and activate emergency services"
+      },
+      {
+        "id": "C",
+        "text": "Encourage oral fluids only and allow the patient to rest in the sun"
+      },
+      {
+        "id": "D",
+        "text": "Administer an antipyretic and delay cooling until laboratory results return"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Heat stroke is a life-threatening emergency characterized by hyperthermia with central nervous system dysfunction. Immediate active cooling and emergency medical care are required; antipyretics do not correct the underlying environmental/exertional hyperthermia.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Acetaminophen does not treat heat stroke because the hyperthermia is not caused by a raised hypothalamic set point."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The patient requires immediate removal from heat, active cooling, and emergency care; oral fluids alone are inadequate and may be unsafe with confusion."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Cooling must begin immediately and should not wait for laboratory results or antipyretic response."
+        }
+      ]
+    },
+    "clinicalPearl": "Heat stroke with altered mental status requires emergency activation and immediate active cooling; do not rely on antipyretics.",
+    "references": [
+      {
+        "title": "2024 American Heart Association and American Red Cross Guidelines for First Aid",
+        "organization": "American Heart Association/American Red Cross",
+        "url": "https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "immediate cooling for heat stroke with central nervous system dysfunction",
+      "bodySystems": [
+        "neurological",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0024",
+    "stem": "A 46-year-old and two family members develop headache, nausea, and dizziness while inside a home heated by a malfunctioning generator. Conventional pulse oximetry reads 99%. What is the most appropriate immediate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reassure the family because normal pulse oximetry excludes hypoxemia"
+      },
+      {
+        "id": "B",
+        "text": "Give an oral antihistamine and observe"
+      },
+      {
+        "id": "C",
+        "text": "Administer 100% oxygen, remove the patients from exposure, and obtain carboxyhemoglobin by co-oximetry"
+      },
+      {
+        "id": "D",
+        "text": "Wait for a chest radiograph before providing oxygen"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Carbon monoxide poisoning should be suspected when multiple people develop compatible symptoms in the same environment. Standard two-wavelength pulse oximetry is unreliable in the presence of carboxyhemoglobin. Remove the patient from exposure, provide 100% oxygen, and measure carboxyhemoglobin using a blood co-oximeter.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Conventional pulse oximetry may read falsely normal because it cannot reliably distinguish oxyhemoglobin from carboxyhemoglobin."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Antihistamines do not treat carbon monoxide toxicity or tissue hypoxia."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Oxygen treatment should begin immediately and should not be delayed for imaging."
+        }
+      ]
+    },
+    "clinicalPearl": "Suspect carbon monoxide when multiple people in one location have headache or nausea; normal conventional SpO2 does not exclude poisoning.",
+    "references": [
+      {
+        "title": "Clinical Guidance for Carbon Monoxide Poisoning Following Disasters and Severe Weather",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/index.html",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "carbon monoxide poisoning recognition and immediate oxygen treatment",
+      "bodySystems": [
+        "respiratory",
+        "neurological",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0025",
+    "stem": "A 25-year-old presents 10 hours after a potentially hepatotoxic acute acetaminophen ingestion. The serum acetaminophen concentration is not yet available. Which action is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Wait for the acetaminophen level before considering treatment, even if the result is delayed"
+      },
+      {
+        "id": "B",
+        "text": "Administer activated charcoal only and discharge if asymptomatic"
+      },
+      {
+        "id": "C",
+        "text": "Begin N-acetylcysteine promptly while obtaining the acetaminophen level and liver/renal studies"
+      },
+      {
+        "id": "D",
+        "text": "Use a proton-pump inhibitor to prevent liver injury"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "When a potentially toxic acetaminophen ingestion is suspected and presentation is more than 8 hours after ingestion, N-acetylcysteine should be started promptly while obtaining the serum acetaminophen concentration and relevant laboratory studies. Treatment is most effective when initiated early.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Delaying N-acetylcysteine beyond 8 hours when a potentially toxic ingestion is suspected can increase the risk of hepatic injury."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Activated charcoal may be useful early in selected cases but does not replace N-acetylcysteine or appropriate laboratory assessment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A proton-pump inhibitor does not prevent acetaminophen-induced hepatic injury."
+        }
+      ]
+    },
+    "clinicalPearl": "Start N-acetylcysteine promptly for suspected toxic acetaminophen ingestion when treatment is indicated; do not delay in a late presentation while awaiting levels.",
+    "references": [
+      {
+        "title": "Acetadote (Acetylcysteine) Prescribing Information",
+        "organization": "U.S. Food and Drug Administration",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/021539s019lbl.pdf",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "early N-acetylcysteine for potentially toxic acetaminophen ingestion",
+      "bodySystems": [
+        "gastrointestinal-hepatobiliary",
+        "renal"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0026",
+    "stem": "A 63-year-old with diabetes treated with insulin is found unconscious. A finger-stick glucose is 31 mg/dL, and intravenous access is not immediately available. Which treatment should be given?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Place oral glucose gel in the mouth despite unconsciousness"
+      },
+      {
+        "id": "B",
+        "text": "Give ready-to-use glucagon intramuscularly or intranasally and activate emergency assistance"
+      },
+      {
+        "id": "C",
+        "text": "Wait for the patient to regain consciousness before treating"
+      },
+      {
+        "id": "D",
+        "text": "Give a long-acting insulin dose to prevent rebound hyperglycemia"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Severe hypoglycemia with inability to swallow safely or loss of consciousness requires glucagon when IV access is unavailable. Ready-to-use injectable or intranasal glucagon can be administered by trained caregivers; oral carbohydrate should only be given to an alert person who can swallow safely.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Giving oral glucose to an unconscious patient creates an aspiration risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Severe hypoglycemia is an emergency and requires immediate treatment to prevent neurologic injury."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Additional insulin would worsen hypoglycemia and is contraindicated in this situation."
+        }
+      ]
+    },
+    "clinicalPearl": "Use glucagon for severe hypoglycemia when the patient cannot safely swallow or is unconscious; never place oral glucose in an unconscious person's mouth.",
+    "references": [
+      {
+        "title": "Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://doi.org/10.2337/dc26-s006",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "glucagon for severe hypoglycemia without intravenous access",
+      "bodySystems": [
+        "endocrine",
+        "neurological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
