@@ -589,5 +589,80 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0009",
+    "stem": "A 78-year-old with mild baseline memory impairment becomes acutely inattentive and disoriented over 24 hours after starting a new medication. Which diagnosis should be considered first?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Delirium, potentially precipitated by medication or acute illness"
+      },
+      {
+        "id": "B",
+        "text": "Progression of Alzheimer disease as the only likely explanation"
+      },
+      {
+        "id": "C",
+        "text": "Normal aging"
+      },
+      {
+        "id": "D",
+        "text": "Chronic schizophrenia"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "An acute change in attention and cognition over hours to days suggests delirium. Review medications and assess for infection, hypoxia, metabolic abnormalities, pain, dehydration, and other precipitants.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Dementia typically progresses over months to years rather than causing abrupt fluctuating changes."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Acute confusion is not normal aging."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The abrupt onset in an older adult with baseline cognitive impairment is more consistent with delirium than a new chronic psychotic disorder."
+        }
+      ]
+    },
+    "clinicalPearl": "An acute change from cognitive baseline is delirium until proven otherwise; search for reversible triggers.",
+    "references": [
+      {
+        "title": "Delirium: Prevention, Diagnosis and Management",
+        "organization": "NICE",
+        "url": "https://www.nice.org.uk/guidance/cg103",
+        "year": 2010,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "delirium versus dementia",
+      "bodySystems": [
+        "neurological",
+        "geriatrics",
+        "pharmacology"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
