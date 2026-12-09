@@ -440,5 +440,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0007",
+    "stem": "A 19-year-old sexually active patient requests contraception and has migraine with aura. Which method should generally be avoided because of increased ischemic stroke risk?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Copper IUD"
+      },
+      {
+        "id": "B",
+        "text": "Levonorgestrel IUD"
+      },
+      {
+        "id": "C",
+        "text": "Combined estrogen-progestin contraceptive"
+      },
+      {
+        "id": "D",
+        "text": "Progestin-only pill"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Combined hormonal contraceptives are contraindicated in migraine with aura because estrogen exposure increases ischemic stroke risk; non-estrogen options can be discussed.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Copper IUDs contain no estrogen."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Levonorgestrel IUDs contain no estrogen."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Progestin-only pills do not carry the same estrogen-related contraindication."
+        }
+      ]
+    },
+    "clinicalPearl": "Migraine with aura is a contraindication to combined hormonal contraception; offer non-estrogen alternatives.",
+    "references": [
+      {
+        "title": "U.S. Medical Eligibility Criteria for Contraceptive Use",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/contraception/hcp/usmec/index.html",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "contraception with migraine aura",
+      "bodySystems": [
+        "reproductive",
+        "neurological"
+      ],
+      "ageGroups": [
+        "adolescent"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
