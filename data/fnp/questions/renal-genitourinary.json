@@ -1329,5 +1329,372 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0019",
+    "stem": "A 69-year-old man has bothersome moderate lower urinary tract symptoms attributed to benign prostatic hyperplasia. He wants medication for relatively rapid symptom relief. Which medication class is an appropriate treatment option?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alpha-1 adrenergic blocker such as tamsulosin"
+      },
+      {
+        "id": "B",
+        "text": "Long-term antibiotic therapy"
+      },
+      {
+        "id": "C",
+        "text": "Loop diuretic therapy"
+      },
+      {
+        "id": "D",
+        "text": "Anticholinergic monotherapy without assessing post-void residual"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The AUA guideline recommends offering an alpha blocker such as tamsulosin to patients with bothersome moderate-to-severe LUTS attributed to BPH. Selection should account for blood pressure effects, age, comorbidities, and adverse effects.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Antibiotics do not treat uncomplicated BPH and should be used only when bacterial infection is diagnosed."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Loop diuretics do not treat prostatic obstruction and may worsen urinary frequency."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Anticholinergic therapy may be considered for selected storage symptoms, but post-void residual and retention risk should be assessed; it is not the routine first choice for this presentation."
+        }
+      ]
+    },
+    "clinicalPearl": "Offer an alpha blocker for bothersome moderate-to-severe BPH symptoms; counsel about dizziness, orthostatic hypotension, and ejaculatory effects.",
+    "references": [
+      {
+        "title": "Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA Guideline Amendment 2023",
+        "organization": "American Urological Association",
+        "url": "https://doi.org/10.1097/JU.0000000000003698",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "alpha blocker treatment for bothersome BPH symptoms",
+      "bodySystems": [
+        "genitourinary"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0020",
+    "stem": "A 58-year-old with erectile dysfunction asks about sildenafil. The patient uses sublingual nitroglycerin for episodic angina. What is the most important counseling point?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Take sildenafil and nitroglycerin together only when seated"
+      },
+      {
+        "id": "B",
+        "text": "Separate sildenafil and nitroglycerin by one hour"
+      },
+      {
+        "id": "C",
+        "text": "Sildenafil is contraindicated with any organic nitrate because of the risk of profound hypotension"
+      },
+      {
+        "id": "D",
+        "text": "Double the sildenafil dose if nitroglycerin is required"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Sildenafil is contraindicated in patients who use organic nitrates, including sublingual nitroglycerin, because it potentiates nitrate-related hypotension. The patient should not use sildenafil while nitrate therapy is required and should discuss alternative erectile dysfunction treatment with the prescriber.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Sitting down does not prevent potentially profound hypotension from the interaction."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "A one-hour separation is insufficient; concurrent use is contraindicated and safe timing is not established for patients who require nitrates."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Increasing sildenafil would increase risk and does not make the nitrate interaction safe."
+        }
+      ]
+    },
+    "clinicalPearl": "Never combine sildenafil with organic nitrates such as nitroglycerin because severe hypotension can occur.",
+    "references": [
+      {
+        "title": "Sildenafil Citrate Prescribing Information",
+        "organization": "U.S. National Library of Medicine, DailyMed",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cac4f544-536c-4886-a379-99eed2d35240",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "sildenafil contraindication with nitrate therapy",
+      "bodySystems": [
+        "genitourinary",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0021",
+    "stem": "A 43-year-old with recurrent calcium oxalate kidney stones asks how to reduce recurrence. Which dietary recommendation is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Restrict dietary calcium to less than 400 mg daily"
+      },
+      {
+        "id": "B",
+        "text": "Increase fluid intake to achieve at least 2.5 liters of urine daily, maintain normal dietary calcium, and reduce excess sodium"
+      },
+      {
+        "id": "C",
+        "text": "Avoid all fruits and vegetables"
+      },
+      {
+        "id": "D",
+        "text": "Increase sodium intake to increase urine volume"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "AUA guidance recommends fluid intake sufficient to achieve a urine volume of at least 2.5 liters daily for all stone formers. For calcium stones with relatively high urinary calcium, limit sodium and maintain normal dietary calcium rather than restricting calcium.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Low dietary calcium can increase intestinal oxalate absorption and may increase calcium oxalate stone risk; normal dietary calcium is recommended."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Fruits and vegetables may increase dietary citrate and are not universally contraindicated."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "High sodium intake can increase urinary calcium excretion and is counterproductive for calcium stone prevention."
+        }
+      ]
+    },
+    "clinicalPearl": "Prevent recurrent calcium stones by increasing fluid intake to achieve urine output of at least 2.5 L/day, maintaining normal dietary calcium, and limiting excess sodium.",
+    "references": [
+      {
+        "title": "Medical Management of Kidney Stones: AUA Guideline",
+        "organization": "American Urological Association",
+        "url": "https://www.auanet.org/documents/Guidelines/PDF/clinical-guidance/Medical-Management-of-Kidney-Stones.pdf",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "dietary prevention of recurrent calcium oxalate stones",
+      "bodySystems": [
+        "renal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0022",
+    "stem": "A 64-year-old with stage G4 chronic kidney disease has fatigue and a hemoglobin of 9.6 g/dL. Before considering an erythropoiesis-stimulating agent, which laboratory assessment is recommended to evaluate anemia and iron status?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Complete blood count, reticulocyte count, ferritin, and transferrin saturation"
+      },
+      {
+        "id": "B",
+        "text": "Serum sodium and chloride only"
+      },
+      {
+        "id": "C",
+        "text": "Urine cytology and PSA"
+      },
+      {
+        "id": "D",
+        "text": "Serum amylase and lipase"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "KDIGO 2026 recommends evaluating anemia in CKD with a complete blood count, reticulocyte count, ferritin, and transferrin saturation. Correctable causes, including iron deficiency, should be assessed and addressed before initiating an erythropoiesis-stimulating agent.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Electrolytes do not provide the recommended evaluation of anemia or iron stores."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Urine cytology and PSA do not evaluate the common causes of anemia in CKD."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Pancreatic enzymes are unrelated to the recommended anemia evaluation in CKD."
+        }
+      ]
+    },
+    "clinicalPearl": "Before ESA therapy in CKD, evaluate anemia with CBC, reticulocytes, ferritin, and transferrin saturation and address reversible causes.",
+    "references": [
+      {
+        "title": "KDIGO 2026 Clinical Practice Guideline for the Management of Anemia in Chronic Kidney Disease",
+        "organization": "Kidney Disease: Improving Global Outcomes",
+        "url": "https://kdigo.org/guidelines/anemia-in-ckd/",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "initial anemia and iron assessment in chronic kidney disease",
+      "bodySystems": [
+        "renal",
+        "hematological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0023",
+    "stem": "A 15-year-old presents with sudden severe unilateral testicular pain and nausea. The affected testis is high-riding, and the ipsilateral cremasteric reflex is absent. What is the most appropriate next action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prescribe oral antibiotics and reassess in 48 hours"
+      },
+      {
+        "id": "B",
+        "text": "Order outpatient scrotal ultrasound for the following day"
+      },
+      {
+        "id": "C",
+        "text": "Apply ice and observe for spontaneous resolution"
+      },
+      {
+        "id": "D",
+        "text": "Arrange immediate emergency urologic/surgical evaluation for suspected testicular torsion; do not delay exploration for imaging when suspicion is high"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "Sudden severe unilateral testicular pain with a high-riding testis and absent cremasteric reflex is highly concerning for testicular torsion, a time-critical surgical emergency. Urgent surgical evaluation and exploration are required; imaging should not delay management when clinical suspicion is high.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Antibiotics do not treat spermatic cord torsion, and delay can result in testicular infarction."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Waiting until the following day risks irreversible ischemic injury; ultrasound should not delay urgent surgical evaluation when suspicion is high."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Observation is unsafe because testicular torsion requires prompt detorsion to preserve viability."
+        }
+      ]
+    },
+    "clinicalPearl": "Suspected testicular torsion is a surgical emergency; arrange immediate surgical evaluation and do not delay treatment for imaging when suspicion is high.",
+    "references": [
+      {
+        "title": "AUA Medical Student Curriculum: The Acute Scrotum",
+        "organization": "American Urological Association",
+        "url": "https://www.auanet.org/documents/education/Acute-Scrotum.pdf",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "urgent management of suspected testicular torsion",
+      "bodySystems": [
+        "genitourinary"
+      ],
+      "ageGroups": [
+        "adolescent"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
