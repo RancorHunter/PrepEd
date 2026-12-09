@@ -145,5 +145,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0003",
+    "stem": "An 80-year-old taking diphenhydramine nightly reports daytime confusion and two recent falls. Which intervention is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue because first-generation antihistamines are preferred in older adults"
+      },
+      {
+        "id": "B",
+        "text": "Review and deprescribe anticholinergic medication when feasible; choose safer alternatives"
+      },
+      {
+        "id": "C",
+        "text": "Add a benzodiazepine for sleep"
+      },
+      {
+        "id": "D",
+        "text": "Increase diphenhydramine dose"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "First-generation antihistamines have strong anticholinergic effects and are generally best avoided in older adults because of confusion, delirium, and fall risk.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Diphenhydramine is potentially inappropriate for many older adults."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Benzodiazepines add sedation and fall risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Increasing the dose worsens anticholinergic exposure."
+        }
+      ]
+    },
+    "clinicalPearl": "Reduce anticholinergic burden in older adults with confusion and falls.",
+    "references": [
+      {
+        "title": "2023 AGS Beers Criteria",
+        "organization": "AGS",
+        "url": "https://www.americangeriatrics.org/clinical-practice/clinical-guidelines-recommendations",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "anticholinergic burden and falls",
+      "bodySystems": [
+        "geriatrics",
+        "pharmacology"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
