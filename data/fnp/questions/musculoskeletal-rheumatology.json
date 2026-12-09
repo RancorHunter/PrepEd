@@ -1611,5 +1611,749 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0023",
+    "stem": "A 72-year-old develops an acute, painful, swollen knee. Synovial fluid contains rhomboid-shaped crystals with weak positive birefringence. Which diagnosis is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Monosodium urate gout"
+      },
+      {
+        "id": "B",
+        "text": "Septic arthritis"
+      },
+      {
+        "id": "C",
+        "text": "Calcium pyrophosphate deposition disease (acute CPP crystal arthritis)"
+      },
+      {
+        "id": "D",
+        "text": "Rheumatoid arthritis"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Calcium pyrophosphate crystals are typically rhomboid-shaped and weakly positively birefringent under polarized light. Identification of CPP crystals in synovial fluid is the definitive diagnostic finding for CPPD. Clinical presentation can resemble gout or septic arthritis, so synovial fluid cell count and culture remain important when infection is possible.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Monosodium urate crystals are needle-shaped and strongly negatively birefringent."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Septic arthritis must be excluded by synovial fluid analysis and culture, but the described crystals identify CPP deposition."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Rheumatoid arthritis is a chronic inflammatory polyarthritis and does not produce the characteristic CPP crystals."
+        }
+      ]
+    },
+    "clinicalPearl": "CPP crystals are rhomboid and weakly positively birefringent; always send synovial fluid for culture when septic arthritis is in the differential.",
+    "references": [
+      {
+        "title": "European League Against Rheumatism Recommendations for Calcium Pyrophosphate Deposition: Part I—Terminology and Diagnosis",
+        "organization": "European League Against Rheumatism",
+        "url": "https://doi.org/10.1136/ard.2010.139105",
+        "year": 2011,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "synovial fluid diagnosis of calcium pyrophosphate deposition disease",
+      "bodySystems": [
+        "musculoskeletal",
+        "inflammatory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0024",
+    "stem": "A 29-year-old reports chronic low back pain beginning before age 40, prolonged morning stiffness, alternating buttock pain, and improvement with exercise rather than rest. The patient has a history of acute anterior uveitis. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diagnose mechanical back strain based on age alone"
+      },
+      {
+        "id": "B",
+        "text": "Refer for rheumatology evaluation for possible axial spondyloarthritis; HLA-B27 alone cannot establish the diagnosis"
+      },
+      {
+        "id": "C",
+        "text": "Order HLA-B27 and diagnose axial spondyloarthritis if positive without further evaluation"
+      },
+      {
+        "id": "D",
+        "text": "Recommend prolonged bed rest and avoid exercise"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The combination of inflammatory back pain, alternating buttock pain, and acute anterior uveitis raises concern for axial spondyloarthritis. ASAS-EULAR guidance emphasizes that diagnosis should be made or confirmed by a rheumatologist using clinical features, laboratory and imaging findings, and exclusion of more likely diagnoses. HLA-B27 is supportive but is not diagnostic by itself.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The pattern is inflammatory rather than typical mechanical back pain, and uveitis is an important extra-articular feature."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "HLA-B27 can be present in healthy individuals and cannot establish the diagnosis alone."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Exercise and physical activity are important components of axial spondyloarthritis management; prolonged bed rest is inappropriate."
+        }
+      ]
+    },
+    "clinicalPearl": "Inflammatory back pain with uveitis warrants rheumatology assessment for axial spondyloarthritis; do not diagnose from HLA-B27 alone.",
+    "references": [
+      {
+        "title": "ASAS-EULAR Recommendations for the Management of Axial Spondyloarthritis: 2022 Update",
+        "organization": "Assessment of SpondyloArthritis International Society and European Alliance of Associations for Rheumatology",
+        "url": "https://doi.org/10.1136/ard-2022-223296",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "recognition and referral for axial spondyloarthritis",
+      "bodySystems": [
+        "musculoskeletal",
+        "ophthalmologic"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0025",
+    "stem": "A 46-year-old has chronic widespread musculoskeletal pain, fatigue, unrefreshing sleep, and cognitive complaints. Examination shows diffuse tenderness without synovitis, focal weakness, or inflammatory joint findings. Which initial management strategy is most appropriate for fibromyalgia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Begin chronic opioid therapy as the foundation of treatment"
+      },
+      {
+        "id": "B",
+        "text": "Recommend strict bed rest and avoidance of exercise"
+      },
+      {
+        "id": "C",
+        "text": "Start long-term systemic glucocorticoids"
+      },
+      {
+        "id": "D",
+        "text": "Provide education and a graded individualized exercise program; consider cognitive behavioral therapy and selected symptom-targeted medication"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "EULAR recommendations identify education and nonpharmacologic management, particularly exercise, as core initial strategies for fibromyalgia. Cognitive behavioral therapy and selected medications such as duloxetine, pregabalin, or low-dose amitriptyline may be considered based on the symptom profile. Strong opioids and long-term glucocorticoids are not recommended for routine fibromyalgia treatment.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Strong opioids have poor evidence of benefit in fibromyalgia and carry substantial risk of harm."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Graded physical activity is a core treatment; prolonged rest can worsen deconditioning and symptoms."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Fibromyalgia is not an inflammatory disease treated with systemic glucocorticoids."
+        }
+      ]
+    },
+    "clinicalPearl": "Use education and graded exercise as core fibromyalgia treatment; add CBT or symptom-targeted medication when appropriate and avoid strong opioids.",
+    "references": [
+      {
+        "title": "EULAR Revised Recommendations for the Management of Fibromyalgia",
+        "organization": "European League Against Rheumatism",
+        "url": "https://doi.org/10.1136/annrheumdis-2016-209724",
+        "year": 2017,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "initial nonpharmacologic management of fibromyalgia",
+      "bodySystems": [
+        "musculoskeletal",
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0026",
+    "stem": "A 64-year-old with recurrent gout takes allopurinol 300 mg daily and develops an acute first metatarsophalangeal joint flare. The patient asks whether allopurinol should be stopped until the flare resolves. What is the best advice?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue the established allopurinol dose while treating the acute flare with an appropriate anti-inflammatory agent"
+      },
+      {
+        "id": "B",
+        "text": "Stop allopurinol permanently because it causes acute flares"
+      },
+      {
+        "id": "C",
+        "text": "Stop allopurinol and restart at a higher dose after the flare"
+      },
+      {
+        "id": "D",
+        "text": "Double the allopurinol dose immediately without monitoring"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Established urate-lowering therapy should generally be continued during an acute gout flare. Stopping allopurinol can destabilize urate levels and complicate long-term disease control. Treat the acute flare with colchicine, an NSAID, or a glucocorticoid as appropriate to comorbidities and contraindications.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Allopurinol is a preferred long-term urate-lowering therapy and should not be permanently stopped because of a flare."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Stopping and later restarting at a higher dose is unnecessary and may increase urate fluctuations."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Allopurinol should be titrated to a serum urate target, not doubled abruptly during an acute flare."
+        }
+      ]
+    },
+    "clinicalPearl": "Continue established allopurinol during an acute gout flare; treat the flare separately and maintain treat-to-target urate-lowering therapy.",
+    "references": [
+      {
+        "title": "2020 American College of Rheumatology Guideline for the Management of Gout",
+        "organization": "American College of Rheumatology",
+        "url": "https://doi.org/10.1002/acr.24180",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "continuation of urate-lowering therapy during acute gout flare",
+      "bodySystems": [
+        "musculoskeletal",
+        "renal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0027",
+    "stem": "A 59-year-old with frequent gout flares is starting allopurinol. The patient has normal kidney function and no contraindication to colchicine. Which additional treatment is recommended when urate-lowering therapy is initiated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No additional medication because allopurinol prevents all early flares"
+      },
+      {
+        "id": "B",
+        "text": "Add low-dose anti-inflammatory prophylaxis, such as colchicine, for at least 3 to 6 months with reassessment"
+      },
+      {
+        "id": "C",
+        "text": "Use daily high-dose prednisone indefinitely"
+      },
+      {
+        "id": "D",
+        "text": "Use an antibiotic for 6 months to prevent joint infection"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The ACR guideline strongly recommends concomitant anti-inflammatory prophylaxis when initiating urate-lowering therapy, generally for at least 3 to 6 months, with ongoing evaluation and extension if flares continue. Colchicine, an NSAID, or low-dose glucocorticoid may be selected according to patient factors.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Urate mobilization during initiation can precipitate flares; prophylaxis reduces this risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Long-term high-dose glucocorticoids are not appropriate gout prophylaxis because of substantial adverse effects."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antibiotics do not prevent gout flares; gout is caused by monosodium urate crystal deposition."
+        }
+      ]
+    },
+    "clinicalPearl": "When starting urate-lowering therapy, provide anti-inflammatory prophylaxis for at least 3 to 6 months and reassess ongoing flare activity.",
+    "references": [
+      {
+        "title": "2020 American College of Rheumatology Guideline for the Management of Gout",
+        "organization": "American College of Rheumatology",
+        "url": "https://doi.org/10.1002/acr.24180",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "anti-inflammatory prophylaxis when initiating urate-lowering therapy",
+      "bodySystems": [
+        "musculoskeletal",
+        "renal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0028",
+    "stem": "A 45-year-old with rheumatoid arthritis is starting weekly methotrexate. Which counseling and monitoring plan is most important for medication safety?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Take methotrexate every day and obtain a CBC only if symptoms occur"
+      },
+      {
+        "id": "B",
+        "text": "Avoid folic acid because it reduces methotrexate efficacy"
+      },
+      {
+        "id": "C",
+        "text": "Take methotrexate once weekly, use prescribed folic acid, and monitor CBC, liver enzymes, and renal function"
+      },
+      {
+        "id": "D",
+        "text": "Stop all laboratory monitoring once joint symptoms improve"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Methotrexate for rheumatoid arthritis is administered once weekly, not daily; accidental daily dosing can cause severe or fatal toxicity. Folic acid is routinely co-prescribed to reduce adverse effects. CBC, liver enzymes, and renal function should be monitored during therapy, with frequency individualized to treatment stage, comorbidities, and abnormalities.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Daily methotrexate dosing for RA is a dangerous medication error; the drug is taken weekly."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Folic acid supplementation is commonly used to reduce methotrexate toxicity and is not routinely avoided."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Clinical improvement does not remove the need for laboratory monitoring of marrow, hepatic, and renal toxicity."
+        }
+      ]
+    },
+    "clinicalPearl": "Prescribe methotrexate once weekly—not daily—with folic acid and regular CBC, liver enzyme, and renal function monitoring.",
+    "references": [
+      {
+        "title": "2021 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis",
+        "organization": "American College of Rheumatology",
+        "url": "https://doi.org/10.1002/acr.24596",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "methotrexate weekly dosing and laboratory monitoring",
+      "bodySystems": [
+        "musculoskeletal",
+        "hematologic",
+        "hepatic",
+        "renal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0029",
+    "stem": "A 34-year-old with established systemic lupus erythematosus has no urinary symptoms and no known kidney involvement. Which surveillance is recommended to detect new lupus nephritis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Screen for proteinuria at least every 6 to 12 months and when extra-renal lupus flares occur"
+      },
+      {
+        "id": "B",
+        "text": "Check serum calcium once every 5 years"
+      },
+      {
+        "id": "C",
+        "text": "Obtain renal biopsy every year in all patients"
+      },
+      {
+        "id": "D",
+        "text": "Perform urine testing only if edema develops"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2024 ACR lupus nephritis guideline strongly recommends screening people with SLE who have no known kidney disease for proteinuria at least every 6 to 12 months or when extra-renal flares occur. Urinalysis, urine protein quantification, serum creatinine/eGFR, and relevant serologies help identify renal involvement before symptoms become apparent.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Serum calcium does not screen for lupus nephritis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Routine annual kidney biopsy is not recommended for patients without known kidney disease."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Lupus nephritis may be asymptomatic; surveillance should not wait for edema."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen patients with SLE and no known kidney disease for proteinuria at least every 6–12 months and during extra-renal flares.",
+    "references": [
+      {
+        "title": "2024 American College of Rheumatology Guideline for the Screening, Treatment, and Management of Lupus Nephritis",
+        "organization": "American College of Rheumatology",
+        "url": "https://doi.org/10.1002/acr.25528",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "proteinuria surveillance for lupus nephritis",
+      "bodySystems": [
+        "musculoskeletal",
+        "renal",
+        "immunologic"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0030",
+    "stem": "A 55-year-old with chronic low back pain develops progressive right ankle dorsiflexion weakness over several days. There is no urinary retention or saddle anesthesia. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue routine exercise and reassess in 3 months"
+      },
+      {
+        "id": "B",
+        "text": "Order urgent lumbar spine MRI and arrange prompt specialist evaluation for progressive neurologic deficit"
+      },
+      {
+        "id": "C",
+        "text": "Avoid imaging because all back pain is nonspecific"
+      },
+      {
+        "id": "D",
+        "text": "Start long-term opioid therapy without further assessment"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Progressive motor weakness is a red flag in low back pain and warrants prompt diagnostic imaging and evaluation for nerve-root or other serious pathology. MRI is generally preferred for severe or progressive neurologic deficits. This differs from uncomplicated acute low back pain without red flags, for which routine early imaging is not recommended.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Progressive motor deficit should not be observed for months without evaluation."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The recommendation against routine imaging applies to uncomplicated back pain; progressive neurologic deficit is an indication for imaging."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Opioids do not address the cause of progressive weakness and should not replace diagnostic evaluation."
+        }
+      ]
+    },
+    "clinicalPearl": "Progressive motor weakness with back pain warrants prompt MRI and specialist evaluation; avoid routine imaging only in uncomplicated cases without red flags.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for the Diagnosis and Treatment of Low Back Pain",
+        "organization": "U.S. Department of Veterans Affairs and Department of Defense",
+        "url": "https://www.healthquality.va.gov/guidelines/Pain/lbp/VADoDLBPCPGFinal508.pdf",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "urgent imaging for progressive neurologic deficit with low back pain",
+      "bodySystems": [
+        "musculoskeletal",
+        "neurological"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0031",
+    "stem": "A 63-year-old has painful hand osteoarthritis involving the distal interphalangeal and first carpometacarpal joints. The patient has chronic kidney disease and a history of peptic ulcer disease. Which pharmacologic option is reasonable to consider before an oral NSAID?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Daily oral prednisone"
+      },
+      {
+        "id": "B",
+        "text": "Long-term opioid therapy"
+      },
+      {
+        "id": "C",
+        "text": "Topical NSAID applied to the affected hand joints, with shared decision-making about expected benefit and risks"
+      },
+      {
+        "id": "D",
+        "text": "Chronic high-dose oral ibuprofen"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The ACR/Arthritis Foundation guideline conditionally recommends topical NSAIDs for hand osteoarthritis and advises considering therapies with less systemic exposure before oral NSAIDs. This is particularly relevant in patients with renal or gastrointestinal comorbidity. Hand washing and application frequency may affect practical use and benefit.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Systemic glucocorticoids are not routine long-term treatment for hand osteoarthritis."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Long-term opioids are not preferred for osteoarthritis because of limited benefit and substantial harms."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Oral NSAIDs increase renal and gastrointestinal risk in a patient with CKD and prior peptic ulcer disease."
+        }
+      ]
+    },
+    "clinicalPearl": "Consider topical NSAIDs before oral NSAIDs for hand osteoarthritis, especially when systemic renal or gastrointestinal risk is elevated.",
+    "references": [
+      {
+        "title": "2019 American College of Rheumatology/Arthritis Foundation Guideline for the Management of Osteoarthritis of the Hand, Hip, and Knee",
+        "organization": "American College of Rheumatology and Arthritis Foundation",
+        "url": "https://doi.org/10.1002/acr.24131",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "topical NSAID use for hand osteoarthritis",
+      "bodySystems": [
+        "musculoskeletal",
+        "renal",
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0032",
+    "stem": "A 70-year-old sustains a vertebral compression fracture after bending to lift a light grocery bag. Imaging confirms a low-trauma vertebral fracture. There is no contraindication to oral bisphosphonate therapy. What is the most appropriate bone-health action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reassure the patient that treatment is unnecessary unless a second fracture occurs"
+      },
+      {
+        "id": "B",
+        "text": "Treat only if the DXA T-score is below −3.5"
+      },
+      {
+        "id": "C",
+        "text": "Recommend calcium supplements alone and defer further evaluation"
+      },
+      {
+        "id": "D",
+        "text": "Evaluate secondary causes and initiate pharmacologic osteoporosis treatment, such as an oral bisphosphonate, without waiting for another fracture"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "A low-trauma vertebral fracture in an older adult indicates high fracture risk and is an indication for pharmacologic osteoporosis treatment regardless of whether the DXA T-score meets the osteoporosis threshold. Assess secondary causes, calcium and vitamin D adequacy, renal function, and contraindications, then select appropriate therapy and fall-prevention measures.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A vertebral fragility fracture is a sentinel event associated with high risk of subsequent fractures; treatment should not be delayed until another fracture."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "A T-score below −3.5 is not required for treatment after a hip or vertebral fragility fracture."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Calcium and vitamin D support bone health but are not adequate as sole treatment for a patient with a vertebral fragility fracture."
+        }
+      ]
+    },
+    "clinicalPearl": "A low-trauma vertebral fracture warrants osteoporosis pharmacotherapy after evaluation; do not wait for a second fracture or a very low T-score.",
+    "references": [
+      {
+        "title": "The Clinician's Guide to Prevention and Treatment of Osteoporosis",
+        "organization": "Bone Health and Osteoporosis Foundation",
+        "url": "https://doi.org/10.1007/s00198-021-05900-y",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "pharmacologic treatment after vertebral fragility fracture",
+      "bodySystems": [
+        "musculoskeletal",
+        "endocrine"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
