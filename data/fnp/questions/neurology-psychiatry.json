@@ -512,5 +512,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0008",
+    "stem": "A 27-year-old experiences a first witnessed generalized tonic-clonic seizure and has returned to baseline. There is no known epilepsy history. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reassure and no further evaluation is needed"
+      },
+      {
+        "id": "B",
+        "text": "Arrange prompt medical evaluation to identify provoking causes and assess need for EEG and neuroimaging"
+      },
+      {
+        "id": "C",
+        "text": "Start lifelong antiseizure medication without assessment"
+      },
+      {
+        "id": "D",
+        "text": "Diagnose psychogenic nonepileptic seizure based only on age"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "A first seizure requires evaluation for acute provoking causes, medication or substance exposures, metabolic abnormalities, and structural brain disease. EEG and brain imaging are considered based on clinical context; treatment decisions are individualized after recurrence-risk assessment.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A first seizure requires evaluation even when the patient returns to baseline."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Lifelong therapy is not automatic after a first seizure; assess recurrence risk and cause."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Psychogenic nonepileptic seizures cannot be diagnosed from age alone and require appropriate evaluation."
+        }
+      ]
+    },
+    "clinicalPearl": "After a first seizure, assess for provoking factors and structural causes; individualize antiseizure treatment based on recurrence risk.",
+    "references": [
+      {
+        "title": "Evaluation After a First Seizure in Adults",
+        "organization": "AAFP",
+        "url": "https://www.aafp.org/pubs/afp/issues/2022/0500/p507.html",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "first unprovoked seizure evaluation",
+      "bodySystems": [
+        "neurological"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
