@@ -1,1 +1,75 @@
-[]
+[
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0001",
+    "stem": "A 59-year-old with type 2 diabetes has an eGFR of 48 mL/min/1.73 m² and urine albumin-to-creatinine ratio of 420 mg/g. Which medication class is preferred for kidney protection when tolerated and not contraindicated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ACE inhibitor or ARB"
+      },
+      {
+        "id": "B",
+        "text": "Loop diuretic as sole kidney-protective therapy"
+      },
+      {
+        "id": "C",
+        "text": "Long-term NSAID therapy"
+      },
+      {
+        "id": "D",
+        "text": "Potassium supplement"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "In diabetes with CKD and significant albuminuria, an ACE inhibitor or ARB is recommended to reduce CKD progression and cardiovascular risk, with creatinine and potassium monitoring.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "ACE inhibitor or ARB therapy is the recommended renin-angiotensin system blockade in this albuminuric setting."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Loop diuretics manage volume overload but do not replace indicated renin-angiotensin system blockade."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "NSAIDs can worsen renal perfusion and kidney injury."
+        }
+      ]
+    },
+    "clinicalPearl": "Albuminuric diabetic CKD is a key indication for ACE inhibitor or ARB therapy with renal function and potassium monitoring.",
+    "references": [
+      {
+        "title": "KDIGO 2024 CKD Guideline",
+        "organization": "KDIGO",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "diabetic kidney disease",
+      "bodySystems": [
+        "endocrine-metabolic-hematology"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  }
+]

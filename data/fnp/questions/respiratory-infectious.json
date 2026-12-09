@@ -1,1 +1,75 @@
-[]
+[
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0001",
+    "stem": "A 28-year-old with asthma uses a short-acting beta agonist several times each week and awakens with symptoms twice monthly. Which long-term treatment principle is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue SABA-only treatment"
+      },
+      {
+        "id": "B",
+        "text": "Use an inhaled corticosteroid-containing controller strategy"
+      },
+      {
+        "id": "C",
+        "text": "Begin indefinite oral prednisone"
+      },
+      {
+        "id": "D",
+        "text": "Use a long-acting beta agonist alone"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "GINA recommends ICS-containing treatment for adults and adolescents with asthma; SABA-only treatment is not recommended because it leaves airway inflammation untreated.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "SABA-only therapy is not recommended as the sole asthma strategy."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Chronic oral corticosteroids carry substantial toxicity and are reserved for selected severe disease."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "LABA monotherapy in asthma is unsafe; LABA must be paired with an inhaled corticosteroid."
+        }
+      ]
+    },
+    "clinicalPearl": "Asthma treatment should include inhaled corticosteroid exposure; do not use LABA monotherapy.",
+    "references": [
+      {
+        "title": "Global Strategy for Asthma Management and Prevention",
+        "organization": "GINA",
+        "url": "https://ginasthma.org/2025-gina-strategy-report/",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "asthma controller therapy",
+      "bodySystems": [
+        "respiratory-infectious"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  }
+]

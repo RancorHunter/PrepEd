@@ -1,1 +1,75 @@
-[]
+[
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0001",
+    "stem": "An asymptomatic 52-year-old with average colorectal cancer risk asks when screening should begin. There is no family history, inflammatory bowel disease, or hereditary cancer syndrome. What is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Begin screening now; average-risk adults should be screened from age 45 through 75"
+      },
+      {
+        "id": "B",
+        "text": "Wait until age 60"
+      },
+      {
+        "id": "C",
+        "text": "Screen only if visible blood develops"
+      },
+      {
+        "id": "D",
+        "text": "Perform colonoscopy every year"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends colorectal cancer screening for average-risk adults aged 45 to 75 years. Several accepted screening strategies are available and should be selected through shared decision-making.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Screening begins at age 45 for average-risk adults, not 60."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Screening is intended for asymptomatic people and does not depend on visible blood."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Annual colonoscopy is not the standard interval; intervals depend on the modality selected."
+        }
+      ]
+    },
+    "clinicalPearl": "Average-risk colorectal cancer screening begins at age 45; select an evidence-based modality and interval.",
+    "references": [
+      {
+        "title": "Colorectal Cancer: Screening",
+        "organization": "USPSTF",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "colorectal cancer screening",
+      "bodySystems": [
+        "gastrointestinal-hepatobiliary"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  }
+]

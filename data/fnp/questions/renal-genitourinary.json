@@ -1,1 +1,75 @@
-[]
+[
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0001",
+    "stem": "A 64-year-old with CKD has persistent urine albumin-to-creatinine ratio of 380 mg/g and hypertension. Potassium is normal. Which medication class should generally be included to slow CKD progression when tolerated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ACE inhibitor or ARB"
+      },
+      {
+        "id": "B",
+        "text": "Chronic NSAID"
+      },
+      {
+        "id": "C",
+        "text": "Loop diuretic regardless of volume status as sole therapy"
+      },
+      {
+        "id": "D",
+        "text": "Oral potassium supplement"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Renin-angiotensin system inhibition with an ACE inhibitor or ARB is recommended for many patients with CKD and significant albuminuria, with serum creatinine and potassium monitoring.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "ACE inhibitors or ARBs reduce albuminuria and slow progression in appropriately selected CKD patients."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "NSAIDs can worsen renal perfusion and accelerate kidney injury."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Loop diuretics treat volume overload but do not replace indicated kidney-protective therapy."
+        }
+      ]
+    },
+    "clinicalPearl": "Albuminuria is a key treatment signal in CKD; use ACE inhibitor or ARB when indicated and monitor potassium and creatinine.",
+    "references": [
+      {
+        "title": "KDIGO 2024 CKD Guideline",
+        "organization": "KDIGO",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "albuminuric chronic kidney disease",
+      "bodySystems": [
+        "renal-genitourinary"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  }
+]
