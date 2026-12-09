@@ -86,7 +86,7 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
   env.modes.find(mode=>mode.dataset.mode==="bookmarks").click();
   assert.equal(env.get("position").textContent,"1 / 1");
   env.modes.find(mode=>mode.dataset.mode==="weakest").click();
-  assert.match(env.get("position").textContent,/1 \\/ \\d+/);
+  assert.match(env.get("position").textContent,/1 \/ \d+/);
   env.modes.find(mode=>mode.dataset.mode==="level").click();
   assert.match(env.get("modePill").textContent,/Level Up/);
   env.modes.find(mode=>mode.dataset.mode==="concept").click();
