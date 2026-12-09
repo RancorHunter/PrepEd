@@ -958,5 +958,80 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0014",
+    "stem": "A 54-year-old has severe flank pain, fever, chills, and CT evidence of an obstructing ureteral stone with hydronephrosis. What is the most appropriate management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Emergency urologic evaluation for urgent drainage plus antimicrobial therapy"
+      },
+      {
+        "id": "B",
+        "text": "Outpatient analgesics and routine follow-up in one week"
+      },
+      {
+        "id": "C",
+        "text": "Increase oral fluids and wait for spontaneous passage"
+      },
+      {
+        "id": "D",
+        "text": "Treat with tamsulosin alone"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "An obstructed urinary system with infection is a urologic emergency. Urgent decompression with a ureteral stent or nephrostomy and antimicrobial therapy are required; definitive stone treatment is usually delayed until infection is controlled.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Outpatient management is unsafe because infected obstruction can rapidly progress to sepsis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Hydration alone does not relieve infected obstruction or provide source control."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Medical expulsive therapy alone is inadequate for an infected obstructed system."
+        }
+      ]
+    },
+    "clinicalPearl": "Infection plus urinary obstruction is an emergency requiring urgent drainage and antibiotics.",
+    "references": [
+      {
+        "title": "Urologic Emergencies: Obstructing Stones and Infection",
+        "organization": "AUA",
+        "url": "https://www.auanet.org/guidelines-and-quality/guidelines/kidney-stones",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "infected obstructing ureteral stone",
+      "bodySystems": [
+        "renal",
+        "genitourinary",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
