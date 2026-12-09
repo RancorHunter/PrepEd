@@ -292,5 +292,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0005",
+    "stem": "A 74-year-old with CKD takes ibuprofen daily and now has a rising creatinine. Which mechanism is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "NSAID-mediated afferent arteriolar vasoconstriction reducing renal perfusion"
+      },
+      {
+        "id": "B",
+        "text": "Increased renal perfusion from prostaglandin inhibition"
+      },
+      {
+        "id": "C",
+        "text": "Direct stimulation of erythropoietin"
+      },
+      {
+        "id": "D",
+        "text": "Increased GFR from afferent dilation"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "NSAIDs inhibit renal prostaglandin synthesis, which can constrict the afferent arteriole and reduce renal blood flow and GFR, especially in older adults, CKD, volume depletion, or concurrent ACE inhibitor/diuretic use.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Prostaglandin inhibition reduces compensatory renal vasodilation."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "NSAIDs do not cause AKI by stimulating erythropoietin."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Afferent constriction lowers intraglomerular pressure and filtration."
+        }
+      ]
+    },
+    "clinicalPearl": "Avoid or carefully limit NSAIDs in CKD and monitor renal function when exposure occurs.",
+    "references": [
+      {
+        "title": "KDIGO 2024 CKD Guideline",
+        "organization": "KDIGO",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "NSAID-associated acute kidney injury",
+      "bodySystems": [
+        "renal",
+        "pharmacology"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
