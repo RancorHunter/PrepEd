@@ -368,56 +368,56 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-RI-0006",
-    "stem": "A 28-year-old with asthma uses a short-acting beta agonist several times each week and awakens with symptoms twice monthly. Which long-term treatment principle is most appropriate?",
+    "stem": "A 35-year-old has a five-day cough after an upper respiratory infection. Temperature, heart rate, respiratory rate, and oxygen saturation are normal; lung examination has no focal findings. Which management is most appropriate?",
     "options": [
       {
         "id": "A",
-        "text": "Continue SABA-only treatment"
+        "text": "Routine antibiotics for presumed bacterial bronchitis"
       },
       {
         "id": "B",
-        "text": "Use an inhaled corticosteroid-containing controller strategy"
+        "text": "Supportive care and counseling that uncomplicated acute bronchitis is usually viral"
       },
       {
         "id": "C",
-        "text": "Begin indefinite oral prednisone"
+        "text": "Long-term inhaled corticosteroid therapy for every acute cough"
       },
       {
         "id": "D",
-        "text": "Use a long-acting beta agonist alone"
+        "text": "Immediate chest CT in the absence of red flags"
       }
     ],
     "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "GINA recommends ICS-containing treatment for adults and adolescents with asthma; SABA-only treatment is not recommended because it leaves airway inflammation untreated.",
+      "correctAnswer": "In an otherwise healthy adult with acute cough, normal vital signs, and no focal consolidation findings, uncomplicated acute bronchitis is usually viral. Supportive care is appropriate; routine antibiotics provide little benefit and are not recommended.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "SABA-only therapy is not recommended as the sole asthma strategy."
+          "whyIncorrect": "Routine antibiotics are not recommended for uncomplicated acute bronchitis because most cases are viral."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Chronic oral corticosteroids carry substantial toxicity and are reserved for selected severe disease."
+          "whyIncorrect": "Inhaled corticosteroids are not routine treatment for a brief acute cough without asthma or another indication."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "LABA monotherapy in asthma is unsafe; LABA must be paired with an inhaled corticosteroid."
+          "whyIncorrect": "Chest CT is not indicated for uncomplicated acute cough without concerning findings."
         }
       ]
     },
-    "clinicalPearl": "Asthma treatment should include inhaled corticosteroid exposure; do not use LABA monotherapy.",
+    "clinicalPearl": "Avoid routine antibiotics for uncomplicated acute bronchitis when pneumonia and other bacterial causes are not suspected.",
     "references": [
       {
-        "title": "Global Strategy for Asthma Management and Prevention",
-        "organization": "GINA",
-        "url": "https://ginasthma.org/2025-gina-strategy-report/",
-        "year": 2025,
+        "title": "Adult Outpatient Treatment Recommendations",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/antibiotic-use/hcp/clinical-care/adult-outpatient.html",
+        "year": 2024,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "respiratory-infectious",
-      "subtopic": "asthma controller therapy",
+      "subtopic": "acute uncomplicated bronchitis",
       "bodySystems": [
         "respiratory"
       ],
