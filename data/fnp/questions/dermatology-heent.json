@@ -1730,33 +1730,34 @@
     },
     "clinicalPearl": "Tinea capitis requires systemic antifungal therapy; shampoo may reduce transmission but does not replace oral treatment.",
     "references": [
-      "dermatology",
-      "infectious"
+      {
+        "title": "Consensus-based Guideline on Tinea Capitis",
+        "organization": "German Dermatological Society",
+        "url": "https://doi.org/10.1111/ddg.70395x",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "systemic treatment of tinea capitis",
-      "subtopic": "child",
-      "ageGroups": [
-        "moderate"
+      "subjectId": "dermatology-heent",
+      "subtopic": "systemic treatment of tinea capitis",
+      "bodySystems": [
+        "dermatology",
+        "infectious"
       ],
-      "difficulty": "plan"
+      "ageGroups": [
+        "child"
+      ],
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "implementation"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "Consensus-based Guideline on Tinea Capitis",
-            "organization": "German Dermatological Society",
-            "url": "https://doi.org/10.1111/ddg.70395x",
-            "year": 2026,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "draft"
@@ -1803,32 +1804,33 @@
     },
     "clinicalPearl": "For multiple actinic keratoses in a sun-damaged field, consider field therapy such as 5-fluorouracil and reinforce ultraviolet protection.",
     "references": [
-      "dermatology"
+      {
+        "title": "Guidelines of Care for the Management of Actinic Keratosis",
+        "organization": "American Academy of Dermatology",
+        "url": "https://www.aad.org/member/clinical-quality/guidelines/actinic-keratosis",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "field treatment of actinic keratoses",
-      "subtopic": "older-adult",
-      "ageGroups": [
-        "moderate"
+      "subjectId": "dermatology-heent",
+      "subtopic": "field treatment of actinic keratoses",
+      "bodySystems": [
+        "dermatology"
       ],
-      "difficulty": "plan"
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "planning"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "Guidelines of Care for the Management of Actinic Keratosis",
-            "organization": "American Academy of Dermatology",
-            "url": "https://www.aad.org/member/clinical-quality/guidelines/actinic-keratosis",
-            "year": 2021,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "planning"
       }
     },
     "reviewStatus": "draft"
@@ -1875,34 +1877,35 @@
     },
     "clinicalPearl": "Herpes zoster involving the forehead or nose requires prompt systemic antiviral treatment and urgent eye assessment.",
     "references": [
-      "dermatology",
-      "ophthalmology",
-      "infectious"
+      {
+        "title": "Herpes Zoster Ophthalmicus: Clinical Pearls",
+        "organization": "American Academy of Ophthalmology",
+        "url": "https://www.aao.org/eyenet/article/herpes-zoster-ophthalmicus-pearls",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "herpes zoster ophthalmicus",
-      "subtopic": "middle-adult",
-      "ageGroups": [
-        "hard"
+      "subjectId": "dermatology-heent",
+      "subtopic": "herpes zoster ophthalmicus",
+      "bodySystems": [
+        "dermatology",
+        "ophthalmology",
+        "infectious"
       ],
-      "difficulty": "plan"
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "implementation"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "Herpes Zoster Ophthalmicus: Clinical Pearls",
-            "organization": "American Academy of Ophthalmology",
-            "url": "https://www.aao.org/eyenet/article/herpes-zoster-ophthalmicus-pearls",
-            "year": 2019,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "draft"
@@ -1949,33 +1952,34 @@
     },
     "clinicalPearl": "Sudden unilateral hearing loss with a normal ear examination requires urgent audiometry; do not delay evaluation beyond the first two weeks.",
     "references": [
-      "heent",
-      "neurology"
+      {
+        "title": "Clinical Practice Guideline: Sudden Hearing Loss (Update)",
+        "organization": "American Academy of Otolaryngology–Head and Neck Surgery Foundation",
+        "url": "https://doi.org/10.1177/0194599819859885",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "sudden sensorineural hearing loss",
-      "subtopic": "middle-adult",
-      "ageGroups": [
-        "hard"
+      "subjectId": "dermatology-heent",
+      "subtopic": "sudden sensorineural hearing loss",
+      "bodySystems": [
+        "heent",
+        "neurology"
       ],
-      "difficulty": "assess"
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "assessment"
+        "practiceDomain": "assess"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "Clinical Practice Guideline: Sudden Hearing Loss (Update)",
-            "organization": "American Academy of Otolaryngology–Head and Neck Surgery Foundation",
-            "url": "https://doi.org/10.1177/0194599819859885",
-            "year": 2019,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "assessment"
       }
     },
     "reviewStatus": "draft"
@@ -2022,32 +2026,33 @@
     },
     "clinicalPearl": "For uncomplicated anterior epistaxis, lean forward and compress the soft lower third of the nose continuously for at least five minutes.",
     "references": [
-      "heent"
+      {
+        "title": "Clinical Practice Guideline: Nosebleed (Epistaxis)",
+        "organization": "American Academy of Otolaryngology–Head and Neck Surgery Foundation",
+        "url": "https://doi.org/10.1177/0194599819890327",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "initial management of anterior epistaxis",
-      "subtopic": "middle-adult",
-      "ageGroups": [
-        "easy"
+      "subjectId": "dermatology-heent",
+      "subtopic": "initial management of anterior epistaxis",
+      "bodySystems": [
+        "heent"
       ],
-      "difficulty": "plan"
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "easy"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "implementation"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "Clinical Practice Guideline: Nosebleed (Epistaxis)",
-            "organization": "American Academy of Otolaryngology–Head and Neck Surgery Foundation",
-            "url": "https://doi.org/10.1177/0194599819890327",
-            "year": 2020,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "draft"
@@ -2094,33 +2099,34 @@
     },
     "clinicalPearl": "Intranasal corticosteroids are preferred monotherapy for persistent allergic rhinitis; avoid prolonged topical nasal decongestant use.",
     "references": [
-      "heent",
-      "allergy"
+      {
+        "title": "Rhinitis 2020: A Practice Parameter Update",
+        "organization": "American Academy of Allergy, Asthma & Immunology and American College of Allergy, Asthma & Immunology",
+        "url": "https://doi.org/10.1016/j.jaci.2020.07.007",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "persistent allergic rhinitis treatment",
-      "subtopic": "young-adult",
-      "ageGroups": [
-        "easy"
+      "subjectId": "dermatology-heent",
+      "subtopic": "persistent allergic rhinitis treatment",
+      "bodySystems": [
+        "heent",
+        "allergy"
       ],
-      "difficulty": "plan"
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "easy"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "planning"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "Rhinitis 2020: A Practice Parameter Update",
-            "organization": "American Academy of Allergy, Asthma & Immunology and American College of Allergy, Asthma & Immunology",
-            "url": "https://doi.org/10.1016/j.jaci.2020.07.007",
-            "year": 2020,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "planning"
       }
     },
     "reviewStatus": "draft"
@@ -2167,33 +2173,34 @@
     },
     "clinicalPearl": "Recognize eczema herpeticum as an urgent HSV infection in atopic dermatitis and initiate systemic antiviral therapy promptly.",
     "references": [
-      "dermatology",
-      "infectious"
+      {
+        "title": "Treatment of Atopic Dermatitis: Eczema Herpeticum",
+        "organization": "American Academy of Pediatrics",
+        "url": "https://www.aap.org/en/patient-care/atopic-dermatitis/treatment-of-atopic-dermatitis/",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "eczema herpeticum",
-      "subtopic": "toddler",
-      "ageGroups": [
-        "hard"
+      "subjectId": "dermatology-heent",
+      "subtopic": "eczema herpeticum",
+      "bodySystems": [
+        "dermatology",
+        "infectious"
       ],
-      "difficulty": "assess"
+      "ageGroups": [
+        "toddler"
+      ],
+      "difficulty": "hard"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "implementation"
+        "practiceDomain": "assess"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "Treatment of Atopic Dermatitis: Eczema Herpeticum",
-            "organization": "American Academy of Pediatrics",
-            "url": "https://www.aap.org/en/patient-care/atopic-dermatitis/treatment-of-atopic-dermatitis/",
-            "year": 2025,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "draft"
@@ -2240,33 +2247,34 @@
     },
     "clinicalPearl": "Trismus, uvular deviation, and a muffled voice suggest peritonsillar abscess and require urgent drainage and antibiotics.",
     "references": [
-      "heent",
-      "infectious"
+      {
+        "title": "Peritonsillar Abscess",
+        "organization": "American Academy of Family Physicians",
+        "url": "https://www.aafp.org/pubs/afp/issues/2017/0415/p501.html",
+        "year": 2017,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "peritonsillar abscess",
-      "subtopic": "young-adult",
-      "ageGroups": [
-        "hard"
+      "subjectId": "dermatology-heent",
+      "subtopic": "peritonsillar abscess",
+      "bodySystems": [
+        "heent",
+        "infectious"
       ],
-      "difficulty": "diagnose"
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "implementation"
+        "practiceDomain": "diagnose"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "Peritonsillar Abscess",
-            "organization": "American Academy of Family Physicians",
-            "url": "https://www.aafp.org/pubs/afp/issues/2017/0415/p501.html",
-            "year": 2017,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "draft"
@@ -2313,32 +2321,33 @@
     },
     "clinicalPearl": "For allergic contact dermatitis, remove the triggering allergen and treat localized inflammation with an appropriate topical corticosteroid.",
     "references": [
-      "dermatology"
+      {
+        "title": "Diagnosis and Management of Contact Dermatitis",
+        "organization": "American Academy of Family Physicians",
+        "url": "https://www.aafp.org/pubs/afp/issues/2010/0801/p249.html",
+        "year": 2010,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "allergic contact dermatitis",
-      "subtopic": "middle-adult",
-      "ageGroups": [
-        "easy"
+      "subjectId": "dermatology-heent",
+      "subtopic": "allergic contact dermatitis",
+      "bodySystems": [
+        "dermatology"
       ],
-      "difficulty": "plan"
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "easy"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "implementation"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "Diagnosis and Management of Contact Dermatitis",
-            "organization": "American Academy of Family Physicians",
-            "url": "https://www.aafp.org/pubs/afp/issues/2010/0801/p249.html",
-            "year": 2010,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "draft"
@@ -2385,33 +2394,34 @@
     },
     "clinicalPearl": "Use a second-generation H1 antihistamine first for chronic urticaria; if needed, consider clinician-supervised up-dosing before other treatments.",
     "references": [
-      "dermatology",
-      "allergy"
+      {
+        "title": "The International EAACI/GA²LEN/EuroGuiDerm/APAAACI Guideline for the Definition, Classification, Diagnosis, and Management of Urticaria",
+        "organization": "European Academy of Allergy and Clinical Immunology and partner organizations",
+        "url": "https://doi.org/10.1111/ALL.15090",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "initial treatment of chronic spontaneous urticaria",
-      "subtopic": "young-adult",
-      "ageGroups": [
-        "moderate"
+      "subjectId": "dermatology-heent",
+      "subtopic": "initial treatment of chronic spontaneous urticaria",
+      "bodySystems": [
+        "dermatology",
+        "allergy"
       ],
-      "difficulty": "plan"
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "planning"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "The International EAACI/GA²LEN/EuroGuiDerm/APAAACI Guideline for the Definition, Classification, Diagnosis, and Management of Urticaria",
-            "organization": "European Academy of Allergy and Clinical Immunology and partner organizations",
-            "url": "https://doi.org/10.1111/ALL.15090",
-            "year": 2022,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "planning"
       }
     },
     "reviewStatus": "draft"

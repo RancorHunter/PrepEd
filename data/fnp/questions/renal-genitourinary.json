@@ -1739,33 +1739,34 @@
     },
     "clinicalPearl": "For peri- and postmenopausal women with recurrent uncomplicated UTI, offer vaginal estrogen when not contraindicated; systemic estrogen is not a substitute.",
     "references": [
-      "renal",
-      "reproductive"
+      {
+        "title": "Recurrent Uncomplicated Urinary Tract Infections in Women: AUA/CUA/SUFU Guideline, Amended 2025",
+        "organization": "American Urological Association",
+        "url": "https://www.auanet.org/documents/Guidelines/PDF/2025%20Guidelines/rUTI%20Update/rUTI%202025%20Unabridged%20Final.pdf",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "recurrent UTI prevention in postmenopausal women",
-      "subtopic": "older-adult",
-      "ageGroups": [
-        "moderate"
+      "subjectId": "renal-genitourinary",
+      "subtopic": "recurrent UTI prevention in postmenopausal women",
+      "bodySystems": [
+        "renal",
+        "reproductive"
       ],
-      "difficulty": "plan"
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "planning"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "Recurrent Uncomplicated Urinary Tract Infections in Women: AUA/CUA/SUFU Guideline, Amended 2025",
-            "organization": "American Urological Association",
-            "url": "https://www.auanet.org/documents/Guidelines/PDF/2025%20Guidelines/rUTI%20Update/rUTI%202025%20Unabridged%20Final.pdf",
-            "year": 2025,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "planning"
       }
     },
     "reviewStatus": "draft"
@@ -1812,33 +1813,34 @@
     },
     "clinicalPearl": "Do not diagnose UTI from bacteriuria and delirium alone in an older adult; assess other causes and avoid antibiotics without localizing or systemic signs.",
     "references": [
-      "renal",
-      "geriatrics"
+      {
+        "title": "IDSA 2019 Clinical Practice Guideline Update for the Management of Asymptomatic Bacteriuria",
+        "organization": "Infectious Diseases Society of America",
+        "url": "https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria/",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "asymptomatic bacteriuria in older adults",
-      "subtopic": "older-adult",
-      "ageGroups": [
-        "moderate"
+      "subjectId": "renal-genitourinary",
+      "subtopic": "asymptomatic bacteriuria in older adults",
+      "bodySystems": [
+        "renal",
+        "geriatrics"
       ],
-      "difficulty": "evaluate"
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "evaluation"
+        "practiceDomain": "evaluate"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "IDSA 2019 Clinical Practice Guideline Update for the Management of Asymptomatic Bacteriuria",
-            "organization": "Infectious Diseases Society of America",
-            "url": "https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria/",
-            "year": 2019,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "evaluation"
       }
     },
     "reviewStatus": "draft"
@@ -1885,33 +1887,34 @@
     },
     "clinicalPearl": "Offer behavioral treatment, including bladder training and pelvic-floor muscle training, to patients with overactive bladder.",
     "references": [
-      "renal",
-      "pelvic"
+      {
+        "title": "AUA/SUFU Guideline on the Diagnosis and Treatment of Idiopathic Overactive Bladder",
+        "organization": "American Urological Association and Society of Urodynamics, Female Pelvic Medicine and Urogenital Reconstruction",
+        "url": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/OAB%202024%20Unabridgedv2.pdf",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "initial behavioral treatment of overactive bladder",
-      "subtopic": "middle-adult",
-      "ageGroups": [
-        "easy"
+      "subjectId": "renal-genitourinary",
+      "subtopic": "initial behavioral treatment of overactive bladder",
+      "bodySystems": [
+        "renal",
+        "pelvic"
       ],
-      "difficulty": "plan"
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "easy"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "implementation"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "AUA/SUFU Guideline on the Diagnosis and Treatment of Idiopathic Overactive Bladder",
-            "organization": "American Urological Association and Society of Urodynamics, Female Pelvic Medicine and Urogenital Reconstruction",
-            "url": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/OAB%202024%20Unabridgedv2.pdf",
-            "year": 2024,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "draft"
@@ -1958,33 +1961,34 @@
     },
     "clinicalPearl": "In sexually active men with likely gonococcal or chlamydial epididymitis, treat empirically with ceftriaxone plus doxycycline after urgent exclusion of torsion.",
     "references": [
-      "renal",
-      "infectious"
+      {
+        "title": "Sexually Transmitted Infections Treatment Guidelines: Epididymitis",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/std/treatment-guidelines/epididymitis.htm",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "empiric treatment of sexually transmitted epididymitis",
-      "subtopic": "young-adult",
-      "ageGroups": [
-        "moderate"
+      "subjectId": "renal-genitourinary",
+      "subtopic": "empiric treatment of sexually transmitted epididymitis",
+      "bodySystems": [
+        "renal",
+        "infectious"
       ],
-      "difficulty": "plan"
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "implementation"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "Sexually Transmitted Infections Treatment Guidelines: Epididymitis",
-            "organization": "Centers for Disease Control and Prevention",
-            "url": "https://www.cdc.gov/std/treatment-guidelines/epididymitis.htm",
-            "year": 2021,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "draft"
@@ -2031,32 +2035,33 @@
     },
     "clinicalPearl": "Nephrotic syndrome is characterized by heavy proteinuria, hypoalbuminemia, and edema; adults need timely nephrology evaluation for the underlying cause.",
     "references": [
-      "renal"
+      {
+        "title": "KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases",
+        "organization": "Kidney Disease: Improving Global Outcomes",
+        "url": "https://doi.org/10.1016/j.kint.2021.05.021",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "recognition and referral for nephrotic syndrome",
-      "subtopic": "middle-adult",
-      "ageGroups": [
-        "moderate"
+      "subjectId": "renal-genitourinary",
+      "subtopic": "recognition and referral for nephrotic syndrome",
+      "bodySystems": [
+        "renal"
       ],
-      "difficulty": "diagnose"
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "diagnosis"
+        "practiceDomain": "diagnose"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases",
-            "organization": "Kidney Disease: Improving Global Outcomes",
-            "url": "https://doi.org/10.1016/j.kint.2021.05.021",
-            "year": 2021,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "diagnosis"
       }
     },
     "reviewStatus": "draft"
@@ -2103,33 +2108,34 @@
     },
     "clinicalPearl": "In CKD, consider treating persistent metabolic acidosis when serum bicarbonate is markedly low, such as <18 mmol/L, and monitor for sodium and volume effects.",
     "references": [
-      "renal",
-      "metabolic"
+      {
+        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "organization": "Kidney Disease: Improving Global Outcomes",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "metabolic acidosis in chronic kidney disease",
-      "subtopic": "middle-adult",
-      "ageGroups": [
-        "moderate"
+      "subjectId": "renal-genitourinary",
+      "subtopic": "metabolic acidosis in chronic kidney disease",
+      "bodySystems": [
+        "renal",
+        "metabolic"
       ],
-      "difficulty": "plan"
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "planning"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
-            "organization": "Kidney Disease: Improving Global Outcomes",
-            "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
-            "year": 2024,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "planning"
       }
     },
     "reviewStatus": "draft"
@@ -2176,33 +2182,34 @@
     },
     "clinicalPearl": "In ADPKD, discuss intracranial aneurysm screening when there is a personal or family history of aneurysm, subarachnoid hemorrhage, or unexplained sudden death.",
     "references": [
-      "renal",
-      "neurology"
+      {
+        "title": "KDIGO 2025 Clinical Practice Guideline for the Evaluation, Management, and Treatment of Autosomal Dominant Polycystic Kidney Disease",
+        "organization": "Kidney Disease: Improving Global Outcomes",
+        "url": "https://kdigo.org/wp-content/uploads/2025/01/KDIGO-2025-ADPKD-Guideline.pdf",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "intracranial aneurysm screening in ADPKD",
-      "subtopic": "young-adult",
-      "ageGroups": [
-        "moderate"
+      "subjectId": "renal-genitourinary",
+      "subtopic": "intracranial aneurysm screening in ADPKD",
+      "bodySystems": [
+        "renal",
+        "neurology"
       ],
-      "difficulty": "assess"
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "assessment"
+        "practiceDomain": "assess"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "KDIGO 2025 Clinical Practice Guideline for the Evaluation, Management, and Treatment of Autosomal Dominant Polycystic Kidney Disease",
-            "organization": "Kidney Disease: Improving Global Outcomes",
-            "url": "https://kdigo.org/wp-content/uploads/2025/01/KDIGO-2025-ADPKD-Guideline.pdf",
-            "year": 2025,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "assessment"
       }
     },
     "reviewStatus": "draft"
@@ -2249,33 +2256,34 @@
     },
     "clinicalPearl": "For suspected prerenal AKI, correct volume depletion and stop nephrotoxins; reassess renal function and urine output after resuscitation.",
     "references": [
-      "renal",
-      "multisystem"
+      {
+        "title": "KDIGO Clinical Practice Guideline for Acute Kidney Injury",
+        "organization": "Kidney Disease: Improving Global Outcomes",
+        "url": "https://kdigo.org/guidelines/acute-kidney-injury/",
+        "year": 2012,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "initial management of prerenal acute kidney injury",
-      "subtopic": "older-adult",
-      "ageGroups": [
-        "moderate"
+      "subjectId": "renal-genitourinary",
+      "subtopic": "initial management of prerenal acute kidney injury",
+      "bodySystems": [
+        "renal",
+        "multisystem"
       ],
-      "difficulty": "plan"
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "implementation"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "KDIGO Clinical Practice Guideline for Acute Kidney Injury",
-            "organization": "Kidney Disease: Improving Global Outcomes",
-            "url": "https://kdigo.org/guidelines/acute-kidney-injury/",
-            "year": 2012,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "draft"
@@ -2322,33 +2330,34 @@
     },
     "clinicalPearl": "A painless solid intratesticular mass requires urgent ultrasound and urologic referral; avoid transscrotal biopsy.",
     "references": [
-      "renal",
-      "reproductive"
+      {
+        "title": "Diagnosis and Treatment of Early-Stage Testicular Cancer: AUA Guideline",
+        "organization": "American Urological Association",
+        "url": "https://www.auanet.org/guidelines-and-quality/guidelines/testicular-cancer-guideline",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "evaluation of a suspicious testicular mass",
-      "subtopic": "young-adult",
-      "ageGroups": [
-        "moderate"
+      "subjectId": "renal-genitourinary",
+      "subtopic": "evaluation of a suspicious testicular mass",
+      "bodySystems": [
+        "renal",
+        "reproductive"
       ],
-      "difficulty": "assess"
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "assessment"
+        "practiceDomain": "assess"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "Diagnosis and Treatment of Early-Stage Testicular Cancer: AUA Guideline",
-            "organization": "American Urological Association",
-            "url": "https://www.auanet.org/guidelines-and-quality/guidelines/testicular-cancer-guideline",
-            "year": 2019,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "assessment"
       }
     },
     "reviewStatus": "draft"
@@ -2395,33 +2404,34 @@
     },
     "clinicalPearl": "After starting an ACE inhibitor or ARB, check creatinine and potassium; investigate a creatinine rise >30% within four weeks.",
     "references": [
-      "renal",
-      "cardiovascular"
+      {
+        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "organization": "Kidney Disease: Improving Global Outcomes",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "creatinine rise after ACE inhibitor initiation",
-      "subtopic": "middle-adult",
-      "ageGroups": [
-        "moderate"
+      "subjectId": "renal-genitourinary",
+      "subtopic": "creatinine rise after ACE inhibitor initiation",
+      "bodySystems": [
+        "renal",
+        "cardiovascular"
       ],
-      "difficulty": "evaluate"
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "evaluation"
+        "practiceDomain": "evaluate"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
-            "organization": "Kidney Disease: Improving Global Outcomes",
-            "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
-            "year": 2024,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "evaluation"
       }
     },
     "reviewStatus": "draft"
