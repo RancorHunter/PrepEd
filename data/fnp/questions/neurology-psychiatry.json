@@ -4074,5 +4074,227 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0056",
+    "stem": "A 70-year-old woman presents 2 hours after sudden onset of aphasia and right-sided weakness. CT shows no hemorrhage, and she is otherwise eligible for intravenous thrombolysis. Her blood pressure is 190/112 mm Hg. What should be done before thrombolytic treatment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lower blood pressure to below 185/110 mm Hg with an appropriate intravenous agent, then reassess eligibility"
+      },
+      {
+        "id": "B",
+        "text": "Proceed immediately because blood pressure does not affect thrombolysis eligibility"
+      },
+      {
+        "id": "C",
+        "text": "Lower blood pressure to below 120/80 mm Hg before treatment"
+      },
+      {
+        "id": "D",
+        "text": "Delay all stroke treatment until blood pressure is normal without medication"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For patients eligible for IV thrombolysis, blood pressure must be reduced to below 185/110 mm Hg before treatment and maintained below 180/105 mm Hg for the first 24 hours afterward. IV labetalol or nicardipine may be used according to institutional protocol. Avoid excessive or precipitous blood pressure reduction that could compromise cerebral perfusion.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A blood pressure above 185/110 mm Hg is a contraindication to IV thrombolysis until it is safely lowered."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The pre-thrombolysis threshold is below 185/110 mm Hg, not below 120/80 mm Hg; excessive lowering may impair cerebral perfusion."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Blood pressure can be treated promptly with IV agents; waiting for spontaneous normalization can waste valuable treatment time."
+        }
+      ]
+    },
+    "clinicalPearl": "Before IV thrombolysis, lower BP to <185/110 mm Hg; maintain <180/105 mm Hg for 24 hours after treatment.",
+    "references": [
+      {
+        "title": "2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke",
+        "organization": "American Heart Association and American Stroke Association",
+        "url": "https://doi.org/10.1161/STR.0000000000000513",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "blood pressure threshold before intravenous thrombolysis for acute ischemic stroke",
+      "bodySystems": [
+        "neurological",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0057",
+    "stem": "A 68-year-old man has an acute ischemic stroke but is not eligible for intravenous thrombolysis or endovascular thrombectomy. His blood pressure is 205/110 mm Hg. He has no acute aortic syndrome, acute coronary syndrome, pulmonary edema, or other indication for urgent blood pressure reduction. What is the most appropriate approach?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Allow permissive hypertension initially; do not routinely lower BP unless it exceeds approximately 220/120 mm Hg or another urgent indication exists"
+      },
+      {
+        "id": "B",
+        "text": "Rapidly lower systolic BP to below 120 mm Hg in the first hour"
+      },
+      {
+        "id": "C",
+        "text": "Give intravenous thrombolysis despite the absence of eligibility"
+      },
+      {
+        "id": "D",
+        "text": "Start multiple oral antihypertensives immediately to normalize BP before brain imaging"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "In acute ischemic stroke patients who are not receiving reperfusion therapy and have no other compelling indication for urgent blood pressure treatment, permissive hypertension is generally appropriate. The 2026 AHA/ASA guideline advises against routine acute lowering unless BP is very high (approximately above 220/120 mm Hg); if treatment is needed, a modest reduction of about 15% during the first 24 hours is generally used. Individualize for comorbid emergencies.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Rapid normalization can reduce perfusion to ischemic penumbra and worsen neurologic injury."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Thrombolysis must meet established eligibility criteria; blood pressure management does not create eligibility when other criteria are absent."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Routine rapid BP reduction is not recommended in this setting; imaging and stroke management should not be delayed."
+        }
+      ]
+    },
+    "clinicalPearl": "For acute ischemic stroke without reperfusion therapy, avoid routine BP lowering unless BP is approximately >220/120 mm Hg or another emergency indication exists; if treated, lower modestly.",
+    "references": [
+      {
+        "title": "2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke",
+        "organization": "American Heart Association and American Stroke Association",
+        "url": "https://doi.org/10.1161/STR.0000000000000513",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "permissive hypertension in acute ischemic stroke without reperfusion therapy",
+      "bodySystems": [
+        "neurological",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0058",
+    "stem": "A 61-year-old man develops sudden continuous vertigo, diplopia, dysarthria, and severe truncal ataxia. He has no unilateral facial droop or arm weakness, and a brief FAST screen is negative. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Activate emergency stroke evaluation for possible posterior-circulation ischemia despite the negative FAST screen"
+      },
+      {
+        "id": "B",
+        "text": "Diagnose benign paroxysmal positional vertigo and discharge without further assessment"
+      },
+      {
+        "id": "C",
+        "text": "Prescribe meclizine and arrange routine follow-up in 2 weeks"
+      },
+      {
+        "id": "D",
+        "text": "Reassure because posterior-circulation strokes always cause hemiparesis"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Posterior-circulation ischemia may present with vertigo, diplopia, dysarthria, gait or truncal ataxia, and other brainstem or cerebellar findings without the classic FAST features of anterior-circulation stroke. Sudden persistent symptoms with focal neurologic signs require emergency stroke evaluation and appropriate brain and vascular imaging; a negative FAST screen does not exclude stroke.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "BPPV causes brief, position-triggered episodes and does not explain sudden persistent diplopia, dysarthria, and severe truncal ataxia."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Symptomatic treatment alone risks delaying diagnosis of a time-sensitive posterior-circulation stroke."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Posterior-circulation strokes may occur without hemiparesis or the classic FAST findings."
+        }
+      ]
+    },
+    "clinicalPearl": "A negative FAST screen does not exclude posterior-circulation stroke; sudden vertigo with diplopia, dysarthria, or severe ataxia requires emergency evaluation.",
+    "references": [
+      {
+        "title": "2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke",
+        "organization": "American Heart Association and American Stroke Association",
+        "url": "https://doi.org/10.1161/STR.0000000000000513",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "recognition of posterior-circulation stroke with negative FAST screening",
+      "bodySystems": [
+        "neurological",
+        "vascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

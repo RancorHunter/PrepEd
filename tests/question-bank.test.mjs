@@ -1091,3 +1091,19 @@ test("new sepsis management questions follow the 2026 Surviving Sepsis Campaign 
   assert.match(reassess.rationale.correctAnswer, /serial lactate measurements/);
   for (const question of [fluids, pressor, reassess]) assert.equal(question.reviewStatus, "draft");
 });
+
+
+test("new acute-stroke questions follow the 2026 AHA/ASA guideline", () => {
+  const neuro = read("data/fnp/questions/neurology-psychiatry.json");
+  const byId = id => neuro.find(question => question.questionId === id);
+  const preThrombolysis = byId("FNP-NP-0056");
+  assert.equal(preThrombolysis.correctOptionId, "A");
+  assert.match(preThrombolysis.rationale.correctAnswer, /below 185\/110 mm Hg/);
+  const permissive = byId("FNP-NP-0057");
+  assert.equal(permissive.correctOptionId, "A");
+  assert.match(permissive.rationale.correctAnswer, /220\/120 mm Hg/);
+  const posterior = byId("FNP-NP-0058");
+  assert.equal(posterior.correctOptionId, "A");
+  assert.match(posterior.rationale.correctAnswer, /posterior-circulation ischemia/);
+  for (const question of [preThrombolysis, permissive, posterior]) assert.equal(question.reviewStatus, "draft");
+});
