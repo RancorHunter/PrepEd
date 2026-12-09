@@ -880,5 +880,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0014",
+    "stem": "A 44-year-old with overweight has an A1C of 6.1% and fasting plasma glucose of 112 mg/dL. Which interpretation is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prediabetes; offer intensive lifestyle intervention and cardiovascular risk assessment"
+      },
+      {
+        "id": "B",
+        "text": "Diabetes mellitus is confirmed"
+      },
+      {
+        "id": "C",
+        "text": "Normal glycemia; no follow-up is needed"
+      },
+      {
+        "id": "D",
+        "text": "Type 1 diabetes is established"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "An A1C of 5.7–6.4% and fasting glucose of 100–125 mg/dL are in the prediabetes range. Lifestyle intervention and periodic reassessment reduce progression risk.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Diabetes thresholds include A1C at least 6.5% or fasting glucose at least 126 mg/dL, generally confirmed when asymptomatic."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The values are above normal and warrant preventive intervention and follow-up."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "These findings do not establish type 1 diabetes."
+        }
+      ]
+    },
+    "clinicalPearl": "A1C 5.7–6.4% or fasting glucose 100–125 mg/dL indicates prediabetes and warrants lifestyle intervention.",
+    "references": [
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "ADA",
+        "url": "https://diabetesjournals.org/care/issue/49/Supplement_1",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "prediabetes diagnosis",
+      "bodySystems": [
+        "endocrine",
+        "metabolic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
