@@ -1036,5 +1036,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0015",
+    "stem": "A 62-year-old with type 2 diabetes takes empagliflozin and is scheduled for elective surgery. Which instruction is generally recommended to reduce perioperative ketoacidosis risk?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Withhold empagliflozin for at least three days before scheduled surgery, following the treating team's instructions"
+      },
+      {
+        "id": "B",
+        "text": "Take an extra dose the morning of surgery"
+      },
+      {
+        "id": "C",
+        "text": "Continue without informing the anesthesia team"
+      },
+      {
+        "id": "D",
+        "text": "Stop all diabetes medications permanently"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "SGLT2 inhibitors are generally withheld for at least three days before scheduled surgery (four days for ertugliflozin) to reduce the risk of perioperative euglycemic ketoacidosis. Coordinate restart after clinical stability and oral intake return.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The medication should be withheld before surgery because fasting and physiologic stress increase ketoacidosis risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "An extra dose increases risk and is unsafe."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The anesthesia and surgical teams must know about SGLT2 inhibitor use to plan safe perioperative management."
+        }
+      ]
+    },
+    "clinicalPearl": "Hold most SGLT2 inhibitors at least three days before scheduled surgery to reduce perioperative euglycemic DKA risk.",
+    "references": [
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "ADA",
+        "url": "https://diabetesjournals.org/care/issue/49/Supplement_1",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "SGLT2 inhibitor perioperative safety",
+      "bodySystems": [
+        "endocrine",
+        "pharmacology"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
