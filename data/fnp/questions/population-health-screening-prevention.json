@@ -1028,5 +1028,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0015",
+    "stem": "A 42-year-old average-risk woman has no breast symptoms and no prior breast cancer. Which screening schedule is recommended by USPSTF?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Biennial screening mammography from ages 40 through 74"
+      },
+      {
+        "id": "B",
+        "text": "Annual breast MRI for all average-risk women"
+      },
+      {
+        "id": "C",
+        "text": "Begin screening only at age 55"
+      },
+      {
+        "id": "D",
+        "text": "Screen only when a breast lump is detected"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends biennial screening mammography for women aged 40–74 at average risk. Individual risk factors and preferences may warrant additional assessment.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Routine annual MRI is not recommended for all average-risk women."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Screening begins at age 40 under the current USPSTF recommendation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Screening is intended for asymptomatic individuals; a palpable lump requires diagnostic evaluation."
+        }
+      ]
+    },
+    "clinicalPearl": "Average-risk women aged 40–74 should receive biennial screening mammography under current USPSTF guidance.",
+    "references": [
+      {
+        "title": "Breast Cancer: Screening",
+        "organization": "USPSTF",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breast-cancer-screening",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "bodySystems": [
+        "population-health",
+        "reproductive"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
