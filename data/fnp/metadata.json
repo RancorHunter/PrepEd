@@ -2,7 +2,7 @@
   "questionBankVersion": "1.0.0",
   "schema": "data/fnp/schema/question.schema.json",
   "targetQuestionCount": 1000,
-  "allocationStatus": "planned",
+  "allocationStatus": "in_progress",
   "certifications": {
     "aanpcbFnpC": "data/fnp/blueprints/aanpcb-fnp-c.json",
     "anccFnpBc": "data/fnp/blueprints/ancc-fnp-bc.json"
@@ -18,31 +18,36 @@
       "id": "respiratory-infectious",
       "label": "Respiratory and Infectious Disease",
       "targetCount": 90,
-      "file": "data/fnp/questions/respiratory-infectious.json"
+      "file": "data/fnp/questions/respiratory-infectious.json",
+      "authoredCount": 4
     },
     {
       "id": "endocrine-metabolic-hematology",
       "label": "Endocrine, Metabolic, and Hematology",
       "targetCount": 100,
-      "file": "data/fnp/questions/endocrine-metabolic-hematology.json"
+      "file": "data/fnp/questions/endocrine-metabolic-hematology.json",
+      "authoredCount": 4
     },
     {
       "id": "gastrointestinal-hepatobiliary",
       "label": "Gastrointestinal and Hepatobiliary",
       "targetCount": 80,
-      "file": "data/fnp/questions/gastrointestinal-hepatobiliary.json"
+      "file": "data/fnp/questions/gastrointestinal-hepatobiliary.json",
+      "authoredCount": 4
     },
     {
       "id": "womens-health-pregnancy-pediatrics",
       "label": "Women's Health, Pregnancy, and Pediatrics",
       "targetCount": 110,
-      "file": "data/fnp/questions/womens-health-pregnancy-pediatrics.json"
+      "file": "data/fnp/questions/womens-health-pregnancy-pediatrics.json",
+      "authoredCount": 4
     },
     {
       "id": "neurology-psychiatry",
       "label": "Neurology and Psychiatry",
       "targetCount": 80,
-      "file": "data/fnp/questions/neurology-psychiatry.json"
+      "file": "data/fnp/questions/neurology-psychiatry.json",
+      "authoredCount": 4
     },
     {
       "id": "musculoskeletal-rheumatology",
