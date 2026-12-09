@@ -819,5 +819,80 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0012",
+    "stem": "An 82-year-old with CKD takes a diuretic, an alpha blocker, and several antihypertensives. The patient reports near-syncope on standing and has a 24-mm Hg systolic pressure drop after standing. What is the best next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Review volume status and medications as contributors to orthostatic hypotension and individualize the regimen"
+      },
+      {
+        "id": "B",
+        "text": "Add another antihypertensive immediately"
+      },
+      {
+        "id": "C",
+        "text": "Recommend strict bed rest"
+      },
+      {
+        "id": "D",
+        "text": "Ignore the finding because it is common in older adults"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Symptomatic orthostatic hypotension in a patient taking multiple medications warrants assessment of volume status and review of agents that may contribute, including diuretics and alpha blockers. Adjust therapy to balance fall risk and cardiovascular protection.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Additional antihypertensive therapy may worsen symptomatic hypotension."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Bed rest worsens deconditioning and does not address the cause."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Symptomatic orthostatic hypotension is clinically important and may be modifiable."
+        }
+      ]
+    },
+    "clinicalPearl": "In older adults with orthostasis and polypharmacy, review volume status and medication burden before intensifying blood-pressure treatment.",
+    "references": [
+      {
+        "title": "Orthostatic Hypotension in Adults",
+        "organization": "AAFP",
+        "url": "https://www.aafp.org/pubs/afp/issues/2022/0100/p39.html",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "orthostatic hypotension and polypharmacy",
+      "bodySystems": [
+        "cardiovascular",
+        "renal",
+        "geriatrics"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
