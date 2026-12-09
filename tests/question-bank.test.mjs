@@ -632,6 +632,29 @@ test("new PBC and perioperative SGLT2 questions reflect 2026 guidance", () => {
   }
 });
 
+
+test("new myocarditis, pulmonary hypertension, aortic aneurysm, and hypertriglyceridemia questions use guideline thresholds", () => {
+  const cv = read("data/fnp/questions/cardiovascular.json");
+  const myocarditis = cv.find(question => question.questionId === "FNP-CV-0073");
+  assert.equal(myocarditis.correctOptionId, "B");
+  assert.match(myocarditis.rationale.correctAnswer, /3–6 months/i);
+  const pulmonaryHypertension = cv.find(question => question.questionId === "FNP-CV-0074");
+  assert.equal(pulmonaryHypertension.correctOptionId, "B");
+  assert.match(pulmonaryHypertension.rationale.correctAnswer, /right-heart catheterization/i);
+  const aneurysm = cv.find(question => question.questionId === "FNP-CV-0075");
+  assert.equal(aneurysm.correctOptionId, "B");
+  assert.match(aneurysm.rationale.correctAnswer, /at least 5.5 cm/i);
+  const emh = read("data/fnp/questions/endocrine-metabolic-hematology.json");
+  const hyperTG = emh.find(question => question.questionId === "FNP-EMH-0052");
+  assert.equal(hyperTG.correctOptionId, "B");
+  assert.match(hyperTG.rationale.correctAnswer, /against acute plasmapheresis as first-line therapy/i);
+  assert.match(hyperTG.rationale.correctAnswer, /uncontrolled diabetes/i);
+  for (const q of [myocarditis,pulmonaryHypertension,aneurysm,hyperTG]) {
+    assert.equal(q.reviewStatus, "draft");
+    assert.equal(q.rationale.distractors.length, 3);
+  }
+});
+
 test("clinical subtopics are unique across all 13 categories", () => {
   const metadata = read("data/fnp/metadata.json");
   const subtopics = new Map();

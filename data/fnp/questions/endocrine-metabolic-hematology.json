@@ -3708,5 +3708,80 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0052",
+    "stem": "A 42-year-old with type 2 diabetes presents with severe epigastric pain and vomiting. Lipase is elevated, triglycerides are 2,500 mg/dL, and glucose is 326 mg/dL. Ultrasonography shows no gallstones, and the patient reports no alcohol use. Which is the most appropriate initial management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arrange immediate plasmapheresis as first-line treatment for every patient with triglyceride-induced pancreatitis"
+      },
+      {
+        "id": "B",
+        "text": "Admit for standard acute pancreatitis care and use insulin to correct uncontrolled hyperglycemia; do not use plasmapheresis routinely as first-line therapy"
+      },
+      {
+        "id": "C",
+        "text": "Prescribe an oral fibrate and discharge the patient for outpatient follow-up"
+      },
+      {
+        "id": "D",
+        "text": "Avoid insulin because it increases triglyceride levels, even when diabetes is uncontrolled"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The presentation is consistent with hypertriglyceridemia-induced acute pancreatitis. The Endocrine Society guideline recommends against acute plasmapheresis as first-line therapy for most patients. In a patient with uncontrolled diabetes, insulin should be used to normalize glucose; management also includes hospital-level supportive care for acute pancreatitis. Plasmapheresis may be considered in selected refractory or extraordinarily high-risk cases.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Routine first-line plasmapheresis is not recommended. It may be considered in selected patients who do not respond to conventional management or have extraordinarily high triglyceride levels or other extreme-risk circumstances."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Acute pancreatitis requires hospital-level assessment and supportive treatment; outpatient fibrate therapy alone is inadequate for the acute presentation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The guideline specifically recommends insulin to normalize glucose when uncontrolled diabetes is present; avoiding insulin despite marked hyperglycemia is inappropriate."
+        }
+      ]
+    },
+    "clinicalPearl": "For triglyceride-induced pancreatitis, do not use plasmapheresis routinely as first-line therapy; use insulin to correct uncontrolled diabetes and provide standard inpatient pancreatitis care.",
+    "references": [
+      {
+        "title": "Lipid Management in Patients with Endocrine Disorders: An Endocrine Society Clinical Practice Guideline",
+        "organization": "Endocrine Society",
+        "url": "https://doi.org/10.1210/clinem/dgaa674",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "acute management of hypertriglyceridemia-induced pancreatitis with uncontrolled diabetes",
+      "bodySystems": [
+        "endocrine",
+        "metabolic",
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

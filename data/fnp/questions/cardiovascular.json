@@ -5275,5 +5275,227 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0073",
+    "stem": "A 24-year-old competitive athlete was diagnosed with acute myocarditis after a viral illness. Cardiac MRI showed myocardial edema and nonischemic late gadolinium enhancement. Symptoms have resolved after 2 weeks, and the patient wants to resume competitive basketball. What is the most appropriate advice?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Resume competitive sports as soon as chest pain and fever resolve"
+      },
+      {
+        "id": "B",
+        "text": "Avoid strenuous activity and competitive sports for 3–6 months, then undergo repeat cardiac assessment before return to play"
+      },
+      {
+        "id": "C",
+        "text": "Avoid exercise only until the troponin level returns to normal"
+      },
+      {
+        "id": "D",
+        "text": "Resume full activity immediately if the left ventricular ejection fraction is preserved"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2024 ACC Expert Consensus Decision Pathway recommends that patients with symptomatic stage C or D myocarditis abstain from strenuous physical activity and competitive sports for 3–6 months. Before return, reassess symptoms, cardiac function and inflammation, rhythm monitoring, and exercise response; return is considered only when the clinical evaluation is reassuring.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Resolution of symptoms alone does not establish recovery or eliminate the risk of arrhythmia during strenuous activity; a period of restriction and reassessment are recommended."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Troponin normalization alone is insufficient to clear an athlete. Cardiac imaging, rhythm assessment, and exercise testing may also be needed before return to strenuous activity."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A preserved ejection fraction does not eliminate myocardial inflammation or arrhythmic risk. Return to competitive activity requires a period of restriction and comprehensive reassessment."
+        }
+      ]
+    },
+    "clinicalPearl": "After symptomatic myocarditis, restrict strenuous exercise for 3–6 months and reassess cardiac function, inflammation, rhythm, and exercise response before return to competitive sports.",
+    "references": [
+      {
+        "title": "2024 ACC Expert Consensus Decision Pathway on Strategies and Criteria for the Diagnosis and Management of Myocarditis",
+        "organization": "American College of Cardiology",
+        "url": "https://doi.org/10.1016/j.jacc.2024.10.080",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "exercise restriction and return-to-play assessment after acute myocarditis",
+      "bodySystems": [
+        "cardiovascular",
+        "immune"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0074",
+    "stem": "A 57-year-old reports progressive exertional dyspnea. Echocardiography estimates an elevated pulmonary artery systolic pressure and shows mild right ventricular enlargement. Which test is required to confirm pulmonary hypertension and classify its hemodynamic type?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Repeat transthoracic echocardiography in 6 months"
+      },
+      {
+        "id": "B",
+        "text": "Right-heart catheterization performed in an experienced pulmonary hypertension center"
+      },
+      {
+        "id": "C",
+        "text": "Spirometry alone"
+      },
+      {
+        "id": "D",
+        "text": "A 6-minute walk test alone"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Echocardiography estimates the probability of pulmonary hypertension and evaluates cardiac structure and function, but it cannot establish the hemodynamic diagnosis. The 2022 ESC/ERS guideline identifies right-heart catheterization as the gold standard for confirming and classifying pulmonary hypertension and guiding treatment decisions.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Repeating echocardiography may reassess probability or progression, but it does not provide the invasive hemodynamic measurements required to confirm and classify pulmonary hypertension."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Spirometry can help identify obstructive or restrictive lung disease but cannot confirm pulmonary hypertension or define pulmonary hemodynamics."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A 6-minute walk test measures functional capacity and can help with risk assessment, but it is not a confirmatory diagnostic test for pulmonary hypertension."
+        }
+      ]
+    },
+    "clinicalPearl": "An echocardiogram can suggest pulmonary hypertension, but right-heart catheterization is required to confirm and classify the diagnosis.",
+    "references": [
+      {
+        "title": "2022 ESC/ERS Guidelines for the Diagnosis and Treatment of Pulmonary Hypertension",
+        "organization": "European Society of Cardiology and European Respiratory Society",
+        "url": "https://academic.oup.com/eurheartj/article/43/38/3618/6673929",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "right-heart catheterization as the confirmatory test for pulmonary hypertension",
+      "bodySystems": [
+        "cardiovascular",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0075",
+    "stem": "A 68-year-old has a sporadic ascending thoracic aortic aneurysm measuring 5.6 cm on gated CT. The patient is asymptomatic and has no bicuspid aortic valve, heritable aortopathy, or other high-risk condition. What is the most appropriate management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue annual imaging until the diameter reaches 6.5 cm"
+      },
+      {
+        "id": "B",
+        "text": "Refer to a multidisciplinary aortic team for elective surgical repair because the diameter has reached the 5.5-cm threshold"
+      },
+      {
+        "id": "C",
+        "text": "Use beta-blocker therapy alone and do not refer unless symptoms develop"
+      },
+      {
+        "id": "D",
+        "text": "Repeat imaging in 5 years because the aneurysm is asymptomatic"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2022 ACC/AHA Aortic Disease Guideline indicates surgery for asymptomatic sporadic aneurysms of the aortic root or ascending aorta when the maximum diameter is at least 5.5 cm. Referral to an experienced multidisciplinary aortic team is appropriate; selected patients may be considered for intervention at smaller diameters in experienced centers or with additional risk factors.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Waiting until 6.5 cm exceeds the recommended 5.5-cm threshold for elective repair of a sporadic ascending aortic aneurysm."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Medical therapy and surveillance are important but do not replace surgical referral once the guideline threshold for repair has been reached."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A 5-year imaging interval is unsafe for an aneurysm already at the surgical threshold; prompt specialist evaluation is required."
+        }
+      ]
+    },
+    "clinicalPearl": "For an asymptomatic sporadic ascending aortic aneurysm, a diameter of at least 5.5 cm is an indication for surgical repair; refer to an experienced aortic team.",
+    "references": [
+      {
+        "title": "2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease",
+        "organization": "American College of Cardiology and American Heart Association",
+        "url": "https://doi.org/10.1161/CIR.0000000000001106",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "elective repair threshold for sporadic ascending thoracic aortic aneurysm",
+      "bodySystems": [
+        "cardiovascular",
+        "vascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
