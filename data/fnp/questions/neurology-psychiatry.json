@@ -1172,5 +1172,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0017",
+    "stem": "A 69-year-old suddenly develops facial droop, unilateral arm weakness, and difficulty speaking 45 minutes ago. Symptoms are ongoing. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Activate emergency stroke response immediately and establish last-known-well time"
+      },
+      {
+        "id": "B",
+        "text": "Arrange outpatient brain MRI tomorrow"
+      },
+      {
+        "id": "C",
+        "text": "Give aspirin at home and wait for symptoms to improve"
+      },
+      {
+        "id": "D",
+        "text": "Assume symptoms are due to hypoglycemia without checking glucose"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Acute focal neurologic deficits with recent onset require immediate emergency stroke evaluation. Establish last-known-well time, check glucose, and activate the stroke pathway to determine eligibility for time-sensitive reperfusion treatment.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Stroke evaluation and treatment are time-sensitive; outpatient imaging tomorrow is unsafe."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Do not delay emergency evaluation or self-treat without assessing for hemorrhage and reperfusion eligibility."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Hypoglycemia is an important mimic, but glucose should be checked as part of immediate emergency evaluation rather than assumed."
+        }
+      ]
+    },
+    "clinicalPearl": "Sudden focal deficits require emergency stroke activation; document last-known-well and check glucose without delaying transfer.",
+    "references": [
+      {
+        "title": "2023 Guideline for the Early Management of Patients With Acute Ischemic Stroke",
+        "organization": "AHA/ASA",
+        "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000435",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "acute stroke recognition",
+      "bodySystems": [
+        "neurological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
