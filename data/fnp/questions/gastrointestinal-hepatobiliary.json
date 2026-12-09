@@ -2725,5 +2725,730 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0038",
+    "stem": "A 31-year-old with chronic diarrhea and weight loss has a negative tissue-transglutaminase IgA result, but total serum IgA is below the assay's detection limit. The patient continues to eat gluten. Which serologic testing is appropriate next?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Repeat tissue-transglutaminase IgA using the same assay"
+      },
+      {
+        "id": "B",
+        "text": "Order IgG-based celiac serology, such as IgG anti-tTG or IgG deamidated gliadin peptide"
+      },
+      {
+        "id": "C",
+        "text": "Order HLA-DQ2 testing as the only initial test"
+      },
+      {
+        "id": "D",
+        "text": "Begin a gluten-free diet before completing diagnostic testing"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Total IgA deficiency can cause falsely negative IgA-based celiac serology. Current European guidance recommends IgG-based assays, such as IgG anti-TG2 or IgG anti-DGP, in patients with confirmed total IgA deficiency. If clinical suspicion remains high, duodenal biopsies may still be indicated despite negative IgG serology.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Repeating an IgA-based test does not overcome the patient's profound IgA deficiency and may remain falsely negative."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "HLA-DQ2/DQ8 testing is useful in selected exclusionary situations but is not the preferred initial serologic test in this setting."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Starting a gluten-free diet before diagnostic evaluation can reduce the sensitivity of serology and biopsy testing."
+        }
+      ]
+    },
+    "clinicalPearl": "When total IgA is deficient, use IgG-based celiac serology; maintain gluten exposure until the diagnostic evaluation is complete.",
+    "references": [
+      "gastrointestinal",
+      "immunology"
+    ],
+    "taxonomy": {
+      "subjectId": "celiac testing in selective IgA deficiency",
+      "subtopic": "young-adult",
+      "ageGroups": [
+        "moderate"
+      ],
+      "difficulty": "assess"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assessment"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "European Society for the Study of Coeliac Disease 2025 Updated Guidelines on the Diagnosis and Management of Coeliac Disease in Adults. Part 1: Diagnostic Approach",
+            "organization": "European Society for the Study of Coeliac Disease",
+            "url": "https://doi.org/10.1002/ueg2.70119",
+            "year": 2025,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0039",
+    "stem": "A 58-year-old with Barrett's esophagus has a high-quality endoscopy showing a 2-cm segment with intestinal metaplasia and no dysplasia. What surveillance interval is recommended by the 2022 ACG guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Repeat endoscopy every year"
+      },
+      {
+        "id": "B",
+        "text": "Repeat endoscopy every three years"
+      },
+      {
+        "id": "C",
+        "text": "Repeat endoscopy every five years"
+      },
+      {
+        "id": "D",
+        "text": "No further surveillance is recommended for any nondysplastic Barrett's esophagus"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "For nondysplastic Barrett's esophagus, the ACG recommends surveillance intervals based on segment length. A segment shorter than 3 cm is generally surveyed every five years after a high-quality baseline examination with adequate biopsies.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Annual surveillance is not recommended for short-segment nondysplastic Barrett's esophagus."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "A three-year interval is used for nondysplastic segments at least 3 cm long, not this 2-cm segment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Nondysplastic Barrett's esophagus remains eligible for surveillance; the interval is length-based."
+        }
+      ]
+    },
+    "clinicalPearl": "For nondysplastic Barrett's esophagus, use a five-year surveillance interval for segments under 3 cm and three years for segments 3 cm or longer.",
+    "references": [
+      "gastrointestinal"
+    ],
+    "taxonomy": {
+      "subjectId": "surveillance of short-segment nondysplastic Barrett's esophagus",
+      "subtopic": "middle-adult",
+      "ageGroups": [
+        "moderate"
+      ],
+      "difficulty": "plan"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "planning"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "Diagnosis and Management of Barrett's Esophagus: An Updated ACG Guideline",
+            "organization": "American College of Gastroenterology",
+            "url": "https://doi.org/10.14309/ajg.0000000000001680",
+            "year": 2022,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0040",
+    "stem": "A 66-year-old woman has six months of chronic watery, nonbloody diarrhea and urgency. Stool studies are unrevealing, and colonoscopy shows normal-appearing mucosa. Which diagnostic step is most appropriate to evaluate for microscopic colitis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Conclude that the colon is normal and stop the evaluation"
+      },
+      {
+        "id": "B",
+        "text": "Obtain biopsies from the right and left colon despite the normal endoscopic appearance"
+      },
+      {
+        "id": "C",
+        "text": "Order fecal calprotectin as the sole confirmatory test"
+      },
+      {
+        "id": "D",
+        "text": "Repeat colonoscopy only if visible ulcers develop"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Microscopic colitis often has normal or near-normal endoscopic mucosa and is diagnosed histologically. European guidance recommends ileocolonoscopy with biopsies from at least the right and left colon in patients with suspected disease.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Normal-appearing mucosa does not exclude microscopic colitis; histologic sampling is required."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Fecal calprotectin is not sufficiently useful to exclude or monitor microscopic colitis and cannot replace biopsies."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Visible ulcers are not required for microscopic colitis; waiting for them would delay diagnosis."
+        }
+      ]
+    },
+    "clinicalPearl": "Suspect microscopic colitis in older adults with chronic watery diarrhea; obtain right- and left-colon biopsies even when mucosa looks normal.",
+    "references": [
+      "gastrointestinal"
+    ],
+    "taxonomy": {
+      "subjectId": "diagnosis of microscopic colitis",
+      "subtopic": "older-adult",
+      "ageGroups": [
+        "moderate"
+      ],
+      "difficulty": "diagnose"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnosis"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "European Guidelines on Microscopic Colitis: United European Gastroenterology and European Microscopic Colitis Group Statements and Recommendations",
+            "organization": "United European Gastroenterology and European Microscopic Colitis Group",
+            "url": "https://doi.org/10.1177/2050640620951905",
+            "year": 2021,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0041",
+    "stem": "A 35-year-old has recurrent abdominal pain associated with defecation and loose stools. There is no rectal bleeding, weight loss, anemia, fever, or family history of colorectal cancer or inflammatory bowel disease. Which tests are appropriate to help exclude inflammatory bowel disease before diagnosing IBS with diarrhea?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fecal calprotectin and C-reactive protein"
+      },
+      {
+        "id": "B",
+        "text": "Routine CT enterography and colonoscopy for every patient"
+      },
+      {
+        "id": "C",
+        "text": "Serum amylase and lipase"
+      },
+      {
+        "id": "D",
+        "text": "A D-dimer and troponin"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For patients with suspected IBS and diarrhea symptoms who lack alarm features, ACG guidance suggests checking fecal calprotectin or lactoferrin and C-reactive protein to help rule out inflammatory bowel disease. Celiac serology is also recommended in patients with IBS and diarrhea symptoms.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Routine advanced imaging and colonoscopy are not required for every patient without alarm features; testing should be targeted."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Amylase and lipase evaluate pancreatic injury and do not help distinguish IBS from inflammatory bowel disease."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "D-dimer and troponin do not evaluate chronic diarrhea or suspected inflammatory bowel disease."
+        }
+      ]
+    },
+    "clinicalPearl": "In suspected IBS-D without alarm features, consider fecal calprotectin and CRP to help exclude IBD, and obtain celiac serology.",
+    "references": [
+      "gastrointestinal"
+    ],
+    "taxonomy": {
+      "subjectId": "testing in suspected IBS with diarrhea",
+      "subtopic": "young-adult",
+      "ageGroups": [
+        "moderate"
+      ],
+      "difficulty": "assess"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assessment"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "ACG Clinical Guideline: Management of Irritable Bowel Syndrome",
+            "organization": "American College of Gastroenterology",
+            "url": "https://doi.org/10.14309/ajg.0000000000001036",
+            "year": 2021,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0042",
+    "stem": "A 52-year-old with chronic pancreatitis reports oily, difficult-to-flush stools, weight loss, and fat-soluble vitamin deficiency. Fecal elastase is markedly reduced. Which treatment is most appropriate for the documented exocrine pancreatic insufficiency?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pancreatic enzyme replacement taken with meals and snacks"
+      },
+      {
+        "id": "B",
+        "text": "Long-term fasting to reduce pancreatic stimulation"
+      },
+      {
+        "id": "C",
+        "text": "A proton pump inhibitor as the only treatment"
+      },
+      {
+        "id": "D",
+        "text": "Empiric broad-spectrum antibiotics"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Pancreatic enzyme replacement therapy is indicated for chronic pancreatitis with exocrine pancreatic insufficiency to improve nutrient digestion and reduce malabsorption. Enzymes should be taken with meals and snacks, with dose adjusted to meal size and response.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Prolonged fasting worsens malnutrition and does not replace missing digestive enzymes."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A proton pump inhibitor alone does not replace pancreatic enzymes and is not sufficient treatment for exocrine insufficiency."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antibiotics do not treat pancreatic exocrine insufficiency in the absence of a documented infection."
+        }
+      ]
+    },
+    "clinicalPearl": "Treat pancreatic exocrine insufficiency with pancreatic enzyme replacement taken with every meal and snack; assess nutritional status and fat-soluble vitamins.",
+    "references": [
+      "gastrointestinal",
+      "nutrition"
+    ],
+    "taxonomy": {
+      "subjectId": "pancreatic enzyme replacement in chronic pancreatitis",
+      "subtopic": "middle-adult",
+      "ageGroups": [
+        "moderate"
+      ],
+      "difficulty": "plan"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "implementation"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "ACG Clinical Guideline: Chronic Pancreatitis",
+            "organization": "American College of Gastroenterology",
+            "url": "https://doi.org/10.14309/ajg.0000000000000535",
+            "year": 2020,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0043",
+    "stem": "A 73-year-old with atrial fibrillation develops sudden severe abdominal pain that is markedly greater than the tenderness found on examination. The patient has a mildly elevated lactate and no peritoneal signs. What is the most appropriate diagnostic action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Schedule an outpatient colonoscopy in four weeks"
+      },
+      {
+        "id": "B",
+        "text": "Obtain urgent CT angiography of the abdomen and pelvis"
+      },
+      {
+        "id": "C",
+        "text": "Order a routine abdominal ultrasound and discharge the patient"
+      },
+      {
+        "id": "D",
+        "text": "Treat empirically for constipation and reassess tomorrow"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Acute mesenteric ischemia should be suspected when severe abdominal pain is disproportionate to the physical examination, especially in a patient with atrial fibrillation and potential embolic risk. WSES guidance recommends CT angiography without delay when acute mesenteric ischemia is suspected.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Outpatient colonoscopy delays diagnosis of a time-sensitive vascular emergency."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Routine ultrasound is not the diagnostic study of choice and should not delay urgent CT angiography."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Constipation does not explain the high-risk presentation; delayed reassessment could result in bowel infarction."
+        }
+      ]
+    },
+    "clinicalPearl": "Severe abdominal pain out of proportion to examination, especially with atrial fibrillation, requires urgent evaluation for acute mesenteric ischemia with CTA.",
+    "references": [
+      "gastrointestinal",
+      "cardiovascular"
+    ],
+    "taxonomy": {
+      "subjectId": "acute mesenteric ischemia",
+      "subtopic": "older-adult",
+      "ageGroups": [
+        "hard"
+      ],
+      "difficulty": "assess"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assessment"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "Acute Mesenteric Ischemia: Updated Guidelines of the World Society of Emergency Surgery",
+            "organization": "World Society of Emergency Surgery",
+            "url": "https://doi.org/10.1186/s13017-022-00443-x",
+            "year": 2022,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0044",
+    "stem": "A 68-year-old develops crampy left-sided abdominal pain and maroon stools after an episode of hypotension during an illness. The patient is hemodynamically stable now but has abdominal tenderness. Which initial imaging study is recommended when colon ischemia is suspected?",
+    "options": [
+      {
+        "id": "A",
+        "text": "CT of the abdomen and pelvis with intravenous contrast"
+      },
+      {
+        "id": "B",
+        "text": "Routine outpatient barium enema"
+      },
+      {
+        "id": "C",
+        "text": "Abdominal radiograph alone"
+      },
+      {
+        "id": "D",
+        "text": "No imaging because rectal bleeding confirms the diagnosis"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "ACG guidance recommends CT with intravenous and oral contrast as the initial imaging modality for suspected colon ischemia to assess the distribution and phase of disease. Further evaluation, including endoscopy, is guided by the patient's stability and imaging findings.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Barium enema is not the recommended initial study for suspected acute colon ischemia."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A plain abdominal radiograph lacks the diagnostic detail needed to assess suspected ischemic colitis."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Rectal bleeding does not establish the diagnosis or assess disease severity; imaging is needed."
+        }
+      ]
+    },
+    "clinicalPearl": "In suspected ischemic colitis, obtain contrast-enhanced CT to assess disease distribution and severity; escalate urgently if peritoneal signs or instability develop.",
+    "references": [
+      "gastrointestinal"
+    ],
+    "taxonomy": {
+      "subjectId": "initial imaging for ischemic colitis",
+      "subtopic": "older-adult",
+      "ageGroups": [
+        "moderate"
+      ],
+      "difficulty": "diagnose"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnosis"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "ACG Clinical Guideline: Epidemiology, Risk Factors, Patterns of Presentation, Diagnosis, and Management of Colon Ischemia",
+            "organization": "American College of Gastroenterology",
+            "url": "https://doi.org/10.1038/ajg.2014.395",
+            "year": 2015,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0045",
+    "stem": "A 44-year-old with no history of chronic liver disease develops acute hepatitis, new confusion, and an INR of 2.1. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Manage as an outpatient with repeat liver enzymes in one week"
+      },
+      {
+        "id": "B",
+        "text": "Arrange immediate transfer or consultation with a liver transplant center for acute liver failure evaluation"
+      },
+      {
+        "id": "C",
+        "text": "Start lactulose at home and defer referral until the INR exceeds 4"
+      },
+      {
+        "id": "D",
+        "text": "Wait for a liver biopsy before contacting a transplant center"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Acute liver failure is characterized by acute liver injury with coagulopathy and hepatic encephalopathy in a patient without preexisting cirrhosis. Current AASLD/AST guidance recommends urgent referral to a liver transplant center; transfer should not be delayed while waiting for additional deterioration or biopsy.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "New encephalopathy and coagulopathy indicate a life-threatening emergency, not an outpatient monitoring situation."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Lactulose does not replace urgent specialist evaluation and transfer for acute liver failure."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A liver biopsy is not required before urgent referral and should not delay transfer."
+        }
+      ]
+    },
+    "clinicalPearl": "Acute liver injury with encephalopathy and coagulopathy requires immediate transplant-center evaluation; do not wait for further deterioration.",
+    "references": [
+      "gastrointestinal",
+      "multisystem"
+    ],
+    "taxonomy": {
+      "subjectId": "acute liver failure referral",
+      "subtopic": "middle-adult",
+      "ageGroups": [
+        "hard"
+      ],
+      "difficulty": "assess"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "implementation"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "AASLD/AST Practice Guideline on Adult Liver Transplantation: Candidate Evaluation",
+            "organization": "American Association for the Study of Liver Diseases and American Society of Transplantation",
+            "url": "https://doi.org/10.1097/HEP.0000000000001644",
+            "year": 2025,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0046",
+    "stem": "A 28-year-old with fatigue and nausea has the following hepatitis B serology: HBsAg positive, total anti-HBc positive, IgM anti-HBc positive, and anti-HBs negative. How should these results be interpreted?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acute hepatitis B infection"
+      },
+      {
+        "id": "B",
+        "text": "Chronic hepatitis B infection"
+      },
+      {
+        "id": "C",
+        "text": "Immunity from vaccination"
+      },
+      {
+        "id": "D",
+        "text": "Resolved past infection"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The combination of positive HBsAg, total anti-HBc, and IgM anti-HBc with negative anti-HBs is consistent with acute hepatitis B infection. IgM anti-HBc is a key marker of recent infection.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Chronic infection is typically HBsAg positive and total anti-HBc positive with IgM anti-HBc negative."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Vaccine-derived immunity is characterized by anti-HBs positivity without anti-HBc."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Resolved infection is generally HBsAg negative with anti-HBc and anti-HBs positive."
+        }
+      ]
+    },
+    "clinicalPearl": "Use the full hepatitis B serologic panel to distinguish acute infection, chronic infection, resolved infection, and vaccine-derived immunity.",
+    "references": [
+      "gastrointestinal",
+      "infectious"
+    ],
+    "taxonomy": {
+      "subjectId": "interpretation of acute hepatitis B serology",
+      "subtopic": "young-adult",
+      "ageGroups": [
+        "moderate"
+      ],
+      "difficulty": "diagnose"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnosis"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "Screening and Testing for Hepatitis B Virus Infection: CDC Recommendations — United States, 2023",
+            "organization": "Centers for Disease Control and Prevention",
+            "url": "https://www.cdc.gov/mmwr/volumes/72/rr/rr7201a1.htm",
+            "year": 2023,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0047",
+    "stem": "A 47-year-old reports progressive dysphagia to both solids and liquids, nocturnal regurgitation, and unintentional weight loss. Esophagram shows a dilated esophagus with distal bird-beak tapering. Which test confirms the suspected motility disorder?",
+    "options": [
+      {
+        "id": "A",
+        "text": "High-resolution esophageal manometry"
+      },
+      {
+        "id": "B",
+        "text": "Serum gastrin level"
+      },
+      {
+        "id": "C",
+        "text": "Hepatic ultrasound"
+      },
+      {
+        "id": "D",
+        "text": "A stool antigen test for Helicobacter pylori"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The presentation is characteristic of achalasia. High-resolution esophageal manometry is the diagnostic gold standard and identifies impaired esophagogastric junction relaxation with absent or abnormal peristalsis.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Serum gastrin does not diagnose esophageal motility disorders."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Hepatic ultrasound does not evaluate esophageal peristalsis or lower esophageal sphincter relaxation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "H. pylori stool antigen testing evaluates gastric infection and is unrelated to the suspected motility disorder."
+        }
+      ]
+    },
+    "clinicalPearl": "Progressive dysphagia to solids and liquids with regurgitation suggests achalasia; confirm with high-resolution manometry.",
+    "references": [
+      "gastrointestinal"
+    ],
+    "taxonomy": {
+      "subjectId": "diagnosis of achalasia",
+      "subtopic": "middle-adult",
+      "ageGroups": [
+        "moderate"
+      ],
+      "difficulty": "diagnose"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnosis"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "ACG Clinical Guidelines: Diagnosis and Management of Achalasia",
+            "organization": "American College of Gastroenterology",
+            "url": "https://doi.org/10.14309/ajg.0000000000000731",
+            "year": 2020,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
