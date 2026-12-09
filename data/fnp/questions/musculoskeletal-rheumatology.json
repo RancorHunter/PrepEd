@@ -1431,7 +1431,7 @@
     ],
     "correctOptionId": "C",
     "rationale": {
-      "correctAnswer": "The 2021 ACR guideline strongly recommends methotrexate monotherapy over hydroxychloroquine, sulfasalazine, and biologic or targeted synthetic DMARD monotherapy for DMARD-naive patients with moderate-to-high disease activity. Begin treatment early and monitor for efficacy and toxicity.",
+      "correctAnswer": "Methotrexate should be part of the first treatment strategy for most patients with newly diagnosed moderate-to-high activity rheumatoid arthritis. The 2025 EULAR update recommends starting a DMARD as soon as RA is diagnosed, aiming for sustained remission or low disease activity, and considering short-term glucocorticoids when initiating or changing a conventional synthetic DMARD, with rapid taper and discontinuation. The 2021 ACR guideline also strongly favors methotrexate monotherapy over other csDMARD or biologic/targeted synthetic monotherapy in DMARD-naive patients with moderate-to-high disease activity.",
       "distractors": [
         {
           "optionId": "A",
@@ -1454,6 +1454,13 @@
         "organization": "American College of Rheumatology",
         "url": "https://doi.org/10.1002/acr.24596",
         "year": 2021,
+        "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "EULAR Recommendations for the Management of Rheumatoid Arthritis with Synthetic and Biologic Disease-Modifying Antirheumatic Drugs: 2025 Update",
+        "organization": "European Alliance of Associations for Rheumatology",
+        "url": "https://doi.org/10.1016/j.ard.2026.01.023",
+        "year": 2026,
         "accessedOn": "2026-12-09"
       }
     ],
@@ -3551,6 +3558,229 @@
       "anccFnpBc": {
         "eligible": true,
         "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0049",
+    "stem": "A 54-year-old with newly diagnosed rheumatoid arthritis began methotrexate 3 months ago. Disease activity remains moderate, with little clinical improvement. According to the 2025 EULAR treat-to-target recommendations, what is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue the same regimen unchanged for at least 2 years before reassessing"
+      },
+      {
+        "id": "B",
+        "text": "Reassess disease activity and adjust the treatment strategy now because there has been no improvement by 3 months"
+      },
+      {
+        "id": "C",
+        "text": "Stop all disease-modifying therapy because symptoms have not resolved completely"
+      },
+      {
+        "id": "D",
+        "text": "Use long-term glucocorticoid monotherapy instead of a DMARD"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2025 EULAR RA recommendations advise frequent disease-activity monitoring during active disease, generally every 1–3 months. If there is no improvement by at most 3 months after starting therapy, or the treatment target has not been reached by 6 months, the treatment strategy should be adjusted. The target is sustained remission or low disease activity.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Waiting 2 years is inconsistent with treat-to-target care and permits ongoing inflammation and joint damage."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Persistent activity calls for treatment adjustment, not abandonment of DMARD therapy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Long-term glucocorticoid monotherapy does not replace DMARD treatment and creates substantial toxicity."
+        }
+      ]
+    },
+    "clinicalPearl": "In active RA, monitor every 1–3 months; adjust treatment if there is no improvement by 3 months or the target is not reached by 6 months.",
+    "references": [
+      {
+        "title": "EULAR Recommendations for the Management of Rheumatoid Arthritis with Synthetic and Biologic Disease-Modifying Antirheumatic Drugs: 2025 Update",
+        "organization": "European Alliance of Associations for Rheumatology",
+        "url": "https://doi.org/10.1016/j.ard.2026.01.023",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "treat-to-target monitoring and treatment adjustment in active rheumatoid arthritis",
+      "bodySystems": [
+        "musculoskeletal",
+        "immune"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0050",
+    "stem": "A 50-year-old with rheumatoid arthritis remains moderately active after 6 months of optimized methotrexate. There is no contraindication to biologic therapy. Which treatment strategy is most consistent with the 2025 EULAR recommendations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Add a biologic DMARD; consider a JAK inhibitor only after careful assessment of cardiovascular, malignancy, and thromboembolic risks"
+      },
+      {
+        "id": "B",
+        "text": "Continue methotrexate alone indefinitely because biologic therapy is never indicated"
+      },
+      {
+        "id": "C",
+        "text": "Replace methotrexate with chronic prednisone monotherapy"
+      },
+      {
+        "id": "D",
+        "text": "Start two JAK inhibitors together to maximize disease suppression"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "When the treatment target is not achieved with a conventional synthetic DMARD strategy, the 2025 EULAR recommendations advise adding a biologic DMARD. A JAK inhibitor may also be considered, but only after careful assessment of risk factors for major adverse cardiovascular events, malignancy, and venous thromboembolism. Treatment decisions should be shared with the patient and coordinated with rheumatology.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Persistent moderate disease activity after an adequate methotrexate strategy warrants treatment adjustment rather than indefinite continuation without reaching target."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Chronic glucocorticoid monotherapy is not an appropriate substitute for DMARD escalation and carries substantial toxicity."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Combining two JAK inhibitors is not recommended and would expose the patient to excessive immunosuppressive and thrombotic risk."
+        }
+      ]
+    },
+    "clinicalPearl": "If RA remains active after an adequate csDMARD strategy, add a biologic DMARD; consider JAK inhibitors only after assessing MACE, malignancy, and VTE risk.",
+    "references": [
+      {
+        "title": "EULAR Recommendations for the Management of Rheumatoid Arthritis with Synthetic and Biologic Disease-Modifying Antirheumatic Drugs: 2025 Update",
+        "organization": "European Alliance of Associations for Rheumatology",
+        "url": "https://doi.org/10.1016/j.ard.2026.01.023",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "biologic escalation and JAK inhibitor risk assessment in rheumatoid arthritis",
+      "bodySystems": [
+        "musculoskeletal",
+        "immune",
+        "pharmacological"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0051",
+    "stem": "A 61-year-old with rheumatoid arthritis has maintained sustained remission for 18 months and has discontinued glucocorticoids. The patient asks to stop methotrexate and the biologic DMARD completely. What is the best counseling based on the 2025 EULAR recommendations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue DMARD therapy; after sustained remission, dose reduction may be considered, but stopping treatment often leads to flare"
+      },
+      {
+        "id": "B",
+        "text": "Stop all DMARDs immediately because sustained remission means the disease is cured"
+      },
+      {
+        "id": "C",
+        "text": "Stop methotrexate and the biologic on the same day without monitoring"
+      },
+      {
+        "id": "D",
+        "text": "Continue high-dose prednisone indefinitely to prevent relapse"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2025 EULAR recommendations advise continuing DMARDs in patients with sustained remission after glucocorticoids have been discontinued. Dose reduction may be considered through shared decision-making and careful monitoring, but complete discontinuation often leads to disease flare. Tapering should be individualized and coordinated with rheumatology.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Sustained remission does not mean RA is cured; stopping all DMARDs commonly leads to flare."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Abrupt discontinuation of multiple DMARDs without a plan or monitoring increases the risk of flare and loss of disease control."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Long-term high-dose prednisone is not recommended to maintain remission because of substantial adverse effects."
+        }
+      ]
+    },
+    "clinicalPearl": "In sustained RA remission, continue DMARDs; dose reduction may be considered, but complete withdrawal often causes flare.",
+    "references": [
+      {
+        "title": "EULAR Recommendations for the Management of Rheumatoid Arthritis with Synthetic and Biologic Disease-Modifying Antirheumatic Drugs: 2025 Update",
+        "organization": "European Alliance of Associations for Rheumatology",
+        "url": "https://doi.org/10.1016/j.ard.2026.01.023",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "DMARD continuation and cautious tapering after sustained rheumatoid arthritis remission",
+      "bodySystems": [
+        "musculoskeletal",
+        "immune"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
       }
     },
     "reviewStatus": "draft"

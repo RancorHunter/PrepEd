@@ -1107,3 +1107,19 @@ test("new acute-stroke questions follow the 2026 AHA/ASA guideline", () => {
   assert.match(posterior.rationale.correctAnswer, /posterior-circulation ischemia/);
   for (const question of [preThrombolysis, permissive, posterior]) assert.equal(question.reviewStatus, "draft");
 });
+
+
+test("new rheumatoid arthritis questions follow the 2025 EULAR treat-to-target recommendations", () => {
+  const msk = read("data/fnp/questions/musculoskeletal-rheumatology.json");
+  const byId = id => msk.find(question => question.questionId === id);
+  const monitoring = byId("FNP-MSK-0049");
+  assert.equal(monitoring.correctOptionId, "B");
+  assert.match(monitoring.rationale.correctAnswer, /no improvement by at most 3 months/);
+  const escalation = byId("FNP-MSK-0050");
+  assert.equal(escalation.correctOptionId, "A");
+  assert.match(escalation.rationale.correctAnswer, /major adverse cardiovascular events/);
+  const taper = byId("FNP-MSK-0051");
+  assert.equal(taper.correctOptionId, "A");
+  assert.match(taper.rationale.correctAnswer, /complete discontinuation often leads to disease flare/);
+  for (const question of [monitoring, escalation, taper]) assert.equal(question.reviewStatus, "draft");
+});
