@@ -292,5 +292,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0005",
+    "stem": "A 34-year-old with major depressive disorder starts an SSRI. Which early follow-up plan is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No follow-up until next year"
+      },
+      {
+        "id": "B",
+        "text": "Reassess symptoms, adherence, adverse effects, and emergent suicidality within the first few weeks"
+      },
+      {
+        "id": "C",
+        "text": "Stop the medication if no full remission after three days"
+      },
+      {
+        "id": "D",
+        "text": "Increase the dose daily without monitoring"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Early follow-up after antidepressant initiation assesses response, tolerability, adherence, activation, and suicide risk; timing is individualized and sooner when risk is elevated.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Early monitoring supports safety and appropriate adjustment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Antidepressants generally require weeks for meaningful response."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Unmonitored rapid titration increases adverse-effect risk."
+        }
+      ]
+    },
+    "clinicalPearl": "Early antidepressant follow-up should assess safety, adherence, adverse effects, and symptom trajectory.",
+    "references": [
+      {
+        "title": "Practice Guideline for the Treatment of Patients With Major Depressive Disorder",
+        "organization": "APA",
+        "url": "https://www.apa.org/depression-guideline",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "SSRI follow-up and safety",
+      "bodySystems": [
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
