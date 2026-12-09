@@ -1110,5 +1110,80 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0016",
+    "stem": "A 67-year-old taking metformin develops vomiting, dehydration, and acute kidney injury with a marked rise in creatinine. What is the safest medication action during the acute illness?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Temporarily withhold metformin and reassess renal function and clinical stability before restarting"
+      },
+      {
+        "id": "B",
+        "text": "Continue metformin at the same dose despite acute kidney injury"
+      },
+      {
+        "id": "C",
+        "text": "Double metformin to maintain glucose control"
+      },
+      {
+        "id": "D",
+        "text": "Add an NSAID to improve renal perfusion"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Acute kidney injury and significant dehydration increase the risk of metformin accumulation and lactic acidosis. Temporarily withhold metformin during the acute illness and reassess kidney function and clinical stability before restarting.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Continuing metformin during significant AKI and dehydration may increase risk of accumulation and lactic acidosis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Increasing the dose worsens risk during impaired renal clearance."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "NSAIDs can worsen renal perfusion and kidney injury."
+        }
+      ]
+    },
+    "clinicalPearl": "Temporarily hold metformin during significant acute illness with dehydration or AKI and reassess renal function before restarting.",
+    "references": [
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "ADA",
+        "url": "https://diabetesjournals.org/care/issue/49/Supplement_1",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "metformin and acute kidney injury",
+      "bodySystems": [
+        "endocrine",
+        "renal",
+        "pharmacology"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
