@@ -7,7 +7,7 @@ const examSelect = $("examSelect");
 const params = new URLSearchParams(window.location.search);
 const previewDrafts = params.get("preview") === "drafts";
 const statuses = previewDrafts ? ["draft", "pending_clinical_review", "clinically_reviewed", "approved_for_release"] : ["approved_for_release"];
-const state = { metadata:null, blueprints:{}, questions:[], examId:examSelect.value, session:[], index:0, responses:{}, selected:null, submitted:false, timerSeconds:0, timerId:null, mode:"", mock:null, optionDisplay:new Map() };
+const state = { metadata:null, blueprints:{}, questions:[], examId:examSelect.value, session:[], index:0, responses:{}, selected:null, submitted:false, timerSeconds:0, timerId:null, mode:"", mock:null, optionDisplay:new Map(), optionOrder:{} };
 const letters = ["A","B","C","D"];
 let loadError = null;
 
@@ -42,7 +42,7 @@ function stopTimer(){ if(state.timerId){clearInterval(state.timerId);state.timer
 function startTimer(seconds){ stopTimer(); state.timerSeconds=seconds; const tick=()=>{const m=String(Math.floor(state.timerSeconds/60)).padStart(2,"0"),s=String(state.timerSeconds%60).padStart(2,"0");$("timer").textContent="Time "+m+":"+s;if(state.timerSeconds<=0){stopTimer();finishSession(true);}else state.timerSeconds--;};tick();state.timerId=setInterval(tick,1000); }
 function start(mode, questions, mock=null, timed=false) {
   if(!questions.length){notice("No eligible questions were found for this mode. Try another mode or check the selected certification and review status.","error");return;}
-  stopTimer(); state.mode=mode; state.session=questions; state.mock=mock; state.index=0; state.responses={}; state.selected=null; state.submitted=false;
+  stopTimer(); state.mode=mode; state.session=questions; state.mock=mock; state.index=0; state.responses={}; state.selected=null; state.submitted=false; state.optionOrder={};
   $("results").classList.remove("show"); $("questionArea").classList.add("active"); renderQuestion();
   if(timed) startTimer(mock?state.blueprints[state.examId].exam.durationMinutes*60:15*60);
   $("questionArea").scrollIntoView({behavior:"smooth",block:"start"});
@@ -51,7 +51,7 @@ function startMode(mode) {
   if(loadError||!state.questions.length){notice("Wait for the FNP question bank to finish loading.","error");return;}
   const available=pool();
   const q=(items)=>items.map(question=>({question,scoring:"scored"}));
-  if(mode==="daily"){const day=Math.floor(Date.now()/86400000);start("Question of the Day",[q([available[day%Math.max(available.length,1)]])[0]]);return;}
+  if(mode==="daily"){if(!available.length){notice("No approved questions are available for the selected certification yet.","error");return;}const day=Math.floor(Date.now()/86400000);start("Question of the Day",[q([available[day%available.length]])[0]]);return;}
   if(mode==="quick"){start("Quick 10",q(shuffle(available).slice(0,10)));return;}
   if(mode==="timed"){start("Timed Quiz",q(shuffle(available).slice(0,10)),null,true);return;}
   if(mode==="missed"){const ids=new Set(getProgressSummary({examId:state.examId}).missedQuestionIds);start("Missed Questions",q(shuffle(available.filter(x=>ids.has(x.questionId)))));return;}
