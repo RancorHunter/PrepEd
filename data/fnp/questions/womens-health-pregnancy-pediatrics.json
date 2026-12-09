@@ -884,5 +884,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0013",
+    "stem": "A 3-week postpartum patient reports persistent sadness, guilt, poor sleep even when the infant sleeps, and difficulty bonding. Which action is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Screen and assess for postpartum depression, including suicide risk, and arrange appropriate treatment and support"
+      },
+      {
+        "id": "B",
+        "text": "Reassure that severe depressive symptoms are always a normal postpartum adjustment"
+      },
+      {
+        "id": "C",
+        "text": "Wait until the six-month postpartum visit"
+      },
+      {
+        "id": "D",
+        "text": "Avoid asking about self-harm because the patient is breastfeeding"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Persistent depressive symptoms and impaired functioning postpartum warrant assessment for perinatal depression, including suicide and infant safety risk. Provide or arrange evidence-based treatment and support; breastfeeding does not preclude asking about safety.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Severe or persistent depressive symptoms should not be dismissed as normal adjustment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Delaying assessment can worsen outcomes for the parent and infant."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Direct safety assessment is appropriate regardless of breastfeeding status."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen and assess postpartum depressive symptoms promptly, including suicide risk and functional impairment.",
+    "references": [
+      {
+        "title": "Screening for Perinatal Depression",
+        "organization": "ACOG",
+        "url": "https://www.acog.org/programs/perinatal-mental-health/patient-screening",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "bodySystems": [
+        "reproductive",
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
