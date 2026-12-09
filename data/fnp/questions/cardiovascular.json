@@ -2193,5 +2193,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0031",
+    "stem": "A 32-year-old has sharp pleuritic chest pain that improves when sitting forward and worsens when lying supine. ECG shows diffuse ST-segment elevation and PR depression. Which diagnosis is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acute pericarditis"
+      },
+      {
+        "id": "B",
+        "text": "ST-elevation myocardial infarction involving one coronary territory"
+      },
+      {
+        "id": "C",
+        "text": "Aortic stenosis"
+      },
+      {
+        "id": "D",
+        "text": "Stable angina"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Pleuritic positional chest pain with diffuse ST elevation and PR depression is characteristic of acute pericarditis. Evaluate for effusion and high-risk features that require admission.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "STEMI usually produces regional ECG changes in a coronary distribution rather than diffuse changes with PR depression."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Aortic stenosis causes exertional symptoms and a systolic ejection murmur, not this positional pleuritic pain pattern."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Stable angina is exertional pressure relieved by rest and does not cause diffuse ST elevation."
+        }
+      ]
+    },
+    "clinicalPearl": "Positional pleuritic chest pain with diffuse ST elevation and PR depression suggests acute pericarditis.",
+    "references": [
+      {
+        "title": "2015 ESC Guidelines for the Diagnosis and Management of Pericardial Diseases",
+        "organization": "ESC",
+        "url": "https://academic.oup.com/eurheartj/article/36/42/2921/2293375",
+        "year": 2015,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "acute pericarditis recognition",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
