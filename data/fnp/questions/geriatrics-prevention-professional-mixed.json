@@ -1998,73 +1998,73 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-GPP-0028",
-    "stem": "A 69-year-old postmenopausal woman has no history of fragility fracture, osteoporosis, or chronic glucocorticoid use. She has never had bone mineral density testing. Which screening is recommended?",
+    "stem": "A 79-year-old with multiple chronic conditions and declining mobility says, 'I want to stay independent and keep living at home.' Which approach best applies the Age-Friendly Health Systems 4Ms framework during the visit?",
     "options": [
       {
         "id": "A",
-        "text": "Dual-energy x-ray absorptiometry (DXA) screening for osteoporosis"
+        "text": "Clarify what matters most to the patient, review medications, assess mentation, and evaluate mobility"
       },
       {
         "id": "B",
-        "text": "Routine annual serum calcium as a substitute for DXA"
+        "text": "Focus only on disease-specific laboratory targets and defer functional concerns"
       },
       {
         "id": "C",
-        "text": "No screening until a fragility fracture occurs"
+        "text": "Add medications for each chronic diagnosis without reviewing the current regimen"
       },
       {
         "id": "D",
-        "text": "Screening only if the patient reports bone pain"
+        "text": "Assess mobility only after the patient has experienced a fall"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "The 2025 USPSTF recommends screening women aged 65 years and older for osteoporosis to prevent fractures. DXA bone mineral density testing, with or without fracture-risk assessment, is the recommended screening approach.",
+      "correctAnswer": "The 4Ms framework organizes age-friendly care around What Matters, Medication, Mentation, and Mobility. Care should be aligned with the older adult's goals, medication risks reviewed, cognition and mood assessed, and mobility and fall risk addressed.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Serum calcium does not measure bone mineral density and cannot replace DXA screening."
+          "whyIncorrect": "Disease-specific targets are important but do not replace goal-concordant, function-focused care."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Screening is recommended before a fracture occurs to identify osteoporosis and reduce fracture risk."
+          "whyIncorrect": "Adding medications without medication reconciliation can worsen polypharmacy and adverse effects."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Osteoporosis is often asymptomatic until fracture; bone pain is not required to justify screening."
+          "whyIncorrect": "Mobility and fall risk should be assessed proactively rather than waiting for an injury."
         }
       ]
     },
-    "clinicalPearl": "Screen all women aged 65 years and older for osteoporosis with DXA, even when they have no symptoms.",
+    "clinicalPearl": "Use the 4Ms—What Matters, Medication, Mentation, and Mobility—to organize age-friendly care around the older adult's goals and function.",
     "references": [
       {
-        "title": "Osteoporosis to Prevent Fractures: Screening — Final Recommendation Statement",
-        "organization": "U.S. Preventive Services Task Force",
-        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening",
-        "year": 2025,
+        "title": "Age-Friendly Health Systems: Guide to Using the 4Ms in the Care of Older Adults",
+        "organization": "Institute for Healthcare Improvement",
+        "url": "https://www.ihi.org/initiatives/age-friendly-health-systems",
+        "year": 2024,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "geriatrics-prevention-professional-mixed",
-      "subtopic": "osteoporosis screening in women 65 and older",
+      "subtopic": "Age-Friendly Health Systems 4Ms framework",
       "bodySystems": [
         "geriatrics",
-        "musculoskeletal"
+        "professional-practice"
       ],
       "ageGroups": [
         "older-adult"
       ],
-      "difficulty": "easy"
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "assess"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "assessment"
+        "contentDomain": "planning"
       }
     },
     "reviewStatus": "draft"
