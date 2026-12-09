@@ -3765,5 +3765,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0052",
+    "stem": "A 63-year-old presents with left lower-quadrant pain and fever. CT confirms acute sigmoid diverticulitis with a 5.5-cm pericolic abscess. The patient is hemodynamically stable and has no diffuse peritonitis. What is the most appropriate management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Discharge with oral antibiotics alone and no follow-up"
+      },
+      {
+        "id": "B",
+        "text": "Hospital-level treatment with intravenous antibiotics and image-guided percutaneous drainage if technically feasible"
+      },
+      {
+        "id": "C",
+        "text": "Immediate colectomy for every diverticular abscess, regardless of clinical status"
+      },
+      {
+        "id": "D",
+        "text": "Perform colonoscopy during the acute infection before starting antibiotics"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2026 ASCRS guideline recommends considering image-guided percutaneous drainage for diverticular abscesses larger than 4 cm, particularly when the patient is stable and drainage is feasible. A 5.5-cm abscess requires hospital-level care, intravenous antibiotics, and drainage assessment. Surgery is considered for generalized peritonitis, clinical deterioration, failure of nonoperative management, or when drainage is not feasible.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A 5.5-cm abscess is too large for routine outpatient oral antibiotics alone; it requires hospital-level assessment and consideration of percutaneous drainage."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Immediate colectomy is not required for every stable diverticular abscess. Antibiotics with image-guided drainage are appropriate when feasible; surgery is reserved for selected situations."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Colonoscopy is generally deferred until the acute episode has resolved because instrumentation during active inflammation can increase risk and does not treat the abscess."
+        }
+      ]
+    },
+    "clinicalPearl": "For a stable patient with a diverticular abscess larger than 4 cm, use IV antibiotics and consider image-guided percutaneous drainage when feasible.",
+    "references": [
+      {
+        "title": "The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the Treatment of Left-Sided Colonic Diverticulitis",
+        "organization": "American Society of Colon and Rectal Surgeons",
+        "url": "https://doi.org/10.1097/DCR.0000000000004382",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "percutaneous drainage threshold for large diverticular abscess",
+      "bodySystems": [
+        "gastrointestinal",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

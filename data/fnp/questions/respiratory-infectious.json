@@ -3615,5 +3615,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0051",
+    "stem": "A 58-year-old current smoker has a 22 pack-year smoking history and no respiratory symptoms. The patient is otherwise healthy and would be eligible for curative lung cancer treatment if cancer were detected. Which screening strategy is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Annual chest radiography"
+      },
+      {
+        "id": "B",
+        "text": "One-time chest CT with intravenous contrast"
+      },
+      {
+        "id": "C",
+        "text": "Annual low-dose CT of the chest"
+      },
+      {
+        "id": "D",
+        "text": "No screening until symptoms develop"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The USPSTF recommends annual low-dose CT screening for adults aged 50–80 years who have at least a 20 pack-year smoking history and currently smoke or quit within the past 15 years. This patient meets the age and smoking criteria and is healthy enough to undergo potentially curative treatment if cancer is found.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Chest radiography has not demonstrated the mortality benefit of low-dose CT for lung cancer screening and is not the recommended screening test."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "A one-time diagnostic CT with contrast is not the recommended screening strategy; screening is performed annually with low-dose noncontrast CT."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Screening is intended for eligible asymptomatic adults; waiting for symptoms misses the opportunity for earlier detection."
+        }
+      ]
+    },
+    "clinicalPearl": "Offer annual low-dose CT to adults aged 50–80 with at least 20 pack-years who currently smoke or quit within the past 15 years; pair screening with smoking-cessation support.",
+    "references": [
+      {
+        "title": "Lung Cancer: Screening — US Preventive Services Task Force Recommendation Statement",
+        "organization": "US Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/lung-cancer-screening",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "USPSTF eligibility for annual low-dose CT lung cancer screening",
+      "bodySystems": [
+        "respiratory",
+        "oncologic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

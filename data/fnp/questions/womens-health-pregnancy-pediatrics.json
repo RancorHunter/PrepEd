@@ -4552,5 +4552,153 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0062",
+    "stem": "A 16-year-old presents with sudden severe unilateral pelvic pain and vomiting. Pelvic ultrasonography shows an enlarged ovary with peripheral follicles; Doppler flow is still detected. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reassure the patient because preserved Doppler flow excludes ovarian torsion"
+      },
+      {
+        "id": "B",
+        "text": "Arrange urgent gynecologic consultation for diagnostic laparoscopy because torsion cannot be excluded by Doppler flow alone"
+      },
+      {
+        "id": "C",
+        "text": "Treat with oral antibiotics and repeat ultrasonography in 1 week"
+      },
+      {
+        "id": "D",
+        "text": "Begin combined oral contraceptives and observe as an outpatient"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The sudden severe unilateral pain, vomiting, and enlarged ovary are concerning for adnexal torsion. ACOG emphasizes that no clinical or imaging criteria are sufficient to confirm or exclude torsion preoperatively and that Doppler flow alone should not guide decision-making. When torsion is suspected, timely diagnostic laparoscopy is indicated; detorsion and ovarian preservation are recommended when possible.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Arterial or venous Doppler flow may still be present because the ovary has a dual blood supply or torsion is intermittent; preserved flow does not rule out torsion."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Antibiotics do not treat adnexal torsion, and delaying evaluation risks ovarian ischemia and loss of ovarian function."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Hormonal contraception does not resolve acute torsion. Suspected torsion requires urgent surgical evaluation rather than outpatient observation."
+        }
+      ]
+    },
+    "clinicalPearl": "Normal Doppler flow does not exclude ovarian torsion; maintain clinical suspicion and obtain urgent gynecologic surgical evaluation when symptoms are concerning.",
+    "references": [
+      {
+        "title": "Adnexal Torsion in Adolescents: ACOG Committee Opinion No. 783",
+        "organization": "American College of Obstetricians and Gynecologists",
+        "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "urgent evaluation of suspected adolescent ovarian torsion despite preserved Doppler flow",
+      "bodySystems": [
+        "reproductive",
+        "vascular"
+      ],
+      "ageGroups": [
+        "adolescent"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0063",
+    "stem": "A 26-year-old on postpartum day 2 after cesarean delivery develops a temperature of 39.0°C (102.2°F), uterine fundal tenderness, and malodorous lochia. Which is the most appropriate initial management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Provide oral analgesics and reassess at the routine 6-week postpartum visit"
+      },
+      {
+        "id": "B",
+        "text": "Arrange hospital evaluation and begin empiric broad-spectrum intravenous antibiotics, commonly clindamycin plus gentamicin"
+      },
+      {
+        "id": "C",
+        "text": "Prescribe oral fluconazole for presumed vaginal candidiasis"
+      },
+      {
+        "id": "D",
+        "text": "Observe without antibiotics because postpartum fever is expected after cesarean delivery"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Postpartum fever with uterine tenderness and foul-smelling lochia is highly suggestive of postpartum endometritis, a clinical diagnosis that requires prompt broad-spectrum antimicrobial treatment. Hospital-level assessment and intravenous coverage for anaerobic and gram-negative organisms are appropriate; a common regimen is clindamycin plus gentamicin. Continue treatment until the patient has been afebrile and clinically improved for approximately 24 hours.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "High fever and uterine tenderness after delivery are not expected routine findings. Delaying treatment risks progression to sepsis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Candidiasis does not explain high fever, uterine fundal tenderness, and malodorous lochia; antifungal therapy would not treat postpartum endometritis."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Postpartum endometritis is a bacterial infection and requires prompt broad-spectrum antibiotics; fever after cesarean delivery should not be dismissed as physiologic."
+        }
+      ]
+    },
+    "clinicalPearl": "Postpartum fever with uterine tenderness and foul lochia suggests endometritis; arrange urgent hospital assessment and broad-spectrum IV antibiotics.",
+    "references": [
+      {
+        "title": "Chorioamnionitis and Metritis",
+        "organization": "Current Medical Diagnosis & Treatment 2025, McGraw Hill",
+        "url": "https://accessmedicine.mhmedical.com/content.aspx?bookid=3495&sectionid=288488532",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "recognition and initial intravenous treatment of postpartum endometritis",
+      "bodySystems": [
+        "reproductive",
+        "infectious"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

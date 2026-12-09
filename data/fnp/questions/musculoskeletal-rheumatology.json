@@ -3170,5 +3170,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0044",
+    "stem": "A 74-year-old with a prior vertebral fragility fracture and ongoing oral glucocorticoid therapy has completed 5 years of alendronate. The patient asks whether treatment can be stopped for a drug holiday. What is the most appropriate recommendation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stop alendronate now because every patient should have a drug holiday after 5 years"
+      },
+      {
+        "id": "B",
+        "text": "Stop all osteoporosis therapy and repeat DXA in 5 years"
+      },
+      {
+        "id": "C",
+        "text": "Reassess fracture risk; because the patient remains at high risk, continue oral bisphosphonate therapy for up to a total of 10 years with periodic review"
+      },
+      {
+        "id": "D",
+        "text": "Replace alendronate with calcium and vitamin D alone"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "NOGG 2024 recommends reassessing fracture risk after 5 years of oral bisphosphonate treatment. Patients who remain at high fracture risk—such as those with a previous hip or vertebral fracture or ongoing glucocorticoid exposure—should generally continue oral bisphosphonate therapy for up to 10 years rather than automatically taking a drug holiday. Treatment should be individualized and periodically reassessed.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A drug holiday is not automatic after 5 years. Prior vertebral fracture and ongoing glucocorticoid exposure indicate persistent high fracture risk."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Stopping all therapy and waiting 5 years without reassessing fracture risk is unsafe in a patient with a prior vertebral fracture and ongoing glucocorticoid exposure."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Calcium and vitamin D are supportive measures but are not adequate replacement therapy for a patient who remains at high fracture risk."
+        }
+      ]
+    },
+    "clinicalPearl": "Reassess fracture risk after 5 years of oral bisphosphonate therapy; patients with prior vertebral fracture or ongoing glucocorticoids may need treatment continued for up to 10 years.",
+    "references": [
+      {
+        "title": "NOGG 2024: Clinical Guideline for the Prevention and Treatment of Osteoporosis",
+        "organization": "National Osteoporosis Guideline Group",
+        "url": "https://www.nogg.org.uk/sites/nogg/download/NOGG-Guideline-2024.pdf",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "bisphosphonate duration and drug-holiday decisions in persistently high-risk osteoporosis",
+      "bodySystems": [
+        "musculoskeletal",
+        "metabolic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

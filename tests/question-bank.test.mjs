@@ -567,6 +567,33 @@ test("new dementia, perioperative GLP-1, acute liver failure, and febrile neutro
   }
 });
 
+
+test("new ovarian torsion, postpartum infection, lung screening, osteoporosis, and diverticular abscess items are mapped and draft", () => {
+  const whp = read("data/fnp/questions/womens-health-pregnancy-pediatrics.json");
+  const torsion = whp.find(question => question.questionId === "FNP-WHP-0062");
+  assert.equal(torsion.correctOptionId, "B");
+  assert.match(torsion.rationale.correctAnswer, /Doppler flow alone should not guide/i);
+  const endometritis = whp.find(question => question.questionId === "FNP-WHP-0063");
+  assert.equal(endometritis.correctOptionId, "B");
+  assert.match(endometritis.rationale.correctAnswer, /clindamycin plus gentamicin/i);
+  const respiratory = read("data/fnp/questions/respiratory-infectious.json");
+  const lungScreen = respiratory.find(question => question.questionId === "FNP-RI-0051");
+  assert.equal(lungScreen.correctOptionId, "C");
+  assert.match(lungScreen.rationale.correctAnswer, /at least a 20 pack-year/i);
+  const msk = read("data/fnp/questions/musculoskeletal-rheumatology.json");
+  const bisphosphonate = msk.find(question => question.questionId === "FNP-MSK-0044");
+  assert.equal(bisphosphonate.correctOptionId, "C");
+  assert.match(bisphosphonate.rationale.correctAnswer, /up to 10 years/i);
+  const gi = read("data/fnp/questions/gastrointestinal-hepatobiliary.json");
+  const abscess = gi.find(question => question.questionId === "FNP-GI-0052");
+  assert.equal(abscess.correctOptionId, "B");
+  assert.match(abscess.rationale.correctAnswer, /larger than 4 cm/i);
+  for (const q of [torsion,endometritis,lungScreen,bisphosphonate,abscess]) {
+    assert.equal(q.reviewStatus, "draft");
+    assert.equal(q.rationale.distractors.length, 3);
+  }
+});
+
 test("clinical subtopics are unique across all 13 categories", () => {
   const metadata = read("data/fnp/metadata.json");
   const subtopics = new Map();
