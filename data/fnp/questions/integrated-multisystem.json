@@ -449,15 +449,15 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-IMS-0007",
-    "stem": "A 58-year-old with diabetes reports exertional calf discomfort relieved by rest. Pedal pulses are diminished. Which initial test best supports evaluation for peripheral artery disease?",
+    "stem": "A 67-year-old with long-standing diabetes and CKD has exertional calf discomfort. Ankle-brachial index is 1.48 bilaterally, and pedal pulses are diminished. Which test is most useful next to assess lower-extremity perfusion?",
     "options": [
       {
         "id": "A",
-        "text": "Ankle-brachial index"
+        "text": "Repeat the ABI using the same cuff size only"
       },
       {
         "id": "B",
-        "text": "D-dimer"
+        "text": "Toe-brachial index because medial arterial calcification may make ankle arteries noncompressible"
       },
       {
         "id": "C",
@@ -465,28 +465,28 @@
       },
       {
         "id": "D",
-        "text": "Urine culture"
+        "text": "D-dimer as a test for chronic PAD"
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "Ankle-brachial index is a standard initial noninvasive test for PAD in a patient with exertional leg symptoms and diminished pulses; consider toe-brachial index when arteries are noncompressible.",
+      "correctAnswer": "In diabetes and CKD, medial arterial calcification can make ankle arteries poorly compressible and produce a falsely elevated ABI. A toe-brachial index is useful because digital arteries are less often noncompressible.",
       "distractors": [
         {
-          "optionId": "B",
-          "whyIncorrect": "D-dimer evaluates fibrin degradation, not chronic PAD."
+          "optionId": "A",
+          "whyIncorrect": "Repeating the ABI may reproduce the falsely elevated result if arteries remain noncompressible."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Troponin evaluates myocardial injury."
+          "whyIncorrect": "Troponin assesses myocardial injury and does not measure lower-extremity perfusion."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Urine culture does not assess arterial perfusion."
+          "whyIncorrect": "D-dimer is not a diagnostic test for chronic atherosclerotic PAD."
         }
       ]
     },
-    "clinicalPearl": "Use ABI as the initial physiologic test for suspected lower-extremity PAD.",
+    "clinicalPearl": "A falsely high ABI in diabetes or CKD may reflect noncompressible calcified arteries; use toe-brachial index when appropriate.",
     "references": [
       {
         "title": "2024 Guideline for Lower Extremity Peripheral Artery Disease",
@@ -498,7 +498,7 @@
     ],
     "taxonomy": {
       "subjectId": "integrated-multisystem",
-      "subtopic": "peripheral artery disease diagnosis",
+      "subtopic": "PAD testing with noncompressible arteries",
       "bodySystems": [
         "cardiovascular",
         "vascular"
