@@ -511,5 +511,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0009",
+    "stem": "A 66-year-old with COPD has persistent exertional dyspnea despite correct use of a short-acting bronchodilator as needed. There have been no recent exacerbations. Which maintenance approach is commonly appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Long-acting bronchodilator therapy, often a LABA or LAMA, with escalation based on symptoms and exacerbation history"
+      },
+      {
+        "id": "B",
+        "text": "Daily oral prednisone as first-line maintenance"
+      },
+      {
+        "id": "C",
+        "text": "Inhaled corticosteroid monotherapy for every patient with COPD"
+      },
+      {
+        "id": "D",
+        "text": "No maintenance therapy because symptoms occur only with exertion"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For persistent COPD symptoms, long-acting bronchodilator therapy with a LAMA or LABA is a core maintenance approach; combination LABA/LAMA may be used based on symptom burden and response.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Chronic systemic corticosteroids are not routine stable COPD maintenance because of harms."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "ICS monotherapy is not the standard initial maintenance strategy for COPD; ICS use is selected based on exacerbation history, eosinophils, and asthma features."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Persistent exertional dyspnea warrants symptom-directed maintenance therapy and reassessment."
+        }
+      ]
+    },
+    "clinicalPearl": "Long-acting bronchodilators are foundational maintenance treatment for symptomatic COPD; individualize ICS use.",
+    "references": [
+      {
+        "title": "Global Strategy for Prevention, Diagnosis and Management of COPD",
+        "organization": "GOLD",
+        "url": "https://goldcopd.org/2026-gold-report/",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "COPD maintenance inhaler selection",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
