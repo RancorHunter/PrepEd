@@ -672,48 +672,48 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-IMS-0010",
-    "stem": "A 70-year-old with type 2 diabetes and CKD takes empagliflozin and develops vomiting with poor oral intake for two days. What is the safest general medication instruction while urgent clinical assessment is arranged?",
+    "stem": "A 57-year-old with type 2 diabetes taking empagliflozin presents with nausea, abdominal pain, and tachypnea after several days of poor oral intake. Glucose is 184 mg/dL, bicarbonate is 12 mEq/L, the anion gap is 22, and serum beta-hydroxybutyrate is elevated. What is the most likely diagnosis?",
     "options": [
       {
         "id": "A",
-        "text": "Continue empagliflozin and take an extra dose"
+        "text": "Euglycemic diabetic ketoacidosis associated with an SGLT2 inhibitor"
       },
       {
         "id": "B",
-        "text": "Temporarily withhold the SGLT2 inhibitor during significant acute illness or inability to maintain intake, following the sick-day plan"
+        "text": "Isolated starvation ketosis without metabolic acidosis"
       },
       {
         "id": "C",
-        "text": "Stop all diabetes medications permanently"
+        "text": "Hyperosmolar hyperglycemic state"
       },
       {
         "id": "D",
-        "text": "Take a loop diuretic to prevent dehydration"
+        "text": "Metformin-associated lactic acidosis"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "SGLT2 inhibitors are generally temporarily withheld during significant acute illness, prolonged fasting, or inability to maintain hydration because of volume depletion and euglycemic ketoacidosis risk. The patient needs assessment for dehydration and ketosis when clinically indicated.",
+      "correctAnswer": "SGLT2 inhibitors can precipitate diabetic ketoacidosis with only modest glucose elevation, often below 250 mg/dL. The high anion-gap metabolic acidosis, elevated beta-hydroxybutyrate, gastrointestinal symptoms, and SGLT2 exposure support euglycemic DKA. Stop the SGLT2 inhibitor and manage as DKA with fluids, insulin, dextrose as needed, and electrolyte monitoring.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "Extra dosing increases adverse-effect risk and does not treat the acute illness."
+          "optionId": "B",
+          "whyIncorrect": "Starvation ketosis generally does not produce the same degree of high-anion-gap metabolic acidosis in this clinical context; the SGLT2 exposure and marked ketonemia raise concern for euglycemic DKA."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Permanent discontinuation is not automatically required; reassess and restart when clinically appropriate."
+          "whyIncorrect": "Hyperosmolar hyperglycemic state usually involves much higher glucose and hyperosmolality, with less prominent ketosis."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "A diuretic can worsen volume depletion."
+          "whyIncorrect": "Metformin-associated lactic acidosis is characterized by elevated lactate and is not established by ketonemia with this presentation."
         }
       ]
     },
-    "clinicalPearl": "Give SGLT2 sick-day instructions: hold temporarily during significant acute illness or poor intake and assess for ketoacidosis symptoms.",
+    "clinicalPearl": "In a patient taking an SGLT2 inhibitor, nausea, abdominal pain, ketones, and anion-gap acidosis can indicate euglycemic DKA even when glucose is below 250 mg/dL.",
     "references": [
       {
         "title": "Standards of Care in Diabetes—2026",
-        "organization": "ADA",
+        "organization": "American Diabetes Association",
         "url": "https://diabetesjournals.org/care/issue/49/Supplement_1",
         "year": 2026,
         "accessedOn": "2026-12-09"
@@ -721,11 +721,11 @@
     ],
     "taxonomy": {
       "subjectId": "integrated-multisystem",
-      "subtopic": "volume depletion and SGLT2 inhibitor sick-day guidance",
+      "subtopic": "recognition of SGLT2-associated euglycemic diabetic ketoacidosis",
       "bodySystems": [
         "endocrine",
-        "renal",
-        "pharmacology"
+        "metabolic",
+        "renal"
       ],
       "ageGroups": [
         "older-adult"
@@ -735,11 +735,11 @@
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "plan"
+        "practiceDomain": "diagnose"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "implementation"
+        "contentDomain": "diagnosis"
       }
     },
     "reviewStatus": "draft"

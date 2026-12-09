@@ -2298,59 +2298,61 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-APM-0032",
-    "stem": "A 56-year-old with rheumatoid arthritis is prescribed methotrexate. During medication reconciliation, the patient says, 'I take one tablet every morning.' What is the most important clarification?",
+    "stem": "A 58-year-old with rheumatoid arthritis is beginning low-dose methotrexate once weekly. Which safety-monitoring plan is most appropriate?",
     "options": [
       {
         "id": "A",
-        "text": "Methotrexate for rheumatoid arthritis is generally taken once weekly, not daily; verify the prescribed weekly dose and correct the error immediately"
+        "text": "Obtain baseline and periodic CBC, liver enzymes, and serum creatinine; prescribe folic acid and assess for toxicity"
       },
       {
         "id": "B",
-        "text": "Daily dosing is preferred to prevent nausea"
+        "text": "Monitor only serum uric acid because methotrexate does not affect blood counts or liver function"
       },
       {
         "id": "C",
-        "text": "Take methotrexate twice daily with meals"
+        "text": "Obtain a single CBC at baseline; no further monitoring is needed"
       },
       {
         "id": "D",
-        "text": "Stop folic acid because it interferes with methotrexate"
+        "text": "Avoid folic acid because it reduces methotrexate efficacy"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Low-dose methotrexate for inflammatory disease is administered once weekly. Daily administration errors have caused severe and sometimes fatal toxicity, including bone-marrow suppression and mucositis. Confirm the exact weekly schedule, reinforce written instructions, and ensure folic acid is prescribed as appropriate.",
+      "correctAnswer": "Low-dose methotrexate requires baseline and ongoing monitoring of blood counts, hepatic enzymes, and renal function because it can cause myelosuppression, hepatotoxicity, and toxicity with impaired renal clearance. Folic acid supplementation is recommended to reduce common adverse effects while maintaining treatment efficacy.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Daily dosing is a dangerous error; low-dose methotrexate for rheumatoid arthritis is generally administered weekly."
+          "whyIncorrect": "Methotrexate can cause cytopenias and hepatotoxicity, and renal impairment can increase exposure; CBC, liver enzymes, and creatinine require monitoring."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Twice-daily dosing would greatly increase toxicity risk."
+          "whyIncorrect": "A single baseline CBC is insufficient because toxicity can develop during treatment; laboratory monitoring must continue."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Folic acid is commonly prescribed to reduce methotrexate adverse effects and should not be stopped without a clinical reason."
+          "whyIncorrect": "Folic acid is routinely used with low-dose methotrexate to reduce adverse effects and is not generally considered to negate therapeutic efficacy."
         }
       ]
     },
-    "clinicalPearl": "Methotrexate for inflammatory disease is a once-weekly medication; explicitly verify the day of the week to prevent fatal daily-dosing errors.",
+    "clinicalPearl": "For low-dose methotrexate, monitor CBC, liver enzymes, and renal function at baseline and periodically; prescribe folic acid and reinforce once-weekly dosing.",
     "references": [
       {
-        "title": "Methotrexate: Once-Weekly Dosing Safety",
-        "organization": "Institute for Safe Medication Practices",
-        "url": "https://www.ismp.org/resources/methotrexate-once-weekly-error",
-        "year": 2024,
+        "title": "2021 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis",
+        "organization": "American College of Rheumatology",
+        "url": "https://rheumatology.org/clinical-practice-guidelines/rheumatoid-arthritis",
+        "year": 2021,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "advanced-pharmacology-medication-safety",
-      "subtopic": "once-weekly methotrexate administration safety",
+      "subtopic": "laboratory monitoring during low-dose methotrexate therapy",
       "bodySystems": [
-        "pharmacology",
-        "rheumatology"
+        "musculoskeletal",
+        "hematologic",
+        "hepatic",
+        "renal"
       ],
       "ageGroups": [
         "middle-adult"
@@ -2364,7 +2366,7 @@
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "implementation"
+        "contentDomain": "evaluation"
       }
     },
     "reviewStatus": "draft"

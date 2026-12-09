@@ -149,59 +149,59 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-NP-0003",
-    "stem": "A 27-year-old with recurrent unilateral headaches reports visual scintillations before the pain and requests combined estrogen-progestin contraception. Which counseling point is most important?",
+    "stem": "A 26-year-old experiences shimmering zigzag lights that gradually expand across the visual field over 15 minutes, resolve completely within 30 minutes, and are followed by a unilateral throbbing headache. Neurologic examination is normal. Which diagnosis best explains this pattern?",
     "options": [
       {
         "id": "A",
-        "text": "Migraine with aura does not affect contraceptive selection"
+        "text": "Migraine with typical visual aura"
       },
       {
         "id": "B",
-        "text": "Combined hormonal contraception is contraindicated in migraine with aura because of increased ischemic stroke risk"
+        "text": "Transient ischemic attack is the most likely explanation for every reversible visual symptom"
       },
       {
         "id": "C",
-        "text": "Estrogen should be increased to prevent aura"
+        "text": "Acute angle-closure glaucoma"
       },
       {
         "id": "D",
-        "text": "Progestin-only methods are contraindicated"
+        "text": "Occipital seizure lasting several hours"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Migraine with aura is a contraindication to combined hormonal contraceptives in the U.S. Medical Eligibility Criteria because estrogen-containing methods increase ischemic stroke risk.",
+      "correctAnswer": "Typical migraine aura often consists of positive visual phenomena that spread gradually over at least 5 minutes, last 5–60 minutes, resolve completely, and may be followed by headache within 60 minutes. The gradual evolution and positive visual symptoms support migraine aura, although a first or atypical episode requires clinical assessment for secondary causes.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "Migraine with aura materially affects contraceptive safety."
+          "optionId": "B",
+          "whyIncorrect": "TIA more often causes sudden-onset negative neurologic symptoms. A first or atypical event still warrants assessment, but gradual spreading positive visual symptoms followed by headache are characteristic of migraine aura."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Increasing estrogen does not prevent aura and may increase vascular risk."
+          "whyIncorrect": "Acute angle-closure glaucoma typically causes a painful red eye, blurred vision or halos, and often nausea; it does not cause a gradually spreading reversible visual aura followed by a typical migraine headache."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Progestin-only methods are generally acceptable; estrogen-containing combined methods are the concern."
+          "whyIncorrect": "Occipital seizures usually produce brief stereotyped visual phenomena, often lasting seconds to minutes, rather than a gradually spreading 5–60-minute aura."
         }
       ]
     },
-    "clinicalPearl": "Ask specifically about aura before prescribing estrogen-containing contraception.",
+    "clinicalPearl": "Typical visual aura develops gradually, lasts 5–60 minutes, and fully resolves; sudden negative symptoms or a first atypical episode require evaluation for secondary causes.",
     "references": [
       {
-        "title": "U.S. Medical Eligibility Criteria for Contraceptive Use",
-        "organization": "CDC",
-        "url": "https://www.cdc.gov/contraception/hcp/usmec/index.html",
-        "year": 2024,
+        "title": "ICHD-3: 1.2 Migraine with aura",
+        "organization": "International Headache Society",
+        "url": "https://ichd-3.org/1-migraine/1-2-migraine-with-aura/",
+        "year": 2018,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "neurology-psychiatry",
-      "subtopic": "migraine with aura and contraception",
+      "subtopic": "clinical features of typical visual migraine aura",
       "bodySystems": [
         "neurological",
-        "reproductive"
+        "ophthalmic"
       ],
       "ageGroups": [
         "young-adult"
@@ -211,11 +211,11 @@
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "plan"
+        "practiceDomain": "diagnose"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "planning"
+        "contentDomain": "diagnosis"
       }
     },
     "reviewStatus": "draft"
@@ -3102,73 +3102,73 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-NP-0043",
-    "stem": "An 8-year-old is referred for poor school performance, distractibility, and impulsivity. The parent reports similar problems at home, but no information has yet been obtained from the teacher. What is required before confirming an ADHD diagnosis?",
+    "stem": "A 4-year-old has been diagnosed with ADHD after symptoms and impairment are confirmed at home and in preschool. The family asks about initial treatment. Which approach is recommended first?",
     "options": [
       {
         "id": "A",
-        "text": "Document symptoms and impairment in more than one major setting using information from parents and teachers or other school personnel"
+        "text": "Evidence-based parent training in behavior management and/or behavioral classroom interventions"
       },
       {
         "id": "B",
-        "text": "Order brain MRI for every child with suspected ADHD"
+        "text": "Start an amphetamine medication immediately in every preschool-aged child"
       },
       {
         "id": "C",
-        "text": "Diagnose ADHD based only on a parent questionnaire"
+        "text": "Use an antipsychotic as first-line monotherapy"
       },
       {
         "id": "D",
-        "text": "Require a computerized attention test before any clinical assessment"
+        "text": "Wait until the child turns 6 before offering any treatment"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "AAP guidance requires documentation that DSM-5 criteria are met, including symptoms and impairment in more than one major setting, with information primarily from parents or guardians and teachers or other school personnel. Alternative causes should also be considered.",
+      "correctAnswer": "For preschool-aged children 4 years through the sixth birthday with ADHD, the AAP recommends evidence-based parent training in behavior management and/or behavioral classroom interventions as first-line treatment when available. Methylphenidate may be considered only if behavioral interventions do not provide significant improvement and moderate-to-severe functional disturbance continues.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Neuroimaging is not a routine diagnostic test for ADHD in the absence of neurologic indications."
+          "whyIncorrect": "Medication is not the first-line approach for most preschool-aged children; behavioral interventions are recommended first."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "A single informant is insufficient to establish impairment across settings; collateral information is needed."
+          "whyIncorrect": "Antipsychotics are not first-line ADHD treatment and carry significant adverse-effect risks."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Computerized attention tests are not required to diagnose ADHD and cannot replace a clinical assessment using DSM-5 criteria."
+          "whyIncorrect": "Treatment should not be delayed until age 6; evidence-based behavioral interventions are recommended for preschool-aged children."
         }
       ]
     },
-    "clinicalPearl": "Confirm ADHD only after documenting symptoms and impairment in at least two settings with parent and school input.",
+    "clinicalPearl": "For children aged 4–5 years with ADHD, begin with evidence-based parent training and/or classroom behavioral interventions; consider methylphenidate only for persistent moderate-to-severe impairment when behavior therapy is insufficient.",
     "references": [
       {
         "title": "Clinical Practice Guideline for the Diagnosis, Evaluation, and Treatment of ADHD in Children and Adolescents",
         "organization": "American Academy of Pediatrics",
-        "url": "https://doi.org/10.1542/peds.2019-2528",
+        "url": "https://publications.aap.org/pediatrics/article/144/4/e20192528/81590/Clinical-Practice-Guideline-for-the-Diagnosis",
         "year": 2019,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "neurology-psychiatry",
-      "subtopic": "diagnostic criteria for ADHD",
+      "subtopic": "first-line ADHD treatment in preschool-aged children",
       "bodySystems": [
-        "neurology",
-        "pediatrics"
+        "neurological",
+        "behavioral"
       ],
       "ageGroups": [
-        "child"
+        "preschool"
       ],
       "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "assess"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "assessment"
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "draft"
