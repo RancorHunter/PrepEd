@@ -1607,5 +1607,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0023",
+    "stem": "A 74-year-old with nonvalvular atrial fibrillation has hypertension and diabetes but no prior stroke. Renal function is adequate and there is no major bleeding history. Which strategy is generally preferred for stroke prevention?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oral anticoagulation with a direct oral anticoagulant when eligible"
+      },
+      {
+        "id": "B",
+        "text": "Aspirin alone as equivalent stroke prevention"
+      },
+      {
+        "id": "C",
+        "text": "No antithrombotic therapy because the patient has no prior stroke"
+      },
+      {
+        "id": "D",
+        "text": "Anticoagulation only on days when palpitations occur"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "A patient with AF and multiple stroke-risk factors generally warrants oral anticoagulation. For eligible patients without a mechanical valve or moderate-to-severe mitral stenosis, a DOAC is generally preferred over warfarin.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Aspirin is not an equivalent substitute for indicated anticoagulation in AF."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Primary prevention is based on estimated thromboembolic risk, not only prior stroke."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "AF can be asymptomatic; anticoagulation decisions are based on risk rather than symptoms."
+        }
+      ]
+    },
+    "clinicalPearl": "Use validated stroke-risk assessment to guide anticoagulation in AF; DOACs are preferred for most eligible patients with nonvalvular AF.",
+    "references": [
+      {
+        "title": "2023 Guideline for the Diagnosis and Management of Atrial Fibrillation",
+        "organization": "ACC/AHA/ACCP/HRS",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001193",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "atrial fibrillation stroke prevention",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
