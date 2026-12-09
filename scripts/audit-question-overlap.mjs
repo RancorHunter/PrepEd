@@ -12,7 +12,7 @@ const candidates=[];
 for(let i=0;i<questions.length;i++){
   for(let j=i+1;j<questions.length;j++){
     const a=questions[i],b=questions[j];
-    const sameSubtopic=a.category===b.category&&a.taxonomy.subtopic.trim().toLowerCase()===b.taxonomy.subtopic.trim().toLowerCase();
+    const sameSubtopic=a.taxonomy.subtopic.trim().toLowerCase().replace(/[^a-z0-9]+/g," ")===b.taxonomy.subtopic.trim().toLowerCase().replace(/[^a-z0-9]+/g," ");
     const A=tokenSets[i],B=tokenSets[j];let intersection=0;
     for(const token of A)if(B.has(token))intersection++;
     const similarity=intersection/Math.max(1,A.size+B.size-intersection);

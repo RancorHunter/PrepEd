@@ -399,3 +399,18 @@ test("all stored taxonomy body-system and age-group tags are non-empty strings",
     }
   }
 });
+
+
+test("clinical subtopics are unique across all 13 categories", () => {
+  const metadata = read("data/fnp/metadata.json");
+  const subtopics = new Map();
+  for (const category of metadata.categories) {
+    for (const question of read(category.file)) {
+      const key = question.taxonomy.subtopic.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+      const previous = subtopics.get(key);
+      assert.equal(previous, undefined,
+        question.questionId + " repeats subtopic already used by " + (previous ?? ""));
+      subtopics.set(key, question.questionId);
+    }
+  }
+});

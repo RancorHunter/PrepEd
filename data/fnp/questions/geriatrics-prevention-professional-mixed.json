@@ -1850,64 +1850,65 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-GPP-0026",
-    "stem": "A 72-year-old immunocompetent adult has never received a shingles vaccine and has no history of shingles. Which recommendation is appropriate?",
+    "stem": "A 34-year-old with rheumatoid arthritis is scheduled to begin rituximab therapy in 10 weeks. The patient has never received recombinant zoster vaccine. What is the most appropriate vaccination plan?",
     "options": [
       {
         "id": "A",
-        "text": "Administer two doses of recombinant zoster vaccine separated by 2–6 months"
+        "text": "Do not vaccinate because recombinant zoster vaccine is recommended only beginning at age 50"
       },
       {
         "id": "B",
-        "text": "Give one dose of live zoster vaccine only"
+        "text": "Start the two-dose recombinant zoster vaccine series now and, when needed to complete it before immunosuppression, use the shortened 1–2-month interval"
       },
       {
         "id": "C",
-        "text": "Wait until the patient has had shingles"
+        "text": "Give the live zoster vaccine at least 4 weeks before rituximab"
       },
       {
         "id": "D",
-        "text": "Check varicella antibody before deciding whether vaccination is needed"
+        "text": "Wait until after the first rituximab infusion to begin a single-dose shingles vaccine"
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "CDC recommends two doses of recombinant zoster vaccine (Shingrix) for immunocompetent adults aged 50 years and older, whether or not they report a prior episode of shingles. The second dose is generally given 2–6 months after the first.",
+      "correctAnswer": "ACIP recommends two doses of recombinant zoster vaccine for adults aged 19 years and older who are or will be immunodeficient or immunosuppressed because of disease or therapy. When possible, vaccination should occur before immunosuppression. The second dose is usually given 2–6 months after the first, but may be given after 1–2 months when a shorter schedule is beneficial.",
       "distractors": [
         {
-          "optionId": "B",
-          "whyIncorrect": "The live zoster vaccine is no longer available for use in the United States; recombinant zoster vaccine is recommended."
+          "optionId": "A",
+          "whyIncorrect": "The age-50 threshold applies to routine vaccination of immunocompetent adults; immunocompromised adults aged 19 years and older are also recommended to receive the two-dose series."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Vaccination is preventive and is recommended regardless of prior shingles history."
+          "whyIncorrect": "The live zoster vaccine is no longer available in the United States. Recombinant zoster vaccine is non-live and is the recommended product."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Routine serologic screening for prior varicella infection is not required before vaccination."
+          "whyIncorrect": "A single dose is not the recommended series, and vaccination before immunosuppressive therapy is preferred when feasible because immune response may be reduced during treatment."
         }
       ]
     },
-    "clinicalPearl": "Give the two-dose recombinant zoster vaccine series to immunocompetent adults aged 50 years and older, regardless of prior shingles history.",
+    "clinicalPearl": "Give two doses of recombinant zoster vaccine to immunocompromised adults aged 19 years and older; vaccinate before immunosuppressive therapy when possible.",
     "references": [
       {
-        "title": "Shingles Vaccine Recommendations",
+        "title": "Clinical Considerations for Shingrix Use in Immunocompromised Adults Aged 19 Years and Older",
         "organization": "Centers for Disease Control and Prevention",
-        "url": "https://www.cdc.gov/vaccines/vpd/shingles/hcp/index.html",
-        "year": 2025,
+        "url": "https://www.cdc.gov/shingles/hcp/vaccine-considerations/immunocompromised-adults.html",
+        "year": 2024,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "geriatrics-prevention-professional-mixed",
-      "subtopic": "recombinant zoster vaccination",
+      "subtopic": "recombinant zoster vaccination before immunosuppression",
       "bodySystems": [
-        "geriatrics",
+        "immune",
+        "musculoskeletal",
         "infectious"
       ],
       "ageGroups": [
-        "older-adult"
+        "young-adult"
       ],
-      "difficulty": "easy"
+      "difficulty": "hard"
     },
     "examMappings": {
       "aanpcbFnpC": {

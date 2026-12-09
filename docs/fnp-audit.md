@@ -51,7 +51,7 @@ At the audit baseline:
 - Taxonomy `bodySystems` and `ageGroups` values are non-empty string arrays.
 - All current items are `draft`.
 - The validator checks question structure, category mapping, answer/distractor mapping, references, review statuses, exam-domain mappings, and blueprint arithmetic.
-- The overlap screening script flagged zero pairs. This is a screening aid, not proof that semantic duplicates do not exist.
+- The overlap screening script flags repeated normalized subtopics across categories as well as similar stems. Three cross-category repeats were found and rewritten into distinct learning objectives: normal-colonoscopy interval, RSV vaccination for ages 50–74 at increased risk, and RZV before immunosuppression. This is a screening aid, not proof that semantic duplicates do not exist.
 
 Latest verified GitHub Actions run: [48404578685](https://github.com/RancorHunter/PrepEd/actions/runs/48404578685) — success. The workflow ran `npm run check`; 24 automated tests passed, 0 failed, and the overlap audit flagged 0 pairs.
 

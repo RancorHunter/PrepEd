@@ -2060,44 +2060,44 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-RI-0030",
-    "stem": "A 76-year-old has never received an RSV vaccine and asks whether vaccination is recommended. Which advice is correct under current CDC guidance?",
+    "stem": "A 68-year-old with COPD and chronic heart failure has never received an RSV vaccine. The patient is clinically stable and has no vaccine contraindication. What is the current CDC recommendation?",
     "options": [
       {
         "id": "A",
-        "text": "Give one dose of an FDA-licensed RSV vaccine; routine annual revaccination is not currently recommended"
+        "text": "Offer one dose of an FDA-licensed RSV vaccine because chronic lung and cardiovascular disease increase risk in adults aged 50–74 years"
       },
       {
         "id": "B",
-        "text": "Give RSV vaccine every year before winter"
+        "text": "Wait until age 75 because adults younger than 75 are not eligible"
       },
       {
         "id": "C",
-        "text": "Vaccinate only if the patient has a current RSV infection"
+        "text": "Give an RSV vaccine every year before winter"
       },
       {
         "id": "D",
-        "text": "Do not vaccinate adults older than 75 years"
+        "text": "Vaccinate only if the patient develops an acute RSV infection"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "CDC recommends a single dose of any FDA-licensed RSV vaccine for all adults ages 75 years and older and for adults ages 50 to 74 years at increased risk of severe RSV illness. The RSV vaccine is not currently an annual vaccine; adults who have already received one dose should not receive another at this time.",
+      "correctAnswer": "CDC recommends a single dose of RSV vaccine for adults aged 50–74 years who are at increased risk of severe RSV illness. Chronic lung disease, including COPD, and chronic cardiovascular disease, including heart failure, are listed risk conditions. The vaccine is not currently an annual vaccine.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "CDC currently recommends one dose, not annual revaccination."
+          "whyIncorrect": "All adults aged 75 years and older are eligible, but adults aged 50–74 years are also eligible when they have qualifying risk conditions."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "RSV vaccine is preventive and is not administered as treatment for an active infection."
+          "whyIncorrect": "CDC currently recommends a single dose; routine annual revaccination is not recommended."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "All adults ages 75 years and older are recommended to receive one dose if not previously vaccinated."
+          "whyIncorrect": "RSV vaccination is preventive and should be offered to eligible adults before infection rather than used to treat acute RSV."
         }
       ]
     },
-    "clinicalPearl": "Give one RSV vaccine dose to adults ≥75 years and adults 50–74 years at increased risk; do not repeat annually after a prior dose.",
+    "clinicalPearl": "Adults aged 50–74 years with qualifying chronic lung or cardiovascular disease should receive one RSV vaccine dose if not previously vaccinated; it is not an annual vaccine.",
     "references": [
       {
         "title": "RSV Vaccine Guidance for Adults",
@@ -2109,7 +2109,7 @@
     ],
     "taxonomy": {
       "subjectId": "respiratory-infectious",
-      "subtopic": "RSV vaccination in older adults",
+      "subtopic": "RSV vaccination in adults aged 50-74 at increased risk",
       "bodySystems": [
         "respiratory",
         "preventive"
