@@ -918,3 +918,19 @@ test("new osteoarthritis and PMR questions reflect 2026 ACR/EULAR guidance", () 
   assert.ok(gca.references.some(reference => reference.year === 2026));
   for (const question of [glp1, methotrexate, pmr]) assert.equal(question.reviewStatus, "draft");
 });
+
+
+test("integrated emergencies use current HHS, tumor-lysis, and febrile-neutropenia guidance", () => {
+  const integrated = read("data/fnp/questions/integrated-multisystem.json");
+  const byId = id => integrated.find(question => question.questionId === id);
+  const hhs = byId("FNP-IMS-0029");
+  assert.equal(hhs.correctOptionId, "A");
+  assert.match(hhs.rationale.correctAnswer, /isotonic crystalloid/);
+  const tls = byId("FNP-IMS-0030");
+  assert.equal(tls.correctOptionId, "B");
+  assert.match(tls.rationale.correctAnswer, /hyperkalemia, hyperphosphatemia, hyperuricemia/);
+  const neutropenia = byId("FNP-IMS-0031");
+  assert.equal(neutropenia.correctOptionId, "B");
+  assert.match(neutropenia.rationale.correctAnswer, /within 1 hour of triage/);
+  for (const question of [hhs, tls, neutropenia]) assert.equal(question.reviewStatus, "draft");
+});

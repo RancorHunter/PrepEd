@@ -2100,5 +2100,229 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0029",
+    "stem": "A 71-year-old man with type 2 diabetes presents with profound dehydration and confusion. Glucose is 980 mg/dL, effective serum osmolality is 330 mOsm/kg, venous pH is 7.36, bicarbonate is 22 mmol/L, and beta-hydroxybutyrate is 0.8 mmol/L. He has no heart failure or advanced kidney disease. What is the most appropriate initial management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Begin isotonic intravenous crystalloid resuscitation, assess potassium and other electrolytes, and then initiate insulin according to the HHS protocol after initial fluid and potassium assessment"
+      },
+      {
+        "id": "B",
+        "text": "Give an immediate large intravenous insulin bolus before starting fluids or checking potassium"
+      },
+      {
+        "id": "C",
+        "text": "Administer intravenous sodium bicarbonate as the primary treatment"
+      },
+      {
+        "id": "D",
+        "text": "Start dextrose-containing fluids before correcting the volume deficit"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The marked hyperglycemia and hyperosmolality with minimal ketonemia and no significant acidosis are consistent with hyperglycemic hyperosmolar state (HHS). Initial treatment prioritizes isotonic crystalloid to restore intravascular volume, with close assessment of potassium, renal function, and osmolality. Insulin is then administered according to the HHS protocol after initial fluid replacement and potassium assessment; older adults require careful monitoring for fluid overload and overly rapid osmotic shifts.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Insulin should not precede initial fluid resuscitation and potassium assessment; premature insulin can cause rapid osmotic shifts and dangerous hypokalemia."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The patient has no severe metabolic acidosis, and bicarbonate is not the primary treatment for HHS."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Dextrose is added later when glucose falls to the protocol threshold; it is not the initial resuscitation fluid for severe dehydration."
+        }
+      ]
+    },
+    "clinicalPearl": "In HHS, begin with isotonic fluid resuscitation and careful electrolyte assessment; initiate insulin after initial fluids and potassium evaluation, while avoiding rapid osmotic correction.",
+    "references": [
+      {
+        "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report",
+        "organization": "American Diabetes Association, European Association for the Study of Diabetes, Joint British Diabetes Societies, American Association of Clinical Endocrinology, and Diabetes Technology Society",
+        "url": "https://doi.org/10.2337/dci24-0032",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "initial fluid-first management of hyperosmolar hyperglycemic state",
+      "bodySystems": [
+        "endocrine",
+        "renal",
+        "neurological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0030",
+    "stem": "A 62-year-old with high-grade lymphoma develops weakness and nausea 24 hours after starting chemotherapy. Laboratory results show potassium 6.1 mmol/L, phosphate 6.2 mg/dL, uric acid 11.8 mg/dL, calcium 7.2 mg/dL, and creatinine 2.1 mg/dL (baseline 0.9 mg/dL). Which complication best explains this pattern?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Disseminated intravascular coagulation"
+      },
+      {
+        "id": "B",
+        "text": "Tumor lysis syndrome with acute kidney injury"
+      },
+      {
+        "id": "C",
+        "text": "Syndrome of inappropriate antidiuretic hormone secretion"
+      },
+      {
+        "id": "D",
+        "text": "Adrenal insufficiency caused by chemotherapy"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Rapid destruction of malignant cells releases potassium, phosphate, and nucleic acids that are metabolized to uric acid. The resulting hyperkalemia, hyperphosphatemia, hyperuricemia, hypocalcemia, and acute kidney injury are characteristic of clinical tumor lysis syndrome, a life-threatening oncologic emergency that can occur spontaneously or after antineoplastic therapy.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "DIC is characterized by coagulation abnormalities, thrombocytopenia, and consumption of clotting factors; it does not explain the classic electrolyte and uric-acid pattern."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "SIADH causes hypotonic hyponatremia and does not produce this combination of hyperkalemia, hyperphosphatemia, hyperuricemia, and acute kidney injury."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Adrenal insufficiency can cause hyponatremia and hyperkalemia but does not explain the marked phosphate and uric-acid elevations after cytotoxic therapy."
+        }
+      ]
+    },
+    "clinicalPearl": "After treatment of a high-burden malignancy, the combination of hyperkalemia, hyperphosphatemia, hyperuricemia, hypocalcemia, and AKI should trigger immediate evaluation for tumor lysis syndrome.",
+    "references": [
+      {
+        "title": "British Society for Haematology Updated Guidelines for the Diagnosis and Management of Tumour Lysis Syndrome in Adults and Children with Haematological Malignancies",
+        "organization": "British Society for Haematology",
+        "url": "https://doi.org/10.1111/bjh.70092",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "recognition of clinical tumor lysis syndrome after cancer therapy",
+      "bodySystems": [
+        "hematologic",
+        "renal",
+        "metabolic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0031",
+    "stem": "A 55-year-old receiving cytotoxic chemotherapy 10 days ago presents to an urgent care clinic with an oral temperature of 38.4°C (101.1°F). The absolute neutrophil count is 350 cells/µL. Blood pressure is currently stable. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Send the patient home with oral acetaminophen and repeat the CBC in 48 hours"
+      },
+      {
+        "id": "B",
+        "text": "Arrange immediate emergency evaluation, obtain appropriate cultures, and initiate empiric broad-spectrum antibiotics promptly, ideally within 1 hour of triage"
+      },
+      {
+        "id": "C",
+        "text": "Wait for a second fever measurement before contacting oncology"
+      },
+      {
+        "id": "D",
+        "text": "Start oral amoxicillin alone and reassess in one week"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "A single oral temperature of at least 38.3°C with an absolute neutrophil count below 500 cells/µL meets criteria for febrile neutropenia. This is an oncologic emergency because infection may progress rapidly despite initially stable vital signs. The patient requires urgent hospital-based evaluation, cultures, and prompt empiric broad-spectrum antibacterial therapy; ASCO/IDSA guidance recommends the initial empiric dose within 1 hour of triage.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Outpatient observation is unsafe in a patient with febrile neutropenia unless strict validated low-risk criteria and an oncology-directed outpatient pathway are met."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The single temperature meets the fever threshold; treatment should not be delayed for a second measurement."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Oral amoxicillin alone does not provide the broad antipseudomonal coverage required for initial management of febrile neutropenia."
+        }
+      ]
+    },
+    "clinicalPearl": "A single oral temperature ≥38.3°C with ANC <500 cells/µL is febrile neutropenia; arrange urgent hospital assessment and prompt empiric broad-spectrum antibiotics.",
+    "references": [
+      {
+        "title": "ASCO/IDSA Clinical Practice Guideline Update for Outpatient Management of Fever and Neutropenia in Adults Treated for Malignancy",
+        "organization": "American Society of Clinical Oncology and Infectious Diseases Society of America",
+        "url": "https://www.idsociety.org/practice-guideline/fever-and-neutropenia-in-adults-with-cancer/",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "recognition and immediate management of febrile neutropenia",
+      "bodySystems": [
+        "hematologic",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
