@@ -2599,5 +2599,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0036",
+    "stem": "An 82-year-old with nonvalvular atrial fibrillation weighs 58 kg and has a serum creatinine of 1.3 mg/dL. There is no mechanical valve and the patient is not taking a strong combined P-glycoprotein/CYP3A4 inhibitor. What is the recommended apixaban dose for stroke prevention?",
+    "options": [
+      {
+        "id": "A",
+        "text": "5 mg orally twice daily"
+      },
+      {
+        "id": "B",
+        "text": "2.5 mg orally twice daily"
+      },
+      {
+        "id": "C",
+        "text": "10 mg orally twice daily"
+      },
+      {
+        "id": "D",
+        "text": "2.5 mg orally once daily"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "For stroke prevention in nonvalvular atrial fibrillation, the usual apixaban dose is 5 mg twice daily. Reduce to 2.5 mg twice daily when the patient meets at least two of these three criteria: age at least 80 years, body weight at most 60 kg, or serum creatinine at least 1.5 mg/dL. This patient meets the age and weight criteria, so the reduced dose is indicated.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The 5-mg twice-daily dose is standard when fewer than two dose-reduction criteria are present. This patient meets two criteria: age at least 80 years and weight at most 60 kg."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The 10-mg twice-daily dose is used for the initial 7-day treatment phase of acute DVT or PE, not for stroke prevention in nonvalvular atrial fibrillation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The reduced atrial-fibrillation dose is 2.5 mg twice daily, not once daily; once-daily dosing would provide inadequate anticoagulation."
+        }
+      ]
+    },
+    "clinicalPearl": "For apixaban in nonvalvular atrial fibrillation, use 2.5 mg twice daily when at least two are present: age ≥80 years, weight ≤60 kg, or serum creatinine ≥1.5 mg/dL.",
+    "references": [
+      {
+        "title": "ELIQUIS (apixaban) Prescribing Information",
+        "organization": "U.S. Food and Drug Administration",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/220073s000lbl.pdf",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "apixaban dose reduction for nonvalvular atrial fibrillation using the two-of-three criteria",
+      "bodySystems": [
+        "cardiovascular",
+        "hematologic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

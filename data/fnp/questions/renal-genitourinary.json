@@ -2656,5 +2656,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0037",
+    "stem": "A 62-year-old develops acute kidney injury 3 weeks after starting omeprazole. Creatinine has increased from 1.0 to 2.3 mg/dL. The patient has a low-grade fever, diffuse rash, peripheral eosinophilia, and sterile pyuria with white blood cell casts. What is the most appropriate initial action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue omeprazole and repeat creatinine in 3 months"
+      },
+      {
+        "id": "B",
+        "text": "Stop the suspected offending medication, avoid other nephrotoxins, and arrange prompt renal evaluation"
+      },
+      {
+        "id": "C",
+        "text": "Start empiric antibiotics for pyelonephritis without obtaining further assessment"
+      },
+      {
+        "id": "D",
+        "text": "Begin long-term dialysis immediately without evaluating reversibility"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The timing after a new medication, acute kidney injury, rash, fever, eosinophilia, and sterile pyuria with white blood cell casts are concerning for drug-induced acute interstitial nephritis (acute tubulointerstitial nephritis). The first step is prompt withdrawal of the suspected offending drug and supportive care, with close renal monitoring and nephrology evaluation. Kidney biopsy may be needed if the diagnosis is uncertain or kidney function does not improve; corticosteroids are considered selectively rather than started automatically.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Continuing a suspected causative medication can prolong interstitial inflammation and increase the risk of persistent kidney injury; the drug should be stopped promptly."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The urine findings are sterile and the medication-associated systemic features suggest interstitial nephritis rather than uncomplicated bacterial pyelonephritis; empiric antibiotics alone do not address the likely cause."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Dialysis is reserved for standard urgent indications such as refractory electrolyte or acid-base abnormalities, volume overload, or uremic complications. It is not started automatically before evaluating and removing a reversible cause."
+        }
+      ]
+    },
+    "clinicalPearl": "When drug-induced acute interstitial nephritis is suspected, stop the likely offending medication promptly, avoid nephrotoxins, and arrange close renal assessment; biopsy and corticosteroid decisions are individualized.",
+    "references": [
+      {
+        "title": "Acute Drug-Induced Tubulointerstitial Nephritis: Current Perspectives on Diagnosis and Treatment",
+        "organization": "American Journal of Kidney Diseases",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40947149/",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "initial withdrawal of a causative drug in suspected acute interstitial nephritis",
+      "bodySystems": [
+        "renal",
+        "immune"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

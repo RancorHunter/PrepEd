@@ -655,6 +655,22 @@ test("new myocarditis, pulmonary hypertension, aortic aneurysm, and hypertriglyc
   }
 });
 
+
+test("new apixaban dose and drug-induced interstitial nephritis questions preserve safety actions", () => {
+  const apm = read("data/fnp/questions/advanced-pharmacology-medication-safety.json");
+  const apixaban = apm.find(question => question.questionId === "FNP-APM-0036");
+  assert.equal(apixaban.correctOptionId, "B");
+  assert.match(apixaban.rationale.correctAnswer, /at least two of these three criteria/i);
+  const renal = read("data/fnp/questions/renal-genitourinary.json");
+  const ain = renal.find(question => question.questionId === "FNP-RGU-0037");
+  assert.equal(ain.correctOptionId, "B");
+  assert.match(ain.rationale.correctAnswer, /withdrawal of the suspected offending drug/i);
+  for (const q of [apixaban,ain]) {
+    assert.equal(q.reviewStatus, "draft");
+    assert.equal(q.rationale.distractors.length, 3);
+  }
+});
+
 test("clinical subtopics are unique across all 13 categories", () => {
   const metadata = read("data/fnp/metadata.json");
   const subtopics = new Map();
