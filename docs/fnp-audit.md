@@ -11,7 +11,7 @@ Audit starting commit: `1d80b56b3a68aa60254193cdd6fd5406eeb05b58`
 - The starting branch contained the question bank, schema, validator, blueprints, engines, tests, and original single-file prototype.
 - Starting CI run `48362205068` completed successfully.
 - Latest integration commit at the time of this audit: `7ea9cad114126e2d618ecdcbd5dd455d43054bbf`.
-- Latest verified CI run after the integration changes: `48374837237` (success). The workflow's `npm run check` step passed.
+- Latest verified CI run on the current feature-branch head: `48381399318` (success). The workflow's `npm run check` step passed; 18 tests passed, 0 failed.
 
 ## Question inventory
 
@@ -32,10 +32,10 @@ Audit starting commit: `1d80b56b3a68aa60254193cdd6fd5406eeb05b58`
 | Population Health / Screening / Prevention | 25 | 40 |
 | **Total** | **333** | **1,000** |
 
-All 276 items are marked `draft`. No item is approved for release. The category allocations are PrepEd authoring targets, not official board percentages.
+All 333 items are marked `draft`. No item is approved for release. The category allocations are PrepEd authoring targets, not official board percentages.
 
 ## Structural checks performed
-- All 276 questions parsed from their category JSON files.
+- All 333 questions parsed from their category JSON files.
 - Every question had four unique A-D option IDs.
 - Every question had exactly three distractor explanations, each mapped to one of the three incorrect option IDs.
 - No option/distractor mapping anomalies were found by the audit script.
@@ -65,7 +65,7 @@ This is a count/capacity check; it does not prove that every mapped question is 
 The stored answer-key positions were highly imbalanced before display randomization (A 182, B 79, C 12, D 3). The FNP interface now shuffles the option order per question session and relabels the displayed options while retaining the stored option IDs for scoring and rationale mapping. This mitigates test-taking position cues in the learner experience; it does not independently validate answer correctness.
 
 ## Xtool assessment
-`RancorHunter/xtool` is a fork of the Xtool SwiftPM/Xcode replacement used to build, sign, and deploy iOS apps. PrepEd is currently a browser-based HTML/JavaScript app, so Xtool is not a suitable build or test dependency for the present FNP work. It was inspected but not modified. It may become relevant only if PrepEd later gains a native iOS app.
+`RancorHunter/xtool` is a fork of `xtool-org/xtool`, a SwiftPM/Xcode replacement used to build, sign, and deploy native iOS apps. At audit time, the personal fork was 45 commits behind upstream. PrepEd is currently a browser-based HTML/JavaScript app, so Xtool is not a suitable build or test dependency for the present FNP work. It was inspected but not modified. It may become relevant only if PrepEd later gains a native iOS app; review and update the fork before any future native integration.
 
 ## Remaining release blockers
 - The FNP bank is 333/1,000; 667 questions remain. Three additional original geriatrics/professional-practice questions were added after the initial audit. Five additional original population-health questions were added after the initial audit. Five additional original advanced pharmacology questions were added after the initial audit. Five additional original dermatology/HEENT questions were added after the initial audit. Five additional original renal/genitourinary questions were added after the initial audit. Four additional original musculoskeletal/rheumatology questions were added after the initial audit. Five additional original gastrointestinal/hepatobiliary questions were added after the initial audit. Five additional original endocrine/metabolic questions were added after the initial audit. Five additional original respiratory/infectious questions were added after the initial audit. Five additional original women's health and pregnancy questions were added after the initial audit. Five additional original neurology questions were added after the initial audit. Five new cardiovascular questions were added after the initial audit, following the same source and mapping requirements. The ANCC blueprint source URL was corrected to the current PDF linked from the official certification page after identifying an older duplicate PDF with conflicting counts.
@@ -84,4 +84,4 @@ The stored answer-key positions were highly imbalanced before display randomizat
 
 
 ## Near-duplicate screening
-A new optional overlap audit compares same-category subtopics and stem-token similarity. It is a review aid only: similar wording may represent different competencies, and different wording may still test the same competency. Run `npm run audit:overlap` and manually adjudicate every flagged pair before content release. The first pass identified overlap clusters in cardiovascular, respiratory, endocrine, GI, women's health/pediatrics, musculoskeletal, renal, dermatology/HEENT, geriatrics, pharmacology, integrated multisystem, and population-health content.
+A new optional overlap audit compares same-category subtopics and stem-token similarity. It is a review aid only: similar wording may represent different competencies, and different wording may still test the same competency. Run `npm run audit:overlap` and manually adjudicate every flagged pair before content release. The latest automated pass on the current branch flags zero pairs. Manual review nevertheless found several similar competencies that the lexical detector missed (including repeated screening and sepsis/AKI scenarios); those items were revised. Zero automated flags does not prove that no semantic duplicates remain, so clinical/editorial review is still required.
