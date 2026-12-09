@@ -3857,5 +3857,155 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0054",
+    "stem": "A 78-year-old woman with longstanding hypothyroidism stopped taking levothyroxine several weeks ago. After a respiratory infection, she presents with hypothermia, bradycardia, hypotension, hyponatremia, and markedly altered mental status. Myxedema coma is suspected. Which initial treatment sequence is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Give empiric stress-dose intravenous hydrocortisone before or with intravenous levothyroxine, with intensive supportive care"
+      },
+      {
+        "id": "B",
+        "text": "Give oral levothyroxine alone and reassess in 48 hours"
+      },
+      {
+        "id": "C",
+        "text": "Delay thyroid hormone and glucocorticoids until all thyroid and adrenal test results return"
+      },
+      {
+        "id": "D",
+        "text": "Use active peripheral rewarming as the only immediate treatment"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Myxedema coma is a life-threatening endocrine emergency. The 2026 joint consensus recommends prompt intravenous thyroid hormone replacement and early empiric stress-dose glucocorticoids, because thyroid hormone can increase cortisol requirements and unrecognized adrenal insufficiency may precipitate adrenal crisis. Treatment should not be delayed while awaiting test results. Provide intensive supportive care, monitor ventilation and hemodynamics, and treat the precipitating illness.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Oral levothyroxine may be poorly absorbed in critical illness, and levothyroxine alone does not address possible concomitant adrenal insufficiency."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Therapy should begin on clinical suspicion; waiting for all laboratory results can dangerously delay treatment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Active peripheral warming can cause vasodilation and cardiovascular collapse; passive warming and intensive supportive care are preferred."
+        }
+      ]
+    },
+    "clinicalPearl": "In suspected myxedema coma, initiate IV thyroid hormone and empiric stress-dose hydrocortisone promptly, with ICU-level supportive care and treatment of the precipitating cause.",
+    "references": [
+      {
+        "title": "Management of Endocrine Emergencies: Joint Consensus Statement for Management of Myxoedema Coma",
+        "organization": "European Thyroid Association, British Thyroid Association, Society for Endocrinology, and Welsh Endocrine and Diabetes Society",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13452032/",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "initial glucocorticoid and intravenous thyroid hormone treatment in myxedema coma",
+      "bodySystems": [
+        "endocrine",
+        "cardiovascular",
+        "neurological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0055",
+    "stem": "A 70-year-old man with metastatic cancer presents with confusion, dehydration, and a serum calcium level of 15.2 mg/dL. He has no decompensated heart failure. Which initial treatment is most consistent with the Endocrine Society guideline for severe hypercalcemia of malignancy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Begin intravenous isotonic fluids and an antiresorptive agent (IV bisphosphonate or denosumab), adding calcitonin for severe hypercalcemia for no more than 48–72 hours"
+      },
+      {
+        "id": "B",
+        "text": "Restrict fluids and give oral calcium supplements"
+      },
+      {
+        "id": "C",
+        "text": "Use calcitonin alone indefinitely because antiresorptive agents are contraindicated"
+      },
+      {
+        "id": "D",
+        "text": "Treat with oral glucocorticoids alone for every malignancy-associated hypercalcemia"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "A calcium level above 14 mg/dL is severe hypercalcemia of malignancy. Initial care includes intravenous hydration and an antiresorptive agent, either an IV bisphosphonate or denosumab. For severe hypercalcemia, the Endocrine Society suggests adding calcitonin initially; limit calcitonin to 48–72 hours because tachyphylaxis develops. Treat the underlying malignancy and monitor volume status, renal function, and calcium.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Fluid restriction worsens volume depletion and reduces renal calcium clearance; calcium supplementation is contraindicated in this setting."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Calcitonin has a rapid but short-lived effect and should be combined with an antiresorptive agent in severe disease, not used indefinitely as monotherapy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Glucocorticoids are specifically useful for calcitriol-mediated hypercalcemia in selected malignancies, not as sole treatment for every cause of hypercalcemia of malignancy."
+        }
+      ]
+    },
+    "clinicalPearl": "For severe hypercalcemia of malignancy (calcium >14 mg/dL), use IV hydration plus an IV bisphosphonate or denosumab and add calcitonin for 48–72 hours.",
+    "references": [
+      {
+        "title": "Treatment of Hypercalcemia of Malignancy in Adults: An Endocrine Society Clinical Practice Guideline",
+        "organization": "Endocrine Society",
+        "url": "https://doi.org/10.1210/clinem/dgac621",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "initial treatment of severe hypercalcemia of malignancy",
+      "bodySystems": [
+        "endocrine",
+        "oncological",
+        "renal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

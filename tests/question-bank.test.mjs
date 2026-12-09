@@ -982,3 +982,16 @@ test("new neurology questions follow current stroke, GBS, and lecanemab safety g
   assert.match(lecanemab.rationale.correctAnswer, /before the 3rd, 5th, 7th, and 14th infusions/);
   for (const question of [thrombectomy, gbs, lecanemab]) assert.equal(question.reviewStatus, "draft");
 });
+
+
+test("new endocrine emergency questions use current myxedema-coma and hypercalcemia guidance", () => {
+  const endocrine = read("data/fnp/questions/endocrine-metabolic-hematology.json");
+  const byId = id => endocrine.find(question => question.questionId === id);
+  const myxedema = byId("FNP-EMH-0054");
+  assert.equal(myxedema.correctOptionId, "A");
+  assert.match(myxedema.rationale.correctAnswer, /stress-dose glucocorticoids/);
+  const hypercalcemia = byId("FNP-EMH-0055");
+  assert.equal(hypercalcemia.correctOptionId, "A");
+  assert.match(hypercalcemia.rationale.correctAnswer, /48–72 hours/);
+  for (const question of [myxedema, hypercalcemia]) assert.equal(question.reviewStatus, "draft");
+});
