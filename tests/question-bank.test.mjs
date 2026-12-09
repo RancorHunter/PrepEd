@@ -30,12 +30,33 @@ test("AANPCB blueprint totals 135 scored and 150 total items", () => {
 test("current ANCC blueprint totals 150 scored and 175 total items", () => {
   const blueprint = read("data/fnp/blueprints/ancc-fnp-bc.json");
   assert.equal(sum(blueprint.domains), 150);
-  assert.deepEqual(blueprint.domains.map(x => x.scoredItems), [29, 26, 29, 43, 23]);
-  assert.deepEqual(blueprint.domains.map(x => x.publishedPercent), [19, 17, 19, 29, 15]);
+  assert.deepEqual(blueprint.domains.map(x => x.scoredItems), [26, 25, 29, 50, 20]);
+  assert.deepEqual(blueprint.domains.map(x => x.publishedPercent), [17, 17, 19, 33, 13]);
   assert.equal(blueprint.source.effectiveDate, "2026-10-30");
-  assert.equal(blueprint.source.testContentOutline, "https://www.nursingworld.org/globalassets/family-nurse-practitioner-tco_08292025-for-webposting.pdf");
+  assert.equal(blueprint.source.testContentOutline, "https://www.nursingworld.org/globalassets/study-aids/family-nurse-practitioner-tco_04062026.pdf");
+  assert.equal(blueprint.secondaryClassifications.bodySystems.length, 13);
+  assert.equal(blueprint.secondaryClassifications.drugAgents.length, 12);
+  assert.equal(blueprint.secondaryClassifications.ageGroups.length, 8);
   assert.equal(blueprint.exam.totalItems, 175);
   assert.equal(blueprint.exam.pretestItems, 25);
+});
+
+
+test("ANCC mock exam follows the October 30, 2026 scored domain distribution", () => {
+  const metadata = read("data/fnp/metadata.json");
+  const questions = metadata.categories.flatMap(category => read(category.file));
+  const blueprint = read("data/fnp/blueprints/ancc-fnp-bc.json");
+  const scored = buildBlueprintPracticeSet(questions, blueprint, { reviewStatuses: ["draft"] });
+  assert.equal(scored.length, 150);
+  const counts = Object.fromEntries(blueprint.domains.map(domain => [
+    domain.id,
+    scored.filter(item => item.question.examMappings.anccFnpBc.contentDomain === domain.id).length
+  ]));
+  assert.deepEqual(counts, { assessment: 26, diagnosis: 25, planning: 29, implementation: 50, evaluation: 20 });
+  const mock = buildMockExam(questions, blueprint, { reviewStatuses: ["draft"] });
+  assert.equal(mock.items.length, 175);
+  assert.equal(mock.scoredItems, 150);
+  assert.equal(mock.simulatedPretestItems, 25);
 });
 
 test("largest-remainder domain allocation preserves requested count", () => {

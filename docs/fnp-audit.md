@@ -53,7 +53,7 @@ At the audit baseline:
 - The validator checks question structure, category mapping, answer/distractor mapping, references, review statuses, exam-domain mappings, and blueprint arithmetic.
 - The overlap screening script flags repeated normalized subtopics across categories as well as similar stems. A broader manual token-overlap review identified high-confidence near-duplicate learning objectives. The following were rewritten into distinct competencies: normal-colonoscopy interval vs starting age; RSV age 75+ vs adults 50–74 at increased risk; RZV routine age 50+ vs immunosuppression; primary aldosteronism screening vs adrenal incidentaloma follow-up; levothyroxine dose adjustment vs pregnancy monitoring; IDA evaluation vs oral iron dosing; nonvalvular AF anticoagulation vs mechanical-valve anticoagulation; AAA screening vs aneurysm surveillance. Related-but-distinct pairs remain under review. Subsequent new items add HCM treatment and maternal RSV vaccination in subsequent pregnancies. This is a screening aid, not proof that semantic duplicates do not exist.
 
-The first validation run after the four-question clinical content batch ([48418283427](https://github.com/RancorHunter/PrepEd/actions/runs/48418283427), run 431) stopped at the metadata consistency check because the Endocrine/Metabolic/Hematology count was one too high. The JSON file contains 49 questions; metadata is corrected to 49 in the following commit and must pass a fresh workflow before this batch is considered validated. The overlap screen previously flagged `FNP-IMS-0010` and `FNP-IMS-0018` as a likely near-duplicate pair; `FNP-IMS-0018` was rewritten around a distinct serotonin-toxicity competency. The subsequent run flagged zero pairs. Four hematology/pituitary questions, two pediatric questions, three GI questions, three cardiovascular questions, five respiratory/renal/neurologic/musculoskeletal questions, and three dermatology/HEENT questions (chemical eye injury, microbial keratitis, and bullous pemphigoid) were added in later content batches; all remain `draft`.
+The first validation run after the four-question clinical content batch ([48418283427](https://github.com/RancorHunter/PrepEd/actions/runs/48418283427), run 431) stopped at the metadata consistency check because the Endocrine/Metabolic/Hematology count was one too high. Metadata was corrected to 49, and run 432 passed. The overlap screen previously flagged `FNP-IMS-0010` and `FNP-IMS-0018` as a likely near-duplicate pair; `FNP-IMS-0018` was rewritten around a distinct serotonin-toxicity competency. The subsequent run flagged zero pairs. Four hematology/pituitary questions, two pediatric questions, three GI questions, three cardiovascular questions, five respiratory/renal/neurologic/musculoskeletal questions, and three dermatology/HEENT questions (chemical eye injury, microbial keratitis, and bullous pemphigoid) were added in later content batches; all remain `draft`.
 
 A prior failure exposed a test expectation error: attempt totals count repeat attempts, while the missed-question list counts distinct question IDs. The test now derives the expected unique missed count from stored attempts.
 
@@ -91,7 +91,7 @@ The bank contains 454 distinct reference URLs and 211 reference instances publis
 - `FNP-CV-0031`: updated cardiac tamponade/pericardial disease reference to the 2025 ESC myocarditis and pericarditis guideline.
 - `FNP-EMH-0021`: the 2008 Endocrine Society Cushing syndrome guideline remains listed on the Society's official guideline page; it was not replaced by a narrower 2026 consensus statement.
 
-These targeted checks do not establish that all 578 questions have been clinically validated. Qualified clinical review remains required.
+These targeted checks do not establish that all 589 questions have been clinically validated. Qualified clinical review remains required.
 
 ## Xtool assessment
 
@@ -99,7 +99,7 @@ These targeted checks do not establish that all 578 questions have been clinical
 
 ## Remaining work and release blockers
 
-1. Complete the remaining 430 original FNP questions while maintaining the 13-category targets and separate AANPCB/ANCC mappings.
+1. Complete the remaining 411 original FNP questions while maintaining the 13-category targets and separate AANPCB/ANCC mappings.
 2. Continue item-by-item clinical and reference-currency review; retain draft status until qualified review is completed.
 3. Expand real-browser testing to Safari/Firefox and physical devices; the current automated browser test uses Chromium and a mobile viewport emulation.
 4. Recheck all mock exam quotas, scoring, progress persistence, and UI behavior after content changes.

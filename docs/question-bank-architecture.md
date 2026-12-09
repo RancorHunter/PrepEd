@@ -5,7 +5,7 @@ A shared original-question bank serves both certifications. Every question maps 
 ## Certification configurations
 
 - AANPCB: 150 total items, 135 scored, 15 simulated pretest. Scored domain counts: Assess 43, Diagnose 36, Plan 36, Evaluate 20. The published age-group counts form a second marginal classification.
-- ANCC (effective October 30, 2026): 175 total, 150 scored, 25 simulated pretest. Scored counts: Assessment 29, Diagnosis 26, Planning 29, Implementation 43, Evaluation 23. Percentages total 99% because of rounding.
+- ANCC (effective October 30, 2026): 175 total, 150 scored, 25 simulated pretest. Current official scored counts: Assessment 26, Diagnosis 25, Planning 29, Implementation 50, Evaluation 20. Percentages total 99% because of rounding. The previous September 28, 2022 outline used 29, 26, 29, 43, 23.
 - PrepEd simulated pretest items are randomly selected practice questions, not actual or known board-exam pretest items, and are excluded from mock-exam scoring.
 
 ## Question lifecycle

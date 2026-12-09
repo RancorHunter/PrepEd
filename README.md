@@ -9,7 +9,7 @@ PrepEd is a nursing exam-preparation app prototype. The existing `index.html` in
 - AANPCB scored practice sets now dynamically satisfy both the published domain and age-group marginals without inventing a fixed domain-by-age cross-tab. Questions tagged only as generic `adult` are not used for scored age slots until explicitly classified.
 - Versioned JSON Schema, certification-specific blueprints, 13 planned subject files, review workflow, modular engines, and validation.
 - Target: 1,000 questions. The category counts are PrepEd planning targets, not official board exam weights.
-- ANCC's current outline effective October 30, 2026 is Assessment 29, Diagnosis 26, Planning 29, Implementation 43, Evaluation 23.
+- ANCC's current official outline effective October 30, 2026 is Assessment 26, Diagnosis 25, Planning 29, Implementation 50, Evaluation 20.
 
 See [question-bank architecture](docs/question-bank-architecture.md).
 
