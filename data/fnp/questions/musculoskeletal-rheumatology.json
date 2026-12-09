@@ -1318,5 +1318,298 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0019",
+    "stem": "A 74-year-old reports a new temporal headache, scalp tenderness, and jaw claudication. ESR is 92 mm/hour. There are no current visual symptoms. What is the most appropriate immediate management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Wait for temporal artery biopsy before starting any treatment"
+      },
+      {
+        "id": "B",
+        "text": "Start high-dose oral glucocorticoids immediately and arrange prompt temporal artery biopsy"
+      },
+      {
+        "id": "C",
+        "text": "Treat with an NSAID and reassess in one month"
+      },
+      {
+        "id": "D",
+        "text": "Begin low-dose aspirin as the only treatment"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Suspected giant cell arteritis is a medical urgency because untreated disease can cause irreversible vision loss. In patients without cranial ischemia, high-dose oral glucocorticoids should be started promptly; temporal artery biopsy should be obtained as soon as possible, ideally within two weeks, but treatment should not be delayed for biopsy.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Waiting for biopsy can delay treatment and increase the risk of preventable ischemic complications, including blindness."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "NSAIDs do not adequately treat giant cell arteritis and delay urgent glucocorticoid therapy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Aspirin alone does not suppress the vascular inflammation responsible for giant cell arteritis."
+        }
+      ]
+    },
+    "clinicalPearl": "Treat suspected giant cell arteritis immediately with high-dose glucocorticoids; obtain temporal artery biopsy promptly but do not delay treatment.",
+    "references": [
+      {
+        "title": "2021 ACR/Vasculitis Foundation Guideline for the Management of Giant Cell Arteritis and Takayasu Arteritis",
+        "organization": "American College of Rheumatology/Vasculitis Foundation",
+        "url": "https://doi.org/10.1002/acr.24632",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "immediate glucocorticoid treatment for suspected giant cell arteritis",
+      "bodySystems": [
+        "musculoskeletal",
+        "vascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0020",
+    "stem": "A 45-year-old has newly diagnosed rheumatoid arthritis with moderate-to-high disease activity. There are no contraindications to disease-modifying therapy. Which medication is recommended as the initial disease-modifying antirheumatic drug for most DMARD-naive patients?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Long-term prednisone monotherapy"
+      },
+      {
+        "id": "B",
+        "text": "Chronic opioid therapy"
+      },
+      {
+        "id": "C",
+        "text": "Methotrexate monotherapy"
+      },
+      {
+        "id": "D",
+        "text": "Acetaminophen alone"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The 2021 ACR guideline strongly recommends methotrexate monotherapy over hydroxychloroquine, sulfasalazine, and biologic or targeted synthetic DMARD monotherapy for DMARD-naive patients with moderate-to-high disease activity. Begin treatment early and monitor for efficacy and toxicity.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Glucocorticoids may be used briefly in selected circumstances but are not an appropriate long-term disease-modifying monotherapy because of toxicity."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Opioids do not modify rheumatoid arthritis disease activity or prevent joint damage."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Analgesics may relieve pain but do not suppress synovitis or prevent structural joint damage."
+        }
+      ]
+    },
+    "clinicalPearl": "For DMARD-naive rheumatoid arthritis with moderate-to-high disease activity, methotrexate monotherapy is the usual initial anchor DMARD.",
+    "references": [
+      {
+        "title": "2021 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis",
+        "organization": "American College of Rheumatology",
+        "url": "https://doi.org/10.1002/acr.24596",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "initial DMARD selection in moderate-to-high activity rheumatoid arthritis",
+      "bodySystems": [
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0021",
+    "stem": "A 73-year-old has bilateral shoulder and hip-girdle aching with morning stiffness lasting 75 minutes. ESR and CRP are elevated. There are no symptoms of giant cell arteritis, and evaluation supports polymyalgia rheumatica. Which initial treatment is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Long-term high-dose NSAID monotherapy"
+      },
+      {
+        "id": "B",
+        "text": "Immediate methotrexate monotherapy for every patient"
+      },
+      {
+        "id": "C",
+        "text": "No treatment because symptoms usually resolve spontaneously"
+      },
+      {
+        "id": "D",
+        "text": "Individualized low-dose oral prednisone, generally within 12.5 to 25 mg daily"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "EULAR/ACR recommendations support an individualized initial glucocorticoid dose within 12.5 to 25 mg prednisone equivalent daily for polymyalgia rheumatica. Use the minimum effective dose and monitor response, relapse, and glucocorticoid-related adverse effects.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Glucocorticoids are recommended over NSAIDs for treatment of polymyalgia rheumatica; NSAIDs may be used only for separate pain conditions."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Methotrexate may be considered in selected patients at high risk of relapse or glucocorticoid toxicity, but it is not routine initial monotherapy."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Untreated polymyalgia rheumatica can cause substantial pain and functional impairment; glucocorticoid therapy is recommended."
+        }
+      ]
+    },
+    "clinicalPearl": "Treat polymyalgia rheumatica with an individualized initial prednisone dose of approximately 12.5–25 mg daily, then taper gradually with monitoring.",
+    "references": [
+      {
+        "title": "2015 EULAR/ACR Recommendations for the Management of Polymyalgia Rheumatica",
+        "organization": "EULAR/ACR",
+        "url": "https://ard.bmj.com/content/74/10/1799",
+        "year": 2015,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "initial glucocorticoid therapy for polymyalgia rheumatica",
+      "bodySystems": [
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0022",
+    "stem": "A 58-year-old has acute shoulder pain after a fall and marked weakness with active abduction. Passive range of motion is nearly preserved, and the history raises concern for a traumatic full-thickness rotator cuff tear. Which diagnostic approach is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diagnose tendinopathy without further assessment because passive motion is preserved"
+      },
+      {
+        "id": "B",
+        "text": "Use MRI or diagnostic ultrasound as an adjunct to clinical examination and radiographs to identify a rotator cuff tear"
+      },
+      {
+        "id": "C",
+        "text": "Order routine cervical spine CT as the only imaging study"
+      },
+      {
+        "id": "D",
+        "text": "Avoid imaging even when a significant traumatic structural lesion is suspected"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "AAOS guidance supports MRI, magnetic resonance arthrography, CT, or ultrasound as useful adjuncts to clinical examination and radiographs for identifying rotator cuff tears. A traumatic mechanism with marked weakness warrants evaluation for a structural tear and appropriate specialist follow-up.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A traumatic mechanism with marked weakness raises concern for a structural tear and should not be labeled uncomplicated tendinopathy without assessment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Cervical CT does not evaluate the rotator cuff and is not the only appropriate imaging study for this presentation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Imaging is appropriate when trauma and examination suggest a significant structural lesion such as a full-thickness tear."
+        }
+      ]
+    },
+    "clinicalPearl": "After traumatic shoulder injury with substantial weakness, use imaging such as ultrasound or MRI as an adjunct to examination and radiographs to assess for rotator cuff tear.",
+    "references": [
+      {
+        "title": "Management of Rotator Cuff Injuries: Evidence-Based Clinical Practice Guideline",
+        "organization": "American Academy of Orthopaedic Surgeons",
+        "url": "https://www.aaos.org/globalassets/quality-and-practice-resources/rotator-cuff/rotator-cuff-2025/rotator-cuff-cpg.pdf",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "imaging evaluation of suspected traumatic full-thickness rotator cuff tear",
+      "bodySystems": [
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
