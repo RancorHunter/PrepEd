@@ -661,5 +661,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0010",
+    "stem": "A 42-year-old with no current depressive symptoms and no psychiatric history presents for routine primary care. Which preventive approach is recommended by USPSTF?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Screen adults for depression when systems are in place for accurate diagnosis, effective treatment, and appropriate follow-up"
+      },
+      {
+        "id": "B",
+        "text": "Screen only when the patient requests it"
+      },
+      {
+        "id": "C",
+        "text": "Do not screen asymptomatic adults"
+      },
+      {
+        "id": "D",
+        "text": "Screen only adults older than 65"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends screening adults, including pregnant and postpartum persons and older adults, for depression when adequate systems are available to ensure diagnosis, effective treatment, and follow-up.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Routine screening is recommended even when patients do not spontaneously request it, provided follow-up systems exist."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The recommendation includes adults without symptoms because screening identifies otherwise unrecognized depression."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The recommendation applies to adults broadly, not only those older than 65."
+        }
+      ]
+    },
+    "clinicalPearl": "Depression screening should be linked to systems that ensure diagnostic assessment, treatment, and follow-up.",
+    "references": [
+      {
+        "title": "Depression and Suicide Risk in Adults: Screening",
+        "organization": "USPSTF",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-depression-suicide-risk-adults",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "adult depression screening",
+      "bodySystems": [
+        "population-health",
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
