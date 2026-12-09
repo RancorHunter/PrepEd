@@ -877,5 +877,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0014",
+    "stem": "A 71-year-old with COPD and chronic kidney disease tests positive for COVID-19. Symptoms began three days ago and are mild, with no hypoxemia. Which treatment consideration is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Promptly assess eligibility for an authorized antiviral, considering renal function and drug interactions"
+      },
+      {
+        "id": "B",
+        "text": "Wait until symptoms are severe before considering treatment"
+      },
+      {
+        "id": "C",
+        "text": "Prescribe antibiotics for all positive tests"
+      },
+      {
+        "id": "D",
+        "text": "Use systemic corticosteroids routinely despite no oxygen requirement"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Older adults and people with chronic conditions are at increased risk for severe COVID-19 and should be assessed promptly for outpatient antiviral treatment within the authorized treatment window. Renal function and drug interactions affect agent selection.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Antiviral benefit is greatest when started early in eligible high-risk patients, not after severe deterioration."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Antibiotics do not treat SARS-CoV-2 and are reserved for bacterial coinfection."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Systemic corticosteroids are not routinely recommended for mild COVID-19 without an oxygen requirement."
+        }
+      ]
+    },
+    "clinicalPearl": "Assess high-risk patients for early outpatient COVID-19 antiviral therapy and review renal function and drug interactions.",
+    "references": [
+      {
+        "title": "COVID-19 Treatment Clinical Care for Outpatients",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/covid/hcp/clinical-care/outpatient-treatment.html",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "bodySystems": [
+        "respiratory",
+        "infectious",
+        "pharmacology"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
