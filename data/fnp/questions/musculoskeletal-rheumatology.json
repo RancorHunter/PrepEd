@@ -804,5 +804,77 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0012",
+    "stem": "A 54-year-old has acute posterior elbow swelling, warmth, and tenderness after repeatedly leaning on the elbow. Elbow range of motion is mostly preserved and there is no fever. Which diagnosis is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Olecranon bursitis"
+      },
+      {
+        "id": "B",
+        "text": "Septic arthritis of the elbow"
+      },
+      {
+        "id": "C",
+        "text": "Rotator cuff tear"
+      },
+      {
+        "id": "D",
+        "text": "Cervical radiculopathy"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Localized swelling over the olecranon with relatively preserved elbow range of motion is typical of olecranon bursitis, often related to repetitive pressure or minor trauma.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Septic arthritis usually causes severe pain with restricted passive range of motion and may include fever; infection must be considered if systemic or local signs suggest it."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Rotator cuff pathology affects the shoulder rather than the posterior elbow bursa."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Cervical radiculopathy causes radiating neurologic symptoms, not focal bursal swelling."
+        }
+      ]
+    },
+    "clinicalPearl": "Posterior elbow swelling over the olecranon with preserved joint motion suggests bursitis; assess for infection when warmth, erythema, fever, or skin breaks are present.",
+    "references": [
+      {
+        "title": "Common Superficial Bursitis",
+        "organization": "AAFP",
+        "url": "https://www.aafp.org/pubs/afp/issues/2017/0215/p224.html",
+        "year": 2017,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "bodySystems": [
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
