@@ -2355,5 +2355,744 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0034",
+    "stem": "A 48-year-old with type 2 diabetes and albuminuric CKD has an eGFR of 24 mL/min/1.73 m² and an A1C of 7.0%. The patient is not taking an SGLT2 inhibitor and has no contraindication. Which intervention is recommended for kidney and cardiovascular protection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Do not use an SGLT2 inhibitor because the A1C is already near target"
+      },
+      {
+        "id": "B",
+        "text": "Initiate an SGLT2 inhibitor with proven kidney benefit because eGFR is at least 20 mL/min/1.73 m²"
+      },
+      {
+        "id": "C",
+        "text": "Use an SGLT2 inhibitor only if eGFR is above 90"
+      },
+      {
+        "id": "D",
+        "text": "Replace all renin-angiotensin system therapy with insulin"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "KDIGO recommends an SGLT2 inhibitor for people with type 2 diabetes and CKD when eGFR is at least 20 mL/min/1.73 m², for kidney and cardiovascular protection independent of the need for additional glucose lowering. An A1C near target is not a reason to withhold this organ-protective therapy.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The kidney and cardiovascular benefits of SGLT2 inhibitors are not dependent solely on lowering A1C."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The recommended initiation threshold is much lower than 90; eGFR of 24 is within the guideline-supported range."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Insulin does not replace indicated renin-angiotensin system blockade or the kidney-protective benefits of an SGLT2 inhibitor."
+        }
+      ]
+    },
+    "clinicalPearl": "In type 2 diabetes with CKD, consider an SGLT2 inhibitor when eGFR is ≥20; the indication includes organ protection, not just A1C reduction.",
+    "references": [
+      {
+        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "organization": "Kidney Disease: Improving Global Outcomes",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "SGLT2 inhibitor use in diabetic CKD",
+      "bodySystems": [
+        "endocrine",
+        "renal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0035",
+    "stem": "A 27-year-old with type 1 diabetes presents with diabetic ketoacidosis. Initial laboratory testing shows potassium 3.2 mmol/L. Which action is most appropriate before starting an insulin infusion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Start insulin immediately to correct ketosis"
+      },
+      {
+        "id": "B",
+        "text": "Replace potassium and delay insulin until potassium is above 3.5 mmol/L"
+      },
+      {
+        "id": "C",
+        "text": "Give sodium bicarbonate routinely before potassium replacement"
+      },
+      {
+        "id": "D",
+        "text": "Restrict potassium because insulin will raise serum potassium"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "In adult DKA, insulin should be delayed when serum potassium is below 3.5 mmol/L because insulin shifts potassium intracellularly and can precipitate life-threatening hypokalemia. Begin potassium replacement and start insulin once potassium has risen above the recommended threshold.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Starting insulin with potassium at 3.2 mmol/L can worsen hypokalemia and provoke arrhythmias."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Routine bicarbonate is not indicated in most DKA cases and does not correct the immediate potassium-related risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Total-body potassium is depleted in DKA even when initial serum potassium is normal or high; a low value requires replacement, not restriction."
+        }
+      ]
+    },
+    "clinicalPearl": "In DKA, check potassium before insulin; if K⁺ is below 3.5 mmol/L, replace potassium first and delay insulin until it is corrected.",
+    "references": [
+      {
+        "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report",
+        "organization": "American Diabetes Association and partner organizations",
+        "url": "https://doi.org/10.2337/dci24-0032",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "potassium management before insulin in DKA",
+      "bodySystems": [
+        "endocrine",
+        "metabolic"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0036",
+    "stem": "A 43-year-old with known primary adrenal insufficiency presents with vomiting, severe weakness, blood pressure 78/46 mm Hg, sodium 124 mmol/L, and potassium 6.0 mmol/L. What is the immediate management priority?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Wait for a morning cortisol level before treating"
+      },
+      {
+        "id": "B",
+        "text": "Administer stress-dose IV hydrocortisone and isotonic saline immediately"
+      },
+      {
+        "id": "C",
+        "text": "Give oral fludrocortisone only and arrange routine follow-up"
+      },
+      {
+        "id": "D",
+        "text": "Restrict fluids to correct the hyponatremia"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The presentation is consistent with adrenal crisis. Immediate stress-dose IV hydrocortisone and rapid isotonic saline resuscitation are required; treatment must not be delayed while waiting for confirmatory cortisol or ACTH results.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Diagnostic blood samples may be obtained if this does not delay care, but treatment must begin immediately in suspected adrenal crisis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Oral fludrocortisone alone is inadequate for acute adrenal crisis and cannot be reliably absorbed in a vomiting, hypotensive patient."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Fluid restriction would worsen volume depletion and shock; isotonic fluid resuscitation is indicated."
+        }
+      ]
+    },
+    "clinicalPearl": "Treat suspected adrenal crisis immediately with parenteral hydrocortisone and isotonic fluids; do not wait for laboratory confirmation.",
+    "references": [
+      {
+        "title": "Diagnosis and Treatment of Primary Adrenal Insufficiency: An Endocrine Society Clinical Practice Guideline",
+        "organization": "Endocrine Society",
+        "url": "https://doi.org/10.1210/jc.2015-1710",
+        "year": 2016,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "acute adrenal crisis",
+      "bodySystems": [
+        "endocrine",
+        "multisystem"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0037",
+    "stem": "A 36-year-old has a 1.2-cm solid hypoechoic thyroid nodule with irregular margins and punctate echogenic foci on ultrasound. There are no suspicious cervical lymph nodes. According to the American Thyroid Association sonographic risk pattern, what is the next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Repeat ultrasound in five years without further evaluation"
+      },
+      {
+        "id": "B",
+        "text": "Perform ultrasound-guided fine-needle aspiration"
+      },
+      {
+        "id": "C",
+        "text": "Start levothyroxine suppression therapy without biopsy"
+      },
+      {
+        "id": "D",
+        "text": "Order a serum thyroglobulin level as the sole diagnostic test"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "A solid hypoechoic nodule with irregular margins or microcalcifications is a high-suspicion sonographic pattern. The ATA recommends fine-needle aspiration for high-suspicion nodules at least 1 cm in size; this 1.2-cm nodule meets the threshold.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A high-suspicion nodule larger than 1 cm requires diagnostic evaluation rather than long-interval surveillance alone."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Routine TSH-suppressive levothyroxine is not recommended as a substitute for evaluating a suspicious thyroid nodule."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Serum thyroglobulin is not a stand-alone diagnostic test for an unbiopsied thyroid nodule."
+        }
+      ]
+    },
+    "clinicalPearl": "A high-suspicion thyroid nodule measuring ≥1 cm warrants ultrasound-guided FNA under ATA guidance.",
+    "references": [
+      {
+        "title": "2015 American Thyroid Association Management Guidelines for Adult Patients with Thyroid Nodules and Differentiated Thyroid Cancer",
+        "organization": "American Thyroid Association",
+        "url": "https://doi.org/10.1089/thy.2015.0020",
+        "year": 2016,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "thyroid nodule fine-needle aspiration threshold",
+      "bodySystems": [
+        "endocrine"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0038",
+    "stem": "A 58-year-old with primary hyperparathyroidism has repeatedly elevated calcium and an intact PTH that is inappropriately high. Renal ultrasound shows a kidney stone. Which management recommendation is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue observation because the patient is younger than 65"
+      },
+      {
+        "id": "B",
+        "text": "Refer for parathyroidectomy evaluation because nephrolithiasis is an indication for surgery"
+      },
+      {
+        "id": "C",
+        "text": "Treat only with calcium supplements"
+      },
+      {
+        "id": "D",
+        "text": "Use a thiazide diuretic as definitive treatment of primary hyperparathyroidism"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The Fifth International Workshop recommends parathyroidectomy for patients with primary hyperparathyroidism who have renal involvement, including nephrolithiasis or nephrocalcinosis, even if other criteria such as severe hypercalcemia are absent.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Age 65 is not a requirement for surgery; nephrolithiasis itself is a surgical indication."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Calcium supplementation does not treat primary hyperparathyroidism and may worsen hypercalcemia if used inappropriately."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Thiazides can raise serum calcium and are not definitive treatment for primary hyperparathyroidism with kidney stones."
+        }
+      ]
+    },
+    "clinicalPearl": "In primary hyperparathyroidism, nephrolithiasis is an indication for parathyroidectomy evaluation even when calcium elevation is modest.",
+    "references": [
+      {
+        "title": "Evaluation and Management of Primary Hyperparathyroidism: Summary Statement and Guidelines from the Fifth International Workshop",
+        "organization": "Fifth International Workshop on Primary Hyperparathyroidism",
+        "url": "https://doi.org/10.1002/jbmr.4677",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "surgical indications in primary hyperparathyroidism",
+      "bodySystems": [
+        "endocrine",
+        "renal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0039",
+    "stem": "A 74-year-old sustains a low-trauma hip fracture after a fall from standing height. DXA testing is pending. There is no contraindication to osteoporosis medication. Which statement about treatment is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pharmacologic osteoporosis treatment must wait until the T-score is below −2.5"
+      },
+      {
+        "id": "B",
+        "text": "A hip fragility fracture establishes high fracture risk and supports pharmacologic treatment without waiting for the DXA result"
+      },
+      {
+        "id": "C",
+        "text": "Only calcium and vitamin D are appropriate after a hip fracture"
+      },
+      {
+        "id": "D",
+        "text": "Repeat DXA in five years before deciding whether treatment is needed"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "A hip or vertebral fragility fracture in an older adult is sufficient evidence of high fracture risk and supports pharmacologic osteoporosis treatment, regardless of whether the DXA T-score has yet been obtained. Evaluate secondary causes and select therapy based on renal function, fracture risk, and contraindications.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A qualifying fragility fracture is itself a treatment indication; a T-score below −2.5 is not required before starting appropriate therapy."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Adequate calcium and vitamin D are important, but they do not replace pharmacologic treatment in a patient with a hip fragility fracture."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Deferring treatment for years after a hip fracture exposes the patient to preventable recurrent fracture risk."
+        }
+      ]
+    },
+    "clinicalPearl": "A low-trauma hip or vertebral fracture is a major treatment trigger for osteoporosis; do not wait for a DXA threshold to recognize high risk.",
+    "references": [
+      {
+        "title": "The Clinician's Guide to Prevention and Treatment of Osteoporosis",
+        "organization": "Bone Health and Osteoporosis Foundation",
+        "url": "https://doi.org/10.1007/s00198-021-05900-y",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "osteoporosis treatment after hip fragility fracture",
+      "bodySystems": [
+        "endocrine",
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0040",
+    "stem": "A 17-year-old with sickle cell disease presents to the clinic with a temperature of 38.6°C (101.5°F). The patient is alert and has no focal symptoms. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Treat with acetaminophen at home and reassess in 48 hours"
+      },
+      {
+        "id": "B",
+        "text": "Arrange immediate evaluation with CBC, reticulocyte count, blood culture, and prompt empiric parenteral antibiotics as indicated"
+      },
+      {
+        "id": "C",
+        "text": "Assume the fever is viral because the patient is not toxic appearing"
+      },
+      {
+        "id": "D",
+        "text": "Wait for a chest radiograph before obtaining cultures"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Fever of at least 38.5°C in a patient with sickle cell disease requires immediate evaluation because functional asplenia increases the risk of invasive bacterial infection. Evaluation includes CBC with differential, reticulocyte count, and blood culture; prompt empiric parenteral antibiotics are indicated in children and adolescents according to clinical assessment and local protocols.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Home observation without urgent evaluation is unsafe because serious bacterial infection can progress rapidly in sickle cell disease."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A well appearance does not reliably exclude bacteremia or sepsis in a patient with sickle cell disease."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Blood cultures and urgent assessment should not be delayed while waiting for imaging; chest radiography is indicated when respiratory symptoms or signs suggest acute chest syndrome."
+        }
+      ]
+    },
+    "clinicalPearl": "In sickle cell disease, fever ≥38.5°C is an urgent event requiring prompt evaluation for invasive bacterial infection.",
+    "references": [
+      {
+        "title": "Evidence-Based Management of Sickle Cell Disease: Expert Panel Report, 2014",
+        "organization": "National Heart, Lung, and Blood Institute",
+        "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/56-364N.pdf",
+        "year": 2014,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "fever evaluation in sickle cell disease",
+      "bodySystems": [
+        "hematology",
+        "infectious"
+      ],
+      "ageGroups": [
+        "adolescent"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0041",
+    "stem": "A 52-year-old with primary hypothyroidism takes levothyroxine each morning. The patient recently began taking an iron supplement and calcium carbonate at the same time and now has an elevated TSH. What instruction is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Take levothyroxine with iron and calcium to improve absorption"
+      },
+      {
+        "id": "B",
+        "text": "Separate levothyroxine from iron and calcium supplements by at least four hours"
+      },
+      {
+        "id": "C",
+        "text": "Stop levothyroxine until the TSH normalizes"
+      },
+      {
+        "id": "D",
+        "text": "Take levothyroxine only once weekly"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Iron and calcium can reduce levothyroxine absorption when taken together. Separating levothyroxine from these supplements by approximately four hours helps prevent reduced absorption and an avoidable rise in TSH.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Taking iron and calcium with levothyroxine can impair absorption rather than improve it."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Stopping thyroid replacement would worsen hypothyroidism and is not indicated by an elevated TSH in this setting."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Once-weekly dosing is not the routine replacement regimen for a patient who is otherwise prescribed daily levothyroxine."
+        }
+      ]
+    },
+    "clinicalPearl": "Take levothyroxine consistently on an empty stomach and separate it from iron or calcium by at least four hours.",
+    "references": [
+      {
+        "title": "Guidelines for the Treatment of Hypothyroidism: Prepared by the American Thyroid Association Task Force on Thyroid Hormone Replacement",
+        "organization": "American Thyroid Association",
+        "url": "https://doi.org/10.1089/thy.2014.0028",
+        "year": 2014,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "levothyroxine absorption interactions",
+      "bodySystems": [
+        "endocrine",
+        "pharmacology"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0042",
+    "stem": "A 67-year-old man is found to have new microcytic anemia with hemoglobin 9.8 g/dL, ferritin 12 ng/mL, and low transferrin saturation. He denies visible gastrointestinal bleeding and has no abdominal symptoms. What is the most appropriate evaluation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Begin oral iron and do not investigate the cause"
+      },
+      {
+        "id": "B",
+        "text": "Arrange bidirectional endoscopy with upper endoscopy and colonoscopy to evaluate for occult gastrointestinal blood loss"
+      },
+      {
+        "id": "C",
+        "text": "Repeat the CBC in two years before further testing"
+      },
+      {
+        "id": "D",
+        "text": "Order a serum vitamin B12 level as the only evaluation"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "In men with confirmed iron-deficiency anemia, AGA guidance recommends bidirectional endoscopy to evaluate for occult gastrointestinal blood loss, including possible gastrointestinal malignancy, even when overt bleeding or gastrointestinal symptoms are absent.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Iron replacement may be needed, but treatment alone without investigating the cause can miss important occult gastrointestinal pathology."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A two-year delay is inappropriate for newly identified iron-deficiency anemia in an older man."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Vitamin B12 deficiency typically causes macrocytosis and does not explain the low ferritin and microcytosis."
+        }
+      ]
+    },
+    "clinicalPearl": "New iron-deficiency anemia in an adult man warrants evaluation for occult gastrointestinal blood loss, usually with bidirectional endoscopy.",
+    "references": [
+      {
+        "title": "AGA Clinical Practice Guidelines on the Gastrointestinal Evaluation of Iron Deficiency Anemia",
+        "organization": "American Gastroenterological Association",
+        "url": "https://doi.org/10.1053/j.gastro.2020.06.046",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "iron-deficiency anemia evaluation in men",
+      "bodySystems": [
+        "hematology",
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0043",
+    "stem": "A 66-year-old hospitalized with pneumonia has a serum sodium of 127 mmol/L, low serum osmolality, urine osmolality 520 mOsm/kg, and urine sodium 48 mmol/L. The patient appears euvolemic, has normal renal function, and thyroid and adrenal testing are normal. The patient has no seizures, confusion, or severe symptoms. What is the preferred initial treatment for likely SIADH?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Administer a rapid 3% saline bolus immediately to every patient with sodium below 130 mmol/L"
+      },
+      {
+        "id": "B",
+        "text": "Institute fluid restriction and monitor serum sodium closely"
+      },
+      {
+        "id": "C",
+        "text": "Encourage unrestricted free-water intake"
+      },
+      {
+        "id": "D",
+        "text": "Give a loop diuretic without addressing fluid intake"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "In a clinically stable patient with chronic or nonsevere SIADH-related hyponatremia, fluid restriction is a usual first-line treatment after confirming euvolemic hypotonic hyponatremia and excluding adrenal, thyroid, and renal causes. Correction should be monitored to avoid overly rapid sodium increases.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Hypertonic saline is reserved for severe or moderately severe symptomatic hyponatremia and should not be given automatically for every sodium below 130 mmol/L."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Unrestricted free-water intake can worsen dilutional hyponatremia in SIADH."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A loop diuretic is not the routine first-line treatment for this stable presentation and does not replace fluid restriction and monitoring."
+        }
+      ]
+    },
+    "clinicalPearl": "For stable, nonsevere SIADH, fluid restriction is usually the initial approach; reserve hypertonic saline for significant symptoms and monitor correction carefully.",
+    "references": [
+      {
+        "title": "Clinical Practice Guideline on Diagnosis and Treatment of Hyponatraemia",
+        "organization": "European Society of Endocrinology, ESICM, and ERA-EDTA",
+        "url": "https://doi.org/10.1530/EJE-13-1020",
+        "year": 2014,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "initial management of SIADH-related hyponatremia",
+      "bodySystems": [
+        "endocrine",
+        "renal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

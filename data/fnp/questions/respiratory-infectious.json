@@ -2792,5 +2792,747 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0040",
+    "stem": "A 57-year-old with newly diagnosed COPD has persistent airflow obstruction on spirometry. Which additional test is recommended at least once in all patients with COPD, regardless of age or smoking history?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Serum alpha-1 antitrypsin level with confirmatory testing as indicated"
+      },
+      {
+        "id": "B",
+        "text": "Serum angiotensin-converting enzyme level"
+      },
+      {
+        "id": "C",
+        "text": "Routine bronchoscopy with biopsy"
+      },
+      {
+        "id": "D",
+        "text": "Sweat chloride testing"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Guidelines recommend testing all individuals with COPD for alpha-1 antitrypsin deficiency. Identifying this inherited condition can affect counseling, family testing, and management.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Serum ACE is not a screening test for alpha-1 antitrypsin deficiency."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Bronchoscopy is not indicated as routine screening for alpha-1 antitrypsin deficiency."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Sweat chloride testing evaluates cystic fibrosis and is not the recommended universal evaluation in adults with COPD."
+        }
+      ]
+    },
+    "clinicalPearl": "Test all patients with COPD at least once for alpha-1 antitrypsin deficiency.",
+    "references": [
+      {
+        "title": "The Diagnosis and Management of Alpha-1 Antitrypsin Deficiency in the Adult",
+        "organization": "Alpha-1 Foundation Medical and Scientific Advisory Committee",
+        "url": "https://doi.org/10.15326/jcopdf.3.3.2015.0182",
+        "year": 2016,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "alpha-1 antitrypsin deficiency",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0041",
+    "stem": "A 49-year-old taking lisinopril develops a persistent dry cough. Chest radiography is normal, there is no wheezing or fever, and the cough began several weeks after the medication was started. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Add an inhaled corticosteroid without changing medications"
+      },
+      {
+        "id": "B",
+        "text": "Discontinue lisinopril and use an appropriate alternative such as an ARB if renin-angiotensin system therapy remains indicated"
+      },
+      {
+        "id": "C",
+        "text": "Prescribe a prolonged course of antibiotics"
+      },
+      {
+        "id": "D",
+        "text": "Continue lisinopril because the cough began after the first week"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "ACE inhibitor-associated cough can begin weeks or months after therapy starts. Discontinuing the ACE inhibitor is the effective diagnostic and therapeutic step; an ARB is an appropriate alternative when renin-angiotensin system therapy remains indicated.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "An inhaled corticosteroid does not address the likely medication-related cause and is not first-line without evidence of asthma."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "There is no evidence of bacterial infection to justify antibiotics."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "ACE inhibitor cough may begin well after the first week, and continuing the medication does not resolve the adverse effect."
+        }
+      ]
+    },
+    "clinicalPearl": "Review ACE inhibitor exposure in chronic cough; symptoms usually improve after discontinuation but may take up to three months.",
+    "references": [
+      {
+        "title": "Angiotensin-Converting Enzyme Inhibitor-Induced Cough: ACCP Evidence-Based Clinical Practice Guidelines",
+        "organization": "American College of Chest Physicians",
+        "url": "https://journal.chestnet.org/article/S0012-3692(15)52845-6/fulltext",
+        "year": 2006,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "ACE inhibitor-associated cough",
+      "bodySystems": [
+        "respiratory",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0042",
+    "stem": "A 67-year-old former smoker has an incidentally discovered solitary 7-mm solid pulmonary nodule on CT. The patient has no prior cancer and is otherwise clinically stable. Under Fleischner Society guidance, what follow-up is appropriate for a higher-risk patient?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No imaging follow-up is ever needed for a 7-mm solid nodule"
+      },
+      {
+        "id": "B",
+        "text": "Repeat chest CT in 6–12 months and again at 18–24 months"
+      },
+      {
+        "id": "C",
+        "text": "Immediate lobectomy without further evaluation"
+      },
+      {
+        "id": "D",
+        "text": "Repeat chest radiography in one week"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "For a solitary solid pulmonary nodule measuring 6–8 mm in a higher-risk adult, Fleischner guidance recommends CT follow-up at 6–12 months and again at 18–24 months. Management should account for morphology, location, risk factors, and patient preferences.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A 7-mm solid nodule is larger than the threshold for no routine follow-up in most adults."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Immediate surgical resection is not the routine first step for a 7-mm incidental nodule without additional concerning findings."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A chest radiograph is not sufficiently sensitive for surveillance of a CT-detected small pulmonary nodule, and a one-week interval is not recommended."
+        }
+      ]
+    },
+    "clinicalPearl": "Use CT-based surveillance for incidental 6–8 mm solid nodules; tailor intervals to malignancy risk and imaging features.",
+    "references": [
+      {
+        "title": "Guidelines for Management of Incidental Pulmonary Nodules Detected on CT Images: From the Fleischner Society 2017",
+        "organization": "Fleischner Society",
+        "url": "https://doi.org/10.1148/radiol.2017161659",
+        "year": 2017,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "incidental pulmonary nodule follow-up",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0043",
+    "stem": "A 61-year-old undergoes diagnostic thoracentesis for a unilateral pleural effusion. Pleural-fluid protein is 3.8 g/dL and serum protein is 6.0 g/dL. The pleural-to-serum protein ratio is 0.63. How should the effusion be classified using Light's criteria?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Transudative because pleural protein is below 4 g/dL"
+      },
+      {
+        "id": "B",
+        "text": "Exudative because the pleural-to-serum protein ratio exceeds 0.5"
+      },
+      {
+        "id": "C",
+        "text": "Transudative because the patient is afebrile"
+      },
+      {
+        "id": "D",
+        "text": "Indeterminate because Light's criteria require all three criteria to be positive"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "An effusion is classified as exudative if any one of Light's criteria is met. A pleural-fluid-to-serum protein ratio greater than 0.5 meets an exudative criterion, even if the other criteria are not positive.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The absolute pleural protein concentration alone does not determine classification; the ratio is above the exudative threshold."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Fever is not part of Light's criteria and absence of fever does not establish a transudate."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Only one of the three Light's criteria needs to be met to classify an effusion as exudative."
+        }
+      ]
+    },
+    "clinicalPearl": "Light's criteria are positive when any one criterion is met: protein ratio >0.5, LDH ratio >0.6, or pleural LDH >two-thirds the serum upper limit of normal.",
+    "references": [
+      {
+        "title": "British Thoracic Society Guideline for Pleural Disease",
+        "organization": "British Thoracic Society",
+        "url": "https://doi.org/10.1136/thorax-2023-220304",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "Light's criteria for pleural effusion",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0044",
+    "stem": "A 79-year-old with dysphagia develops fever, cough, and a new dependent-lobe infiltrate after a witnessed aspiration event. Imaging shows no lung abscess or empyema. Which antibiotic approach is most appropriate if bacterial aspiration pneumonia is diagnosed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Always add clindamycin or metronidazole for anaerobic coverage"
+      },
+      {
+        "id": "B",
+        "text": "Use standard community-acquired pneumonia empiric therapy without routinely adding anaerobic coverage"
+      },
+      {
+        "id": "C",
+        "text": "Use antifungal monotherapy"
+      },
+      {
+        "id": "D",
+        "text": "Withhold all antibiotics in every patient with aspiration"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "ATS/IDSA guidance suggests not routinely adding extra anaerobic coverage for suspected aspiration pneumonia unless lung abscess or empyema is suspected. Empiric treatment should otherwise follow appropriate community-acquired pneumonia recommendations and patient-specific factors.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Routine additional anaerobic coverage is not recommended unless lung abscess or empyema is suspected."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Antifungal therapy is not routine treatment for bacterial aspiration pneumonia."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Aspiration pneumonitis may resolve with supportive care, but diagnosed bacterial aspiration pneumonia requires appropriate antibiotic treatment."
+        }
+      ]
+    },
+    "clinicalPearl": "Do not automatically add anaerobic coverage for aspiration pneumonia; reserve it for suspected lung abscess or empyema.",
+    "references": [
+      {
+        "title": "Diagnosis and Treatment of Adults with Community-acquired Pneumonia: ATS/IDSA Clinical Practice Guideline",
+        "organization": "American Thoracic Society and Infectious Diseases Society of America",
+        "url": "https://doi.org/10.1164/rccm.201908-1581ST",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "antibiotic management of aspiration pneumonia",
+      "bodySystems": [
+        "respiratory",
+        "infectious"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0045",
+    "stem": "A 4-year-old is brought to the clinic with high fever, drooling, a muffled voice, and tripod positioning. The child appears anxious and has difficulty swallowing. What is the priority action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Attempt a tongue-depressor examination and obtain a throat culture"
+      },
+      {
+        "id": "B",
+        "text": "Keep the child calm, avoid examining the pharynx, and activate emergency airway-capable transport"
+      },
+      {
+        "id": "C",
+        "text": "Send the child home with oral amoxicillin"
+      },
+      {
+        "id": "D",
+        "text": "Obtain outpatient neck radiographs before arranging further care"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The presentation is concerning for acute epiglottitis, an airway emergency. Agitation and pharyngeal manipulation can precipitate complete airway obstruction. Keep the child calm, avoid throat examination, and arrange immediate emergency evaluation with personnel capable of securing the airway.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Throat examination or swabbing can worsen obstruction and should be avoided when epiglottitis is suspected."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Outpatient oral antibiotics are unsafe because airway compromise can progress rapidly."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Imaging must not delay airway management or emergency transfer in a child with possible epiglottitis."
+        }
+      ]
+    },
+    "clinicalPearl": "In suspected epiglottitis, prioritize a controlled airway and avoid pharyngeal manipulation; do not delay emergency transfer.",
+    "references": [
+      {
+        "title": "Red Book: 2024–2027 Report of the Committee on Infectious Diseases, Haemophilus influenzae infections",
+        "organization": "American Academy of Pediatrics",
+        "url": "https://publications.aap.org/redbook",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "pediatric epiglottitis airway emergency",
+      "bodySystems": [
+        "respiratory",
+        "infectious"
+      ],
+      "ageGroups": [
+        "child"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0046",
+    "stem": "A 26-year-old with asthma uses low-dose inhaled corticosteroid daily but continues to have daytime symptoms three to four days per week and nighttime awakening twice monthly. The patient has no recent severe exacerbation. According to the preferred GINA Track 1 approach, which step-up option is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stop inhaled corticosteroid and use short-acting beta agonist alone"
+      },
+      {
+        "id": "B",
+        "text": "Use low-dose ICS-formoterol as both maintenance and reliever therapy"
+      },
+      {
+        "id": "C",
+        "text": "Use oral prednisone every day as maintenance treatment"
+      },
+      {
+        "id": "D",
+        "text": "Use a long-acting beta agonist alone without inhaled corticosteroid"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "GINA's preferred Track 1 strategy uses an ICS-formoterol inhaler as both maintenance and reliever therapy at appropriate treatment steps. This provides anti-inflammatory treatment with symptom relief and reduces severe exacerbation risk compared with SABA-only approaches.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "SABA-only treatment leaves airway inflammation untreated and is not the preferred strategy for persistent asthma."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Daily oral corticosteroids carry substantial systemic adverse effects and are reserved for selected severe asthma after specialist management."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "LABA monotherapy without an inhaled corticosteroid is unsafe in asthma because it does not treat underlying airway inflammation."
+        }
+      ]
+    },
+    "clinicalPearl": "For persistent asthma, use an ICS-containing regimen; GINA Track 1 favors ICS-formoterol as reliever and, at appropriate steps, maintenance-and-reliever therapy.",
+    "references": [
+      {
+        "title": "Global Strategy for Asthma Management and Prevention, 2026",
+        "organization": "Global Initiative for Asthma",
+        "url": "https://ginasthma.org/2026-gina-strategy-report/",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "asthma maintenance-and-reliever therapy",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0047",
+    "stem": "A 71-year-old is discharged after a COPD exacerbation and was started on home oxygen because of severe hypoxemia during the acute illness. The patient did not require oxygen before hospitalization. What follow-up is important?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue the discharge oxygen prescription permanently without reassessment"
+      },
+      {
+        "id": "B",
+        "text": "Reassess oxygen needs after recovery, including at approximately 1–4 weeks and again at 12–16 weeks"
+      },
+      {
+        "id": "C",
+        "text": "Discontinue oxygen the day after discharge without checking oxygenation"
+      },
+      {
+        "id": "D",
+        "text": "Reassess only if the patient develops cyanosis"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Oxygen requirements can improve after an acute COPD exacerbation, and many patients started on oxygen during an acute illness no longer meet long-term criteria after recovery. ATS and GOLD guidance emphasizes reassessment at 1–4 weeks and again at 12–16 weeks, using resting and exertional oxygenation as appropriate.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Permanent oxygen therapy should not be assumed from measurements during an acute illness; reassessment prevents unnecessary long-term treatment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Abrupt discontinuation without reassessing oxygenation may expose a persistently hypoxemic patient to harm."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Reassessment should be scheduled based on the recent acute illness, not delayed until cyanosis develops."
+        }
+      ]
+    },
+    "clinicalPearl": "Reassess oxygen initiated during an acute COPD exacerbation because hypoxemia may resolve after recovery.",
+    "references": [
+      {
+        "title": "Home Oxygen Therapy for Adults with Chronic Lung Disease: An Official ATS Clinical Practice Guideline",
+        "organization": "American Thoracic Society",
+        "url": "https://doi.org/10.1164/rccm.202009-3608ST",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 Report",
+        "organization": "Global Initiative for Chronic Obstructive Lung Disease",
+        "url": "https://goldcopd.org/2026-gold-report/",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "reassessment of home oxygen after COPD exacerbation",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0048",
+    "stem": "A 46-year-old with known bronchiectasis develops several days of increased cough, sputum volume, and purulence. The patient is hemodynamically stable and has no respiratory distress. What should be obtained before starting empiric antibiotics when feasible?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A sputum sample for bacterial culture and susceptibility testing"
+      },
+      {
+        "id": "B",
+        "text": "A routine serum troponin level"
+      },
+      {
+        "id": "C",
+        "text": "A screening D-dimer in every exacerbation"
+      },
+      {
+        "id": "D",
+        "text": "A sputum sample only after the antibiotic course is completed"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Bronchiectasis guidance recommends obtaining sputum for microbiologic culture at the onset of an exacerbation, ideally before antibiotics, when this can be done without delaying necessary treatment. Prior culture results should guide empiric therapy while current results are pending.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Troponin does not identify the respiratory pathogen responsible for a bronchiectasis exacerbation."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "D-dimer is not a routine test for every bronchiectasis exacerbation and does not guide antimicrobial selection."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A post-treatment culture may be less useful for identifying the pathogen responsible for the current exacerbation and can be affected by antibiotics."
+        }
+      ]
+    },
+    "clinicalPearl": "For bronchiectasis exacerbations, obtain sputum culture before antibiotics when feasible and use prior microbiology to guide initial treatment.",
+    "references": [
+      {
+        "title": "European Respiratory Society Clinical Practice Guideline for the Management of Adult Bronchiectasis",
+        "organization": "European Respiratory Society",
+        "url": "https://publications.ersnet.org/lookup/pmid/41016738",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "bronchiectasis exacerbation microbiology",
+      "bodySystems": [
+        "respiratory",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0049",
+    "stem": "A 63-year-old with COPD has increased dyspnea and cough for two days but no increase in sputum volume or purulence. Oxygen saturation is at baseline, there is no fever, and the patient does not require ventilatory support. Which statement about antibiotics is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Antibiotics are mandatory for every COPD exacerbation"
+      },
+      {
+        "id": "B",
+        "text": "Antibiotics are not routinely indicated based on the current presentation; treat with appropriate bronchodilator and exacerbation management"
+      },
+      {
+        "id": "C",
+        "text": "Start two antibiotics to prevent future exacerbations"
+      },
+      {
+        "id": "D",
+        "text": "Use an antibiotic because any increase in cough proves bacterial infection"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "GOLD guidance recommends antibiotics for COPD exacerbations when clinical criteria suggest bacterial infection, such as increased sputum purulence with other cardinal symptoms, or when ventilatory support is required. Dyspnea and cough alone without sputum purulence or increased volume do not automatically justify antibiotics.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Not every COPD exacerbation is bacterial; routine antibiotics for all exacerbations increase adverse effects and antimicrobial resistance."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Dual antibiotic therapy is not indicated to prevent future exacerbations in this stable outpatient presentation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "An increase in cough alone does not establish bacterial infection or meet usual antibiotic criteria."
+        }
+      ]
+    },
+    "clinicalPearl": "Use antibiotics selectively for COPD exacerbations; sputum purulence and increased sputum volume, or need for ventilatory support, help identify patients likely to benefit.",
+    "references": [
+      {
+        "title": "Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 Report",
+        "organization": "Global Initiative for Chronic Obstructive Lung Disease",
+        "url": "https://goldcopd.org/2026-gold-report/",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "antibiotic stewardship in COPD exacerbation",
+      "bodySystems": [
+        "respiratory",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
