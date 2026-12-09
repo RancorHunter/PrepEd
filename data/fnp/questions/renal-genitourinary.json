@@ -735,5 +735,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0011",
+    "stem": "A 68-year-old man has fever, dysuria, perineal pain, and a tender enlarged prostate on gentle examination. Which diagnosis is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acute bacterial prostatitis"
+      },
+      {
+        "id": "B",
+        "text": "Benign prostatic hyperplasia alone"
+      },
+      {
+        "id": "C",
+        "text": "Chronic asymptomatic bacteriuria"
+      },
+      {
+        "id": "D",
+        "text": "Testicular torsion"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Fever, urinary symptoms, perineal pain, and a tender prostate support acute bacterial prostatitis. Obtain urine testing and culture, begin appropriate antibiotics, and avoid vigorous prostatic massage because of bacteremia risk.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "BPH causes chronic lower urinary tract symptoms but not fever and a tender prostate."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Asymptomatic bacteriuria does not cause systemic symptoms or perineal pain."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Testicular torsion presents with acute scrotal pain and requires a different emergency assessment."
+        }
+      ]
+    },
+    "clinicalPearl": "Acute bacterial prostatitis presents with systemic symptoms and a tender prostate; avoid prostatic massage and treat promptly.",
+    "references": [
+      {
+        "title": "Acute Bacterial Prostatitis",
+        "organization": "AAFP",
+        "url": "https://www.aafp.org/pubs/afp/issues/2016/0115/p114.html",
+        "year": 2016,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "bodySystems": [
+        "genitourinary",
+        "infectious"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
