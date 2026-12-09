@@ -1467,5 +1467,80 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0022",
+    "stem": "A 68-year-old asks whether an influenza vaccine is still worthwhile late in the season because influenza is already circulating. What is the best response?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vaccination is still recommended while influenza viruses are circulating and vaccine is available"
+      },
+      {
+        "id": "B",
+        "text": "Vaccination is useful only before October"
+      },
+      {
+        "id": "C",
+        "text": "Vaccination is contraindicated after age 65"
+      },
+      {
+        "id": "D",
+        "text": "Vaccination is unnecessary if the patient had influenza last year"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Influenza vaccination is recommended annually and can still provide benefit while influenza viruses are circulating. Older adults are at increased risk for complications and should receive an age-appropriate vaccine.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Vaccination can be given later in the season while influenza is circulating and vaccine is available."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Adults 65 and older are a priority group for influenza vaccination, not a contraindicated group."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Prior influenza infection in a previous season does not provide reliable protection against current circulating strains."
+        }
+      ]
+    },
+    "clinicalPearl": "Offer annual influenza vaccination even later in the season while influenza is circulating and vaccine remains available.",
+    "references": [
+      {
+        "title": "Seasonal Influenza Vaccination Resources",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/flu/hcp/vax-summary/index.html",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "influenza vaccination in older adults",
+      "bodySystems": [
+        "respiratory",
+        "infectious",
+        "population-health"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
