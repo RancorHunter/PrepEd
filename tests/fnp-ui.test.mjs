@@ -138,7 +138,7 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
   await import("../js/fnp-app.js?ui-test=release-gating");
   await waitFor(()=>release.get("bankCount").textContent==="0");
   assert.match(release.get("status").textContent,/none are approved for release yet/);
-  assert.equal(release.get("attemptCount").textContent,"10","attempt history survives app reload");
+  assert.equal(release.get("attemptCount").textContent,"145","AANPCB attempt history, including unanswered scored mock items, survives app reload");
   assert.match(release.get("progressDetails").textContent,/1 bookmarked/,"bookmarks survive app reload");
   release.modes.find(mode=>mode.dataset.mode==="daily").click();
   assert.match(release.get("status").textContent,/No approved questions are available/);
