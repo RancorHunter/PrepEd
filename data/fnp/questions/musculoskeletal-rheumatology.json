@@ -1026,5 +1026,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0015",
+    "stem": "A 63-year-old with diabetes develops an acutely swollen, hot knee with severe pain on passive movement and fever. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Urgent joint aspiration for synovial fluid cell count, Gram stain, and culture, with emergency evaluation for septic arthritis"
+      },
+      {
+        "id": "B",
+        "text": "Treat as osteoarthritis with topical NSAID only"
+      },
+      {
+        "id": "C",
+        "text": "Begin physical therapy and reassess in one month"
+      },
+      {
+        "id": "D",
+        "text": "Order serum uric acid alone to confirm gout"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Acute monoarthritis with fever, warmth, and severe pain on passive movement is concerning for septic arthritis. Prompt arthrocentesis for synovial analysis and culture is essential; do not delay emergency treatment when infection is suspected.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Osteoarthritis does not explain fever and acute severe inflammatory findings."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Delayed outpatient therapy risks joint destruction and systemic infection."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Serum urate alone cannot diagnose gout or exclude septic arthritis."
+        }
+      ]
+    },
+    "clinicalPearl": "A hot swollen joint with fever requires urgent evaluation for septic arthritis and synovial fluid analysis.",
+    "references": [
+      {
+        "title": "Septic Arthritis: Diagnosis and Treatment",
+        "organization": "AAFP",
+        "url": "https://www.aafp.org/pubs/afp/issues/2021/1200/p589.html",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "septic arthritis evaluation",
+      "bodySystems": [
+        "musculoskeletal",
+        "infectious"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
