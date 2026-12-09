@@ -218,5 +218,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0004",
+    "stem": "A 9-month-old has pruritic erythematous patches on the cheeks and extensor surfaces and is otherwise well. Which basic skin-care plan is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Regular liberal emollient use and an appropriate low-potency topical corticosteroid for flares"
+      },
+      {
+        "id": "B",
+        "text": "Daily oral antibiotics"
+      },
+      {
+        "id": "C",
+        "text": "Avoid all bathing and moisturizers"
+      },
+      {
+        "id": "D",
+        "text": "High-potency topical corticosteroid over the entire body indefinitely"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Atopic dermatitis management emphasizes regular emollients and short courses of appropriately low-potency topical corticosteroid for flares in infants, tailored to site and severity.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Antibiotics are reserved for suspected secondary infection."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Gentle bathing and moisturization support skin-barrier repair."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "High-potency steroids over large areas or for prolonged periods increase adverse-effect risk."
+        }
+      ]
+    },
+    "clinicalPearl": "Atopic dermatitis care centers on skin-barrier maintenance and appropriately selected topical anti-inflammatory treatment.",
+    "references": [
+      {
+        "title": "Guidelines of Care for the Management of Atopic Dermatitis",
+        "organization": "AAD",
+        "url": "https://www.aad.org/member/clinical-quality/guidelines/atopic-dermatitis",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "infant atopic dermatitis",
+      "bodySystems": [
+        "dermatology"
+      ],
+      "ageGroups": [
+        "infant"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
