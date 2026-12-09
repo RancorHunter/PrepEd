@@ -1104,56 +1104,56 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-RI-0017",
-    "stem": "A 35-year-old has a five-day cough after an upper respiratory infection. Temperature, heart rate, respiratory rate, and oxygen saturation are normal; lung examination has no focal findings. Which management is most appropriate?",
+    "stem": "A 28-year-old has 18 days of paroxysmal cough with posttussive vomiting and no fever. The patient recently visited a newborn. Which action is most appropriate when pertussis is suspected?",
     "options": [
       {
         "id": "A",
-        "text": "Routine antibiotics for presumed bacterial bronchitis"
+        "text": "Obtain a nasopharyngeal PCR test and begin appropriate macrolide treatment promptly"
       },
       {
         "id": "B",
-        "text": "Supportive care and counseling that uncomplicated acute bronchitis is usually viral"
+        "text": "Treat with an inhaled corticosteroid alone"
       },
       {
         "id": "C",
-        "text": "Long-term inhaled corticosteroid therapy for every acute cough"
+        "text": "Wait for the cough to resolve before testing"
       },
       {
         "id": "D",
-        "text": "Immediate chest CT in the absence of red flags"
+        "text": "Prescribe an antiviral for influenza without further evaluation"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "In an otherwise healthy adult with acute cough, normal vital signs, and no focal consolidation findings, uncomplicated acute bronchitis is usually viral. Supportive care is appropriate; routine antibiotics provide little benefit and are not recommended.",
+      "correctAnswer": "Paroxysmal cough with posttussive vomiting and prolonged duration is suggestive of pertussis. Nasopharyngeal PCR is useful during the first three to four weeks of cough, and treatment is most beneficial when started early; protect high-risk contacts, including infants.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "Routine antibiotics are not recommended for uncomplicated acute bronchitis because most cases are viral."
+          "optionId": "B",
+          "whyIncorrect": "An inhaled corticosteroid does not treat Bordetella pertussis infection or reduce transmission."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Inhaled corticosteroids are not routine treatment for a brief acute cough without asthma or another indication."
+          "whyIncorrect": "Waiting delays diagnosis, treatment, and measures to reduce transmission to vulnerable contacts."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Chest CT is not indicated for uncomplicated acute cough without concerning findings."
+          "whyIncorrect": "The prolonged paroxysmal cough and posttussive vomiting suggest pertussis rather than uncomplicated influenza."
         }
       ]
     },
-    "clinicalPearl": "Avoid routine antibiotics for uncomplicated acute bronchitis when pneumonia and other bacterial causes are not suspected.",
+    "clinicalPearl": "Consider pertussis with prolonged paroxysmal cough and posttussive vomiting; test early and treat promptly to reduce transmission.",
     "references": [
       {
-        "title": "Adult Outpatient Treatment Recommendations",
+        "title": "Clinical Features of Pertussis",
         "organization": "CDC",
-        "url": "https://www.cdc.gov/antibiotic-use/hcp/clinical-care/adult-outpatient.html",
+        "url": "https://www.cdc.gov/pertussis/hcp/clinical-signs/index.html",
         "year": 2024,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "respiratory-infectious",
-      "subtopic": "acute uncomplicated bronchitis",
+      "subtopic": "pertussis recognition and testing",
       "bodySystems": [
         "respiratory",
         "infectious"
