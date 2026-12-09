@@ -8,7 +8,7 @@ Audit baseline commit: `7ebbe10bdbaa34bb80c084084a1d52d0d692e6c1`
 ## Repository and branch status
 
 - The connected GitHub account has repository push and admin permissions.
-- The feature branch is 415 commits ahead of `main` and 0 commits behind at the audit baseline. The FNP work remains isolated on the feature branch; `main` has not been modified.
+- At the original audit baseline, the feature branch was 415 commits ahead of `main`; the latest comparison is 441 commits ahead and 0 behind. `main` remains at `5078b7a455338af95cf2ad969b5fe8ecb12aa4e6` and has not been modified. The FNP work remains isolated on the feature branch.
 - The feature branch contains the dedicated FNP page, engines, 13 question files, schema, blueprints, validator, tests, and GitHub Actions workflow.
 - The main library links to `fnp.html`. The other certification tiles in the main library remain a prototype and are not part of this FNP release.
 - No merge to `main` has been made or authorized.
@@ -37,7 +37,7 @@ The bank is 58.9% complete; 411 questions remain. These are PrepEd content-devel
 ## Certification blueprints
 
 - AANPCB FNP-C: 150 total, 135 scored, 15 simulated pretest; scored domains Assess 43, Diagnose 36, Plan 36, Evaluate 20. The eight published age-group marginal counts total 135. The engine uses a dynamic allocation algorithm to satisfy the domain and age marginals without inventing a domain-by-age cross-tab.
-- ANCC FNP-BC: 175 total, 150 scored, 25 simulated pretest; the official 2026 outline lists Assessment 29, Diagnosis 26, Planning 29, Implementation 43, Evaluation 23. Counts total 150; percentages total 99% after rounding.
+- ANCC FNP-BC: 175 total, 150 scored, 25 simulated pretest; the current official outline effective October 30, 2026 lists Assessment 26, Diagnosis 25, Planning 29, Implementation 50, Evaluation 20. Counts total 150; percentages total 99% after rounding. The current official PDF, updated April 6, 2026, is `https://www.nursingworld.org/globalassets/study-aids/family-nurse-practitioner-tco_04062026.pdf`.
 - PrepEd simulated pretest items are randomly designated practice-bank items, not actual board pretest questions, and are excluded from scored results.
 - AANPCB age-group tags use a documented internal convention for practice simulation only; they are not official age cutoffs.
 
@@ -50,6 +50,7 @@ At the audit baseline:
 - The scanned questions have four distinct A-D options and exactly three distractor explanations mapped to the incorrect option IDs.
 - Taxonomy `bodySystems` and `ageGroups` values are non-empty string arrays.
 - All current items are `draft`.
+- ANCC eligible question pools currently contain Assessment 152, Diagnosis 78, Planning 78, Implementation 234, and Evaluation 47 questions; each pool exceeds its current scored-domain quota.
 - The validator checks question structure, category mapping, answer/distractor mapping, references, review statuses, exam-domain mappings, and blueprint arithmetic.
 - The overlap screening script flags repeated normalized subtopics across categories as well as similar stems. A broader manual token-overlap review identified high-confidence near-duplicate learning objectives. The following were rewritten into distinct competencies: normal-colonoscopy interval vs starting age; RSV age 75+ vs adults 50–74 at increased risk; RZV routine age 50+ vs immunosuppression; primary aldosteronism screening vs adrenal incidentaloma follow-up; levothyroxine dose adjustment vs pregnancy monitoring; IDA evaluation vs oral iron dosing; nonvalvular AF anticoagulation vs mechanical-valve anticoagulation; AAA screening vs aneurysm surveillance. Related-but-distinct pairs remain under review. Subsequent new items add HCM treatment and maternal RSV vaccination in subsequent pregnancies. This is a screening aid, not proof that semantic duplicates do not exist.
 
@@ -93,9 +94,10 @@ The bank contains 454 distinct reference URLs and 211 reference instances publis
 
 These targeted checks do not establish that all 589 questions have been clinically validated. Qualified clinical review remains required.
 
-## Xtool assessment
+## Development tool assessment
 
-`RancorHunter/xtool` is a fork of `xtool-org/xtool`, a SwiftPM/Xcode replacement for building, signing, and deploying native iOS apps. PrepEd is currently a browser-based HTML/JavaScript application, so Xtool is not a suitable build or test dependency for the current FNP web experience. The fork was inspected and not modified. It may become relevant if PrepEd later adds a native iOS application.
+- `RancorHunter/xtool` is a fork of `xtool-org/xtool`, a SwiftPM/Xcode replacement for building, signing, and deploying native iOS apps. PrepEd is currently a browser-based HTML/JavaScript application, so Xtool is not a suitable build or test dependency for the current FNP web experience. The fork was inspected and not modified. It may become relevant if PrepEd later adds a native iOS application.
+- `RancorHunter/rea` is the reverse-engineering project used as a reference for the original app shell. It is not the PrepEd application and was not modified.
 
 ## Remaining work and release blockers
 
