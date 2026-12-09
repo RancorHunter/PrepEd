@@ -366,5 +366,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0006",
+    "stem": "A 45-year-old reports fatigue, constipation, cold intolerance, and weight gain. TSH is elevated and free T4 is low. Which diagnosis best fits?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Subclinical hyperthyroidism"
+      },
+      {
+        "id": "B",
+        "text": "Overt primary hypothyroidism"
+      },
+      {
+        "id": "C",
+        "text": "Central hyperthyroidism"
+      },
+      {
+        "id": "D",
+        "text": "Euthyroid sick syndrome"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Elevated TSH with low free T4 is the typical biochemical pattern of overt primary hypothyroidism.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Subclinical hyperthyroidism has low TSH with normal thyroid hormone levels."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Central hypothyroidism typically has low or inappropriately normal TSH with low free T4."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The clinical and laboratory pattern supports primary thyroid failure."
+        }
+      ]
+    },
+    "clinicalPearl": "High TSH with low free T4 indicates overt primary hypothyroidism.",
+    "references": [
+      {
+        "title": "Guidelines for the Treatment of Hypothyroidism",
+        "organization": "American Thyroid Association",
+        "url": "https://www.thyroid.org/hypothyroidism/",
+        "year": 2014,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "overt primary hypothyroidism",
+      "bodySystems": [
+        "endocrine"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
