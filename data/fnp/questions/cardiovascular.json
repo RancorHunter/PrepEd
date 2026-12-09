@@ -2340,5 +2340,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0033",
+    "stem": "A 76-year-old taking metoprolol reports fatigue and near-syncope. Heart rate is 42/min, blood pressure is 96/58 mm Hg, and ECG shows sinus bradycardia without high-grade block. What is the most appropriate initial action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assess hemodynamic stability and review/hold rate-slowing medications while arranging urgent evaluation"
+      },
+      {
+        "id": "B",
+        "text": "Increase metoprolol to control the heart rate"
+      },
+      {
+        "id": "C",
+        "text": "Reassure because sinus bradycardia is always benign"
+      },
+      {
+        "id": "D",
+        "text": "Begin a calcium channel blocker"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Symptomatic bradycardia with hypotension or near-syncope requires urgent assessment. Review medications that slow sinus or AV nodal conduction, including beta blockers, and evaluate for reversible causes and need for escalation.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Increasing beta blocker dose would further slow the heart rate and may worsen symptoms."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Symptomatic bradycardia with near-syncope and low blood pressure is not automatically benign."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Non-dihydropyridine calcium channel blockers can further slow heart rate and are inappropriate without evaluation."
+        }
+      ]
+    },
+    "clinicalPearl": "Symptomatic bradycardia requires assessment of stability, medication contributors, and reversible causes.",
+    "references": [
+      {
+        "title": "2018 ACC/AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and Cardiac Conduction Delay",
+        "organization": "ACC/AHA/HRS",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000628",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "symptomatic bradycardia medication review",
+      "bodySystems": [
+        "cardiovascular",
+        "pharmacology"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
