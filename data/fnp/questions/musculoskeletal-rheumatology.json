@@ -658,5 +658,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0010",
+    "stem": "A 48-year-old reports numbness and tingling in the thumb, index, and middle fingers that worsens at night. Phalen testing reproduces symptoms. Which diagnosis is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carpal tunnel syndrome"
+      },
+      {
+        "id": "B",
+        "text": "Ulnar neuropathy at the elbow"
+      },
+      {
+        "id": "C",
+        "text": "Cervical radiculopathy involving C8-T1"
+      },
+      {
+        "id": "D",
+        "text": "De Quervain tenosynovitis"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Median nerve paresthesias in the thumb, index, middle, and radial half of the ring finger, often worse at night, with provocative testing support carpal tunnel syndrome.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Ulnar neuropathy typically affects the little finger and ulnar half of the ring finger."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "C8-T1 radiculopathy produces a different dermatomal pattern and may include neck symptoms or weakness."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "De Quervain tenosynovitis causes radial wrist pain with thumb movement, not median nerve paresthesias."
+        }
+      ]
+    },
+    "clinicalPearl": "Nocturnal paresthesias in the median nerve distribution suggest carpal tunnel syndrome.",
+    "references": [
+      {
+        "title": "Carpal Tunnel Syndrome: Diagnosis and Management",
+        "organization": "AAOS",
+        "url": "https://www.aaos.org/quality/quality-programs/upper-extremity-programs/carpal-tunnel-syndrome/",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "bodySystems": [
+        "musculoskeletal",
+        "neurological"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
