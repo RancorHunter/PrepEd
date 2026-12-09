@@ -81,3 +81,7 @@ The stored answer-key positions were highly imbalanced before display randomizat
 3. Clinically review existing items and references with qualified reviewers.
 4. Continue original question development in controlled batches, with answer-position balance and separate blueprint mappings.
 5. Re-run full technical and clinical QA after every content batch.
+
+
+## Near-duplicate screening
+A new optional overlap audit compares same-category subtopics and stem-token similarity. It is a review aid only: similar wording may represent different competencies, and different wording may still test the same competency. Run `npm run audit:overlap` and manually adjudicate every flagged pair before content release. The first pass identified overlap clusters in cardiovascular, respiratory, endocrine, GI, women's health/pediatrics, musculoskeletal, renal, dermatology/HEENT, geriatrics, pharmacology, integrated multisystem, and population-health content.
