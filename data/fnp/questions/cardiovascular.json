@@ -2266,5 +2266,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0032",
+    "stem": "A 58-year-old develops unilateral leg swelling, warmth, and tenderness after recent knee replacement surgery. Which diagnosis must be considered urgently?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deep vein thrombosis"
+      },
+      {
+        "id": "B",
+        "text": "Chronic venous insufficiency only"
+      },
+      {
+        "id": "C",
+        "text": "Bilateral peripheral neuropathy"
+      },
+      {
+        "id": "D",
+        "text": "Osteoarthritis"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Recent major orthopedic surgery and unilateral swelling, warmth, and tenderness increase concern for DVT and warrant prompt diagnostic evaluation.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Chronic venous insufficiency usually causes chronic dependent edema and skin changes rather than acute unilateral symptoms after surgery."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Peripheral neuropathy causes sensory symptoms, not acute unilateral swelling and warmth."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Osteoarthritis causes joint pain and stiffness, not diffuse unilateral leg swelling."
+        }
+      ]
+    },
+    "clinicalPearl": "Recent surgery plus acute unilateral leg swelling and tenderness should prompt urgent evaluation for DVT.",
+    "references": [
+      {
+        "title": "Diagnosis of Deep Vein Thrombosis",
+        "organization": "ASH",
+        "url": "https://ashpublications.org/bloodadvances/article/2/22/3226/16094/ASH-guidelines-for-management-of-venous",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "deep vein thrombosis clinical features",
+      "bodySystems": [
+        "cardiovascular",
+        "vascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
