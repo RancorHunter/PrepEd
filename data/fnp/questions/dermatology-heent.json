@@ -438,5 +438,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0007",
+    "stem": "A 24-year-old swimmer has unilateral ear pain that worsens with tragus movement. The external auditory canal is edematous and erythematous; the tympanic membrane is intact. Which treatment is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Topical otic antimicrobial drops, with or without a corticosteroid, and keep the ear dry"
+      },
+      {
+        "id": "B",
+        "text": "Oral amoxicillin as first-line therapy for every case"
+      },
+      {
+        "id": "C",
+        "text": "Systemic antifungal therapy"
+      },
+      {
+        "id": "D",
+        "text": "Irrigate the canal forcefully despite pain and edema"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Acute otitis externa is usually treated with topical antimicrobial drops; topical therapy provides high local concentrations. Avoid canal trauma and use a wick if edema prevents drop penetration.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Oral antibiotics are not first-line for uncomplicated otitis externa without extension or special circumstances."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Systemic antifungals are not routine treatment for typical bacterial otitis externa."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Forceful irrigation can worsen pain, trauma, and inflammation, especially when the canal is swollen."
+        }
+      ]
+    },
+    "clinicalPearl": "Tragal tenderness and an inflamed external canal suggest otitis externa; topical therapy is first-line for uncomplicated disease.",
+    "references": [
+      {
+        "title": "Clinical Practice Guideline: Acute Otitis Externa",
+        "organization": "AAO-HNSF",
+        "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/acute-otitis-externa/",
+        "year": 2014,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "acute otitis externa",
+      "bodySystems": [
+        "head-eyes-ears-nose-throat",
+        "infectious"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
