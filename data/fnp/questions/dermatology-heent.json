@@ -586,5 +586,82 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0009",
+    "stem": "A 37-year-old has nasal congestion, purulent nasal discharge, and facial pressure for 12 days without improvement. Which diagnosis and treatment principle are most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acute bacterial rhinosinusitis; consider antibiotic therapy because symptoms persist at least 10 days without improvement"
+      },
+      {
+        "id": "B",
+        "text": "Viral rhinitis; antibiotics are never considered regardless of duration"
+      },
+      {
+        "id": "C",
+        "text": "Allergic rhinitis; start oral antifungal therapy"
+      },
+      {
+        "id": "D",
+        "text": "Chronic sinusitis requiring immediate surgery"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Persistent symptoms for at least 10 days without improvement, severe onset, or double worsening support acute bacterial rhinosinusitis. Antibiotic treatment may be appropriate after clinical assessment and shared decision-making.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Persistent symptoms beyond 10 days without improvement are a recognized pattern supporting bacterial rather than uncomplicated viral rhinosinusitis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Antibiotics are not always avoided; clinical course and severity guide treatment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antifungals do not treat typical acute bacterial rhinosinusitis."
+        },
+        {
+          "whyIncorrect": "A 12-day acute illness does not establish chronic sinusitis or indicate immediate surgery."
+        }
+      ]
+    },
+    "clinicalPearl": "Consider acute bacterial rhinosinusitis when symptoms persist at least 10 days without improvement, are severe, or worsen after initial improvement.",
+    "references": [
+      {
+        "title": "Clinical Practice Guideline: Adult Sinusitis",
+        "organization": "AAO-HNSF",
+        "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/adult-sinusitis/",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "acute bacterial rhinosinusitis",
+      "bodySystems": [
+        "head-eyes-ears-nose-throat",
+        "infectious"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
