@@ -1389,5 +1389,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0020",
+    "stem": "A 58-year-old with diabetes reports exertional calf discomfort relieved by rest. Pedal pulses are diminished. Which initial test best supports evaluation for peripheral artery disease?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ankle-brachial index"
+      },
+      {
+        "id": "B",
+        "text": "D-dimer"
+      },
+      {
+        "id": "C",
+        "text": "Serum troponin"
+      },
+      {
+        "id": "D",
+        "text": "Urine culture"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Ankle-brachial index is a standard initial noninvasive test for PAD in a patient with exertional leg symptoms and diminished pulses; consider toe-brachial index when arteries are noncompressible.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "D-dimer evaluates fibrin degradation, not chronic PAD."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Troponin evaluates myocardial injury."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Urine culture does not assess arterial perfusion."
+        }
+      ]
+    },
+    "clinicalPearl": "Use ABI as the initial physiologic test for suspected lower-extremity PAD.",
+    "references": [
+      {
+        "title": "2024 Guideline for Lower Extremity Peripheral Artery Disease",
+        "organization": "ACC/AHA",
+        "url": "https://www.heart.org/en/professional/quality-improvement/clinical-practice-guidelines",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "peripheral artery disease diagnosis",
+      "bodySystems": [
+        "cardiovascular",
+        "vascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
