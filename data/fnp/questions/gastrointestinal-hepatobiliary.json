@@ -3921,5 +3921,80 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0054",
+    "stem": "A 42-year-old with established large-duct primary sclerosing cholangitis has no cirrhosis and feels well. Which surveillance strategy is recommended to detect cholangiocarcinoma and gallbladder carcinoma?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Annual abdominal imaging, preferably MRI/MRCP, with or without serum CA 19-9"
+      },
+      {
+        "id": "B",
+        "text": "ERCP with brush cytology every 6 months in all patients"
+      },
+      {
+        "id": "C",
+        "text": "Annual serum CA 19-9 alone without imaging"
+      },
+      {
+        "id": "D",
+        "text": "No surveillance until jaundice, weight loss, or abdominal pain develops"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The AASLD practice guidance recommends annual surveillance for cholangiocarcinoma and gallbladder carcinoma in adults with large-duct PSC using abdominal imaging, preferably MRI/MRCP, with or without serum CA 19-9. Routine ERCP is not recommended solely for surveillance. This surveillance recommendation does not apply to patients younger than 18 years or those with small-duct PSC.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Routine ERCP is not recommended as a surveillance test because it is invasive and carries risks. ERCP is reserved for selected diagnostic or therapeutic indications such as relevant strictures."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "CA 19-9 alone is insufficient because it has limitations in sensitivity and specificity; surveillance should include abdominal imaging, preferably MRI/MRCP."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Waiting for symptoms can delay detection of hepatobiliary malignancy. Annual surveillance imaging is recommended for adults with large-duct PSC."
+        }
+      ]
+    },
+    "clinicalPearl": "Adults with large-duct PSC should undergo annual hepatobiliary cancer surveillance with abdominal imaging, preferably MRI/MRCP, with or without CA 19-9; do not use routine ERCP for surveillance.",
+    "references": [
+      {
+        "title": "AASLD Practice Guidance on Primary Sclerosing Cholangitis and Cholangiocarcinoma",
+        "organization": "American Association for the Study of Liver Diseases",
+        "url": "https://doi.org/10.1002/hep.32771",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "annual MRI/MRCP-based hepatobiliary cancer surveillance in adults with large-duct PSC",
+      "bodySystems": [
+        "gastrointestinal",
+        "hepatic",
+        "oncologic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

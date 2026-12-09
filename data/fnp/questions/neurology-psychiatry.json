@@ -3771,5 +3771,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0052",
+    "stem": "A 33-year-old with relapsing-remitting multiple sclerosis develops new painful unilateral visual loss and impaired color vision lasting 4 days. The symptoms interfere with usual activities. The patient has no fever, urinary symptoms, or other evidence of infection and had been neurologically stable for several months. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Start prednisone 10 mg daily for 2 weeks without specialist discussion"
+      },
+      {
+        "id": "B",
+        "text": "Discuss the suspected relapse with an MS specialist and offer high-dose oral methylprednisolone 0.5 g daily for 5 days"
+      },
+      {
+        "id": "C",
+        "text": "Treat empirically for urinary tract infection and defer neurologic assessment"
+      },
+      {
+        "id": "D",
+        "text": "Avoid treatment because corticosteroids do not have a role in acute MS relapses"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "A relapse is new or worsening neurologic symptoms lasting more than 24 hours in the absence of infection or another cause after a period of stability. NICE recommends assessing disabling relapses promptly and offering treatment as early as possible, within 14 days. Non-specialists should discuss the diagnosis and steroid decision with an MS-experienced clinician. The recommended oral regimen is methylprednisolone 0.5 g daily for 5 days; intravenous methylprednisolone 1 g daily for 3–5 days is an alternative for severe relapses or when oral treatment is unsuitable.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Prednisone 10 mg daily is far below the high-dose methylprednisolone regimen recommended for a disabling MS relapse and should not be substituted."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Infection should be excluded before diagnosing a relapse, but this patient has no evidence of infection. Delaying assessment and treatment of a disabling relapse is inappropriate."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "High-dose corticosteroids are used for disabling acute relapses to accelerate recovery, although not every mild relapse requires treatment."
+        }
+      ]
+    },
+    "clinicalPearl": "For a disabling MS relapse, exclude infection, discuss treatment with an MS-experienced clinician, and offer high-dose methylprednisolone promptly—ideally within 14 days of onset.",
+    "references": [
+      {
+        "title": "Multiple Sclerosis in Adults: Management (NICE Guideline NG220)",
+        "organization": "National Institute for Health and Care Excellence",
+        "url": "https://www.nice.org.uk/guidance/ng220/chapter/Recommendations",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "high-dose corticosteroid treatment of a disabling multiple sclerosis relapse",
+      "bodySystems": [
+        "neurological",
+        "ophthalmologic"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

@@ -671,6 +671,23 @@ test("new apixaban dose and drug-induced interstitial nephritis questions preser
   }
 });
 
+
+test("new MS relapse and PSC surveillance questions follow specialty guidance", () => {
+  const neuro = read("data/fnp/questions/neurology-psychiatry.json");
+  const ms = neuro.find(question => question.questionId === "FNP-NP-0052");
+  assert.equal(ms.correctOptionId, "B");
+  assert.match(ms.rationale.correctAnswer, /methylprednisolone 0.5 g daily for 5 days/i);
+  const gi = read("data/fnp/questions/gastrointestinal-hepatobiliary.json");
+  const psc = gi.find(question => question.questionId === "FNP-GI-0054");
+  assert.equal(psc.correctOptionId, "A");
+  assert.match(psc.rationale.correctAnswer, /annual surveillance/i);
+  assert.match(psc.rationale.correctAnswer, /MRI\/MRCP/i);
+  for (const q of [ms,psc]) {
+    assert.equal(q.reviewStatus, "draft");
+    assert.equal(q.rationale.distractors.length, 3);
+  }
+});
+
 test("clinical subtopics are unique across all 13 categories", () => {
   const metadata = read("data/fnp/metadata.json");
   const subtopics = new Map();
