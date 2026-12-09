@@ -511,5 +511,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0008",
+    "stem": "A 61-year-old with known gout develops an acute painful swollen first metatarsophalangeal joint. There is no fever, skin break, or concern for septic arthritis. Which treatment is appropriate for an acute gout flare when there are no contraindications?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An NSAID, colchicine, or a glucocorticoid selected according to comorbidities and patient factors"
+      },
+      {
+        "id": "B",
+        "text": "Start allopurinol as the only acute analgesic"
+      },
+      {
+        "id": "C",
+        "text": "Use long-term antibiotics"
+      },
+      {
+        "id": "D",
+        "text": "Avoid all anti-inflammatory treatment until the flare resolves"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Acute gout flares are treated with anti-inflammatory therapy such as an NSAID, colchicine, or glucocorticoid, selected according to renal function, comorbidities, drug interactions, and timing.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Allopurinol is urate-lowering therapy and is not an analgesic for acute inflammation; decisions about continuing or initiating it are separate from flare treatment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Antibiotics do not treat gout and are not indicated without infection."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Prompt anti-inflammatory treatment reduces pain and inflammation."
+        }
+      ]
+    },
+    "clinicalPearl": "Treat acute gout with an appropriate anti-inflammatory agent; tailor selection to renal function, comorbidities, and interactions.",
+    "references": [
+      {
+        "title": "2020 American College of Rheumatology Guideline for the Management of Gout",
+        "organization": "ACR",
+        "url": "https://rheumatology.org/clinical-practice-guidelines/gout",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "acute gout flare treatment",
+      "bodySystems": [
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
