@@ -1059,3 +1059,19 @@ test("new geriatric prevention questions follow current RSV, influenza, and oste
   assert.match(osteoporosis.rationale.correctAnswer, /all women aged 65 years and older/);
   for (const question of [rsv, flu, osteoporosis]) assert.equal(question.reviewStatus, "draft");
 });
+
+
+test("new pregnancy and infant infection-prevention questions follow current syphilis and RSV guidance", () => {
+  const women = read("data/fnp/questions/womens-health-pregnancy-pediatrics.json");
+  const byId = id => women.find(question => question.questionId === id);
+  const syphilisScreen = byId("FNP-WHP-0070");
+  assert.equal(syphilisScreen.correctOptionId, "A");
+  assert.match(syphilisScreen.rationale.correctAnswer, /universal syphilis screening/);
+  const rsv = byId("FNP-WHP-0071");
+  assert.equal(rsv.correctOptionId, "A");
+  assert.match(rsv.rationale.correctAnswer, /within 14 days/);
+  const syphilisTreatment = byId("FNP-WHP-0072");
+  assert.equal(syphilisTreatment.correctOptionId, "A");
+  assert.match(syphilisTreatment.rationale.correctAnswer, /desensitization/);
+  for (const question of [syphilisScreen, rsv, syphilisTreatment]) assert.equal(question.reviewStatus, "draft");
+});

@@ -21,7 +21,7 @@ Audit baseline commit: `7ebbe10bdbaa34bb80c084084a1d52d0d692e6c1`
 | Respiratory / Infectious | 55 | 90 |
 | Endocrine / Metabolic / Hematology | 54 | 100 |
 | GI / Hepatobiliary | 58 | 80 |
-| Women's Health / Pregnancy / Pediatrics | 69 | 110 |
+| Women's Health / Pregnancy / Pediatrics | 72 | 110 |
 | Neurology / Psychiatry | 55 | 80 |
 | Musculoskeletal / Rheumatology | 48 | 65 |
 | Renal / Genitourinary | 47 | 65 |
@@ -30,9 +30,9 @@ Audit baseline commit: `7ebbe10bdbaa34bb80c084084a1d52d0d692e6c1`
 | Advanced Pharmacology / Medication Safety | 39 | 60 |
 | Integrated Multisystem | 31 | 60 |
 | Population Health / Screening / Prevention | 40 | 40 |
-| **Total** | **652** | **1,000** |
+| **Total** | **655** | **1,000** |
 
-The bank is 65.2% complete; 348 questions remain. These are PrepEd content-development targets, not official board-exam percentages. All 652 current questions remain `draft`; none is approved for release.
+The bank is 65.5% complete; 345 questions remain. These are PrepEd content-development targets, not official board-exam percentages. All 655 current questions remain `draft`; none is approved for release.
 
 ## Certification blueprints
 
@@ -44,7 +44,7 @@ The bank is 65.2% complete; 348 questions remain. These are PrepEd content-devel
 ## Structural and automated QA
 
 At the current validation checkpoint:
-- All 652 questions parse from the 13 JSON category files.
+- All 655 questions parse from the 13 JSON category files.
 - All 610 question IDs and all 610 normalized subtopics are unique.
 - Metadata authored counts match the category file counts.
 - The scanned questions have four distinct A-D options and exactly three distractor explanations mapped to the incorrect option IDs.
@@ -80,7 +80,10 @@ A prior failure exposed a test expectation error: attempt totals count repeat at
 
 Automated validation is not clinical review. No question has been marked clinically reviewed or approved. Each answer, distractor, clinical pearl, and reference must be reviewed against current authoritative guidance before release.
 
-The bank contains 477 distinct reference URLs and 634 reference instances, 214 of which were published before 2022. Since the 558-question baseline, 94 additional original questions have been added across hematology/pituitary, pediatrics, GI, cardiovascular, respiratory, renal, neurology, musculoskeletal, dermatology/HEENT, geriatrics, advanced pharmacology, and integrated multisystem topics. These additions remain `draft`. A number of reference entries cite guidance published before 2022; age alone does not make a guideline obsolete, but each older citation needs an individual currency check. Specific source maintenance performed during this audit:
+The bank contains 477 distinct reference URLs and 634 reference instances, 214 of which were published before 2022. Since the 558-question baseline, 97 additional original questions have been added across hematology/pituitary, pediatrics, GI, cardiovascular, respiratory, renal, neurology, musculoskeletal, dermatology/HEENT, geriatrics, advanced pharmacology, and integrated multisystem topics. These additions remain `draft`. A number of reference entries cite guidance published before 2022; age alone does not make a guideline obsolete, but each older citation needs an individual currency check. Specific source maintenance performed during this audit:
+- `FNP-WHP-0070`: universal first-prenatal-visit syphilis screening checked against the 2025 USPSTF final recommendation.
+- `FNP-WHP-0071`: infant RSV monoclonal antibody eligibility and the 14-day maternal-vaccination interval checked against CDC 2025 guidance.
+- `FNP-WHP-0072`: penicillin desensitization and treatment of syphilis in pregnancy checked against CDC STI treatment guidance.
 - `FNP-GPP-0037`: CDC 2026 RSV eligibility for adults aged 50–74 with increased risk checked against current adult RSV vaccine guidance.
 - `FNP-GPP-0038`: preferred influenza vaccine formulations for adults aged 65+ checked against CDC 2026 clinical considerations.
 - `FNP-GPP-0039`: osteoporosis screening criteria checked against the 2025 USPSTF final recommendation.
@@ -143,7 +146,7 @@ The bank contains 477 distinct reference URLs and 634 reference instances, 214 o
 - `FNP-CV-0031`: updated cardiac tamponade/pericardial disease reference to the 2025 ESC myocarditis and pericarditis guideline.
 - `FNP-EMH-0021`: the 2008 Endocrine Society Cushing syndrome guideline remains listed on the Society's official guideline page; it was not replaced by a narrower 2026 consensus statement.
 
-These targeted checks do not establish that all 652 questions have been clinically validated. Qualified clinical review remains required.
+These targeted checks do not establish that all 655 questions have been clinically validated. Qualified clinical review remains required.
 
 ## Development tool assessment
 

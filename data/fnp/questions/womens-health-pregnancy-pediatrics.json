@@ -5158,5 +5158,229 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0070",
+    "stem": "A 28-year-old woman presents for her first prenatal visit at 10 weeks of gestation. She has no symptoms or known risk factors for sexually transmitted infections. Which syphilis screening approach is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Perform serologic screening now because screening is universal during pregnancy, regardless of reported risk factors"
+      },
+      {
+        "id": "B",
+        "text": "Screen only if she reports a new sexual partner or symptoms"
+      },
+      {
+        "id": "C",
+        "text": "Defer screening until delivery unless a rash develops"
+      },
+      {
+        "id": "D",
+        "text": "Use a urine culture rather than serologic testing"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2025 USPSTF gives an A recommendation for early universal syphilis screening in all pregnant adolescents and adults, regardless of risk factors. Screen as early as possible at the first prenatal visit; if early screening was missed, test at the first available opportunity, including at presentation for delivery. Serologic testing should include appropriate treponemal and nontreponemal testing.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Universal screening is recommended because congenital syphilis can occur even when the patient does not report recognized risk factors."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Waiting until delivery misses the opportunity for timely maternal treatment and prevention of fetal infection."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Syphilis screening requires serologic testing; urine culture does not diagnose syphilis."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen all pregnant patients for syphilis at the first prenatal visit, regardless of reported risk; do not rely on symptoms or risk factors alone.",
+    "references": [
+      {
+        "title": "Syphilis Infection During Pregnancy: Screening — Final Recommendation Statement",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/syphilis-infection-in-pregnancy-screening",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "universal first-visit syphilis screening during pregnancy",
+      "bodySystems": [
+        "reproductive",
+        "infectious"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0071",
+    "stem": "A healthy infant is 2 weeks old and was born in November. The mother received maternal RSV vaccine 5 days before delivery. Which RSV prevention strategy is recommended for the infant?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Give one dose of an infant RSV monoclonal antibody, such as nirsevimab or clesrovimab, because birth occurred less than 14 days after maternal vaccination"
+      },
+      {
+        "id": "B",
+        "text": "No infant protection is needed because any maternal RSV vaccination provides immediate full protection"
+      },
+      {
+        "id": "C",
+        "text": "Give two doses of infant RSV monoclonal antibody 4 weeks apart"
+      },
+      {
+        "id": "D",
+        "text": "Give the infant the adult RSV vaccine instead of a monoclonal antibody"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "CDC recommends an infant RSV monoclonal antibody for infants younger than 8 months who are entering their first RSV season when the mother did not receive RSV vaccine, maternal vaccination status is unknown, or the infant was born within 14 days after maternal vaccination. Maternal antibodies may not have had sufficient time to cross the placenta when vaccination occurs only 5 days before delivery. Either nirsevimab or clesrovimab is an option for eligible infants.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Infants born within 14 days after maternal RSV vaccination are recommended to receive an infant RSV antibody because adequate transplacental protection may not have developed."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The recommended infant RSV antibody schedule is a single dose for eligible infants entering their first RSV season, not a two-dose series."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Adult RSV vaccines are not administered to infants; infant protection uses a long-acting monoclonal antibody."
+        }
+      ]
+    },
+    "clinicalPearl": "Infants younger than 8 months entering their first RSV season should receive nirsevimab or clesrovimab if maternal RSV vaccination was absent, unknown, or less than 14 days before delivery.",
+    "references": [
+      {
+        "title": "RSV Immunization Guidance for Infants and Young Children",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/infants-young-children.html",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "infant RSV monoclonal antibody when maternal vaccine was given less than 14 days before delivery",
+      "bodySystems": [
+        "immune",
+        "respiratory",
+        "preventive-care"
+      ],
+      "ageGroups": [
+        "newborn"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0072",
+    "stem": "A 27-year-old woman at 20 weeks of pregnancy is diagnosed with primary syphilis. She reports a prior immediate anaphylactic reaction to penicillin. Which treatment approach is recommended to prevent congenital syphilis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Desensitize the patient to penicillin and treat with the stage-appropriate penicillin G regimen"
+      },
+      {
+        "id": "B",
+        "text": "Use doxycycline because it is equally effective for fetal treatment"
+      },
+      {
+        "id": "C",
+        "text": "Use azithromycin as the preferred treatment during pregnancy"
+      },
+      {
+        "id": "D",
+        "text": "Defer treatment until after delivery to avoid fetal medication exposure"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Penicillin G is the only known effective antimicrobial for treating fetal infection and preventing congenital syphilis. Pregnant patients with a true penicillin allergy should undergo desensitization and receive the stage-appropriate penicillin G regimen. Doxycycline, azithromycin, and delayed postpartum treatment are not adequate alternatives for preventing congenital syphilis.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Doxycycline is not an adequate substitute for penicillin in pregnancy because it does not reliably treat fetal infection or prevent congenital syphilis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Azithromycin is not recommended as a substitute for penicillin in pregnant patients because treatment failures and fetal infection have occurred."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Delaying treatment increases the risk of fetal infection, stillbirth, and other adverse outcomes; treatment should occur during pregnancy."
+        }
+      ]
+    },
+    "clinicalPearl": "For syphilis during pregnancy, penicillin G is the only proven treatment to prevent congenital syphilis; patients with penicillin allergy require desensitization.",
+    "references": [
+      {
+        "title": "Syphilis During Pregnancy — STI Treatment Guidelines",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/std/treatment-guidelines/syphilis-pregnancy.htm",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "penicillin desensitization for syphilis treatment during pregnancy",
+      "bodySystems": [
+        "reproductive",
+        "infectious",
+        "immune"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
