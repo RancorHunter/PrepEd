@@ -669,5 +669,80 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0010",
+    "stem": "A 70-year-old with type 2 diabetes and CKD takes empagliflozin and develops vomiting with poor oral intake for two days. What is the safest general medication instruction while urgent clinical assessment is arranged?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue empagliflozin and take an extra dose"
+      },
+      {
+        "id": "B",
+        "text": "Temporarily withhold the SGLT2 inhibitor during significant acute illness or inability to maintain intake, following the sick-day plan"
+      },
+      {
+        "id": "C",
+        "text": "Stop all diabetes medications permanently"
+      },
+      {
+        "id": "D",
+        "text": "Take a loop diuretic to prevent dehydration"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "SGLT2 inhibitors are generally temporarily withheld during significant acute illness, prolonged fasting, or inability to maintain hydration because of volume depletion and euglycemic ketoacidosis risk. The patient needs assessment for dehydration and ketosis when clinically indicated.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Extra dosing increases adverse-effect risk and does not treat the acute illness."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Permanent discontinuation is not automatically required; reassess and restart when clinically appropriate."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A diuretic can worsen volume depletion."
+        }
+      ]
+    },
+    "clinicalPearl": "Give SGLT2 sick-day instructions: hold temporarily during significant acute illness or poor intake and assess for ketoacidosis symptoms.",
+    "references": [
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "ADA",
+        "url": "https://diabetesjournals.org/care/issue/49/Supplement_1",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "volume depletion and SGLT2 inhibitor sick-day guidance",
+      "bodySystems": [
+        "endocrine",
+        "renal",
+        "pharmacology"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
