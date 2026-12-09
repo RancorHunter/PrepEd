@@ -1395,5 +1395,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0020",
+    "stem": "A 48-year-old has severe persistent epigastric pain radiating to the back and a serum lipase level four times the upper limit of normal. Which diagnosis is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acute pancreatitis"
+      },
+      {
+        "id": "B",
+        "text": "Peptic ulcer disease without complication"
+      },
+      {
+        "id": "C",
+        "text": "Irritable bowel syndrome"
+      },
+      {
+        "id": "D",
+        "text": "Acute appendicitis"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Acute pancreatitis is diagnosed when at least two of three criteria are present: characteristic abdominal pain, lipase or amylase at least three times the upper limit of normal, and characteristic imaging findings.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Peptic ulcer disease can cause epigastric pain but does not typically produce marked lipase elevation."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "IBS does not cause acute severe epigastric pain with elevated pancreatic enzymes."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Appendicitis usually causes right lower quadrant pain and does not explain this classic pancreatic presentation."
+        }
+      ]
+    },
+    "clinicalPearl": "Characteristic epigastric pain radiating to the back with lipase at least three times normal supports acute pancreatitis.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Management of Acute Pancreatitis",
+        "organization": "ACG",
+        "url": "https://gi.org/clinical-guidelines/",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "acute pancreatitis diagnosis",
+      "bodySystems": [
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
