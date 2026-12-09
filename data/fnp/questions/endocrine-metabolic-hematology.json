@@ -437,5 +437,83 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0008",
+    "stem": "A 62-year-old taking metformin for eight years reports numbness and tingling in both feet. Which laboratory evaluation should be considered?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin B12 level"
+      },
+      {
+        "id": "B",
+        "text": "Serum amylase"
+      },
+      {
+        "id": "C",
+        "text": "Troponin level"
+      },
+      {
+        "id": "D",
+        "text": "Serum cortisol in every case"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Long-term metformin use is associated with vitamin B12 deficiency, which can contribute to peripheral neuropathy. Check B12 in patients with anemia or neuropathy and consider periodic assessment in those at risk.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "B12 deficiency can cause neuropathy and is associated with prolonged metformin exposure."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Amylase evaluates pancreatic injury and does not assess this neuropathy risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Troponin evaluates myocardial injury, not chronic distal paresthesias."
+        },
+        {
+          "whyIncorrect": "Cortisol testing is not a routine evaluation for metformin-associated neuropathy."
+        }
+      ]
+    },
+    "clinicalPearl": "Consider vitamin B12 deficiency in patients on long-term metformin who develop anemia or peripheral neuropathy.",
+    "references": [
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "ADA",
+        "url": "https://diabetesjournals.org/care/issue/49/Supplement_1",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "vitamin B12 deficiency with metformin",
+      "bodySystems": [
+        "endocrine",
+        "neurological",
+        "hematologic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
