@@ -1023,5 +1023,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0015",
+    "stem": "A 42-year-old completes treatment for Helicobacter pylori infection. Which approach is recommended to confirm eradication?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Perform a urea breath test or stool antigen test at least four weeks after antibiotics and after withholding PPI for about two weeks"
+      },
+      {
+        "id": "B",
+        "text": "Use symptom resolution alone as proof of cure"
+      },
+      {
+        "id": "C",
+        "text": "Repeat serologic antibody testing one week after therapy"
+      },
+      {
+        "id": "D",
+        "text": "No confirmation is needed after treatment"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "All treated patients should undergo test of cure using urea breath testing, stool antigen, or an appropriate biopsy-based test at least four weeks after antibiotics and after withholding PPI for approximately two weeks to reduce false-negative results.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Symptoms may resolve despite persistent infection, so objective confirmation is recommended."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Serology can remain positive after eradication and is not suitable for test of cure."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Confirmation is recommended because treatment failure and persistent infection can occur."
+        }
+      ]
+    },
+    "clinicalPearl": "Confirm H. pylori eradication at least four weeks after antibiotics and after holding PPI for about two weeks.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Treatment of Helicobacter pylori Infection",
+        "organization": "ACG",
+        "url": "https://gi.org/clinical-guidelines/",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "bodySystems": [
+        "gastrointestinal",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
