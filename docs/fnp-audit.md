@@ -7,8 +7,7 @@ Audit baseline commit: `7ebbe10bdbaa34bb80c084084a1d52d0d692e6c1`
 
 ## Repository and branch status
 
-- The connected GitHub account has repository push and admin permissions.
-- At the original audit baseline, the feature branch was 415 commits ahead of `main`; the latest comparison is 441 commits ahead and 0 behind. `main` remains at `5078b7a455338af95cf2ad969b5fe8ecb12aa4e6` and has not been modified. The FNP work remains isolated on the feature branch.
+- The connected GitHub account has repository push and admin permissions. The FNP work remains isolated on `feat/fnp-question-bank-foundation`; `main` has not been modified or merged.
 - The feature branch contains the dedicated FNP page, engines, 13 question files, schema, blueprints, validator, tests, and GitHub Actions workflow.
 - The main library links to `fnp.html`. The other certification tiles in the main library remain a prototype and are not part of this FNP release.
 - No merge to `main` has been made or authorized.
@@ -45,16 +44,16 @@ The bank is 65.5% complete; 345 questions remain. These are PrepEd content-devel
 
 At the current validation checkpoint:
 - All 655 questions parse from the 13 JSON category files.
-- All 610 question IDs and all 610 normalized subtopics are unique.
+- All 655 question IDs and all 655 normalized subtopics are unique.
 - Metadata authored counts match the category file counts.
 - The scanned questions have four distinct A-D options and exactly three distractor explanations mapped to the incorrect option IDs.
 - Taxonomy `bodySystems` and `ageGroups` values are non-empty string arrays.
 - All current items are `draft`.
-- ANCC eligible question pools currently contain Assessment 160, Diagnosis 82, Planning 90, Implementation 248, and Evaluation 49 questions; each pool exceeds its current scored-domain quota.
+- AANPCB eligible question pools currently contain Assess 174, Diagnose 85, Plan 323, and Evaluate 73 questions. ANCC eligible pools currently contain Assessment 166, Diagnosis 83, Planning 95, Implementation 260, and Evaluation 51 questions; each pool exceeds its current scored-domain quota.
 - The validator checks question structure, category mapping, answer/distractor mapping, references, review statuses, exam-domain mappings, and blueprint arithmetic.
 - The overlap screening script flags repeated normalized subtopics across categories as well as similar stems. A broader manual token-overlap review identified high-confidence near-duplicate learning objectives. The following were rewritten into distinct competencies: normal-colonoscopy interval vs starting age; RSV age 75+ vs adults 50–74 at increased risk; RZV routine age 50+ vs immunosuppression; primary aldosteronism screening vs adrenal incidentaloma follow-up; levothyroxine dose adjustment vs pregnancy monitoring; IDA evaluation vs oral iron dosing; nonvalvular AF anticoagulation vs mechanical-valve anticoagulation; AAA screening vs aneurysm surveillance. Related-but-distinct pairs remain under review. Subsequent new items add HCM treatment and maternal RSV vaccination in subsequent pregnancies. This is a screening aid, not proof that semantic duplicates do not exist.
 
-The first validation run after the four-question clinical content batch ([48418283427](https://github.com/RancorHunter/PrepEd/actions/runs/48418283427), run 431) stopped at the metadata consistency check because the Endocrine/Metabolic/Hematology count was one too high. Metadata was corrected to 49, and run 432 passed. The overlap screen previously flagged `FNP-IMS-0010` and `FNP-IMS-0018` as a likely near-duplicate pair; `FNP-IMS-0018` was rewritten around a distinct serotonin-toxicity competency. The subsequent run flagged zero pairs. The latest successful run before the three-question obstetric batch was [48422041388](https://github.com/RancorHunter/PrepEd/actions/runs/48422041388) (run 442): 40 automated tests passed, 0 failed, zero overlap pairs flagged, and the Playwright Chromium smoke test passed. Run 443 stopped at the age-group consistency check because the 62-year-old vignette in `FNP-IMS-0028` was tagged `older-adult`; the tag is corrected to `middle-adult` in this commit and requires a fresh workflow. All new content remains `draft`.
+Latest verified CI is [GitHub Actions run 468](https://github.com/RancorHunter/PrepEd/actions/runs/48431804588): question validation passed, all 59 automated tests passed (0 failed), the overlap screen flagged 0 pairs, and the Playwright Chromium browser smoke test passed. The workflow includes JavaScript syntax checks, schema/metadata validation, simulated-DOM tests, and a real Chromium smoke test. All new content remains `draft`.
 
 A prior failure exposed a test expectation error: attempt totals count repeat attempts, while the missed-question list counts distinct question IDs. The test now derives the expected unique missed count from stored attempts.
 
@@ -80,7 +79,7 @@ A prior failure exposed a test expectation error: attempt totals count repeat at
 
 Automated validation is not clinical review. No question has been marked clinically reviewed or approved. Each answer, distractor, clinical pearl, and reference must be reviewed against current authoritative guidance before release.
 
-The bank contains 477 distinct reference URLs and 634 reference instances, 214 of which were published before 2022. Since the 558-question baseline, 97 additional original questions have been added across hematology/pituitary, pediatrics, GI, cardiovascular, respiratory, renal, neurology, musculoskeletal, dermatology/HEENT, geriatrics, advanced pharmacology, and integrated multisystem topics. These additions remain `draft`. A number of reference entries cite guidance published before 2022; age alone does not make a guideline obsolete, but each older citation needs an individual currency check. Specific source maintenance performed during this audit:
+The bank contains 499 distinct reference URLs and 682 reference instances, 206 of which were published before 2022. Since the 558-question baseline, 97 additional original questions have been added across hematology/pituitary, pediatrics, GI, cardiovascular, respiratory, renal, neurology, musculoskeletal, dermatology/HEENT, geriatrics, advanced pharmacology, and integrated multisystem topics. These additions remain `draft`. A number of reference entries cite guidance published before 2022; age alone does not make a guideline obsolete, but each older citation needs an individual currency check. Specific source maintenance performed during this audit:
 - `FNP-WHP-0070`: universal first-prenatal-visit syphilis screening checked against the 2025 USPSTF final recommendation.
 - `FNP-WHP-0071`: infant RSV monoclonal antibody eligibility and the 14-day maternal-vaccination interval checked against CDC 2025 guidance.
 - `FNP-WHP-0072`: penicillin desensitization and treatment of syphilis in pregnancy checked against CDC STI treatment guidance.
@@ -155,7 +154,7 @@ These targeted checks do not establish that all 655 questions have been clinical
 
 ## Remaining work and release blockers
 
-1. Complete the remaining 394 original FNP questions while maintaining the 13-category targets and separate AANPCB/ANCC mappings.
+1. Complete the remaining 345 original FNP questions while maintaining the 13-category targets and separate AANPCB/ANCC mappings.
 2. Continue item-by-item clinical and reference-currency review; retain draft status until qualified review is completed.
 3. Expand real-browser testing to Safari/Firefox and physical devices; the current automated browser test uses Chromium and a mobile viewport emulation.
 4. Recheck all mock exam quotas, scoring, progress persistence, and UI behavior after content changes.
