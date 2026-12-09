@@ -30,7 +30,10 @@ test("AANPCB blueprint totals 135 scored and 150 total items", () => {
 test("current ANCC blueprint totals 150 scored and 175 total items", () => {
   const blueprint = read("data/fnp/blueprints/ancc-fnp-bc.json");
   assert.equal(sum(blueprint.domains), 150);
-  assert.deepEqual(blueprint.domains.map(x => x.scoredItems), [26, 25, 29, 50, 20]);
+  assert.deepEqual(blueprint.domains.map(x => x.scoredItems), [29, 26, 29, 43, 23]);
+  assert.deepEqual(blueprint.domains.map(x => x.publishedPercent), [19, 17, 19, 29, 15]);
+  assert.equal(blueprint.source.effectiveDate, "2026-10-30");
+  assert.equal(blueprint.source.testContentOutline, "https://www.nursingworld.org/globalassets/family-nurse-practitioner-tco_08292025-for-webposting.pdf");
   assert.equal(blueprint.exam.totalItems, 175);
   assert.equal(blueprint.exam.pretestItems, 25);
 });

@@ -37,7 +37,7 @@ The bank is 57.0% complete; 430 questions remain. These are PrepEd content-devel
 ## Certification blueprints
 
 - AANPCB FNP-C: 150 total, 135 scored, 15 simulated pretest; scored domains Assess 43, Diagnose 36, Plan 36, Evaluate 20. The eight published age-group marginal counts total 135. The engine uses a dynamic allocation algorithm to satisfy the domain and age marginals without inventing a domain-by-age cross-tab.
-- ANCC FNP-BC: 175 total, 150 scored, 25 simulated pretest; scored domains Assessment 26, Diagnosis 25, Planning 29, Implementation 50, Evaluation 20. Counts are used because percentages total 99% after rounding.
+- ANCC FNP-BC: 175 total, 150 scored, 25 simulated pretest; the official 2026 outline lists Assessment 29, Diagnosis 26, Planning 29, Implementation 43, Evaluation 23. Counts total 150; percentages total 99% after rounding.
 - PrepEd simulated pretest items are randomly designated practice-bank items, not actual board pretest questions, and are excluded from scored results.
 - AANPCB age-group tags use a documented internal convention for practice simulation only; they are not official age cutoffs.
 
@@ -53,7 +53,7 @@ At the audit baseline:
 - The validator checks question structure, category mapping, answer/distractor mapping, references, review statuses, exam-domain mappings, and blueprint arithmetic.
 - The overlap screening script flags repeated normalized subtopics across categories as well as similar stems. A broader manual token-overlap review identified high-confidence near-duplicate learning objectives. The following were rewritten into distinct competencies: normal-colonoscopy interval vs starting age; RSV age 75+ vs adults 50–74 at increased risk; RZV routine age 50+ vs immunosuppression; primary aldosteronism screening vs adrenal incidentaloma follow-up; levothyroxine dose adjustment vs pregnancy monitoring; IDA evaluation vs oral iron dosing; nonvalvular AF anticoagulation vs mechanical-valve anticoagulation; AAA screening vs aneurysm surveillance. Related-but-distinct pairs remain under review. Subsequent new items add HCM treatment and maternal RSV vaccination in subsequent pregnancies. This is a screening aid, not proof that semantic duplicates do not exist.
 
-Latest verified GitHub Actions run before this cardiovascular content batch: [48415919540](https://github.com/RancorHunter/PrepEd/actions/runs/48415919540) (run 424) — success. The workflow ran `npm run check`; 28 automated tests passed, 0 failed, the overlap screen flagged 0 pairs, and the Playwright Chromium smoke test passed. The overlap screen previously flagged `FNP-IMS-0010` and `FNP-IMS-0018` as a likely near-duplicate pair; `FNP-IMS-0018` was rewritten around a distinct serotonin-toxicity competency. The subsequent run flagged zero pairs. Four hematology/pituitary questions, two pediatric questions (febrile infant 8–21 days and Kawasaki disease), three GI questions (acute severe ulcerative colitis, acute variceal bleeding, and appendicitis imaging during pregnancy), and three cardiovascular questions (ApoB residual-risk assessment, Lp(a) cascade testing, and familial-hypercholesterolemia genetic evaluation) were added in later content batches; all remain `draft`.
+Latest verified GitHub Actions run before the ANCC blueprint correction: [48416158146](https://github.com/RancorHunter/PrepEd/actions/runs/48416158146) (run 425) — success. The workflow ran `npm run check`; 29 automated tests passed, 0 failed, the overlap screen flagged 0 pairs, and the Playwright Chromium smoke test passed. The overlap screen previously flagged `FNP-IMS-0010` and `FNP-IMS-0018` as a likely near-duplicate pair; `FNP-IMS-0018` was rewritten around a distinct serotonin-toxicity competency. The subsequent run flagged zero pairs. Four hematology/pituitary questions, two pediatric questions (febrile infant 8–21 days and Kawasaki disease), three GI questions (acute severe ulcerative colitis, acute variceal bleeding, and appendicitis imaging during pregnancy), and three cardiovascular questions (ApoB residual-risk assessment, Lp(a) cascade testing, and familial-hypercholesterolemia genetic evaluation) were added in later content batches; all remain `draft`.
 
 A prior failure exposed a test expectation error: attempt totals count repeat attempts, while the missed-question list counts distinct question IDs. The test now derives the expected unique missed count from stored attempts.
 
@@ -99,7 +99,7 @@ These targeted checks do not establish that all 551 questions have been clinical
 
 ## Remaining work and release blockers
 
-1. Complete the remaining 442 original FNP questions while maintaining the 13-category targets and separate AANPCB/ANCC mappings.
+1. Complete the remaining 430 original FNP questions while maintaining the 13-category targets and separate AANPCB/ANCC mappings.
 2. Continue item-by-item clinical and reference-currency review; retain draft status until qualified review is completed.
 3. Expand real-browser testing to Safari/Firefox and physical devices; the current automated browser test uses Chromium and a mobile viewport emulation.
 4. Recheck all mock exam quotas, scoring, progress persistence, and UI behavior after content changes.
