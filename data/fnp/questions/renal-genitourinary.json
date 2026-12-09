@@ -370,48 +370,48 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-RGU-0006",
-    "stem": "A 31-year-old nonpregnant woman has fever, chills, nausea, and unilateral flank pain with costovertebral angle tenderness. Urinalysis shows pyuria and nitrites. Which diagnosis is most likely?",
+    "stem": "A 31-year-old nonpregnant woman has fever, flank pain, costovertebral-angle tenderness, and pyuria. Acute pyelonephritis is suspected. Which test should be obtained before starting empiric antibiotics when feasible?",
     "options": [
       {
         "id": "A",
-        "text": "Acute pyelonephritis"
+        "text": "Urine culture with antimicrobial susceptibility testing"
       },
       {
         "id": "B",
-        "text": "Uncomplicated cystitis"
+        "text": "Routine urine cytology"
       },
       {
         "id": "C",
-        "text": "Vaginal candidiasis"
+        "text": "Serum prostate-specific antigen"
       },
       {
         "id": "D",
-        "text": "Asymptomatic bacteriuria"
+        "text": "No microbiologic testing is useful in suspected pyelonephritis"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Fever, systemic symptoms, flank pain, costovertebral angle tenderness, and pyuria support acute pyelonephritis, an upper urinary tract infection that requires prompt assessment and antimicrobial therapy.",
+      "correctAnswer": "Urine culture and susceptibility testing should be obtained in patients with suspected acute pyelonephritis to identify the pathogen and guide antibiotic selection or adjustment.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Uncomplicated cystitis typically causes dysuria and frequency without fever or flank pain."
+          "whyIncorrect": "Urine cytology is used in selected evaluations for urothelial malignancy, not routine diagnosis of acute pyelonephritis."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Vaginal candidiasis causes vulvovaginal itching and discharge rather than febrile flank pain."
+          "whyIncorrect": "Prostate-specific antigen is not relevant to evaluating pyelonephritis in this patient."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Asymptomatic bacteriuria occurs without urinary or systemic symptoms."
+          "whyIncorrect": "Culture is important in suspected pyelonephritis because antimicrobial resistance may require treatment adjustment."
         }
       ]
     },
-    "clinicalPearl": "Fever and flank pain with pyuria suggest pyelonephritis rather than uncomplicated cystitis.",
+    "clinicalPearl": "Obtain a urine culture in suspected pyelonephritis and tailor antimicrobial therapy to susceptibility results.",
     "references": [
       {
         "title": "Acute Pyelonephritis in Adults",
-        "organization": "AAFP",
+        "organization": "American Academy of Family Physicians",
         "url": "https://www.aafp.org/pubs/afp/issues/2020/0801/p173.html",
         "year": 2020,
         "accessedOn": "2026-12-09"
@@ -419,10 +419,10 @@
     ],
     "taxonomy": {
       "subjectId": "renal-genitourinary",
-      "subtopic": "acute pyelonephritis",
+      "subtopic": "urine culture in acute pyelonephritis",
       "bodySystems": [
-        "genitourinary",
-        "infectious"
+        "renal",
+        "genitourinary"
       ],
       "ageGroups": [
         "young-adult"
@@ -432,11 +432,11 @@
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "diagnose"
+        "practiceDomain": "assess"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "diagnosis"
+        "contentDomain": "assessment"
       }
     },
     "reviewStatus": "draft"
@@ -1186,44 +1186,44 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-RGU-0017",
-    "stem": "A 62-year-old with chronic kidney disease has persistent urine albumin-to-creatinine ratio of 420 mg/g and hypertension. Serum potassium is normal. Which medication class is generally recommended to reduce kidney and cardiovascular risk?",
+    "stem": "A 62-year-old with albuminuric chronic kidney disease starts lisinopril. Two weeks later, serum creatinine has increased from 1.4 to 1.7 mg/dL, potassium is 4.8 mEq/L, and the patient feels well. What is the most appropriate response?",
     "options": [
       {
         "id": "A",
-        "text": "A non-dihydropyridine calcium-channel blocker as the only kidney-protective therapy for all patients"
+        "text": "Stop lisinopril immediately because any creatinine increase is unacceptable"
       },
       {
         "id": "B",
-        "text": "Routine dual ACE inhibitor and ARB therapy"
+        "text": "Continue lisinopril and monitor renal function and potassium, while assessing for other causes if the rise progresses"
       },
       {
         "id": "C",
-        "text": "An ACE inhibitor or ARB at the maximally tolerated approved dose, with monitoring of creatinine and potassium"
+        "text": "Add an ARB to prevent further creatinine elevation"
       },
       {
         "id": "D",
-        "text": "Avoid all renin-angiotensin system inhibitors in albuminuric CKD"
+        "text": "Discontinue all kidney-protective medications"
       }
     ],
-    "correctOptionId": "C",
+    "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "For patients with hypertension and albuminuric chronic kidney disease, an ACE inhibitor or ARB is recommended to reduce progression and cardiovascular risk. Use one agent at an appropriate tolerated dose and monitor blood pressure, serum creatinine, and potassium after initiation or dose escalation.",
+      "correctAnswer": "An increase in serum creatinine of less than 30% within four weeks after starting or increasing an ACE inhibitor or ARB is generally acceptable. Continue therapy and monitor creatinine and potassium; investigate volume depletion, interacting drugs, or renovascular disease if the increase exceeds 30%.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "A calcium-channel blocker may help control blood pressure but does not replace indicated ACE inhibitor or ARB therapy for albuminuric CKD."
+          "whyIncorrect": "A modest creatinine increase below 30% after initiating renin-angiotensin system inhibition is expected and does not automatically require discontinuation."
         },
         {
-          "optionId": "B",
-          "whyIncorrect": "Combining an ACE inhibitor with an ARB increases adverse effects such as hyperkalemia and acute kidney injury without routine added benefit."
+          "optionId": "C",
+          "whyIncorrect": "Combining an ACE inhibitor with an ARB is not recommended because it increases risks of hyperkalemia and acute kidney injury."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Albuminuric CKD is a key indication for renin-angiotensin system blockade when not contraindicated."
+          "whyIncorrect": "Stopping all kidney-protective therapy is not indicated for this modest creatinine change."
         }
       ]
     },
-    "clinicalPearl": "Use either an ACE inhibitor or an ARB for appropriate patients with albuminuric CKD; do not combine the two, and monitor creatinine and potassium.",
+    "clinicalPearl": "After ACE inhibitor or ARB initiation, a creatinine rise below 30% within four weeks is usually acceptable with continued monitoring.",
     "references": [
       {
         "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
@@ -1235,7 +1235,7 @@
     ],
     "taxonomy": {
       "subjectId": "renal-genitourinary",
-      "subtopic": "renin-angiotensin system blockade in albuminuric CKD",
+      "subtopic": "creatinine monitoring after ACE inhibitor initiation in CKD",
       "bodySystems": [
         "renal",
         "cardiovascular"
@@ -1243,16 +1243,16 @@
       "ageGroups": [
         "older-adult"
       ],
-      "difficulty": "moderate"
+      "difficulty": "hard"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "plan"
+        "practiceDomain": "evaluate"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "planning"
+        "contentDomain": "evaluation"
       }
     },
     "reviewStatus": "draft"

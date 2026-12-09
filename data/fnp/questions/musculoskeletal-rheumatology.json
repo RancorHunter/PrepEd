@@ -148,64 +148,63 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-MSK-0003",
-    "stem": "A 47-year-old with low back pain reports new urinary retention, saddle numbness, and bilateral leg weakness. What is the appropriate action?",
+    "stem": "A healthy 67-year-old postmenopausal woman has no history of fragility fracture or known osteoporosis. Which screening test is recommended to assess for osteoporosis?",
     "options": [
       {
         "id": "A",
-        "text": "Routine physical therapy referral"
+        "text": "Annual plain radiographs of the spine"
       },
       {
         "id": "B",
-        "text": "Emergency evaluation and urgent MRI for possible cauda equina syndrome"
+        "text": "Serum calcium measurement as the only screening test"
       },
       {
         "id": "C",
-        "text": "NSAIDs and reassess in six weeks"
+        "text": "Dual-energy x-ray absorptiometry of the hip and lumbar spine"
       },
       {
         "id": "D",
-        "text": "Reassure because most back pain is benign"
+        "text": "Routine bone scintigraphy"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "C",
     "rationale": {
-      "correctAnswer": "Urinary retention, saddle anesthesia, and bilateral weakness are red flags for cauda equina syndrome and require emergency imaging and specialist evaluation.",
+      "correctAnswer": "The USPSTF recommends screening women aged 65 years or older for osteoporosis with bone mineral density measurement using central DXA, with or without fracture-risk assessment.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "The symptom cluster suggests a compressive neurologic emergency."
+          "whyIncorrect": "Plain radiographs are not an appropriate screening test for low bone mineral density and may miss osteoporosis until substantial bone loss has occurred."
         },
         {
-          "optionId": "C",
-          "whyIncorrect": "Routine therapy could delay time-sensitive diagnosis and treatment."
+          "optionId": "B",
+          "whyIncorrect": "Serum calcium does not measure bone mineral density and cannot be used alone to screen for osteoporosis."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Red flags override routine conservative management."
+          "whyIncorrect": "Bone scintigraphy is not the recommended routine screening test for osteoporosis."
         }
       ]
     },
-    "clinicalPearl": "Urinary retention and saddle anesthesia with back pain require emergency evaluation for cauda equina syndrome.",
+    "clinicalPearl": "Screen women aged 65 years and older for osteoporosis with central DXA of the hip and lumbar spine.",
     "references": [
       {
-        "title": "Diagnosis and Treatment of Low Back Pain",
-        "organization": "ACP",
-        "url": "https://www.acponline.org/clinical-information/guidelines",
-        "year": 2017,
+        "title": "Osteoporosis to Prevent Fractures: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening",
+        "year": 2025,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "musculoskeletal-rheumatology",
-      "subtopic": "cauda equina red flags",
+      "subtopic": "osteoporosis screening in women aged 65 and older",
       "bodySystems": [
-        "musculoskeletal",
-        "neurological"
+        "musculoskeletal"
       ],
       "ageGroups": [
-        "adult"
+        "older-adult"
       ],
-      "difficulty": "hard"
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
@@ -1177,73 +1176,72 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-MSK-0017",
-    "stem": "A 44-year-old presents with acute severe low-back pain, new urinary retention, saddle anesthesia, and bilateral leg weakness. What is the most appropriate action?",
+    "stem": "A 39-year-old develops acute low-back pain after lifting a heavy box. There is no trauma, fever, cancer history, weight loss, neurologic deficit, bowel or bladder dysfunction, or saddle anesthesia. What is the most appropriate initial management?",
     "options": [
       {
         "id": "A",
-        "text": "Recommend routine stretching and follow-up in six weeks"
+        "text": "Order immediate lumbar MRI for every patient with acute back pain"
       },
       {
         "id": "B",
-        "text": "Arrange emergency evaluation and urgent MRI for possible cauda equina syndrome"
+        "text": "Recommend prolonged bed rest until pain resolves"
       },
       {
         "id": "C",
-        "text": "Treat with an oral NSAID only and reassess next month"
+        "text": "Arrange urgent spinal surgery consultation"
       },
       {
         "id": "D",
-        "text": "Refer for routine physical therapy without further assessment"
+        "text": "Encourage continued activity as tolerated, use superficial heat, and consider an NSAID if appropriate; do not obtain routine imaging initially"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "D",
     "rationale": {
-      "correctAnswer": "Urinary retention, saddle sensory loss, and bilateral neurologic deficits are red flags for cauda equina syndrome. This is a time-critical neurologic emergency requiring emergency assessment and urgent imaging, typically MRI, with specialist involvement.",
+      "correctAnswer": "For acute nonspecific low-back pain without red flags or progressive neurologic deficits, initial care is conservative. Encourage activity as tolerated and consider superficial heat and an NSAID when appropriate; routine imaging is not indicated.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "Routine conservative follow-up is unsafe when symptoms suggest acute compression of the cauda equina."
+          "whyIncorrect": "Routine early imaging is not recommended in acute nonspecific low-back pain without red flags because it rarely changes initial management."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Prolonged bed rest can delay recovery; patients should remain active as tolerated."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Analgesia alone does not address a possible compressive neurologic emergency."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "Routine physical therapy must not delay emergency diagnostic evaluation and specialist management."
+          "whyIncorrect": "There are no red flags or progressive neurologic deficits that would warrant urgent surgical referral."
         }
       ]
     },
-    "clinicalPearl": "New urinary retention, saddle anesthesia, or progressive bilateral neurologic deficits with back pain require emergency evaluation for cauda equina syndrome.",
+    "clinicalPearl": "Acute uncomplicated low-back pain is initially managed conservatively; avoid routine imaging when red flags are absent.",
     "references": [
       {
-        "title": "ACR Appropriateness Criteria: Low Back Pain",
-        "organization": "American College of Radiology",
-        "url": "https://acsearch.acr.org/docs/69483/Narrative/",
-        "year": 2021,
+        "title": "Noninvasive Treatments for Acute, Subacute, and Chronic Low Back Pain",
+        "organization": "American College of Physicians",
+        "url": "https://www.acponline.org/clinical-information/guidelines",
+        "year": 2017,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "musculoskeletal-rheumatology",
-      "subtopic": "cauda equina red flags in acute low-back pain",
+      "subtopic": "acute nonspecific low-back pain conservative management",
       "bodySystems": [
-        "musculoskeletal",
-        "neurologic"
+        "musculoskeletal"
       ],
       "ageGroups": [
-        "middle-adult"
+        "young-adult"
       ],
-      "difficulty": "hard"
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "evaluate"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "evaluation"
+        "contentDomain": "planning"
       }
     },
     "reviewStatus": "draft"
