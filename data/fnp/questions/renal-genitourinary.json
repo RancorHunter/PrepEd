@@ -808,5 +808,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0012",
+    "stem": "A 60-year-old has an eGFR of 52 mL/min/1.73 m² and urine albumin-to-creatinine ratio of 420 mg/g on repeat testing over four months. Which interpretation is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chronic kidney disease with moderately reduced eGFR and severely increased albuminuria"
+      },
+      {
+        "id": "B",
+        "text": "Normal renal function because eGFR is above 50"
+      },
+      {
+        "id": "C",
+        "text": "Acute kidney injury based only on these persistent results"
+      },
+      {
+        "id": "D",
+        "text": "Nephrotic syndrome is proven by albuminuria alone"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Persistent eGFR below 60 and albuminuria for at least three months meet criteria for CKD. An ACR of 420 mg/g is severely increased albuminuria (A3), which confers higher progression and cardiovascular risk.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "An eGFR below 60 with persistent albuminuria is not normal, and ACR above 300 mg/g is severely increased."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Chronicity over four months supports CKD rather than diagnosing AKI from these stable findings alone."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Albuminuria at this level does not by itself establish nephrotic syndrome, which requires additional clinical and laboratory features."
+        }
+      ]
+    },
+    "clinicalPearl": "Classify CKD using both eGFR and albuminuria category; persistent ACR at least 300 mg/g is A3.",
+    "references": [
+      {
+        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD",
+        "organization": "KDIGO",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "bodySystems": [
+        "renal",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
