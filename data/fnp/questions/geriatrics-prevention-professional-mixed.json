@@ -812,5 +812,81 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0012",
+    "stem": "A 79-year-old arrives with a family member who answers every question. The patient appears withdrawn and has unexplained bruises. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Interview the patient privately using a respectful, nonjudgmental approach and assess for possible mistreatment and immediate safety"
+      },
+      {
+        "id": "B",
+        "text": "Ask the family member to explain the bruises while the patient remains silent"
+      },
+      {
+        "id": "C",
+        "text": "Assume bruising is normal in older adults"
+      },
+      {
+        "id": "D",
+        "text": "Avoid documenting concerns until abuse is proven"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Unexplained injuries and controlling behavior by a companion are potential warning signs of elder mistreatment. Interview the patient privately, assess immediate safety, document objective findings, and follow applicable reporting requirements.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A private interview is important because a potential perpetrator may inhibit disclosure."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Relying only on the accompanying person's explanation can prevent disclosure and compromise safety."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Bruising may have many causes but should not be dismissed without assessment."
+        },
+        {
+          "whyIncorrect": "Document objective observations and follow mandatory reporting laws; certainty is not required before taking appropriate action."
+        }
+      ]
+    },
+    "clinicalPearl": "When elder mistreatment is suspected, interview the patient privately, document objective findings, assess safety, and follow reporting requirements.",
+    "references": [
+      {
+        "title": "Elder Abuse and Neglect",
+        "organization": "National Institute on Aging",
+        "url": "https://www.nia.nih.gov/health/elder-abuse",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "bodySystems": [
+        "geriatrics",
+        "professional-practice"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
