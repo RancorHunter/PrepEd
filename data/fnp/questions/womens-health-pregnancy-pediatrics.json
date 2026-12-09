@@ -2066,5 +2066,750 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0029",
+    "stem": "A term newborn is noted to have visible jaundice at 18 hours of life. The infant is otherwise feeding well and appears stable. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reassure the family and repeat visual assessment at the 2-week visit"
+      },
+      {
+        "id": "B",
+        "text": "Obtain a transcutaneous or total serum bilirubin measurement promptly and evaluate for possible hemolysis"
+      },
+      {
+        "id": "C",
+        "text": "Begin phototherapy based only on the visual appearance"
+      },
+      {
+        "id": "D",
+        "text": "Wait until the infant is at least 48 hours old before measuring bilirubin"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Jaundice appearing before 24 hours requires prompt bilirubin measurement with a transcutaneous or total serum bilirubin test. Early jaundice is a risk factor for significant hyperbilirubinemia and may indicate hemolysis. Treatment decisions use the bilirubin level, age in hours, gestational age, and neurotoxicity risk factors—not visual appearance alone.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Waiting until a later visit could delay recognition of rapidly rising bilirubin or hemolysis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Phototherapy thresholds are based on measured bilirubin, age in hours, gestational age, and risk factors."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The AAP recommends measuring bilirubin as soon as possible when jaundice is observed before 24 hours."
+        }
+      ]
+    },
+    "clinicalPearl": "Jaundice in the first 24 hours is abnormal until evaluated; promptly measure TcB or TSB and assess for hemolysis.",
+    "references": [
+      {
+        "title": "Clinical Practice Guideline Revision: Management of Hyperbilirubinemia in the Newborn Infant 35 or More Weeks of Gestation",
+        "organization": "American Academy of Pediatrics",
+        "url": "https://doi.org/10.1542/peds.2022-058859",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "early neonatal jaundice assessment",
+      "bodySystems": [
+        "neonatal",
+        "hematologic"
+      ],
+      "ageGroups": [
+        "newborn"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0030",
+    "stem": "Parents of a 2-week-old ask how to arrange infant sleep at home. Which recommendation best reduces sleep-related infant death risk?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Place the infant prone on a soft blanket to prevent choking"
+      },
+      {
+        "id": "B",
+        "text": "Use an inclined sleeper so the infant's head stays elevated"
+      },
+      {
+        "id": "C",
+        "text": "Place the infant supine for every sleep on a firm, flat, noninclined separate sleep surface with no soft objects; room-share without bed-sharing"
+      },
+      {
+        "id": "D",
+        "text": "Use a sleep positioner to prevent the infant from rolling"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The AAP recommends placing infants supine for every sleep on a firm, flat, noninclined sleep surface with a fitted sheet and no soft objects or loose bedding. Room-sharing on a separate infant sleep surface is recommended; bed-sharing and inclined sleep products increase risk.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Prone sleep and soft bedding increase the risk of sleep-related infant death and suffocation."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Inclined sleep products are not recommended for routine infant sleep."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Sleep positioners are not recommended and can create entrapment or suffocation hazards."
+        }
+      ]
+    },
+    "clinicalPearl": "Back to sleep for every sleep, on a firm, flat, noninclined surface; keep the infant's sleep area free of soft objects and loose bedding.",
+    "references": [
+      {
+        "title": "Sleep-Related Infant Deaths: Updated 2022 Recommendations for Reducing Infant Deaths in the Sleep Environment",
+        "organization": "American Academy of Pediatrics",
+        "url": "https://doi.org/10.1542/peds.2022-057990",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "safe infant sleep counseling",
+      "bodySystems": [
+        "pediatric",
+        "preventive"
+      ],
+      "ageGroups": [
+        "newborn"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0031",
+    "stem": "A healthy 15-week-old infant has never received rotavirus vaccine. The caregiver asks to start the series today. What is the appropriate recommendation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Give the first dose today and complete the series before 8 months"
+      },
+      {
+        "id": "B",
+        "text": "Give two doses regardless of the infant's age"
+      },
+      {
+        "id": "C",
+        "text": "Use the oral vaccine only if the infant develops diarrhea"
+      },
+      {
+        "id": "D",
+        "text": "Do not initiate the series because the maximum age for the first dose is 14 weeks, 6 days"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "The maximum age for the first rotavirus vaccine dose is 14 weeks and 6 days. A 15-week-old who has never received a dose should not start the series. If the series was started on time, remaining doses may be given at the recommended intervals, with the final dose no later than 8 months, 0 days.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The first dose cannot be initiated at 15 weeks, even though the final-dose age limit is 8 months."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "The number of doses depends on the product and does not override the maximum age for initiating the series."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Rotavirus vaccine is a routine infant immunization, not a treatment for active diarrhea."
+        }
+      ]
+    },
+    "clinicalPearl": "Do not start rotavirus vaccine at or after 15 weeks, 0 days; the maximum age for any dose is 8 months, 0 days.",
+    "references": [
+      {
+        "title": "Child and Adolescent Immunization Schedule Notes: Rotavirus Vaccination",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-notes.html",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "rotavirus vaccine age limits",
+      "bodySystems": [
+        "pediatric",
+        "infectious",
+        "preventive"
+      ],
+      "ageGroups": [
+        "infant"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0032",
+    "stem": "A 45-day-old term infant has a documented rectal temperature of 38.1°C (100.6°F) at home and is well appearing in the clinic. The office cannot obtain same-day blood culture or inflammatory markers. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Give acetaminophen and arrange routine follow-up in 48 hours"
+      },
+      {
+        "id": "B",
+        "text": "Diagnose a viral illness based on the infant's well appearance"
+      },
+      {
+        "id": "C",
+        "text": "Arrange immediate evaluation in an emergency department capable of following an age-specific febrile-infant pathway"
+      },
+      {
+        "id": "D",
+        "text": "Begin oral amoxicillin and reassess next week"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The AAP febrile-infant guideline applies to well-appearing, term infants 8 to 60 days old with a documented rectal temperature of at least 38.0°C. Evaluation is age-stratified and includes urine testing, blood culture, and inflammatory markers, with cerebrospinal fluid testing and disposition determined by age and risk. Because this office cannot complete the initial evaluation, prompt referral to a setting that can follow the pathway is appropriate.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A febrile infant younger than 60 days requires prompt age-specific evaluation; antipyretics and delayed routine follow-up are not adequate."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Well appearance does not exclude invasive bacterial infection in this age group."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Empiric oral amoxicillin without the recommended evaluation can miss bacteremia or meningitis and is not the pathway-based approach."
+        }
+      ]
+    },
+    "clinicalPearl": "Any documented rectal temperature of 38.0°C or higher in an infant 8 to 60 days old warrants prompt age-specific evaluation; do not dismiss fever because the infant appears well.",
+    "references": [
+      {
+        "title": "Evaluation and Management of Well-Appearing Febrile Infants 8 to 60 Days Old",
+        "organization": "American Academy of Pediatrics",
+        "url": "https://doi.org/10.1542/peds.2021-052228",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "febrile infant 29 to 60 days",
+      "bodySystems": [
+        "pediatric",
+        "infectious"
+      ],
+      "ageGroups": [
+        "infant"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0033",
+    "stem": "An 18-month-old is here for a routine well-child visit. Caregivers have no developmental concerns. Which screening approach is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use developmental surveillance only until kindergarten"
+      },
+      {
+        "id": "B",
+        "text": "Perform standardized developmental screening and an autism-specific screening at this visit"
+      },
+      {
+        "id": "C",
+        "text": "Screen for autism only if the child has no spoken words"
+      },
+      {
+        "id": "D",
+        "text": "Wait until school entry to perform standardized screening"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The AAP recommends standardized general developmental screening at the 9-, 18-, and 30-month visits, in addition to ongoing developmental surveillance. Autism-specific screening is recommended at both 18 and 24 months, even when caregivers do not report concerns.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Surveillance is important at every visit but does not replace standardized screening at recommended ages."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Autism-specific screening is recommended universally at 18 and 24 months, not only when speech is absent."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Waiting until school entry delays identification and access to early intervention."
+        }
+      ]
+    },
+    "clinicalPearl": "Use standardized developmental screening at 9, 18, and 30 months and autism-specific screening at 18 and 24 months, alongside ongoing surveillance.",
+    "references": [
+      {
+        "title": "Promoting Optimal Development: Identifying Infants and Young Children With Developmental Disorders Through Developmental Surveillance and Screening",
+        "organization": "American Academy of Pediatrics",
+        "url": "https://doi.org/10.1542/peds.2019-3449",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "developmental and autism screening at 18 months",
+      "bodySystems": [
+        "pediatric",
+        "developmental",
+        "preventive"
+      ],
+      "ageGroups": [
+        "toddler"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0034",
+    "stem": "A 2-year-old has acute watery diarrhea and several episodes of vomiting. The child is alert, has mildly dry mucous membranes, normal perfusion, and can take small sips. What is the preferred initial treatment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Begin low-osmolarity oral rehydration solution in small frequent amounts, replace ongoing losses, and resume an age-appropriate diet"
+      },
+      {
+        "id": "B",
+        "text": "Withhold all oral intake for 24 hours"
+      },
+      {
+        "id": "C",
+        "text": "Use an antidiarrheal agent such as loperamide"
+      },
+      {
+        "id": "D",
+        "text": "Give intravenous fluids immediately despite the child's ability to drink and normal perfusion"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Reduced-osmolarity oral rehydration solution is first-line treatment for mild to moderate dehydration from acute diarrhea. Small, frequent volumes can improve tolerance when vomiting is present. Continue breastfeeding when applicable and resume an age-appropriate diet during or soon after rehydration.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Withholding oral intake can worsen dehydration and is not recommended."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Loperamide and other antimotility agents should not be used routinely in children with acute diarrhea."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Intravenous isotonic fluids are reserved for severe dehydration, shock, altered mental status, ileus, or failure of oral rehydration."
+        }
+      ]
+    },
+    "clinicalPearl": "Use reduced-osmolarity ORS first for mild to moderate dehydration; offer small frequent volumes, replace ongoing losses, and resume an age-appropriate diet.",
+    "references": [
+      {
+        "title": "2017 Infectious Diseases Society of America Clinical Practice Guidelines for the Diagnosis and Management of Infectious Diarrhea",
+        "organization": "Infectious Diseases Society of America",
+        "url": "https://www.idsociety.org/practice-guideline/infectious-diarrhea/",
+        "year": 2017,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "oral rehydration for mild pediatric dehydration",
+      "bodySystems": [
+        "pediatric",
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "toddler"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0035",
+    "stem": "A 9-year-old has a BMI at the 98th percentile. The family is ready to begin treatment and asks which intervention should form the foundation of care. What should the FNP recommend?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A restrictive 800-kcal diet without monitoring"
+      },
+      {
+        "id": "B",
+        "text": "Medication as the sole intervention"
+      },
+      {
+        "id": "C",
+        "text": "Wait until adulthood before initiating treatment"
+      },
+      {
+        "id": "D",
+        "text": "Family-based, multicomponent intensive health behavior and lifestyle treatment; the most effective programs provide at least 26 contact hours over 3 to 12 months"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "The AAP recommends intensive health behavior and lifestyle treatment as the foundation of pediatric obesity care. The most effective programs are family-based, multicomponent, and provide at least 26 hours of face-to-face treatment over 3 to 12 months. Additional therapies may be considered according to age, indications, risks, benefits, and patient circumstances.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Highly restrictive diets without appropriate supervision can be harmful and are not the recommended foundation of care."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Medication is not a substitute for intensive health behavior and lifestyle treatment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Obesity is a chronic disease that should be addressed during childhood rather than deferred."
+        }
+      ]
+    },
+    "clinicalPearl": "Offer family-based, multicomponent intensive health behavior and lifestyle treatment; the strongest programs provide at least 26 contact hours over 3 to 12 months.",
+    "references": [
+      {
+        "title": "Clinical Practice Guideline for the Evaluation and Treatment of Children and Adolescents With Obesity",
+        "organization": "American Academy of Pediatrics",
+        "url": "https://doi.org/10.1542/peds.2022-060640",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "intensive lifestyle treatment for pediatric obesity",
+      "bodySystems": [
+        "pediatric",
+        "endocrine",
+        "preventive"
+      ],
+      "ageGroups": [
+        "child"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0036",
+    "stem": "An 8-year-old is referred for possible ADHD because of inattention and incomplete work at school. A parent reports no similar symptoms at home, and the teacher is the only informant. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diagnose ADHD based on school performance alone"
+      },
+      {
+        "id": "B",
+        "text": "Obtain information from parents and school personnel, document symptoms and impairment in more than one major setting, and assess for alternative or coexisting conditions"
+      },
+      {
+        "id": "C",
+        "text": "Order brain MRI before further evaluation"
+      },
+      {
+        "id": "D",
+        "text": "Start a stimulant medication before confirming diagnostic criteria"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The AAP recommends diagnosing ADHD using DSM-5 criteria, including symptoms and impairment in more than one major setting. Information should be obtained from parents or guardians and teachers or other school personnel, and the evaluation should consider alternative causes and screen for coexisting emotional, developmental, and physical conditions.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Symptoms and impairment in only one setting are insufficient to establish ADHD under DSM-5 criteria."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Neuroimaging is not routinely required to diagnose ADHD in the absence of other indications."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Medication should not be started before an adequate diagnostic evaluation confirms ADHD and considers comorbidities."
+        }
+      ]
+    },
+    "clinicalPearl": "Confirm ADHD using DSM-5 criteria, documenting symptoms and impairment in more than one setting with parent and teacher information; assess for comorbidities and alternative causes.",
+    "references": [
+      {
+        "title": "Clinical Practice Guideline for the Diagnosis, Evaluation, and Treatment of Attention-Deficit/Hyperactivity Disorder in Children and Adolescents",
+        "organization": "American Academy of Pediatrics",
+        "url": "https://doi.org/10.1542/peds.2019-2528",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "ADHD diagnostic criteria in school-age children",
+      "bodySystems": [
+        "pediatric",
+        "neurological",
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "child"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0037",
+    "stem": "A 15-year-old presents for a routine preventive visit and denies depressive symptoms. Which preventive-care approach is supported for this age group?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Screen only if the adolescent reports sadness"
+      },
+      {
+        "id": "B",
+        "text": "Screen all children younger than 8 years"
+      },
+      {
+        "id": "C",
+        "text": "Screen adolescents ages 12 to 18 for major depressive disorder when systems are in place for diagnosis, treatment, and follow-up"
+      },
+      {
+        "id": "D",
+        "text": "Do not screen asymptomatic adolescents"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The USPSTF recommends screening adolescents ages 12 to 18 for major depressive disorder. Screening should be implemented when adequate systems are in place to ensure accurate diagnosis, effective treatment, and appropriate follow-up. The USPSTF finds insufficient evidence to assess the balance of benefits and harms of screening children 11 years or younger.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The recommendation supports screening adolescents even when they do not report symptoms."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "The recommendation does not support universal depression screening in children younger than 12 years."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The USPSTF recommends screening adolescents ages 12 to 18 for major depressive disorder."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen adolescents ages 12 to 18 for depression when systems are available for diagnostic assessment, treatment, and follow-up.",
+    "references": [
+      {
+        "title": "Depression and Suicide Risk in Children and Adolescents: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-depression-suicide-risk-children-adolescents",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "routine depression screening in adolescents",
+      "bodySystems": [
+        "pediatric",
+        "psychiatric",
+        "preventive"
+      ],
+      "ageGroups": [
+        "adolescent"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0038",
+    "stem": "A 16-year-old reports cramping with menses that began within a year of menarche. Pain is predictable, improves between periods, and there are no red-flag symptoms or findings. The patient does not desire hormonal contraception and has no NSAID contraindication. What is the most appropriate initial treatment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Scheduled NSAID therapy beginning at symptom onset or just before expected menses"
+      },
+      {
+        "id": "B",
+        "text": "Immediate diagnostic laparoscopy"
+      },
+      {
+        "id": "C",
+        "text": "Long-term opioid therapy"
+      },
+      {
+        "id": "D",
+        "text": "No treatment until pelvic imaging is abnormal"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The presentation is consistent with primary dysmenorrhea. When the history supports primary dysmenorrhea, empiric treatment should be initiated; NSAIDs reduce prostaglandin synthesis and are an appropriate initial option when there is no contraindication. If symptoms do not improve within 3 to 6 months, assess adherence and evaluate for secondary causes, including endometriosis.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Immediate laparoscopy is not indicated for an adolescent with a typical history of primary dysmenorrhea and no red flags."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Opioids are not appropriate routine therapy for primary dysmenorrhea."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Empiric treatment is appropriate when the history suggests primary dysmenorrhea; imaging is not required before starting therapy."
+        }
+      ]
+    },
+    "clinicalPearl": "Treat typical primary dysmenorrhea empirically with NSAIDs and/or hormonal therapy; investigate secondary causes if there is no improvement after 3 to 6 months.",
+    "references": [
+      {
+        "title": "ACOG Committee Opinion No. 760: Dysmenorrhea and Endometriosis in the Adolescent",
+        "organization": "American College of Obstetricians and Gynecologists",
+        "url": "https://doi.org/10.1097/AOG.0000000000002978",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "initial treatment of primary dysmenorrhea",
+      "bodySystems": [
+        "reproductive",
+        "pediatric"
+      ],
+      "ageGroups": [
+        "adolescent"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
