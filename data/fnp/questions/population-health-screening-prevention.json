@@ -51,7 +51,7 @@
     ],
     "taxonomy": {
       "subjectId": "population-health-screening-prevention",
-      "subtopic": "adult immunization",
+      "subtopic": "recombinant zoster vaccination",
       "bodySystems": [
         "population-health-screening-prevention"
       ],
@@ -197,7 +197,7 @@
     ],
     "taxonomy": {
       "subjectId": "population-health-screening-prevention",
-      "subtopic": "tobacco cessation counseling",
+      "subtopic": "five As tobacco cessation framework",
       "bodySystems": [
         "population-health-screening-prevention"
       ],
@@ -295,64 +295,63 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-PH-0005",
-    "stem": "A 66-year-old with no history of shingles has never received recombinant zoster vaccine. Which recommendation is appropriate?",
+    "stem": "A 66-year-old has never received a pneumococcal conjugate vaccine and has no contraindication. Which option completes the pneumococcal conjugate vaccination series with a single dose and no subsequent PPSV23 dose?",
     "options": [
       {
         "id": "A",
-        "text": "No vaccine is needed after age 65"
+        "text": "PCV15 alone, with no further pneumococcal vaccine"
       },
       {
         "id": "B",
-        "text": "Give the two-dose recombinant zoster vaccine series, even if the patient previously had shingles"
+        "text": "One dose of PCV20 or PCV21"
       },
       {
         "id": "C",
-        "text": "Give live zoster vaccine as the preferred current option"
+        "text": "PPSV23 alone as the only recommended conjugate vaccine"
       },
       {
         "id": "D",
-        "text": "Vaccinate only after shingles develops"
+        "text": "PCV13 followed by annual PPSV23"
       }
     ],
     "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "CDC recommends two doses of recombinant zoster vaccine for adults aged 50 years and older, including those who previously had shingles; the second dose is usually given 2–6 months after the first.",
+      "correctAnswer": "CDC recommends PCV15, PCV20, or PCV21 for adults aged 50 years or older who have never received a pneumococcal conjugate vaccine. PCV20 or PCV21 completes the series without a subsequent PPSV23 dose; PCV15 should be followed by PPSV23.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "Older age increases risk and does not remove vaccine eligibility."
+          "whyIncorrect": "PCV15 should be followed by PPSV23, generally at least one year later."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Recombinant vaccine is preferred; the older live vaccine is not the preferred option."
+          "whyIncorrect": "PPSV23 is not a pneumococcal conjugate vaccine and is not the sole recommended option for a vaccine-naive adult aged 50 or older."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Vaccination is preventive and should not wait for an episode."
+          "whyIncorrect": "PCV13 is no longer the routine first-line conjugate option for vaccine-naive adults, and annual PPSV23 is not recommended."
         }
       ]
     },
-    "clinicalPearl": "Recombinant zoster vaccine is recommended as a two-dose series for adults 50 years and older.",
+    "clinicalPearl": "For vaccine-naive adults aged 50 years or older, one dose of PCV20 or PCV21 completes the series; PCV15 requires PPSV23 afterward.",
     "references": [
       {
-        "title": "Adult Immunization Schedule",
-        "organization": "CDC",
-        "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-age.html",
+        "title": "Pneumococcal Vaccine Recommendations for Adults",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/pneumococcal/hcp/vaccine-recommendations/index.html",
         "year": 2026,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "population-health-screening-prevention",
-      "subtopic": "recombinant zoster vaccination",
+      "subtopic": "pneumococcal vaccination in adults aged 50 and older",
       "bodySystems": [
-        "population-health",
-        "infectious"
+        "immune"
       ],
       "ageGroups": [
         "older-adult"
       ],
-      "difficulty": "easy"
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
@@ -418,7 +417,7 @@
     ],
     "taxonomy": {
       "subjectId": "population-health-screening-prevention",
-      "subtopic": "adult immunization",
+      "subtopic": "annual influenza vaccination",
       "bodySystems": [
         "population-health",
         "infectious"
@@ -640,7 +639,7 @@
     ],
     "taxonomy": {
       "subjectId": "population-health-screening-prevention",
-      "subtopic": "tobacco cessation counseling",
+      "subtopic": "motivational interviewing for tobacco cessation",
       "bodySystems": [
         "population-health",
         "behavioral-health"
@@ -1018,7 +1017,7 @@
         "middle-adult"
       ],
       "difficulty": "moderate",
-      "subtopic": "Use the hepatitis B triple panel once for adult screening to distinguish current infection, prior in"
+      "subtopic": "hepatitis B triple-panel screening"
     },
     "examMappings": {
       "aanpcbFnpC": {

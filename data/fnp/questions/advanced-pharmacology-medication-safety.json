@@ -149,69 +149,69 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-APM-0003",
-    "stem": "A patient taking warfarin is prescribed trimethoprim-sulfamethoxazole. What is the most important medication-safety action?",
+    "stem": "A 62-year-old with type 2 diabetes takes metformin and has an eGFR of 45 mL/min/1.73 m². The patient is scheduled for an iodinated-contrast CT. According to current FDA labeling, what is the safest medication plan?",
     "options": [
       {
         "id": "A",
-        "text": "No change; there is no interaction"
+        "text": "Increase metformin on the day of imaging"
       },
       {
         "id": "B",
-        "text": "Anticipate increased INR and bleeding risk; arrange prompt INR monitoring and dose management"
+        "text": "Continue metformin without reassessment because the eGFR is above 30"
       },
       {
         "id": "C",
-        "text": "Double the warfarin dose"
+        "text": "Hold metformin at or before contrast administration, recheck eGFR after 48 hours, and restart only if renal function is stable"
       },
       {
         "id": "D",
-        "text": "Stop all anticoagulation permanently"
+        "text": "Permanently discontinue metformin after any contrast exposure"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "C",
     "rationale": {
-      "correctAnswer": "Trimethoprim-sulfamethoxazole can substantially increase warfarin effect and INR. Consider an alternative antibiotic when appropriate and arrange close INR monitoring and anticoagulation dose management.",
+      "correctAnswer": "FDA-approved metformin labeling advises discontinuing metformin at or before iodinated contrast imaging in patients with eGFR 30 to 60 mL/min/1.73 m², then reassessing renal function after 48 hours and restarting if renal function is stable.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "The interaction can cause clinically significant over-anticoagulation."
+          "whyIncorrect": "Increasing metformin during contrast exposure would be unsafe and is not recommended."
         },
         {
-          "optionId": "C",
-          "whyIncorrect": "Warfarin should not be continued without monitoring when a major interacting drug is added."
+          "optionId": "B",
+          "whyIncorrect": "The eGFR of 45 falls within the FDA labeling range for temporary interruption with iodinated contrast."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Doubling warfarin increases bleeding risk."
+          "whyIncorrect": "Metformin does not need to be permanently discontinued if renal function is stable after the procedure."
         }
       ]
     },
-    "clinicalPearl": "Check for major interactions and increase INR surveillance when TMP-SMX is used with warfarin.",
+    "clinicalPearl": "For patients with eGFR 30–60, FDA labeling advises holding metformin for iodinated contrast and reassessing renal function at 48 hours.",
     "references": [
       {
-        "title": "Warfarin Drug Interactions and Safety Information",
-        "organization": "FDA",
-        "url": "https://www.fda.gov/drugs/drug-safety-and-availability",
-        "year": 2024,
+        "title": "Metformin Hydrochloride Prescribing Information",
+        "organization": "U.S. National Library of Medicine, DailyMed",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ed6e6f87-ddd7-4c9d-a263-47154d3a9478",
+        "year": 2026,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "advanced-pharmacology-medication-safety",
-      "subtopic": "warfarin antibiotic interaction",
+      "subtopic": "metformin interruption for iodinated contrast",
       "bodySystems": [
-        "pharmacology",
-        "hematology"
+        "endocrine",
+        "renal"
       ],
       "ageGroups": [
-        "older-adult"
+        "middle-adult"
       ],
-      "difficulty": "hard"
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "evaluate"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
@@ -1189,63 +1189,61 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-APM-0017",
-    "stem": "A 29-year-old taking lisinopril for hypertension discovers she is eight weeks pregnant. What is the most appropriate medication action?",
+    "stem": "A 72-year-old with atrial fibrillation takes apixaban. Carbamazepine is prescribed for trigeminal neuralgia. Which medication-safety concern is most important?",
     "options": [
       {
         "id": "A",
-        "text": "Discontinue lisinopril promptly and transition to a pregnancy-appropriate antihypertensive with obstetric care"
+        "text": "Carbamazepine increases apixaban exposure and causes predictable severe bleeding"
       },
       {
         "id": "B",
-        "text": "Continue lisinopril because the dose is low"
+        "text": "Carbamazepine can lower apixaban exposure through strong CYP3A4 and P-glycoprotein induction, increasing thromboembolic risk; avoid the combination"
       },
       {
         "id": "C",
-        "text": "Add an ARB to improve blood-pressure control"
+        "text": "The combination is safe if apixaban is taken with food"
       },
       {
         "id": "D",
-        "text": "Stop all blood-pressure treatment permanently"
+        "text": "Apixaban should be doubled to overcome the interaction"
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "ACE inhibitors and ARBs are contraindicated in pregnancy because of fetal toxicity, particularly later in gestation. Discontinue the drug and coordinate a pregnancy-appropriate alternative such as labetalol or extended-release nifedipine when indicated.",
+      "correctAnswer": "Apixaban is a substrate of CYP3A4 and P-glycoprotein. Strong inducers such as carbamazepine reduce apixaban exposure and can increase stroke or thromboembolic risk; concomitant use should be avoided.",
       "distractors": [
         {
-          "optionId": "B",
-          "whyIncorrect": "Even low-dose ACE inhibitor exposure is inappropriate in pregnancy; stop and change therapy."
+          "optionId": "A",
+          "whyIncorrect": "Carbamazepine is an inducer, not a strong inhibitor, and decreases rather than increases apixaban exposure."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "ARBs share fetal toxicity concerns and should not be substituted."
+          "whyIncorrect": "Taking apixaban with food does not overcome the pharmacokinetic interaction."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Hypertension still requires treatment during pregnancy using appropriate medications and monitoring."
+          "whyIncorrect": "Empirically doubling apixaban is unsafe and is not an evidence-based way to manage this interaction."
         }
       ]
     },
-    "clinicalPearl": "Stop ACE inhibitors and ARBs in pregnancy and transition to a pregnancy-compatible antihypertensive.",
+    "clinicalPearl": "Avoid apixaban with strong CYP3A4/P-glycoprotein inducers such as carbamazepine because anticoagulant exposure falls.",
     "references": [
       {
-        "title": "Chronic Hypertension in Pregnancy",
-        "organization": "ACOG",
-        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2019/01/chronic-hypertension-in-pregnancy",
-        "year": 2019,
+        "title": "Apixaban Prescribing Information",
+        "organization": "U.S. National Library of Medicine, DailyMed",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19a60552-374d-4b8b-a8ce-ceae252ea5ba",
+        "year": 2024,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "advanced-pharmacology-medication-safety",
-      "subtopic": "ACE inhibitor and ARB contraindication in pregnancy",
+      "subtopic": "apixaban interaction with carbamazepine",
       "bodySystems": [
-        "pharmacology",
-        "reproductive",
         "cardiovascular"
       ],
       "ageGroups": [
-        "young-adult"
+        "older-adult"
       ],
       "difficulty": "hard"
     },

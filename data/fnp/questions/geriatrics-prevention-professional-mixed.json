@@ -1262,60 +1262,59 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-GPP-0018",
-    "stem": "An 81-year-old reports two falls in the past six months. The patient takes a benzodiazepine at bedtime and an antihypertensive medication. Which initial approach best supports fall-risk reduction?",
+    "stem": "A 79-year-old with mild-to-moderate Alzheimer disease begins donepezil. Which adverse effect should the clinician specifically monitor for, particularly in a patient with baseline conduction disease?",
     "options": [
       {
         "id": "A",
-        "text": "Recommend strict bed rest to prevent additional falls"
+        "text": "Severe hypertension from alpha-adrenergic stimulation"
       },
       {
         "id": "B",
-        "text": "Assess gait, balance, orthostatic blood pressure, vision, and medications, then address modifiable risks"
+        "text": "Bradycardia, heart block, or syncope from vagotonic effects"
       },
       {
         "id": "C",
-        "text": "Stop every prescribed medication immediately"
+        "text": "Acute hyperglycemia from pancreatic beta-cell suppression"
       },
       {
         "id": "D",
-        "text": "Reassure the patient that falls are an inevitable part of aging"
+        "text": "Nephrolithiasis from increased urinary calcium"
       }
     ],
     "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "Recurrent falls warrant a multifactorial assessment that includes gait and balance, orthostatic blood pressure, vision, footwear and environment, and medication review. Sedatives and other fall-risk-increasing medications should be reviewed and deprescribed or adjusted when clinically appropriate.",
+      "correctAnswer": "Donepezil and other cholinesterase inhibitors can have vagotonic effects on the sinoatrial and atrioventricular nodes, causing bradycardia or heart block; syncopal episodes have been reported. Assess baseline pulse and conduction history and monitor for dizziness or syncope.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "Bed rest worsens deconditioning and does not address the causes of falls."
+          "whyIncorrect": "Donepezil does not cause hypertension through alpha-adrenergic stimulation."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Abruptly stopping all medications can cause harm; medication changes should be individualized and supervised."
+          "whyIncorrect": "Hyperglycemia from pancreatic beta-cell suppression is not a characteristic donepezil adverse effect."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Falls are not an inevitable consequence of aging, and modifiable risk factors should be identified and treated."
+          "whyIncorrect": "Nephrolithiasis from increased urinary calcium is not a recognized primary safety concern with donepezil."
         }
       ]
     },
-    "clinicalPearl": "Use a multifactorial fall assessment and review medications that increase sedation, orthostasis, or impaired balance.",
+    "clinicalPearl": "Cholinesterase inhibitors can cause bradycardia, heart block, and syncope; review cardiac history and monitor symptoms.",
     "references": [
       {
-        "title": "STEADI: Older Adult Fall Prevention",
-        "organization": "Centers for Disease Control and Prevention",
-        "url": "https://www.cdc.gov/steadi/about/index.html",
-        "year": 2024,
+        "title": "Donepezil Hydrochloride Prescribing Information",
+        "organization": "U.S. National Library of Medicine, DailyMed",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=37fc6638-4a63-4582-a64c-3525f8ed7ef2",
+        "year": 2025,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "geriatrics-prevention-professional-mixed",
-      "subtopic": "multifactorial assessment after recurrent falls",
+      "subtopic": "donepezil cardiovascular adverse effects in older adults",
       "bodySystems": [
-        "neurologic",
-        "musculoskeletal",
-        "geriatric"
+        "neurological",
+        "cardiovascular"
       ],
       "ageGroups": [
         "older-adult"
@@ -1325,11 +1324,11 @@
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "assess"
+        "practiceDomain": "evaluate"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "assessment"
+        "contentDomain": "evaluation"
       }
     },
     "reviewStatus": "draft"

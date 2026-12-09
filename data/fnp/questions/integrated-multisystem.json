@@ -748,59 +748,58 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-IMS-0011",
-    "stem": "A 66-year-old with diabetes presents with fever, confusion, heart rate 128/min, respiratory rate 28/min, and blood pressure 88/52 mm Hg. A urinary source is suspected. What is the most appropriate immediate action?",
+    "stem": "A 76-year-old taking chlorthalidone presents with acute confusion and nausea. Serum sodium is 118 mEq/L and measured serum osmolality is low. Which action is most appropriate?",
     "options": [
       {
         "id": "A",
-        "text": "Arrange routine outpatient urine culture and follow-up tomorrow"
+        "text": "Recommend increased free-water intake at home"
       },
       {
         "id": "B",
-        "text": "Activate emergency transfer for suspected sepsis with hypotension and altered mental status"
+        "text": "Arrange routine outpatient repeat testing in one month"
       },
       {
         "id": "C",
-        "text": "Give oral fluids and reassess in 24 hours"
+        "text": "Arrange emergency hospital treatment for severe symptomatic hyponatremia, including carefully monitored hypertonic saline when indicated"
       },
       {
         "id": "D",
-        "text": "Treat only the fever with acetaminophen"
+        "text": "Give a large unmonitored bolus of hypotonic intravenous fluid"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "C",
     "rationale": {
-      "correctAnswer": "Hypotension, tachycardia, tachypnea, altered mental status, and suspected infection indicate possible sepsis with organ dysfunction. Immediate emergency evaluation and resuscitation are required.",
+      "correctAnswer": "Severe symptomatic hyponatremia with confusion and sodium below 125 mEq/L is a medical emergency. Hospital treatment may require 3% hypertonic saline with frequent sodium monitoring and careful limits on correction to reduce the risk of osmotic demyelination.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "Outpatient follow-up is unsafe with hypotension and altered mental status."
+          "whyIncorrect": "Increasing free-water intake can worsen hypotonic hyponatremia."
         },
         {
-          "optionId": "C",
-          "whyIncorrect": "Oral fluids and delayed reassessment are inadequate for suspected septic shock."
+          "optionId": "B",
+          "whyIncorrect": "Confusion with sodium of 118 mEq/L requires emergency evaluation, not delayed outpatient testing."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Antipyretics do not address infection-associated organ dysfunction or circulatory compromise."
+          "whyIncorrect": "Hypotonic fluid can further lower serum sodium, and correction must be controlled and closely monitored."
         }
       ]
     },
-    "clinicalPearl": "Suspected infection with hypotension or acute altered mental status requires immediate emergency escalation for possible sepsis.",
+    "clinicalPearl": "Confusion with severe hyponatremia requires emergency evaluation and controlled correction; avoid overly rapid sodium rises.",
     "references": [
       {
-        "title": "Surviving Sepsis Campaign International Guidelines",
-        "organization": "SCCM/ESICM",
-        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines",
-        "year": 2021,
+        "title": "Diagnosis and Management of Sodium Disorders: Hyponatremia and Hypernatremia",
+        "organization": "American Academy of Family Physicians",
+        "url": "https://www.aafp.org/afp/2023/1100/sodium-disorders-hyponatremia-hypernatremia",
+        "year": 2023,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "integrated-multisystem",
-      "subtopic": "sepsis recognition and early escalation",
+      "subtopic": "severe symptomatic hyponatremia emergency management",
       "bodySystems": [
-        "infectious",
-        "cardiovascular",
+        "renal",
         "neurological"
       ],
       "ageGroups": [
@@ -811,11 +810,11 @@
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "evaluate"
+        "practiceDomain": "assess"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "implementation"
+        "contentDomain": "assessment"
       }
     },
     "reviewStatus": "draft"

@@ -516,62 +516,61 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-EMH-0009",
-    "stem": "A 23-year-old with type 1 diabetes has abdominal pain, vomiting, deep rapid respirations, glucose 286 mg/dL, bicarbonate 12 mEq/L, and elevated serum ketones. Which condition is most likely?",
+    "stem": "A 56-year-old has repeated albumin-adjusted serum calcium values of 11.2 mg/dL and an intact parathyroid hormone level that is elevated rather than suppressed. Which diagnosis is most likely?",
     "options": [
       {
         "id": "A",
-        "text": "Diabetic ketoacidosis"
+        "text": "Primary hyperparathyroidism"
       },
       {
         "id": "B",
-        "text": "Isolated hypoglycemia"
+        "text": "Malignancy-associated hypercalcemia with suppressed PTH"
       },
       {
         "id": "C",
-        "text": "Hyperosmolar hyperglycemic state without ketosis"
+        "text": "Vitamin D deficiency with secondary hyperparathyroidism"
       },
       {
         "id": "D",
-        "text": "Uncomplicated viral gastroenteritis"
+        "text": "Pseudohypercalcemia from low albumin"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Hyperglycemia with ketonemia and metabolic acidosis is the defining pattern of diabetic ketoacidosis. The patient requires urgent hospital treatment with fluids, insulin, electrolyte monitoring, and evaluation of the precipitant.",
+      "correctAnswer": "Hypercalcemic primary hyperparathyroidism is diagnosed when albumin-adjusted calcium is elevated with an elevated or inappropriately normal intact PTH on repeated measurements. A suppressed PTH would suggest a PTH-independent cause such as malignancy.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "The elevated glucose and ketones with acidosis are the opposite of hypoglycemia."
+          "whyIncorrect": "Malignancy-associated hypercalcemia is generally PTH-independent and suppresses endogenous PTH."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "HHS usually features profound hyperglycemia and hyperosmolality with minimal ketosis or acidosis."
+          "whyIncorrect": "Vitamin D deficiency usually causes secondary hyperparathyroidism with normal or low calcium, not persistent hypercalcemia."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Gastroenteritis alone does not explain ketonemia with significant metabolic acidosis in this clinical context."
+          "whyIncorrect": "Low albumin can lower total calcium; it does not explain repeatedly elevated albumin-adjusted calcium with an inappropriately high PTH."
         }
       ]
     },
-    "clinicalPearl": "DKA is a medical emergency characterized by diabetes/hyperglycemia, ketonemia, and metabolic acidosis; assess potassium before insulin.",
+    "clinicalPearl": "Hypercalcemia with an elevated or inappropriately normal PTH on repeat testing supports primary hyperparathyroidism.",
     "references": [
       {
-        "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report",
-        "organization": "ADA/EASD/JBDS/AACE/DTS",
-        "url": "https://diabetesjournals.org/care/article/47/8/1257/156808/Hyperglycemic-Crises-in-Adults-With-Diabetes-A",
-        "year": 2024,
+        "title": "Evaluation and Management of Primary Hyperparathyroidism: Fifth International Workshop Guidelines",
+        "organization": "Fifth International Workshop",
+        "url": "https://asbmr.onlinelibrary.wiley.com/doi/full/10.1002/jbmr.4677",
+        "year": 2022,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "endocrine-metabolic-hematology",
-      "subtopic": "diabetic ketoacidosis recognition",
+      "subtopic": "primary hyperparathyroidism biochemical diagnosis",
       "bodySystems": [
-        "endocrine",
-        "metabolic"
+        "endocrine"
       ],
       "ageGroups": [
-        "young-adult"
+        "middle-adult"
       ],
       "difficulty": "moderate"
     },
@@ -1179,56 +1178,56 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-EMH-0018",
-    "stem": "A 51-year-old reports fatigue, constipation, cold intolerance, and dry skin. TSH is elevated and free T4 is below the reference range. Which diagnosis and treatment are most appropriate?",
+    "stem": "A 51-year-old with primary hypothyroidism has a levothyroxine dose adjustment. When should thyroid-stimulating hormone generally be rechecked to assess the response?",
     "options": [
       {
         "id": "A",
-        "text": "Subclinical hyperthyroidism; observe without treatment"
+        "text": "The next morning"
       },
       {
         "id": "B",
-        "text": "Primary hypothyroidism; initiate levothyroxine and monitor TSH after dose adjustment"
+        "text": "Within 48 hours"
       },
       {
         "id": "C",
-        "text": "Central hypothyroidism; use TSH alone to titrate therapy"
+        "text": "After 12 months"
       },
       {
         "id": "D",
-        "text": "Euthyroid sick syndrome; begin antithyroid medication"
+        "text": "Approximately 6 to 8 weeks after the dose change"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "D",
     "rationale": {
-      "correctAnswer": "Elevated TSH with low free T4 is the typical biochemical pattern of overt primary hypothyroidism. Levothyroxine is first-line replacement for most adults, with individualized dosing and follow-up TSH after dose changes.",
+      "correctAnswer": "Levothyroxine has a long half-life, and TSH takes several weeks to reflect a new steady state after a dose change. Recheck TSH in approximately 6 to 8 weeks and adjust the dose based on the result and clinical context.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "Subclinical hyperthyroidism involves low or suppressed TSH, not elevated TSH with low free T4."
+          "whyIncorrect": "TSH does not equilibrate by the next morning after a levothyroxine dose change."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "A 48-hour interval is too short to assess the full biochemical response to a new levothyroxine dose."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Central hypothyroidism typically has low or inappropriately normal TSH with low free T4; TSH alone is not reliable for monitoring."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "This pattern supports primary hypothyroidism, not euthyroid sick syndrome or hyperthyroidism."
+          "whyIncorrect": "Waiting a full year would delay detection of under- or overtreatment."
         }
       ]
     },
-    "clinicalPearl": "Elevated TSH plus low free T4 indicates overt primary hypothyroidism; individualize levothyroxine dosing.",
+    "clinicalPearl": "Recheck TSH about 6 to 8 weeks after initiating or changing levothyroxine.",
     "references": [
       {
-        "title": "Hypothyroidism in Adults",
+        "title": "Guidelines for the Treatment of Hypothyroidism",
         "organization": "American Thyroid Association",
         "url": "https://www.thyroid.org/hypothyroidism/",
-        "year": 2024,
+        "year": 2014,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "endocrine-metabolic-hematology",
-      "subtopic": "diagnosis and treatment of primary hypothyroidism",
+      "subtopic": "TSH monitoring after levothyroxine dose adjustment",
       "bodySystems": [
         "endocrine"
       ],
@@ -1240,11 +1239,11 @@
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "plan"
+        "practiceDomain": "evaluate"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "implementation"
+        "contentDomain": "evaluation"
       }
     },
     "reviewStatus": "draft"
