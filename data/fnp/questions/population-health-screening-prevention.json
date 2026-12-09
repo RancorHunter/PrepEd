@@ -1105,5 +1105,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0016",
+    "stem": "A 39-year-old with no history of hypertension presents for an annual preventive visit. Which screening approach is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Screen adults for hypertension with office blood-pressure measurement and confirm elevated readings outside the clinical setting before treatment when appropriate"
+      },
+      {
+        "id": "B",
+        "text": "Screen only adults older than 65"
+      },
+      {
+        "id": "C",
+        "text": "Screen only when headache or dizziness occurs"
+      },
+      {
+        "id": "D",
+        "text": "Use an ECG as the primary screening test for hypertension"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends screening all adults for hypertension. Elevated office readings should be confirmed with validated out-of-office measurements before initiating treatment when clinically appropriate.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Screening applies to adults broadly, not only those older than 65."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Hypertension is often asymptomatic; waiting for symptoms misses cases."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "ECG does not diagnose hypertension and is not the primary screening test."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen all adults for hypertension and confirm elevated office readings with out-of-office measurement when appropriate.",
+    "references": [
+      {
+        "title": "Hypertension in Adults: Screening",
+        "organization": "USPSTF",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hypertension-in-adults-screening",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "adult hypertension screening",
+      "bodySystems": [
+        "population-health",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
