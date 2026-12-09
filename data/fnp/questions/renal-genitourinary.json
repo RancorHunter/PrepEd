@@ -1107,5 +1107,83 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0016",
+    "stem": "A 26-year-old at 22 weeks' gestation has dysuria and frequency without fever or flank pain. Urinalysis suggests infection. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Obtain urine culture and begin pregnancy-appropriate treatment based on clinical assessment and culture results"
+      },
+      {
+        "id": "B",
+        "text": "Treat with an NSAID only"
+      },
+      {
+        "id": "C",
+        "text": "Use a fluoroquinolone without considering pregnancy"
+      },
+      {
+        "id": "D",
+        "text": "Wait for pyelonephritis to develop before treating"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Pregnant patients with symptomatic cystitis should have urine culture and receive an appropriate antibiotic selected for pregnancy and susceptibility. Untreated infection can progress to pyelonephritis and adverse pregnancy outcomes.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Culture helps confirm infection and guide pregnancy-appropriate antimicrobial therapy."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "NSAIDs do not treat bacterial UTI and may be inappropriate in pregnancy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antibiotic selection must consider gestational age and fetal safety; fluoroquinolones are generally avoided when alternatives exist."
+        },
+        {
+          "whyIncorrect": "Delaying treatment risks progression to pyelonephritis."
+        }
+      ]
+    },
+    "clinicalPearl": "Obtain urine culture and treat symptomatic UTI during pregnancy with an appropriate, culture-guided antibiotic.",
+    "references": [
+      {
+        "title": "Urinary Tract Infections in Pregnant Individuals",
+        "organization": "ACOG",
+        "url": "https://www.acog.org/clinical/clinical-guidance/clinical-consensus/articles/2023/08/urinary-tract-infections-in-pregnant-individuals",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "urinary tract infection in pregnancy",
+      "bodySystems": [
+        "genitourinary",
+        "reproductive",
+        "infectious"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
