@@ -1321,5 +1321,82 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0019",
+    "stem": "A 72-year-old develops six watery stools per day after completing clindamycin. There is no laxative use. Which diagnostic approach is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Test an unformed stool specimen for C. difficile using the institution's recommended toxin/NAAT algorithm"
+      },
+      {
+        "id": "B",
+        "text": "Test formed stool in an asymptomatic patient"
+      },
+      {
+        "id": "C",
+        "text": "Order routine ova and parasite testing first"
+      },
+      {
+        "id": "D",
+        "text": "Treat empirically with loperamide alone"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "New unexplained diarrhea with at least three unformed stools in 24 hours after antibiotic exposure warrants testing for C. difficile using an accepted stool toxin and/or NAAT algorithm. Avoid testing formed stool or asymptomatic patients.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Testing should use an unformed stool from a symptomatic patient and follow a validated laboratory algorithm."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Testing formed stool or asymptomatic patients can detect colonization and lead to misdiagnosis."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Ova and parasite testing is not the first-line test for this antibiotic-associated presentation."
+        },
+        {
+          "whyIncorrect": "Antimotility therapy alone is inappropriate before evaluating suspected C. difficile infection and can be harmful in severe disease."
+        }
+      ]
+    },
+    "clinicalPearl": "Test symptomatic patients with new unexplained unformed stools after antibiotic exposure; avoid testing asymptomatic patients or formed stool.",
+    "references": [
+      {
+        "title": "Clinical Practice Guidelines for Clostridioides difficile Infection",
+        "organization": "IDSA/SHEA",
+        "url": "https://www.idsociety.org/practice-guideline/clostridium-difficile/",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "Clostridioides difficile infection testing",
+      "bodySystems": [
+        "gastrointestinal",
+        "infectious"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
