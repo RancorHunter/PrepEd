@@ -18,21 +18,21 @@ Audit baseline commit: `7ebbe10bdbaa34bb80c084084a1d52d0d692e6c1`
 | Category | Current | Target |
 |---|---:|---:|
 | Cardiovascular | 75 | 130 |
-| Respiratory / Infectious | 50 | 90 |
-| Endocrine / Metabolic / Hematology | 51 | 100 |
-| GI / Hepatobiliary | 51 | 80 |
+| Respiratory / Infectious | 51 | 90 |
+| Endocrine / Metabolic / Hematology | 52 | 100 |
+| GI / Hepatobiliary | 55 | 80 |
 | Women's Health / Pregnancy / Pediatrics | 66 | 110 |
 | Neurology / Psychiatry | 52 | 80 |
-| Musculoskeletal / Rheumatology | 44 | 65 |
+| Musculoskeletal / Rheumatology | 45 | 65 |
 | Renal / Genitourinary | 37 | 65 |
 | Dermatology / HEENT | 36 | 60 |
 | Geriatrics / Prevention / Professional Practice | 33 | 60 |
 | Advanced Pharmacology / Medication Safety | 36 | 60 |
 | Integrated Multisystem | 28 | 60 |
 | Population Health / Screening / Prevention | 40 | 40 |
-| **Total** | **597** | **1,000** |
+| **Total** | **606** | **1,000** |
 
-The bank is 59.7% complete; 403 questions remain. These are PrepEd content-development targets, not official board-exam percentages. All 597 current questions remain `draft`; none is approved for release.
+The bank is 60.6% complete; 394 questions remain. These are PrepEd content-development targets, not official board-exam percentages. All 606 current questions remain `draft`; none is approved for release.
 
 ## Certification blueprints
 
@@ -50,11 +50,11 @@ At the current validation checkpoint:
 - The scanned questions have four distinct A-D options and exactly three distractor explanations mapped to the incorrect option IDs.
 - Taxonomy `bodySystems` and `ageGroups` values are non-empty string arrays.
 - All current items are `draft`.
-- ANCC eligible question pools currently contain Assessment 152, Diagnosis 79, Planning 80, Implementation 235, and Evaluation 47 questions; each pool exceeds its current scored-domain quota.
+- ANCC eligible question pools currently contain Assessment 153, Diagnosis 80, Planning 83, Implementation 242, and Evaluation 48 questions; each pool exceeds its current scored-domain quota.
 - The validator checks question structure, category mapping, answer/distractor mapping, references, review statuses, exam-domain mappings, and blueprint arithmetic.
 - The overlap screening script flags repeated normalized subtopics across categories as well as similar stems. A broader manual token-overlap review identified high-confidence near-duplicate learning objectives. The following were rewritten into distinct competencies: normal-colonoscopy interval vs starting age; RSV age 75+ vs adults 50–74 at increased risk; RZV routine age 50+ vs immunosuppression; primary aldosteronism screening vs adrenal incidentaloma follow-up; levothyroxine dose adjustment vs pregnancy monitoring; IDA evaluation vs oral iron dosing; nonvalvular AF anticoagulation vs mechanical-valve anticoagulation; AAA screening vs aneurysm surveillance. Related-but-distinct pairs remain under review. Subsequent new items add HCM treatment and maternal RSV vaccination in subsequent pregnancies. This is a screening aid, not proof that semantic duplicates do not exist.
 
-The first validation run after the four-question clinical content batch ([48418283427](https://github.com/RancorHunter/PrepEd/actions/runs/48418283427), run 431) stopped at the metadata consistency check because the Endocrine/Metabolic/Hematology count was one too high. Metadata was corrected to 49, and run 432 passed. The overlap screen previously flagged `FNP-IMS-0010` and `FNP-IMS-0018` as a likely near-duplicate pair; `FNP-IMS-0018` was rewritten around a distinct serotonin-toxicity competency. The subsequent run flagged zero pairs. The latest verified run before this four-question batch was [48421379368](https://github.com/RancorHunter/PrepEd/actions/runs/48421379368) (run 440): 38 automated tests passed, 0 failed, zero overlap pairs flagged, and the Playwright Chromium smoke test passed. All new content remains `draft`.
+The first validation run after the four-question clinical content batch ([48418283427](https://github.com/RancorHunter/PrepEd/actions/runs/48418283427), run 431) stopped at the metadata consistency check because the Endocrine/Metabolic/Hematology count was one too high. Metadata was corrected to 49, and run 432 passed. The overlap screen previously flagged `FNP-IMS-0010` and `FNP-IMS-0018` as a likely near-duplicate pair; `FNP-IMS-0018` was rewritten around a distinct serotonin-toxicity competency. The subsequent run flagged zero pairs. The latest successful run before the three-question obstetric batch was [48422041388](https://github.com/RancorHunter/PrepEd/actions/runs/48422041388) (run 442): 40 automated tests passed, 0 failed, zero overlap pairs flagged, and the Playwright Chromium smoke test passed. Run 443 stopped at the age-group consistency check because the 62-year-old vignette in `FNP-IMS-0028` was tagged `older-adult`; the tag is corrected to `middle-adult` in this commit and requires a fresh workflow. All new content remains `draft`.
 
 A prior failure exposed a test expectation error: attempt totals count repeat attempts, while the missed-question list counts distinct question IDs. The test now derives the expected unique missed count from stored attempts.
 
