@@ -1033,5 +1033,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0015",
+    "stem": "A healthy 62-year-old asks whether to have prostate-specific antigen screening. There is no family history or known high-risk condition. Which response is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Discuss potential benefits and harms of PSA-based screening through shared decision-making"
+      },
+      {
+        "id": "B",
+        "text": "Recommend annual PSA testing for every man regardless of preference"
+      },
+      {
+        "id": "C",
+        "text": "Recommend screening only after urinary symptoms develop"
+      },
+      {
+        "id": "D",
+        "text": "Order prostate MRI as routine population screening"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For men aged 55–69, USPSTF recommends an individual decision about PSA-based screening after discussion of potential benefits and harms, including false positives, overdiagnosis, and treatment complications.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Screening is preference-sensitive; annual testing for everyone is not universally recommended."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "PSA screening is intended for asymptomatic men; symptoms require diagnostic evaluation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Routine MRI is not recommended as primary population screening."
+        }
+      ]
+    },
+    "clinicalPearl": "For average-risk men aged 55–69, discuss PSA screening benefits and harms and make an individualized decision.",
+    "references": [
+      {
+        "title": "Prostate Cancer: Screening",
+        "organization": "USPSTF",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/prostate-cancer-screening",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "prostate cancer screening shared decision-making",
+      "bodySystems": [
+        "genitourinary",
+        "population-health"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
