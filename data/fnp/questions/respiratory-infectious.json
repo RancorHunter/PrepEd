@@ -1174,5 +1174,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0018",
+    "stem": "A 24-year-old has episodic wheezing and cough that worsen at night and with exercise. Which objective finding supports a diagnosis of asthma?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Variable expiratory airflow limitation demonstrated by spirometry, such as significant bronchodilator reversibility"
+      },
+      {
+        "id": "B",
+        "text": "Fixed restriction on lung volumes alone"
+      },
+      {
+        "id": "C",
+        "text": "Normal chest radiograph"
+      },
+      {
+        "id": "D",
+        "text": "Elevated D-dimer"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Asthma diagnosis requires a compatible history of variable respiratory symptoms and objective evidence of variable expiratory airflow limitation, commonly demonstrated by spirometry with bronchodilator reversibility.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Restrictive physiology alone does not establish asthma."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A normal chest radiograph is common in asthma but does not confirm the diagnosis."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "D-dimer is not a diagnostic test for asthma."
+        }
+      ]
+    },
+    "clinicalPearl": "Confirm suspected asthma with objective evidence of variable expiratory airflow limitation, usually spirometry with bronchodilator testing.",
+    "references": [
+      {
+        "title": "Global Strategy for Asthma Management and Prevention",
+        "organization": "GINA",
+        "url": "https://ginasthma.org/2025-gina-strategy-report/",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "asthma diagnosis with spirometry",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
