@@ -1406,5 +1406,375 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0020",
+    "stem": "A 58-year-old taking lithium for bipolar disorder is started on hydrochlorothiazide. Several days later, the patient reports nausea, a coarse tremor, and unsteady gait. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue both medications and recheck lithium in one year"
+      },
+      {
+        "id": "B",
+        "text": "Increase lithium because the symptoms suggest a low level"
+      },
+      {
+        "id": "C",
+        "text": "Hold lithium and arrange urgent assessment including serum lithium, renal function, and electrolytes"
+      },
+      {
+        "id": "D",
+        "text": "Add an NSAID to reduce the tremor"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Thiazide diuretics reduce sodium and lithium clearance and can increase serum lithium concentrations. New nausea, coarse tremor, and ataxia suggest possible lithium toxicity; hold lithium and arrange urgent clinical and laboratory assessment.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The interaction can rapidly increase lithium levels; delaying assessment risks progression to severe toxicity."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "The symptoms are concerning for toxicity rather than an inadequate lithium dose."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "NSAIDs can further reduce lithium clearance and increase serum lithium concentrations."
+        }
+      ]
+    },
+    "clinicalPearl": "Thiazides, NSAIDs, and renin-angiotensin system antagonists can raise lithium levels; assess for toxicity when symptoms develop.",
+    "references": [
+      {
+        "title": "Lithium Prescribing Information",
+        "organization": "U.S. National Library of Medicine, DailyMed",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=59d0e8e3-bc0b-0cc1-e063-6394a90a0a6d",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "lithium toxicity risk with thiazide and NSAID interactions",
+      "bodySystems": [
+        "pharmacology",
+        "renal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0021",
+    "stem": "A 79-year-old taking digoxin and furosemide reports nausea, anorexia, and yellow-green visual halos. The pulse is 44/min, potassium is 2.8 mEq/L, and eGFR is 32 mL/min/1.73 m². Which factor most increases the risk of digoxin toxicity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hypokalemia combined with reduced renal clearance"
+      },
+      {
+        "id": "B",
+        "text": "Mild hypernatremia"
+      },
+      {
+        "id": "C",
+        "text": "A high dietary calcium intake alone"
+      },
+      {
+        "id": "D",
+        "text": "A normal serum magnesium level"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Hypokalemia sensitizes the myocardium to digoxin and can permit toxicity at serum concentrations within the usual therapeutic range. Digoxin is primarily renally cleared, so renal impairment also increases exposure and prolongs elimination.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Mild hypernatremia is not the key risk factor described for digoxin toxicity."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Hypercalcemia can increase digoxin toxicity risk, but dietary calcium alone is not the primary concern in this scenario."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A normal magnesium level does not explain the toxicity risk; hypokalemia and reduced renal clearance are important contributors."
+        }
+      ]
+    },
+    "clinicalPearl": "Monitor potassium, magnesium, renal function, and clinical symptoms in patients taking digoxin; hypokalemia and CKD increase toxicity risk.",
+    "references": [
+      {
+        "title": "Digoxin Oral Solution Prescribing Information",
+        "organization": "U.S. Food and Drug Administration",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021648s013lbl.pdf",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "digoxin toxicity risk from hypokalemia and renal impairment",
+      "bodySystems": [
+        "cardiovascular",
+        "renal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0022",
+    "stem": "A 56-year-old with rheumatoid arthritis is prescribed methotrexate. Which administration schedule should be clearly emphasized to prevent a potentially fatal medication error?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Take the prescribed dose once daily"
+      },
+      {
+        "id": "B",
+        "text": "Take the prescribed dose once weekly on the same day each week"
+      },
+      {
+        "id": "C",
+        "text": "Take the medication every 4 hours as needed for joint pain"
+      },
+      {
+        "id": "D",
+        "text": "Take the medication only when symptoms flare"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "For rheumatoid arthritis and other non-neoplastic conditions, oral methotrexate is administered once weekly, not daily. Accidental daily dosing has caused severe toxicity and death; the weekly schedule and exact day should be clearly documented and reinforced.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Daily dosing for inflammatory disease is a serious medication error and can cause fatal bone marrow, gastrointestinal, hepatic, and renal toxicity."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Methotrexate is not an as-needed analgesic and should never be taken every few hours."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Methotrexate is a scheduled disease-modifying therapy, not an as-needed medication for symptom flares."
+        }
+      ]
+    },
+    "clinicalPearl": "Prescribe methotrexate once weekly for inflammatory disease and explicitly verify the weekly day; daily administration errors can be fatal.",
+    "references": [
+      {
+        "title": "Methotrexate Tablets Prescribing Information",
+        "organization": "U.S. Food and Drug Administration",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/008085s072lbl.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "once-weekly methotrexate dosing safety",
+      "bodySystems": [
+        "pharmacology"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0023",
+    "stem": "A 28-year-old with migraine is considering valproate for prevention. The patient is of childbearing potential and is not using reliable contraception. Which counseling is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Valproate is safe in pregnancy if folic acid is taken"
+      },
+      {
+        "id": "B",
+        "text": "Valproate is preferred because it has no fetal effects"
+      },
+      {
+        "id": "C",
+        "text": "Valproate can be started without discussing pregnancy because migraine is not epilepsy"
+      },
+      {
+        "id": "D",
+        "text": "Avoid valproate for migraine prevention in this patient because of major fetal and neurodevelopmental risks; select an alternative"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "Valproate is contraindicated for migraine prophylaxis in pregnant women and in women of childbearing potential who are not using effective contraception. In utero exposure is associated with neural tube defects, other major malformations, and adverse neurodevelopmental outcomes.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Folic acid does not eliminate the fetal risks of valproate exposure."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Valproate carries significant fetal risks, including neural tube defects and adverse neurodevelopmental outcomes."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The fetal risks apply regardless of whether valproate is prescribed for epilepsy, bipolar disorder, or migraine; migraine prophylaxis has particularly strict restrictions."
+        }
+      ]
+    },
+    "clinicalPearl": "Avoid valproate for migraine prevention in pregnancy and in patients of childbearing potential who are not using effective contraception.",
+    "references": [
+      {
+        "title": "Valproic Acid Prescribing Information",
+        "organization": "U.S. National Library of Medicine, DailyMed",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4b619f73-44e5-4a99-b425-a96cb2228c87",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "valproate fetal risk and migraine prophylaxis restrictions",
+      "bodySystems": [
+        "pharmacology",
+        "reproductive"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0024",
+    "stem": "A 67-year-old is beginning long-term oral amiodarone for a life-threatening ventricular arrhythmia. Which baseline evaluation and ongoing monitoring are important because of major drug toxicities?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Baseline and periodic pulmonary assessment/chest imaging, thyroid function, and liver transaminases"
+      },
+      {
+        "id": "B",
+        "text": "Annual serum amylase only"
+      },
+      {
+        "id": "C",
+        "text": "Routine colonoscopy every 6 months"
+      },
+      {
+        "id": "D",
+        "text": "No monitoring is needed once the arrhythmia is controlled"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Amiodarone can cause pulmonary, thyroid, hepatic, and cardiac toxicity. Prescribing information recommends baseline chest radiography and pulmonary-function testing, baseline thyroid and liver tests, and periodic clinical and laboratory monitoring during therapy.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Amylase does not monitor the principal pulmonary, thyroid, or hepatic toxicities of amiodarone."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Colonoscopy is unrelated to amiodarone toxicity monitoring."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Amiodarone requires ongoing monitoring because serious toxicities may develop during long-term therapy."
+        }
+      ]
+    },
+    "clinicalPearl": "Before and during amiodarone therapy, monitor pulmonary status, thyroid function, and liver enzymes because toxicity may be serious.",
+    "references": [
+      {
+        "title": "Amiodarone Hydrochloride Tablets Prescribing Information",
+        "organization": "U.S. National Library of Medicine, DailyMed",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=95cef33b-c0e6-b17c-7cbb-f5c066872705",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "baseline and ongoing toxicity monitoring for amiodarone",
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
