@@ -1,1 +1,83 @@
-import fs from"node:fs";import path from"node:path";import{fileURLToPath}from"node:url";const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),".."),read=p=>JSON.parse(fs.readFileSync(path.join(root,p),"utf8")),sum=(a,k)=>a.reduce((n,x)=>n+x[k],0),errors=[],warnings=[],meta=read("data/fnp/metadata.json");if(meta.targetQuestionCount!==1000)errors.push("targetQuestionCount must be 1000");if(sum(meta.categories,"targetCount")!==1000)errors.push("category allocations must sum to 1000");const ids=new Set();let total=0;for(const c of meta.categories){if(!fs.existsSync(path.join(root,c.file))){errors.push("missing "+c.file);continue;}const qs=read(c.file);if(!Array.isArray(qs)){errors.push(c.file+" must be an array");continue;}total+=qs.length;for(const q of qs){if(!q.questionId||ids.has(q.questionId))errors.push("missing/duplicate question ID "+q.questionId);ids.add(q.questionId);if(q.schemaVersion!=="1.0.0"||!q.stem||q.stem.length<20)errors.push(q.questionId+": schema version or stem invalid");if(!Array.isArray(q.options)||q.options.length!==4||new Set(q.options.map(x=>x.id)).size!==4||!["A","B","C","D"].every(id=>q.options.some(x=>x.id===id&&x.text?.trim())))errors.push(q.questionId+": require four unique A-D options");if(!["A","B","C","D"].includes(q.correctOptionId))errors.push(q.questionId+": invalid key");const ds=q.rationale?.distractors??[];if(!q.rationale?.correctAnswer||ds.length!==3||new Set(ds.map(x=>x.optionId)).size!==3||ds.some(x=>x.optionId===q.correctOptionId||!x.whyIncorrect))errors.push(q.questionId+": rationale/distractors invalid");if(!q.references?.length||q.references.some(x=>!x.title||!x.organization||!/^https?:/.test(x.url)))errors.push(q.questionId+": missing reference");if(!meta.categories.some(x=>x.id===q.taxonomy?.subjectId))errors.push(q.questionId+": unknown subject");if(!["easy","moderate","hard"].includes(q.taxonomy?.difficulty))errors.push(q.questionId+": difficulty invalid");if(!meta.reviewStatuses.includes(q.reviewStatus))errors.push(q.questionId+": review status invalid");for(const[k,d,allowed]of[["aanpcbFnpC","practiceDomain",["assess","diagnose","plan","evaluate"]],["anccFnpBc","contentDomain",["assessment","diagnosis","planning","implementation","evaluation"]]]){const m=q.examMappings?.[k];if(!m||typeof m.eligible!=="boolean"||(m.eligible?!allowed.includes(m[d]):m[d]!==null))errors.push(q.questionId+": invalid "+k+" mapping");}}}for(const[p,n]of[["data/fnp/blueprints/aanpcb-fnp-c.json",135],["data/fnp/blueprints/ancc-fnp-bc.json",150]]){const b=read(p);if(sum(b.domains,"scoredItems")!==n||b.exam.scoredItems!==n||b.exam.totalItems!==b.exam.scoredItems+b.exam.pretestItems)errors.push(p+": blueprint item counts invalid");}if(sum(read("data/fnp/blueprints/aanpcb-fnp-c.json").ageDistribution,"scoredItems")!==135)errors.push("AANPCB age distribution must total 135");if(total<1000)warnings.push("Question content is "+total+"/1000; authoring remains incomplete.");for(const x of warnings)console.warn("WARN:",x);for(const x of errors)console.error("ERROR:",x);if(errors.length)process.exitCode=1;else console.log("Question bank structure valid; "+total+" questions present. Clinical accuracy is not validated.");
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const read = relative => JSON.parse(fs.readFileSync(path.join(root, relative), "utf8"));
+const sum = (items, field) => items.reduce((total, item) => total + item[field], 0);
+const errors = [], warnings = [], metadata = read("data/fnp/metadata.json");
+const ids = new Set(), stems = new Map();
+let totalQuestions = 0;
+
+if (metadata.targetQuestionCount !== 1000) errors.push("targetQuestionCount must be 1,000.");
+if (sum(metadata.categories, "targetCount") !== metadata.targetQuestionCount) errors.push("Category targets must sum to targetQuestionCount.");
+
+for (const category of metadata.categories) {
+  if (!fs.existsSync(path.join(root, category.file))) {
+    errors.push("Missing question file: " + category.file);
+    continue;
+  }
+  const questions = read(category.file);
+  if (!Array.isArray(questions)) {
+    errors.push(category.file + " must contain a JSON array.");
+    continue;
+  }
+  totalQuestions += questions.length;
+  if (questions.length < category.targetCount) warnings.push(category.id + ": " + questions.length + "/" + category.targetCount + " authored.");
+
+  for (const q of questions) {
+    const id = q.questionId ?? "(missing)";
+    if (!/^FNP-[A-Z0-9-]+-[0-9]{4}$/.test(id) || ids.has(id)) errors.push("Missing, malformed, or duplicate question ID: " + id);
+    ids.add(id);
+    const normalizedStem = (q.stem ?? "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+    if (normalizedStem.length && stems.has(normalizedStem)) errors.push("Duplicate stem: " + id + " duplicates " + stems.get(normalizedStem));
+    stems.set(normalizedStem, id);
+    if (q.schemaVersion !== "1.0.0" || typeof q.stem !== "string" || q.stem.length < 20) errors.push(id + ": invalid schema version or stem.");
+    if (q.taxonomy?.subjectId !== category.id) errors.push(id + ": taxonomy subjectId does not match file category " + category.id + ".");
+    const options = q.options ?? [];
+    if (options.length !== 4 || new Set(options.map(x => x.id)).size !== 4 ||
+        !["A", "B", "C", "D"].every(letter => options.some(x => x.id === letter && x.text?.trim()))) {
+      errors.push(id + ": exactly four distinct A-D options are required.");
+    }
+    if (!["A", "B", "C", "D"].includes(q.correctOptionId)) errors.push(id + ": invalid correctOptionId.");
+    const distractors = q.rationale?.distractors ?? [];
+    const expectedWrong = ["A", "B", "C", "D"].filter(letter => letter !== q.correctOptionId);
+    if (!q.rationale?.correctAnswer || distractors.length !== 3 ||
+        expectedWrong.some(letter => !distractors.some(d => d.optionId === letter && d.whyIncorrect))) {
+      errors.push(id + ": rationale must explain the correct answer and all three distractors.");
+    }
+    if (!q.clinicalPearl || !q.taxonomy?.subtopic || !q.taxonomy?.ageGroups?.length ||
+        !["easy", "moderate", "hard"].includes(q.taxonomy?.difficulty)) errors.push(id + ": incomplete clinical pearl or taxonomy.");
+    if (!q.references?.length || q.references.some(r => !r.title || !r.organization || !/^https?:\/\//.test(r.url))) errors.push(id + ": missing or invalid reference.");
+    if (!metadata.reviewStatuses.includes(q.reviewStatus)) errors.push(id + ": invalid reviewStatus.");
+    for (const [key, domainKey, allowed] of [
+      ["aanpcbFnpC", "practiceDomain", ["assess", "diagnose", "plan", "evaluate"]],
+      ["anccFnpBc", "contentDomain", ["assessment", "diagnosis", "planning", "implementation", "evaluation"]]
+    ]) {
+      const mapping = q.examMappings?.[key];
+      if (!mapping || typeof mapping.eligible !== "boolean" ||
+          (mapping.eligible ? !allowed.includes(mapping[domainKey]) : mapping[domainKey] !== null)) {
+        errors.push(id + ": invalid " + key + " domain mapping.");
+      }
+    }
+  }
+}
+
+for (const [file, expected] of [
+  ["data/fnp/blueprints/aanpcb-fnp-c.json", 135],
+  ["data/fnp/blueprints/ancc-fnp-bc.json", 150]
+]) {
+  const blueprint = read(file);
+  if (sum(blueprint.domains, "scoredItems") !== expected || blueprint.exam.scoredItems !== expected ||
+      blueprint.exam.totalItems !== blueprint.exam.scoredItems + blueprint.exam.pretestItems) {
+    errors.push(file + ": blueprint counts are inconsistent.");
+  }
+}
+if (sum(read("data/fnp/blueprints/aanpcb-fnp-c.json").ageDistribution, "scoredItems") !== 135) {
+  errors.push("AANPCB age-group counts must total 135.");
+}
+if (totalQuestions < metadata.targetQuestionCount) warnings.push("Total authored questions: " + totalQuestions + "/1,000.");
+for (const warning of warnings) console.warn("WARN:", warning);
+for (const error of errors) console.error("ERROR:", error);
+if (errors.length) process.exitCode = 1;
+else console.log("Question-bank structure valid: " + totalQuestions + " questions. Clinical accuracy and clinical review are not assessed.");
