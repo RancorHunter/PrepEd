@@ -1321,5 +1321,371 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0019",
+    "stem": "A 17-year-old has moderate inflammatory acne with open and closed comedones and papules on the face. There are no nodules or scarring. Which initial topical regimen best follows current AAD guidance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Topical clindamycin alone for 12 months"
+      },
+      {
+        "id": "B",
+        "text": "Topical adapalene combined with benzoyl peroxide"
+      },
+      {
+        "id": "C",
+        "text": "High-potency topical corticosteroid applied to all lesions"
+      },
+      {
+        "id": "D",
+        "text": "Oral isotretinoin as routine first-line therapy"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "AAD guidance recommends multimodal topical therapy using different mechanisms. A topical retinoid combined with benzoyl peroxide is an evidence-based initial regimen for mild-to-moderate acne; topical antibiotic monotherapy should be avoided because of antimicrobial resistance.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Topical antibiotic monotherapy is not recommended because it promotes antimicrobial resistance."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Topical corticosteroids can worsen acne and are not a treatment for acne vulgaris."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Isotretinoin is reserved for severe, scarring, or refractory acne rather than routine first-line treatment of moderate acne without nodules or scarring."
+        }
+      ]
+    },
+    "clinicalPearl": "Use multimodal acne therapy such as a topical retinoid plus benzoyl peroxide; do not use topical antibiotics alone.",
+    "references": [
+      {
+        "title": "Guidelines of Care for the Management of Acne Vulgaris",
+        "organization": "American Academy of Dermatology",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38300170/",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "topical combination therapy for moderate acne vulgaris",
+      "bodySystems": [
+        "integumentary"
+      ],
+      "ageGroups": [
+        "adolescent"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0020",
+    "stem": "A 55-year-old has well-demarcated erythematous plaques with silvery scale on the elbows and knees. The affected areas are not on the face, groin, or skin folds, and disease is limited. Which initial topical treatment is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A topical corticosteroid of appropriate potency for a limited course, with emollient care"
+      },
+      {
+        "id": "B",
+        "text": "Daily systemic prednisone as long-term monotherapy"
+      },
+      {
+        "id": "C",
+        "text": "Topical antibiotic therapy"
+      },
+      {
+        "id": "D",
+        "text": "Topical high-potency corticosteroid applied indefinitely without reassessment"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "AAD guidance recommends topical corticosteroids for plaque psoriasis that does not involve intertriginous or other sensitive areas. Potency and duration should be individualized; steroid-sparing agents such as vitamin D analogs may be used for longer-term management.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Long-term systemic corticosteroids are not routine treatment for plaque psoriasis and may cause significant adverse effects and disease rebound."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Antibiotics do not treat the immune-mediated plaques of psoriasis unless a secondary bacterial infection is present."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Prolonged unsupervised use of high-potency topical corticosteroids increases the risk of skin atrophy and other local adverse effects."
+        }
+      ]
+    },
+    "clinicalPearl": "Use an appropriately potent topical corticosteroid for limited plaque psoriasis on non-sensitive skin; reassess duration and consider steroid-sparing therapy.",
+    "references": [
+      {
+        "title": "Psoriasis Clinical Guideline: Topical Therapies",
+        "organization": "American Academy of Dermatology",
+        "url": "https://www.aad.org/member/clinical-quality/guidelines/psoriasis",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "topical corticosteroid treatment for limited plaque psoriasis",
+      "bodySystems": [
+        "integumentary"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0021",
+    "stem": "A 26-year-old has recurrent painful nodules and draining tunnels in both axillae and the groin. Episodes have occurred repeatedly over several years, with scarring in affected areas. Which diagnosis is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Simple recurrent folliculitis"
+      },
+      {
+        "id": "B",
+        "text": "Allergic contact dermatitis"
+      },
+      {
+        "id": "C",
+        "text": "Hidradenitis suppurativa"
+      },
+      {
+        "id": "D",
+        "text": "Tinea corporis"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Hidradenitis suppurativa is a chronic inflammatory skin disease characterized by recurrent painful nodules, abscesses, sinus tracts, and scarring in intertriginous areas such as the axillae and groin. Early recognition is important because it is often mistaken for recurrent infection.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Folliculitis usually causes superficial follicular pustules and does not typically produce chronic sinus tracts and characteristic scarring in intertriginous areas."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Contact dermatitis causes pruritic eczematous inflammation at exposure sites rather than recurrent deep nodules and draining tunnels."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Tinea corporis causes annular scaly plaques and does not cause recurrent deep nodules or sinus tracts."
+        }
+      ]
+    },
+    "clinicalPearl": "Think of hidradenitis suppurativa when recurrent painful nodules, abscesses, tunnels, and scarring occur in axillae, groin, or other skin folds.",
+    "references": [
+      {
+        "title": "Joint AAD–Hidradenitis Suppurativa Foundation Guidelines of Care for Hidradenitis Suppurativa",
+        "organization": "American Academy of Dermatology and Hidradenitis Suppurativa Foundation",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42900024/",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "clinical recognition of hidradenitis suppurativa",
+      "bodySystems": [
+        "integumentary"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0022",
+    "stem": "A 39-year-old has persistent central facial erythema, flushing, telangiectasias, and inflammatory papules on the cheeks and nose. There are no comedones. Which diagnosis and topical treatment are most consistent with this presentation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acne vulgaris; topical tretinoin alone"
+      },
+      {
+        "id": "B",
+        "text": "Rosacea; topical metronidazole or ivermectin for inflammatory lesions"
+      },
+      {
+        "id": "C",
+        "text": "Tinea faciei; oral terbinafine"
+      },
+      {
+        "id": "D",
+        "text": "Perioral dermatitis; high-potency topical corticosteroid"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Rosacea commonly causes central facial erythema, flushing, telangiectasias, and inflammatory papules or pustules without comedones. Topical metronidazole or ivermectin are treatment options for inflammatory lesions, alongside gentle skin care and trigger avoidance.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Acne vulgaris typically includes comedones, which are absent here; topical retinoids may irritate rosacea-prone skin."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Tinea faciei usually produces annular scaly plaques and is not characterized by central flushing and telangiectasias."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "High-potency topical corticosteroids can aggravate rosacea and are not appropriate treatment."
+        }
+      ]
+    },
+    "clinicalPearl": "Rosacea causes central facial flushing and inflammatory papules without comedones; topical metronidazole or ivermectin may be used.",
+    "references": [
+      {
+        "title": "Rosacea: Diagnosis and Treatment",
+        "organization": "American Academy of Dermatology",
+        "url": "https://www.aad.org/public/diseases/rosacea/treatment/diagnosis-treat",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "rosacea diagnosis and topical treatment",
+      "bodySystems": [
+        "integumentary"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0023",
+    "stem": "A 42-year-old started allopurinol three weeks ago and now has fever, severe skin pain, a rapidly spreading dusky rash, blistering, and erosions of the oral and ocular mucosa. What is the most appropriate immediate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue allopurinol and add an oral antihistamine"
+      },
+      {
+        "id": "B",
+        "text": "Treat as uncomplicated urticaria with outpatient follow-up"
+      },
+      {
+        "id": "C",
+        "text": "Start a topical corticosteroid and reassess in one week"
+      },
+      {
+        "id": "D",
+        "text": "Stop the suspected culprit drug immediately and arrange emergency hospital admission with specialist/burn-unit evaluation"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "Fever, painful dusky skin, blistering, and mucosal erosions after a high-risk medication suggest Stevens–Johnson syndrome/toxic epidermal necrolysis. The suspected culprit drug must be stopped immediately, and the patient requires urgent hospital-level multidisciplinary supportive care.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Continuing a suspected culprit medication can worsen a life-threatening drug reaction."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Mucosal erosions, skin pain, and blistering are red flags for SJS/TEN, not uncomplicated urticaria."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Topical treatment and delayed reassessment are unsafe for suspected SJS/TEN, which requires immediate withdrawal of the culprit drug and hospital care."
+        }
+      ]
+    },
+    "clinicalPearl": "Suspected SJS/TEN requires immediate discontinuation of the likely culprit drug and urgent hospital-based specialist care.",
+    "references": [
+      {
+        "title": "U.K. Guidelines for the Management of Stevens–Johnson Syndrome/Toxic Epidermal Necrolysis in Adults",
+        "organization": "British Association of Dermatologists",
+        "url": "https://doi.org/10.1111/bjd.14530",
+        "year": 2016,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "immediate management of suspected Stevens Johnson syndrome",
+      "bodySystems": [
+        "integumentary",
+        "immune"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
