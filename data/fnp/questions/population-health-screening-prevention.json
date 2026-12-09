@@ -2592,5 +2592,370 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0036",
+    "stem": "A 72-year-old community-dwelling adult remains independent and reports no memory or functional concerns. A family member asks whether the patient should undergo routine cognitive screening at every annual visit. What is the most appropriate response?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Perform a cognitive screening test every 6 months for all adults older than 65 years"
+      },
+      {
+        "id": "B",
+        "text": "Order brain MRI as the routine first-line screening test"
+      },
+      {
+        "id": "C",
+        "text": "Explain that evidence is insufficient to recommend for or against universal screening; remain alert to concerns and evaluate symptoms when present"
+      },
+      {
+        "id": "D",
+        "text": "Do not assess cognition even if future symptoms or concerns develop"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The USPSTF concludes that evidence is insufficient to assess the balance of benefits and harms of screening asymptomatic, community-dwelling adults 65 years or older for cognitive impairment. Clinicians should remain alert to early signs and evaluate patients when the patient, family, or clinician identifies concerns. This I statement does not apply to symptomatic patients or residents of nursing homes.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The USPSTF does not recommend a universal screening interval because evidence is insufficient."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Brain MRI is not a routine screening test for asymptomatic cognitive impairment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "An I statement does not mean ignoring symptoms; recognized concerns warrant clinical evaluation."
+        }
+      ]
+    },
+    "clinicalPearl": "Evidence is insufficient to recommend for or against universal cognitive screening in asymptomatic, community-dwelling adults 65 years or older; evaluate recognized concerns.",
+    "references": [
+      {
+        "title": "Cognitive Impairment in Older Adults: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/cognitive-impairment-in-older-adults-screening",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "cognitive impairment screening in asymptomatic older adults",
+      "bodySystems": [
+        "preventive"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0037",
+    "stem": "A 48-year-old nonpregnant adult has no thyroid symptoms, goiter, thyroid history, or known risk factors and requests a TSH test during an annual preventive visit. What is the most accurate summary of the USPSTF recommendation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Screen every adult annually with TSH"
+      },
+      {
+        "id": "B",
+        "text": "The evidence is insufficient to recommend for or against screening asymptomatic, nonpregnant adults; discuss uncertainty and individualize care"
+      },
+      {
+        "id": "C",
+        "text": "Screen only with free T4 because TSH is not useful"
+      },
+      {
+        "id": "D",
+        "text": "Screening is recommended only after age 70"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The USPSTF finds insufficient evidence to assess the balance of benefits and harms of screening nonpregnant, asymptomatic adults for thyroid dysfunction. If testing is pursued, clinicians should discuss uncertainty; an isolated abnormal TSH should generally be confirmed with repeat testing over 3 to 6 months and interpreted with thyroid hormone levels before diagnosing or treating subclinical disease.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The USPSTF does not recommend annual universal TSH screening in asymptomatic adults."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "TSH is the primary screening test; free T4 helps characterize persistent abnormalities."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The recommendation is an I statement for nonpregnant, asymptomatic adults and is not limited to those older than 70."
+        }
+      ]
+    },
+    "clinicalPearl": "The USPSTF evidence is insufficient for routine thyroid screening in asymptomatic, nonpregnant adults; confirm persistent abnormal TSH results before labeling or treating disease.",
+    "references": [
+      {
+        "title": "Thyroid Dysfunction: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/thyroid-dysfunction-screening",
+        "year": 2015,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "thyroid dysfunction screening in asymptomatic adults",
+      "bodySystems": [
+        "preventive"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0038",
+    "stem": "A 70-year-old man has no history of fragility fracture, chronic glucocorticoid use, or secondary osteoporosis. He asks whether all men his age should have a screening DXA scan. What is the most accurate response under the 2025 USPSTF recommendation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Evidence is insufficient to recommend for or against routine osteoporosis screening in men; use clinical judgment"
+      },
+      {
+        "id": "B",
+        "text": "All men should have annual DXA scans beginning at age 65"
+      },
+      {
+        "id": "C",
+        "text": "DXA screening is recommended only after a hip fracture"
+      },
+      {
+        "id": "D",
+        "text": "A serum calcium level is an adequate substitute for DXA screening"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2025 USPSTF recommendation finds insufficient evidence to determine the balance of benefits and harms of screening men for osteoporosis to prevent fractures. This is an I statement, not a recommendation for universal screening or a prohibition on individualized assessment. Men with fragility fractures, secondary causes, or medication-related bone loss require diagnostic evaluation outside the population-screening recommendation.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The USPSTF does not recommend routine annual DXA screening for all men."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A fragility fracture warrants diagnostic evaluation and management; it is not a prerequisite for considering risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Serum calcium does not measure bone mineral density and cannot replace DXA."
+        }
+      ]
+    },
+    "clinicalPearl": "The 2025 USPSTF finds evidence insufficient for routine osteoporosis screening in men; distinguish population screening from diagnostic evaluation of high-risk patients.",
+    "references": [
+      {
+        "title": "Osteoporosis to Prevent Fractures: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "osteoporosis screening in men",
+      "bodySystems": [
+        "preventive"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0039",
+    "stem": "A 68-year-old has no palpitations, syncope, prior atrial fibrillation, transient ischemic attack, or stroke. The patient asks whether a smartwatch ECG should be used every day to screen for atrial fibrillation. What is the most accurate response?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Daily smartwatch ECG screening is recommended for all adults older than 50 years"
+      },
+      {
+        "id": "B",
+        "text": "Start anticoagulation if the smartwatch reports any irregular rhythm"
+      },
+      {
+        "id": "C",
+        "text": "Routine screening is contraindicated in all adults without symptoms"
+      },
+      {
+        "id": "D",
+        "text": "Evidence is insufficient to recommend for or against screening asymptomatic adults; use clinical judgment and evaluate symptoms or an irregular pulse"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "The USPSTF concludes that evidence is insufficient to assess the balance of benefits and harms of screening asymptomatic adults 50 years or older for atrial fibrillation, including screening with consumer devices. Routine pulse palpation is part of usual care. An irregular pulse, symptoms, or a history of stroke or TIA warrants diagnostic evaluation rather than population screening.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The USPSTF does not recommend universal smartwatch or ECG screening because evidence is insufficient."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Anticoagulation should not be initiated solely from an unconfirmed consumer-device alert; AF must be clinically evaluated and stroke and bleeding risks assessed."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "An I statement means evidence is insufficient, not that screening is contraindicated."
+        }
+      ]
+    },
+    "clinicalPearl": "The USPSTF finds evidence insufficient for or against AF screening in asymptomatic adults 50 years or older; confirm suspected AF clinically before treatment.",
+    "references": [
+      {
+        "title": "Atrial Fibrillation: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/atrial-fibrillation-screening",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "atrial fibrillation screening in asymptomatic adults",
+      "bodySystems": [
+        "preventive"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0040",
+    "stem": "A 66-year-old with diabetes and a long smoking history has no exertional leg pain, rest pain, nonhealing wounds, or abnormal lower-extremity findings. The patient requests an ankle-brachial index (ABI) to screen for peripheral artery disease. What is the most accurate summary of the USPSTF recommendation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Screen all adults with diabetes annually using ABI"
+      },
+      {
+        "id": "B",
+        "text": "Evidence is insufficient to recommend for or against ABI screening in asymptomatic adults; individualize care and continue cardiovascular risk reduction"
+      },
+      {
+        "id": "C",
+        "text": "ABI screening is recommended only after age 80"
+      },
+      {
+        "id": "D",
+        "text": "A normal ABI eliminates the need for cardiovascular risk-factor management"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The USPSTF concludes that evidence is insufficient to assess the balance of benefits and harms of screening asymptomatic adults for peripheral artery disease with the ankle-brachial index. This I statement does not apply to patients with leg symptoms or signs, who need diagnostic evaluation. Cardiovascular risk reduction, including smoking cessation, lipid management, and blood-pressure control, remains important.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The USPSTF does not recommend routine ABI screening for all asymptomatic adults with diabetes."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The I statement applies to asymptomatic adults generally and is not limited to those older than 80."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A normal ABI does not remove the need to manage established cardiovascular risk factors."
+        }
+      ]
+    },
+    "clinicalPearl": "The USPSTF finds evidence insufficient for routine ABI screening in asymptomatic adults; evaluate symptoms diagnostically and continue cardiovascular risk reduction.",
+    "references": [
+      {
+        "title": "Peripheral Artery Disease and Cardiovascular Disease: Screening and Risk Assessment With the Ankle-Brachial Index",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/peripheral-artery-disease-in-adults-screening-with-the-ankle-brachial-index",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "peripheral artery disease screening in asymptomatic adults",
+      "bodySystems": [
+        "preventive"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
