@@ -2046,5 +2046,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0029",
+    "stem": "A 64-year-old develops abrupt severe chest and back pain described as tearing. Blood pressure differs substantially between arms, and the patient has a new diastolic murmur. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Emergency evaluation for acute aortic syndrome with urgent definitive imaging and stabilization"
+      },
+      {
+        "id": "B",
+        "text": "Treat as uncomplicated reflux and arrange routine follow-up"
+      },
+      {
+        "id": "C",
+        "text": "Begin outpatient exercise therapy"
+      },
+      {
+        "id": "D",
+        "text": "Reassure because the patient has no known coronary disease"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Abrupt severe chest or back pain, pulse or blood-pressure differential, and a new aortic regurgitation murmur are concerning for acute aortic syndrome. This is a life-threatening emergency requiring immediate emergency evaluation and urgent imaging.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The symptom pattern is a vascular emergency, not uncomplicated reflux."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Exercise therapy is inappropriate during suspected acute aortic pathology."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Absence of known coronary disease does not reduce the urgency of suspected aortic dissection."
+        }
+      ]
+    },
+    "clinicalPearl": "Abrupt severe chest/back pain with pulse or BP differential or new aortic regurgitation requires emergency evaluation for aortic dissection.",
+    "references": [
+      {
+        "title": "2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease",
+        "organization": "ACC/AHA",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001106",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "acute aortic syndrome recognition",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
