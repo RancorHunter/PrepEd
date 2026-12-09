@@ -1184,5 +1184,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0017",
+    "stem": "A 79-year-old reports chronic difficulty falling asleep and asks for a sleeping pill. There is no untreated pain, depression, sleep apnea, or medication cause identified. Which first-line treatment should be offered?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cognitive behavioral therapy for insomnia"
+      },
+      {
+        "id": "B",
+        "text": "Long-term benzodiazepine therapy"
+      },
+      {
+        "id": "C",
+        "text": "Diphenhydramine every night"
+      },
+      {
+        "id": "D",
+        "text": "Alcohol at bedtime"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "CBT-I is first-line treatment for chronic insomnia and avoids the cognitive impairment, falls, dependence, and anticholinergic burden associated with sedative medications in older adults.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Benzodiazepines increase fall, cognitive, and dependence risks in older adults and are not first-line chronic insomnia treatment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Diphenhydramine has anticholinergic effects and is generally best avoided in older adults."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Alcohol worsens sleep quality and increases fall and medication-interaction risks."
+        }
+      ]
+    },
+    "clinicalPearl": "Use CBT-I as first-line chronic insomnia treatment, particularly in older adults at risk from sedatives.",
+    "references": [
+      {
+        "title": "Behavioral and Psychological Treatments for Chronic Insomnia Disorder in Adults",
+        "organization": "AASM",
+        "url": "https://jcsm.aasm.org/doi/10.5664/jcsm.8986",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "insomnia management in older adults",
+      "bodySystems": [
+        "geriatrics",
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
