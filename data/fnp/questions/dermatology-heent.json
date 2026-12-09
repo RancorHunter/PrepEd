@@ -1101,5 +1101,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0016",
+    "stem": "A 28-year-old has an expanding annular scaly plaque with central clearing and an active raised border on the trunk. Which treatment is appropriate for localized disease?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Topical antifungal therapy such as terbinafine"
+      },
+      {
+        "id": "B",
+        "text": "Topical corticosteroid alone"
+      },
+      {
+        "id": "C",
+        "text": "Oral antibiotics"
+      },
+      {
+        "id": "D",
+        "text": "No treatment because the rash is autoimmune"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "An annular scaly plaque with central clearing and an active border is typical of tinea corporis. Localized disease is generally treated with a topical antifungal; avoid steroid monotherapy, which can mask and worsen dermatophyte infection.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Topical corticosteroid alone can mask infection and cause tinea incognito."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Antibiotics do not treat dermatophyte infection."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Tinea corporis is a dermatophyte infection and is treatable."
+        }
+      ]
+    },
+    "clinicalPearl": "Treat localized tinea corporis with topical antifungal therapy and avoid steroid monotherapy.",
+    "references": [
+      {
+        "title": "Diagnosis and Management of Tinea Infections",
+        "organization": "AAFP",
+        "url": "https://www.aafp.org/pubs/afp/issues/2014/1115/p702.html",
+        "year": 2014,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "tinea corporis diagnosis and treatment",
+      "bodySystems": [
+        "dermatology",
+        "infectious"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
