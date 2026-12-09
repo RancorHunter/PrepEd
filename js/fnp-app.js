@@ -74,8 +74,10 @@ function startMode(mode) {
     return;
   }
   if(mode==="concept"){
-    const term=window.prompt("Enter a clinical concept or subtopic to search:");if(!term)return;
+    const term=$("conceptTerm").value.trim();
+    if(!term){notice("Enter a clinical concept or subtopic in the quiz builder, then select Start concept quiz.");$("conceptTerm").scrollIntoView({behavior:"smooth",block:"center"});$("conceptTerm").focus();return;}
     const matches=available.filter(x=>(x.taxonomy.subtopic+" "+x.stem).toLowerCase().includes(term.toLowerCase()));
+    if(!matches.length){notice("No questions matched \""+term+"\". Try a different term.","error");return;}
     start("Concept Quiz · "+term,q(shuffle(matches).slice(0,10)));return;
   }
 }
@@ -154,6 +156,7 @@ $("buildCustom").addEventListener("click",()=>{
   const count=Math.max(1,Math.min(50,Number($("customCount").value)||10));const subject=$("customSubject").value;
   start("Build Your Own",shuffle(pool(subject?{subjectIds:[subject]}:{})).slice(0,count).map(question=>({question,scoring:"scored"})));
 });
+$("buildConcept").addEventListener("click",()=>startMode("concept"));
 $("submit").addEventListener("click",submitAnswer);$("next").addEventListener("click",nextQuestion);
 $("previous").addEventListener("click",()=>{if(state.index>0){state.index--;renderQuestion();}});
 $("bookmark").addEventListener("click",()=>{const question=state.session[state.index]?.question;if(!question)return;const on=!getBookmarkedQuestionIds().includes(question.questionId);try{setBookmarked(question.questionId,on);$("bookmark").textContent=on?"★ Bookmarked":"☆ Bookmark";renderProgress();}catch(error){notice(error.message,"error");}});

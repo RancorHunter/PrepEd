@@ -25,8 +25,9 @@ class FakeElement{
   dispatch(type){for(const handler of this.listeners[type]||[])handler({target:this,currentTarget:this});}
   click(){if(!this.disabled&&!this.hidden)this.dispatch("click");}
   scrollIntoView(){}
+  focus(){}
 }
-function installEnvironment({search="",prompt="hypertension",values=new Map()}={}){
+function installEnvironment({search="",values=new Map()}={}){
   const elements=new Map(),get=id=>{if(!elements.has(id))elements.set(id,new FakeElement());return elements.get(id);};
   const modes=["daily","quick","timed","missed","weakest","level","mock","bookmarks","concept"].map(mode=>{const el=new FakeElement("button");el.dataset.mode=mode;return el;});
   const windowListeners={};
@@ -35,7 +36,7 @@ function installEnvironment({search="",prompt="hypertension",values=new Map()}={
     createElement:tag=>new FakeElement(tag),
     querySelectorAll(selector){if(selector==="[data-mode]")return modes;if(selector===".option")return get("options").children;return [];}
   };
-  globalThis.window={location:{search},prompt:()=>prompt,addEventListener(type,handler){(windowListeners[type]??=[]).push(handler);},scrollTo(){}};
+  globalThis.window={location:{search},addEventListener(type,handler){(windowListeners[type]??=[]).push(handler);},scrollTo(){}};
   globalThis.localStorage={getItem:key=>values.has(key)?values.get(key):null,setItem:(key,value)=>values.set(key,value),removeItem:key=>values.delete(key)};
   globalThis.fetch=async url=>{const file=path.join(root,String(url).replace(/^\.\//,""));return{ok:true,json:async()=>JSON.parse(fs.readFileSync(file,"utf8"))};};
   let timerId=0;globalThis.setInterval=()=>++timerId;globalThis.clearInterval=()=>{};
@@ -90,7 +91,15 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
   env.modes.find(mode=>mode.dataset.mode==="level").click();
   assert.match(env.get("modePill").textContent,/Level Up/);
   env.modes.find(mode=>mode.dataset.mode==="concept").click();
+  assert.match(env.get("status").textContent,/Enter a clinical concept or subtopic/);
+  env.get("conceptTerm").value="no-such-clinical-topic";
+  env.get("buildConcept").click();
+  assert.match(env.get("status").textContent,/No questions matched/);
+  env.get("conceptTerm").value="hypertension";
+  env.get("buildConcept").click();
   assert.match(env.get("modePill").textContent,/Concept Quiz · hypertension/);
+  const conceptQuestion=allQuestions.find(question=>question.stem===env.get("stem").textContent);
+  assert.ok((conceptQuestion.taxonomy.subtopic+" "+conceptQuestion.stem).toLowerCase().includes("hypertension"));
   env.modes.find(mode=>mode.dataset.mode==="daily").click();
   assert.equal(env.get("position").textContent,"1 / 1");
   env.modes.find(mode=>mode.dataset.mode==="timed").click();

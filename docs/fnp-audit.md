@@ -32,7 +32,7 @@ Audit baseline commit: `7ebbe10bdbaa34bb80c084084a1d52d0d692e6c1`
 | Population Health / Screening / Prevention | 40 | 40 |
 | **Total** | **578** | **1,000** |
 
-The bank is 57.8% complete; 422 questions remain. These are PrepEd content-development targets, not official board-exam percentages. All 546 existing questions remain `draft`; none is approved for release.
+The bank is 57.8% complete; 422 questions remain. These are PrepEd content-development targets, not official board-exam percentages. All 578 current questions remain `draft`; none is approved for release.
 
 ## Certification blueprints
 
@@ -53,14 +53,14 @@ At the audit baseline:
 - The validator checks question structure, category mapping, answer/distractor mapping, references, review statuses, exam-domain mappings, and blueprint arithmetic.
 - The overlap screening script flags repeated normalized subtopics across categories as well as similar stems. A broader manual token-overlap review identified high-confidence near-duplicate learning objectives. The following were rewritten into distinct competencies: normal-colonoscopy interval vs starting age; RSV age 75+ vs adults 50–74 at increased risk; RZV routine age 50+ vs immunosuppression; primary aldosteronism screening vs adrenal incidentaloma follow-up; levothyroxine dose adjustment vs pregnancy monitoring; IDA evaluation vs oral iron dosing; nonvalvular AF anticoagulation vs mechanical-valve anticoagulation; AAA screening vs aneurysm surveillance. Related-but-distinct pairs remain under review. Subsequent new items add HCM treatment and maternal RSV vaccination in subsequent pregnancies. This is a screening aid, not proof that semantic duplicates do not exist.
 
-Latest verified GitHub Actions run before this dermatology/HEENT batch: [48417108499](https://github.com/RancorHunter/PrepEd/actions/runs/48417108499) (run 428) — success. The workflow ran `npm run check`; 30 automated tests passed, 0 failed, the overlap screen flagged 0 pairs, and the Playwright Chromium smoke test passed. The overlap screen previously flagged `FNP-IMS-0010` and `FNP-IMS-0018` as a likely near-duplicate pair; `FNP-IMS-0018` was rewritten around a distinct serotonin-toxicity competency. The subsequent run flagged zero pairs. Four hematology/pituitary questions, two pediatric questions, three GI questions, three cardiovascular questions, five respiratory/renal/neurologic/musculoskeletal questions, and three dermatology/HEENT questions (chemical eye injury, microbial keratitis, and bullous pemphigoid) were added in later content batches; all remain `draft`.
+Latest verified GitHub Actions run before this concept-quiz UX update: [48417513635](https://github.com/RancorHunter/PrepEd/actions/runs/48417513635) (run 429) — success. The workflow ran `npm run check`; 31 automated tests passed, 0 failed, the overlap screen flagged 0 pairs, and the Playwright Chromium smoke test passed. The overlap screen previously flagged `FNP-IMS-0010` and `FNP-IMS-0018` as a likely near-duplicate pair; `FNP-IMS-0018` was rewritten around a distinct serotonin-toxicity competency. The subsequent run flagged zero pairs. Four hematology/pituitary questions, two pediatric questions, three GI questions, three cardiovascular questions, five respiratory/renal/neurologic/musculoskeletal questions, and three dermatology/HEENT questions (chemical eye injury, microbial keratitis, and bullous pemphigoid) were added in later content batches; all remain `draft`.
 
 A prior failure exposed a test expectation error: attempt totals count repeat attempts, while the missed-question list counts distinct question IDs. The test now derives the expected unique missed count from stored attempts.
 
 ## FNP learner experience
 
 - `fnp.html` is linked from the main library and loads the JSON bank through `js/fnp-app.js`.
-- Study modes include Question of the Day, Quick 10, Timed Quiz, Missed Questions, Weakest Subject, Level Up, Mock Exam, Bookmarks, Concept Quiz, and Build Your Own.
+- Study modes include Question of the Day, Quick 10, Timed Quiz, Missed Questions, Weakest Subject, Level Up, Mock Exam, Bookmarks, Concept Quiz, and Build Your Own. Concept Quiz uses an inline search field rather than a blocking browser prompt.
 - Answer choices are shuffled for display while option IDs preserve answer and distractor mapping.
 - Feedback shows the correct answer, correct-answer rationale, each distractor explanation, clinical pearl, and references.
 - AANPCB and ANCC exam selection is separate.
@@ -73,7 +73,7 @@ A prior failure exposed a test expectation error: attempt totals count repeat at
 
 Automated validation is not clinical review. No question has been marked clinically reviewed or approved. Each answer, distractor, clinical pearl, and reference must be reviewed against current authoritative guidance before release.
 
-The bank contains 418 distinct reference URLs and 203 reference instances published before 2022. The latest batch adds a 2026 ATA levothyroxine dose-adjustment scenario, a 2025 AUA low-risk microhematuria pathway, a 2025 USPSTF evidence statement on routine caregiver-abuse screening, mild hyperprolactinemia confirmation, the diagnostic sequence for suspected idiopathic intracranial hypertension, cardiac amyloidosis monoclonal-protein screening, and clinical HCM family screening. Twelve new questions were added in recent batches: first-line pharmacotherapy for symptomatic obstructive hypertrophic cardiomyopathy, infant RSV protection when maternal RSV vaccine was received in a prior pregnancy, HCM sudden-death risk reassessment, 2025 Endocrine Society primary aldosteronism screening, and interpretation of normal ammonia in suspected hepatic encephalopathy. A number of reference entries cite guidance published before 2022; age alone does not make a guideline obsolete, but each older citation needs an individual currency check. Specific source maintenance performed during this audit:
+The bank contains 445 distinct reference URLs and 208 reference instances published before 2022. Since the 558-question baseline, 20 additional original questions have been added across hematology/pituitary, pediatrics, GI, cardiovascular, respiratory, renal, neurology, musculoskeletal, and dermatology/HEENT topics. These additions remain `draft`. A number of reference entries cite guidance published before 2022; age alone does not make a guideline obsolete, but each older citation needs an individual currency check. Specific source maintenance performed during this audit:
 - `FNP-APM-0034`: repaired malformed taxonomy and moved the DailyMed warfarin interaction label into the references array. The oral product labeling specifically recommends PT/INR monitoring with warfarin.
 - `FNP-PH-0003`: updated the tobacco-cessation reference and rationale to the 2021 USPSTF recommendation.
 - `FNP-RI-0041`: clarified the chronic-cough duration and added the 2025 German Respiratory Society cough guideline alongside the ACCP reference.
@@ -91,7 +91,7 @@ The bank contains 418 distinct reference URLs and 203 reference instances publis
 - `FNP-CV-0031`: updated cardiac tamponade/pericardial disease reference to the 2025 ESC myocarditis and pericarditis guideline.
 - `FNP-EMH-0021`: the 2008 Endocrine Society Cushing syndrome guideline remains listed on the Society's official guideline page; it was not replaced by a narrower 2026 consensus statement.
 
-These targeted checks do not establish that all 551 questions have been clinically validated. Qualified clinical review remains required.
+These targeted checks do not establish that all 578 questions have been clinically validated. Qualified clinical review remains required.
 
 ## Xtool assessment
 
