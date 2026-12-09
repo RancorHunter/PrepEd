@@ -598,74 +598,73 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-IMS-0009",
-    "stem": "A 74-year-old with hypertension and CKD takes lisinopril and hydrochlorothiazide. He starts daily naproxen for back pain and develops reduced urine output. Which complication is most concerning?",
+    "stem": "A 42-year-old develops severe muscle pain and dark urine after an unusually strenuous workout in hot weather. Creatine kinase is 14,000 U/L, and serum creatinine is elevated. Which initial management is most appropriate?",
     "options": [
       {
         "id": "A",
-        "text": "Medication-associated acute kidney injury from combined hemodynamic effects"
+        "text": "Restrict fluids to reduce renal workload"
       },
       {
         "id": "B",
-        "text": "Improved renal perfusion"
+        "text": "Administer routine mannitol and sodium bicarbonate to every patient"
       },
       {
         "id": "C",
-        "text": "Acute hyperthyroidism"
+        "text": "Begin goal-directed isotonic intravenous crystalloid resuscitation and closely monitor urine output, electrolytes, and renal function"
       },
       {
         "id": "D",
-        "text": "Nephrotic syndrome caused by one dose"
+        "text": "Discharge with oral NSAIDs and no laboratory follow-up"
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "rationale": {
-      "correctAnswer": "The combination of a renin-angiotensin system blocker, diuretic, and NSAID can impair renal autoregulation and precipitate acute kidney injury, particularly in older adults with CKD or volume depletion.",
+      "correctAnswer": "Rhabdomyolysis can cause acute kidney injury through myoglobin-mediated tubular injury. Early goal-directed intravenous crystalloid resuscitation supports renal perfusion and urine flow; monitor volume status, urine output, potassium, and renal function. Routine bicarbonate or mannitol is not supported for all patients.",
       "distractors": [
         {
-          "optionId": "B",
-          "whyIncorrect": "This combination can reduce glomerular filtration rather than improve renal perfusion."
+          "optionId": "A",
+          "whyIncorrect": "Fluid restriction can worsen renal hypoperfusion and increase the risk of pigment-associated kidney injury."
         },
         {
-          "optionId": "C",
-          "whyIncorrect": "The medication combination does not cause hyperthyroidism."
+          "optionId": "B",
+          "whyIncorrect": "Routine bicarbonate or mannitol is not recommended for every patient; fluid resuscitation and close monitoring are the mainstays."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Nephrotic syndrome is not the expected acute complication."
+          "whyIncorrect": "Marked CK elevation with renal injury requires urgent assessment and monitored treatment, not outpatient NSAIDs."
         }
       ]
     },
-    "clinicalPearl": "The ACE inhibitor/ARB–diuretic–NSAID combination increases AKI risk; avoid NSAIDs when possible in CKD.",
+    "clinicalPearl": "Treat rhabdomyolysis with early goal-directed isotonic fluids and monitor urine output, potassium, and kidney function; do not use bicarbonate or mannitol routinely.",
     "references": [
       {
-        "title": "KDIGO 2024 CKD Guideline",
-        "organization": "KDIGO",
-        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
-        "year": 2024,
+        "title": "Rhabdomyolysis: An AAST Critical Care Committee Clinical Consensus Document",
+        "organization": "American Association for the Surgery of Trauma",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8804685/",
+        "year": 2022,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "integrated-multisystem",
-      "subtopic": "acute kidney injury risk with medication combination",
+      "subtopic": "rhabdomyolysis with acute kidney injury initial management",
       "bodySystems": [
-        "renal",
-        "cardiovascular",
-        "pharmacology"
+        "musculoskeletal",
+        "renal"
       ],
       "ageGroups": [
-        "older-adult"
+        "middle-adult"
       ],
       "difficulty": "hard"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "evaluate"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "evaluation"
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "draft"
@@ -1196,70 +1195,77 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-IMS-0017",
-    "stem": "A 76-year-old with diabetes and CKD presents with fever, dysuria, confusion, and blood pressure 86/50 mm Hg. Which priority best guides initial management?",
+    "stem": "A 35-year-old is stung by a bee and rapidly develops generalized urticaria, lip swelling, wheezing, and a blood pressure of 78/44 mm Hg. What is the immediate first-line treatment?",
     "options": [
       {
         "id": "A",
-        "text": "Emergency sepsis evaluation and resuscitation, including assessment for urinary source and organ dysfunction"
+        "text": "Oral diphenhydramine as the only treatment"
       },
       {
         "id": "B",
-        "text": "Routine oral antibiotic prescription with follow-up in one week"
+        "text": "Intramuscular epinephrine in the mid-anterolateral thigh"
       },
       {
         "id": "C",
-        "text": "Wait for urine culture before starting any treatment"
+        "text": "Inhaled albuterol alone"
       },
       {
         "id": "D",
-        "text": "Treat confusion as dementia progression"
+        "text": "Intravenous corticosteroid before any other medication"
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "Infection symptoms with hypotension and acute confusion indicate possible sepsis with organ dysfunction. Emergency evaluation, stabilization, cultures when appropriate, and prompt antimicrobial therapy are priorities.",
+      "correctAnswer": "Anaphylaxis with respiratory and cardiovascular involvement requires immediate intramuscular epinephrine in the mid-anterolateral thigh. Antihistamines, bronchodilators, and corticosteroids are adjuncts and must not delay epinephrine. Activate emergency response and reassess for repeat dosing.",
       "distractors": [
         {
-          "optionId": "B",
-          "whyIncorrect": "Hypotension and altered mental status make routine outpatient treatment unsafe."
+          "optionId": "A",
+          "whyIncorrect": "Antihistamines may relieve skin symptoms but do not reverse airway edema or shock and must never replace epinephrine."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Treatment should not be delayed while awaiting cultures in suspected sepsis."
+          "whyIncorrect": "Albuterol may help bronchospasm but does not treat vasodilation, airway edema, or cardiovascular collapse."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Acute confusion over a short interval is not explained by chronic dementia progression alone."
+          "whyIncorrect": "Corticosteroids have delayed onset and are not first-line treatment for acute anaphylaxis."
         }
       ]
     },
-    "clinicalPearl": "Suspected infection with hypotension and acute confusion is sepsis until proven otherwise and requires emergency escalation.",
+    "clinicalPearl": "Give IM epinephrine promptly for suspected anaphylaxis; adjunctive medications must not delay it.",
     "references": [
       {
-        "title": "Surviving Sepsis Campaign International Guidelines",
-        "organization": "SCCM/ESICM",
-        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines",
-        "year": 2021,
+        "title": "Anaphylaxis: A 2023 Practice Parameter Update",
+        "organization": "AAAAI/ACAAI Joint Task Force",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38108678/",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "2024 American Heart Association and American Red Cross Guidelines for First Aid",
+        "organization": "American Heart Association",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001281",
+        "year": 2024,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "integrated-multisystem",
+      "subtopic": "immediate intramuscular epinephrine for anaphylaxis",
       "bodySystems": [
-        "infectious",
-        "renal",
-        "neurological"
+        "immune",
+        "respiratory",
+        "cardiovascular"
       ],
       "ageGroups": [
-        "older-adult"
+        "middle-adult"
       ],
-      "difficulty": "hard",
-      "subtopic": "Suspected infection with hypotension and acute confusion is sepsis until proven otherwise and requir"
+      "difficulty": "hard"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "evaluate"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
