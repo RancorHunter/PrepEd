@@ -2195,5 +2195,746 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0031",
+    "stem": "A 69-year-old presents within 18 hours of a minor noncardioembolic ischemic stroke (NIHSS score 2). Brain imaging excludes hemorrhage, and there is no indication for anticoagulation. Which short-term antiplatelet strategy is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use aspirin plus clopidogrel for 21 days, then transition to single antiplatelet therapy"
+      },
+      {
+        "id": "B",
+        "text": "Use aspirin, clopidogrel, and dipyridamole together indefinitely"
+      },
+      {
+        "id": "C",
+        "text": "Use full-dose anticoagulation for every noncardioembolic stroke"
+      },
+      {
+        "id": "D",
+        "text": "Avoid all antiplatelet therapy because symptoms are mild"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 AHA/ASA acute ischemic stroke guideline states that in selected patients with minor noncardioembolic ischemic stroke or high-risk TIA who did not receive IV thrombolysis and have a presumed atherosclerotic cause, aspirin plus clopidogrel for 21 days followed by single antiplatelet therapy is reasonable to reduce early recurrent stroke risk. Long-term dual antiplatelet therapy is generally avoided because of bleeding risk.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Triple antiplatelet therapy is not recommended and increases bleeding risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Anticoagulation is not routinely indicated for noncardioembolic stroke without another indication such as atrial fibrillation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antiplatelet therapy is important for secondary prevention when not contraindicated."
+        }
+      ]
+    },
+    "clinicalPearl": "For selected minor noncardioembolic stroke or high-risk TIA, use short-term aspirin plus clopidogrel for 21 days, then single antiplatelet therapy; do not continue DAPT indefinitely.",
+    "references": [
+      {
+        "title": "2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke",
+        "organization": "American Heart Association and American Stroke Association",
+        "url": "https://doi.org/10.1161/STR.0000000000000513",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "short-term dual antiplatelet therapy after minor ischemic stroke",
+      "bodySystems": [
+        "neurological",
+        "cardiovascular",
+        "hematologic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0032",
+    "stem": "A 64-year-old develops disabling aphasia and right arm weakness 90 minutes ago. Noncontrast head CT shows no hemorrhage. Blood pressure is 176/98 mm Hg, glucose is normal, and no contraindication to thrombolysis is identified. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Wait for MRI perfusion imaging before considering treatment in every case"
+      },
+      {
+        "id": "B",
+        "text": "Give aspirin and discharge if symptoms begin to improve"
+      },
+      {
+        "id": "C",
+        "text": "Activate the stroke team and initiate eligible intravenous thrombolysis promptly with tenecteplase or alteplase within the 4.5-hour window"
+      },
+      {
+        "id": "D",
+        "text": "Delay treatment until the next day to confirm the infarct on MRI"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The 2026 AHA/ASA guideline recommends prompt IV thrombolysis for eligible adults with acute ischemic stroke and disabling deficits within 4.5 hours of symptom onset or last known well. Either tenecteplase 0.25 mg/kg (maximum 25 mg) or alteplase 0.9 mg/kg is recommended. Treatment should not be delayed for additional advanced imaging when eligibility is established by the required initial assessment and noncontrast CT excludes hemorrhage.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Advanced imaging should not delay thrombolysis in otherwise eligible patients within the standard 4.5-hour window."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Aspirin is not a substitute for reperfusion therapy in an eligible patient with disabling acute ischemic stroke."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Thrombolysis is time dependent; waiting until the next day forfeits the standard treatment window."
+        }
+      ]
+    },
+    "clinicalPearl": "Eligible patients with disabling acute ischemic stroke should receive IV tenecteplase or alteplase as quickly as possible within 4.5 hours after hemorrhage is excluded.",
+    "references": [
+      {
+        "title": "2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke",
+        "organization": "American Heart Association and American Stroke Association",
+        "url": "https://doi.org/10.1161/STR.0000000000000513",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "intravenous thrombolysis for acute ischemic stroke",
+      "bodySystems": [
+        "neurological",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0033",
+    "stem": "A 36-year-old remains in generalized convulsive status epilepticus after two appropriately dosed IV benzodiazepine doses. Which next treatment is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Observe for another 30 minutes because benzodiazepines have a delayed effect"
+      },
+      {
+        "id": "B",
+        "text": "Give oral levetiracetam after the seizure stops"
+      },
+      {
+        "id": "C",
+        "text": "Administer another benzodiazepine dose indefinitely without escalation"
+      },
+      {
+        "id": "D",
+        "text": "Load an IV second-line antiseizure medication such as levetiracetam, fosphenytoin, or valproate with appropriate monitoring"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "Convulsive status epilepticus persisting after adequate benzodiazepine treatment requires prompt second-line antiseizure medication. The WHO 2023 mhGAP guideline supports IV levetiracetam, fosphenytoin or phenytoin, valproate, or phenobarbital with appropriate monitoring; selection depends on contraindications, comorbidities, availability, and local protocols. Airway and cardiorespiratory support remain essential.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Ongoing convulsive status epilepticus is time-critical and requires escalation after adequate benzodiazepine treatment."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Oral therapy is inappropriate during ongoing convulsive status epilepticus and is too slow."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Repeated benzodiazepines without escalation increase respiratory depression risk and delay definitive second-line treatment."
+        }
+      ]
+    },
+    "clinicalPearl": "After two adequate benzodiazepine doses, escalate promptly to an IV second-line antiseizure medication and continue airway and cardiorespiratory monitoring.",
+    "references": [
+      {
+        "title": "Mental Health Gap Action Programme (mhGAP) Guideline: Epilepsy and Seizures",
+        "organization": "World Health Organization",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK598420/",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "second-line treatment of convulsive status epilepticus",
+      "bodySystems": [
+        "neurological",
+        "emergency"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0034",
+    "stem": "An 82-year-old inpatient develops new fluctuating inattention and disorientation over several hours. Family reports normal cognition the previous day. Which assessment tool is recommended by NICE when indicators of delirium are identified?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mini-Cog as the sole diagnostic test"
+      },
+      {
+        "id": "B",
+        "text": "4AT assessment; in critical care or the postoperative recovery room use CAM-ICU or ICDSC instead"
+      },
+      {
+        "id": "C",
+        "text": "MoCA repeated every hour"
+      },
+      {
+        "id": "D",
+        "text": "A dementia staging scale without assessment for acute change"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "NICE recommends that a competent practitioner assess patients with indicators of delirium using the 4AT. In critical care or the recovery room after surgery, CAM-ICU or the Intensive Care Delirium Screening Checklist should be used instead. A positive assessment supports further clinical diagnosis and evaluation of underlying causes.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Mini-Cog is a brief cognitive screening tool and does not replace the recommended delirium assessment when acute fluctuating change is present."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "MoCA is used to assess cognitive impairment and is not the recommended delirium assessment tool."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A dementia staging scale does not assess the acute fluctuating change characteristic of delirium."
+        }
+      ]
+    },
+    "clinicalPearl": "When delirium indicators are present, use the 4AT; use CAM-ICU or ICDSC in critical care or postoperative recovery.",
+    "references": [
+      {
+        "title": "Delirium: Prevention, Diagnosis and Management in Hospital and Long-Term Care",
+        "organization": "National Institute for Health and Care Excellence",
+        "url": "https://www.nice.org.uk/guidance/cg103/chapter/Recommendations",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "4AT assessment for suspected delirium",
+      "bodySystems": [
+        "neurological",
+        "geriatric"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0035",
+    "stem": "A 78-year-old with moderate Alzheimer disease develops new agitation in the evening. There is no immediate danger to the patient or others. What is the most appropriate initial management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Start a long-term antipsychotic before evaluating possible causes"
+      },
+      {
+        "id": "B",
+        "text": "Use physical restraints to prevent agitation"
+      },
+      {
+        "id": "C",
+        "text": "Assess for pain, delirium, infection, medication effects, and environmental triggers, then offer psychosocial and environmental interventions"
+      },
+      {
+        "id": "D",
+        "text": "Stop all dementia medications immediately"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "NICE recommends a structured assessment for causes of distress in dementia, including pain, delirium, clinical illness, medication effects, and environmental factors. Psychosocial and environmental interventions are initial and ongoing management. Antipsychotics should be reserved for patients at risk of harming themselves or others or experiencing severe distress from agitation, hallucinations, or delusions.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Antipsychotics are not first-line and should be limited to severe distress or risk of harm after assessment of underlying causes."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Restraints can cause harm and do not address the underlying cause of agitation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Abruptly stopping dementia medications is not an appropriate first response to new agitation."
+        }
+      ]
+    },
+    "clinicalPearl": "Before treating agitation in dementia, identify reversible causes and use psychosocial/environmental strategies; reserve antipsychotics for severe distress or risk of harm.",
+    "references": [
+      {
+        "title": "Dementia: Assessment, Management and Support for People Living With Dementia and Their Carers",
+        "organization": "National Institute for Health and Care Excellence",
+        "url": "https://www.nice.org.uk/guidance/ng97/chapter/recommendations",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "initial management of agitation in dementia",
+      "bodySystems": [
+        "neurological",
+        "geriatric",
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0036",
+    "stem": "A 35-year-old has multiple cluster headache attacks daily during an active bout. Acute attacks respond to oxygen, but the patient needs preventive therapy. Which medication is commonly used first-line, and what monitoring is important?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Verapamil, with baseline and follow-up ECG monitoring during dose escalation"
+      },
+      {
+        "id": "B",
+        "text": "Daily sumatriptan tablets without dose limits"
+      },
+      {
+        "id": "C",
+        "text": "Long-term opioid therapy without cardiac monitoring"
+      },
+      {
+        "id": "D",
+        "text": "A beta blocker without considering the cluster headache diagnosis"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Verapamil is the usual first-line preventive treatment for episodic and chronic cluster headache. Doses often exceed those used for hypertension, so baseline and serial ECG monitoring are important during titration because of PR prolongation and atrioventricular block risk. Specialist involvement is appropriate for dose escalation and refractory disease.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Sumatriptan is an acute treatment, not a daily preventive medication, and frequent use has dose and safety limits."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Opioids are not recommended for cluster headache prevention and carry substantial harm."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Beta blockers are not the standard first-line preventive treatment for cluster headache."
+        }
+      ]
+    },
+    "clinicalPearl": "Verapamil is first-line preventive therapy for cluster headache; obtain ECGs during dose escalation because of conduction risk.",
+    "references": [
+      {
+        "title": "European Academy of Neurology Guidelines on the Treatment of Cluster Headache",
+        "organization": "European Academy of Neurology",
+        "url": "https://doi.org/10.1111/ene.15956",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "verapamil prevention for cluster headache",
+      "bodySystems": [
+        "neurological",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0037",
+    "stem": "A 68-year-old with Parkinson disease takes carbidopa/levodopa and reports predictable return of tremor and rigidity 30 to 45 minutes before each scheduled dose. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Abruptly discontinue levodopa to prevent tolerance"
+      },
+      {
+        "id": "B",
+        "text": "Add an anticholinergic without reviewing adverse effects"
+      },
+      {
+        "id": "C",
+        "text": "Advise the patient to take extra doses without contacting the prescriber"
+      },
+      {
+        "id": "D",
+        "text": "Recognize wearing-off, review timing and adherence, and seek specialist advice about optimizing levodopa or adding an adjunct such as a COMT inhibitor or MAO-B inhibitor"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "Predictable recurrence of motor symptoms before the next levodopa dose is end-of-dose wearing-off. NICE recommends specialist advice before modifying therapy. Options after optimizing levodopa include a dopamine agonist, MAO-B inhibitor, or COMT inhibitor, selected according to symptoms, comorbidities, adverse effects, and patient preferences.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Abrupt withdrawal of dopaminergic therapy can cause severe deterioration and is unsafe."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Anticholinergics can cause cognitive and other adverse effects, especially in older adults, and are not the standard adjunct for wearing-off."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Unsupervised dose escalation can cause dyskinesia and other adverse effects; therapy changes require clinician review."
+        }
+      ]
+    },
+    "clinicalPearl": "End-of-dose wearing-off requires review of levodopa timing and specialist-guided optimization or adjunct therapy; do not abruptly stop levodopa.",
+    "references": [
+      {
+        "title": "Parkinson's Disease in Adults: Diagnosis and Management",
+        "organization": "National Institute for Health and Care Excellence",
+        "url": "https://www.nice.org.uk/guidance/ng71/chapter/recommendations",
+        "year": 2017,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "management of wearing-off in Parkinson disease",
+      "bodySystems": [
+        "neurological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0038",
+    "stem": "A 74-year-old has a confirmed diagnosis of mild-to-moderate Alzheimer disease. The patient and caregiver want medication to help maintain cognition and daily function. Which pharmacologic option is appropriate to discuss?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chronic high-dose corticosteroids"
+      },
+      {
+        "id": "B",
+        "text": "An acetylcholinesterase inhibitor such as donepezil, with discussion of modest symptomatic benefit and adverse effects"
+      },
+      {
+        "id": "C",
+        "text": "Long-term benzodiazepine therapy"
+      },
+      {
+        "id": "D",
+        "text": "An antipsychotic as routine cognitive-enhancing therapy"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "NICE recommends offering an acetylcholinesterase inhibitor such as donepezil, galantamine, or rivastigmine as monotherapy for mild-to-moderate Alzheimer disease. These medications may provide modest symptomatic benefit but do not cure or stop disease progression. Review contraindications and monitor for gastrointestinal effects, bradycardia, syncope, and weight loss.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Corticosteroids do not treat Alzheimer disease and can cause substantial adverse effects."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Benzodiazepines do not improve cognition in Alzheimer disease and can worsen confusion and falls."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antipsychotics are reserved for selected severe behavioral symptoms and are not cognitive-enhancing therapy."
+        }
+      ]
+    },
+    "clinicalPearl": "Offer donepezil, galantamine, or rivastigmine for appropriate patients with mild-to-moderate Alzheimer disease; explain modest benefit and monitor adverse effects.",
+    "references": [
+      {
+        "title": "Dementia: Assessment, Management and Support for People Living With Dementia and Their Carers",
+        "organization": "National Institute for Health and Care Excellence",
+        "url": "https://www.nice.org.uk/guidance/ng97/chapter/recommendations",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "acetylcholinesterase inhibitor treatment for Alzheimer disease",
+      "bodySystems": [
+        "neurological",
+        "geriatric"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0039",
+    "stem": "A 29-year-old reports intermittent diplopia and drooping eyelids that worsen late in the day and improve after rest. The patient also has fatigable chewing but normal sensation. Myasthenia gravis is suspected. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reassure the patient that this is a benign fatigue syndrome"
+      },
+      {
+        "id": "B",
+        "text": "Order a brain MRI as the only diagnostic test and delay referral"
+      },
+      {
+        "id": "C",
+        "text": "Arrange urgent neurologic evaluation, test for acetylcholine receptor antibodies, and assess for bulbar or respiratory compromise"
+      },
+      {
+        "id": "D",
+        "text": "Start a beta blocker to improve neuromuscular transmission"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Fluctuating fatigable ocular and bulbar weakness with preserved sensation is characteristic of myasthenia gravis. Acetylcholine receptor antibody testing is a common initial serologic test; neurology evaluation and additional electrodiagnostic testing may be required. Dysphagia, dysarthria, weak cough, or dyspnea can signal impending myasthenic crisis and require emergency assessment of respiratory function.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Fatigable ocular and bulbar weakness is concerning for a potentially serious neuromuscular junction disorder."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "MRI alone does not diagnose myasthenia gravis and should not delay appropriate antibody testing and specialist evaluation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Beta blockers can worsen myasthenic weakness in some patients and are not treatment for the disorder."
+        }
+      ]
+    },
+    "clinicalPearl": "Suspect myasthenia gravis with fluctuating fatigable weakness; test AChR antibodies and urgently assess bulbar and respiratory symptoms.",
+    "references": [
+      {
+        "title": "International Consensus Guidance for Management of Myasthenia Gravis: 2020 Update",
+        "organization": "Myasthenia Gravis Foundation of America International Consensus Group",
+        "url": "https://doi.org/10.1212/WNL.0000000000011124",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "initial evaluation of suspected myasthenia gravis",
+      "bodySystems": [
+        "neurological",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0040",
+    "stem": "A 41-year-old develops progressive symmetric leg weakness and areflexia 10 days after a diarrheal illness. Weakness is ascending, and the patient now has difficulty climbing stairs. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arrange routine outpatient physical therapy and reassess in 2 weeks"
+      },
+      {
+        "id": "B",
+        "text": "Start oral corticosteroids as definitive treatment"
+      },
+      {
+        "id": "C",
+        "text": "Reassure the patient that this is a self-limited viral neuropathy"
+      },
+      {
+        "id": "D",
+        "text": "Arrange urgent hospital evaluation for Guillain-Barré syndrome, with serial respiratory and autonomic monitoring"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "Progressive ascending weakness and areflexia after a recent gastrointestinal infection are concerning for Guillain-Barré syndrome. Patients require urgent hospital assessment because respiratory failure and autonomic instability can develop rapidly. Serial respiratory function assessment is important; IV immunoglobulin or plasma exchange is recommended for patients who cannot walk unaided within the appropriate treatment window. Corticosteroids are not recommended as treatment for GBS.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Outpatient management risks missing rapid progression to respiratory failure or autonomic instability."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "The EAN/PNS guideline recommends against oral corticosteroids for GBS."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "GBS can be life-threatening and requires urgent monitoring and treatment when indicated."
+        }
+      ]
+    },
+    "clinicalPearl": "Suspected Guillain-Barré syndrome requires urgent hospital assessment and serial respiratory/autonomic monitoring; IVIg or plasma exchange is used for eligible patients.",
+    "references": [
+      {
+        "title": "European Academy of Neurology/Peripheral Nerve Society Guideline on Diagnosis and Treatment of Guillain–Barré Syndrome",
+        "organization": "European Academy of Neurology and Peripheral Nerve Society",
+        "url": "https://doi.org/10.1111/ene.16073",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "urgent evaluation and monitoring for Guillain-Barre syndrome",
+      "bodySystems": [
+        "neurological",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
