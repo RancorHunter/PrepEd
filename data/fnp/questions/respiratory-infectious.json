@@ -1100,5 +1100,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0017",
+    "stem": "A 35-year-old has a five-day cough after an upper respiratory infection. Temperature, heart rate, respiratory rate, and oxygen saturation are normal; lung examination has no focal findings. Which management is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Routine antibiotics for presumed bacterial bronchitis"
+      },
+      {
+        "id": "B",
+        "text": "Supportive care and counseling that uncomplicated acute bronchitis is usually viral"
+      },
+      {
+        "id": "C",
+        "text": "Long-term inhaled corticosteroid therapy for every acute cough"
+      },
+      {
+        "id": "D",
+        "text": "Immediate chest CT in the absence of red flags"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "In an otherwise healthy adult with acute cough, normal vital signs, and no focal consolidation findings, uncomplicated acute bronchitis is usually viral. Supportive care is appropriate; routine antibiotics provide little benefit and are not recommended.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Routine antibiotics are not recommended for uncomplicated acute bronchitis because most cases are viral."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Inhaled corticosteroids are not routine treatment for a brief acute cough without asthma or another indication."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Chest CT is not indicated for uncomplicated acute cough without concerning findings."
+        }
+      ]
+    },
+    "clinicalPearl": "Avoid routine antibiotics for uncomplicated acute bronchitis when pneumonia and other bacterial causes are not suspected.",
+    "references": [
+      {
+        "title": "Adult Outpatient Treatment Recommendations",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/antibiotic-use/hcp/clinical-care/adult-outpatient.html",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "acute uncomplicated bronchitis",
+      "bodySystems": [
+        "respiratory",
+        "infectious"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
