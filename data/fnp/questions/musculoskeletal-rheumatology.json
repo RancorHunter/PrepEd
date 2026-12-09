@@ -364,5 +364,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0006",
+    "stem": "A 52-year-old has gradual shoulder pain that worsens with overhead activity. Passive range of motion is nearly full, but resisted abduction is painful. There was no trauma or fever. Which diagnosis is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rotator cuff tendinopathy"
+      },
+      {
+        "id": "B",
+        "text": "Septic arthritis"
+      },
+      {
+        "id": "C",
+        "text": "Cervical myelopathy"
+      },
+      {
+        "id": "D",
+        "text": "Adhesive capsulitis with marked passive restriction"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Pain with resisted abduction and preserved passive range of motion are consistent with rotator cuff tendinopathy or related subacromial pathology.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Septic arthritis usually presents with acute severe pain, restricted passive motion, and often systemic features."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Cervical myelopathy causes neurologic signs such as gait disturbance, hyperreflexia, or hand dysfunction."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Adhesive capsulitis is characterized by restriction of both active and passive shoulder range of motion."
+        }
+      ]
+    },
+    "clinicalPearl": "Preserved passive range of motion with pain on resisted shoulder movement suggests rotator cuff pathology.",
+    "references": [
+      {
+        "title": "Shoulder Pain: Diagnosis and Management",
+        "organization": "AAFP",
+        "url": "https://www.aafp.org/pubs/afp/issues/2016/0515/p924.html",
+        "year": 2016,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "rotator cuff tendinopathy",
+      "bodySystems": [
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
