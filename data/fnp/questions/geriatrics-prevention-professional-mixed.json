@@ -739,5 +739,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0011",
+    "stem": "A 76-year-old with mild dementia refuses a recommended diagnostic procedure. The patient can explain the procedure, its risks, benefits, and alternatives and consistently communicates a choice. What is the best next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assess decision-making capacity for this specific decision and respect the patient's informed choice if capacity is present"
+      },
+      {
+        "id": "B",
+        "text": "Assume dementia automatically eliminates decision-making capacity"
+      },
+      {
+        "id": "C",
+        "text": "Ask a family member to consent without assessing the patient"
+      },
+      {
+        "id": "D",
+        "text": "Proceed with the procedure against the patient's wishes"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Decision-making capacity is task-specific and time-specific. A patient with dementia may retain capacity for a particular decision if able to understand relevant information, appreciate consequences, reason about options, and communicate a choice.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A dementia diagnosis does not automatically eliminate capacity."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Surrogate decision-making is generally used when the patient lacks capacity for the decision, not as an automatic substitute."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A capable patient's informed refusal must be respected."
+        }
+      ]
+    },
+    "clinicalPearl": "Assess capacity for the specific decision; dementia alone does not establish incapacity.",
+    "references": [
+      {
+        "title": "Decision-Making Capacity and Competence",
+        "organization": "AAFP",
+        "url": "https://www.aafp.org/pubs/afp/issues/2018/0701/p40.html",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "bodySystems": [
+        "geriatrics",
+        "professional-practice"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
