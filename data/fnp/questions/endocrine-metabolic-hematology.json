@@ -145,81 +145,79 @@
     },
     "reviewStatus": "draft"
   },
-  [
-    {
-      "schemaVersion": "1.0.0",
-      "questionId": "FNP-EMH-0004",
-      "stem": "A 54-year-old with diabetes is alert, able to swallow, and has diaphoresis and tremor. Capillary glucose is 58 mg/dL. What is the most appropriate immediate treatment?",
-      "options": [
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0004",
+    "stem": "A 54-year-old with diabetes is alert, able to swallow, and has diaphoresis and tremor. Capillary glucose is 58 mg/dL. What is the most appropriate immediate treatment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Give 15 to 20 g of fast-acting oral carbohydrate and recheck glucose in 15 minutes"
+      },
+      {
+        "id": "B",
+        "text": "Give long-acting insulin"
+      },
+      {
+        "id": "C",
+        "text": "Administer glucagon despite the patient's ability to swallow and intact consciousness"
+      },
+      {
+        "id": "D",
+        "text": "Wait one hour and repeat the glucose"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "A conscious patient able to swallow with hypoglycemia should receive approximately 15 to 20 g of fast-acting carbohydrate, with glucose rechecked after 15 minutes and treatment repeated if still low.",
+      "distractors": [
         {
-          "id": "A",
-          "text": "Give 15 to 20 g of fast-acting oral carbohydrate and recheck glucose in 15 minutes"
+          "optionId": "B",
+          "whyIncorrect": "Fast-acting oral carbohydrate is the appropriate initial treatment when the patient is alert and can swallow."
         },
         {
-          "id": "B",
-          "text": "Give long-acting insulin"
+          "optionId": "C",
+          "whyIncorrect": "Insulin worsens hypoglycemia."
         },
         {
-          "id": "C",
-          "text": "Administer glucagon despite the patient's ability to swallow and intact consciousness"
-        },
-        {
-          "id": "D",
-          "text": "Wait one hour and repeat the glucose"
+          "optionId": "D",
+          "whyIncorrect": "Glucagon is generally used when oral treatment is not feasible, such as severe hypoglycemia with impaired consciousness or inability to swallow."
         }
+      ]
+    },
+    "clinicalPearl": "Treat conscious hypoglycemia with fast-acting oral carbohydrate and repeat glucose testing after 15 minutes.",
+    "references": [
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://diabetesjournals.org/care/issue/49/Supplement_1",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "hypoglycemia management",
+      "bodySystems": [
+        "endocrine-metabolic-hematology"
       ],
-      "correctOptionId": "A",
-      "rationale": {
-        "correctAnswer": "A conscious patient able to swallow with hypoglycemia should receive approximately 15 to 20 g of fast-acting carbohydrate, with glucose rechecked after 15 minutes and treatment repeated if still low.",
-        "distractors": [
-          {
-            "optionId": "B",
-            "whyIncorrect": "Fast-acting oral carbohydrate is the appropriate initial treatment when the patient is alert and can swallow."
-          },
-          {
-            "optionId": "C",
-            "whyIncorrect": "Insulin worsens hypoglycemia."
-          },
-          {
-            "optionId": "D",
-            "whyIncorrect": "Glucagon is generally used when oral treatment is not feasible, such as severe hypoglycemia with impaired consciousness or inability to swallow."
-          }
-        ]
-      },
-      "clinicalPearl": "Treat conscious hypoglycemia with fast-acting oral carbohydrate and repeat glucose testing after 15 minutes.",
-      "references": [
-        {
-          "title": "Standards of Care in Diabetes—2026",
-          "organization": "American Diabetes Association",
-          "url": "https://diabetesjournals.org/care/issue/49/Supplement_1",
-          "year": 2026,
-          "accessedOn": "2026-12-09"
-        }
+      "ageGroups": [
+        "adult"
       ],
-      "taxonomy": {
-        "subjectId": "endocrine-metabolic-hematology",
-        "subtopic": "hypoglycemia management",
-        "bodySystems": [
-          "endocrine-metabolic-hematology"
-        ],
-        "ageGroups": [
-          "adult"
-        ],
-        "difficulty": "moderate"
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
       },
-      "examMappings": {
-        "aanpcbFnpC": {
-          "eligible": true,
-          "practiceDomain": "plan"
-        },
-        "anccFnpBc": {
-          "eligible": true,
-          "contentDomain": "implementation"
-        }
-      },
-      "reviewStatus": "draft"
-    }
-  ],
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-EMH-0004",
