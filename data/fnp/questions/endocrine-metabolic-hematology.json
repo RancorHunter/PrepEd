@@ -292,5 +292,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0005",
+    "stem": "A 56-year-old with type 2 diabetes has established ASCVD and an A1C of 8.4% despite metformin. Which additional drug class has cardiovascular benefit independent of baseline A1C?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sulfonylurea selected solely for fasting glucose"
+      },
+      {
+        "id": "B",
+        "text": "GLP-1 receptor agonist with demonstrated cardiovascular benefit"
+      },
+      {
+        "id": "C",
+        "text": "Acarbose as preferred secondary cardiovascular prevention"
+      },
+      {
+        "id": "D",
+        "text": "No additional therapy until A1C exceeds 10%"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "For type 2 diabetes with established ASCVD, a GLP-1 receptor agonist with demonstrated cardiovascular benefit is recommended as risk-reducing therapy independent of A1C or metformin use.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Sulfonylureas lower glucose but lack the same established ASCVD risk-reduction evidence."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Acarbose is not the preferred agent for ASCVD risk reduction."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Waiting for severe hyperglycemia ignores cardiovascular risk-reduction indications."
+        }
+      ]
+    },
+    "clinicalPearl": "In type 2 diabetes with ASCVD, choose agents with demonstrated cardiovascular benefit independent of A1C.",
+    "references": [
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "ADA",
+        "url": "https://diabetesjournals.org/care/issue/49/Supplement_1",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "type 2 diabetes with ASCVD",
+      "bodySystems": [
+        "endocrine",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
