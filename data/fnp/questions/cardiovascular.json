@@ -1534,5 +1534,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0022",
+    "stem": "A 61-year-old has a blood pressure of 202/118 mm Hg at a routine visit but denies chest pain, dyspnea, neurologic symptoms, visual changes, or confusion. Examination shows no evidence of acute target-organ injury. Which approach is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Immediate rapid IV blood-pressure reduction in every case"
+      },
+      {
+        "id": "B",
+        "text": "Confirm measurement, assess for acute target-organ injury, and arrange timely oral treatment adjustment and close follow-up if no emergency is present"
+      },
+      {
+        "id": "C",
+        "text": "Ignore the result because the patient is asymptomatic"
+      },
+      {
+        "id": "D",
+        "text": "Give sublingual immediate-release nifedipine to normalize pressure within minutes"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Severe blood-pressure elevation without acute target-organ injury is not automatically a hypertensive emergency. Confirm the reading, assess for organ injury, address contributing factors, adjust oral therapy when appropriate, and arrange close follow-up rather than precipitous lowering.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Rapid IV reduction is reserved for hypertensive emergency with acute target-organ injury and can cause harm if used indiscriminately."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Severe asymptomatic elevation still requires assessment, treatment planning, and follow-up."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Immediate-release sublingual nifedipine can cause an unpredictable rapid pressure drop and is not recommended."
+        }
+      ]
+    },
+    "clinicalPearl": "Distinguish severe asymptomatic hypertension from hypertensive emergency; the presence of acute target-organ injury determines emergency management.",
+    "references": [
+      {
+        "title": "2025 Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults",
+        "organization": "ACC/AHA",
+        "url": "https://www.heart.org/en/professional/quality-improvement/clinical-practice-guidelines",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "hypertensive emergency recognition",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
