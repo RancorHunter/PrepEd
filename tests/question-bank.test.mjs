@@ -4,7 +4,9 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { allocateDomainQuotas } from "../js/exam-engine.js";
-import { scoreAttempt } from "../js/question-engine.js";
+import { examMapping, filterQuestions, scoreAttempt } from "../js/question-engine.js";
+import { buildBlueprintPracticeSet, buildMockExam, scoreMockExam } from "../js/exam-engine.js";
+import { getBookmarkedQuestionIds, getProgressSummary, recordAttempt, setBookmarked } from "../js/progress.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = p => JSON.parse(fs.readFileSync(path.join(root, p), "utf8"));
@@ -63,4 +65,105 @@ test("scoreAttempt calculates raw practice score and preserves unanswered items"
   assert.equal(score.incorrect, 1);
   assert.equal(score.percent, 50);
   assert.equal(score.outcomes[1].selectedOptionId, null);
+});
+
+
+const sampleQuestions = [
+  {
+    questionId: "TEST-1", correctOptionId: "A", reviewStatus: "approved_for_release",
+    taxonomy: { subjectId: "cardiovascular", difficulty: "moderate", ageGroups: ["older-adult"] },
+    examMappings: {
+      aanpcbFnpC: { eligible: true, practiceDomain: "assess" },
+      anccFnpBc: { eligible: true, contentDomain: "implementation" }
+    }
+  },
+  {
+    questionId: "TEST-2", correctOptionId: "B", reviewStatus: "approved_for_release",
+    taxonomy: { subjectId: "respiratory-infectious", difficulty: "easy", ageGroups: ["adult"] },
+    examMappings: {
+      aanpcbFnpC: { eligible: true, practiceDomain: "plan" },
+      anccFnpBc: { eligible: true, contentDomain: "assessment" }
+    }
+  },
+  {
+    questionId: "TEST-3", correctOptionId: "C", reviewStatus: "draft",
+    taxonomy: { subjectId: "neurology-psychiatry", difficulty: "hard", ageGroups: ["adult"] },
+    examMappings: {
+      aanpcbFnpC: { eligible: true, practiceDomain: "evaluate" },
+      anccFnpBc: { eligible: false, contentDomain: null }
+    }
+  }
+];
+
+test("certification mappings remain independent for AANPCB and ANCC", () => {
+  assert.equal(examMapping(sampleQuestions[0], "aanpcb-fnp-c").practiceDomain, "assess");
+  assert.equal(examMapping(sampleQuestions[0], "ancc-fnp-bc").contentDomain, "implementation");
+  assert.equal(examMapping(sampleQuestions[1], "aanpcb-fnp-c").practiceDomain, "plan");
+  assert.equal(examMapping(sampleQuestions[1], "ancc-fnp-bc").contentDomain, "assessment");
+  assert.deepEqual(
+    filterQuestions(sampleQuestions, { examId: "ancc-fnp-bc" }).map(q => q.questionId),
+    ["TEST-1", "TEST-2"]
+  );
+});
+
+test("release filtering excludes draft questions by default", () => {
+  assert.deepEqual(
+    filterQuestions(sampleQuestions, { examId: "aanpcb-fnp-c" }).map(q => q.questionId),
+    ["TEST-1", "TEST-2"]
+  );
+  assert.equal(
+    filterQuestions(sampleQuestions, { examId: "aanpcb-fnp-c", reviewStatuses: ["draft"] }).length,
+    1
+  );
+});
+
+test("blueprint practice sets allocate questions by the selected certification domains", () => {
+  const aanBlueprint = {
+    certificationId: "aanpcb-fnp-c",
+    exam: { scoredItems: 2, pretestItems: 1, totalItems: 3 },
+    domains: [{ id: "assess", scoredItems: 1 }, { id: "plan", scoredItems: 1 }]
+  };
+  const set = buildBlueprintPracticeSet(sampleQuestions, aanBlueprint, { random: () => 0.25 });
+  assert.equal(set.length, 2);
+  assert.deepEqual(set.map(x => x.scoring), ["scored", "scored"]);
+  assert.deepEqual(
+    set.map(x => x.question.examMappings.aanpcbFnpC.practiceDomain).sort(),
+    ["assess", "plan"]
+  );
+});
+
+test("mock exams label simulated pretest items and exclude them from scoring", () => {
+  const blueprint = {
+    certificationId: "aanpcb-fnp-c",
+    exam: { scoredItems: 2, pretestItems: 1, totalItems: 3 },
+    domains: [{ id: "assess", scoredItems: 1 }, { id: "plan", scoredItems: 1 }]
+  };
+  const exam = buildMockExam(sampleQuestions, blueprint, { random: () => 0.25 });
+  assert.equal(exam.items.length, 3);
+  assert.equal(exam.scoredItems, 2);
+  assert.equal(exam.simulatedPretestItems, 1);
+  assert.ok(exam.items.some(x => x.scoring === "simulated-pretest"));
+  const scored = exam.items.filter(x => x.scoring === "scored");
+  const responses = Object.fromEntries(scored.map(x => [x.question.questionId, x.question.correctOptionId]));
+  assert.equal(scoreMockExam(exam, responses).total, 2);
+  assert.match(exam.notice, /not actual or known board-exam pretest items/);
+});
+
+test("progress and bookmarks persist through an injected storage adapter", () => {
+  const values = new Map();
+  const storage = {
+    getItem: key => values.has(key) ? values.get(key) : null,
+    setItem: (key, value) => values.set(key, value),
+    removeItem: key => values.delete(key)
+  };
+  const q = {
+    questionId: "PROGRESS-1", correctOptionId: "B",
+    taxonomy: { subjectId: "cardiovascular" },
+    examMappings: { aanpcbFnpC: { practiceDomain: "assess" } }
+  };
+  recordAttempt(q, "A", { examId: "aanpcb-fnp-c", storage, attemptedAt: "2026-12-09T00:00:00.000Z" });
+  assert.equal(getProgressSummary({ examId: "aanpcb-fnp-c", storage }).incorrect, 1);
+  assert.deepEqual(getProgressSummary({ storage }).missedQuestionIds, ["PROGRESS-1"]);
+  assert.equal(setBookmarked("PROGRESS-1", true, storage), true);
+  assert.deepEqual(getBookmarkedQuestionIds(storage), ["PROGRESS-1"]);
 });
