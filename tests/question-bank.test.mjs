@@ -213,3 +213,41 @@ test("progress and bookmark readers tolerate malformed stored values", () => {
   assert.equal(getProgressSummary({ storage }).attempts, 0);
   assert.deepEqual(getBookmarkedQuestionIds(storage), []);
 });
+
+
+test("the complete draft bank can fill both certification blueprint simulations", () => {
+  const metadata = read("data/fnp/metadata.json");
+  const questions = metadata.categories.flatMap(category => read(category.file));
+  for (const [examId, blueprintPath] of [
+    ["aanpcb-fnp-c", "data/fnp/blueprints/aanpcb-fnp-c.json"],
+    ["ancc-fnp-bc", "data/fnp/blueprints/ancc-fnp-bc.json"]
+  ]) {
+    const blueprint = read(blueprintPath);
+    const reviewStatuses = ["draft"];
+    const practice = buildBlueprintPracticeSet(questions, blueprint, { examId, reviewStatuses });
+    assert.equal(practice.length, blueprint.exam.scoredItems, examId + " scored quota");
+    const mock = buildMockExam(questions, blueprint, { examId, reviewStatuses });
+    assert.equal(mock.items.length, blueprint.exam.totalItems, examId + " total exam length");
+    assert.equal(mock.scoredItems, blueprint.exam.scoredItems);
+    assert.equal(mock.simulatedPretestItems, blueprint.exam.pretestItems);
+    assert.equal(new Set(mock.items.map(item => item.question.questionId)).size, mock.items.length);
+    const responses = Object.fromEntries(mock.items
+      .filter(item => item.scoring === "scored")
+      .map(item => [item.question.questionId, item.question.correctOptionId]));
+    const score = scoreMockExam(mock, responses);
+    assert.equal(score.total, blueprint.exam.scoredItems);
+    assert.equal(score.correct, blueprint.exam.scoredItems);
+    assert.equal(score.percent, 100);
+  }
+});
+
+test("all current FNP questions are draft-only and release mode remains closed", () => {
+  const metadata = read("data/fnp/metadata.json");
+  const questions = metadata.categories.flatMap(category => read(category.file));
+  assert.equal(questions.length, 276);
+  assert.ok(questions.every(question => question.reviewStatus === "draft"));
+  assert.equal(filterQuestions(questions, { examId: "aanpcb-fnp-c" }).length, 0);
+  assert.equal(filterQuestions(questions, { examId: "ancc-fnp-bc" }).length, 0);
+  assert.equal(filterQuestions(questions, { examId: "aanpcb-fnp-c", reviewStatuses: ["draft"] }).length, 276);
+  assert.equal(filterQuestions(questions, { examId: "ancc-fnp-bc", reviewStatuses: ["draft"] }).length, 276);
+});
