@@ -513,5 +513,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0008",
+    "stem": "A healthy 67-year-old postmenopausal woman has no history of fragility fracture and has never had bone-density testing. Which screening is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Screen with DXA for osteoporosis"
+      },
+      {
+        "id": "B",
+        "text": "Wait until age 80"
+      },
+      {
+        "id": "C",
+        "text": "Screen only after a fracture occurs"
+      },
+      {
+        "id": "D",
+        "text": "Use routine plain radiographs instead of DXA"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends osteoporosis screening with bone measurement testing for women aged 65 years and older, including those without a prior fragility fracture.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Screening is recommended beginning at age 65 for women, not delayed until 80."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Screening aims to identify osteoporosis before a fracture occurs."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Plain radiographs are not an adequate screening substitute for DXA."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen women aged 65 and older for osteoporosis with bone measurement testing, typically DXA.",
+    "references": [
+      {
+        "title": "Osteoporosis to Prevent Fractures: Screening",
+        "organization": "USPSTF",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "osteoporosis screening in women",
+      "bodySystems": [
+        "population-health",
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
