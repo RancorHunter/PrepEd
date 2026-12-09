@@ -1256,5 +1256,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0018",
+    "stem": "A 69-year-old reports bothersome weak urinary stream, hesitancy, and nocturia. There is no fever, dysuria, gross hematuria, or acute urinary retention. Which initial evaluation is appropriate before selecting treatment for possible benign prostatic hyperplasia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Obtain urine culture in every patient and begin antibiotics regardless of results"
+      },
+      {
+        "id": "B",
+        "text": "Perform focused history, medication review, physical examination including digital rectal examination when appropriate, and urinalysis"
+      },
+      {
+        "id": "C",
+        "text": "Order prostate biopsy as the first diagnostic test"
+      },
+      {
+        "id": "D",
+        "text": "Begin a 5-alpha-reductase inhibitor without assessing prostate size or symptoms"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Initial evaluation of lower urinary tract symptoms potentially due to BPH includes symptom history and severity, medication review, focused examination, and urinalysis. PSA testing and additional studies depend on shared decision-making.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Antibiotics are not indicated without evidence of bacterial infection."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Prostate biopsy is not routine first-line evaluation for uncomplicated lower urinary tract symptoms."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A 5-alpha-reductase inhibitor is useful in selected patients with prostate enlargement and has delayed onset; treatment should follow evaluation."
+        }
+      ]
+    },
+    "clinicalPearl": "Evaluate lower urinary tract symptoms before attributing them to BPH; urinalysis and medication review help identify alternative causes.",
+    "references": [
+      {
+        "title": "Benign Prostatic Hyperplasia: AUA Guideline",
+        "organization": "American Urological Association",
+        "url": "https://www.auanet.org/guidelines-and-quality/guidelines/benign-prostatic-hyperplasia-(bph)-guideline",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "initial evaluation of lower urinary tract symptoms in men",
+      "bodySystems": [
+        "genitourinary"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

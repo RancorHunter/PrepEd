@@ -1402,5 +1402,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0020",
+    "stem": "A healthy 46-year-old with average colorectal cancer risk has no gastrointestinal symptoms and has never been screened. Which recommendation is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Begin colorectal cancer screening now; options include annual FIT or colonoscopy every 10 years, depending on patient preference and clinical context"
+      },
+      {
+        "id": "B",
+        "text": "Wait until age 60 because screening before then has no demonstrated benefit"
+      },
+      {
+        "id": "C",
+        "text": "Use serum CEA as the only screening test"
+      },
+      {
+        "id": "D",
+        "text": "Screen only if visible rectal bleeding develops"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends colorectal cancer screening for average-risk adults beginning at age 45 and continuing through age 75. Annual FIT and colonoscopy every 10 years are accepted strategies.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "USPSTF recommends screening average-risk adults beginning at age 45."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Serum CEA is not recommended as a primary colorectal cancer screening test."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Screening is intended for asymptomatic people; waiting for bleeding defeats its preventive purpose."
+        }
+      ]
+    },
+    "clinicalPearl": "Begin average-risk colorectal cancer screening at age 45 and ensure abnormal results receive timely diagnostic follow-up.",
+    "references": [
+      {
+        "title": "Colorectal Cancer: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "average-risk colorectal cancer screening initiation",
+      "bodySystems": [
+        "gastrointestinal",
+        "population-health"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

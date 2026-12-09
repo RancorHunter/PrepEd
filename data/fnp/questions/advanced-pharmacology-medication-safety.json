@@ -1334,5 +1334,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0019",
+    "stem": "A 41-year-old taking sertraline is prescribed linezolid for a resistant infection. Two days later, the patient develops agitation, diaphoresis, tremor, hyperreflexia, and inducible ankle clonus. Which adverse drug reaction is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Neuroleptic malignant syndrome"
+      },
+      {
+        "id": "B",
+        "text": "Anticholinergic toxicity"
+      },
+      {
+        "id": "C",
+        "text": "Serotonin syndrome"
+      },
+      {
+        "id": "D",
+        "text": "Opioid withdrawal"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Linezolid has monoamine oxidase inhibitor activity and can precipitate serotonin syndrome with serotonergic drugs. Agitation, diaphoresis, tremor, hyperreflexia, and clonus are characteristic.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Neuroleptic malignant syndrome is associated with dopamine antagonists and typically features rigidity rather than prominent clonus and hyperreflexia."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Anticholinergic toxicity typically causes dry skin and mucosa and urinary retention rather than diaphoresis and clonus."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Opioid withdrawal does not best explain this serotonergic drug interaction with hyperreflexia and clonus."
+        }
+      ]
+    },
+    "clinicalPearl": "Review serotonergic drug interactions before prescribing linezolid; clonus and hyperreflexia strongly suggest serotonin toxicity.",
+    "references": [
+      {
+        "title": "FDA Drug Safety Communication: Serious CNS Reactions Possible When Linezolid Is Given to Patients Taking Certain Psychiatric Medications",
+        "organization": "U.S. Food and Drug Administration",
+        "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-serious-cns-reactions-possible-when-linezolid-zyvox-given-patients-taking",
+        "year": 2011,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "serotonin syndrome from a medication interaction",
+      "bodySystems": [
+        "neurologic",
+        "pharmacologic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

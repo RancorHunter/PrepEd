@@ -2562,5 +2562,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0036",
+    "stem": "A 72-year-old with blood pressure 224/126 mm Hg has acute confusion, blurred vision, and papilledema. What is the most appropriate management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arrange routine outpatient follow-up after increasing an oral medication"
+      },
+      {
+        "id": "B",
+        "text": "Repeat the measurement in one week"
+      },
+      {
+        "id": "C",
+        "text": "Arrange emergency hospital evaluation for hypertensive emergency and monitored, controlled blood-pressure reduction"
+      },
+      {
+        "id": "D",
+        "text": "Rapidly normalize blood pressure with repeated short-acting oral doses in clinic"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Severe hypertension with acute target-organ injury is a hypertensive emergency requiring emergency hospital-level assessment and monitored, controlled blood-pressure reduction.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Outpatient adjustment is unsafe with acute neurologic and retinal findings."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Confusion and papilledema indicate possible acute target-organ injury and cannot wait."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Overly rapid unmonitored reduction can compromise cerebral, coronary, and renal perfusion."
+        }
+      ]
+    },
+    "clinicalPearl": "Hypertensive emergency is defined by acute target-organ injury, not by the blood-pressure number alone.",
+    "references": [
+      {
+        "title": "The Management of Elevated Blood Pressure in the Acute Care Setting",
+        "organization": "American Heart Association",
+        "url": "https://www.ahajournals.org/doi/10.1161/HYP.0000000000000238",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "recognition and management of hypertensive emergency",
+      "bodySystems": [
+        "cardiovascular",
+        "neurologic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

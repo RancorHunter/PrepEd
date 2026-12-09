@@ -1175,5 +1175,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0018",
+    "stem": "A 51-year-old reports fatigue, constipation, cold intolerance, and dry skin. TSH is elevated and free T4 is below the reference range. Which diagnosis and treatment are most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Subclinical hyperthyroidism; observe without treatment"
+      },
+      {
+        "id": "B",
+        "text": "Primary hypothyroidism; initiate levothyroxine and monitor TSH after dose adjustment"
+      },
+      {
+        "id": "C",
+        "text": "Central hypothyroidism; use TSH alone to titrate therapy"
+      },
+      {
+        "id": "D",
+        "text": "Euthyroid sick syndrome; begin antithyroid medication"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Elevated TSH with low free T4 is the typical biochemical pattern of overt primary hypothyroidism. Levothyroxine is first-line replacement for most adults, with individualized dosing and follow-up TSH after dose changes.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Subclinical hyperthyroidism involves low or suppressed TSH, not elevated TSH with low free T4."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Central hypothyroidism typically has low or inappropriately normal TSH with low free T4; TSH alone is not reliable for monitoring."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This pattern supports primary hypothyroidism, not euthyroid sick syndrome or hyperthyroidism."
+        }
+      ]
+    },
+    "clinicalPearl": "Elevated TSH plus low free T4 indicates overt primary hypothyroidism; individualize levothyroxine dosing.",
+    "references": [
+      {
+        "title": "Hypothyroidism in Adults",
+        "organization": "American Thyroid Association",
+        "url": "https://www.thyroid.org/hypothyroidism/",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "diagnosis and treatment of primary hypothyroidism",
+      "bodySystems": [
+        "endocrine"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

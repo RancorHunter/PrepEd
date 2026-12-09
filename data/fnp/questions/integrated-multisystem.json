@@ -1568,5 +1568,80 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0022",
+    "stem": "A 46-year-old with known primary adrenal insufficiency presents with vomiting, abdominal pain, profound weakness, and blood pressure of 78/44 mm Hg after a febrile illness. Which immediate treatment is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Wait for the morning cortisol result before treating"
+      },
+      {
+        "id": "B",
+        "text": "Give oral fludrocortisone only and arrange routine follow-up"
+      },
+      {
+        "id": "C",
+        "text": "Administer emergency parenteral hydrocortisone and isotonic intravenous fluids while evaluating and treating the precipitating illness"
+      },
+      {
+        "id": "D",
+        "text": "Restrict fluids and administer a loop diuretic"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "This is consistent with adrenal crisis, a life-threatening emergency. Give immediate parenteral hydrocortisone and rapid isotonic fluid resuscitation; do not delay treatment for confirmatory testing.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Treatment must not be delayed for cortisol testing when adrenal crisis is suspected."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Oral mineralocorticoid alone is inadequate for acute crisis, especially when vomiting and hypotensive."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Fluid restriction and diuresis worsen hypovolemia and hypotension."
+        }
+      ]
+    },
+    "clinicalPearl": "Suspected adrenal crisis requires immediate parenteral glucocorticoid and isotonic fluid resuscitation.",
+    "references": [
+      {
+        "title": "Diagnosis and Treatment of Primary Adrenal Insufficiency: An Endocrine Society Clinical Practice Guideline",
+        "organization": "Endocrine Society",
+        "url": "https://academic.oup.com/jcem/article/101/2/364/2810222",
+        "year": 2016,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "recognition and emergency treatment of adrenal crisis",
+      "bodySystems": [
+        "endocrine",
+        "cardiovascular",
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

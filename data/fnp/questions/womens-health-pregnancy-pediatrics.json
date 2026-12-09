@@ -1625,5 +1625,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0023",
+    "stem": "A healthy 3-year-old has unilateral acute otitis media with mild otalgia for less than 48 hours, temperature 38.0°C, no otorrhea, and reliable caregivers who can return for follow-up. Which management option is reasonable?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Immediate hospitalization for intravenous antibiotics"
+      },
+      {
+        "id": "B",
+        "text": "Observation with analgesia and a plan to start antibiotics if symptoms worsen or fail to improve within 48 to 72 hours"
+      },
+      {
+        "id": "C",
+        "text": "No analgesia and no follow-up"
+      },
+      {
+        "id": "D",
+        "text": "Routine oral fluoroquinolone therapy for 14 days"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "For selected children 2 years and older with nonsevere acute otitis media, observation with pain control and reliable follow-up or a safety-net prescription is an accepted option.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "No findings suggest severe illness or a complication requiring hospitalization."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Pain should be treated and observation requires clear follow-up and a safety-net plan."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Fluoroquinolones are not routine first-line therapy for uncomplicated pediatric acute otitis media."
+        }
+      ]
+    },
+    "clinicalPearl": "Observation can be appropriate for selected children with nonsevere acute otitis media when analgesia and reliable 48- to 72-hour follow-up are assured.",
+    "references": [
+      {
+        "title": "The Diagnosis and Management of Acute Otitis Media",
+        "organization": "American Academy of Pediatrics",
+        "url": "https://publications.aap.org/pediatrics/article/131/3/e964/30912/The-Diagnosis-and-Management-of-Acute-Otitis",
+        "year": 2013,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "observation versus antibiotics for nonsevere acute otitis media",
+      "bodySystems": [
+        "infectious",
+        "otolaryngologic"
+      ],
+      "ageGroups": [
+        "toddler"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

@@ -1248,5 +1248,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0018",
+    "stem": "A 63-year-old develops sudden severe unilateral eye pain, blurred vision with halos around lights, headache, nausea, and a red eye. The pupil is mid-dilated and poorly reactive. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Treat as uncomplicated conjunctivitis with topical antibiotics"
+      },
+      {
+        "id": "B",
+        "text": "Recommend artificial tears and routine follow-up in one month"
+      },
+      {
+        "id": "C",
+        "text": "Arrange immediate emergency ophthalmologic evaluation for possible acute angle-closure glaucoma"
+      },
+      {
+        "id": "D",
+        "text": "Patch the eye and reassess after 24 hours"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Severe eye pain, halos, blurred vision, nausea, red eye, and a mid-dilated poorly reactive pupil suggest acute angle-closure glaucoma, an ophthalmic emergency requiring immediate specialist treatment.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Conjunctivitis does not explain severe pain, visual disturbance, halos, and an abnormal pupil."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Delayed follow-up risks irreversible vision loss."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Patching does not lower intraocular pressure and delays emergency care."
+        }
+      ]
+    },
+    "clinicalPearl": "A painful red eye with decreased vision, halos, nausea, and a mid-dilated pupil is acute angle-closure glaucoma until proven otherwise.",
+    "references": [
+      {
+        "title": "Glaucoma: Acute Angle-Closure Glaucoma",
+        "organization": "American Academy of Ophthalmology",
+        "url": "https://www.aao.org/eye-health/diseases/what-is-acute-angle-closure-glaucoma",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "recognition of acute angle-closure glaucoma",
+      "bodySystems": [
+        "ophthalmologic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

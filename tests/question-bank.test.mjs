@@ -169,7 +169,7 @@ test("progress and bookmarks persist through an injected storage adapter", () =>
 });
 
 
-test("metadata authored counts match all 263 stored questions", () => {
+test("metadata authored counts match all 276 stored questions", () => {
   const metadata = read("data/fnp/metadata.json");
   let total = 0;
   for (const category of metadata.categories) {
@@ -177,7 +177,7 @@ test("metadata authored counts match all 263 stored questions", () => {
     assert.equal(category.authoredCount, questions.length, category.id + " authoredCount mismatch");
     total += questions.length;
   }
-  assert.equal(total, 263);
+  assert.equal(total, 276);
 });
 
 test("every question explains exactly the three incorrect options once", () => {

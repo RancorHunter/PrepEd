@@ -1465,5 +1465,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0021",
+    "stem": "A 35-year-old has recurrent unilateral pulsating headaches lasting 8 to 12 hours with nausea and photophobia. Neurologic examination is normal, and there are no red flags. The patient has no cardiovascular disease or contraindication to triptans. Which acute treatment is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Daily opioid therapy to prevent headache recurrence"
+      },
+      {
+        "id": "B",
+        "text": "Immediate neuroimaging for every typical recurrent migraine"
+      },
+      {
+        "id": "C",
+        "text": "A triptan for acute attacks, with an NSAID or antiemetic as clinically appropriate"
+      },
+      {
+        "id": "D",
+        "text": "Long-term oral corticosteroids at the onset of every headache"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "A triptan is an evidence-based acute treatment for moderate to severe migraine in an appropriate patient without contraindications. NSAIDs and antiemetics may also be used.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Opioids are not routine migraine therapy and risk medication-overuse headache and dependence."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Routine imaging is not required for typical migraine with normal examination and no red flags."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Repeated systemic corticosteroids are not standard acute migraine treatment."
+        }
+      ]
+    },
+    "clinicalPearl": "Treat acute migraine according to severity and contraindications; avoid routine opioids.",
+    "references": [
+      {
+        "title": "Headache: Migraine Treatment",
+        "organization": "American Academy of Neurology",
+        "url": "https://www.aan.com/Guidelines/home/GuidelineDetail/95",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "acute treatment of migraine without red flags",
+      "bodySystems": [
+        "neurologic"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

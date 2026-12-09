@@ -1247,5 +1247,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0018",
+    "stem": "A 67-year-old has chronic knee pain that worsens with activity and improves with rest. Examination shows crepitus and bony enlargement without warmth or a large effusion. Which initial management strategy is most appropriate for knee osteoarthritis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Exercise and strengthening, weight reduction if appropriate, and a topical NSAID when not contraindicated"
+      },
+      {
+        "id": "B",
+        "text": "Long-term systemic glucocorticoids as first-line treatment"
+      },
+      {
+        "id": "C",
+        "text": "Complete avoidance of physical activity"
+      },
+      {
+        "id": "D",
+        "text": "Immediate total knee replacement before conservative treatment"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Core osteoarthritis management includes therapeutic exercise, strengthening, and weight management when appropriate. Topical NSAIDs are recommended for knee osteoarthritis in many patients.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Systemic glucocorticoids are not routine long-term osteoarthritis treatment and carry significant harms."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Appropriate activity and strengthening improve function; prolonged inactivity causes deconditioning."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Joint replacement is considered for persistent severe symptoms despite nonsurgical management, not as the initial step."
+        }
+      ]
+    },
+    "clinicalPearl": "Exercise, strengthening, weight management when indicated, and topical NSAIDs are key initial strategies for knee osteoarthritis.",
+    "references": [
+      {
+        "title": "Osteoarthritis in Over 16s: Diagnosis and Management",
+        "organization": "National Institute for Health and Care Excellence",
+        "url": "https://www.nice.org.uk/guidance/ng226",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "initial conservative management of knee osteoarthritis",
+      "bodySystems": [
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

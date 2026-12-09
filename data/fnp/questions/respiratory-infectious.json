@@ -1616,5 +1616,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0024",
+    "stem": "A 66-year-old with COPD has increased dyspnea, increased sputum volume, and new purulent sputum. Oxygen saturation is near baseline and there are no signs of pneumonia or respiratory failure. Which outpatient treatment approach is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use short-acting bronchodilators, consider a brief systemic corticosteroid course, and consider antibiotics given the cardinal symptom pattern"
+      },
+      {
+        "id": "B",
+        "text": "Prescribe long-term oral corticosteroids to prevent future exacerbations"
+      },
+      {
+        "id": "C",
+        "text": "Avoid bronchodilators because they worsen all COPD exacerbations"
+      },
+      {
+        "id": "D",
+        "text": "Use an inhaled corticosteroid alone as the acute rescue treatment"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "An outpatient COPD exacerbation is treated with intensified short-acting bronchodilators and, when indicated, a brief systemic corticosteroid course. Antibiotics are considered with increased dyspnea, sputum volume, and purulence, or ventilatory support.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Long-term systemic corticosteroids are not routine COPD maintenance because of substantial harms."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Short-acting inhaled bronchodilators are central to acute exacerbation treatment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Inhaled corticosteroid alone is not an acute rescue treatment."
+        }
+      ]
+    },
+    "clinicalPearl": "Assess exacerbation severity, optimize short-acting bronchodilators, use systemic steroids briefly when indicated, and target antibiotics to appropriate features.",
+    "references": [
+      {
+        "title": "Global Strategy for Prevention, Diagnosis and Management of COPD: 2025 Report",
+        "organization": "Global Initiative for Chronic Obstructive Lung Disease",
+        "url": "https://goldcopd.org/2025-gold-report/",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "outpatient treatment of acute COPD exacerbation",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

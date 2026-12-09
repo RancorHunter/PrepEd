@@ -1333,5 +1333,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0019",
+    "stem": "An 82-year-old with advanced heart failure asks to discuss future medical decisions. The patient is alert, understands the illness and treatment choices, and can explain personal values. Which approach is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Avoid discussion because advance care planning is appropriate only when death is imminent"
+      },
+      {
+        "id": "B",
+        "text": "Conduct a voluntary, patient-centered advance care planning discussion and document preferences and a designated surrogate if the patient wishes"
+      },
+      {
+        "id": "C",
+        "text": "Ask the family to make all decisions without involving the patient"
+      },
+      {
+        "id": "D",
+        "text": "Assume the patient lacks decision-making capacity because of age"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Advance care planning should be voluntary, patient-centered, and based on the person's values and goals. A capable adult may identify a surrogate and document preferences for future care.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Advance care planning is most useful before an acute crisis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A capable adult should direct the discussion; family may participate with permission."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Age alone does not establish incapacity; capacity is decision-specific."
+        }
+      ]
+    },
+    "clinicalPearl": "Offer advance care planning early and respectfully; decision-making capacity is not determined by age or diagnosis alone.",
+    "references": [
+      {
+        "title": "Advance Care Planning",
+        "organization": "National Institute on Aging",
+        "url": "https://www.nia.nih.gov/health/advance-care-planning/advance-care-planning-advance-directives-health-care",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "patient-centered advance care planning and capacity",
+      "bodySystems": [
+        "geriatric",
+        "professional-practice"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

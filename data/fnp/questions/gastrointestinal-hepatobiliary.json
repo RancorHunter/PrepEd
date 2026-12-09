@@ -1541,5 +1541,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0022",
+    "stem": "A 46-year-old has chronic constipation despite increased dietary fiber and adequate fluid intake. There are no alarm symptoms or signs of obstruction. Which over-the-counter medication is an appropriate next option?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Maximal-dose stimulant laxative as the only acceptable therapy"
+      },
+      {
+        "id": "B",
+        "text": "Routine opioid therapy to reduce bowel urgency"
+      },
+      {
+        "id": "C",
+        "text": "Polyethylene glycol as an osmotic laxative, with reassessment of response"
+      },
+      {
+        "id": "D",
+        "text": "Antidiarrheal therapy to normalize stool frequency"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Polyethylene glycol is an evidence-supported osmotic laxative for chronic idiopathic constipation when lifestyle and fiber measures are insufficient.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Stimulants may be used selectively, but maximal long-term dosing is not the preferred default."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Opioids commonly worsen constipation and are not a treatment for it."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antidiarrheals worsen constipation."
+        }
+      ]
+    },
+    "clinicalPearl": "For chronic idiopathic constipation unresponsive to lifestyle measures, polyethylene glycol is an evidence-supported option.",
+    "references": [
+      {
+        "title": "AGA-ACG Clinical Practice Guideline: Pharmacological Management of Chronic Idiopathic Constipation",
+        "organization": "American Gastroenterological Association and American College of Gastroenterology",
+        "url": "https://gastro.org/clinical-guidance/pharmacological-management-of-chronic-idiopathic-constipation/",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "pharmacologic treatment of chronic idiopathic constipation",
+      "bodySystems": [
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
