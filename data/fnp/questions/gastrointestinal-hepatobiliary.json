@@ -1174,5 +1174,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0017",
+    "stem": "A 68-year-old reports black tarry stools and dizziness. Blood pressure is 88/54 mm Hg and pulse is 122/min. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Emergency transfer for resuscitation and urgent evaluation of possible upper GI bleeding"
+      },
+      {
+        "id": "B",
+        "text": "Start oral iron and schedule follow-up in one month"
+      },
+      {
+        "id": "C",
+        "text": "Order outpatient stool testing and wait for results"
+      },
+      {
+        "id": "D",
+        "text": "Reassure that dark stools are always caused by diet"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Melena with hypotension and tachycardia suggests significant upper GI bleeding with hemodynamic instability. Immediate emergency evaluation, resuscitation, and urgent diagnostic management are required.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Oral iron does not address acute blood loss or hemodynamic instability."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Outpatient testing is unsafe in a patient with shock physiology."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Melena may indicate upper GI bleeding and must not be dismissed in an unstable patient."
+        }
+      ]
+    },
+    "clinicalPearl": "Melena with hypotension or tachycardia is a medical emergency requiring immediate stabilization and evaluation.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Upper Gastrointestinal and Ulcer Bleeding",
+        "organization": "ACG",
+        "url": "https://gi.org/clinical-guidelines/",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "acute upper gastrointestinal bleeding",
+      "bodySystems": [
+        "gastrointestinal",
+        "hematologic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
