@@ -737,5 +737,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0011",
+    "stem": "A 22-year-old sexually active woman has lower abdominal pain, cervical motion tenderness, and uterine tenderness. Pregnancy test is negative. No alternative diagnosis is more likely. What is the most appropriate approach?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Begin empiric broad-spectrum treatment for pelvic inflammatory disease without waiting for all test results"
+      },
+      {
+        "id": "B",
+        "text": "Wait for positive gonorrhea and chlamydia NAAT before treating"
+      },
+      {
+        "id": "C",
+        "text": "Treat only with topical antifungal medication"
+      },
+      {
+        "id": "D",
+        "text": "Reassure because fever is absent"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "CDC recommends a low threshold for empiric PID treatment in sexually active patients at risk who have pelvic/lower abdominal pain and cervical motion, uterine, or adnexal tenderness when no alternative cause is identified. Delayed treatment increases risk of reproductive sequelae.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Treatment should not be delayed for NAAT results when minimum clinical criteria are met."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Topical antifungals do not treat upper genital tract infection."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "PID can occur without fever; absence of fever does not exclude the diagnosis."
+        }
+      ]
+    },
+    "clinicalPearl": "Use a low threshold for empiric PID treatment when pelvic pain and cervical motion, uterine, or adnexal tenderness are present without a better explanation.",
+    "references": [
+      {
+        "title": "Pelvic Inflammatory Disease: STI Treatment Guidelines",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/std/treatment-guidelines/pid.htm",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "pelvic inflammatory disease",
+      "bodySystems": [
+        "reproductive",
+        "infectious"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
