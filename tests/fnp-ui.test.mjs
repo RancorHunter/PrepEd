@@ -53,7 +53,7 @@ test("FNP browser module loads the bank and runs a persisted quiz and mock exam"
   get("bankCount").textContent="—";
   await import("../js/fnp-app.js?ui-test=1");
   for(let i=0;i<30&&get("bankCount").textContent==="—";i++)await new Promise(resolve=>setTimeout(resolve,0));
-  assert.equal(get("bankCount").textContent,"296");
+  assert.equal(get("bankCount").textContent,"301");
   assert.match(get("status").textContent,/DEVELOPMENT PREVIEW/);
 
   modes.find(mode=>mode.dataset.mode==="quick").click();
