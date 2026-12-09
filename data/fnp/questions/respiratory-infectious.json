@@ -584,5 +584,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0010",
+    "stem": "A 54-year-old with obesity reports loud snoring, witnessed pauses in breathing, morning headaches, and excessive daytime sleepiness. Which test is used to establish the diagnosis of obstructive sleep apnea?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Polysomnography or an appropriate home sleep apnea test in an uncomplicated adult"
+      },
+      {
+        "id": "B",
+        "text": "Chest radiograph"
+      },
+      {
+        "id": "C",
+        "text": "Spirometry alone"
+      },
+      {
+        "id": "D",
+        "text": "Serum bicarbonate alone"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Obstructive sleep apnea is diagnosed with objective sleep testing. Polysomnography is the standard diagnostic test; home sleep apnea testing may be appropriate for selected uncomplicated adults with a high pretest probability.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Chest radiography does not diagnose sleep-disordered breathing."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Spirometry assesses airflow obstruction and does not establish OSA."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Serum bicarbonate alone is not a diagnostic test for OSA."
+        }
+      ]
+    },
+    "clinicalPearl": "Symptoms raise suspicion for OSA, but objective sleep testing is required to establish the diagnosis.",
+    "references": [
+      {
+        "title": "Clinical Practice Guideline for Diagnostic Testing for Adult Obstructive Sleep Apnea",
+        "organization": "AASM",
+        "url": "https://jcsm.aasm.org/doi/10.5664/jcsm.6506",
+        "year": 2017,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "obstructive sleep apnea diagnosis",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
