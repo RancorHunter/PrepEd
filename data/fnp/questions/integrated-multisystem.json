@@ -42,10 +42,10 @@
     "clinicalPearl": "Suspected infection plus hypotension and altered mentation is a medical emergency; activate emergency care.",
     "references": [
       {
-        "title": "Surviving Sepsis Campaign International Guidelines",
-        "organization": "Society of Critical Care Medicine",
-        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines",
-        "year": 2021,
+        "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+        "organization": "Society of Critical Care Medicine and European Society of Intensive Care Medicine",
+        "url": "https://doi.org/10.1097/CCM.0000000000007075",
+        "year": 2026,
         "accessedOn": "2026-12-09"
       }
     ],
@@ -1178,7 +1178,7 @@
         "older-adult"
       ],
       "difficulty": "moderate",
-      "subtopic": "After diuretic escalation in heart failure, reassess volume status, blood pressure, renal function, "
+      "subtopic": "monitoring after loop diuretic dose escalation in HFrEF"
     },
     "examMappings": {
       "aanpcbFnpC": {
@@ -2321,6 +2321,230 @@
       "anccFnpBc": {
         "eligible": true,
         "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0032",
+    "stem": "A 66-year-old with suspected pyelonephritis has a blood pressure of 86/50 mm Hg, lactate of 4.2 mmol/L, and signs of poor peripheral perfusion. There is no history of heart failure or advanced kidney disease. Which initial fluid-resuscitation approach is consistent with the 2026 Surviving Sepsis Campaign guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Begin at least 30 mL/kg of intravenous crystalloid within the first 3 hours, preferably a balanced crystalloid, with frequent reassessment and individualization"
+      },
+      {
+        "id": "B",
+        "text": "Avoid intravenous fluids until the lactate normalizes"
+      },
+      {
+        "id": "C",
+        "text": "Give hydroxyethyl starch as the preferred resuscitation fluid"
+      },
+      {
+        "id": "D",
+        "text": "Give a fixed 5-liter bolus without reassessing response or comorbidities"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Sepsis-induced hypoperfusion and septic shock require immediate resuscitation. The 2026 Surviving Sepsis Campaign suggests at least 30 mL/kg of IV crystalloid within the first 3 hours, with frequent ongoing reassessment and adjustment to patient characteristics. Balanced crystalloids are suggested over 0.9% saline for initial resuscitation, except in selected circumstances such as traumatic brain injury. Avoid starches.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Fluid resuscitation should begin immediately in sepsis-induced hypoperfusion; lactate should not be awaited before treatment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The 2026 guideline recommends against starches because of harm and lack of benefit."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Resuscitation must be reassessed frequently and individualized; a fixed unmonitored volume risks fluid overload and other complications."
+        }
+      ]
+    },
+    "clinicalPearl": "For sepsis-induced hypoperfusion or septic shock, start at least 30 mL/kg of IV crystalloid within 3 hours, prefer balanced crystalloids, and reassess frequently.",
+    "references": [
+      {
+        "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+        "organization": "Society of Critical Care Medicine and European Society of Intensive Care Medicine",
+        "url": "https://doi.org/10.1097/CCM.0000000000007075",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "initial crystalloid resuscitation and fluid reassessment in septic shock",
+      "bodySystems": [
+        "cardiovascular",
+        "renal",
+        "infectious"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0033",
+    "stem": "A 59-year-old with septic shock remains hypotensive after initial crystalloid resuscitation. Norepinephrine is indicated, but central venous access has not yet been placed. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Start norepinephrine through an appropriate peripheral IV while arranging definitive access, rather than delaying vasopressor therapy"
+      },
+      {
+        "id": "B",
+        "text": "Wait for central venous catheter placement before starting any vasopressor"
+      },
+      {
+        "id": "C",
+        "text": "Use dopamine as the routine first-line vasopressor in all adults"
+      },
+      {
+        "id": "D",
+        "text": "Use oral midodrine as the sole initial vasopressor"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 Surviving Sepsis Campaign recommends norepinephrine as the first-line vasopressor for septic shock and suggests starting vasopressors peripherally rather than delaying treatment until central access is secured. This is a hospital-level emergency intervention requiring close monitoring of the infusion site and hemodynamic response.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Waiting for central access can delay restoration of perfusion; the guideline supports prompt peripheral initiation when appropriate."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Norepinephrine is the recommended first-line vasopressor; dopamine has greater arrhythmia risk and is not preferred routinely."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Oral midodrine is not an appropriate substitute for IV vasopressor support in septic shock."
+        }
+      ]
+    },
+    "clinicalPearl": "Norepinephrine is first-line for septic shock; when needed, start it through an appropriate peripheral IV rather than delaying for central access.",
+    "references": [
+      {
+        "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+        "organization": "Society of Critical Care Medicine and European Society of Intensive Care Medicine",
+        "url": "https://doi.org/10.1097/CCM.0000000000007075",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "peripheral initiation of norepinephrine for septic shock",
+      "bodySystems": [
+        "cardiovascular",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0034",
+    "stem": "A 71-year-old with septic shock has received initial crystalloid resuscitation. Blood pressure and capillary refill have improved, but lactate remains 3.8 mmol/L. Which approach is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue giving large fluid boluses until lactate is completely normal, regardless of volume status"
+      },
+      {
+        "id": "B",
+        "text": "Reassess perfusion using serial lactate and clinical or dynamic measures, and individualize further fluids rather than treating the lactate number alone"
+      },
+      {
+        "id": "C",
+        "text": "Stop all monitoring because blood pressure has improved"
+      },
+      {
+        "id": "D",
+        "text": "Give sodium bicarbonate solely to normalize lactate"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2026 Surviving Sepsis Campaign suggests serial lactate measurements and capillary refill time as adjuncts to guide resuscitation, while emphasizing frequent reassessment and individualized fluid administration. Further fluid should not be continued solely until lactate normalizes when perfusion has improved, because excess fluid can cause harm. Assess the full clinical picture and use dynamic measures when available.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Persistent lactate elevation alone does not justify unlimited fluid boluses; fluid overload can worsen respiratory and renal outcomes."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Ongoing reassessment is required even when blood pressure improves; shock can persist or recur."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Bicarbonate is not used solely to normalize lactate and is not recommended to improve hemodynamics in septic shock with hypoperfusion-induced lactic acidemia."
+        }
+      ]
+    },
+    "clinicalPearl": "Use serial lactate and capillary refill as adjuncts, but individualize ongoing fluids; do not chase lactate normalization with unneeded fluid boluses.",
+    "references": [
+      {
+        "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+        "organization": "Society of Critical Care Medicine and European Society of Intensive Care Medicine",
+        "url": "https://doi.org/10.1097/CCM.0000000000007075",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "serial lactate and dynamic perfusion assessment after initial sepsis resuscitation",
+      "bodySystems": [
+        "cardiovascular",
+        "infectious",
+        "renal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
       }
     },
     "reviewStatus": "draft"

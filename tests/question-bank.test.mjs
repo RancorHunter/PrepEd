@@ -1075,3 +1075,19 @@ test("new pregnancy and infant infection-prevention questions follow current syp
   assert.match(syphilisTreatment.rationale.correctAnswer, /desensitization/);
   for (const question of [syphilisScreen, rsv, syphilisTreatment]) assert.equal(question.reviewStatus, "draft");
 });
+
+
+test("new sepsis management questions follow the 2026 Surviving Sepsis Campaign guideline", () => {
+  const ims = read("data/fnp/questions/integrated-multisystem.json");
+  const byId = id => ims.find(question => question.questionId === id);
+  const fluids = byId("FNP-IMS-0032");
+  assert.equal(fluids.correctOptionId, "A");
+  assert.match(fluids.rationale.correctAnswer, /30 mL\/kg/);
+  const pressor = byId("FNP-IMS-0033");
+  assert.equal(pressor.correctOptionId, "A");
+  assert.match(pressor.rationale.correctAnswer, /peripherally rather than delaying/);
+  const reassess = byId("FNP-IMS-0034");
+  assert.equal(reassess.correctOptionId, "B");
+  assert.match(reassess.rationale.correctAnswer, /serial lactate measurements/);
+  for (const question of [fluids, pressor, reassess]) assert.equal(question.reviewStatus, "draft");
+});
