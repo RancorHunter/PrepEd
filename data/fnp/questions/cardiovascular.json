@@ -3291,5 +3291,742 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0046",
+    "stem": "A 76-year-old with atrial fibrillation presents with a ventricular rate of 160 beats/min, blood pressure of 78/46 mm Hg, ischemic chest discomfort, and altered mental status. What is the immediate treatment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Give oral metoprolol and reassess in 2 hours"
+      },
+      {
+        "id": "B",
+        "text": "Administer intravenous diltiazem before assessing stability"
+      },
+      {
+        "id": "C",
+        "text": "Begin anticoagulation and schedule elective cardioversion next week"
+      },
+      {
+        "id": "D",
+        "text": "Perform immediate synchronized electrical cardioversion"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "Hemodynamic instability attributable to atrial fibrillation with rapid ventricular response—such as hypotension, ischemic chest discomfort, or altered mental status—requires immediate synchronized electrical cardioversion. Do not delay cardioversion for rate-control medication or elective anticoagulation planning.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Oral rate-control medication is too slow and unsafe in a patient with hemodynamic instability."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Intravenous diltiazem may worsen hypotension and delays definitive treatment in an unstable patient."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Elective cardioversion is inappropriate when the arrhythmia is causing acute hemodynamic compromise."
+        }
+      ]
+    },
+    "clinicalPearl": "Unstable atrial fibrillation with rapid ventricular response requires immediate synchronized cardioversion.",
+    "references": [
+      {
+        "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
+        "organization": "American College of Cardiology, American Heart Association, American College of Clinical Pharmacy, and Heart Rhythm Society",
+        "url": "https://doi.org/10.1161/CIR.0000000000001193",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "synchronized cardioversion for unstable atrial fibrillation",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0047",
+    "stem": "A 63-year-old is discharged after an NSTEMI treated with a drug-eluting coronary stent. The patient has no history of major bleeding and is not taking chronic oral anticoagulation. What is the default antiplatelet strategy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aspirin alone for 30 days, then stop all antiplatelet therapy"
+      },
+      {
+        "id": "B",
+        "text": "Dual antiplatelet therapy with aspirin and an oral P2Y12 inhibitor for at least 12 months, unless bleeding risk or other factors require an individualized strategy"
+      },
+      {
+        "id": "C",
+        "text": "Clopidogrel alone beginning immediately after PCI for every patient"
+      },
+      {
+        "id": "D",
+        "text": "Aspirin plus warfarin for 12 months"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2025 ACC/AHA acute coronary syndrome guideline recommends dual antiplatelet therapy with aspirin and an oral P2Y12 inhibitor for at least 12 months as the default strategy after ACS in patients who are not at high bleeding risk. Bleeding risk, need for anticoagulation, and individual clinical factors may justify an alternative duration or strategy.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Stopping antiplatelet therapy after 30 days is not the default strategy for an ACS patient with a drug-eluting stent and no high bleeding risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "P2Y12 monotherapy may be appropriate in selected strategies after an initial period, but it is not the universal immediate default."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Warfarin is not routinely added to dual antiplatelet therapy in the absence of another indication for anticoagulation."
+        }
+      ]
+    },
+    "clinicalPearl": "After ACS, use aspirin plus an oral P2Y12 inhibitor for at least 12 months by default when bleeding risk is not high; individualize when anticoagulation or bleeding risk changes the plan.",
+    "references": [
+      {
+        "title": "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes",
+        "organization": "American College of Cardiology and American Heart Association",
+        "url": "https://doi.org/10.1161/CIR.0000000000001309",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "dual antiplatelet therapy after acute coronary syndrome",
+      "bodySystems": [
+        "cardiovascular",
+        "hematologic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0048",
+    "stem": "A 57-year-old with no known coronary artery disease has stable exertional chest discomfort and an intermediate-to-high pretest likelihood of obstructive coronary disease. The patient is hemodynamically stable. Which diagnostic approach is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use a resting ECG alone to exclude coronary artery disease"
+      },
+      {
+        "id": "B",
+        "text": "Proceed directly to invasive coronary angiography in every patient"
+      },
+      {
+        "id": "C",
+        "text": "Use coronary CT angiography or stress imaging to evaluate for coronary disease and ischemia"
+      },
+      {
+        "id": "D",
+        "text": "Defer all testing because the symptoms are stable"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "For patients with intermediate-to-high risk stable chest pain and no known coronary disease, the 2021 AHA/ACC chest pain guideline supports coronary CT angiography for anatomic diagnosis and risk stratification or stress imaging to identify ischemia and estimate event risk. The choice depends on patient characteristics, ability to obtain high-quality imaging, contraindications, and local expertise.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A resting ECG alone cannot reliably exclude obstructive coronary disease in an intermediate-to-high risk patient with stable symptoms."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Invasive angiography is not required as the first test for every stable patient; noninvasive testing is appropriate."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Stable symptoms still warrant risk-based diagnostic evaluation when the likelihood of coronary disease is intermediate to high."
+        }
+      ]
+    },
+    "clinicalPearl": "For intermediate-to-high risk stable chest pain without known CAD, CCTA or stress imaging is an appropriate initial diagnostic strategy.",
+    "references": [
+      {
+        "title": "2021 AHA/ACC Guideline for the Evaluation and Diagnosis of Chest Pain",
+        "organization": "American Heart Association and American College of Cardiology",
+        "url": "https://doi.org/10.1161/CIR.0000000000001029",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "noninvasive testing for stable chest pain",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0049",
+    "stem": "A 31-year-old has sharp pleuritic chest pain that worsens when supine and improves when leaning forward. ECG shows diffuse ST-segment elevation and PR depression. The patient is hemodynamically stable and has no high-risk features. What is the preferred initial treatment for acute pericarditis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Long-term systemic corticosteroid monotherapy"
+      },
+      {
+        "id": "B",
+        "text": "Immediate pericardiectomy"
+      },
+      {
+        "id": "C",
+        "text": "Antibiotics for presumed bacterial pericarditis in all cases"
+      },
+      {
+        "id": "D",
+        "text": "Full-dose aspirin or an NSAID plus colchicine, with gastroprotection when an NSAID is used"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "For a first episode of acute pericarditis, the 2025 ESC guideline recommends anti-inflammatory treatment with aspirin or an NSAID at full anti-inflammatory doses plus colchicine to reduce recurrence. A proton pump inhibitor is recommended for gastroprotection with NSAID therapy. Corticosteroids are reserved for selected situations, such as contraindications or specific etiologies.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Corticosteroids are not first-line monotherapy for uncomplicated acute pericarditis and may increase recurrence risk."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Pericardiectomy is reserved for selected chronic constrictive or refractory disease, not an uncomplicated first episode."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Most acute pericarditis is not bacterial; antibiotics are used only when a bacterial cause is established or strongly suspected."
+        }
+      ]
+    },
+    "clinicalPearl": "Treat uncomplicated acute pericarditis with full-dose aspirin or an NSAID plus colchicine; add gastroprotection with NSAIDs.",
+    "references": [
+      {
+        "title": "2025 ESC Guidelines for the Management of Myocarditis and Pericarditis",
+        "organization": "European Society of Cardiology",
+        "url": "https://doi.org/10.1093/eurheartj/ehaf192",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "initial anti-inflammatory treatment of acute pericarditis",
+      "bodySystems": [
+        "cardiovascular",
+        "inflammatory"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0050",
+    "stem": "A 48-year-old has persistent fasting triglycerides of 850 mg/dL despite initial dietary changes. There is no current pancreatitis. Which additional treatment is reasonable to lower triglycerides and reduce pancreatitis risk?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stop all lipid-lowering therapy because triglycerides are elevated"
+      },
+      {
+        "id": "B",
+        "text": "Use niacin as the preferred first-line medication in every patient"
+      },
+      {
+        "id": "C",
+        "text": "Evaluate and treat secondary causes, intensify lifestyle measures, and consider fenofibrate or prescription omega-3 fatty acids"
+      },
+      {
+        "id": "D",
+        "text": "Use gemfibrozil together with a high-intensity statin as the preferred combination"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The 2026 ACC/AHA dyslipidemia guideline recommends evaluating secondary causes and optimizing diet, physical activity, alcohol intake, and weight management for triglycerides at or above 500 mg/dL. For persistent severe hypertriglyceridemia of 500 to 999 mg/dL despite dietary intervention, a fibrate or prescription omega-3 fatty acid is reasonable to lower triglycerides and reduce pancreatitis risk. Fenofibrate is preferred over gemfibrozil when a fibrate is combined with a statin because of fewer drug interactions and lower myopathy risk.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Lipid-lowering therapy should be individualized, but elevated triglycerides do not justify stopping indicated ASCVD risk-reduction therapy."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Niacin is generally avoided because of limited outcome benefit and adverse effects."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Gemfibrozil combined with a statin increases myopathy risk; fenofibrate is generally preferred when combination therapy is needed."
+        }
+      ]
+    },
+    "clinicalPearl": "For persistent triglycerides ≥500 mg/dL, address secondary causes and lifestyle; consider fenofibrate or prescription omega-3 to reduce pancreatitis risk, while maintaining indicated ASCVD therapy.",
+    "references": [
+      {
+        "title": "2026 ACC/AHA Guideline on the Management of Dyslipidemia",
+        "organization": "American College of Cardiology and American Heart Association",
+        "url": "https://doi.org/10.1161/CIR.0000000000001423",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "management of severe hypertriglyceridemia",
+      "bodySystems": [
+        "cardiovascular",
+        "metabolic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0051",
+    "stem": "A 42-year-old presents with mild unilateral calf discomfort after a long car trip. There is no swelling, no prior venous thromboembolism, and the validated clinical pretest probability for DVT is low. A highly sensitive D-dimer is negative. What is the next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Start therapeutic anticoagulation despite the negative result"
+      },
+      {
+        "id": "B",
+        "text": "Obtain CT venography because D-dimer is not useful in low-risk patients"
+      },
+      {
+        "id": "C",
+        "text": "Repeat D-dimer daily for 1 week"
+      },
+      {
+        "id": "D",
+        "text": "Do not obtain further DVT imaging; a negative high-sensitivity D-dimer rules out DVT in a low-pretest-probability patient"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "The ASH guideline recommends beginning DVT evaluation with a highly sensitive D-dimer in patients with low pretest probability. A negative result rules out DVT and requires no additional testing or anticoagulation, assuming the test and clinical assessment are reliable.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Anticoagulation is not indicated when a low-risk patient has a negative high-sensitivity D-dimer."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Imaging is not needed after a negative high-sensitivity D-dimer in a low-pretest-probability patient."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Serial daily D-dimer testing is not recommended in this setting."
+        }
+      ]
+    },
+    "clinicalPearl": "Use pretest probability to guide DVT testing; in low-risk patients, a negative high-sensitivity D-dimer rules out DVT without imaging.",
+    "references": [
+      {
+        "title": "American Society of Hematology 2018 Guidelines for Management of Venous Thromboembolism: Diagnosis of Venous Thromboembolism",
+        "organization": "American Society of Hematology",
+        "url": "https://doi.org/10.1182/bloodadvances.2018024828",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "DVT rule-out using pretest probability and D-dimer",
+      "bodySystems": [
+        "cardiovascular",
+        "hematologic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0052",
+    "stem": "A 68-year-old presents with syncope, a heart rate of 30 beats/min, hypotension, and complete heart block. Atropine has been given without improvement. What is the most appropriate next intervention while preparing for definitive pacing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Begin transcutaneous pacing and prepare for emergent temporary transvenous pacing"
+      },
+      {
+        "id": "B",
+        "text": "Give additional oral beta blocker to control the ventricular rate"
+      },
+      {
+        "id": "C",
+        "text": "Observe because complete heart block often resolves spontaneously"
+      },
+      {
+        "id": "D",
+        "text": "Discharge with ambulatory ECG monitoring"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2025 AHA adult advanced life support guideline states that for symptomatic bradycardia with hemodynamic compromise that is unresponsive to atropine, transcutaneous pacing or IV adrenergic agonists may be effective while preparing for emergent temporary transvenous pacing. High-grade AV block with instability requires prompt intervention.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Beta blockers further slow AV conduction and may worsen complete heart block."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Syncope and hypotension indicate unstable bradycardia requiring immediate treatment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Outpatient monitoring is unsafe in a patient with complete heart block and hemodynamic compromise."
+        }
+      ]
+    },
+    "clinicalPearl": "For unstable symptomatic bradycardia unresponsive to atropine, initiate transcutaneous pacing or an IV chronotropic infusion while preparing for temporary transvenous pacing.",
+    "references": [
+      {
+        "title": "Part 9: Adult Advanced Life Support: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care",
+        "organization": "American Heart Association",
+        "url": "https://doi.org/10.1161/CIR.00000000000001376",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "emergency pacing for unstable complete heart block",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0053",
+    "stem": "A 75-year-old with atrial fibrillation takes apixaban and undergoes PCI with a drug-eluting stent for acute coronary syndrome. After the initial post-PCI period, which antithrombotic strategy best reduces bleeding while maintaining stent protection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue aspirin, clopidogrel, and apixaban indefinitely"
+      },
+      {
+        "id": "B",
+        "text": "Stop apixaban and use aspirin alone"
+      },
+      {
+        "id": "C",
+        "text": "Discontinue aspirin 1 to 4 weeks after PCI and continue oral anticoagulation with a P2Y12 inhibitor, preferably clopidogrel"
+      },
+      {
+        "id": "D",
+        "text": "Use prasugrel alone and discontinue all anticoagulation immediately"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The 2025 ACC/AHA ACS guideline recommends discontinuing aspirin 1 to 4 weeks after PCI in patients who require long-term oral anticoagulation, while continuing the oral anticoagulant with a P2Y12 inhibitor, preferably clopidogrel. This reduces bleeding risk while maintaining antithrombotic protection; duration should be individualized to ischemic and bleeding risk.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Prolonged triple therapy substantially increases bleeding risk and is not the recommended default."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "The patient has an ongoing indication for oral anticoagulation for atrial fibrillation; stopping apixaban increases embolic stroke risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Stopping oral anticoagulation leaves atrial fibrillation-related embolic risk untreated, and prasugrel monotherapy is not the recommended strategy."
+        }
+      ]
+    },
+    "clinicalPearl": "For patients with AF who require long-term anticoagulation after PCI, stop aspirin 1 to 4 weeks after PCI and continue oral anticoagulation plus a P2Y12 inhibitor, usually clopidogrel.",
+    "references": [
+      {
+        "title": "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes",
+        "organization": "American College of Cardiology and American Heart Association",
+        "url": "https://doi.org/10.1161/CIR.0000000000001309",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "antithrombotic therapy after PCI in atrial fibrillation",
+      "bodySystems": [
+        "cardiovascular",
+        "hematologic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0054",
+    "stem": "A 57-year-old without clinical ASCVD has an intermediate 10-year risk estimate and an LDL-C of 145 mg/dL. The patient prefers lifestyle management if reasonable. Coronary artery calcium testing shows a score of 0. There is no diabetes, current smoking, familial hypercholesterolemia, LDL-C above 190 mg/dL, or strong family history of premature ASCVD. What is a reasonable approach under the 2026 dyslipidemia guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Begin high-intensity statin therapy immediately because any intermediate-risk estimate overrides CAC"
+      },
+      {
+        "id": "B",
+        "text": "Defer all lifestyle counseling because CAC is zero"
+      },
+      {
+        "id": "C",
+        "text": "Repeat CAC every 6 months"
+      },
+      {
+        "id": "D",
+        "text": "Defer lipid-lowering medication if consistent with patient preference and reassess with repeat CAC in 3 to 7 years while continuing lifestyle management"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "For selected adults at intermediate risk or borderline risk who prefer to avoid lipid-lowering therapy, a CAC score of 0 can support deferring medication when higher-risk conditions are absent. The 2026 ACC/AHA guideline considers repeat CAC testing in 3 to 7 years reasonable to personalize future management. CAC of 0 should not be used to defer therapy in patients with diabetes over age 40, current smoking, familial hypercholesterolemia or LDL-C above 190 mg/dL, or a strong family history of premature ASCVD.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "CAC testing is specifically recommended to refine treatment decisions when risk-based decisions remain uncertain; CAC 0 may support deferral in selected patients without high-risk conditions."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Lifestyle management remains essential regardless of CAC score."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The recommended reassessment interval is measured in years, not every 6 months."
+        }
+      ]
+    },
+    "clinicalPearl": "In selected borderline- or intermediate-risk adults without major risk enhancers, CAC=0 may support deferring lipid-lowering therapy and repeating CAC in 3 to 7 years.",
+    "references": [
+      {
+        "title": "2026 ACC/AHA Guideline on the Management of Dyslipidemia",
+        "organization": "American College of Cardiology and American Heart Association",
+        "url": "https://doi.org/10.1161/CIR.0000000000001423",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "coronary calcium score zero and statin decision",
+      "bodySystems": [
+        "cardiovascular",
+        "preventive"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0055",
+    "stem": "A 61-year-old with heart failure with reduced ejection fraction (LVEF 30%) has persistent NYHA class II symptoms despite an ACE inhibitor and evidence-based beta blocker. Estimated GFR is 55 mL/min/1.73 m² and serum potassium is 4.4 mEq/L. Which medication should be added to reduce morbidity and mortality?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Verapamil"
+      },
+      {
+        "id": "B",
+        "text": "A mineralocorticoid receptor antagonist such as spironolactone or eplerenone"
+      },
+      {
+        "id": "C",
+        "text": "Routine potassium supplementation without monitoring"
+      },
+      {
+        "id": "D",
+        "text": "A thiazolidinedione"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2022 AHA/ACC/HFSA heart failure guideline recommends a mineralocorticoid receptor antagonist (spironolactone or eplerenone) for patients with HFrEF and NYHA class II to IV symptoms when eGFR is greater than 30 mL/min/1.73 m² and serum potassium is below 5.0 mEq/L. Monitor potassium and renal function at initiation and during therapy.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Verapamil has negative inotropic effects and is not a disease-modifying therapy for HFrEF."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Routine potassium supplementation without monitoring increases hyperkalemia risk, especially when an MRA is initiated."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Thiazolidinediones can cause fluid retention and worsen heart failure."
+        }
+      ]
+    },
+    "clinicalPearl": "Add spironolactone or eplerenone in symptomatic HFrEF when eGFR is >30 and potassium is <5.0; monitor renal function and potassium closely.",
+    "references": [
+      {
+        "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+        "organization": "American Heart Association, American College of Cardiology, and Heart Failure Society of America",
+        "url": "https://doi.org/10.1161/CIR.0000000000001063",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "mineralocorticoid receptor antagonist in HFrEF",
+      "bodySystems": [
+        "cardiovascular",
+        "renal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

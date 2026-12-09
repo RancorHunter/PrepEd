@@ -169,7 +169,7 @@ test("progress and bookmarks persist through an injected storage adapter", () =>
 });
 
 
-test("metadata authored counts match all 389 stored questions", () => {
+test("metadata authored counts match all 399 stored questions", () => {
   const metadata = read("data/fnp/metadata.json");
   let total = 0;
   for (const category of metadata.categories) {
@@ -177,7 +177,7 @@ test("metadata authored counts match all 389 stored questions", () => {
     assert.equal(category.authoredCount, questions.length, category.id + " authoredCount mismatch");
     total += questions.length;
   }
-  assert.equal(total, 389);
+  assert.equal(total, 399);
 });
 
 test("every question explains exactly the three incorrect options once", () => {
@@ -256,10 +256,10 @@ test("the complete draft bank can fill both certification blueprint simulations"
 test("all current FNP questions are draft-only and release mode remains closed", () => {
   const metadata = read("data/fnp/metadata.json");
   const questions = metadata.categories.flatMap(category => read(category.file));
-  assert.equal(questions.length, 389);
+  assert.equal(questions.length, 399);
   assert.ok(questions.every(question => question.reviewStatus === "draft"));
   assert.equal(filterQuestions(questions, { examId: "aanpcb-fnp-c" }).length, 0);
   assert.equal(filterQuestions(questions, { examId: "ancc-fnp-bc" }).length, 0);
-  assert.equal(filterQuestions(questions, { examId: "aanpcb-fnp-c", reviewStatuses: ["draft"] }).length, 389);
-  assert.equal(filterQuestions(questions, { examId: "ancc-fnp-bc", reviewStatuses: ["draft"] }).length, 389);
+  assert.equal(filterQuestions(questions, { examId: "aanpcb-fnp-c", reviewStatuses: ["draft"] }).length, 399);
+  assert.equal(filterQuestions(questions, { examId: "ancc-fnp-bc", reviewStatuses: ["draft"] }).length, 399);
 });
