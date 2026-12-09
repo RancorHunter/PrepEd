@@ -299,3 +299,51 @@ test("cardiovascular distractor explanations are matched to their option text", 
   assert.match(explanation("FNP-CV-0014", "D"), /peaked T waves/i);
   assert.match(explanation("FNP-CV-0016", "D"), /discontinuing lipid-lowering therapy/i);
 });
+
+
+test("manually audited distractor explanations match their answer choices", () => {
+  const getWhy = (path, questionId, optionId) => read(path).find(q => q.questionId === questionId).rationale.distractors.find(d => d.optionId === optionId).whyIncorrect;
+  const checks = [
+    ["data/fnp/questions/cardiovascular.json","FNP-CV-0010","B",/urine culture/i],
+    ["data/fnp/questions/cardiovascular.json","FNP-CV-0010","C",/throat culture/i],
+    ["data/fnp/questions/cardiovascular.json","FNP-CV-0010","D",/troponin/i],
+    ["data/fnp/questions/cardiovascular.json","FNP-CV-0014","B",/localized ST elevation/i],
+    ["data/fnp/questions/cardiovascular.json","FNP-CV-0014","C",/shortened QT/i],
+    ["data/fnp/questions/cardiovascular.json","FNP-CV-0014","D",/peaked T waves/i],
+    ["data/fnp/questions/cardiovascular.json","FNP-CV-0016","D",/discontinuing lipid-lowering therapy/i],
+    ["data/fnp/questions/endocrine-metabolic-hematology.json","FNP-EMH-0001","B",/loop diuretic/i],
+    ["data/fnp/questions/endocrine-metabolic-hematology.json","FNP-EMH-0001","C",/NSAID/i],
+    ["data/fnp/questions/endocrine-metabolic-hematology.json","FNP-EMH-0001","D",/potassium supplements/i],
+    ["data/fnp/questions/endocrine-metabolic-hematology.json","FNP-EMH-0004","B",/long-acting insulin/i],
+    ["data/fnp/questions/endocrine-metabolic-hematology.json","FNP-EMH-0004","C",/glucagon/i],
+    ["data/fnp/questions/endocrine-metabolic-hematology.json","FNP-EMH-0004","D",/waiting an hour/i],
+    ["data/fnp/questions/endocrine-metabolic-hematology.json","FNP-EMH-0006","C",/central hyperthyroidism/i],
+    ["data/fnp/questions/endocrine-metabolic-hematology.json","FNP-EMH-0006","D",/euthyroid sick syndrome/i],
+    ["data/fnp/questions/gastrointestinal-hepatobiliary.json","FNP-GI-0003","B",/irritable bowel syndrome/i],
+    ["data/fnp/questions/gastrointestinal-hepatobiliary.json","FNP-GI-0003","C",/reflux/i],
+    ["data/fnp/questions/gastrointestinal-hepatobiliary.json","FNP-GI-0003","D",/appendicitis/i],
+    ["data/fnp/questions/gastrointestinal-hepatobiliary.json","FNP-GI-0005","B",/LDL cholesterol/i],
+    ["data/fnp/questions/gastrointestinal-hepatobiliary.json","FNP-GI-0005","C",/appendectomy/i],
+    ["data/fnp/questions/gastrointestinal-hepatobiliary.json","FNP-GI-0005","D",/skin nevus/i],
+    ["data/fnp/questions/womens-health-pregnancy-pediatrics.json","FNP-WHP-0008","B",/pelvic pain/i],
+    ["data/fnp/questions/neurology-psychiatry.json","FNP-NP-0007","B",/bacterial meningitis/i],
+    ["data/fnp/questions/neurology-psychiatry.json","FNP-NP-0007","C",/preventive migraine treatment/i],
+    ["data/fnp/questions/neurology-psychiatry.json","FNP-NP-0007","D",/increasing triptan use/i],
+    ["data/fnp/questions/renal-genitourinary.json","FNP-RGU-0001","B",/chronic NSAID/i],
+    ["data/fnp/questions/renal-genitourinary.json","FNP-RGU-0001","C",/loop diuretics/i],
+    ["data/fnp/questions/renal-genitourinary.json","FNP-RGU-0001","D",/potassium supplements/i],
+    ["data/fnp/questions/dermatology-heent.json","FNP-DH-0001","C",/topical antifungal/i],
+    ["data/fnp/questions/dermatology-heent.json","FNP-DH-0001","D",/absence of pain/i],
+    ["data/fnp/questions/dermatology-heent.json","FNP-DH-0002","B",/antifungal/i],
+    ["data/fnp/questions/dermatology-heent.json","FNP-DH-0002","C",/antiviral/i],
+    ["data/fnp/questions/dermatology-heent.json","FNP-DH-0002","D",/self-limited/i],
+    ["data/fnp/questions/geriatrics-prevention-professional-mixed.json","FNP-GPP-0004","C",/hypertensive emergency/i],
+    ["data/fnp/questions/geriatrics-prevention-professional-mixed.json","FNP-GPP-0004","D",/white-coat hypertension/i],
+    ["data/fnp/questions/advanced-pharmacology-medication-safety.json","FNP-APM-0006","B",/hypoglycemia/i],
+    ["data/fnp/questions/advanced-pharmacology-medication-safety.json","FNP-APM-0006","C",/renal failure/i],
+    ["data/fnp/questions/advanced-pharmacology-medication-safety.json","FNP-APM-0006","D",/SSRI efficacy/i],
+    ["data/fnp/questions/integrated-multisystem.json","FNP-IMS-0002","C",/debridement/i],
+    ["data/fnp/questions/integrated-multisystem.json","FNP-IMS-0002","D",/absence of fever/i]
+  ];
+  for (const [path, id, optionId, pattern] of checks) assert.match(getWhy(path, id, optionId), pattern, `${id} option ${optionId}`);
+});
