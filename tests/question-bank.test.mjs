@@ -138,7 +138,7 @@ test("mock exams label simulated pretest items and exclude them from scoring", (
     exam: { scoredItems: 2, pretestItems: 1, totalItems: 3 },
     domains: [{ id: "assess", scoredItems: 1 }, { id: "plan", scoredItems: 1 }]
   };
-  const exam = buildMockExam(sampleQuestions, blueprint, { random: () => 0.25 });
+  const exam = buildMockExam(sampleQuestions, blueprint, { random: () => 0.25, reviewStatuses: ["approved_for_release", "draft"] });
   assert.equal(exam.items.length, 3);
   assert.equal(exam.scoredItems, 2);
   assert.equal(exam.simulatedPretestItems, 1);
