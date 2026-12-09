@@ -291,5 +291,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0005",
+    "stem": "A 71-year-old with osteoporosis asks how to reduce fracture risk in addition to medication. Which recommendation is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Weight-bearing and muscle-strengthening exercise, fall-risk reduction, and adequate calcium/vitamin D"
+      },
+      {
+        "id": "B",
+        "text": "Avoid all physical activity"
+      },
+      {
+        "id": "C",
+        "text": "Use tobacco to maintain body weight"
+      },
+      {
+        "id": "D",
+        "text": "Severely restrict dietary protein"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Osteoporosis care includes weight-bearing and resistance exercise as tolerated, fall prevention, adequate nutrition including calcium and vitamin D, and medication when fracture risk warrants it.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Exercise supports bone and muscle health."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Tobacco increases fracture risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Severe protein restriction can worsen sarcopenia and frailty."
+        }
+      ]
+    },
+    "clinicalPearl": "Combine appropriate exercise, fall prevention, and adequate nutrition with pharmacotherapy when indicated.",
+    "references": [
+      {
+        "title": "Clinician's Guide to Prevention and Treatment of Osteoporosis",
+        "organization": "Bone Health and Osteoporosis Foundation",
+        "url": "https://www.bonehealthandosteoporosis.org/clinicians-guide/",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "osteoporosis lifestyle and fracture prevention",
+      "bodySystems": [
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
