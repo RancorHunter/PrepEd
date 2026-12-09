@@ -1330,73 +1330,72 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-PH-0019",
-    "stem": "A healthy 42-year-old presents for preventive care and has never been tested for HIV. The patient reports no specific risk factors. Which screening recommendation is appropriate?",
+    "stem": "A 44-year-old has a BMI of 31 kg/m² and no symptoms of diabetes. Which preventive screening is recommended?",
     "options": [
       {
         "id": "A",
-        "text": "Screen only if the patient reports injection drug use"
+        "text": "Screen for prediabetes and type 2 diabetes with HbA1c, fasting plasma glucose, or an oral glucose tolerance test"
       },
       {
         "id": "B",
-        "text": "Offer HIV screening as part of routine preventive care for adults, with testing frequency guided by risk and clinical context"
+        "text": "Screen only if classic symptoms of hyperglycemia develop"
       },
       {
         "id": "C",
-        "text": "Defer testing until symptoms of advanced immunodeficiency appear"
+        "text": "Use random insulin levels as the preferred screening test"
       },
       {
         "id": "D",
-        "text": "Screen only during pregnancy"
+        "text": "Defer screening until age 75"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "USPSTF recommends screening for HIV infection in adolescents and adults aged 15 to 65 years, with screening outside this age range for people at increased risk. Screening should be offered as part of routine preventive care rather than limited to symptom-driven testing.",
+      "correctAnswer": "USPSTF recommends screening adults aged 35 to 70 years who have overweight or obesity for prediabetes and type 2 diabetes. Acceptable tests include HbA1c, fasting plasma glucose, or an oral glucose tolerance test; patients with prediabetes should be offered or referred to effective preventive interventions.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "Routine screening is recommended for the specified age group even when a patient does not disclose a specific risk factor."
+          "optionId": "B",
+          "whyIncorrect": "The recommendation applies to asymptomatic adults in the specified age and BMI range; waiting for symptoms misses an opportunity for prevention."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "HIV screening is intended to identify infection before advanced symptoms develop."
+          "whyIncorrect": "Insulin levels are not recommended screening tests for prediabetes or type 2 diabetes."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Pregnancy is an important screening context, but screening recommendations are not limited to pregnant patients."
+          "whyIncorrect": "Screening is recommended beginning at age 35 for adults with overweight or obesity, not deferred until age 75."
         }
       ]
     },
-    "clinicalPearl": "Offer at least one routine HIV screening test to adults in the USPSTF-recommended age group, with repeat testing based on ongoing risk.",
+    "clinicalPearl": "Screen adults aged 35–70 with overweight or obesity for prediabetes and type 2 diabetes using HbA1c, fasting glucose, or OGTT.",
     "references": [
       {
-        "title": "Human Immunodeficiency Virus (HIV) Infection: Screening",
+        "title": "Prediabetes and Type 2 Diabetes: Screening",
         "organization": "U.S. Preventive Services Task Force",
-        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/human-immunodeficiency-virus-hiv-infection-screening",
-        "year": 2019,
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-for-prediabetes-and-type-2-diabetes",
+        "year": 2021,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "population-health-screening-prevention",
-      "subtopic": "routine HIV screening in adults",
+      "subtopic": "prediabetes and type 2 diabetes screening in adults with overweight or obesity",
       "bodySystems": [
-        "infectious",
-        "population-health"
+        "endocrine"
       ],
       "ageGroups": [
         "middle-adult"
       ],
-      "difficulty": "easy"
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "plan"
+        "practiceDomain": "assess"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "implementation"
+        "contentDomain": "assessment"
       }
     },
     "reviewStatus": "draft"
@@ -1404,73 +1403,73 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-PH-0020",
-    "stem": "A healthy 46-year-old with average colorectal cancer risk has no gastrointestinal symptoms and has never been screened. Which recommendation is appropriate?",
+    "stem": "A 23-year-old sexually active woman presents for a preventive visit. She has no genitourinary symptoms and is not known to be pregnant. Which screening is recommended?",
     "options": [
       {
         "id": "A",
-        "text": "Begin colorectal cancer screening now; options include annual FIT or colonoscopy every 10 years, depending on patient preference and clinical context"
+        "text": "Annual urine culture for asymptomatic bacteriuria"
       },
       {
         "id": "B",
-        "text": "Wait until age 60 because screening before then has no demonstrated benefit"
+        "text": "NAAT screening for chlamydia and gonorrhea"
       },
       {
         "id": "C",
-        "text": "Use serum CEA as the only screening test"
+        "text": "Routine HSV serology regardless of history"
       },
       {
         "id": "D",
-        "text": "Screen only if visible rectal bleeding develops"
+        "text": "No STI screening unless symptoms develop"
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "USPSTF recommends colorectal cancer screening for average-risk adults beginning at age 45 and continuing through age 75. Annual FIT and colonoscopy every 10 years are accepted strategies.",
+      "correctAnswer": "USPSTF recommends screening all sexually active women aged 24 years or younger for chlamydia and gonorrhea, including those who are asymptomatic. Nucleic acid amplification testing is the preferred screening method.",
       "distractors": [
         {
-          "optionId": "B",
-          "whyIncorrect": "USPSTF recommends screening average-risk adults beginning at age 45."
+          "optionId": "A",
+          "whyIncorrect": "Routine urine culture is not the recommended screening test for chlamydia or gonorrhea in a nonpregnant asymptomatic woman."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Serum CEA is not recommended as a primary colorectal cancer screening test."
+          "whyIncorrect": "Routine HSV serologic screening is not recommended for asymptomatic people without a specific indication."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Screening is intended for asymptomatic people; waiting for bleeding defeats its preventive purpose."
+          "whyIncorrect": "Chlamydia and gonorrhea are frequently asymptomatic; screening is recommended based on age and sexual activity."
         }
       ]
     },
-    "clinicalPearl": "Begin average-risk colorectal cancer screening at age 45 and ensure abnormal results receive timely diagnostic follow-up.",
+    "clinicalPearl": "Screen sexually active women aged 24 years or younger for chlamydia and gonorrhea using NAAT, even when asymptomatic.",
     "references": [
       {
-        "title": "Colorectal Cancer: Screening",
+        "title": "Chlamydia and Gonorrhea: Screening",
         "organization": "U.S. Preventive Services Task Force",
-        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/chlamydia-and-gonorrhea-screening",
         "year": 2021,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "population-health-screening-prevention",
-      "subtopic": "average-risk colorectal cancer screening initiation",
+      "subtopic": "chlamydia and gonorrhea screening in sexually active women age 24 and younger",
       "bodySystems": [
-        "gastrointestinal",
-        "population-health"
+        "reproductive",
+        "infectious"
       ],
       "ageGroups": [
-        "middle-adult"
+        "young-adult"
       ],
-      "difficulty": "easy"
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "plan"
+        "practiceDomain": "assess"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "planning"
+        "contentDomain": "assessment"
       }
     },
     "reviewStatus": "draft"
