@@ -514,5 +514,83 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0008",
+    "stem": "A 19-year-old sexually active woman with no symptoms presents for an annual visit. Which preventive screening is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Screen for chlamydia and gonorrhea because she is sexually active and younger than 25"
+      },
+      {
+        "id": "B",
+        "text": "Screen only if pelvic pain develops"
+      },
+      {
+        "id": "C",
+        "text": "No screening until age 30"
+      },
+      {
+        "id": "D",
+        "text": "Screen only during pregnancy"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends screening for chlamydia and gonorrhea in all sexually active women aged 24 years or younger, including asymptomatic patients, because infection is frequently asymptomatic and can cause reproductive complications.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Screening is recommended for sexually active women younger than 25 even without symptoms."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Waiting for symptoms misses asymptomatic infection and prevention opportunities."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Screening is recommended before age 30 for this risk group."
+        },
+        {
+          "whyIncorrect": "Screening is not limited to pregnancy."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen sexually active women age 24 and younger for chlamydia and gonorrhea, even when asymptomatic.",
+    "references": [
+      {
+        "title": "Chlamydia and Gonorrhea: Screening",
+        "organization": "USPSTF",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/chlamydia-and-gonorrhea-screening",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "adolescent chlamydia screening",
+      "bodySystems": [
+        "reproductive",
+        "infectious",
+        "population-health"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
