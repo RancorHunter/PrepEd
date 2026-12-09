@@ -888,5 +888,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0013",
+    "stem": "A 78-year-old has persistent low mood, loss of interest, poor appetite, and reduced social engagement. Which approach is most appropriate during the primary-care assessment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Screen and assess for depression, including suicide risk, medical contributors, medications, and functional impact"
+      },
+      {
+        "id": "B",
+        "text": "Assume symptoms are normal aging"
+      },
+      {
+        "id": "C",
+        "text": "Start a benzodiazepine as first-line antidepressant therapy"
+      },
+      {
+        "id": "D",
+        "text": "Avoid asking about suicide because the patient is older"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Depressive symptoms in older adults warrant assessment rather than attribution to aging. Evaluate severity, suicide risk, medical and medication contributors, cognition, function, and social factors before developing a treatment plan.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Depression is not an expected or inevitable part of aging and is treatable."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Benzodiazepines are not antidepressants and may increase falls and cognitive impairment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Suicide risk assessment is appropriate regardless of age."
+        }
+      ]
+    },
+    "clinicalPearl": "Do not normalize depression in older adults; assess suicide risk, medical contributors, medications, and function.",
+    "references": [
+      {
+        "title": "Depression in Older Adults",
+        "organization": "NIA",
+        "url": "https://www.nia.nih.gov/health/depression-and-older-adults",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "bodySystems": [
+        "geriatrics",
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
