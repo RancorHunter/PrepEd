@@ -1403,73 +1403,72 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-PH-0020",
-    "stem": "A 23-year-old sexually active woman presents for a preventive visit. She has no genitourinary symptoms and is not known to be pregnant. Which screening is recommended?",
+    "stem": "A 34-year-old adult has no documented hepatitis B vaccination and no known prior infection. Which preventive recommendation applies?",
     "options": [
       {
         "id": "A",
-        "text": "Annual urine culture for asymptomatic bacteriuria"
+        "text": "Vaccinate only if the patient reports injection-drug use"
       },
       {
         "id": "B",
-        "text": "NAAT screening for chlamydia and gonorrhea"
+        "text": "Offer hepatitis B vaccination because routine vaccination is recommended for all adults aged 19 through 59 years"
       },
       {
         "id": "C",
-        "text": "Routine HSV serology regardless of history"
+        "text": "Do not vaccinate unless hepatitis B surface antigen is positive"
       },
       {
         "id": "D",
-        "text": "No STI screening unless symptoms develop"
+        "text": "Vaccinate only after age 60"
       }
     ],
     "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "USPSTF recommends screening all sexually active women aged 24 years or younger for chlamydia and gonorrhea, including those who are asymptomatic. Nucleic acid amplification testing is the preferred screening method.",
+      "correctAnswer": "ACIP recommends hepatitis B vaccination for all adults aged 19 through 59 years, regardless of identified risk factors. Adults aged 60 years or older with risk factors should also be vaccinated; those without known risk factors may receive vaccine if they seek protection.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "Routine urine culture is not the recommended screening test for chlamydia or gonorrhea in a nonpregnant asymptomatic woman."
+          "whyIncorrect": "Universal adult vaccination for ages 19 through 59 is not limited to people who report injection-drug use or another specific risk."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Routine HSV serologic screening is not recommended for asymptomatic people without a specific indication."
+          "whyIncorrect": "A positive HBsAg indicates current infection, not a reason to vaccinate; vaccination is intended for susceptible people."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Chlamydia and gonorrhea are frequently asymptomatic; screening is recommended based on age and sexual activity."
+          "whyIncorrect": "Routine adult vaccination begins at age 19, not age 60."
         }
       ]
     },
-    "clinicalPearl": "Screen sexually active women aged 24 years or younger for chlamydia and gonorrhea using NAAT, even when asymptomatic.",
+    "clinicalPearl": "Offer hepatitis B vaccination to all adults aged 19–59 years; adults 60 years and older with risk factors should also be vaccinated.",
     "references": [
       {
-        "title": "Chlamydia and Gonorrhea: Screening",
-        "organization": "U.S. Preventive Services Task Force",
-        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/chlamydia-and-gonorrhea-screening",
-        "year": 2021,
+        "title": "Hepatitis B Vaccine Recommendations for Adults",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/hepatitis-b/hcp/vaccine-administration/index.html",
+        "year": 2026,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "population-health-screening-prevention",
-      "subtopic": "chlamydia and gonorrhea screening in sexually active women age 24 and younger",
+      "subtopic": "universal hepatitis B vaccination in adults aged 19 through 59 years",
       "bodySystems": [
-        "reproductive",
-        "infectious"
+        "immune"
       ],
       "ageGroups": [
-        "young-adult"
+        "middle-adult"
       ],
       "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "assess"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "assessment"
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "draft"
