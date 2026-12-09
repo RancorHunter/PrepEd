@@ -7,6 +7,22 @@ const read = relative => JSON.parse(fs.readFileSync(path.join(root, relative), "
 const sum = (items, field) => items.reduce((total, item) => total + item[field], 0);
 const errors = [], warnings = [], metadata = read("data/fnp/metadata.json");
 const ids = new Set(), stems = new Map();
+const aanpcbAgeGroups = ["newborn", "infant", "toddler", "child", "adolescent", "young-adult", "middle-adult", "older-adult"];
+function inferredPrepEdAgeGroup(stem) {
+  const match = stem.match(/\b(\d+)\s*-\s*(day|week|month|year)-old\b/i);
+  if (!match) return null;
+  const age = Number(match[1]), unit = match[2].toLowerCase();
+  if (unit === "day") return age <= 28 ? "newborn" : "infant";
+  if (unit === "week") return age <= 4 ? "newborn" : "infant";
+  if (unit === "month") return age < 12 ? "infant" : age < 48 ? "toddler" : "child";
+  if (age < 1) return "newborn";
+  if (age < 4) return "toddler";
+  if (age < 12) return "child";
+  if (age < 20) return "adolescent";
+  if (age < 40) return "young-adult";
+  if (age < 65) return "middle-adult";
+  return "older-adult";
+}
 let totalQuestions = 0;
 
 if (metadata.targetQuestionCount !== 1000) errors.push("targetQuestionCount must be 1,000.");
@@ -36,6 +52,10 @@ for (const category of metadata.categories) {
     stems.set(normalizedStem, id);
     if (q.schemaVersion !== "1.0.0" || typeof q.stem !== "string" || q.stem.length < 20) errors.push(id + ": invalid schema version or stem.");
     if (q.taxonomy?.subjectId !== category.id) errors.push(id + ": taxonomy subjectId does not match file category " + category.id + ".");
+    const ageTags = (q.taxonomy?.ageGroups ?? []).filter(age => aanpcbAgeGroups.includes(age));
+    if (q.examMappings?.aanpcbFnpC?.eligible && ageTags.length !== 1) errors.push(id + ": AANPCB-eligible questions require exactly one published age-group tag.");
+    const inferredAge = inferredPrepEdAgeGroup(q.stem ?? "");
+    if (inferredAge && ageTags[0] !== inferredAge) errors.push(id + ": age-group tag does not match the vignette age under PrepEd's documented practice-simulation convention.");
     const options = q.options ?? [];
     if (options.length !== 4 || new Set(options.map(x => x.id)).size !== 4 ||
         !["A", "B", "C", "D"].every(letter => options.some(x => x.id === letter && x.text?.trim()))) {

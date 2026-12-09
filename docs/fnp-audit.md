@@ -93,3 +93,8 @@ The stored answer-key positions are imbalanced (A 200, B 119, C 58, D 32). The F
 
 ## Near-duplicate screening
 A new optional overlap audit compares same-category subtopics and stem-token similarity. It is a review aid only: similar wording may represent different competencies, and different wording may still test the same competency. Run `npm run audit:overlap` and manually adjudicate every flagged pair before content release. The latest automated pass on the current branch flags zero pairs. Manual review nevertheless found several similar competencies that the lexical detector missed (including repeated screening and sepsis/AKI scenarios); those items were revised. Zero automated flags does not prove that no semantic duplicates remain, so clinical/editorial review is still required.
+
+
+## AANPCB age-group allocation convention
+
+The current AANPCB exam page publishes scored-item counts for eight age groups and states that age parameters are not defined for any population. PrepEd therefore uses an explicit **internal tagging convention solely to balance practice simulations**; these are not official AANPCB age cutoffs and must not be represented as such: newborn through 28 days; infant 29 days to under 12 months; toddler 1–3 years; child 4–11 years; adolescent 12–19 years; young adult 20–39 years; middle adult 40–64 years; older adult 65 years and older. Prenatal cases are tagged by the pregnant patient's age group, consistent with the blueprint's note that prenatal content is included in the adolescent, young-adult, and middle-adult marginals. The allocator enforces only the published age and domain marginals; it does not invent domain-by-age cross-tabulations.

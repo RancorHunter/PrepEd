@@ -347,3 +347,20 @@ test("manually audited distractor explanations match their answer choices", () =
   ];
   for (const [path, id, optionId, pattern] of checks) assert.match(getWhy(path, id, optionId), pattern, `${id} option ${optionId}`);
 });
+
+
+test("AANPCB-eligible questions have one age tag and mock exams match published age marginals", () => {
+  const metadata = read("data/fnp/metadata.json");
+  const questions = metadata.categories.flatMap(category => read(category.file));
+  const allowed = new Set(["newborn", "infant", "toddler", "child", "adolescent", "young-adult", "middle-adult", "older-adult"]);
+  for (const question of questions.filter(q => q.examMappings.aanpcbFnpC.eligible)) {
+    const ageTags = question.taxonomy.ageGroups.filter(age => allowed.has(age));
+    assert.equal(ageTags.length, 1, question.questionId + " must have exactly one AANPCB age-group tag");
+  }
+  const blueprint = read("data/fnp/blueprints/aanpcb-fnp-c.json");
+  const scored = buildBlueprintPracticeSet(questions, blueprint, { examId: "aanpcb-fnp-c", reviewStatuses: ["draft"], random: () => 0.5 });
+  assert.equal(scored.length, 135);
+  for (const age of blueprint.ageDistribution) {
+    assert.equal(scored.filter(item => item.question.taxonomy.ageGroups[0] === age.id).length, age.scoredItems, age.id + " age quota");
+  }
+});
