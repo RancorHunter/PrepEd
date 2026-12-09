@@ -4028,5 +4028,736 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0056",
+    "stem": "A 61-year-old with symptomatic lower-extremity peripheral artery disease has reproducible calf claudication. There is no history of major bleeding, atrial fibrillation, or another indication for anticoagulation. Which long-term antithrombotic approach is recommended to reduce cardiovascular events?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Clopidogrel 75 mg daily as single antiplatelet therapy"
+      },
+      {
+        "id": "B",
+        "text": "Full-dose warfarin indefinitely"
+      },
+      {
+        "id": "C",
+        "text": "Dual antiplatelet therapy with aspirin and clopidogrel indefinitely for every patient"
+      },
+      {
+        "id": "D",
+        "text": "No antiplatelet therapy unless a stent is placed"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For symptomatic PAD, single antiplatelet therapy is recommended to reduce major adverse cardiovascular events. Clopidogrel 75 mg daily or aspirin 75–325 mg daily are guideline-supported options. Low-dose rivaroxaban plus aspirin may be appropriate for selected patients after individualized bleeding-risk assessment, but full-dose anticoagulation is not indicated without another reason.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Full-dose anticoagulation is not routinely indicated for PAD alone and increases bleeding risk without replacing guideline-directed antiplatelet therapy."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Long-term dual antiplatelet therapy is not required for every patient with stable symptomatic PAD; the regimen depends on revascularization status and individual risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Symptomatic PAD is clinical atherosclerotic disease, and antiplatelet therapy is recommended even without prior stent placement."
+        }
+      ]
+    },
+    "clinicalPearl": "Symptomatic PAD warrants cardiovascular risk reduction and single antiplatelet therapy; consider dual-pathway inhibition only after weighing ischemic and bleeding risks.",
+    "references": [
+      {
+        "title": "2024 ACC/AHA Guideline for the Management of Lower Extremity Peripheral Artery Disease",
+        "organization": "American College of Cardiology and American Heart Association",
+        "url": "https://doi.org/10.1161/CIR.0000000000001251",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "antiplatelet therapy for symptomatic PAD",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0057",
+    "stem": "A 68-year-old with intermittent claudication and heart failure with reduced ejection fraction (LVEF 30%) asks about medication to improve walking distance. Which medication should be avoided because of the patient's heart failure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cilostazol"
+      },
+      {
+        "id": "B",
+        "text": "Clopidogrel"
+      },
+      {
+        "id": "C",
+        "text": "High-intensity statin therapy"
+      },
+      {
+        "id": "D",
+        "text": "A supervised exercise program"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Cilostazol can improve claudication symptoms and walking distance, but it should not be administered to patients with heart failure of any severity because of concern for harm associated with phosphodiesterase-3 inhibition.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Clopidogrel is an evidence-based single antiplatelet option for symptomatic PAD and is not contraindicated solely because the patient has HFrEF."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "High-intensity statin therapy is part of guideline-directed cardiovascular risk reduction in PAD and is not contraindicated by HFrEF."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Supervised exercise therapy is recommended for chronic symptomatic PAD and is not contraindicated by stable HFrEF when appropriately prescribed."
+        }
+      ]
+    },
+    "clinicalPearl": "Do not prescribe cilostazol to a patient with heart failure, even when claudication symptoms might otherwise make it attractive.",
+    "references": [
+      {
+        "title": "2024 ACC/AHA Guideline for the Management of Lower Extremity Peripheral Artery Disease",
+        "organization": "American College of Cardiology and American Heart Association",
+        "url": "https://doi.org/10.1161/CIR.0000000000001251",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "cilostazol contraindication in heart failure",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0058",
+    "stem": "A 56-year-old with chronic symptomatic PAD has exertional calf discomfort after walking two blocks. There is no rest pain, ulceration, or acute limb ischemia. Which nonpharmacologic intervention should be recommended to improve walking ability?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Avoid walking to prevent further arterial narrowing"
+      },
+      {
+        "id": "B",
+        "text": "A structured supervised exercise therapy program"
+      },
+      {
+        "id": "C",
+        "text": "Strict bed rest until symptoms resolve"
+      },
+      {
+        "id": "D",
+        "text": "Routine compression stockings as the primary treatment for arterial claudication"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Structured exercise therapy, including supervised exercise programs, is recommended for patients with chronic symptomatic PAD to improve walking performance, functional status, and quality of life.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Avoiding walking promotes deconditioning and does not improve claudication; structured exercise is a core treatment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Bed rest does not improve chronic claudication and may worsen functional capacity."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Compression stockings are not the primary treatment for arterial claudication and may be inappropriate in significant arterial insufficiency without careful assessment."
+        }
+      ]
+    },
+    "clinicalPearl": "For stable claudication, structured walking exercise is a first-line treatment alongside guideline-directed medical therapy and risk-factor control.",
+    "references": [
+      {
+        "title": "2024 ACC/AHA Guideline for the Management of Lower Extremity Peripheral Artery Disease",
+        "organization": "American College of Cardiology and American Heart Association",
+        "url": "https://doi.org/10.1161/CIR.0000000000001251",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "supervised exercise therapy for PAD",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0059",
+    "stem": "A 35-year-old with no clinical ASCVD reports that a parent had a myocardial infarction at age 42. A standard lipid panel is only mildly abnormal. Which additional lipid-related test is recommended at least once to identify an inherited risk-enhancing factor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Serial troponin testing"
+      },
+      {
+        "id": "B",
+        "text": "Lipoprotein(a) measurement"
+      },
+      {
+        "id": "C",
+        "text": "A D-dimer level"
+      },
+      {
+        "id": "D",
+        "text": "Routine coronary angiography"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2026 ACC/AHA dyslipidemia guideline recommends measuring lipoprotein(a) at least once to identify individuals with elevated inherited risk. An Lp(a) level of at least 125 nmol/L (50 mg/dL) is a risk-enhancing factor and supports more intensive management of modifiable risk factors.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Troponin is used to evaluate myocardial injury in an acute clinical context and is not a screening test for inherited lipid-related risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "D-dimer evaluates fibrin degradation in selected thromboembolic presentations and does not assess inherited ASCVD risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Invasive coronary angiography is not an appropriate screening test in an asymptomatic patient without a clinical indication."
+        }
+      ]
+    },
+    "clinicalPearl": "Measure Lp(a) at least once in adulthood; an elevated result should prompt intensified control of modifiable cardiovascular risk factors.",
+    "references": [
+      {
+        "title": "2026 ACC/AHA Guideline on the Management of Dyslipidemia",
+        "organization": "American College of Cardiology and American Heart Association",
+        "url": "https://doi.org/10.1161/CIR.0000000000001423",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "lipoprotein(a) risk assessment",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0060",
+    "stem": "A 52-year-old with prior myocardial infarction takes high-intensity atorvastatin. The patient reports new bilateral proximal muscle pain and has objective difficulty rising from a chair. There is no recent strenuous exercise or trauma. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assess muscle strength, evaluate secondary causes and drug interactions, and obtain a creatine kinase level because symptoms are severe"
+      },
+      {
+        "id": "B",
+        "text": "Permanently discontinue all lipid-lowering therapy without further assessment"
+      },
+      {
+        "id": "C",
+        "text": "Add coenzyme Q10 and continue the same regimen without evaluating the weakness"
+      },
+      {
+        "id": "D",
+        "text": "Reassure the patient that muscle weakness is unrelated to statin therapy and no evaluation is needed"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 dyslipidemia guideline recommends evaluating secondary causes of statin-attributed muscle symptoms and assessing muscle strength. When myalgias are severe or weakness is present, creatine kinase measurement is recommended to assess severity. Treatment should be individualized to preserve ASCVD risk reduction whenever possible.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Stopping all lipid-lowering therapy without evaluating symptoms can leave a patient with established ASCVD unprotected; alternative statin doses or nonstatin agents may be used."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Routine coenzyme Q10 is not recommended as a substitute for evaluating severe muscle symptoms."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "New objective proximal weakness warrants assessment; it should not be dismissed without evaluating severity and alternative causes."
+        }
+      ]
+    },
+    "clinicalPearl": "For severe statin-associated muscle symptoms or weakness, assess strength, secondary causes and interactions, and measure CK; avoid abandoning ASCVD prevention without a plan.",
+    "references": [
+      {
+        "title": "2026 ACC/AHA Guideline on the Management of Dyslipidemia",
+        "organization": "American College of Cardiology and American Heart Association",
+        "url": "https://doi.org/10.1161/CIR.0000000000001423",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "evaluation of statin-attributed muscle symptoms",
+      "bodySystems": [
+        "cardiovascular",
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0061",
+    "stem": "A 64-year-old with prior myocardial infarction and ischemic stroke is classified as having very-high-risk ASCVD. LDL-C remains 68 mg/dL despite maximally tolerated high-intensity statin therapy plus ezetimibe. Which additional therapy is recommended to further reduce risk?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stop all lipid-lowering medications because LDL-C is below 70 mg/dL"
+      },
+      {
+        "id": "B",
+        "text": "Add a PCSK9 monoclonal antibody to achieve the lower LDL-C goal for very-high-risk ASCVD"
+      },
+      {
+        "id": "C",
+        "text": "Add niacin as the preferred next-line therapy"
+      },
+      {
+        "id": "D",
+        "text": "Replace the statin with a fibrate"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2026 ACC/AHA dyslipidemia guideline recommends adding ezetimibe and/or a PCSK9 monoclonal antibody for adults with very-high-risk clinical ASCVD who remain above the LDL-C goal on maximally tolerated statin therapy. The goal for very-high-risk ASCVD is LDL-C below 55 mg/dL; this patient remains above that threshold despite statin plus ezetimibe.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "An LDL-C below 70 mg/dL does not meet the more intensive <55 mg/dL goal for very-high-risk ASCVD under the 2026 guideline."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Niacin is not the preferred evidence-based add-on for achieving contemporary secondary-prevention LDL-C goals."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A fibrate is not a substitute for LDL-lowering statin therapy or the recommended nonstatin add-on in this very-high-risk secondary-prevention setting."
+        }
+      ]
+    },
+    "clinicalPearl": "For very-high-risk ASCVD, use maximally tolerated statin therapy and add ezetimibe and/or a PCSK9 monoclonal antibody when needed to reach LDL-C below 55 mg/dL.",
+    "references": [
+      {
+        "title": "2026 ACC/AHA Guideline on the Management of Dyslipidemia",
+        "organization": "American College of Cardiology and American Heart Association",
+        "url": "https://doi.org/10.1161/CIR.0000000000001423",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "PCSK9 therapy for very-high-risk ASCVD",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0062",
+    "stem": "A 72-year-old with symptomatic PAD undergoes endovascular lower-extremity revascularization. There is no active bleeding, prior intracranial hemorrhage, or other contraindication to antithrombotic therapy. Which regimen is recommended after revascularization to reduce major adverse cardiovascular and limb events?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Full-dose rivaroxaban alone"
+      },
+      {
+        "id": "B",
+        "text": "Low-dose rivaroxaban 2.5 mg twice daily combined with low-dose aspirin"
+      },
+      {
+        "id": "C",
+        "text": "Warfarin plus clopidogrel indefinitely for every patient"
+      },
+      {
+        "id": "D",
+        "text": "No antithrombotic therapy after the procedure"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "After endovascular or surgical revascularization for PAD, low-dose rivaroxaban 2.5 mg twice daily combined with low-dose aspirin is recommended in appropriate patients to reduce major adverse cardiovascular events and major adverse limb events. Bleeding risk and contraindications must be assessed.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Full-dose rivaroxaban alone is not the guideline-supported vascular-dose regimen for reducing MACE and MALE after PAD revascularization."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Routine indefinite warfarin plus clopidogrel is not the recommended default and exposes the patient to unnecessary bleeding risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antiplatelet therapy is recommended after PAD revascularization; withholding all antithrombotic therapy without a contraindication is inappropriate."
+        }
+      ]
+    },
+    "clinicalPearl": "After PAD revascularization, consider vascular-dose rivaroxaban plus low-dose aspirin when the patient's bleeding risk and contraindications permit.",
+    "references": [
+      {
+        "title": "2024 ACC/AHA Guideline for the Management of Lower Extremity Peripheral Artery Disease",
+        "organization": "American College of Cardiology and American Heart Association",
+        "url": "https://doi.org/10.1161/CIR.0000000000001251",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "dual-pathway inhibition after PAD revascularization",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0063",
+    "stem": "A 59-year-old with hypertension has a carotid bruit found during a routine examination but has never had a transient ischemic attack, stroke, or focal neurologic symptoms. Which screening approach is recommended for asymptomatic carotid artery stenosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Order carotid duplex ultrasonography for all adults with a bruit"
+      },
+      {
+        "id": "B",
+        "text": "Obtain CT angiography as routine screening"
+      },
+      {
+        "id": "C",
+        "text": "Do not perform routine screening for asymptomatic carotid artery stenosis; continue appropriate vascular risk-factor management"
+      },
+      {
+        "id": "D",
+        "text": "Begin antiplatelet therapy only after a screening ultrasound confirms stenosis"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The USPSTF recommends against screening the general adult population for asymptomatic carotid artery stenosis because the harms of screening and downstream interventions outweigh the potential benefits. A bruit alone does not establish that routine screening improves outcomes.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Routine duplex screening is not recommended in asymptomatic adults; a bruit has limited diagnostic accuracy and does not change the USPSTF recommendation."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "CT angiography exposes the patient to contrast and radiation and is not an appropriate population screening test."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A screening ultrasound is not required to begin evidence-based management of established vascular risk factors, and antiplatelet decisions should be based on the patient's overall indications."
+        }
+      ]
+    },
+    "clinicalPearl": "Do not screen asymptomatic adults for carotid stenosis; focus on smoking cessation, blood-pressure control, lipid management, and other indicated prevention.",
+    "references": [
+      {
+        "title": "Screening for Asymptomatic Carotid Artery Stenosis: Recommendation Statement",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/carotid-artery-stenosis-screening",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "screening for asymptomatic carotid stenosis",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0064",
+    "stem": "A 74-year-old with ischemic cardiomyopathy has an LVEF of 30% and NYHA class II symptoms despite more than four months of optimized guideline-directed medical therapy. The patient is more than 40 days after myocardial infarction, has no reversible cause, and is expected to have meaningful survival beyond one year. Which intervention should be considered?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Routine permanent pacemaker implantation for all patients with reduced ejection fraction"
+      },
+      {
+        "id": "B",
+        "text": "Primary-prevention implantable cardioverter-defibrillator evaluation"
+      },
+      {
+        "id": "C",
+        "text": "Discontinue beta-blocker therapy because the ejection fraction remains low"
+      },
+      {
+        "id": "D",
+        "text": "Wait until sustained ventricular fibrillation occurs before referral"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "For appropriately selected patients with ischemic heart disease, LVEF of 35% or less, NYHA class II–III symptoms despite chronic guideline-directed medical therapy, and expected meaningful survival greater than one year, an ICD is recommended for primary prevention of sudden cardiac death. The patient is beyond the post-MI waiting period and has persistent systolic dysfunction.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A standard pacemaker treats clinically significant bradyarrhythmias or conduction disease; reduced ejection fraction alone is not an indication for routine pacing."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Evidence-based beta-blockers are part of guideline-directed HFrEF therapy and should not be stopped solely because the ejection fraction remains reduced."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Primary-prevention ICD decisions are made before a life-threatening arrhythmia occurs when guideline criteria are met."
+        }
+      ]
+    },
+    "clinicalPearl": "Consider primary-prevention ICD therapy when LVEF remains ≤35% with appropriate symptoms despite chronic GDMT and expected meaningful survival exceeds one year.",
+    "references": [
+      {
+        "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+        "organization": "American Heart Association, American College of Cardiology, and Heart Failure Society of America",
+        "url": "https://doi.org/10.1161/CIR.0000000000001063",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "primary prevention ICD in ischemic HFrEF",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0065",
+    "stem": "A 74-year-old has exertional syncope and progressive dyspnea. Echocardiography confirms severe high-gradient aortic stenosis with preserved left ventricular ejection fraction. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reassure the patient and repeat echocardiography in five years"
+      },
+      {
+        "id": "B",
+        "text": "Refer promptly to a multidisciplinary heart valve team for aortic valve replacement evaluation"
+      },
+      {
+        "id": "C",
+        "text": "Start a vasodilator as definitive treatment and defer specialist assessment"
+      },
+      {
+        "id": "D",
+        "text": "Recommend strenuous exercise to improve cardiac output"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Symptomatic severe aortic stenosis, particularly with exertional syncope and dyspnea, carries substantial risk and warrants prompt evaluation for aortic valve replacement. A multidisciplinary heart valve team can determine whether surgical or transcatheter replacement is appropriate based on anatomy, age, comorbidities, and procedural risk.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Surveillance alone is inappropriate for symptomatic severe aortic stenosis because symptoms indicate advanced disease and increased risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Medication does not correct the fixed valvular obstruction and should not delay valve-team evaluation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Strenuous exercise may provoke syncope or sudden deterioration in symptomatic severe aortic stenosis and is not an appropriate treatment."
+        }
+      ]
+    },
+    "clinicalPearl": "Symptomatic severe aortic stenosis requires prompt valve-team evaluation; medication and surveillance do not replace valve intervention.",
+    "references": [
+      {
+        "title": "2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease",
+        "organization": "American College of Cardiology and American Heart Association",
+        "url": "https://doi.org/10.1161/CIR.0000000000000923",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "management of symptomatic severe aortic stenosis",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
