@@ -614,7 +614,7 @@
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Routine screening for gestational diabetes is recommended at 24–28 weeks in pregnant patients not already known to have diabetes, regardless of whether traditional risk factors are present.",
+      "correctAnswer": "For pregnant patients without previously diagnosed diabetes or high-risk abnormal glucose metabolism detected earlier, routine gestational diabetes screening is performed at 24–28 weeks. ACOG does not recommend routine screening for gestational diabetes before 24 weeks because consistent maternal or neonatal benefit from early GDM diagnosis and treatment has not been demonstrated; earlier testing in patients with risk factors is intended to identify pregestational diabetes.",
       "distractors": [
         {
           "optionId": "B",
@@ -633,10 +633,10 @@
     "clinicalPearl": "Screen for gestational diabetes at 24–28 weeks in pregnant patients without known pregestational diabetes.",
     "references": [
       {
-        "title": "Gestational Diabetes Mellitus",
-        "organization": "ACOG",
-        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2018/02/gestational-diabetes-mellitus",
-        "year": 2018,
+        "title": "ACOG Clinical Practice Update: Screening for Gestational and Pregestational Diabetes in Pregnancy and Postpartum",
+        "organization": "American College of Obstetricians and Gynecologists",
+        "url": "https://doi.org/10.1097/AOG.0000000000005612",
+        "year": 2024,
         "accessedOn": "2026-12-09"
       }
     ],
@@ -4917,6 +4917,228 @@
         "young-adult"
       ],
       "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0067",
+    "stem": "A 32-year-old woman with a body mass index of 34 kg/m² and a history of gestational diabetes is 9 weeks pregnant. She has no known diagnosis of diabetes. Which screening approach is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Wait until 24–28 weeks for all glucose testing because early testing is never indicated"
+      },
+      {
+        "id": "B",
+        "text": "Screen now for previously unrecognized pregestational diabetes using standard diagnostic criteria; if negative, perform routine gestational diabetes screening at 24–28 weeks"
+      },
+      {
+        "id": "C",
+        "text": "Diagnose gestational diabetes based on the history alone and begin insulin immediately"
+      },
+      {
+        "id": "D",
+        "text": "Use urine glucose testing at each prenatal visit instead of blood testing"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "ACOG recommends screening for pregestational diabetes before 24 weeks, preferably at the onset of prenatal care, in patients with risk factors such as obesity and prior gestational diabetes. ACOG does not recommend routine screening for gestational diabetes before 24 weeks; if pregestational diabetes is not found, routine GDM screening should occur at 24–28 weeks.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Early testing is appropriate in patients with risk factors to identify previously unrecognized pregestational diabetes; only routine early GDM screening is not recommended."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A history of gestational diabetes increases risk but does not establish a current diagnosis or justify starting insulin without testing."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Urine glucose is not an adequate substitute for recommended blood-based diagnostic testing."
+        }
+      ]
+    },
+    "clinicalPearl": "In high-risk pregnant patients, screen early for previously unrecognized pregestational diabetes; if negative, perform routine GDM screening at 24–28 weeks.",
+    "references": [
+      {
+        "title": "ACOG Clinical Practice Update: Screening for Gestational and Pregestational Diabetes in Pregnancy and Postpartum",
+        "organization": "American College of Obstetricians and Gynecologists",
+        "url": "https://doi.org/10.1097/AOG.0000000000005612",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "early screening for pregestational diabetes in high-risk pregnancy",
+      "bodySystems": [
+        "reproductive",
+        "endocrine"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0068",
+    "stem": "A 29-year-old woman with a recent pregnancy complicated by gestational diabetes is 6 weeks postpartum. Which test is preferred to screen for persistent dysglycemia at this visit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hemoglobin A1C alone because it is unaffected by pregnancy or delivery"
+      },
+      {
+        "id": "B",
+        "text": "A fasting 75-g oral glucose tolerance test using nonpregnancy diagnostic criteria"
+      },
+      {
+        "id": "C",
+        "text": "Random urine glucose testing"
+      },
+      {
+        "id": "D",
+        "text": "No testing is needed if glucose values normalized during pregnancy"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "ACOG and ADA recommend a 75-g oral glucose tolerance test at 4–12 weeks postpartum using nonpregnancy diagnostic criteria. The OGTT is preferred over A1C during this early postpartum period because pregnancy-related red-cell turnover and blood loss at delivery can make A1C misleading. Ongoing screening for type 2 diabetes or prediabetes should continue every 1–3 years after a history of GDM.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A1C may be falsely low or otherwise unreliable in the early postpartum period because of pregnancy-related red-cell turnover and blood loss at delivery."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Urine glucose is not a recommended method for postpartum diabetes screening."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A history of GDM confers ongoing risk of type 2 diabetes and requires postpartum testing and lifelong surveillance."
+        }
+      ]
+    },
+    "clinicalPearl": "After GDM, obtain a 75-g OGTT at 4–12 weeks postpartum and continue diabetes screening every 1–3 years.",
+    "references": [
+      {
+        "title": "ACOG Clinical Practice Update: Screening for Gestational and Pregestational Diabetes in Pregnancy and Postpartum",
+        "organization": "American College of Obstetricians and Gynecologists",
+        "url": "https://doi.org/10.1097/AOG.0000000000005612",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "postpartum oral glucose tolerance testing after gestational diabetes",
+      "bodySystems": [
+        "reproductive",
+        "endocrine"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0069",
+    "stem": "A 34-year-old woman with gestational diabetes is preparing for discharge on postpartum day 2. She reports major barriers to returning for outpatient testing at 4–12 weeks. Which alternative can be offered under ACOG's 2024 clinical practice update?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A 75-g oral glucose tolerance test before hospital discharge, with counseling that routine postpartum follow-up remains important"
+      },
+      {
+        "id": "B",
+        "text": "A hemoglobin A1C on postpartum day 2 as the only test she will ever need"
+      },
+      {
+        "id": "C",
+        "text": "No postpartum testing because glucose usually normalizes immediately after delivery"
+      },
+      {
+        "id": "D",
+        "text": "A random urine glucose test before discharge"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "ACOG's 2024 Clinical Practice Update recognizes a 75-g OGTT performed around postpartum day 2 before hospital discharge as a reasonable alternative for patients who may not complete the standard 4–12-week postpartum test. Earlier inpatient testing can improve completion, although it may have lower sensitivity for some forms of dysglycemia; ongoing follow-up and lifelong screening remain necessary.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A1C is not the preferred early postpartum test because pregnancy-related red-cell turnover and delivery blood loss can affect the result; a single early A1C would not replace ongoing screening."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Patients with prior GDM remain at increased risk for prediabetes and type 2 diabetes and require postpartum screening."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Urine glucose is not a validated substitute for the recommended postpartum OGTT."
+        }
+      ]
+    },
+    "clinicalPearl": "When follow-up barriers are substantial, ACOG allows a 75-g OGTT before discharge as an alternative postpartum strategy, but continued follow-up is still required.",
+    "references": [
+      {
+        "title": "ACOG Clinical Practice Update: Screening for Gestational and Pregestational Diabetes in Pregnancy and Postpartum",
+        "organization": "American College of Obstetricians and Gynecologists",
+        "url": "https://doi.org/10.1097/AOG.0000000000005612",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "inpatient postpartum OGTT alternative after gestational diabetes",
+      "bodySystems": [
+        "reproductive",
+        "endocrine"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
     },
     "examMappings": {
       "aanpcbFnpC": {

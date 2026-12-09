@@ -828,3 +828,22 @@ test("geriatric updates use current cognitive-care, benzodiazepine-taper, and 4M
   assert.match(falls.rationale.correctAnswer, /affirmative response to any/);
   for (const question of [mci, taper, matters, falls]) assert.equal(question.reviewStatus, "draft");
 });
+
+
+test("gestational-diabetes questions reflect ACOG's 2024 screening update", () => {
+  const women = read("data/fnp/questions/womens-health-pregnancy-pediatrics.json");
+  const byId = id => women.find(question => question.questionId === id);
+  const routine = byId("FNP-WHP-0009");
+  assert.equal(routine.references[0].year, 2024);
+  assert.match(routine.rationale.correctAnswer, /24–28 weeks/);
+  const early = byId("FNP-WHP-0067");
+  assert.equal(early.correctOptionId, "B");
+  assert.match(early.rationale.correctAnswer, /pregestational diabetes/);
+  const postpartum = byId("FNP-WHP-0068");
+  assert.equal(postpartum.correctOptionId, "B");
+  assert.match(postpartum.rationale.correctAnswer, /75-g oral glucose tolerance test/);
+  const inpatient = byId("FNP-WHP-0069");
+  assert.equal(inpatient.correctOptionId, "A");
+  assert.match(inpatient.rationale.correctAnswer, /postpartum day 2/);
+  for (const question of [early, postpartum, inpatient]) assert.equal(question.reviewStatus, "draft");
+});
