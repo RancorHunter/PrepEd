@@ -1260,5 +1260,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0018",
+    "stem": "A 74-year-old taking warfarin presents with major gastrointestinal bleeding and hemodynamic instability. The INR is 5.8. Which reversal strategy is generally recommended while resuscitation and definitive bleeding management proceed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hold one dose of warfarin and repeat the INR in one week"
+      },
+      {
+        "id": "B",
+        "text": "Give oral vitamin K alone and discharge if the INR falls"
+      },
+      {
+        "id": "C",
+        "text": "Administer fresh frozen plasma only if the patient refuses other treatment"
+      },
+      {
+        "id": "D",
+        "text": "Give four-factor prothrombin complex concentrate with intravenous vitamin K and manage the bleeding emergently"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "Life-threatening or major warfarin-associated bleeding requires urgent reversal in addition to resuscitation and source control. Four-factor prothrombin complex concentrate is preferred for rapid reversal when available, with intravenous vitamin K to sustain reversal.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Simply holding warfarin is inadequate for active major bleeding and does not reverse anticoagulation rapidly."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Oral vitamin K alone is too slow and is not sufficient management for hemodynamically significant bleeding."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Four-factor PCC is generally preferred over plasma for rapid warfarin reversal when available; plasma is an alternative when PCC is unavailable."
+        }
+      ]
+    },
+    "clinicalPearl": "Major or life-threatening warfarin-associated bleeding requires urgent reversal, typically four-factor PCC plus intravenous vitamin K, alongside resuscitation and bleeding-source management.",
+    "references": [
+      {
+        "title": "2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants",
+        "organization": "American College of Cardiology",
+        "url": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2020/07/15/15/34/2020-acc-expert-consensus-decision-pathway",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "reversal of major warfarin-associated bleeding",
+      "bodySystems": [
+        "hematologic",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

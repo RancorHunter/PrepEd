@@ -1468,5 +1468,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0021",
+    "stem": "A 59-year-old with longstanding heartburn reports progressive difficulty swallowing solid food. Symptoms persist despite an adequate trial of proton-pump inhibitor therapy. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue empiric antacid therapy without further evaluation"
+      },
+      {
+        "id": "B",
+        "text": "Recommend avoiding all fluids with meals and reassess in one year"
+      },
+      {
+        "id": "C",
+        "text": "Order routine stool culture"
+      },
+      {
+        "id": "D",
+        "text": "Arrange upper endoscopy to evaluate an alarm symptom"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "Dysphagia is an alarm feature in a patient with reflux symptoms. Upper endoscopy is indicated to evaluate for structural disease, erosive esophagitis, stricture, or malignancy rather than continuing empiric therapy alone.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Persistent dysphagia is an alarm symptom and should not be managed with indefinite empiric treatment alone."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Dietary adjustments do not replace diagnostic evaluation of progressive dysphagia."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Stool culture does not evaluate esophageal dysphagia or suspected upper gastrointestinal structural disease."
+        }
+      ]
+    },
+    "clinicalPearl": "Dysphagia, gastrointestinal bleeding, anemia, weight loss, or persistent vomiting in a patient with reflux warrants diagnostic evaluation, often with upper endoscopy.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease",
+        "organization": "American College of Gastroenterology",
+        "url": "https://gi.org/guideline/diagnosis-and-management-of-gastroesophageal-reflux-disease/",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "GERD with alarm symptoms",
+      "bodySystems": [
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

@@ -1173,5 +1173,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0017",
+    "stem": "A 44-year-old presents with acute severe low-back pain, new urinary retention, saddle anesthesia, and bilateral leg weakness. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Recommend routine stretching and follow-up in six weeks"
+      },
+      {
+        "id": "B",
+        "text": "Arrange emergency evaluation and urgent MRI for possible cauda equina syndrome"
+      },
+      {
+        "id": "C",
+        "text": "Treat with an oral NSAID only and reassess next month"
+      },
+      {
+        "id": "D",
+        "text": "Refer for routine physical therapy without further assessment"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Urinary retention, saddle sensory loss, and bilateral neurologic deficits are red flags for cauda equina syndrome. This is a time-critical neurologic emergency requiring emergency assessment and urgent imaging, typically MRI, with specialist involvement.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Routine conservative follow-up is unsafe when symptoms suggest acute compression of the cauda equina."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Analgesia alone does not address a possible compressive neurologic emergency."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Routine physical therapy must not delay emergency diagnostic evaluation and specialist management."
+        }
+      ]
+    },
+    "clinicalPearl": "New urinary retention, saddle anesthesia, or progressive bilateral neurologic deficits with back pain require emergency evaluation for cauda equina syndrome.",
+    "references": [
+      {
+        "title": "ACR Appropriateness Criteria: Low Back Pain",
+        "organization": "American College of Radiology",
+        "url": "https://acsearch.acr.org/docs/69483/Narrative/",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "cauda equina red flags in acute low-back pain",
+      "bodySystems": [
+        "musculoskeletal",
+        "neurologic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

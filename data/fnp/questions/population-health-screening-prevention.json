@@ -1328,5 +1328,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0019",
+    "stem": "A healthy 42-year-old presents for preventive care and has never been tested for HIV. The patient reports no specific risk factors. Which screening recommendation is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Screen only if the patient reports injection drug use"
+      },
+      {
+        "id": "B",
+        "text": "Offer HIV screening as part of routine preventive care for adults, with testing frequency guided by risk and clinical context"
+      },
+      {
+        "id": "C",
+        "text": "Defer testing until symptoms of advanced immunodeficiency appear"
+      },
+      {
+        "id": "D",
+        "text": "Screen only during pregnancy"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends screening for HIV infection in adolescents and adults aged 15 to 65 years, with screening outside this age range for people at increased risk. Screening should be offered as part of routine preventive care rather than limited to symptom-driven testing.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Routine screening is recommended for the specified age group even when a patient does not disclose a specific risk factor."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "HIV screening is intended to identify infection before advanced symptoms develop."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Pregnancy is an important screening context, but screening recommendations are not limited to pregnant patients."
+        }
+      ]
+    },
+    "clinicalPearl": "Offer at least one routine HIV screening test to adults in the USPSTF-recommended age group, with repeat testing based on ongoing risk.",
+    "references": [
+      {
+        "title": "Human Immunodeficiency Virus (HIV) Infection: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/human-immunodeficiency-virus-hiv-infection-screening",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "routine HIV screening in adults",
+      "bodySystems": [
+        "infectious",
+        "population-health"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

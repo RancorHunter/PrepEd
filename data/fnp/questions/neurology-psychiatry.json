@@ -1391,5 +1391,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0020",
+    "stem": "A 29-year-old with a history of depression presents with four days of markedly decreased need for sleep, pressured speech, grandiosity, and impulsive spending. Which treatment principle is most appropriate when bipolar mania is suspected?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Start an SSRI alone as first-line monotherapy"
+      },
+      {
+        "id": "B",
+        "text": "Reassure the patient that this is a normal response to stress"
+      },
+      {
+        "id": "C",
+        "text": "Urgently assess safety and arrange appropriate mood-stabilizing or antimanic treatment; avoid antidepressant monotherapy"
+      },
+      {
+        "id": "D",
+        "text": "Prescribe a stimulant to restore normal sleep"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The presentation is concerning for mania and requires prompt assessment of safety, severity, psychosis, substance or medication contributors, and need for a higher level of care. Antimanic treatment is indicated; antidepressant monotherapy can worsen or destabilize bipolar illness.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Antidepressant monotherapy is not appropriate for acute mania and may precipitate or exacerbate mood switching."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Decreased need for sleep, pressured speech, grandiosity, and risky behavior are concerning for mania, not simply routine stress."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Stimulants may worsen activation and do not treat acute mania."
+        }
+      ]
+    },
+    "clinicalPearl": "Suspected mania warrants prompt safety assessment and antimanic management; do not treat acute mania with antidepressant monotherapy.",
+    "references": [
+      {
+        "title": "Bipolar Disorder: Assessment and Management",
+        "organization": "National Institute for Health and Care Excellence",
+        "url": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "recognition and initial management of acute mania",
+      "bodySystems": [
+        "neurologic",
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

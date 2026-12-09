@@ -1175,5 +1175,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0017",
+    "stem": "A 58-year-old has a changing pigmented lesion with asymmetry, irregular borders, color variation, and recent enlargement. Melanoma is suspected. Which diagnostic approach is preferred when feasible?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Observe with annual photographs without tissue diagnosis"
+      },
+      {
+        "id": "B",
+        "text": "Destruct the lesion with cryotherapy before diagnosis"
+      },
+      {
+        "id": "C",
+        "text": "Perform a superficial shave of only the darkest portion in every case"
+      },
+      {
+        "id": "D",
+        "text": "Perform a complete excisional biopsy with narrow margins and adequate depth for histopathologic assessment"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "When melanoma is suspected and anatomically feasible, a complete excisional biopsy with narrow margins and sufficient depth is preferred so the pathologist can assess the full lesion and Breslow thickness. The biopsy approach should be adapted to the site and clinical circumstances.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A changing lesion with multiple melanoma warning features requires timely diagnostic assessment rather than observation alone."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Destructive treatment prevents histopathologic evaluation and should not be used for a lesion suspicious for melanoma."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Sampling only a portion may compromise accurate assessment of tumor depth and staging; biopsy technique should aim to obtain an adequate specimen."
+        }
+      ]
+    },
+    "clinicalPearl": "A changing lesion with ABCDE warning features requires prompt evaluation; obtain an adequate biopsy specimen before definitive treatment.",
+    "references": [
+      {
+        "title": "Guidelines of Care for the Management of Primary Cutaneous Melanoma",
+        "organization": "American Academy of Dermatology",
+        "url": "https://www.aad.org/member/clinical-quality/guidelines/melanoma",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "biopsy of a lesion suspicious for melanoma",
+      "bodySystems": [
+        "integumentary"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

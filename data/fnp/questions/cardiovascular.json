@@ -2488,5 +2488,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0035",
+    "stem": "A 68-year-old with hypertension has persistent nonvalvular atrial fibrillation. The patient has no history of major bleeding, and the CHA₂DS₂-VASc score is 3. Which stroke-prevention approach is generally recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use aspirin alone because it is safer than anticoagulation"
+      },
+      {
+        "id": "B",
+        "text": "Offer oral anticoagulation after discussing benefits, risks, and patient preferences; a direct oral anticoagulant is generally preferred over warfarin when eligible"
+      },
+      {
+        "id": "C",
+        "text": "Defer stroke prevention until a transient ischemic attack occurs"
+      },
+      {
+        "id": "D",
+        "text": "Use dual antiplatelet therapy instead of anticoagulation"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "For patients with atrial fibrillation and an estimated annual thromboembolic risk at or above the guideline treatment threshold, oral anticoagulation is recommended. Direct oral anticoagulants are generally preferred over warfarin in eligible patients without a mechanical valve or moderate-to-severe rheumatic mitral stenosis.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Aspirin is not an adequate substitute for anticoagulation for stroke prevention in eligible patients with atrial fibrillation."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Stroke prevention is based on prospective thromboembolic risk, not waiting for a neurologic event."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Dual antiplatelet therapy is not an equivalent alternative to oral anticoagulation for atrial-fibrillation-related stroke prevention."
+        }
+      ]
+    },
+    "clinicalPearl": "Assess thromboembolic risk in atrial fibrillation and use oral anticoagulation when indicated; check for mechanical valves and significant mitral stenosis before choosing a DOAC.",
+    "references": [
+      {
+        "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
+        "organization": "AHA/ACC/ACCP/HRS",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001193",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "stroke prevention in nonvalvular atrial fibrillation",
+      "bodySystems": [
+        "cardiovascular",
+        "hematologic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

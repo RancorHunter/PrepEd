@@ -1492,5 +1492,81 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0021",
+    "stem": "A 70-year-old with suspected infection has a temperature of 39.1°C, heart rate 124/min, blood pressure 84/50 mm Hg, and new confusion. Sepsis with shock is suspected. Which initial management approach is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arrange routine outpatient follow-up after oral fluids"
+      },
+      {
+        "id": "B",
+        "text": "Delay antimicrobial therapy until all culture results are finalized"
+      },
+      {
+        "id": "C",
+        "text": "Initiate emergency sepsis management with prompt lactate measurement, blood cultures when this does not delay therapy, broad-spectrum antimicrobials, and rapid hemodynamic resuscitation"
+      },
+      {
+        "id": "D",
+        "text": "Treat the fever alone and reassess the next day"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Hypotension and acute altered mental status in a patient with suspected infection indicate a medical emergency with possible septic shock. Management includes immediate escalation, assessment of perfusion and lactate, obtaining cultures promptly when feasible without delaying antimicrobials, early appropriate broad-spectrum antibiotics, and resuscitation with frequent reassessment.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Hypotension and acute confusion are signs of possible shock and require emergency hospital-level care."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Cultures should be obtained before antibiotics when feasible, but treatment must not be delayed while waiting for final culture results."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antipyretics alone do not treat the underlying infection, shock, or impaired tissue perfusion."
+        }
+      ]
+    },
+    "clinicalPearl": "Suspected septic shock is time-critical: escalate immediately, obtain cultures if this does not delay treatment, give prompt antimicrobials, and reassess perfusion and response.",
+    "references": [
+      {
+        "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock",
+        "organization": "Society of Critical Care Medicine",
+        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-guidelines-2021",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "recognition and initial management of septic shock",
+      "bodySystems": [
+        "infectious",
+        "cardiovascular",
+        "neurologic",
+        "multisystem"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

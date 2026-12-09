@@ -1101,5 +1101,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0017",
+    "stem": "A 47-year-old without classic hyperglycemic symptoms has a hemoglobin A1c of 6.7% during routine screening. Which next step is appropriate to establish the diagnosis of diabetes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diagnose diabetes immediately without confirmation"
+      },
+      {
+        "id": "B",
+        "text": "Repeat testing or obtain a second diagnostic test and confirm an abnormal result on another occasion"
+      },
+      {
+        "id": "C",
+        "text": "Order a fasting insulin level because it is the diagnostic standard"
+      },
+      {
+        "id": "D",
+        "text": "Repeat the A1c in five years"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "In an asymptomatic person, a single abnormal diagnostic result should be confirmed with a second abnormal result, either by repeating the same test or using another accepted diagnostic test. A1c of at least 6.5% is in the diabetes range when measured with an appropriate standardized assay.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Without unequivocal hyperglycemia, diagnostic criteria require confirmation rather than relying on one abnormal result."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Fasting insulin is not a recommended diagnostic test for diabetes."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A result in the diabetes range requires timely confirmation and clinical follow-up, not a five-year delay."
+        }
+      ]
+    },
+    "clinicalPearl": "Confirm an abnormal diabetes test in an asymptomatic patient unless hyperglycemia is unequivocal.",
+    "references": [
+      {
+        "title": "Diabetes Tests and Diagnosis",
+        "organization": "National Institute of Diabetes and Digestive and Kidney Diseases",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "confirmatory testing for diabetes diagnosis",
+      "bodySystems": [
+        "endocrine",
+        "metabolic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

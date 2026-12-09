@@ -1182,5 +1182,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0017",
+    "stem": "A 62-year-old with chronic kidney disease has persistent urine albumin-to-creatinine ratio of 420 mg/g and hypertension. Serum potassium is normal. Which medication class is generally recommended to reduce kidney and cardiovascular risk?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A non-dihydropyridine calcium-channel blocker as the only kidney-protective therapy for all patients"
+      },
+      {
+        "id": "B",
+        "text": "Routine dual ACE inhibitor and ARB therapy"
+      },
+      {
+        "id": "C",
+        "text": "An ACE inhibitor or ARB at the maximally tolerated approved dose, with monitoring of creatinine and potassium"
+      },
+      {
+        "id": "D",
+        "text": "Avoid all renin-angiotensin system inhibitors in albuminuric CKD"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "For patients with hypertension and albuminuric chronic kidney disease, an ACE inhibitor or ARB is recommended to reduce progression and cardiovascular risk. Use one agent at an appropriate tolerated dose and monitor blood pressure, serum creatinine, and potassium after initiation or dose escalation.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A calcium-channel blocker may help control blood pressure but does not replace indicated ACE inhibitor or ARB therapy for albuminuric CKD."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Combining an ACE inhibitor with an ARB increases adverse effects such as hyperkalemia and acute kidney injury without routine added benefit."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Albuminuric CKD is a key indication for renin-angiotensin system blockade when not contraindicated."
+        }
+      ]
+    },
+    "clinicalPearl": "Use either an ACE inhibitor or an ARB for appropriate patients with albuminuric CKD; do not combine the two, and monitor creatinine and potassium.",
+    "references": [
+      {
+        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "organization": "KDIGO",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "renin-angiotensin system blockade in albuminuric CKD",
+      "bodySystems": [
+        "renal",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

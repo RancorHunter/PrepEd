@@ -167,3 +167,27 @@ test("progress and bookmarks persist through an injected storage adapter", () =>
   assert.equal(setBookmarked("PROGRESS-1", true, storage), true);
   assert.deepEqual(getBookmarkedQuestionIds(storage), ["PROGRESS-1"]);
 });
+
+
+test("metadata authored counts match all 263 stored questions", () => {
+  const metadata = read("data/fnp/metadata.json");
+  let total = 0;
+  for (const category of metadata.categories) {
+    const questions = read(category.file);
+    assert.equal(category.authoredCount, questions.length, category.id + " authoredCount mismatch");
+    total += questions.length;
+  }
+  assert.equal(total, 263);
+});
+
+test("every question explains exactly the three incorrect options once", () => {
+  const metadata = read("data/fnp/metadata.json");
+  for (const category of metadata.categories) {
+    for (const question of read(category.file)) {
+      const expected = ["A", "B", "C", "D"].filter(id => id !== question.correctOptionId).sort();
+      const actual = question.rationale.distractors.map(item => item.optionId).sort();
+      assert.deepEqual(actual, expected, question.questionId + " distractor mapping mismatch");
+      assert.ok(question.rationale.distractors.every(item => item.whyIncorrect?.trim().length >= 10), question.questionId + " missing distractor explanation");
+    }
+  }
+});

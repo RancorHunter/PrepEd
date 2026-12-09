@@ -10,6 +10,7 @@ const ids = new Set(), stems = new Map();
 let totalQuestions = 0;
 
 if (metadata.targetQuestionCount !== 1000) errors.push("targetQuestionCount must be 1,000.");
+if (!fs.existsSync(path.join(root, metadata.schema))) errors.push("Missing question schema: " + metadata.schema);
 if (sum(metadata.categories, "targetCount") !== metadata.targetQuestionCount) errors.push("Category targets must sum to targetQuestionCount.");
 
 for (const category of metadata.categories) {
@@ -23,6 +24,7 @@ for (const category of metadata.categories) {
     continue;
   }
   totalQuestions += questions.length;
+  if (category.authoredCount !== questions.length) errors.push(category.id + ": metadata authoredCount " + category.authoredCount + " does not match file count " + questions.length);
   if (questions.length < category.targetCount) warnings.push(category.id + ": " + questions.length + "/" + category.targetCount + " authored.");
 
   for (const q of questions) {
@@ -43,7 +45,9 @@ for (const category of metadata.categories) {
     const distractors = q.rationale?.distractors ?? [];
     const expectedWrong = ["A", "B", "C", "D"].filter(letter => letter !== q.correctOptionId);
     if (!q.rationale?.correctAnswer || distractors.length !== 3 ||
-        expectedWrong.some(letter => !distractors.some(d => d.optionId === letter && d.whyIncorrect))) {
+        new Set(distractors.map(d => d.optionId)).size !== 3 ||
+        expectedWrong.some(letter => !distractors.some(d => d.optionId === letter && d.whyIncorrect)) ||
+        distractors.some(d => d.optionId === q.correctOptionId || !expectedWrong.includes(d.optionId))) {
       errors.push(id + ": rationale must explain the correct answer and all three distractors.");
     }
     if (!q.clinicalPearl || !q.taxonomy?.subtopic || !q.taxonomy?.ageGroups?.length ||

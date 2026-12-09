@@ -1258,5 +1258,80 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0018",
+    "stem": "An 81-year-old reports two falls in the past six months. The patient takes a benzodiazepine at bedtime and an antihypertensive medication. Which initial approach best supports fall-risk reduction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Recommend strict bed rest to prevent additional falls"
+      },
+      {
+        "id": "B",
+        "text": "Assess gait, balance, orthostatic blood pressure, vision, and medications, then address modifiable risks"
+      },
+      {
+        "id": "C",
+        "text": "Stop every prescribed medication immediately"
+      },
+      {
+        "id": "D",
+        "text": "Reassure the patient that falls are an inevitable part of aging"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Recurrent falls warrant a multifactorial assessment that includes gait and balance, orthostatic blood pressure, vision, footwear and environment, and medication review. Sedatives and other fall-risk-increasing medications should be reviewed and deprescribed or adjusted when clinically appropriate.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Bed rest worsens deconditioning and does not address the causes of falls."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Abruptly stopping all medications can cause harm; medication changes should be individualized and supervised."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Falls are not an inevitable consequence of aging, and modifiable risk factors should be identified and treated."
+        }
+      ]
+    },
+    "clinicalPearl": "Use a multifactorial fall assessment and review medications that increase sedation, orthostasis, or impaired balance.",
+    "references": [
+      {
+        "title": "STEADI: Older Adult Fall Prevention",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/steadi/about/index.html",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "multifactorial assessment after recurrent falls",
+      "bodySystems": [
+        "neurologic",
+        "musculoskeletal",
+        "geriatric"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

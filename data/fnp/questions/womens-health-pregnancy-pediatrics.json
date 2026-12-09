@@ -1551,5 +1551,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0022",
+    "stem": "A 12-week pregnant patient has no urinary symptoms and no history of recurrent urinary tract infection. Which screening approach is recommended for asymptomatic bacteriuria?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Obtain a urine culture once early in prenatal care and treat significant bacteriuria with an appropriate pregnancy-safe antibiotic"
+      },
+      {
+        "id": "B",
+        "text": "Do not screen unless fever or dysuria develops"
+      },
+      {
+        "id": "C",
+        "text": "Use dipstick leukocytes alone at every visit as the definitive test"
+      },
+      {
+        "id": "D",
+        "text": "Treat every pregnant patient empirically with antibiotics regardless of testing"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Pregnant patients should be screened for asymptomatic bacteriuria with a urine culture early in prenatal care. Significant bacteriuria is treated with an antimicrobial selected for pregnancy safety and susceptibility results.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Screening is recommended because untreated asymptomatic bacteriuria in pregnancy increases the risk of pyelonephritis and adverse outcomes."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Urine culture is the recommended screening test; dipstick findings alone do not reliably establish asymptomatic bacteriuria."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antibiotics should be targeted to culture-confirmed significant bacteriuria rather than given routinely to every pregnant patient."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen for asymptomatic bacteriuria with a urine culture early in pregnancy and treat culture-confirmed significant bacteriuria.",
+    "references": [
+      {
+        "title": "Urinary Tract Infections in Pregnant Individuals",
+        "organization": "American College of Obstetricians and Gynecologists",
+        "url": "https://www.acog.org/clinical/clinical-guidance/clinical-consensus/articles/2023/08/urinary-tract-infections-in-pregnant-individuals",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "asymptomatic bacteriuria screening in pregnancy",
+      "bodySystems": [
+        "genitourinary",
+        "reproductive"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

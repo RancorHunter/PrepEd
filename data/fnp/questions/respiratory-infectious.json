@@ -1542,5 +1542,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0023",
+    "stem": "A 56-year-old with community-acquired pneumonia is being treated as an outpatient. The patient has no major comorbidities, no risk factors for MRSA or Pseudomonas, and no drug allergies. Which empiric regimen is an accepted option?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Routine vancomycin plus cefepime for all outpatient cases"
+      },
+      {
+        "id": "B",
+        "text": "No antimicrobial therapy regardless of clinical findings"
+      },
+      {
+        "id": "C",
+        "text": "Amoxicillin 1 g orally three times daily, with reassessment and supportive care"
+      },
+      {
+        "id": "D",
+        "text": "Long-term suppressive azithromycin for six months"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "For otherwise healthy outpatients with community-acquired pneumonia and no risk factors for resistant pathogens, high-dose amoxicillin is an accepted empiric option. Choice of therapy should account for local guidance, allergy history, and individual clinical factors.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Broad intravenous coverage for MRSA and Pseudomonas is not indicated routinely in uncomplicated outpatient pneumonia without relevant risk factors."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Clinically diagnosed bacterial community-acquired pneumonia generally requires appropriate antimicrobial treatment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Prolonged suppressive macrolide therapy is not a standard treatment course for an acute uncomplicated outpatient episode."
+        }
+      ]
+    },
+    "clinicalPearl": "Select outpatient CAP therapy according to comorbidities, allergy history, local resistance patterns, and validated risk factors for resistant pathogens.",
+    "references": [
+      {
+        "title": "Diagnosis and Treatment of Adults with Community-acquired Pneumonia",
+        "organization": "American Thoracic Society/Infectious Diseases Society of America",
+        "url": "https://www.atsjournals.org/doi/10.1164/rccm.201908-1581ST",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "empiric outpatient community-acquired pneumonia therapy",
+      "bodySystems": [
+        "respiratory",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
