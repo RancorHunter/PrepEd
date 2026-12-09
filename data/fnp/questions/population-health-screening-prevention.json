@@ -1253,5 +1253,83 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0018",
+    "stem": "A 31-year-old woman presents for routine preventive care and has no visible injuries or disclosed safety concerns. Which preventive approach is recommended by USPSTF?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Screen women of reproductive age for intimate partner violence and provide or refer those who screen positive to ongoing support services"
+      },
+      {
+        "id": "B",
+        "text": "Screen only when bruising is visible"
+      },
+      {
+        "id": "C",
+        "text": "Do not ask about violence unless the patient volunteers it"
+      },
+      {
+        "id": "D",
+        "text": "Screen only after pregnancy"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends screening women of reproductive age, including pregnant and postpartum women, for intimate partner violence and providing or referring those who screen positive to ongoing support services.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Screening is recommended even when injuries are not visible or concerns are not volunteered."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Visible injuries are not required for IPV screening; many patients do not have physical signs."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Routine screening should not depend on spontaneous disclosure."
+        },
+        {
+          "whyIncorrect": "Screening applies to women of reproductive age broadly, not only during pregnancy."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen women of reproductive age for IPV and connect positive screens to ongoing support services.",
+    "references": [
+      {
+        "title": "Intimate Partner Violence and Caregiver Abuse of Older or Vulnerable Adults: Screening",
+        "organization": "USPSTF",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/intimate-partner-violence-and-abuse-of-elderly-and-vulnerable-adults-screening",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "intimate partner violence screening",
+      "bodySystems": [
+        "population-health",
+        "reproductive",
+        "professional-practice"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
