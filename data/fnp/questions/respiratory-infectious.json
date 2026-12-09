@@ -1397,5 +1397,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0021",
+    "stem": "A 25-year-old is treated in urgent care for an asthma exacerbation and improves after bronchodilator therapy. Which discharge planning element is most important to reduce future risk?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ensure an ICS-containing controller plan, review inhaler technique, and provide a written asthma action plan with follow-up"
+      },
+      {
+        "id": "B",
+        "text": "Discontinue all controller medication because symptoms improved"
+      },
+      {
+        "id": "C",
+        "text": "Prescribe SABA-only therapy indefinitely"
+      },
+      {
+        "id": "D",
+        "text": "Advise the patient to avoid all physical activity"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "After an exacerbation, patients need an ICS-containing treatment strategy, inhaler technique and adherence review, a written action plan, trigger education, and timely follow-up to reduce recurrence and severe outcomes.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Stopping controller therapy after an exacerbation increases risk of recurrent symptoms and attacks."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "SABA-only treatment is not recommended as the sole long-term asthma strategy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Appropriate exercise is generally encouraged once asthma is controlled; avoiding all activity is unnecessary."
+        }
+      ]
+    },
+    "clinicalPearl": "After an asthma exacerbation, reinforce ICS-containing therapy, inhaler technique, an action plan, and timely follow-up.",
+    "references": [
+      {
+        "title": "Global Strategy for Asthma Management and Prevention",
+        "organization": "GINA",
+        "url": "https://ginasthma.org/2025-gina-strategy-report/",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "asthma exacerbation discharge planning",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
