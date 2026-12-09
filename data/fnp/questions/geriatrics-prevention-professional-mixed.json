@@ -1405,5 +1405,224 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0020",
+    "stem": "An 81-year-old presents with multiple unexplained bruises and inconsistent explanations for recent injuries. The accompanying caregiver answers questions for the patient and refuses to leave the room. What is the most appropriate initial action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Interview the patient privately, assess immediate safety, and document objective findings"
+      },
+      {
+        "id": "B",
+        "text": "Confront the caregiver in the waiting room and accuse them of abuse"
+      },
+      {
+        "id": "C",
+        "text": "Ignore the findings unless the patient independently reports abuse"
+      },
+      {
+        "id": "D",
+        "text": "Discharge the patient without further assessment because the caregiver is present"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Unexplained injuries and controlling caregiver behavior raise concern for elder mistreatment. The clinician should speak with the patient privately, assess immediate safety and decision-making capacity, document objective findings, and follow applicable reporting requirements and local adult protective services pathways.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Confrontation may increase risk to the patient and is not a substitute for a private, trauma-informed assessment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Older adults may be unable or afraid to disclose abuse; clinicians should assess concerning findings rather than wait for spontaneous disclosure."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Discharging without assessment may leave the patient in immediate danger and fails to address potential abuse or neglect."
+        }
+      ]
+    },
+    "clinicalPearl": "Suspected elder mistreatment warrants a private, trauma-informed assessment, documentation, immediate safety planning, and reporting according to state law.",
+    "references": [
+      {
+        "title": "How Do I Report Elder Abuse or Abuse of an Older Person or Senior?",
+        "organization": "U.S. Department of Health and Human Services",
+        "url": "https://www.hhs.gov/answers/programs-for-families-and-children/how-do-i-report-elder-abuse/index.html",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "initial response to suspected elder mistreatment",
+      "bodySystems": [
+        "psychosocial"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0021",
+    "stem": "A 74-year-old who provides daily care for a spouse with dementia reports exhaustion, depressed mood, and difficulty maintaining personal medical appointments. Which intervention is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tell the caregiver that these symptoms are an expected part of aging"
+      },
+      {
+        "id": "B",
+        "text": "Assess caregiver strain and connect the caregiver with respite services, support resources, and social work assistance"
+      },
+      {
+        "id": "C",
+        "text": "Recommend stopping all caregiving immediately without arranging a safe plan"
+      },
+      {
+        "id": "D",
+        "text": "Avoid discussing caregiver wellbeing because the patient is the person with dementia"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Caregiver strain can affect both caregiver health and the safety of the person receiving care. Assessment should include caregiver health, mood, support, and safety needs; referrals to respite care, support groups, community services, and social work can help.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Caregiver exhaustion and depressive symptoms are not inevitable or benign; they warrant assessment and support."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Abruptly stopping care without a safe transition plan could place the person with dementia at risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Caregiver wellbeing is directly relevant to the sustainability and safety of dementia care."
+        }
+      ]
+    },
+    "clinicalPearl": "Assess caregiver burden and connect families with respite, support groups, community services, and social work resources.",
+    "references": [
+      {
+        "title": "Caregiving",
+        "organization": "National Institute on Aging",
+        "url": "https://www.nia.nih.gov/health/caregiving",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "assessment and support for dementia caregiver burden",
+      "bodySystems": [
+        "psychosocial"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0022",
+    "stem": "A 76-year-old has no subjective hearing difficulty, does not report communication problems, and has no known hearing-related symptoms. What is the USPSTF recommendation for routine screening for age-related hearing loss in this asymptomatic population?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Recommend annual audiometry for every adult older than 65 years"
+      },
+      {
+        "id": "B",
+        "text": "Do not evaluate hearing even if the patient later reports difficulty"
+      },
+      {
+        "id": "C",
+        "text": "The USPSTF finds insufficient evidence to recommend for or against routine screening; use clinical judgment and evaluate if concerns arise"
+      },
+      {
+        "id": "D",
+        "text": "Screen only after a fall or cognitive diagnosis"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The USPSTF concludes that evidence is insufficient to assess the balance of benefits and harms of screening asymptomatic adults aged 50 years or older for hearing loss. This is an I statement, not a recommendation against evaluating patients who report hearing difficulty.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The USPSTF has not established that routine screening of all asymptomatic older adults improves health outcomes."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "The I statement applies to asymptomatic adults; patients who report hearing difficulty should be evaluated based on clinical judgment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Hearing evaluation should be guided by symptoms and clinical concerns, not delayed until a fall or cognitive diagnosis."
+        }
+      ]
+    },
+    "clinicalPearl": "For asymptomatic adults aged 50 years or older, USPSTF finds insufficient evidence for routine hearing-loss screening; evaluate reported hearing concerns.",
+    "references": [
+      {
+        "title": "Hearing Loss in Older Adults: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hearing-loss-in-older-adults-screening",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "USPSTF evidence statement for asymptomatic hearing loss screening",
+      "bodySystems": [
+        "auditory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
