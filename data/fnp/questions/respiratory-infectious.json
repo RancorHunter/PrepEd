@@ -1320,5 +1320,82 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0020",
+    "stem": "A 40-year-old has a positive interferon-gamma release assay during employment screening but no cough, fever, night sweats, or weight loss. What is the next step before diagnosing latent tuberculosis infection and starting treatment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Obtain a chest radiograph and evaluate for active TB disease"
+      },
+      {
+        "id": "B",
+        "text": "Start latent TB treatment immediately without assessing for active disease"
+      },
+      {
+        "id": "C",
+        "text": "Repeat the IGRA weekly until negative"
+      },
+      {
+        "id": "D",
+        "text": "Prescribe routine community-acquired pneumonia antibiotics"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "A positive TB infection test requires evaluation for active disease, including symptom assessment and chest radiography. Sputum testing is indicated when symptoms or imaging suggest pulmonary TB; latent TB treatment follows exclusion of active disease.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Active TB must be excluded before starting a latent TB regimen to avoid inadequate treatment and resistance."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Starting latent TB treatment without evaluating for active disease is unsafe."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Repeating the IGRA does not determine whether active disease is present and is not a routine confirmation strategy after a positive test."
+        },
+        {
+          "whyIncorrect": "Routine pneumonia antibiotics do not treat TB infection."
+        }
+      ]
+    },
+    "clinicalPearl": "After a positive TB infection test, evaluate for active disease with symptom review and chest radiography before treating latent infection.",
+    "references": [
+      {
+        "title": "Clinical Testing and Diagnosis for Tuberculosis",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/tb/hcp/testing-diagnosis/index.html",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "latent tuberculosis infection evaluation",
+      "bodySystems": [
+        "respiratory",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
