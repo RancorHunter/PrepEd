@@ -1680,5 +1680,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0024",
+    "stem": "A 63-year-old with symptomatic HFrEF and an ejection fraction of 30% has no contraindication to guideline-directed therapy. Which medication class should be included because it reduces heart-failure hospitalization and cardiovascular death?",
+    "options": [
+      {
+        "id": "A",
+        "text": "SGLT2 inhibitor"
+      },
+      {
+        "id": "B",
+        "text": "Non-dihydropyridine calcium channel blocker as routine first-line HFrEF therapy"
+      },
+      {
+        "id": "C",
+        "text": "Chronic NSAID"
+      },
+      {
+        "id": "D",
+        "text": "Class IC antiarrhythmic"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "SGLT2 inhibitors are one of the foundational medication classes for HFrEF and reduce heart-failure hospitalization and cardiovascular death, regardless of diabetes status.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Non-dihydropyridine calcium channel blockers can worsen systolic dysfunction and are not foundational HFrEF therapy."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "NSAIDs can worsen fluid retention and kidney function in heart failure."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Class IC antiarrhythmics are not HFrEF disease-modifying therapy and may be harmful in structural heart disease."
+        }
+      ]
+    },
+    "clinicalPearl": "The four foundational HFrEF medication classes include ARNI/ACEi/ARB, evidence-based beta blocker, MRA, and SGLT2 inhibitor.",
+    "references": [
+      {
+        "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+        "organization": "AHA/ACC/HFSA",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001063",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "HFrEF guideline-directed medical therapy",
+      "bodySystems": [
+        "cardiovascular",
+        "renal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
