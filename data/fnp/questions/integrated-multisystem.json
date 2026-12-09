@@ -1190,5 +1190,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0017",
+    "stem": "A 76-year-old with diabetes and CKD presents with fever, dysuria, confusion, and blood pressure 86/50 mm Hg. Which priority best guides initial management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Emergency sepsis evaluation and resuscitation, including assessment for urinary source and organ dysfunction"
+      },
+      {
+        "id": "B",
+        "text": "Routine oral antibiotic prescription with follow-up in one week"
+      },
+      {
+        "id": "C",
+        "text": "Wait for urine culture before starting any treatment"
+      },
+      {
+        "id": "D",
+        "text": "Treat confusion as dementia progression"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Infection symptoms with hypotension and acute confusion indicate possible sepsis with organ dysfunction. Emergency evaluation, stabilization, cultures when appropriate, and prompt antimicrobial therapy are priorities.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Hypotension and altered mental status make routine outpatient treatment unsafe."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Treatment should not be delayed while awaiting cultures in suspected sepsis."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Acute confusion over a short interval is not explained by chronic dementia progression alone."
+        }
+      ]
+    },
+    "clinicalPearl": "Suspected infection with hypotension and acute confusion is sepsis until proven otherwise and requires emergency escalation.",
+    "references": [
+      {
+        "title": "Surviving Sepsis Campaign International Guidelines",
+        "organization": "SCCM/ESICM",
+        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "bodySystems": [
+        "infectious",
+        "renal",
+        "neurological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
