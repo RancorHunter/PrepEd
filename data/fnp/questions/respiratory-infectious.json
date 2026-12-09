@@ -657,5 +657,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0011",
+    "stem": "A 46-year-old outpatient with community-acquired pneumonia has improved clinically after appropriate antimicrobial therapy. The patient is afebrile, hemodynamically stable, and able to eat. What principle should guide treatment duration?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use the shortest effective course guided by clinical stability and applicable guideline recommendations"
+      },
+      {
+        "id": "B",
+        "text": "Continue antibiotics for at least 30 days in every case"
+      },
+      {
+        "id": "C",
+        "text": "Stop antibiotics after the first dose once fever improves"
+      },
+      {
+        "id": "D",
+        "text": "Extend therapy until the chest radiograph is completely normal"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For uncomplicated CAP, treatment duration is guided by clinical stability and pathogen-specific considerations; prolonged courses are not routinely required, and radiographic resolution often lags behind clinical recovery.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Routine 30-day therapy is unnecessary for most uncomplicated CAP and increases adverse effects and resistance."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A single dose is inadequate treatment for bacterial pneumonia."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Radiographic abnormalities can persist after clinical improvement and are not a reason by themselves to prolong antibiotics."
+        }
+      ]
+    },
+    "clinicalPearl": "Treat CAP for an evidence-based duration guided by clinical stability, not until the chest radiograph fully clears.",
+    "references": [
+      {
+        "title": "Diagnosis and Treatment of Adults with Community-acquired Pneumonia",
+        "organization": "ATS/IDSA",
+        "url": "https://www.atsjournals.org/doi/10.1164/rccm.201908-1581ST",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "community-acquired pneumonia treatment duration",
+      "bodySystems": [
+        "respiratory",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
