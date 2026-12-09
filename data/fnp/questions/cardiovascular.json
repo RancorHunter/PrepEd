@@ -2634,5 +2634,370 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0037",
+    "stem": "A 32-year-old presents with sudden-onset palpitations. ECG shows a regular narrow-complex tachycardia at 190/min. Blood pressure is 118/72 mm Hg, and the patient is alert without chest pain or heart failure. What is the recommended initial intervention?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Immediate synchronized cardioversion"
+      },
+      {
+        "id": "B",
+        "text": "A vagal maneuver, such as a modified Valsalva maneuver"
+      },
+      {
+        "id": "C",
+        "text": "Intravenous amiodarone as first-line therapy"
+      },
+      {
+        "id": "D",
+        "text": "Oral digoxin and outpatient follow-up"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "For a hemodynamically stable patient with regular supraventricular tachycardia, vagal maneuvers are recommended as initial acute treatment. If unsuccessful, adenosine is recommended for regular SVT.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Synchronized cardioversion is indicated for hemodynamic instability or when appropriate pharmacologic treatment is ineffective or contraindicated."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Intravenous amiodarone is not the recommended first intervention for stable regular narrow-complex SVT."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Oral digoxin is not an acute conversion strategy for a symptomatic regular SVT episode."
+        }
+      ]
+    },
+    "clinicalPearl": "In stable regular SVT, begin with a vagal maneuver; use adenosine if the maneuver is unsuccessful.",
+    "references": [
+      {
+        "title": "2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular Tachycardia",
+        "organization": "ACC/AHA/HRS",
+        "url": "https://www.jacc.org/doi/10.1016/j.jacc.2015.08.856",
+        "year": 2015,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "acute management of stable regular supraventricular tachycardia",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0038",
+    "stem": "A 52-year-old with isolated mitral valve prolapse and no history of infective endocarditis is scheduled for a dental procedure involving gingival manipulation. Which plan is appropriate regarding antibiotic prophylaxis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Give amoxicillin before every dental procedure because any valve abnormality is high risk"
+      },
+      {
+        "id": "B",
+        "text": "Give clindamycin because mitral valve prolapse requires prophylaxis"
+      },
+      {
+        "id": "C",
+        "text": "Give a 7-day antibiotic course after the procedure"
+      },
+      {
+        "id": "D",
+        "text": "Do not prescribe infective endocarditis prophylaxis solely for isolated mitral valve prolapse"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "AHA guidance reserves dental antibiotic prophylaxis for patients with cardiac conditions associated with the highest risk of adverse outcomes, such as prosthetic cardiac valves, prior infective endocarditis, selected congenital heart disease, or transplant valvulopathy. Isolated mitral valve prolapse is not an indication.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Not every structural or native-valve abnormality qualifies for prophylaxis; recommendations are restricted to specific highest-risk conditions."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Isolated mitral valve prolapse is not an indication, and clindamycin is no longer recommended as an endocarditis prophylaxis regimen."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A prolonged post-procedure antibiotic course is not recommended for endocarditis prophylaxis."
+        }
+      ]
+    },
+    "clinicalPearl": "Reserve dental endocarditis prophylaxis for defined highest-risk cardiac conditions; isolated mitral valve prolapse does not qualify.",
+    "references": [
+      {
+        "title": "Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association",
+        "organization": "American Heart Association",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000969",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "infective endocarditis dental prophylaxis eligibility",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0039",
+    "stem": "A 24-year-old athlete reports exertional syncope. A first-degree relative died suddenly at age 38. Examination reveals a systolic murmur that becomes louder with Valsalva. Which diagnostic test is recommended first to evaluate suspected hypertrophic cardiomyopathy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Transthoracic echocardiography"
+      },
+      {
+        "id": "B",
+        "text": "Routine exercise treadmill testing without imaging"
+      },
+      {
+        "id": "C",
+        "text": "Coronary artery calcium scoring"
+      },
+      {
+        "id": "D",
+        "text": "Ambulatory blood pressure monitoring"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Transthoracic echocardiography is recommended in the initial evaluation of suspected hypertrophic cardiomyopathy. A comprehensive history, including a three-generation family history, is also important.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Exercise testing may have a role in selected evaluation after initial assessment, but it does not replace transthoracic echocardiography for initial structural diagnosis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Coronary calcium scoring evaluates coronary atherosclerosis and does not establish hypertrophic cardiomyopathy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Ambulatory blood pressure monitoring does not evaluate suspected myocardial hypertrophy or dynamic outflow obstruction."
+        }
+      ]
+    },
+    "clinicalPearl": "Suspected hypertrophic cardiomyopathy warrants transthoracic echocardiography and careful assessment of family history and exertional symptoms.",
+    "references": [
+      {
+        "title": "2024 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy",
+        "organization": "AHA/ACC/AMSSM/HRS/PACES/SCMR",
+        "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2024.02.014",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "hypertrophic cardiomyopathy initial diagnostic evaluation",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0040",
+    "stem": "A 70-year-old with heart failure has an LVEF of 58%, persistent exertional symptoms, and an eGFR of 55 mL/min/1.73 m². The patient does not have diabetes. Which medication class can reduce heart-failure hospitalizations and cardiovascular mortality in this setting?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Routine long-term nitrates for all patients with preserved ejection fraction"
+      },
+      {
+        "id": "B",
+        "text": "A non-dihydropyridine calcium channel blocker as disease-modifying therapy"
+      },
+      {
+        "id": "C",
+        "text": "A sodium-glucose cotransporter-2 inhibitor"
+      },
+      {
+        "id": "D",
+        "text": "A class I antiarrhythmic medication in the absence of arrhythmia"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Guidelines state that an SGLT2 inhibitor can be beneficial in patients with heart failure with preserved ejection fraction to reduce heart-failure hospitalizations and cardiovascular mortality. The benefit is not limited to patients with diabetes.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Routine nitrates are not recommended as disease-modifying therapy for all patients with HFpEF."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "A nondihydropyridine calcium channel blocker is not the guideline-supported disease-modifying class described for HFpEF."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Class I antiarrhythmics are not indicated without a specific arrhythmia and are not HFpEF disease-modifying therapy."
+        }
+      ]
+    },
+    "clinicalPearl": "SGLT2 inhibitors can benefit symptomatic HFpEF even when the patient does not have diabetes.",
+    "references": [
+      {
+        "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+        "organization": "AHA/ACC/HFSA",
+        "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2021.12.011",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "HFpEF disease-modifying pharmacotherapy",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0041",
+    "stem": "A 67-year-old has a brief episode of syncope while standing in a warm room. The patient is now stable and has no focal neurologic deficit. Which evaluation is part of the recommended initial assessment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Routine brain MRI and EEG for every patient"
+      },
+      {
+        "id": "B",
+        "text": "A broad panel of laboratory tests regardless of history or examination"
+      },
+      {
+        "id": "C",
+        "text": "Immediate coronary angiography"
+      },
+      {
+        "id": "D",
+        "text": "Detailed history and physical examination including orthostatic blood pressure and heart rate, plus a resting 12-lead ECG"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "Initial syncope evaluation should include a detailed history and physical examination, orthostatic blood pressure and heart-rate measurements, and a resting 12-lead ECG. Additional testing should be guided by the clinical findings rather than ordered routinely.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Routine neuroimaging and EEG are not recommended without focal neurologic findings, trauma, or a specific neurologic suspicion."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Routine comprehensive laboratory testing is not useful for every patient; tests should be targeted to the history and examination."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Coronary angiography is not a routine initial test for syncope without evidence of an acute coronary indication."
+        }
+      ]
+    },
+    "clinicalPearl": "Start syncope evaluation with history, physical examination including orthostatic vitals, and a 12-lead ECG; tailor further testing to findings.",
+    "references": [
+      {
+        "title": "2017 ACC/AHA/HRS Guideline for the Evaluation and Management of Patients With Syncope",
+        "organization": "ACC/AHA/HRS",
+        "url": "https://www.jacc.org/doi/10.1016/j.jacc.2017.03.003",
+        "year": 2017,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "initial syncope assessment",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
