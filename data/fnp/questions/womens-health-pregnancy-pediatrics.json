@@ -811,5 +811,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0012",
+    "stem": "A 63-year-old who has been menopausal for 11 years reports new vaginal bleeding. What is the most appropriate approach?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prompt evaluation of the endometrium with transvaginal ultrasound and/or endometrial sampling as indicated"
+      },
+      {
+        "id": "B",
+        "text": "Reassure that bleeding is normal after menopause"
+      },
+      {
+        "id": "C",
+        "text": "Start combined oral contraceptives without evaluation"
+      },
+      {
+        "id": "D",
+        "text": "Wait six months to see whether bleeding recurs"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Postmenopausal bleeding requires evaluation to exclude endometrial cancer and other pathology. Transvaginal ultrasound and endometrial sampling are selected based on risk factors, endometrial thickness, and clinical context.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Postmenopausal bleeding is not considered normal and must be evaluated."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Hormonal therapy should not be started before evaluating unexplained postmenopausal bleeding."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Delaying assessment can delay diagnosis of endometrial malignancy."
+        }
+      ]
+    },
+    "clinicalPearl": "Any postmenopausal bleeding warrants prompt evaluation for endometrial pathology.",
+    "references": [
+      {
+        "title": "The Role of Transvaginal Ultrasonography in Evaluating the Endometrium of Women With Postmenopausal Bleeding",
+        "organization": "ACOG",
+        "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2018/03/the-role-of-transvaginal-ultrasonography-in-evaluating-the-endometrium-of-women-with-postmenopausal-bleeding",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "postmenopausal bleeding evaluation",
+      "bodySystems": [
+        "reproductive"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
