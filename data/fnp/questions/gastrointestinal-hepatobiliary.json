@@ -437,5 +437,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0007",
+    "stem": "A 61-year-old with several months of reflux symptoms reports progressive dysphagia and unintentional weight loss. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue empiric antacid therapy without further evaluation"
+      },
+      {
+        "id": "B",
+        "text": "Arrange prompt upper endoscopy to evaluate alarm symptoms"
+      },
+      {
+        "id": "C",
+        "text": "Reassure that dysphagia is expected with aging"
+      },
+      {
+        "id": "D",
+        "text": "Start long-term antibiotics"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Progressive dysphagia and unintentional weight loss are alarm features in a patient with reflux symptoms and warrant prompt upper endoscopy to evaluate for structural disease, malignancy, or complications.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Alarm features require diagnostic evaluation rather than indefinite empiric treatment alone."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Progressive dysphagia is not a normal consequence of aging."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antibiotics do not evaluate or treat the potential causes of esophageal dysphagia."
+        }
+      ]
+    },
+    "clinicalPearl": "Dysphagia and unexplained weight loss are GERD alarm features that warrant endoscopic evaluation.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline for the Diagnosis and Management of GERD",
+        "organization": "ACG",
+        "url": "https://gi.org/clinical-guidelines/",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "GERD alarm symptom evaluation",
+      "bodySystems": [
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
