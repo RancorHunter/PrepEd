@@ -294,5 +294,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0005",
+    "stem": "A 73-year-old with atrial fibrillation takes apixaban and is scheduled for an elective procedure. What is the safest general approach?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue without informing the procedural team"
+      },
+      {
+        "id": "B",
+        "text": "Coordinate interruption based on bleeding risk, renal function, and procedure type; do not stop or bridge without a plan"
+      },
+      {
+        "id": "C",
+        "text": "Stop apixaban permanently"
+      },
+      {
+        "id": "D",
+        "text": "Take an extra dose on procedure morning"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Periprocedural DOAC management is individualized to procedural bleeding risk, renal function, and thromboembolic risk. The prescriber and procedural team should coordinate timing; routine heparin bridging is generally unnecessary for most DOAC-treated patients.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Uncoordinated continuation can cause procedural bleeding."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Permanent discontinuation exposes the patient to embolic risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "An extra dose increases bleeding risk."
+        }
+      ]
+    },
+    "clinicalPearl": "DOAC interruption should be planned with the procedural team and tailored to bleeding risk and renal function.",
+    "references": [
+      {
+        "title": "2023 Guideline for Atrial Fibrillation",
+        "organization": "ACC/AHA",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001193",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "DOAC peri-procedural management",
+      "bodySystems": [
+        "cardiovascular",
+        "pharmacology"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
