@@ -1316,5 +1316,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0019",
+    "stem": "A 78-year-old reports exertional syncope and progressive dyspnea. Examination reveals a harsh systolic crescendo-decrescendo murmur radiating to the carotids. Which diagnosis is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aortic stenosis"
+      },
+      {
+        "id": "B",
+        "text": "Mitral regurgitation"
+      },
+      {
+        "id": "C",
+        "text": "Pericarditis"
+      },
+      {
+        "id": "D",
+        "text": "Atrial septal defect"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Exertional syncope, dyspnea, and a systolic ejection murmur radiating to the carotids are classic findings of clinically significant aortic stenosis and warrant echocardiographic evaluation.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Mitral regurgitation typically produces a holosystolic murmur at the apex radiating toward the axilla."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Pericarditis usually causes pleuritic positional chest pain and a friction rub."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Atrial septal defect classically causes a fixed split S2 and a pulmonary flow murmur."
+        }
+      ]
+    },
+    "clinicalPearl": "The classic symptomatic triad of severe aortic stenosis includes exertional dyspnea, angina, and syncope.",
+    "references": [
+      {
+        "title": "2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease",
+        "organization": "ACC/AHA",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "aortic stenosis recognition",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
