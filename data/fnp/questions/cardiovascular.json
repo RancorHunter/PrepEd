@@ -436,5 +436,735 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0007",
+    "stem": "A 54-year-old with exertional chest pressure has a prescription for sublingual nitroglycerin. The patient reports taking sildenafil earlier this evening. Which instruction is most important?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Take nitroglycerin as prescribed if chest pain occurs"
+      },
+      {
+        "id": "B",
+        "text": "Do not take nitroglycerin after sildenafil because the combination can cause profound hypotension; seek emergency help for persistent chest pain"
+      },
+      {
+        "id": "C",
+        "text": "Take two nitroglycerin tablets together to overcome the interaction"
+      },
+      {
+        "id": "D",
+        "text": "Use an extra dose of sildenafil instead of nitroglycerin"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Nitrates combined with phosphodiesterase-5 inhibitors such as sildenafil can cause severe hypotension. The patient should not self-administer nitroglycerin after recent sildenafil use and should seek emergency evaluation for concerning chest pain.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The combination is potentially dangerous because of additive vasodilation."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Taking a larger nitrate dose worsens the hypotension risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Sildenafil is not a treatment for acute ischemic chest pain."
+        }
+      ]
+    },
+    "clinicalPearl": "Always screen for PDE-5 inhibitor use before prescribing or advising nitrate therapy.",
+    "references": [
+      {
+        "title": "2023 AHA/ACC Guideline for the Management of Patients With Chronic Coronary Disease",
+        "organization": "AHA/ACC",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001168",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "nitrate medication safety",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0008",
+    "stem": "A 70-year-old with a mechanical mitral valve develops atrial fibrillation. The patient asks whether apixaban can replace warfarin. Which response is most accurate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Apixaban is preferred for all patients with atrial fibrillation"
+      },
+      {
+        "id": "B",
+        "text": "Warfarin remains indicated for atrial fibrillation with a mechanical heart valve"
+      },
+      {
+        "id": "C",
+        "text": "Aspirin alone is sufficient for a mechanical valve"
+      },
+      {
+        "id": "D",
+        "text": "Anticoagulation is unnecessary if the ventricular rate is controlled"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Patients with atrial fibrillation and a mechanical heart valve require warfarin; DOACs are not recommended for mechanical prosthetic valves.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "DOAC preference in eligible nonvalvular AF does not extend to mechanical heart valves."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Aspirin alone does not provide adequate thromboembolic protection for a mechanical valve."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Rate control does not remove the need for anticoagulation when indicated."
+        }
+      ]
+    },
+    "clinicalPearl": "Do not extrapolate DOAC recommendations to mechanical valves; warfarin remains the standard anticoagulant.",
+    "references": [
+      {
+        "title": "2023 ACC/AHA/ACCP/HRS Atrial Fibrillation Guideline",
+        "organization": "ACC/AHA/ACCP/HRS",
+        "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2023.08.017",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "mechanical valve anticoagulation",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0009",
+    "stem": "A 63-year-old reports abrupt severe tearing chest pain radiating to the back. Blood pressure differs substantially between arms, and the patient is diaphoretic. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Treat as uncomplicated reflux and arrange outpatient follow-up"
+      },
+      {
+        "id": "B",
+        "text": "Activate EMS for emergency evaluation of possible acute aortic syndrome"
+      },
+      {
+        "id": "C",
+        "text": "Obtain an outpatient lipid panel before further evaluation"
+      },
+      {
+        "id": "D",
+        "text": "Recommend vigorous exercise to assess symptom reproducibility"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Abrupt severe chest or back pain with pulse or blood pressure asymmetry is concerning for acute aortic syndrome and requires immediate emergency evaluation.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Reflux does not explain the high-risk presentation and delaying evaluation is dangerous."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The patient requires emergency assessment, not routine outpatient testing."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Exercise could precipitate deterioration and is inappropriate in suspected aortic dissection."
+        }
+      ]
+    },
+    "clinicalPearl": "Sudden severe chest or back pain with pulse or blood pressure asymmetry is an emergency red flag for aortic dissection.",
+    "references": [
+      {
+        "title": "2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease",
+        "organization": "ACC/AHA",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001106",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "acute aortic syndrome",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0010",
+    "stem": "A 49-year-old has fever, malaise, a new systolic murmur, and a history of injection drug use. Infective endocarditis is suspected. If the patient is hemodynamically stable, what should be obtained before starting empiric antibiotics?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Three sets of blood cultures from separate venipuncture sites"
+      },
+      {
+        "id": "B",
+        "text": "A single urine culture"
+      },
+      {
+        "id": "C",
+        "text": "A throat culture only"
+      },
+      {
+        "id": "D",
+        "text": "A serum troponin level"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "In a stable patient with suspected infective endocarditis, obtain multiple blood culture sets before antibiotics to maximize organism recovery and guide targeted therapy.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Multiple blood culture sets before antimicrobial therapy are essential when the patient is stable enough to obtain them."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Urine culture does not establish the diagnosis of endocarditis."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A throat culture does not identify the bloodstream pathogen causing endocarditis."
+        }
+      ]
+    },
+    "clinicalPearl": "When endocarditis is suspected, obtain appropriate blood cultures before antibiotics if this does not delay lifesaving treatment.",
+    "references": [
+      {
+        "title": "2023 ESC Guidelines for the Management of Endocarditis",
+        "organization": "European Society of Cardiology",
+        "url": "https://academic.oup.com/eurheartj/article/44/39/3948/7243107",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "infective endocarditis evaluation",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0011",
+    "stem": "A 74-year-old with heart failure reports rapidly worsening dyspnea at rest, orthopnea, and pink frothy sputum. Oxygen saturation is 84% on room air. What is the most appropriate disposition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Routine clinic follow-up in one week"
+      },
+      {
+        "id": "B",
+        "text": "Emergency medical services and immediate hospital evaluation"
+      },
+      {
+        "id": "C",
+        "text": "Increase oral fluids and reassess tomorrow"
+      },
+      {
+        "id": "D",
+        "text": "Begin an outpatient exercise program"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Severe hypoxemia, dyspnea at rest, and pink frothy sputum suggest acute pulmonary edema requiring emergency stabilization and hospital-level care.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A routine visit would dangerously delay treatment of acute decompensated heart failure."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Increasing fluids can worsen pulmonary congestion."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Exercise is contraindicated during acute respiratory distress."
+        }
+      ]
+    },
+    "clinicalPearl": "Acute pulmonary edema is an emergency; prioritize oxygenation, EMS activation, and hospital evaluation.",
+    "references": [
+      {
+        "title": "2022 AHA/ACC/HFSA Heart Failure Guideline",
+        "organization": "AHA/ACC/HFSA",
+        "url": "https://www.jacc.org/doi/10.1016/j.jacc.2021.12.012",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "acute decompensated heart failure",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0012",
+    "stem": "A 67-year-old has reproducible calf pain after walking approximately two blocks that resolves within five minutes of rest. Pedal pulses are diminished. Which initial noninvasive test is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Venous duplex ultrasound"
+      },
+      {
+        "id": "B",
+        "text": "Ankle-brachial index"
+      },
+      {
+        "id": "C",
+        "text": "D-dimer"
+      },
+      {
+        "id": "D",
+        "text": "Electrocardiographic stress test"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The ankle-brachial index is the recommended initial physiologic test for suspected lower-extremity peripheral artery disease in a patient with exertional claudication and diminished pulses.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Venous duplex evaluates venous thrombosis or insufficiency, not arterial perfusion as the initial PAD test."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "D-dimer is used in selected venous thromboembolism evaluations and does not diagnose chronic PAD."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Cardiac stress testing does not establish lower-extremity PAD."
+        }
+      ]
+    },
+    "clinicalPearl": "Exertional reproducible claudication relieved by rest suggests PAD; begin with an ankle-brachial index.",
+    "references": [
+      {
+        "title": "2024 ACC/AHA Guideline for the Management of Lower Extremity Peripheral Artery Disease",
+        "organization": "ACC/AHA",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001251",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "peripheral artery disease diagnosis",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0013",
+    "stem": "A 78-year-old reports exertional dyspnea and syncope while walking uphill. Examination reveals a harsh crescendo-decrescendo systolic murmur at the right upper sternal border radiating to the carotids. Which diagnostic study should be obtained?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Transthoracic echocardiography"
+      },
+      {
+        "id": "B",
+        "text": "Carotid duplex as the sole diagnostic test"
+      },
+      {
+        "id": "C",
+        "text": "24-hour urine catecholamines"
+      },
+      {
+        "id": "D",
+        "text": "Chest radiograph alone"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The symptoms and murmur suggest aortic stenosis. Transthoracic echocardiography assesses valve anatomy, stenosis severity, and left ventricular function.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Carotid duplex does not evaluate the aortic valve."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Urine catecholamines evaluate selected secondary hypertension causes, not valvular obstruction."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Chest radiography may show indirect findings but cannot grade aortic stenosis."
+        }
+      ]
+    },
+    "clinicalPearl": "Exertional syncope, dyspnea, and a systolic ejection murmur radiating to the carotids warrant echocardiography.",
+    "references": [
+      {
+        "title": "2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease",
+        "organization": "ACC/AHA",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "aortic stenosis diagnosis",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0014",
+    "stem": "A 56-year-old has acute pleuritic chest pain that improves when sitting forward and worsens when lying supine. A scratchy friction rub is heard. Which ECG finding is most consistent with acute pericarditis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diffuse concave ST-segment elevation with PR-segment depression"
+      },
+      {
+        "id": "B",
+        "text": "Localized ST elevation in one coronary territory with reciprocal changes"
+      },
+      {
+        "id": "C",
+        "text": "Shortened QT interval with prominent U waves"
+      },
+      {
+        "id": "D",
+        "text": "Isolated peaked T waves in all leads"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Acute pericarditis classically produces widespread concave ST-segment elevation and PR-segment depression, in the setting of characteristic positional pleuritic pain and a friction rub.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Diffuse ST elevation and PR depression are classic ECG findings in acute pericarditis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Regional ST elevation with reciprocal changes is more concerning for acute myocardial infarction."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A shortened QT and U waves are not the characteristic pericarditis pattern."
+        }
+      ]
+    },
+    "clinicalPearl": "Positional pleuritic chest pain plus a friction rub and diffuse ST/PR changes strongly suggests acute pericarditis.",
+    "references": [
+      {
+        "title": "2015 ESC Guidelines for the Diagnosis and Management of Pericardial Diseases",
+        "organization": "European Society of Cardiology",
+        "url": "https://academic.oup.com/eurheartj/article/36/42/2921/2293375",
+        "year": 2015,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "acute pericarditis recognition",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0015",
+    "stem": "A 65-year-old with a history of hypertension and smoking has a resting ankle-brachial index of 0.72. Which interpretation is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Normal arterial perfusion"
+      },
+      {
+        "id": "B",
+        "text": "Abnormal result consistent with peripheral artery disease"
+      },
+      {
+        "id": "C",
+        "text": "Diagnostic of deep venous thrombosis"
+      },
+      {
+        "id": "D",
+        "text": "Evidence of severe pulmonary hypertension"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "An ABI of 0.90 or lower is abnormal and supports a diagnosis of lower-extremity PAD in the appropriate clinical context.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "An ABI in this range is not normal; normal is generally 1.00 to 1.40."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "ABI evaluates lower-extremity arterial perfusion, not venous thrombosis."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "ABI does not assess pulmonary artery pressure."
+        }
+      ]
+    },
+    "clinicalPearl": "An ABI at or below 0.90 is abnormal and supports PAD.",
+    "references": [
+      {
+        "title": "2024 ACC/AHA Guideline for the Management of Lower Extremity Peripheral Artery Disease",
+        "organization": "ACC/AHA",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001251",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "peripheral artery disease interpretation",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0016",
+    "stem": "A 60-year-old with known coronary artery disease has an LDL cholesterol level that remains elevated despite adherence to maximally tolerated high-intensity statin therapy. What is the most appropriate next step to further reduce atherosclerotic risk?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stop the statin and use dietary supplements only"
+      },
+      {
+        "id": "B",
+        "text": "Consider adding ezetimibe and reassess LDL response"
+      },
+      {
+        "id": "C",
+        "text": "Add a fibrate regardless of triglyceride level"
+      },
+      {
+        "id": "D",
+        "text": "Discontinue all lipid-lowering therapy"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "For established ASCVD with LDL remaining above the treatment threshold despite maximally tolerated high-intensity statin therapy, adding ezetimibe is a common evidence-based next step; additional therapy may be considered based on risk and response.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Stopping statin therapy removes foundational secondary prevention."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Ezetimibe is an evidence-based nonstatin add-on to maximally tolerated statin therapy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Fibrates are not the routine next LDL-lowering add-on in this scenario."
+        }
+      ]
+    },
+    "clinicalPearl": "For very-high-risk ASCVD, maximize statin therapy first and consider ezetimibe when LDL remains above guideline thresholds.",
+    "references": [
+      {
+        "title": "2018 AHA/ACC Multisociety Guideline on the Management of Blood Cholesterol",
+        "organization": "AHA/ACC",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000625",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "ASCVD lipid management",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
