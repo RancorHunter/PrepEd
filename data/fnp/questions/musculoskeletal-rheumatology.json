@@ -1100,5 +1100,81 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0016",
+    "stem": "A 65-year-old with recurrent gout has started allopurinol. Which serum urate target is generally recommended to reduce future flares?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Below 6 mg/dL"
+      },
+      {
+        "id": "B",
+        "text": "Below 10 mg/dL"
+      },
+      {
+        "id": "C",
+        "text": "Above 8 mg/dL"
+      },
+      {
+        "id": "D",
+        "text": "No target is used for urate-lowering therapy"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "A treat-to-target strategy for gout generally aims for serum urate below 6 mg/dL, with dose titration and monitoring to reduce crystal burden and future flares.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A target below 6 mg/dL is recommended for most patients receiving urate-lowering therapy."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A level below 10 mg/dL is too high to achieve effective urate crystal dissolution for most patients."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Higher serum urate levels increase crystal burden rather than indicating successful treatment."
+        },
+        {
+          "whyIncorrect": "Treat-to-target monitoring is a core component of urate-lowering therapy."
+        }
+      ]
+    },
+    "clinicalPearl": "Titrate urate-lowering therapy to a serum urate below 6 mg/dL for most patients with gout.",
+    "references": [
+      {
+        "title": "2020 American College of Rheumatology Guideline for the Management of Gout",
+        "organization": "ACR",
+        "url": "https://rheumatology.org/clinical-practice-guidelines/gout",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "urate-lowering therapy treat-to-target",
+      "bodySystems": [
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
