@@ -1100,5 +1100,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0016",
+    "stem": "A 34-year-old develops fatigue, nausea, dark urine, and jaundice after a household contact was diagnosed with hepatitis A. Which laboratory test best confirms acute hepatitis A infection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "IgM antibody to hepatitis A virus"
+      },
+      {
+        "id": "B",
+        "text": "Hepatitis A IgG alone"
+      },
+      {
+        "id": "C",
+        "text": "Hepatitis C antibody"
+      },
+      {
+        "id": "D",
+        "text": "Hepatitis B surface antibody"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "IgM anti-HAV indicates acute or recent hepatitis A infection in a patient with a compatible clinical syndrome.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "HAV IgG indicates past infection or immunity and does not by itself establish acute infection."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "HCV antibody evaluates exposure to hepatitis C, not hepatitis A."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "HBsAb indicates immunity to hepatitis B, not acute hepatitis A."
+        }
+      ]
+    },
+    "clinicalPearl": "Use IgM anti-HAV to confirm acute hepatitis A in a compatible clinical presentation.",
+    "references": [
+      {
+        "title": "Clinical Screening and Diagnosis for Hepatitis A",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/hepatitis-a/hcp/diagnosis-testing/index.html",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "acute hepatitis A diagnosis",
+      "bodySystems": [
+        "gastrointestinal",
+        "infectious"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
