@@ -950,5 +950,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0014",
+    "stem": "A 43-year-old with no symptoms has a first-degree relative diagnosed with colorectal cancer at age 48. Which screening approach is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Begin colonoscopy at age 40 or 10 years before the relative's diagnosis, whichever comes first, with interval based on family-history guidance"
+      },
+      {
+        "id": "B",
+        "text": "Wait until age 50 for average-risk stool testing"
+      },
+      {
+        "id": "C",
+        "text": "Screen only if rectal bleeding develops"
+      },
+      {
+        "id": "D",
+        "text": "Use abdominal ultrasound every five years"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "A first-degree relative diagnosed with colorectal cancer before age 60 places the patient at increased risk; colonoscopy is generally started at age 40 or 10 years before the youngest diagnosis, whichever comes first, with repeat interval guided by family history and findings.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The patient's family history changes the screening pathway from average-risk recommendations."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Screening is intended for asymptomatic people; symptoms require diagnostic evaluation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Abdominal ultrasound is not a recommended colorectal cancer screening test."
+        }
+      ]
+    },
+    "clinicalPearl": "Family history of early colorectal cancer in a first-degree relative warrants earlier colonoscopy than average-risk screening.",
+    "references": [
+      {
+        "title": "Colorectal Cancer Screening and Family History",
+        "organization": "ACG",
+        "url": "https://gi.org/clinical-guidelines/",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "bodySystems": [
+        "gastrointestinal",
+        "population-health"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
