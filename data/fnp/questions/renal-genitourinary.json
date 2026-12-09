@@ -440,5 +440,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0007",
+    "stem": "A 58-year-old has persistent microscopic hematuria confirmed on repeat urinalysis. There is no dysuria or fever. What is the most appropriate approach?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Risk-stratify for genitourinary malignancy and renal disease, then arrange guideline-directed evaluation"
+      },
+      {
+        "id": "B",
+        "text": "Treat empirically for UTI despite no symptoms or evidence of infection"
+      },
+      {
+        "id": "C",
+        "text": "Reassure that microscopic hematuria is always benign"
+      },
+      {
+        "id": "D",
+        "text": "Order urine cytology as the only test for every patient"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Persistent microscopic hematuria should be evaluated using risk stratification that considers age, smoking, degree and persistence of hematuria, and other risk factors. Evaluation may include cystoscopy and upper-tract imaging based on risk.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Antibiotics are not indicated without evidence of infection."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Persistent hematuria is not universally benign and can indicate renal or urologic disease."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Urine cytology alone is not a complete evaluation and is not routinely required for every patient."
+        }
+      ]
+    },
+    "clinicalPearl": "Evaluate persistent microscopic hematuria with risk-based assessment rather than empiric antibiotics or reassurance alone.",
+    "references": [
+      {
+        "title": "Microhematuria: AUA/SUFU Guideline",
+        "organization": "AUA",
+        "url": "https://www.auanet.org/guidelines-and-quality/guidelines/microhematuria",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "microscopic hematuria evaluation",
+      "bodySystems": [
+        "genitourinary",
+        "renal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
