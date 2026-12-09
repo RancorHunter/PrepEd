@@ -592,5 +592,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0009",
+    "stem": "A 59-year-old is prescribed long-term opioid therapy for chronic pain and also takes a benzodiazepine. Which risk-reduction step should be discussed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Offer naloxone and counsel the patient and household on overdose recognition and response"
+      },
+      {
+        "id": "B",
+        "text": "Increase the opioid dose to overcome tolerance"
+      },
+      {
+        "id": "C",
+        "text": "Add alcohol at bedtime to improve sleep"
+      },
+      {
+        "id": "D",
+        "text": "Avoid reviewing the prescription monitoring program"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Concurrent opioid and benzodiazepine use increases overdose risk. Offer naloxone when risk factors are present, educate the patient and household, review other sedatives, and reassess whether benefits of the combination outweigh harms.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Increasing opioid dosage increases respiratory depression risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Alcohol adds CNS and respiratory depression and should be avoided with opioids and benzodiazepines."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Prescription monitoring review is an important part of safe opioid prescribing."
+        }
+      ]
+    },
+    "clinicalPearl": "When opioid overdose risk is elevated, offer naloxone and educate household members on recognizing and responding to overdose.",
+    "references": [
+      {
+        "title": "CDC Clinical Practice Guideline for Prescribing Opioids for Pain",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/overdose-prevention/hcp/clinical-guidance/index.html",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "opioid overdose risk mitigation",
+      "bodySystems": [
+        "pharmacology",
+        "behavioral-health"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
