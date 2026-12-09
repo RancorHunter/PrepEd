@@ -2435,5 +2435,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0034",
+    "stem": "A 42-year-old woman who has never smoked has no urinary symptoms, occupational exposures, or other urothelial cancer risk factors. A properly collected urinalysis after menstruation has been excluded shows 3 red blood cells per high-power field. According to the 2025 AUA/SUFU guideline, what is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Repeat urinalysis within 6 months rather than proceeding immediately to cystoscopy and imaging"
+      },
+      {
+        "id": "B",
+        "text": "Obtain immediate cystoscopy and CT urography in every patient with 3 red blood cells per high-power field"
+      },
+      {
+        "id": "C",
+        "text": "Treat empirically with antibiotics despite no evidence of infection"
+      },
+      {
+        "id": "D",
+        "text": "Discharge from follow-up because a single finding of microscopic hematuria is never clinically relevant"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Under the 2025 AUA/SUFU risk-stratified approach, a woman younger than 60 years with 3–10 red blood cells per high-power field, no smoking history, and no additional urothelial cancer risk factors is in the low/negligible-risk group. The recommended initial approach is repeat urinalysis within 6 months rather than immediate cystoscopy or upper-tract imaging. Persistent hematuria on repeat testing prompts reclassification and risk-based evaluation.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Immediate cystoscopy and imaging are not recommended for patients initially classified as low/negligible risk; repeat urinalysis is the first step."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Antibiotics are not indicated without symptoms or evidence of urinary infection."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Microscopic hematuria is defined at 3 or more red blood cells per high-power field and requires risk-based follow-up, even when the initial risk is low."
+        }
+      ]
+    },
+    "clinicalPearl": "For low/negligible-risk microhematuria, repeat urinalysis within 6 months; persistent hematuria moves the patient into a risk-based evaluation pathway.",
+    "references": [
+      {
+        "title": "Microhematuria: AUA/SUFU Guideline (2025 Amendment)",
+        "organization": "American Urological Association",
+        "url": "https://www.auanet.org/guidelines-and-quality/guidelines/microhematuria",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "initial management of low-negligible-risk microscopic hematuria",
+      "bodySystems": [
+        "genitourinary",
+        "renal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

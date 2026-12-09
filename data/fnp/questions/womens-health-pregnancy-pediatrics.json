@@ -4328,5 +4328,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0059",
+    "stem": "A 29-year-old at 5 weeks' gestation has established primary hypothyroidism treated with levothyroxine 75 mcg daily. Her preconception TSH was 1.6 mU/L. What is the most appropriate immediate management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increase the weekly levothyroxine dose by about 25% (often two additional daily doses per week), obtain TSH promptly, and titrate using pregnancy-specific results"
+      },
+      {
+        "id": "B",
+        "text": "Stop levothyroxine until the second trimester because fetal thyroid hormone production is already sufficient"
+      },
+      {
+        "id": "C",
+        "text": "Switch to liothyronine monotherapy to avoid placental transfer of T4"
+      },
+      {
+        "id": "D",
+        "text": "Make no dose change and defer thyroid testing until after 20 weeks"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Pregnancy increases thyroid hormone requirements in most women with pre-existing overt hypothyroidism. The 2026 ATA guideline notes that most women using levothyroxine require an approximately 25% dose increase by week 12 and approximately 50% by week 20. The dose may be increased when pregnancy is confirmed and then titrated. A common approach is to add two usual daily doses per week, while considering the preconception TSH and current dose to reduce overtreatment risk.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Stopping levothyroxine risks maternal hypothyroidism. Women with established overt hypothyroidism should continue replacement and adjust the dose as pregnancy increases requirements."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Levothyroxine (T4) is the preferred replacement. Liothyronine monotherapy does not provide reliable maternal T4 availability for fetal brain development."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Waiting until late pregnancy risks prolonged under-replacement. Thyroid function should be assessed promptly and the dose adjusted early in pregnancy."
+        }
+      ]
+    },
+    "clinicalPearl": "For established overt hypothyroidism, anticipate an LT4 requirement increase early in pregnancy; adjust at a positive pregnancy test and titrate using TSH, accounting for the preconception TSH and dose.",
+    "references": [
+      {
+        "title": "American Thyroid Association 2026 Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum",
+        "organization": "American Thyroid Association",
+        "url": "https://doi.org/10.1177/10507256261445624",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "early pregnancy levothyroxine dose adjustment in pre-existing hypothyroidism",
+      "bodySystems": [
+        "endocrine",
+        "reproductive"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

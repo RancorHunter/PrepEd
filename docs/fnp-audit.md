@@ -3,12 +3,12 @@
 Audit date: 2026-12-09  
 Repository: `RancorHunter/PrepEd`  
 Working branch: `feat/fnp-question-bank-foundation`  
-Audit baseline commit: `e80837ddb3b65bec01fe6026f7bf7d103780d5f2`
+Audit baseline commit: `87242e17a8ee9bf561a212fe518c7089199db107`
 
 ## Repository and branch status
 
 - The connected GitHub account has repository push and admin permissions.
-- The feature branch is 412 commits ahead of `main` and 0 commits behind at the audit baseline. The FNP work remains isolated on the feature branch; `main` has not been modified.
+- The feature branch is 413 commits ahead of `main` and 0 commits behind at the audit baseline. The FNP work remains isolated on the feature branch; `main` has not been modified.
 - The feature branch contains the dedicated FNP page, engines, 13 question files, schema, blueprints, validator, tests, and GitHub Actions workflow.
 - The main library links to `fnp.html`. The other certification tiles in the main library remain a prototype and are not part of this FNP release.
 - No merge to `main` has been made or authorized.
@@ -21,18 +21,18 @@ Audit baseline commit: `e80837ddb3b65bec01fe6026f7bf7d103780d5f2`
 | Respiratory / Infectious | 48 | 90 |
 | Endocrine / Metabolic / Hematology | 43 | 100 |
 | GI / Hepatobiliary | 48 | 80 |
-| Women's Health / Pregnancy / Pediatrics | 58 | 110 |
+| Women's Health / Pregnancy / Pediatrics | 59 | 110 |
 | Neurology / Psychiatry | 49 | 80 |
 | Musculoskeletal / Rheumatology | 42 | 65 |
-| Renal / Genitourinary | 33 | 65 |
+| Renal / Genitourinary | 34 | 65 |
 | Dermatology / HEENT | 33 | 60 |
-| Geriatrics / Prevention / Professional Practice | 30 | 60 |
+| Geriatrics / Prevention / Professional Practice | 31 | 60 |
 | Advanced Pharmacology / Medication Safety | 34 | 60 |
 | Integrated Multisystem | 26 | 60 |
 | Population Health / Screening / Prevention | 40 | 40 |
-| **Total** | **551** | **1,000** |
+| **Total** | **554** | **1,000** |
 
-The bank is 55.1% complete; 449 questions remain. These are PrepEd content-development targets, not official board-exam percentages. All 546 existing questions remain `draft`; none is approved for release.
+The bank is 55.4% complete; 446 questions remain. These are PrepEd content-development targets, not official board-exam percentages. All 546 existing questions remain `draft`; none is approved for release.
 
 ## Certification blueprints
 
@@ -45,7 +45,7 @@ The bank is 55.1% complete; 449 questions remain. These are PrepEd content-devel
 
 At the audit baseline:
 - All 546 questions parse from the 13 JSON category files.
-- All 551 question IDs and all 551 normalized subtopics are unique.
+- All 554 question IDs and all 554 normalized subtopics are unique.
 - Metadata authored counts match the category file counts.
 - The scanned questions have four distinct A-D options and exactly three distractor explanations mapped to the incorrect option IDs.
 - Taxonomy `bodySystems` and `ageGroups` values are non-empty string arrays.
@@ -53,7 +53,7 @@ At the audit baseline:
 - The validator checks question structure, category mapping, answer/distractor mapping, references, review statuses, exam-domain mappings, and blueprint arithmetic.
 - The overlap screening script flags repeated normalized subtopics across categories as well as similar stems. Three cross-category repeats were found and rewritten into distinct learning objectives: normal-colonoscopy interval, RSV vaccination for ages 50–74 at increased risk, and RZV before immunosuppression. Subsequent new items add HCM treatment and maternal RSV vaccination in subsequent pregnancies. This is a screening aid, not proof that semantic duplicates do not exist.
 
-Latest verified GitHub Actions run: [48406981431](https://github.com/RancorHunter/PrepEd/actions/runs/48406981431) — success. The workflow ran `npm run check`; 25 automated tests passed, 0 failed, the enhanced overlap audit flagged 0 pairs, and the Playwright Chromium smoke test passed.
+Latest verified GitHub Actions run: [48407328456](https://github.com/RancorHunter/PrepEd/actions/runs/48407328456) — success. The workflow ran `npm run check`; 25 automated tests passed, 0 failed, the enhanced overlap audit flagged 0 pairs, and the Playwright Chromium smoke test passed.
 
 A prior failure exposed a test expectation error: attempt totals count repeat attempts, while the missed-question list counts distinct question IDs. The test now derives the expected unique missed count from stored attempts.
 
@@ -73,7 +73,7 @@ A prior failure exposed a test expectation error: attempt totals count repeat at
 
 Automated validation is not clinical review. No question has been marked clinically reviewed or approved. Each answer, distractor, clinical pearl, and reference must be reviewed against current authoritative guidance before release.
 
-The bank contains 418 distinct reference URLs and 203 reference instances published before 2022. Five new questions were added in recent batches: first-line pharmacotherapy for symptomatic obstructive hypertrophic cardiomyopathy, infant RSV protection when maternal RSV vaccine was received in a prior pregnancy, HCM sudden-death risk reassessment, 2025 Endocrine Society primary aldosteronism screening, and interpretation of normal ammonia in suspected hepatic encephalopathy. A number of reference entries cite guidance published before 2022; age alone does not make a guideline obsolete, but each older citation needs an individual currency check. Specific source maintenance performed during this audit:
+The bank contains 418 distinct reference URLs and 203 reference instances published before 2022. The latest batch adds a 2026 ATA levothyroxine dose-adjustment scenario, a 2025 AUA low-risk microhematuria pathway, and a 2025 USPSTF evidence statement on routine caregiver-abuse screening. Eight new questions were added in recent batches: first-line pharmacotherapy for symptomatic obstructive hypertrophic cardiomyopathy, infant RSV protection when maternal RSV vaccine was received in a prior pregnancy, HCM sudden-death risk reassessment, 2025 Endocrine Society primary aldosteronism screening, and interpretation of normal ammonia in suspected hepatic encephalopathy. A number of reference entries cite guidance published before 2022; age alone does not make a guideline obsolete, but each older citation needs an individual currency check. Specific source maintenance performed during this audit:
 - `FNP-APM-0034`: repaired malformed taxonomy and moved the DailyMed warfarin interaction label into the references array. The oral product labeling specifically recommends PT/INR monitoring with warfarin.
 - `FNP-PH-0003`: updated the tobacco-cessation reference and rationale to the 2021 USPSTF recommendation.
 - `FNP-RI-0041`: clarified the chronic-cough duration and added the 2025 German Respiratory Society cough guideline alongside the ACCP reference.
@@ -99,7 +99,7 @@ These targeted checks do not establish that all 551 questions have been clinical
 
 ## Remaining work and release blockers
 
-1. Complete the remaining 449 original FNP questions while maintaining the 13-category targets and separate AANPCB/ANCC mappings.
+1. Complete the remaining 446 original FNP questions while maintaining the 13-category targets and separate AANPCB/ANCC mappings.
 2. Continue item-by-item clinical and reference-currency review; retain draft status until qualified review is completed.
 3. Expand real-browser testing to Safari/Firefox and physical devices; the current automated browser test uses Chromium and a mobile viewport emulation.
 4. Recheck all mock exam quotas, scoring, progress persistence, and UI behavior after content changes.

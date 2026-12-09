@@ -2217,5 +2217,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0031",
+    "stem": "A 78-year-old living with an adult child has no injuries, disclosures, or other signs raising concern for mistreatment. The clinician asks whether all asymptomatic older adults should be routinely screened for caregiver abuse. Which statement best reflects the 2025 USPSTF recommendation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Universal screening is proven to reduce abuse and is recommended for every older adult"
+      },
+      {
+        "id": "B",
+        "text": "Evidence is insufficient to determine the balance of benefits and harms of screening asymptomatic older or vulnerable adults; clinicians should still evaluate concerning signs or disclosures"
+      },
+      {
+        "id": "C",
+        "text": "Clinicians should never ask about safety because evidence for screening is insufficient"
+      },
+      {
+        "id": "D",
+        "text": "Screening is recommended only when the caregiver requests it"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2025 USPSTF issued an I statement because evidence is insufficient to assess the balance of benefits and harms of screening for caregiver abuse and neglect in older or vulnerable adults. An I statement is not a recommendation against evaluating suspected abuse. Clinicians should respond to injuries, disclosures, concerning behavior, or other clinical indicators with an appropriate private, trauma-informed assessment and safety planning.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The USPSTF found insufficient evidence to determine whether routine screening of asymptomatic older or vulnerable adults improves outcomes."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "An evidence-insufficient statement about universal screening does not prohibit clinical assessment when signs, symptoms, or concerns are present."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Clinical concern may arise from injuries, behavior, neglect, or other findings even when a caregiver does not request screening."
+        }
+      ]
+    },
+    "clinicalPearl": "The USPSTF 2025 I statement concerns routine screening of asymptomatic older or vulnerable adults; it does not remove the duty to assess and respond to suspected mistreatment.",
+    "references": [
+      {
+        "title": "Intimate Partner Violence and Caregiver Abuse of Older or Vulnerable Adults: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/intimate-partner-violence-and-abuse-of-elderly-and-vulnerable-adults-screening",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "USPSTF evidence on universal screening for caregiver abuse in older adults",
+      "bodySystems": [
+        "psychosocial"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
