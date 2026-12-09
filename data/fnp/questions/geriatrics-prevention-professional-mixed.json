@@ -664,5 +664,80 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0010",
+    "stem": "A 77-year-old is discharged from the hospital with several medication changes and is unsure which home medications to continue. What is the most appropriate primary-care action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Perform medication reconciliation using the discharge list, prior regimen, patient report, and pharmacy information"
+      },
+      {
+        "id": "B",
+        "text": "Tell the patient to take every medication from both lists"
+      },
+      {
+        "id": "C",
+        "text": "Stop all chronic medications until the next visit"
+      },
+      {
+        "id": "D",
+        "text": "Ask the patient to resolve the discrepancies without assistance"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Medication reconciliation compares the preadmission regimen, discharge orders, current medication use, and available pharmacy information to identify omissions, duplications, interactions, and unintended changes.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Taking both lists can result in duplicate therapy, interactions, or dosing errors."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Stopping all chronic medications can destabilize important conditions."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Patients should be supported in resolving discrepancies rather than left to reconcile complex changes alone."
+        }
+      ]
+    },
+    "clinicalPearl": "Reconcile medications at every transition of care to prevent duplication, omission, and adverse drug events.",
+    "references": [
+      {
+        "title": "Medication Reconciliation",
+        "organization": "AHRQ",
+        "url": "https://www.ahrq.gov/patient-safety/settings/hospital/match/index.html",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "medication reconciliation",
+      "bodySystems": [
+        "geriatrics",
+        "professional-practice",
+        "pharmacology"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
