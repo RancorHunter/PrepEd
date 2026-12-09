@@ -15,7 +15,7 @@ class FakeClassList{
 }
 class FakeElement{
   constructor(tag="div"){this.tagName=tag;this.children=[];this.listeners={};this.dataset={};this.classList=new FakeClassList();this.value="";this.text="";this.hidden=false;this.disabled=false;this.style={};}
-  set className(value){this.classList.values=new Set(String(value).split(/\\s+/).filter(Boolean));}
+  set className(value){this.classList.values=new Set(String(value).split(" ").filter(Boolean));}
   get className(){return [...this.classList.values].join(" ");}
   set textContent(value){this.text=String(value??"");this.children=[];}
   get textContent(){return this.text+this.children.map(child=>child.textContent).join("");}
