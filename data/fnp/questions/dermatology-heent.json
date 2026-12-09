@@ -364,5 +364,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0006",
+    "stem": "A 57-year-old has a warm, tender, expanding area of erythema on the lower leg. There is no fluctuance, drainage, or visible wound. The patient is afebrile and stable. Which treatment is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oral antibiotic therapy targeting streptococci for uncomplicated nonpurulent cellulitis"
+      },
+      {
+        "id": "B",
+        "text": "Incision and drainage despite no abscess"
+      },
+      {
+        "id": "C",
+        "text": "Topical antifungal as sole therapy"
+      },
+      {
+        "id": "D",
+        "text": "No treatment because erythema is expected"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Uncomplicated nonpurulent cellulitis is usually caused by beta-hemolytic streptococci and is treated with an oral agent active against streptococci when outpatient management is appropriate.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Incision and drainage is used for a drainable abscess, which is not present."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Antifungal therapy does not treat typical bacterial cellulitis."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Progressive warmth, tenderness, and erythema are consistent with infection and warrant treatment."
+        }
+      ]
+    },
+    "clinicalPearl": "Nonpurulent cellulitis without abscess is treated with antibiotics targeting streptococci; drain only when a collection is present.",
+    "references": [
+      {
+        "title": "Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections",
+        "organization": "IDSA",
+        "url": "https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/",
+        "year": 2014,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "nonpurulent cellulitis",
+      "bodySystems": [
+        "dermatology",
+        "infectious"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
