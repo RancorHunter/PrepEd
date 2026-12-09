@@ -732,5 +732,77 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0012",
+    "stem": "A 43-year-old has a newly discovered thyroid nodule. TSH is suppressed. Which next diagnostic step is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Obtain radionuclide thyroid scanning to determine whether the nodule is hyperfunctioning"
+      },
+      {
+        "id": "B",
+        "text": "Proceed directly to fine-needle aspiration without considering thyroid function"
+      },
+      {
+        "id": "C",
+        "text": "Ignore the nodule because TSH is low"
+      },
+      {
+        "id": "D",
+        "text": "Order serum amylase"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For a thyroid nodule with a subnormal TSH, radionuclide scanning helps determine whether the nodule is hyperfunctioning. Hyperfunctioning nodules are rarely malignant and are generally not biopsied unless other concerning findings exist.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A suppressed TSH changes the diagnostic pathway; scintigraphy is used to assess function before deciding on FNA."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Low TSH does not mean a nodule can be ignored; further evaluation is required."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Amylase does not assess thyroid nodule function or malignancy risk."
+        }
+      ]
+    },
+    "clinicalPearl": "When TSH is low in a patient with a thyroid nodule, perform radionuclide scanning to assess for a hyperfunctioning nodule.",
+    "references": [
+      {
+        "title": "Management Guidelines for Adult Patients with Thyroid Nodules and Differentiated Thyroid Cancer",
+        "organization": "American Thyroid Association",
+        "url": "https://www.thyroid.org/professionals/ata-professional-guidelines/",
+        "year": 2015,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "bodySystems": [
+        "endocrine"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
