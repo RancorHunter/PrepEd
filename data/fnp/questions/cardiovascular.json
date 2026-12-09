@@ -4759,5 +4759,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0066",
+    "stem": "A 54-year-old with known obstructive hypertrophic cardiomyopathy has exertional dyspnea and near-syncope. Echocardiography shows a left ventricular outflow tract gradient of 70 mm Hg with provocation. The patient has no hypotension or dyspnea at rest. Which medication is the preferred initial therapy for symptom relief?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lisinopril to reduce left ventricular afterload"
+      },
+      {
+        "id": "B",
+        "text": "A nonvasodilating beta blocker, titrated to symptom response or the maximally tolerated dose"
+      },
+      {
+        "id": "C",
+        "text": "Amlodipine to reduce peripheral vascular resistance"
+      },
+      {
+        "id": "D",
+        "text": "A high-dose loop diuretic to reduce preload"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2024 AHA/ACC multisociety guideline recommends a nonvasodilating beta blocker, titrated to effectiveness or the maximally tolerated dose, as first-line pharmacologic treatment for symptomatic obstructive hypertrophic cardiomyopathy with left ventricular outflow tract obstruction. If beta blockers are ineffective or not tolerated, verapamil or diltiazem may be substituted.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "ACE inhibitors are vasodilators and may worsen symptoms from dynamic outflow tract obstruction by reducing afterload."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Amlodipine is a dihydropyridine vasodilating calcium channel blocker and may worsen dynamic obstruction; it is not first-line symptom therapy for obstructive hypertrophic cardiomyopathy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "High-dose diuresis can reduce preload and worsen dynamic outflow tract obstruction. Low-dose diuretics are considered only in selected patients with persistent congestion despite other guideline-directed therapy."
+        }
+      ]
+    },
+    "clinicalPearl": "For symptomatic obstructive hypertrophic cardiomyopathy, begin with a nonvasodilating beta blocker; avoid medications that worsen dynamic outflow obstruction when possible.",
+    "references": [
+      {
+        "title": "2024 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy",
+        "organization": "American Heart Association and American College of Cardiology",
+        "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2024.02.014",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "first-line pharmacotherapy for symptomatic obstructive hypertrophic cardiomyopathy",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

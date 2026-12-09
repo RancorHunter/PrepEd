@@ -4232,5 +4232,87 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0058",
+    "stem": "A 30-year-old is 34 weeks pregnant in November and previously received the maternal RSV vaccine during an earlier pregnancy. Which strategy should be planned to protect the newborn during the upcoming RSV season?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Repeat the maternal RSV vaccine during this pregnancy"
+      },
+      {
+        "id": "B",
+        "text": "Provide no additional protection because maternal antibodies from the earlier pregnancy will protect this newborn"
+      },
+      {
+        "id": "C",
+        "text": "Do not repeat maternal RSV vaccination; arrange an age-appropriate long-acting RSV monoclonal antibody for the infant within the recommended birth-season window"
+      },
+      {
+        "id": "D",
+        "text": "Administer an adult RSV vaccine to the newborn at delivery"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "CDC does not recommend another maternal RSV vaccine dose during a subsequent pregnancy after a dose was received in a prior pregnancy. Instead, the infant should receive an age-appropriate long-acting RSV monoclonal antibody, such as nirsevimab or clesrovimab, according to current infant guidance. For infants born during the RSV season in most of the continental United States, administration is recommended within the first week after birth, ideally during the birth hospitalization.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "CDC does not currently recommend repeating maternal RSV vaccination in subsequent pregnancies."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Maternal vaccination in a previous pregnancy does not provide transplacental antibody protection to a later infant; the current infant needs an independent protection plan."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Adult RSV vaccines are not administered to newborns. Infant protection uses a long-acting monoclonal antibody, not an adult vaccine."
+        }
+      ]
+    },
+    "clinicalPearl": "If maternal RSV vaccine was given in a prior pregnancy, do not repeat it in the next pregnancy; plan infant RSV monoclonal antibody protection under current CDC guidance.",
+    "references": [
+      {
+        "title": "RSV Vaccine Guidance for Pregnant Women",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/pregnant-people.html",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "RSV Immunization Guidance for Infants and Young Children",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/infants-young-children.html",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "maternal RSV vaccination in subsequent pregnancies",
+      "bodySystems": [
+        "women-health",
+        "infectious",
+        "preventive"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

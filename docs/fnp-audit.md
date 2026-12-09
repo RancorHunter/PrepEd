@@ -3,7 +3,7 @@
 Audit date: 2026-12-09  
 Repository: `RancorHunter/PrepEd`  
 Working branch: `feat/fnp-question-bank-foundation`  
-Audit baseline commit: `833db608e4b8ea48c08da9560e6a30c223c0d2e3`
+Audit baseline commit: `5d27d3b2a0cd25b5012811b4c97e8179c8d456fb`
 
 ## Repository and branch status
 
@@ -17,11 +17,11 @@ Audit baseline commit: `833db608e4b8ea48c08da9560e6a30c223c0d2e3`
 
 | Category | Current | Target |
 |---|---:|---:|
-| Cardiovascular | 65 | 130 |
+| Cardiovascular | 66 | 130 |
 | Respiratory / Infectious | 48 | 90 |
 | Endocrine / Metabolic / Hematology | 42 | 100 |
 | GI / Hepatobiliary | 47 | 80 |
-| Women's Health / Pregnancy / Pediatrics | 57 | 110 |
+| Women's Health / Pregnancy / Pediatrics | 58 | 110 |
 | Neurology / Psychiatry | 49 | 80 |
 | Musculoskeletal / Rheumatology | 42 | 65 |
 | Renal / Genitourinary | 33 | 65 |
@@ -30,9 +30,9 @@ Audit baseline commit: `833db608e4b8ea48c08da9560e6a30c223c0d2e3`
 | Advanced Pharmacology / Medication Safety | 34 | 60 |
 | Integrated Multisystem | 26 | 60 |
 | Population Health / Screening / Prevention | 40 | 40 |
-| **Total** | **546** | **1,000** |
+| **Total** | **548** | **1,000** |
 
-The bank is 54.6% complete; 454 questions remain. These are PrepEd content-development targets, not official board-exam percentages. All 546 existing questions remain `draft`; none is approved for release.
+The bank is 54.8% complete; 452 questions remain. These are PrepEd content-development targets, not official board-exam percentages. All 546 existing questions remain `draft`; none is approved for release.
 
 ## Certification blueprints
 
@@ -51,9 +51,9 @@ At the audit baseline:
 - Taxonomy `bodySystems` and `ageGroups` values are non-empty string arrays.
 - All current items are `draft`.
 - The validator checks question structure, category mapping, answer/distractor mapping, references, review statuses, exam-domain mappings, and blueprint arithmetic.
-- The overlap screening script flags repeated normalized subtopics across categories as well as similar stems. Three cross-category repeats were found and rewritten into distinct learning objectives: normal-colonoscopy interval, RSV vaccination for ages 50–74 at increased risk, and RZV before immunosuppression. This is a screening aid, not proof that semantic duplicates do not exist.
+- The overlap screening script flags repeated normalized subtopics across categories as well as similar stems. Three cross-category repeats were found and rewritten into distinct learning objectives: normal-colonoscopy interval, RSV vaccination for ages 50–74 at increased risk, and RZV before immunosuppression. Subsequent new items add HCM treatment and maternal RSV vaccination in subsequent pregnancies. This is a screening aid, not proof that semantic duplicates do not exist.
 
-Latest verified GitHub Actions run: [48404578685](https://github.com/RancorHunter/PrepEd/actions/runs/48404578685) — success. The workflow ran `npm run check`; 24 automated tests passed, 0 failed, and the overlap audit flagged 0 pairs.
+Latest verified GitHub Actions run: [48405284369](https://github.com/RancorHunter/PrepEd/actions/runs/48405284369) — success. The workflow ran `npm run check`; 25 automated tests passed, 0 failed, and the enhanced overlap audit flagged 0 pairs.
 
 A prior failure exposed a test expectation error: attempt totals count repeat attempts, while the missed-question list counts distinct question IDs. The test now derives the expected unique missed count from stored attempts.
 
@@ -73,7 +73,7 @@ A prior failure exposed a test expectation error: attempt totals count repeat at
 
 Automated validation is not clinical review. No question has been marked clinically reviewed or approved. Each answer, distractor, clinical pearl, and reference must be reviewed against current authoritative guidance before release.
 
-The bank contains 413 distinct reference URLs. A number of reference entries cite guidance published before 2022; age alone does not make a guideline obsolete, but each older citation needs an individual currency check. Specific source maintenance performed during this audit:
+The bank contains 413 distinct reference URLs. Two new questions were added in this batch: first-line pharmacotherapy for symptomatic obstructive hypertrophic cardiomyopathy and infant RSV protection when maternal RSV vaccine was received in a prior pregnancy. A number of reference entries cite guidance published before 2022; age alone does not make a guideline obsolete, but each older citation needs an individual currency check. Specific source maintenance performed during this audit:
 - `FNP-APM-0034`: repaired malformed taxonomy and moved the DailyMed warfarin interaction label into the references array. The oral product labeling specifically recommends PT/INR monitoring with warfarin.
 - `FNP-PH-0003`: updated the tobacco-cessation reference and rationale to the 2021 USPSTF recommendation.
 - `FNP-RI-0041`: clarified the chronic-cough duration and added the 2025 German Respiratory Society cough guideline alongside the ACCP reference.
