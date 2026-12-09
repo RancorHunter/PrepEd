@@ -809,5 +809,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0012",
+    "stem": "A 42-year-old with no symptoms and no known HIV risk factors asks whether HIV screening is recommended. Which response is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Offer HIV screening at least once for adults aged 15–65, with repeat screening based on risk"
+      },
+      {
+        "id": "B",
+        "text": "Screen only if symptoms of AIDS develop"
+      },
+      {
+        "id": "C",
+        "text": "Screen only people who disclose injection drug use"
+      },
+      {
+        "id": "D",
+        "text": "No screening is recommended for asymptomatic adults"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends screening for HIV infection in adolescents and adults aged 15–65, with screening outside this age range for those at increased risk. Screening should not be limited to symptomatic individuals.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "HIV screening is recommended before symptoms develop to enable early diagnosis and treatment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Screening is not restricted to people who disclose injection drug use."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Routine screening is recommended for adults in the specified age range."
+        }
+      ]
+    },
+    "clinicalPearl": "Offer at least one HIV screening test to adults aged 15–65 and repeat when ongoing risk warrants it.",
+    "references": [
+      {
+        "title": "HIV Infection: Screening",
+        "organization": "USPSTF",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/human-immunodeficiency-virus-hiv-infection-screening",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "bodySystems": [
+        "population-health",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
