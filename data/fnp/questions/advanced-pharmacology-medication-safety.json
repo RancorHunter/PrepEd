@@ -1185,5 +1185,80 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0017",
+    "stem": "A 29-year-old taking lisinopril for hypertension discovers she is eight weeks pregnant. What is the most appropriate medication action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Discontinue lisinopril promptly and transition to a pregnancy-appropriate antihypertensive with obstetric care"
+      },
+      {
+        "id": "B",
+        "text": "Continue lisinopril because the dose is low"
+      },
+      {
+        "id": "C",
+        "text": "Add an ARB to improve blood-pressure control"
+      },
+      {
+        "id": "D",
+        "text": "Stop all blood-pressure treatment permanently"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "ACE inhibitors and ARBs are contraindicated in pregnancy because of fetal toxicity, particularly later in gestation. Discontinue the drug and coordinate a pregnancy-appropriate alternative such as labetalol or extended-release nifedipine when indicated.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Even low-dose ACE inhibitor exposure is inappropriate in pregnancy; stop and change therapy."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "ARBs share fetal toxicity concerns and should not be substituted."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Hypertension still requires treatment during pregnancy using appropriate medications and monitoring."
+        }
+      ]
+    },
+    "clinicalPearl": "Stop ACE inhibitors and ARBs in pregnancy and transition to a pregnancy-compatible antihypertensive.",
+    "references": [
+      {
+        "title": "Chronic Hypertension in Pregnancy",
+        "organization": "ACOG",
+        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2019/01/chronic-hypertension-in-pregnancy",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "ACE inhibitor and ARB contraindication in pregnancy",
+      "bodySystems": [
+        "pharmacology",
+        "reproductive",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
