@@ -879,3 +879,22 @@ test("musculoskeletal, postpartum hemorrhage, and ACE-inhibitor cough items use 
   const ace = respiratory.find(question => question.questionId === "FNP-RI-0041");
   assert.ok(ace.references.every(reference => reference.year >= 2022));
 });
+
+
+test("new adult CAP questions follow the 2025 ATS incremental guideline", () => {
+  const respiratory = read("data/fnp/questions/respiratory-infectious.json");
+  const byId = id => respiratory.find(question => question.questionId === id);
+  const ultrasound = byId("FNP-RI-0053");
+  assert.equal(ultrasound.correctOptionId, "A");
+  assert.match(ultrasound.rationale.correctAnswer, /appropriate clinical expertise/);
+  const outpatient = byId("FNP-RI-0054");
+  assert.equal(outpatient.correctOptionId, "B");
+  assert.match(outpatient.rationale.correctAnswer, /minimum of 3 days/);
+  const severe = byId("FNP-RI-0055");
+  assert.equal(severe.correctOptionId, "B");
+  assert.match(severe.rationale.correctAnswer, /5 or more days/);
+  const steroids = byId("FNP-RI-0056");
+  assert.equal(steroids.correctOptionId, "B");
+  assert.match(steroids.rationale.correctAnswer, /excluding severe CAP caused by influenza/);
+  for (const question of [ultrasound, outpatient, severe, steroids]) assert.equal(question.reviewStatus, "draft");
+});

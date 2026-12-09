@@ -3756,5 +3756,301 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0053",
+    "stem": "A 63-year-old has clinical findings concerning for community-acquired pneumonia. Chest radiography is temporarily unavailable, but the medical center has clinicians with appropriate expertise in lung ultrasonography. Which diagnostic approach is acceptable under the 2025 ATS guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use lung ultrasound as an acceptable alternative to chest radiography in this setting"
+      },
+      {
+        "id": "B",
+        "text": "Do not perform imaging because lung ultrasound cannot identify pneumonia"
+      },
+      {
+        "id": "C",
+        "text": "Obtain chest CT in every patient before diagnosing pneumonia"
+      },
+      {
+        "id": "D",
+        "text": "Use spirometry as the definitive imaging substitute"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2025 American Thoracic Society guideline conditionally suggests lung ultrasound as an acceptable diagnostic alternative to chest radiography in adults with suspected CAP when the medical center has appropriate clinical expertise. The recommendation is based on low-quality evidence and should be individualized; suspected alternative diagnoses or barriers to high-quality ultrasound may favor other imaging.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The ATS guideline recognizes lung ultrasound as an acceptable alternative when appropriate expertise is available."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "CT is not required routinely for every patient with suspected CAP; imaging choice should reflect the clinical question and available expertise."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Spirometry evaluates airflow and lung volumes; it is not a diagnostic imaging test for pneumonia."
+        }
+      ]
+    },
+    "clinicalPearl": "Lung ultrasound can substitute for chest radiography in suspected adult CAP when performed by clinicians with appropriate expertise; this is a conditional recommendation based on low-quality evidence.",
+    "references": [
+      {
+        "title": "Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline",
+        "organization": "American Thoracic Society",
+        "url": "https://doi.org/10.1164/rccm.202507-1692ST",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "lung ultrasound as an alternative to chest radiography in adult CAP",
+      "bodySystems": [
+        "respiratory",
+        "infectious"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0054",
+    "stem": "A 49-year-old outpatient with nonsevere community-acquired pneumonia has received appropriate antibiotics and is clinically stable after 3 days. There is no empyema, abscess, bacteremia, or pathogen requiring prolonged therapy. What duration approach is supported by the 2025 ATS guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue antibiotics for at least 14 days in every patient"
+      },
+      {
+        "id": "B",
+        "text": "A course shorter than 5 days may be used, with a minimum duration of 3 days and individualization based on clinical stability and patient factors"
+      },
+      {
+        "id": "C",
+        "text": "Stop antibiotics after the first dose regardless of response"
+      },
+      {
+        "id": "D",
+        "text": "Continue antibiotics until the chest radiograph is completely normal"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "For adult outpatients with CAP who reach clinical stability, the 2025 ATS guideline conditionally suggests fewer than 5 days of antibiotics, with a minimum of 3 days, rather than 5 or more days. The recommendation is individualized; daily clinical stability, follow-up reliability, complications, underlying lung disease, and organisms requiring longer therapy must be considered.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Routine 14-day treatment is not recommended for every uncomplicated outpatient with CAP who achieves clinical stability."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A single dose is not an adequate treatment course for bacterial CAP."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Radiographic clearing often lags behind clinical recovery and is not the endpoint for antibiotic duration."
+        }
+      ]
+    },
+    "clinicalPearl": "For clinically stable adults with nonsevere CAP, the 2025 ATS guideline suggests less than 5 days of antibiotics, but not fewer than 3 days; individualize for complications and risk factors.",
+    "references": [
+      {
+        "title": "Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline",
+        "organization": "American Thoracic Society",
+        "url": "https://doi.org/10.1164/rccm.202507-1692ST",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "short-course antibiotic duration for clinically stable outpatient CAP",
+      "bodySystems": [
+        "respiratory",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0055",
+    "stem": "A 68-year-old hospitalized with severe community-acquired pneumonia in the intensive care unit becomes clinically stable after 3 days of treatment. There is no identified complication, but the illness met criteria for severe CAP. What antibiotic duration is suggested by the 2025 ATS guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stop antibiotics at 3 days because clinical stability overrides illness severity"
+      },
+      {
+        "id": "B",
+        "text": "Use 5 or more days of antibiotics rather than a course shorter than 5 days"
+      },
+      {
+        "id": "C",
+        "text": "Continue antibiotics for 21 days in every case"
+      },
+      {
+        "id": "D",
+        "text": "Continue treatment until all radiographic abnormalities resolve"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "For adults hospitalized with severe CAP who reach clinical stability, the 2025 ATS guideline suggests 5 or more days of antibiotics rather than fewer than 5 days. This differs from the conditional shorter-course recommendation for stable outpatients and inpatients with nonsevere CAP.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The ATS guideline specifically retains a 5-day-or-longer course for severe CAP, even when clinical stability is achieved."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A routine 21-day course is not recommended for every patient with severe CAP; duration depends on pathogen, complications, and clinical course."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Radiographic resolution may lag behind clinical improvement and is not the sole determinant of antibiotic duration."
+        }
+      ]
+    },
+    "clinicalPearl": "Do not apply the 3-day minimum short-course strategy to severe CAP; the 2025 ATS guideline suggests at least 5 days for severe inpatient disease.",
+    "references": [
+      {
+        "title": "Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline",
+        "organization": "American Thoracic Society",
+        "url": "https://doi.org/10.1164/rccm.202507-1692ST",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "antibiotic duration for severe inpatient community-acquired pneumonia",
+      "bodySystems": [
+        "respiratory",
+        "infectious"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0056",
+    "stem": "A 59-year-old is hospitalized in the intensive care unit with severe community-acquired pneumonia. Influenza testing is negative, and there is no uncontrolled diabetes, recent gastrointestinal bleeding, or other major contraindication to corticosteroids. Which approach is supported by the 2025 ATS guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Avoid systemic corticosteroids in all forms of CAP, including severe disease"
+      },
+      {
+        "id": "B",
+        "text": "Consider systemic corticosteroids as adjunctive therapy for severe CAP; the recommendation is conditional and excludes influenza-associated CAP"
+      },
+      {
+        "id": "C",
+        "text": "Give systemic corticosteroids routinely to every outpatient with CAP"
+      },
+      {
+        "id": "D",
+        "text": "Use inhaled corticosteroids as a replacement for antibiotics"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2025 ATS guideline conditionally suggests systemic corticosteroids for adults hospitalized with severe CAP, excluding severe CAP caused by influenza. In contrast, it strongly recommends against systemic corticosteroids for nonsevere inpatient CAP when there is no other established indication. The recommendation for severe CAP is conditional and based on low-quality evidence.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The guideline distinguishes severe from nonsevere CAP and suggests systemic corticosteroids in severe inpatient disease, except influenza-associated CAP."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Systemic corticosteroids are not recommended routinely for outpatient or nonsevere CAP."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Inhaled corticosteroids do not replace antimicrobial therapy for bacterial pneumonia."
+        }
+      ]
+    },
+    "clinicalPearl": "The 2025 ATS guideline suggests systemic corticosteroids for severe inpatient CAP but recommends against them for nonsevere inpatient CAP; influenza-associated severe CAP is excluded.",
+    "references": [
+      {
+        "title": "Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline",
+        "organization": "American Thoracic Society",
+        "url": "https://doi.org/10.1164/rccm.202507-1692ST",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "systemic corticosteroids for severe adult community-acquired pneumonia",
+      "bodySystems": [
+        "respiratory",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
