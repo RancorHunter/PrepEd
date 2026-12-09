@@ -594,5 +594,80 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0009",
+    "stem": "A 74-year-old with hypertension and CKD takes lisinopril and hydrochlorothiazide. He starts daily naproxen for back pain and develops reduced urine output. Which complication is most concerning?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Medication-associated acute kidney injury from combined hemodynamic effects"
+      },
+      {
+        "id": "B",
+        "text": "Improved renal perfusion"
+      },
+      {
+        "id": "C",
+        "text": "Acute hyperthyroidism"
+      },
+      {
+        "id": "D",
+        "text": "Nephrotic syndrome caused by one dose"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The combination of a renin-angiotensin system blocker, diuretic, and NSAID can impair renal autoregulation and precipitate acute kidney injury, particularly in older adults with CKD or volume depletion.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "This combination can reduce glomerular filtration rather than improve renal perfusion."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The medication combination does not cause hyperthyroidism."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Nephrotic syndrome is not the expected acute complication."
+        }
+      ]
+    },
+    "clinicalPearl": "The ACE inhibitor/ARB–diuretic–NSAID combination increases AKI risk; avoid NSAIDs when possible in CKD.",
+    "references": [
+      {
+        "title": "KDIGO 2024 CKD Guideline",
+        "organization": "KDIGO",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "acute kidney injury risk with medication combination",
+      "bodySystems": [
+        "renal",
+        "cardiovascular",
+        "pharmacology"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
