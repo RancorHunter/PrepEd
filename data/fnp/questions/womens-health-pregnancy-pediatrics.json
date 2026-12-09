@@ -589,5 +589,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0009",
+    "stem": "A 28-year-old with an uncomplicated singleton pregnancy is 26 weeks' gestation and has not yet been screened for gestational diabetes. What is the recommended approach?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Screen now, during the 24–28 week window"
+      },
+      {
+        "id": "B",
+        "text": "Wait until labor begins"
+      },
+      {
+        "id": "C",
+        "text": "Screen only if glycosuria is present"
+      },
+      {
+        "id": "D",
+        "text": "Do not screen unless the patient has obesity"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Routine screening for gestational diabetes is recommended at 24–28 weeks in pregnant patients not already known to have diabetes, regardless of whether traditional risk factors are present.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Screening should occur during the recommended gestational window rather than waiting until delivery."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Urine glucose is not an adequate substitute for recommended screening."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Universal screening is recommended in this gestational window; screening is not restricted only to patients with obesity."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen for gestational diabetes at 24–28 weeks in pregnant patients without known pregestational diabetes.",
+    "references": [
+      {
+        "title": "Gestational Diabetes Mellitus",
+        "organization": "ACOG",
+        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2018/02/gestational-diabetes-mellitus",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "gestational diabetes screening",
+      "bodySystems": [
+        "reproductive",
+        "endocrine"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
