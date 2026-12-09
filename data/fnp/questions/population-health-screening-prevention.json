@@ -587,5 +587,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0009",
+    "stem": "A 48-year-old who smokes one pack per day says, “I know I should quit, but I am not ready.” Which response best supports evidence-based tobacco cessation counseling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use a nonjudgmental motivational approach, explore ambivalence, and offer support and treatment when the patient is ready"
+      },
+      {
+        "id": "B",
+        "text": "Tell the patient that counseling is pointless until a quit date is selected"
+      },
+      {
+        "id": "C",
+        "text": "Avoid revisiting tobacco use at future visits"
+      },
+      {
+        "id": "D",
+        "text": "Recommend switching to cigars as a safe alternative"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Motivational interviewing and repeated brief counseling can support readiness to quit. Offer evidence-based behavioral support and pharmacotherapy when appropriate, and revisit the conversation over time.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Patients do not need to have selected a quit date before receiving supportive counseling."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Repeated offers of assistance improve opportunities for cessation; do not abandon the topic."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Cigars are not a safe alternative and maintain exposure to harmful tobacco products."
+        }
+      ]
+    },
+    "clinicalPearl": "Use nonjudgmental motivational counseling and revisit tobacco cessation at future visits; offer behavioral and pharmacologic support.",
+    "references": [
+      {
+        "title": "Tobacco Use: Primary Care Interventions",
+        "organization": "USPSTF",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/tobacco-smoking-cessation-in-adults-including-pregnant-persons-interventions",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "tobacco cessation counseling",
+      "bodySystems": [
+        "population-health",
+        "behavioral-health"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
