@@ -1696,5 +1696,734 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0024",
+    "stem": "A 66-year-old postmenopausal woman has had four culture-confirmed episodes of uncomplicated cystitis in the past year. She has vaginal dryness and no contraindication to local estrogen. Which preventive intervention should be offered?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Daily systemic estrogen therapy"
+      },
+      {
+        "id": "B",
+        "text": "Low-dose vaginal estrogen therapy"
+      },
+      {
+        "id": "C",
+        "text": "Long-term daily fluoroquinolone prophylaxis as the first choice"
+      },
+      {
+        "id": "D",
+        "text": "Routine treatment of asymptomatic bacteriuria"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2025 AUA/CUA/SUFU recurrent UTI guideline recommends vaginal estrogen for peri- and postmenopausal women with recurrent uncomplicated UTIs when there is no contraindication. Local estrogen helps restore the genitourinary epithelium and reduce recurrence; systemic estrogen has not shown the same preventive benefit.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Systemic estrogen is not recommended solely to prevent recurrent UTI and has a different risk profile."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Long-term fluoroquinolone prophylaxis is not the preferred first intervention and carries risks of resistance and adverse effects."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Treating asymptomatic bacteriuria does not prevent recurrent symptomatic UTI in nonpregnant women and is not recommended."
+        }
+      ]
+    },
+    "clinicalPearl": "For peri- and postmenopausal women with recurrent uncomplicated UTI, offer vaginal estrogen when not contraindicated; systemic estrogen is not a substitute.",
+    "references": [
+      "renal",
+      "reproductive"
+    ],
+    "taxonomy": {
+      "subjectId": "recurrent UTI prevention in postmenopausal women",
+      "subtopic": "older-adult",
+      "ageGroups": [
+        "moderate"
+      ],
+      "difficulty": "plan"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "planning"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "Recurrent Uncomplicated Urinary Tract Infections in Women: AUA/CUA/SUFU Guideline, Amended 2025",
+            "organization": "American Urological Association",
+            "url": "https://www.auanet.org/documents/Guidelines/PDF/2025%20Guidelines/rUTI%20Update/rUTI%202025%20Unabridged%20Final.pdf",
+            "year": 2025,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0025",
+    "stem": "An 82-year-old resident of a long-term care facility has bacteriuria on a screening urine culture obtained during evaluation of new confusion. The patient has no dysuria, frequency, suprapubic pain, flank pain, fever, or hemodynamic instability. What is the most appropriate management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Start antibiotics immediately because delirium plus bacteriuria confirms UTI"
+      },
+      {
+        "id": "B",
+        "text": "Assess for other causes of delirium and observe without antibiotics unless localizing or systemic signs develop"
+      },
+      {
+        "id": "C",
+        "text": "Repeat urine cultures daily until sterile"
+      },
+      {
+        "id": "D",
+        "text": "Start suppressive antibiotics indefinitely"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "IDSA recommends evaluating other causes and careful observation rather than antimicrobial treatment in older functionally or cognitively impaired patients with bacteriuria and delirium but no local genitourinary symptoms or systemic signs of infection. Treating asymptomatic bacteriuria does not improve outcomes and increases antimicrobial harms.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Delirium alone with bacteriuria does not establish symptomatic UTI in the absence of localizing or systemic signs."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Repeated cultures to document sterilization are not indicated and can promote unnecessary antibiotic use."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Suppressive antibiotics are not appropriate for asymptomatic bacteriuria and increase resistance and adverse effects."
+        }
+      ]
+    },
+    "clinicalPearl": "Do not diagnose UTI from bacteriuria and delirium alone in an older adult; assess other causes and avoid antibiotics without localizing or systemic signs.",
+    "references": [
+      "renal",
+      "geriatrics"
+    ],
+    "taxonomy": {
+      "subjectId": "asymptomatic bacteriuria in older adults",
+      "subtopic": "older-adult",
+      "ageGroups": [
+        "moderate"
+      ],
+      "difficulty": "evaluate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluation"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "IDSA 2019 Clinical Practice Guideline Update for the Management of Asymptomatic Bacteriuria",
+            "organization": "Infectious Diseases Society of America",
+            "url": "https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria/",
+            "year": 2019,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0026",
+    "stem": "A 59-year-old reports urinary urgency, frequency, and occasional urge incontinence for six months. Urinalysis is negative, postvoid residual is low, and there is no hematuria or pelvic pain. Which initial intervention is appropriate for overactive bladder?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bladder training, timed voiding, and pelvic-floor muscle training"
+      },
+      {
+        "id": "B",
+        "text": "Immediate indwelling urinary catheter placement"
+      },
+      {
+        "id": "C",
+        "text": "Long-term antibiotic prophylaxis"
+      },
+      {
+        "id": "D",
+        "text": "Routine cystoscopy before any conservative treatment"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "AUA/SUFU guidance supports offering noninvasive behavioral therapies to patients with overactive bladder. Bladder training, timed voiding, fluid and caffeine modification, and pelvic-floor muscle training are appropriate options before or alongside pharmacologic therapy based on shared decision-making.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "An indwelling catheter is not indicated for uncomplicated overactive bladder and introduces infection and trauma risks."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A negative urinalysis and chronic urgency do not support antibiotic prophylaxis."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Cystoscopy is not routinely required before initial conservative treatment in an uncomplicated presentation without red flags."
+        }
+      ]
+    },
+    "clinicalPearl": "Offer behavioral treatment, including bladder training and pelvic-floor muscle training, to patients with overactive bladder.",
+    "references": [
+      "renal",
+      "pelvic"
+    ],
+    "taxonomy": {
+      "subjectId": "initial behavioral treatment of overactive bladder",
+      "subtopic": "middle-adult",
+      "ageGroups": [
+        "easy"
+      ],
+      "difficulty": "plan"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "implementation"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "AUA/SUFU Guideline on the Diagnosis and Treatment of Idiopathic Overactive Bladder",
+            "organization": "American Urological Association and Society of Urodynamics, Female Pelvic Medicine and Urogenital Reconstruction",
+            "url": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/OAB%202024%20Unabridgedv2.pdf",
+            "year": 2024,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0027",
+    "stem": "A 25-year-old sexually active man has unilateral scrotal pain and swelling that developed over two days. Doppler ultrasound supports epididymitis and excludes testicular torsion. There is urethral discharge and no history suggesting enteric-organism exposure. Which empiric regimen is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ceftriaxone 500 mg IM once plus doxycycline 100 mg orally twice daily for 10 days"
+      },
+      {
+        "id": "B",
+        "text": "Nitrofurantoin 100 mg orally twice daily for five days"
+      },
+      {
+        "id": "C",
+        "text": "Metronidazole alone for seven days"
+      },
+      {
+        "id": "D",
+        "text": "No antibiotics until the nucleic acid amplification test returns"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "CDC guidance recommends ceftriaxone 500 mg IM once plus doxycycline 100 mg orally twice daily for 10 days for acute epididymitis most likely caused by chlamydia or gonorrhea. Obtain appropriate testing, but begin empiric treatment promptly after torsion is excluded.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Nitrofurantoin does not provide appropriate treatment for sexually transmitted epididymitis and does not achieve adequate tissue levels for this infection."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Metronidazole alone does not cover the likely gonococcal and chlamydial pathogens."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Empiric treatment should not be delayed while awaiting test results when the clinical presentation supports sexually transmitted epididymitis."
+        }
+      ]
+    },
+    "clinicalPearl": "In sexually active men with likely gonococcal or chlamydial epididymitis, treat empirically with ceftriaxone plus doxycycline after urgent exclusion of torsion.",
+    "references": [
+      "renal",
+      "infectious"
+    ],
+    "taxonomy": {
+      "subjectId": "empiric treatment of sexually transmitted epididymitis",
+      "subtopic": "young-adult",
+      "ageGroups": [
+        "moderate"
+      ],
+      "difficulty": "plan"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "implementation"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "Sexually Transmitted Infections Treatment Guidelines: Epididymitis",
+            "organization": "Centers for Disease Control and Prevention",
+            "url": "https://www.cdc.gov/std/treatment-guidelines/epididymitis.htm",
+            "year": 2021,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0028",
+    "stem": "A 42-year-old presents with progressive periorbital and lower-extremity edema. Urinalysis shows 4+ protein, serum albumin is 2.0 g/dL, and a 24-hour urine collection contains 5.1 g of protein. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diagnose uncomplicated cystitis and prescribe antibiotics"
+      },
+      {
+        "id": "B",
+        "text": "Refer promptly to nephrology for evaluation of nephrotic syndrome and determination of the underlying glomerular disease"
+      },
+      {
+        "id": "C",
+        "text": "Reassure the patient that proteinuria is expected with aging"
+      },
+      {
+        "id": "D",
+        "text": "Restrict dietary protein and repeat testing in one year"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Heavy proteinuria, hypoalbuminemia, and edema are characteristic of nephrotic syndrome. Adult nephrotic syndrome requires evaluation for the underlying glomerular disease, often including additional serologic testing and consideration of kidney biopsy under nephrology care.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "There is no evidence of urinary infection, and cystitis does not explain nephrotic-range proteinuria and hypoalbuminemia."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Nephrotic-range proteinuria is pathologic and is not an expected consequence of aging."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A year-long delay risks progression and complications such as thrombosis, infection, and worsening kidney function."
+        }
+      ]
+    },
+    "clinicalPearl": "Nephrotic syndrome is characterized by heavy proteinuria, hypoalbuminemia, and edema; adults need timely nephrology evaluation for the underlying cause.",
+    "references": [
+      "renal"
+    ],
+    "taxonomy": {
+      "subjectId": "recognition and referral for nephrotic syndrome",
+      "subtopic": "middle-adult",
+      "ageGroups": [
+        "moderate"
+      ],
+      "difficulty": "diagnose"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnosis"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases",
+            "organization": "Kidney Disease: Improving Global Outcomes",
+            "url": "https://doi.org/10.1016/j.kint.2021.05.021",
+            "year": 2021,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0029",
+    "stem": "A 64-year-old with stage G4 CKD has repeated serum bicarbonate values of 16 mmol/L. Blood pressure and volume status are stable. Which intervention should be considered to address the metabolic acidosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oral alkali therapy, such as sodium bicarbonate, with monitoring of blood pressure, potassium, and volume status"
+      },
+      {
+        "id": "B",
+        "text": "Routine sodium bicarbonate is contraindicated at every stage of CKD"
+      },
+      {
+        "id": "C",
+        "text": "Fluid restriction alone will reliably normalize bicarbonate"
+      },
+      {
+        "id": "D",
+        "text": "Stop all kidney-protective medications"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "KDIGO 2024 advises considering pharmacologic treatment, with or without dietary intervention, to prevent clinically important metabolic acidosis in CKD; an example threshold is serum bicarbonate below 18 mmol/L in adults. Treatment requires monitoring to avoid excessive bicarbonate, worsening blood pressure, hyperkalemia, or fluid overload.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "KDIGO supports considering treatment when bicarbonate is markedly low; it is not universally contraindicated in CKD."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Fluid restriction does not correct the underlying metabolic acidosis."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Stopping kidney-protective medications is not a treatment for metabolic acidosis and may worsen CKD progression."
+        }
+      ]
+    },
+    "clinicalPearl": "In CKD, consider treating persistent metabolic acidosis when serum bicarbonate is markedly low, such as <18 mmol/L, and monitor for sodium and volume effects.",
+    "references": [
+      "renal",
+      "metabolic"
+    ],
+    "taxonomy": {
+      "subjectId": "metabolic acidosis in chronic kidney disease",
+      "subtopic": "middle-adult",
+      "ageGroups": [
+        "moderate"
+      ],
+      "difficulty": "plan"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "planning"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+            "organization": "Kidney Disease: Improving Global Outcomes",
+            "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+            "year": 2024,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0030",
+    "stem": "A 35-year-old with autosomal dominant polycystic kidney disease has a mother who experienced aneurysmal subarachnoid hemorrhage at age 44. The patient has no neurologic symptoms. Which screening discussion is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No intracranial aneurysm screening is ever appropriate in ADPKD"
+      },
+      {
+        "id": "B",
+        "text": "Discuss screening for intracranial aneurysm, typically with noncontrast time-of-flight MR angiography"
+      },
+      {
+        "id": "C",
+        "text": "Order a routine head CT with contrast every year"
+      },
+      {
+        "id": "D",
+        "text": "Begin anticoagulation to prevent aneurysm formation"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "KDIGO 2025 recommends screening for intracranial aneurysm in people with ADPKD who have a personal history of subarachnoid hemorrhage or a positive family history of intracranial aneurysm, subarachnoid hemorrhage, or unexplained sudden death, when eligible for treatment and with reasonable life expectancy. Noncontrast time-of-flight MRA is an appropriate screening modality.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A positive family history of aneurysm or subarachnoid hemorrhage is a specific indication to discuss screening in ADPKD."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Routine annual contrast-enhanced CT is not the recommended screening strategy and exposes the patient to unnecessary radiation and contrast."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Anticoagulation does not prevent aneurysm formation and may increase harm if hemorrhage occurs."
+        }
+      ]
+    },
+    "clinicalPearl": "In ADPKD, discuss intracranial aneurysm screening when there is a personal or family history of aneurysm, subarachnoid hemorrhage, or unexplained sudden death.",
+    "references": [
+      "renal",
+      "neurology"
+    ],
+    "taxonomy": {
+      "subjectId": "intracranial aneurysm screening in ADPKD",
+      "subtopic": "young-adult",
+      "ageGroups": [
+        "moderate"
+      ],
+      "difficulty": "assess"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assessment"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "KDIGO 2025 Clinical Practice Guideline for the Evaluation, Management, and Treatment of Autosomal Dominant Polycystic Kidney Disease",
+            "organization": "Kidney Disease: Improving Global Outcomes",
+            "url": "https://kdigo.org/wp-content/uploads/2025/01/KDIGO-2025-ADPKD-Guideline.pdf",
+            "year": 2025,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0031",
+    "stem": "A 73-year-old with vomiting and poor oral intake has a creatinine increase from 1.0 to 2.0 mg/dL. Blood pressure is 92/58 mm Hg, mucous membranes are dry, and the patient has been taking ibuprofen daily. Which initial management is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue ibuprofen and restrict fluids"
+      },
+      {
+        "id": "B",
+        "text": "Stop the NSAID, restore intravascular volume with appropriate isotonic fluids, and monitor renal function"
+      },
+      {
+        "id": "C",
+        "text": "Start a loop diuretic to increase urine output regardless of volume status"
+      },
+      {
+        "id": "D",
+        "text": "Begin dialysis immediately without assessing response to resuscitation"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The presentation suggests prerenal acute kidney injury from volume depletion, compounded by NSAID-mediated impairment of renal autoregulation. Initial management includes stopping nephrotoxins, correcting volume depletion with isotonic fluids when appropriate, and monitoring urine output, electrolytes, and creatinine.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "NSAIDs can worsen renal perfusion, and fluid restriction would aggravate volume depletion."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Diuretics do not treat prerenal volume depletion and may worsen kidney injury."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Dialysis is reserved for specific complications or refractory severe kidney failure; it is not the initial step in a volume-depleted patient."
+        }
+      ]
+    },
+    "clinicalPearl": "For suspected prerenal AKI, correct volume depletion and stop nephrotoxins; reassess renal function and urine output after resuscitation.",
+    "references": [
+      "renal",
+      "multisystem"
+    ],
+    "taxonomy": {
+      "subjectId": "initial management of prerenal acute kidney injury",
+      "subtopic": "older-adult",
+      "ageGroups": [
+        "moderate"
+      ],
+      "difficulty": "plan"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "implementation"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "KDIGO Clinical Practice Guideline for Acute Kidney Injury",
+            "organization": "Kidney Disease: Improving Global Outcomes",
+            "url": "https://kdigo.org/guidelines/acute-kidney-injury/",
+            "year": 2012,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0032",
+    "stem": "A 22-year-old notices a painless, firm intratesticular mass that does not transilluminate. There is no fever or urinary symptom. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Treat empirically for epididymitis and reassess in six weeks"
+      },
+      {
+        "id": "B",
+        "text": "Obtain urgent scrotal ultrasonography and refer promptly to urology; do not perform a transscrotal biopsy"
+      },
+      {
+        "id": "C",
+        "text": "Attempt needle aspiration in the office"
+      },
+      {
+        "id": "D",
+        "text": "Reassure the patient because testicular cancer is usually painful"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "A painless solid intratesticular mass should be considered testicular cancer until proven otherwise. Scrotal ultrasound is the initial imaging test, with prompt urologic evaluation and appropriate serum tumor markers. A transscrotal biopsy is avoided because it can disrupt lymphatic drainage and alter staging.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The painless firm intratesticular mass is not typical of uncomplicated epididymitis and should not be managed with empiric antibiotics alone."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Office aspiration or transscrotal biopsy is inappropriate and may compromise oncologic management."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Testicular cancer commonly presents as a painless mass; absence of pain is not reassuring."
+        }
+      ]
+    },
+    "clinicalPearl": "A painless solid intratesticular mass requires urgent ultrasound and urologic referral; avoid transscrotal biopsy.",
+    "references": [
+      "renal",
+      "reproductive"
+    ],
+    "taxonomy": {
+      "subjectId": "evaluation of a suspicious testicular mass",
+      "subtopic": "young-adult",
+      "ageGroups": [
+        "moderate"
+      ],
+      "difficulty": "assess"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assessment"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "Diagnosis and Treatment of Early-Stage Testicular Cancer: AUA Guideline",
+            "organization": "American Urological Association",
+            "url": "https://www.auanet.org/guidelines-and-quality/guidelines/testicular-cancer-guideline",
+            "year": 2019,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0033",
+    "stem": "A 61-year-old with albuminuric CKD starts lisinopril. Two weeks later, serum creatinine has increased by 35% from baseline. The patient is not hypotensive. What is the most appropriate response?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue the same dose without further evaluation because any creatinine increase is expected"
+      },
+      {
+        "id": "B",
+        "text": "Evaluate for reversible causes such as volume depletion, NSAID use, and renal artery stenosis, and reassess the ACE inhibitor"
+      },
+      {
+        "id": "C",
+        "text": "Permanently avoid all renin-angiotensin system blockers in every patient with CKD"
+      },
+      {
+        "id": "D",
+        "text": "Add potassium supplements to offset the creatinine rise"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "KDIGO advises checking creatinine and potassium after starting or increasing a renin-angiotensin system inhibitor. A creatinine increase greater than 30% within four weeks should prompt evaluation for reversible causes such as volume depletion, concomitant NSAIDs, and renal artery stenosis; dose reduction or discontinuation may be needed if the increase persists.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A modest creatinine increase may be expected, but a rise greater than 30% requires evaluation rather than automatic continuation."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "ACE inhibitors and ARBs remain kidney-protective for many patients with albuminuric CKD; a rise in creatinine does not mean all patients must permanently avoid them."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Potassium supplements do not correct a creatinine rise and may cause dangerous hyperkalemia in CKD."
+        }
+      ]
+    },
+    "clinicalPearl": "After starting an ACE inhibitor or ARB, check creatinine and potassium; investigate a creatinine rise >30% within four weeks.",
+    "references": [
+      "renal",
+      "cardiovascular"
+    ],
+    "taxonomy": {
+      "subjectId": "creatinine rise after ACE inhibitor initiation",
+      "subtopic": "middle-adult",
+      "ageGroups": [
+        "moderate"
+      ],
+      "difficulty": "evaluate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluation"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+            "organization": "Kidney Disease: Improving Global Outcomes",
+            "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+            "year": 2024,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
