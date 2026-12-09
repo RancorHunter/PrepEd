@@ -292,5 +292,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0005",
+    "stem": "A 24-year-old at 30 weeks' gestation reports severe headache and visual spots. Blood pressure is 168/112 mm Hg on repeat measurement. What is the priority?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Routine prenatal follow-up in one week"
+      },
+      {
+        "id": "B",
+        "text": "Immediate obstetric evaluation and treatment for preeclampsia with severe features"
+      },
+      {
+        "id": "C",
+        "text": "Home rest and recheck next month"
+      },
+      {
+        "id": "D",
+        "text": "Start an ACE inhibitor"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Severe-range blood pressure with neurologic symptoms after 20 weeks' gestation is concerning for preeclampsia with severe features and requires urgent obstetric management.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Delayed follow-up risks stroke, seizure, and other complications."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Home observation is unsafe with persistent severe-range pressure and symptoms."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "ACE inhibitors are contraindicated in pregnancy."
+        }
+      ]
+    },
+    "clinicalPearl": "Severe-range blood pressure and neurologic symptoms in pregnancy require urgent obstetric management.",
+    "references": [
+      {
+        "title": "Gestational Hypertension and Preeclampsia",
+        "organization": "ACOG",
+        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/06/gestational-hypertension-and-preeclampsia",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "preeclampsia with severe features",
+      "bodySystems": [
+        "reproductive",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
