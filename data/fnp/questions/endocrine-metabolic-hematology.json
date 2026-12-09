@@ -512,5 +512,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0009",
+    "stem": "A 23-year-old with type 1 diabetes has abdominal pain, vomiting, deep rapid respirations, glucose 286 mg/dL, bicarbonate 12 mEq/L, and elevated serum ketones. Which condition is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diabetic ketoacidosis"
+      },
+      {
+        "id": "B",
+        "text": "Isolated hypoglycemia"
+      },
+      {
+        "id": "C",
+        "text": "Hyperosmolar hyperglycemic state without ketosis"
+      },
+      {
+        "id": "D",
+        "text": "Uncomplicated viral gastroenteritis"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Hyperglycemia with ketonemia and metabolic acidosis is the defining pattern of diabetic ketoacidosis. The patient requires urgent hospital treatment with fluids, insulin, electrolyte monitoring, and evaluation of the precipitant.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The elevated glucose and ketones with acidosis are the opposite of hypoglycemia."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "HHS usually features profound hyperglycemia and hyperosmolality with minimal ketosis or acidosis."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Gastroenteritis alone does not explain ketonemia with significant metabolic acidosis in this clinical context."
+        }
+      ]
+    },
+    "clinicalPearl": "DKA is a medical emergency characterized by diabetes/hyperglycemia, ketonemia, and metabolic acidosis; assess potassium before insulin.",
+    "references": [
+      {
+        "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report",
+        "organization": "ADA/EASD/JBDS/AACE/DTS",
+        "url": "https://diabetesjournals.org/care/article/47/8/1257/156808/Hyperglycemic-Crises-in-Adults-With-Diabetes-A",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "diabetic ketoacidosis recognition",
+      "bodySystems": [
+        "endocrine",
+        "metabolic"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
