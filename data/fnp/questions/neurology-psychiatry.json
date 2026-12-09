@@ -805,5 +805,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0012",
+    "stem": "A 59-year-old develops sudden unilateral facial weakness involving the forehead and lower face. The patient also reports new arm weakness and slurred speech. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Activate emergency stroke evaluation"
+      },
+      {
+        "id": "B",
+        "text": "Diagnose Bell palsy and prescribe oral steroids without further assessment"
+      },
+      {
+        "id": "C",
+        "text": "Schedule routine neurology follow-up"
+      },
+      {
+        "id": "D",
+        "text": "Reassure because forehead involvement excludes stroke"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Sudden facial weakness accompanied by arm weakness and dysarthria is concerning for acute stroke and requires immediate emergency stroke evaluation. Forehead involvement alone does not safely exclude a central lesion.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Bell palsy causes peripheral facial weakness but does not explain new arm weakness and dysarthria; stroke must be excluded urgently."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Routine follow-up delays time-sensitive stroke assessment and treatment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Forehead involvement is not sufficient to rule out stroke in a patient with other focal deficits."
+        }
+      ]
+    },
+    "clinicalPearl": "Facial weakness with additional focal neurologic deficits is a stroke emergency regardless of forehead involvement.",
+    "references": [
+      {
+        "title": "2023 Guideline for the Early Management of Patients With Acute Ischemic Stroke",
+        "organization": "AHA/ASA",
+        "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000435",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "acute facial weakness and stroke exclusion",
+      "bodySystems": [
+        "neurological"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
