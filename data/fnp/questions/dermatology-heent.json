@@ -805,5 +805,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0012",
+    "stem": "A 6-year-old has several small honey-colored crusted lesions around the nose and mouth without fever or systemic symptoms. Which treatment is appropriate for a limited number of lesions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Topical antibiotic such as mupirocin"
+      },
+      {
+        "id": "B",
+        "text": "Oral antifungal therapy"
+      },
+      {
+        "id": "C",
+        "text": "High-potency topical corticosteroid"
+      },
+      {
+        "id": "D",
+        "text": "No treatment because impetigo is not contagious"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Localized nonbullous impetigo can be treated with topical antibiotics such as mupirocin. More extensive disease may require oral therapy; hygiene and contact precautions reduce spread.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Impetigo is a superficial bacterial infection, not a fungal infection."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Topical corticosteroids do not treat the bacterial infection and may worsen it."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Impetigo is contagious and treatment helps limit transmission."
+        }
+      ]
+    },
+    "clinicalPearl": "Limited impetigo can be treated topically; use oral antibiotics for widespread lesions or selected higher-risk presentations.",
+    "references": [
+      {
+        "title": "Impetigo: Diagnosis and Treatment",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/impetigo.html",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "bodySystems": [
+        "dermatology",
+        "infectious"
+      ],
+      "ageGroups": [
+        "child"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
