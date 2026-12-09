@@ -1024,5 +1024,77 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0016",
+    "stem": "A 19-year-old with asthma is prescribed a metered-dose inhaler with a spacer. Which instruction best improves medication delivery?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Shake the inhaler, exhale, seal lips around the spacer, actuate one puff, and inhale slowly and deeply"
+      },
+      {
+        "id": "B",
+        "text": "Actuate several puffs into the spacer at once and inhale later"
+      },
+      {
+        "id": "C",
+        "text": "Inhale rapidly before actuating the inhaler"
+      },
+      {
+        "id": "D",
+        "text": "Skip the spacer because it reduces all medication delivery"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Correct spacer technique includes shaking the inhaler, exhaling, sealing the mouth around the spacer, actuating one puff, and inhaling slowly and deeply; repeat one puff at a time as prescribed.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Multiple puffs placed into the spacer together can reduce reliable dose delivery; use one actuation at a time."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Inhalation should be coordinated with actuation and generally slow and deep with a spacer."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A spacer can improve coordination and lung delivery when used correctly."
+        }
+      ]
+    },
+    "clinicalPearl": "Teach one puff at a time with a spacer and slow deep inhalation; observe technique during visits.",
+    "references": [
+      {
+        "title": "How to Use a Metered-Dose Inhaler with a Spacer",
+        "organization": "NHLBI",
+        "url": "https://www.nhlbi.nih.gov/health/asthma/inhalers",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "adolescent"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
