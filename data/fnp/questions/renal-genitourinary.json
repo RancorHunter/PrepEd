@@ -587,5 +587,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0009",
+    "stem": "A 45-year-old has acute colicky flank pain radiating to the groin and microscopic hematuria. The patient is afebrile and hemodynamically stable. Which diagnosis is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ureteral nephrolithiasis"
+      },
+      {
+        "id": "B",
+        "text": "Acute pyelonephritis"
+      },
+      {
+        "id": "C",
+        "text": "Uncomplicated cystitis"
+      },
+      {
+        "id": "D",
+        "text": "Benign prostatic hyperplasia"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Severe colicky flank pain radiating toward the groin with hematuria is characteristic of ureteral stone disease. Assess for obstruction, infection, renal impairment, and uncontrolled pain.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Pyelonephritis more often includes fever, systemic illness, and costovertebral angle tenderness rather than classic colicky radiation."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Cystitis causes lower urinary symptoms rather than severe colicky flank pain."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "BPH causes lower urinary tract symptoms and does not explain acute colicky flank pain."
+        }
+      ]
+    },
+    "clinicalPearl": "Colicky flank pain radiating to the groin with hematuria suggests ureteral stone; fever or obstruction with infection requires urgent escalation.",
+    "references": [
+      {
+        "title": "Kidney Stones: Diagnosis and Management",
+        "organization": "AUA",
+        "url": "https://www.auanet.org/guidelines-and-quality/guidelines/kidney-stones",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "nephrolithiasis urgent evaluation",
+      "bodySystems": [
+        "renal",
+        "genitourinary"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
