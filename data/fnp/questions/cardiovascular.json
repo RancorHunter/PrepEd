@@ -2119,5 +2119,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0030",
+    "stem": "A 71-year-old with diabetes reports forefoot pain at rest that improves when the leg is placed in a dependent position. There is a nonhealing toe ulcer and diminished pedal pulses. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Urgent vascular evaluation for chronic limb-threatening ischemia"
+      },
+      {
+        "id": "B",
+        "text": "Routine follow-up in six months"
+      },
+      {
+        "id": "C",
+        "text": "Treat with topical antifungal cream only"
+      },
+      {
+        "id": "D",
+        "text": "Recommend compression stockings without vascular assessment"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Ischemic rest pain, tissue loss, and diminished pulses suggest chronic limb-threatening ischemia, which requires urgent vascular assessment to evaluate perfusion and limb-salvage options.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Delayed routine follow-up risks tissue loss and amputation."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Antifungal therapy does not address ischemic ulceration."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Compression can be inappropriate in significant arterial insufficiency and should not be started without vascular assessment."
+        }
+      ]
+    },
+    "clinicalPearl": "Rest pain or nonhealing ulcer with PAD signs suggests chronic limb-threatening ischemia and requires urgent vascular evaluation.",
+    "references": [
+      {
+        "title": "2024 Guideline for the Management of Lower Extremity Peripheral Artery Disease",
+        "organization": "ACC/AHA",
+        "url": "https://www.heart.org/en/professional/quality-improvement/clinical-practice-guidelines",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "peripheral artery disease with chronic limb-threatening ischemia",
+      "bodySystems": [
+        "cardiovascular",
+        "vascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
