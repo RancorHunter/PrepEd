@@ -1043,5 +1043,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0015",
+    "stem": "A 73-year-old with COPD and heart failure presents with worsening dyspnea, wheezing, peripheral edema, and oxygen saturation of 86% on room air. What is the most appropriate initial approach?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Urgent emergency evaluation with controlled oxygen, assessment for COPD exacerbation and heart-failure decompensation, and targeted treatment"
+      },
+      {
+        "id": "B",
+        "text": "Treat only with oral antihistamine and discharge"
+      },
+      {
+        "id": "C",
+        "text": "Give unrestricted high-flow oxygen without reassessment"
+      },
+      {
+        "id": "D",
+        "text": "Increase oral fluids and delay evaluation"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Hypoxemia with worsening respiratory and volume-overload symptoms suggests potentially serious COPD exacerbation, heart failure, or both. The patient requires urgent evaluation, controlled oxygen titration, and assessment for the underlying causes.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Antihistamines do not treat hypoxemia, COPD exacerbation, or decompensated heart failure."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "In COPD patients at risk for hypercapnia, oxygen should be titrated to an appropriate target with reassessment rather than given without monitoring."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Additional fluid may worsen congestion and delaying evaluation is unsafe."
+        }
+      ]
+    },
+    "clinicalPearl": "When COPD and heart failure symptoms overlap with hypoxemia, urgently assess both conditions and titrate oxygen carefully.",
+    "references": [
+      {
+        "title": "GOLD COPD Strategy and AHA/ACC/HFSA Heart Failure Guideline",
+        "organization": "GOLD/AHA/ACC/HFSA",
+        "url": "https://goldcopd.org/2026-gold-report/",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "bodySystems": [
+        "respiratory",
+        "cardiovascular",
+        "renal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
