@@ -934,3 +934,19 @@ test("integrated emergencies use current HHS, tumor-lysis, and febrile-neutropen
   assert.match(neutropenia.rationale.correctAnswer, /within 1 hour of triage/);
   for (const question of [hhs, tls, neutropenia]) assert.equal(question.reviewStatus, "draft");
 });
+
+
+test("new dermatology questions cover DRESS, onychomycosis confirmation, and scabies contact control", () => {
+  const derm = read("data/fnp/questions/dermatology-heent.json");
+  const byId = id => derm.find(question => question.questionId === id);
+  const dress = byId("FNP-DH-0037");
+  assert.equal(dress.correctOptionId, "B");
+  assert.match(dress.rationale.correctAnswer, /stopped immediately/);
+  const nail = byId("FNP-DH-0038");
+  assert.equal(nail.correctOptionId, "A");
+  assert.match(nail.rationale.correctAnswer, /confirming suspected onychomycosis/);
+  const scabies = byId("FNP-DH-0039");
+  assert.equal(scabies.correctOptionId, "A");
+  assert.match(scabies.rationale.correctAnswer, /at the same time/);
+  for (const question of [dress, nail, scabies]) assert.equal(question.reviewStatus, "draft");
+});

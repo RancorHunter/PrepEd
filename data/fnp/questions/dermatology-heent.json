@@ -2647,5 +2647,229 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0037",
+    "stem": "A 52-year-old woman started allopurinol 5 weeks ago and now has fever, a widespread morbilliform eruption, facial edema, lymphadenopathy, eosinophilia, and elevated alanine aminotransferase. Which action is most appropriate immediately?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue allopurinol and treat the rash with an over-the-counter antihistamine"
+      },
+      {
+        "id": "B",
+        "text": "Stop allopurinol immediately and arrange urgent hospital evaluation for systemic organ involvement"
+      },
+      {
+        "id": "C",
+        "text": "Rechallenge with allopurinol at a lower dose to confirm causality"
+      },
+      {
+        "id": "D",
+        "text": "Treat as uncomplicated contact dermatitis with a low-potency topical corticosteroid only"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The delayed onset after a high-risk medication, fever, facial edema, lymphadenopathy, eosinophilia, and hepatic injury are concerning for drug reaction with eosinophilia and systemic symptoms (DRESS). The suspected culprit drug must be stopped immediately, and the patient requires urgent evaluation for internal-organ involvement and severity assessment. Management, including corticosteroid intensity and duration, depends on disease severity and specialist assessment.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Continuing the likely culprit drug can worsen a potentially life-threatening multisystem hypersensitivity reaction."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Drug rechallenge is unsafe in suspected DRESS and may provoke a severe or fatal recurrence."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Fever, eosinophilia, facial edema, lymphadenopathy, and liver injury indicate systemic disease rather than uncomplicated contact dermatitis."
+        }
+      ]
+    },
+    "clinicalPearl": "DRESS usually develops weeks after a culprit medication and can involve internal organs; immediately stop the suspected drug and arrange urgent severity assessment.",
+    "references": [
+      {
+        "title": "Management of Adult Patients With Drug Reaction With Eosinophilia and Systemic Symptoms: A Delphi-Based International Consensus",
+        "organization": "JAMA Dermatology",
+        "url": "https://jamanetwork.com/journals/jamadermatology/fullarticle/2812063",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "recognition and immediate management of DRESS syndrome",
+      "bodySystems": [
+        "dermatology",
+        "immune",
+        "hepatic",
+        "hematologic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0038",
+    "stem": "A 61-year-old man has thickened, yellow, dystrophic toenails. He has psoriasis and a history of repetitive toe trauma. He requests oral terbinafine. What should be done before starting systemic antifungal treatment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Confirm fungal infection with testing such as potassium hydroxide microscopy, culture, PAS-stained nail clipping, or PCR"
+      },
+      {
+        "id": "B",
+        "text": "Start terbinafine based on appearance alone because nail dystrophy is diagnostic of fungus"
+      },
+      {
+        "id": "C",
+        "text": "Begin oral prednisone to reduce nail inflammation"
+      },
+      {
+        "id": "D",
+        "text": "Order a serum uric acid level to confirm onychomycosis"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Clinical appearance alone is unreliable because onychomycosis can resemble nail dystrophy from psoriasis or repetitive trauma. The 2025 AAFP review recommends confirming suspected onychomycosis with diagnostic testing before treatment because systemic antifungal courses are prolonged and carry adverse-effect and interaction risks. Testing may include KOH microscopy, culture, PAS-stained nail clippings, or PCR.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A substantial proportion of dystrophic nails are not fungal; empiric oral therapy risks unnecessary exposure and missed alternative diagnoses."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Systemic corticosteroids do not treat fungal nail infection and may worsen an untreated fungal process."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Serum uric acid does not diagnose onychomycosis."
+        }
+      ]
+    },
+    "clinicalPearl": "Confirm suspected onychomycosis with mycologic testing before oral antifungal therapy because psoriasis and trauma can mimic fungal nail disease.",
+    "references": [
+      {
+        "title": "Diagnosis and Management of Tinea Infections",
+        "organization": "American Academy of Family Physicians",
+        "url": "https://www.aafp.org/afp/2025/1000/tinea-infections",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "confirmatory testing before oral treatment of suspected onychomycosis",
+      "bodySystems": [
+        "dermatology",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0039",
+    "stem": "A 28-year-old with confirmed classic scabies has completed the first application of permethrin 5% cream. Which instruction is most important to reduce reinfestation and ongoing transmission?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Treat household and close skin-contact members at the same time and wash or heat-dry recently used clothing, towels, and bedding"
+      },
+      {
+        "id": "B",
+        "text": "Treat only the symptomatic patient because asymptomatic contacts cannot transmit scabies"
+      },
+      {
+        "id": "C",
+        "text": "Use household insecticide sprays and foggers on mattresses and furniture"
+      },
+      {
+        "id": "D",
+        "text": "Avoid treating close contacts until they develop visible burrows"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "CDC guidance recommends treating household members and close contacts with direct skin exposure at the same time to prevent reinfestation. Clothing, towels, and bedding used close to the skin during the preceding 3 days should be washed in hot water and dried on a hot cycle; items that cannot be washed may be sealed in a bag for at least 72 hours. Scabies mites generally survive only 2–3 days away from human skin.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Contacts may be infested before symptoms appear; simultaneous treatment of close contacts reduces reinfestation."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Insecticide sprays and fumigants are not recommended for scabies control and can expose household members to unnecessary chemicals."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Waiting for symptoms allows continued transmission and reinfestation because symptoms may take weeks to develop after a first infestation."
+        }
+      ]
+    },
+    "clinicalPearl": "Treat close household contacts simultaneously and decontaminate recently used linens and clothing; asymptomatic contacts may still be infested.",
+    "references": [
+      {
+        "title": "About Scabies",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/scabies/about/",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "simultaneous scabies contact treatment and environmental control",
+      "bodySystems": [
+        "dermatology",
+        "infectious"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
