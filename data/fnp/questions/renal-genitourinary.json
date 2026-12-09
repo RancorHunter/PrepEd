@@ -144,5 +144,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0003",
+    "stem": "A 70-year-old with CKD has potassium 6.8 mmol/L and peaked T waves on ECG. What is the immediate priority?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dietary potassium counseling at routine follow-up"
+      },
+      {
+        "id": "B",
+        "text": "Emergency treatment with IV calcium for cardiac membrane stabilization and urgent hyperkalemia management"
+      },
+      {
+        "id": "C",
+        "text": "Start an oral potassium supplement"
+      },
+      {
+        "id": "D",
+        "text": "Repeat labs in one month"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Severe hyperkalemia with ECG changes is an emergency. IV calcium stabilizes the myocardium while potassium-shifting and removal therapies are initiated and the cause is addressed.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Dietary counseling alone is inadequate with ECG changes."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Potassium supplementation would worsen hyperkalemia."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Delay risks lethal arrhythmia."
+        }
+      ]
+    },
+    "clinicalPearl": "Hyperkalemia with ECG changes requires immediate cardiac stabilization and potassium-lowering treatment.",
+    "references": [
+      {
+        "title": "KDIGO Clinical Practice Guideline for CKD",
+        "organization": "KDIGO",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "hyperkalemia with ECG changes",
+      "bodySystems": [
+        "renal",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
