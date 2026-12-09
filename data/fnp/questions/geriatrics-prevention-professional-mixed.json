@@ -1702,64 +1702,64 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-GPP-0024",
-    "stem": "A 68-year-old man who smoked one pack per day for 25 years but quit 10 years ago has never been screened for abdominal aortic aneurysm. He is asymptomatic. Which screening is recommended?",
+    "stem": "A 69-year-old man is found to have an asymptomatic infrarenal abdominal aortic aneurysm measuring 4.2 cm on ultrasound. What surveillance interval is recommended?",
     "options": [
       {
         "id": "A",
-        "text": "One-time abdominal ultrasonography"
+        "text": "Repeat abdominal ultrasound in approximately 12 months"
       },
       {
         "id": "B",
-        "text": "Annual CT angiography"
+        "text": "Repeat imaging every 5 years"
       },
       {
         "id": "C",
-        "text": "Routine abdominal radiography every five years"
+        "text": "Schedule immediate repair because every aneurysm larger than 4 cm requires surgery"
       },
       {
         "id": "D",
-        "text": "No screening because he has stopped smoking"
+        "text": "No further imaging is needed until symptoms develop"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "USPSTF recommends one-time ultrasonographic screening for abdominal aortic aneurysm in men aged 65–75 years who have ever smoked. Screening remains indicated after smoking cessation because the patient has a qualifying lifetime smoking history.",
+      "correctAnswer": "For an asymptomatic abdominal aortic aneurysm measuring 4.0–4.9 cm in a man, the 2022 ACC/AHA aortic disease guideline recommends surveillance ultrasound at 12-month intervals. More frequent surveillance is used as aneurysm diameter approaches the repair threshold, and repair is generally recommended at 5.5 cm in men or for symptoms/rapid expansion.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "CT angiography is not the recommended population screening test; ultrasound is accurate and avoids radiation and contrast."
+          "whyIncorrect": "A 5-year interval is too long for a 4.2-cm aneurysm; surveillance is recommended annually."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Plain abdominal radiography is not a reliable screening method for AAA."
+          "whyIncorrect": "A 4.2-cm asymptomatic aneurysm does not meet the usual size threshold for elective repair in a man."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "The recommendation applies to men who have ever smoked; quitting does not remove the screening indication."
+          "whyIncorrect": "Aneurysms require scheduled surveillance because expansion can occur before symptoms develop."
         }
       ]
     },
-    "clinicalPearl": "Offer one-time abdominal ultrasound for AAA screening to men aged 65–75 who have ever smoked.",
+    "clinicalPearl": "For men with an asymptomatic 4.0–4.9-cm AAA, repeat ultrasound annually; repair is generally considered at 5.5 cm or earlier for symptoms or rapid growth.",
     "references": [
       {
-        "title": "Abdominal Aortic Aneurysm: Screening — Final Recommendation Statement",
-        "organization": "U.S. Preventive Services Task Force",
-        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/abdominal-aortic-aneurysm-screening",
-        "year": 2019,
+        "title": "2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease",
+        "organization": "American College of Cardiology and American Heart Association",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001106",
+        "year": 2022,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "geriatrics-prevention-professional-mixed",
-      "subtopic": "abdominal aortic aneurysm screening",
+      "subtopic": "surveillance interval for a 4.0–4.9-cm abdominal aortic aneurysm",
       "bodySystems": [
-        "geriatrics",
-        "cardiovascular"
+        "cardiovascular",
+        "vascular"
       ],
       "ageGroups": [
         "older-adult"
       ],
-      "difficulty": "easy"
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {

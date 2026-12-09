@@ -2490,56 +2490,56 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-CV-0035",
-    "stem": "A 68-year-old with hypertension has persistent nonvalvular atrial fibrillation. The patient has no history of major bleeding, and the CHA₂DS₂-VASc score is 3. Which stroke-prevention approach is generally recommended?",
+    "stem": "A 68-year-old with persistent atrial fibrillation has a mechanical mitral valve. Which long-term anticoagulation strategy is recommended for stroke prevention?",
     "options": [
       {
         "id": "A",
-        "text": "Use aspirin alone because it is safer than anticoagulation"
+        "text": "A direct oral anticoagulant such as apixaban"
       },
       {
         "id": "B",
-        "text": "Offer oral anticoagulation after discussing benefits, risks, and patient preferences; a direct oral anticoagulant is generally preferred over warfarin when eligible"
+        "text": "Warfarin with INR monitoring; direct oral anticoagulants should not be substituted for a mechanical valve"
       },
       {
         "id": "C",
-        "text": "Defer stroke prevention until a transient ischemic attack occurs"
+        "text": "Aspirin alone"
       },
       {
         "id": "D",
-        "text": "Use dual antiplatelet therapy instead of anticoagulation"
+        "text": "No anticoagulation if the patient has no prior stroke"
       }
     ],
     "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "For patients with atrial fibrillation and an estimated annual thromboembolic risk at or above the guideline treatment threshold, oral anticoagulation is recommended. Direct oral anticoagulants are generally preferred over warfarin in eligible patients without a mechanical valve or moderate-to-severe rheumatic mitral stenosis.",
+      "correctAnswer": "For atrial fibrillation in a patient with a mechanical heart valve, warfarin is recommended. Direct oral anticoagulants are not recommended for patients with mechanical valves; anticoagulation intensity and INR target depend on valve type and position. Aspirin alone is inadequate stroke prevention.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "Aspirin is not an adequate substitute for anticoagulation for stroke prevention in eligible patients with atrial fibrillation."
+          "whyIncorrect": "DOACs are not recommended in patients with mechanical heart valves because trials have shown harm or lack of efficacy compared with vitamin K antagonist therapy."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Stroke prevention is based on prospective thromboembolic risk, not waiting for a neurologic event."
+          "whyIncorrect": "Aspirin alone does not provide adequate thromboembolic protection for atrial fibrillation with a mechanical valve."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Dual antiplatelet therapy is not an equivalent alternative to oral anticoagulation for atrial-fibrillation-related stroke prevention."
+          "whyIncorrect": "A mechanical mitral valve requires long-term anticoagulation even without a prior stroke; absence of previous embolism does not remove the indication."
         }
       ]
     },
-    "clinicalPearl": "Assess thromboembolic risk in atrial fibrillation and use oral anticoagulation when indicated; check for mechanical valves and significant mitral stenosis before choosing a DOAC.",
+    "clinicalPearl": "Warfarin remains the anticoagulant of choice for atrial fibrillation in patients with a mechanical valve; do not substitute a DOAC.",
     "references": [
       {
         "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
-        "organization": "AHA/ACC/ACCP/HRS",
-        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001193",
+        "organization": "American College of Cardiology and American Heart Association",
+        "url": "https://www.jacc.org/doi/10.1016/j.jacc.2023.08.017",
         "year": 2023,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "cardiovascular",
-      "subtopic": "stroke prevention in nonvalvular atrial fibrillation",
+      "subtopic": "anticoagulation for atrial fibrillation with a mechanical heart valve",
       "bodySystems": [
         "cardiovascular",
         "hematologic"
@@ -2556,7 +2556,7 @@
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "planning"
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "draft"

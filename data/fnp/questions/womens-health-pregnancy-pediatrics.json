@@ -4332,44 +4332,44 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-WHP-0059",
-    "stem": "A 29-year-old at 5 weeks' gestation has established primary hypothyroidism treated with levothyroxine 75 mcg daily. Her preconception TSH was 1.6 mU/L. What is the most appropriate immediate management?",
+    "stem": "A 29-year-old with established primary hypothyroidism is 10 weeks pregnant and takes levothyroxine. Her dose was increased 4 weeks ago after pregnancy confirmation. According to the 2026 ATA guideline, what monitoring plan is appropriate?",
     "options": [
       {
         "id": "A",
-        "text": "Increase the weekly levothyroxine dose by about 25% (often two additional daily doses per week), obtain TSH promptly, and titrate using pregnancy-specific results"
+        "text": "Check thyroid function approximately every 4 weeks until midgestation, at least once in the third trimester, and 4–6 weeks after any dose adjustment"
       },
       {
         "id": "B",
-        "text": "Stop levothyroxine until the second trimester because fetal thyroid hormone production is already sufficient"
+        "text": "Check TSH only once at 28 weeks"
       },
       {
         "id": "C",
-        "text": "Switch to liothyronine monotherapy to avoid placental transfer of T4"
+        "text": "Defer all thyroid testing until 6 weeks postpartum"
       },
       {
         "id": "D",
-        "text": "Make no dose change and defer thyroid testing until after 20 weeks"
+        "text": "Check TSH weekly throughout the entire pregnancy"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Pregnancy increases thyroid hormone requirements in most women with pre-existing overt hypothyroidism. The 2026 ATA guideline notes that most women using levothyroxine require an approximately 25% dose increase by week 12 and approximately 50% by week 20. The dose may be increased when pregnancy is confirmed and then titrated. A common approach is to add two usual daily doses per week, while considering the preconception TSH and current dose to reduce overtreatment risk.",
+      "correctAnswer": "The 2026 ATA guideline recommends thyroid function testing in women treated with levothyroxine upon pregnancy confirmation, approximately every 4 weeks during the first half of pregnancy, at least once in the third trimester, and 4–6 weeks after any dose adjustment. Monitoring allows dose titration as thyroid hormone requirements change during gestation.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Stopping levothyroxine risks maternal hypothyroidism. Women with established overt hypothyroidism should continue replacement and adjust the dose as pregnancy increases requirements."
+          "whyIncorrect": "A single late-pregnancy test is insufficient to guide dose adjustment during the period when levothyroxine requirements commonly rise."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Levothyroxine (T4) is the preferred replacement. Liothyronine monotherapy does not provide reliable maternal T4 availability for fetal brain development."
+          "whyIncorrect": "Thyroid function should be monitored during pregnancy; postpartum testing does not replace gestational monitoring."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Waiting until late pregnancy risks prolonged under-replacement. Thyroid function should be assessed promptly and the dose adjusted early in pregnancy."
+          "whyIncorrect": "Weekly testing is not routinely recommended and is more frequent than the guideline monitoring strategy."
         }
       ]
     },
-    "clinicalPearl": "For established overt hypothyroidism, anticipate an LT4 requirement increase early in pregnancy; adjust at a positive pregnancy test and titrate using TSH, accounting for the preconception TSH and dose.",
+    "clinicalPearl": "For pregnant patients taking levothyroxine, check thyroid function about every 4 weeks until midgestation, at least once in the third trimester, and 4–6 weeks after a dose change.",
     "references": [
       {
         "title": "American Thyroid Association 2026 Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum",
@@ -4381,7 +4381,7 @@
     ],
     "taxonomy": {
       "subjectId": "womens-health-pregnancy-pediatrics",
-      "subtopic": "early pregnancy levothyroxine dose adjustment in pre-existing hypothyroidism",
+      "subtopic": "thyroid function monitoring schedule during pregnancy in women taking levothyroxine",
       "bodySystems": [
         "endocrine",
         "reproductive"
@@ -4394,11 +4394,11 @@
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "plan"
+        "practiceDomain": "evaluate"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "implementation"
+        "contentDomain": "evaluation"
       }
     },
     "reviewStatus": "draft"

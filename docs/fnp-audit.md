@@ -3,7 +3,7 @@
 Audit date: 2026-12-09  
 Repository: `RancorHunter/PrepEd`  
 Working branch: `feat/fnp-question-bank-foundation`  
-Audit baseline commit: `ca7f97c51ce4574cc6836e0fb85a0adfb56dce98`
+Audit baseline commit: `7ebbe10bdbaa34bb80c084084a1d52d0d692e6c1`
 
 ## Repository and branch status
 
@@ -51,7 +51,7 @@ At the audit baseline:
 - Taxonomy `bodySystems` and `ageGroups` values are non-empty string arrays.
 - All current items are `draft`.
 - The validator checks question structure, category mapping, answer/distractor mapping, references, review statuses, exam-domain mappings, and blueprint arithmetic.
-- The overlap screening script flags repeated normalized subtopics across categories as well as similar stems. Three cross-category repeats were found and rewritten into distinct learning objectives: normal-colonoscopy interval, RSV vaccination for ages 50–74 at increased risk, and RZV before immunosuppression. Subsequent new items add HCM treatment and maternal RSV vaccination in subsequent pregnancies. This is a screening aid, not proof that semantic duplicates do not exist.
+- The overlap screening script flags repeated normalized subtopics across categories as well as similar stems. A broader manual token-overlap review identified high-confidence near-duplicate learning objectives. The following were rewritten into distinct competencies: normal-colonoscopy interval vs starting age; RSV age 75+ vs adults 50–74 at increased risk; RZV routine age 50+ vs immunosuppression; primary aldosteronism screening vs adrenal incidentaloma follow-up; levothyroxine dose adjustment vs pregnancy monitoring; IDA evaluation vs oral iron dosing; nonvalvular AF anticoagulation vs mechanical-valve anticoagulation; AAA screening vs aneurysm surveillance. Related-but-distinct pairs remain under review. Subsequent new items add HCM treatment and maternal RSV vaccination in subsequent pregnancies. This is a screening aid, not proof that semantic duplicates do not exist.
 
 Latest verified GitHub Actions run: [48408002023](https://github.com/RancorHunter/PrepEd/actions/runs/48408002023) — success. The workflow ran `npm run check`; 25 automated tests passed, 0 failed, the enhanced overlap audit flagged 0 pairs, and the Playwright Chromium smoke test passed.
 
