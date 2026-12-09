@@ -3839,5 +3839,87 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0053",
+    "stem": "A 55-year-old woman reports fatigue and persistent pruritus. Laboratory testing shows a predominantly cholestatic pattern with an elevated alkaline phosphatase, mildly elevated aminotransferases, and a positive antimitochondrial antibody. Ultrasonography shows no extrahepatic biliary obstruction. Which is the recommended first-line disease-modifying treatment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ursodeoxycholic acid"
+      },
+      {
+        "id": "B",
+        "text": "Long-term systemic prednisone"
+      },
+      {
+        "id": "C",
+        "text": "Methotrexate as initial monotherapy"
+      },
+      {
+        "id": "D",
+        "text": "Cholestyramine as the sole disease-modifying treatment"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The presentation is consistent with primary biliary cholangitis (PBC). The 2026 joint AASLD/AGA clinical practice guideline recommends ursodeoxycholic acid (UDCA) as first-line therapy. Patients with an inadequate biochemical response or intolerance may need second-line PPAR agonist therapy; linerixibat may be considered for moderate-to-severe PBC-related pruritus.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Systemic glucocorticoids are not recommended as routine first-line disease-modifying treatment for PBC and expose patients to significant adverse effects."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Methotrexate is not first-line therapy for PBC; UDCA is the recommended initial disease-modifying treatment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Cholestyramine can be used to relieve cholestatic pruritus, but it does not modify the underlying disease course and is not a substitute for UDCA."
+        }
+      ]
+    },
+    "clinicalPearl": "Start ursodeoxycholic acid as first-line therapy for primary biliary cholangitis; assess biochemical response and escalate therapy when response is inadequate or intolerance occurs.",
+    "references": [
+      {
+        "title": "AGA/AASLD Clinical Practice Guideline on Management of Primary Biliary Cholangitis",
+        "organization": "American Gastroenterological Association and American Association for the Study of Liver Diseases",
+        "url": "https://doi.org/10.1097/HEP.0000000000001875",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "AASLD and AGA Offer First Medication-focused Guideline for Treating PBC",
+        "organization": "American Association for the Study of Liver Diseases",
+        "url": "https://www.aasld.org/aasld-and-aga-offer-first-medication-focused-guideline-treating-pbc",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "ursodeoxycholic acid as first-line disease-modifying therapy for primary biliary cholangitis",
+      "bodySystems": [
+        "gastrointestinal",
+        "hepatic",
+        "immune"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

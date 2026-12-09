@@ -3626,5 +3626,87 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0051",
+    "stem": "A 46-year-old with type 2 diabetes taking empagliflozin presents after 2 days of vomiting and poor oral intake. The patient has abdominal pain and tachypnea. Laboratory results show glucose 184 mg/dL, beta-hydroxybutyrate 4.2 mmol/L, pH 7.25, bicarbonate 14 mmol/L, and an elevated anion gap. Which is the most likely diagnosis and appropriate initial management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Euglycemic diabetic ketoacidosis; stop the SGLT2 inhibitor and initiate IV fluids, insulin with dextrose, and electrolyte monitoring"
+      },
+      {
+        "id": "B",
+        "text": "Starvation ketosis; give oral carbohydrates only and discharge"
+      },
+      {
+        "id": "C",
+        "text": "Hyperosmolar hyperglycemic state; begin insulin without fluid replacement"
+      },
+      {
+        "id": "D",
+        "text": "Metformin-associated lactic acidosis; restart empagliflozin after oral hydration"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "This patient has diabetic ketoacidosis despite a glucose level below 200 mg/dL. The known history of diabetes, significant ketonemia, and metabolic acidosis meet the 2026 ADA criteria for euglycemic DKA. SGLT2 inhibitor therapy, reduced intake, and dehydration are recognized precipitants. Stop empagliflozin and manage as DKA with intravenous fluids, insulin, and electrolyte monitoring; because glucose is near normal, add dextrose to the IV fluids from the outset so insulin can continue to clear ketones safely.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Starvation ketosis generally does not produce this degree of ketonemia and metabolic acidosis in a patient with known diabetes taking an SGLT2 inhibitor. The findings require emergency DKA treatment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "HHS is characterized by marked hyperglycemia and hyperosmolality with minimal ketosis; this patient has substantial ketonemia and metabolic acidosis."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The anion-gap acidosis is accompanied by marked ketonemia, supporting DKA rather than metformin-associated lactic acidosis. The SGLT2 inhibitor should be stopped during the acute episode."
+        }
+      ]
+    },
+    "clinicalPearl": "SGLT2 inhibitor-associated DKA may occur with glucose <200 mg/dL; check ketones and acid-base status when symptoms suggest DKA, and add dextrose early during insulin treatment of euglycemic DKA.",
+    "references": [
+      {
+        "title": "16. Diabetes Care in the Hospital: Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://doi.org/10.2337/dc26-s016",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "9. Pharmacologic Approaches to Glycemic Treatment: Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://doi.org/10.2337/dc26-s009",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "recognition and emergency management of SGLT2 inhibitor-associated euglycemic DKA",
+      "bodySystems": [
+        "endocrine",
+        "metabolic",
+        "renal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
