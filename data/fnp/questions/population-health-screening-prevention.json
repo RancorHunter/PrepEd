@@ -1179,5 +1179,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0017",
+    "stem": "A 47-year-old with no alcohol-related symptoms presents for routine primary care. Which preventive approach is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Screen adults for unhealthy alcohol use and provide brief behavioral counseling to those engaged in risky or hazardous drinking"
+      },
+      {
+        "id": "B",
+        "text": "Screen only when liver enzymes are elevated"
+      },
+      {
+        "id": "C",
+        "text": "Avoid asking about alcohol unless the patient volunteers the information"
+      },
+      {
+        "id": "D",
+        "text": "Recommend alcohol use to improve cardiovascular health"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends screening adults for unhealthy alcohol use and providing brief behavioral counseling to those engaged in risky or hazardous drinking.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Alcohol-related harm can occur with normal liver enzymes, so screening should not be limited to abnormal laboratory findings."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Routine screening is recommended and should be conducted in a nonjudgmental manner."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Alcohol should not be recommended as a preventive therapy."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen adults for unhealthy alcohol use and offer brief counseling when risky or hazardous use is identified.",
+    "references": [
+      {
+        "title": "Unhealthy Alcohol Use in Adolescents and Adults: Screening and Behavioral Counseling Interventions",
+        "organization": "USPSTF",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/unhealthy-alcohol-use-in-adolescents-and-adults-screening-and-behavioral-counseling-interventions",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "unhealthy alcohol use screening",
+      "bodySystems": [
+        "population-health",
+        "behavioral-health"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
