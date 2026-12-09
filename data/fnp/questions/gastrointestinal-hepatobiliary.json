@@ -3996,5 +3996,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0055",
+    "stem": "A 78-year-old with atrial fibrillation who is not taking anticoagulation develops abrupt, severe abdominal pain that is disproportionate to the initial abdominal examination. The abdomen is soft without peritoneal signs, and serum lactate is elevated. Which diagnostic action is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arrange outpatient colonoscopy within 1 week"
+      },
+      {
+        "id": "B",
+        "text": "Obtain abdominal ultrasonography and wait for the result before further evaluation"
+      },
+      {
+        "id": "C",
+        "text": "Obtain computed tomography angiography without delay and arrange urgent surgical/vascular evaluation"
+      },
+      {
+        "id": "D",
+        "text": "Observe until guarding or rebound tenderness develops"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Abrupt severe abdominal pain out of proportion to examination findings in a patient with an embolic risk such as atrial fibrillation is concerning for acute mesenteric ischemia. The 2022 World Society of Emergency Surgery guideline strongly recommends CT angiography without delay when acute mesenteric ischemia is suspected. Resuscitation and urgent surgical/vascular consultation should proceed in parallel; waiting for peritonitis can delay treatment until bowel infarction has occurred.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Colonoscopy does not establish the vascular diagnosis and delays the urgent imaging and intervention required for suspected acute mesenteric ischemia."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Ultrasonography is not the diagnostic study of choice for acute mesenteric ischemia. Biphasic CT angiography should be performed without delay."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Peritoneal signs may indicate advanced bowel infarction. Waiting for them delays diagnosis and increases the risk of irreversible bowel injury."
+        }
+      ]
+    },
+    "clinicalPearl": "Severe abdominal pain out of proportion to examination findings—especially with atrial fibrillation—requires immediate CTA for possible acute mesenteric ischemia.",
+    "references": [
+      {
+        "title": "Acute Mesenteric Ischemia: Updated Guidelines of the World Society of Emergency Surgery",
+        "organization": "World Society of Emergency Surgery",
+        "url": "https://doi.org/10.1186/s13017-022-00443-x",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "immediate CT angiography for suspected acute mesenteric ischemia",
+      "bodySystems": [
+        "gastrointestinal",
+        "vascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

@@ -3244,5 +3244,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0045",
+    "stem": "A 29-year-old has inflammatory back pain, MRI-confirmed sacroiliac joint inflammation, elevated C-reactive protein, and persistently high axial spondyloarthritis disease activity despite adequate trials of two different NSAIDs. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Begin long-term systemic glucocorticoids as first-line therapy"
+      },
+      {
+        "id": "B",
+        "text": "Refer to rheumatology for consideration of a TNF inhibitor or IL-17 inhibitor after confirming active axial spondyloarthritis"
+      },
+      {
+        "id": "C",
+        "text": "Start methotrexate as the preferred treatment for purely axial disease"
+      },
+      {
+        "id": "D",
+        "text": "Continue the same NSAID indefinitely without reassessing disease activity"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2022 ASAS-EULAR recommendations support considering a biologic or targeted synthetic DMARD for patients with persistently high disease activity (ASDAS at least 2.1) despite conventional treatment, including failure of at least two NSAIDs, when objective inflammation is present through elevated CRP, MRI sacroiliitis, or radiographic sacroiliitis. Current practice is generally to start a TNF inhibitor or IL-17 inhibitor. Rheumatology should confirm the diagnosis and guide initiation.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Long-term systemic glucocorticoids are discouraged for purely axial disease because of limited efficacy and adverse effects."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Conventional synthetic DMARDs such as methotrexate are not normally effective for purely axial disease; sulfasalazine may be considered when peripheral arthritis is present."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Persistent high disease activity despite two adequate NSAID trials and objective inflammation warrants reassessment and consideration of biologic or targeted therapy rather than indefinite continuation of an ineffective regimen."
+        }
+      ]
+    },
+    "clinicalPearl": "For active axial spondyloarthritis with persistent high disease activity, objective inflammation, and failure of at least two NSAIDs, refer for specialist assessment for TNF- or IL-17-targeted therapy.",
+    "references": [
+      {
+        "title": "ASAS-EULAR Recommendations for the Management of Axial Spondyloarthritis: 2022 Update",
+        "organization": "Assessment of SpondyloArthritis International Society and European Alliance of Associations for Rheumatology",
+        "url": "https://ard.bmj.com/content/82/1/19",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "biologic escalation after inadequate NSAID response in active axial spondyloarthritis",
+      "bodySystems": [
+        "musculoskeletal",
+        "immune"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

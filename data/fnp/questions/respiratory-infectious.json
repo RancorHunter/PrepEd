@@ -3689,5 +3689,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0052",
+    "stem": "A 58-year-old has chronic daily sputum production and recurrent lower respiratory infections. High-resolution CT confirms bronchiectasis. The patient is clinically stable and is not currently experiencing an exacerbation. Which foundational management strategy should be recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Start an inhaled corticosteroid for every patient with bronchiectasis"
+      },
+      {
+        "id": "B",
+        "text": "Teach an individualized airway-clearance technique, ideally with an experienced respiratory physiotherapist"
+      },
+      {
+        "id": "C",
+        "text": "Start indefinite daily broad-spectrum antibiotics for all patients"
+      },
+      {
+        "id": "D",
+        "text": "Prescribe recombinant DNase as routine first-line therapy"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2025 European Respiratory Society guideline strongly recommends that adults with bronchiectasis be taught airway-clearance techniques. These should be individualized and are best taught by a respiratory physiotherapist. Mucoactive treatment may be considered when airway clearance alone does not control symptoms. The guideline recommends against recombinant DNase in bronchiectasis.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Inhaled corticosteroids are not routine therapy for all patients with bronchiectasis; they are used only when there is another indication such as coexisting asthma or selected COPD."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Long-term antibiotics are reserved for selected patients with frequent exacerbations after specialist assessment, not prescribed routinely to every stable patient."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The 2025 ERS guideline recommends against recombinant DNase in adults with bronchiectasis."
+        }
+      ]
+    },
+    "clinicalPearl": "Individualized airway-clearance training is foundational care for adults with bronchiectasis; consider mucoactive treatment if airway clearance alone is insufficient.",
+    "references": [
+      {
+        "title": "European Respiratory Society Clinical Practice Guideline for the Management of Adult Bronchiectasis",
+        "organization": "European Respiratory Society",
+        "url": "https://doi.org/10.1183/13993003.01126-2025",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "individualized airway-clearance therapy as foundational management of adult bronchiectasis",
+      "bodySystems": [
+        "respiratory",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

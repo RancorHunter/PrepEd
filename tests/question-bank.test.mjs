@@ -688,6 +688,30 @@ test("new MS relapse and PSC surveillance questions follow specialty guidance", 
   }
 });
 
+
+test("new bronchiectasis, pheochromocytoma, mesenteric ischemia, and axial spondyloarthritis items follow guidelines", () => {
+  const respiratory = read("data/fnp/questions/respiratory-infectious.json");
+  const bronchiectasis = respiratory.find(question => question.questionId === "FNP-RI-0052");
+  assert.equal(bronchiectasis.correctOptionId, "B");
+  assert.match(bronchiectasis.rationale.correctAnswer, /airway-clearance techniques/i);
+  const endocrine = read("data/fnp/questions/endocrine-metabolic-hematology.json");
+  const pheochromocytoma = endocrine.find(question => question.questionId === "FNP-EMH-0053");
+  assert.equal(pheochromocytoma.correctOptionId, "B");
+  assert.match(pheochromocytoma.rationale.correctAnswer, /alpha-adrenergic blockade/i);
+  const gi = read("data/fnp/questions/gastrointestinal-hepatobiliary.json");
+  const mesenteric = gi.find(question => question.questionId === "FNP-GI-0055");
+  assert.equal(mesenteric.correctOptionId, "C");
+  assert.match(mesenteric.rationale.correctAnswer, /CT angiography without delay/i);
+  const msk = read("data/fnp/questions/musculoskeletal-rheumatology.json");
+  const axial = msk.find(question => question.questionId === "FNP-MSK-0045");
+  assert.equal(axial.correctOptionId, "B");
+  assert.match(axial.rationale.correctAnswer, /at least two NSAIDs/i);
+  for (const q of [bronchiectasis,pheochromocytoma,mesenteric,axial]) {
+    assert.equal(q.reviewStatus, "draft");
+    assert.equal(q.rationale.distractors.length, 3);
+  }
+});
+
 test("clinical subtopics are unique across all 13 categories", () => {
   const metadata = read("data/fnp/metadata.json");
   const subtopics = new Map();

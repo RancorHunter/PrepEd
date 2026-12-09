@@ -3783,5 +3783,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0053",
+    "stem": "A 44-year-old has a biochemically confirmed functional pheochromocytoma and is preparing for adrenalectomy. The patient has episodic hypertension and tachycardia. Which preoperative medication sequence is safest?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Begin propranolol first, then add an alpha blocker if blood pressure remains high"
+      },
+      {
+        "id": "B",
+        "text": "Begin alpha-adrenergic blockade first; add a beta blocker only after adequate alpha blockade if tachycardia persists"
+      },
+      {
+        "id": "C",
+        "text": "Use beta-blocker monotherapy throughout the preoperative period"
+      },
+      {
+        "id": "D",
+        "text": "Avoid adrenergic blockade and proceed directly to surgery"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Functional pheochromocytoma requires preoperative adrenergic blockade to reduce the risk of severe perioperative cardiovascular complications. Alpha-adrenergic blockade is initiated and optimized first. A beta blocker may be added for persistent tachycardia only after adequate alpha blockade. Starting a beta blocker first can produce unopposed alpha-adrenergic vasoconstriction and precipitate a hypertensive crisis.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Starting a beta blocker before alpha blockade can leave alpha-mediated vasoconstriction unopposed and precipitate a life-threatening hypertensive crisis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Beta-blocker monotherapy is unsafe because it does not block catecholamine-mediated alpha vasoconstriction and may worsen hypertension."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Preoperative alpha blockade is essential for a functional pheochromocytoma; proceeding directly to surgery without preparation increases cardiovascular risk."
+        }
+      ]
+    },
+    "clinicalPearl": "In functional pheochromocytoma, establish alpha blockade before adding any beta blocker; never start beta blockade first.",
+    "references": [
+      {
+        "title": "Japan Endocrine Society Clinical Practice Guideline for the Diagnosis and Management of Pheochromocytoma and Paraganglioma 2025",
+        "organization": "Japan Endocrine Society",
+        "url": "https://www.jstage.jst.go.jp/article/endocrj/73/1/73_EJ25-0165/_html/-char/en",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "alpha blockade before beta blockade in preoperative management of pheochromocytoma",
+      "bodySystems": [
+        "endocrine",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
