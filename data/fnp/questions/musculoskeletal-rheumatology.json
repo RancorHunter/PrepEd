@@ -144,5 +144,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0003",
+    "stem": "A 47-year-old with low back pain reports new urinary retention, saddle numbness, and bilateral leg weakness. What is the appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Routine physical therapy referral"
+      },
+      {
+        "id": "B",
+        "text": "Emergency evaluation and urgent MRI for possible cauda equina syndrome"
+      },
+      {
+        "id": "C",
+        "text": "NSAIDs and reassess in six weeks"
+      },
+      {
+        "id": "D",
+        "text": "Reassure because most back pain is benign"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Urinary retention, saddle anesthesia, and bilateral weakness are red flags for cauda equina syndrome and require emergency imaging and specialist evaluation.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The symptom cluster suggests a compressive neurologic emergency."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Routine therapy could delay time-sensitive diagnosis and treatment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Red flags override routine conservative management."
+        }
+      ]
+    },
+    "clinicalPearl": "Urinary retention and saddle anesthesia with back pain require emergency evaluation for cauda equina syndrome.",
+    "references": [
+      {
+        "title": "Diagnosis and Treatment of Low Back Pain",
+        "organization": "ACP",
+        "url": "https://www.acponline.org/clinical-information/guidelines",
+        "year": 2017,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "cauda equina red flags",
+      "bodySystems": [
+        "musculoskeletal",
+        "neurological"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
