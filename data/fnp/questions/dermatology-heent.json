@@ -144,5 +144,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0003",
+    "stem": "A 32-year-old develops an expanding erythematous lesion larger than 5 cm after a tick bite in an endemic area. It is not particularly itchy or painful. What is the most appropriate interpretation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Erythema migrans; diagnose clinically when typical and treat without waiting for serology"
+      },
+      {
+        "id": "B",
+        "text": "Allergic contact dermatitis requiring topical antihistamine only"
+      },
+      {
+        "id": "C",
+        "text": "Cellulitis requiring incision and drainage"
+      },
+      {
+        "id": "D",
+        "text": "A benign nevus requiring no action"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "A typical erythema migrans lesion in an appropriate epidemiologic setting is a clinical diagnosis; early serology can be negative, so treatment should not be delayed for testing.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "This lesion pattern is more consistent with erythema migrans than itchy contact dermatitis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "There is no fluctuance or abscess to drain."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "An expanding rash after tick exposure is not a stable nevus."
+        }
+      ]
+    },
+    "clinicalPearl": "A typical erythema migrans lesion is diagnosed clinically; early serology may be falsely negative.",
+    "references": [
+      {
+        "title": "Clinical Testing and Diagnosis for Lyme Disease",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/lyme/hcp/diagnosis-testing/index.html",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "erythema migrans diagnosis",
+      "bodySystems": [
+        "dermatology",
+        "infectious"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
