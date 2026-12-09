@@ -4402,5 +4402,155 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0060",
+    "stem": "A term 18-day-old infant is well-appearing but has a documented rectal temperature of 38.2°C (100.8°F). There is no focal source of infection. Which initial management is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Obtain a catheterized urine specimen only and arrange outpatient follow-up"
+      },
+      {
+        "id": "B",
+        "text": "Obtain urine and blood cultures, then observe at home without cerebrospinal fluid testing"
+      },
+      {
+        "id": "C",
+        "text": "Begin oral antibiotics at home and reassess the infant in 24 hours"
+      },
+      {
+        "id": "D",
+        "text": "Obtain urine and blood cultures, perform cerebrospinal fluid analysis and bacterial culture, begin parenteral antibiotics, and hospitalize for monitoring"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "The American Academy of Pediatrics guideline for well-appearing febrile infants aged 8–21 days recommends urine testing with an appropriately collected specimen, a blood culture, cerebrospinal fluid analysis and bacterial culture, parenteral antimicrobial therapy, and hospital monitoring while cultures are pending. A well appearance does not place an 18-day-old infant in the lower-risk outpatient pathway.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Urine testing alone is insufficient for this age group; the guideline also recommends blood culture, cerebrospinal fluid evaluation, parenteral antimicrobial therapy, and hospital monitoring."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "The 8–21-day age group requires cerebrospinal fluid analysis and bacterial culture; a reassuring appearance does not justify omitting this evaluation or sending the infant home."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Oral outpatient antibiotics are not the recommended initial approach for a febrile infant aged 8–21 days; parenteral therapy and hospital monitoring are recommended."
+        }
+      ]
+    },
+    "clinicalPearl": "For well-appearing febrile infants 8–21 days old, follow the neonatal evaluation pathway; do not use the less intensive outpatient approach reserved for selected older infants.",
+    "references": [
+      {
+        "title": "Evaluation and Management of Well-Appearing Febrile Infants 8 to 60 Days Old",
+        "organization": "American Academy of Pediatrics",
+        "url": "https://publications.aap.org/pediatrics/article/148/2/e2021052228/179783/Evaluation-and-Management-of-Well-Appearing",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "full sepsis evaluation and hospital management of a febrile infant aged 8 to 21 days",
+      "bodySystems": [
+        "infectious",
+        "renal",
+        "neurological"
+      ],
+      "ageGroups": [
+        "infant"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0061",
+    "stem": "A 4-year-old has had daily fever for 6 days. Examination shows bilateral nonexudative conjunctival injection, cracked erythematous lips, a polymorphous truncal rash, and erythema with edema of both hands. Which diagnosis is most likely, and what is the appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adenoviral infection; provide supportive care and routine outpatient follow-up"
+      },
+      {
+        "id": "B",
+        "text": "Scarlet fever; obtain a rapid streptococcal test and begin oral penicillin"
+      },
+      {
+        "id": "C",
+        "text": "Kawasaki disease; arrange urgent hospital evaluation, echocardiography, and prompt intravenous immunoglobulin-based treatment"
+      },
+      {
+        "id": "D",
+        "text": "Nonspecific viral exanthem; observe at home until the fever resolves"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Fever lasting at least 5 days with four principal Kawasaki disease features—bilateral nonexudative conjunctival injection, oral mucosal changes, polymorphous rash, and extremity changes—supports the clinical diagnosis. Kawasaki disease requires urgent hospital evaluation, echocardiography to assess coronary arteries, and prompt specialist-directed treatment, typically including intravenous immunoglobulin and aspirin.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Adenovirus can cause fever and conjunctivitis, but it does not adequately explain the combination of oral mucosal changes, polymorphous rash, and extremity erythema or edema that meets the principal Kawasaki disease feature pattern."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Scarlet fever is associated with group A streptococcal infection, pharyngitis, and a sandpaper-like rash; the nonexudative conjunctivitis and extremity changes favor Kawasaki disease."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Prolonged fever with four principal Kawasaki disease features is not a routine viral exanthem. Delayed recognition can increase the risk of coronary artery complications, so urgent evaluation is required."
+        }
+      ]
+    },
+    "clinicalPearl": "Kawasaki disease is a clinical diagnosis; prompt recognition and treatment are important to reduce the risk of coronary artery aneurysms.",
+    "references": [
+      {
+        "title": "Update on Diagnosis and Management of Kawasaki Disease: A Scientific Statement From the American Heart Association",
+        "organization": "American Heart Association",
+        "url": "https://doi.org/10.1161/CIR.0000000000001295",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "complete Kawasaki disease recognition and urgent initial management",
+      "bodySystems": [
+        "cardiovascular",
+        "immune",
+        "dermatologic"
+      ],
+      "ageGroups": [
+        "child"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

@@ -425,6 +425,26 @@ test("new hematology and pituitary questions preserve current guideline distinct
   }
 });
 
+
+test("new febrile-infant and Kawasaki questions follow AAP/AHA guidance and remain draft", () => {
+  const questions = read("data/fnp/questions/womens-health-pregnancy-pediatrics.json");
+  const byId = id => questions.find(question => question.questionId === id);
+  const febrileInfant = byId("FNP-WHP-0060");
+  assert.equal(febrileInfant.correctOptionId, "D");
+  assert.match(febrileInfant.rationale.correctAnswer, /8–21 days/);
+  assert.match(febrileInfant.rationale.correctAnswer, /cerebrospinal fluid/i);
+  assert.match(febrileInfant.rationale.correctAnswer, /hospital monitoring/i);
+  const kawasaki = byId("FNP-WHP-0061");
+  assert.equal(kawasaki.correctOptionId, "C");
+  assert.match(kawasaki.rationale.correctAnswer, /four principal Kawasaki disease features/i);
+  assert.match(kawasaki.rationale.correctAnswer, /echocardiography/i);
+  assert.match(kawasaki.rationale.correctAnswer, /intravenous immunoglobulin/i);
+  for (const id of ["FNP-WHP-0060","FNP-WHP-0061"]) {
+    assert.equal(byId(id).reviewStatus, "draft");
+    assert.equal(byId(id).rationale.distractors.length, 3);
+  }
+});
+
 test("clinical subtopics are unique across all 13 categories", () => {
   const metadata = read("data/fnp/metadata.json");
   const subtopics = new Map();
