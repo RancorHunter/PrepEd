@@ -951,5 +951,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0015",
+    "stem": "A 31-year-old has sore throat for two days, cough, rhinorrhea, and hoarseness. There is no fever or tonsillar exudate. Which management is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Supportive care for likely viral pharyngitis; routine antibiotics are not indicated"
+      },
+      {
+        "id": "B",
+        "text": "Empiric broad-spectrum antibiotics"
+      },
+      {
+        "id": "C",
+        "text": "Immediate tonsillectomy referral"
+      },
+      {
+        "id": "D",
+        "text": "Systemic corticosteroids for every sore throat"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Cough, rhinorrhea, and hoarseness favor viral pharyngitis. In the absence of features suggesting group A streptococcus, routine antibiotic therapy is not indicated.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Antibiotics do not treat viral pharyngitis and contribute to adverse effects and antimicrobial resistance."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Tonsillectomy is not indicated for an uncomplicated acute viral sore throat."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Systemic corticosteroids are not routine therapy for every uncomplicated sore throat."
+        }
+      ]
+    },
+    "clinicalPearl": "Cough, rhinorrhea, and hoarseness favor viral pharyngitis; avoid routine antibiotics when GAS is unlikely.",
+    "references": [
+      {
+        "title": "Clinical Guidance for Group A Streptococcal Pharyngitis",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/strep-throat.html",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "bodySystems": [
+        "respiratory",
+        "infectious"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
