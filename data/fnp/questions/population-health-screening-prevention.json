@@ -367,5 +367,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0006",
+    "stem": "A 52-year-old asks whether an annual influenza vaccine is recommended even though the patient rarely becomes ill. What is the best response?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Annual influenza vaccination is recommended for nearly everyone aged 6 months and older without a contraindication"
+      },
+      {
+        "id": "B",
+        "text": "Vaccination is needed only after age 65"
+      },
+      {
+        "id": "C",
+        "text": "Vaccination is recommended only for people with chronic disease"
+      },
+      {
+        "id": "D",
+        "text": "One lifetime influenza vaccine provides ongoing protection"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "CDC recommends routine annual influenza vaccination for everyone aged 6 months and older without a contraindication, with product selection based on age and clinical circumstances.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Routine vaccination begins in infancy and continues through adulthood."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Healthy adults are included in universal seasonal recommendations."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Influenza viruses change and immunity wanes, so vaccination is repeated annually."
+        }
+      ]
+    },
+    "clinicalPearl": "Annual influenza vaccination is recommended for almost everyone six months and older.",
+    "references": [
+      {
+        "title": "Seasonal Influenza Vaccination Resources",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/flu/hcp/vax-summary/index.html",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "adult immunization",
+      "bodySystems": [
+        "population-health",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
