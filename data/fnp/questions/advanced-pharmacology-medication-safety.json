@@ -813,5 +813,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0012",
+    "stem": "A 72-year-old taking apixaban for atrial fibrillation asks whether it is safe to use ibuprofen daily for arthritis. Which counseling is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Avoid routine NSAID use and discuss safer pain strategies because NSAIDs increase bleeding risk when combined with anticoagulants"
+      },
+      {
+        "id": "B",
+        "text": "Use ibuprofen freely because apixaban prevents all medication-related bleeding"
+      },
+      {
+        "id": "C",
+        "text": "Double apixaban when taking ibuprofen"
+      },
+      {
+        "id": "D",
+        "text": "Stop apixaban permanently before taking any pain medication"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "NSAIDs increase gastrointestinal and other bleeding risk and can compound bleeding risk when used with anticoagulants such as apixaban. Recommend avoiding routine use and selecting safer individualized alternatives.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Anticoagulation does not eliminate bleeding risk; combining NSAIDs with DOACs increases it."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Increasing apixaban would further increase bleeding risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Permanent anticoagulant discontinuation can expose the patient to stroke risk and is not an appropriate response to routine analgesic use."
+        }
+      ]
+    },
+    "clinicalPearl": "Avoid regular NSAID use with DOACs when possible because of additive bleeding risk.",
+    "references": [
+      {
+        "title": "2023 Guideline for the Diagnosis and Management of Atrial Fibrillation",
+        "organization": "ACC/AHA/ACCP/HRS",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001193",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "bodySystems": [
+        "pharmacology",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
