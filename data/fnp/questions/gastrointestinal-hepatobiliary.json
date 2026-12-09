@@ -730,5 +730,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0011",
+    "stem": "A 26-year-old has chronic diarrhea, bloating, iron deficiency, and weight loss. Celiac disease is suspected, and the patient is still eating gluten. Which initial serologic testing is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tissue transglutaminase IgA with total IgA level"
+      },
+      {
+        "id": "B",
+        "text": "HLA typing as the only initial test"
+      },
+      {
+        "id": "C",
+        "text": "Serum lipase"
+      },
+      {
+        "id": "D",
+        "text": "Fecal occult blood testing alone"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Initial testing for suspected celiac disease in a patient consuming gluten generally includes tissue transglutaminase IgA and total IgA to identify IgA deficiency that could cause a false-negative result.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "HLA-DQ2/DQ8 testing is not the preferred initial screening test because it has limited positive predictive value."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Lipase evaluates pancreatic injury, not celiac autoimmunity."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Fecal occult blood testing does not diagnose celiac disease."
+        }
+      ]
+    },
+    "clinicalPearl": "For celiac screening, order tTG-IgA with total IgA while the patient is consuming gluten.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Diagnosis and Management of Celiac Disease",
+        "organization": "ACG",
+        "url": "https://gi.org/clinical-guidelines/",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "celiac disease initial testing",
+      "bodySystems": [
+        "gastrointestinal",
+        "hematologic"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
