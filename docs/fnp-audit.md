@@ -81,6 +81,9 @@ A prior failure exposed a test expectation error: attempt totals count repeat at
 Automated validation is not clinical review. No question has been marked clinically reviewed or approved. Each answer, distractor, clinical pearl, and reference must be reviewed against current authoritative guidance before release.
 
 The bank contains 477 distinct reference URLs and 634 reference instances, 214 of which were published before 2022. Since the 558-question baseline, 61 additional original questions have been added across hematology/pituitary, pediatrics, GI, cardiovascular, respiratory, renal, neurology, musculoskeletal, dermatology/HEENT, geriatrics, advanced pharmacology, and integrated multisystem topics. These additions remain `draft`. A number of reference entries cite guidance published before 2022; age alone does not make a guideline obsolete, but each older citation needs an individual currency check. Specific source maintenance performed during this audit:
+- `FNP-EMH-0015`: replaced the 2013 iron-deficiency citation with the 2025 AAFP review and specified ferritin 8 ng/mL to remove ambiguity.
+- `FNP-DH-0023`: replaced the 2016 SJS/TEN reference with the 2024 S3 guideline, valid through 2027.
+- `FNP-NP-0025`: updated essential-tremor treatment support to the 2025 International Essential Tremor Foundation advisory.
 - `FNP-WHP-0009`: updated the gestational-diabetes screening source to ACOG's 2024 Clinical Practice Update, which supersedes Practice Bulletin No. 190.
 - `FNP-WHP-0067` through `FNP-WHP-0069`: early pregestational-diabetes testing, postpartum OGTT timing, and the inpatient postpartum OGTT alternative checked against ACOG's 2024 update.
 - `FNP-GPP-0033`: removed the retired 2018 AAN MCI guideline and replaced it with current Alzheimer's Association primary-care evaluation guidance, the 2025 AAFP primary-care review, and WHO 2026 cognitive-health recommendations.

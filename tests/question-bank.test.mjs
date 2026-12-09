@@ -848,3 +848,18 @@ test("gestational-diabetes questions reflect ACOG's 2024 screening update", () =
   assert.match(inpatient.rationale.correctAnswer, /postpartum day 2/);
   for (const question of [early, postpartum, inpatient]) assert.equal(question.reviewStatus, "draft");
 });
+
+
+test("selected legacy clinical references have been refreshed to current guidance", () => {
+  const hematology = read("data/fnp/questions/endocrine-metabolic-hematology.json");
+  const iron = hematology.find(question => question.questionId === "FNP-EMH-0015");
+  assert.equal(iron.references[0].year, 2025);
+  assert.match(iron.stem, /ferritin is 8 ng\/mL/);
+  const derm = read("data/fnp/questions/dermatology-heent.json");
+  const sjs = derm.find(question => question.questionId === "FNP-DH-0023");
+  assert.equal(sjs.references[0].year, 2024);
+  const neuro = read("data/fnp/questions/neurology-psychiatry.json");
+  const tremor = neuro.find(question => question.questionId === "FNP-NP-0025");
+  assert.equal(tremor.references[0].year, 2025);
+  assert.equal(tremor.correctOptionId, "B");
+});
