@@ -8,6 +8,7 @@
     "test": "node --test tests/*.test.mjs",
     "check": "node --check js/fnp-app.js && node --check scripts/serve.mjs && node --check scripts/audit-question-overlap.mjs && npm run validate:questions && npm test && npm run audit:overlap",
     "dev": "node scripts/serve.mjs",
-    "audit:overlap": "node scripts/audit-question-overlap.mjs"
+    "audit:overlap": "node scripts/audit-question-overlap.mjs",
+    "test:browser": "node tests/fnp-browser.e2e.mjs"
   }
 }
