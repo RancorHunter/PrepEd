@@ -154,7 +154,7 @@ $("buildCustom").addEventListener("click",()=>{
 });
 $("submit").addEventListener("click",submitAnswer);$("next").addEventListener("click",nextQuestion);
 $("previous").addEventListener("click",()=>{if(state.index>0){state.index--;renderQuestion();}});
-$("bookmark").addEventListener("click",()=>{const question=state.session[state.index]?.question;if(!question)return;const on=!getBookmarkedQuestionIds().includes(question.questionId);setBookmarked(question.questionId,on);$("bookmark").textContent=on?"★ Bookmarked":"☆ Bookmark";renderProgress();});
+$("bookmark").addEventListener("click",()=>{const question=state.session[state.index]?.question;if(!question)return;const on=!getBookmarkedQuestionIds().includes(question.questionId);try{setBookmarked(question.questionId,on);$("bookmark").textContent=on?"★ Bookmarked":"☆ Bookmark";renderProgress();}catch(error){notice(error.message,"error");}});
 $("reviewMissed").addEventListener("click",()=>{ $("results").classList.remove("show");startMode("missed");});
 $("newSession").addEventListener("click",()=>{$("results").classList.remove("show");$("questionArea").classList.remove("active");window.scrollTo({top:0,behavior:"smooth"});});
 window.addEventListener("beforeunload",stopTimer);
