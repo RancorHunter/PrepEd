@@ -144,5 +144,80 @@
       }
     },
     "reviewStatus": "draft"
-  }
+  },
+  [
+    {
+      "schemaVersion": "1.0.0",
+      "questionId": "FNP-GI-0003",
+      "stem": "A 45-year-old presents with severe persistent epigastric pain radiating to the back and vomiting. Serum lipase is more than three times the upper limit of normal. Which diagnosis is most likely?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Acute pancreatitis"
+        },
+        {
+          "id": "B",
+          "text": "Irritable bowel syndrome"
+        },
+        {
+          "id": "C",
+          "text": "Uncomplicated gastroesophageal reflux"
+        },
+        {
+          "id": "D",
+          "text": "Acute appendicitis"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Typical acute epigastric pain radiating to the back plus lipase greater than three times the upper limit of normal meets two of the three commonly used diagnostic criteria for acute pancreatitis.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "The characteristic pain pattern and marked lipase elevation strongly support acute pancreatitis."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "IBS does not cause marked lipase elevation or this acute systemic presentation."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "GERD typically causes burning retrosternal symptoms and does not explain marked lipase elevation."
+          }
+        ]
+      },
+      "clinicalPearl": "Acute pancreatitis is diagnosed when at least two of three criteria are present: characteristic pain, enzymes at least three times normal, or characteristic imaging.",
+      "references": [
+        {
+          "title": "ACG Clinical Guideline: Management of Acute Pancreatitis",
+          "organization": "American College of Gastroenterology",
+          "url": "https://journals.lww.com/ajg/fulltext/2024/03000/american_college_of_gastroenterology_guidelines.14.aspx",
+          "year": 2024,
+          "accessedOn": "2026-12-09"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "gastrointestinal-hepatobiliary",
+        "subtopic": "acute pancreatitis diagnosis",
+        "bodySystems": [
+          "gastrointestinal-hepatobiliary"
+        ],
+        "ageGroups": [
+          "adult"
+        ],
+        "difficulty": "moderate"
+      },
+      "examMappings": {
+        "aanpcbFnpC": {
+          "eligible": true,
+          "practiceDomain": "diagnose"
+        },
+        "anccFnpBc": {
+          "eligible": true,
+          "contentDomain": "diagnosis"
+        }
+      },
+      "reviewStatus": "draft"
+    }
+  ]
 ]

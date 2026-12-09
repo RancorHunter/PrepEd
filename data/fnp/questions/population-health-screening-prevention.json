@@ -144,5 +144,80 @@
       }
     },
     "reviewStatus": "draft"
-  }
+  },
+  [
+    {
+      "schemaVersion": "1.0.0",
+      "questionId": "FNP-PH-0003",
+      "stem": "A 43-year-old who smokes one pack of cigarettes daily says they want to quit but have failed several times. Which approach best reflects evidence-based primary-care tobacco treatment?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Advise the patient to quit and provide no further support"
+        },
+        {
+          "id": "B",
+          "text": "Use a structured approach that includes asking, advising, assessing readiness, assisting with treatment, and arranging follow-up"
+        },
+        {
+          "id": "C",
+          "text": "Recommend switching permanently to cigars"
+        },
+        {
+          "id": "D",
+          "text": "Wait until the patient develops COPD before offering treatment"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "The 5 A's framework—Ask, Advise, Assess, Assist, and Arrange—provides a structured approach to tobacco cessation. Behavioral support and evidence-based pharmacotherapy improve quit success.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Brief advice alone misses the opportunity to assist and arrange follow-up."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Cigars are not a safe alternative to cigarettes and maintain tobacco-related health risks."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Tobacco cessation should be offered before disease develops; prevention is a core clinical responsibility."
+          }
+        ]
+      },
+      "clinicalPearl": "Use the 5 A's and offer behavioral support plus appropriate pharmacotherapy to every patient who uses tobacco.",
+      "references": [
+        {
+          "title": "Treating Tobacco Use and Dependence: Clinical Practice Guideline",
+          "organization": "U.S. Public Health Service",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK63952/",
+          "year": 2008,
+          "accessedOn": "2026-12-09"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "population-health-screening-prevention",
+        "subtopic": "tobacco cessation counseling",
+        "bodySystems": [
+          "population-health-screening-prevention"
+        ],
+        "ageGroups": [
+          "adult"
+        ],
+        "difficulty": "moderate"
+      },
+      "examMappings": {
+        "aanpcbFnpC": {
+          "eligible": true,
+          "practiceDomain": "plan"
+        },
+        "anccFnpBc": {
+          "eligible": true,
+          "contentDomain": "implementation"
+        }
+      },
+      "reviewStatus": "draft"
+    }
+  ]
 ]

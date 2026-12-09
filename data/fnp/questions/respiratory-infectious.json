@@ -144,5 +144,80 @@
       }
     },
     "reviewStatus": "draft"
-  }
+  },
+  [
+    {
+      "schemaVersion": "1.0.0",
+      "questionId": "FNP-RI-0004",
+      "stem": "A 69-year-old with COPD presents with an acute exacerbation and requires supplemental oxygen. The patient is at risk for chronic carbon dioxide retention. Which oxygen saturation target is generally appropriate during initial controlled oxygen therapy?",
+      "options": [
+        {
+          "id": "A",
+          "text": "100% at all times"
+        },
+        {
+          "id": "B",
+          "text": "88% to 92% while blood gases and clinical status are assessed"
+        },
+        {
+          "id": "C",
+          "text": "Below 80% to prevent oxygen toxicity"
+        },
+        {
+          "id": "D",
+          "text": "No supplemental oxygen even with hypoxemia"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "For many patients with an acute COPD exacerbation at risk of hypercapnic respiratory failure, controlled oxygen targeting 88% to 92% is recommended pending blood gas assessment and clinical reassessment.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "A target of 100% can worsen hypercapnia in susceptible patients and is not the routine controlled target."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "The controlled target is generally 88% to 92%, not below 80%."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Hypoxemia should be treated; oxygen is titrated carefully rather than withheld."
+          }
+        ]
+      },
+      "clinicalPearl": "In acute COPD exacerbation, titrate oxygen carefully and reassess blood gases; avoid unnecessary hyperoxia.",
+      "references": [
+        {
+          "title": "British Thoracic Society Guideline for Oxygen Use in Adults",
+          "organization": "British Thoracic Society",
+          "url": "https://thorax.bmj.com/content/72/Suppl_1/ii1",
+          "year": 2017,
+          "accessedOn": "2026-12-09"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory-infectious",
+        "subtopic": "COPD exacerbation oxygen therapy",
+        "bodySystems": [
+          "respiratory-infectious"
+        ],
+        "ageGroups": [
+          "adult"
+        ],
+        "difficulty": "moderate"
+      },
+      "examMappings": {
+        "aanpcbFnpC": {
+          "eligible": true,
+          "practiceDomain": "plan"
+        },
+        "anccFnpBc": {
+          "eligible": true,
+          "contentDomain": "implementation"
+        }
+      },
+      "reviewStatus": "draft"
+    }
+  ]
 ]
