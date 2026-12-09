@@ -995,3 +995,19 @@ test("new endocrine emergency questions use current myxedema-coma and hypercalce
   assert.match(hypercalcemia.rationale.correctAnswer, /48–72 hours/);
   for (const question of [myxedema, hypercalcemia]) assert.equal(question.reviewStatus, "draft");
 });
+
+
+test("new pharmacogenomic medication-safety questions use current guidance", () => {
+  const pharm = read("data/fnp/questions/advanced-pharmacology-medication-safety.json");
+  const byId = id => pharm.find(question => question.questionId === id);
+  const allopurinol = byId("FNP-APM-0037");
+  assert.equal(allopurinol.correctOptionId, "A");
+  assert.match(allopurinol.rationale.correctAnswer, /HLA-B\*58:01/);
+  const carbamazepine = byId("FNP-APM-0038");
+  assert.equal(carbamazepine.correctOptionId, "A");
+  assert.match(carbamazepine.rationale.correctAnswer, /Stevens–Johnson syndrome/);
+  const clopidogrel = byId("FNP-APM-0039");
+  assert.equal(clopidogrel.correctOptionId, "B");
+  assert.match(clopidogrel.rationale.correctAnswer, /CYP2C19 poor metabolizers/);
+  for (const question of [allopurinol, carbamazepine, clopidogrel]) assert.equal(question.reviewStatus, "draft");
+});

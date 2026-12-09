@@ -2673,5 +2673,236 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0037",
+    "stem": "A 46-year-old woman with recurrent gout and stage 3 chronic kidney disease is being considered for allopurinol. Pharmacogenetic testing shows that she carries HLA-B*58:01. Which action is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Avoid allopurinol because HLA-B*58:01 is associated with a markedly increased risk of allopurinol hypersensitivity syndrome"
+      },
+      {
+        "id": "B",
+        "text": "Start allopurinol at 300 mg daily because kidney disease reduces hypersensitivity risk"
+      },
+      {
+        "id": "C",
+        "text": "Start allopurinol and monitor only serum uric acid because genotype does not affect safety"
+      },
+      {
+        "id": "D",
+        "text": "Use allopurinol desensitization as the routine first-line approach in every HLA-B*58:01 carrier"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "HLA-B*58:01 is strongly associated with allopurinol hypersensitivity syndrome, which can include severe cutaneous adverse reactions and systemic organ injury. The 2020 ACR gout guideline conditionally recommends testing before allopurinol in higher-prevalence groups and supports avoiding allopurinol in patients who carry the allele. Select an alternative urate-lowering strategy with individualized assessment of risks and benefits.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "CKD increases concern for allopurinol toxicity; it does not protect against hypersensitivity, and high starting doses increase risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Serum urate monitoring does not mitigate a genotype-associated risk of severe hypersensitivity."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Desensitization is reserved for selected situations when alternatives are unsuitable; it is not routine first-line management for a known HLA-B*58:01 carrier."
+        }
+      ]
+    },
+    "clinicalPearl": "Avoid allopurinol in patients known to carry HLA-B*58:01 because of the increased risk of severe allopurinol hypersensitivity syndrome.",
+    "references": [
+      {
+        "title": "2020 American College of Rheumatology Guideline for the Management of Gout",
+        "organization": "American College of Rheumatology",
+        "url": "https://doi.org/10.1002/acr.24180",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "HLA-B*58:01 and allopurinol hypersensitivity risk",
+      "bodySystems": [
+        "pharmacological",
+        "immune",
+        "renal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0038",
+    "stem": "A 39-year-old man with trigeminal neuralgia is being considered for carbamazepine. A pharmacogenetic test is positive for HLA-B*15:02. Which prescribing decision is safest?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Avoid carbamazepine and oxcarbazepine and select an appropriate alternative because of severe cutaneous adverse-reaction risk"
+      },
+      {
+        "id": "B",
+        "text": "Start carbamazepine at a low dose because the risk is eliminated by slow titration"
+      },
+      {
+        "id": "C",
+        "text": "Use carbamazepine with prophylactic antihistamines to prevent Stevens–Johnson syndrome"
+      },
+      {
+        "id": "D",
+        "text": "Ignore the genotype because HLA-B*15:02 is relevant only after a rash develops"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "HLA-B*15:02 is associated with a substantially increased risk of carbamazepine- and oxcarbazepine-associated Stevens–Johnson syndrome/toxic epidermal necrolysis. Current pharmacogenetic guidance recommends avoiding these agents in treatment-naïve HLA-B*15:02-positive patients and selecting an appropriate alternative. Slow titration or antihistamines do not eliminate the immune-mediated risk.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A lower starting dose does not remove the HLA-associated risk of severe cutaneous adverse reactions."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Antihistamines do not prevent Stevens–Johnson syndrome or toxic epidermal necrolysis."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The genotype is a pre-treatment safety marker and should inform drug selection before exposure."
+        }
+      ]
+    },
+    "clinicalPearl": "Check clinically relevant HLA risk before carbamazepine or oxcarbazepine in treatment-naïve patients; avoid these agents in HLA-B*15:02-positive patients.",
+    "references": [
+      {
+        "title": "HLA Genotype Testing for Carbamazepine, Oxcarbazepine and Eslicarbazepine: CERSI-PGx Guideline",
+        "organization": "UK Centre of Excellence in Regulatory Science and Innovation in Pharmacogenomics",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42002301/",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "Table of Pharmacogenetic Associations",
+        "organization": "U.S. Food and Drug Administration",
+        "url": "https://www.fda.gov/medical-devices/precision-medicine/table-pharmacogenetic-associations",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "HLA-B*15:02 avoidance of carbamazepine and oxcarbazepine",
+      "bodySystems": [
+        "pharmacological",
+        "neurological",
+        "immune"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0039",
+    "stem": "A 59-year-old man with acute coronary syndrome has undergone percutaneous coronary intervention and is prescribed clopidogrel. Pharmacogenetic testing shows that he is a CYP2C19 poor metabolizer. He has no history of stroke or other contraindication to alternative P2Y12 inhibitors. Which antiplatelet strategy is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue standard-dose clopidogrel because genotype does not affect its activation"
+      },
+      {
+        "id": "B",
+        "text": "Avoid clopidogrel and use an alternative P2Y12 inhibitor such as ticagrelor or prasugrel if clinically appropriate"
+      },
+      {
+        "id": "C",
+        "text": "Double the clopidogrel dose indefinitely to overcome poor metabolism"
+      },
+      {
+        "id": "D",
+        "text": "Stop all antiplatelet therapy because the genotype increases bleeding risk"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Clopidogrel is a prodrug that requires CYP2C19 activation. CYP2C19 poor metabolizers have reduced active-metabolite formation and diminished platelet inhibition, increasing the risk of adverse cardiovascular events after PCI. The 2022 CPIC guideline recommends avoiding clopidogrel in poor metabolizers with ACS/PCI and using an alternative P2Y12 inhibitor such as ticagrelor or prasugrel when not contraindicated.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Poor metabolizers generate less active clopidogrel metabolite, so standard dosing may provide inadequate platelet inhibition."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Dose escalation is not recommended as a reliable solution for CYP2C19 poor metabolizers; alternative P2Y12 therapy is preferred."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The genotype predicts reduced clopidogrel activation, not increased bleeding risk; stopping all antiplatelet therapy after PCI creates substantial stent-thrombosis risk."
+        }
+      ]
+    },
+    "clinicalPearl": "After ACS/PCI, avoid clopidogrel in CYP2C19 poor metabolizers when a suitable alternative P2Y12 inhibitor is available.",
+    "references": [
+      {
+        "title": "Clinical Pharmacogenetics Implementation Consortium Guideline for CYP2C19 Genotype and Clopidogrel Therapy: 2022 Update",
+        "organization": "Clinical Pharmacogenetics Implementation Consortium",
+        "url": "https://doi.org/10.1002/cpt.2526",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "CYP2C19 poor-metabolizer effect on clopidogrel after PCI",
+      "bodySystems": [
+        "pharmacological",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
