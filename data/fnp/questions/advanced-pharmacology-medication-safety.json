@@ -517,5 +517,80 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0008",
+    "stem": "A 63-year-old taking high-intensity atorvastatin reports new bilateral proximal muscle aching without weakness or dark urine. What is the most appropriate initial approach?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assess symptom severity, medication interactions and secondary causes; obtain CK when clinically indicated and individualize statin interruption or rechallenge"
+      },
+      {
+        "id": "B",
+        "text": "Assume rhabdomyolysis and permanently avoid all statins without evaluation"
+      },
+      {
+        "id": "C",
+        "text": "Double the statin dose"
+      },
+      {
+        "id": "D",
+        "text": "Ignore symptoms and add a fibrate immediately"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Evaluate possible statin-associated muscle symptoms by assessing timing, severity, interacting medications, thyroid or other secondary causes, and CK when symptoms are significant or weakness is present. A temporary hold, lower dose, or alternate statin may be considered after assessment.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Rhabdomyolysis requires clinical and laboratory assessment; a permanent class-wide contraindication should not be assumed from myalgia alone."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Increasing the dose may worsen symptoms and is not an appropriate initial response."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Adding a fibrate can increase myopathy risk and does not evaluate the symptoms."
+        }
+      ]
+    },
+    "clinicalPearl": "Evaluate statin-associated muscle symptoms systematically; many patients can tolerate a different dose or statin after assessment.",
+    "references": [
+      {
+        "title": "Statin Safety and Adverse Events",
+        "organization": "ACC",
+        "url": "https://www.acc.org/Latest-in-Cardiology/Articles/2018/11/19/15/48/Statin-Intolerance",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "statin-associated muscle symptoms",
+      "bodySystems": [
+        "pharmacology",
+        "musculoskeletal",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
