@@ -219,5 +219,80 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0004",
+    "stem": "A 68-year-old with type 2 diabetes and CKD is prescribed an SGLT2 inhibitor. Which counseling point is most important?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stop only if glucose is below 200 mg/dL"
+      },
+      {
+        "id": "B",
+        "text": "Discuss genital infection symptoms, volume depletion, and temporary withholding during serious acute illness or prolonged fasting per clinician instructions"
+      },
+      {
+        "id": "C",
+        "text": "Take extra doses when ill"
+      },
+      {
+        "id": "D",
+        "text": "Ignore ketoacidosis symptoms if glucose is normal"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "SGLT2 inhibitors can cause genital mycotic infections and volume depletion and are associated with euglycemic ketoacidosis. Provide sick-day guidance and advise evaluation for nausea, vomiting, abdominal pain, or dyspnea even if glucose is not markedly elevated.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Glucose level alone does not determine whether the drug should be held."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Extra dosing increases adverse-effect risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Euglycemic ketoacidosis can occur with near-normal glucose."
+        }
+      ]
+    },
+    "clinicalPearl": "Counsel SGLT2 inhibitor users about sick-day holds and euglycemic ketoacidosis symptoms.",
+    "references": [
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "ADA",
+        "url": "https://diabetesjournals.org/care/issue/49/Supplement_1",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "SGLT2 inhibitor safety",
+      "bodySystems": [
+        "endocrine",
+        "renal",
+        "pharmacology"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
