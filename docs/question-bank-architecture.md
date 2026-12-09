@@ -1,28 +1,36 @@
-# PrepEd FNP question bank
+# PrepEd FNP question bank architecture
 
-A shared original-question bank serves both certifications. Each question maps independently to AANPCB FNP-C and ANCC FNP-BC. Subject allocation is a PrepEd authoring target, not an official exam blueprint.
+A shared original-question bank serves both certifications. Every question maps independently to AANPCB FNP-C and ANCC FNP-BC. Subject allocation is a PrepEd authoring target, not an official exam blueprint.
 
 ## Certification configurations
-- AANPCB: 150 total items, 135 scored, 15 pretest. Scored domain counts: Assess 43, Diagnose 36, Plan 36, Evaluate 20. Age-group counts form a second cross-cutting classification.
-- ANCC (effective October 30, 2026): 175 total, 150 scored, 25 pretest. Scored counts: Assessment 26, Diagnosis 25, Planning 29, Implementation 50, Evaluation 20. Source: [current ANCC Test Content Outline](https://www.nursingworld.org/globalassets/study-aids/family-nurse-practitioner-tco_04062026.pdf), linked from the official FNP-BC certification page. Percentages total 99% because of rounding.
+
+- AANPCB: 150 total items, 135 scored, 15 simulated pretest. Scored domain counts: Assess 43, Diagnose 36, Plan 36, Evaluate 20. The published age-group counts form a second marginal classification.
+- ANCC (effective October 30, 2026): 175 total, 150 scored, 25 simulated pretest. Scored counts: Assessment 26, Diagnosis 25, Planning 29, Implementation 50, Evaluation 20. Percentages total 99% because of rounding.
+- PrepEd simulated pretest items are randomly selected practice questions, not actual or known board-exam pretest items, and are excluded from mock-exam scoring.
 
 ## Question lifecycle
-draft -> pending_clinical_review -> clinically_reviewed -> approved_for_release. needs_revision returns an item to revision. The default selector includes only approved_for_release. A script passing is not a clinical endorsement.
+
+`draft` -> `pending_clinical_review` -> `clinically_reviewed` -> `approved_for_release`. `needs_revision` returns an item to revision. The default selector includes only `approved_for_release`. A script passing is not a clinical endorsement.
 
 ## Content requirements
-Each question includes a clinical vignette, four A-D options, one best answer, a rationale for the correct answer, explanations for all three distractors, clinical pearl, authoritative references, taxonomy, difficulty, age group, independent exam-domain mapping, and review status.
+
+Each question includes a clinical vignette, four A-D options, one best answer, a rationale for the correct answer, explanations for all three distractors, a clinical pearl, authoritative references, taxonomy, difficulty, age group, independent exam-domain mappings, and review status.
 
 ## Planned 1,000-item subject allocation
-See data/fnp/metadata.json. Current authored content is a partial draft bank; empty files are intentional authoring placeholders. The validator reports per-bank shortfalls. Do not interpret draft items as clinically approved.
+
+See `data/fnp/metadata.json` for all 13 categories and their targets. The current bank is a partial draft bank; the validator reports per-category shortfalls. Do not interpret draft items as clinically approved.
 
 ## Exam simulation
+
 - `buildBlueprintPracticeSet` builds a scored set aligned to the selected certification's scored domain counts.
+- For AANPCB, a dynamic max-flow allocation satisfies both published domain and age-group marginals without inventing a domain-by-age cross-tab. Generic `adult` tags are not assigned to a published age group.
 - `buildMockExam` adds randomly designated simulated pretest items to reproduce total exam length.
-- Simulated pretest items are drawn from PrepEd's practice bank. They are not actual or known board-exam pretest questions and are excluded from the practice score.
-- AANPCB age-group marginal targets are stored in the blueprint; a full cross-tab quota allocator is a later enhancement because the public outline does not publish domain-by-age cross-tab counts.
+- Simulated pretest items are not actual board pretest questions and are excluded from the practice score.
 
 ## UI and persistence boundary
-Existing `index.html` is preserved. New ES modules are additive and not yet wired into the legacy single-file UI. LocalStorage persistence is local-browser only; no account sync.
+
+The dedicated FNP experience is `fnp.html`, linked from the main `index.html` library. It is connected to the modular question, exam, progress, and storage engines. The broader 36-certification library remains a prototype outside the FNP-specific implementation. Progress and bookmarks are stored in the current browser's LocalStorage; no account sync or cloud database is configured.
 
 ## Validation
-Run `npm run check`. The validator checks required fields, question IDs, duplicate IDs, mappings, references, review statuses, blueprint totals, and planned category allocation. Automated validation does not establish clinical accuracy, guideline currency, originality, or clinical review.
+
+Run `npm run check`. The workflow performs JavaScript syntax checks, structural validation, automated tests, and a question-overlap screening pass. Automated validation does not establish clinical accuracy, guideline currency, originality, or clinical review.
