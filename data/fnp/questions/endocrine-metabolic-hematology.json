@@ -219,5 +219,78 @@
       },
       "reviewStatus": "draft"
     }
-  ]
+  ],
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0004",
+    "stem": "A 38-year-old with type 1 diabetes is confused, diaphoretic, and unable to swallow safely. Point-of-care glucose is 42 mg/dL. What is the immediate treatment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Give oral glucose by mouth"
+      },
+      {
+        "id": "B",
+        "text": "Administer glucagon if IV access is unavailable, or IV dextrose if access is available"
+      },
+      {
+        "id": "C",
+        "text": "Wait 30 minutes and repeat glucose"
+      },
+      {
+        "id": "D",
+        "text": "Give rapid-acting insulin"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Severe hypoglycemia with altered mental status and inability to swallow requires parenteral treatment: IV dextrose when access is available or glucagon when it is not. Recheck glucose and identify the cause.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Oral intake is unsafe when the patient cannot protect the airway or swallow reliably."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Observation delays correction of a dangerous glucose level."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Insulin would worsen hypoglycemia."
+        }
+      ]
+    },
+    "clinicalPearl": "Severe hypoglycemia requires parenteral glucose or glucagon when oral intake is unsafe.",
+    "references": [
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "ADA",
+        "url": "https://diabetesjournals.org/care/issue/49/Supplement_1",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "severe hypoglycemia management",
+      "bodySystems": [
+        "endocrine"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  }
 ]
