@@ -804,5 +804,77 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0012",
+    "stem": "A 41-year-old has chronic bloating, intermittent diarrhea, and iron deficiency. Celiac disease is suspected. Which instruction is important before diagnostic serology is obtained?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue eating gluten until testing is completed"
+      },
+      {
+        "id": "B",
+        "text": "Begin a strict gluten-free diet immediately before testing"
+      },
+      {
+        "id": "C",
+        "text": "Avoid all carbohydrates for two weeks"
+      },
+      {
+        "id": "D",
+        "text": "Start empiric antibiotics before testing"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Celiac serologic tests may become falsely negative after gluten restriction. The patient should continue a gluten-containing diet until the diagnostic evaluation is completed unless a specialist advises otherwise.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Gluten restriction can reduce antibody levels and compromise test sensitivity."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Carbohydrate restriction does not improve the validity of celiac serology."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antibiotics do not diagnose celiac disease and may cause adverse effects."
+        }
+      ]
+    },
+    "clinicalPearl": "Do not start a gluten-free diet before celiac testing; serology is most reliable while consuming gluten.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Diagnosis and Management of Celiac Disease",
+        "organization": "ACG",
+        "url": "https://gi.org/clinical-guidelines/",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "bodySystems": [
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
