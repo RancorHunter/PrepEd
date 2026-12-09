@@ -206,6 +206,23 @@ test("progress rejects invalid answers and reports unavailable storage", () => {
   assert.throws(() => setBookmarked("STORAGE-1", true, storage), /could not be saved/);
 });
 
+
+test("unanswered questions are saved as misses for progress review", () => {
+  const values = new Map();
+  const storage = {
+    getItem: key => values.has(key) ? values.get(key) : null,
+    setItem: (key, value) => values.set(key, value),
+    removeItem: key => values.delete(key)
+  };
+  const question = { questionId: "UNANSWERED-1", correctOptionId: "B", taxonomy: { subjectId: "cardiovascular" }, examMappings: { aanpcbFnpC: { practiceDomain: "assess" } } };
+  recordAttempt(question, null, { examId: "aanpcb-fnp-c", storage });
+  const summary = getProgressSummary({ examId: "aanpcb-fnp-c", storage });
+  assert.equal(summary.attempts, 1);
+  assert.equal(summary.correct, 0);
+  assert.equal(summary.incorrect, 1);
+  assert.deepEqual(summary.missedQuestionIds, ["UNANSWERED-1"]);
+});
+
 test("progress and bookmark readers tolerate malformed stored values", () => {
   const storage = {
     getItem: key => key.endsWith("progress") ? JSON.stringify({ unexpected: true }) : JSON.stringify({ not: "an array" }),

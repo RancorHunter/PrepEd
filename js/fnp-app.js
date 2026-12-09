@@ -124,12 +124,14 @@ function submitAnswer(){
   if(state.submitted)return;
   if(!state.selected){notice("Choose an answer before submitting.");return;}
   const item=state.session[state.index],question=item.question;state.responses[question.questionId]=state.selected;state.submitted=true;
-  try{recordAttempt(question,state.selected,{examId:state.examId});}catch(error){notice("Your answer could not be saved: "+error.message,"error");}
+  if(item.scoring!=="simulated-pretest"){try{recordAttempt(question,state.selected,{examId:state.examId});}catch(error){notice("Your answer could not be saved: "+error.message,"error");}}
   renderQuestion();updateMetrics();renderProgress();
 }
 function nextQuestion(){if(state.index<state.session.length-1){state.index++;renderQuestion();return;}finishSession(false);}
 function finishSession(timeExpired=false){
-  stopTimer();examSelect.disabled=false;const items=state.session.map(x=>x.question);
+  stopTimer();examSelect.disabled=false;
+  for(const item of state.session){if(item.scoring==="simulated-pretest"||Object.hasOwn(state.responses,item.question.questionId))continue;try{recordAttempt(item.question,null,{examId:state.examId});}catch(error){notice("An unanswered question could not be saved: "+error.message,"error");}}
+  const items=state.session.map(x=>x.question);
   const score=state.mock?scoreMockExam(state.mock,state.responses):scoreAttempt(items,state.responses);
   $("questionArea").classList.remove("active");$("results").classList.add("show");
   const label=state.mock?" scored questions (simulated pretest excluded)":" questions";
