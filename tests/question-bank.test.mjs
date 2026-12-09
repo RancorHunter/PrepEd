@@ -1043,3 +1043,19 @@ test("new cardiovascular questions reflect 2025 ACS and hypertension recommendat
   assert.match(salt.rationale.correctAnswer, /hyperkalemia/);
   for (const question of [transfusion, beta, salt]) assert.equal(question.reviewStatus, "draft");
 });
+
+
+test("new geriatric prevention questions follow current RSV, influenza, and osteoporosis guidance", () => {
+  const geri = read("data/fnp/questions/geriatrics-prevention-professional-mixed.json");
+  const byId = id => geri.find(question => question.questionId === id);
+  const rsv = byId("FNP-GPP-0037");
+  assert.equal(rsv.correctOptionId, "A");
+  assert.match(rsv.rationale.correctAnswer, /50–74 years/);
+  const flu = byId("FNP-GPP-0038");
+  assert.equal(flu.correctOptionId, "A");
+  assert.match(flu.rationale.correctAnswer, /aged 65 years and older/);
+  const osteoporosis = byId("FNP-GPP-0039");
+  assert.equal(osteoporosis.correctOptionId, "A");
+  assert.match(osteoporosis.rationale.correctAnswer, /all women aged 65 years and older/);
+  for (const question of [rsv, flu, osteoporosis]) assert.equal(question.reviewStatus, "draft");
+});

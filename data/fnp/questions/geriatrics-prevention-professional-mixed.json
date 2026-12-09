@@ -2682,5 +2682,228 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0037",
+    "stem": "A 62-year-old man with chronic obstructive pulmonary disease and heart failure has never received an RSV vaccine. According to CDC guidance issued in 2026, which recommendation is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Offer a single dose of RSV vaccine because adults aged 50–74 with increased risk of severe RSV illness are eligible"
+      },
+      {
+        "id": "B",
+        "text": "Wait until age 75 because RSV vaccination is not recommended before then"
+      },
+      {
+        "id": "C",
+        "text": "Give an RSV vaccine every year before each RSV season"
+      },
+      {
+        "id": "D",
+        "text": "Give two doses 4 weeks apart because he has chronic disease"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "CDC recommends one dose of RSV vaccine for all adults aged 75 years and older and for adults aged 50–74 years who are at increased risk of severe RSV illness. Chronic heart and lung disease are risk factors. RSV vaccine is not currently an annual vaccine; patients who have already received one dose do not need another dose at this time.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The 2026 CDC recommendation includes adults aged 50–74 with increased risk, not only adults aged 75 and older."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "RSV vaccine is currently a single dose, not an annual vaccine."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The adult RSV schedule is one dose; chronic disease does not create a two-dose series."
+        }
+      ]
+    },
+    "clinicalPearl": "CDC recommends one RSV vaccine dose for adults 75+ and adults 50–74 at increased risk, including chronic heart or lung disease; it is not currently an annual vaccine.",
+    "references": [
+      {
+        "title": "RSV Vaccine Guidance for Adults",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/adults.html",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "RSV vaccination for adults aged 50–74 with chronic cardiopulmonary disease",
+      "bodySystems": [
+        "respiratory",
+        "cardiovascular",
+        "preventive-care"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0038",
+    "stem": "A 69-year-old woman presents in September for her annual influenza vaccine. Which vaccine selection is preferred by CDC for adults aged 65 years and older?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prefer high-dose inactivated, recombinant, or adjuvanted inactivated influenza vaccine; if none is available, use any age-appropriate influenza vaccine"
+      },
+      {
+        "id": "B",
+        "text": "Use live attenuated intranasal influenza vaccine because it produces the strongest response in older adults"
+      },
+      {
+        "id": "C",
+        "text": "Defer vaccination until December to maximize protection"
+      },
+      {
+        "id": "D",
+        "text": "Give two standard-dose influenza vaccines at the same visit"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "CDC and ACIP preferentially recommend high-dose inactivated, recombinant, or adjuvanted inactivated influenza vaccine for adults aged 65 years and older because these products may provide greater protection in this age group. If none of the preferred products is available at the vaccination opportunity, administer another age-appropriate influenza vaccine rather than missing the opportunity. Live attenuated intranasal vaccine is not approved for adults older than 49 years.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Live attenuated intranasal vaccine is not approved for adults older than 49 years and is not the preferred vaccine for older adults."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Vaccination should occur before influenza activity increases; delaying until December may miss an opportunity for timely protection."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Two standard-dose vaccines are not recommended as a substitute for a preferred higher-dose or adjuvanted product."
+        }
+      ]
+    },
+    "clinicalPearl": "For adults ≥65 years, prefer high-dose inactivated, recombinant, or adjuvanted inactivated influenza vaccine; use another age-appropriate vaccine if none is available.",
+    "references": [
+      {
+        "title": "Interim Clinical Considerations for the Use of Seasonal Influenza Vaccines in the United States",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/flu/hcp/acip/",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "preferential influenza vaccine selection for adults aged 65 and older",
+      "bodySystems": [
+        "immune",
+        "preventive-care"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0039",
+    "stem": "A healthy 67-year-old postmenopausal woman has no history of fragility fracture, osteoporosis, or chronic glucocorticoid use. She has never undergone bone-density testing. Which screening recommendation is supported by the 2025 USPSTF statement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Screen with DXA bone mineral density testing, with or without fracture-risk assessment"
+      },
+      {
+        "id": "B",
+        "text": "Do not screen until she sustains a fragility fracture"
+      },
+      {
+        "id": "C",
+        "text": "Screen only if her serum calcium is low"
+      },
+      {
+        "id": "D",
+        "text": "Use routine spinal radiographs instead of DXA"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2025 USPSTF recommends osteoporosis screening for all women aged 65 years and older to prevent osteoporotic fractures. Screening includes DXA bone mineral density testing, with or without fracture-risk assessment. The recommendation also applies to postmenopausal women younger than 65 years who are at increased risk after clinical risk assessment; evidence remains insufficient to recommend for or against screening men.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Screening is recommended before a fracture occurs in women aged 65 years and older."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Serum calcium is not a screening test for osteoporosis; DXA measures bone mineral density."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Routine spinal radiographs do not replace DXA for osteoporosis screening."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen all women aged 65 years and older for osteoporosis with DXA, with or without fracture-risk assessment; the USPSTF evidence remains insufficient for men.",
+    "references": [
+      {
+        "title": "Osteoporosis to Prevent Fractures: Screening — Final Recommendation Statement",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "USPSTF osteoporosis screening in women aged 65 and older",
+      "bodySystems": [
+        "musculoskeletal",
+        "preventive-care"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
