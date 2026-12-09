@@ -763,3 +763,26 @@ test("clinical subtopics are unique across all 13 categories", () => {
     }
   }
 });
+
+
+test("new renal questions use KDIGO 2024/2026 and EAU guideline thresholds", () => {
+  const renal = read("data/fnp/questions/renal-genitourinary.json");
+  const byId = id => renal.find(question => question.questionId === id);
+  const referral = byId("FNP-RGU-0038");
+  assert.equal(referral.correctOptionId, "B");
+  assert.match(referral.rationale.correctAnswer, /3%–5%/);
+  assert.match(referral.references[0].title, /KDIGO 2024/);
+  const iron = byId("FNP-RGU-0039");
+  assert.equal(iron.correctOptionId, "C");
+  assert.match(iron.rationale.correctAnswer, /ferritin is at least 100 but below 300 ng\/mL with TSAT below 25%/);
+  const esa = byId("FNP-RGU-0040");
+  assert.equal(esa.correctOptionId, "A");
+  assert.match(esa.rationale.correctAnswer, /below 11.5 g\/dL/);
+  const stones = byId("FNP-RGU-0041");
+  assert.equal(stones.correctOptionId, "D");
+  assert.match(stones.rationale.correctAnswer, /greater than 2.5 L/);
+  for (const question of [referral, iron, esa, stones]) {
+    assert.equal(question.reviewStatus, "draft");
+    assert.equal(question.rationale.distractors.length, 3);
+  }
+});

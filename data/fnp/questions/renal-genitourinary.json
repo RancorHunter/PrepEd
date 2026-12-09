@@ -2730,5 +2730,299 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0038",
+    "stem": "A 58-year-old man with CKD G3b has an eGFR of 38 mL/min/1.73 m², urine albumin-to-creatinine ratio of 420 mg/g, and a calculated 5-year Kidney Failure Risk Equation (KFRE) risk of 4.2%. He has no acute kidney injury or urgent complication. Which next step is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Defer nephrology referral until the eGFR falls below 15 mL/min/1.73 m²"
+      },
+      {
+        "id": "B",
+        "text": "Arrange nephrology referral because the 5-year KFRE risk is within the suggested 3%–5% referral range"
+      },
+      {
+        "id": "C",
+        "text": "Begin immediate dialysis-access planning because the 2-year kidney failure risk exceeds 40%"
+      },
+      {
+        "id": "D",
+        "text": "Repeat the eGFR in 12 months without incorporating the kidney failure risk estimate"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "KDIGO 2024 states that, in people with CKD G3–G5, a 5-year kidney failure risk of 3%–5% can be used to determine the need for nephrology referral, alongside eGFR, urine albumin-to-creatinine ratio, and other clinical considerations. A 4.2% estimate supports referral rather than waiting for kidney failure.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Waiting until eGFR is below 15 misses the earlier risk-based referral threshold and may delay specialist input."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The 2-year risk threshold for kidney-replacement-therapy preparation is greater than 40%; the vignette gives a 5-year risk of 4.2%, not a 2-year risk above 40%."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "KDIGO recommends using a validated risk equation in CKD G3–G5; the supplied risk estimate should inform referral decisions rather than be ignored."
+        }
+      ]
+    },
+    "clinicalPearl": "For CKD G3–G5, combine eGFR and albuminuria with a validated kidney-failure risk equation; a 5-year KFRE risk around 3%–5% is a suggested nephrology-referral trigger.",
+    "references": [
+      {
+        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "organization": "Kidney Disease: Improving Global Outcomes",
+        "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "KFRE-based nephrology referral threshold in CKD",
+      "bodySystems": [
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0039",
+    "stem": "A 64-year-old woman with CKD G4 who is not receiving dialysis has anemia. Her ferritin is 180 ng/mL and transferrin saturation (TSAT) is 22%. According to the KDIGO 2026 anemia guideline, which interpretation is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Iron therapy is not indicated because ferritin is above 100 ng/mL"
+      },
+      {
+        "id": "B",
+        "text": "Iron therapy is not indicated unless TSAT is below 10%"
+      },
+      {
+        "id": "C",
+        "text": "The results meet the suggested iron-initiation criteria for CKD not receiving dialysis"
+      },
+      {
+        "id": "D",
+        "text": "The results meet hemodialysis criteria only and require intravenous iron"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "For people with anemia and CKD who are not receiving dialysis (or who receive peritoneal dialysis), KDIGO 2026 suggests initiating iron when ferritin is below 100 ng/mL with TSAT below 40%, or when ferritin is at least 100 but below 300 ng/mL with TSAT below 25%. Ferritin 180 ng/mL and TSAT 22% meet the second criterion.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Ferritin between 100 and below 300 ng/mL can still meet the iron-initiation criterion when TSAT is below 25%."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "The guideline's TSAT threshold for the ferritin 100–300 ng/mL range is below 25%, not below 10%."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The separate hemodialysis threshold is ferritin at or below 500 ng/mL with TSAT at or below 30%; this patient is not receiving dialysis, and oral or intravenous iron may be selected according to clinical factors and preferences."
+        }
+      ]
+    },
+    "clinicalPearl": "For anemia in nondialysis CKD, apply both ferritin and TSAT thresholds; ferritin alone does not determine whether iron treatment is appropriate.",
+    "references": [
+      {
+        "title": "KDIGO 2026 Clinical Practice Guideline for the Management of Anemia in Chronic Kidney Disease",
+        "organization": "Kidney Disease: Improving Global Outcomes",
+        "url": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2026-Anemia-in-CKD-Guideline.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "KDIGO 2026 iron-initiation criteria in nondialysis CKD anemia",
+      "bodySystems": [
+        "genitourinary-and-renal",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0040",
+    "stem": "A 68-year-old man receiving maintenance hemodialysis has persistent anemia after iron deficiency and other reversible causes have been addressed. His hemoglobin is 9.1 g/dL. According to KDIGO 2026, which approach to erythropoiesis-stimulating agent (ESA) therapy is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Consider ESA initiation now, individualizing the decision within the suggested 9.0–10.0 g/dL range and avoiding a hemoglobin target of 11.5 g/dL or higher"
+      },
+      {
+        "id": "B",
+        "text": "Withhold ESA therapy until hemoglobin is below 7 g/dL"
+      },
+      {
+        "id": "C",
+        "text": "Use a hypoxia-inducible factor prolyl hydroxylase inhibitor as the preferred first-line agent for most patients"
+      },
+      {
+        "id": "D",
+        "text": "Target a hemoglobin concentration of 13 g/dL to eliminate transfusion risk"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "KDIGO 2026 suggests considering ESA initiation in people with CKD G5D receiving hemodialysis or peritoneal dialysis when hemoglobin is at or below approximately 9.0–10.0 g/dL. The decision is individualized according to symptoms, transfusion risk, and treatment-related risks. In adults treated with ESAs, the hemoglobin target should remain below 11.5 g/dL.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A hemoglobin below 7 g/dL is not the KDIGO ESA-initiation threshold for dialysis-dependent CKD; waiting that long may increase transfusion risk and symptomatic anemia."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "KDIGO prefers ESAs over HIF-prolyl hydroxylase inhibitors for most people with CKD because long-term safety data for HIF-PHIs remain limited."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Targeting normal or near-normal hemoglobin with ESAs increases the risk of hypertension and cardiovascular or thrombotic harms; KDIGO recommends a target below 11.5 g/dL."
+        }
+      ]
+    },
+    "clinicalPearl": "In dialysis-dependent CKD, ESA initiation is individualized around hemoglobin 9–10 g/dL after correctable causes are addressed; avoid targeting hemoglobin at or above 11.5 g/dL.",
+    "references": [
+      {
+        "title": "KDIGO 2026 Clinical Practice Guideline for the Management of Anemia in Chronic Kidney Disease",
+        "organization": "Kidney Disease: Improving Global Outcomes",
+        "url": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2026-Anemia-in-CKD-Guideline.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "ESA initiation and hemoglobin ceiling in dialysis-dependent CKD anemia",
+      "bodySystems": [
+        "genitourinary-and-renal",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0041",
+    "stem": "A 44-year-old woman has had three calcium oxalate kidney stones in 2 years. She has no heart failure, cirrhosis, or other condition requiring fluid restriction. Which preventive recommendation is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Limit total fluid intake to less than 1 L daily to reduce urinary mineral delivery"
+      },
+      {
+        "id": "B",
+        "text": "Avoid dietary calcium completely to prevent calcium oxalate crystallization"
+      },
+      {
+        "id": "C",
+        "text": "Increase sodium intake to promote urinary calcium excretion and dilute the urine"
+      },
+      {
+        "id": "D",
+        "text": "Maintain generous fluid intake, preferably water, sufficient to produce more than 2.5 L of urine per 24 hours"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "The European Association of Urology recommends generous fluid intake, preferably water, to achieve a 24-hour urine volume greater than 2.5 L as a strong general measure to reduce stone recurrence. Fluid goals should be individualized when comorbidities or fluid restrictions are present.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Fluid restriction concentrates the urine and increases the risk of recurrent stone formation in a patient without a medical indication for restriction."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Complete dietary calcium avoidance is not recommended; normal dietary calcium intake is generally maintained, while other dietary risks are addressed."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "High sodium intake is not a stone-prevention strategy and can increase urinary calcium excretion; it may worsen calcium-stone risk."
+        }
+      ]
+    },
+    "clinicalPearl": "For recurrent stone prevention, aim for a 24-hour urine volume above 2.5 L when clinically safe; water is the preferred fluid.",
+    "references": [
+      {
+        "title": "EAU Guidelines on Urolithiasis: Metabolic Evaluation and Recurrence Prevention",
+        "organization": "European Association of Urology",
+        "url": "https://uroweb.org/guidelines/urolithiasis/chapter/metabolic-evaluation-and-recurrence-prevention",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "fluid target for recurrent calcium nephrolithiasis prevention",
+      "bodySystems": [
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

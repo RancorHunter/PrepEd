@@ -24,15 +24,15 @@ Audit baseline commit: `7ebbe10bdbaa34bb80c084084a1d52d0d692e6c1`
 | Women's Health / Pregnancy / Pediatrics | 66 | 110 |
 | Neurology / Psychiatry | 52 | 80 |
 | Musculoskeletal / Rheumatology | 45 | 65 |
-| Renal / Genitourinary | 37 | 65 |
+| Renal / Genitourinary | 41 | 65 |
 | Dermatology / HEENT | 36 | 60 |
 | Geriatrics / Prevention / Professional Practice | 33 | 60 |
 | Advanced Pharmacology / Medication Safety | 36 | 60 |
 | Integrated Multisystem | 28 | 60 |
 | Population Health / Screening / Prevention | 40 | 40 |
-| **Total** | **606** | **1,000** |
+| **Total** | **610** | **1,000** |
 
-The bank is 60.6% complete; 394 questions remain. These are PrepEd content-development targets, not official board-exam percentages. All 606 current questions remain `draft`; none is approved for release.
+The bank is 61.0% complete; 390 questions remain. These are PrepEd content-development targets, not official board-exam percentages. All 610 current questions remain `draft`; none is approved for release.
 
 ## Certification blueprints
 
@@ -44,13 +44,13 @@ The bank is 60.6% complete; 394 questions remain. These are PrepEd content-devel
 ## Structural and automated QA
 
 At the current validation checkpoint:
-- All 606 questions parse from the 13 JSON category files.
+- All 610 questions parse from the 13 JSON category files.
 - All 606 question IDs and all 606 normalized subtopics are unique.
 - Metadata authored counts match the category file counts.
 - The scanned questions have four distinct A-D options and exactly three distractor explanations mapped to the incorrect option IDs.
 - Taxonomy `bodySystems` and `ageGroups` values are non-empty string arrays.
 - All current items are `draft`.
-- ANCC eligible question pools currently contain Assessment 153, Diagnosis 80, Planning 83, Implementation 242, and Evaluation 48 questions; each pool exceeds its current scored-domain quota.
+- ANCC eligible question pools currently contain Assessment 154, Diagnosis 80, Planning 84, Implementation 244, and Evaluation 48 questions; each pool exceeds its current scored-domain quota.
 - The validator checks question structure, category mapping, answer/distractor mapping, references, review statuses, exam-domain mappings, and blueprint arithmetic.
 - The overlap screening script flags repeated normalized subtopics across categories as well as similar stems. A broader manual token-overlap review identified high-confidence near-duplicate learning objectives. The following were rewritten into distinct competencies: normal-colonoscopy interval vs starting age; RSV age 75+ vs adults 50–74 at increased risk; RZV routine age 50+ vs immunosuppression; primary aldosteronism screening vs adrenal incidentaloma follow-up; levothyroxine dose adjustment vs pregnancy monitoring; IDA evaluation vs oral iron dosing; nonvalvular AF anticoagulation vs mechanical-valve anticoagulation; AAA screening vs aneurysm surveillance. Related-but-distinct pairs remain under review. Subsequent new items add HCM treatment and maternal RSV vaccination in subsequent pregnancies. This is a screening aid, not proof that semantic duplicates do not exist.
 
@@ -70,11 +70,17 @@ A prior failure exposed a test expectation error: attempt totals count repeat at
 - Drafts are excluded in release mode. Use `?preview=drafts` only for internal testing; release mode currently has no questions because no items are approved.
 - Automated UI coverage includes the simulated-DOM suite and a real Playwright Chromium smoke test. The browser test verifies bank loading against metadata, Quick 10 answer/feedback display (including all three distractor explanations), bookmark and progress persistence across reload, ANCC mock-exam launch and timer, draft exclusion in release mode, no browser runtime errors, and no horizontal overflow at a 390-pixel mobile viewport. This is an emulated mobile viewport, not a physical-device test; Safari/Firefox cross-browser testing remains outstanding.
 
+### Additional source checks in this update
+- `FNP-RGU-0038`: risk-based nephrology referral uses KDIGO 2024's 5-year KFRE 3%–5% practice point.
+- `FNP-RGU-0039`: nondialysis CKD iron-initiation thresholds were checked against KDIGO 2026 Recommendation 2.3.
+- `FNP-RGU-0040`: dialysis ESA initiation range and adult hemoglobin ceiling were checked against KDIGO 2026 Recommendations 3.2.1 and 3.3.1.
+- `FNP-RGU-0041`: recurrent stone fluid target was checked against the EAU Urolithiasis guideline's strong recommendation for 24-hour urine volume above 2.5 L.
+
 ## Clinical review and reference currency
 
 Automated validation is not clinical review. No question has been marked clinically reviewed or approved. Each answer, distractor, clinical pearl, and reference must be reviewed against current authoritative guidance before release.
 
-The bank contains 471 distinct reference URLs and 625 reference instances, 214 of which were published before 2022. Since the 558-question baseline, 48 additional original questions have been added across hematology/pituitary, pediatrics, GI, cardiovascular, respiratory, renal, neurology, musculoskeletal, dermatology/HEENT, geriatrics, advanced pharmacology, and integrated multisystem topics. These additions remain `draft`. A number of reference entries cite guidance published before 2022; age alone does not make a guideline obsolete, but each older citation needs an individual currency check. Specific source maintenance performed during this audit:
+The bank contains 473 distinct reference URLs and 629 reference instances, 214 of which were published before 2022. Since the 558-question baseline, 48 additional original questions have been added across hematology/pituitary, pediatrics, GI, cardiovascular, respiratory, renal, neurology, musculoskeletal, dermatology/HEENT, geriatrics, advanced pharmacology, and integrated multisystem topics. These additions remain `draft`. A number of reference entries cite guidance published before 2022; age alone does not make a guideline obsolete, but each older citation needs an individual currency check. Specific source maintenance performed during this audit:
 - `FNP-APM-0034`: repaired malformed taxonomy and moved the DailyMed warfarin interaction label into the references array. The oral product labeling specifically recommends PT/INR monitoring with warfarin.
 - `FNP-PH-0003`: updated the tobacco-cessation reference and rationale to the 2021 USPSTF recommendation.
 - `FNP-RI-0041`: clarified the chronic-cough duration and added the 2025 German Respiratory Society cough guideline alongside the ACCP reference.
