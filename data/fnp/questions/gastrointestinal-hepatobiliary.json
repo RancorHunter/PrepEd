@@ -876,5 +876,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0013",
+    "stem": "A 52-year-old with obesity, type 2 diabetes, and hepatic steatosis on ultrasound has mildly elevated ALT. Which noninvasive tool is commonly used first to assess risk of advanced liver fibrosis in primary care?",
+    "options": [
+      {
+        "id": "A",
+        "text": "FIB-4 score using age, AST, ALT, and platelet count"
+      },
+      {
+        "id": "B",
+        "text": "Serum amylase"
+      },
+      {
+        "id": "C",
+        "text": "H. pylori stool antigen"
+      },
+      {
+        "id": "D",
+        "text": "D-dimer"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "FIB-4 is a commonly recommended first-line noninvasive fibrosis risk assessment tool in patients with metabolic dysfunction-associated steatotic liver disease. Higher-risk or indeterminate results prompt further assessment or referral.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Amylase evaluates pancreatic injury and does not estimate liver fibrosis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "H. pylori stool antigen diagnoses active H. pylori infection."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "D-dimer is not a liver fibrosis assessment tool."
+        }
+      ]
+    },
+    "clinicalPearl": "Use FIB-4 as an initial fibrosis risk stratification tool in patients with metabolic risk and steatotic liver disease.",
+    "references": [
+      {
+        "title": "AASLD Practice Guidance on the Clinical Assessment and Management of Nonalcoholic Fatty Liver Disease",
+        "organization": "AASLD",
+        "url": "https://www.aasld.org/practice-guidelines/clinical-assessment-and-management-nonalcoholic-fatty-liver-disease",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "bodySystems": [
+        "gastrointestinal",
+        "endocrine",
+        "metabolic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
