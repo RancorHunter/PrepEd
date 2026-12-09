@@ -366,5 +366,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0006",
+    "stem": "A 31-year-old nonpregnant woman has fever, chills, nausea, and unilateral flank pain with costovertebral angle tenderness. Urinalysis shows pyuria and nitrites. Which diagnosis is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acute pyelonephritis"
+      },
+      {
+        "id": "B",
+        "text": "Uncomplicated cystitis"
+      },
+      {
+        "id": "C",
+        "text": "Vaginal candidiasis"
+      },
+      {
+        "id": "D",
+        "text": "Asymptomatic bacteriuria"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Fever, systemic symptoms, flank pain, costovertebral angle tenderness, and pyuria support acute pyelonephritis, an upper urinary tract infection that requires prompt assessment and antimicrobial therapy.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Uncomplicated cystitis typically causes dysuria and frequency without fever or flank pain."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Vaginal candidiasis causes vulvovaginal itching and discharge rather than febrile flank pain."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Asymptomatic bacteriuria occurs without urinary or systemic symptoms."
+        }
+      ]
+    },
+    "clinicalPearl": "Fever and flank pain with pyuria suggest pyelonephritis rather than uncomplicated cystitis.",
+    "references": [
+      {
+        "title": "Acute Pyelonephritis in Adults",
+        "organization": "AAFP",
+        "url": "https://www.aafp.org/pubs/afp/issues/2020/0801/p173.html",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "acute pyelonephritis",
+      "bodySystems": [
+        "genitourinary",
+        "infectious"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
