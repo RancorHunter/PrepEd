@@ -515,5 +515,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0008",
+    "stem": "An 84-year-old with recurrent falls takes a benzodiazepine nightly and an opioid for chronic back pain. Which medication-safety intervention is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Review risks and benefits and develop a gradual, individualized deprescribing plan when appropriate"
+      },
+      {
+        "id": "B",
+        "text": "Abruptly stop both medications without discussion"
+      },
+      {
+        "id": "C",
+        "text": "Add a sedating antihistamine to improve sleep"
+      },
+      {
+        "id": "D",
+        "text": "Increase the benzodiazepine dose to prevent nighttime awakening"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Concurrent opioid and benzodiazepine use increases sedation, respiratory depression, and fall risk. Review indications and goals, coordinate prescribers, and use gradual individualized tapering when benefits no longer outweigh harms.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Abrupt discontinuation can cause withdrawal and destabilization; tapering should be individualized."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Adding another sedative increases cumulative CNS depression and fall risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Increasing the benzodiazepine worsens sedation and fall risk."
+        }
+      ]
+    },
+    "clinicalPearl": "Concurrent opioids and benzodiazepines increase overdose and fall risk; coordinate a patient-centered medication review and taper when indicated.",
+    "references": [
+      {
+        "title": "2023 AGS Beers Criteria",
+        "organization": "AGS",
+        "url": "https://www.americangeriatrics.org/clinical-practice/clinical-guidelines-recommendations",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "medication review and fall prevention",
+      "bodySystems": [
+        "geriatrics",
+        "pharmacology"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
