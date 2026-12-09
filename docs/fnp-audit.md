@@ -44,7 +44,7 @@ The bank is 55.8% complete; 442 questions remain. These are PrepEd content-devel
 ## Structural and automated QA
 
 At the audit baseline:
-- All 546 questions parse from the 13 JSON category files.
+- All 558 questions parse from the 13 JSON category files.
 - All 558 question IDs and all 558 normalized subtopics are unique.
 - Metadata authored counts match the category file counts.
 - The scanned questions have four distinct A-D options and exactly three distractor explanations mapped to the incorrect option IDs.
@@ -53,7 +53,7 @@ At the audit baseline:
 - The validator checks question structure, category mapping, answer/distractor mapping, references, review statuses, exam-domain mappings, and blueprint arithmetic.
 - The overlap screening script flags repeated normalized subtopics across categories as well as similar stems. A broader manual token-overlap review identified high-confidence near-duplicate learning objectives. The following were rewritten into distinct competencies: normal-colonoscopy interval vs starting age; RSV age 75+ vs adults 50–74 at increased risk; RZV routine age 50+ vs immunosuppression; primary aldosteronism screening vs adrenal incidentaloma follow-up; levothyroxine dose adjustment vs pregnancy monitoring; IDA evaluation vs oral iron dosing; nonvalvular AF anticoagulation vs mechanical-valve anticoagulation; AAA screening vs aneurysm surveillance. Related-but-distinct pairs remain under review. Subsequent new items add HCM treatment and maternal RSV vaccination in subsequent pregnancies. This is a screening aid, not proof that semantic duplicates do not exist.
 
-Latest verified GitHub Actions run: [48408002023](https://github.com/RancorHunter/PrepEd/actions/runs/48408002023) — success. The workflow ran `npm run check`; 25 automated tests passed, 0 failed, the enhanced overlap audit flagged 0 pairs, and the Playwright Chromium smoke test passed.
+Latest verified GitHub Actions run before the current audit correction: [48409732147](https://github.com/RancorHunter/PrepEd/actions/runs/48409732147) (run 417) — success. The workflow ran `npm run check`; 25 automated tests passed, 0 failed, and the Playwright Chromium smoke test passed. The overlap screen flagged `FNP-IMS-0010` and `FNP-IMS-0018` as a likely near-duplicate pair; `FNP-IMS-0018` has since been rewritten around a distinct serotonin-toxicity competency and remains `draft`.
 
 A prior failure exposed a test expectation error: attempt totals count repeat attempts, while the missed-question list counts distinct question IDs. The test now derives the expected unique missed count from stored attempts.
 

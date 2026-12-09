@@ -1277,60 +1277,67 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-IMS-0018",
-    "stem": "A 59-year-old with type 2 diabetes taking an SGLT2 inhibitor presents with nausea, abdominal pain, and rapid breathing after several days of poor intake. Glucose is 174 mg/dL, anion gap is elevated, bicarbonate is low, and serum ketones are positive. Which diagnosis is most likely?",
+    "stem": "A 46-year-old taking sertraline is prescribed linezolid for a resistant skin infection. Two days later, the patient develops agitation, diaphoresis, diarrhea, a temperature of 38.6°C (101.5°F), brisk reflexes, and inducible ankle clonus. Which diagnosis best explains this presentation?",
     "options": [
       {
         "id": "A",
-        "text": "Euglycemic diabetic ketoacidosis"
+        "text": "Neuroleptic malignant syndrome"
       },
       {
         "id": "B",
-        "text": "Simple dehydration without acidosis"
+        "text": "Serotonin syndrome associated with the linezolid-sertraline interaction"
       },
       {
         "id": "C",
-        "text": "Hyperosmolar hyperglycemic state"
+        "text": "Anticholinergic toxicity"
       },
       {
         "id": "D",
-        "text": "Acute pancreatitis without metabolic disturbance"
+        "text": "An uncomplicated infection-related fever without a medication toxidrome"
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "SGLT2 inhibitor use can be associated with euglycemic DKA, in which ketonemia and high-anion-gap metabolic acidosis occur despite glucose that is not markedly elevated.",
+      "correctAnswer": "Linezolid can interact with serotonergic medicines, including SSRIs, and the FDA prescribing information warns about serotonin syndrome with concomitant use. The recent drug interaction, agitation, diaphoresis, hyperthermia, hyperreflexia, and inducible clonus support serotonin toxicity. Inducible clonus with agitation or diaphoresis after a high-risk serotonergic drug interaction is a recognized clinical diagnostic pattern; the diagnosis remains clinical and alternative causes should also be assessed.",
       "distractors": [
         {
-          "optionId": "B",
-          "whyIncorrect": "The elevated anion gap, low bicarbonate, and ketones indicate ketoacidosis rather than simple dehydration alone."
+          "optionId": "A",
+          "whyIncorrect": "Neuroleptic malignant syndrome is usually associated with dopamine-antagonist exposure and prominent generalized rigidity; the serotonergic drug interaction with clonus and hyperreflexia favors serotonin toxicity."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "HHS usually involves marked hyperglycemia and hyperosmolality with minimal ketosis."
+          "whyIncorrect": "Anticholinergic toxicity more often causes dry skin and mucosa, urinary retention, and reduced bowel sounds; diaphoresis, diarrhea, and clonus do not fit that pattern."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "The laboratory pattern is characteristic of ketoacidosis and cannot be explained by pancreatitis alone."
+          "whyIncorrect": "Infection can cause fever and systemic symptoms, but it does not adequately explain the timing after a linezolid-sertraline interaction and the neuromuscular findings. Infection should still be assessed when clinically indicated."
         }
       ]
     },
-    "clinicalPearl": "In patients taking SGLT2 inhibitors, suspect euglycemic DKA when ketones and metabolic acidosis occur even with near-normal glucose.",
+    "clinicalPearl": "Clonus and hyperreflexia after a serotonergic drug interaction are important clues to serotonin toxicity; assess promptly for progression and other causes of fever.",
     "references": [
       {
-        "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report",
-        "organization": "ADA/EASD/JBDS/AACE/DTS",
-        "url": "https://diabetesjournals.org/care/article/47/8/1257/156808/Hyperglycemic-Crises-in-Adults-With-Diabetes-A",
+        "title": "Linezolid Injection Prescribing Information, section 5.3: Serotonin Syndrome",
+        "organization": "U.S. Food and Drug Administration",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/206473s013lbl.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "Management of serotonin syndrome (toxicity)",
+        "organization": "British Journal of Clinical Pharmacology",
+        "url": "https://bpspubs.onlinelibrary.wiley.com/doi/10.1111/bcp.16152",
         "year": 2024,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "integrated-multisystem",
-      "subtopic": "euglycemic diabetic ketoacidosis",
+      "subtopic": "recognition of serotonin toxicity from a linezolid-SSRI interaction",
       "bodySystems": [
-        "endocrine",
-        "renal",
-        "respiratory"
+        "neurological",
+        "psychiatric",
+        "gastrointestinal"
       ],
       "ageGroups": [
         "middle-adult"
