@@ -1318,5 +1318,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0019",
+    "stem": "A 38-year-old has excruciating unilateral orbital pain lasting 45 minutes with ipsilateral tearing and nasal congestion. Attacks occur several times daily in clusters. Which acute treatment is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "High-flow oxygen by nonrebreather mask or subcutaneous sumatriptan"
+      },
+      {
+        "id": "B",
+        "text": "Oral acetaminophen alone as first-line abortive therapy"
+      },
+      {
+        "id": "C",
+        "text": "Daily opioid therapy"
+      },
+      {
+        "id": "D",
+        "text": "Antibiotics for presumed sinusitis"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The brief, severe unilateral orbital attacks with ipsilateral autonomic symptoms and clustering are characteristic of cluster headache. Acute therapy includes high-flow oxygen and subcutaneous sumatriptan when appropriate.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Acetaminophen is generally too slow and ineffective for severe cluster attacks."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Opioids are not recommended acute cluster headache therapy and carry substantial harms."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The autonomic symptoms and attack pattern are characteristic of cluster headache rather than bacterial sinusitis."
+        }
+      ]
+    },
+    "clinicalPearl": "Acute cluster headache is treated with high-flow oxygen and/or a rapid-acting triptan, not opioids.",
+    "references": [
+      {
+        "title": "Cluster Headache",
+        "organization": "American Headache Society",
+        "url": "https://americanheadachesociety.org/resources/primary-care/cluster-headache",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "cluster headache acute treatment",
+      "bodySystems": [
+        "neurological"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
