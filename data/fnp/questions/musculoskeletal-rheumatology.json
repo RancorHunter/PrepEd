@@ -876,5 +876,77 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0013",
+    "stem": "A 62-year-old with hip osteoarthritis reports groin pain worsened by walking and reduced internal rotation. Which examination finding supports hip osteoarthritis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pain and limitation with passive internal rotation of the hip"
+      },
+      {
+        "id": "B",
+        "text": "Pain only with resisted wrist extension"
+      },
+      {
+        "id": "C",
+        "text": "Positive straight-leg raise reproducing posterior leg pain"
+      },
+      {
+        "id": "D",
+        "text": "Tenderness over the lateral epicondyle"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Hip osteoarthritis commonly causes groin pain, reduced internal rotation, and pain with passive range of motion, particularly internal rotation.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Resisted wrist extension is associated with lateral epicondylitis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A positive straight-leg raise suggests lumbar nerve root irritation rather than hip OA."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Lateral epicondyle tenderness suggests tennis elbow, not hip disease."
+        }
+      ]
+    },
+    "clinicalPearl": "Groin pain with limited and painful passive hip internal rotation is a key clinical clue for hip osteoarthritis.",
+    "references": [
+      {
+        "title": "Osteoarthritis: Diagnosis and Treatment",
+        "organization": "AAFP",
+        "url": "https://www.aafp.org/pubs/afp/issues/2012/0101/p49.html",
+        "year": 2012,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "bodySystems": [
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
