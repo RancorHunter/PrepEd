@@ -3031,5 +3031,225 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0042",
+    "stem": "A 55-year-old woman has had three calcium oxalate stones in the past 18 months. She is now clinically stable, has no urinary infection, and has returned to her usual diet and fluid intake. Which plan is most appropriate for a specific metabolic evaluation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Obtain one random urine sample during the next episode of renal colic"
+      },
+      {
+        "id": "B",
+        "text": "Arrange two consecutive 24-hour urine collections now that she is stable and infection-free"
+      },
+      {
+        "id": "C",
+        "text": "Wait until another stone forms before obtaining any metabolic testing"
+      },
+      {
+        "id": "D",
+        "text": "Obtain a single 24-hour urine collection while she follows a temporary high-fluid, low-calcium diet"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The European Association of Urology recommends two consecutive 24-hour urine collections for specific metabolic evaluation in high-risk stone formers. After an acute stone episode, evaluation should occur no earlier than 20 days and preferably around 3 months, when the patient is stable, free of infection, and following her usual diet and fluid intake.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A random spot sample during acute colic does not provide the recommended specific metabolic assessment for a high-risk recurrent stone former."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A recurrent stone former is already at high risk and should undergo evaluation to guide prevention rather than waiting for another episode."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The guideline recommends two consecutive 24-hour collections under usual dietary and fluid conditions; a temporary restrictive diet can distort the assessment."
+        }
+      ]
+    },
+    "clinicalPearl": "For high-risk recurrent stone formers, use two consecutive 24-hour urine collections under usual conditions; after an acute episode, wait until the patient is stable and infection-free.",
+    "references": [
+      {
+        "title": "EAU Guidelines on Urolithiasis: Metabolic Evaluation and Recurrence Prevention",
+        "organization": "European Association of Urology",
+        "url": "https://uroweb.org/guidelines/urolithiasis/chapter/metabolic-evaluation-and-recurrence-prevention",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "timing and sampling for metabolic evaluation of recurrent nephrolithiasis",
+      "bodySystems": [
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0043",
+    "stem": "A 42-year-old adult is evaluated for acute kidney injury with no clear cause. Urinalysis shows 3+ blood and 2+ protein, with no evidence of urinary tract infection or recent catheter trauma. Which action is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Repeat the urinalysis in 6 months without further evaluation"
+      },
+      {
+        "id": "B",
+        "text": "Discuss the case with nephrology promptly because acute nephritis or glomerulonephritis is possible"
+      },
+      {
+        "id": "C",
+        "text": "Start empiric antibiotics for cystitis despite the absence of urinary symptoms or pyuria"
+      },
+      {
+        "id": "D",
+        "text": "Prescribe a loop diuretic as routine treatment for the acute kidney injury"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "NICE recommends considering acute nephritis and referral to the nephrology team when acute kidney injury has no obvious cause and urine dipstick testing shows hematuria and proteinuria without urinary infection or catheter trauma. A possible glomerulonephritis or other treatable nephritic process warrants prompt specialist discussion.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Hematuria and proteinuria in unexplained acute kidney injury are concerning findings that require timely evaluation, not delayed surveillance."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The vignette does not support cystitis, and empiric antibiotics would not address a suspected nephritic process."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Loop diuretics are not routine treatment for acute kidney injury and do not address the underlying cause; they may be considered for fluid overload in selected patients."
+        }
+      ]
+    },
+    "clinicalPearl": "In unexplained AKI, hematuria plus proteinuria without UTI or catheter trauma should raise concern for acute nephritis and prompt nephrology involvement.",
+    "references": [
+      {
+        "title": "Acute Kidney Injury: Prevention, Detection and Management (NG148)",
+        "organization": "National Institute for Health and Care Excellence",
+        "url": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "nephrology referral for unexplained AKI with hematuria and proteinuria",
+      "bodySystems": [
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0044",
+    "stem": "An 11-year-old boy develops periorbital edema, cola-colored urine, decreased urine output, and hypertension about 2 weeks after an episode of streptococcal pharyngitis. Laboratory testing shows low C3 and red blood cell casts. Which diagnosis is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "IgA nephropathy"
+      },
+      {
+        "id": "B",
+        "text": "Poststreptococcal glomerulonephritis"
+      },
+      {
+        "id": "C",
+        "text": "Minimal change nephrotic syndrome"
+      },
+      {
+        "id": "D",
+        "text": "Acute uncomplicated cystitis"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The latent interval after streptococcal pharyngitis, nephritic findings (edema, hypertension, dark urine, and red blood cell casts), and low C3 strongly support poststreptococcal glomerulonephritis. Evidence of preceding group A streptococcal infection, such as an elevated antistreptolysin O titer, can support the diagnosis.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "IgA nephropathy classically causes hematuria during or very soon after a mucosal infection, rather than after the characteristic latent interval of poststreptococcal glomerulonephritis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Minimal change disease typically causes nephrotic-range proteinuria and edema; red blood cell casts, low C3, and delayed post-streptococcal hematuria indicate a nephritic process."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Cystitis causes lower urinary tract symptoms and does not explain hypertension, edema, low complement, or red blood cell casts."
+        }
+      ]
+    },
+    "clinicalPearl": "Poststreptococcal glomerulonephritis typically follows group A streptococcal pharyngitis after about 10 days and presents with a nephritic syndrome and low C3.",
+    "references": [
+      {
+        "title": "Clinical Guidelines for Post-Streptococcal Glomerulonephritis",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/post-streptococcal-glomerulonephritis.html",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "poststreptococcal glomerulonephritis recognition",
+      "bodySystems": [
+        "genitourinary-and-renal",
+        "immune"
+      ],
+      "ageGroups": [
+        "child"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

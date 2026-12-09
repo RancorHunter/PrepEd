@@ -786,3 +786,26 @@ test("new renal questions use KDIGO 2024/2026 and EAU guideline thresholds", () 
     assert.equal(question.rationale.distractors.length, 3);
   }
 });
+
+
+test("renal additions use current nephrology and urolithiasis guidance", () => {
+  const renal = read("data/fnp/questions/renal-genitourinary.json");
+  const byId = id => renal.find(question => question.questionId === id);
+  const metabolic = byId("FNP-RGU-0042");
+  assert.equal(metabolic.correctOptionId, "B");
+  assert.match(metabolic.rationale.correctAnswer, /two consecutive 24-hour urine collections/);
+  const nephritis = byId("FNP-RGU-0043");
+  assert.equal(nephritis.correctOptionId, "B");
+  assert.match(nephritis.rationale.correctAnswer, /hematuria and proteinuria/);
+  const psgn = byId("FNP-RGU-0044");
+  assert.equal(psgn.correctOptionId, "B");
+  assert.match(psgn.rationale.correctAnswer, /low C3/);
+  const prostatitis = byId("FNP-RGU-0011");
+  assert.ok(prostatitis.references.some(reference => reference.year === 2024));
+  assert.match(prostatitis.rationale.correctAnswer, /Prostatic massage is not recommended/);
+  for (const question of [metabolic, nephritis, psgn]) {
+    assert.equal(question.reviewStatus, "draft");
+    assert.equal(question.options.length, 4);
+    assert.equal(question.rationale.distractors.length, 3);
+  }
+});
