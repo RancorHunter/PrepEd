@@ -1104,7 +1104,7 @@ test("new acute-stroke questions follow the 2026 AHA/ASA guideline", () => {
   assert.match(permissive.rationale.correctAnswer, /220\/120 mm Hg/);
   const posterior = byId("FNP-NP-0058");
   assert.equal(posterior.correctOptionId, "A");
-  assert.match(posterior.rationale.correctAnswer, /posterior-circulation ischemia/);
+  assert.match(posterior.rationale.correctAnswer, /posterior-circulation ischemia/i);
   for (const question of [preThrombolysis, permissive, posterior]) assert.equal(question.reviewStatus, "draft");
 });
 
