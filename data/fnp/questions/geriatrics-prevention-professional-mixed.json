@@ -1035,5 +1035,80 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0015",
+    "stem": "A 78-year-old with moderate dementia has become lost while driving and has had two near-miss collisions. What is the most appropriate response?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Address immediate driving safety, discuss cessation with the patient and family, and follow local reporting requirements"
+      },
+      {
+        "id": "B",
+        "text": "Reassure that driving is safe until a crash occurs"
+      },
+      {
+        "id": "C",
+        "text": "Ignore the concern because dementia does not affect driving"
+      },
+      {
+        "id": "D",
+        "text": "Recommend driving only at night"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Getting lost and near-miss collisions indicate unsafe driving in a person with cognitive impairment. Discuss driving cessation, involve caregivers with patient-centered communication, assess local reporting requirements, and plan alternative transportation.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Waiting for a crash places the patient and public at risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Dementia can impair attention, judgment, visuospatial skills, and reaction time needed for driving."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Night driving may increase risk and does not address the underlying impairment."
+        }
+      ]
+    },
+    "clinicalPearl": "Getting lost or near-miss crashes in a patient with dementia are red flags for unsafe driving and require prompt safety planning.",
+    "references": [
+      {
+        "title": "Driving and Dementia",
+        "organization": "Alzheimer's Association",
+        "url": "https://www.alz.org/help-support/caregiving/safety/dementia-driving",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "dementia and driving safety",
+      "bodySystems": [
+        "geriatrics",
+        "neurological",
+        "professional-practice"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
