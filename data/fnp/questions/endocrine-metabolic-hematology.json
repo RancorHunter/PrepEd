@@ -1247,5 +1247,372 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0019",
+    "stem": "A 79-year-old with type 2 diabetes presents with several days of polyuria, profound thirst, and confusion. Glucose is 780 mg/dL, effective serum osmolality is 322 mOsm/kg, pH is 7.36, bicarbonate is 22 mEq/L, and beta-hydroxybutyrate is minimally elevated. Which hyperglycemic emergency is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diabetic ketoacidosis"
+      },
+      {
+        "id": "B",
+        "text": "Lactic acidosis from metformin"
+      },
+      {
+        "id": "C",
+        "text": "Starvation ketosis"
+      },
+      {
+        "id": "D",
+        "text": "Hyperosmolar hyperglycemic state"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "Hyperosmolar hyperglycemic state is characterized by severe hyperglycemia and hyperosmolality with little or no significant ketonemia and without substantial metabolic acidosis. It is more common in older adults with type 2 diabetes.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "DKA requires significant ketonemia and metabolic acidosis; this patient has minimal ketones, normal pH, and preserved bicarbonate."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Metformin-associated lactic acidosis would be expected to produce metabolic acidosis, which is absent here."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Starvation ketosis does not explain the marked hyperglycemia and hyperosmolality."
+        }
+      ]
+    },
+    "clinicalPearl": "HHS presents with severe hyperglycemia and hyperosmolality with minimal ketones and no significant acidosis; urgent hospital treatment is required.",
+    "references": [
+      {
+        "title": "Diabetes Care in the Hospital: Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://doi.org/10.2337/dc26-s016",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "hyperosmolar hyperglycemic state recognition",
+      "bodySystems": [
+        "endocrine",
+        "renal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0020",
+    "stem": "A 45-year-old reports progressive fatigue, weight loss, salt craving, and dizziness. Examination reveals hyperpigmentation and orthostatic hypotension. Laboratory results show hyponatremia and hyperkalemia. The patient is stable. Which test is recommended to confirm suspected primary adrenal insufficiency?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Random serum cortisol alone"
+      },
+      {
+        "id": "B",
+        "text": "A standard-dose 250-microgram corticotropin stimulation test with baseline ACTH measurement"
+      },
+      {
+        "id": "C",
+        "text": "A 24-hour urine metanephrine collection"
+      },
+      {
+        "id": "D",
+        "text": "A low-dose dexamethasone suppression test"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The Endocrine Society recommends the standard 250-microgram corticotropin stimulation test to confirm primary adrenal insufficiency when the patient's condition allows. Measure ACTH to establish primary disease; if adrenal crisis is suspected, give stress-dose hydrocortisone without waiting for results.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A morning cortisol with ACTH can be a preliminary test when stimulation testing is not feasible, but a random cortisol alone is not the preferred confirmatory test."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Urine metanephrines evaluate suspected pheochromocytoma, not primary adrenal insufficiency."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Dexamethasone suppression testing evaluates possible hypercortisolism, not adrenal cortisol deficiency."
+        }
+      ]
+    },
+    "clinicalPearl": "Confirm suspected primary adrenal insufficiency with a standard-dose corticotropin stimulation test and measure ACTH; treat adrenal crisis immediately.",
+    "references": [
+      {
+        "title": "Diagnosis and Treatment of Primary Adrenal Insufficiency: An Endocrine Society Clinical Practice Guideline",
+        "organization": "Endocrine Society",
+        "url": "https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency",
+        "year": 2016,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "primary adrenal insufficiency confirmatory testing",
+      "bodySystems": [
+        "endocrine"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0021",
+    "stem": "A 38-year-old has progressive proximal muscle weakness, easy bruising, wide violaceous abdominal striae, and new difficult-to-control hypertension. Exogenous glucocorticoid use has been excluded. Which is an appropriate initial screening test for Cushing syndrome?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Random serum cortisol at any time of day"
+      },
+      {
+        "id": "B",
+        "text": "Plasma ACTH alone"
+      },
+      {
+        "id": "C",
+        "text": "A 1-mg overnight dexamethasone suppression test"
+      },
+      {
+        "id": "D",
+        "text": "Pituitary MRI before biochemical testing"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The Endocrine Society recommends initial biochemical screening with one of several validated tests, including a 1-mg overnight dexamethasone suppression test, at least two late-night salivary cortisol measurements, or at least two 24-hour urinary free cortisol measurements. Random cortisol and imaging are not appropriate initial screening tests.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Random serum cortisol is not a recommended screening test because it varies with time of day and physiologic stress."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Plasma ACTH is used after hypercortisolism is established to help determine its cause, not as a stand-alone initial screening test."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Pituitary imaging is performed only after biochemical confirmation and appropriate etiologic evaluation."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen suspected Cushing syndrome with a validated biochemical test such as 1-mg overnight dexamethasone suppression, late-night salivary cortisol, or urinary free cortisol.",
+    "references": [
+      {
+        "title": "Diagnosis of Cushing's Syndrome: Endocrine Society Clinical Practice Guideline",
+        "organization": "Endocrine Society",
+        "url": "https://www.endocrine.org/clinical-practice-guidelines/diagnosis-of-cushing-syndrome",
+        "year": 2008,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "initial biochemical screening for Cushing syndrome",
+      "bodySystems": [
+        "endocrine"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0022",
+    "stem": "A 32-year-old nonpregnant woman has tremor, heat intolerance, weight loss, suppressed TSH, elevated free T4, and positive TSH-receptor antibodies. Which medication is generally preferred for antithyroid treatment of Graves disease in this patient?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Methimazole"
+      },
+      {
+        "id": "B",
+        "text": "Levothyroxine"
+      },
+      {
+        "id": "C",
+        "text": "Liothyronine"
+      },
+      {
+        "id": "D",
+        "text": "Potassium iodide as long-term monotherapy"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Methimazole is generally the preferred antithyroid medication for most nonpregnant adults with Graves hyperthyroidism. Beta blockers can be added initially to control adrenergic symptoms while antithyroid therapy takes effect.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Levothyroxine is thyroid hormone replacement and would worsen untreated hyperthyroidism."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Liothyronine is active thyroid hormone and is not a treatment for Graves hyperthyroidism."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Potassium iodide is used in selected short-term settings, not as routine long-term monotherapy for Graves disease."
+        }
+      ]
+    },
+    "clinicalPearl": "For most nonpregnant adults with Graves hyperthyroidism, methimazole is the preferred antithyroid drug; use a beta blocker for symptom control when appropriate.",
+    "references": [
+      {
+        "title": "Graves' Disease",
+        "organization": "American Thyroid Association",
+        "url": "https://www.thyroid.org/graves-disease/",
+        "year": 2016,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "methimazole treatment for Graves hyperthyroidism",
+      "bodySystems": [
+        "endocrine"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0023",
+    "stem": "A 58-year-old with type 2 diabetes attends an annual preventive visit. Which examination is recommended to identify loss of protective sensation and reduce the risk of diabetic foot ulceration?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Annual foot radiographs"
+      },
+      {
+        "id": "B",
+        "text": "Palpation of the dorsalis pedis pulse only"
+      },
+      {
+        "id": "C",
+        "text": "A 10-g monofilament test combined with at least one additional neurologic assessment, plus inspection and vascular assessment"
+      },
+      {
+        "id": "D",
+        "text": "Routine lower-extremity MRI"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Diabetes standards recommend at least annual comprehensive foot evaluation, including inspection, assessment of pedal pulses, and testing for loss of protective sensation with a 10-g monofilament plus another neurologic assessment such as vibration, pinprick, or ankle reflexes.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Plain radiographs do not assess loss of protective sensation and are not routine annual screening for diabetic foot neuropathy."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Pulse palpation assesses vascular status but does not adequately test for peripheral sensory neuropathy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "MRI is reserved for selected suspected complications and is not a routine screening test for diabetic neuropathy."
+        }
+      ]
+    },
+    "clinicalPearl": "Perform a comprehensive diabetic foot examination at least annually, including 10-g monofilament plus another sensory test, skin inspection, and pulses.",
+    "references": [
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://diabetesjournals.org/care/issue/49/Supplement_1",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "annual diabetic foot examination for loss of protective sensation",
+      "bodySystems": [
+        "endocrine",
+        "neurological"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
