@@ -221,58 +221,59 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-GI-0004",
-    "stem": "A 44-year-old has acute epigastric pain radiating to the back, vomiting, and a lipase level four times the upper limit of normal. Which diagnosis is most likely?",
+    "stem": "A 44-year-old is admitted with mild acute pancreatitis. The patient is hemodynamically stable, has no evidence of hypovolemia, and has no cardiac or renal comorbidity. Which initial fluid strategy is most appropriate?",
     "options": [
       {
         "id": "A",
-        "text": "Acute pancreatitis"
+        "text": "Large-volume normal saline regardless of volume status"
       },
       {
         "id": "B",
-        "text": "Acute appendicitis"
+        "text": "Moderately aggressive isotonic crystalloid resuscitation, preferring lactated Ringer solution, with frequent reassessment"
       },
       {
         "id": "C",
-        "text": "Irritable bowel syndrome"
+        "text": "Colloid infusion as routine first-line therapy"
       },
       {
         "id": "D",
-        "text": "Uncomplicated GERD"
+        "text": "Withhold intravenous fluids until the lipase normalizes"
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "Characteristic pain plus lipase greater than three times the upper limit of normal meets two of the three commonly used diagnostic criteria for acute pancreatitis.",
+      "correctAnswer": "Current ACG guidance suggests moderately aggressive intravenous hydration with isotonic crystalloid for acute pancreatitis and prefers lactated Ringer solution over normal saline. Fluid rate and volume require reassessment to avoid overload.",
       "distractors": [
         {
-          "optionId": "B",
-          "whyIncorrect": "The pain and enzyme elevation strongly support pancreatitis."
+          "optionId": "A",
+          "whyIncorrect": "Indiscriminate aggressive fluid administration can cause volume overload and is not recommended regardless of clinical status."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Appendicitis usually causes right lower quadrant pain and does not explain this lipase pattern."
+          "whyIncorrect": "Colloid is not the recommended routine initial resuscitation fluid for acute pancreatitis."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "IBS does not cause acute severe pain with pancreatic enzyme elevation."
+          "whyIncorrect": "Early fluid resuscitation is an important part of initial management; treatment should not wait for lipase normalization."
         }
       ]
     },
-    "clinicalPearl": "Acute pancreatitis is diagnosed when two of characteristic pain, enzyme elevation, and imaging findings are present.",
+    "clinicalPearl": "Use moderately aggressive isotonic crystalloid early in acute pancreatitis; lactated Ringer is preferred, with reassessment for fluid overload.",
     "references": [
       {
         "title": "ACG Clinical Guideline: Management of Acute Pancreatitis",
-        "organization": "ACG",
-        "url": "https://gi.org/clinical-guidelines/",
+        "organization": "American College of Gastroenterology",
+        "url": "https://journals.lww.com/ajg/fulltext/2024/03000/american_college_of_gastroenterology_guidelines.14.aspx",
         "year": 2024,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "gastrointestinal-hepatobiliary",
-      "subtopic": "acute pancreatitis diagnosis",
+      "subtopic": "acute pancreatitis initial fluid resuscitation",
       "bodySystems": [
-        "gastrointestinal"
+        "gastrointestinal-hepatobiliary",
+        "renal"
       ],
       "ageGroups": [
         "adult"
@@ -282,11 +283,11 @@
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "diagnose"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "diagnosis"
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "draft"
@@ -1030,73 +1031,72 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-GI-0015",
-    "stem": "A 42-year-old completes treatment for Helicobacter pylori infection. Which approach is recommended to confirm eradication?",
+    "stem": "A 42-year-old has a positive test for Helicobacter pylori. The patient has no penicillin allergy, prior macrolide exposure, and antimicrobial susceptibility testing is unavailable. Which initial regimen is preferred?",
     "options": [
       {
         "id": "A",
-        "text": "Perform a urea breath test or stool antigen test at least four weeks after antibiotics and after withholding PPI for about two weeks"
+        "text": "PPI plus clarithromycin and amoxicillin for 7 days without susceptibility testing"
       },
       {
         "id": "B",
-        "text": "Use symptom resolution alone as proof of cure"
+        "text": "PPI monotherapy for 14 days"
       },
       {
         "id": "C",
-        "text": "Repeat serologic antibody testing one week after therapy"
+        "text": "Levofloxacin-based triple therapy as routine first-line treatment"
       },
       {
         "id": "D",
-        "text": "No confirmation is needed after treatment"
+        "text": "Optimized bismuth quadruple therapy for 14 days"
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "D",
     "rationale": {
-      "correctAnswer": "All treated patients should undergo test of cure using urea breath testing, stool antigen, or an appropriate biopsy-based test at least four weeks after antibiotics and after withholding PPI for approximately two weeks to reduce false-negative results.",
+      "correctAnswer": "ACG guidance favors optimized bismuth quadruple therapy for 14 days as empiric treatment when antibiotic susceptibility is unknown. Clarithromycin- or levofloxacin-containing regimens should generally be used only when susceptibility is demonstrated.",
       "distractors": [
         {
+          "optionId": "A",
+          "whyIncorrect": "Empiric clarithromycin triple therapy should not be used when susceptibility is unknown because clarithromycin resistance can cause treatment failure."
+        },
+        {
           "optionId": "B",
-          "whyIncorrect": "Symptoms may resolve despite persistent infection, so objective confirmation is recommended."
+          "whyIncorrect": "Acid suppression alone does not eradicate H. pylori infection."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Serology can remain positive after eradication and is not suitable for test of cure."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "Confirmation is recommended because treatment failure and persistent infection can occur."
+          "whyIncorrect": "Empiric levofloxacin therapy is not preferred without documented susceptibility because resistance is common."
         }
       ]
     },
-    "clinicalPearl": "Confirm H. pylori eradication at least four weeks after antibiotics and after holding PPI for about two weeks.",
+    "clinicalPearl": "When H. pylori susceptibility is unknown, optimized 14-day bismuth quadruple therapy is a preferred empiric regimen.",
     "references": [
       {
         "title": "ACG Clinical Guideline: Treatment of Helicobacter pylori Infection",
-        "organization": "ACG",
-        "url": "https://gi.org/clinical-guidelines/",
+        "organization": "American College of Gastroenterology",
+        "url": "https://gi.org/journals-publications/ebgi/schoenfeld_sep2024/",
         "year": 2024,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "H pylori empiric eradication regimen",
       "bodySystems": [
-        "gastrointestinal",
-        "infectious"
+        "gastrointestinal-hepatobiliary"
       ],
       "ageGroups": [
-        "middle-adult"
+        "adult"
       ],
-      "difficulty": "moderate",
-      "subtopic": "Confirm H"
+      "difficulty": "hard"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "evaluate"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "evaluation"
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "draft"
@@ -1399,72 +1399,72 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-GI-0020",
-    "stem": "A 48-year-old has severe persistent epigastric pain radiating to the back and a serum lipase level four times the upper limit of normal. Which diagnosis is most likely?",
+    "stem": "A 39-year-old is hospitalized with mild gallstone pancreatitis. Symptoms and laboratory abnormalities are improving, bilirubin is normal, and there is no cholangitis or persistent biliary obstruction. Which intervention best reduces recurrent biliary events?",
     "options": [
       {
         "id": "A",
-        "text": "Acute pancreatitis"
+        "text": "Schedule cholecystectomy only if pancreatitis recurs"
       },
       {
         "id": "B",
-        "text": "Peptic ulcer disease without complication"
+        "text": "Perform urgent ERCP in every patient with gallstone pancreatitis"
       },
       {
         "id": "C",
-        "text": "Irritable bowel syndrome"
+        "text": "Arrange laparoscopic cholecystectomy during the same hospitalization, preferably before discharge"
       },
       {
         "id": "D",
-        "text": "Acute appendicitis"
+        "text": "Prescribe long-term antibiotics instead of surgery"
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "rationale": {
-      "correctAnswer": "Acute pancreatitis is diagnosed when at least two of three criteria are present: characteristic abdominal pain, lipase or amylase at least three times the upper limit of normal, and characteristic imaging findings.",
+      "correctAnswer": "Patients with mild acute biliary pancreatitis should undergo cholecystectomy early, preferably before discharge, to reduce recurrent gallstone-related events. Routine urgent ERCP is not indicated without cholangitis or evidence of persistent common bile duct obstruction.",
       "distractors": [
         {
-          "optionId": "B",
-          "whyIncorrect": "Peptic ulcer disease can cause epigastric pain but does not typically produce marked lipase elevation."
+          "optionId": "A",
+          "whyIncorrect": "Delaying cholecystectomy until recurrence exposes the patient to preventable recurrent biliary events."
         },
         {
-          "optionId": "C",
-          "whyIncorrect": "IBS does not cause acute severe epigastric pain with elevated pancreatic enzymes."
+          "optionId": "B",
+          "whyIncorrect": "Routine ERCP is not indicated in all gallstone pancreatitis; it is prioritized when cholangitis or persistent obstruction is present."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Appendicitis usually causes right lower quadrant pain and does not explain this classic pancreatic presentation."
+          "whyIncorrect": "Antibiotics do not prevent recurrent gallstone pancreatitis and are not a substitute for definitive gallbladder management."
         }
       ]
     },
-    "clinicalPearl": "Characteristic epigastric pain radiating to the back with lipase at least three times normal supports acute pancreatitis.",
+    "clinicalPearl": "For mild gallstone pancreatitis, plan same-admission cholecystectomy; reserve urgent ERCP for cholangitis or persistent biliary obstruction.",
     "references": [
       {
         "title": "ACG Clinical Guideline: Management of Acute Pancreatitis",
-        "organization": "ACG",
-        "url": "https://gi.org/clinical-guidelines/",
+        "organization": "American College of Gastroenterology",
+        "url": "https://journals.lww.com/ajg/fulltext/2024/03000/american_college_of_gastroenterology_guidelines.14.aspx",
         "year": 2024,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "gastrointestinal-hepatobiliary",
-      "subtopic": "acute pancreatitis diagnosis",
+      "subtopic": "same-admission cholecystectomy after mild biliary pancreatitis",
       "bodySystems": [
-        "gastrointestinal"
+        "gastrointestinal-hepatobiliary"
       ],
       "ageGroups": [
-        "middle-adult"
+        "adult"
       ],
       "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "diagnose"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "diagnosis"
+        "contentDomain": "planning"
       }
     },
     "reviewStatus": "draft"

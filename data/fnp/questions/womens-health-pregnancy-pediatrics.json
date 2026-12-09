@@ -296,48 +296,48 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-WHP-0005",
-    "stem": "A 24-year-old at 30 weeks' gestation reports severe headache and visual spots. Blood pressure is 168/112 mm Hg on repeat measurement. What is the priority?",
+    "stem": "A 24-year-old at 31 weeks' gestation is admitted with preeclampsia with severe features. Which medication is used for maternal seizure prophylaxis?",
     "options": [
       {
         "id": "A",
-        "text": "Routine prenatal follow-up in one week"
+        "text": "Lisinopril"
       },
       {
         "id": "B",
-        "text": "Immediate obstetric evaluation and treatment for preeclampsia with severe features"
+        "text": "Magnesium-free observation because delivery is planned"
       },
       {
         "id": "C",
-        "text": "Home rest and recheck next month"
+        "text": "Magnesium sulfate"
       },
       {
         "id": "D",
-        "text": "Start an ACE inhibitor"
+        "text": "Oral aspirin as acute seizure treatment"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "C",
     "rationale": {
-      "correctAnswer": "Severe-range blood pressure with neurologic symptoms after 20 weeks' gestation is concerning for preeclampsia with severe features and requires urgent obstetric management.",
+      "correctAnswer": "Magnesium sulfate is recommended for seizure prophylaxis in patients with preeclampsia with severe features and for treatment of eclamptic seizures. It is not an antihypertensive medication; severe blood pressure also requires prompt treatment.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "Delayed follow-up risks stroke, seizure, and other complications."
+          "whyIncorrect": "ACE inhibitors are contraindicated in pregnancy and do not prevent eclamptic seizures."
         },
         {
-          "optionId": "C",
-          "whyIncorrect": "Home observation is unsafe with persistent severe-range pressure and symptoms."
+          "optionId": "B",
+          "whyIncorrect": "Preeclampsia with severe features carries a significant seizure risk; magnesium sulfate prophylaxis is recommended unless contraindicated."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "ACE inhibitors are contraindicated in pregnancy."
+          "whyIncorrect": "Low-dose aspirin is used for prevention in selected high-risk pregnancies, not acute seizure prophylaxis or treatment."
         }
       ]
     },
-    "clinicalPearl": "Severe-range blood pressure and neurologic symptoms in pregnancy require urgent obstetric management.",
+    "clinicalPearl": "Magnesium sulfate is the standard medication for seizure prophylaxis in preeclampsia with severe features.",
     "references": [
       {
         "title": "Gestational Hypertension and Preeclampsia",
-        "organization": "ACOG",
+        "organization": "American College of Obstetricians and Gynecologists",
         "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/06/gestational-hypertension-and-preeclampsia",
         "year": 2020,
         "accessedOn": "2026-12-09"
@@ -345,20 +345,20 @@
     ],
     "taxonomy": {
       "subjectId": "womens-health-pregnancy-pediatrics",
-      "subtopic": "preeclampsia with severe features",
+      "subtopic": "magnesium sulfate seizure prophylaxis in preeclampsia",
       "bodySystems": [
         "reproductive",
         "cardiovascular"
       ],
       "ageGroups": [
-        "young-adult"
+        "adult"
       ],
-      "difficulty": "hard"
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "evaluate"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
@@ -1629,44 +1629,44 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-WHP-0023",
-    "stem": "A healthy 3-year-old has unilateral acute otitis media with mild otalgia for less than 48 hours, temperature 38.0°C, no otorrhea, and reliable caregivers who can return for follow-up. Which management option is reasonable?",
+    "stem": "An 18-month-old has bilateral acute otitis media with moderate ear pain and a temperature of 39.0°C. There is no penicillin allergy, purulent conjunctivitis, or amoxicillin use in the past 30 days. Which initial antibiotic is preferred?",
     "options": [
       {
         "id": "A",
-        "text": "Immediate hospitalization for intravenous antibiotics"
+        "text": "High-dose amoxicillin"
       },
       {
         "id": "B",
-        "text": "Observation with analgesia and a plan to start antibiotics if symptoms worsen or fail to improve within 48 to 72 hours"
+        "text": "Topical antifungal ear drops"
       },
       {
         "id": "C",
-        "text": "No analgesia and no follow-up"
+        "text": "Oral ciprofloxacin"
       },
       {
         "id": "D",
-        "text": "Routine oral fluoroquinolone therapy for 14 days"
+        "text": "No treatment because bilateral disease in a child younger than 2 years is always observed"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "For selected children 2 years and older with nonsevere acute otitis media, observation with pain control and reliable follow-up or a safety-net prescription is an accepted option.",
+      "correctAnswer": "For children with acute otitis media when antibiotic therapy is indicated, high-dose amoxicillin is first-line when there has been no recent amoxicillin exposure, purulent conjunctivitis, or penicillin allergy.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "No findings suggest severe illness or a complication requiring hospitalization."
+          "optionId": "B",
+          "whyIncorrect": "Antifungal ear drops do not treat acute middle-ear infection."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Pain should be treated and observation requires clear follow-up and a safety-net plan."
+          "whyIncorrect": "Fluoroquinolones are not routine first-line systemic therapy for uncomplicated acute otitis media in children."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Fluoroquinolones are not routine first-line therapy for uncomplicated pediatric acute otitis media."
+          "whyIncorrect": "Children 6 to 23 months with bilateral acute otitis media should receive antibiotic therapy; observation is not the preferred option in this scenario."
         }
       ]
     },
-    "clinicalPearl": "Observation can be appropriate for selected children with nonsevere acute otitis media when analgesia and reliable 48- to 72-hour follow-up are assured.",
+    "clinicalPearl": "When antibiotics are indicated for uncomplicated pediatric acute otitis media, high-dose amoxicillin is first-line unless specific exceptions apply.",
     "references": [
       {
         "title": "The Diagnosis and Management of Acute Otitis Media",
@@ -1678,13 +1678,13 @@
     ],
     "taxonomy": {
       "subjectId": "womens-health-pregnancy-pediatrics",
-      "subtopic": "observation versus antibiotics for nonsevere acute otitis media",
+      "subtopic": "first-line antibiotic for pediatric acute otitis media",
       "bodySystems": [
-        "infectious",
-        "otolaryngologic"
+        "respiratory",
+        "infectious"
       ],
       "ageGroups": [
-        "toddler"
+        "infant"
       ],
       "difficulty": "moderate"
     },
@@ -1695,7 +1695,7 @@
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "planning"
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "draft"
