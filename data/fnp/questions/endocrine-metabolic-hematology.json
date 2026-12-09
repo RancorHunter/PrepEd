@@ -1614,5 +1614,746 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0024",
+    "stem": "A 47-year-old has newly diagnosed hypertension with a blood pressure of 146/92 mm Hg and normal serum potassium. There is no adrenal mass or resistant hypertension. According to the 2025 Endocrine Society guideline, what is the appropriate approach to primary aldosteronism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Screen only if spontaneous hypokalemia develops"
+      },
+      {
+        "id": "B",
+        "text": "Offer screening to all individuals with hypertension using plasma aldosterone and renin with an aldosterone-to-renin ratio"
+      },
+      {
+        "id": "C",
+        "text": "Order adrenal CT as the initial screening test"
+      },
+      {
+        "id": "D",
+        "text": "Do not screen unless four antihypertensive medications are required"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2025 Endocrine Society guideline suggests screening all individuals with hypertension for primary aldosteronism. Initial screening uses serum or plasma aldosterone and plasma renin (activity or concentration) with calculation of the aldosterone-to-renin ratio. Potassium should be measured to help interpret aldosterone because hypokalemia can produce a falsely low result.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The 2025 guideline broadens screening beyond patients with hypokalemia or resistant hypertension."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Biochemical screening with aldosterone and renin precedes subtype imaging."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The updated guideline suggests screening all individuals with hypertension, not only those with resistant disease."
+        }
+      ]
+    },
+    "clinicalPearl": "The 2025 Endocrine Society guideline suggests primary aldosteronism screening for all patients with hypertension using aldosterone, renin, and the aldosterone-to-renin ratio.",
+    "references": [
+      {
+        "title": "Primary Aldosteronism: An Endocrine Society Clinical Practice Guideline",
+        "organization": "Endocrine Society",
+        "url": "https://doi.org/10.1210/clinem/dgaf284",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "primary aldosteronism screening in hypertension",
+      "bodySystems": [
+        "endocrine",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0025",
+    "stem": "A 42-year-old reports episodic severe headaches, diaphoresis, palpitations, and paroxysmal hypertension. Pheochromocytoma is suspected. Which initial biochemical test is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Plasma free metanephrines or 24-hour urinary fractionated metanephrines"
+      },
+      {
+        "id": "B",
+        "text": "Random serum catecholamine level only"
+      },
+      {
+        "id": "C",
+        "text": "Urinary vanillylmandelic acid as the preferred first-line test"
+      },
+      {
+        "id": "D",
+        "text": "Adrenal CT before biochemical testing"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The Endocrine Society recommends initial biochemical testing for pheochromocytoma or paraganglioma with plasma free metanephrines or urinary fractionated metanephrines. These metabolites are produced continuously within tumors and are more sensitive than episodic catecholamine measurements. Imaging generally follows biochemical evidence.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Random catecholamine levels may be normal between episodes and are not the preferred initial test."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "VMA is less sensitive than plasma free or urinary fractionated metanephrines."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Biochemical confirmation should precede localization imaging in the usual diagnostic sequence."
+        }
+      ]
+    },
+    "clinicalPearl": "Use plasma free or 24-hour urinary fractionated metanephrines as the initial biochemical tests for suspected pheochromocytoma.",
+    "references": [
+      {
+        "title": "Pheochromocytoma and Paraganglioma: An Endocrine Society Clinical Practice Guideline",
+        "organization": "Endocrine Society",
+        "url": "https://doi.org/10.1210/jc.2014-1498",
+        "year": 2014,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "initial biochemical testing for pheochromocytoma",
+      "bodySystems": [
+        "endocrine",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0026",
+    "stem": "A 54-year-old with known primary adrenal insufficiency presents with repeated vomiting, profound weakness, blood pressure of 82/48 mm Hg, sodium of 126 mEq/L, and potassium of 5.8 mEq/L. What is the immediate management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Wait for a morning cortisol and ACTH level before treating"
+      },
+      {
+        "id": "B",
+        "text": "Give oral hydrocortisone and arrange routine endocrine follow-up"
+      },
+      {
+        "id": "C",
+        "text": "Start fludrocortisone alone and reassess in 24 hours"
+      },
+      {
+        "id": "D",
+        "text": "Administer IV or IM hydrocortisone immediately and begin rapid isotonic saline resuscitation"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "This presentation is an adrenal crisis. Give IV or IM hydrocortisone immediately without delaying treatment for confirmatory testing, transfer the patient to hospital by ambulance, and begin isotonic saline resuscitation. Monitor blood pressure, heart rate, electrolytes, and glucose, and treat the precipitating cause.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Treatment of suspected adrenal crisis must not be delayed while waiting for cortisol or ACTH results."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Vomiting and hemodynamic instability prevent reliable oral treatment and require emergency parenteral therapy."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Fludrocortisone alone does not replace the urgent glucocorticoid and fluid resuscitation required in adrenal crisis."
+        }
+      ]
+    },
+    "clinicalPearl": "Suspected adrenal crisis is a medical emergency: give parenteral hydrocortisone immediately and rapidly restore intravascular volume with isotonic saline.",
+    "references": [
+      {
+        "title": "Adrenal Insufficiency: Identification and Management (NG243)",
+        "organization": "National Institute for Health and Care Excellence",
+        "url": "https://www.nice.org.uk/guidance/ng243/chapter/recommendations",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "emergency management of adrenal crisis",
+      "bodySystems": [
+        "endocrine",
+        "renal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0027",
+    "stem": "A 64-year-old with type 2 diabetes takes metformin 1,000 mg twice daily. The estimated glomerular filtration rate is 28 mL/min/1.73 m² on repeat testing. What is the most appropriate medication action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue the current dose because the patient has no gastrointestinal symptoms"
+      },
+      {
+        "id": "B",
+        "text": "Reduce the dose by half but continue indefinitely"
+      },
+      {
+        "id": "C",
+        "text": "Discontinue metformin because it is contraindicated when eGFR is below 30 mL/min/1.73 m²"
+      },
+      {
+        "id": "D",
+        "text": "Add a second metformin formulation to improve glycemic control"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Metformin is contraindicated when eGFR is below 30 mL/min/1.73 m² because advanced kidney disease increases the risk of drug accumulation and lactic acidosis. Reassess the diabetes regimen and select alternatives based on glycemic, cardiovascular, and kidney indications.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Absence of symptoms does not remove the renal contraindication."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Dose reduction is used in selected patients with eGFR 30 to 45; metformin should be discontinued below 30."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Increasing metformin exposure is unsafe when eGFR is below the contraindication threshold."
+        }
+      ]
+    },
+    "clinicalPearl": "Do not use metformin when eGFR is below 30 mL/min/1.73 m²; reassess glucose-lowering therapy and kidney-protective treatment.",
+    "references": [
+      {
+        "title": "Chronic Kidney Disease and Risk Management: Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://doi.org/10.2337/dc26-s011",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "metformin contraindication in advanced CKD",
+      "bodySystems": [
+        "endocrine",
+        "renal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0028",
+    "stem": "A 58-year-old with type 2 diabetes has maintained the individualized A1C goal for the past year, has no recent treatment changes, and has no frequent hypoglycemia or hyperglycemia. How often should glycemic status generally be assessed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every month"
+      },
+      {
+        "id": "B",
+        "text": "At least twice yearly"
+      },
+      {
+        "id": "C",
+        "text": "Only when symptoms of hyperglycemia occur"
+      },
+      {
+        "id": "D",
+        "text": "Every 2 years"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The ADA Standards of Care recommend assessing glycemic status at least twice yearly in people who are stable and meeting glycemic goals. Assess more frequently, such as every 3 months, when goals are not met, treatment has changed, hypoglycemia or hyperglycemia is frequent or severe, or health status changes.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Monthly testing is not routinely necessary for a stable patient meeting goals."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Glycemic status should be monitored routinely even when symptoms are absent."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A 2-year interval is too infrequent for ongoing diabetes management."
+        }
+      ]
+    },
+    "clinicalPearl": "For stable patients meeting glycemic goals, assess A1C or other glycemic metrics at least twice yearly; use approximately 3-month intervals when treatment or control is unstable.",
+    "references": [
+      {
+        "title": "Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://doi.org/10.2337/dc26-s006",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "routine glycemic monitoring interval",
+      "bodySystems": [
+        "endocrine",
+        "metabolic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0029",
+    "stem": "A 50-year-old with type 2 diabetes takes empagliflozin and metformin. During an acute illness, the patient develops repeated vomiting, diarrhea, and poor oral intake with risk of dehydration and acute kidney injury. What is the most appropriate sick-day medication advice?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Temporarily hold the SGLT2 inhibitor and metformin while oral intake cannot be maintained or acute kidney injury is a concern; monitor glucose and ketones as indicated"
+      },
+      {
+        "id": "B",
+        "text": "Continue both medications at full dose to prevent hyperglycemia"
+      },
+      {
+        "id": "C",
+        "text": "Double the empagliflozin dose to prevent ketosis"
+      },
+      {
+        "id": "D",
+        "text": "Stop all diabetes monitoring until the illness resolves"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The ADA recommends considering temporary interruption of metformin and SGLT2 inhibitors during intercurrent illness when oral intake cannot be maintained or acute kidney injury is a concern. SGLT2 inhibitors can increase the risk of ketoacidosis during acute illness, fasting, or dehydration. Provide an individualized sick-day plan and advise glucose and ketone monitoring when indicated.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Continuing these medications during dehydration or inability to maintain oral intake can increase the risk of acute kidney injury or ketoacidosis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Increasing the SGLT2 inhibitor during acute illness can worsen risk and is not recommended."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Glucose monitoring and ketone assessment when indicated remain important during illness."
+        }
+      ]
+    },
+    "clinicalPearl": "During significant illness with poor intake or dehydration risk, temporarily hold metformin and SGLT2 inhibitors as appropriate and follow a glucose/ketone monitoring sick-day plan.",
+    "references": [
+      {
+        "title": "Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://doi.org/10.2337/dc26-s006",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "sick-day medication management for diabetes",
+      "bodySystems": [
+        "endocrine",
+        "metabolic",
+        "renal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0030",
+    "stem": "A 43-year-old has a newly discovered palpable thyroid nodule. Serum TSH is within the reference range. Which imaging study is the appropriate initial evaluation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Radionuclide thyroid scan as the first imaging test"
+      },
+      {
+        "id": "B",
+        "text": "CT of the neck with contrast in every patient"
+      },
+      {
+        "id": "C",
+        "text": "Thyroid ultrasonography to characterize the nodule and cervical lymph nodes"
+      },
+      {
+        "id": "D",
+        "text": "No imaging unless TSH becomes suppressed"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The ATA recommends thyroid ultrasonography for evaluation of a known or suspected thyroid nodule, including assessment of the cervical lymph nodes. TSH should be measured; a radionuclide scan is indicated when TSH is subnormal, but it should not be the initial imaging study when TSH is normal or elevated.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A radionuclide scan is recommended when TSH is subnormal, not when TSH is normal."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "CT is not the routine initial imaging test for a palpable thyroid nodule."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A normal TSH does not eliminate the need for ultrasound characterization of a palpable nodule."
+        }
+      ]
+    },
+    "clinicalPearl": "Measure TSH and obtain thyroid ultrasound for a thyroid nodule; reserve radionuclide scanning for a subnormal TSH.",
+    "references": [
+      {
+        "title": "2015 American Thyroid Association Management Guidelines for Adult Patients with Thyroid Nodules and Differentiated Thyroid Cancer",
+        "organization": "American Thyroid Association",
+        "url": "https://doi.org/10.1089/thy.2015.0020",
+        "year": 2015,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "initial evaluation of thyroid nodules with normal TSH",
+      "bodySystems": [
+        "endocrine"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0031",
+    "stem": "A 35-year-old has persistent mild hypercalcemia, an inappropriately normal parathyroid hormone level, and several relatives with lifelong hypercalcemia. The 24-hour urinary calcium-to-creatinine clearance ratio is 0.008. Which diagnosis is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin D intoxication"
+      },
+      {
+        "id": "B",
+        "text": "Malignancy-associated hypercalcemia"
+      },
+      {
+        "id": "C",
+        "text": "Typical primary hyperparathyroidism requiring immediate surgery"
+      },
+      {
+        "id": "D",
+        "text": "Familial hypocalciuric hypercalcemia"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "Familial hypocalciuric hypercalcemia should be considered in a younger patient with lifelong or familial hypercalcemia and a urinary calcium-to-creatinine clearance ratio below 0.01. This finding favors FHH over primary hyperparathyroidism, although overlap exists. Review thiazide or lithium use, vitamin D status, and kidney function before interpreting urinary calcium; avoid unnecessary parathyroid surgery.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Vitamin D intoxication generally suppresses PTH and does not explain familial lifelong hypercalcemia with hypocalciuria."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Malignancy-associated hypercalcemia usually suppresses PTH and is not typically familial or associated with low urinary calcium."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A low calcium-to-creatinine clearance ratio and family history favor FHH; surgery is generally ineffective and should not be undertaken without clarifying the diagnosis."
+        }
+      ]
+    },
+    "clinicalPearl": "A urinary calcium-to-creatinine clearance ratio below 0.01 with familial hypercalcemia suggests FHH; interpret cautiously for thiazides, lithium, vitamin D deficiency, and CKD.",
+    "references": [
+      {
+        "title": "Evaluation and Management of Primary Hyperparathyroidism: Summary Statement and Guidelines from the Fifth International Workshop",
+        "organization": "Fifth International Workshop on Primary Hyperparathyroidism",
+        "url": "https://doi.org/10.1002/jbmr.4677",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "distinguishing familial hypocalciuric hypercalcemia from primary hyperparathyroidism",
+      "bodySystems": [
+        "endocrine",
+        "renal"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0032",
+    "stem": "A 29-year-old with Hashimoto thyroiditis takes levothyroxine and has a positive pregnancy test at 5 weeks' gestation. Preconception TSH was 1.7 mIU/L. What is the most appropriate immediate medication advice?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stop levothyroxine until the first prenatal ultrasound"
+      },
+      {
+        "id": "B",
+        "text": "Increase the levothyroxine dose by approximately 20% to 30% now and contact the clinician for prompt thyroid testing and follow-up"
+      },
+      {
+        "id": "C",
+        "text": "Reduce levothyroxine by 50% because pregnancy lowers thyroid hormone requirements"
+      },
+      {
+        "id": "D",
+        "text": "Continue the same dose and wait until the third trimester to check TSH"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Thyroid hormone requirements usually increase early in pregnancy. The 2026 ATA guideline supports an early dose increase of approximately 20% to 30% after a positive pregnancy test, with prompt clinician contact and thyroid function monitoring. TSH is generally checked about every 4 weeks during the first half of pregnancy, with dose adjustment based on results and preconception status.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Stopping levothyroxine risks maternal hypothyroidism and adverse pregnancy outcomes."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Levothyroxine requirements usually increase, rather than decrease, during pregnancy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Waiting until the third trimester risks prolonged undertreatment during early fetal development."
+        }
+      ]
+    },
+    "clinicalPearl": "Patients already taking levothyroxine should contact their clinician promptly after a positive pregnancy test; an early dose increase of about 20% to 30% is commonly needed with close TSH monitoring.",
+    "references": [
+      {
+        "title": "American Thyroid Association 2026 Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum",
+        "organization": "American Thyroid Association",
+        "url": "https://doi.org/10.1177/10507256261445624",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "levothyroxine dose adjustment in early pregnancy",
+      "bodySystems": [
+        "endocrine",
+        "reproductive"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0033",
+    "stem": "A 49-year-old with chronic hemolytic anemia has fasting plasma glucose values of 132 and 136 mg/dL on separate days, but the A1C is 5.7%. Which approach is most appropriate when determining whether the patient has diabetes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use the A1C alone because it is unaffected by anemia"
+      },
+      {
+        "id": "B",
+        "text": "Dismiss the glucose results because the A1C is below 6.5%"
+      },
+      {
+        "id": "C",
+        "text": "Repeat A1C with a point-of-care device and ignore plasma glucose"
+      },
+      {
+        "id": "D",
+        "text": "Use plasma glucose criteria because altered red blood cell turnover can make A1C unreliable"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "Hemolytic anemia shortens red blood cell survival and can lower A1C independently of actual glycemia. ADA Standards of Care recommend using plasma glucose criteria to diagnose diabetes when conditions alter the relationship between A1C and glycemia, including hemolysis and other disorders affecting red blood cell turnover.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A1C is affected by altered red blood cell turnover and may be falsely low in hemolytic anemia."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Repeated fasting plasma glucose values at or above 126 mg/dL meet the diagnostic threshold and should not be dismissed because A1C is unreliable."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Using a different A1C device does not correct the biological effect of shortened red blood cell survival."
+        }
+      ]
+    },
+    "clinicalPearl": "When red blood cell turnover is altered, use plasma glucose criteria rather than A1C alone to diagnose diabetes.",
+    "references": [
+      {
+        "title": "Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://doi.org/10.2337/dc26-s002",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "A1C limitations in hemolytic anemia",
+      "bodySystems": [
+        "endocrine",
+        "hematologic",
+        "metabolic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
