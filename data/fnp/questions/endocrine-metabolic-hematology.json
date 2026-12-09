@@ -1028,5 +1028,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0016",
+    "stem": "A 38-year-old has palpitations, heat intolerance, tremor, and weight loss. TSH is suppressed and free T4 is elevated. Which diagnosis is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Overt hyperthyroidism"
+      },
+      {
+        "id": "B",
+        "text": "Primary hypothyroidism"
+      },
+      {
+        "id": "C",
+        "text": "Subclinical hypothyroidism"
+      },
+      {
+        "id": "D",
+        "text": "Euthyroid state"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Suppressed TSH with elevated free T4 is the typical biochemical pattern of overt hyperthyroidism and should prompt evaluation of the cause and severity.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Primary hypothyroidism typically has elevated TSH and low free T4."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Subclinical hypothyroidism has elevated TSH with normal free T4."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The abnormal thyroid tests and compatible symptoms are not consistent with euthyroidism."
+        }
+      ]
+    },
+    "clinicalPearl": "Low TSH with elevated free T4 indicates overt hyperthyroidism.",
+    "references": [
+      {
+        "title": "Hyperthyroidism",
+        "organization": "American Thyroid Association",
+        "url": "https://www.thyroid.org/hyperthyroidism/",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "overt hyperthyroidism laboratory pattern",
+      "bodySystems": [
+        "endocrine"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
