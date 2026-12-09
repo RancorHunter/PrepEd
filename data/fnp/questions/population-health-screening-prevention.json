@@ -293,5 +293,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0005",
+    "stem": "A 66-year-old with no history of shingles has never received recombinant zoster vaccine. Which recommendation is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No vaccine is needed after age 65"
+      },
+      {
+        "id": "B",
+        "text": "Give the two-dose recombinant zoster vaccine series, even if the patient previously had shingles"
+      },
+      {
+        "id": "C",
+        "text": "Give live zoster vaccine as the preferred current option"
+      },
+      {
+        "id": "D",
+        "text": "Vaccinate only after shingles develops"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "CDC recommends two doses of recombinant zoster vaccine for adults aged 50 years and older, including those who previously had shingles; the second dose is usually given 2–6 months after the first.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Older age increases risk and does not remove vaccine eligibility."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Recombinant vaccine is preferred; the older live vaccine is not the preferred option."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Vaccination is preventive and should not wait for an episode."
+        }
+      ]
+    },
+    "clinicalPearl": "Recombinant zoster vaccine is recommended as a two-dose series for adults 50 years and older.",
+    "references": [
+      {
+        "title": "Adult Immunization Schedule",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-age.html",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "recombinant zoster vaccination",
+      "bodySystems": [
+        "population-health",
+        "infectious"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
