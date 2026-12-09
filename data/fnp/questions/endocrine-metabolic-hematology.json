@@ -3094,5 +3094,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0044",
+    "stem": "A 46-year-old has newly diagnosed hypertension, normal serum potassium, and no resistant hypertension. According to the 2025 Endocrine Society guideline, which approach to screening for primary aldosteronism is suggested?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Screen only if spontaneous hypokalemia develops"
+      },
+      {
+        "id": "B",
+        "text": "Suggest screening all individuals with hypertension using morning aldosterone and plasma renin, with an aldosterone-to-renin ratio; measure potassium to aid interpretation"
+      },
+      {
+        "id": "C",
+        "text": "Use serum cortisol and ACTH as the initial screening tests"
+      },
+      {
+        "id": "D",
+        "text": "Obtain adrenal CT before any biochemical testing"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2025 Endocrine Society guideline conditionally suggests screening all individuals with hypertension for primary aldosteronism. Initial screening measures serum or plasma aldosterone and plasma renin and calculates the aldosterone-to-renin ratio. Potassium should be measured alongside these tests to help interpret aldosterone because hypokalemia can falsely lower aldosterone; it is not itself the screening test. Implementation may depend on resources and local expertise.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Normal potassium does not exclude primary aldosteronism. The 2025 Endocrine Society guideline suggests screening all people with hypertension, although the recommendation is conditional."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Cortisol and ACTH testing evaluate different adrenal or pituitary disorders and are not the initial biochemical screen for primary aldosteronism."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Adrenal imaging is not the initial screening test. Biochemical screening with aldosterone and renin comes first; imaging and subtype evaluation follow when indicated."
+        }
+      ]
+    },
+    "clinicalPearl": "The 2025 Endocrine Society guideline suggests primary aldosteronism screening for all people with hypertension; use aldosterone and renin, and measure potassium to interpret results.",
+    "references": [
+      {
+        "title": "Primary Aldosteronism: An Endocrine Society Clinical Practice Guideline",
+        "organization": "Endocrine Society",
+        "url": "https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "2025 Endocrine Society primary aldosteronism screening strategy",
+      "bodySystems": [
+        "endocrine",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

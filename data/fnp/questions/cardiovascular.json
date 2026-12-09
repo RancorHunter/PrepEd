@@ -4832,5 +4832,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0067",
+    "stem": "A 31-year-old with hypertrophic cardiomyopathy is clinically stable and has no history of cardiac arrest. Which ongoing assessment is recommended to reassess risk for sudden cardiac death?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Repeat risk assessment every 1–2 years using clinical history, family history, echocardiographic features, and ambulatory ECG findings"
+      },
+      {
+        "id": "B",
+        "text": "No further risk assessment unless the patient develops heart failure symptoms"
+      },
+      {
+        "id": "C",
+        "text": "Perform coronary angiography every year"
+      },
+      {
+        "id": "D",
+        "text": "Implant a prophylactic ICD in every patient with hypertrophic cardiomyopathy"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2024 AHA/ACC multisociety guideline recommends sudden cardiac death risk assessment every 1–2 years in adolescents and adults with hypertrophic cardiomyopathy. Assessment includes prior cardiac arrest or ventricular arrhythmia, arrhythmogenic syncope, family history of premature sudden cardiac death, maximal left ventricular wall thickness, left ventricular apical aneurysm, and nonsustained ventricular tachycardia on ambulatory ECG monitoring.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Risk reassessment is recommended at regular intervals even when the patient is clinically stable; symptoms alone do not capture all sudden-death risk markers."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Routine annual coronary angiography is not part of hypertrophic cardiomyopathy sudden-death risk stratification."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "An ICD is not recommended automatically for every patient with hypertrophic cardiomyopathy. Primary-prevention decisions are individualized using established risk markers and shared decision-making."
+        }
+      ]
+    },
+    "clinicalPearl": "Reassess sudden-death risk in adolescent and adult HCM patients every 1–2 years; an ICD decision is individualized rather than automatic.",
+    "references": [
+      {
+        "title": "2024 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy",
+        "organization": "American Heart Association and American College of Cardiology",
+        "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2024.02.014",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "interval and components of sudden cardiac death risk reassessment in hypertrophic cardiomyopathy",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

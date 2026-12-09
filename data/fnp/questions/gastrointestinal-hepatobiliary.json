@@ -3460,5 +3460,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0048",
+    "stem": "A 61-year-old with cirrhosis presents with new confusion. Serum ammonia is within the laboratory reference range. Which interpretation is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A normal ammonia confirms hepatic encephalopathy because ammonia is usually normal in mild disease"
+      },
+      {
+        "id": "B",
+        "text": "A normal ammonia should prompt evaluation for alternative causes of altered mental status rather than assuming overt hepatic encephalopathy"
+      },
+      {
+        "id": "C",
+        "text": "A normal ammonia excludes all liver-related neurologic complications, so no further evaluation is needed"
+      },
+      {
+        "id": "D",
+        "text": "Start rifaximin as a diagnostic trial; response confirms hepatic encephalopathy"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Hepatic encephalopathy is a clinical diagnosis that requires consideration of other causes of altered mental status. The 2026 ACG guideline notes that a normal or low ammonia level has negative predictive value for overt hepatic encephalopathy and should prompt consideration of alternative diagnoses. A normal result does not independently exclude every possibility of hepatic encephalopathy, so the clinical picture and other causes must still be assessed.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A normal ammonia does not confirm hepatic encephalopathy. It should prompt clinicians to reconsider other causes of confusion."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A normal ammonia does not exclude every liver-related neurologic complication and does not remove the need for clinical evaluation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Treatment response is not a diagnostic test. Rifaximin should not be used as a substitute for evaluating alternative causes of altered mental status."
+        }
+      ]
+    },
+    "clinicalPearl": "In a patient with cirrhosis and altered mental status, a normal or low ammonia should prompt evaluation for alternative causes rather than automatic attribution to hepatic encephalopathy.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Hepatic Encephalopathy",
+        "organization": "American College of Gastroenterology",
+        "url": "https://doi.org/10.14309/AJG.0000000000003899",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "interpretation of normal ammonia in suspected hepatic encephalopathy",
+      "bodySystems": [
+        "gastrointestinal",
+        "neurological"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
