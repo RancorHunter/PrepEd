@@ -1,1 +1,374 @@
-[]
+[
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0001",
+    "stem": "A 70-year-old with diabetes and CKD presents with fever, confusion, blood pressure 86/52 mm Hg, heart rate 124/min, and a suspected urinary infection. What is the most appropriate immediate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prescribe oral antibiotics and arrange follow-up tomorrow"
+      },
+      {
+        "id": "B",
+        "text": "Activate emergency transfer for suspected sepsis with shock and urgent hospital resuscitation"
+      },
+      {
+        "id": "C",
+        "text": "Wait for urine culture before initiating treatment"
+      },
+      {
+        "id": "D",
+        "text": "Treat the confusion as baseline dementia"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Hypotension, tachycardia, altered mental status, and suspected infection indicate possible sepsis with shock. The patient requires immediate emergency transfer for rapid assessment, cultures when feasible, antimicrobial therapy, and hemodynamic resuscitation.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Outpatient oral therapy is unsafe in a patient with shock physiology."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Waiting for culture results delays time-sensitive sepsis treatment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Acute confusion in this context may reflect organ dysfunction and must not be assumed to be baseline dementia."
+        }
+      ]
+    },
+    "clinicalPearl": "Suspected infection plus hypotension and altered mentation is a medical emergency; activate emergency care.",
+    "references": [
+      {
+        "title": "Surviving Sepsis Campaign International Guidelines",
+        "organization": "Society of Critical Care Medicine",
+        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "sepsis recognition and escalation",
+      "bodySystems": [
+        "cardiovascular",
+        "renal-genitourinary",
+        "neurological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0002",
+    "stem": "A 62-year-old with type 2 diabetes has a plantar foot ulcer with surrounding erythema, purulent drainage, and diminished protective sensation. The patient is afebrile but has a deep ulcer near a metatarsal head. Which management priority is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Treat with topical antibiotic alone and routine annual foot screening"
+      },
+      {
+        "id": "B",
+        "text": "Promptly assess infection severity, depth, perfusion, and possible osteomyelitis; arrange urgent multidisciplinary diabetic-foot care"
+      },
+      {
+        "id": "C",
+        "text": "Debride aggressively at home without assessing perfusion"
+      },
+      {
+        "id": "D",
+        "text": "Reassure because the patient has no fever"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "A diabetic foot ulcer with purulence and surrounding erythema requires prompt assessment of infection severity, tissue depth, perfusion, and possible bone involvement. Deep infection or ischemia warrants urgent specialty or hospital evaluation.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Topical therapy alone is inadequate for a potentially deep infected ulcer."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Diabetic foot infection can progress despite absence of fever; comprehensive assessment and coordinated care are essential."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Unsupervised aggressive debridement may cause harm, particularly if perfusion is impaired."
+        }
+      ]
+    },
+    "clinicalPearl": "Diabetic foot ulcers require assessment of infection, ischemia, neuropathy, and depth; do not use fever absence to dismiss infection.",
+    "references": [
+      {
+        "title": "IWGDF/IDSA Guidelines on the Diagnosis and Treatment of Diabetes-related Foot Infections",
+        "organization": "IWGDF/IDSA",
+        "url": "https://www.idsociety.org/practice-guideline/diabetic-foot-infections/",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "diabetic foot infection",
+      "bodySystems": [
+        "endocrine",
+        "integumentary",
+        "vascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0003",
+    "stem": "A 55-year-old with CKD takes lisinopril and spironolactone. The patient reports weakness; ECG shows peaked T waves and serum potassium is 6.8 mEq/L. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue both medications and repeat potassium next month"
+      },
+      {
+        "id": "B",
+        "text": "Arrange immediate emergency evaluation for severe hyperkalemia with ECG changes"
+      },
+      {
+        "id": "C",
+        "text": "Recommend a high-potassium diet"
+      },
+      {
+        "id": "D",
+        "text": "Treat with oral iron and reassess in one week"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Severe hyperkalemia with ECG changes is a life-threatening emergency requiring immediate hospital treatment and cardiac monitoring. Potassium-raising medications should be reviewed and held under urgent clinical direction.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Continuing potassium-raising agents in severe hyperkalemia is dangerous."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Dietary potassium worsens the problem and does not treat ECG changes."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Iron does not treat hyperkalemia and delaying care is unsafe."
+        }
+      ]
+    },
+    "clinicalPearl": "Hyperkalemia with ECG changes requires emergency treatment and cardiac monitoring, not outpatient follow-up.",
+    "references": [
+      {
+        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD",
+        "organization": "KDIGO",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "severe hyperkalemia",
+      "bodySystems": [
+        "renal",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0004",
+    "stem": "A 48-year-old reports fatigue and exertional dyspnea. CBC shows hemoglobin 9.2 g/dL, MCV 70 fL, and elevated RDW. Ferritin is low. Which next step is most important in an adult man with newly identified iron-deficiency anemia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assume dietary deficiency and prescribe iron without further evaluation"
+      },
+      {
+        "id": "B",
+        "text": "Evaluate for a source of blood loss, including gastrointestinal pathology, while treating iron deficiency"
+      },
+      {
+        "id": "C",
+        "text": "Order vitamin B12 as the only next test"
+      },
+      {
+        "id": "D",
+        "text": "Repeat the CBC in two years"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "New iron-deficiency anemia in an adult man warrants evaluation for occult blood loss, particularly gastrointestinal sources, in addition to iron replacement. The cause should be identified rather than presumed to be dietary.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Iron replacement alone may delay diagnosis of an underlying bleeding lesion or malignancy."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "B12 deficiency typically causes macrocytosis, not microcytosis with low ferritin."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A two-year delay is inappropriate for unexplained anemia."
+        }
+      ]
+    },
+    "clinicalPearl": "In adult men and postmenopausal women, unexplained iron-deficiency anemia warrants evaluation for gastrointestinal blood loss.",
+    "references": [
+      {
+        "title": "AGA Clinical Practice Guidelines on the Gastrointestinal Evaluation of Iron Deficiency Anemia",
+        "organization": "American Gastroenterological Association",
+        "url": "https://gastro.org/clinical-guidance/gastrointestinal-evaluation-of-iron-deficiency-anemia/",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "iron deficiency anemia evaluation",
+      "bodySystems": [
+        "hematopoietic",
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0005",
+    "stem": "A 74-year-old with diabetes, hypertension, and CKD is prescribed an NSAID for new back pain. The patient also takes an ACE inhibitor and a diuretic. Which concern is most important?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The combination reduces risk of acute kidney injury"
+      },
+      {
+        "id": "B",
+        "text": "NSAID use with ACE inhibitor and diuretic increases risk of acute kidney injury"
+      },
+      {
+        "id": "C",
+        "text": "NSAIDs prevent hyperkalemia in CKD"
+      },
+      {
+        "id": "D",
+        "text": "The combination is preferred kidney-protective therapy"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "NSAIDs can reduce renal perfusion; combined use with an ACE inhibitor or ARB and a diuretic increases the risk of acute kidney injury, particularly in older adults and patients with CKD.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This combination increases, rather than reduces, AKI risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The ACE inhibitor-diuretic-NSAID combination is associated with increased AKI risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "NSAIDs can worsen kidney function and may contribute to hyperkalemia."
+        }
+      ]
+    },
+    "clinicalPearl": "Avoid or minimize NSAIDs in CKD, especially with concurrent renin-angiotensin blockade and diuretics.",
+    "references": [
+      {
+        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD",
+        "organization": "KDIGO",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "NSAID-associated kidney injury",
+      "bodySystems": [
+        "renal",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  }
+]
