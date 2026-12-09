@@ -542,6 +542,31 @@ test("new ocular and autoimmune blistering questions preserve urgent management 
   }
 });
 
+
+test("new dementia, perioperative GLP-1, acute liver failure, and febrile neutropenia items match guideline actions", () => {
+  const geriatrics = read("data/fnp/questions/geriatrics-prevention-professional-mixed.json");
+  const dementia = geriatrics.find(question => question.questionId === "FNP-GPP-0032");
+  assert.equal(dementia.correctOptionId, "C");
+  assert.match(dementia.rationale.correctAnswer, /substantial harm/i);
+  const pharmacology = read("data/fnp/questions/advanced-pharmacology-medication-safety.json");
+  const glp1 = pharmacology.find(question => question.questionId === "FNP-APM-0035");
+  assert.equal(glp1.correctOptionId, "B");
+  assert.match(glp1.rationale.correctAnswer, /most patients can continue/i);
+  const integrated = read("data/fnp/questions/integrated-multisystem.json");
+  const liverFailure = integrated.find(question => question.questionId === "FNP-IMS-0027");
+  assert.equal(liverFailure.correctOptionId, "C");
+  assert.match(liverFailure.rationale.correctAnswer, /INR at least 1.5/i);
+  assert.match(liverFailure.rationale.correctAnswer, /liver transplant center/i);
+  const hematology = read("data/fnp/questions/endocrine-metabolic-hematology.json");
+  const neutropenia = hematology.find(question => question.questionId === "FNP-EMH-0050");
+  assert.equal(neutropenia.correctOptionId, "A");
+  assert.match(neutropenia.rationale.correctAnswer, /within 1 hour/i);
+  for (const q of [dementia,glp1,liverFailure,neutropenia]) {
+    assert.equal(q.reviewStatus, "draft");
+    assert.equal(q.rationale.distractors.length, 3);
+  }
+});
+
 test("clinical subtopics are unique across all 13 categories", () => {
   const metadata = read("data/fnp/metadata.json");
   const subtopics = new Map();

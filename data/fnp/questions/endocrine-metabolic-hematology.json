@@ -3545,5 +3545,86 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0050",
+    "stem": "A 61-year-old receiving cytotoxic chemotherapy presents to the emergency department with an oral temperature of 38.4°C (101.1°F). The absolute neutrophil count is 0.3 × 10⁹/L. Which is the most appropriate immediate management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Obtain blood cultures promptly and begin empiric broad-spectrum antipseudomonal intravenous antibiotics within 1 hour; do not delay treatment for culture results"
+      },
+      {
+        "id": "B",
+        "text": "Give oral acetaminophen and arrange next-day oncology follow-up"
+      },
+      {
+        "id": "C",
+        "text": "Wait for blood culture results before starting antibiotics"
+      },
+      {
+        "id": "D",
+        "text": "Prescribe an oral antibiotic and discharge if the patient remains hemodynamically stable"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "A single oral temperature of at least 38.3°C with an absolute neutrophil count below 500 cells/µL meets the usual definition of febrile neutropenia. This is an oncologic emergency. Obtain blood cultures before antibiotics when this can be done promptly, but do not delay empiric broad-spectrum antipseudomonal intravenous antibiotics; treatment should begin within 1 hour of presentation, with hospital-level assessment and risk-based admission.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Antipyretics do not treat the underlying infection risk. Febrile neutropenia can progress rapidly to sepsis and requires immediate empiric intravenous antibiotics."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Waiting for culture results creates a dangerous treatment delay. Cultures should be obtained promptly, but antibiotics must be started without waiting for results."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Oral outpatient therapy is not appropriate as the default initial management for a patient with profound neutropenia and fever; urgent risk assessment and prompt empiric intravenous therapy are required."
+        }
+      ]
+    },
+    "clinicalPearl": "Fever during profound chemotherapy-associated neutropenia is an emergency; obtain cultures promptly and start empiric antipseudomonal IV antibiotics within 1 hour.",
+    "references": [
+      {
+        "title": "Management of Neutropenic Fever in Persons with Cancer",
+        "organization": "American Society of Clinical Oncology and Infectious Diseases Society of America",
+        "url": "https://www.idsociety.org/practice-guideline/fever-and-neutropenia-in-adults-with-cancer/",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "Management of Neutropenic Fever in Persons with Cancer",
+        "organization": "Nursing Clinics of North America",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40716808/",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "emergency empiric antibiotics for chemotherapy-associated febrile neutropenia",
+      "bodySystems": [
+        "hematologic",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

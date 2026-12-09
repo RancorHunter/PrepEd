@@ -1950,5 +1950,80 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0027",
+    "stem": "A 46-year-old with no history of chronic liver disease develops acute jaundice and progressive disorientation over 10 days. Laboratory testing shows markedly elevated aminotransferases and an INR of 2.2. Which is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Repeat liver tests as an outpatient in 48 hours"
+      },
+      {
+        "id": "B",
+        "text": "Begin oral lactulose and discharge if the patient can tolerate fluids"
+      },
+      {
+        "id": "C",
+        "text": "Arrange immediate transfer to a liver transplant center for urgent evaluation and management"
+      },
+      {
+        "id": "D",
+        "text": "Wait until the INR exceeds 3.0 before requesting specialist evaluation"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Acute liver failure is characterized by acute liver injury in a patient without preexisting cirrhosis, coagulopathy (typically INR at least 1.5), and hepatic encephalopathy. This patient has acute jaundice, INR 2.2, and new disorientation, meeting the clinical pattern of acute liver failure. Early transfer to a liver transplant center is essential because deterioration can be rapid and transplant evaluation may be time-sensitive.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Acute liver injury with coagulopathy and encephalopathy is a medical emergency; outpatient monitoring risks rapid deterioration and delays transplant-center assessment."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Lactulose alone does not address acute liver failure or replace urgent specialist and transplant-center evaluation; outpatient discharge is unsafe."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Referral should not be delayed until the INR rises further. The current combination of acute liver injury, coagulopathy, and encephalopathy warrants immediate transfer."
+        }
+      ]
+    },
+    "clinicalPearl": "Acute liver injury with INR ≥1.5 and hepatic encephalopathy in a patient without preexisting cirrhosis is acute liver failure; refer immediately to a transplant center.",
+    "references": [
+      {
+        "title": "AASLD/AST Practice Guideline on Adult Liver Transplantation: Candidate Evaluation",
+        "organization": "American Association for the Study of Liver Diseases and American Society of Transplantation",
+        "url": "https://doi.org/10.1097/HEP.0000000000001644",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "urgent transplant-center referral for acute liver failure",
+      "bodySystems": [
+        "hepatic",
+        "neurological",
+        "hematologic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

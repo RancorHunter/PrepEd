@@ -2290,5 +2290,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0032",
+    "stem": "An 81-year-old with moderate Alzheimer disease has evening agitation and repeatedly calls out, but does not threaten or harm anyone. Assessment has not identified pain, infection, constipation, urinary retention, or a medication adverse effect. The family requests haloperidol. What is the most appropriate initial approach?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Start scheduled haloperidol to prevent evening agitation"
+      },
+      {
+        "id": "B",
+        "text": "Start lorazepam before bedtime"
+      },
+      {
+        "id": "C",
+        "text": "Continue individualized nonpharmacologic behavioral strategies and avoid an antipsychotic unless these measures fail and the patient poses a substantial risk of harm"
+      },
+      {
+        "id": "D",
+        "text": "Increase donepezil immediately to treat the agitation"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The 2023 AGS Beers Criteria recommend avoiding antipsychotics for behavioral problems of dementia unless nonpharmacologic approaches have failed or are not possible and the patient threatens substantial harm to self or others. Antipsychotics are associated with increased stroke, cognitive decline, and mortality in people with dementia. Continue person-centered environmental and behavioral interventions, reassess triggers, and involve caregivers.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Scheduled antipsychotic therapy is not appropriate for non-dangerous agitation before nonpharmacologic interventions have been exhausted; these drugs carry important cerebrovascular and mortality risks in dementia."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Benzodiazepines can worsen confusion, delirium, and falls in older adults and are not an appropriate routine treatment for dementia-related agitation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Increasing a cholinesterase inhibitor is not an immediate treatment for behavioral agitation and may increase adverse effects; first-line care is person-centered behavioral and environmental management."
+        }
+      ]
+    },
+    "clinicalPearl": "For behavioral symptoms of dementia, assess reversible triggers and use nonpharmacologic strategies first; reserve antipsychotics for severe situations involving substantial risk of harm.",
+    "references": [
+      {
+        "title": "2023 AGS Beers Criteria for Potentially Inappropriate Medication Use in Older Adults",
+        "organization": "American Geriatrics Society",
+        "url": "https://www.americangeriatrics.org/clinical-practice/clinical-guidelines-recommendations",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "antipsychotic use only after nonpharmacologic measures fail in dementia",
+      "bodySystems": [
+        "neurological",
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
