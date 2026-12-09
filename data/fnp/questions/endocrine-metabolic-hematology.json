@@ -1766,56 +1766,56 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-EMH-0026",
-    "stem": "A 54-year-old with known primary adrenal insufficiency presents with repeated vomiting, profound weakness, blood pressure of 82/48 mm Hg, sodium of 126 mEq/L, and potassium of 5.8 mEq/L. What is the immediate management?",
+    "stem": "A 34-year-old with untreated Graves disease presents with fever of 40.1°C, heart rate of 158 beats/min, agitation, diarrhea, and atrial fibrillation. Thyroid storm is suspected. Which treatment sequence is most appropriate?",
     "options": [
       {
         "id": "A",
-        "text": "Wait for a morning cortisol and ACTH level before treating"
+        "text": "Administer iodine first, then give a thionamide several hours later"
       },
       {
         "id": "B",
-        "text": "Give oral hydrocortisone and arrange routine endocrine follow-up"
+        "text": "Give a beta blocker and a thionamide, then administer iodine at least 1 hour after the thionamide; add glucocorticoids and supportive care"
       },
       {
         "id": "C",
-        "text": "Start fludrocortisone alone and reassess in 24 hours"
+        "text": "Give levothyroxine and arrange outpatient endocrine follow-up"
       },
       {
         "id": "D",
-        "text": "Administer IV or IM hydrocortisone immediately and begin rapid isotonic saline resuscitation"
+        "text": "Use antipyretics alone because thyroid storm usually resolves spontaneously"
       }
     ],
-    "correctOptionId": "D",
+    "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "This presentation is an adrenal crisis. Give IV or IM hydrocortisone immediately without delaying treatment for confirmatory testing, transfer the patient to hospital by ambulance, and begin isotonic saline resuscitation. Monitor blood pressure, heart rate, electrolytes, and glucose, and treat the precipitating cause.",
+      "correctAnswer": "Thyroid storm is a life-threatening endocrine emergency requiring intensive supportive care. Treatment includes beta-adrenergic blockade, a thionamide (often propylthiouracil initially), iodine administered at least 1 hour after the thionamide to inhibit hormone release, and glucocorticoids. Treat the precipitating cause and monitor in an intensive-care setting.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "Treatment of suspected adrenal crisis must not be delayed while waiting for cortisol or ACTH results."
-        },
-        {
-          "optionId": "B",
-          "whyIncorrect": "Vomiting and hemodynamic instability prevent reliable oral treatment and require emergency parenteral therapy."
+          "whyIncorrect": "Iodine should be given after a thionamide, not before, to avoid providing substrate for new thyroid hormone synthesis."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Fludrocortisone alone does not replace the urgent glucocorticoid and fluid resuscitation required in adrenal crisis."
+          "whyIncorrect": "Levothyroxine would worsen thyrotoxicosis and outpatient follow-up is unsafe in thyroid storm."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Thyroid storm is a medical emergency with high mortality if not treated promptly and comprehensively."
         }
       ]
     },
-    "clinicalPearl": "Suspected adrenal crisis is a medical emergency: give parenteral hydrocortisone immediately and rapidly restore intravascular volume with isotonic saline.",
+    "clinicalPearl": "In thyroid storm, use beta blockade, a thionamide, iodine at least 1 hour after the thionamide, glucocorticoids, and intensive supportive care.",
     "references": [
       {
-        "title": "Adrenal Insufficiency: Identification and Management (NG243)",
-        "organization": "National Institute for Health and Care Excellence",
-        "url": "https://www.nice.org.uk/guidance/ng243/chapter/recommendations",
-        "year": 2024,
+        "title": "2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis",
+        "organization": "American Thyroid Association",
+        "url": "https://doi.org/10.1089/thy.2016.0229",
+        "year": 2016,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "endocrine-metabolic-hematology",
-      "subtopic": "emergency management of adrenal crisis",
+      "subtopic": "emergency treatment sequence for thyroid storm",
       "bodySystems": [
         "endocrine",
         "renal"
