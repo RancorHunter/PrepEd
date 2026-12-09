@@ -54,8 +54,12 @@ try{
   await mobile.setViewportSize({width:390,height:844});
   await mobile.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
   await mobile.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
-  const dimensions=await mobile.evaluate(()=>({viewport:document.documentElement.clientWidth,document:document.documentElement.scrollWidth}));
-  assert.ok(dimensions.document<=dimensions.viewport+1,"mobile layout should not overflow horizontally");
+  await mobile.locator('[data-mode="quick"]').click();
+  const dimensions=await mobile.evaluate(()=>{
+    const offenders=[...document.querySelectorAll("body *")].map(element=>({tag:element.tagName,id:element.id,className:typeof element.className==="string"?element.className:"",left:Math.round(element.getBoundingClientRect().left),right:Math.round(element.getBoundingClientRect().right),width:Math.round(element.getBoundingClientRect().width),text:(element.textContent||"").trim().slice(0,60)})).filter(element=>element.right>window.innerWidth+1||element.left< -1).slice(0,12);
+    return {viewport:document.documentElement.clientWidth,document:document.documentElement.scrollWidth,offenders};
+  });
+  assert.ok(dimensions.document<=dimensions.viewport+1,"mobile layout should not overflow horizontally: "+JSON.stringify(dimensions));
 
   const release=await context.newPage();
   await release.goto(baseURL+"/fnp.html",{waitUntil:"networkidle"});
