@@ -1,0 +1,157 @@
+import { filterQuestions, shuffle, scoreAttempt } from "./question-engine.js";
+import { buildMockExam, scoreMockExam } from "./exam-engine.js";
+import { getBookmarkedQuestionIds, getProgressSummary, recordAttempt, setBookmarked } from "./progress.js";
+
+const $ = id => document.getElementById(id);
+const examSelect = $("examSelect");
+const params = new URLSearchParams(window.location.search);
+const previewDrafts = params.get("preview") === "drafts";
+const statuses = previewDrafts ? ["draft", "pending_clinical_review", "clinically_reviewed", "approved_for_release"] : ["approved_for_release"];
+const state = { metadata:null, blueprints:{}, questions:[], examId:examSelect.value, session:[], index:0, responses:{}, selected:null, submitted:false, timerSeconds:0, timerId:null, mode:"", mock:null, optionDisplay:new Map() };
+const letters = ["A","B","C","D"];
+let loadError = null;
+
+function notice(message, kind="") { const el=$("status"); el.textContent=message; el.className="banner"+(kind?" "+kind:""); }
+function escapeText(value) { return String(value ?? ""); }
+async function jsonFile(path) { const response=await fetch(path); if(!response.ok) throw new Error("Unable to load "+path+" ("+response.status+")"); return response.json(); }
+async function loadBank() {
+  try {
+    state.metadata=await jsonFile("./data/fnp/metadata.json");
+    const [aan,ancc]=await Promise.all([jsonFile("./data/fnp/blueprints/aanpcb-fnp-c.json"),jsonFile("./data/fnp/blueprints/ancc-fnp-bc.json")]);
+    state.blueprints={"aanpcb-fnp-c":aan,"ancc-fnp-bc":ancc};
+    const groups=await Promise.all(state.metadata.categories.map(category=>jsonFile("./"+category.file)));
+    state.questions=groups.flat();
+    const actual=state.questions.length;
+    $("bankCount").textContent=String(filterQuestions(state.questions,{examId:state.examId,reviewStatuses:statuses}).length);
+    $("categories").replaceChildren();
+    state.metadata.categories.forEach(category=>{
+      const row=document.createElement("div"); row.className="cat";
+      const name=document.createElement("span"); name.textContent=category.label;
+      const count=document.createElement("b"); count.textContent=category.authoredCount+" / "+category.targetCount;
+      row.append(name,count); $("categories").append(row);
+      const option=document.createElement("option"); option.value=category.id; option.textContent=category.label; $("customSubject").append(option);
+    });
+    if(previewDrafts) notice("DEVELOPMENT PREVIEW · "+actual+" questions loaded. All draft questions remain unapproved for clinical use. This preview is for testing the application, not a claim of clinical review.","");
+    else if(!filterQuestions(state.questions,{examId:state.examId,reviewStatuses:statuses}).length) notice("The FNP bank contains "+actual+" draft questions, but none are approved for release yet. For internal testing only, open this page with ?preview=drafts.","");
+    else notice(actual+" original FNP questions loaded. Only clinically approved questions are available in release mode.","good");
+    updateMetrics(); renderProgress();
+  } catch(error) { loadError=error; notice("The question bank could not be loaded: "+error.message,"error"); }
+}
+function pool(filters={}) { return filterQuestions(state.questions,{examId:state.examId,reviewStatuses:statuses,...filters}); }
+function stopTimer(){ if(state.timerId){clearInterval(state.timerId);state.timerId=null;} state.timerSeconds=0; $("timer").textContent=""; }
+function startTimer(seconds){ stopTimer(); state.timerSeconds=seconds; const tick=()=>{const m=String(Math.floor(state.timerSeconds/60)).padStart(2,"0"),s=String(state.timerSeconds%60).padStart(2,"0");$("timer").textContent="Time "+m+":"+s;if(state.timerSeconds<=0){stopTimer();finishSession(true);}else state.timerSeconds--;};tick();state.timerId=setInterval(tick,1000); }
+function start(mode, questions, mock=null, timed=false) {
+  if(!questions.length){notice("No eligible questions were found for this mode. Try another mode or check the selected certification and review status.","error");return;}
+  stopTimer(); state.mode=mode; state.session=questions; state.mock=mock; state.index=0; state.responses={}; state.selected=null; state.submitted=false;
+  $("results").classList.remove("show"); $("questionArea").classList.add("active"); renderQuestion();
+  if(timed) startTimer(mock?state.blueprints[state.examId].exam.durationMinutes*60:15*60);
+  $("questionArea").scrollIntoView({behavior:"smooth",block:"start"});
+}
+function startMode(mode) {
+  if(loadError||!state.questions.length){notice("Wait for the FNP question bank to finish loading.","error");return;}
+  const available=pool();
+  const q=(items)=>items.map(question=>({question,scoring:"scored"}));
+  if(mode==="daily"){const day=Math.floor(Date.now()/86400000);start("Question of the Day",[q([available[day%Math.max(available.length,1)]])[0]]);return;}
+  if(mode==="quick"){start("Quick 10",q(shuffle(available).slice(0,10)));return;}
+  if(mode==="timed"){start("Timed Quiz",q(shuffle(available).slice(0,10)),null,true);return;}
+  if(mode==="missed"){const ids=new Set(getProgressSummary({examId:state.examId}).missedQuestionIds);start("Missed Questions",q(shuffle(available.filter(x=>ids.has(x.questionId)))));return;}
+  if(mode==="bookmarks"){const ids=new Set(getBookmarkedQuestionIds());start("Bookmarks",q(shuffle(available.filter(x=>ids.has(x.questionId)))));return;}
+  if(mode==="weakest"){
+    const by=Object.entries(getProgressSummary({examId:state.examId}).bySubject).filter(([,v])=>v.attempts).sort((a,b)=>(a[1].correct/a[1].attempts)-(b[1].correct/b[1].attempts));
+    if(!by.length){notice("Answer some questions first. PrepEd needs attempt history to identify your weakest subject.");return;}
+    start("Weakest Subject",q(shuffle(pool({subjectIds:[by[0][0]]})).slice(0,10)));return;
+  }
+  if(mode==="level"){
+    const order=["easy","moderate","hard"];const found=order.map(d=>pool({difficulty:d})).find(a=>a.length);
+    if(!found){notice("No questions are available for a difficulty level in this certification.");return;}
+    start("Level Up · "+found[0].taxonomy.difficulty,q(shuffle(found).slice(0,10)));return;
+  }
+  if(mode==="mock"){
+    try{const mock=buildMockExam(state.questions,state.blueprints[state.examId],{examId:state.examId,reviewStatuses:statuses});start("Mock Exam",mock.items,mock,true);}
+    catch(error){notice(error.message+(error.shortages?" · "+JSON.stringify(error.shortages):error.shortage?" · "+JSON.stringify(error.shortage):""),"error");}
+    return;
+  }
+  if(mode==="concept"){
+    const term=window.prompt("Enter a clinical concept or subtopic to search:");if(!term)return;
+    const matches=available.filter(x=>(x.taxonomy.subtopic+" "+x.stem).toLowerCase().includes(term.toLowerCase()));
+    start("Concept Quiz · "+term,q(shuffle(matches).slice(0,10)));return;
+  }
+}
+function renderQuestion(){
+  const item=state.session[state.index]; if(!item)return;
+  const question=item.question; state.selected=state.responses[question.questionId]??null; state.submitted=Object.hasOwn(state.responses,question.questionId);
+  $("modePill").textContent=state.mode+(item.scoring==="simulated-pretest"?" · SIMULATED PRETEST":"");
+  $("qMeta").textContent=question.taxonomy.subjectId+" · "+question.taxonomy.subtopic+" · "+question.taxonomy.difficulty;
+  $("position").textContent=(state.index+1)+" / "+state.session.length;
+  $("stem").textContent=question.stem; $("options").replaceChildren(); state.optionDisplay=new Map();
+  const displayed=shuffle(question.options);
+  displayed.forEach((option,index)=>{
+    const label=letters[index];state.optionDisplay.set(option.id,label);
+    const button=document.createElement("button");button.className="option";button.dataset.optionId=option.id;
+    button.textContent=label+". "+option.text;
+    if(state.selected===option.id)button.classList.add("selected");
+    if(state.submitted){button.disabled=true;if(option.id===question.correctOptionId)button.classList.add("correct");else if(option.id===state.selected)button.classList.add("wrong");}
+    button.addEventListener("click",()=>{if(state.submitted)return;state.selected=option.id;document.querySelectorAll(".option").forEach(x=>x.classList.toggle("selected",x===button));});
+    $("options").append(button);
+  });
+  const bookmarked=getBookmarkedQuestionIds().includes(question.questionId);$("bookmark").textContent=bookmarked?"★ Bookmarked":"☆ Bookmark";
+  $("previous").disabled=state.index===0;$("submit").hidden=state.submitted;$("next").hidden=!state.submitted;
+  $("next").textContent=state.index===state.session.length-1?"Finish session":"Next";
+  $("feedback").classList.toggle("show",state.submitted);
+  if(state.submitted)renderFeedback(question,state.selected);
+}
+function renderFeedback(question,selected){
+  const box=$("feedback");box.replaceChildren();
+  const correct=selected===question.correctOptionId;
+  const heading=document.createElement("h3");heading.textContent=correct?"Correct":"Not quite — review the answer";box.append(heading);
+  const correctText=question.options.find(x=>x.id===question.correctOptionId)?.text||"";
+  const rationale=document.createElement("p");rationale.textContent="Correct answer ("+(state.optionDisplay.get(question.correctOptionId)||question.correctOptionId)+"): "+correctText+". "+question.rationale.correctAnswer;box.append(rationale);
+  const list=document.createElement("ul");
+  question.rationale.distractors.forEach(d=>{
+    const option=question.options.find(x=>x.id===d.optionId);const li=document.createElement("li");
+    li.textContent=(state.optionDisplay.get(d.optionId)||d.optionId)+". "+(option?.text||"")+" — "+d.whyIncorrect;list.append(li);
+  });
+  box.append(list);
+  const pearl=document.createElement("p");pearl.textContent="Clinical pearl: "+question.clinicalPearl;box.append(pearl);
+  const refs=document.createElement("div");refs.className="refs";const title=document.createElement("b");title.textContent="References";refs.append(title);
+  question.references.forEach(reference=>{const p=document.createElement("p"),a=document.createElement("a");a.href=reference.url;a.target="_blank";a.rel="noopener noreferrer";a.textContent=reference.organization+" — "+reference.title;p.append(a);refs.append(p);});box.append(refs);
+}
+function submitAnswer(){
+  if(state.submitted)return;
+  if(!state.selected){notice("Choose an answer before submitting.");return;}
+  const item=state.session[state.index],question=item.question;state.responses[question.questionId]=state.selected;state.submitted=true;
+  try{recordAttempt(question,state.selected,{examId:state.examId});}catch(error){notice("Your answer could not be saved: "+error.message,"error");}
+  renderQuestion();updateMetrics();renderProgress();
+}
+function nextQuestion(){if(state.index<state.session.length-1){state.index++;renderQuestion();return;}finishSession(false);}
+function finishSession(timeExpired=false){
+  stopTimer();const items=state.session.map(x=>x.question);
+  const score=state.mock?scoreMockExam(state.mock,state.responses):scoreAttempt(items,state.responses);
+  $("questionArea").classList.remove("active");$("results").classList.add("show");
+  const label=state.mock?" scored questions (simulated pretest excluded)":" questions";
+  $("resultTitle").textContent=timeExpired?"Time expired":"Session complete";
+  $("resultSummary").textContent=score.correct+" correct · "+score.incorrect+" incorrect or unanswered · "+score.percent+"% across "+score.total+label+".";
+  $("reviewMissed").hidden=!getProgressSummary({examId:state.examId}).missedQuestionIds.length;
+  renderProgress();updateMetrics();$("results").scrollIntoView({behavior:"smooth",block:"start"});
+}
+function updateMetrics(){
+  const summary=getProgressSummary({examId:state.examId});$("attemptCount").textContent=String(summary.attempts);$("accuracy").textContent=summary.attempts?summary.accuracyPercent+"%":"—";$("missedCount").textContent=String(summary.missedQuestionIds.length);
+  $("bankCount").textContent=String(pool().length);
+}
+function renderProgress(){
+  const summary=getProgressSummary({examId:state.examId}),bookmarks=getBookmarkedQuestionIds();
+  $("progressDetails").textContent=summary.attempts+" attempts · "+summary.correct+" correct · "+summary.incorrect+" incorrect · "+bookmarks.length+" bookmarked.";
+}
+$("examSelect").addEventListener("change",()=>{state.examId=examSelect.value;updateMetrics();renderProgress();notice("Certification changed. Study sessions now use the "+(state.examId==="aanpcb-fnp-c"?"AANPCB FNP-C":"ANCC FNP-BC")+" blueprint.",previewDrafts?"":"good");});
+document.querySelectorAll("[data-mode]").forEach(button=>button.addEventListener("click",()=>startMode(button.dataset.mode)));
+$("buildCustom").addEventListener("click",()=>{
+  const count=Math.max(1,Math.min(50,Number($("customCount").value)||10));const subject=$("customSubject").value;
+  start("Build Your Own",shuffle(pool(subject?{subjectIds:[subject]}:{})).slice(0,count).map(question=>({question,scoring:"scored"})));
+});
+$("submit").addEventListener("click",submitAnswer);$("next").addEventListener("click",nextQuestion);
+$("previous").addEventListener("click",()=>{if(state.index>0){state.index--;renderQuestion();}});
+$("bookmark").addEventListener("click",()=>{const question=state.session[state.index]?.question;if(!question)return;const on=!getBookmarkedQuestionIds().includes(question.questionId);setBookmarked(question.questionId,on);$("bookmark").textContent=on?"★ Bookmarked":"☆ Bookmark";renderProgress();});
+$("reviewMissed").addEventListener("click",()=>{ $("results").classList.remove("show");startMode("missed");});
+$("newSession").addEventListener("click",()=>{$("results").classList.remove("show");$("questionArea").classList.remove("active");window.scrollTo({top:0,behavior:"smooth"});});
+window.addEventListener("beforeunload",stopTimer);
+loadBank();
