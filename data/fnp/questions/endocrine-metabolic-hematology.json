@@ -806,5 +806,82 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0013",
+    "stem": "A 46-year-old is newly diagnosed with type 2 diabetes and has no visual symptoms. When should a comprehensive dilated eye examination be arranged?",
+    "options": [
+      {
+        "id": "A",
+        "text": "At the time of diagnosis"
+      },
+      {
+        "id": "B",
+        "text": "Only after vision becomes blurred"
+      },
+      {
+        "id": "C",
+        "text": "After five years of diabetes"
+      },
+      {
+        "id": "D",
+        "text": "Only if the A1C exceeds 10%"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "People with type 2 diabetes should have a comprehensive dilated eye examination at the time of diagnosis because hyperglycemia may have been present for years before detection.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Screening should begin at diagnosis for type 2 diabetes."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Diabetic retinopathy may be asymptomatic in early stages; waiting for visual symptoms delays detection."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The five-year delay applies to some type 1 diabetes screening recommendations, not type 2 diabetes."
+        },
+        {
+          "whyIncorrect": "Retinopathy screening is not limited to patients with very high A1C."
+        }
+      ]
+    },
+    "clinicalPearl": "Arrange a dilated eye examination at diagnosis of type 2 diabetes and continue at intervals based on findings and risk.",
+    "references": [
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "ADA",
+        "url": "https://diabetesjournals.org/care/issue/49/Supplement_1",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "diabetic retinopathy screening",
+      "bodySystems": [
+        "endocrine",
+        "ophthalmic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
