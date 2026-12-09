@@ -219,5 +219,78 @@
       },
       "reviewStatus": "draft"
     }
-  ]
+  ],
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0004",
+    "stem": "A 44-year-old has acute epigastric pain radiating to the back, vomiting, and a lipase level four times the upper limit of normal. Which diagnosis is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acute pancreatitis"
+      },
+      {
+        "id": "B",
+        "text": "Acute appendicitis"
+      },
+      {
+        "id": "C",
+        "text": "Irritable bowel syndrome"
+      },
+      {
+        "id": "D",
+        "text": "Uncomplicated GERD"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Characteristic pain plus lipase greater than three times the upper limit of normal meets two of the three commonly used diagnostic criteria for acute pancreatitis.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The pain and enzyme elevation strongly support pancreatitis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Appendicitis usually causes right lower quadrant pain and does not explain this lipase pattern."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "IBS does not cause acute severe pain with pancreatic enzyme elevation."
+        }
+      ]
+    },
+    "clinicalPearl": "Acute pancreatitis is diagnosed when two of characteristic pain, enzyme elevation, and imaging findings are present.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Management of Acute Pancreatitis",
+        "organization": "ACG",
+        "url": "https://gi.org/clinical-guidelines/",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "acute pancreatitis diagnosis",
+      "bodySystems": [
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
+  }
 ]
