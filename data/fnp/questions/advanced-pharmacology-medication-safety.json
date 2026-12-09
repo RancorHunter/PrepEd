@@ -666,5 +666,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0010",
+    "stem": "A 69-year-old with chronic pain takes an acetaminophen-containing prescription combination and also uses an over-the-counter cold product. Which counseling point is most important?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Review all products to avoid unintentional duplicate acetaminophen and excessive total daily dosing"
+      },
+      {
+        "id": "B",
+        "text": "Take both products together because acetaminophen from different brands does not add up"
+      },
+      {
+        "id": "C",
+        "text": "Increase doses when pain persists without checking the label"
+      },
+      {
+        "id": "D",
+        "text": "Avoid reporting alcohol use because it is unrelated"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Multiple prescription and OTC products may contain acetaminophen. Patients should review labels and total daily intake to avoid unintentional overdose and hepatotoxicity; individual maximum dosing may be lower with liver disease, alcohol use, or other risk factors.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Acetaminophen from all products contributes to the total daily dose regardless of brand."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Increasing doses without checking ingredients risks overdose and liver injury."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Alcohol use and liver disease are relevant to acetaminophen safety and should be discussed."
+        }
+      ]
+    },
+    "clinicalPearl": "Count acetaminophen from every prescription and OTC product to prevent accidental overdose and liver injury.",
+    "references": [
+      {
+        "title": "Acetaminophen: Drug Safety Communication",
+        "organization": "FDA",
+        "url": "https://www.fda.gov/drugs/information-drug-class/acetaminophen-information",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "acetaminophen toxicity prevention",
+      "bodySystems": [
+        "pharmacology",
+        "hepatic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
