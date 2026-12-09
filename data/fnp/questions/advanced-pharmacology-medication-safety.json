@@ -886,5 +886,81 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0013",
+    "stem": "A 59-year-old with primary hypothyroidism takes levothyroxine with breakfast and a calcium supplement. TSH remains elevated. Which counseling is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Take levothyroxine consistently on an empty stomach and separate calcium by several hours"
+      },
+      {
+        "id": "B",
+        "text": "Take levothyroxine together with calcium to improve absorption"
+      },
+      {
+        "id": "C",
+        "text": "Double the dose without reviewing administration"
+      },
+      {
+        "id": "D",
+        "text": "Stop levothyroxine because calcium blocks all thyroid hormone activity"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Food and calcium can reduce levothyroxine absorption. Consistent administration on an empty stomach and separation from calcium or iron supplements helps optimize absorption before changing the dose.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Concurrent calcium can impair absorption; separation is recommended."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Taking calcium at the same time can reduce levothyroxine absorption."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Before dose escalation, assess adherence, timing, and interactions."
+        },
+        {
+          "whyIncorrect": "Calcium does not permanently block thyroid hormone activity; the interaction is related to absorption."
+        }
+      ]
+    },
+    "clinicalPearl": "Check levothyroxine timing and calcium/iron interactions before increasing the dose for an elevated TSH.",
+    "references": [
+      {
+        "title": "Guidelines for the Treatment of Hypothyroidism",
+        "organization": "American Thyroid Association",
+        "url": "https://www.thyroid.org/hypothyroidism/",
+        "year": 2014,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "bodySystems": [
+        "endocrine",
+        "pharmacology"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
