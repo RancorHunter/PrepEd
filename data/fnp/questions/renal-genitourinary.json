@@ -881,5 +881,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0013",
+    "stem": "A 57-year-old with type 2 diabetes has no urinary symptoms and a normal serum creatinine. Which routine kidney assessment is recommended at least annually?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Estimate GFR and measure urine albumin-to-creatinine ratio"
+      },
+      {
+        "id": "B",
+        "text": "Obtain renal CT every year"
+      },
+      {
+        "id": "C",
+        "text": "Order urine culture every month"
+      },
+      {
+        "id": "D",
+        "text": "Measure serum amylase"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "People with type 2 diabetes should have at least annual assessment of kidney function with eGFR and urine albumin-to-creatinine ratio to detect diabetic kidney disease early.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Routine annual CT is not recommended for screening diabetic kidney disease."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Routine monthly urine cultures are not indicated in asymptomatic adults."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Amylase does not assess kidney function or albuminuria."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen people with type 2 diabetes at least annually with both eGFR and urine albumin-to-creatinine ratio.",
+    "references": [
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "ADA",
+        "url": "https://diabetesjournals.org/care/issue/49/Supplement_1",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "bodySystems": [
+        "renal",
+        "endocrine"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
