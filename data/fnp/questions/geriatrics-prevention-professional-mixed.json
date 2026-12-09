@@ -219,5 +219,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0004",
+    "stem": "A 79-year-old reports dizziness on standing. BP is 138/76 mm Hg supine and 108/64 after standing for three minutes with symptoms. What is the best interpretation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Orthostatic hypotension"
+      },
+      {
+        "id": "B",
+        "text": "Normal age-related blood pressure variation"
+      },
+      {
+        "id": "C",
+        "text": "Hypertensive emergency"
+      },
+      {
+        "id": "D",
+        "text": "White-coat hypertension"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "A sustained systolic drop of at least 20 mm Hg or diastolic drop of at least 10 mm Hg within three minutes of standing supports orthostatic hypotension; evaluate volume status, medications, and causes.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The measured drops meet diagnostic criteria and are symptomatic."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This is clinically significant, not simply an expected aging effect."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The pattern is posture-related, not hypertensive emergency."
+        }
+      ]
+    },
+    "clinicalPearl": "A symptomatic fall in BP of at least 20 systolic or 10 diastolic within three minutes supports orthostatic hypotension.",
+    "references": [
+      {
+        "title": "Orthostatic Hypotension in Adults",
+        "organization": "AAFP",
+        "url": "https://www.aafp.org/pubs/afp/issues/2022/0100/p39.html",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "orthostatic hypotension",
+      "bodySystems": [
+        "cardiovascular",
+        "geriatrics"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
