@@ -2811,5 +2811,678 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0039",
+    "stem": "A newborn does not pass the initial hearing screen or the repeat screen in one ear before hospital discharge. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arrange a comprehensive diagnostic audiologic evaluation to be completed no later than 3 months of age"
+      },
+      {
+        "id": "B",
+        "text": "Wait until the child begins speaking before repeating the screen"
+      },
+      {
+        "id": "C",
+        "text": "Repeat screening at every well visit until the child passes"
+      },
+      {
+        "id": "D",
+        "text": "Refer only if the family notices a speech delay after age 2"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "An infant who does not pass the birth screen and any subsequent rescreening should be referred promptly for comprehensive audiologic evaluation, completed no later than 3 months of age under the JCIH 1-3-6 benchmarks. If hearing loss is confirmed, referral to early intervention should occur promptly and no later than 6 months.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Waiting for speech delay postpones diagnosis during a critical period for language development."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Repeated screening at routine visits is not a substitute for timely diagnostic audiology after a failed rescreen."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A diagnostic evaluation is indicated now; waiting until age 2 delays early intervention."
+        }
+      ]
+    },
+    "clinicalPearl": "Follow the EHDI 1-3-6 benchmarks: hearing screening by 1 month, diagnostic audiology by 3 months, and early intervention by 6 months.",
+    "references": [
+      {
+        "title": "Year 2019 Position Statement: Principles and Guidelines for Early Hearing Detection and Intervention Programs",
+        "organization": "Joint Committee on Infant Hearing",
+        "url": "https://www.jcih.org/JCIH_2019_Executive_Summary.pdf",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "newborn hearing screen follow-up",
+      "bodySystems": [
+        "neonatal",
+        "sensory",
+        "preventive"
+      ],
+      "ageGroups": [
+        "newborn"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0040",
+    "stem": "A 5-month-old has a 3-day history of rhinorrhea, cough, and wheezing. Oxygen saturation is 95% on room air, the infant is feeding adequately, and there are mild retractions without apnea or exhaustion. What is the most appropriate management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Start scheduled albuterol nebulizations and oral prednisolone"
+      },
+      {
+        "id": "B",
+        "text": "Prescribe antibiotics for presumed bacterial bronchitis"
+      },
+      {
+        "id": "C",
+        "text": "Provide supportive care, including nasal suction and hydration, with return precautions"
+      },
+      {
+        "id": "D",
+        "text": "Obtain routine chest radiography and a viral panel before treatment"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The presentation is consistent with uncomplicated bronchiolitis. Management is supportive: maintain hydration, use nasal suction as needed, and monitor respiratory effort and oxygenation. The AAP guideline recommends against routine albuterol, systemic corticosteroids, antibiotics, and routine radiographic or laboratory testing in typical bronchiolitis.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Routine albuterol and systemic corticosteroids are not recommended for infants with bronchiolitis."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Antibiotics do not treat the usual viral cause of bronchiolitis and are not indicated without evidence of bacterial infection."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Typical bronchiolitis is diagnosed clinically; routine imaging and viral testing do not improve outcomes."
+        }
+      ]
+    },
+    "clinicalPearl": "Typical bronchiolitis is managed supportively; do not routinely use albuterol, systemic corticosteroids, antibiotics, or chest radiography.",
+    "references": [
+      {
+        "title": "Clinical Practice Guideline: The Diagnosis, Management, and Prevention of Bronchiolitis",
+        "organization": "American Academy of Pediatrics",
+        "url": "https://doi.org/10.1542/peds.2014-2742",
+        "year": 2014,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "supportive management of infant bronchiolitis",
+      "bodySystems": [
+        "pediatric",
+        "respiratory",
+        "infectious"
+      ],
+      "ageGroups": [
+        "infant"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0041",
+    "stem": "A 2-year-old who frequently mouths nonfood objects lives in a home built in 1950 with peeling window paint. Which test is most appropriate to evaluate possible lead exposure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Serum ferritin alone"
+      },
+      {
+        "id": "B",
+        "text": "A blood lead level; a venous sample provides definitive assessment, and an elevated capillary screen requires venous confirmation"
+      },
+      {
+        "id": "C",
+        "text": "A urine heavy-metal panel"
+      },
+      {
+        "id": "D",
+        "text": "A plain abdominal radiograph as the only screening test"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Living in a pre-1978 home with deteriorating paint and pica are important lead-exposure risks. A blood lead test is the best way to identify exposure. Capillary testing may be used for screening, but an elevated capillary result should be confirmed with a venous blood lead level.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Iron status is important in lead-exposed children but does not measure lead exposure."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Urine heavy-metal testing is not the recommended screening test for childhood lead exposure."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Abdominal radiography may be considered in selected children with substantial ingestion or high blood lead levels, but it is not the screening test."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen children with lead-exposure risks using a blood lead test; confirm an elevated capillary result with a venous sample.",
+    "references": [
+      {
+        "title": "Testing for Lead Poisoning in Children",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/lead-prevention/testing/",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "lead exposure screening in toddlers",
+      "bodySystems": [
+        "pediatric",
+        "environmental",
+        "hematologic"
+      ],
+      "ageGroups": [
+        "toddler"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0042",
+    "stem": "A 24-month-old uses fewer than 20 single words and does not combine two words spontaneously. The neurologic examination is otherwise normal. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reassure the family that this is expected and reassess at age 4"
+      },
+      {
+        "id": "B",
+        "text": "Wait for preschool enrollment before evaluating speech"
+      },
+      {
+        "id": "C",
+        "text": "Order brain MRI before obtaining a developmental history"
+      },
+      {
+        "id": "D",
+        "text": "Refer for early-intervention and speech-language evaluation and obtain a formal hearing assessment"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "At 24 months, children are generally expected to use at least 50 words and combine two words. A significant expressive-language delay warrants prompt developmental evaluation and referral for early-intervention and speech-language services. Hearing assessment is important because hearing loss can present as delayed language even when the office examination is otherwise normal.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Waiting risks delaying services during a critical period for language development."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Referral should not be delayed until preschool when a clear developmental concern is present."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Neuroimaging is not the initial evaluation for an isolated language delay without neurologic findings or other indications."
+        }
+      ]
+    },
+    "clinicalPearl": "Do not use watchful waiting for a clear language delay at 24 months; refer for early intervention, speech-language evaluation, and hearing assessment.",
+    "references": [
+      {
+        "title": "Promoting Optimal Development: Identifying Infants and Young Children With Developmental Disorders Through Developmental Surveillance and Screening",
+        "organization": "American Academy of Pediatrics",
+        "url": "https://doi.org/10.1542/peds.2019-3449",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "evaluation of expressive language delay",
+      "bodySystems": [
+        "pediatric",
+        "developmental",
+        "sensory"
+      ],
+      "ageGroups": [
+        "toddler"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0043",
+    "stem": "A 16-year-old athlete has lost substantial weight through restrictive eating. Resting heart rate is 42 beats/min, and the heart rate increases by 45 beats/min on standing with dizziness. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Recommend outpatient dietary changes and routine follow-up in 3 months"
+      },
+      {
+        "id": "B",
+        "text": "Prescribe an appetite stimulant and allow continued sports participation"
+      },
+      {
+        "id": "C",
+        "text": "Arrange urgent hospital-level medical evaluation for physiologic instability"
+      },
+      {
+        "id": "D",
+        "text": "Reassure the patient because the BMI remains within the population reference range"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Marked bradycardia and significant orthostatic tachycardia in an adolescent with restrictive eating indicate medical instability and may require hospitalization for cardiac monitoring, electrolyte assessment, and nutritional rehabilitation. A normal or near-normal BMI does not exclude severe malnutrition or medical risk.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The vital-sign abnormalities indicate possible medical instability and are not appropriate for routine outpatient follow-up."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "An appetite stimulant does not address the immediate risk, and continued sports participation is unsafe until medically cleared."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Serious eating-disorder complications can occur at any body size; current physiologic instability takes priority over BMI."
+        }
+      ]
+    },
+    "clinicalPearl": "Adolescents with restrictive eating and significant bradycardia or orthostatic instability need urgent medical assessment; BMI alone does not determine safety.",
+    "references": [
+      {
+        "title": "Identification and Management of Eating Disorders in Children and Adolescents",
+        "organization": "American Academy of Pediatrics",
+        "url": "https://doi.org/10.1542/peds.2020-040279",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "medical instability in adolescent eating disorders",
+      "bodySystems": [
+        "pediatric",
+        "psychiatric",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adolescent"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0044",
+    "stem": "A 16-year-old is 4 years postmenarche and reports menstrual cycles every 50 to 60 days, persistent hirsutism, and elevated free testosterone. Which approach best supports a diagnosis of polycystic ovary syndrome in this adolescent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diagnose PCOS from polycystic ovarian morphology on ultrasound alone"
+      },
+      {
+        "id": "B",
+        "text": "Require both persistent menstrual irregularity and clinical or biochemical hyperandrogenism after excluding other causes; do not use ultrasound or AMH alone to diagnose PCOS in adolescents"
+      },
+      {
+        "id": "C",
+        "text": "Diagnose PCOS from obesity alone"
+      },
+      {
+        "id": "D",
+        "text": "Wait until age 21 because PCOS cannot be assessed during adolescence"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2023 international guideline recommends that adolescent PCOS diagnosis requires both persistent menstrual irregularity, defined according to time since menarche, and clinical or biochemical hyperandrogenism after exclusion of mimicking disorders. Pelvic ultrasound morphology and anti-Müllerian hormone should not be used to diagnose PCOS in adolescents because of poor specificity during this developmental period.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Polycystic ovarian morphology on ultrasound is not recommended as a diagnostic criterion in adolescents."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Obesity alone is not diagnostic; both menstrual irregularity and hyperandrogenism are required."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "PCOS can be assessed in adolescents using age-appropriate criteria; evaluation should not automatically be deferred."
+        }
+      ]
+    },
+    "clinicalPearl": "In adolescents, diagnose PCOS only when both persistent menstrual irregularity and hyperandrogenism are present after excluding mimics; do not rely on ultrasound or AMH.",
+    "references": [
+      {
+        "title": "Recommendations From the 2023 International Evidence-Based Guideline for the Assessment and Management of Polycystic Ovary Syndrome",
+        "organization": "American Society for Reproductive Medicine",
+        "url": "https://www.asrm.org/practice-guidance/practice-committee-documents/recommendations-from-the-2023-international-evidence-based-guideline-for-the-assessment-and-management-of-polycystic-ovary-syndrome-2023/",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "adolescent PCOS diagnostic criteria",
+      "bodySystems": [
+        "reproductive",
+        "endocrine",
+        "pediatric"
+      ],
+      "ageGroups": [
+        "adolescent"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0045",
+    "stem": "A 15-year-old has auscultatory-confirmed stage 1 hypertension at three separate clinic visits. What is the recommended next step to confirm the diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diagnose primary hypertension from the first elevated reading"
+      },
+      {
+        "id": "B",
+        "text": "Begin two antihypertensive medications without further assessment"
+      },
+      {
+        "id": "C",
+        "text": "Use home wrist-cuff readings as the sole diagnostic standard"
+      },
+      {
+        "id": "D",
+        "text": "Obtain ambulatory blood pressure monitoring, when available, to confirm hypertension"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "The AAP pediatric hypertension guideline recommends ambulatory blood pressure monitoring to confirm hypertension in children and adolescents with stage 1 hypertension over three clinic visits. ABPM helps distinguish sustained hypertension from white-coat hypertension and provides a more accurate assessment of blood pressure patterns.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A single elevated reading is insufficient to diagnose hypertension in a child or adolescent."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Treatment decisions should follow confirmation and evaluation; immediate dual therapy is not indicated solely from these readings."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Home wrist-cuff readings are not a substitute for standardized office measurement and ABPM confirmation."
+        }
+      ]
+    },
+    "clinicalPearl": "Confirm persistent stage 1 pediatric hypertension with ambulatory blood pressure monitoring when available.",
+    "references": [
+      {
+        "title": "Clinical Practice Guideline for Screening and Management of High Blood Pressure in Children and Adolescents",
+        "organization": "American Academy of Pediatrics",
+        "url": "https://doi.org/10.1542/peds.2017-1904",
+        "year": 2017,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "confirming adolescent hypertension",
+      "bodySystems": [
+        "pediatric",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adolescent"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0046",
+    "stem": "A 15-year-old has moderate inflammatory acne involving the face, without nodules or scarring. Which initial topical regimen best reflects current guideline recommendations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A topical retinoid combined with benzoyl peroxide"
+      },
+      {
+        "id": "B",
+        "text": "Topical clindamycin alone for 6 months"
+      },
+      {
+        "id": "C",
+        "text": "Oral isotretinoin as first-line therapy for all inflammatory acne"
+      },
+      {
+        "id": "D",
+        "text": "Topical corticosteroid monotherapy"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2024 AAD guideline recommends benzoyl peroxide and topical retinoids for acne and favors multimodal topical therapy using different mechanisms of action. Topical antibiotic monotherapy is not recommended; when a topical antibiotic is used, it should be combined with benzoyl peroxide to reduce antibiotic resistance.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Topical antibiotic monotherapy is discouraged because of antimicrobial resistance."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Oral isotretinoin is reserved for severe, scarring, or treatment-refractory acne and requires careful monitoring."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Topical corticosteroids are not standard monotherapy for acne and can worsen acneiform eruptions."
+        }
+      ]
+    },
+    "clinicalPearl": "Use multimodal topical acne therapy; combine a retinoid and benzoyl peroxide, and avoid topical antibiotic monotherapy.",
+    "references": [
+      {
+        "title": "Guidelines of Care for the Management of Acne Vulgaris",
+        "organization": "American Academy of Dermatology",
+        "url": "https://doi.org/10.1016/j.jaad.2023.12.017",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "initial topical therapy for adolescent acne",
+      "bodySystems": [
+        "pediatric",
+        "dermatologic"
+      ],
+      "ageGroups": [
+        "adolescent"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0047",
+    "stem": "A 16-year-old requests confidential testing for a sexually transmitted infection during a preventive visit. A parent asks to remain in the room. What is the most appropriate response by the FNP?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Refuse private time because the patient is younger than 18 years"
+      },
+      {
+        "id": "B",
+        "text": "Promise that no information can ever be shared with anyone"
+      },
+      {
+        "id": "C",
+        "text": "Offer time alone with the adolescent, explain confidentiality and its legal and safety limits, and follow applicable state consent and disclosure laws"
+      },
+      {
+        "id": "D",
+        "text": "Discuss the adolescent's request with the parent before speaking with the patient"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The AAP recommends providing developmentally appropriate private time for adolescents and explaining confidentiality protections and their limits before sensitive discussions. Confidentiality is not absolute: applicable state laws, mandated reporting, acute safety concerns, and consent rules must be followed. The clinician should avoid promising secrecy that cannot legally or ethically be maintained.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Routine private time is an important part of adolescent care and should not be withheld solely because the patient is a minor."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Confidentiality has legal and safety exceptions, so an absolute promise is inaccurate."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The clinician should first speak privately with the adolescent and explain the applicable confidentiality framework."
+        }
+      ]
+    },
+    "clinicalPearl": "Provide private time during adolescent visits, explain confidentiality limits in advance, and follow jurisdiction-specific consent and disclosure requirements.",
+    "references": [
+      {
+        "title": "Confidentiality in the Care of Adolescents: Policy Statement",
+        "organization": "American Academy of Pediatrics",
+        "url": "https://doi.org/10.1542/peds.2024-066326",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "confidentiality in adolescent care",
+      "bodySystems": [
+        "pediatric",
+        "professional-practice",
+        "reproductive"
+      ],
+      "ageGroups": [
+        "adolescent"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
