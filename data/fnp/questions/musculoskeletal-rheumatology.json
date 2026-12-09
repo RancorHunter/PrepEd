@@ -952,5 +952,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0014",
+    "stem": "A 26-year-old has chronic low back pain that began before age 40, improves with exercise, does not improve with rest, and is associated with morning stiffness. Which feature most supports inflammatory back pain?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Improvement with exercise and lack of improvement with rest"
+      },
+      {
+        "id": "B",
+        "text": "Pain only after heavy lifting that resolves with rest"
+      },
+      {
+        "id": "C",
+        "text": "Pain worsened by coughing with acute leg weakness"
+      },
+      {
+        "id": "D",
+        "text": "Localized paraspinal tenderness after a fall"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Inflammatory back pain is suggested by onset at a younger age, insidious onset, improvement with exercise, lack of improvement with rest, and night pain or morning stiffness.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Mechanical back pain often worsens with activity and improves with rest."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Acute weakness or cough-provoked radicular pain suggests a different neurologic process and requires assessment for red flags."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Trauma with localized tenderness suggests mechanical injury rather than an inflammatory pattern."
+        }
+      ]
+    },
+    "clinicalPearl": "Back pain beginning before age 40 that improves with exercise but not rest should raise suspicion for inflammatory spondyloarthritis.",
+    "references": [
+      {
+        "title": "Axial Spondyloarthritis: Assessment and Management",
+        "organization": "NICE",
+        "url": "https://www.nice.org.uk/guidance/ng65",
+        "year": 2017,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "inflammatory back pain",
+      "bodySystems": [
+        "musculoskeletal",
+        "immune"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
