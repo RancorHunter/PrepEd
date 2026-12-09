@@ -292,5 +292,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0005",
+    "stem": "A 58-year-old with cirrhosis develops new confusion and asterixis. Which precipitant should be actively sought while treating suspected hepatic encephalopathy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Constipation, infection, GI bleeding, dehydration, or medication effects"
+      },
+      {
+        "id": "B",
+        "text": "An isolated mildly elevated LDL cholesterol"
+      },
+      {
+        "id": "C",
+        "text": "Remote appendectomy"
+      },
+      {
+        "id": "D",
+        "text": "A stable benign skin nevus"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Hepatic encephalopathy is a clinical diagnosis in cirrhosis; identify and correct precipitants such as infection, GI bleeding, constipation, dehydration, electrolyte disturbance, renal dysfunction, and sedating medications.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "These are common reversible precipitants of encephalopathy."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "LDL elevation is not a typical precipitant of acute encephalopathy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Remote appendectomy and a stable nevus do not explain acute encephalopathy."
+        }
+      ]
+    },
+    "clinicalPearl": "Search for and correct precipitating factors whenever hepatic encephalopathy is suspected.",
+    "references": [
+      {
+        "title": "Hepatic Encephalopathy in Chronic Liver Disease",
+        "organization": "AASLD/EASL",
+        "url": "https://www.aasld.org/practice-guidelines/hepatic-encephalopathy",
+        "year": 2014,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "hepatic encephalopathy precipitants",
+      "bodySystems": [
+        "gastrointestinal",
+        "neurological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
