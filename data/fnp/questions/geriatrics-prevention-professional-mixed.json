@@ -961,5 +961,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0014",
+    "stem": "An 86-year-old with frailty has lost 7% of body weight over six months and reports poor appetite. Which initial approach is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assess reversible causes, nutrition intake, medications, oral health, mood, and functional status"
+      },
+      {
+        "id": "B",
+        "text": "Assume weight loss is an inevitable part of aging"
+      },
+      {
+        "id": "C",
+        "text": "Recommend strict calorie restriction"
+      },
+      {
+        "id": "D",
+        "text": "Start an appetite stimulant without evaluating the cause"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Unintentional weight loss in older adults warrants evaluation for medical, psychosocial, medication-related, oral/dental, and functional contributors, with nutrition support tailored to goals and preferences.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Clinically significant unintentional weight loss is not an inevitable or benign aging change."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Calorie restriction would worsen malnutrition and frailty."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Appetite stimulants should not replace evaluation of underlying causes and may have significant harms."
+        }
+      ]
+    },
+    "clinicalPearl": "Investigate unintentional weight loss in older adults for reversible medical, medication, oral, mood, and social causes.",
+    "references": [
+      {
+        "title": "Unintentional Weight Loss in Older Adults",
+        "organization": "AAFP",
+        "url": "https://www.aafp.org/pubs/afp/issues/2021/0700/p34.html",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "bodySystems": [
+        "geriatrics",
+        "nutrition"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
