@@ -2999,5 +2999,297 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0042",
+    "stem": "A 26-year-old with known Wolff-Parkinson-White syndrome develops an irregular wide-complex tachycardia. Blood pressure is 112/70 mm Hg, and the patient is alert without pulmonary edema or ischemic chest pain. Which acute treatment is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Intravenous diltiazem to slow AV nodal conduction"
+      },
+      {
+        "id": "B",
+        "text": "Intravenous digoxin"
+      },
+      {
+        "id": "C",
+        "text": "Intravenous procainamide or ibutilide, with urgent cardiology support"
+      },
+      {
+        "id": "D",
+        "text": "Intravenous beta blocker as first-line therapy"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "In hemodynamically stable pre-excited atrial fibrillation, intravenous procainamide or ibutilide is recommended. AV nodal blockers—including beta blockers, diltiazem, verapamil, digoxin, and intravenous amiodarone—can accelerate conduction over the accessory pathway and precipitate ventricular fibrillation. Unstable patients require synchronized cardioversion.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Diltiazem blocks the AV node and can increase conduction over the accessory pathway in pre-excited AF, creating risk of ventricular fibrillation."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Digoxin is potentially harmful in pre-excited AF because it can shorten accessory-pathway refractoriness and accelerate ventricular conduction."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Beta blockers are AV nodal blockers and are potentially harmful in pre-excited AF."
+        }
+      ]
+    },
+    "clinicalPearl": "In pre-excited AF, avoid AV nodal blockers; use procainamide or ibutilide if stable and synchronized cardioversion if unstable.",
+    "references": [
+      {
+        "title": "2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular Tachycardia",
+        "organization": "ACC/AHA/HRS",
+        "url": "https://www.jacc.org/doi/10.1016/j.jacc.2015.08.856",
+        "year": 2015,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "acute treatment of stable pre-excited atrial fibrillation in WPW",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0043",
+    "stem": "A 74-year-old has newly diagnosed typical atrial flutter. The patient has hypertension and diabetes, no active bleeding, and no contraindication to anticoagulation. Which principle should guide stroke-prevention decisions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Atrial flutter does not require stroke-risk assessment"
+      },
+      {
+        "id": "B",
+        "text": "Use the same thromboembolic risk profile as atrial fibrillation to guide anticoagulation"
+      },
+      {
+        "id": "C",
+        "text": "Anticoagulation is required only if the ventricular rate exceeds 150/min"
+      },
+      {
+        "id": "D",
+        "text": "Aspirin is preferred to oral anticoagulation for all patients with atrial flutter"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2023 ACC/AHA/ACCP/HRS atrial fibrillation guideline recommends anticoagulation for typical atrial flutter according to the same thromboembolic risk profile used for atrial fibrillation. Choice of anticoagulant should account for valve disease, renal function, bleeding risk, and patient factors.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Atrial flutter carries thromboembolic risk and requires formal stroke-risk assessment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Stroke risk is not determined by ventricular rate; it is assessed using clinical thromboembolic risk factors."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Aspirin is not an equivalent substitute for oral anticoagulation when anticoagulation is indicated."
+        }
+      ]
+    },
+    "clinicalPearl": "Assess stroke risk in atrial flutter using the same clinical risk profile as atrial fibrillation and anticoagulate when indicated.",
+    "references": [
+      {
+        "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
+        "organization": "ACC/AHA/ACCP/HRS",
+        "url": "https://www.jacc.org/doi/10.1016/j.jacc.2023.08.017",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "anticoagulation decisions in typical atrial flutter",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0044",
+    "stem": "A 23-year-old with congenital long QT syndrome asks how to reduce the risk of torsades de pointes. Which counseling is most important?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Avoid medications known to prolong the QT interval and promptly correct hypokalemia or hypomagnesemia"
+      },
+      {
+        "id": "B",
+        "text": "Use macrolide antibiotics whenever possible because they shorten QT"
+      },
+      {
+        "id": "C",
+        "text": "Restrict all dietary potassium"
+      },
+      {
+        "id": "D",
+        "text": "Stop all prescribed beta blockers without consultation"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Long QT syndrome management includes avoiding QT-prolonging medications and correcting electrolyte abnormalities, particularly hypokalemia and hypomagnesemia. Beta blockers such as nadolol or propranolol are commonly used in congenital long QT syndrome and should not be stopped without specialist guidance.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Several macrolides can prolong the QT interval and increase torsades risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Potassium depletion can increase arrhythmia risk; dietary potassium should not be restricted without a specific indication."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Beta blockers are an important preventive therapy for many patients with congenital long QT syndrome; they should not be stopped without clinician guidance."
+        }
+      ]
+    },
+    "clinicalPearl": "Reduce torsades risk in long QT syndrome by avoiding QT-prolonging drugs and correcting low potassium or magnesium.",
+    "references": [
+      {
+        "title": "2022 ESC Guidelines for the Management of Patients With Ventricular Arrhythmias and the Prevention of Sudden Cardiac Death",
+        "organization": "European Society of Cardiology",
+        "url": "https://academic.oup.com/eurheartj/article/43/40/3997/6675633",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "risk reduction in congenital long QT syndrome",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0045",
+    "stem": "A 58-year-old is preparing for discharge after an acute coronary syndrome treated with percutaneous coronary intervention. The patient is clinically stable. Which secondary-prevention referral should be arranged before discharge?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Routine outpatient cardiac rehabilitation referral"
+      },
+      {
+        "id": "B",
+        "text": "No rehabilitation until another myocardial infarction occurs"
+      },
+      {
+        "id": "C",
+        "text": "Bed rest for 6 months"
+      },
+      {
+        "id": "D",
+        "text": "Routine long-term antibiotics"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2025 ACC/AHA acute coronary syndrome guideline recommends referral to an outpatient cardiac rehabilitation program before hospital discharge. Cardiac rehabilitation supports monitored exercise, risk-factor modification, medication optimization, nutrition education, and psychosocial support.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Cardiac rehabilitation is a standard component of secondary prevention after ACS and should not be delayed until recurrent events."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Prolonged bed rest is not recommended and increases deconditioning and thromboembolic risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antibiotics do not prevent recurrent atherosclerotic cardiovascular events."
+        }
+      ]
+    },
+    "clinicalPearl": "Refer eligible patients to outpatient cardiac rehabilitation before discharge after acute coronary syndrome.",
+    "references": [
+      {
+        "title": "2025 ACC/AHA Guideline for the Management of Patients With Acute Coronary Syndromes",
+        "organization": "ACC/AHA/ACEP/NAEMSP/SCAI",
+        "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.11.009",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "cardiac rehabilitation referral before discharge after acute coronary syndrome",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
