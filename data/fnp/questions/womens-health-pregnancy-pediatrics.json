@@ -1254,5 +1254,80 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0018",
+    "stem": "A 30-year-old at 29 weeks' gestation asks when to receive Tdap during pregnancy. Which recommendation is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Give Tdap during each pregnancy, preferably early in the 27–36 week window"
+      },
+      {
+        "id": "B",
+        "text": "Wait until after delivery"
+      },
+      {
+        "id": "C",
+        "text": "Give Tdap only if the patient has never received it as an adult"
+      },
+      {
+        "id": "D",
+        "text": "Avoid Tdap because it is contraindicated in pregnancy"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "CDC recommends Tdap during every pregnancy, preferably early in the 27–36 week gestational window, to maximize maternal antibody transfer and protect the newborn from pertussis.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Postpartum vaccination does not provide the same transplacental antibody protection to the infant."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Tdap is recommended during every pregnancy regardless of prior adult vaccination history."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Tdap is recommended and safe during pregnancy; it is not contraindicated."
+        }
+      ]
+    },
+    "clinicalPearl": "Administer Tdap during every pregnancy, preferably at 27–36 weeks, to protect the newborn from pertussis.",
+    "references": [
+      {
+        "title": "Vaccinating Pregnant Patients",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/vaccines-pregnancy/hcp/vaccination-guidelines/index.html",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "Tdap vaccination during pregnancy",
+      "bodySystems": [
+        "reproductive",
+        "infectious",
+        "population-health"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
