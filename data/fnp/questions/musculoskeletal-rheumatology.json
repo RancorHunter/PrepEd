@@ -218,5 +218,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0004",
+    "stem": "A 66-year-old with knee osteoarthritis has activity-related pain and no inflammatory signs. Which initial management has a strong role in improving pain and function?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Structured exercise and weight management when indicated"
+      },
+      {
+        "id": "B",
+        "text": "Long-term opioid therapy as first-line treatment"
+      },
+      {
+        "id": "C",
+        "text": "Prolonged bed rest"
+      },
+      {
+        "id": "D",
+        "text": "Routine systemic glucocorticoids"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Exercise, strengthening, and weight reduction when appropriate are core nonpharmacologic treatments for knee osteoarthritis and improve pain and function.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Opioids are not first-line chronic osteoarthritis therapy."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Bed rest worsens deconditioning and function."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Systemic glucocorticoids are not routine long-term osteoarthritis treatment."
+        }
+      ]
+    },
+    "clinicalPearl": "Exercise and weight management are foundational treatments for knee osteoarthritis.",
+    "references": [
+      {
+        "title": "Guideline for the Management of Osteoarthritis of the Hand, Hip, and Knee",
+        "organization": "ACR/Arthritis Foundation",
+        "url": "https://rheumatology.org/osteoarthritis-guideline",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "knee osteoarthritis nonpharmacologic care",
+      "bodySystems": [
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
