@@ -1,0 +1,83 @@
+# PrepEd FNP foundation audit
+
+Audit date: 2026-12-09  
+Repository: `RancorHunter/PrepEd`  
+Working branch: `feat/fnp-question-bank-foundation`  
+Audit starting commit: `1d80b56b3a68aa60254193cdd6fd5406eeb05b58`
+
+## Repository and CI
+- The connected GitHub account has repository push and admin permissions.
+- `main` and the FNP feature branch are separate; this work is confined to the feature branch.
+- The starting branch contained the question bank, schema, validator, blueprints, engines, tests, and original single-file prototype.
+- Starting CI run `48362205068` completed successfully.
+- Latest integration commit at the time of this audit: `7ea9cad114126e2d618ecdcbd5dd455d43054bbf`.
+- Latest verified CI run after the integration changes: `48374837237` (success). The workflow's `npm run check` step passed.
+
+## Question inventory
+
+| Category | Current | Target |
+|---|---:|---:|
+| Cardiovascular | 36 | 130 |
+| Respiratory / Infectious | 23 | 90 |
+| Endocrine / Metabolic / Hematology | 17 | 100 |
+| GI / Hepatobiliary | 22 | 80 |
+| Women's Health / Pregnancy / Pediatrics | 23 | 110 |
+| Neurology / Psychiatry | 21 | 80 |
+| Musculoskeletal / Rheumatology | 18 | 65 |
+| Renal / Genitourinary | 18 | 65 |
+| Dermatology / HEENT | 18 | 60 |
+| Geriatrics / Prevention / Professional Practice | 19 | 60 |
+| Advanced Pharmacology / Medication Safety | 19 | 60 |
+| Integrated Multisystem | 22 | 60 |
+| Population Health / Screening / Prevention | 20 | 40 |
+| **Total** | **276** | **1,000** |
+
+All 276 items are marked `draft`. No item is approved for release. The category allocations are PrepEd authoring targets, not official board percentages.
+
+## Structural checks performed
+- All 276 questions parsed from their category JSON files.
+- Every question had four unique A-D option IDs.
+- Every question had exactly three distractor explanations, each mapped to one of the three incorrect option IDs.
+- No option/distractor mapping anomalies were found by the audit script.
+- The metadata authored counts match the category file counts.
+- The automated validator checks unique IDs, duplicate normalized stems, category taxonomy, references, review status, mapping shape, and blueprint arithmetic.
+- These checks do not prove clinical correctness, guideline currency, or reference-link availability.
+
+## Blueprint capacity
+AANPCB question mappings currently available: Assess 46, Diagnose 56, Plan 115, Evaluate 59. These exceed the scored quota counts of 43, 36, 36, and 20 respectively. The bank also has enough additional items by total count for the 15 simulated pretest slots.
+
+ANCC question mappings currently available: Assessment 45, Diagnosis 56, Planning 35, Implementation 108, Evaluation 32. These exceed the scored quota counts of 26, 25, 29, 50, and 20 respectively. The bank also has enough additional items by total count for the 25 simulated pretest slots.
+
+This is a count/capacity check; it does not prove that every mapped question is clinically appropriate for its domain.
+
+## Findings and changes
+1. The legacy `index.html` interface was not connected to the FNP JSON bank or ES-module engines. It displayed static sample content and generic placeholder questions for other certifications.
+2. Added a dedicated `fnp.html` study experience and linked it from the main library.
+3. Connected the FNP page to the question, exam, and progress engines.
+4. Added Question of the Day, Quick 10, Timed Quiz, Missed Questions, Weakest Subject, Level Up, Concept Quiz, Build Your Own, bookmarks, and blueprint-based mock exam modes.
+5. Added local-browser progress and bookmark views. No cloud sync is configured.
+6. Added a clearly labeled `?preview=drafts` development view. Default release mode remains restricted to `approved_for_release`.
+7. Added a small Node static server for local testing via `npm run dev`.
+8. Added JavaScript syntax checks to `npm run check`.
+9. Kept the work on the FNP feature branch. No changes were made to `main` or Xtool.
+
+## Answer-position observation
+The stored answer-key positions were highly imbalanced before display randomization (A 182, B 79, C 12, D 3). The FNP interface now shuffles the option order per question session and relabels the displayed options while retaining the stored option IDs for scoring and rationale mapping. This mitigates test-taking position cues in the learner experience; it does not independently validate answer correctness.
+
+## Xtool assessment
+`RancorHunter/xtool` is a fork of the Xtool SwiftPM/Xcode replacement used to build, sign, and deploy iOS apps. PrepEd is currently a browser-based HTML/JavaScript app, so Xtool is not a suitable build or test dependency for the present FNP work. It was inspected but not modified. It may become relevant only if PrepEd later gains a native iOS app.
+
+## Remaining release blockers
+- The FNP bank is 276/1,000; 724 questions remain.
+- All existing items remain drafts and require clinical review before release.
+- Reference URLs have not all been independently opened and checked for currentness.
+- The FNP page has passed JavaScript syntax and repository CI checks, but a real browser/device end-to-end test is still required.
+- The legacy 36-exam library remains a prototype outside the FNP-specific page.
+- Progress is local to one browser; account login and cross-device sync are not implemented.
+
+## Next work
+1. Perform hands-on browser testing of the FNP page and fix any UI/runtime issues.
+2. Add automated UI-level tests where practical.
+3. Clinically review existing items and references with qualified reviewers.
+4. Continue original question development in controlled batches, with answer-position balance and separate blueprint mappings.
+5. Re-run full technical and clinical QA after every content batch.
