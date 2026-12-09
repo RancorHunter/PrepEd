@@ -1028,5 +1028,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0015",
+    "stem": "A 51-year-old has a pigmented lesion that has recently changed in size and color. It is asymmetric, has irregular borders, and contains multiple colors. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arrange prompt dermatologic evaluation and biopsy of the suspicious lesion"
+      },
+      {
+        "id": "B",
+        "text": "Reassure because most pigmented lesions are benign"
+      },
+      {
+        "id": "C",
+        "text": "Treat empirically with topical antifungal medication"
+      },
+      {
+        "id": "D",
+        "text": "Observe for another year before reassessment"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Evolution, asymmetry, border irregularity, and color variation are concerning ABCDE features of melanoma. Prompt evaluation and biopsy are needed for diagnosis.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A changing lesion with multiple concerning features should not be dismissed as benign."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Antifungal treatment does not evaluate a suspicious melanocytic lesion."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A one-year delay risks late diagnosis of melanoma."
+        }
+      ]
+    },
+    "clinicalPearl": "A changing pigmented lesion with ABCDE warning features requires prompt evaluation and biopsy.",
+    "references": [
+      {
+        "title": "Melanoma: Diagnosis and Treatment",
+        "organization": "AAD",
+        "url": "https://www.aad.org/public/diseases/skin-cancer/types/common/melanoma",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "melanoma ABCDE recognition",
+      "bodySystems": [
+        "dermatology"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
