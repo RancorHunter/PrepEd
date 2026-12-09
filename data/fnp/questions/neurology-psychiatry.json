@@ -1096,5 +1096,77 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0016",
+    "stem": "A 46-year-old has chronic insomnia without symptoms suggesting untreated sleep apnea, mania, or substance withdrawal. Which treatment is recommended as first-line for chronic insomnia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cognitive behavioral therapy for insomnia (CBT-I)"
+      },
+      {
+        "id": "B",
+        "text": "Long-term benzodiazepine therapy for all patients"
+      },
+      {
+        "id": "C",
+        "text": "Alcohol at bedtime"
+      },
+      {
+        "id": "D",
+        "text": "Antipsychotic medication as routine first-line treatment"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "CBT-I is recommended as first-line treatment for chronic insomnia because it addresses behavioral and cognitive contributors and has durable benefits without medication dependence risks.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Long-term benzodiazepines carry dependence, cognitive, and fall risks and are not first-line chronic insomnia treatment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Alcohol disrupts sleep architecture and can worsen sleep quality and safety."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antipsychotics are not routine first-line treatment for uncomplicated insomnia."
+        }
+      ]
+    },
+    "clinicalPearl": "CBT-I is first-line treatment for chronic insomnia; medication is individualized when behavioral therapy is unavailable or insufficient.",
+    "references": [
+      {
+        "title": "Behavioral and Psychological Treatments for Chronic Insomnia Disorder in Adults",
+        "organization": "AASM",
+        "url": "https://jcsm.aasm.org/doi/10.5664/jcsm.8986",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "bodySystems": [
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
