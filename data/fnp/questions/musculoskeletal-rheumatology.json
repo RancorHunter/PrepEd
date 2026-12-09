@@ -731,5 +731,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0011",
+    "stem": "A 70-year-old reports new bilateral shoulder and hip girdle aching with morning stiffness lasting 90 minutes. ESR and CRP are elevated. There is no true muscle weakness. Which diagnosis is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Polymyalgia rheumatica"
+      },
+      {
+        "id": "B",
+        "text": "Fibromyalgia"
+      },
+      {
+        "id": "C",
+        "text": "Osteoarthritis"
+      },
+      {
+        "id": "D",
+        "text": "Myasthenia gravis"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Polymyalgia rheumatica typically causes subacute bilateral shoulder and hip girdle pain with prolonged morning stiffness and elevated inflammatory markers in adults over 50; true muscle weakness is not a defining feature.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Fibromyalgia typically has widespread pain and fatigue without elevated inflammatory markers from systemic inflammation."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Osteoarthritis causes mechanical joint pain and does not usually produce marked prolonged morning stiffness with elevated ESR/CRP."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Myasthenia gravis causes fatigable weakness rather than inflammatory girdle pain and stiffness."
+        }
+      ]
+    },
+    "clinicalPearl": "Consider polymyalgia rheumatica in adults over 50 with bilateral shoulder/hip aching, prolonged morning stiffness, and elevated inflammatory markers.",
+    "references": [
+      {
+        "title": "Polymyalgia Rheumatica",
+        "organization": "ACR",
+        "url": "https://rheumatology.org/patients/polymyalgia-rheumatica",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "bodySystems": [
+        "musculoskeletal",
+        "immune"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
