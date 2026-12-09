@@ -1167,81 +1167,79 @@
     },
     "reviewStatus": "draft"
   },
-  [
-    {
-      "schemaVersion": "1.0.0",
-      "questionId": "FNP-CV-0017",
-      "stem": "A 73-year-old with atrial fibrillation and a CHA₂DS₂-VASc score indicating elevated thromboembolic risk is taking apixaban. The patient asks whether anticoagulation can be stopped because there have been no palpitations for six months after successful ablation. What is the best response?",
-      "options": [
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0017",
+    "stem": "A 73-year-old with atrial fibrillation and a CHA₂DS₂-VASc score indicating elevated thromboembolic risk is taking apixaban. The patient asks whether anticoagulation can be stopped because there have been no palpitations for six months after successful ablation. What is the best response?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Anticoagulation can always be stopped after ablation if symptoms resolve"
+      },
+      {
+        "id": "B",
+        "text": "Long-term anticoagulation decisions should be based on underlying stroke risk, not apparent rhythm success alone"
+      },
+      {
+        "id": "C",
+        "text": "Aspirin should automatically replace apixaban"
+      },
+      {
+        "id": "D",
+        "text": "Anticoagulation is needed only during episodes of palpitations"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "After AF ablation, long-term anticoagulation should be guided by the patient's thromboembolic risk profile rather than perceived procedural success or absence of symptoms.",
+      "distractors": [
         {
-          "id": "A",
-          "text": "Anticoagulation can always be stopped after ablation if symptoms resolve"
+          "optionId": "A",
+          "whyIncorrect": "Absence of symptoms does not guarantee absence of AF or eliminate stroke risk."
         },
         {
-          "id": "B",
-          "text": "Long-term anticoagulation decisions should be based on underlying stroke risk, not apparent rhythm success alone"
+          "optionId": "C",
+          "whyIncorrect": "Aspirin is not an equivalent substitute for indicated oral anticoagulation."
         },
         {
-          "id": "C",
-          "text": "Aspirin should automatically replace apixaban"
-        },
-        {
-          "id": "D",
-          "text": "Anticoagulation is needed only during episodes of palpitations"
+          "optionId": "D",
+          "whyIncorrect": "AF can be asymptomatic; anticoagulation is based on risk rather than symptoms alone."
         }
+      ]
+    },
+    "clinicalPearl": "Do not stop anticoagulation after ablation solely because the patient feels well; use stroke-risk assessment.",
+    "references": [
+      {
+        "title": "2023 ACC/AHA/ACCP/HRS Atrial Fibrillation Guideline",
+        "organization": "ACC/AHA/ACCP/HRS",
+        "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2023.08.017",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "anticoagulation after AF ablation",
+      "bodySystems": [
+        "cardiovascular"
       ],
-      "correctOptionId": "B",
-      "rationale": {
-        "correctAnswer": "After AF ablation, long-term anticoagulation should be guided by the patient's thromboembolic risk profile rather than perceived procedural success or absence of symptoms.",
-        "distractors": [
-          {
-            "optionId": "A",
-            "whyIncorrect": "Absence of symptoms does not guarantee absence of AF or eliminate stroke risk."
-          },
-          {
-            "optionId": "C",
-            "whyIncorrect": "Aspirin is not an equivalent substitute for indicated oral anticoagulation."
-          },
-          {
-            "optionId": "D",
-            "whyIncorrect": "AF can be asymptomatic; anticoagulation is based on risk rather than symptoms alone."
-          }
-        ]
-      },
-      "clinicalPearl": "Do not stop anticoagulation after ablation solely because the patient feels well; use stroke-risk assessment.",
-      "references": [
-        {
-          "title": "2023 ACC/AHA/ACCP/HRS Atrial Fibrillation Guideline",
-          "organization": "ACC/AHA/ACCP/HRS",
-          "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2023.08.017",
-          "year": 2023,
-          "accessedOn": "2026-12-09"
-        }
+      "ageGroups": [
+        "adult"
       ],
-      "taxonomy": {
-        "subjectId": "cardiovascular",
-        "subtopic": "anticoagulation after AF ablation",
-        "bodySystems": [
-          "cardiovascular"
-        ],
-        "ageGroups": [
-          "adult"
-        ],
-        "difficulty": "moderate"
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
       },
-      "examMappings": {
-        "aanpcbFnpC": {
-          "eligible": true,
-          "practiceDomain": "evaluate"
-        },
-        "anccFnpBc": {
-          "eligible": true,
-          "contentDomain": "evaluation"
-        }
-      },
-      "reviewStatus": "draft"
-    }
-  ],
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-CV-0018",
