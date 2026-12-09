@@ -3845,5 +3845,234 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0053",
+    "stem": "A 67-year-old man presents 18 hours after last known well with a basilar artery occlusion on CT angiography. His NIH Stroke Scale score is 16, prestroke modified Rankin Scale score is 1, and posterior-circulation ASPECTS is 8. Which intervention is recommended under the 2026 AHA/ASA acute ischemic stroke guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Urgent evaluation for endovascular thrombectomy at a capable stroke center because selected patients with basilar artery occlusion may benefit within 24 hours"
+      },
+      {
+        "id": "B",
+        "text": "No reperfusion treatment is appropriate after 6 hours from last known well"
+      },
+      {
+        "id": "C",
+        "text": "Give aspirin alone and arrange outpatient neurology follow-up"
+      },
+      {
+        "id": "D",
+        "text": "Use intravenous thrombolysis without imaging because all patients within 24 hours are eligible"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 AHA/ASA guideline recommends endovascular thrombectomy within 24 hours for selected patients with basilar artery occlusion who have a baseline modified Rankin Scale score of 0–1, NIHSS score at least 10, and PC-ASPECTS at least 6. The patient meets these selection criteria and requires immediate evaluation at a comprehensive stroke center; time-sensitive transfer should not be delayed.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The 2026 guideline supports thrombectomy within 24 hours in selected patients with basilar artery occlusion; the 6-hour window is not an absolute limit for all endovascular therapy."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Aspirin and outpatient follow-up are inadequate for a potentially disabling basilar artery occlusion that meets thrombectomy criteria."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Intravenous thrombolysis has specific time and eligibility criteria; the 24-hour window described here applies to selected endovascular thrombectomy patients, not automatic IV thrombolysis."
+        }
+      ]
+    },
+    "clinicalPearl": "Selected patients with basilar artery occlusion, NIHSS ≥10, prestroke mRS 0–1, and PC-ASPECTS ≥6 may benefit from endovascular thrombectomy within 24 hours.",
+    "references": [
+      {
+        "title": "2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke",
+        "organization": "American Heart Association and American Stroke Association",
+        "url": "https://doi.org/10.1161/STR.0000000000000513",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "endovascular thrombectomy for selected basilar artery occlusion within 24 hours",
+      "bodySystems": [
+        "neurological",
+        "vascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0054",
+    "stem": "A 42-year-old man develops progressive symmetric leg weakness and areflexia after a recent respiratory infection. Symptoms began 10 days ago, and he can no longer walk independently. Which disease-modifying treatment is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "High-dose oral prednisone as monotherapy"
+      },
+      {
+        "id": "B",
+        "text": "Intravenous immunoglobulin or plasma exchange, with urgent hospital-level monitoring"
+      },
+      {
+        "id": "C",
+        "text": "No treatment until cerebrospinal fluid protein becomes elevated"
+      },
+      {
+        "id": "D",
+        "text": "A second course of IVIG if the initial course does not produce rapid improvement"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The presentation is consistent with Guillain–Barré syndrome. The 2023 EAN/PNS guideline recommends IVIG 0.4 g/kg daily for 5 days when a patient is unable to walk unaided and is within 2 weeks of weakness onset (with a good-practice extension to 2–4 weeks), or plasma exchange within 4 weeks. Respiratory and autonomic deterioration can occur and require urgent monitoring. Corticosteroids are not recommended, and a second IVIG course for poor prognosis is discouraged.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Oral corticosteroids are not recommended as treatment for Guillain–Barré syndrome and have not shown benefit."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Treatment should not be delayed while awaiting cerebrospinal fluid results when the clinical syndrome is strongly suspected and the patient is losing independent ambulation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The EAN/PNS guideline recommends against a second IVIG course solely for poor prognosis because it has not demonstrated benefit and may cause harm."
+        }
+      ]
+    },
+    "clinicalPearl": "For GBS patients unable to walk unaided, use IVIG within 2 weeks of weakness onset or plasma exchange within 4 weeks; monitor respiratory and autonomic function closely.",
+    "references": [
+      {
+        "title": "European Academy of Neurology/Peripheral Nerve Society Guideline on Diagnosis and Treatment of Guillain–Barré Syndrome",
+        "organization": "European Academy of Neurology and Peripheral Nerve Society",
+        "url": "https://doi.org/10.1111/ene.16073",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "IVIG or plasma exchange for Guillain-Barre syndrome with loss of independent ambulation",
+      "bodySystems": [
+        "neurological",
+        "immune"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0055",
+    "stem": "A 70-year-old woman with amyloid-confirmed Alzheimer disease at the mild cognitive impairment stage is receiving lecanemab. Which brain MRI monitoring schedule reflects current FDA safety recommendations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Obtain a baseline MRI and repeat MRI before the 3rd, 5th, 7th, and 14th infusions"
+      },
+      {
+        "id": "B",
+        "text": "Obtain MRI only if the patient develops a seizure"
+      },
+      {
+        "id": "C",
+        "text": "Obtain a single MRI after the 14th infusion"
+      },
+      {
+        "id": "D",
+        "text": "Routine MRI is unnecessary if APOE genotype is known"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Lecanemab can cause amyloid-related imaging abnormalities (ARIA), including edema and hemorrhage. Current FDA prescribing information requires a recent baseline MRI and monitoring MRI before the 3rd, 5th, 7th, and 14th infusions. The FDA added earlier MRI monitoring before the 3rd infusion in 2025 after serious early ARIA events were identified. New headache, confusion, visual changes, dizziness, gait difficulty, or seizure requires urgent clinical assessment and consideration of MRI.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "ARIA may be asymptomatic or present with symptoms other than seizure; scheduled MRI monitoring is required."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Waiting until after the 14th infusion misses the early period when serious ARIA may occur."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "APOE genotype can inform ARIA risk but does not replace the required baseline and serial MRI monitoring."
+        }
+      ]
+    },
+    "clinicalPearl": "Lecanemab requires baseline and serial MRI monitoring for ARIA, including an FDA-added MRI before the 3rd infusion; educate patients about urgent neurologic symptoms.",
+    "references": [
+      {
+        "title": "FDA Drug Safety Communication: Additional, Earlier MRI Monitoring for Patients With Alzheimer’s Disease Taking Leqembi (Lecanemab)",
+        "organization": "U.S. Food and Drug Administration",
+        "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-recommend-additional-earlier-mri-monitoring-patients-alzheimers-disease-taking-leqembi-lecanemab",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "Leqembi (Lecanemab-irmb) Prescribing Information",
+        "organization": "U.S. National Library of Medicine DailyMed",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9d1ff786-e577-410a-a273-c4d7d0e4e975",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "FDA MRI monitoring schedule for lecanemab-associated ARIA",
+      "bodySystems": [
+        "neurological",
+        "pharmacological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

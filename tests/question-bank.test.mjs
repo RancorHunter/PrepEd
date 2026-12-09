@@ -966,3 +966,19 @@ test("new GI questions follow the 2025 ACG EoE and 2025 AASLD/IDSA HBV guideline
   assert.match(eoeTreatment.rationale.correctAnswer, /swallowed topical corticosteroids/);
   for (const question of [hbv, eoeDiagnosis, eoeTreatment]) assert.equal(question.reviewStatus, "draft");
 });
+
+
+test("new neurology questions follow current stroke, GBS, and lecanemab safety guidance", () => {
+  const neuro = read("data/fnp/questions/neurology-psychiatry.json");
+  const byId = id => neuro.find(question => question.questionId === id);
+  const thrombectomy = byId("FNP-NP-0053");
+  assert.equal(thrombectomy.correctOptionId, "A");
+  assert.match(thrombectomy.rationale.correctAnswer, /within 24 hours/);
+  const gbs = byId("FNP-NP-0054");
+  assert.equal(gbs.correctOptionId, "B");
+  assert.match(gbs.rationale.correctAnswer, /IVIG 0.4 g\/kg daily for 5 days/);
+  const lecanemab = byId("FNP-NP-0055");
+  assert.equal(lecanemab.correctOptionId, "A");
+  assert.match(lecanemab.rationale.correctAnswer, /before the 3rd, 5th, 7th, and 14th infusions/);
+  for (const question of [thrombectomy, gbs, lecanemab]) assert.equal(question.reviewStatus, "draft");
+});
