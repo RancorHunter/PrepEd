@@ -2056,5 +2056,741 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0030",
+    "stem": "A 76-year-old has never received an RSV vaccine and asks whether vaccination is recommended. Which advice is correct under current CDC guidance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Give one dose of an FDA-licensed RSV vaccine; routine annual revaccination is not currently recommended"
+      },
+      {
+        "id": "B",
+        "text": "Give RSV vaccine every year before winter"
+      },
+      {
+        "id": "C",
+        "text": "Vaccinate only if the patient has a current RSV infection"
+      },
+      {
+        "id": "D",
+        "text": "Do not vaccinate adults older than 75 years"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "CDC recommends a single dose of any FDA-licensed RSV vaccine for all adults ages 75 years and older and for adults ages 50 to 74 years at increased risk of severe RSV illness. The RSV vaccine is not currently an annual vaccine; adults who have already received one dose should not receive another at this time.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "CDC currently recommends one dose, not annual revaccination."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "RSV vaccine is preventive and is not administered as treatment for an active infection."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "All adults ages 75 years and older are recommended to receive one dose if not previously vaccinated."
+        }
+      ]
+    },
+    "clinicalPearl": "Give one RSV vaccine dose to adults ≥75 years and adults 50–74 years at increased risk; do not repeat annually after a prior dose.",
+    "references": [
+      {
+        "title": "RSV Vaccine Guidance for Adults",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/adults.html",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "RSV vaccination in older adults",
+      "bodySystems": [
+        "respiratory",
+        "preventive"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0031",
+    "stem": "A 30-year-old with moderate persistent asthma is well controlled on an inhaled corticosteroid-containing regimen and has just learned she is pregnant. She asks whether she should stop the inhaled corticosteroid to protect the fetus. What is the best advice?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stop all controller medication during the first trimester"
+      },
+      {
+        "id": "B",
+        "text": "Use only a short-acting bronchodilator until delivery"
+      },
+      {
+        "id": "C",
+        "text": "Continue ICS-containing therapy; poor asthma control and exacerbations pose greater risk than usual doses of controller treatment"
+      },
+      {
+        "id": "D",
+        "text": "Reduce all asthma medication by half regardless of control"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "GINA advises pregnant patients with asthma not to stop ICS-containing therapy. Poorly controlled asthma and exacerbations are associated with adverse maternal and fetal outcomes, while usual doses of inhaled corticosteroids and beta₂-agonists have reassuring safety data. Monitor asthma control every 4 to 6 weeks during pregnancy and avoid stepping down therapy until after delivery when possible.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Stopping ICS during pregnancy increases the risk of exacerbations and poor maternal-fetal outcomes."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "SABA-only treatment does not provide adequate anti-inflammatory control for persistent asthma."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Routine dose reduction is not recommended; treatment should be based on asthma control and clinical need."
+        }
+      ]
+    },
+    "clinicalPearl": "Do not stop ICS-containing asthma therapy during pregnancy; monitor control every 4–6 weeks and prioritize preventing exacerbations.",
+    "references": [
+      {
+        "title": "Global Strategy for Asthma Management and Prevention: 2025 Update",
+        "organization": "Global Initiative for Asthma",
+        "url": "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2025-Update-25_11_08-WMSA.pdf",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "asthma controller therapy during pregnancy",
+      "bodySystems": [
+        "respiratory",
+        "reproductive"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0032",
+    "stem": "A 68-year-old has a new, unexplained unilateral moderate pleural effusion. There is no clear clinical evidence of heart failure, and the cause is unknown. What is the most appropriate next diagnostic step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Begin long-term diuretic therapy without sampling the fluid"
+      },
+      {
+        "id": "B",
+        "text": "Perform image-guided diagnostic thoracentesis and send pleural fluid for appropriate biochemical, microbiologic, and cytologic studies"
+      },
+      {
+        "id": "C",
+        "text": "Repeat chest radiography in 6 months without further evaluation"
+      },
+      {
+        "id": "D",
+        "text": "Start empiric chemotherapy based on the radiograph"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "A new unexplained unilateral pleural effusion generally requires diagnostic evaluation. The British Thoracic Society recommends image-guided thoracentesis to reduce complications. Pleural fluid testing is selected according to the differential diagnosis and may include protein and LDH for Light's criteria, cell count, pH, microbiology, and cytology.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Diuretics without diagnostic evaluation may delay recognition of infection, malignancy, or another cause."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A new unexplained unilateral effusion should not be left unevaluated for 6 months."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Malignancy requires diagnostic confirmation; treatment should not be initiated from an effusion on radiography alone."
+        }
+      ]
+    },
+    "clinicalPearl": "Use image-guided diagnostic thoracentesis for a new unexplained unilateral pleural effusion; tailor fluid studies to the suspected cause.",
+    "references": [
+      {
+        "title": "British Thoracic Society Guideline for Pleural Disease",
+        "organization": "British Thoracic Society",
+        "url": "https://doi.org/10.1136/thorax-2023-220304",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "diagnostic thoracentesis for unexplained pleural effusion",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0033",
+    "stem": "A 52-year-old reports years of daily productive cough and recurrent lower respiratory infections despite appropriate treatment. Bronchiectasis is suspected. Which imaging study is used to confirm the diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A single chest radiograph"
+      },
+      {
+        "id": "B",
+        "text": "Ventilation-perfusion scanning"
+      },
+      {
+        "id": "C",
+        "text": "Low-dose CT screening for lung cancer"
+      },
+      {
+        "id": "D",
+        "text": "Thin-section high-resolution CT of the chest"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "Bronchiectasis is confirmed by chest CT demonstrating abnormal bronchial dilatation and related airway changes; thin-section high-resolution CT is the diagnostic imaging standard. Clinical evaluation should also assess causes, sputum microbiology, lung function, and exacerbation history.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Chest radiography may be abnormal but lacks the sensitivity and detail needed to confirm bronchiectasis."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "A V/Q scan evaluates pulmonary perfusion and ventilation, not bronchial dilatation."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Low-dose CT screening protocols are designed for lung cancer screening and are not the diagnostic test for bronchiectasis."
+        }
+      ]
+    },
+    "clinicalPearl": "Confirm suspected bronchiectasis with thin-section high-resolution chest CT; also assess sputum microbiology and lung function.",
+    "references": [
+      {
+        "title": "European Respiratory Society Guideline for Management of Adult Bronchiectasis: Clinical Summary",
+        "organization": "European Respiratory Society",
+        "url": "https://doi.org/10.1183/20734735.0001-2026",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "high-resolution CT diagnosis of bronchiectasis",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0034",
+    "stem": "A 58-year-old with rheumatoid arthritis develops progressive exertional dyspnea, dry cough, and fine bibasilar inspiratory crackles. Connective tissue disease-associated interstitial lung disease is suspected. Which evaluation is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Obtain pulmonary function tests including FVC and DLCO and high-resolution CT; PFTs should not replace HRCT when ILD is suspected"
+      },
+      {
+        "id": "B",
+        "text": "Use a peak flow meter alone to exclude ILD"
+      },
+      {
+        "id": "C",
+        "text": "Order only a routine chest radiograph and stop evaluation if it is normal"
+      },
+      {
+        "id": "D",
+        "text": "Begin long-term antibiotics without further testing"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Evaluation of suspected connective tissue disease-associated ILD includes clinical risk assessment, pulmonary function testing (including FVC and DLCO), and high-resolution CT. ERS/EULAR guidance recommends against replacing HRCT with PFTs alone for ILD screening in relevant connective tissue diseases. A normal peak flow or routine chest radiograph does not exclude ILD.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Peak expiratory flow is used mainly for obstructive airway disease and cannot exclude interstitial lung disease."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A routine chest radiograph may miss early ILD; HRCT and PFTs are needed when suspicion is significant."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antibiotics do not diagnose or treat autoimmune-associated ILD without evidence of infection."
+        }
+      ]
+    },
+    "clinicalPearl": "In suspected connective tissue disease-associated ILD, assess lung function with FVC/DLCO and obtain HRCT; PFTs alone do not replace HRCT.",
+    "references": [
+      {
+        "title": "ERS/EULAR Clinical Practice Guidelines for Connective Tissue Disease-Associated Interstitial Lung Disease",
+        "organization": "European Respiratory Society and European Alliance of Associations for Rheumatology",
+        "url": "https://doi.org/10.1183/13993003.02533-2024",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "evaluation of connective tissue disease-associated interstitial lung disease",
+      "bodySystems": [
+        "respiratory",
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0035",
+    "stem": "A 46-year-old has 6 weeks of cough, night sweats, weight loss, and an upper-lobe cavitary lesion on chest radiography. Pulmonary tuberculosis is suspected. What is the most appropriate immediate approach?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Treat as uncomplicated community-acquired pneumonia and allow the patient to remain in the waiting room"
+      },
+      {
+        "id": "B",
+        "text": "Obtain a tuberculin skin test only and wait several weeks"
+      },
+      {
+        "id": "C",
+        "text": "Institute airborne infection isolation and collect respiratory specimens for AFB smear, mycobacterial culture, and a nucleic acid amplification test"
+      },
+      {
+        "id": "D",
+        "text": "Exclude tuberculosis if the first sputum smear is negative"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Suspected infectious pulmonary tuberculosis requires prompt airborne infection isolation and microbiologic evaluation. CDC recommends respiratory specimens for acid-fast bacillus smear, mycobacterial culture, and nucleic acid amplification testing; at least three sputum specimens are generally collected at 8- to 24-hour intervals, with one early-morning specimen. A negative smear does not exclude TB, and treatment should not be delayed when clinical suspicion is high after appropriate specimens are collected.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Failure to isolate a patient with suspected infectious pulmonary TB risks transmission to others."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "A TST or IGRA identifies TB infection but does not diagnose active pulmonary disease or replace sputum testing."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A negative smear does not rule out pulmonary TB; culture and NAAT are also required."
+        }
+      ]
+    },
+    "clinicalPearl": "Use airborne isolation for suspected infectious pulmonary TB and obtain sputum for AFB smear, NAAT, and culture; a negative smear does not exclude disease.",
+    "references": [
+      {
+        "title": "Clinical and Laboratory Diagnosis for Tuberculosis",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/tb/hcp/testing-diagnosis/clinical-and-laboratory-diagnosis.html",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "initial evaluation and infection control for suspected pulmonary tuberculosis",
+      "bodySystems": [
+        "respiratory",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0036",
+    "stem": "A 64-year-old presents with acute dyspnea, pleuritic chest pain, tachycardia, and unilateral leg swelling. A validated clinical prediction tool indicates a high probability of acute pulmonary embolism (>50%). Which diagnostic strategy is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use a negative D-dimer to avoid imaging despite high clinical probability"
+      },
+      {
+        "id": "B",
+        "text": "Obtain CT pulmonary angiography to confirm or exclude pulmonary embolism"
+      },
+      {
+        "id": "C",
+        "text": "Order a chest radiograph as the definitive test"
+      },
+      {
+        "id": "D",
+        "text": "Wait 48 hours and repeat the clinical probability score"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2026 AHA/ACC acute pulmonary embolism guideline recommends imaging for patients with high clinical probability of PE. CT pulmonary angiography is preferred over V/Q scanning in most patients undergoing imaging evaluation. D-dimer is most useful in patients with low or intermediate pretest probability and should not be used to rule out PE in a high-probability patient.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A negative D-dimer should not be used to exclude PE when clinical probability is high."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A chest radiograph can help evaluate alternative diagnoses but cannot confirm or exclude PE."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "High-probability PE requires prompt imaging; delaying evaluation is unsafe."
+        }
+      ]
+    },
+    "clinicalPearl": "In patients with high clinical probability of PE, proceed to imaging—usually CTPA; do not rely on D-dimer to rule out disease.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults",
+        "organization": "American Heart Association and American College of Cardiology",
+        "url": "https://doi.org/10.1016/j.jacc.2025.11.005",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "CT pulmonary angiography for high-probability pulmonary embolism",
+      "bodySystems": [
+        "respiratory",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0037",
+    "stem": "A 72-year-old with COPD is clinically stable. Resting room-air oxygen saturation is 87% on two separate assessments several weeks apart. There is no acute exacerbation. Which long-term oxygen recommendation is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Do not prescribe oxygen unless saturation falls below 80%"
+      },
+      {
+        "id": "B",
+        "text": "Prescribe oxygen only during exercise"
+      },
+      {
+        "id": "C",
+        "text": "Prescribe long-term oxygen therapy for at least 15 hours per day because stable resting saturation is ≤88%"
+      },
+      {
+        "id": "D",
+        "text": "Prescribe oxygen for one week and discontinue regardless of reassessment"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "GOLD 2027 recommends long-term oxygen therapy for stable COPD with severe chronic resting hypoxemia, including oxygen saturation at or below 88% confirmed on two assessments over approximately three weeks. LTOT is generally prescribed for at least 15 hours per day. Moderate resting desaturation alone does not confer the same survival benefit.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The threshold for severe resting hypoxemia is substantially higher than 80%; SpO2 ≤88% qualifies when chronic and stable."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "This patient has severe chronic resting hypoxemia and qualifies for LTOT, not only ambulatory oxygen."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "LTOT is prescribed for chronic hypoxemia and requires reassessment, not an arbitrary one-week course."
+        }
+      ]
+    },
+    "clinicalPearl": "Prescribe LTOT for stable COPD with severe chronic resting hypoxemia (SpO2 ≤88% or PaO2 ≤55 mm Hg), generally for at least 15 hours daily.",
+    "references": [
+      {
+        "title": "Global Strategy for Prevention, Diagnosis and Management of COPD: 2027 Report",
+        "organization": "Global Initiative for Chronic Obstructive Lung Disease",
+        "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf",
+        "year": 2027,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "long-term oxygen therapy criteria in stable COPD",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0038",
+    "stem": "A 67-year-old with COPD has had two moderate exacerbations in the past year despite adherence to LABA/LAMA therapy. Blood eosinophils are 350 cells/µL, and there is no history of recurrent pneumonia. What is the most appropriate maintenance escalation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stop all long-acting bronchodilators and use short-acting albuterol alone"
+      },
+      {
+        "id": "B",
+        "text": "Add an inhaled corticosteroid to LABA/LAMA to provide triple therapy, with review of pneumonia risk"
+      },
+      {
+        "id": "C",
+        "text": "Start chronic oral prednisone as maintenance therapy"
+      },
+      {
+        "id": "D",
+        "text": "Add an inhaled corticosteroid alone and discontinue both long-acting bronchodilators"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "GOLD 2027 supports escalation to LABA/LAMA/ICS triple therapy for patients who continue to have exacerbations on LABA/LAMA, with greater expected benefit at higher blood eosinophil counts. A count of 350 cells/µL supports likely benefit. Review prior pneumonia, adverse effects, and the patient's exacerbation history when balancing ICS benefits and risks.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Long-acting bronchodilators remain foundational maintenance therapy and should not be stopped without a reason."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Chronic oral corticosteroids are not routine stable COPD maintenance because of substantial systemic harms."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "ICS monotherapy is not recommended as COPD maintenance; the bronchodilator backbone should be maintained."
+        }
+      ]
+    },
+    "clinicalPearl": "For COPD with recurrent exacerbations despite LABA/LAMA and blood eosinophils ≥300 cells/µL, consider adding ICS to form triple therapy.",
+    "references": [
+      {
+        "title": "Global Strategy for Prevention, Diagnosis and Management of COPD: 2027 Report",
+        "organization": "Global Initiative for Chronic Obstructive Lung Disease",
+        "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf",
+        "year": 2027,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "triple inhaled therapy escalation in COPD with eosinophilia",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0039",
+    "stem": "A 55-year-old completes treatment for community-acquired pneumonia. Fever, cough, and dyspnea resolve within 5 to 7 days, and there are no persistent symptoms or other concerning findings. What follow-up imaging is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Obtain a chest radiograph every month for 6 months"
+      },
+      {
+        "id": "B",
+        "text": "Obtain routine CT of the chest in every patient"
+      },
+      {
+        "id": "C",
+        "text": "Repeat chest radiography within 48 hours to document complete clearing"
+      },
+      {
+        "id": "D",
+        "text": "Do not routinely obtain follow-up chest imaging when symptoms resolve; reassess or image if symptoms persist or another indication exists"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "The ATS/IDSA guideline suggests not routinely obtaining follow-up chest imaging in adults with community-acquired pneumonia whose symptoms have resolved within 5 to 7 days. Imaging is appropriate for persistent symptoms, suspected complications, or concern for an alternative diagnosis. Patients who independently meet lung cancer screening criteria should continue recommended screening.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Monthly imaging is not recommended and adds unnecessary radiation and cost."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Routine CT is not indicated after uncomplicated clinical recovery."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Radiographic resolution often lags behind clinical improvement; repeat imaging within 48 hours is unnecessary when symptoms resolve."
+        }
+      ]
+    },
+    "clinicalPearl": "Do not routinely repeat chest imaging after CAP if symptoms resolve within 5 to 7 days; image for persistent symptoms or another clinical indication.",
+    "references": [
+      {
+        "title": "Diagnosis and Treatment of Adults with Community-Acquired Pneumonia: An Official Clinical Practice Guideline of the ATS and IDSA",
+        "organization": "American Thoracic Society and Infectious Diseases Society of America",
+        "url": "https://doi.org/10.1164/rccm.201908-1581ST",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "follow-up imaging after community-acquired pneumonia",
+      "bodySystems": [
+        "respiratory",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
