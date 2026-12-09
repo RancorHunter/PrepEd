@@ -1405,5 +1405,82 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0020",
+    "stem": "A 29-year-old who is Rh-negative and unsensitized is 28 weeks' pregnant. Which preventive intervention is indicated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Administer routine Rh(D) immune globulin at approximately 28 weeks and again postpartum if the newborn is Rh-positive"
+      },
+      {
+        "id": "B",
+        "text": "Withhold Rh(D) immune globulin until a future pregnancy"
+      },
+      {
+        "id": "C",
+        "text": "Administer Rh(D) immune globulin only if the mother develops anemia"
+      },
+      {
+        "id": "D",
+        "text": "Give anti-D immune globulin to every Rh-positive pregnant patient"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Unsensitized Rh-negative pregnant patients should receive routine Rh(D) immune globulin at about 28 weeks and postpartum within 72 hours if the newborn is Rh-positive, as well as after sensitizing events when indicated.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Routine antenatal prophylaxis and postpartum dosing when indicated reduce maternal alloimmunization risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Waiting until a future pregnancy does not prevent sensitization in the current pregnancy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Maternal anemia is not the indication for Rh(D) immune globulin."
+        },
+        {
+          "whyIncorrect": "Rh-positive patients do not need Rh(D) immune globulin."
+        }
+      ]
+    },
+    "clinicalPearl": "Give Rh(D) immune globulin to unsensitized Rh-negative pregnant patients at about 28 weeks and postpartum if the infant is Rh-positive.",
+    "references": [
+      {
+        "title": "Prevention of Rh D Alloimmunization",
+        "organization": "ACOG",
+        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2017/08/prevention-of-rh-d-alloimmunization",
+        "year": 2017,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "Rh(D) alloimmunization prevention",
+      "bodySystems": [
+        "reproductive",
+        "hematologic"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
