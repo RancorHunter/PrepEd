@@ -42,7 +42,7 @@ function stopTimer(){ if(state.timerId){clearInterval(state.timerId);state.timer
 function startTimer(seconds){ stopTimer(); state.timerSeconds=seconds; const tick=()=>{const m=String(Math.floor(state.timerSeconds/60)).padStart(2,"0"),s=String(state.timerSeconds%60).padStart(2,"0");$("timer").textContent="Time "+m+":"+s;if(state.timerSeconds<=0){stopTimer();finishSession(true);}else state.timerSeconds--;};tick();state.timerId=setInterval(tick,1000); }
 function start(mode, questions, mock=null, timed=false) {
   if(!questions.length){notice("No eligible questions were found for this mode. Try another mode or check the selected certification and review status.","error");return;}
-  stopTimer(); state.mode=mode; state.session=questions; state.mock=mock; state.index=0; state.responses={}; state.selected=null; state.submitted=false; state.optionOrder={};
+  stopTimer(); examSelect.disabled=true; state.mode=mode; state.session=questions; state.mock=mock; state.index=0; state.responses={}; state.selected=null; state.submitted=false; state.optionOrder={};
   $("results").classList.remove("show"); $("questionArea").classList.add("active"); renderQuestion();
   if(timed) startTimer(mock?state.blueprints[state.examId].exam.durationMinutes*60:15*60);
   $("questionArea").scrollIntoView({behavior:"smooth",block:"start"});
@@ -99,8 +99,8 @@ function renderQuestion(){
     $("options").append(button);
   });
   const bookmarked=getBookmarkedQuestionIds().includes(question.questionId);$("bookmark").textContent=bookmarked?"★ Bookmarked":"☆ Bookmark";
-  $("previous").disabled=state.index===0;$("submit").hidden=state.submitted;$("next").hidden=!state.submitted;
-  $("next").textContent=state.index===state.session.length-1?"Finish session":"Next";
+  $("previous").disabled=state.index===0;$("submit").hidden=state.submitted;$("next").hidden=false;
+  $("next").textContent=state.index===state.session.length-1?"Finish session":state.submitted?"Next":"Skip";
   $("feedback").classList.toggle("show",state.submitted);
   if(state.submitted)renderFeedback(question,state.selected);
 }
@@ -129,7 +129,7 @@ function submitAnswer(){
 }
 function nextQuestion(){if(state.index<state.session.length-1){state.index++;renderQuestion();return;}finishSession(false);}
 function finishSession(timeExpired=false){
-  stopTimer();const items=state.session.map(x=>x.question);
+  stopTimer();examSelect.disabled=false;const items=state.session.map(x=>x.question);
   const score=state.mock?scoreMockExam(state.mock,state.responses):scoreAttempt(items,state.responses);
   $("questionArea").classList.remove("active");$("results").classList.add("show");
   const label=state.mock?" scored questions (simulated pretest excluded)":" questions";
@@ -156,6 +156,6 @@ $("submit").addEventListener("click",submitAnswer);$("next").addEventListener("c
 $("previous").addEventListener("click",()=>{if(state.index>0){state.index--;renderQuestion();}});
 $("bookmark").addEventListener("click",()=>{const question=state.session[state.index]?.question;if(!question)return;const on=!getBookmarkedQuestionIds().includes(question.questionId);try{setBookmarked(question.questionId,on);$("bookmark").textContent=on?"★ Bookmarked":"☆ Bookmark";renderProgress();}catch(error){notice(error.message,"error");}});
 $("reviewMissed").addEventListener("click",()=>{ $("results").classList.remove("show");startMode("missed");});
-$("newSession").addEventListener("click",()=>{$("results").classList.remove("show");$("questionArea").classList.remove("active");window.scrollTo({top:0,behavior:"smooth"});});
+$("newSession").addEventListener("click",()=>{$("results").classList.remove("show");$("questionArea").classList.remove("active");examSelect.disabled=false;window.scrollTo({top:0,behavior:"smooth"});});
 window.addEventListener("beforeunload",stopTimer);
 loadBank();

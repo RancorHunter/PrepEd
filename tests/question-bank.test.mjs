@@ -263,3 +263,25 @@ test("all current FNP questions are draft-only and release mode remains closed",
   assert.equal(filterQuestions(questions, { examId: "aanpcb-fnp-c", reviewStatuses: ["draft"] }).length, 439);
   assert.equal(filterQuestions(questions, { examId: "ancc-fnp-bc", reviewStatuses: ["draft"] }).length, 439);
 });
+
+
+test("a question leaves the missed list after its latest attempt is correct", () => {
+  const values = new Map();
+  const storage = {
+    getItem: key => values.has(key) ? values.get(key) : null,
+    setItem: (key, value) => values.set(key, value),
+    removeItem: key => values.delete(key)
+  };
+  const question = {
+    questionId: "LATEST-MISS-1", correctOptionId: "B",
+    taxonomy: { subjectId: "cardiovascular" },
+    examMappings: { aanpcbFnpC: { practiceDomain: "assess" } }
+  };
+  recordAttempt(question, "A", { examId: "aanpcb-fnp-c", storage, attemptedAt: "2026-12-09T10:00:00.000Z" });
+  assert.deepEqual(getProgressSummary({ examId: "aanpcb-fnp-c", storage }).missedQuestionIds, ["LATEST-MISS-1"]);
+  recordAttempt(question, "B", { examId: "aanpcb-fnp-c", storage, attemptedAt: "2026-12-09T10:05:00.000Z" });
+  const summary = getProgressSummary({ examId: "aanpcb-fnp-c", storage });
+  assert.deepEqual(summary.missedQuestionIds, []);
+  assert.equal(summary.attempts, 2, "historical attempts remain in lifetime progress");
+  assert.equal(summary.correct, 1);
+});

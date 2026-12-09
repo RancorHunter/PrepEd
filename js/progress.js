@@ -14,7 +14,10 @@ export function recordAttempt(question,selectedOptionId,{examId,attemptedAt=new 
 export function getProgressSummary({examId,storage}={}){
   const attempts=attemptsFor(storage).filter(item=>!examId||item.examId===examId),correct=attempts.filter(item=>item.correct).length,bySubject={};
   for(const item of attempts){if(!item.subjectId)continue;bySubject[item.subjectId]??={attempts:0,correct:0};bySubject[item.subjectId].attempts++;if(item.correct)bySubject[item.subjectId].correct++;}
-  return{attempts:attempts.length,correct,incorrect:attempts.length-correct,accuracyPercent:attempts.length?Math.round(correct/attempts.length*1000)/10:0,missedQuestionIds:[...new Set(attempts.filter(item=>!item.correct).map(item=>item.questionId))],bySubject};
+  const latestByQuestion=new Map();
+  for(const item of attempts)latestByQuestion.set(item.questionId,item);
+  const missedQuestionIds=[...latestByQuestion.values()].filter(item=>!item.correct).map(item=>item.questionId);
+  return{attempts:attempts.length,correct,incorrect:attempts.length-correct,accuracyPercent:attempts.length?Math.round(correct/attempts.length*1000)/10:0,missedQuestionIds,bySubject};
 }
 export function setBookmarked(id,on=true,storage){
   if(typeof id!=="string"||!id.trim())throw new Error("Question ID is required");

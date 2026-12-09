@@ -102,10 +102,17 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
   env.modes.find(mode=>mode.dataset.mode==="mock").click();
   assert.equal(env.get("position").textContent,"1 / 150");
   assert.match(env.get("timer").textContent,/180:00/);
+  assert.equal(env.get("examSelect").disabled,true,"certification is locked during an active mock exam");
+  assert.equal(env.get("next").hidden,false,"unanswered mock-exam questions can be skipped");
+  assert.equal(env.get("next").textContent,"Skip");
+  for(let i=0;i<150;i++)env.get("next").click();
+  assert.ok(env.get("results").classList.contains("show"),"skipping through the exam reaches its results");
+  assert.equal(env.get("examSelect").disabled,false,"certification unlocks after the session");
   env.get("examSelect").value="ancc-fnp-bc";env.get("examSelect").dispatch("change");
   env.modes.find(mode=>mode.dataset.mode==="mock").click();
   assert.equal(env.get("position").textContent,"1 / 175");
   assert.match(env.get("timer").textContent,/210:00/);
+  assert.equal(env.get("examSelect").disabled,true);
   for(const handler of env.windowListeners.beforeunload||[])handler();
 
   const release=installEnvironment({search:"",prompt:"hypertension",values:env.values});
