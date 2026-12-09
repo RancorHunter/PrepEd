@@ -17,7 +17,7 @@ Audit starting commit: `1d80b56b3a68aa60254193cdd6fd5406eeb05b58`
 
 | Category | Current | Target |
 |---|---:|---:|
-| Cardiovascular | 36 | 130 |
+| Cardiovascular | 41 | 130 |
 | Respiratory / Infectious | 23 | 90 |
 | Endocrine / Metabolic / Hematology | 17 | 100 |
 | GI / Hepatobiliary | 22 | 80 |
@@ -30,7 +30,7 @@ Audit starting commit: `1d80b56b3a68aa60254193cdd6fd5406eeb05b58`
 | Advanced Pharmacology / Medication Safety | 19 | 60 |
 | Integrated Multisystem | 22 | 60 |
 | Population Health / Screening / Prevention | 20 | 40 |
-| **Total** | **276** | **1,000** |
+| **Total** | **281** | **1,000** |
 
 All 276 items are marked `draft`. No item is approved for release. The category allocations are PrepEd authoring targets, not official board percentages.
 
@@ -68,7 +68,7 @@ The stored answer-key positions were highly imbalanced before display randomizat
 `RancorHunter/xtool` is a fork of the Xtool SwiftPM/Xcode replacement used to build, sign, and deploy iOS apps. PrepEd is currently a browser-based HTML/JavaScript app, so Xtool is not a suitable build or test dependency for the present FNP work. It was inspected but not modified. It may become relevant only if PrepEd later gains a native iOS app.
 
 ## Remaining release blockers
-- The FNP bank is 276/1,000; 724 questions remain. The ANCC blueprint source URL was corrected to the current PDF linked from the official certification page after identifying an older duplicate PDF with conflicting counts.
+- The FNP bank is 281/1,000; 719 questions remain. Five new cardiovascular questions were added after the initial audit, following the same source and mapping requirements. The ANCC blueprint source URL was corrected to the current PDF linked from the official certification page after identifying an older duplicate PDF with conflicting counts.
 - All existing items remain drafts and require clinical review before release.
 - Reference URLs have not all been independently opened and checked for currentness.
 - The FNP page has passed JavaScript syntax checks and an automated DOM smoke test (18 tests, 0 failures), but a real browser/device end-to-end test is still required.
