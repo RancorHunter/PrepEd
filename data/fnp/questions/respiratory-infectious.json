@@ -219,5 +219,79 @@
       },
       "reviewStatus": "draft"
     }
-  ]
+  ],
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0004",
+    "stem": "A 29-year-old has seasonal sneezing, nasal itching, clear rhinorrhea, and watery eyes without fever or facial pain. Symptoms persist most days. Which treatment is an appropriate first-line option?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oral antibiotics"
+      },
+      {
+        "id": "B",
+        "text": "Regular intranasal corticosteroid with correct spray technique"
+      },
+      {
+        "id": "C",
+        "text": "Long-term oral prednisone"
+      },
+      {
+        "id": "D",
+        "text": "Topical nasal decongestant continuously for months"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Intranasal corticosteroids are effective first-line therapy for persistent or moderate-to-severe allergic rhinitis and should be used consistently with proper technique.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Antibiotics do not treat allergic inflammation."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Systemic corticosteroids are not routine because safer effective options exist."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Prolonged topical decongestant use can cause rhinitis medicamentosa."
+        }
+      ]
+    },
+    "clinicalPearl": "Persistent allergic rhinitis responds well to regular intranasal corticosteroid use.",
+    "references": [
+      {
+        "title": "Rhinitis 2020: A Practice Parameter Update",
+        "organization": "AAAAI/ACAAI",
+        "url": "https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/Rhinitis-2020.pdf",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "allergic rhinitis",
+      "bodySystems": [
+        "respiratory",
+        "allergy"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  }
 ]
