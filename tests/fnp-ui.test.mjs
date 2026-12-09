@@ -5,16 +5,17 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),"..");
-class FakeClassList {
-  constructor(element){this.element=element;this.values=new Set();}
+const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),"utf8"));
+class FakeClassList{
+  constructor(){this.values=new Set();}
   add(name){this.values.add(name);}
   remove(name){this.values.delete(name);}
   contains(name){return this.values.has(name);}
   toggle(name,force){const next=force===undefined?!this.values.has(name):Boolean(force);next?this.values.add(name):this.values.delete(name);return next;}
 }
-class FakeElement {
-  constructor(tag="div"){this.tagName=tag;this.children=[];this.listeners={};this.dataset={};this.classList=new FakeClassList(this);this.value="";this.text="";this.hidden=false;this.disabled=false;this.style={};}
-  set className(value){this.classList.values=new Set(String(value).split(/\s+/).filter(Boolean));}
+class FakeElement{
+  constructor(tag="div"){this.tagName=tag;this.children=[];this.listeners={};this.dataset={};this.classList=new FakeClassList();this.value="";this.text="";this.hidden=false;this.disabled=false;this.style={};}
+  set className(value){this.classList.values=new Set(String(value).split(/\\s+/).filter(Boolean));}
   get className(){return [...this.classList.values].join(" ");}
   set textContent(value){this.text=String(value??"");this.children=[];}
   get textContent(){return this.text+this.children.map(child=>child.textContent).join("");}
@@ -25,65 +26,94 @@ class FakeElement {
   click(){if(!this.disabled&&!this.hidden)this.dispatch("click");}
   scrollIntoView(){}
 }
-test("FNP browser module loads the bank and runs a persisted quiz and mock exam",async t=>{
-  const previous={document:globalThis.document,window:globalThis.window,fetch:globalThis.fetch,localStorage:globalThis.localStorage,setInterval:globalThis.setInterval,clearInterval:globalThis.clearInterval};
-  t.after(()=>{for(const [key,value] of Object.entries(previous)){if(value===undefined)delete globalThis[key];else globalThis[key]=value;}});
-  const elements=new Map();
-  const get=id=>{if(!elements.has(id))elements.set(id,new FakeElement());return elements.get(id);};
+function installEnvironment({search="",prompt="hypertension",values=new Map()}={}){
+  const elements=new Map(),get=id=>{if(!elements.has(id))elements.set(id,new FakeElement());return elements.get(id);};
   const modes=["daily","quick","timed","missed","weakest","level","mock","bookmarks","concept"].map(mode=>{const el=new FakeElement("button");el.dataset.mode=mode;return el;});
+  const windowListeners={};
   globalThis.document={
     getElementById:get,
     createElement:tag=>new FakeElement(tag),
     querySelectorAll(selector){if(selector==="[data-mode]")return modes;if(selector===".option")return get("options").children;return [];}
   };
-  const windowListeners={};
-  globalThis.window={location:{search:"?preview=drafts"},prompt:()=>null,addEventListener(type,handler){(windowListeners[type]??=[]).push(handler);}};
-  const values=new Map();
+  globalThis.window={location:{search},prompt:()=>prompt,addEventListener(type,handler){(windowListeners[type]??=[]).push(handler);},scrollTo(){}};
   globalThis.localStorage={getItem:key=>values.has(key)?values.get(key):null,setItem:(key,value)=>values.set(key,value),removeItem:key=>values.delete(key)};
-  globalThis.fetch=async url=>{
-    const file=path.join(root,String(url).replace(/^\.\//,""));
-    return{ok:true,json:async()=>JSON.parse(fs.readFileSync(file,"utf8"))};
-  };
-  let timerId=0;
-  globalThis.setInterval=()=>++timerId;
-  globalThis.clearInterval=()=>{};
-  get("examSelect").value="aanpcb-fnp-c";
-  get("customCount").value="10";
-  get("customSubject").value="";
-  get("bankCount").textContent="—";
-  await import("../js/fnp-app.js?ui-test=1");
-  for(let i=0;i<30&&get("bankCount").textContent==="—";i++)await new Promise(resolve=>setTimeout(resolve,0));
-  assert.equal(get("bankCount").textContent,"345");
-  assert.match(get("status").textContent,/DEVELOPMENT PREVIEW/);
+  globalThis.fetch=async url=>{const file=path.join(root,String(url).replace(/^\.\//,""));return{ok:true,json:async()=>JSON.parse(fs.readFileSync(file,"utf8"))};};
+  let timerId=0;globalThis.setInterval=()=>++timerId;globalThis.clearInterval=()=>{};
+  get("examSelect").value="aanpcb-fnp-c";get("customCount").value="10";get("customSubject").value="";
+  return{get,modes,windowListeners,values};
+}
+async function waitFor(predicate){for(let i=0;i<50&&!predicate();i++)await new Promise(resolve=>setTimeout(resolve,0));assert.ok(predicate(),"timed out waiting for app initialization");}
+test("FNP browser app exercises study modes, scoring, persistence, and both mock blueprints",async t=>{
+  const previous={document:globalThis.document,window:globalThis.window,fetch:globalThis.fetch,localStorage:globalThis.localStorage,setInterval:globalThis.setInterval,clearInterval:globalThis.clearInterval};
+  t.after(()=>{for(const [key,value] of Object.entries(previous)){if(value===undefined)delete globalThis[key];else globalThis[key]=value;}});
+  const env=installEnvironment({search:"?preview=drafts",prompt:"hypertension"});
+  const allQuestions=read("data/fnp/metadata.json").categories.flatMap(category=>read(category.file));
+  await import("../js/fnp-app.js?ui-test=all-modes");
+  await waitFor(()=>env.get("bankCount").textContent==="345");
+  assert.match(env.get("status").textContent,/DEVELOPMENT PREVIEW/);
 
-  modes.find(mode=>mode.dataset.mode==="quick").click();
-  assert.equal(get("position").textContent,"1 / 10");
-  assert.equal(get("options").children.length,4);
-  const firstOrder=get("options").children.map(option=>option.textContent);
-  get("bookmark").click();
-  assert.equal(get("bookmark").textContent,"★ Bookmarked");
-  get("options").children[0].click();
-  get("submit").click();
-  assert.ok(get("feedback").classList.contains("show"));
-  assert.equal(get("options").children.length,4);
-  assert.deepEqual(get("options").children.map(option=>option.textContent),firstOrder,"answer order stays fixed after submission");
-  assert.match(get("feedback").textContent,/Clinical pearl:/);
-  assert.match(get("progressDetails").textContent,/1 bookmarked/);
-
-  for(let i=0;i<9;i++){
-    get("next").click();
-    get("options").children[0].click();
-    get("submit").click();
+  env.modes.find(mode=>mode.dataset.mode==="quick").click();
+  assert.equal(env.get("position").textContent,"1 / 10");
+  assert.equal(env.get("options").children.length,4);
+  const firstQuestion=allQuestions.find(question=>question.stem===env.get("stem").textContent);
+  assert.ok(firstQuestion);
+  const firstOrder=env.get("options").children.map(option=>option.textContent);
+  env.get("bookmark").click();
+  assert.equal(env.get("bookmark").textContent,"★ Bookmarked");
+  for(let i=0;i<10;i++){
+    const question=allQuestions.find(item=>item.stem===env.get("stem").textContent);
+    assert.ok(question);
+    const wrong=env.get("options").children.find(option=>option.dataset.optionId!==question.correctOptionId);
+    assert.ok(wrong);
+    wrong.click();env.get("submit").click();
+    assert.ok(env.get("feedback").classList.contains("show"));
+    assert.match(env.get("feedback").textContent,/Clinical pearl:/);
+    if(i===0)assert.deepEqual(env.get("options").children.map(option=>option.textContent),firstOrder,"answer order stays fixed after submission");
+    env.get("next").click();
   }
-  get("next").click();
-  assert.ok(get("results").classList.contains("show"));
-  assert.match(get("resultSummary").textContent,/10/);
-  assert.equal(get("attemptCount").textContent,"10");
+  assert.ok(env.get("results").classList.contains("show"));
+  assert.match(env.get("resultSummary").textContent,/0 correct/);
+  assert.equal(env.get("attemptCount").textContent,"10");
+  assert.equal(env.get("missedCount").textContent,"10");
+  assert.ok(env.values.has("preped:fnp:v1:progress"));
+  assert.ok(env.values.has("preped:fnp:v1:bookmarks"));
+  assert.match(env.get("progressDetails").textContent,/1 bookmarked/);
 
-  get("examSelect").value="ancc-fnp-bc";
-  get("examSelect").dispatch("change");
-  modes.find(mode=>mode.dataset.mode==="mock").click();
-  assert.equal(get("position").textContent,"1 / 175");
-  assert.match(get("timer").textContent,/210:00/);
-  for(const handler of windowListeners.beforeunload||[])handler();
+  env.get("reviewMissed").click();
+  assert.equal(env.get("position").textContent,"1 / 10");
+  env.modes.find(mode=>mode.dataset.mode==="missed").click();
+  assert.equal(env.get("position").textContent,"1 / 10");
+  env.modes.find(mode=>mode.dataset.mode==="bookmarks").click();
+  assert.equal(env.get("position").textContent,"1 / 1");
+  env.modes.find(mode=>mode.dataset.mode==="weakest").click();
+  assert.match(env.get("position").textContent,/1 \\/ \\d+/);
+  env.modes.find(mode=>mode.dataset.mode==="level").click();
+  assert.match(env.get("modePill").textContent,/Level Up/);
+  env.modes.find(mode=>mode.dataset.mode==="concept").click();
+  assert.match(env.get("modePill").textContent,/Concept Quiz · hypertension/);
+  env.modes.find(mode=>mode.dataset.mode==="daily").click();
+  assert.equal(env.get("position").textContent,"1 / 1");
+  env.modes.find(mode=>mode.dataset.mode==="timed").click();
+  assert.equal(env.get("position").textContent,"1 / 10");
+  assert.match(env.get("timer").textContent,/15:00/);
+  env.get("buildCustom").click();
+  assert.equal(env.get("position").textContent,"1 / 10");
+
+  env.modes.find(mode=>mode.dataset.mode==="mock").click();
+  assert.equal(env.get("position").textContent,"1 / 150");
+  assert.match(env.get("timer").textContent,/180:00/);
+  env.get("examSelect").value="ancc-fnp-bc";env.get("examSelect").dispatch("change");
+  env.modes.find(mode=>mode.dataset.mode==="mock").click();
+  assert.equal(env.get("position").textContent,"1 / 175");
+  assert.match(env.get("timer").textContent,/210:00/);
+  for(const handler of env.windowListeners.beforeunload||[])handler();
+
+  const release=installEnvironment({search:"",prompt:"hypertension",values:env.values});
+  await import("../js/fnp-app.js?ui-test=release-gating");
+  await waitFor(()=>release.get("bankCount").textContent==="0");
+  assert.match(release.get("status").textContent,/none are approved for release yet/);
+  assert.equal(release.get("attemptCount").textContent,"10","attempt history survives app reload");
+  assert.match(release.get("progressDetails").textContent,/1 bookmarked/,"bookmarks survive app reload");
+  release.modes.find(mode=>mode.dataset.mode==="daily").click();
+  assert.match(release.get("status").textContent,/No approved questions are available/);
 });
