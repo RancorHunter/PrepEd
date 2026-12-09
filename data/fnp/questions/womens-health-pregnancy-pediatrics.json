@@ -218,5 +218,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0004",
+    "stem": "A 7-year-old has fever, sore throat, tender anterior cervical nodes, and tonsillar exudates without cough. What is the best next step before prescribing antibiotics?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Perform rapid antigen testing or throat culture for group A streptococcus"
+      },
+      {
+        "id": "B",
+        "text": "Diagnose GAS from symptoms alone in every child"
+      },
+      {
+        "id": "C",
+        "text": "Prescribe an antiviral"
+      },
+      {
+        "id": "D",
+        "text": "Order chest CT"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Clinical features can raise suspicion for GAS pharyngitis, but children require microbiologic testing; a negative rapid antigen test should generally be backed up with culture.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Symptoms alone are not sufficiently specific to establish GAS in children."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Antibiotics should target confirmed GAS, not presumed viral disease."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Chest imaging is not indicated for isolated pharyngitis without lower respiratory findings."
+        }
+      ]
+    },
+    "clinicalPearl": "In children, confirm suspected GAS pharyngitis with testing; back up a negative rapid antigen test with culture when indicated.",
+    "references": [
+      {
+        "title": "Clinical Guidance for Group A Streptococcal Pharyngitis",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/strep-throat.html",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "pediatric streptococcal pharyngitis",
+      "bodySystems": [
+        "infectious",
+        "pediatrics"
+      ],
+      "ageGroups": [
+        "child"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
