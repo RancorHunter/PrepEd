@@ -1268,5 +1268,80 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0018",
+    "stem": "A 59-year-old with type 2 diabetes taking an SGLT2 inhibitor presents with nausea, abdominal pain, and rapid breathing after several days of poor intake. Glucose is 174 mg/dL, anion gap is elevated, bicarbonate is low, and serum ketones are positive. Which diagnosis is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Euglycemic diabetic ketoacidosis"
+      },
+      {
+        "id": "B",
+        "text": "Simple dehydration without acidosis"
+      },
+      {
+        "id": "C",
+        "text": "Hyperosmolar hyperglycemic state"
+      },
+      {
+        "id": "D",
+        "text": "Acute pancreatitis without metabolic disturbance"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "SGLT2 inhibitor use can be associated with euglycemic DKA, in which ketonemia and high-anion-gap metabolic acidosis occur despite glucose that is not markedly elevated.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The elevated anion gap, low bicarbonate, and ketones indicate ketoacidosis rather than simple dehydration alone."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "HHS usually involves marked hyperglycemia and hyperosmolality with minimal ketosis."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The laboratory pattern is characteristic of ketoacidosis and cannot be explained by pancreatitis alone."
+        }
+      ]
+    },
+    "clinicalPearl": "In patients taking SGLT2 inhibitors, suspect euglycemic DKA when ketones and metabolic acidosis occur even with near-normal glucose.",
+    "references": [
+      {
+        "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report",
+        "organization": "ADA/EASD/JBDS/AACE/DTS",
+        "url": "https://diabetesjournals.org/care/article/47/8/1257/156808/Hyperglycemic-Crises-in-Adults-With-Diabetes-A",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "euglycemic diabetic ketoacidosis",
+      "bodySystems": [
+        "endocrine",
+        "renal",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
