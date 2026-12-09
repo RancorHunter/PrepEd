@@ -585,5 +585,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0009",
+    "stem": "A 68-year-old has a confirmed noncardioembolic ischemic stroke and no contraindication to antiplatelet therapy. Which long-term medication strategy is generally appropriate for secondary prevention?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Antiplatelet therapy such as aspirin or clopidogrel plus intensive vascular risk-factor management"
+      },
+      {
+        "id": "B",
+        "text": "Long-term anticoagulation for every noncardioembolic stroke"
+      },
+      {
+        "id": "C",
+        "text": "No antithrombotic therapy once symptoms resolve"
+      },
+      {
+        "id": "D",
+        "text": "Dual antiplatelet therapy indefinitely for all patients"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For noncardioembolic ischemic stroke, antiplatelet therapy is recommended for secondary prevention alongside blood pressure, lipid, diabetes, smoking, and lifestyle risk-factor management. Anticoagulation is used when a cardioembolic indication such as atrial fibrillation is present.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Anticoagulation is not routine for all noncardioembolic strokes and may increase bleeding risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Secondary prevention continues after symptoms resolve because recurrent vascular risk remains."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Long-term dual antiplatelet therapy is not routinely recommended because bleeding risk outweighs benefit for most patients."
+        }
+      ]
+    },
+    "clinicalPearl": "Use antiplatelet therapy for most noncardioembolic ischemic strokes; reserve anticoagulation for a cardioembolic indication.",
+    "references": [
+      {
+        "title": "2021 Guideline for the Prevention of Stroke in Patients With Stroke and Transient Ischemic Attack",
+        "organization": "AHA/ASA",
+        "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000375",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "stroke secondary prevention",
+      "bodySystems": [
+        "neurological",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
