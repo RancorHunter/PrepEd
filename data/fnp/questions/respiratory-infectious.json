@@ -293,5 +293,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0005",
+    "stem": "A 68-year-old with COPD has increased dyspnea, sputum volume, and purulence over three days. He is stable without respiratory failure. Which treatment principle is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No treatment because sputum changes are expected"
+      },
+      {
+        "id": "B",
+        "text": "Intensify short-acting bronchodilators and consider a short systemic steroid course; antibiotics may be indicated by symptom pattern"
+      },
+      {
+        "id": "C",
+        "text": "Use inhaled corticosteroid alone as rescue treatment"
+      },
+      {
+        "id": "D",
+        "text": "Prescribe long-term oxygen for every exacerbation"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "An acute COPD exacerbation is treated with intensified short-acting bronchodilators; a short systemic corticosteroid course is commonly indicated, and antibiotics are considered when increased sputum purulence accompanies other cardinal symptoms or ventilatory support is required.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The symptom change requires assessment and treatment, not automatic observation."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Inhaled corticosteroid monotherapy is not a rapid rescue regimen."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Long-term oxygen is based on qualifying chronic hypoxemia, not every transient exacerbation."
+        }
+      ]
+    },
+    "clinicalPearl": "Assess COPD exacerbation severity and use bronchodilators, selective systemic steroids, and antibiotics when indicated.",
+    "references": [
+      {
+        "title": "Global Strategy for Prevention, Diagnosis and Management of COPD",
+        "organization": "GOLD",
+        "url": "https://goldcopd.org/2026-gold-report/",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "acute COPD exacerbation",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
