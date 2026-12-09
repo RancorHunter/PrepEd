@@ -1180,5 +1180,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0017",
+    "stem": "A 27-year-old with a positive pregnancy test has unilateral pelvic pain, shoulder-tip pain, dizziness, and blood pressure 86/54 mm Hg. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Emergency transfer for suspected ruptured ectopic pregnancy and hemodynamic stabilization"
+      },
+      {
+        "id": "B",
+        "text": "Routine outpatient ultrasound next week"
+      },
+      {
+        "id": "C",
+        "text": "Treat empirically for uncomplicated cystitis"
+      },
+      {
+        "id": "D",
+        "text": "Reassure because early pregnancy commonly causes dizziness"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Positive pregnancy test with unilateral pain, shoulder-tip pain, dizziness, and hypotension is concerning for ruptured ectopic pregnancy with internal hemorrhage. Immediate emergency evaluation and resuscitation are required.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The patient is hemodynamically unstable and cannot safely wait for routine outpatient imaging."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Cystitis does not explain shoulder-tip pain and hypotension in early pregnancy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "These findings are red flags for life-threatening internal bleeding, not routine pregnancy symptoms."
+        }
+      ]
+    },
+    "clinicalPearl": "Early pregnancy with unilateral pain, shoulder pain, syncope/dizziness, or hypotension requires emergency evaluation for ectopic pregnancy.",
+    "references": [
+      {
+        "title": "Ectopic Pregnancy",
+        "organization": "ACOG",
+        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2018/03/tubal-ectopic-pregnancy",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "ectopic pregnancy emergency recognition",
+      "bodySystems": [
+        "reproductive",
+        "emergency"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
