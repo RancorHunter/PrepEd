@@ -71,5 +71,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0002",
+    "stem": "A 29-year-old has fever, chills, nausea, flank pain, and costovertebral-angle tenderness. Urinalysis shows pyuria and nitrites. Which diagnosis is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Uncomplicated cystitis"
+      },
+      {
+        "id": "B",
+        "text": "Acute pyelonephritis"
+      },
+      {
+        "id": "C",
+        "text": "Nephrolithiasis without infection"
+      },
+      {
+        "id": "D",
+        "text": "Overactive bladder"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Fever, systemic symptoms, flank pain, and costovertebral-angle tenderness with pyuria support acute pyelonephritis rather than lower urinary tract infection.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Cystitis usually causes dysuria, frequency, and urgency without systemic illness or flank tenderness."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Stones can cause colicky pain and hematuria; fever and pyuria raise concern for infection and need urgent assessment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Overactive bladder causes urgency and frequency, not fever or flank pain."
+        }
+      ]
+    },
+    "clinicalPearl": "Fever plus flank pain and urinary inflammatory findings suggests upper urinary tract infection; assess severity and need for urgent care.",
+    "references": [
+      {
+        "title": "Urinary Tract Infection in Adults",
+        "organization": "NIDDK",
+        "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-tract-infections",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "acute pyelonephritis",
+      "bodySystems": [
+        "renal-genitourinary"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

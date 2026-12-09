@@ -72,5 +72,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0002",
+    "stem": "An 82-year-old reports three falls in six months. The medication list includes a benzodiazepine at bedtime and an antihypertensive regimen. Which initial approach is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Recommend a cane without further assessment"
+      },
+      {
+        "id": "B",
+        "text": "Perform a multifactorial falls assessment, including medication review, gait and balance, orthostatic blood pressure, vision, and home hazards"
+      },
+      {
+        "id": "C",
+        "text": "Stop all medications immediately"
+      },
+      {
+        "id": "D",
+        "text": "Reassure that falls are inevitable with aging"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Recurrent falls warrant a multifactorial assessment that includes gait and balance, orthostatic hypotension, medications that increase fall risk, vision, footwear, and environmental hazards.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A cane alone does not identify modifiable contributors or address medication-related risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Abruptly stopping all medications can cause harm; deprescribing should be targeted and supervised."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Falls are not an inevitable part of aging and should prompt evaluation."
+        }
+      ]
+    },
+    "clinicalPearl": "Recurrent falls are multifactorial; review fall-risk-increasing drugs and assess gait, balance, orthostasis, vision, and environment.",
+    "references": [
+      {
+        "title": "Falls in Older People: Assessing Risk and Prevention",
+        "organization": "NICE",
+        "url": "https://www.nice.org.uk/guidance/cg161",
+        "year": 2013,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "multifactorial falls assessment",
+      "bodySystems": [
+        "geriatrics-prevention-professional-mixed"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

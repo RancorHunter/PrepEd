@@ -71,5 +71,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0002",
+    "stem": "A 46-year-old with acute low back pain now reports urinary retention, saddle anesthesia, and progressive bilateral leg weakness. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Treat with NSAIDs and routine physical therapy"
+      },
+      {
+        "id": "B",
+        "text": "Arrange immediate emergency evaluation and urgent MRI for suspected cauda equina syndrome"
+      },
+      {
+        "id": "C",
+        "text": "Order outpatient lumbar radiographs and review in four weeks"
+      },
+      {
+        "id": "D",
+        "text": "Recommend bed rest for two weeks"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Urinary retention, saddle anesthesia, and progressive bilateral weakness are red flags for cauda equina syndrome, requiring emergency evaluation and urgent MRI with surgical consultation.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Routine conservative care can delay treatment of a neurologic emergency."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Plain radiographs cannot adequately assess cauda equina compression and outpatient delay is unsafe."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Prolonged bed rest does not treat neural compression and delays definitive evaluation."
+        }
+      ]
+    },
+    "clinicalPearl": "Back pain with saddle anesthesia or new bladder dysfunction is a spinal emergency until proven otherwise.",
+    "references": [
+      {
+        "title": "Cauda Equina Syndrome",
+        "organization": "National Institute of Neurological Disorders and Stroke",
+        "url": "https://www.ninds.nih.gov/health-information/disorders/cauda-equina-syndrome",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "cauda equina syndrome",
+      "bodySystems": [
+        "musculoskeletal-rheumatology"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

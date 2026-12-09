@@ -71,5 +71,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0002",
+    "stem": "A 42-year-old develops a warm, tender, expanding area of erythema on the lower leg. There is no fluctuance, drainage, or purulent focus. The patient is afebrile and stable. Which empiric oral antibiotic class is generally appropriate for uncomplicated nonpurulent cellulitis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A beta-lactam active against streptococci, such as cephalexin"
+      },
+      {
+        "id": "B",
+        "text": "An antifungal agent"
+      },
+      {
+        "id": "C",
+        "text": "An antiviral agent"
+      },
+      {
+        "id": "D",
+        "text": "No treatment because cellulitis is always self-limited"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Typical nonpurulent cellulitis is most often caused by beta-hemolytic streptococci. In an uncomplicated stable outpatient, an oral agent with streptococcal coverage such as cephalexin is commonly appropriate, with reassessment for progression.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A beta-lactam provides appropriate streptococcal coverage for typical nonpurulent cellulitis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Antifungal drugs do not treat bacterial cellulitis."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antiviral drugs do not treat typical bacterial cellulitis."
+        }
+      ]
+    },
+    "clinicalPearl": "Differentiate nonpurulent cellulitis from purulent abscess; empiric therapy should cover streptococci in typical nonpurulent disease.",
+    "references": [
+      {
+        "title": "Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections",
+        "organization": "Infectious Diseases Society of America",
+        "url": "https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/",
+        "year": 2014,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "nonpurulent cellulitis",
+      "bodySystems": [
+        "dermatology-heent"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

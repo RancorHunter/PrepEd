@@ -72,5 +72,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0002",
+    "stem": "A 74-year-old taking warfarin for atrial fibrillation is prescribed trimethoprim-sulfamethoxazole. Which action is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No change is needed because antibiotics do not affect warfarin"
+      },
+      {
+        "id": "B",
+        "text": "Recognize the interaction, arrange closer INR monitoring, and consider an alternative antibiotic when appropriate"
+      },
+      {
+        "id": "C",
+        "text": "Double the warfarin dose during antibiotic therapy"
+      },
+      {
+        "id": "D",
+        "text": "Stop INR monitoring until the antibiotic is completed"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Trimethoprim-sulfamethoxazole can substantially increase warfarin effect and INR, increasing bleeding risk. Avoid the combination when a suitable alternative exists; if used, arrange close INR monitoring and dose management.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Several antibiotics interact with warfarin and can increase INR and bleeding risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Doubling warfarin can worsen over-anticoagulation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "INR monitoring is especially important during and after interacting antibiotic therapy."
+        }
+      ]
+    },
+    "clinicalPearl": "Check antibiotic-warfarin interactions and monitor INR closely when an interacting agent is unavoidable.",
+    "references": [
+      {
+        "title": "Warfarin Sodium Prescribing Information",
+        "organization": "U.S. National Library of Medicine, DailyMed",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=warfarin",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "warfarin drug interaction",
+      "bodySystems": [
+        "advanced-pharmacology-medication-safety"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
