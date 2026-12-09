@@ -663,5 +663,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0010",
+    "stem": "A 32-year-old average-risk woman has a cervix, is immunocompetent, and has no history of cervical precancer. Which screening option is consistent with current USPSTF recommendations for ages 30–65?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Primary high-risk HPV testing every five years, or cotesting every five years, or cytology every three years"
+      },
+      {
+        "id": "B",
+        "text": "Annual Pap testing for everyone"
+      },
+      {
+        "id": "C",
+        "text": "No screening until age 40"
+      },
+      {
+        "id": "D",
+        "text": "Routine annual HPV testing"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For average-risk individuals aged 30–65 with a cervix, USPSTF-supported strategies include primary high-risk HPV testing every five years, cotesting every five years, or cytology every three years, depending on availability and guideline implementation.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Annual cytology is more frequent than recommended for average-risk screening and increases harms from false positives."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Screening begins well before age 40."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Annual HPV testing is not the recommended interval for average-risk screening."
+        }
+      ]
+    },
+    "clinicalPearl": "Use an evidence-based cervical screening interval; more frequent testing is not necessarily better and can cause harm.",
+    "references": [
+      {
+        "title": "Cervical Cancer: Screening",
+        "organization": "USPSTF",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/cervical-cancer-screening",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "cervical cancer screening",
+      "bodySystems": [
+        "reproductive",
+        "population-health"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
