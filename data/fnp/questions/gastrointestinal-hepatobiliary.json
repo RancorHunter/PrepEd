@@ -510,5 +510,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0008",
+    "stem": "A 58-year-old average-risk adult has a positive fecal immunochemical test (FIT) during colorectal cancer screening. The patient has no symptoms. What is the next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Repeat FIT in one year and ignore the positive result"
+      },
+      {
+        "id": "B",
+        "text": "Arrange diagnostic colonoscopy"
+      },
+      {
+        "id": "C",
+        "text": "Order routine abdominal ultrasound"
+      },
+      {
+        "id": "D",
+        "text": "Reassure because the patient is asymptomatic"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "A positive FIT requires colonoscopy to evaluate for colorectal neoplasia. Repeating stool testing instead of completing diagnostic colonoscopy can delay diagnosis.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A positive stool-based screening test requires diagnostic colonoscopy, not simply repeating the test later."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Abdominal ultrasound is not an adequate evaluation of a positive FIT."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Screening tests are designed for asymptomatic patients; absence of symptoms does not negate a positive result."
+        }
+      ]
+    },
+    "clinicalPearl": "A positive stool-based colorectal cancer screening test must be followed by colonoscopy.",
+    "references": [
+      {
+        "title": "Colorectal Cancer: Screening",
+        "organization": "USPSTF",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "positive fecal immunochemical test follow-up",
+      "bodySystems": [
+        "gastrointestinal",
+        "population-health"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
