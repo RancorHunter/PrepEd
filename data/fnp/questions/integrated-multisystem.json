@@ -2025,5 +2025,80 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0028",
+    "stem": "A 62-year-old in the intensive care unit has septic shock from pneumonia. Platelets are 55,000/µL, PT is prolonged, D-dimer is markedly elevated, and fibrinogen is 110 mg/dL. There is no active bleeding and no planned invasive procedure. Which management is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Transfuse platelets and fresh frozen plasma immediately based only on the abnormal laboratory results"
+      },
+      {
+        "id": "B",
+        "text": "Treat the underlying sepsis with prompt antimicrobials and source control, monitor coagulation trends, and reserve blood-component therapy for bleeding or an invasive procedure"
+      },
+      {
+        "id": "C",
+        "text": "Start therapeutic-dose heparin in every patient with sepsis-associated DIC regardless of bleeding risk"
+      },
+      {
+        "id": "D",
+        "text": "Give cryoprecipitate immediately to normalize fibrinogen even without bleeding or a planned procedure"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The findings are concerning for sepsis-associated disseminated intravascular coagulation (DIC). The cornerstone of treatment is prompt treatment of the underlying infection and source control, with serial clinical and laboratory reassessment. Platelet and plasma transfusions should not be based on laboratory values alone and are generally reserved for active bleeding or a high-risk invasive procedure. Routine therapeutic-dose anticoagulation is not indicated for every patient with sepsis-associated DIC; decisions depend on the clinical phenotype and specialist assessment.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Blood-component therapy should not be triggered by abnormal laboratory results alone in a nonbleeding patient without a planned procedure; unnecessary transfusion carries risks and does not treat the underlying cause."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Evidence does not support therapeutic-dose heparin for every patient with sepsis-associated DIC. Anticoagulation is individualized for selected thrombotic phenotypes and specialist-directed indications."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Cryoprecipitate or fibrinogen replacement is considered for clinically significant bleeding or selected high-risk procedures with severe hypofibrinogenemia, not automatically to normalize a laboratory value in a nonbleeding patient."
+        }
+      ]
+    },
+    "clinicalPearl": "In sepsis-associated DIC, treat the infection and source first; reserve platelets, plasma, and fibrinogen replacement for bleeding or selected procedural risk rather than correcting laboratory values alone.",
+    "references": [
+      {
+        "title": "The Pathophysiology, Diagnosis, and Management of Sepsis-associated Disseminated Intravascular Coagulation",
+        "organization": "Journal of Intensive Care",
+        "url": "https://doi.org/10.1186/s40560-023-00672-5",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "treatment priorities and transfusion restraint in sepsis-associated disseminated intravascular coagulation",
+      "bodySystems": [
+        "hematologic",
+        "infectious",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

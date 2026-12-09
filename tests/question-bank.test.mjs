@@ -732,6 +732,24 @@ test("new placenta previa, postpartum hemorrhage, and RhD prophylaxis questions 
   }
 });
 
+
+test("new MCI and sepsis-associated DIC questions distinguish management from over-treatment", () => {
+  const geriatrics = read("data/fnp/questions/geriatrics-prevention-professional-mixed.json");
+  const mci = geriatrics.find(question => question.questionId === "FNP-GPP-0033");
+  assert.equal(mci.correctOptionId, "B");
+  assert.match(mci.rationale.correctAnswer, /preserved independence/i);
+  assert.match(mci.rationale.correctAnswer, /regular exercise/i);
+  const integrated = read("data/fnp/questions/integrated-multisystem.json");
+  const dic = integrated.find(question => question.questionId === "FNP-IMS-0028");
+  assert.equal(dic.correctOptionId, "B");
+  assert.match(dic.rationale.correctAnswer, /treatment of the underlying infection/i);
+  assert.match(dic.rationale.correctAnswer, /not be based on laboratory values alone/i);
+  for (const q of [mci,dic]) {
+    assert.equal(q.reviewStatus, "draft");
+    assert.equal(q.rationale.distractors.length, 3);
+  }
+});
+
 test("clinical subtopics are unique across all 13 categories", () => {
   const metadata = read("data/fnp/metadata.json");
   const subtopics = new Map();

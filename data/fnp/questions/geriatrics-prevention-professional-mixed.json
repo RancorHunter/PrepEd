@@ -2364,5 +2364,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0033",
+    "stem": "A 76-year-old reports increasing forgetfulness. Cognitive testing shows objective impairment, but the patient remains independent in all activities of daily living and instrumental activities. There is no delirium, major depression, or acute illness. Which management plan is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diagnose dementia and start donepezil immediately"
+      },
+      {
+        "id": "B",
+        "text": "Diagnose mild cognitive impairment, review medications and reversible contributors, recommend regular exercise and cognitive training, and monitor cognition and function over time"
+      },
+      {
+        "id": "C",
+        "text": "Reassure the patient that no follow-up is needed because daily function is preserved"
+      },
+      {
+        "id": "D",
+        "text": "Start memantine to prevent progression to dementia"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Objective cognitive impairment with preserved independence in daily function is consistent with mild cognitive impairment (MCI), not dementia. The AAN practice guideline recommends evaluating modifiable risk factors, discontinuing cognitively impairing medications when feasible, recommending regular exercise, considering cognitive training, and monitoring cognition and function over time. Evidence does not support routine cholinesterase inhibitors or memantine to prevent progression from MCI to dementia.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Dementia requires cognitive impairment that interferes with independence in everyday activities. This patient remains independent, and cholinesterase inhibitors are not routinely recommended for MCI."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "MCI warrants counseling, assessment of modifiable contributors, and longitudinal monitoring because some patients progress to dementia."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Memantine is not an evidence-based treatment to prevent progression from MCI to dementia and is not indicated routinely for MCI."
+        }
+      ]
+    },
+    "clinicalPearl": "MCI involves objective cognitive impairment with preserved independence; address reversible contributors, encourage exercise and cognitive training, and monitor over time rather than routinely prescribing dementia medication.",
+    "references": [
+      {
+        "title": "Practice Guideline Update Summary: Mild Cognitive Impairment",
+        "organization": "American Academy of Neurology",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5772157/",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "management of mild cognitive impairment with preserved functional independence",
+      "bodySystems": [
+        "neurological",
+        "functional"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
