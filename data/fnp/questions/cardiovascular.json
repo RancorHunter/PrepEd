@@ -1461,5 +1461,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0021",
+    "stem": "A 59-year-old with diabetes has 40 minutes of substernal pressure and diaphoresis. The initial ECG has no ST elevation, and the first high-sensitivity troponin is not elevated. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Discharge because the first troponin is normal"
+      },
+      {
+        "id": "B",
+        "text": "Continue urgent ACS evaluation with serial ECGs and serial high-sensitivity troponins using an validated pathway"
+      },
+      {
+        "id": "C",
+        "text": "Diagnose reflux and prescribe an antacid"
+      },
+      {
+        "id": "D",
+        "text": "Schedule an outpatient stress test next month without further assessment"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "A single early normal ECG or troponin does not exclude acute coronary syndrome. Ongoing symptoms require emergency risk assessment and serial ECG/troponin testing according to a validated protocol.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "An early troponin may be negative before biomarker rise; one result does not safely rule out ACS."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Antacid response does not reliably exclude myocardial ischemia."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A potentially acute coronary syndrome should not be deferred to routine outpatient testing."
+        }
+      ]
+    },
+    "clinicalPearl": "Do not rule out ACS with one early normal ECG or troponin; use serial testing and a validated clinical pathway.",
+    "references": [
+      {
+        "title": "2025 Guideline for the Management of Patients With Acute Coronary Syndromes",
+        "organization": "ACC/AHA",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001309",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "acute coronary syndrome with nondiagnostic initial ECG",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
