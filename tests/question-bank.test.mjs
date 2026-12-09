@@ -898,3 +898,23 @@ test("new adult CAP questions follow the 2025 ATS incremental guideline", () => 
   assert.match(steroids.rationale.correctAnswer, /excluding severe CAP caused by influenza/);
   for (const question of [ultrasound, outpatient, severe, steroids]) assert.equal(question.reviewStatus, "draft");
 });
+
+
+test("new osteoarthritis and PMR questions reflect 2026 ACR/EULAR guidance", () => {
+  const msk = read("data/fnp/questions/musculoskeletal-rheumatology.json");
+  const byId = id => msk.find(question => question.questionId === id);
+  const glp1 = byId("FNP-MSK-0046");
+  assert.equal(glp1.correctOptionId, "A");
+  assert.match(glp1.rationale.correctAnswer, /conditionally supports considering GLP-1/);
+  const methotrexate = byId("FNP-MSK-0047");
+  assert.equal(methotrexate.correctOptionId, "A");
+  assert.match(methotrexate.rationale.correctAnswer, /erosive hand osteoarthritis/);
+  const pmr = byId("FNP-MSK-0048");
+  assert.equal(pmr.correctOptionId, "A");
+  assert.match(pmr.rationale.correctAnswer, /interleukin-6 receptor inhibitor/);
+  const updatedPmr = byId("FNP-MSK-0021");
+  assert.match(updatedPmr.options.find(option => option.id === "D").text, /15 to 25 mg/);
+  const gca = byId("FNP-MSK-0019");
+  assert.ok(gca.references.some(reference => reference.year === 2026));
+  for (const question of [glp1, methotrexate, pmr]) assert.equal(question.reviewStatus, "draft");
+});

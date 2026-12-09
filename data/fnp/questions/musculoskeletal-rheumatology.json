@@ -261,10 +261,10 @@
     "clinicalPearl": "Exercise and weight management are foundational treatments for knee osteoarthritis.",
     "references": [
       {
-        "title": "Guideline for the Management of Osteoarthritis of the Hand, Hip, and Knee",
-        "organization": "ACR/Arthritis Foundation",
+        "title": "2026 American College of Rheumatology Guideline for the Management of Osteoarthritis of the Hand, Hip, and Knee",
+        "organization": "American College of Rheumatology",
         "url": "https://rheumatology.org/osteoarthritis-guideline",
-        "year": 2019,
+        "year": 2026,
         "accessedOn": "2026-12-09"
       }
     ],
@@ -1350,7 +1350,7 @@
     ],
     "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "Suspected giant cell arteritis is a medical urgency because untreated disease can cause irreversible vision loss. In patients without cranial ischemia, high-dose oral glucocorticoids should be started promptly; temporal artery biopsy should be obtained as soon as possible, ideally within two weeks, but treatment should not be delayed for biopsy.",
+      "correctAnswer": "Suspected giant cell arteritis is a medical urgency because untreated disease can cause irreversible vision loss. In patients without cranial ischemia, start high-dose oral glucocorticoids immediately, arrange urgent specialist assessment (ideally within 24 hours), and obtain temporal artery biopsy as soon as possible, ideally within 2 weeks. Treatment must not be delayed for biopsy.",
       "distractors": [
         {
           "optionId": "A",
@@ -1366,13 +1366,20 @@
         }
       ]
     },
-    "clinicalPearl": "Treat suspected giant cell arteritis immediately with high-dose glucocorticoids; obtain temporal artery biopsy promptly but do not delay treatment.",
+    "clinicalPearl": "Treat suspected giant cell arteritis immediately with high-dose glucocorticoids and arrange urgent specialist assessment; biopsy should not delay treatment.",
     "references": [
       {
         "title": "2021 ACR/Vasculitis Foundation Guideline for the Management of Giant Cell Arteritis and Takayasu Arteritis",
         "organization": "American College of Rheumatology/Vasculitis Foundation",
         "url": "https://doi.org/10.1002/acr.24632",
         "year": 2021,
+        "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "2025 EULAR Recommendations for the Management of Polymyalgia Rheumatica and Primary Large Vessel Vasculitis",
+        "organization": "European Alliance of Associations for Rheumatology",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42481270/",
+        "year": 2026,
         "accessedOn": "2026-12-09"
       }
     ],
@@ -2257,10 +2264,10 @@
     "clinicalPearl": "Consider topical NSAIDs before oral NSAIDs for hand osteoarthritis, especially when systemic renal or gastrointestinal risk is elevated.",
     "references": [
       {
-        "title": "2019 American College of Rheumatology/Arthritis Foundation Guideline for the Management of Osteoarthritis of the Hand, Hip, and Knee",
-        "organization": "American College of Rheumatology and Arthritis Foundation",
-        "url": "https://doi.org/10.1002/acr.24131",
-        "year": 2019,
+        "title": "2026 American College of Rheumatology Guideline for the Management of Osteoarthritis of the Hand, Hip, and Knee",
+        "organization": "American College of Rheumatology",
+        "url": "https://rheumatology.org/osteoarthritis-guideline",
+        "year": 2026,
         "accessedOn": "2026-12-09"
       }
     ],
@@ -3311,6 +3318,228 @@
       ],
       "ageGroups": [
         "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0046",
+    "stem": "A 62-year-old woman with symptomatic knee osteoarthritis has a body mass index of 36 kg/m². She has participated in exercise and self-management programs but continues to have pain and is interested in additional weight-management options. Which option is supported as a conditional consideration in the 2026 ACR osteoarthritis guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Consider a GLP-1 receptor agonist as part of obesity treatment, alongside continued exercise and self-management"
+      },
+      {
+        "id": "B",
+        "text": "Use a GLP-1 receptor agonist as a replacement for exercise and all other osteoarthritis care"
+      },
+      {
+        "id": "C",
+        "text": "Begin long-term opioid therapy as the preferred disease-modifying treatment"
+      },
+      {
+        "id": "D",
+        "text": "Recommend strict bed rest until body weight normalizes"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 ACR osteoarthritis guideline conditionally supports considering GLP-1 receptor agonists for patients with knee osteoarthritis and obesity as part of weight management. This is not a disease-modifying cure and does not replace exercise, self-management, or individualized symptom treatment; the decision should also reflect the patient's obesity indications, preferences, and medication risks.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "GLP-1 therapy does not replace foundational exercise, self-management, or other appropriate osteoarthritis care."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Long-term opioids are not preferred as disease-modifying therapy for osteoarthritis and carry substantial harms."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Bed rest promotes deconditioning and does not improve long-term osteoarthritis function."
+        }
+      ]
+    },
+    "clinicalPearl": "For knee OA with obesity, a GLP-1 receptor agonist may be considered conditionally as part of weight management, not as a substitute for exercise and self-management.",
+    "references": [
+      {
+        "title": "2026 American College of Rheumatology Guideline for the Management of Osteoarthritis of the Hand, Hip, and Knee",
+        "organization": "American College of Rheumatology",
+        "url": "https://rheumatology.org/osteoarthritis-guideline",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "conditional GLP-1 receptor agonist consideration for knee OA with obesity",
+      "bodySystems": [
+        "musculoskeletal",
+        "endocrine"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0047",
+    "stem": "A 66-year-old woman has erosive hand osteoarthritis with persistent pain and functional limitation despite appropriate exercise, self-management, and topical therapies. Which pharmacologic option may be considered in selected patients under the 2026 ACR osteoarthritis guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Methotrexate after shared decision-making, recognizing the recommendation is conditional and use is not routine for all hand osteoarthritis"
+      },
+      {
+        "id": "B",
+        "text": "Methotrexate as mandatory first-line therapy for every patient with hand osteoarthritis"
+      },
+      {
+        "id": "C",
+        "text": "Long-term oral prednisone as the preferred disease-modifying treatment"
+      },
+      {
+        "id": "D",
+        "text": "High-dose opioid therapy before considering nonpharmacologic treatment"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 ACR osteoarthritis guideline conditionally supports considering methotrexate in selected patients with erosive hand osteoarthritis and persistent symptoms despite usual care. This is not a routine first-line treatment for all hand OA; use requires shared decision-making, assessment of risks and contraindications, and appropriate monitoring.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The recommendation is conditional and limited to selected patients with erosive hand OA; methotrexate is not mandatory first-line therapy for all patients."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Long-term systemic glucocorticoids are not recommended as disease-modifying treatment for hand osteoarthritis."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Opioids are not preferred before evidence-based nonpharmacologic and safer pharmacologic approaches."
+        }
+      ]
+    },
+    "clinicalPearl": "Methotrexate may be considered conditionally for selected patients with erosive hand OA; it is not routine treatment for all hand osteoarthritis.",
+    "references": [
+      {
+        "title": "2026 American College of Rheumatology Guideline for the Management of Osteoarthritis of the Hand, Hip, and Knee",
+        "organization": "American College of Rheumatology",
+        "url": "https://rheumatology.org/osteoarthritis-guideline",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "conditional methotrexate consideration for erosive hand osteoarthritis",
+      "bodySystems": [
+        "musculoskeletal",
+        "pharmacological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0048",
+    "stem": "A 72-year-old with polymyalgia rheumatica has repeated relapses when prednisone is tapered and is developing glucocorticoid-related diabetes and osteoporosis. Which steroid-sparing approach may be considered for selected patients under the 2025 EULAR recommendations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An interleukin-6 receptor inhibitor as adjunctive therapy, with rheumatology involvement"
+      },
+      {
+        "id": "B",
+        "text": "Abruptly discontinue prednisone without a taper or alternative treatment"
+      },
+      {
+        "id": "C",
+        "text": "Use chronic high-dose NSAID monotherapy as the preferred disease-modifying treatment"
+      },
+      {
+        "id": "D",
+        "text": "Start an antibiotic because recurrent symptoms indicate occult bacterial infection"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2025 EULAR recommendations, published in 2026, support considering an interleukin-6 receptor inhibitor as adjunctive steroid-sparing therapy in selected patients with relapsing polymyalgia rheumatica or substantial glucocorticoid-related risk. Treatment selection and monitoring should be coordinated with rheumatology; glucocorticoids should not be stopped abruptly.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Abrupt glucocorticoid withdrawal can precipitate disease relapse and adrenal insufficiency; tapering and steroid-sparing planning require clinical supervision."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "NSAIDs do not provide adequate disease control as a disease-modifying substitute for glucocorticoids or appropriate steroid-sparing therapy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Relapse during tapering does not by itself indicate bacterial infection; reassess disease activity and alternative diagnoses."
+        }
+      ]
+    },
+    "clinicalPearl": "For selected patients with relapsing PMR or substantial glucocorticoid toxicity, EULAR supports considering IL-6 receptor blockade as a steroid-sparing adjunct with specialist oversight.",
+    "references": [
+      {
+        "title": "2025 EULAR Recommendations for the Management of Polymyalgia Rheumatica and Primary Large Vessel Vasculitis",
+        "organization": "European Alliance of Associations for Rheumatology",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42481270/",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "IL-6 receptor inhibitor as steroid-sparing therapy in relapsing polymyalgia rheumatica",
+      "bodySystems": [
+        "musculoskeletal",
+        "immune"
+      ],
+      "ageGroups": [
+        "older-adult"
       ],
       "difficulty": "hard"
     },
