@@ -584,5 +584,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0009",
+    "stem": "A 62-year-old with rheumatoid arthritis has taken prednisone 7.5 mg daily for five months. Which preventive action is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assess fracture risk and bone health, including need for calcium/vitamin D and osteoporosis pharmacotherapy"
+      },
+      {
+        "id": "B",
+        "text": "Wait until a fragility fracture occurs before assessing bone health"
+      },
+      {
+        "id": "C",
+        "text": "Increase prednisone to protect bone density"
+      },
+      {
+        "id": "D",
+        "text": "Recommend complete avoidance of exercise"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Long-term glucocorticoid exposure increases fracture risk. Assess fracture risk and bone density as appropriate, optimize calcium/vitamin D and lifestyle measures, and initiate pharmacologic bone protection when risk criteria are met.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Waiting for fracture misses an opportunity for prevention in glucocorticoid-exposed patients."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Glucocorticoids accelerate bone loss rather than protect bone."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Weight-bearing and resistance activity as appropriate support bone and muscle health."
+        }
+      ]
+    },
+    "clinicalPearl": "Assess fracture risk early in patients receiving prolonged systemic glucocorticoids and provide bone-protective care when indicated.",
+    "references": [
+      {
+        "title": "2022 American College of Rheumatology Guideline for the Prevention and Treatment of Glucocorticoid-Induced Osteoporosis",
+        "organization": "ACR",
+        "url": "https://rheumatology.org/clinical-practice-guidelines/osteoporosis",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "glucocorticoid-induced osteoporosis risk",
+      "bodySystems": [
+        "musculoskeletal",
+        "endocrine"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
