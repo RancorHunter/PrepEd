@@ -431,6 +431,7 @@ test("new febrile-infant and Kawasaki questions follow AAP/AHA guidance and rema
   const byId = id => questions.find(question => question.questionId === id);
   const febrileInfant = byId("FNP-WHP-0060");
   assert.equal(febrileInfant.correctOptionId, "D");
+  assert.deepEqual(febrileInfant.taxonomy.ageGroups, ["newborn"]);
   assert.match(febrileInfant.rationale.correctAnswer, /8–21 days/);
   assert.match(febrileInfant.rationale.correctAnswer, /cerebrospinal fluid/i);
   assert.match(febrileInfant.rationale.correctAnswer, /hospital monitoring/i);
