@@ -6,7 +6,7 @@ const browser=await chromium.launch({headless:true});
 const context=await browser.newContext({viewport:{width:1365,height:900}});
 const page=await context.newPage();
 const pageErrors=[];
-page.on("pageerror",error=>pageErrors.push(error.message));
+context.on("page",openedPage=>openedPage.on("pageerror",error=>pageErrors.push(error.message)));
 
 try{
   await page.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
@@ -31,6 +31,7 @@ try{
     assert.match(feedback,/Correct answer/);
     assert.match(feedback,/Clinical pearl:/);
     assert.match(feedback,/References/);
+    assert.equal(await page.locator("#feedback ul li").count(),3,"each incorrect option receives an explanation");
     await page.locator("#next").click();
   }
   await page.locator("#results.show").waitFor();

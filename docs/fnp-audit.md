@@ -3,12 +3,12 @@
 Audit date: 2026-12-09  
 Repository: `RancorHunter/PrepEd`  
 Working branch: `feat/fnp-question-bank-foundation`  
-Audit baseline commit: `81c3f05f365c43ec9f4ca0e3e66d1c44b63c61a9`
+Audit baseline commit: `e80837ddb3b65bec01fe6026f7bf7d103780d5f2`
 
 ## Repository and branch status
 
 - The connected GitHub account has repository push and admin permissions.
-- The feature branch is 401 commits ahead of `main` and 0 commits behind at the audit baseline. The FNP work remains isolated on the feature branch; `main` has not been modified.
+- The feature branch is 412 commits ahead of `main` and 0 commits behind at the audit baseline. The FNP work remains isolated on the feature branch; `main` has not been modified.
 - The feature branch contains the dedicated FNP page, engines, 13 question files, schema, blueprints, validator, tests, and GitHub Actions workflow.
 - The main library links to `fnp.html`. The other certification tiles in the main library remain a prototype and are not part of this FNP release.
 - No merge to `main` has been made or authorized.
@@ -45,7 +45,7 @@ The bank is 55.1% complete; 449 questions remain. These are PrepEd content-devel
 
 At the audit baseline:
 - All 546 questions parse from the 13 JSON category files.
-- All 546 question IDs are unique.
+- All 551 question IDs and all 551 normalized subtopics are unique.
 - Metadata authored counts match the category file counts.
 - The scanned questions have four distinct A-D options and exactly three distractor explanations mapped to the incorrect option IDs.
 - Taxonomy `bodySystems` and `ageGroups` values are non-empty string arrays.
@@ -53,7 +53,7 @@ At the audit baseline:
 - The validator checks question structure, category mapping, answer/distractor mapping, references, review statuses, exam-domain mappings, and blueprint arithmetic.
 - The overlap screening script flags repeated normalized subtopics across categories as well as similar stems. Three cross-category repeats were found and rewritten into distinct learning objectives: normal-colonoscopy interval, RSV vaccination for ages 50–74 at increased risk, and RZV before immunosuppression. Subsequent new items add HCM treatment and maternal RSV vaccination in subsequent pregnancies. This is a screening aid, not proof that semantic duplicates do not exist.
 
-Latest verified GitHub Actions run: [48406171902](https://github.com/RancorHunter/PrepEd/actions/runs/48406171902) — success. The workflow ran `npm run check`; 25 automated tests passed, 0 failed, and the enhanced overlap audit flagged 0 pairs.
+Latest verified GitHub Actions run: [48406981431](https://github.com/RancorHunter/PrepEd/actions/runs/48406981431) — success. The workflow ran `npm run check`; 25 automated tests passed, 0 failed, the enhanced overlap audit flagged 0 pairs, and the Playwright Chromium smoke test passed.
 
 A prior failure exposed a test expectation error: attempt totals count repeat attempts, while the missed-question list counts distinct question IDs. The test now derives the expected unique missed count from stored attempts.
 
@@ -67,13 +67,13 @@ A prior failure exposed a test expectation error: attempt totals count repeat at
 - Unanswered scored questions are recorded as misses; simulated pretest questions do not enter progress.
 - Progress and bookmarks persist in browser LocalStorage only. There is no account sync or cloud database.
 - Drafts are excluded in release mode. Use `?preview=drafts` only for internal testing; release mode currently has no questions because no items are approved.
-- Automated UI coverage uses a simulated DOM. A real browser/device end-to-end test has not yet been performed.
+- Automated UI coverage includes the simulated-DOM suite and a real Playwright Chromium smoke test. The browser test verifies bank loading against metadata, Quick 10 answer/feedback display (including all three distractor explanations), bookmark and progress persistence across reload, ANCC mock-exam launch and timer, draft exclusion in release mode, no browser runtime errors, and no horizontal overflow at a 390-pixel mobile viewport. This is an emulated mobile viewport, not a physical-device test; Safari/Firefox cross-browser testing remains outstanding.
 
 ## Clinical review and reference currency
 
 Automated validation is not clinical review. No question has been marked clinically reviewed or approved. Each answer, distractor, clinical pearl, and reference must be reviewed against current authoritative guidance before release.
 
-The bank contains 413 distinct reference URLs. Five new questions were added in recent batches: first-line pharmacotherapy for symptomatic obstructive hypertrophic cardiomyopathy, infant RSV protection when maternal RSV vaccine was received in a prior pregnancy, HCM sudden-death risk reassessment, 2025 Endocrine Society primary aldosteronism screening, and interpretation of normal ammonia in suspected hepatic encephalopathy. A number of reference entries cite guidance published before 2022; age alone does not make a guideline obsolete, but each older citation needs an individual currency check. Specific source maintenance performed during this audit:
+The bank contains 418 distinct reference URLs and 203 reference instances published before 2022. Five new questions were added in recent batches: first-line pharmacotherapy for symptomatic obstructive hypertrophic cardiomyopathy, infant RSV protection when maternal RSV vaccine was received in a prior pregnancy, HCM sudden-death risk reassessment, 2025 Endocrine Society primary aldosteronism screening, and interpretation of normal ammonia in suspected hepatic encephalopathy. A number of reference entries cite guidance published before 2022; age alone does not make a guideline obsolete, but each older citation needs an individual currency check. Specific source maintenance performed during this audit:
 - `FNP-APM-0034`: repaired malformed taxonomy and moved the DailyMed warfarin interaction label into the references array. The oral product labeling specifically recommends PT/INR monitoring with warfarin.
 - `FNP-PH-0003`: updated the tobacco-cessation reference and rationale to the 2021 USPSTF recommendation.
 - `FNP-RI-0041`: clarified the chronic-cough duration and added the 2025 German Respiratory Society cough guideline alongside the ACCP reference.
@@ -84,16 +84,14 @@ The bank contains 413 distinct reference URLs. Five new questions were added in 
 - `FNP-GI-0034`: updated Crohn disease diagnostics to the 2025 ACG guideline and specified MR enterography preference in a patient younger than 35.
 - `FNP-CV-0014`: updated acute pericarditis diagnostic framing to the 2025 ACC consensus.
 - `FNP-WHP-0012`: revised postmenopausal bleeding evaluation to the 2026 ACOG update, which now recommends ultrasound plus tissue sampling for most patients.
-- `FNP-WHP-0019`: updated emergency contraception options to include the 52-mg levonorgestrel IUD and current 3–5-day oral-method effectiveness counseling.
+- `FNP-WHP-0019`: updated emergency contraception options to include the 52-mg levonorgestrel IUD and current 3–5-day oral-method effectiveness counseling, using Society of Family Planning and CDC guidance.
 - `FNP-WHP-0057`: updated postpartum thyroiditis guidance to the 2026 ATA pregnancy/postpartum guideline.
 - `FNP-PH-0018`: updated intimate partner violence screening to the 2025 USPSTF recommendation.
-- `FNP-WHP-0019`: added current Society of Family Planning guidance and CDC 2024 selected practice recommendations for emergency contraception.
-- `FNP-WHP-0057`: updated postpartum thyroiditis to the 2026 ATA guideline.
 - `FNP-WHP-0050`: added the 2025 ACOG focused update on nonsurgical postpartum hemorrhage-control devices.
 - `FNP-CV-0031`: updated cardiac tamponade/pericardial disease reference to the 2025 ESC myocarditis and pericarditis guideline.
 - `FNP-EMH-0021`: the 2008 Endocrine Society Cushing syndrome guideline remains listed on the Society's official guideline page; it was not replaced by a narrower 2026 consensus statement.
 
-These targeted checks do not establish that all 546 questions have been clinically validated. Qualified clinical review remains required.
+These targeted checks do not establish that all 551 questions have been clinically validated. Qualified clinical review remains required.
 
 ## Xtool assessment
 
@@ -101,9 +99,9 @@ These targeted checks do not establish that all 546 questions have been clinical
 
 ## Remaining work and release blockers
 
-1. Complete the remaining 454 original FNP questions while maintaining the 13-category targets and separate AANPCB/ANCC mappings.
+1. Complete the remaining 449 original FNP questions while maintaining the 13-category targets and separate AANPCB/ANCC mappings.
 2. Continue item-by-item clinical and reference-currency review; retain draft status until qualified review is completed.
-3. Expand real-browser and device testing beyond the simulated-DOM tests.
+3. Expand real-browser testing to Safari/Firefox and physical devices; the current automated browser test uses Chromium and a mobile viewport emulation.
 4. Recheck all mock exam quotas, scoring, progress persistence, and UI behavior after content changes.
 5. Build a reusable certification template only after the FNP product is stable.
 6. Do not merge the feature branch into `main` without explicit user approval.

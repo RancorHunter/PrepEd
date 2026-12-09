@@ -33,4 +33,4 @@ The dedicated FNP experience is `fnp.html`, linked from the main `index.html` li
 
 ## Validation
 
-Run `npm run check`. The workflow performs JavaScript syntax checks, structural validation, automated tests, and a question-overlap screening pass. Automated validation does not establish clinical accuracy, guideline currency, originality, or clinical review.
+Run `npm run check`. The workflow performs JavaScript syntax checks, structural validation, automated tests, a cross-category question-overlap screening pass, and a Playwright Chromium smoke test covering real page loading, answer/rationale display, persistence, mock-exam launch, release filtering, and mobile viewport overflow. Automated validation does not establish clinical accuracy, guideline currency, originality, or clinical review.
