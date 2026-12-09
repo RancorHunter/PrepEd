@@ -145,5 +145,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0003",
+    "stem": "A patient taking warfarin is prescribed trimethoprim-sulfamethoxazole. What is the most important medication-safety action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No change; there is no interaction"
+      },
+      {
+        "id": "B",
+        "text": "Anticipate increased INR and bleeding risk; arrange prompt INR monitoring and dose management"
+      },
+      {
+        "id": "C",
+        "text": "Double the warfarin dose"
+      },
+      {
+        "id": "D",
+        "text": "Stop all anticoagulation permanently"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Trimethoprim-sulfamethoxazole can substantially increase warfarin effect and INR. Consider an alternative antibiotic when appropriate and arrange close INR monitoring and anticoagulation dose management.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The interaction can cause clinically significant over-anticoagulation."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Warfarin should not be continued without monitoring when a major interacting drug is added."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Doubling warfarin increases bleeding risk."
+        }
+      ]
+    },
+    "clinicalPearl": "Check for major interactions and increase INR surveillance when TMP-SMX is used with warfarin.",
+    "references": [
+      {
+        "title": "Warfarin Drug Interactions and Safety Information",
+        "organization": "FDA",
+        "url": "https://www.fda.gov/drugs/drug-safety-and-availability",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "warfarin antibiotic interaction",
+      "bodySystems": [
+        "pharmacology",
+        "hematology"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
