@@ -1,2 +1,11 @@
 # PrepEd
-36-exam Nursing library, study modes, a sample interactive quiz, progress analytics, study streaks, mock exams, and question formats
+
+PrepEd is a nursing exam-preparation app prototype. The existing `index.html` interface is preserved.
+
+## FNP bank foundation
+- Shared original-question architecture with independent AANPCB FNP-C and ANCC FNP-BC mappings.
+- Versioned JSON Schema, certification-specific blueprints, 13 planned subject files, review workflow, modular engines, and validation.
+- Target: 1,000 questions. The category counts are PrepEd planning targets, not official board exam weights.
+- ANCC's current outline effective October 30, 2026 is Assessment 26, Diagnosis 25, Planning 29, Implementation 50, Evaluation 20.
+
+See [question-bank architecture](docs/question-bank-architecture.md). The legacy interface is not yet connected to the new modules. No item is considered clinically reviewed merely because it passes automated checks.

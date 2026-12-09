@@ -1,0 +1,99 @@
+{
+  "questionBankVersion": "1.0.0",
+  "schema": "data/fnp/schema/question.schema.json",
+  "targetQuestionCount": 1000,
+  "allocationStatus": "planned",
+  "certifications": {
+    "aanpcbFnpC": "data/fnp/blueprints/aanpcb-fnp-c.json",
+    "anccFnpBc": "data/fnp/blueprints/ancc-fnp-bc.json"
+  },
+  "categories": [
+    {
+      "id": "cardiovascular",
+      "label": "Cardiovascular",
+      "targetCount": 130,
+      "file": "data/fnp/questions/cardiovascular.json"
+    },
+    {
+      "id": "respiratory-infectious",
+      "label": "Respiratory and Infectious Disease",
+      "targetCount": 90,
+      "file": "data/fnp/questions/respiratory-infectious.json"
+    },
+    {
+      "id": "endocrine-metabolic-hematology",
+      "label": "Endocrine, Metabolic, and Hematology",
+      "targetCount": 100,
+      "file": "data/fnp/questions/endocrine-metabolic-hematology.json"
+    },
+    {
+      "id": "gastrointestinal-hepatobiliary",
+      "label": "Gastrointestinal and Hepatobiliary",
+      "targetCount": 80,
+      "file": "data/fnp/questions/gastrointestinal-hepatobiliary.json"
+    },
+    {
+      "id": "womens-health-pregnancy-pediatrics",
+      "label": "Women's Health, Pregnancy, and Pediatrics",
+      "targetCount": 110,
+      "file": "data/fnp/questions/womens-health-pregnancy-pediatrics.json"
+    },
+    {
+      "id": "neurology-psychiatry",
+      "label": "Neurology and Psychiatry",
+      "targetCount": 80,
+      "file": "data/fnp/questions/neurology-psychiatry.json"
+    },
+    {
+      "id": "musculoskeletal-rheumatology",
+      "label": "Musculoskeletal and Rheumatology",
+      "targetCount": 65,
+      "file": "data/fnp/questions/musculoskeletal-rheumatology.json"
+    },
+    {
+      "id": "renal-genitourinary",
+      "label": "Renal and Genitourinary",
+      "targetCount": 65,
+      "file": "data/fnp/questions/renal-genitourinary.json"
+    },
+    {
+      "id": "dermatology-heent",
+      "label": "Dermatology and HEENT",
+      "targetCount": 60,
+      "file": "data/fnp/questions/dermatology-heent.json"
+    },
+    {
+      "id": "geriatrics-prevention-professional-mixed",
+      "label": "Geriatrics, Prevention, Professional Practice, and Mixed Cases",
+      "targetCount": 60,
+      "file": "data/fnp/questions/geriatrics-prevention-professional-mixed.json"
+    },
+    {
+      "id": "advanced-pharmacology-medication-safety",
+      "label": "Advanced Pharmacology and Medication Safety",
+      "targetCount": 60,
+      "file": "data/fnp/questions/advanced-pharmacology-medication-safety.json"
+    },
+    {
+      "id": "integrated-multisystem",
+      "label": "Integrated Multisystem Cases",
+      "targetCount": 60,
+      "file": "data/fnp/questions/integrated-multisystem.json"
+    },
+    {
+      "id": "population-health-screening-prevention",
+      "label": "Population Health, Screening, and Prevention",
+      "targetCount": 40,
+      "file": "data/fnp/questions/population-health-screening-prevention.json"
+    }
+  ],
+  "reviewStatuses": [
+    "draft",
+    "pending_clinical_review",
+    "clinically_reviewed",
+    "approved_for_release",
+    "needs_revision"
+  ],
+  "releasePolicy": "Only approved_for_release questions are eligible for standard learner sessions. Software validation is not clinical review.",
+  "note": "The 1,000-item subject allocation is PrepEd's content plan, not an official certification blueprint. Every item has independent AANPCB and ANCC mapping."
+}

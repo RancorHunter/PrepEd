@@ -1,0 +1,241 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://preped.app/schemas/fnp-question-v1.json",
+  "title": "PrepEd FNP Question",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "questionId",
+    "stem",
+    "options",
+    "correctOptionId",
+    "rationale",
+    "clinicalPearl",
+    "references",
+    "taxonomy",
+    "examMappings",
+    "reviewStatus"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0.0"
+    },
+    "questionId": {
+      "type": "string",
+      "pattern": "^FNP-[A-Z0-9-]+-[0-9]{4}$"
+    },
+    "stem": {
+      "type": "string",
+      "minLength": 20
+    },
+    "options": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "text"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "enum": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "correctOptionId": {
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rationale": {
+      "type": "object",
+      "required": [
+        "correctAnswer",
+        "distractors"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "correctAnswer": {
+          "type": "string",
+          "minLength": 20
+        },
+        "distractors": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "object",
+            "required": [
+              "optionId",
+              "whyIncorrect"
+            ],
+            "properties": {
+              "optionId": {
+                "enum": [
+                  "A",
+                  "B",
+                  "C",
+                  "D"
+                ]
+              },
+              "whyIncorrect": {
+                "type": "string",
+                "minLength": 10
+              }
+            }
+          }
+        }
+      }
+    },
+    "clinicalPearl": {
+      "type": "string",
+      "minLength": 10
+    },
+    "references": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "title",
+          "organization",
+          "url"
+        ],
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "organization": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "year": {
+            "type": "integer"
+          },
+          "accessedOn": {
+            "type": "string",
+            "format": "date"
+          }
+        }
+      }
+    },
+    "taxonomy": {
+      "type": "object",
+      "required": [
+        "subjectId",
+        "subtopic",
+        "bodySystems",
+        "ageGroups",
+        "difficulty"
+      ],
+      "properties": {
+        "subjectId": {
+          "type": "string"
+        },
+        "subtopic": {
+          "type": "string"
+        },
+        "bodySystems": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "ageGroups": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "difficulty": {
+          "enum": [
+            "easy",
+            "moderate",
+            "hard"
+          ]
+        }
+      }
+    },
+    "examMappings": {
+      "type": "object",
+      "required": [
+        "aanpcbFnpC",
+        "anccFnpBc"
+      ],
+      "properties": {
+        "aanpcbFnpC": {
+          "type": "object",
+          "required": [
+            "eligible",
+            "practiceDomain"
+          ],
+          "properties": {
+            "eligible": {
+              "type": "boolean"
+            },
+            "practiceDomain": {
+              "enum": [
+                "assess",
+                "diagnose",
+                "plan",
+                "evaluate",
+                null
+              ]
+            }
+          }
+        },
+        "anccFnpBc": {
+          "type": "object",
+          "required": [
+            "eligible",
+            "contentDomain"
+          ],
+          "properties": {
+            "eligible": {
+              "type": "boolean"
+            },
+            "contentDomain": {
+              "enum": [
+                "assessment",
+                "diagnosis",
+                "planning",
+                "implementation",
+                "evaluation",
+                null
+              ]
+            }
+          }
+        }
+      }
+    },
+    "reviewStatus": {
+      "enum": [
+        "draft",
+        "pending_clinical_review",
+        "clinically_reviewed",
+        "approved_for_release",
+        "needs_revision"
+      ]
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "blueprintVersion": "1.0.0",
+  "certificationId": "aanpcb-fnp-c",
+  "certificationName": "AANPCB Family Nurse Practitioner (FNP-C)",
+  "source": {
+    "organization": "American Academy of Nurse Practitioners Certification Board",
+    "examOverview": "https://www.aanpcert.org/certify/fnp-exam/",
+    "verifiedOn": "2026-12-09"
+  },
+  "exam": {
+    "totalItems": 150,
+    "scoredItems": 135,
+    "pretestItems": 15,
+    "durationMinutes": 180
+  },
+  "domains": [
+    {
+      "id": "assess",
+      "label": "Assess",
+      "scoredItems": 43,
+      "publishedPercent": 32
+    },
+    {
+      "id": "diagnose",
+      "label": "Diagnose",
+      "scoredItems": 36,
+      "publishedPercent": 26.5
+    },
+    {
+      "id": "plan",
+      "label": "Plan",
+      "scoredItems": 36,
+      "publishedPercent": 26.5
+    },
+    {
+      "id": "evaluate",
+      "label": "Evaluate",
+      "scoredItems": 20,
+      "publishedPercent": 15
+    }
+  ],
+  "ageDistribution": [
+    {
+      "id": "newborn",
+      "scoredItems": 3
+    },
+    {
+      "id": "infant",
+      "scoredItems": 4
+    },
+    {
+      "id": "toddler",
+      "scoredItems": 5
+    },
+    {
+      "id": "child",
+      "scoredItems": 6
+    },
+    {
+      "id": "adolescent",
+      "scoredItems": 12,
+      "includesPrenatal": true
+    },
+    {
+      "id": "young-adult",
+      "scoredItems": 30,
+      "includesPrenatal": true
+    },
+    {
+      "id": "middle-adult",
+      "scoredItems": 35,
+      "includesPrenatal": true
+    },
+    {
+      "id": "older-adult",
+      "scoredItems": 40
+    }
+  ],
+  "notes": [
+    "Counts are the source of truth; domain percentages on the official webpage sum to 100%. Age groups are a second, cross-cutting dimension, not additive to domain counts.",
+    "AANPCB describes the exam as 150 multiple-choice questions; only 135 scored items determine the score."
+  ]
+}
