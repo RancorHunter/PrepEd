@@ -3630,44 +3630,44 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-EMH-0051",
-    "stem": "A 46-year-old with type 2 diabetes taking empagliflozin presents after 2 days of vomiting and poor oral intake. The patient has abdominal pain and tachypnea. Laboratory results show glucose 184 mg/dL, beta-hydroxybutyrate 4.2 mmol/L, pH 7.25, bicarbonate 14 mmol/L, and an elevated anion gap. Which is the most likely diagnosis and appropriate initial management?",
+    "stem": "A 64-year-old with type 2 diabetes takes empagliflozin and is scheduled for elective total knee arthroplasty. Renal function is stable and the patient has no acute illness. What preoperative instruction is most appropriate to reduce the risk of perioperative euglycemic diabetic ketoacidosis?",
     "options": [
       {
         "id": "A",
-        "text": "Euglycemic diabetic ketoacidosis; stop the SGLT2 inhibitor and initiate IV fluids, insulin with dextrose, and electrolyte monitoring"
+        "text": "Stop empagliflozin 3 days before surgery and restart only when clinically stable and eating and drinking normally"
       },
       {
         "id": "B",
-        "text": "Starvation ketosis; give oral carbohydrates only and discharge"
+        "text": "Continue empagliflozin until the morning of surgery"
       },
       {
         "id": "C",
-        "text": "Hyperosmolar hyperglycemic state; begin insulin without fluid replacement"
+        "text": "Hold empagliflozin only on the day of surgery and restart the next morning regardless of oral intake"
       },
       {
         "id": "D",
-        "text": "Metformin-associated lactic acidosis; restart empagliflozin after oral hydration"
+        "text": "Discontinue empagliflozin permanently because all patients taking it develop perioperative ketoacidosis"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "This patient has diabetic ketoacidosis despite a glucose level below 200 mg/dL. The known history of diabetes, significant ketonemia, and metabolic acidosis meet the 2026 ADA criteria for euglycemic DKA. SGLT2 inhibitor therapy, reduced intake, and dehydration are recognized precipitants. Stop empagliflozin and manage as DKA with intravenous fluids, insulin, and electrolyte monitoring; because glucose is near normal, add dextrose to the IV fluids from the outset so insulin can continue to clear ketones safely.",
+      "correctAnswer": "The 2026 ADA Standards of Care recommend withholding SGLT2 inhibitors before elective surgery to reduce perioperative DKA risk. Empagliflozin should be stopped at least 3 days before surgery (ertugliflozin is generally stopped 4 days before). Restart only after the patient is clinically stable, adequately hydrated, and eating and drinking normally, with no evidence of ketosis.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Starvation ketosis generally does not produce this degree of ketonemia and metabolic acidosis in a patient with known diabetes taking an SGLT2 inhibitor. The findings require emergency DKA treatment."
+          "whyIncorrect": "Continuing empagliflozin until the morning of surgery does not allow an adequate washout and increases the risk of perioperative euglycemic DKA, particularly during fasting and physiologic stress."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "HHS is characterized by marked hyperglycemia and hyperosmolality with minimal ketosis; this patient has substantial ketonemia and metabolic acidosis."
+          "whyIncorrect": "Holding only on the day of surgery is insufficient for empagliflozin. The medication should be stopped at least 3 days before elective surgery and not restarted until recovery and normal oral intake."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "The anion-gap acidosis is accompanied by marked ketonemia, supporting DKA rather than metformin-associated lactic acidosis. The SGLT2 inhibitor should be stopped during the acute episode."
+          "whyIncorrect": "SGLT2 inhibitors do not need to be permanently discontinued in every patient undergoing surgery. They should be withheld for the recommended perioperative interval and restarted when it is clinically safe."
         }
       ]
     },
-    "clinicalPearl": "SGLT2 inhibitor-associated DKA may occur with glucose <200 mg/dL; check ketones and acid-base status when symptoms suggest DKA, and add dextrose early during insulin treatment of euglycemic DKA.",
+    "clinicalPearl": "Withhold empagliflozin for at least 3 days before elective surgery (4 days for ertugliflozin); restart only when the patient is clinically stable and eating and drinking normally.",
     "references": [
       {
         "title": "16. Diabetes Care in the Hospital: Standards of Care in Diabetes—2026",
@@ -3686,7 +3686,7 @@
     ],
     "taxonomy": {
       "subjectId": "endocrine-metabolic-hematology",
-      "subtopic": "recognition and emergency management of SGLT2 inhibitor-associated euglycemic DKA",
+      "subtopic": "perioperative withholding of SGLT2 inhibitors to prevent euglycemic DKA",
       "bodySystems": [
         "endocrine",
         "metabolic",
@@ -3695,7 +3695,7 @@
       "ageGroups": [
         "middle-adult"
       ],
-      "difficulty": "hard"
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {

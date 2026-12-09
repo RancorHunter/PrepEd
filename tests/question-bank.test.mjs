@@ -595,17 +595,17 @@ test("new ovarian torsion, postpartum infection, lung screening, osteoporosis, a
 });
 
 
-test("new PBC and euglycemic DKA questions reflect 2026 guidance", () => {
+test("new PBC and perioperative SGLT2 questions reflect 2026 guidance", () => {
   const gi = read("data/fnp/questions/gastrointestinal-hepatobiliary.json");
   const pbc = gi.find(question => question.questionId === "FNP-GI-0053");
   assert.equal(pbc.correctOptionId, "A");
   assert.match(pbc.rationale.correctAnswer, /ursodeoxycholic acid/i);
   const emh = read("data/fnp/questions/endocrine-metabolic-hematology.json");
-  const euglycemic = emh.find(question => question.questionId === "FNP-EMH-0051");
-  assert.equal(euglycemic.correctOptionId, "A");
-  assert.match(euglycemic.rationale.correctAnswer, /glucose level below 200 mg\/dL/i);
-  assert.match(euglycemic.rationale.correctAnswer, /dextrose to the IV fluids/i);
-  for (const q of [pbc,euglycemic]) {
+  const perioperative = emh.find(question => question.questionId === "FNP-EMH-0051");
+  assert.equal(perioperative.correctOptionId, "A");
+  assert.match(perioperative.rationale.correctAnswer, /stopped at least 3 days before surgery/i);
+  assert.match(perioperative.rationale.correctAnswer, /eating and drinking normally/i);
+  for (const q of [pbc,perioperative]) {
     assert.equal(q.reviewStatus, "draft");
     assert.equal(q.rationale.distractors.length, 3);
   }
