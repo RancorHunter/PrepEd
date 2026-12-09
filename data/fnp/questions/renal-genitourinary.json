@@ -514,5 +514,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0008",
+    "stem": "A 76-year-old man with lower urinary tract symptoms develops sudden inability to void and severe suprapubic discomfort. What is the most appropriate immediate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Urgent bladder decompression with catheterization and evaluation of the cause"
+      },
+      {
+        "id": "B",
+        "text": "Start an oral antibiotic and wait 48 hours"
+      },
+      {
+        "id": "C",
+        "text": "Restrict fluids and schedule routine follow-up"
+      },
+      {
+        "id": "D",
+        "text": "Reassure that acute retention is expected with aging"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Acute urinary retention requires prompt bladder decompression, usually with urethral catheterization, and assessment for precipitating causes such as BPH, medications, infection, or neurologic disease.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Antibiotics are not a substitute for relieving retention and are used only when infection is present."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Fluid restriction does not relieve an obstructed bladder and delays care."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Acute retention is not a normal aging change and can cause complications."
+        }
+      ]
+    },
+    "clinicalPearl": "Acute urinary retention is an urgent problem: decompress the bladder and investigate the cause.",
+    "references": [
+      {
+        "title": "Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia",
+        "organization": "AUA",
+        "url": "https://www.auanet.org/guidelines-and-quality/guidelines/benign-prostatic-hyperplasia-(bph)-guideline",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "acute urinary retention",
+      "bodySystems": [
+        "genitourinary"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
