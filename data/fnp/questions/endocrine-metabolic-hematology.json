@@ -3168,5 +3168,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0045",
+    "stem": "A 32-year-old with oligomenorrhea has a serum prolactin of 42 ng/mL (laboratory upper limit 25 ng/mL). Pregnancy testing is negative, TSH and renal and liver function are normal, and the patient takes no prolactin-elevating medication. There are no visual symptoms. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Repeat the prolactin measurement under low-stress conditions before proceeding to pituitary imaging"
+      },
+      {
+        "id": "B",
+        "text": "Order immediate pituitary MRI because any prolactin elevation establishes a prolactinoma"
+      },
+      {
+        "id": "C",
+        "text": "Begin cabergoline before confirming that the elevation is persistent"
+      },
+      {
+        "id": "D",
+        "text": "Ignore the result because a prolactin level below 200 ng/mL is always normal"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "A prolactin level less than five times the upper limit of normal should be repeated before further investigation because stress and sampling conditions can cause transient mild elevations. If the elevation persists, evaluate for macroprolactin and other causes; pituitary MRI is appropriate when hyperprolactinemia is confirmed and no non-adenomatous cause is evident.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A single mild elevation does not establish a prolactinoma. Repeat testing and assessment for physiologic, medication-related, and systemic causes should precede imaging."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Dopamine agonist therapy should not be started before confirming persistent hyperprolactinemia and determining its cause."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A level below 200 ng/mL may still represent true hyperprolactinemia. Mild elevations require repeat testing and evaluation in clinical context."
+        }
+      ]
+    },
+    "clinicalPearl": "For prolactin less than five times the upper limit of normal, repeat testing under low-stress conditions before imaging; review pregnancy, medications, hypothyroidism, renal/liver disease, and macroprolactin.",
+    "references": [
+      {
+        "title": "Diagnosis and management of prolactin-secreting pituitary adenomas: A Pituitary Society international Consensus Statement",
+        "organization": "Pituitary Society",
+        "url": "https://www.nature.com/articles/s41574-023-00886-5",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "confirmation of mild hyperprolactinemia before pituitary imaging",
+      "bodySystems": [
+        "endocrine",
+        "reproductive"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

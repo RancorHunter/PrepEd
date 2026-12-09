@@ -3616,5 +3616,86 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0050",
+    "stem": "A 28-year-old with obesity reports progressive daily headache, pulsatile tinnitus, and brief episodes of visual dimming. Examination confirms papilledema. Brain MRI and MR venography show no mass lesion or cerebral venous sinus thrombosis. What is the next diagnostic step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Begin acetazolamide without further diagnostic testing"
+      },
+      {
+        "id": "B",
+        "text": "Perform lumbar puncture with opening pressure measured in the lateral decubitus position and cerebrospinal fluid analysis"
+      },
+      {
+        "id": "C",
+        "text": "Obtain an electroencephalogram"
+      },
+      {
+        "id": "D",
+        "text": "Repeat noncontrast head CT in six months"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "After neuroimaging, including venography, has excluded a mass lesion and cerebral venous sinus thrombosis, patients with papilledema should undergo lumbar puncture to measure opening pressure and confirm normal cerebrospinal fluid composition. Opening pressure should be measured with the patient relaxed in the lateral decubitus position. In adults, an opening pressure greater than 25 cm H2O supports idiopathic intracranial hypertension but must be interpreted in the full clinical context.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Acetazolamide may be used after the diagnosis is established, but it does not replace lumbar puncture to confirm elevated intracranial pressure and assess CSF composition."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "An EEG evaluates electrical brain activity and does not establish the cause of papilledema or confirm elevated intracranial pressure."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Delayed repeat CT is not appropriate when papilledema is present. The diagnostic workup should proceed promptly after imaging excludes structural lesions and venous thrombosis."
+        }
+      ]
+    },
+    "clinicalPearl": "In suspected idiopathic intracranial hypertension with papilledema, obtain brain imaging plus venography first; if no secondary lesion or thrombosis is found, perform LP in the lateral decubitus position.",
+    "references": [
+      {
+        "title": "Idiopathic intracranial hypertension: consensus guidelines on management",
+        "organization": "Journal of Neurology, Neurosurgery & Psychiatry",
+        "url": "https://jnnp.bmj.com/content/89/10/1088",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "Diagnosis and treatment of idiopathic intracranial hypertension: Consensus recommendations of the Austrian IIH network",
+        "organization": "Austrian IIH Network",
+        "url": "https://doi.org/10.1177/03331024251391374",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "lumbar puncture after normal neuroimaging in suspected idiopathic intracranial hypertension",
+      "bodySystems": [
+        "neurological",
+        "ophthalmic"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
