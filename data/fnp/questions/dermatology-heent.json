@@ -954,5 +954,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0014",
+    "stem": "A 33-year-old has intense nocturnal itching with papules and burrows in the finger webs and wrists. Several household members are also itchy. Which diagnosis is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Scabies"
+      },
+      {
+        "id": "B",
+        "text": "Atopic dermatitis"
+      },
+      {
+        "id": "C",
+        "text": "Psoriasis"
+      },
+      {
+        "id": "D",
+        "text": "Herpes zoster"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Nocturnal pruritus, burrows in finger webs or wrists, and similar symptoms among close contacts strongly suggest scabies infestation.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Atopic dermatitis is chronic and relapsing but does not typically cause burrows or household clustering."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Psoriasis produces well-demarcated plaques with scale rather than burrows and intense nocturnal itch."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Herpes zoster causes a painful dermatomal vesicular eruption, not widespread nocturnal itching among contacts."
+        }
+      ]
+    },
+    "clinicalPearl": "Nocturnal itching with burrows and affected household contacts is classic for scabies; treat close contacts and launder bedding/clothing.",
+    "references": [
+      {
+        "title": "Scabies: Diagnosis and Treatment",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/scabies/hcp/clinical-care/index.html",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "scabies diagnosis and treatment",
+      "bodySystems": [
+        "dermatology",
+        "infectious"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
