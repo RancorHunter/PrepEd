@@ -659,5 +659,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0010",
+    "stem": "A 72-year-old has gradually progressive resting tremor, bradykinesia, rigidity, and reduced arm swing. Which diagnosis is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Parkinson disease"
+      },
+      {
+        "id": "B",
+        "text": "Essential tremor"
+      },
+      {
+        "id": "C",
+        "text": "Acute stroke"
+      },
+      {
+        "id": "D",
+        "text": "Myasthenia gravis"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Bradykinesia with resting tremor and rigidity is characteristic of parkinsonism; Parkinson disease is the most likely diagnosis in a gradual progressive course.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Essential tremor is typically an action or postural tremor and does not usually cause bradykinesia and rigidity."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Acute stroke has a sudden onset rather than a gradual progressive syndrome."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Myasthenia gravis causes fatigable weakness, not resting tremor with rigidity and bradykinesia."
+        }
+      ]
+    },
+    "clinicalPearl": "Parkinson disease is suggested by bradykinesia plus resting tremor and/or rigidity with a gradual course.",
+    "references": [
+      {
+        "title": "Parkinson Disease: Diagnosis and Management",
+        "organization": "NICE",
+        "url": "https://www.nice.org.uk/guidance/ng71",
+        "year": 2017,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "Parkinson disease recognition",
+      "bodySystems": [
+        "neurological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
