@@ -1624,5 +1624,589 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0023",
+    "stem": "A 78-year-old who is independent in daily activities asks whether colorectal cancer screening should continue. The patient has had regular negative screening through age 75 and has no family history or symptoms. What is the most appropriate recommendation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue annual colonoscopy indefinitely"
+      },
+      {
+        "id": "B",
+        "text": "Use shared decision-making because the net benefit of screening from ages 76–85 is small after prior screening"
+      },
+      {
+        "id": "C",
+        "text": "Stop all colorectal screening at age 76 in every patient"
+      },
+      {
+        "id": "D",
+        "text": "Screen with serum CEA every year"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends selectively offering colorectal cancer screening to adults aged 76–85 based on overall health, prior screening history, and preferences. The net benefit is small for previously screened adults; those never screened are more likely to benefit. Screening should stop after age 85.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Colonoscopy is not recommended annually for average-risk adults, and screening decisions after age 75 should be individualized."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The recommendation is selective rather than an automatic stop at age 76; health status and prior screening matter."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Serum CEA is not an accepted screening test for colorectal cancer in asymptomatic adults."
+        }
+      ]
+    },
+    "clinicalPearl": "For adults aged 76–85, individualize colorectal cancer screening based on health, prior screening, and preferences; stop after age 85.",
+    "references": [
+      "geriatrics",
+      "population-health"
+    ],
+    "taxonomy": {
+      "subjectId": "colorectal cancer screening in adults older than 75",
+      "subtopic": "older-adult",
+      "ageGroups": [
+        "moderate"
+      ],
+      "difficulty": "evaluate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluation"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "Colorectal Cancer: Screening — Final Recommendation Statement",
+            "organization": "U.S. Preventive Services Task Force",
+            "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening",
+            "year": 2021,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0024",
+    "stem": "A 68-year-old man who smoked one pack per day for 25 years but quit 10 years ago has never been screened for abdominal aortic aneurysm. He is asymptomatic. Which screening is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "One-time abdominal ultrasonography"
+      },
+      {
+        "id": "B",
+        "text": "Annual CT angiography"
+      },
+      {
+        "id": "C",
+        "text": "Routine abdominal radiography every five years"
+      },
+      {
+        "id": "D",
+        "text": "No screening because he has stopped smoking"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends one-time ultrasonographic screening for abdominal aortic aneurysm in men aged 65–75 years who have ever smoked. Screening remains indicated after smoking cessation because the patient has a qualifying lifetime smoking history.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "CT angiography is not the recommended population screening test; ultrasound is accurate and avoids radiation and contrast."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Plain abdominal radiography is not a reliable screening method for AAA."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The recommendation applies to men who have ever smoked; quitting does not remove the screening indication."
+        }
+      ]
+    },
+    "clinicalPearl": "Offer one-time abdominal ultrasound for AAA screening to men aged 65–75 who have ever smoked.",
+    "references": [
+      "geriatrics",
+      "cardiovascular"
+    ],
+    "taxonomy": {
+      "subjectId": "abdominal aortic aneurysm screening",
+      "subtopic": "older-adult",
+      "ageGroups": [
+        "easy"
+      ],
+      "difficulty": "assess"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assessment"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "Abdominal Aortic Aneurysm: Screening — Final Recommendation Statement",
+            "organization": "U.S. Preventive Services Task Force",
+            "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/abdominal-aortic-aneurysm-screening",
+            "year": 2019,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0025",
+    "stem": "A 77-year-old living independently has not previously received an RSV vaccine. There is no contraindication. What is the current CDC recommendation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Give one dose of RSV vaccine; it is not currently an annual vaccine"
+      },
+      {
+        "id": "B",
+        "text": "Give RSV vaccine every year before influenza season"
+      },
+      {
+        "id": "C",
+        "text": "Wait until age 85"
+      },
+      {
+        "id": "D",
+        "text": "Give two RSV vaccine doses six months apart"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "CDC recommends a single dose of an FDA-licensed RSV vaccine for all adults aged 75 years and older. RSV vaccine is not currently an annual vaccine; adults who have already received one dose do not need another dose at this time.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "CDC does not currently recommend annual RSV vaccination."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The age threshold is 75 years, so the patient is already eligible."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The current adult recommendation is one dose, not a two-dose series."
+        }
+      ]
+    },
+    "clinicalPearl": "Adults aged 75 years and older should receive one RSV vaccine dose if not previously vaccinated; additional annual doses are not currently recommended.",
+    "references": [
+      "geriatrics",
+      "infectious"
+    ],
+    "taxonomy": {
+      "subjectId": "RSV vaccination in older adults",
+      "subtopic": "older-adult",
+      "ageGroups": [
+        "easy"
+      ],
+      "difficulty": "plan"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "implementation"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "RSV Vaccine Guidance for Adults",
+            "organization": "Centers for Disease Control and Prevention",
+            "url": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/older-adults.html",
+            "year": 2026,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0026",
+    "stem": "A 72-year-old immunocompetent adult has never received a shingles vaccine and has no history of shingles. Which recommendation is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Administer two doses of recombinant zoster vaccine separated by 2–6 months"
+      },
+      {
+        "id": "B",
+        "text": "Give one dose of live zoster vaccine only"
+      },
+      {
+        "id": "C",
+        "text": "Wait until the patient has had shingles"
+      },
+      {
+        "id": "D",
+        "text": "Check varicella antibody before deciding whether vaccination is needed"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "CDC recommends two doses of recombinant zoster vaccine (Shingrix) for immunocompetent adults aged 50 years and older, whether or not they report a prior episode of shingles. The second dose is generally given 2–6 months after the first.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The live zoster vaccine is no longer available for use in the United States; recombinant zoster vaccine is recommended."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Vaccination is preventive and is recommended regardless of prior shingles history."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Routine serologic screening for prior varicella infection is not required before vaccination."
+        }
+      ]
+    },
+    "clinicalPearl": "Give the two-dose recombinant zoster vaccine series to immunocompetent adults aged 50 years and older, regardless of prior shingles history.",
+    "references": [
+      "geriatrics",
+      "infectious"
+    ],
+    "taxonomy": {
+      "subjectId": "recombinant zoster vaccination",
+      "subtopic": "older-adult",
+      "ageGroups": [
+        "easy"
+      ],
+      "difficulty": "plan"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "implementation"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "Shingles Vaccine Recommendations",
+            "organization": "Centers for Disease Control and Prevention",
+            "url": "https://www.cdc.gov/vaccines/vpd/shingles/hcp/index.html",
+            "year": 2025,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0027",
+    "stem": "A 66-year-old has no history of pneumococcal vaccination and no contraindication. Which current CDC recommendation applies?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Offer one dose of PCV15, PCV20, or PCV21; if PCV15 is chosen, follow with PPSV23"
+      },
+      {
+        "id": "B",
+        "text": "Give PPSV23 alone every year"
+      },
+      {
+        "id": "C",
+        "text": "Wait until age 75 because pneumococcal vaccination is only recommended for the oldest adults"
+      },
+      {
+        "id": "D",
+        "text": "Use PCV20 followed by PPSV23 in every patient"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "CDC recommends pneumococcal conjugate vaccination for adults aged 50 years and older who have never received a PCV or whose history is unknown. Options include PCV15, PCV20, or PCV21; PCV15 should be followed by PPSV23, whereas PCV20 or PCV21 completes the series for most adults.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "PPSV23 is not given annually; the schedule depends on prior vaccine history and the selected conjugate vaccine."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Routine age-based recommendation begins at age 50, not 75."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "PCV20 or PCV21 alone completes the series for most adults; an additional PPSV23 dose is not routinely indicated after either."
+        }
+      ]
+    },
+    "clinicalPearl": "For pneumococcal-naïve adults aged 50 years and older, offer PCV15, PCV20, or PCV21 based on history; PCV15 requires subsequent PPSV23.",
+    "references": [
+      "geriatrics",
+      "infectious"
+    ],
+    "taxonomy": {
+      "subjectId": "pneumococcal vaccination in adults 50 and older",
+      "subtopic": "older-adult",
+      "ageGroups": [
+        "moderate"
+      ],
+      "difficulty": "plan"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "implementation"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "Pneumococcal Vaccine Recommendations",
+            "organization": "Centers for Disease Control and Prevention",
+            "url": "https://www.cdc.gov/pneumococcal/hcp/vaccine-recommendations/index.html",
+            "year": 2026,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0028",
+    "stem": "A 69-year-old postmenopausal woman has no history of fragility fracture, osteoporosis, or chronic glucocorticoid use. She has never had bone mineral density testing. Which screening is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dual-energy x-ray absorptiometry (DXA) screening for osteoporosis"
+      },
+      {
+        "id": "B",
+        "text": "Routine annual serum calcium as a substitute for DXA"
+      },
+      {
+        "id": "C",
+        "text": "No screening until a fragility fracture occurs"
+      },
+      {
+        "id": "D",
+        "text": "Screening only if the patient reports bone pain"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2025 USPSTF recommends screening women aged 65 years and older for osteoporosis to prevent fractures. DXA bone mineral density testing, with or without fracture-risk assessment, is the recommended screening approach.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Serum calcium does not measure bone mineral density and cannot replace DXA screening."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Screening is recommended before a fracture occurs to identify osteoporosis and reduce fracture risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Osteoporosis is often asymptomatic until fracture; bone pain is not required to justify screening."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen all women aged 65 years and older for osteoporosis with DXA, even when they have no symptoms.",
+    "references": [
+      "geriatrics",
+      "musculoskeletal"
+    ],
+    "taxonomy": {
+      "subjectId": "osteoporosis screening in women 65 and older",
+      "subtopic": "older-adult",
+      "ageGroups": [
+        "easy"
+      ],
+      "difficulty": "assess"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assessment"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "Osteoporosis to Prevent Fractures: Screening — Final Recommendation Statement",
+            "organization": "U.S. Preventive Services Task Force",
+            "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening",
+            "year": 2025,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0029",
+    "stem": "An 83-year-old has taken alprazolam nightly for several years and has had two recent falls. The patient agrees that the medication may be contributing and wants to stop it. What is the safest approach?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stop alprazolam abruptly today"
+      },
+      {
+        "id": "B",
+        "text": "Develop an individualized gradual taper with shared decision-making and monitoring for withdrawal or recurrence of symptoms"
+      },
+      {
+        "id": "C",
+        "text": "Replace alprazolam with an equivalent dose of another benzodiazepine indefinitely without reassessment"
+      },
+      {
+        "id": "D",
+        "text": "Add an opioid to reduce anxiety during discontinuation"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2025 Joint Clinical Practice Guideline on Benzodiazepine Tapering recommends tapering benzodiazepines in most older adults when risks outweigh benefits and advises against abrupt discontinuation in patients likely to be physically dependent. A common initial pace is dose reductions of 5–10% every 2–4 weeks, individualized to response and withdrawal risk.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Abrupt discontinuation after long-term use can cause severe withdrawal, including seizures, and is not recommended."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Switching to another benzodiazepine without a plan does not address fall risk or the need for reassessment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Adding an opioid increases sedation, falls, and respiratory-depression risk."
+        }
+      ]
+    },
+    "clinicalPearl": "For long-term benzodiazepine use in older adults, use a shared, individualized gradual taper; do not stop abruptly.",
+    "references": [
+      "geriatrics",
+      "pharmacology"
+    ],
+    "taxonomy": {
+      "subjectId": "benzodiazepine deprescribing in older adults",
+      "subtopic": "older-adult",
+      "ageGroups": [
+        "moderate"
+      ],
+      "difficulty": "plan"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "planning"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "Joint Clinical Practice Guideline on Benzodiazepine Tapering: Considerations When Risks Outweigh Benefits",
+            "organization": "American Society of Addiction Medicine and partner organizations",
+            "url": "https://doi.org/10.1007/s11606-025-09499-2",
+            "year": 2025,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0030",
+    "stem": "A 70-year-old asks what is included in the Medicare Annual Wellness Visit. Which description is accurate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A comprehensive head-to-toe physical examination is required at every visit"
+      },
+      {
+        "id": "B",
+        "text": "A health-risk assessment and personalized prevention plan are central, including review of recommended preventive services and risk factors"
+      },
+      {
+        "id": "C",
+        "text": "The visit replaces all chronic disease follow-up and medication monitoring"
+      },
+      {
+        "id": "D",
+        "text": "Laboratory testing and imaging are mandatory for every patient"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The Medicare Annual Wellness Visit focuses on a health-risk assessment and creation or updating of a personalized prevention plan. It includes review of medical and family history, medications, risk factors, and recommended preventive services; it is not the same as a routine physical examination.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A comprehensive physical examination is not a required component of the Medicare Annual Wellness Visit."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The wellness visit does not replace chronic disease management or necessary follow-up care."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Routine laboratory tests and imaging are not mandatory for every patient; services are based on preventive recommendations and individual needs."
+        }
+      ]
+    },
+    "clinicalPearl": "The Medicare Annual Wellness Visit is a preventive-planning visit, not a required comprehensive physical examination.",
+    "references": [
+      "geriatrics",
+      "professional-practice"
+    ],
+    "taxonomy": {
+      "subjectId": "Medicare Annual Wellness Visit components",
+      "subtopic": "older-adult",
+      "ageGroups": [
+        "easy"
+      ],
+      "difficulty": "evaluate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluation"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "Yearly Wellness Visits",
+            "organization": "Centers for Medicare & Medicaid Services",
+            "url": "https://www.medicare.gov/coverage/yearly-wellness-visits",
+            "year": 2026,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

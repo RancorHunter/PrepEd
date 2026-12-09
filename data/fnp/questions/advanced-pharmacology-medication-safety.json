@@ -1776,5 +1776,740 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0025",
+    "stem": "A 58-year-old with type 2 diabetes takes empagliflozin. The patient develops vomiting and diarrhea and cannot maintain oral intake. What medication instruction is appropriate during the acute illness?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue empagliflozin at the usual dose regardless of intake"
+      },
+      {
+        "id": "B",
+        "text": "Temporarily hold empagliflozin, monitor glucose and ketones as appropriate, maintain hydration, and seek care if symptoms suggest ketoacidosis"
+      },
+      {
+        "id": "C",
+        "text": "Double the empagliflozin dose to prevent hyperglycemia"
+      },
+      {
+        "id": "D",
+        "text": "Stop all diabetes medications permanently"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "ADA 2026 Standards advise considering temporary withholding of SGLT2 inhibitors when oral intake cannot be maintained or when acute kidney injury is a concern. Patients should receive sick-day instructions, monitor glucose more frequently, and check ketones when at risk or symptomatic because euglycemic DKA can occur.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Continuing an SGLT2 inhibitor during significant illness, dehydration, or poor intake can increase the risk of ketoacidosis and volume depletion."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Increasing the dose does not prevent ketoacidosis and may increase adverse effects."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The medication is generally held temporarily and restarted when the patient has recovered and is eating and drinking normally, after clinician review."
+        }
+      ]
+    },
+    "clinicalPearl": "Provide SGLT2 sick-day instructions: hold during significant illness or inability to maintain intake, monitor glucose/ketones as indicated, and restart after recovery.",
+    "references": [
+      "pharmacology",
+      "endocrine"
+    ],
+    "taxonomy": {
+      "subjectId": "SGLT2 inhibitor sick-day management",
+      "subtopic": "middle-adult",
+      "ageGroups": [
+        "moderate"
+      ],
+      "difficulty": "plan"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "implementation"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2026",
+            "organization": "American Diabetes Association",
+            "url": "https://doi.org/10.2337/dc26-S006",
+            "year": 2026,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0026",
+    "stem": "A 63-year-old with hypertension and CKD takes lisinopril and furosemide. The patient begins taking over-the-counter ibuprofen several times daily for back pain and develops an acute rise in creatinine. Which medication combination most likely contributed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ACE inhibitor plus diuretic plus NSAID"
+      },
+      {
+        "id": "B",
+        "text": "ACE inhibitor plus statin plus acetaminophen"
+      },
+      {
+        "id": "C",
+        "text": "Calcium-channel blocker plus vitamin D plus aspirin"
+      },
+      {
+        "id": "D",
+        "text": "Thiazide plus topical corticosteroid plus antihistamine"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Concurrent use of a renin-angiotensin system inhibitor, diuretic, and NSAID can reduce glomerular perfusion through complementary hemodynamic effects and increase the risk of acute kidney injury. Avoid or minimize NSAIDs in patients taking this combination, especially with CKD or volume depletion.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "This combination does not produce the classic hemodynamic 'triple whammy' associated with AKI."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This combination is not the classic high-risk renal hemodynamic interaction described."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This combination does not explain the characteristic interaction causing reduced renal perfusion."
+        }
+      ]
+    },
+    "clinicalPearl": "Avoid the ACE inhibitor/ARB–diuretic–NSAID combination when possible because it increases acute kidney injury risk.",
+    "references": [
+      "pharmacology",
+      "renal"
+    ],
+    "taxonomy": {
+      "subjectId": "triple-whammy acute kidney injury interaction",
+      "subtopic": "middle-adult",
+      "ageGroups": [
+        "moderate"
+      ],
+      "difficulty": "assess"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assessment"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "Concurrent Use of Diuretics, ACE Inhibitors, and NSAIDs and Risk of Acute Kidney Injury",
+            "organization": "British Medical Journal",
+            "url": "https://doi.org/10.1136/bmj.f6780",
+            "year": 2013,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0027",
+    "stem": "An 82-year-old with type 2 diabetes and eGFR 32 mL/min/1.73 m² takes glyburide. The patient has had several episodes of prolonged hypoglycemia. Which medication change is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue glyburide because it is long acting"
+      },
+      {
+        "id": "B",
+        "text": "Avoid glyburide because of prolonged hypoglycemia risk in older adults and select a safer alternative"
+      },
+      {
+        "id": "C",
+        "text": "Increase glyburide to improve fasting glucose"
+      },
+      {
+        "id": "D",
+        "text": "Add a second sulfonylurea"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2023 AGS Beers Criteria advise avoiding sulfonylureas as first- or second-line therapy when safer alternatives are available; if a sulfonylurea is used, short-acting glipizide is preferred over long-acting agents such as glyburide because glyburide is associated with prolonged hypoglycemia. CKD further increases concern.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Long duration of action increases the risk of prolonged hypoglycemia, particularly in older adults and those with CKD."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Increasing the dose would likely worsen the recurrent hypoglycemia."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Combining sulfonylureas has no appropriate role and would increase hypoglycemia risk."
+        }
+      ]
+    },
+    "clinicalPearl": "Avoid glyburide in older adults because its long action can cause prolonged hypoglycemia; if a sulfonylurea is necessary, glipizide is preferred.",
+    "references": [
+      "pharmacology",
+      "geriatrics"
+    ],
+    "taxonomy": {
+      "subjectId": "glyburide avoidance in older adults",
+      "subtopic": "older-adult",
+      "ageGroups": [
+        "moderate"
+      ],
+      "difficulty": "plan"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "planning"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "American Geriatrics Society 2023 Updated AGS Beers Criteria for Potentially Inappropriate Medication Use in Older Adults",
+            "organization": "American Geriatrics Society",
+            "url": "https://doi.org/10.1111/jgs.18372",
+            "year": 2023,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0028",
+    "stem": "A 59-year-old receives long-term opioid therapy for chronic pain and also takes alprazolam daily. The patient has COPD and reports daytime somnolence. What risk-reduction action is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue both medications without reassessment because they were prescribed by different clinicians"
+      },
+      {
+        "id": "B",
+        "text": "Reassess the need for concurrent CNS depressants, avoid the combination when possible, use the lowest effective doses if unavoidable, and provide naloxone education"
+      },
+      {
+        "id": "C",
+        "text": "Increase both doses to prevent withdrawal"
+      },
+      {
+        "id": "D",
+        "text": "Add an additional sedative for sleep"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "FDA labeling warns that concomitant opioids and benzodiazepines can cause profound sedation, respiratory depression, coma, and death. The combination should be reserved for situations where alternatives are inadequate, using the lowest effective doses and shortest duration, with patient/caregiver education about respiratory depression and access to an opioid reversal agent.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Different prescribers do not eliminate the pharmacologic interaction or the increased risk of respiratory depression."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Increasing both medications increases sedation and overdose risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Adding another sedative compounds CNS depression and is unsafe."
+        }
+      ]
+    },
+    "clinicalPearl": "Concurrent opioids and benzodiazepines increase respiratory-depression risk; reassess the combination and offer naloxone when appropriate.",
+    "references": [
+      "pharmacology",
+      "respiratory"
+    ],
+    "taxonomy": {
+      "subjectId": "opioid and benzodiazepine co-prescribing safety",
+      "subtopic": "middle-adult",
+      "ageGroups": [
+        "moderate"
+      ],
+      "difficulty": "evaluate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "planning"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "Morphine Sulfate Extended-Release Tablets: Prescribing Information",
+            "organization": "U.S. Food and Drug Administration",
+            "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/019516s062lbl.pdf",
+            "year": 2025,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0029",
+    "stem": "A 71-year-old takes simvastatin 40 mg nightly for secondary prevention. Clarithromycin is prescribed for a respiratory infection. Which action is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue simvastatin unchanged because the antibiotic is short term"
+      },
+      {
+        "id": "B",
+        "text": "Avoid concomitant clarithromycin and simvastatin; choose an alternative antibiotic or suspend simvastatin during clarithromycin therapy"
+      },
+      {
+        "id": "C",
+        "text": "Double simvastatin to offset the antibiotic interaction"
+      },
+      {
+        "id": "D",
+        "text": "Add grapefruit juice to reduce simvastatin concentrations"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Clarithromycin strongly inhibits CYP3A4 and increases simvastatin exposure, raising the risk of myopathy and rhabdomyolysis. DailyMed labeling states that concomitant use is contraindicated; if clarithromycin cannot be avoided, simvastatin should be suspended during the course.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Even short-term concomitant use is contraindicated because simvastatin concentrations can rise substantially."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Increasing simvastatin would increase toxicity risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Grapefruit juice can further increase simvastatin exposure and does not mitigate the interaction."
+        }
+      ]
+    },
+    "clinicalPearl": "Avoid clarithromycin with simvastatin or lovastatin; select an alternative antibiotic or suspend the statin for the antibiotic course when appropriate.",
+    "references": [
+      "pharmacology",
+      "cardiovascular"
+    ],
+    "taxonomy": {
+      "subjectId": "clarithromycin and simvastatin interaction",
+      "subtopic": "older-adult",
+      "ageGroups": [
+        "moderate"
+      ],
+      "difficulty": "plan"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "implementation"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "Clarithromycin Tablets: Prescribing Information",
+            "organization": "U.S. National Library of Medicine, DailyMed",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5047246b-310f-5ae0-e054-00144ff8d46c",
+            "year": 2024,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0030",
+    "stem": "A 74-year-old taking sotalol for atrial fibrillation is prescribed azithromycin for an infection. The baseline QTc is 510 ms. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Proceed with both medications because azithromycin has no cardiac effects"
+      },
+      {
+        "id": "B",
+        "text": "Avoid the combination and select an alternative antibiotic because additive QT prolongation increases torsades risk"
+      },
+      {
+        "id": "C",
+        "text": "Increase the sotalol dose to shorten the QT interval"
+      },
+      {
+        "id": "D",
+        "text": "Add another QT-prolonging medication to stabilize the rhythm"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Sotalol prolongs the QT interval, and azithromycin has been associated with potentially fatal arrhythmias in patients with known QT prolongation or other risk factors. Combining these agents increases the risk of torsades de pointes; an alternative antibiotic should be selected when possible.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Azithromycin can prolong the QT interval and carries a warning for potentially fatal rhythm disturbances in at-risk patients."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Increasing sotalol can further prolong the QT interval and increase proarrhythmic risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Adding another QT-prolonging medication compounds the risk of torsades de pointes."
+        }
+      ]
+    },
+    "clinicalPearl": "Review QT-prolonging drug combinations; avoid azithromycin in patients with marked QT prolongation who take sotalol when an alternative is available.",
+    "references": [
+      "pharmacology",
+      "cardiovascular"
+    ],
+    "taxonomy": {
+      "subjectId": "additive QT prolongation with sotalol and azithromycin",
+      "subtopic": "older-adult",
+      "ageGroups": [
+        "hard"
+      ],
+      "difficulty": "plan"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "implementation"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "Azithromycin and the Risk of Potentially Fatal Heart Rhythms",
+            "organization": "U.S. Food and Drug Administration",
+            "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-azithromycin-zithromax-or-zmax-and-risk-potentially-fatal-heart",
+            "year": 2013,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0031",
+    "stem": "A 68-year-old taking apixaban presents with life-threatening gastrointestinal bleeding and hemodynamic instability. Resuscitation and local bleeding control are underway. Which reversal agent is specifically indicated for apixaban-associated major bleeding when available?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin K"
+      },
+      {
+        "id": "B",
+        "text": "Andexanet alfa"
+      },
+      {
+        "id": "C",
+        "text": "Protamine sulfate"
+      },
+      {
+        "id": "D",
+        "text": "Idarucizumab"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2020 ACC Expert Consensus Decision Pathway recommends andexanet alfa for reversal of factor Xa inhibitors such as apixaban or rivaroxaban in major bleeding. If andexanet alfa is unavailable, four-factor prothrombin complex concentrate may be considered. Reversal must not delay resuscitation and local hemostatic measures.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Vitamin K reverses warfarin, not apixaban."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Protamine reverses heparin, not apixaban."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Idarucizumab is the specific reversal agent for dabigatran, not apixaban."
+        }
+      ]
+    },
+    "clinicalPearl": "For life-threatening apixaban-associated bleeding, consider andexanet alfa; four-factor PCC is an alternative when it is unavailable.",
+    "references": [
+      "pharmacology",
+      "hematology"
+    ],
+    "taxonomy": {
+      "subjectId": "reversal of apixaban-associated major bleeding",
+      "subtopic": "older-adult",
+      "ageGroups": [
+        "hard"
+      ],
+      "difficulty": "plan"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "implementation"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants",
+            "organization": "American College of Cardiology",
+            "url": "https://doi.org/10.1016/j.jacc.2020.04.053",
+            "year": 2020,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0032",
+    "stem": "A 56-year-old with rheumatoid arthritis is prescribed methotrexate. During medication reconciliation, the patient says, 'I take one tablet every morning.' What is the most important clarification?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Methotrexate for rheumatoid arthritis is generally taken once weekly, not daily; verify the prescribed weekly dose and correct the error immediately"
+      },
+      {
+        "id": "B",
+        "text": "Daily dosing is preferred to prevent nausea"
+      },
+      {
+        "id": "C",
+        "text": "Take methotrexate twice daily with meals"
+      },
+      {
+        "id": "D",
+        "text": "Stop folic acid because it interferes with methotrexate"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Low-dose methotrexate for inflammatory disease is administered once weekly. Daily administration errors have caused severe and sometimes fatal toxicity, including bone-marrow suppression and mucositis. Confirm the exact weekly schedule, reinforce written instructions, and ensure folic acid is prescribed as appropriate.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Daily dosing is a dangerous error; low-dose methotrexate for rheumatoid arthritis is generally administered weekly."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Twice-daily dosing would greatly increase toxicity risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Folic acid is commonly prescribed to reduce methotrexate adverse effects and should not be stopped without a clinical reason."
+        }
+      ]
+    },
+    "clinicalPearl": "Methotrexate for inflammatory disease is a once-weekly medication; explicitly verify the day of the week to prevent fatal daily-dosing errors.",
+    "references": [
+      "pharmacology",
+      "rheumatology"
+    ],
+    "taxonomy": {
+      "subjectId": "once-weekly methotrexate administration safety",
+      "subtopic": "middle-adult",
+      "ageGroups": [
+        "moderate"
+      ],
+      "difficulty": "evaluate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "implementation"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "Methotrexate: Once-Weekly Dosing Safety",
+            "organization": "Institute for Safe Medication Practices",
+            "url": "https://www.ismp.org/resources/methotrexate-once-weekly-error",
+            "year": 2024,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0033",
+    "stem": "A 49-year-old with severe insulin resistance is prescribed Humulin R U-500. Which administration instruction is essential to prevent a potentially life-threatening dosing error?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use a U-500 pen or dedicated U-500 syringe and follow the prescribed units; do not convert doses using a U-100 syringe"
+      },
+      {
+        "id": "B",
+        "text": "Use a U-100 insulin syringe and multiply the markings by five"
+      },
+      {
+        "id": "C",
+        "text": "Draw the insulin into an oral medication syringe"
+      },
+      {
+        "id": "D",
+        "text": "Switch between U-100 and U-500 syringes without recalculating"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "U-500 regular insulin is five times as concentrated as U-100 insulin. It should be administered using the dedicated U-500 KwikPen or a U-500 syringe, with the dose prescribed in actual insulin units. Using a U-100 syringe or converting markings can cause major dosing errors and severe hypoglycemia.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Using a U-100 syringe for U-500 insulin creates a high risk of fivefold dosing errors and is not recommended."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Insulin must be administered with an appropriate insulin delivery device, not an oral syringe."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Switching devices without explicit dose conversion and verification can cause serious under- or overdosing."
+        }
+      ]
+    },
+    "clinicalPearl": "U-500 insulin is five times as concentrated as U-100; use the dedicated pen or U-500 syringe and prescribe in actual units.",
+    "references": [
+      "pharmacology",
+      "endocrine"
+    ],
+    "taxonomy": {
+      "subjectId": "U-500 insulin concentration and device safety",
+      "subtopic": "middle-adult",
+      "ageGroups": [
+        "hard"
+      ],
+      "difficulty": "plan"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "implementation"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "Humulin R U-500: Prescribing Information and Medication Safety",
+            "organization": "U.S. Food and Drug Administration",
+            "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018780s165lbl.pdf",
+            "year": 2023,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0034",
+    "stem": "A 70-year-old taking warfarin for atrial fibrillation is prescribed trimethoprim-sulfamethoxazole for a urinary infection. What is the most appropriate medication-safety plan?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No monitoring is needed because antibiotics do not affect warfarin"
+      },
+      {
+        "id": "B",
+        "text": "Recognize the interaction that can increase INR and bleeding risk; consider an alternative antibiotic when appropriate and arrange prompt INR monitoring with dose adjustment as needed"
+      },
+      {
+        "id": "C",
+        "text": "Double the warfarin dose while taking the antibiotic"
+      },
+      {
+        "id": "D",
+        "text": "Stop warfarin permanently without assessing thromboembolic risk"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Trimethoprim-sulfamethoxazole can substantially increase warfarin anticoagulant effect and INR through metabolic and other interactions. When possible, choose an alternative antibiotic; if used, arrange closer INR monitoring and adjust warfarin based on measured response and clinical risk.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Trimethoprim-sulfamethoxazole is a clinically important warfarin interaction and can increase bleeding risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Increasing warfarin would compound the interaction and could cause major bleeding."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Permanent discontinuation without assessing indication and thromboembolic risk is inappropriate; manage the interaction with monitoring and individualized adjustment."
+        }
+      ]
+    },
+    "clinicalPearl": "When prescribing trimethoprim-sulfamethoxazole to a patient taking warfarin, anticipate an increased INR and arrange early, closer monitoring.",
+    "references": [
+      {
+        "title": "BACTRIM (sulfamethoxazole and trimethoprim): Prescribing Information",
+        "organization": "U.S. Food and Drug Administration",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/018374s029lbl.pdf",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "warfarin interaction with trimethoprim-sulfamethoxazole",
+      "subtopic": "older-adult",
+      "ageGroups": [
+        "moderate"
+      ],
+      "difficulty": "plan"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "implementation"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": [
+          {
+            "title": "Evidence-Based Management of Anticoagulant Therapy: CHEST Guideline",
+            "organization": "American College of Chest Physicians",
+            "url": "https://doi.org/10.1378/chest.11-2295",
+            "year": 2012,
+            "accessedOn": "2026-12-09"
+          }
+        ]
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
