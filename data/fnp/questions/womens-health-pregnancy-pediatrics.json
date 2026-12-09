@@ -1699,5 +1699,372 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0024",
+    "stem": "A 48-year-old asymptomatic woman at average risk for breast cancer has no prior breast disease or strong family history. According to current USPSTF guidance, what screening schedule is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Annual breast MRI beginning at age 30"
+      },
+      {
+        "id": "B",
+        "text": "Mammography every five years beginning at age 50"
+      },
+      {
+        "id": "C",
+        "text": "Biennial screening mammography from age 40 through 74 years"
+      },
+      {
+        "id": "D",
+        "text": "No screening until age 75"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The USPSTF recommends biennial screening mammography for women aged 40 to 74 years at average risk. Evidence is insufficient to make a recommendation for women 75 years or older.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Annual MRI is not the routine screening recommendation for an average-risk woman; MRI is used in selected high-risk populations."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "The recommended interval is every two years, beginning at age 40, not every five years beginning at 50."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Screening is recommended from age 40 through 74 for average-risk women."
+        }
+      ]
+    },
+    "clinicalPearl": "For average-risk women, USPSTF recommends biennial mammography from age 40 through 74.",
+    "references": [
+      {
+        "title": "Breast Cancer: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breast-cancer-screening",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "average-risk breast cancer screening interval",
+      "bodySystems": [
+        "reproductive"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0025",
+    "stem": "A 36-year-old woman and her partner report 6 months of regular unprotected intercourse without conception. Menstrual cycles are regular, and neither partner has a known fertility disorder. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Wait until 24 months of attempts before evaluation"
+      },
+      {
+        "id": "B",
+        "text": "Begin an infertility evaluation now and assess both partners in parallel"
+      },
+      {
+        "id": "C",
+        "text": "Order ovarian reserve testing alone and use it to determine whether treatment is appropriate"
+      },
+      {
+        "id": "D",
+        "text": "Recommend donor oocytes before completing an evaluation"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "ASRM recommends initiating infertility evaluation after 6 months of regular unprotected intercourse when the female partner is aged 35 years or older. Evaluation should assess both partners when applicable and should not rely on ovarian reserve testing alone.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Waiting 24 months would unnecessarily delay evaluation in a patient aged 35 years or older."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Ovarian reserve testing is an adjunct and should not be used alone to diagnose infertility or exclude a patient from treatment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Donor oocytes are not recommended before an appropriate evaluation of both partners and potential causes."
+        }
+      ]
+    },
+    "clinicalPearl": "Begin infertility evaluation after 6 months of attempts when the female partner is 35 years or older; assess both partners.",
+    "references": [
+      {
+        "title": "Fertility Evaluation of Infertile Women: A Committee Opinion",
+        "organization": "American Society for Reproductive Medicine",
+        "url": "https://www.asrm.org/practice-guidance/practice-committee-documents/fertility-evaluation-of-infertile-women-a-committee-opinion-2026/",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "timing of infertility evaluation at age 35 and older",
+      "bodySystems": [
+        "reproductive"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0026",
+    "stem": "A 27-year-old with migraine accompanied by visual aura requests a combined estrogen-progestin oral contraceptive. Which recommendation is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prescribe the combined pill because she is younger than 35 years"
+      },
+      {
+        "id": "B",
+        "text": "Use a higher estrogen dose to reduce migraine frequency"
+      },
+      {
+        "id": "C",
+        "text": "Prescribe combined hormonal contraception only during the luteal phase"
+      },
+      {
+        "id": "D",
+        "text": "Avoid combined hormonal contraception and discuss progestin-only or nonhormonal options"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "Under the CDC U.S. Medical Eligibility Criteria, migraine with aura is category 4 for combined hormonal contraceptives, representing an unacceptable health risk. Progestin-only methods and intrauterine devices are generally acceptable options.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The presence of migraine with aura, not age alone, makes combined hormonal contraception category 4 because of increased ischemic stroke risk."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Increasing estrogen exposure does not reduce the contraindication and may increase vascular risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Cyclic use does not remove the category 4 contraindication for combined hormonal contraception in migraine with aura."
+        }
+      ]
+    },
+    "clinicalPearl": "Migraine with aura is a contraindication to combined hormonal contraception; offer a progestin-only or nonhormonal alternative.",
+    "references": [
+      {
+        "title": "U.S. Medical Eligibility Criteria for Contraceptive Use, 2024: Summary Classifications",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/contraception/hcp/usspr/classifications-mec-contraception.html",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "contraceptive eligibility with migraine with aura",
+      "bodySystems": [
+        "reproductive",
+        "neurological"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0027",
+    "stem": "A patient is discharged after delivery complicated by severe-range hypertension and preeclampsia with severe features. When should the first postpartum blood pressure evaluation occur?",
+    "options": [
+      {
+        "id": "A",
+        "text": "At the routine 6-week postpartum visit only"
+      },
+      {
+        "id": "B",
+        "text": "Within 72 hours after discharge"
+      },
+      {
+        "id": "C",
+        "text": "At 6 months postpartum"
+      },
+      {
+        "id": "D",
+        "text": "Only if headache or visual symptoms develop"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Patients with severe hypertension during the delivery hospitalization should have blood pressure evaluation within 72 hours after discharge. Those with hypertensive disorders of pregnancy should have evaluation no later than 7 to 10 days postpartum.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Waiting until the routine 6-week visit is too late after severe hypertension because postpartum blood pressure can worsen early after discharge."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A 6-month follow-up misses the period of greatest early postpartum risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Blood pressure follow-up is required even when the patient is asymptomatic; severe postpartum hypertension can be dangerous without warning symptoms."
+        }
+      ]
+    },
+    "clinicalPearl": "After severe pregnancy-associated hypertension, arrange postpartum blood pressure evaluation within 72 hours after discharge.",
+    "references": [
+      {
+        "title": "2026 ACC Expert Consensus Decision Pathway on Optimization of Postpartum Care for Patients With and at Risk for Premature and Long-Term Cardiovascular Disease",
+        "organization": "American College of Cardiology",
+        "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.11.001",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "postpartum blood pressure follow-up after severe hypertension",
+      "bodySystems": [
+        "reproductive",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0028",
+    "stem": "A 29-year-old at 11 weeks' gestation asks whether cell-free DNA screening is available only because she is older than 35 years. Which counseling statement is most accurate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cell-free DNA screening should be offered as an option to all pregnant patients regardless of age, with counseling that it is a screening rather than diagnostic test"
+      },
+      {
+        "id": "B",
+        "text": "Cell-free DNA testing is diagnostic and a positive result confirms fetal aneuploidy"
+      },
+      {
+        "id": "C",
+        "text": "Screening is offered only when a first-trimester ultrasound is abnormal"
+      },
+      {
+        "id": "D",
+        "text": "Cell-free DNA screening is not appropriate before 20 weeks' gestation"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "ACOG recommends that prenatal genetic screening and diagnostic testing options be discussed and offered to all pregnant patients regardless of age or baseline risk. Cell-free DNA is a screening test; a positive result requires counseling and an offer of diagnostic confirmation.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Cell-free DNA is a screening test and does not establish a definitive fetal diagnosis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Screening options should be discussed with all pregnant patients and are not limited to those with an abnormal ultrasound."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Cell-free DNA screening can be performed from approximately 10 weeks of gestation, not only after 20 weeks."
+        }
+      ]
+    },
+    "clinicalPearl": "Offer prenatal screening and diagnostic options to all pregnant patients regardless of age; explain that cfDNA is screening, not diagnosis.",
+    "references": [
+      {
+        "title": "Screening for Fetal Chromosomal Abnormalities: Practice Bulletin No. 226",
+        "organization": "American College of Obstetricians and Gynecologists",
+        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/10/screening-for-fetal-chromosomal-abnormalities",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "cell-free DNA prenatal screening counseling",
+      "bodySystems": [
+        "reproductive"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
