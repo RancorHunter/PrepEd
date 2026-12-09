@@ -1247,5 +1247,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0019",
+    "stem": "A 58-year-old with obesity, loud snoring, witnessed apneas, and daytime sleepiness asks whether a normal overnight pulse oximetry test rules out obstructive sleep apnea. What is the best response?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No; a normal oximetry result does not rule out OSA, and objective sleep testing may still be indicated"
+      },
+      {
+        "id": "B",
+        "text": "Yes; pulse oximetry alone definitively excludes OSA"
+      },
+      {
+        "id": "C",
+        "text": "OSA can be diagnosed only by chest radiograph"
+      },
+      {
+        "id": "D",
+        "text": "No further assessment is needed if the patient does not report insomnia"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Overnight oximetry alone is not sufficient to diagnose or exclude OSA. Patients with compatible symptoms and risk factors require objective sleep testing, such as polysomnography or an appropriate home sleep apnea test.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Oximetry may miss sleep-disordered breathing and does not reliably rule out OSA."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Chest radiography does not diagnose OSA."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Insomnia is not required for OSA; snoring, witnessed apnea, and daytime sleepiness warrant evaluation."
+        }
+      ]
+    },
+    "clinicalPearl": "Do not use normal overnight oximetry alone to exclude OSA; use appropriate objective sleep testing.",
+    "references": [
+      {
+        "title": "Clinical Practice Guideline for Diagnostic Testing for Adult Obstructive Sleep Apnea",
+        "organization": "AASM",
+        "url": "https://jcsm.aasm.org/doi/10.5664/jcsm.6506",
+        "year": 2017,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "adult obstructive sleep apnea assessment",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
