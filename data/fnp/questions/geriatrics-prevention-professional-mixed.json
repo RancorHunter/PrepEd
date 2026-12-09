@@ -1,1 +1,76 @@
-[]
+[
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0001",
+    "stem": "An 83-year-old nursing-home resident who was previously conversational becomes inattentive and disoriented over one day. Which initial priority is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assume irreversible dementia and begin placement planning"
+      },
+      {
+        "id": "B",
+        "text": "Assess for delirium and investigate acute causes such as infection, medication effects, hypoxia, or metabolic disturbance"
+      },
+      {
+        "id": "C",
+        "text": "Start a cholinesterase inhibitor immediately"
+      },
+      {
+        "id": "D",
+        "text": "Avoid testing because confusion is expected with aging"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "An acute change in cognition with inattention is consistent with delirium and requires prompt assessment for precipitating causes, including infection, medication changes, metabolic disturbances, pain, urinary retention, and hypoxia.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Dementia is usually progressive over months to years; sudden change requires evaluation for delirium."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Cholinesterase inhibitors do not treat acute delirium."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Acute confusion is not an expected consequence of normal aging."
+        }
+      ]
+    },
+    "clinicalPearl": "In older adults, acute confusion is a medical change, not normal aging; screen for delirium and seek reversible triggers.",
+    "references": [
+      {
+        "title": "Delirium: prevention, diagnosis and management",
+        "organization": "NICE",
+        "url": "https://www.nice.org.uk/guidance/cg103",
+        "year": 2010,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "delirium in older adults",
+      "bodySystems": [
+        "neurological",
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  }
+]

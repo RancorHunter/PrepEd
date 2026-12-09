@@ -1,1 +1,75 @@
-[]
+[
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0001",
+    "stem": "A 61-year-old presents with a hot swollen knee, severe pain with passive range of motion, and fever. There is no recent trauma. Which diagnostic step is most important?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Serum uric acid alone"
+      },
+      {
+        "id": "B",
+        "text": "Urgent arthrocentesis for synovial fluid cell count, Gram stain, and culture"
+      },
+      {
+        "id": "C",
+        "text": "Routine radiographs only"
+      },
+      {
+        "id": "D",
+        "text": "Intra-articular corticosteroid injection without aspiration"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Septic arthritis is a time-sensitive emergency. Urgent synovial fluid aspiration for cell count, differential, Gram stain, and culture is central to diagnosis. In a stable patient, obtain samples before empiric antibiotics when feasible; do not delay treatment in sepsis.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Serum urate cannot confirm or exclude septic arthritis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Radiographs do not establish joint infection."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Steroid injection before excluding infection can worsen the condition."
+        }
+      ]
+    },
+    "clinicalPearl": "A febrile hot joint requires urgent exclusion of septic arthritis with synovial fluid analysis.",
+    "references": [
+      {
+        "title": "Guideline for Management of Septic Arthritis in Native Joints (SANJO)",
+        "organization": "European Bone and Joint Infection Society",
+        "url": "https://jbji.copernicus.org/articles/8/29/2023/",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "septic arthritis diagnosis",
+      "bodySystems": [
+        "musculoskeletal-rheumatology"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
+  }
+]

@@ -1,1 +1,76 @@
-[]
+[
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0001",
+    "stem": "A 31-year-old taking lisinopril for hypertension discovers a pregnancy at approximately six weeks' gestation. What is the most appropriate medication action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue lisinopril because the dose is low"
+      },
+      {
+        "id": "B",
+        "text": "Discontinue the ACE inhibitor and promptly transition to a pregnancy-appropriate antihypertensive plan"
+      },
+      {
+        "id": "C",
+        "text": "Add an ARB to reduce fetal exposure"
+      },
+      {
+        "id": "D",
+        "text": "Stop all blood pressure monitoring until after delivery"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "ACE inhibitors are contraindicated in pregnancy because of fetal toxicity. Stop the ACE inhibitor and promptly arrange an appropriate alternative and maternal-fetal follow-up.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A low dose does not remove fetal risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "ARBs share fetal toxicity concerns and are also contraindicated in pregnancy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Hypertension still requires monitoring and treatment during pregnancy."
+        }
+      ]
+    },
+    "clinicalPearl": "ACE inhibitors and ARBs should not be used during pregnancy; promptly substitute a pregnancy-compatible regimen.",
+    "references": [
+      {
+        "title": "Hypertension in Pregnancy",
+        "organization": "ACOG",
+        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/06/gestational-hypertension-and-preeclampsia",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "ACE inhibitor safety in pregnancy",
+      "bodySystems": [
+        "cardiovascular",
+        "reproductive"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  }
+]

@@ -1,1 +1,148 @@
-[]
+[
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0001",
+    "stem": "A 26-year-old with a positive pregnancy test reports unilateral pelvic pain and light vaginal bleeding. The patient is hemodynamically stable. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reassure and schedule routine prenatal care"
+      },
+      {
+        "id": "B",
+        "text": "Urgently evaluate for ectopic pregnancy with transvaginal ultrasound and quantitative beta-hCG"
+      },
+      {
+        "id": "C",
+        "text": "Begin combined oral contraceptives"
+      },
+      {
+        "id": "D",
+        "text": "Wait until the second trimester for imaging"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Pregnancy with unilateral pelvic pain and bleeding requires prompt assessment for ectopic pregnancy, typically with quantitative beta-hCG and transvaginal ultrasound. Escalate immediately if instability or rupture is suspected.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Reassurance alone risks missing a potentially life-threatening ectopic pregnancy."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Combined hormonal contraception is not an evaluation or treatment for an established pregnancy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Delaying assessment can allow an ectopic pregnancy to rupture."
+        }
+      ]
+    },
+    "clinicalPearl": "Consider ectopic pregnancy whenever a pregnant patient has pelvic pain or vaginal bleeding, even when initially stable.",
+    "references": [
+      {
+        "title": "Tubal Ectopic Pregnancy",
+        "organization": "ACOG",
+        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2018/03/tubal-ectopic-pregnancy",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "ectopic pregnancy assessment",
+      "bodySystems": [
+        "reproductive"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0002",
+    "stem": "A healthy 4-year-old has acute otitis media with mild unilateral ear pain for less than 48 hours, temperature 37.8°C, and caregivers who can reliably return. Which management option is reasonable after shared decision-making?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Immediate tympanostomy tube placement"
+      },
+      {
+        "id": "B",
+        "text": "Observation with analgesia and a plan to start antibiotics if symptoms worsen or fail to improve"
+      },
+      {
+        "id": "C",
+        "text": "Antibiotics for every child regardless of severity"
+      },
+      {
+        "id": "D",
+        "text": "Topical antifungal ear drops"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "For selected children aged 2 years and older with nonsevere acute otitis media, observation with analgesia and reliable follow-up is acceptable; start antibiotics if symptoms worsen or fail to improve within 48 to 72 hours.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Tympanostomy tubes are not indicated for one uncomplicated acute episode."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Observation is appropriate for selected nonsevere cases when paired with analgesia and a safety plan."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antibiotics are not required for every uncomplicated nonsevere episode."
+        }
+      ]
+    },
+    "clinicalPearl": "Use age, laterality, severity, and follow-up reliability when deciding between immediate antibiotics and observation for AOM.",
+    "references": [
+      {
+        "title": "The Diagnosis and Management of Acute Otitis Media",
+        "organization": "American Academy of Pediatrics",
+        "url": "https://publications.aap.org/pediatrics/article/131/3/e964/30912/The-Diagnosis-and-Management-of-Acute-Otitis",
+        "year": 2013,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "acute otitis media",
+      "bodySystems": [
+        "reproductive"
+      ],
+      "ageGroups": [
+        "child"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  }
+]

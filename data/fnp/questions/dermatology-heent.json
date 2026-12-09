@@ -1,1 +1,75 @@
-[]
+[
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0001",
+    "stem": "A 57-year-old has a pigmented lesion on the upper back that has recently enlarged, developed an irregular border, and changed color. Which diagnostic approach is preferred when melanoma is suspected?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Destructive cryotherapy without tissue diagnosis"
+      },
+      {
+        "id": "B",
+        "text": "Prompt biopsy that permits histopathologic assessment of the full lesion when feasible"
+      },
+      {
+        "id": "C",
+        "text": "Topical antifungal treatment and review in six months"
+      },
+      {
+        "id": "D",
+        "text": "Reassurance because melanoma is usually painful"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "A suspicious changing pigmented lesion warrants prompt biopsy for histopathologic diagnosis. When feasible, a narrow-margin excisional biopsy that captures the full depth is preferred to assess Breslow thickness.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Destruction prevents histologic assessment and can compromise diagnosis and staging."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Prompt biopsy allows definitive histopathology and depth assessment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "An empiric antifungal trial delays evaluation of a suspicious lesion."
+        }
+      ]
+    },
+    "clinicalPearl": "Evolution or change in a pigmented lesion is a warning sign; obtain tissue diagnosis rather than destroying it.",
+    "references": [
+      {
+        "title": "Guidelines of care for the management of primary cutaneous melanoma",
+        "organization": "American Academy of Dermatology",
+        "url": "https://www.aad.org/member/clinical-quality/guidelines/melanoma",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "suspected melanoma",
+      "bodySystems": [
+        "dermatology-heent"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
+  }
+]

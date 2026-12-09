@@ -1,1 +1,75 @@
-[]
+[
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0001",
+    "stem": "A healthy 52-year-old asks about prevention of shingles and has never received recombinant zoster vaccine. Which recommendation is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No vaccination until age 70"
+      },
+      {
+        "id": "B",
+        "text": "Recommend the two-dose recombinant zoster vaccine series because routine vaccination is recommended for adults aged 50 years and older"
+      },
+      {
+        "id": "C",
+        "text": "Give the older live zoster vaccine as a single dose"
+      },
+      {
+        "id": "D",
+        "text": "Vaccinate only after an episode of shingles"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "CDC recommends a two-dose recombinant zoster vaccine series for immunocompetent adults aged 50 years and older, regardless of prior shingles history.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Routine vaccination begins at age 50 for immunocompetent adults, not 70."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Recombinant zoster vaccine is the current recommended product; the older live vaccine is not preferred."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Prior shingles is not required to qualify for vaccination."
+        }
+      ]
+    },
+    "clinicalPearl": "Recombinant zoster vaccine is a two-dose series for adults 50 years and older; prior shingles does not eliminate the recommendation.",
+    "references": [
+      {
+        "title": "Recommended Adult Immunization Schedule",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-age.html",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "adult immunization",
+      "bodySystems": [
+        "population-health-screening-prevention"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  }
+]

@@ -1,1 +1,149 @@
-[]
+[
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0001",
+    "stem": "A 72-year-old reports a 15-minute episode of sudden right-hand weakness and difficulty speaking that resolved before the visit. The neurologic examination is now normal. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Schedule routine follow-up in one month"
+      },
+      {
+        "id": "B",
+        "text": "Arrange immediate emergency evaluation for suspected transient ischemic attack"
+      },
+      {
+        "id": "C",
+        "text": "Start a triptan without further evaluation"
+      },
+      {
+        "id": "D",
+        "text": "Reassure that a normal examination excludes cerebrovascular disease"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Transient focal neurologic deficits may represent a TIA and carry an early risk of stroke. Immediate emergency evaluation and urgent cerebrovascular workup are needed even when symptoms resolve.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Delayed routine follow-up misses the high-risk period after TIA."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A first episode of focal weakness and aphasia in an older adult must not be labeled migraine before excluding vascular causes."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A normal examination after symptom resolution does not exclude TIA."
+        }
+      ]
+    },
+    "clinicalPearl": "Resolved focal neurologic symptoms can still be a TIA; treat as an emergency and assess stroke risk immediately.",
+    "references": [
+      {
+        "title": "2023 Guideline for the Early Management of Patients With Acute Ischemic Stroke",
+        "organization": "AHA/ASA",
+        "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000435",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "transient ischemic attack",
+      "bodySystems": [
+        "neurological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0002",
+    "stem": "An 80-year-old hospitalized patient becomes acutely inattentive and disoriented over several hours. Family reports normal cognition the previous day. Alertness fluctuates and the patient has a new fever. Which interpretation is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Typical gradual progression of Alzheimer disease"
+      },
+      {
+        "id": "B",
+        "text": "Delirium requiring prompt evaluation for an underlying acute cause"
+      },
+      {
+        "id": "C",
+        "text": "Normal aging"
+      },
+      {
+        "id": "D",
+        "text": "A primary psychiatric disorder until proven otherwise"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Acute onset, fluctuating attention, and altered awareness are characteristic of delirium. Fever suggests a possible precipitating illness such as infection; evaluate medical, medication, and metabolic causes.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Alzheimer disease usually has an insidious progressive course, not abrupt fluctuating inattention."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Acute inattention is not a normal consequence of aging."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A medical cause must be sought in acute confusion, particularly with fever."
+        }
+      ]
+    },
+    "clinicalPearl": "An acute change in attention or awareness is delirium until evaluated; search for precipitating causes.",
+    "references": [
+      {
+        "title": "Delirium: prevention, diagnosis and management",
+        "organization": "NICE",
+        "url": "https://www.nice.org.uk/guidance/cg103",
+        "year": 2010,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "delirium recognition",
+      "bodySystems": [
+        "neurological",
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
+  }
+]
