@@ -1473,5 +1473,371 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0021",
+    "stem": "A 27-year-old with a recent bacterial sexually transmitted infection reports inconsistent condom use and requests information about HIV prevention. A laboratory HIV antigen/antibody test is negative, and the patient weighs 60 kg. Which preventive service should be offered?",
+    "options": [
+      {
+        "id": "A",
+        "text": "HIV preexposure prophylaxis with an effective antiretroviral regimen after appropriate baseline assessment and counseling"
+      },
+      {
+        "id": "B",
+        "text": "Postexposure prophylaxis for an exposure that occurred 6 months ago"
+      },
+      {
+        "id": "C",
+        "text": "No prevention service because the current HIV test is negative"
+      },
+      {
+        "id": "D",
+        "text": "Daily antibiotics as a substitute for HIV prevention"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends prescribing HIV preexposure prophylaxis to adolescents and adults weighing at least 35 kg who are at increased risk of HIV acquisition. Before initiation, confirm HIV-negative status, select an appropriate regimen, assess relevant baseline tests and contraindications, and counsel about adherence and follow-up testing.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Postexposure prophylaxis is time-sensitive and is not appropriate for an exposure six months earlier; this patient has ongoing risk and is a candidate for PrEP."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A negative HIV test establishes that the patient does not currently have diagnosed HIV but does not remove the indication for prevention when risk is increased."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antibiotics do not prevent HIV acquisition and are not a substitute for antiretroviral PrEP."
+        }
+      ]
+    },
+    "clinicalPearl": "Offer HIV PrEP to eligible adolescents and adults at increased risk after confirming HIV-negative status and arranging appropriate baseline and follow-up testing.",
+    "references": [
+      {
+        "title": "Prevention of Acquisition of HIV: Preexposure Prophylaxis",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/prevention-of-human-immunodeficiency-virus-hiv-infection-pre-exposure-prophylaxis",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "HIV preexposure prophylaxis for persons at increased risk",
+      "bodySystems": [
+        "infectious"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0022",
+    "stem": "A 39-year-old who was born in a country with a high prevalence of tuberculosis now lives in the United States. The patient has no cough, fever, night sweats, or weight loss. Which preventive screening is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Annual chest CT for active tuberculosis"
+      },
+      {
+        "id": "B",
+        "text": "Screen for latent tuberculosis infection with an interferon-gamma release assay or tuberculin skin test"
+      },
+      {
+        "id": "C",
+        "text": "No screening because the patient is asymptomatic"
+      },
+      {
+        "id": "D",
+        "text": "Empiric multidrug treatment without testing"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends screening asymptomatic adults at increased risk for latent tuberculosis infection. Persons born in or formerly resident in countries with high TB prevalence are among the groups at increased risk. TST or IGRA can be used; IGRA is often preferred in BCG-vaccinated persons.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Routine chest CT is not recommended for screening asymptomatic adults for latent TB infection."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The recommendation specifically applies to asymptomatic adults at increased risk; absence of symptoms does not remove the indication."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Testing should establish infection before treatment; empiric multidrug therapy without diagnosis is inappropriate."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen asymptomatic adults at increased risk for latent TB infection; use TST or IGRA and evaluate positive results for active disease before treatment.",
+    "references": [
+      {
+        "title": "Latent Tuberculosis Infection in Adults: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/latent-tuberculosis-infection-screening",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "latent tuberculosis screening in adults at increased risk",
+      "bodySystems": [
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0023",
+    "stem": "A 33-year-old man who has sex with men reports multiple partners and inconsistent condom use. He has no genital lesions or systemic symptoms. Which screening recommendation applies?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Do not screen unless a chancre or rash appears"
+      },
+      {
+        "id": "B",
+        "text": "Screen only with a urine culture"
+      },
+      {
+        "id": "C",
+        "text": "Screen for syphilis because the patient has risk factors, using serologic testing"
+      },
+      {
+        "id": "D",
+        "text": "Use a single nontreponemal test as definitive confirmation without further testing"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends screening asymptomatic, nonpregnant adolescents and adults at increased risk for syphilis. Risk factors include men who have sex with men, HIV infection, other STIs, and certain behavioral or community factors. Serologic testing uses a traditional or reverse-sequence algorithm with both nontreponemal and treponemal tests.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Screening is recommended for asymptomatic people at increased risk because early syphilis may be clinically silent."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Urine culture does not detect syphilis; diagnosis relies on serologic testing."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A reactive screening test generally requires confirmation using the complementary treponemal or nontreponemal test in the selected algorithm."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen asymptomatic nonpregnant adults at increased risk for syphilis using an appropriate two-test serologic algorithm.",
+    "references": [
+      {
+        "title": "Syphilis Infection in Nonpregnant Adolescents and Adults: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/syphilis-infection-nonpregnant-adults-adolescents-screening",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "syphilis screening in nonpregnant adults at increased risk",
+      "bodySystems": [
+        "infectious"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0024",
+    "stem": "A 45-year-old has a BMI of 34 kg/m² and asks what treatment is recommended to reduce obesity-related health risks. Which intervention should the clinician offer or arrange?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A single brief instruction to lose weight without follow-up"
+      },
+      {
+        "id": "B",
+        "text": "Routine thyroid medication despite normal thyroid testing"
+      },
+      {
+        "id": "C",
+        "text": "Intensive, multicomponent behavioral intervention addressing nutrition, physical activity, and behavior change"
+      },
+      {
+        "id": "D",
+        "text": "No intervention until obesity-related complications develop"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends offering or referring adults with a BMI of 30 kg/m² or higher to intensive, multicomponent behavioral interventions. Effective programs combine dietary change, increased physical activity, self-monitoring, problem solving, and ongoing support.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A single brief instruction is not equivalent to the intensive, multicomponent intervention recommended for adults with obesity."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Thyroid hormone is not a treatment for obesity in a euthyroid patient and may cause harm."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Behavioral intervention is recommended to prevent obesity-related morbidity rather than waiting for complications to occur."
+        }
+      ]
+    },
+    "clinicalPearl": "Offer or refer adults with BMI at least 30 kg/m² to intensive, multicomponent behavioral weight-loss interventions.",
+    "references": [
+      {
+        "title": "Weight Loss to Prevent Obesity-Related Morbidity and Mortality in Adults: Behavioral Interventions",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/obesity-in-adults-interventions",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "intensive behavioral intervention for adults with obesity",
+      "bodySystems": [
+        "population-health"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0025",
+    "stem": "A 15-year-old presents for a routine health visit and has no diagnosed depressive disorder or recognized depressive symptoms. Which screening recommendation applies?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Screen adolescents aged 12 to 18 years for major depressive disorder when systems are in place for accurate diagnosis, treatment, and follow-up"
+      },
+      {
+        "id": "B",
+        "text": "Screen only adolescents with a prior suicide attempt"
+      },
+      {
+        "id": "C",
+        "text": "Do not screen until age 21"
+      },
+      {
+        "id": "D",
+        "text": "Screen all children younger than 8 years with an adult depression questionnaire"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends screening adolescents aged 12 to 18 years for major depressive disorder. Screening should be implemented with systems to ensure accurate diagnosis, effective treatment, and appropriate follow-up. Evidence is insufficient for routine screening in children 11 years or younger.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The recommendation applies to adolescents generally, not only those with a prior suicide attempt."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The recommended age range begins at 12 years and includes adolescents through age 18."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The recommendation does not support routine depression screening in children 11 years or younger, and adult instruments are not automatically appropriate for young children."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen adolescents aged 12–18 for major depressive disorder when diagnostic, treatment, and follow-up systems are available.",
+    "references": [
+      {
+        "title": "Depression and Suicide Risk in Children and Adolescents: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-depression-suicide-risk-children-adolescents",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "depression screening in adolescents aged 12 to 18 years",
+      "bodySystems": [
+        "population-health",
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "adolescent"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
