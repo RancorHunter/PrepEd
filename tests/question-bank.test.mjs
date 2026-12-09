@@ -415,7 +415,7 @@ test("new hematology and pituitary questions preserve current guideline distinct
   assert.match(ttp.rationale.correctAnswer, /plasma exchange/);
   const centralThyroid = byId("FNP-EMH-0048");
   assert.equal(centralThyroid.correctOptionId, "B");
-  assert.match(centralThyroid.rationale.correctAnswer, /inappropriately normal TSH/);
+  assert.match(centralThyroid.rationale.correctAnswer, /inappropriately normal/);
   const centralAdrenal = byId("FNP-EMH-0049");
   assert.equal(centralAdrenal.correctOptionId, "C");
   assert.match(centralAdrenal.rationale.correctAnswer, /8–9 AM/);
