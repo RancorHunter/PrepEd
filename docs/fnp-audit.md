@@ -3,7 +3,7 @@
 Audit date: 2026-12-09  
 Repository: `RancorHunter/PrepEd`  
 Working branch: `feat/fnp-question-bank-foundation`  
-Audit baseline commit: `8ea24539ea375c103aceb26a95b3679fd2cd4223`
+Audit baseline commit: `b3eed3cb3c053ad7940be3a39b7b604571d10793`
 
 ## Repository and branch status
 
@@ -53,7 +53,7 @@ At the audit baseline:
 - The validator checks question structure, category mapping, answer/distractor mapping, references, review statuses, exam-domain mappings, and blueprint arithmetic.
 - The overlap screening script flags repeated normalized subtopics across categories as well as similar stems. Three cross-category repeats were found and rewritten into distinct learning objectives: normal-colonoscopy interval, RSV vaccination for ages 50–74 at increased risk, and RZV before immunosuppression. Subsequent new items add HCM treatment and maternal RSV vaccination in subsequent pregnancies. This is a screening aid, not proof that semantic duplicates do not exist.
 
-Latest verified GitHub Actions run: [48405660586](https://github.com/RancorHunter/PrepEd/actions/runs/48405660586) — success. The workflow ran `npm run check`; 25 automated tests passed, 0 failed, and the enhanced overlap audit flagged 0 pairs.
+Latest verified GitHub Actions run: [48405839359](https://github.com/RancorHunter/PrepEd/actions/runs/48405839359) — success. The workflow ran `npm run check`; 25 automated tests passed, 0 failed, and the enhanced overlap audit flagged 0 pairs.
 
 A prior failure exposed a test expectation error: attempt totals count repeat attempts, while the missed-question list counts distinct question IDs. The test now derives the expected unique missed count from stored attempts.
 
@@ -83,6 +83,10 @@ The bank contains 413 distinct reference URLs. Five new questions were added in 
 - `FNP-GI-0005`: updated hepatic encephalopathy precipitants to the 2026 ACG guideline.
 - `FNP-GI-0034`: updated Crohn disease diagnostics to the 2025 ACG guideline and specified MR enterography preference in a patient younger than 35.
 - `FNP-CV-0014`: updated acute pericarditis diagnostic framing to the 2025 ACC consensus.
+- `FNP-WHP-0012`: revised postmenopausal bleeding evaluation to the 2026 ACOG update, which now recommends ultrasound plus tissue sampling for most patients.
+- `FNP-WHP-0019`: updated emergency contraception options to include the 52-mg levonorgestrel IUD and current 3–5-day oral-method effectiveness counseling.
+- `FNP-WHP-0057`: updated postpartum thyroiditis guidance to the 2026 ATA pregnancy/postpartum guideline.
+- `FNP-PH-0018`: updated intimate partner violence screening to the 2025 USPSTF recommendation.
 - `FNP-EMH-0021`: the 2008 Endocrine Society Cushing syndrome guideline remains listed on the Society's official guideline page; it was not replaced by a narrower 2026 consensus statement.
 
 These targeted checks do not establish that all 546 questions have been clinically validated. Qualified clinical review remains required.
