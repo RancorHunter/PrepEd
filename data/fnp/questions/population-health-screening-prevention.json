@@ -882,5 +882,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0013",
+    "stem": "A 64-year-old with no prior pneumococcal vaccination asks whether vaccination is recommended. Which approach is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Review current CDC adult immunization guidance and recommend an age- and history-appropriate pneumococcal conjugate vaccine schedule"
+      },
+      {
+        "id": "B",
+        "text": "Wait until age 80"
+      },
+      {
+        "id": "C",
+        "text": "Use PPSV23 only for every adult regardless of history"
+      },
+      {
+        "id": "D",
+        "text": "Vaccinate only after a documented episode of pneumonia"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Pneumococcal vaccine recommendations depend on age, prior vaccine history, and risk conditions. Current CDC adult guidance should be used to select the appropriate conjugate vaccine product and schedule.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Eligible adults may be recommended for vaccination before age 80."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The current schedule is not a single universal PPSV23-only approach; conjugate vaccine options and prior history matter."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Vaccination is preventive and does not require a prior pneumonia episode."
+        }
+      ]
+    },
+    "clinicalPearl": "Use the current CDC adult immunization schedule and prior vaccine history to select the appropriate pneumococcal regimen.",
+    "references": [
+      {
+        "title": "Pneumococcal Vaccine Recommendations",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/pneumococcal/hcp/vaccine-recommendations/index.html",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "bodySystems": [
+        "population-health",
+        "infectious"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
