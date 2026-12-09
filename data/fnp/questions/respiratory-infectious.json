@@ -735,48 +735,48 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-RI-0012",
-    "stem": "A 22-year-old with asthma has severe dyspnea, speaks only in short phrases, uses accessory muscles, and has oxygen saturation of 90% on room air. What is the most appropriate action?",
+    "stem": "An 8-year-old with asthma has a moderate exacerbation despite repeated inhaled albuterol. The child is alert, has mild retractions, oxygen saturation of 94%, and peak expiratory flow of 55% predicted. Which additional treatment should be given early?",
     "options": [
       {
         "id": "A",
-        "text": "Urgent emergency treatment with inhaled rapid-acting bronchodilator, systemic corticosteroid, oxygen as needed, and reassessment"
+        "text": "Start an antibiotic because most asthma exacerbations are bacterial"
       },
       {
         "id": "B",
-        "text": "Routine outpatient follow-up in one week"
+        "text": "Give an early course of systemic corticosteroid, such as oral prednisolone, while continuing inhaled bronchodilator treatment"
       },
       {
         "id": "C",
-        "text": "Use a long-acting beta agonist alone as rescue treatment"
+        "text": "Use a long-acting beta agonist alone for immediate relief"
       },
       {
         "id": "D",
-        "text": "Delay treatment until spirometry can be performed"
+        "text": "Withhold anti-inflammatory treatment until peak flow is normal"
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "Severe asthma features, including difficulty speaking, accessory muscle use, and hypoxemia, require urgent treatment and escalation. Administer rapid-acting inhaled bronchodilator, systemic corticosteroid, oxygen as needed, and reassess response.",
+      "correctAnswer": "Systemic corticosteroids should be given early for moderate-to-severe asthma exacerbations because they reduce airway inflammation, improve lung function, and reduce relapse. Continue rapid-acting inhaled bronchodilator therapy and reassess the child's response.",
       "distractors": [
         {
-          "optionId": "B",
-          "whyIncorrect": "The patient has signs of a severe exacerbation and should not wait for routine follow-up."
+          "optionId": "A",
+          "whyIncorrect": "Most asthma exacerbations are not caused by bacterial infection; antibiotics are not routine treatment without evidence of bacterial disease."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "LABA monotherapy is not a rescue strategy and is unsafe as asthma monotherapy."
+          "whyIncorrect": "A long-acting beta agonist alone is not an appropriate rescue treatment for an acute exacerbation."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Do not delay emergency treatment for spirometry in a patient with respiratory distress."
+          "whyIncorrect": "Delaying anti-inflammatory treatment can prolong the exacerbation and increase the risk of deterioration."
         }
       ]
     },
-    "clinicalPearl": "Severe asthma exacerbation with speech limitation or hypoxemia requires immediate treatment and reassessment.",
+    "clinicalPearl": "Give systemic corticosteroids early in moderate-to-severe asthma exacerbations while continuing rapid-acting inhaled bronchodilator therapy.",
     "references": [
       {
         "title": "Global Strategy for Asthma Management and Prevention",
-        "organization": "GINA",
+        "organization": "Global Initiative for Asthma",
         "url": "https://ginasthma.org/2025-gina-strategy-report/",
         "year": 2025,
         "accessedOn": "2026-12-09"
@@ -784,19 +784,19 @@
     ],
     "taxonomy": {
       "subjectId": "respiratory-infectious",
-      "subtopic": "acute asthma exacerbation escalation",
+      "subtopic": "systemic corticosteroid treatment for pediatric asthma exacerbation",
       "bodySystems": [
         "respiratory"
       ],
       "ageGroups": [
-        "young-adult"
+        "child"
       ],
-      "difficulty": "hard"
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "evaluate"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,

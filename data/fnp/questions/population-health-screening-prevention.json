@@ -960,48 +960,48 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-PH-0014",
-    "stem": "A 46-year-old adult has never been screened for hepatitis B and has no known risk factors. Which screening approach is recommended by CDC?",
+    "stem": "A 46-year-old adult is due for one-time hepatitis B screening. Which three laboratory markers make up the CDC-recommended hepatitis B triple panel?",
     "options": [
       {
         "id": "A",
-        "text": "Screen adults at least once using the hepatitis B triple panel: HBsAg, anti-HBs, and total anti-HBc"
+        "text": "HBsAg, anti-HBs, and total anti-HBc"
       },
       {
         "id": "B",
-        "text": "Screen only if jaundice develops"
+        "text": "HBeAg, anti-HBe, and HBV DNA only"
       },
       {
         "id": "C",
-        "text": "Order HBsAg alone only in pregnancy"
+        "text": "ALT, AST, and alkaline phosphatase"
       },
       {
         "id": "D",
-        "text": "Do not screen adults without injection drug use"
+        "text": "Anti-HCV, HCV RNA, and HBsAg"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "CDC recommends one-time hepatitis B screening for all adults aged 18 years and older using the triple panel to identify current infection, prior resolved infection, and susceptibility.",
+      "correctAnswer": "The CDC-recommended adult hepatitis B screening triple panel consists of hepatitis B surface antigen (HBsAg), antibody to hepatitis B surface antigen (anti-HBs), and total antibody to hepatitis B core antigen (total anti-HBc). This combination helps distinguish current infection, prior resolved infection, and susceptibility.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Screening is recommended before symptoms develop and is not limited to symptomatic people."
+          "whyIncorrect": "HBeAg, anti-HBe, and HBV DNA may be used in further evaluation or monitoring but are not the initial screening triple panel."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "The triple panel is recommended for adults generally; HBsAg alone is used in specific contexts such as pregnancy screening."
+          "whyIncorrect": "Liver enzymes can identify hepatocellular injury but do not establish hepatitis B infection or immunity."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Screening is not restricted to adults with injection drug use."
+          "whyIncorrect": "Anti-HCV and HCV RNA evaluate hepatitis C, not the hepatitis B triple panel."
         }
       ]
     },
-    "clinicalPearl": "Use the hepatitis B triple panel once for adult screening to distinguish current infection, prior infection, and susceptibility.",
+    "clinicalPearl": "Use HBsAg, anti-HBs, and total anti-HBc for one-time adult hepatitis B screening.",
     "references": [
       {
         "title": "Screening and Testing for Hepatitis B Virus Infection",
-        "organization": "CDC",
+        "organization": "Centers for Disease Control and Prevention",
         "url": "https://www.cdc.gov/hepatitis-b/hcp/diagnosis-testing/index.html",
         "year": 2023,
         "accessedOn": "2026-12-09"
@@ -1009,24 +1009,23 @@
     ],
     "taxonomy": {
       "subjectId": "population-health-screening-prevention",
+      "subtopic": "hepatitis B triple-panel screening markers",
       "bodySystems": [
-        "population-health",
         "infectious"
       ],
       "ageGroups": [
         "middle-adult"
       ],
-      "difficulty": "moderate",
-      "subtopic": "hepatitis B triple-panel screening"
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "plan"
+        "practiceDomain": "assess"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "implementation"
+        "contentDomain": "assessment"
       }
     },
     "reviewStatus": "draft"
