@@ -191,3 +191,25 @@ test("every question explains exactly the three incorrect options once", () => {
     }
   }
 });
+
+
+test("progress rejects invalid answers and reports unavailable storage", () => {
+  const q = {
+    questionId: "STORAGE-1", correctOptionId: "B",
+    taxonomy: { subjectId: "cardiovascular" },
+    examMappings: { aanpcbFnpC: { practiceDomain: "assess" } }
+  };
+  const storage = { getItem: () => null, setItem: () => { throw new Error("blocked"); } };
+  assert.throws(() => recordAttempt(q, "E", { examId: "aanpcb-fnp-c", storage }), /valid selected option/);
+  assert.throws(() => recordAttempt(q, "A", { examId: "aanpcb-fnp-c", storage }), /could not be saved/);
+  assert.throws(() => setBookmarked("STORAGE-1", true, storage), /could not be saved/);
+});
+
+test("progress and bookmark readers tolerate malformed stored values", () => {
+  const storage = {
+    getItem: key => key.endsWith("progress") ? JSON.stringify({ unexpected: true }) : JSON.stringify({ not: "an array" }),
+    setItem: () => {}
+  };
+  assert.equal(getProgressSummary({ storage }).attempts, 0);
+  assert.deepEqual(getBookmarkedQuestionIds(storage), []);
+});

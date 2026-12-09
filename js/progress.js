@@ -1,1 +1,26 @@
-import{readStored,writeStored}from"./storage.js";const PK="progress",BK="bookmarks";export function recordAttempt(q,selectedOptionId,{examId,attemptedAt=new Date().toISOString(),storage}={}){if(!q?.questionId||!["aanpcb-fnp-c","ancc-fnp-bc"].includes(examId))throw new Error("Question and certification required");const p=readStored(PK,{attempts:[]},storage),m=examId==="aanpcb-fnp-c"?q.examMappings?.aanpcbFnpC:q.examMappings?.anccFnpBc,a={questionId:q.questionId,examId,selectedOptionId,correct:selectedOptionId===q.correctOptionId,subjectId:q.taxonomy?.subjectId??null,domain:examId==="aanpcb-fnp-c"?m?.practiceDomain??null:m?.contentDomain??null,attemptedAt};p.attempts.push(a);writeStored(PK,p,storage);return a;}export function getProgressSummary({examId,storage}={}){const a=readStored(PK,{attempts:[]},storage).attempts.filter(x=>!examId||x.examId===examId),correct=a.filter(x=>x.correct).length,bySubject={};for(const x of a){if(!x.subjectId)continue;bySubject[x.subjectId]??={attempts:0,correct:0};bySubject[x.subjectId].attempts++;if(x.correct)bySubject[x.subjectId].correct++;}return{attempts:a.length,correct,incorrect:a.length-correct,accuracyPercent:a.length?Math.round(correct/a.length*1000)/10:0,missedQuestionIds:[...new Set(a.filter(x=>!x.correct).map(x=>x.questionId))],bySubject};}export function setBookmarked(id,on=true,storage){const b=new Set(readStored(BK,[],storage));on?b.add(id):b.delete(id);writeStored(BK,[...b],storage);return b.has(id);}export function getBookmarkedQuestionIds(storage){return readStored(BK,[],storage);}
+import{readStored,writeStored}from"./storage.js";
+const PK="progress",BK="bookmarks";
+function attemptsFor(storage){const value=readStored(PK,{attempts:[]},storage);return Array.isArray(value?.attempts)?value.attempts:[];}
+export function recordAttempt(question,selectedOptionId,{examId,attemptedAt=new Date().toISOString(),storage}={}){
+  if(!question?.questionId||!["aanpcb-fnp-c","ancc-fnp-bc"].includes(examId))throw new Error("Question and certification required");
+  if(!["A","B","C","D"].includes(selectedOptionId))throw new Error("A valid selected option is required");
+  const mapping=examId==="aanpcb-fnp-c"?question.examMappings?.aanpcbFnpC:question.examMappings?.anccFnpBc;
+  const attempt={questionId:question.questionId,examId,selectedOptionId,correct:selectedOptionId===question.correctOptionId,subjectId:question.taxonomy?.subjectId??null,domain:examId==="aanpcb-fnp-c"?mapping?.practiceDomain??null:mapping?.contentDomain??null,attemptedAt};
+  const stored=readStored(PK,{attempts:[]},storage),progress={attempts:Array.isArray(stored?.attempts)?stored.attempts:[]};
+  progress.attempts.push(attempt);
+  if(!writeStored(PK,progress,storage))throw new Error("Progress could not be saved in this browser.");
+  return attempt;
+}
+export function getProgressSummary({examId,storage}={}){
+  const attempts=attemptsFor(storage).filter(item=>!examId||item.examId===examId),correct=attempts.filter(item=>item.correct).length,bySubject={};
+  for(const item of attempts){if(!item.subjectId)continue;bySubject[item.subjectId]??={attempts:0,correct:0};bySubject[item.subjectId].attempts++;if(item.correct)bySubject[item.subjectId].correct++;}
+  return{attempts:attempts.length,correct,incorrect:attempts.length-correct,accuracyPercent:attempts.length?Math.round(correct/attempts.length*1000)/10:0,missedQuestionIds:[...new Set(attempts.filter(item=>!item.correct).map(item=>item.questionId))],bySubject};
+}
+export function setBookmarked(id,on=true,storage){
+  if(typeof id!=="string"||!id.trim())throw new Error("Question ID is required");
+  const stored=readStored(BK,[],storage),bookmarks=new Set(Array.isArray(stored)?stored:[]);
+  on?bookmarks.add(id):bookmarks.delete(id);
+  if(!writeStored(BK,[...bookmarks],storage))throw new Error("Bookmark could not be saved in this browser.");
+  return bookmarks.has(id);
+}
+export function getBookmarkedQuestionIds(storage){const value=readStored(BK,[],storage);return Array.isArray(value)?value:[];}
