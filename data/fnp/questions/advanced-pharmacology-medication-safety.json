@@ -442,5 +442,80 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0007",
+    "stem": "A 64-year-old with CKD starts lisinopril for hypertension and albuminuria. Which laboratory monitoring is most important after initiation or dose escalation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Serum potassium and creatinine/eGFR"
+      },
+      {
+        "id": "B",
+        "text": "Serum amylase and lipase"
+      },
+      {
+        "id": "C",
+        "text": "TSH only"
+      },
+      {
+        "id": "D",
+        "text": "Urine culture"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "ACE inhibitors can increase serum potassium and cause an expected modest creatinine rise; check renal function and potassium after initiation or dose escalation, particularly in CKD or patients taking other potassium-raising medications.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Pancreatic enzymes do not monitor the principal renal and electrolyte risks of ACE inhibitors."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "TSH is not the key safety monitoring for ACE inhibitor therapy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Urine culture does not assess hyperkalemia or renal hemodynamic changes."
+        }
+      ]
+    },
+    "clinicalPearl": "Monitor potassium and renal function after starting or titrating an ACE inhibitor or ARB.",
+    "references": [
+      {
+        "title": "KDIGO 2024 CKD Guideline",
+        "organization": "KDIGO",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "ACE inhibitor and hyperkalemia monitoring",
+      "bodySystems": [
+        "renal",
+        "cardiovascular",
+        "pharmacology"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
