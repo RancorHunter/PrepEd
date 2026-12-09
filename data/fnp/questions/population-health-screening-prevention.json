@@ -441,5 +441,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0007",
+    "stem": "A 46-year-old asymptomatic adult has average colorectal cancer risk and no prior screening. Which recommendation is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Begin colorectal cancer screening now"
+      },
+      {
+        "id": "B",
+        "text": "Wait until age 60"
+      },
+      {
+        "id": "C",
+        "text": "Screen only if rectal bleeding develops"
+      },
+      {
+        "id": "D",
+        "text": "Use annual abdominal CT"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends colorectal cancer screening for average-risk adults beginning at age 45 and continuing through age 75, with modality selected through shared decision-making.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Screening should not be delayed until 60 for average-risk adults."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Screening is intended for asymptomatic individuals; symptoms require diagnostic evaluation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Routine abdominal CT is not a recommended colorectal cancer screening strategy."
+        }
+      ]
+    },
+    "clinicalPearl": "Average-risk colorectal cancer screening begins at age 45; choose an evidence-based test and interval.",
+    "references": [
+      {
+        "title": "Colorectal Cancer: Screening",
+        "organization": "USPSTF",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "colorectal cancer screening",
+      "bodySystems": [
+        "population-health",
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
