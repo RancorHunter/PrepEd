@@ -894,5 +894,80 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0013",
+    "stem": "A 65-year-old with type 2 diabetes, albuminuric CKD, and hypertension is taking an ACE inhibitor and an SGLT2 inhibitor. The patient develops diarrhea and poor intake with dizziness. Which issue requires prompt assessment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Volume depletion with possible acute kidney injury and electrolyte disturbance"
+      },
+      {
+        "id": "B",
+        "text": "Expected improvement in renal perfusion requiring no action"
+      },
+      {
+        "id": "C",
+        "text": "A new diagnosis of hyperthyroidism"
+      },
+      {
+        "id": "D",
+        "text": "An indication to double both kidney-protective medications"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Acute gastrointestinal fluid loss in a patient with CKD taking antihypertensive and SGLT2 therapy can cause volume depletion, hypotension, acute kidney injury, and electrolyte abnormalities. Assess hydration, blood pressure, renal function, and medication sick-day guidance.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Poor intake and diarrhea increase rather than reduce the risk of volume depletion and AKI."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The presentation does not suggest hyperthyroidism."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Doubling medications during volume depletion can worsen hypotension and kidney injury."
+        }
+      ]
+    },
+    "clinicalPearl": "In CKD, acute illness with poor intake requires assessment for volume depletion and AKI and individualized sick-day medication instructions.",
+    "references": [
+      {
+        "title": "KDIGO 2024 CKD Guideline",
+        "organization": "KDIGO",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "diabetic kidney disease and medication monitoring",
+      "bodySystems": [
+        "renal",
+        "endocrine",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
