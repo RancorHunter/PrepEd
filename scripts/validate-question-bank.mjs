@@ -50,9 +50,10 @@ for (const category of metadata.categories) {
         distractors.some(d => d.optionId === q.correctOptionId || !expectedWrong.includes(d.optionId))) {
       errors.push(id + ": rationale must explain the correct answer and all three distractors.");
     }
-    if (!q.clinicalPearl || !q.taxonomy?.subtopic || !q.taxonomy?.ageGroups?.length ||
-        !["easy", "moderate", "hard"].includes(q.taxonomy?.difficulty)) errors.push(id + ": incomplete clinical pearl or taxonomy.");
-    if (!q.references?.length || q.references.some(r => !r.title || !r.organization || !/^https?:\/\//.test(r.url))) errors.push(id + ": missing or invalid reference.");
+    if (!q.clinicalPearl || q.clinicalPearl.length < 10 || !q.rationale?.correctAnswer || q.rationale.correctAnswer.length < 20 ||
+        !q.taxonomy?.subtopic || !q.taxonomy?.bodySystems?.length || !q.taxonomy?.ageGroups?.length ||
+        !["easy", "moderate", "hard"].includes(q.taxonomy?.difficulty)) errors.push(id + ": incomplete rationale, clinical pearl, or taxonomy.");
+    if (!q.references?.length || q.references.some(r => !r.title || !r.organization || !/^https?:\/\//.test(r.url) || !Number.isInteger(r.year) || !/^\d{4}-\d{2}-\d{2}$/.test(r.accessedOn ?? ""))) errors.push(id + ": missing or invalid reference metadata.");
     if (!metadata.reviewStatuses.includes(q.reviewStatus)) errors.push(id + ": invalid reviewStatus.");
     for (const [key, domainKey, allowed] of [
       ["aanpcbFnpC", "practiceDomain", ["assess", "diagnose", "plan", "evaluate"]],
