@@ -2206,7 +2206,7 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-NP-0031",
-    "stem": "A 69-year-old presents within 18 hours of a minor noncardioembolic ischemic stroke (NIHSS score 2). Brain imaging excludes hemorrhage, and there is no indication for anticoagulation. Which short-term antiplatelet strategy is appropriate?",
+    "stem": "A 69-year-old presents within 18 hours of a minor noncardioembolic ischemic stroke (NIHSS score 2). CT angiography shows 60% ipsilateral extracranial carotid stenosis likely related to the infarct. The patient did not receive IV thrombolysis and has no bleeding contraindication. Which short-term antiplatelet strategy is appropriate?",
     "options": [
       {
         "id": "A",
@@ -2227,7 +2227,7 @@
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "The 2026 AHA/ASA acute ischemic stroke guideline states that in selected patients with minor noncardioembolic ischemic stroke or high-risk TIA who did not receive IV thrombolysis and have a presumed atherosclerotic cause, aspirin plus clopidogrel for 21 days followed by single antiplatelet therapy is reasonable to reduce early recurrent stroke risk. Long-term dual antiplatelet therapy is generally avoided because of bleeding risk.",
+      "correctAnswer": "The 2026 AHA/ASA acute ischemic stroke guideline states that in selected patients with minor noncardioembolic ischemic stroke (NIHSS ≤5) or high-risk TIA who did not receive IV thrombolysis and have a presumed atherosclerotic cause—such as ≥50% stenosis in a vessel likely responsible for the event—aspirin plus clopidogrel for 21 days followed by single antiplatelet therapy is reasonable to reduce early recurrent stroke risk. Long-term dual antiplatelet therapy is generally avoided because of bleeding risk.",
       "distractors": [
         {
           "optionId": "B",
@@ -2243,7 +2243,7 @@
         }
       ]
     },
-    "clinicalPearl": "For selected minor noncardioembolic stroke or high-risk TIA, use short-term aspirin plus clopidogrel for 21 days, then single antiplatelet therapy; do not continue DAPT indefinitely.",
+    "clinicalPearl": "For selected minor noncardioembolic stroke or high-risk TIA with a presumed atherosclerotic cause and no IV thrombolysis, use aspirin plus clopidogrel for 21 days, then single antiplatelet therapy.",
     "references": [
       {
         "title": "2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke",
@@ -2820,7 +2820,7 @@
     ],
     "correctOptionId": "C",
     "rationale": {
-      "correctAnswer": "Fluctuating fatigable ocular and bulbar weakness with preserved sensation is characteristic of myasthenia gravis. Acetylcholine receptor antibody testing is a common initial serologic test; neurology evaluation and additional electrodiagnostic testing may be required. Dysphagia, dysarthria, weak cough, or dyspnea can signal impending myasthenic crisis and require emergency assessment of respiratory function.",
+      "correctAnswer": "Fluctuating fatigable ocular and bulbar weakness with preserved sensation is characteristic of myasthenia gravis. Acetylcholine receptor antibody testing is a common first-line serologic investigation; if negative and suspicion remains, additional MuSK/LRP4 antibody testing and electrodiagnostic studies may be required. Dysphagia, dysarthria, weak cough, or dyspnea can signal impending myasthenic crisis and require emergency assessment of respiratory function.",
       "distractors": [
         {
           "optionId": "A",
@@ -2838,6 +2838,13 @@
     },
     "clinicalPearl": "Suspect myasthenia gravis with fluctuating fatigable weakness; test AChR antibodies and urgently assess bulbar and respiratory symptoms.",
     "references": [
+      {
+        "title": "Advances in the Management of Myasthenia Gravis",
+        "organization": "BMJ",
+        "url": "https://doi.org/10.1136/bmj-2026-085090",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      },
       {
         "title": "International Consensus Guidance for Management of Myasthenia Gravis: 2020 Update",
         "organization": "Myasthenia Gravis Foundation of America International Consensus Group",
