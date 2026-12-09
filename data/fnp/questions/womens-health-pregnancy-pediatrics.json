@@ -1103,5 +1103,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0016",
+    "stem": "A 25-year-old planning pregnancy asks about folic acid supplementation. Which recommendation is appropriate for an average-risk patient?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Take 400 micrograms of folic acid daily before conception and during early pregnancy"
+      },
+      {
+        "id": "B",
+        "text": "Begin folic acid only after the first prenatal ultrasound"
+      },
+      {
+        "id": "C",
+        "text": "Avoid folic acid because it increases neural tube defects"
+      },
+      {
+        "id": "D",
+        "text": "Use high-dose folic acid for every patient regardless of risk"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Average-risk people who could become pregnant should take 400 micrograms of folic acid daily, beginning before conception and continuing through early pregnancy, to reduce neural tube defect risk.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Neural tube closure occurs early, often before pregnancy is recognized; supplementation should begin before conception."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Folic acid reduces rather than increases neural tube defect risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Higher doses are reserved for selected high-risk situations and should not be used universally without indication."
+        }
+      ]
+    },
+    "clinicalPearl": "Recommend 400 micrograms of folic acid daily for people who may become pregnant, starting before conception.",
+    "references": [
+      {
+        "title": "Folic Acid and Neural Tube Defects",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/folic-acid/about/index.html",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "bodySystems": [
+        "reproductive",
+        "population-health"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
