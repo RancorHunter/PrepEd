@@ -1903,5 +1903,297 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0027",
+    "stem": "A 42-year-old developed acute unilateral facial weakness 24 hours ago. The forehead and lower face are involved, and the patient cannot fully close the affected eye. Examination reveals no limb weakness, aphasia, or other focal neurologic deficit. After excluding alternative causes, which treatment is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oral corticosteroids started within 72 hours, with eye lubrication and protection"
+      },
+      {
+        "id": "B",
+        "text": "Antiviral monotherapy without corticosteroids"
+      },
+      {
+        "id": "C",
+        "text": "No treatment because recovery is always immediate"
+      },
+      {
+        "id": "D",
+        "text": "Routine antibiotics for 14 days"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Oral corticosteroids should be prescribed within 72 hours of symptom onset for adults with Bell palsy. Eye protection, including lubricating drops and eyelid taping when needed, is important when eye closure is impaired. Antivirals may be considered in selected cases as an adjunct but should not be used alone.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Antiviral monotherapy is not recommended for new-onset Bell palsy; corticosteroids are the primary evidence-based treatment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Treatment improves the likelihood of complete recovery, and impaired eye closure requires protection to prevent corneal injury."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Bell palsy is not routinely treated with antibiotics unless a separate bacterial infection is diagnosed."
+        }
+      ]
+    },
+    "clinicalPearl": "Start oral corticosteroids within 72 hours for adults with Bell palsy and protect the cornea when eye closure is impaired.",
+    "references": [
+      {
+        "title": "Bell Palsy: Rapid Evidence Review",
+        "organization": "American Academy of Family Physicians",
+        "url": "https://www.aafp.org/pubs/afp/issues/2023/0400/bell-palsy.html",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "corticosteroid treatment and eye protection for Bell palsy",
+      "bodySystems": [
+        "neurological"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0028",
+    "stem": "A 67-year-old reports brief episodes of spinning vertigo lasting less than one minute when rolling over in bed. Dix-Hallpike testing produces transient torsional upbeating nystagmus. Which treatment is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Long-term meclizine as the primary treatment"
+      },
+      {
+        "id": "B",
+        "text": "Canalith repositioning procedure such as the Epley maneuver"
+      },
+      {
+        "id": "C",
+        "text": "Urgent brain MRI for every patient with a positive Dix-Hallpike test"
+      },
+      {
+        "id": "D",
+        "text": "Daily benzodiazepine therapy"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "A positive Dix-Hallpike test with characteristic positional nystagmus supports posterior-canal benign paroxysmal positional vertigo. A canalith repositioning procedure, such as the Epley maneuver, is recommended as initial treatment. Routine vestibular suppressants and imaging are not recommended when diagnostic criteria are met and no atypical findings are present.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Vestibular suppressants such as meclizine do not correct displaced otoconia and should not be used routinely as primary BPPV treatment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Routine imaging is not recommended for typical BPPV without additional signs suggesting a central or alternative diagnosis."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Benzodiazepines do not reposition otoconia and increase sedation and fall risk, particularly in older adults."
+        }
+      ]
+    },
+    "clinicalPearl": "Treat posterior-canal BPPV with a canalith repositioning maneuver such as Epley; avoid routine vestibular suppressants and imaging.",
+    "references": [
+      {
+        "title": "Clinical Practice Guideline: Benign Paroxysmal Positional Vertigo (Update)",
+        "organization": "American Academy of Otolaryngology–Head and Neck Surgery Foundation",
+        "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/bppv/",
+        "year": 2017,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "canalith repositioning treatment for posterior-canal BPPV",
+      "bodySystems": [
+        "neurological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0029",
+    "stem": "A 31-year-old with generalized anxiety disorder has persistent symptoms and prefers medication after discussing psychotherapy. Which medication approach is most appropriate for ongoing treatment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Long-term benzodiazepine monotherapy"
+      },
+      {
+        "id": "B",
+        "text": "An SSRI or SNRI, with counseling that benefit develops gradually and monitoring for adverse effects"
+      },
+      {
+        "id": "C",
+        "text": "An antipsychotic as routine first-line therapy"
+      },
+      {
+        "id": "D",
+        "text": "A stimulant medication"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "SSRIs and SNRIs are evidence-based pharmacologic treatments for generalized anxiety disorder. Patients should be counseled that benefit develops gradually and early activation or adverse effects may occur. Benzodiazepines should generally be avoided for ongoing treatment and reserved, if used, for brief crisis management.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Long-term benzodiazepine therapy carries risks of dependence, tolerance, cognitive impairment, and falls and is not recommended as routine ongoing GAD treatment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Antipsychotics are not routine first-line treatment for GAD in primary care because of their adverse-effect burden."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Stimulants are not a treatment for generalized anxiety disorder and may worsen anxiety symptoms."
+        }
+      ]
+    },
+    "clinicalPearl": "For persistent GAD when medication is chosen, offer an SSRI or SNRI and avoid routine long-term benzodiazepines.",
+    "references": [
+      {
+        "title": "Generalised Anxiety Disorder and Panic Disorder in Adults: Management",
+        "organization": "National Institute for Health and Care Excellence",
+        "url": "https://www.nice.org.uk/guidance/cg113/chapter/Recommendations",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "SSRI or SNRI treatment for generalized anxiety disorder",
+      "bodySystems": [
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0030",
+    "stem": "A 40-year-old with migraine reports headache on 20 days per month and has used a triptan on 15 days per month for 4 months. There are no red-flag neurologic findings. Which management plan is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increase triptan use to 20 days per month"
+      },
+      {
+        "id": "B",
+        "text": "Add a second acute medication and continue current triptan use without limits"
+      },
+      {
+        "id": "C",
+        "text": "Educate about medication-overuse headache, reduce or withdraw the overused triptan, initiate or optimize preventive therapy, and arrange close follow-up"
+      },
+      {
+        "id": "D",
+        "text": "Begin long-term opioid therapy"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Frequent acute medication use can perpetuate chronic headache. Management includes education, limiting or withdrawing the overused medication, initiating or optimizing preventive therapy for the underlying migraine, and close follow-up. Triptans can generally be stopped abruptly or restricted; opioids and barbiturates usually require a gradual taper and closer supervision.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Increasing triptan use worsens medication overuse and may perpetuate chronic headache."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Adding another acute medication without addressing overuse can maintain the cycle of medication-overuse headache."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Opioids carry a high risk of medication overuse and dependence and are not an appropriate long-term migraine strategy."
+        }
+      ]
+    },
+    "clinicalPearl": "Address medication-overuse headache with education, withdrawal or restriction of the overused acute medication, preventive treatment, and follow-up.",
+    "references": [
+      {
+        "title": "Management of Medication Overuse and Medication Overuse Headache: S1 Guideline",
+        "organization": "German Society of Neurology and German Migraine and Headache Society",
+        "url": "https://doi.org/10.1186/s42466-022-00200-0",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "management of triptan-overuse headache",
+      "bodySystems": [
+        "neurological"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
