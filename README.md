@@ -10,7 +10,7 @@ PrepEd is a nursing exam-preparation app prototype. The existing `index.html` in
 - Target: 1,000 questions. The category counts are PrepEd planning targets, not official board exam weights.
 - ANCC's current outline effective October 30, 2026 is Assessment 26, Diagnosis 25, Planning 29, Implementation 50, Evaluation 20.
 
-See [question-bank architecture](docs/question-bank-architecture.md). - A dedicated FNP study experience is available at `fnp.html`, linked from the main library.
+See [question-bank architecture](docs/question-bank-architecture.md).\n\n## FNP study experience\nA dedicated FNP study experience is available at `fnp.html`, linked from the main library.
 - The FNP page supports Question of the Day, Quick 10, Timed Quiz, Missed Questions, Weakest Subject, Build Your Own, Level Up, Concept Quiz, bookmarks, and blueprint-based mock exams.
 - Options are shuffled for presentation while answer and distractor mappings remain attached to their source option IDs.
 - Progress and bookmarks are stored in the current browser only; there is no account sync or cloud database.

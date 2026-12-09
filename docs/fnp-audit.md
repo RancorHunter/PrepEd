@@ -71,13 +71,13 @@ The stored answer-key positions were highly imbalanced before display randomizat
 - The FNP bank is 276/1,000; 724 questions remain. The ANCC blueprint source URL was corrected to the current PDF linked from the official certification page after identifying an older duplicate PDF with conflicting counts.
 - All existing items remain drafts and require clinical review before release.
 - Reference URLs have not all been independently opened and checked for currentness.
-- The FNP page has passed JavaScript syntax and repository CI checks, but a real browser/device end-to-end test is still required.
+- The FNP page has passed JavaScript syntax checks and an automated DOM smoke test (18 tests, 0 failures), but a real browser/device end-to-end test is still required.
 - The legacy 36-exam library remains a prototype outside the FNP-specific page.
 - Progress is local to one browser; account login and cross-device sync are not implemented.
 
 ## Next work
 1. Perform hands-on browser testing of the FNP page and fix any UI/runtime issues.
-2. Add automated UI-level tests where practical.
+2. Expand automated UI coverage after the first real-browser pass.
 3. Clinically review existing items and references with qualified reviewers.
 4. Continue original question development in controlled batches, with answer-position balance and separate blueprint mappings.
 5. Re-run full technical and clinical QA after every content batch.
