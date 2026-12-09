@@ -148,56 +148,56 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-MSK-0003",
-    "stem": "A healthy 67-year-old postmenopausal woman has no history of fragility fracture or known osteoporosis. Which screening test is recommended to assess for osteoporosis?",
+    "stem": "A 67-year-old postmenopausal woman undergoes central DXA. The femoral-neck T-score is −2.6. How should this result be classified?",
     "options": [
       {
         "id": "A",
-        "text": "Annual plain radiographs of the spine"
+        "text": "Osteoporosis"
       },
       {
         "id": "B",
-        "text": "Serum calcium measurement as the only screening test"
+        "text": "Osteopenia"
       },
       {
         "id": "C",
-        "text": "Dual-energy x-ray absorptiometry of the hip and lumbar spine"
+        "text": "Normal bone density"
       },
       {
         "id": "D",
-        "text": "Routine bone scintigraphy"
+        "text": "The result is uninterpretable without a prior fragility fracture"
       }
     ],
-    "correctOptionId": "C",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "The USPSTF recommends screening women aged 65 years or older for osteoporosis with bone mineral density measurement using central DXA, with or without fracture-risk assessment.",
+      "correctAnswer": "In postmenopausal women and men aged 50 years or older, a DXA T-score of −2.5 or lower at the femoral neck, total hip, or lumbar spine meets the densitometric definition of osteoporosis. A T-score of −2.6 at the femoral neck therefore establishes osteoporosis.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "Plain radiographs are not an appropriate screening test for low bone mineral density and may miss osteoporosis until substantial bone loss has occurred."
+          "optionId": "B",
+          "whyIncorrect": "Osteopenia is defined by a T-score between −1.0 and −2.5; a value of −2.6 is below the osteoporosis threshold."
         },
         {
-          "optionId": "B",
-          "whyIncorrect": "Serum calcium does not measure bone mineral density and cannot be used alone to screen for osteoporosis."
+          "optionId": "C",
+          "whyIncorrect": "Normal bone density is a T-score of −1.0 or higher."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Bone scintigraphy is not the recommended routine screening test for osteoporosis."
+          "whyIncorrect": "A fragility fracture is not required when DXA already demonstrates a T-score of −2.5 or lower at an accepted site."
         }
       ]
     },
-    "clinicalPearl": "Screen women aged 65 years and older for osteoporosis with central DXA of the hip and lumbar spine.",
+    "clinicalPearl": "A T-score ≤−2.5 at the femoral neck, total hip, or lumbar spine establishes osteoporosis in postmenopausal women and men aged 50 years or older.",
     "references": [
       {
-        "title": "Osteoporosis to Prevent Fractures: Screening",
-        "organization": "U.S. Preventive Services Task Force",
-        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening",
-        "year": 2025,
+        "title": "The clinician's guide to prevention and treatment of osteoporosis",
+        "organization": "Bone Health and Osteoporosis Foundation",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9546973/",
+        "year": 2022,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "musculoskeletal-rheumatology",
-      "subtopic": "osteoporosis screening in women aged 65 and older",
+      "subtopic": "DXA T-score threshold for diagnosing osteoporosis",
       "bodySystems": [
         "musculoskeletal"
       ],
@@ -209,11 +209,11 @@
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "assess"
+        "practiceDomain": "diagnose"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "assessment"
+        "contentDomain": "diagnosis"
       }
     },
     "reviewStatus": "draft"

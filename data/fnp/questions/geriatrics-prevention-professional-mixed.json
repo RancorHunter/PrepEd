@@ -1925,62 +1925,62 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-GPP-0027",
-    "stem": "A 66-year-old has no history of pneumococcal vaccination and no contraindication. Which current CDC recommendation applies?",
+    "stem": "A 42-year-old with HIV has never received a pneumococcal vaccine. PCV15 is administered today. If using the shortest CDC-permitted interval for this immunocompromised patient, when may PPSV23 be given?",
     "options": [
       {
         "id": "A",
-        "text": "Offer one dose of PCV15, PCV20, or PCV21; if PCV15 is chosen, follow with PPSV23"
+        "text": "At least 8 weeks after PCV15"
       },
       {
         "id": "B",
-        "text": "Give PPSV23 alone every year"
+        "text": "One week after PCV15"
       },
       {
         "id": "C",
-        "text": "Wait until age 75 because pneumococcal vaccination is only recommended for the oldest adults"
+        "text": "During the same visit as PCV15"
       },
       {
         "id": "D",
-        "text": "Use PCV20 followed by PPSV23 in every patient"
+        "text": "Only after 5 years"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "CDC recommends pneumococcal conjugate vaccination for adults aged 50 years and older who have never received a PCV or whose history is unknown. Options include PCV15, PCV20, or PCV21; PCV15 should be followed by PPSV23, whereas PCV20 or PCV21 completes the series for most adults.",
+      "correctAnswer": "When PCV15 is used, CDC generally recommends PPSV23 at least 1 year later. For adults with an immunocompromising condition such as HIV, an 8-week minimum interval may be considered to reduce the time at risk for pneumococcal disease. The vaccines should not be administered during the same visit.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "PPSV23 is not given annually; the schedule depends on prior vaccine history and the selected conjugate vaccine."
+          "whyIncorrect": "A one-week interval is shorter than the minimum interval recommended by CDC."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Routine age-based recommendation begins at age 50, not 75."
+          "whyIncorrect": "PCV15 and PPSV23 should not be administered during the same visit."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "PCV20 or PCV21 alone completes the series for most adults; an additional PPSV23 dose is not routinely indicated after either."
+          "whyIncorrect": "A five-year interval is not the routine interval for completing a PCV15-based series; it is used in selected revaccination scenarios."
         }
       ]
     },
-    "clinicalPearl": "For pneumococcal-naïve adults aged 50 years and older, offer PCV15, PCV20, or PCV21 based on history; PCV15 requires subsequent PPSV23.",
+    "clinicalPearl": "After PCV15, PPSV23 is usually given at least 1 year later; an 8-week minimum interval may be used for immunocompromised adults, cochlear implant, or CSF leak.",
     "references": [
       {
-        "title": "Pneumococcal Vaccine Recommendations",
+        "title": "Adult Immunization Schedule Notes: Pneumococcal Vaccination",
         "organization": "Centers for Disease Control and Prevention",
-        "url": "https://www.cdc.gov/pneumococcal/hcp/vaccine-recommendations/index.html",
+        "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html",
         "year": 2026,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "geriatrics-prevention-professional-mixed",
-      "subtopic": "pneumococcal vaccination in adults 50 and older",
+      "subtopic": "PPSV23 interval after PCV15 in immunocompromised adults",
       "bodySystems": [
-        "geriatrics",
+        "immune",
         "infectious"
       ],
       "ageGroups": [
-        "older-adult"
+        "middle-adult"
       ],
       "difficulty": "moderate"
     },

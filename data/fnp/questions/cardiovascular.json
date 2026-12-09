@@ -4544,72 +4544,73 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-CV-0063",
-    "stem": "A 59-year-old with hypertension has a carotid bruit found during a routine examination but has never had a transient ischemic attack, stroke, or focal neurologic symptoms. Which screening approach is recommended for asymptomatic carotid artery stenosis?",
+    "stem": "A 72-year-old had a left hemispheric transient ischemic attack 5 days ago without a disabling residual deficit. Carotid duplex shows 80% stenosis of the ipsilateral internal carotid artery. The patient is an appropriate surgical candidate. What is the recommended management?",
     "options": [
       {
         "id": "A",
-        "text": "Order carotid duplex ultrasonography for all adults with a bruit"
+        "text": "Refer urgently for carotid endarterectomy, ideally within 2 weeks, if the expected perioperative stroke/death risk is below 6%"
       },
       {
         "id": "B",
-        "text": "Obtain CT angiography as routine screening"
+        "text": "Do not intervene because the patient has no current neurologic deficit"
       },
       {
         "id": "C",
-        "text": "Do not perform routine screening for asymptomatic carotid artery stenosis; continue appropriate vascular risk-factor management"
+        "text": "Use aspirin alone because revascularization is not beneficial after a TIA"
       },
       {
         "id": "D",
-        "text": "Begin antiplatelet therapy only after a screening ultrasound confirms stenosis"
+        "text": "Perform carotid stenting in every patient regardless of age or surgical risk"
       }
     ],
-    "correctOptionId": "C",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "The USPSTF recommends against screening the general adult population for asymptomatic carotid artery stenosis because the harms of screening and downstream interventions outweigh the potential benefits. A bruit alone does not establish that routine screening improves outcomes.",
+      "correctAnswer": "For a patient with a recent TIA or nondisabling ischemic stroke and symptomatic 70–99% ipsilateral carotid stenosis, carotid endarterectomy is recommended when the expected perioperative stroke/death risk is below 6%. Revascularization should generally occur promptly, ideally within 2 weeks of the neurologic event, when the patient is an appropriate candidate.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "Routine duplex screening is not recommended in asymptomatic adults; a bruit has limited diagnostic accuracy and does not change the USPSTF recommendation."
+          "optionId": "B",
+          "whyIncorrect": "The absence of a current deficit does not make the stenosis asymptomatic; the recent ipsilateral TIA makes this symptomatic carotid disease."
         },
         {
-          "optionId": "B",
-          "whyIncorrect": "CT angiography exposes the patient to contrast and radiation and is not an appropriate population screening test."
+          "optionId": "C",
+          "whyIncorrect": "Medical therapy is essential, but it does not replace carotid endarterectomy for an appropriate patient with recent symptoms and severe 70–99% stenosis."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "A screening ultrasound is not required to begin evidence-based management of established vascular risk factors, and antiplatelet decisions should be based on the patient's overall indications."
+          "whyIncorrect": "Carotid stenting is not automatically preferred for every patient. The choice of revascularization depends on age, anatomy, comorbidities, and procedural risk."
         }
       ]
     },
-    "clinicalPearl": "Do not screen asymptomatic adults for carotid stenosis; focus on smoking cessation, blood-pressure control, lipid management, and other indicated prevention.",
+    "clinicalPearl": "Recent TIA plus 70–99% ipsilateral carotid stenosis warrants urgent evaluation for carotid endarterectomy, ideally within 2 weeks, when procedural risk is acceptable.",
     "references": [
       {
-        "title": "Screening for Asymptomatic Carotid Artery Stenosis: Recommendation Statement",
-        "organization": "U.S. Preventive Services Task Force",
-        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/carotid-artery-stenosis-screening",
+        "title": "2021 Guideline for the Prevention of Stroke in Patients With Stroke and Transient Ischemic Attack",
+        "organization": "American Heart Association and American Stroke Association",
+        "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000375",
         "year": 2021,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "cardiovascular",
-      "subtopic": "screening for asymptomatic carotid stenosis",
+      "subtopic": "carotid endarterectomy after recent TIA with severe symptomatic stenosis",
       "bodySystems": [
-        "cardiovascular"
+        "cardiovascular",
+        "neurological"
       ],
       "ageGroups": [
-        "middle-adult"
+        "older-adult"
       ],
-      "difficulty": "moderate"
+      "difficulty": "hard"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "evaluate"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "evaluation"
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "draft"
