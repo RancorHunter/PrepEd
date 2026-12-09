@@ -219,5 +219,79 @@
       },
       "reviewStatus": "draft"
     }
-  ]
+  ],
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0004",
+    "stem": "A 53-year-old with a 22-pack-year smoking history currently smokes and has no symptoms. Which screening is recommended under USPSTF guidance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Annual low-dose CT for adults aged 50–80 with at least 20 pack-years who currently smoke or quit within 15 years, if eligible for curative treatment"
+      },
+      {
+        "id": "B",
+        "text": "Annual chest radiograph"
+      },
+      {
+        "id": "C",
+        "text": "One-time sputum cytology"
+      },
+      {
+        "id": "D",
+        "text": "No screening until symptoms develop"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends annual low-dose CT for adults aged 50–80 with at least 20 pack-years who currently smoke or quit within 15 years, stopping when the quit interval or health status criteria are no longer met.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Chest radiography has not shown mortality benefit as a screening test."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Sputum cytology is not the recommended screening method."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Screening is intended for eligible asymptomatic people; waiting for symptoms is not screening."
+        }
+      ]
+    },
+    "clinicalPearl": "Use low-dose CT—not chest radiography—for eligible asymptomatic adults in the USPSTF lung-cancer screening group.",
+    "references": [
+      {
+        "title": "Lung Cancer: Screening",
+        "organization": "USPSTF",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/lung-cancer-screening",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "lung cancer screening eligibility",
+      "bodySystems": [
+        "population-health",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  }
 ]
