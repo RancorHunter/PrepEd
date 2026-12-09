@@ -1329,5 +1329,81 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0019",
+    "stem": "A 23-year-old presents 96 hours after unprotected intercourse and requests emergency contraception. Which option is effective within five days and is the most effective emergency contraceptive method?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Copper IUD insertion, if eligible and acceptable"
+      },
+      {
+        "id": "B",
+        "text": "Combined oral contraceptive started after the next menstrual period"
+      },
+      {
+        "id": "C",
+        "text": "A pregnancy test alone"
+      },
+      {
+        "id": "D",
+        "text": "No option is effective after 72 hours"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "A copper IUD can be inserted within five days after unprotected intercourse and is the most effective emergency contraception option. Ulipristal is also effective up to five days, while levonorgestrel pills are less effective later in the window.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A copper IUD is highly effective emergency contraception within five days when appropriate."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Starting routine contraception after the next period does not address the current exposure."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A pregnancy test does not prevent pregnancy from the recent intercourse."
+        },
+        {
+          "whyIncorrect": "Emergency contraception options remain available up to five days after intercourse."
+        }
+      ]
+    },
+    "clinicalPearl": "Offer emergency contraception promptly; a copper IUD is the most effective option within five days, with ulipristal also an oral option.",
+    "references": [
+      {
+        "title": "Emergency Contraception",
+        "organization": "ACOG",
+        "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2015/09/access-to-emergency-contraception",
+        "year": 2015,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "emergency contraception",
+      "bodySystems": [
+        "reproductive"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
