@@ -712,6 +712,26 @@ test("new bronchiectasis, pheochromocytoma, mesenteric ischemia, and axial spond
   }
 });
 
+
+test("new placenta previa, postpartum hemorrhage, and RhD prophylaxis questions follow current guidance", () => {
+  const whp = read("data/fnp/questions/womens-health-pregnancy-pediatrics.json");
+  const previa = whp.find(question => question.questionId === "FNP-WHP-0064");
+  assert.equal(previa.correctOptionId, "C");
+  assert.match(previa.rationale.correctAnswer, /digital cervical examination must be avoided/i);
+  const hemorrhage = whp.find(question => question.questionId === "FNP-WHP-0065");
+  assert.equal(hemorrhage.correctOptionId, "B");
+  assert.match(hemorrhage.rationale.correctAnswer, /uterine massage/i);
+  assert.match(hemorrhage.rationale.correctAnswer, /tranexamic acid/i);
+  const rh = whp.find(question => question.questionId === "FNP-WHP-0066");
+  assert.equal(rh.correctOptionId, "A");
+  assert.match(rh.rationale.correctAnswer, /28 weeks/i);
+  assert.match(rh.rationale.correctAnswer, /within 72 hours/i);
+  for (const q of [previa,hemorrhage,rh]) {
+    assert.equal(q.reviewStatus, "draft");
+    assert.equal(q.rationale.distractors.length, 3);
+  }
+});
+
 test("clinical subtopics are unique across all 13 categories", () => {
   const metadata = read("data/fnp/metadata.json");
   const subtopics = new Map();

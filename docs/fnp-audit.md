@@ -21,7 +21,7 @@ Audit baseline commit: `7ebbe10bdbaa34bb80c084084a1d52d0d692e6c1`
 | Respiratory / Infectious | 50 | 90 |
 | Endocrine / Metabolic / Hematology | 51 | 100 |
 | GI / Hepatobiliary | 51 | 80 |
-| Women's Health / Pregnancy / Pediatrics | 63 | 110 |
+| Women's Health / Pregnancy / Pediatrics | 66 | 110 |
 | Neurology / Psychiatry | 52 | 80 |
 | Musculoskeletal / Rheumatology | 44 | 65 |
 | Renal / Genitourinary | 37 | 65 |
@@ -44,8 +44,8 @@ The bank is 59.7% complete; 403 questions remain. These are PrepEd content-devel
 ## Structural and automated QA
 
 At the current validation checkpoint:
-- All 601 questions parse from the 13 JSON category files.
-- All 601 question IDs and all 601 normalized subtopics are unique.
+- All 604 questions parse from the 13 JSON category files.
+- All 604 question IDs and all 604 normalized subtopics are unique.
 - Metadata authored counts match the category file counts.
 - The scanned questions have four distinct A-D options and exactly three distractor explanations mapped to the incorrect option IDs.
 - Taxonomy `bodySystems` and `ageGroups` values are non-empty string arrays.
@@ -74,7 +74,7 @@ A prior failure exposed a test expectation error: attempt totals count repeat at
 
 Automated validation is not clinical review. No question has been marked clinically reviewed or approved. Each answer, distractor, clinical pearl, and reference must be reviewed against current authoritative guidance before release.
 
-The bank contains 466 distinct reference URLs and 619 reference instances, 212 of which were published before 2022. Since the 558-question baseline, 43 additional original questions have been added across hematology/pituitary, pediatrics, GI, cardiovascular, respiratory, renal, neurology, musculoskeletal, dermatology/HEENT, geriatrics, advanced pharmacology, and integrated multisystem topics. These additions remain `draft`. A number of reference entries cite guidance published before 2022; age alone does not make a guideline obsolete, but each older citation needs an individual currency check. Specific source maintenance performed during this audit:
+The bank contains 470 distinct reference URLs and 623 reference instances, 213 of which were published before 2022. Since the 558-question baseline, 46 additional original questions have been added across hematology/pituitary, pediatrics, GI, cardiovascular, respiratory, renal, neurology, musculoskeletal, dermatology/HEENT, geriatrics, advanced pharmacology, and integrated multisystem topics. These additions remain `draft`. A number of reference entries cite guidance published before 2022; age alone does not make a guideline obsolete, but each older citation needs an individual currency check. Specific source maintenance performed during this audit:
 - `FNP-APM-0034`: repaired malformed taxonomy and moved the DailyMed warfarin interaction label into the references array. The oral product labeling specifically recommends PT/INR monitoring with warfarin.
 - `FNP-PH-0003`: updated the tobacco-cessation reference and rationale to the 2021 USPSTF recommendation.
 - `FNP-RI-0041`: clarified the chronic-cough duration and added the 2025 German Respiratory Society cough guideline alongside the ACCP reference.
@@ -92,7 +92,7 @@ The bank contains 466 distinct reference URLs and 619 reference instances, 212 o
 - `FNP-CV-0031`: updated cardiac tamponade/pericardial disease reference to the 2025 ESC myocarditis and pericarditis guideline.
 - `FNP-EMH-0021`: the 2008 Endocrine Society Cushing syndrome guideline remains listed on the Society's official guideline page; it was not replaced by a narrower 2026 consensus statement.
 
-These targeted checks do not establish that all 601 questions have been clinically validated. Qualified clinical review remains required.
+These targeted checks do not establish that all 604 questions have been clinically validated. Qualified clinical review remains required.
 
 ## Development tool assessment
 
@@ -101,7 +101,7 @@ These targeted checks do not establish that all 601 questions have been clinical
 
 ## Remaining work and release blockers
 
-1. Complete the remaining 399 original FNP questions while maintaining the 13-category targets and separate AANPCB/ANCC mappings.
+1. Complete the remaining 396 original FNP questions while maintaining the 13-category targets and separate AANPCB/ANCC mappings.
 2. Continue item-by-item clinical and reference-currency review; retain draft status until qualified review is completed.
 3. Expand real-browser testing to Safari/Firefox and physical devices; the current automated browser test uses Chromium and a mobile viewport emulation.
 4. Recheck all mock exam quotas, scoring, progress persistence, and UI behavior after content changes.
