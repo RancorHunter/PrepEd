@@ -744,5 +744,80 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0011",
+    "stem": "A 66-year-old with diabetes presents with fever, confusion, heart rate 128/min, respiratory rate 28/min, and blood pressure 88/52 mm Hg. A urinary source is suspected. What is the most appropriate immediate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arrange routine outpatient urine culture and follow-up tomorrow"
+      },
+      {
+        "id": "B",
+        "text": "Activate emergency transfer for suspected sepsis with hypotension and altered mental status"
+      },
+      {
+        "id": "C",
+        "text": "Give oral fluids and reassess in 24 hours"
+      },
+      {
+        "id": "D",
+        "text": "Treat only the fever with acetaminophen"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Hypotension, tachycardia, tachypnea, altered mental status, and suspected infection indicate possible sepsis with organ dysfunction. Immediate emergency evaluation and resuscitation are required.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Outpatient follow-up is unsafe with hypotension and altered mental status."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Oral fluids and delayed reassessment are inadequate for suspected septic shock."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antipyretics do not address infection-associated organ dysfunction or circulatory compromise."
+        }
+      ]
+    },
+    "clinicalPearl": "Suspected infection with hypotension or acute altered mental status requires immediate emergency escalation for possible sepsis.",
+    "references": [
+      {
+        "title": "Surviving Sepsis Campaign International Guidelines",
+        "organization": "SCCM/ESICM",
+        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "sepsis recognition and early escalation",
+      "bodySystems": [
+        "infectious",
+        "cardiovascular",
+        "neurological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
