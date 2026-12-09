@@ -660,5 +660,77 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0011",
+    "stem": "A 50-year-old with type 2 diabetes has an A1C of 6.8% but reports frequent symptomatic hypoglycemia while taking a sulfonylurea. What is the most appropriate management principle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reassess the treatment regimen and reduce or discontinue the hypoglycemia-causing medication as appropriate"
+      },
+      {
+        "id": "B",
+        "text": "Continue the same dose because A1C is near target"
+      },
+      {
+        "id": "C",
+        "text": "Add a second sulfonylurea"
+      },
+      {
+        "id": "D",
+        "text": "Ignore symptoms if the A1C is below 7%"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "A1C does not capture glycemic variability or hypoglycemia burden. Recurrent symptomatic hypoglycemia warrants medication reassessment and deintensification or substitution of hypoglycemia-causing agents when appropriate.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A near-target A1C does not justify recurrent hypoglycemia; safety and individualized goals matter."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Adding another sulfonylurea increases hypoglycemia risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Symptoms of hypoglycemia require action even when the average A1C appears acceptable."
+        }
+      ]
+    },
+    "clinicalPearl": "Individualize glycemic targets and deintensify hypoglycemia-causing medications when recurrent lows occur.",
+    "references": [
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "ADA",
+        "url": "https://diabetesjournals.org/care/issue/49/Supplement_1",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "bodySystems": [
+        "endocrine"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
