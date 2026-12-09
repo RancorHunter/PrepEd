@@ -1110,5 +1110,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0016",
+    "stem": "An 83-year-old takes 14 medications from several prescribers and reports dizziness and difficulty managing the regimen. What is the most appropriate intervention?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Conduct a comprehensive medication review, reconcile all products, identify potentially inappropriate medications, and prioritize shared deprescribing"
+      },
+      {
+        "id": "B",
+        "text": "Add another medication for dizziness without reviewing the regimen"
+      },
+      {
+        "id": "C",
+        "text": "Stop all medications at once"
+      },
+      {
+        "id": "D",
+        "text": "Assume the regimen is appropriate because each medication was prescribed by a clinician"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Polypharmacy with symptoms and regimen complexity warrants comprehensive medication reconciliation and review of indications, interactions, duplication, adverse effects, goals, and adherence barriers. Deprescribing should be shared and prioritized.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Adding medication without identifying the cause can worsen polypharmacy and adverse effects."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Abruptly stopping multiple medications can cause withdrawal or disease destabilization."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Multiple prescribers and long medication lists increase the need for reconciliation rather than assuming all therapies remain appropriate."
+        }
+      ]
+    },
+    "clinicalPearl": "Use medication reconciliation and shared deprescribing to reduce medication burden and adverse effects in older adults.",
+    "references": [
+      {
+        "title": "Medication Review and Deprescribing in Older Adults",
+        "organization": "AGS",
+        "url": "https://www.americangeriatrics.org/clinical-practice/clinical-guidelines-recommendations",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "polypharmacy and deprescribing",
+      "bodySystems": [
+        "geriatrics",
+        "pharmacology"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
