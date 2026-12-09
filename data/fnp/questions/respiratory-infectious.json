@@ -71,5 +71,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0003",
+    "stem": "A 24-year-old with asthma presents with marked dyspnea, speaks only in short phrases, has accessory muscle use, and oxygen saturation of 89% on room air. What is the most appropriate disposition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Routine outpatient follow-up after a refill"
+      },
+      {
+        "id": "B",
+        "text": "Immediate emergency treatment and transfer for a severe asthma exacerbation"
+      },
+      {
+        "id": "C",
+        "text": "Start an oral antihistamine and observe at home"
+      },
+      {
+        "id": "D",
+        "text": "Schedule spirometry in six weeks"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Severe respiratory distress, limited speech, accessory muscle use, and hypoxemia indicate a severe exacerbation requiring immediate emergency treatment and escalation of care.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Routine follow-up delays lifesaving treatment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Antihistamines do not treat severe bronchospasm or hypoxemia."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Spirometry is not a substitute for acute stabilization."
+        }
+      ]
+    },
+    "clinicalPearl": "Recognize severe asthma by respiratory distress, limited speech, and hypoxemia; stabilize and escalate immediately.",
+    "references": [
+      {
+        "title": "Global Strategy for Asthma Management and Prevention",
+        "organization": "GINA",
+        "url": "https://ginasthma.org/2025-gina-strategy-report/",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "acute severe asthma",
+      "bodySystems": [
+        "respiratory-infectious"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

@@ -145,5 +145,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0003",
+    "stem": "A 27-year-old with recurrent unilateral headaches reports visual scintillations before the pain and requests combined estrogen-progestin contraception. Which counseling point is most important?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Migraine with aura does not affect contraceptive selection"
+      },
+      {
+        "id": "B",
+        "text": "Combined hormonal contraception is contraindicated in migraine with aura because of increased ischemic stroke risk"
+      },
+      {
+        "id": "C",
+        "text": "Estrogen should be increased to prevent aura"
+      },
+      {
+        "id": "D",
+        "text": "Progestin-only methods are contraindicated"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Migraine with aura is a contraindication to combined hormonal contraceptives in the U.S. Medical Eligibility Criteria because estrogen-containing methods increase ischemic stroke risk.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Migraine with aura materially affects contraceptive safety."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Increasing estrogen does not prevent aura and may increase vascular risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Progestin-only methods are generally acceptable; estrogen-containing combined methods are the concern."
+        }
+      ]
+    },
+    "clinicalPearl": "Ask specifically about aura before prescribing estrogen-containing contraception.",
+    "references": [
+      {
+        "title": "U.S. Medical Eligibility Criteria for Contraceptive Use",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/contraception/hcp/usmec/index.html",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "migraine with aura and contraception",
+      "bodySystems": [
+        "neurological",
+        "reproductive"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

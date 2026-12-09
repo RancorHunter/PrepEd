@@ -144,5 +144,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0003",
+    "stem": "A 30-year-old at 34 weeks' gestation reports a persistent severe headache and visual spots. Blood pressure is 166/112 mm Hg. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Recommend rest at home and recheck next week"
+      },
+      {
+        "id": "B",
+        "text": "Arrange immediate obstetric emergency evaluation for preeclampsia with severe features"
+      },
+      {
+        "id": "C",
+        "text": "Start an ACE inhibitor and discharge"
+      },
+      {
+        "id": "D",
+        "text": "Reassure that headache is common late in pregnancy"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Severe-range blood pressure with neurologic symptoms after 20 weeks' gestation is concerning for preeclampsia with severe features and requires immediate obstetric evaluation and management.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Home observation risks maternal stroke, seizure, and fetal complications."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "ACE inhibitors are contraindicated in pregnancy and outpatient initiation is inappropriate in this emergency."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Severe headache and visual symptoms with severe hypertension are red flags, not routine pregnancy discomfort."
+        }
+      ]
+    },
+    "clinicalPearl": "Severe hypertension in pregnancy with headache or visual symptoms is an obstetric emergency.",
+    "references": [
+      {
+        "title": "Gestational Hypertension and Preeclampsia",
+        "organization": "ACOG",
+        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/06/gestational-hypertension-and-preeclampsia",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "preeclampsia with severe features",
+      "bodySystems": [
+        "reproductive",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
