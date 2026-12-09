@@ -11,7 +11,7 @@ Audit starting commit: `1d80b56b3a68aa60254193cdd6fd5406eeb05b58`
 - The starting branch contained the question bank, schema, validator, blueprints, engines, tests, and original single-file prototype.
 - Starting CI run `48362205068` completed successfully.
 - Latest integration commit at the time of this audit: `7ea9cad114126e2d618ecdcbd5dd455d43054bbf`.
-- Latest verified CI run on the current feature-branch head: `48381399318` (success). The workflow's `npm run check` step passed; 18 tests passed, 0 failed.
+- Latest verified CI run on the current feature-branch head: `48383413856` (success). The workflow's `npm run check` step passed; 18 tests passed, 0 failed.
 
 ## Question inventory
 
@@ -70,7 +70,7 @@ The stored answer-key positions were highly imbalanced before display randomizat
 ## Remaining release blockers
 - The FNP bank is 345/1,000; 655 questions remain. Four additional original neurology/psychiatry questions were added after the initial audit. Four additional original cardiovascular questions were added after the initial audit. Four additional original integrated emergency-care questions were added after the initial audit. Three additional original geriatrics/professional-practice questions were added after the initial audit. Five additional original population-health questions were added after the initial audit. Five additional original advanced pharmacology questions were added after the initial audit. Five additional original dermatology/HEENT questions were added after the initial audit. Five additional original renal/genitourinary questions were added after the initial audit. Four additional original musculoskeletal/rheumatology questions were added after the initial audit. Five additional original gastrointestinal/hepatobiliary questions were added after the initial audit. Five additional original endocrine/metabolic questions were added after the initial audit. Five additional original respiratory/infectious questions were added after the initial audit. Five additional original women's health and pregnancy questions were added after the initial audit. Five additional original neurology questions were added after the initial audit. Five new cardiovascular questions were added after the initial audit, following the same source and mapping requirements. The ANCC blueprint source URL was corrected to the current PDF linked from the official certification page after identifying an older duplicate PDF with conflicting counts.
 - All existing items remain drafts and require clinical review before release.
-- Reference URLs have not all been independently opened and checked for currentness.
+- Reference metadata and URL format are structurally validated. Selected recent guideline and prescribing-label references were independently opened and checked; not all 345 references have yet received an individual live-link and currentness check.
 - The FNP page has passed JavaScript syntax checks and an automated DOM smoke test (18 tests, 0 failures), but a real browser/device end-to-end test is still required.
 - The legacy 36-exam library remains a prototype outside the FNP-specific page.
 - Progress is local to one browser; account login and cross-device sync are not implemented.
