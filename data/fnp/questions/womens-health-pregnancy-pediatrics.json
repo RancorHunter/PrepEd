@@ -957,5 +957,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0014",
+    "stem": "A 27-year-old reports thin gray vaginal discharge and a fishy odor without fever or pelvic pain. Vaginal pH is 5.2 and microscopy shows clue cells. Which diagnosis is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bacterial vaginosis"
+      },
+      {
+        "id": "B",
+        "text": "Vulvovaginal candidiasis"
+      },
+      {
+        "id": "C",
+        "text": "Genital herpes"
+      },
+      {
+        "id": "D",
+        "text": "Pelvic inflammatory disease"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Thin homogeneous discharge, fishy odor, elevated vaginal pH, and clue cells are characteristic of bacterial vaginosis.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Candidiasis typically causes pruritus, thick discharge, and normal vaginal pH."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Genital herpes causes painful vesicles or ulcers rather than clue cells and elevated pH."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "PID is an upper genital tract infection associated with pelvic pain and cervical motion, uterine, or adnexal tenderness."
+        }
+      ]
+    },
+    "clinicalPearl": "Clue cells and vaginal pH above 4.5 support bacterial vaginosis.",
+    "references": [
+      {
+        "title": "Bacterial Vaginosis: STI Treatment Guidelines",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/std/treatment-guidelines/bv.htm",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "bodySystems": [
+        "reproductive",
+        "infectious"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
