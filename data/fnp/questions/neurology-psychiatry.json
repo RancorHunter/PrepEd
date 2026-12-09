@@ -878,5 +878,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0013",
+    "stem": "A 64-year-old has brief episodes of spinning vertigo triggered by rolling over in bed. Dix-Hallpike testing reproduces vertigo with characteristic torsional upbeating nystagmus. Which diagnosis and treatment are most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Posterior canal benign paroxysmal positional vertigo; perform a canalith repositioning maneuver such as Epley"
+      },
+      {
+        "id": "B",
+        "text": "Vestibular migraine; begin lifelong anticoagulation"
+      },
+      {
+        "id": "C",
+        "text": "Acute ischemic stroke; no further assessment is needed"
+      },
+      {
+        "id": "D",
+        "text": "Ménière disease; prescribe antibiotics"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Brief position-triggered vertigo with characteristic torsional upbeating nystagmus on Dix-Hallpike is typical of posterior canal BPPV. Canalith repositioning, such as the Epley maneuver, is first-line treatment.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Anticoagulation is not a treatment for vestibular migraine or BPPV."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Stroke should be considered when central neurologic signs or atypical features are present, but the classic positional test supports BPPV."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Ménière disease causes episodic vertigo with fluctuating hearing loss, tinnitus, or aural fullness; antibiotics do not treat it."
+        }
+      ]
+    },
+    "clinicalPearl": "Classic positional vertigo with a positive Dix-Hallpike test suggests posterior canal BPPV; use a canalith repositioning maneuver.",
+    "references": [
+      {
+        "title": "Clinical Practice Guideline: Benign Paroxysmal Positional Vertigo",
+        "organization": "AAO-HNSF",
+        "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/bppv/",
+        "year": 2017,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "bodySystems": [
+        "neurological",
+        "head-eyes-ears-nose-throat"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
