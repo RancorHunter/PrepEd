@@ -1766,72 +1766,72 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-RI-0026",
-    "stem": "A 58-year-old current smoker has a 25 pack-year smoking history and no symptoms suggestive of lung cancer. Which screening strategy is recommended?",
+    "stem": "A 63-year-old undergoing annual low-dose CT lung cancer screening has a new solid pulmonary nodule categorized as Lung-RADS 3 (probably benign) under ACR Lung-RADS v2022. What follow-up is recommended?",
     "options": [
       {
         "id": "A",
-        "text": "Annual chest radiography"
+        "text": "Repeat low-dose CT in 6 months"
       },
       {
         "id": "B",
-        "text": "Annual sputum cytology"
+        "text": "Proceed directly to surgical resection"
       },
       {
         "id": "C",
-        "text": "Annual low-dose computed tomography after shared decision-making"
+        "text": "Return to routine annual screening in 12 months without interim imaging"
       },
       {
         "id": "D",
-        "text": "No screening until symptoms develop"
+        "text": "Obtain PET/CT immediately for every Lung-RADS 3 nodule"
       }
     ],
-    "correctOptionId": "C",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "The USPSTF recommends annual low-dose CT screening for adults aged 50 to 80 years with at least a 20 pack-year smoking history who currently smoke or quit within the past 15 years. Shared decision-making should address benefits and harms.",
+      "correctAnswer": "ACR Lung-RADS v2022 category 3 indicates a probably benign finding and recommends 6-month low-dose CT follow-up. The purpose is to assess interval growth while avoiding immediate invasive testing for a finding with a relatively low probability of malignancy.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "Chest radiography has not been shown to reduce lung cancer mortality and is not the recommended screening test."
+          "optionId": "B",
+          "whyIncorrect": "Immediate surgery is not indicated for a probably benign category 3 screening finding."
         },
         {
-          "optionId": "B",
-          "whyIncorrect": "Sputum cytology is not recommended for population lung cancer screening."
+          "optionId": "C",
+          "whyIncorrect": "A 12-month interval is too long for Lung-RADS 3; the recommended follow-up is 6 months."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Screening is recommended for eligible asymptomatic adults because waiting for symptoms misses the opportunity for earlier detection."
+          "whyIncorrect": "PET/CT is not routinely recommended for every category 3 nodule; follow the category-specific imaging interval."
         }
       ]
     },
-    "clinicalPearl": "Offer annual low-dose CT to eligible adults aged 50–80 with at least 20 pack-years who currently smoke or quit within 15 years.",
+    "clinicalPearl": "For a Lung-RADS 3 probably benign screening finding, repeat low-dose CT in 6 months rather than proceeding directly to invasive testing.",
     "references": [
       {
-        "title": "Lung Cancer: Screening",
-        "organization": "U.S. Preventive Services Task Force",
-        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/lung-cancer-screening",
-        "year": 2021,
+        "title": "Lung-RADS Assessment Categories, Version 2022",
+        "organization": "American College of Radiology",
+        "url": "https://www.acr.org/Clinical-Resources/Reporting-and-Data-Systems/Lung-Rads",
+        "year": 2022,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "respiratory-infectious",
-      "subtopic": "USPSTF lung cancer screening eligibility and modality",
+      "subtopic": "six-month LDCT follow-up for Lung-RADS category 3",
       "bodySystems": [
         "respiratory"
       ],
       "ageGroups": [
-        "middle-adult"
+        "older-adult"
       ],
       "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "assess"
+        "practiceDomain": "evaluate"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "assessment"
+        "contentDomain": "evaluation"
       }
     },
     "reviewStatus": "draft"

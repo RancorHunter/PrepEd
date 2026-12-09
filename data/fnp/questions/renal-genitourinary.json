@@ -665,50 +665,50 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-RGU-0010",
-    "stem": "A 29-year-old pregnant patient at 18 weeks' gestation has a urine culture showing significant bacteriuria but denies dysuria, frequency, fever, or flank pain. What is the most appropriate approach?",
+    "stem": "A 78-year-old nonpregnant woman living in long-term care has a urine culture positive for Escherichia coli obtained during routine testing. She has no dysuria, urgency, frequency, suprapubic pain, fever, or hemodynamic instability. What is the most appropriate management?",
     "options": [
       {
         "id": "A",
-        "text": "Treat asymptomatic bacteriuria with a pregnancy-appropriate antibiotic based on culture"
+        "text": "Do not prescribe antibiotics; observe and evaluate only if localizing urinary or systemic signs develop"
       },
       {
         "id": "B",
-        "text": "Do not treat because there are no symptoms"
+        "text": "Treat with a 7-day fluoroquinolone course because any positive culture in an older adult requires therapy"
       },
       {
         "id": "C",
-        "text": "Wait until pyelonephritis develops"
+        "text": "Repeat urine cultures weekly until sterile"
       },
       {
         "id": "D",
-        "text": "Treat with an NSAID"
+        "text": "Treat with antibiotics to prevent future delirium"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Pregnancy is a key exception to the general rule against treating asymptomatic bacteriuria. Screen and treat confirmed bacteriuria with an appropriate antibiotic to reduce the risk of pyelonephritis and adverse pregnancy outcomes.",
+      "correctAnswer": "IDSA recommends against screening for or treating asymptomatic bacteriuria in older adults living in long-term care when there are no localizing urinary symptoms or systemic signs of infection. Antibiotics do not prevent delirium or other adverse outcomes in this setting and increase the risk of medication harms, C. difficile infection, and antimicrobial resistance. Pregnancy and selected invasive urologic procedures are important exceptions.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Asymptomatic bacteriuria in pregnancy should be treated even without urinary symptoms."
+          "whyIncorrect": "A positive culture alone is not an indication for antibiotics in a nonpregnant older adult without symptoms or systemic infection."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Waiting for pyelonephritis exposes the pregnant patient to preventable risk."
+          "whyIncorrect": "Routine repeat cultures to document sterile urine are not recommended for asymptomatic bacteriuria."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "NSAIDs do not eradicate bacteriuria and may be inappropriate during pregnancy."
+          "whyIncorrect": "Treating asymptomatic bacteriuria has not been shown to prevent delirium and can cause harm."
         }
       ]
     },
-    "clinicalPearl": "Screen for and treat asymptomatic bacteriuria during pregnancy with culture-directed, pregnancy-appropriate antibiotics.",
+    "clinicalPearl": "Do not treat asymptomatic bacteriuria in nonpregnant older adults, including long-term-care residents, unless a specific guideline exception applies.",
     "references": [
       {
-        "title": "Urinary Tract Infections in Pregnant Individuals",
-        "organization": "ACOG",
-        "url": "https://www.acog.org/clinical/clinical-guidance/clinical-consensus/articles/2023/08/urinary-tract-infections-in-pregnant-individuals",
-        "year": 2023,
+        "title": "Clinical Practice Guideline for the Management of Asymptomatic Bacteriuria: 2019 Update",
+        "organization": "Infectious Diseases Society of America",
+        "url": "https://academic.oup.com/cid/article/68/10/e83/5407612",
+        "year": 2019,
         "accessedOn": "2026-12-09"
       }
     ],
@@ -716,14 +716,13 @@
       "subjectId": "renal-genitourinary",
       "bodySystems": [
         "genitourinary",
-        "reproductive",
         "infectious"
       ],
       "ageGroups": [
-        "young-adult"
+        "older-adult"
       ],
       "difficulty": "moderate",
-      "subtopic": "Screen for and treat asymptomatic bacteriuria during pregnancy with culture-directed, pregnancy-appr"
+      "subtopic": "avoid treating asymptomatic bacteriuria in nonpregnant older adults"
     },
     "examMappings": {
       "aanpcbFnpC": {
@@ -1037,59 +1036,58 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-RGU-0015",
-    "stem": "A healthy 62-year-old asks whether to have prostate-specific antigen screening. There is no family history or known high-risk condition. Which response is most appropriate?",
+    "stem": "A 62-year-old with no urinary symptoms has a newly elevated PSA of 6.2 ng/mL, increased from 2.4 ng/mL the prior year. There is no evidence of urinary infection, prostatitis, or recent instrumentation. What is the most appropriate next step?",
     "options": [
       {
         "id": "A",
-        "text": "Discuss potential benefits and harms of PSA-based screening through shared decision-making"
+        "text": "Repeat the PSA before ordering a secondary biomarker, prostate imaging, or biopsy"
       },
       {
         "id": "B",
-        "text": "Recommend annual PSA testing for every man regardless of preference"
+        "text": "Proceed directly to prostate biopsy based on this single result"
       },
       {
         "id": "C",
-        "text": "Recommend screening only after urinary symptoms develop"
+        "text": "Begin empiric antibiotics despite no evidence of infection"
       },
       {
         "id": "D",
-        "text": "Order prostate MRI as routine population screening"
+        "text": "Discontinue all future PSA testing because the value is elevated"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "For men aged 55–69, USPSTF recommends an individual decision about PSA-based screening after discussion of potential benefits and harms, including false positives, overdiagnosis, and treatment complications.",
+      "correctAnswer": "The 2023 AUA/SUO Early Detection guideline recommends repeating a newly elevated PSA before proceeding to a secondary biomarker, imaging, or prostate biopsy. PSA may normalize on repeat testing, and transient causes of elevation should be considered.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Screening is preference-sensitive; annual testing for everyone is not universally recommended."
+          "whyIncorrect": "A single newly elevated PSA should be confirmed before proceeding to invasive testing."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "PSA screening is intended for asymptomatic men; symptoms require diagnostic evaluation."
+          "whyIncorrect": "Empiric antibiotics are not indicated in an asymptomatic patient without evidence of bacterial prostatitis or urinary infection."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Routine MRI is not recommended as primary population screening."
+          "whyIncorrect": "An elevated PSA requires risk assessment and shared decision-making; it is not a reason to automatically discontinue future evaluation."
         }
       ]
     },
-    "clinicalPearl": "For average-risk men aged 55–69, discuss PSA screening benefits and harms and make an individualized decision.",
+    "clinicalPearl": "Repeat a newly elevated PSA before ordering secondary biomarkers, prostate MRI, or biopsy; avoid empiric antibiotics without evidence of infection.",
     "references": [
       {
-        "title": "Prostate Cancer: Screening",
-        "organization": "USPSTF",
-        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/prostate-cancer-screening",
-        "year": 2018,
+        "title": "Early Detection of Prostate Cancer: AUA/SUO Guideline",
+        "organization": "American Urological Association",
+        "url": "https://www.auanet.org/guidelines-and-quality/guidelines/early-detection-of-prostate-cancer-guidelines",
+        "year": 2023,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "renal-genitourinary",
-      "subtopic": "prostate cancer screening shared decision-making",
+      "subtopic": "repeat newly elevated PSA before secondary testing",
       "bodySystems": [
-        "genitourinary",
-        "population-health"
+        "genitourinary"
       ],
       "ageGroups": [
         "middle-adult"
@@ -1099,11 +1097,11 @@
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "plan"
+        "practiceDomain": "assess"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "planning"
+        "contentDomain": "assessment"
       }
     },
     "reviewStatus": "draft"

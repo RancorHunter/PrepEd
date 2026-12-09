@@ -2060,64 +2060,64 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-DH-0029",
-    "stem": "A 34-year-old has persistent seasonal sneezing, nasal itching, clear rhinorrhea, and congestion despite intermittent oral antihistamine use. There are no signs of bacterial sinusitis. Which medication is preferred as monotherapy for persistent allergic rhinitis?",
+    "stem": "A 34-year-old with persistent allergic rhinitis has used a daily intranasal corticosteroid correctly for several weeks but continues to have troublesome sneezing, itching, and rhinorrhea. What is an appropriate next treatment step?",
     "options": [
       {
         "id": "A",
-        "text": "A daily intranasal corticosteroid"
+        "text": "Add an intranasal antihistamine or use a fixed intranasal antihistamine/corticosteroid combination"
       },
       {
         "id": "B",
-        "text": "A prolonged course of oral antibiotics"
+        "text": "Stop the intranasal corticosteroid and begin long-term oral antibiotics"
       },
       {
         "id": "C",
-        "text": "Daily oral prednisone"
+        "text": "Use oral systemic corticosteroids every day for the entire allergy season"
       },
       {
         "id": "D",
-        "text": "An intranasal decongestant used continuously for several months"
+        "text": "Begin a topical nasal decongestant indefinitely"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "The Rhinitis 2020 practice parameter identifies intranasal corticosteroids as the preferred monotherapy for persistent allergic rhinitis. They reduce nasal inflammation and improve congestion, sneezing, itching, and rhinorrhea.",
+      "correctAnswer": "For persistent allergic rhinitis that remains inadequately controlled with intranasal corticosteroid monotherapy, adding an intranasal antihistamine or using a fixed combination intranasal antihistamine/corticosteroid spray is an evidence-based step-up option. Confirm adherence and spray technique before escalation.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "There is no evidence of bacterial infection, and antibiotics do not treat allergic rhinitis."
+          "whyIncorrect": "Antibiotics do not treat allergic inflammation and are not indicated without evidence of bacterial infection."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Systemic corticosteroids have unnecessary systemic risks and are not routine treatment for persistent allergic rhinitis."
+          "whyIncorrect": "Long-term systemic corticosteroids have substantial adverse effects and are not routine treatment for allergic rhinitis."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Long-term topical nasal decongestant use can cause rebound congestion (rhinitis medicamentosa) and should be limited to short-term use."
+          "whyIncorrect": "Topical nasal decongestants used continuously can cause rhinitis medicamentosa and should not be used indefinitely."
         }
       ]
     },
-    "clinicalPearl": "Intranasal corticosteroids are preferred monotherapy for persistent allergic rhinitis; avoid prolonged topical nasal decongestant use.",
+    "clinicalPearl": "If persistent allergic rhinitis remains uncontrolled despite correct intranasal corticosteroid use, consider adding an intranasal antihistamine or using a combination spray.",
     "references": [
       {
         "title": "Rhinitis 2020: A Practice Parameter Update",
-        "organization": "American Academy of Allergy, Asthma & Immunology and American College of Allergy, Asthma & Immunology",
-        "url": "https://doi.org/10.1016/j.jaci.2020.07.007",
+        "organization": "AAAAI and American College of Allergy, Asthma & Immunology",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32707227/",
         "year": 2020,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "dermatology-heent",
-      "subtopic": "persistent allergic rhinitis treatment",
+      "subtopic": "step-up intranasal therapy for persistent allergic rhinitis",
       "bodySystems": [
-        "heent",
-        "allergy"
+        "otolaryngological",
+        "immune"
       ],
       "ageGroups": [
         "young-adult"
       ],
-      "difficulty": "easy"
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
@@ -2126,7 +2126,7 @@
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "planning"
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "draft"
