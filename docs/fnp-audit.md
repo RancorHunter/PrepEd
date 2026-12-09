@@ -21,7 +21,7 @@ Audit starting commit: `1d80b56b3a68aa60254193cdd6fd5406eeb05b58`
 | Respiratory / Infectious | 23 | 90 |
 | Endocrine / Metabolic / Hematology | 17 | 100 |
 | GI / Hepatobiliary | 22 | 80 |
-| Women's Health / Pregnancy / Pediatrics | 23 | 110 |
+| Women's Health / Pregnancy / Pediatrics | 28 | 110 |
 | Neurology / Psychiatry | 26 | 80 |
 | Musculoskeletal / Rheumatology | 18 | 65 |
 | Renal / Genitourinary | 18 | 65 |
@@ -30,7 +30,7 @@ Audit starting commit: `1d80b56b3a68aa60254193cdd6fd5406eeb05b58`
 | Advanced Pharmacology / Medication Safety | 19 | 60 |
 | Integrated Multisystem | 22 | 60 |
 | Population Health / Screening / Prevention | 20 | 40 |
-| **Total** | **286** | **1,000** |
+| **Total** | **291** | **1,000** |
 
 All 276 items are marked `draft`. No item is approved for release. The category allocations are PrepEd authoring targets, not official board percentages.
 
@@ -68,7 +68,7 @@ The stored answer-key positions were highly imbalanced before display randomizat
 `RancorHunter/xtool` is a fork of the Xtool SwiftPM/Xcode replacement used to build, sign, and deploy iOS apps. PrepEd is currently a browser-based HTML/JavaScript app, so Xtool is not a suitable build or test dependency for the present FNP work. It was inspected but not modified. It may become relevant only if PrepEd later gains a native iOS app.
 
 ## Remaining release blockers
-- The FNP bank is 286/1,000; 714 questions remain. Five additional original neurology questions were added after the initial audit. Five new cardiovascular questions were added after the initial audit, following the same source and mapping requirements. The ANCC blueprint source URL was corrected to the current PDF linked from the official certification page after identifying an older duplicate PDF with conflicting counts.
+- The FNP bank is 291/1,000; 709 questions remain. Five additional original women's health and pregnancy questions were added after the initial audit. Five additional original neurology questions were added after the initial audit. Five new cardiovascular questions were added after the initial audit, following the same source and mapping requirements. The ANCC blueprint source URL was corrected to the current PDF linked from the official certification page after identifying an older duplicate PDF with conflicting counts.
 - All existing items remain drafts and require clinical review before release.
 - Reference URLs have not all been independently opened and checked for currentness.
 - The FNP page has passed JavaScript syntax checks and an automated DOM smoke test (18 tests, 0 failures), but a real browser/device end-to-end test is still required.
