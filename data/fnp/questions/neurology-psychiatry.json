@@ -1245,5 +1245,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0018",
+    "stem": "A 31-year-old presents with depressive symptoms and requests an SSRI. The patient reports prior episodes of several days with very little sleep, unusually high energy, rapid speech, and impulsive spending. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assess for bipolar spectrum disorder before starting antidepressant monotherapy"
+      },
+      {
+        "id": "B",
+        "text": "Start an SSRI immediately without further history"
+      },
+      {
+        "id": "C",
+        "text": "Diagnose generalized anxiety disorder"
+      },
+      {
+        "id": "D",
+        "text": "Prescribe a stimulant for low energy"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "A history of episodic decreased need for sleep, elevated energy, pressured speech, and risky behavior raises concern for hypomania or mania. Assess for bipolar disorder before antidepressant monotherapy, which may precipitate mood destabilization in some patients.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Antidepressant monotherapy without assessing possible bipolar disorder may worsen mood instability."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The history suggests possible mood elevation, not simply generalized anxiety."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Stimulants can worsen mood activation and are not appropriate without diagnostic assessment."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen for prior mania or hypomania before initiating antidepressant monotherapy for depressive symptoms.",
+    "references": [
+      {
+        "title": "Practice Guideline for the Treatment of Patients With Bipolar Disorder",
+        "organization": "APA",
+        "url": "https://psychiatryonline.org/guidelines",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "bipolar disorder screening before antidepressant",
+      "bodySystems": [
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
