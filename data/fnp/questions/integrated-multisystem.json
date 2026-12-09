@@ -370,5 +370,80 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0006",
+    "stem": "A 61-year-old with diabetes has a plantar ulcer, spreading erythema, purulent drainage, fever, and tachycardia. What is the best disposition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Routine podiatry appointment in two weeks"
+      },
+      {
+        "id": "B",
+        "text": "Urgent same-day hospital evaluation for potentially severe diabetic foot infection with systemic involvement"
+      },
+      {
+        "id": "C",
+        "text": "Topical antibiotic alone"
+      },
+      {
+        "id": "D",
+        "text": "Treat neuropathic pain only"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "A diabetic foot ulcer with purulence, spreading erythema, fever, and tachycardia suggests potentially severe infection with systemic involvement. Urgent hospital evaluation is needed for severity assessment, source control, and systemic antimicrobial therapy.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Delayed routine follow-up risks sepsis and limb-threatening infection."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Topical therapy is inadequate for spreading infection with systemic signs."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Analgesia alone does not address infection or systemic illness."
+        }
+      ]
+    },
+    "clinicalPearl": "Systemic signs with a diabetic foot infection require urgent escalation and assessment for source control.",
+    "references": [
+      {
+        "title": "IWGDF/IDSA Guidelines on Diabetes-related Foot Infections",
+        "organization": "IWGDF/IDSA",
+        "url": "https://www.idsociety.org/practice-guideline/diabetic-foot-infections/",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "diabetic foot infection with systemic signs",
+      "bodySystems": [
+        "endocrine",
+        "infectious",
+        "vascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
