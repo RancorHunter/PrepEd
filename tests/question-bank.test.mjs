@@ -285,3 +285,17 @@ test("a question leaves the missed list after its latest attempt is correct", ()
   assert.equal(summary.attempts, 2, "historical attempts remain in lifetime progress");
   assert.equal(summary.correct, 1);
 });
+
+
+test("cardiovascular distractor explanations are matched to their option text", () => {
+  const questions = read("data/fnp/questions/cardiovascular.json");
+  const byId = id => questions.find(question => question.questionId === id);
+  const explanation = (id, optionId) => byId(id).rationale.distractors.find(item => item.optionId === optionId)?.whyIncorrect ?? "";
+  assert.match(explanation("FNP-CV-0010", "B"), /urine culture/i);
+  assert.match(explanation("FNP-CV-0010", "C"), /throat culture/i);
+  assert.match(explanation("FNP-CV-0010", "D"), /troponin/i);
+  assert.match(explanation("FNP-CV-0014", "B"), /localized ST elevation/i);
+  assert.match(explanation("FNP-CV-0014", "C"), /shortened QT/i);
+  assert.match(explanation("FNP-CV-0014", "D"), /peaked T waves/i);
+  assert.match(explanation("FNP-CV-0016", "D"), /discontinuing lipid-lowering therapy/i);
+});
