@@ -584,5 +584,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0009",
+    "stem": "A 46-year-old has acute pancreatitis with right upper quadrant discomfort and elevated alanine aminotransferase. Ultrasound shows gallstones but no common bile duct dilation. Which etiology is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gallstone pancreatitis"
+      },
+      {
+        "id": "B",
+        "text": "Alcohol-related pancreatitis is proven by these findings"
+      },
+      {
+        "id": "C",
+        "text": "Autoimmune pancreatitis"
+      },
+      {
+        "id": "D",
+        "text": "Irritable bowel syndrome"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Gallstones are a common cause of acute pancreatitis. The presence of gallstones and a compatible clinical picture supports biliary pancreatitis; evaluate for persistent obstruction or cholangitis when clinically indicated.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Alcohol use cannot be assumed without history and does not explain the documented gallstones as well as biliary disease."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Autoimmune pancreatitis has a different clinical and imaging pattern and is not established by gallstones."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "IBS does not cause pancreatic enzyme elevation or acute pancreatitis."
+        }
+      ]
+    },
+    "clinicalPearl": "Evaluate for biliary etiology in acute pancreatitis; gallstones may cause transient obstruction even without persistent duct dilation.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Management of Acute Pancreatitis",
+        "organization": "ACG",
+        "url": "https://gi.org/clinical-guidelines/",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "gallstone pancreatitis and biliary evaluation",
+      "bodySystems": [
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
