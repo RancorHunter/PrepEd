@@ -1243,65 +1243,64 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-CV-0018",
-    "stem": "A 72-year-old with heart failure reports a 3-kg weight gain over four days, worsening orthopnea, and bilateral edema. Oxygen saturation is 91%. What is the most appropriate action?",
+    "stem": "A 70-year-old with HFrEF begins spironolactone as part of guideline-directed medical therapy. Which laboratory values are most important to monitor after initiation and dose changes?",
     "options": [
       {
         "id": "A",
-        "text": "Reassure and wait for routine visit"
+        "text": "Amylase and lipase"
       },
       {
         "id": "B",
-        "text": "Prompt assessment for acute decompensated heart failure, including volume status and need for escalation"
+        "text": "Hemoglobin and platelet count"
       },
       {
         "id": "C",
-        "text": "Increase oral fluids"
+        "text": "Serum potassium and renal function"
       },
       {
         "id": "D",
-        "text": "Stop all heart failure medications"
+        "text": "Thyroid-stimulating hormone and free thyroxine"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "C",
     "rationale": {
-      "correctAnswer": "Rapid weight gain, worsening orthopnea, edema, and hypoxemia suggest worsening congestion and possible acute decompensated heart failure. Prompt assessment determines severity and treatment setting.",
+      "correctAnswer": "Mineralocorticoid receptor antagonists can cause hyperkalemia and worsening renal function. Serum potassium and renal function should be assessed before initiation and monitored after starting therapy and with dose changes.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "The progression and hypoxemia require timely evaluation."
+          "whyIncorrect": "Pancreatic enzymes do not monitor the principal safety risks of spironolactone."
         },
         {
-          "optionId": "C",
-          "whyIncorrect": "Additional fluid can worsen congestion."
+          "optionId": "B",
+          "whyIncorrect": "Blood counts are not the primary laboratory safety monitoring for mineralocorticoid receptor antagonists."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Abruptly stopping guideline-directed therapy may worsen heart failure."
+          "whyIncorrect": "Thyroid function testing is not the routine safety monitoring required for spironolactone."
         }
       ]
     },
-    "clinicalPearl": "Rapid weight gain and worsening orthopnea or edema suggest worsening heart failure requiring prompt assessment.",
+    "clinicalPearl": "Monitor potassium and renal function when starting or titrating a mineralocorticoid receptor antagonist.",
     "references": [
       {
-        "title": "2022 AHA/ACC/HFSA Heart Failure Guideline",
+        "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
         "organization": "AHA/ACC/HFSA",
-        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001063",
+        "url": "https://www.jacc.org/guidelines/doi/10.1016/j.jacc.2021.12.012",
         "year": 2022,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "cardiovascular",
-      "subtopic": "acute decompensated heart failure",
+      "subtopic": "HFrEF mineralocorticoid receptor antagonist monitoring",
       "bodySystems": [
         "cardiovascular",
-        "renal",
-        "respiratory"
+        "renal"
       ],
       "ageGroups": [
         "older-adult"
       ],
-      "difficulty": "hard"
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
@@ -1318,7 +1317,7 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-CV-0019",
-    "stem": "A 78-year-old reports exertional syncope and progressive dyspnea. Examination reveals a harsh systolic crescendo-decrescendo murmur radiating to the carotids. Which diagnosis is most likely?",
+    "stem": "A 66-year-old reports progressive exertional dyspnea. Cardiac auscultation reveals a high-pitched holosystolic murmur loudest at the apex with radiation toward the left axilla. Which valvular disorder is most likely?",
     "options": [
       {
         "id": "A",
@@ -1326,36 +1325,36 @@
       },
       {
         "id": "B",
-        "text": "Mitral regurgitation"
+        "text": "Tricuspid stenosis"
       },
       {
         "id": "C",
-        "text": "Pericarditis"
+        "text": "Aortic regurgitation"
       },
       {
         "id": "D",
-        "text": "Atrial septal defect"
+        "text": "Mitral regurgitation"
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "D",
     "rationale": {
-      "correctAnswer": "Exertional syncope, dyspnea, and a systolic ejection murmur radiating to the carotids are classic findings of clinically significant aortic stenosis and warrant echocardiographic evaluation.",
+      "correctAnswer": "Mitral regurgitation classically produces a holosystolic murmur best heard at the cardiac apex and radiating toward the axilla. Echocardiography is used to assess valve structure and severity.",
       "distractors": [
         {
+          "optionId": "A",
+          "whyIncorrect": "Aortic stenosis produces a crescendo-decrescendo systolic ejection murmur, typically at the right upper sternal border with carotid radiation."
+        },
+        {
           "optionId": "B",
-          "whyIncorrect": "Mitral regurgitation typically produces a holosystolic murmur at the apex radiating toward the axilla."
+          "whyIncorrect": "Tricuspid stenosis produces a diastolic murmur along the lower left sternal border, often accentuated with inspiration."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Pericarditis usually causes pleuritic positional chest pain and a friction rub."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "Atrial septal defect classically causes a fixed split S2 and a pulmonary flow murmur."
+          "whyIncorrect": "Aortic regurgitation typically produces an early diastolic decrescendo murmur rather than a holosystolic apical murmur."
         }
       ]
     },
-    "clinicalPearl": "The classic symptomatic triad of severe aortic stenosis includes exertional dyspnea, angina, and syncope.",
+    "clinicalPearl": "A holosystolic apical murmur radiating to the axilla is characteristic of mitral regurgitation.",
     "references": [
       {
         "title": "2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease",
@@ -1367,7 +1366,7 @@
     ],
     "taxonomy": {
       "subjectId": "cardiovascular",
-      "subtopic": "aortic stenosis recognition",
+      "subtopic": "mitral regurgitation murmur recognition",
       "bodySystems": [
         "cardiovascular"
       ],
@@ -1391,62 +1390,61 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-CV-0020",
-    "stem": "A 58-year-old with diabetes reports exertional calf discomfort relieved by rest. Pedal pulses are diminished. Which initial test best supports evaluation for peripheral artery disease?",
+    "stem": "A 65-year-old has reproducible calf discomfort after walking that resolves with rest. Pedal pulses are diminished, but resting ankle-brachial indices are 1.05 on the right and 1.02 on the left. Which test is recommended to evaluate suspected peripheral artery disease?",
     "options": [
       {
         "id": "A",
-        "text": "Ankle-brachial index"
+        "text": "Repeat a D-dimer in one week"
       },
       {
         "id": "B",
-        "text": "D-dimer"
+        "text": "Venous duplex ultrasound as the only next test"
       },
       {
         "id": "C",
-        "text": "Serum troponin"
+        "text": "Coronary calcium scoring"
       },
       {
         "id": "D",
-        "text": "Urine culture"
+        "text": "Exercise treadmill ankle-brachial index testing"
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "D",
     "rationale": {
-      "correctAnswer": "Ankle-brachial index is a standard initial noninvasive test for PAD in a patient with exertional leg symptoms and diminished pulses; consider toe-brachial index when arteries are noncompressible.",
+      "correctAnswer": "In patients with suspected chronic symptomatic peripheral artery disease who have exertional nonjoint leg symptoms and a normal or borderline resting ABI, exercise treadmill ABI testing is recommended to evaluate for PAD.",
       "distractors": [
         {
+          "optionId": "A",
+          "whyIncorrect": "D-dimer evaluates possible venous thromboembolism in an appropriate clinical context; it does not diagnose exertional arterial insufficiency."
+        },
+        {
           "optionId": "B",
-          "whyIncorrect": "D-dimer evaluates fibrin degradation, not chronic PAD."
+          "whyIncorrect": "Venous duplex evaluates venous disease and does not replace exercise ABI testing for suspected symptomatic PAD with a normal resting ABI."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Troponin evaluates myocardial injury."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "Urine culture does not assess arterial perfusion."
+          "whyIncorrect": "Coronary calcium scoring assesses coronary atherosclerotic burden, not lower-extremity arterial perfusion."
         }
       ]
     },
-    "clinicalPearl": "Use ABI as the initial physiologic test for suspected lower-extremity PAD.",
+    "clinicalPearl": "When exertional leg symptoms suggest PAD but resting ABI is normal or borderline, obtain an exercise treadmill ABI.",
     "references": [
       {
-        "title": "2024 Guideline for Lower Extremity Peripheral Artery Disease",
+        "title": "2024 ACC/AHA Guideline for the Management of Lower Extremity Peripheral Artery Disease",
         "organization": "ACC/AHA",
-        "url": "https://www.heart.org/en/professional/quality-improvement/clinical-practice-guidelines",
+        "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2024.02.013",
         "year": 2024,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "cardiovascular",
-      "subtopic": "peripheral artery disease diagnosis",
+      "subtopic": "exercise ABI for symptomatic peripheral artery disease",
       "bodySystems": [
-        "cardiovascular",
-        "vascular"
+        "cardiovascular"
       ],
       "ageGroups": [
-        "middle-adult"
+        "older-adult"
       ],
       "difficulty": "moderate"
     },
@@ -1538,72 +1536,73 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-CV-0022",
-    "stem": "A 61-year-old has a blood pressure of 202/118 mm Hg at a routine visit but denies chest pain, dyspnea, neurologic symptoms, visual changes, or confusion. Examination shows no evidence of acute target-organ injury. Which approach is most appropriate?",
+    "stem": "A 59-year-old with hypertension remains above goal despite adherence to lisinopril, amlodipine, and chlorthalidone at appropriate doses. Potassium is 3.8 mEq/L. Which evaluation is recommended even when hypokalemia is absent?",
     "options": [
       {
         "id": "A",
-        "text": "Immediate rapid IV blood-pressure reduction in every case"
+        "text": "Routine plasma metanephrine testing in every patient with hypertension"
       },
       {
         "id": "B",
-        "text": "Confirm measurement, assess for acute target-organ injury, and arrange timely oral treatment adjustment and close follow-up if no emergency is present"
+        "text": "Renal artery angiography before any additional evaluation"
       },
       {
         "id": "C",
-        "text": "Ignore the result because the patient is asymptomatic"
+        "text": "Screening for primary aldosteronism with plasma aldosterone and renin testing"
       },
       {
         "id": "D",
-        "text": "Give sublingual immediate-release nifedipine to normalize pressure within minutes"
+        "text": "No secondary-cause evaluation unless potassium is below normal"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "C",
     "rationale": {
-      "correctAnswer": "Severe blood-pressure elevation without acute target-organ injury is not automatically a hypertensive emergency. Confirm the reading, assess for organ injury, address contributing factors, adjust oral therapy when appropriate, and arrange close follow-up rather than precipitous lowering.",
+      "correctAnswer": "The 2025 hypertension guideline recommends screening adults with resistant hypertension for primary aldosteronism regardless of whether hypokalemia is present. Initial screening uses aldosterone and renin measurements, commonly interpreted as an aldosterone-to-renin ratio.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "Rapid IV reduction is reserved for hypertensive emergency with acute target-organ injury and can cause harm if used indiscriminately."
+          "whyIncorrect": "Metanephrine testing is targeted to suspected pheochromocytoma, not routinely indicated for every patient with resistant hypertension."
         },
         {
-          "optionId": "C",
-          "whyIncorrect": "Severe asymptomatic elevation still requires assessment, treatment planning, and follow-up."
+          "optionId": "B",
+          "whyIncorrect": "Renal artery imaging is not the universal first test for resistant hypertension and should be guided by clinical suspicion."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Immediate-release sublingual nifedipine can cause an unpredictable rapid pressure drop and is not recommended."
+          "whyIncorrect": "Primary aldosteronism may occur without hypokalemia; normal potassium does not remove the indication to screen."
         }
       ]
     },
-    "clinicalPearl": "Distinguish severe asymptomatic hypertension from hypertensive emergency; the presence of acute target-organ injury determines emergency management.",
+    "clinicalPearl": "Resistant hypertension warrants evaluation for secondary causes; screen for primary aldosteronism even when serum potassium is normal.",
     "references": [
       {
-        "title": "2025 Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults",
+        "title": "2025 High Blood Pressure Guideline",
         "organization": "ACC/AHA",
-        "url": "https://www.heart.org/en/professional/quality-improvement/clinical-practice-guidelines",
+        "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.05.007",
         "year": 2025,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "cardiovascular",
-      "subtopic": "hypertensive emergency recognition",
+      "subtopic": "resistant hypertension and primary aldosteronism screening",
       "bodySystems": [
-        "cardiovascular"
+        "cardiovascular",
+        "endocrine"
       ],
       "ageGroups": [
-        "older-adult"
+        "middle-adult"
       ],
       "difficulty": "hard"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "evaluate"
+        "practiceDomain": "assess"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "evaluation"
+        "contentDomain": "assessment"
       }
     },
     "reviewStatus": "draft"
@@ -1611,63 +1610,63 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-CV-0023",
-    "stem": "A 74-year-old with nonvalvular atrial fibrillation has hypertension and diabetes but no prior stroke. Renal function is adequate and there is no major bleeding history. Which strategy is generally preferred for stroke prevention?",
+    "stem": "A 71-year-old with atrial fibrillation and a left ventricular ejection fraction of 30% presents with a ventricular rate of 138/min. The patient is hemodynamically stable. Which medication should be avoided for rate control because it may worsen heart failure?",
     "options": [
       {
         "id": "A",
-        "text": "Oral anticoagulation with a direct oral anticoagulant when eligible"
+        "text": "Diltiazem"
       },
       {
         "id": "B",
-        "text": "Aspirin alone as equivalent stroke prevention"
+        "text": "An evidence-based beta blocker, when clinically appropriate"
       },
       {
         "id": "C",
-        "text": "No antithrombotic therapy because the patient has no prior stroke"
+        "text": "Digoxin when other rate-control agents are ineffective or contraindicated"
       },
       {
         "id": "D",
-        "text": "Anticoagulation only on days when palpitations occur"
+        "text": "Intravenous magnesium as an adjunct in selected cases"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "A patient with AF and multiple stroke-risk factors generally warrants oral anticoagulation. For eligible patients without a mechanical valve or moderate-to-severe mitral stenosis, a DOAC is generally preferred over warfarin.",
+      "correctAnswer": "Nondihydropyridine calcium channel blockers such as diltiazem and verapamil should not be administered to patients with atrial fibrillation and known LVEF below 40% because their negative inotropic effects may exacerbate heart failure.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Aspirin is not an equivalent substitute for indicated anticoagulation in AF."
+          "whyIncorrect": "Beta blockers are a recommended rate-control option when the patient's clinical status permits their use."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Primary prevention is based on estimated thromboembolic risk, not only prior stroke."
+          "whyIncorrect": "Digoxin may be considered when beta blockers and nondihydropyridine calcium channel blockers are ineffective or contraindicated."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "AF can be asymptomatic; anticoagulation decisions are based on risk rather than symptoms."
+          "whyIncorrect": "Intravenous magnesium may be used as an adjunct to standard rate-control measures in selected patients."
         }
       ]
     },
-    "clinicalPearl": "Use validated stroke-risk assessment to guide anticoagulation in AF; DOACs are preferred for most eligible patients with nonvalvular AF.",
+    "clinicalPearl": "Avoid diltiazem and verapamil for AF rate control when LVEF is below 40% because they can worsen HFrEF.",
     "references": [
       {
-        "title": "2023 Guideline for the Diagnosis and Management of Atrial Fibrillation",
+        "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
         "organization": "ACC/AHA/ACCP/HRS",
-        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001193",
+        "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2023.08.017",
         "year": 2023,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "cardiovascular",
-      "subtopic": "atrial fibrillation stroke prevention",
+      "subtopic": "atrial fibrillation rate control in HFrEF",
       "bodySystems": [
         "cardiovascular"
       ],
       "ageGroups": [
-        "older-adult"
+        "middle-adult"
       ],
-      "difficulty": "moderate"
+      "difficulty": "hard"
     },
     "examMappings": {
       "aanpcbFnpC": {
@@ -1676,7 +1675,7 @@
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "planning"
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "draft"
@@ -1684,59 +1683,58 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-CV-0024",
-    "stem": "A 63-year-old with symptomatic HFrEF and an ejection fraction of 30% has no contraindication to guideline-directed therapy. Which medication class should be included because it reduces heart-failure hospitalization and cardiovascular death?",
+    "stem": "A 62-year-old with symptomatic HFrEF takes lisinopril. The clinician plans to replace lisinopril with sacubitril/valsartan. How long should elapse between the last ACE inhibitor dose and the first sacubitril/valsartan dose?",
     "options": [
       {
         "id": "A",
-        "text": "SGLT2 inhibitor"
+        "text": "No interval is needed if the patient is monitored"
       },
       {
         "id": "B",
-        "text": "Non-dihydropyridine calcium channel blocker as routine first-line HFrEF therapy"
+        "text": "12 hours"
       },
       {
         "id": "C",
-        "text": "Chronic NSAID"
+        "text": "At least 36 hours"
       },
       {
         "id": "D",
-        "text": "Class IC antiarrhythmic"
+        "text": "Seven days"
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "rationale": {
-      "correctAnswer": "SGLT2 inhibitors are one of the foundational medication classes for HFrEF and reduce heart-failure hospitalization and cardiovascular death, regardless of diabetes status.",
+      "correctAnswer": "Sacubitril/valsartan must not be administered concomitantly with an ACE inhibitor or within 36 hours of the last ACE inhibitor dose because of the risk of angioedema.",
       "distractors": [
         {
-          "optionId": "B",
-          "whyIncorrect": "Non-dihydropyridine calcium channel blockers can worsen systolic dysfunction and are not foundational HFrEF therapy."
+          "optionId": "A",
+          "whyIncorrect": "Concurrent ACE inhibitor and ARNI therapy is contraindicated because it increases angioedema risk."
         },
         {
-          "optionId": "C",
-          "whyIncorrect": "NSAIDs can worsen fluid retention and kidney function in heart failure."
+          "optionId": "B",
+          "whyIncorrect": "A 12-hour interval is shorter than the recommended 36-hour washout period."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Class IC antiarrhythmics are not HFrEF disease-modifying therapy and may be harmful in structural heart disease."
+          "whyIncorrect": "A seven-day washout is not required; the recommended interval is at least 36 hours."
         }
       ]
     },
-    "clinicalPearl": "The four foundational HFrEF medication classes include ARNI/ACEi/ARB, evidence-based beta blocker, MRA, and SGLT2 inhibitor.",
+    "clinicalPearl": "Allow a minimum 36-hour washout after the last ACE inhibitor dose before starting sacubitril/valsartan.",
     "references": [
       {
         "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
         "organization": "AHA/ACC/HFSA",
-        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001063",
+        "url": "https://www.jacc.org/guidelines/doi/10.1016/j.jacc.2021.12.012",
         "year": 2022,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "cardiovascular",
-      "subtopic": "HFrEF guideline-directed medical therapy",
+      "subtopic": "ARNI transition from ACE inhibitor washout",
       "bodySystems": [
-        "cardiovascular",
-        "renal"
+        "cardiovascular"
       ],
       "ageGroups": [
         "middle-adult"
@@ -1750,7 +1748,7 @@
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "planning"
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "draft"
@@ -2050,63 +2048,63 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-CV-0029",
-    "stem": "A 64-year-old develops abrupt severe chest and back pain described as tearing. Blood pressure differs substantially between arms, and the patient has a new diastolic murmur. What is the most appropriate action?",
+    "stem": "A 68-year-old man who smoked one pack daily for 30 years quit 8 years ago. He has no abdominal or back pain and no known aneurysm. Which preventive screening is recommended?",
     "options": [
       {
         "id": "A",
-        "text": "Emergency evaluation for acute aortic syndrome with urgent definitive imaging and stabilization"
+        "text": "Annual CT angiography of the abdominal aorta"
       },
       {
         "id": "B",
-        "text": "Treat as uncomplicated reflux and arrange routine follow-up"
+        "text": "One-time abdominal ultrasonography to screen for an abdominal aortic aneurysm"
       },
       {
         "id": "C",
-        "text": "Begin outpatient exercise therapy"
+        "text": "Routine abdominal radiography every five years"
       },
       {
         "id": "D",
-        "text": "Reassure because the patient has no known coronary disease"
+        "text": "No screening because he stopped smoking"
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "Abrupt severe chest or back pain, pulse or blood-pressure differential, and a new aortic regurgitation murmur are concerning for acute aortic syndrome. This is a life-threatening emergency requiring immediate emergency evaluation and urgent imaging.",
+      "correctAnswer": "The USPSTF recommends one-time ultrasonographic screening for abdominal aortic aneurysm in men aged 65 to 75 years who have ever smoked. The recommendation applies to asymptomatic adults.",
       "distractors": [
         {
-          "optionId": "B",
-          "whyIncorrect": "The symptom pattern is a vascular emergency, not uncomplicated reflux."
+          "optionId": "A",
+          "whyIncorrect": "CT angiography is not the recommended population screening test; ultrasound avoids radiation and is the standard screening modality."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Exercise therapy is inappropriate during suspected acute aortic pathology."
+          "whyIncorrect": "Plain abdominal radiography is not an appropriate screening test for abdominal aortic aneurysm."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Absence of known coronary disease does not reduce the urgency of suspected aortic dissection."
+          "whyIncorrect": "The recommendation applies to men in this age group with a history of smoking, including former smokers."
         }
       ]
     },
-    "clinicalPearl": "Abrupt severe chest/back pain with pulse or BP differential or new aortic regurgitation requires emergency evaluation for aortic dissection.",
+    "clinicalPearl": "Offer one-time abdominal ultrasound to asymptomatic men aged 65–75 years who have ever smoked.",
     "references": [
       {
-        "title": "2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease",
-        "organization": "ACC/AHA",
-        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001106",
-        "year": 2022,
+        "title": "Abdominal Aortic Aneurysm: Screening — Clinical Summary",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/document/ClinicalSummaryFinal/abdominal-aortic-aneurysm-screening",
+        "year": 2019,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "cardiovascular",
-      "subtopic": "acute aortic syndrome recognition",
+      "subtopic": "abdominal aortic aneurysm preventive screening",
       "bodySystems": [
         "cardiovascular"
       ],
       "ageGroups": [
         "older-adult"
       ],
-      "difficulty": "hard"
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
@@ -2197,48 +2195,48 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-CV-0031",
-    "stem": "A 32-year-old has sharp pleuritic chest pain that improves when sitting forward and worsens when lying supine. ECG shows diffuse ST-segment elevation and PR depression. Which diagnosis is most likely?",
+    "stem": "A 56-year-old with a known pericardial effusion develops worsening dyspnea, tachycardia, hypotension, jugular venous distention, and pulsus paradoxus. Which action is most appropriate?",
     "options": [
       {
         "id": "A",
-        "text": "Acute pericarditis"
+        "text": "Arrange routine outpatient echocardiography within six months"
       },
       {
         "id": "B",
-        "text": "ST-elevation myocardial infarction involving one coronary territory"
+        "text": "Activate emergency evaluation for suspected cardiac tamponade and obtain urgent echocardiography with immediate specialist management"
       },
       {
         "id": "C",
-        "text": "Aortic stenosis"
+        "text": "Treat with oral NSAIDs and discharge home"
       },
       {
         "id": "D",
-        "text": "Stable angina"
+        "text": "Perform an exercise stress test to assess ischemia"
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "Pleuritic positional chest pain with diffuse ST elevation and PR depression is characteristic of acute pericarditis. Evaluate for effusion and high-risk features that require admission.",
+      "correctAnswer": "Hypotension, jugular venous distention, tachycardia, and pulsus paradoxus in a patient with pericardial effusion suggest cardiac tamponade, a life-threatening condition. Urgent echocardiography assesses hemodynamic impact; unstable patients require urgent drainage.",
       "distractors": [
         {
-          "optionId": "B",
-          "whyIncorrect": "STEMI usually produces regional ECG changes in a coronary distribution rather than diffuse changes with PR depression."
+          "optionId": "A",
+          "whyIncorrect": "A patient with hypotension and signs of tamponade requires emergency assessment, not delayed outpatient follow-up."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Aortic stenosis causes exertional symptoms and a systolic ejection murmur, not this positional pleuritic pain pattern."
+          "whyIncorrect": "Anti-inflammatory therapy does not relieve hemodynamic compression from cardiac tamponade and outpatient discharge is unsafe."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Stable angina is exertional pressure relieved by rest and does not cause diffuse ST elevation."
+          "whyIncorrect": "Exercise stress testing is inappropriate in a patient with suspected tamponade and hemodynamic instability."
         }
       ]
     },
-    "clinicalPearl": "Positional pleuritic chest pain with diffuse ST elevation and PR depression suggests acute pericarditis.",
+    "clinicalPearl": "Suspect tamponade when pericardial effusion is accompanied by hypotension, JVD, tachycardia, or pulsus paradoxus; urgent echo and drainage may be lifesaving.",
     "references": [
       {
         "title": "2015 ESC Guidelines for the Diagnosis and Management of Pericardial Diseases",
-        "organization": "ESC",
+        "organization": "European Society of Cardiology",
         "url": "https://academic.oup.com/eurheartj/article/36/42/2921/2293375",
         "year": 2015,
         "accessedOn": "2026-12-09"
@@ -2246,23 +2244,23 @@
     ],
     "taxonomy": {
       "subjectId": "cardiovascular",
-      "subtopic": "acute pericarditis recognition",
+      "subtopic": "cardiac tamponade recognition and escalation",
       "bodySystems": [
         "cardiovascular"
       ],
       "ageGroups": [
-        "young-adult"
+        "middle-adult"
       ],
-      "difficulty": "moderate"
+      "difficulty": "hard"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "diagnose"
+        "practiceDomain": "assess"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "diagnosis"
+        "contentDomain": "assessment"
       }
     },
     "reviewStatus": "draft"
