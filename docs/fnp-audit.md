@@ -29,8 +29,8 @@ Audit starting commit: `1d80b56b3a68aa60254193cdd6fd5406eeb05b58`
 | Geriatrics / Prevention / Professional Practice | 19 | 60 |
 | Advanced Pharmacology / Medication Safety | 24 | 60 |
 | Integrated Multisystem | 22 | 60 |
-| Population Health / Screening / Prevention | 20 | 40 |
-| **Total** | **325** | **1,000** |
+| Population Health / Screening / Prevention | 25 | 40 |
+| **Total** | **330** | **1,000** |
 
 All 276 items are marked `draft`. No item is approved for release. The category allocations are PrepEd authoring targets, not official board percentages.
 
@@ -68,7 +68,7 @@ The stored answer-key positions were highly imbalanced before display randomizat
 `RancorHunter/xtool` is a fork of the Xtool SwiftPM/Xcode replacement used to build, sign, and deploy iOS apps. PrepEd is currently a browser-based HTML/JavaScript app, so Xtool is not a suitable build or test dependency for the present FNP work. It was inspected but not modified. It may become relevant only if PrepEd later gains a native iOS app.
 
 ## Remaining release blockers
-- The FNP bank is 325/1,000; 675 questions remain. Five additional original advanced pharmacology questions were added after the initial audit. Five additional original dermatology/HEENT questions were added after the initial audit. Five additional original renal/genitourinary questions were added after the initial audit. Four additional original musculoskeletal/rheumatology questions were added after the initial audit. Five additional original gastrointestinal/hepatobiliary questions were added after the initial audit. Five additional original endocrine/metabolic questions were added after the initial audit. Five additional original respiratory/infectious questions were added after the initial audit. Five additional original women's health and pregnancy questions were added after the initial audit. Five additional original neurology questions were added after the initial audit. Five new cardiovascular questions were added after the initial audit, following the same source and mapping requirements. The ANCC blueprint source URL was corrected to the current PDF linked from the official certification page after identifying an older duplicate PDF with conflicting counts.
+- The FNP bank is 330/1,000; 670 questions remain. Five additional original population-health questions were added after the initial audit. Five additional original advanced pharmacology questions were added after the initial audit. Five additional original dermatology/HEENT questions were added after the initial audit. Five additional original renal/genitourinary questions were added after the initial audit. Four additional original musculoskeletal/rheumatology questions were added after the initial audit. Five additional original gastrointestinal/hepatobiliary questions were added after the initial audit. Five additional original endocrine/metabolic questions were added after the initial audit. Five additional original respiratory/infectious questions were added after the initial audit. Five additional original women's health and pregnancy questions were added after the initial audit. Five additional original neurology questions were added after the initial audit. Five new cardiovascular questions were added after the initial audit, following the same source and mapping requirements. The ANCC blueprint source URL was corrected to the current PDF linked from the official certification page after identifying an older duplicate PDF with conflicting counts.
 - All existing items remain drafts and require clinical review before release.
 - Reference URLs have not all been independently opened and checked for currentness.
 - The FNP page has passed JavaScript syntax checks and an automated DOM smoke test (18 tests, 0 failures), but a real browser/device end-to-end test is still required.
