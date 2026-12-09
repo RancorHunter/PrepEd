@@ -368,5 +368,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0006",
+    "stem": "A patient taking an SSRI is prescribed linezolid. Which risk should prompt careful medication review and coordination?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Serotonin syndrome from increased serotonergic activity"
+      },
+      {
+        "id": "B",
+        "text": "Severe hypoglycemia in every patient"
+      },
+      {
+        "id": "C",
+        "text": "Permanent renal failure after one dose"
+      },
+      {
+        "id": "D",
+        "text": "Loss of all SSRI efficacy"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Linezolid has monoamine oxidase inhibitor activity and can interact with serotonergic medications, increasing risk of serotonin syndrome. Review alternatives, urgency, washout feasibility, and monitoring with treating clinicians.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The interaction is pharmacodynamic and can produce serotonin toxicity."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This is not an inevitable hypoglycemic interaction."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A single dose does not invariably cause renal failure."
+        }
+      ]
+    },
+    "clinicalPearl": "Review serotonergic medications when linezolid is considered because serotonin toxicity is possible.",
+    "references": [
+      {
+        "title": "Linezolid Prescribing Information",
+        "organization": "FDA",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/206473s003lbl.pdf",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "linezolid and serotonergic medication interaction",
+      "bodySystems": [
+        "pharmacology",
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
