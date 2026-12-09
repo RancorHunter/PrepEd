@@ -3,10 +3,10 @@
 PrepEd is a nursing exam-preparation app prototype. The existing `index.html` interface is preserved.
 
 ## FNP bank foundation
-- Current authoring milestone: 355/1,000 questions (35.5%); all authored items remain `draft` pending clinical review.
+- Current authoring milestone: 364/1,000 questions (36.4%); all authored items remain `draft` pending clinical review.
 - Automated structural validation and tests run in GitHub Actions. Passing software checks does not establish clinical accuracy or release readiness.
 - Shared original-question architecture with independent AANPCB FNP-C and ANCC FNP-BC mappings.
-- AANPCB age-group marginals are recorded separately from domain quotas; the current bank still needs more newborn, infant, toddler, and adolescent coverage before an age-balanced AANPCB mock exam can be enforced.
+- AANPCB scored practice sets now dynamically satisfy both the published domain and age-group marginals without inventing a fixed domain-by-age cross-tab. Questions tagged only as generic `adult` are not used for scored age slots until explicitly classified.
 - Versioned JSON Schema, certification-specific blueprints, 13 planned subject files, review workflow, modular engines, and validation.
 - Target: 1,000 questions. The category counts are PrepEd planning targets, not official board exam weights.
 - ANCC's current outline effective October 30, 2026 is Assessment 26, Diagnosis 25, Planning 29, Implementation 50, Evaluation 20.
