@@ -1023,5 +1023,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0015",
+    "stem": "A 71-year-old has sudden transient monocular vision loss lasting 10 minutes that has resolved. Neurologic examination is currently normal. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Urgent same-day evaluation for possible retinal or cerebral transient ischemia"
+      },
+      {
+        "id": "B",
+        "text": "Reassure because symptoms resolved"
+      },
+      {
+        "id": "C",
+        "text": "Schedule routine eye examination in six months"
+      },
+      {
+        "id": "D",
+        "text": "Diagnose migraine without further assessment"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Transient monocular vision loss can represent retinal ischemia or a TIA and requires urgent vascular and ophthalmologic evaluation even when symptoms have resolved.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Resolution of symptoms does not eliminate the risk of subsequent stroke or retinal vascular disease."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A six-month delay is inappropriate for a possible TIA."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Migraine is a differential diagnosis, but a first or atypical transient monocular loss in an older adult requires urgent evaluation."
+        }
+      ]
+    },
+    "clinicalPearl": "Transient monocular vision loss is a vascular warning symptom and warrants urgent evaluation even after resolution.",
+    "references": [
+      {
+        "title": "Management of Transient Ischemic Attack",
+        "organization": "AHA/ASA",
+        "url": "https://www.heart.org/en/professional/quality-improvement/clinical-practice-guidelines",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "bodySystems": [
+        "neurological",
+        "ophthalmic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
