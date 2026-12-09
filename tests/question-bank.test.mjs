@@ -738,7 +738,8 @@ test("new MCI and sepsis-associated DIC questions distinguish management from ov
   const mci = geriatrics.find(question => question.questionId === "FNP-GPP-0033");
   assert.equal(mci.correctOptionId, "B");
   assert.match(mci.rationale.correctAnswer, /preserved independence/i);
-  assert.match(mci.rationale.correctAnswer, /regular exercise/i);
+  assert.match(mci.rationale.correctAnswer, /physical activity/i);
+  assert.match(mci.rationale.correctAnswer, /cognitive training/i);
   const integrated = read("data/fnp/questions/integrated-multisystem.json");
   const dic = integrated.find(question => question.questionId === "FNP-IMS-0028");
   assert.equal(dic.correctOptionId, "B");
