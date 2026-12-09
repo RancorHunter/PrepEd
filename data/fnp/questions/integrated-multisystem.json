@@ -519,5 +519,80 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0008",
+    "stem": "A 72-year-old with heart failure reports a 3-kg weight gain over four days, worsening orthopnea, and bilateral edema. Oxygen saturation is 91%. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reassure and wait for routine visit"
+      },
+      {
+        "id": "B",
+        "text": "Prompt assessment for acute decompensated heart failure, including volume status and need for escalation"
+      },
+      {
+        "id": "C",
+        "text": "Increase oral fluids"
+      },
+      {
+        "id": "D",
+        "text": "Stop all heart failure medications"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Rapid weight gain, worsening orthopnea, edema, and hypoxemia suggest worsening congestion and possible acute decompensated heart failure. Prompt assessment determines severity and treatment setting.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The progression and hypoxemia require timely evaluation."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Additional fluid can worsen congestion."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Abruptly stopping guideline-directed therapy may worsen heart failure."
+        }
+      ]
+    },
+    "clinicalPearl": "Rapid weight gain and worsening orthopnea or edema suggest worsening heart failure requiring prompt assessment.",
+    "references": [
+      {
+        "title": "2022 AHA/ACC/HFSA Heart Failure Guideline",
+        "organization": "AHA/ACC/HFSA",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001063",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "acute decompensated heart failure recognition",
+      "bodySystems": [
+        "cardiovascular",
+        "renal",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
