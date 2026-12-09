@@ -586,5 +586,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0010",
+    "stem": "A 58-year-old man has fatigue, hemoglobin 10.4 g/dL, mean corpuscular volume 72 fL, and low ferritin. He denies visible bleeding. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Evaluate for an underlying source of blood loss, including gastrointestinal evaluation as indicated"
+      },
+      {
+        "id": "B",
+        "text": "Treat with iron alone and never investigate the cause"
+      },
+      {
+        "id": "C",
+        "text": "Assume thalassemia trait without further evaluation"
+      },
+      {
+        "id": "D",
+        "text": "Begin vitamin B12 injections"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Iron deficiency anemia in an adult man warrants evaluation for occult blood loss, particularly gastrointestinal sources, including malignancy. Iron replacement should accompany investigation of the cause.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Iron replacement alone without investigating the cause can miss serious pathology."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Low ferritin supports iron deficiency rather than assuming thalassemia trait as the sole cause."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Vitamin B12 deficiency typically causes macrocytosis rather than microcytosis."
+        }
+      ]
+    },
+    "clinicalPearl": "New iron deficiency anemia in adult men and postmenopausal women requires evaluation for occult GI blood loss.",
+    "references": [
+      {
+        "title": "AGA Clinical Practice Guidelines on the Gastrointestinal Evaluation of Iron Deficiency Anemia",
+        "organization": "AGA",
+        "url": "https://gastro.org/clinical-guidance/gastrointestinal-evaluation-of-iron-deficiency-anemia/",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "iron deficiency anemia evaluation in adult men",
+      "bodySystems": [
+        "hematologic",
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
