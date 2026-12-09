@@ -1970,5 +1970,77 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0028",
+    "stem": "A 57-year-old with a prior myocardial infarction is not taking a statin. LDL cholesterol is 102 mg/dL. There is no contraindication. Which lipid-lowering strategy is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Initiate high-intensity statin therapy for secondary prevention"
+      },
+      {
+        "id": "B",
+        "text": "Use lifestyle modification alone because LDL is below 130 mg/dL"
+      },
+      {
+        "id": "C",
+        "text": "Use a fibrate as first-line therapy for all patients after MI"
+      },
+      {
+        "id": "D",
+        "text": "Avoid statins after myocardial infarction"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Clinical ASCVD, including prior MI, is an indication for high-intensity or maximally tolerated statin therapy for secondary prevention unless contraindicated.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Lifestyle measures are important but do not replace indicated high-intensity statin therapy after MI."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Fibrates are not the preferred first-line LDL-lowering therapy for secondary prevention after MI."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Statins reduce recurrent cardiovascular events and are generally recommended after MI."
+        }
+      ]
+    },
+    "clinicalPearl": "A history of MI establishes clinical ASCVD and warrants high-intensity or maximally tolerated statin therapy.",
+    "references": [
+      {
+        "title": "2018 Guideline on the Management of Blood Cholesterol",
+        "organization": "ACC/AHA",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000625",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
