@@ -1898,5 +1898,77 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0027",
+    "stem": "A 48-year-old has elevated office blood pressure on two visits but no symptoms or evidence of acute target-organ injury. What is the best approach before confirming a diagnosis of hypertension when feasible?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use validated home or ambulatory blood-pressure monitoring to confirm persistent elevation"
+      },
+      {
+        "id": "B",
+        "text": "Diagnose hypertension from one office reading and begin emergency IV therapy"
+      },
+      {
+        "id": "C",
+        "text": "Ignore all elevated office readings"
+      },
+      {
+        "id": "D",
+        "text": "Order a cardiac stress test as the diagnostic test for hypertension"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Out-of-office blood-pressure measurement with validated home or ambulatory monitoring helps confirm hypertension and identify white-coat or masked hypertension when feasible.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A single office reading does not establish an emergency, and IV therapy is not indicated without acute target-organ injury."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Repeated elevated readings warrant confirmation and risk assessment rather than dismissal."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Stress testing does not diagnose hypertension."
+        }
+      ]
+    },
+    "clinicalPearl": "Confirm elevated office blood pressure with validated out-of-office monitoring when feasible before labeling chronic hypertension.",
+    "references": [
+      {
+        "title": "2025 Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults",
+        "organization": "ACC/AHA",
+        "url": "https://www.heart.org/en/professional/quality-improvement/clinical-practice-guidelines",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
