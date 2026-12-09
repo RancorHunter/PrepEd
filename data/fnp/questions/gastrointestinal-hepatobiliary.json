@@ -1614,5 +1614,372 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0023",
+    "stem": "A 47-year-old has persistent right upper-quadrant pain, fever, nausea, and a positive Murphy sign. Acute cholecystitis is suspected. Which imaging study is recommended as the initial test?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Abdominal ultrasound"
+      },
+      {
+        "id": "B",
+        "text": "Routine abdominal radiography"
+      },
+      {
+        "id": "C",
+        "text": "Upper endoscopy"
+      },
+      {
+        "id": "D",
+        "text": "PET scan"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Abdominal ultrasound is the recommended initial imaging modality for suspected acute cholecystitis in nonpregnant adults. If ultrasound is inconclusive, additional imaging such as CT, MRI/MRCP, or HIDA may be considered based on the clinical question.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Plain abdominal radiography has limited sensitivity for gallbladder inflammation and is not the preferred initial study."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Upper endoscopy evaluates the esophagus, stomach, and duodenum rather than the gallbladder."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "PET imaging is not an initial diagnostic test for suspected acute cholecystitis."
+        }
+      ]
+    },
+    "clinicalPearl": "Use abdominal ultrasound first for suspected acute cholecystitis; select additional imaging if the initial study is inconclusive.",
+    "references": [
+      {
+        "title": "2024 IDSA Clinical Practice Guideline Update: Diagnostic Imaging of Suspected Acute Cholecystitis and Acute Cholangitis",
+        "organization": "Infectious Diseases Society of America",
+        "url": "https://doi.org/10.1093/cid/ciae349",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "initial imaging for suspected acute cholecystitis",
+      "bodySystems": [
+        "gastrointestinal-hepatobiliary"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0024",
+    "stem": "A 66-year-old presents with fever, right upper-quadrant pain, jaundice, hypotension, and confusion. Acute ascending cholangitis with organ dysfunction is suspected. In addition to resuscitation and intravenous antibiotics, which intervention is urgently required?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Outpatient oral ursodeoxycholic acid"
+      },
+      {
+        "id": "B",
+        "text": "Routine colonoscopy after discharge"
+      },
+      {
+        "id": "C",
+        "text": "Urgent biliary drainage, usually by endoscopic retrograde cholangiopancreatography, after initial stabilization"
+      },
+      {
+        "id": "D",
+        "text": "Observation without drainage because jaundice is expected"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Severe acute cholangitis requires prompt antimicrobial therapy, hemodynamic and organ support, and urgent biliary drainage after initial stabilization. ERCP is commonly used for decompression when feasible.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Ursodeoxycholic acid is not an acute treatment for infected obstructed bile ducts."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Colonoscopy does not address biliary obstruction or sepsis."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Severe cholangitis with organ dysfunction requires urgent source control; observation alone is unsafe."
+        }
+      ]
+    },
+    "clinicalPearl": "Acute cholangitis with hypotension or organ dysfunction requires urgent biliary decompression in addition to antibiotics and resuscitation.",
+    "references": [
+      {
+        "title": "Tokyo Guidelines 2018: Management Bundles for Acute Cholangitis and Cholecystitis",
+        "organization": "Tokyo Guidelines",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/jhbp.519",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "urgent biliary drainage for severe acute cholangitis",
+      "bodySystems": [
+        "gastrointestinal-hepatobiliary",
+        "infectious"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0025",
+    "stem": "A 59-year-old with cirrhosis from chronic hepatitis C has no known hepatocellular carcinoma. Which surveillance strategy is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Annual abdominal radiography without laboratory testing"
+      },
+      {
+        "id": "B",
+        "text": "Ultrasound of the liver with alpha-fetoprotein approximately every 6 months"
+      },
+      {
+        "id": "C",
+        "text": "CT scan every month"
+      },
+      {
+        "id": "D",
+        "text": "No surveillance unless symptoms develop"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "AASLD recommends hepatocellular carcinoma surveillance in patients with cirrhosis using liver ultrasound and alpha-fetoprotein at approximately 6-month intervals. Routine CT or MRI is not recommended for all patients unless ultrasound visualization is inadequate or a concerning finding requires diagnostic evaluation.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Plain radiography is not an effective HCC surveillance modality."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Monthly CT exposes the patient to unnecessary radiation and is not the recommended routine surveillance interval."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "HCC surveillance is intended to detect cancer before symptoms develop in eligible patients with cirrhosis."
+        }
+      ]
+    },
+    "clinicalPearl": "Patients with cirrhosis should undergo HCC surveillance with liver ultrasound and AFP every 6 months.",
+    "references": [
+      {
+        "title": "AASLD Practice Guidance on Prevention, Diagnosis, and Treatment of Hepatocellular Carcinoma",
+        "organization": "American Association for the Study of Liver Diseases",
+        "url": "https://doi.org/10.1097/HEP.0000000000000466",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "HCC surveillance in cirrhosis",
+      "bodySystems": [
+        "gastrointestinal-hepatobiliary"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0026",
+    "stem": "A 61-year-old with cirrhosis develops disorientation and asterixis. Infection, gastrointestinal bleeding, constipation, and medication effects are being evaluated as possible precipitants. Which medication is first-line for overt hepatic encephalopathy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lactulose, titrated to produce approximately 2 to 3 soft bowel movements daily"
+      },
+      {
+        "id": "B",
+        "text": "Loperamide to reduce bowel frequency"
+      },
+      {
+        "id": "C",
+        "text": "Long-term benzodiazepine therapy"
+      },
+      {
+        "id": "D",
+        "text": "A proton-pump inhibitor as sole therapy"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Lactulose is first-line therapy for overt hepatic encephalopathy. For prevention of recurrence, it is titrated to approximately 2 to 3 soft bowel movements daily while precipitating factors are identified and treated.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Loperamide can worsen constipation and does not reduce ammonia burden."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Benzodiazepines can worsen mental status and are not a treatment for hepatic encephalopathy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A proton-pump inhibitor does not treat hepatic encephalopathy and may add medication-related risk if used without indication."
+        }
+      ]
+    },
+    "clinicalPearl": "Treat overt hepatic encephalopathy with lactulose and correct precipitating factors; titrate maintenance dosing to 2–3 soft stools daily.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Hepatic Encephalopathy",
+        "organization": "American College of Gastroenterology",
+        "url": "https://doi.org/10.14309/ajg.0000000000003899",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "lactulose treatment and titration for overt hepatic encephalopathy",
+      "bodySystems": [
+        "gastrointestinal-hepatobiliary",
+        "neurological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0027",
+    "stem": "A 33-year-old has recurrent abdominal pain associated with defecation and loose stools. There is no gastrointestinal bleeding, anemia, weight loss, fever, or family history of inflammatory bowel disease. Which initial testing strategy is appropriate when considering irritable bowel syndrome with diarrhea?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Routine colonoscopy and CT enterography for every patient"
+      },
+      {
+        "id": "B",
+        "text": "A positive diagnostic approach with celiac serology and fecal calprotectin to help exclude celiac disease and inflammatory bowel disease"
+      },
+      {
+        "id": "C",
+        "text": "Serum tumor markers as the primary diagnostic test"
+      },
+      {
+        "id": "D",
+        "text": "Empiric long-term antibiotics before evaluation"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "ACG recommends a positive diagnostic strategy for IBS rather than exhaustive exclusion testing. In patients with diarrhea-predominant symptoms, celiac serology and fecal calprotectin can help evaluate for celiac disease and inflammatory bowel disease.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Routine colonoscopy and cross-sectional imaging are not indicated for every patient without alarm features or another specific indication."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Tumor markers are not validated diagnostic tests for IBS."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Empiric long-term antibiotics are not the initial diagnostic strategy for typical IBS symptoms."
+        }
+      ]
+    },
+    "clinicalPearl": "Use a positive IBS diagnostic strategy; in IBS with diarrhea, consider celiac serology and fecal calprotectin rather than indiscriminate imaging.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Management of Irritable Bowel Syndrome",
+        "organization": "American College of Gastroenterology",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33315591/",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "initial evaluation of diarrhea-predominant irritable bowel syndrome",
+      "bodySystems": [
+        "gastrointestinal-hepatobiliary"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
