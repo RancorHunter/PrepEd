@@ -366,5 +366,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0006",
+    "stem": "A 49-year-old has typical heartburn and regurgitation several days per week without dysphagia, bleeding, weight loss, anemia, or persistent vomiting. What is a reasonable initial approach?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Empiric once-daily PPI before a meal for an appropriate trial plus lifestyle measures"
+      },
+      {
+        "id": "B",
+        "text": "Immediate surgical referral for fundoplication"
+      },
+      {
+        "id": "C",
+        "text": "Routine endoscopy before any treatment in every patient"
+      },
+      {
+        "id": "D",
+        "text": "Long-term antibiotics"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "In typical GERD without alarm features, an empiric once-daily PPI trial taken before a meal is reasonable, alongside individualized lifestyle measures and reassessment.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Surgery is reserved for selected patients after objective evaluation."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Endoscopy is indicated for alarm features or selected circumstances, not universally before initial treatment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antibiotics do not treat uncomplicated GERD."
+        }
+      ]
+    },
+    "clinicalPearl": "Typical reflux without alarm features can be managed initially with a time-limited PPI trial and reassessment.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline for the Diagnosis and Management of GERD",
+        "organization": "ACG",
+        "url": "https://gi.org/clinical-guidelines/",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "uncomplicated gastroesophageal reflux",
+      "bodySystems": [
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
