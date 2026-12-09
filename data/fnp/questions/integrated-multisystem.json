@@ -969,5 +969,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0014",
+    "stem": "A 63-year-old with recent hip surgery develops sudden dyspnea, pleuritic chest pain, tachycardia, and oxygen saturation of 88%. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Emergency evaluation for possible pulmonary embolism with stabilization and diagnostic assessment"
+      },
+      {
+        "id": "B",
+        "text": "Treat as uncomplicated viral bronchitis and arrange routine follow-up"
+      },
+      {
+        "id": "C",
+        "text": "Start an oral antihistamine"
+      },
+      {
+        "id": "D",
+        "text": "Wait for symptoms to resolve before testing"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Recent surgery and acute dyspnea, pleuritic pain, tachycardia, and hypoxemia raise concern for pulmonary embolism. The patient requires urgent emergency evaluation and stabilization.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The acute hypoxemia and thromboembolic risk factors are not consistent with routine outpatient bronchitis management."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Antihistamines do not treat pulmonary embolism or hypoxemia."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Delay can be dangerous in a potentially life-threatening thromboembolic event."
+        }
+      ]
+    },
+    "clinicalPearl": "Acute dyspnea and pleuritic pain with recent surgery and hypoxemia require urgent evaluation for pulmonary embolism.",
+    "references": [
+      {
+        "title": "Diagnosis, Treatment and Follow Up of Acute Pulmonary Embolism",
+        "organization": "ESC",
+        "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Acute-Pulmonary-Embolism-Diagnosis-and-Management-of",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "bodySystems": [
+        "respiratory",
+        "cardiovascular",
+        "vascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
