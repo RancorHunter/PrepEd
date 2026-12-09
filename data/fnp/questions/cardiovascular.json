@@ -1,1 +1,440 @@
-[]
+[
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0001",
+    "stem": "A 58-year-old adult has an average blood pressure of 146/92 mm Hg on properly obtained measurements at separate visits. There is no known cardiovascular disease or contraindication to treatment. Which initial medication strategy is preferred for stage 2 hypertension?",
+    "options": [
+      {
+        "id": "A",
+        "text": "One low-dose antihypertensive agent only"
+      },
+      {
+        "id": "B",
+        "text": "Two first-line agents from different classes, preferably in a fixed-dose combination"
+      },
+      {
+        "id": "C",
+        "text": "A beta blocker as universal first-line monotherapy"
+      },
+      {
+        "id": "D",
+        "text": "No medication until pressure reaches 160/100 mm Hg"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2025 guideline prefers initiating two first-line agents from different classes, ideally in a single-pill combination, for stage 2 hypertension (average systolic pressure at least 140 or diastolic pressure at least 90 mm Hg).",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A single agent may not provide the recommended initial treatment intensity for stage 2 hypertension."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Beta blockers are not universal first-line therapy for uncomplicated hypertension; comorbidities guide selection."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Waiting for a higher threshold delays indicated treatment."
+        }
+      ]
+    },
+    "clinicalPearl": "Stage 2 hypertension generally warrants two complementary first-line agents; a single-pill combination can improve adherence.",
+    "references": [
+      {
+        "title": "2025 High Blood Pressure Guideline",
+        "organization": "AHA/ACC",
+        "url": "https://professional.heart.org/en/science-news/2025-high-blood-pressure-guideline",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "hypertension pharmacotherapy",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0002",
+    "stem": "A 44-year-old with no diabetes, CKD, or clinical cardiovascular disease has an average blood pressure of 134/84 mm Hg and a PREVENT 10-year risk below 7.5%. After four months of lifestyle changes, the average remains 132/82 mm Hg. What is the next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue lifestyle treatment alone indefinitely"
+      },
+      {
+        "id": "B",
+        "text": "Initiate antihypertensive medication alongside lifestyle measures"
+      },
+      {
+        "id": "C",
+        "text": "Diagnose resistant hypertension and refer for renal denervation"
+      },
+      {
+        "id": "D",
+        "text": "Start aspirin instead of blood pressure treatment"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "For lower-risk adults whose average pressure remains at least 130/80 mm Hg after an initial 3- to 6-month lifestyle trial, the 2025 guideline recommends initiating medication in addition to lifestyle interventions.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Lifestyle alone is no longer the recommended sole approach after persistent elevation through the initial trial period."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Resistant hypertension refers to uncontrolled pressure despite an appropriate multidrug regimen."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Aspirin does not treat hypertension and is not a substitute for indicated medication."
+        }
+      ]
+    },
+    "clinicalPearl": "In lower-risk stage 1 hypertension, persistent elevation after a defined lifestyle trial can warrant pharmacotherapy.",
+    "references": [
+      {
+        "title": "2025 High Blood Pressure Guideline",
+        "organization": "AHA/ACC",
+        "url": "https://professional.heart.org/en/science-news/2025-high-blood-pressure-guideline",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "hypertension treatment threshold",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0003",
+    "stem": "A 63-year-old nonpregnant patient has repeated blood pressure readings around 188/122 mm Hg but denies chest pain, dyspnea, neurologic symptoms, visual changes, or confusion. Examination reveals no acute target-organ injury. What is the most appropriate approach?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Immediate IV antihypertensive therapy in an ICU"
+      },
+      {
+        "id": "B",
+        "text": "Outpatient initiation or intensification of oral therapy with timely close follow-up"
+      },
+      {
+        "id": "C",
+        "text": "No intervention unless symptoms develop"
+      },
+      {
+        "id": "D",
+        "text": "Rapid normalization within 30 minutes using sublingual nifedipine"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Severe hypertension above 180/120 mm Hg without acute target-organ damage should be evaluated and treated in the outpatient setting with timely initiation, reinstitution, or intensification of oral medication.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "IV therapy and ICU care are for hypertensive emergencies with acute target-organ injury."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Severe asymptomatic hypertension still requires timely treatment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Rapid uncontrolled lowering with short-acting sublingual nifedipine can cause dangerous hypoperfusion."
+        }
+      ]
+    },
+    "clinicalPearl": "Differentiate hypertensive emergency from severe asymptomatic hypertension by evidence of acute target-organ injury, not the pressure value alone.",
+    "references": [
+      {
+        "title": "2025 High Blood Pressure Guideline",
+        "organization": "AHA/ACC",
+        "url": "https://professional.heart.org/en/science-news/2025-high-blood-pressure-guideline",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "severe hypertension",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0004",
+    "stem": "A 67-year-old with symptomatic heart failure and an ejection fraction of 30% takes an ACE inhibitor, an evidence-based beta blocker, and a mineralocorticoid receptor antagonist. The patient does not have diabetes. Which additional medication class reduces heart-failure hospitalization and cardiovascular mortality?",
+    "options": [
+      {
+        "id": "A",
+        "text": "SGLT2 inhibitor"
+      },
+      {
+        "id": "B",
+        "text": "Dihydropyridine calcium-channel blocker"
+      },
+      {
+        "id": "C",
+        "text": "Class IC antiarrhythmic"
+      },
+      {
+        "id": "D",
+        "text": "Thiazolidinedione"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "SGLT2 inhibitors are recommended for symptomatic chronic HFrEF to reduce heart-failure hospitalization and cardiovascular mortality regardless of diabetes status.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A dihydropyridine calcium-channel blocker does not provide the disease-modifying HFrEF benefit described."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Class IC antiarrhythmics are not foundational HFrEF therapy and may be harmful in structural heart disease."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Thiazolidinediones can cause fluid retention and worsen heart failure."
+        }
+      ]
+    },
+    "clinicalPearl": "SGLT2 inhibitor benefit in HFrEF is independent of whether the patient has type 2 diabetes.",
+    "references": [
+      {
+        "title": "2022 AHA/ACC/HFSA Heart Failure Guideline",
+        "organization": "AHA/ACC/HFSA",
+        "url": "https://www.jacc.org/doi/10.1016/j.jacc.2021.12.012",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "heart failure guideline-directed therapy",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0005",
+    "stem": "A 76-year-old woman with nonvalvular atrial fibrillation has hypertension and diabetes. She has no mechanical valve or moderate-to-severe rheumatic mitral stenosis and no active bleeding. Which stroke-prevention strategy is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aspirin alone"
+      },
+      {
+        "id": "B",
+        "text": "No antithrombotic therapy because of advanced age"
+      },
+      {
+        "id": "C",
+        "text": "Oral anticoagulation; a DOAC is generally preferred over warfarin when eligible"
+      },
+      {
+        "id": "D",
+        "text": "Clopidogrel alone"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Her thromboembolic risk is high because of age 75 or older, hypertension, diabetes, and sex. Oral anticoagulation is indicated; in eligible patients without mechanical valves or moderate-to-severe rheumatic mitral stenosis, a DOAC is preferred over warfarin.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Aspirin alone is not an adequate alternative to anticoagulation for AF-related stroke prevention."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Older age increases thromboembolic risk rather than removing the indication for anticoagulation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Clopidogrel alone is not an accepted substitute for oral anticoagulation in this setting."
+        }
+      ]
+    },
+    "clinicalPearl": "Antiplatelet therapy and anticoagulation are not interchangeable for AF-related stroke prevention.",
+    "references": [
+      {
+        "title": "2023 Atrial Fibrillation Guideline",
+        "organization": "ACC/AHA/ACCP/HRS",
+        "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2023.08.017",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "atrial fibrillation stroke prevention",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0006",
+    "stem": "A 59-year-old presents to primary care with 25 minutes of crushing substernal pressure, diaphoresis, and nausea. The patient appears pale and uncomfortable. What is the most appropriate immediate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arrange a routine outpatient stress test later this week"
+      },
+      {
+        "id": "B",
+        "text": "Activate EMS for urgent evaluation and transport for suspected acute coronary syndrome"
+      },
+      {
+        "id": "C",
+        "text": "Give an antacid and reassess in one hour"
+      },
+      {
+        "id": "D",
+        "text": "Order an outpatient troponin and let the patient drive home"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Ongoing symptoms concerning for acute coronary syndrome require emergency evaluation. Activate EMS rather than delaying care for outpatient testing or allowing the patient to drive.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Stress testing is inappropriate during possible acute coronary syndrome with ongoing ischemic symptoms."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "An antacid trial can delay recognition and treatment of a potentially life-threatening event."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Outpatient testing and self-transport create dangerous delays; emergency monitoring and evaluation are needed."
+        }
+      ]
+    },
+    "clinicalPearl": "Suspected ACS is time-sensitive: activate EMS and avoid outpatient diagnostic delays or private transport.",
+    "references": [
+      {
+        "title": "2025 Acute Coronary Syndromes Guideline",
+        "organization": "ACC/AHA/ACEP/NAEMSP/SCAI",
+        "url": "https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "acute coronary syndrome triage",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  }
+]
