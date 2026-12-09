@@ -439,5 +439,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0007",
+    "stem": "A 43-year-old with episodic migraine has 10 headache days per month and uses a triptan on 12 days per month. Which concern should be addressed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Medication-overuse headache from frequent acute medication use"
+      },
+      {
+        "id": "B",
+        "text": "Triptans cause bacterial meningitis"
+      },
+      {
+        "id": "C",
+        "text": "Preventive treatment is never appropriate"
+      },
+      {
+        "id": "D",
+        "text": "Increase triptan use to 20 days per month"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Triptan use on 10 or more days per month can contribute to medication-overuse headache. Discuss limiting acute medication days and preventive therapy when indicated.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Medication overuse can perpetuate headache frequency."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Triptans do not cause bacterial meningitis."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Frequent headache days and acute medication use are reasons to consider prevention."
+        }
+      ]
+    },
+    "clinicalPearl": "Medication-overuse headache is associated with triptan use on 10 or more days per month.",
+    "references": [
+      {
+        "title": "International Classification of Headache Disorders, 3rd edition",
+        "organization": "International Headache Society",
+        "url": "https://ichd-3.org/8-headache-attributed-to-a-substance-or-its-withdrawal/8-2-medication-overuse-headache-moh/",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "medication-overuse headache",
+      "bodySystems": [
+        "neurological"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
