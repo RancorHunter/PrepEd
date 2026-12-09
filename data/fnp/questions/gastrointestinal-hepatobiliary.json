@@ -1981,5 +1981,749 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0028",
+    "stem": "A 58-year-old with cirrhosis presents with new abdominal distension and shifting dullness. This is the first episode of clinically apparent ascites. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Begin high-dose diuretics without further evaluation"
+      },
+      {
+        "id": "B",
+        "text": "Perform diagnostic paracentesis and send ascitic fluid for cell count with differential, albumin, total protein, and culture"
+      },
+      {
+        "id": "C",
+        "text": "Schedule elective liver biopsy before evaluating the fluid"
+      },
+      {
+        "id": "D",
+        "text": "Restrict fluids only and reassess in 3 months"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "New-onset ascites warrants diagnostic paracentesis to determine the cause and identify spontaneous bacterial peritonitis. Initial fluid studies include cell count with differential, albumin, total protein, and culture; obtain a concurrent serum albumin to calculate the serum-ascites albumin gradient.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Starting diuretics without diagnostic evaluation can delay recognition of infection or another cause of ascites."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Liver biopsy is not the initial diagnostic step for new ascites."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Fluid restriction alone is not an adequate evaluation or treatment plan for new-onset ascites."
+        }
+      ]
+    },
+    "clinicalPearl": "Perform diagnostic paracentesis for new-onset ascites; obtain cell count/differential, albumin, protein, culture, and a concurrent serum albumin.",
+    "references": [
+      {
+        "title": "Diagnosis, Evaluation, and Management of Ascites, Spontaneous Bacterial Peritonitis and Hepatorenal Syndrome",
+        "organization": "American Association for the Study of Liver Diseases",
+        "url": "https://doi.org/10.1002/hep.31884",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "diagnostic paracentesis for new-onset ascites",
+      "bodySystems": [
+        "gastrointestinal",
+        "hepatic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0029",
+    "stem": "A 62-year-old with cirrhosis and ascites develops fever and diffuse abdominal discomfort. Diagnostic paracentesis shows an ascitic fluid polymorphonuclear leukocyte count of 320 cells/mm³. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Wait for the ascitic fluid culture before starting treatment"
+      },
+      {
+        "id": "B",
+        "text": "Repeat paracentesis in 1 week without antibiotics"
+      },
+      {
+        "id": "C",
+        "text": "Start empiric intravenous third-generation cephalosporin therapy promptly after obtaining cultures"
+      },
+      {
+        "id": "D",
+        "text": "Treat with oral antacids and observe"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "An ascitic fluid polymorphonuclear leukocyte count of at least 250 cells/mm³ is diagnostic of spontaneous bacterial peritonitis in the appropriate clinical context. Start empiric intravenous antibiotic therapy promptly after cultures are obtained; do not wait for culture results. Intravenous albumin is indicated in selected patients at increased risk of renal dysfunction or mortality.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Treatment should not be delayed while awaiting cultures when the ascitic PMN threshold for SBP is met."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Untreated SBP can rapidly progress to sepsis and renal failure; observation alone is unsafe."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antacids do not treat bacterial infection of ascitic fluid."
+        }
+      ]
+    },
+    "clinicalPearl": "An ascitic PMN count ≥250 cells/mm³ supports SBP; obtain cultures and start empiric IV antibiotics promptly.",
+    "references": [
+      {
+        "title": "Diagnosis, Evaluation, and Management of Ascites, Spontaneous Bacterial Peritonitis and Hepatorenal Syndrome",
+        "organization": "American Association for the Study of Liver Diseases",
+        "url": "https://doi.org/10.1002/hep.31884",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "diagnosis and initial treatment of spontaneous bacterial peritonitis",
+      "bodySystems": [
+        "gastrointestinal",
+        "infectious",
+        "hepatic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0030",
+    "stem": "A 54-year-old with compensated cirrhosis has clinically significant portal hypertension and medium esophageal varices on endoscopy. Blood pressure and heart rate permit beta-blocker therapy, and there is no contraindication. Which intervention is appropriate to reduce the risk of first variceal bleeding and decompensation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use a nonselective beta blocker, such as carvedilol, with monitoring for tolerance"
+      },
+      {
+        "id": "B",
+        "text": "Use a proton-pump inhibitor as the sole preventive therapy"
+      },
+      {
+        "id": "C",
+        "text": "Avoid all portal-pressure-lowering medications until bleeding occurs"
+      },
+      {
+        "id": "D",
+        "text": "Schedule emergency endoscopic banding every week"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "AASLD guidance supports nonselective beta-blocker therapy, particularly carvedilol when appropriate, for patients with clinically significant portal hypertension to reduce portal pressure and prevent decompensation, including variceal bleeding. Endoscopic variceal ligation is an alternative for patients who cannot take or tolerate nonselective beta blockers.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A proton-pump inhibitor does not reduce portal pressure or prevent variceal hemorrhage."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Primary prophylaxis is indicated before a first variceal bleed in appropriate patients."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Routine weekly band ligation is not recommended; endoscopic ligation is reserved for selected patients, including those unable to take beta blockers."
+        }
+      ]
+    },
+    "clinicalPearl": "Use a nonselective beta blocker, often carvedilol, for appropriate patients with clinically significant portal hypertension; consider endoscopic ligation if beta blockers are contraindicated or not tolerated.",
+    "references": [
+      {
+        "title": "AASLD Practice Guidance on Risk Stratification and Management of Portal Hypertension and Varices in Cirrhosis",
+        "organization": "American Association for the Study of Liver Diseases",
+        "url": "https://doi.org/10.1097/HEP.0000000000000647",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "primary prophylaxis for esophageal varices",
+      "bodySystems": [
+        "gastrointestinal",
+        "hepatic",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0031",
+    "stem": "A 49-year-old completes a 12-week direct-acting antiviral regimen for chronic hepatitis C. The patient feels well and asks how cure is confirmed. Which test and timing are recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Repeat anti-HCV antibody 1 week after the last dose"
+      },
+      {
+        "id": "B",
+        "text": "Measure serum ALT only at the end of treatment"
+      },
+      {
+        "id": "C",
+        "text": "Obtain liver ultrasound at 4 weeks after treatment"
+      },
+      {
+        "id": "D",
+        "text": "Obtain quantitative HCV RNA at least 12 weeks after treatment completion; an undetectable result documents sustained virologic response"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "Undetectable or nonquantifiable HCV RNA at least 12 weeks after completion of direct-acting antiviral therapy defines sustained virologic response (SVR12), which is consistent with cure. HCV antibody usually remains positive after cure and cannot be used to confirm treatment response.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "HCV antibody generally remains positive after successful treatment and does not document virologic cure."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "ALT may normalize but cannot establish eradication of HCV."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Ultrasound does not confirm virologic cure; HCV RNA is required."
+        }
+      ]
+    },
+    "clinicalPearl": "Confirm HCV cure with an undetectable HCV RNA result at least 12 weeks after completing direct-acting antiviral therapy (SVR12).",
+    "references": [
+      {
+        "title": "HCV Guidance: Recommendations for Testing, Managing, and Treating Hepatitis C",
+        "organization": "AASLD and Infectious Diseases Society of America",
+        "url": "https://www.hcvguidelines.org/wp-content/uploads/2026/05/AASLD-IDSA_HCVGuidance_20260513_protected.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "confirmation of hepatitis C cure after direct-acting antivirals",
+      "bodySystems": [
+        "gastrointestinal",
+        "hepatic",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0032",
+    "stem": "A 63-year-old with decompensated cirrhosis and ascites has chronic knee pain and asks whether ibuprofen is safe. Which analgesic recommendation is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use ibuprofen regularly because it does not affect liver function"
+      },
+      {
+        "id": "B",
+        "text": "Avoid systemic NSAIDs; acetaminophen up to 2 g/day is generally the preferred first-line systemic analgesic when appropriate"
+      },
+      {
+        "id": "C",
+        "text": "Use naproxen because it improves renal perfusion in cirrhosis"
+      },
+      {
+        "id": "D",
+        "text": "Use high-dose aspirin as the preferred long-term analgesic"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Systemic NSAIDs should be avoided in patients with cirrhosis because they can precipitate acute kidney injury, impair diuretic response, worsen sodium retention and ascites, and increase gastrointestinal or variceal bleeding risk. AASLD guidance identifies acetaminophen up to 2 g/day as the preferred first-line systemic analgesic in cirrhosis, with attention to all combination products and individualized clinical factors.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Systemic NSAIDs can worsen renal perfusion, ascites, and bleeding risk in cirrhosis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Naproxen can worsen renal function and fluid retention; it does not improve renal perfusion."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "High-dose aspirin has antiplatelet and gastrointestinal toxicity and is not preferred chronic analgesia in cirrhosis."
+        }
+      ]
+    },
+    "clinicalPearl": "In cirrhosis, avoid systemic NSAIDs; acetaminophen up to 2 g/day is generally preferred when appropriate, counting all combination products.",
+    "references": [
+      {
+        "title": "AASLD Practice Guidance: Palliative Care and Symptom-Based Management in Decompensated Cirrhosis",
+        "organization": "American Association for the Study of Liver Diseases",
+        "url": "https://doi.org/10.1002/hep.32378",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "analgesic safety in cirrhosis",
+      "bodySystems": [
+        "gastrointestinal",
+        "hepatic",
+        "renal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0033",
+    "stem": "A 27-year-old has 3 months of frequent loose stools, urgency, and intermittent hematochezia. Infectious testing is negative. Ulcerative colitis is suspected. Which diagnostic approach is recommended to confirm the diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use serum inflammatory markers alone to establish the diagnosis"
+      },
+      {
+        "id": "B",
+        "text": "Order antibody panels without endoscopy"
+      },
+      {
+        "id": "C",
+        "text": "Perform colonoscopy with terminal ileum intubation and biopsies from affected and unaffected areas"
+      },
+      {
+        "id": "D",
+        "text": "Begin long-term immunosuppressive therapy without confirming the diagnosis"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The 2025 ACG guideline recommends colonoscopy with intubation of the terminal ileum and biopsies from both affected and unaffected areas to confirm ulcerative colitis. Infectious etiologies, including C. difficile, should be excluded at diagnosis. Serologic antibody testing should not be used to establish or rule out ulcerative colitis.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Inflammatory markers may support assessment but do not establish the diagnosis or define disease extent."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Serologic antibody panels are not recommended to establish or exclude ulcerative colitis."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Long-term immunosuppression should not be started without appropriate diagnostic confirmation and exclusion of infection."
+        }
+      ]
+    },
+    "clinicalPearl": "Confirm suspected ulcerative colitis with ileocolonoscopy and biopsies of affected and unaffected mucosa after excluding infection.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline Update: Ulcerative Colitis in Adults",
+        "organization": "American College of Gastroenterology",
+        "url": "https://doi.org/10.14309/ajg.0000000000003463",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "diagnostic confirmation of ulcerative colitis",
+      "bodySystems": [
+        "gastrointestinal",
+        "inflammatory"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0034",
+    "stem": "A 32-year-old has chronic diarrhea, right lower-quadrant pain, weight loss, and a perianal fistula. Crohn disease is suspected. Which diagnostic evaluation is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ileocolonoscopy with biopsies, together with cross-sectional imaging to assess small-bowel involvement and complications"
+      },
+      {
+        "id": "B",
+        "text": "Serum C-reactive protein alone"
+      },
+      {
+        "id": "C",
+        "text": "A plain abdominal radiograph as the only diagnostic study"
+      },
+      {
+        "id": "D",
+        "text": "Empiric long-term corticosteroids without diagnostic evaluation"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Crohn disease is evaluated using ileocolonoscopy with biopsies and cross-sectional imaging of the small bowel when indicated. This approach establishes mucosal disease, assesses extent, and detects strictures, fistulas, or other complications. Biomarkers can support evaluation but do not replace endoscopic and imaging assessment.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "CRP is nonspecific and cannot establish Crohn disease or define disease location."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Plain radiography cannot adequately evaluate mucosal disease or small-bowel complications."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Long-term corticosteroids should not be started without confirming the diagnosis and assessing for infection or complications."
+        }
+      ]
+    },
+    "clinicalPearl": "Suspected Crohn disease requires ileocolonoscopy with biopsies and appropriate small-bowel imaging; biomarkers alone are insufficient.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Management of Crohn's Disease in Adults",
+        "organization": "American College of Gastroenterology",
+        "url": "https://doi.org/10.1038/ajg.2018.27",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "diagnostic evaluation of suspected Crohn disease",
+      "bodySystems": [
+        "gastrointestinal",
+        "inflammatory"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0035",
+    "stem": "A 72-year-old develops six watery stools daily after a course of clindamycin. Stool testing confirms an initial, nonfulminant Clostridioides difficile infection. Which treatment is preferred when available?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Loperamide alone until diarrhea resolves"
+      },
+      {
+        "id": "B",
+        "text": "Metronidazole as first-line therapy for every patient"
+      },
+      {
+        "id": "C",
+        "text": "Fidaxomicin; oral vancomycin is an acceptable alternative when fidaxomicin is unavailable or not feasible"
+      },
+      {
+        "id": "D",
+        "text": "No treatment because most cases resolve without antibiotics"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The 2021 IDSA/SHEA focused update suggests fidaxomicin rather than a standard course of oral vancomycin for an initial CDI episode because it improves sustained response and reduces recurrence. Oral vancomycin remains an acceptable alternative when access or cost limits fidaxomicin. Fulminant CDI requires a different regimen.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Antimotility therapy alone does not treat CDI and may be harmful in severe disease."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Metronidazole is no longer the preferred first-line therapy for most initial adult CDI episodes."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Confirmed symptomatic CDI requires appropriate antimicrobial treatment."
+        }
+      ]
+    },
+    "clinicalPearl": "For an initial nonfulminant adult CDI episode, fidaxomicin is preferred when feasible; oral vancomycin remains an acceptable alternative.",
+    "references": [
+      {
+        "title": "SHEA/IDSA 2021 Clinical Practice Guideline Update for the Management of Clostridioides difficile Infection in Adults",
+        "organization": "Infectious Diseases Society of America and Society for Healthcare Epidemiology of America",
+        "url": "https://doi.org/10.1093/cid/ciab549",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "preferred treatment for initial nonfulminant C difficile infection",
+      "bodySystems": [
+        "gastrointestinal",
+        "infectious"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0036",
+    "stem": "A 44-year-old is hospitalized with acute pancreatitis and CT evidence of pancreatic necrosis. The patient is afebrile, hemodynamically stable, and has no bacteremia, gas in the necrotic collection, or other evidence of infection. Which antibiotic approach is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Start broad-spectrum antibiotics prophylactically because necrosis is present"
+      },
+      {
+        "id": "B",
+        "text": "Give prophylactic antibiotics until the lipase normalizes"
+      },
+      {
+        "id": "C",
+        "text": "Use prophylactic antibiotics only if the white blood cell count is elevated"
+      },
+      {
+        "id": "D",
+        "text": "Do not give prophylactic antibiotics; reserve antibiotics for proven or strongly suspected infection"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "The 2025 International Association of Pancreatology guideline recommends against prophylactic antibiotics to prevent infectious complications in acute pancreatitis, including sterile necrosis. Antibiotics are indicated for proven extrapancreatic infection or strong suspicion of infected necrotizing pancreatitis, such as gas in a necrotic collection or positive microbiologic evidence.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Pancreatic necrosis alone does not justify prophylactic antibiotics when there is no evidence of infection."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Lipase normalization is not an indication for antibiotic therapy and should not determine duration."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Leukocytosis alone is nonspecific and does not establish infected necrosis."
+        }
+      ]
+    },
+    "clinicalPearl": "Do not use prophylactic antibiotics for sterile pancreatic necrosis; treat proven or strongly suspected infection.",
+    "references": [
+      {
+        "title": "International Association of Pancreatology Revised Guidelines on Acute Pancreatitis 2025",
+        "organization": "International Association of Pancreatology",
+        "url": "https://doi.org/10.1016/j.pan.2025.04.020",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "antibiotic stewardship in acute pancreatitis with sterile necrosis",
+      "bodySystems": [
+        "gastrointestinal",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0037",
+    "stem": "A 33-year-old has recurrent abdominal pain associated with defecation and loose stools. There are no alarm features, and initial evaluation supports irritable bowel syndrome with diarrhea. Which dietary intervention is supported by the ACG guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Begin a limited trial of a low-FODMAP diet, ideally with dietitian guidance"
+      },
+      {
+        "id": "B",
+        "text": "Eliminate all dietary fiber permanently"
+      },
+      {
+        "id": "C",
+        "text": "Use a gluten-free diet for every patient regardless of celiac testing"
+      },
+      {
+        "id": "D",
+        "text": "Avoid all oral intake for 24 hours during every episode"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The ACG guideline suggests a limited trial of a low-FODMAP diet to improve global IBS symptoms. The restriction phase should be time-limited, followed by systematic reintroduction and personalization, preferably with dietitian guidance to avoid unnecessary long-term dietary restriction.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Permanent elimination of all fiber is not recommended and may worsen constipation or nutritional adequacy."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A gluten-free diet is not routinely recommended for IBS when celiac disease has not been diagnosed."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Fasting is not a treatment for IBS and can impair nutrition."
+        }
+      ]
+    },
+    "clinicalPearl": "Consider a time-limited low-FODMAP trial for global IBS symptoms, followed by structured food reintroduction and personalization.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Management of Irritable Bowel Syndrome",
+        "organization": "American College of Gastroenterology",
+        "url": "https://doi.org/10.14309/ajg.0000000000001036",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "low-FODMAP dietary treatment for irritable bowel syndrome",
+      "bodySystems": [
+        "gastrointestinal",
+        "nutritional"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
