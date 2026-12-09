@@ -735,5 +735,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0011",
+    "stem": "A 34-year-old asymptomatic adult has never been screened for hepatitis C and has no known risk factors. Which recommendation is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Screen once for hepatitis C in adults aged 18–79, with repeat testing for ongoing risk"
+      },
+      {
+        "id": "B",
+        "text": "Screen only if jaundice develops"
+      },
+      {
+        "id": "C",
+        "text": "Screen only adults older than 65"
+      },
+      {
+        "id": "D",
+        "text": "Do not screen without a history of injection drug use"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends screening adults aged 18–79 for hepatitis C infection, including those without recognized risk factors. Repeat screening is appropriate for ongoing risk.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Screening is recommended for asymptomatic adults; waiting for jaundice misses opportunities for early diagnosis and treatment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The recommendation includes adults from age 18 through 79."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Screening is not limited to people with known injection drug use."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen adults aged 18–79 for hepatitis C at least once; repeat when ongoing risk is present.",
+    "references": [
+      {
+        "title": "Hepatitis C Virus Infection in Adolescents and Adults: Screening",
+        "organization": "USPSTF",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hepatitis-c-screening",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "hepatitis C screening",
+      "bodySystems": [
+        "population-health",
+        "infectious"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
