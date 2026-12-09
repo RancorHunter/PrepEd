@@ -2414,5 +2414,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0034",
+    "stem": "A 60-year-old with known stable angina is prescribed sublingual nitroglycerin. Which instruction is appropriate for an episode of chest discomfort?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stop activity, sit down, and use one dose; call emergency services if pain is not relieved within five minutes or is new/severe"
+      },
+      {
+        "id": "B",
+        "text": "Take nitroglycerin only after exercising"
+      },
+      {
+        "id": "C",
+        "text": "Take several tablets at once to ensure rapid relief"
+      },
+      {
+        "id": "D",
+        "text": "Use nitroglycerin with sildenafil to improve blood flow"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Sublingual nitroglycerin is used at the onset of angina while seated because it can cause hypotension. Persistent pain after the first dose, new or severe pain, or symptoms concerning for ACS require emergency services. PDE5 inhibitors must not be combined with nitrates.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Nitroglycerin is used when symptoms begin, not only after exercise; persistent pain requires urgent response."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Taking several doses at once can cause severe hypotension."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Combining nitrates with sildenafil or other PDE5 inhibitors can cause profound hypotension."
+        }
+      ]
+    },
+    "clinicalPearl": "Teach patients to sit before using sublingual nitroglycerin and seek emergency help if pain persists after the first dose.",
+    "references": [
+      {
+        "title": "Nitroglycerin Sublingual: Drug Information",
+        "organization": "MedlinePlus",
+        "url": "https://medlineplus.gov/druginfo/meds/a601086.html",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "sublingual nitroglycerin use for angina",
+      "bodySystems": [
+        "cardiovascular",
+        "pharmacology"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
