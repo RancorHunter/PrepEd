@@ -295,56 +295,56 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-RI-0005",
-    "stem": "A 68-year-old with COPD has increased dyspnea, sputum volume, and purulence over three days. He is stable without respiratory failure. Which treatment principle is appropriate?",
+    "stem": "A 68-year-old with COPD presents with worsening dyspnea and accessory muscle use. After initial bronchodilators and controlled oxygen, arterial blood gas shows pH 7.28 and PaCO₂ 65 mm Hg. The patient is alert, cooperative, and able to protect the airway. What is the most appropriate next intervention?",
     "options": [
       {
         "id": "A",
-        "text": "No treatment because sputum changes are expected"
+        "text": "Discharge with oral antibiotics and routine follow-up"
       },
       {
         "id": "B",
-        "text": "Intensify short-acting bronchodilators and consider a short systemic steroid course; antibiotics may be indicated by symptom pattern"
+        "text": "Give a sedative and observe without ventilatory support"
       },
       {
         "id": "C",
-        "text": "Use inhaled corticosteroid alone as rescue treatment"
+        "text": "Initiate noninvasive ventilation in a monitored setting"
       },
       {
         "id": "D",
-        "text": "Prescribe long-term oxygen for every exacerbation"
+        "text": "Use high-flow oxygen without monitoring carbon dioxide"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "C",
     "rationale": {
-      "correctAnswer": "An acute COPD exacerbation is treated with intensified short-acting bronchodilators; a short systemic corticosteroid course is commonly indicated, and antibiotics are considered when increased sputum purulence accompanies other cardinal symptoms or ventilatory support is required.",
+      "correctAnswer": "Acute COPD exacerbation with respiratory acidosis and hypercapnia despite initial medical treatment is an indication for noninvasive ventilation when the patient can protect the airway and has no contraindication. NIV improves gas exchange and reduces the need for intubation and mortality in appropriately selected patients. Monitor closely for failure or deterioration requiring invasive ventilation.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "The symptom change requires assessment and treatment, not automatic observation."
+          "whyIncorrect": "Respiratory acidosis and hypercapnia indicate acute respiratory failure and require hospital-level ventilatory support."
         },
         {
-          "optionId": "C",
-          "whyIncorrect": "Inhaled corticosteroid monotherapy is not a rapid rescue regimen."
+          "optionId": "B",
+          "whyIncorrect": "Sedatives can depress respiratory drive and worsen hypercapnic respiratory failure."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Long-term oxygen is based on qualifying chronic hypoxemia, not every transient exacerbation."
+          "whyIncorrect": "Uncontrolled oxygen can worsen hypercapnia in susceptible COPD patients, and oxygen alone does not correct ventilatory failure."
         }
       ]
     },
-    "clinicalPearl": "Assess COPD exacerbation severity and use bronchodilators, selective systemic steroids, and antibiotics when indicated.",
+    "clinicalPearl": "In COPD exacerbation with persistent acute hypercapnic respiratory acidosis (pH ≤7.35), use NIV when the patient can protect the airway and has no contraindication.",
     "references": [
       {
-        "title": "Global Strategy for Prevention, Diagnosis and Management of COPD",
-        "organization": "GOLD",
-        "url": "https://goldcopd.org/2026-gold-report/",
-        "year": 2026,
+        "title": "Global Strategy for Prevention, Diagnosis and Management of COPD: 2027 Report",
+        "organization": "Global Initiative for Chronic Obstructive Lung Disease",
+        "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf",
+        "year": 2027,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "respiratory-infectious",
-      "subtopic": "acute COPD exacerbation",
+      "subtopic": "noninvasive ventilation for acute hypercapnic COPD exacerbation",
       "bodySystems": [
         "respiratory"
       ],
@@ -356,11 +356,11 @@
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "plan"
+        "practiceDomain": "assess"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "implementation"
+        "contentDomain": "assessment"
       }
     },
     "reviewStatus": "draft"
@@ -555,10 +555,10 @@
     "clinicalPearl": "Long-acting bronchodilators are foundational maintenance treatment for symptomatic COPD; individualize ICS use.",
     "references": [
       {
-        "title": "Global Strategy for Prevention, Diagnosis and Management of COPD",
-        "organization": "GOLD",
-        "url": "https://goldcopd.org/2026-gold-report/",
-        "year": 2026,
+        "title": "Global Strategy for Prevention, Diagnosis and Management of COPD: 2027 Report",
+        "organization": "Global Initiative for Chronic Obstructive Lung Disease",
+        "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf",
+        "year": 2027,
         "accessedOn": "2026-12-09"
       }
     ],
@@ -1660,10 +1660,10 @@
     "clinicalPearl": "Assess exacerbation severity, optimize short-acting bronchodilators, use systemic steroids briefly when indicated, and target antibiotics to appropriate features.",
     "references": [
       {
-        "title": "Global Strategy for Prevention, Diagnosis and Management of COPD: 2025 Report",
+        "title": "Global Strategy for Prevention, Diagnosis and Management of COPD: 2027 Report",
         "organization": "Global Initiative for Chronic Obstructive Lung Disease",
-        "url": "https://goldcopd.org/2025-gold-report/",
-        "year": 2025,
+        "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf",
+        "year": 2027,
         "accessedOn": "2026-12-09"
       }
     ],
