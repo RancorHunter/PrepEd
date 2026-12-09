@@ -291,5 +291,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0005",
+    "stem": "A 46-year-old has unilateral eye pain, photophobia, blurred vision, and a red eye. Which action is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Treat as simple conjunctivitis with OTC drops"
+      },
+      {
+        "id": "B",
+        "text": "Urgent same-day ophthalmologic evaluation for possible sight-threatening disease"
+      },
+      {
+        "id": "C",
+        "text": "Patch the eye and reassess in one week"
+      },
+      {
+        "id": "D",
+        "text": "Prescribe topical anesthetic for home use"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Pain, photophobia, and visual change are red flags for keratitis, uveitis, acute glaucoma, or other sight-threatening causes and warrant urgent ophthalmologic assessment.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Simple conjunctivitis generally causes irritation or discharge without significant pain or visual loss."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Delaying evaluation can risk permanent visual impairment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Topical anesthetics can damage the cornea with repeated unsupervised use."
+        }
+      ]
+    },
+    "clinicalPearl": "Red eye with pain, photophobia, or vision change requires urgent evaluation.",
+    "references": [
+      {
+        "title": "Red Eye: A Guide for Non-specialists",
+        "organization": "AAFP",
+        "url": "https://www.aafp.org/pubs/afp/issues/2010/0115/p137.html",
+        "year": 2010,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "red eye with visual symptoms",
+      "bodySystems": [
+        "ophthalmic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
