@@ -1689,5 +1689,372 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0025",
+    "stem": "A 64-year-old with a long smoking history has chronic exertional dyspnea and a persistent cough. Post-bronchodilator spirometry shows an FEV1/FVC ratio of 0.64. How should this result be interpreted?",
+    "options": [
+      {
+        "id": "A",
+        "text": "COPD is confirmed by persistent post-bronchodilator airflow obstruction"
+      },
+      {
+        "id": "B",
+        "text": "COPD is excluded because the ratio is above 0.50"
+      },
+      {
+        "id": "C",
+        "text": "Asthma is confirmed because the ratio improves after bronchodilator"
+      },
+      {
+        "id": "D",
+        "text": "Spirometry is not useful for diagnosing COPD"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "GOLD defines persistent airflow obstruction consistent with COPD by a post-bronchodilator FEV1/FVC ratio below 0.70 in the appropriate clinical context.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A post-bronchodilator ratio below 0.70 supports COPD; 0.64 is below the diagnostic threshold."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Bronchodilator response alone does not establish asthma, and the persistent post-bronchodilator ratio below 0.70 supports COPD."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Spirometry is required to confirm COPD and should be performed after bronchodilator administration."
+        }
+      ]
+    },
+    "clinicalPearl": "Confirm COPD with post-bronchodilator spirometry showing FEV1/FVC below 0.70 in a patient with compatible symptoms and exposures.",
+    "references": [
+      {
+        "title": "Global Strategy for the Diagnosis, Management, and Prevention of COPD: 2026 Report",
+        "organization": "Global Initiative for Chronic Obstructive Lung Disease",
+        "url": "https://goldcopd.org/2026-gold-report/",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "post-bronchodilator spirometry for COPD diagnosis",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0026",
+    "stem": "A 58-year-old current smoker has a 25 pack-year smoking history and no symptoms suggestive of lung cancer. Which screening strategy is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Annual chest radiography"
+      },
+      {
+        "id": "B",
+        "text": "Annual sputum cytology"
+      },
+      {
+        "id": "C",
+        "text": "Annual low-dose computed tomography after shared decision-making"
+      },
+      {
+        "id": "D",
+        "text": "No screening until symptoms develop"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The USPSTF recommends annual low-dose CT screening for adults aged 50 to 80 years with at least a 20 pack-year smoking history who currently smoke or quit within the past 15 years. Shared decision-making should address benefits and harms.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Chest radiography has not been shown to reduce lung cancer mortality and is not the recommended screening test."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Sputum cytology is not recommended for population lung cancer screening."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Screening is recommended for eligible asymptomatic adults because waiting for symptoms misses the opportunity for earlier detection."
+        }
+      ]
+    },
+    "clinicalPearl": "Offer annual low-dose CT to eligible adults aged 50–80 with at least 20 pack-years who currently smoke or quit within 15 years.",
+    "references": [
+      {
+        "title": "Lung Cancer: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/lung-cancer-screening",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "USPSTF lung cancer screening eligibility and modality",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0027",
+    "stem": "A 52-year-old has objectively confirmed obstructive sleep apnea, excessive daytime sleepiness, and no significant cardiopulmonary comorbidity. Which treatment is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Long-term supplemental oxygen as sole therapy"
+      },
+      {
+        "id": "B",
+        "text": "Positive airway pressure therapy using CPAP or APAP, with education and follow-up"
+      },
+      {
+        "id": "C",
+        "text": "Empiric long-term sedative medication"
+      },
+      {
+        "id": "D",
+        "text": "No treatment because daytime sleepiness is expected with OSA"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "AASM recommends positive airway pressure compared with no therapy for adults with OSA and excessive sleepiness. CPAP or APAP may be used for ongoing treatment, with education and follow-up to support adherence and assess efficacy.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Supplemental oxygen alone does not correct the upper-airway obstruction that causes obstructive sleep apnea."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Sedative medication can worsen sleep-disordered breathing and is not a treatment for OSA."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Excessive sleepiness is a strong indication for PAP treatment rather than a reason to withhold therapy."
+        }
+      ]
+    },
+    "clinicalPearl": "Treat objectively confirmed OSA with excessive sleepiness using PAP; provide education and monitor adherence and response.",
+    "references": [
+      {
+        "title": "Treatment of Adult Obstructive Sleep Apnea With Positive Airway Pressure: AASM Clinical Practice Guideline",
+        "organization": "American Academy of Sleep Medicine",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6374094/",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "positive airway pressure treatment for symptomatic obstructive sleep apnea",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0028",
+    "stem": "A 40-year-old has a positive interferon-gamma release assay, no cough, fever, night sweats, or weight loss, and a normal chest radiograph. Active tuberculosis has been excluded. Which treatment approach is preferred for latent tuberculosis infection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No treatment because a positive IGRA always indicates active disease"
+      },
+      {
+        "id": "B",
+        "text": "Routine six-month multidrug treatment for active pulmonary tuberculosis"
+      },
+      {
+        "id": "C",
+        "text": "A short-course rifamycin-based regimen, such as 4 months of daily rifampin or 3 months of weekly isoniazid plus rifapentine, after checking interactions"
+      },
+      {
+        "id": "D",
+        "text": "Empiric fluoroquinolone monotherapy"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "CDC and the National Tuberculosis Coalition of America preferentially recommend short-course rifamycin-based regimens, including 3HP and 4R, over 6- or 9-month isoniazid monotherapy for most patients with latent TB infection. Exclude active disease and review drug interactions before treatment.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A positive IGRA indicates TB infection but does not by itself establish active disease; latent infection should be treated when appropriate."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Multidrug active-TB treatment is not indicated when active disease has been excluded."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Fluoroquinolone monotherapy is not a recommended latent TB infection regimen."
+        }
+      ]
+    },
+    "clinicalPearl": "After excluding active TB, treat latent infection; short-course rifamycin-based regimens are preferred for most patients.",
+    "references": [
+      {
+        "title": "Treatment for Latent Tuberculosis Infection",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/tb/hcp/treatment/latent-tuberculosis-infection.html",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "preferred short-course treatment for latent tuberculosis infection",
+      "bodySystems": [
+        "respiratory",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0029",
+    "stem": "A 36-year-old has purulent nasal drainage, nasal obstruction, and facial pressure that have persisted without improvement for 12 days. Symptoms are uncomplicated, and reliable follow-up is available. Which initial management is recommended by the 2025 adult sinusitis guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Immediate broad-spectrum fluoroquinolone therapy for 14 days"
+      },
+      {
+        "id": "B",
+        "text": "Routine sinus CT before any treatment"
+      },
+      {
+        "id": "C",
+        "text": "Immediate emergency department referral"
+      },
+      {
+        "id": "D",
+        "text": "Offer watchful waiting with symptomatic care and reliable follow-up; use amoxicillin with or without clavulanate if antibiotic treatment is chosen"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "The 2025 AAO-HNS guideline supports diagnosing acute bacterial rhinosinusitis when symptoms persist for at least 10 days without improvement or worsen after initial improvement. For uncomplicated adult cases with reliable follow-up, clinicians should offer watchful waiting; if an antibiotic is selected, amoxicillin with or without clavulanate is first-line for 5 to 7 days for most adults.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Fluoroquinolones are not first-line therapy for uncomplicated adult bacterial sinusitis and carry important adverse-effect risks."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Imaging is not recommended for uncomplicated acute rhinosinusitis unless a complication or alternative diagnosis is suspected."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "There are no signs of orbital, intracranial, or systemic complication requiring emergency referral."
+        }
+      ]
+    },
+    "clinicalPearl": "Diagnose ABRS after persistent symptoms for at least 10 days or double worsening; offer watchful waiting when uncomplicated and follow-up is reliable.",
+    "references": [
+      {
+        "title": "Clinical Practice Guideline: Adult Sinusitis Update",
+        "organization": "American Academy of Otolaryngology–Head and Neck Surgery Foundation",
+        "url": "https://aao-hnsfjournals.onlinelibrary.wiley.com/doi/full/10.1002/ohn.1344",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "adult acute bacterial rhinosinusitis watchful waiting and first-line therapy",
+      "bodySystems": [
+        "respiratory",
+        "infectious"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
