@@ -2355,5 +2355,746 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0033",
+    "stem": "A 55-year-old with type 2 diabetes has gradually progressive shoulder pain and stiffness. Both active and passive range of motion are restricted, particularly external rotation. Radiographs show no glenohumeral arthritis. Which diagnosis is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adhesive capsulitis"
+      },
+      {
+        "id": "B",
+        "text": "Full-thickness rotator cuff tear"
+      },
+      {
+        "id": "C",
+        "text": "Cervical radiculopathy"
+      },
+      {
+        "id": "D",
+        "text": "Acromioclavicular joint separation"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Adhesive capsulitis causes progressive pain and restriction of both active and passive shoulder motion, especially external rotation. Diabetes and thyroid disease are recognized risk factors. Early treatment may include physical therapy and intra-articular corticosteroid injection, depending on the clinical stage and patient factors.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A rotator cuff tear typically limits active motion more than passive motion; passive range is often relatively preserved."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Cervical radiculopathy produces neck-related pain, sensory changes, or weakness in a dermatomal pattern rather than global passive shoulder restriction."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "An AC joint separation is usually associated with trauma and focal AC joint tenderness or deformity."
+        }
+      ]
+    },
+    "clinicalPearl": "Restriction of both active and passive shoulder motion, especially external rotation, suggests adhesive capsulitis; diabetes is a risk factor.",
+    "references": [
+      {
+        "title": "Adhesive Capsulitis: Diagnosis and Management",
+        "organization": "American Academy of Family Physicians",
+        "url": "https://www.aafp.org/afp/2019/0301/p297",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "diagnosis of adhesive capsulitis",
+      "bodySystems": [
+        "musculoskeletal",
+        "endocrine"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0034",
+    "stem": "A 42-year-old with plaque psoriasis develops swollen tender fingers with diffuse swelling of an entire digit, nail pitting, and inflammatory morning stiffness. Which management approach is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Treat as uncomplicated osteoarthritis with acetaminophen only"
+      },
+      {
+        "id": "B",
+        "text": "Refer promptly to rheumatology for psoriatic arthritis assessment and early disease-modifying therapy"
+      },
+      {
+        "id": "C",
+        "text": "Use repeated oral antibiotics for presumed cellulitis"
+      },
+      {
+        "id": "D",
+        "text": "Delay referral until joint erosions appear on radiographs"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Dactylitis and nail involvement are poor prognostic features in psoriatic arthritis. EULAR 2023 recommendations support rapid initiation of a conventional synthetic DMARD for peripheral arthritis with poor prognostic factors, with methotrexate preferred when there is clinically relevant skin involvement; early rheumatology management helps prevent structural damage.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Inflammatory stiffness, dactylitis, and psoriasis suggest inflammatory arthritis rather than uncomplicated osteoarthritis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "There is no evidence of bacterial infection, and antibiotics do not treat psoriatic arthritis."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Waiting for erosions delays disease-modifying treatment and risks irreversible joint damage."
+        }
+      ]
+    },
+    "clinicalPearl": "Psoriasis with dactylitis or nail disease suggests psoriatic arthritis and warrants early rheumatology referral and disease-modifying treatment.",
+    "references": [
+      {
+        "title": "EULAR Recommendations for the Management of Psoriatic Arthritis with Pharmacological Therapies: 2023 Update",
+        "organization": "European Alliance of Associations for Rheumatology",
+        "url": "https://doi.org/10.1136/ard-2024-225531",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "early treatment of psoriatic arthritis with dactylitis",
+      "bodySystems": [
+        "musculoskeletal",
+        "dermatology"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0035",
+    "stem": "A 49-year-old presents with a warm, tender, fluctuant swelling over the olecranon after a minor abrasion. There is mild erythema and no hemodynamic instability. Septic bursitis is suspected. What is the most appropriate diagnostic step before antibiotics when feasible?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inject corticosteroid into the bursa"
+      },
+      {
+        "id": "B",
+        "text": "Aspirate the bursa using sterile technique and send fluid for cell count, Gram stain, and culture"
+      },
+      {
+        "id": "C",
+        "text": "Apply topical antifungal medication"
+      },
+      {
+        "id": "D",
+        "text": "Order a serum uric acid level as the only test"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "When septic bursitis is suspected and the patient is stable, bursal aspiration before antibiotics can provide fluid for cell count, Gram stain, culture, and crystal analysis. Infection should be excluded before considering corticosteroid injection.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Corticosteroid injection is contraindicated when septic bursitis is suspected because it may worsen infection."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The presentation is not consistent with a fungal skin infection, and topical antifungal therapy does not evaluate bursal infection."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Serum uric acid alone cannot distinguish septic from crystal-induced bursitis and does not replace aspiration and culture."
+        }
+      ]
+    },
+    "clinicalPearl": "If septic olecranon bursitis is suspected, aspirate for cell count and culture before antibiotics when feasible; do not inject corticosteroid until infection is excluded.",
+    "references": [
+      {
+        "title": "Common Superficial Bursitis",
+        "organization": "American Academy of Family Physicians",
+        "url": "https://www.aafp.org/pubs/afp/issues/2017/0215/p224.html",
+        "year": 2017,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "diagnostic aspiration for septic bursitis",
+      "bodySystems": [
+        "musculoskeletal",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0036",
+    "stem": "A 71-year-old with CKD stage 4 (eGFR 24 mL/min/1.73 m²) presents with an acute gout flare involving the first metatarsophalangeal joint. There is no evidence of septic arthritis. NSAIDs are being avoided because of kidney disease. Which anti-inflammatory option is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A short course of oral glucocorticoid therapy"
+      },
+      {
+        "id": "B",
+        "text": "High-dose indomethacin for 14 days"
+      },
+      {
+        "id": "C",
+        "text": "Start allopurinol as the only treatment for immediate pain relief"
+      },
+      {
+        "id": "D",
+        "text": "Avoid all anti-inflammatory treatment until the flare resolves"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "ACR guidance recommends colchicine, NSAIDs, or glucocorticoids as first-line flare therapies selected according to patient factors. In advanced CKD, NSAIDs are often avoided because of nephrotoxicity; an oral or intra-articular glucocorticoid is an appropriate option when not contraindicated.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Indomethacin and other NSAIDs can worsen kidney function and are generally avoided in advanced CKD."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Allopurinol is urate-lowering therapy for long-term prevention and does not provide immediate anti-inflammatory relief of an acute flare."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Untreated acute gout causes significant pain and inflammation; an appropriate anti-inflammatory option should be selected based on comorbidities."
+        }
+      ]
+    },
+    "clinicalPearl": "Choose acute gout flare therapy based on comorbidities; in advanced CKD, glucocorticoids may be safer than NSAIDs.",
+    "references": [
+      {
+        "title": "2020 American College of Rheumatology Guideline for the Management of Gout",
+        "organization": "American College of Rheumatology",
+        "url": "https://doi.org/10.1002/acr.24180",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "acute gout treatment in advanced CKD",
+      "bodySystems": [
+        "musculoskeletal",
+        "renal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0037",
+    "stem": "A 66-year-old reports bilateral leg aching and numbness after standing or walking for several minutes. Symptoms improve when sitting or leaning forward over a shopping cart. There is no bowel or bladder dysfunction or progressive motor deficit. Which diagnosis is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lumbar spinal stenosis with neurogenic claudication"
+      },
+      {
+        "id": "B",
+        "text": "Acute cauda equina syndrome"
+      },
+      {
+        "id": "C",
+        "text": "Septic sacroiliitis"
+      },
+      {
+        "id": "D",
+        "text": "Lumbar muscle strain"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Lumbar spinal stenosis can cause neurogenic claudication, with leg pain, numbness, or weakness provoked by standing or walking and relieved by sitting or lumbar flexion. In the absence of red flags or progressive neurologic deficit, initial management is generally conservative, with imaging and specialist assessment guided by persistence and severity.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Cauda equina syndrome is suggested by urinary retention or incontinence, saddle anesthesia, or severe/progressive neurologic deficits, none of which are present."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Septic sacroiliitis typically causes systemic illness and focal inflammatory pain rather than reproducible flexion-relieved neurogenic claudication."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A muscle strain does not typically produce bilateral neurologic symptoms consistently triggered by standing and relieved by flexion."
+        }
+      ]
+    },
+    "clinicalPearl": "Leg symptoms provoked by standing or walking and relieved by sitting or lumbar flexion suggest neurogenic claudication from lumbar spinal stenosis.",
+    "references": [
+      {
+        "title": "Diagnosis and Treatment of Degenerative Lumbar Spinal Stenosis",
+        "organization": "North American Spine Society",
+        "url": "https://www.spine.org/Research/Clinical-Guidelines",
+        "year": 2011,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "lumbar spinal stenosis with neurogenic claudication",
+      "bodySystems": [
+        "musculoskeletal",
+        "neurology"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0038",
+    "stem": "A 37-year-old with fibromyalgia has persistent widespread pain and poor sleep despite education, graded aerobic exercise, and sleep-hygiene measures. The patient also has comorbid depression. Which medication may be considered as part of an individualized treatment plan?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Duloxetine"
+      },
+      {
+        "id": "B",
+        "text": "Long-term high-dose opioid therapy"
+      },
+      {
+        "id": "C",
+        "text": "Chronic systemic prednisone"
+      },
+      {
+        "id": "D",
+        "text": "Long-term antibiotic therapy"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "EULAR recommendations emphasize education and exercise as initial management for fibromyalgia. When symptoms persist, individualized pharmacologic treatment may be considered for severe pain or sleep disturbance; duloxetine is one option, particularly when comorbid depression is present. Benefits are generally modest and should be balanced against adverse effects.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Strong opioids are not recommended for fibromyalgia because of limited evidence of benefit and substantial risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Systemic corticosteroids are not effective treatment for fibromyalgia and carry significant harms."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Fibromyalgia is not an infectious disease, and antibiotics have no role."
+        }
+      ]
+    },
+    "clinicalPearl": "Exercise and education are foundational in fibromyalgia; consider individualized therapies such as duloxetine for persistent severe pain or comorbid depression.",
+    "references": [
+      {
+        "title": "EULAR Revised Recommendations for the Management of Fibromyalgia",
+        "organization": "European Alliance of Associations for Rheumatology",
+        "url": "https://doi.org/10.1136/annrheumdis-2016-209724",
+        "year": 2017,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "pharmacologic treatment of fibromyalgia",
+      "bodySystems": [
+        "musculoskeletal",
+        "behavioral-health"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0039",
+    "stem": "A 25-year-old sustains a tibial fracture and has escalating severe leg pain despite analgesia. Passive stretch of the toes markedly increases pain, and the lower leg is tense. Distal pulses remain palpable. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reassure the patient because pulses are present"
+      },
+      {
+        "id": "B",
+        "text": "Treat as possible acute compartment syndrome and obtain immediate orthopedic or surgical evaluation"
+      },
+      {
+        "id": "C",
+        "text": "Apply a tight compression wrap and reassess in six hours"
+      },
+      {
+        "id": "D",
+        "text": "Elevate the leg well above the heart and delay further assessment"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Severe pain out of proportion to the injury, pain with passive stretch, and a tense compartment are concerning for acute compartment syndrome. Preserved pulses do not exclude the diagnosis. This is a surgical emergency requiring immediate evaluation and timely decompression when indicated.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Distal pulses may remain present until late; their presence does not rule out compartment syndrome."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A tight wrap can further increase compartment pressure and delay definitive treatment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Delaying assessment risks irreversible muscle and nerve ischemia; the limb should be maintained at heart level while urgent surgical evaluation occurs."
+        }
+      ]
+    },
+    "clinicalPearl": "Acute compartment syndrome is a time-critical emergency; severe pain and pain with passive stretch are concerning even when distal pulses are present.",
+    "references": [
+      {
+        "title": "Management of Acute Compartment Syndrome: Clinical Practice Guideline",
+        "organization": "American Academy of Orthopaedic Surgeons",
+        "url": "https://www.aaos.org/quality/quality-programs/acute-compartment-syndrome/",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "recognition of acute compartment syndrome",
+      "bodySystems": [
+        "musculoskeletal",
+        "emergency"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0040",
+    "stem": "A 58-year-old with diabetes has a chronic plantar ulcer over the first metatarsal head. The probe-to-bone test is positive, inflammatory markers are elevated, and plain radiographs are nondiagnostic. What is the most appropriate next imaging study when osteomyelitis remains uncertain?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Magnetic resonance imaging of the foot"
+      },
+      {
+        "id": "B",
+        "text": "Routine bone density scan"
+      },
+      {
+        "id": "C",
+        "text": "Screening venous duplex ultrasound"
+      },
+      {
+        "id": "D",
+        "text": "No further evaluation because the probe-to-bone test is definitive"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "IWGDF/IDSA guidance recommends MRI when the diagnosis of diabetes-related foot osteomyelitis remains in doubt after clinical assessment, plain radiographs, and laboratory studies. Probe-to-bone, radiographs, and inflammatory markers are useful initial tests but cannot independently confirm or exclude osteomyelitis.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Bone density testing evaluates osteoporosis and does not diagnose focal diabetic foot osteomyelitis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Venous duplex evaluates venous thrombosis and does not assess bone infection."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Probe-to-bone is helpful but does not independently establish or exclude osteomyelitis; MRI is recommended when uncertainty remains."
+        }
+      ]
+    },
+    "clinicalPearl": "For suspected diabetic foot osteomyelitis, combine probe-to-bone, radiographs, and inflammatory markers; obtain MRI when diagnostic doubt persists.",
+    "references": [
+      {
+        "title": "IWGDF/IDSA Guidelines on the Diagnosis and Treatment of Diabetes-Related Foot Infections",
+        "organization": "International Working Group on the Diabetic Foot and Infectious Diseases Society of America",
+        "url": "https://doi.org/10.1093/cid/ciad527",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "MRI for suspected diabetic foot osteomyelitis",
+      "bodySystems": [
+        "musculoskeletal",
+        "endocrine",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0041",
+    "stem": "A 72-year-old has radiographically moderate-to-severe hip osteoarthritis with substantial pain and loss of function despite appropriate trials of physical therapy, NSAIDs, and intra-articular injection. The patient has chosen to consider surgery. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Require another three-month trial of physical therapy before referral"
+      },
+      {
+        "id": "B",
+        "text": "Refer for shared decision-making with an orthopedic surgeon regarding total hip arthroplasty; additional nonoperative treatment need not be mandated after failed trials"
+      },
+      {
+        "id": "C",
+        "text": "Recommend indefinite bed rest"
+      },
+      {
+        "id": "D",
+        "text": "Require a specific BMI threshold before any surgical consultation"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2023 ACR/AAHKS guideline conditionally recommends proceeding to total joint arthroplasty without delay for patients with moderate-to-severe symptomatic radiographic hip or knee osteoarthritis who have already tried appropriate nonoperative therapy without success and have elected surgery. Shared decision-making and individual risk optimization remain essential.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The guideline conditionally recommends against delaying arthroplasty for another trial of physical therapy in the defined population after nonoperative treatment has failed."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Bed rest worsens deconditioning and does not address severe end-stage joint disease."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Obesity alone is not a reason to mandate delay to meet a rigid BMI threshold, although operative risks and weight management should be discussed."
+        }
+      ]
+    },
+    "clinicalPearl": "When moderate-to-severe hip or knee OA remains disabling despite appropriate nonoperative care, discuss arthroplasty without imposing arbitrary additional treatment delays.",
+    "references": [
+      {
+        "title": "2023 ACR/AAHKS Clinical Practice Guideline for the Optimal Timing of Elective Hip or Knee Arthroplasty",
+        "organization": "American College of Rheumatology and American Association of Hip and Knee Surgeons",
+        "url": "https://doi.org/10.1002/art.42630",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "timing of total joint arthroplasty after failed conservative care",
+      "bodySystems": [
+        "musculoskeletal",
+        "geriatrics"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0042",
+    "stem": "A 44-year-old reports numbness and tingling in the thumb, index, and middle fingers that is worse at night. There is no thenar atrophy or objective weakness. Which initial nonsurgical intervention is appropriate for mild-to-moderate carpal tunnel syndrome?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A neutral-position wrist immobilization orthosis worn at night"
+      },
+      {
+        "id": "B",
+        "text": "Immediate open carpal tunnel release for every patient"
+      },
+      {
+        "id": "C",
+        "text": "A tight wrist-flexion splint worn continuously"
+      },
+      {
+        "id": "D",
+        "text": "Long-term oral antibiotics"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For mild-to-moderate carpal tunnel syndrome managed nonsurgically, a forearm-based wrist orthosis that holds the wrist near neutral and is worn at night can improve symptoms and function. Education and modification of aggravating activities are also appropriate.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Immediate surgery is not required for every patient with mild-to-moderate symptoms and no thenar weakness or atrophy."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A flexed wrist position can increase carpal tunnel pressure and worsen symptoms; the orthosis should maintain neutral alignment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Carpal tunnel syndrome is a compressive neuropathy, not a bacterial infection."
+        }
+      ]
+    },
+    "clinicalPearl": "For mild-to-moderate carpal tunnel syndrome, begin with a properly fitted neutral wrist orthosis worn at night and activity modification.",
+    "references": [
+      {
+        "title": "Management of Carpal Tunnel Syndrome: Evidence-Based Clinical Practice Guideline",
+        "organization": "American Academy of Orthopaedic Surgeons",
+        "url": "https://www.aaos.org/quality/quality-programs/carpal-tunnel-syndrome/",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "initial nonsurgical management of carpal tunnel syndrome",
+      "bodySystems": [
+        "musculoskeletal",
+        "neurology"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

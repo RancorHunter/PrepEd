@@ -1687,5 +1687,743 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0024",
+    "stem": "A 6-year-old has patchy scalp scaling, broken hairs, focal alopecia, and posterior cervical lymphadenopathy. Potassium hydroxide examination supports dermatophyte infection of the scalp. Which treatment is required?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Topical clotrimazole alone"
+      },
+      {
+        "id": "B",
+        "text": "An oral systemic antifungal such as terbinafine or griseofulvin, with antifungal shampoo as an adjunct"
+      },
+      {
+        "id": "C",
+        "text": "Topical corticosteroid monotherapy"
+      },
+      {
+        "id": "D",
+        "text": "Oral antibiotics for six weeks"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Tinea capitis involves the hair shaft and follicle, so topical therapy alone is insufficient. Current guidance recommends systemic antifungal treatment selected according to the likely or identified dermatophyte; adjunctive antifungal shampoo may reduce spore transmission.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Topical antifungal agents do not adequately penetrate the hair follicle and are not sufficient as monotherapy for tinea capitis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A topical corticosteroid alone does not treat the dermatophyte infection and may obscure or worsen infection."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antibiotics do not treat dermatophytes and are reserved only for a documented secondary bacterial infection."
+        }
+      ]
+    },
+    "clinicalPearl": "Tinea capitis requires systemic antifungal therapy; shampoo may reduce transmission but does not replace oral treatment.",
+    "references": [
+      {
+        "title": "Consensus-based Guideline on Tinea Capitis",
+        "organization": "German Dermatological Society",
+        "url": "https://doi.org/10.1111/ddg.70395x",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "systemic treatment of tinea capitis",
+      "bodySystems": [
+        "dermatology",
+        "infectious"
+      ],
+      "ageGroups": [
+        "child"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0025",
+    "stem": "A 71-year-old has numerous thin, gritty erythematous lesions across the bald scalp consistent with actinic keratoses. There are no lesions suspicious for invasive squamous cell carcinoma. Which treatment is appropriate for the multiple-lesion field?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Field therapy with topical 5-fluorouracil or another guideline-supported field treatment"
+      },
+      {
+        "id": "B",
+        "text": "No treatment because actinic keratoses never progress"
+      },
+      {
+        "id": "C",
+        "text": "Oral antibiotics for 30 days"
+      },
+      {
+        "id": "D",
+        "text": "Systemic corticosteroids"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "AAD guidance strongly recommends field-directed treatments such as topical 5-fluorouracil or imiquimod for appropriate patients with actinic keratoses, along with ultraviolet protection. Cryosurgery is an effective lesion-directed option for isolated lesions.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Actinic keratoses can progress to keratinocyte carcinoma and warrant treatment or appropriate surveillance."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Actinic keratoses are dysplastic keratinocyte lesions, not bacterial infections."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Systemic corticosteroids do not treat actinic keratoses and may cause harm."
+        }
+      ]
+    },
+    "clinicalPearl": "For multiple actinic keratoses in a sun-damaged field, consider field therapy such as 5-fluorouracil and reinforce ultraviolet protection.",
+    "references": [
+      {
+        "title": "Guidelines of Care for the Management of Actinic Keratosis",
+        "organization": "American Academy of Dermatology",
+        "url": "https://www.aad.org/member/clinical-quality/guidelines/actinic-keratosis",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "field treatment of actinic keratoses",
+      "bodySystems": [
+        "dermatology"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0026",
+    "stem": "A 58-year-old develops a painful vesicular rash over the right forehead and upper eyelid. Vesicles are present on the tip of the nose, and the patient reports eye discomfort. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Treat with topical antibiotic ointment and routine follow-up in one month"
+      },
+      {
+        "id": "B",
+        "text": "Start systemic antiviral therapy promptly and arrange urgent ophthalmologic evaluation"
+      },
+      {
+        "id": "C",
+        "text": "Use topical corticosteroid alone"
+      },
+      {
+        "id": "D",
+        "text": "Reassure the patient because the rash does not involve the trunk"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The distribution suggests herpes zoster ophthalmicus involving the ophthalmic branch of the trigeminal nerve. Systemic antiviral therapy should be initiated promptly, ideally within 72 hours of rash onset, and urgent ophthalmologic assessment is needed because ocular complications can threaten vision.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Topical antibiotics do not treat varicella-zoster virus and routine delayed follow-up risks missing ocular involvement."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Topical corticosteroid monotherapy can worsen infection and does not replace systemic antiviral treatment or eye evaluation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A forehead and nasal-tip rash is concerning for ophthalmic zoster; the absence of trunk lesions is irrelevant."
+        }
+      ]
+    },
+    "clinicalPearl": "Herpes zoster involving the forehead or nose requires prompt systemic antiviral treatment and urgent eye assessment.",
+    "references": [
+      {
+        "title": "Herpes Zoster Ophthalmicus: Clinical Pearls",
+        "organization": "American Academy of Ophthalmology",
+        "url": "https://www.aao.org/eyenet/article/herpes-zoster-ophthalmicus-pearls",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "herpes zoster ophthalmicus",
+      "bodySystems": [
+        "dermatology",
+        "ophthalmology",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0027",
+    "stem": "A 54-year-old awakens with sudden unilateral hearing loss in the left ear that began 12 hours ago. Otoscopy is normal, and there is no cerumen or middle-ear effusion. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Treat as eustachian tube dysfunction and reassess in six weeks"
+      },
+      {
+        "id": "B",
+        "text": "Arrange urgent audiometry and otolaryngology evaluation; corticosteroids may be offered within two weeks if sudden sensorineural hearing loss is confirmed"
+      },
+      {
+        "id": "C",
+        "text": "Prescribe antibiotics for acute otitis media"
+      },
+      {
+        "id": "D",
+        "text": "Order routine head CT as the first test"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Sudden sensorineural hearing loss is an otologic emergency. AAO-HNSF guidance recommends audiometry as soon as possible, within 14 days, to confirm the diagnosis; clinicians may offer corticosteroids within two weeks of symptom onset after discussing benefits and risks.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A six-week delay may miss the window for time-sensitive evaluation and treatment of sudden sensorineural hearing loss."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Normal otoscopy without effusion does not support acute otitis media, and antibiotics do not treat sudden sensorineural hearing loss."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Routine head CT is not recommended in the initial evaluation of presumptive sudden sensorineural hearing loss."
+        }
+      ]
+    },
+    "clinicalPearl": "Sudden unilateral hearing loss with a normal ear examination requires urgent audiometry; do not delay evaluation beyond the first two weeks.",
+    "references": [
+      {
+        "title": "Clinical Practice Guideline: Sudden Hearing Loss (Update)",
+        "organization": "American Academy of Otolaryngology–Head and Neck Surgery Foundation",
+        "url": "https://doi.org/10.1177/0194599819859885",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "sudden sensorineural hearing loss",
+      "bodySystems": [
+        "heent",
+        "neurology"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0028",
+    "stem": "A 42-year-old has active anterior epistaxis. The patient is hemodynamically stable, and bleeding is visible from the anterior nasal septum. Which first-aid intervention should be performed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tilt the head backward and pinch the bony bridge of the nose"
+      },
+      {
+        "id": "B",
+        "text": "Lean forward and apply firm, sustained compression to the soft lower third of the nose for at least five minutes"
+      },
+      {
+        "id": "C",
+        "text": "Insert cotton swabs deeply into both nostrils"
+      },
+      {
+        "id": "D",
+        "text": "Blow the nose forcefully to remove clots"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "AAO-HNSF guidance recommends firm, sustained compression of the lower third of the nose for at least five minutes for active bleeding. Leaning forward reduces swallowing of blood and allows assessment of ongoing bleeding.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Tilting the head backward promotes swallowing or aspiration of blood, and pressure should be applied to the soft lower nose rather than the bony bridge."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Deep insertion of cotton swabs can cause trauma and does not provide reliable compression."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Forceful nose blowing can dislodge clots and worsen bleeding."
+        }
+      ]
+    },
+    "clinicalPearl": "For uncomplicated anterior epistaxis, lean forward and compress the soft lower third of the nose continuously for at least five minutes.",
+    "references": [
+      {
+        "title": "Clinical Practice Guideline: Nosebleed (Epistaxis)",
+        "organization": "American Academy of Otolaryngology–Head and Neck Surgery Foundation",
+        "url": "https://doi.org/10.1177/0194599819890327",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "initial management of anterior epistaxis",
+      "bodySystems": [
+        "heent"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0029",
+    "stem": "A 34-year-old has persistent seasonal sneezing, nasal itching, clear rhinorrhea, and congestion despite intermittent oral antihistamine use. There are no signs of bacterial sinusitis. Which medication is preferred as monotherapy for persistent allergic rhinitis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A daily intranasal corticosteroid"
+      },
+      {
+        "id": "B",
+        "text": "A prolonged course of oral antibiotics"
+      },
+      {
+        "id": "C",
+        "text": "Daily oral prednisone"
+      },
+      {
+        "id": "D",
+        "text": "An intranasal decongestant used continuously for several months"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The Rhinitis 2020 practice parameter identifies intranasal corticosteroids as the preferred monotherapy for persistent allergic rhinitis. They reduce nasal inflammation and improve congestion, sneezing, itching, and rhinorrhea.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "There is no evidence of bacterial infection, and antibiotics do not treat allergic rhinitis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Systemic corticosteroids have unnecessary systemic risks and are not routine treatment for persistent allergic rhinitis."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Long-term topical nasal decongestant use can cause rebound congestion (rhinitis medicamentosa) and should be limited to short-term use."
+        }
+      ]
+    },
+    "clinicalPearl": "Intranasal corticosteroids are preferred monotherapy for persistent allergic rhinitis; avoid prolonged topical nasal decongestant use.",
+    "references": [
+      {
+        "title": "Rhinitis 2020: A Practice Parameter Update",
+        "organization": "American Academy of Allergy, Asthma & Immunology and American College of Allergy, Asthma & Immunology",
+        "url": "https://doi.org/10.1016/j.jaci.2020.07.007",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "persistent allergic rhinitis treatment",
+      "bodySystems": [
+        "heent",
+        "allergy"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0030",
+    "stem": "A 2-year-old with moderate atopic dermatitis develops fever, malaise, and a sudden widespread eruption of monomorphic vesicles and punched-out erosions over eczematous skin. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Treat with topical corticosteroid alone and routine follow-up"
+      },
+      {
+        "id": "B",
+        "text": "Arrange urgent assessment and start systemic antiviral therapy for suspected eczema herpeticum"
+      },
+      {
+        "id": "C",
+        "text": "Use topical antifungal cream only"
+      },
+      {
+        "id": "D",
+        "text": "Reassure the caregiver that this is a typical uncomplicated eczema flare"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Eczema herpeticum is disseminated HSV infection in a patient with atopic dermatitis and can progress rapidly or involve the eyes and other organs. Current guidance recommends immediate systemic antiviral therapy, with intravenous acyclovir for infants or patients with systemic symptoms, toxicity, or extensive disease.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Topical corticosteroid alone does not treat HSV infection and may delay urgent antiviral therapy."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Antifungal therapy does not treat herpes simplex virus."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Fever, malaise, monomorphic vesicles, and punched-out erosions are not typical of an uncomplicated eczema flare and require urgent treatment."
+        }
+      ]
+    },
+    "clinicalPearl": "Recognize eczema herpeticum as an urgent HSV infection in atopic dermatitis and initiate systemic antiviral therapy promptly.",
+    "references": [
+      {
+        "title": "Treatment of Atopic Dermatitis: Eczema Herpeticum",
+        "organization": "American Academy of Pediatrics",
+        "url": "https://www.aap.org/en/patient-care/atopic-dermatitis/treatment-of-atopic-dermatitis/",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "eczema herpeticum",
+      "bodySystems": [
+        "dermatology",
+        "infectious"
+      ],
+      "ageGroups": [
+        "toddler"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0031",
+    "stem": "A 24-year-old has severe unilateral sore throat, fever, muffled 'hot potato' voice, trismus, and deviation of the uvula away from the affected side. What is the most appropriate management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Treat as uncomplicated viral pharyngitis with supportive care only"
+      },
+      {
+        "id": "B",
+        "text": "Arrange urgent drainage and antibiotic treatment for suspected peritonsillar abscess"
+      },
+      {
+        "id": "C",
+        "text": "Prescribe an oral antihistamine and reassess in one week"
+      },
+      {
+        "id": "D",
+        "text": "Perform routine office tonsillectomy"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The findings are characteristic of a peritonsillar abscess. Management requires prompt assessment of airway and hydration, drainage by an experienced clinician when indicated, and antibiotics covering streptococci and oral anaerobes. Severe cases may require emergency or ENT care.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Trismus, uvular deviation, and a muffled voice indicate a suppurative complication rather than uncomplicated viral pharyngitis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Antihistamines do not treat an abscess and delay appropriate drainage and antimicrobial therapy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Routine office tonsillectomy is not the immediate treatment for an acute peritonsillar abscess."
+        }
+      ]
+    },
+    "clinicalPearl": "Trismus, uvular deviation, and a muffled voice suggest peritonsillar abscess and require urgent drainage and antibiotics.",
+    "references": [
+      {
+        "title": "Peritonsillar Abscess",
+        "organization": "American Academy of Family Physicians",
+        "url": "https://www.aafp.org/pubs/afp/issues/2017/0415/p501.html",
+        "year": 2017,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "peritonsillar abscess",
+      "bodySystems": [
+        "heent",
+        "infectious"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0032",
+    "stem": "A 39-year-old develops an intensely pruritic, sharply demarcated rash with small vesicles on the wrists after wearing a new nickel-containing bracelet. There is no fever, warmth, or purulent drainage. Which management is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Remove the exposure and use an appropriate topical corticosteroid for localized inflammation"
+      },
+      {
+        "id": "B",
+        "text": "Prescribe oral antibiotics for presumed cellulitis"
+      },
+      {
+        "id": "C",
+        "text": "Continue wearing the bracelet to build tolerance"
+      },
+      {
+        "id": "D",
+        "text": "Use a systemic antifungal medication"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The distribution and timing suggest allergic contact dermatitis from nickel. Management centers on identifying and avoiding the allergen and using topical corticosteroids for localized inflammation; patch testing may be considered when the trigger is uncertain or disease is persistent.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The intensely pruritic, exposure-related vesicular rash without warmth or systemic signs is not typical of bacterial cellulitis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Continued exposure can perpetuate or worsen the allergic reaction; deliberate re-exposure is not recommended."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The morphology and exposure history do not suggest a dermatophyte infection."
+        }
+      ]
+    },
+    "clinicalPearl": "For allergic contact dermatitis, remove the triggering allergen and treat localized inflammation with an appropriate topical corticosteroid.",
+    "references": [
+      {
+        "title": "Diagnosis and Management of Contact Dermatitis",
+        "organization": "American Academy of Family Physicians",
+        "url": "https://www.aafp.org/pubs/afp/issues/2010/0801/p249.html",
+        "year": 2010,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "allergic contact dermatitis",
+      "bodySystems": [
+        "dermatology"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0033",
+    "stem": "A 33-year-old has daily wheals and itching for eight weeks without a consistent trigger. Individual lesions resolve within 24 hours without bruising. There are no airway symptoms or systemic illness. What is the recommended initial pharmacologic treatment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A standard-dose second-generation H1 antihistamine"
+      },
+      {
+        "id": "B",
+        "text": "Daily first-generation antihistamine plus a sedative"
+      },
+      {
+        "id": "C",
+        "text": "Long-term systemic corticosteroids as first-line therapy"
+      },
+      {
+        "id": "D",
+        "text": "A broad-spectrum antibiotic"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "International urticaria guidance recommends a standard-dose modern second-generation H1 antihistamine as first-line symptomatic treatment for chronic spontaneous urticaria. If symptoms remain uncontrolled, the dose may be increased up to fourfold under clinical supervision before moving to other therapies.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "First-generation antihistamines cause sedation and anticholinergic effects and are not preferred over modern second-generation agents."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Long-term systemic corticosteroids have significant adverse effects and are not recommended as first-line maintenance therapy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Chronic spontaneous urticaria is not a bacterial infection, and antibiotics are not indicated without evidence of infection."
+        }
+      ]
+    },
+    "clinicalPearl": "Use a second-generation H1 antihistamine first for chronic urticaria; if needed, consider clinician-supervised up-dosing before other treatments.",
+    "references": [
+      {
+        "title": "The International EAACI/GA²LEN/EuroGuiDerm/APAAACI Guideline for the Definition, Classification, Diagnosis, and Management of Urticaria",
+        "organization": "European Academy of Allergy and Clinical Immunology and partner organizations",
+        "url": "https://doi.org/10.1111/ALL.15090",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "initial treatment of chronic spontaneous urticaria",
+      "bodySystems": [
+        "dermatology",
+        "allergy"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

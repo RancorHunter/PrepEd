@@ -3,9 +3,9 @@ const PK="progress",BK="bookmarks";
 function attemptsFor(storage){const value=readStored(PK,{attempts:[]},storage);return Array.isArray(value?.attempts)?value.attempts:[];}
 export function recordAttempt(question,selectedOptionId,{examId,attemptedAt=new Date().toISOString(),storage}={}){
   if(!question?.questionId||!["aanpcb-fnp-c","ancc-fnp-bc"].includes(examId))throw new Error("Question and certification required");
-  if(!["A","B","C","D"].includes(selectedOptionId))throw new Error("A valid selected option is required");
+  if(selectedOptionId!==null&&!["A","B","C","D"].includes(selectedOptionId))throw new Error("A valid selected option or null for unanswered is required");
   const mapping=examId==="aanpcb-fnp-c"?question.examMappings?.aanpcbFnpC:question.examMappings?.anccFnpBc;
-  const attempt={questionId:question.questionId,examId,selectedOptionId,correct:selectedOptionId===question.correctOptionId,subjectId:question.taxonomy?.subjectId??null,domain:examId==="aanpcb-fnp-c"?mapping?.practiceDomain??null:mapping?.contentDomain??null,attemptedAt};
+  const attempt={questionId:question.questionId,examId,selectedOptionId,unanswered:selectedOptionId===null,correct:selectedOptionId===question.correctOptionId,subjectId:question.taxonomy?.subjectId??null,domain:examId==="aanpcb-fnp-c"?mapping?.practiceDomain??null:mapping?.contentDomain??null,attemptedAt};
   const stored=readStored(PK,{attempts:[]},storage),progress={attempts:Array.isArray(stored?.attempts)?stored.attempts:[]};
   progress.attempts.push(attempt);
   if(!writeStored(PK,progress,storage))throw new Error("Progress could not be saved in this browser.");

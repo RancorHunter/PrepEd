@@ -3491,5 +3491,746 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0048",
+    "stem": "A 29-year-old is seen six weeks after delivery. The pregnancy was complicated by gestational diabetes that resolved with delivery. Which test should be performed now to screen for persistent diabetes or prediabetes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hemoglobin A1C alone"
+      },
+      {
+        "id": "B",
+        "text": "A 75-g, two-hour oral glucose tolerance test using nonpregnancy diagnostic criteria"
+      },
+      {
+        "id": "C",
+        "text": "A random urine glucose test"
+      },
+      {
+        "id": "D",
+        "text": "No testing is needed if insulin was stopped after delivery"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2026 ADA Standards recommend screening people with recent gestational diabetes at 4–12 weeks postpartum using a 75-g oral glucose tolerance test and nonpregnancy diagnostic criteria. The OGTT is preferred over A1C at this time because pregnancy-related red-cell turnover and blood loss can affect A1C accuracy.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A1C alone is less sensitive in the early postpartum period and may be affected by pregnancy-related changes and blood loss."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Urine glucose is not an appropriate diagnostic screening test for persistent diabetes after gestational diabetes."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Resolution of insulin resistance after delivery does not eliminate the long-term risk of type 2 diabetes; postpartum testing is recommended."
+        }
+      ]
+    },
+    "clinicalPearl": "After gestational diabetes, perform a 75-g OGTT at 4–12 weeks postpartum; continue lifelong diabetes screening every 1–3 years.",
+    "references": [
+      {
+        "title": "Management of Diabetes in Pregnancy: Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://doi.org/10.2337/dc26-S015",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "postpartum screening after gestational diabetes",
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate",
+      "bodySystems": [
+        "women-health",
+        "endocrine"
+      ]
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0049",
+    "stem": "A 30-year-old who is four weeks postpartum and breastfeeding reports focal breast pain, erythema, and fever. The patient asks whether breastfeeding must stop. Which counseling is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stop breastfeeding immediately and discard all milk from the affected breast"
+      },
+      {
+        "id": "B",
+        "text": "Continue physiologic breastfeeding or milk expression as tolerated, use anti-inflammatory measures, and avoid deep aggressive massage"
+      },
+      {
+        "id": "C",
+        "text": "Pump repeatedly until the breast is completely empty every hour"
+      },
+      {
+        "id": "D",
+        "text": "Apply forceful deep massage to break up the affected tissue"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "ABM Protocol #36 recommends maintaining physiologic milk removal and continuing breastfeeding when possible during mastitis-spectrum illness. Anti-inflammatory measures and appropriate clinical assessment are important; excessive pumping and deep tissue massage can worsen edema and tissue injury. Antibiotics are used when bacterial mastitis is clinically indicated.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Routine cessation of breastfeeding is not required and can worsen milk stasis and disrupt lactation."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Excessive pumping to repeatedly empty the breast can increase milk production and worsen inflammation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Deep aggressive massage can cause tissue trauma and is not recommended."
+        }
+      ]
+    },
+    "clinicalPearl": "With mastitis-spectrum symptoms, continue physiologic milk removal when possible; avoid abrupt weaning, over-pumping, and deep massage.",
+    "references": [
+      {
+        "title": "Academy of Breastfeeding Medicine Clinical Protocol #36: The Mastitis Spectrum, Revised 2022",
+        "organization": "Academy of Breastfeeding Medicine",
+        "url": "https://doi.org/10.1089/bfm.2022.29207.kbm",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "mastitis management during lactation",
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate",
+      "bodySystems": [
+        "women-health",
+        "infectious"
+      ]
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0050",
+    "stem": "A 31-year-old has heavy vaginal bleeding 20 minutes after a vaginal delivery. The uterus is enlarged and boggy on palpation. What is the immediate first-line action for suspected uterine atony?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Perform uterine massage and administer oxytocin while activating the postpartum hemorrhage response"
+      },
+      {
+        "id": "B",
+        "text": "Wait for the next hemoglobin result before intervening"
+      },
+      {
+        "id": "C",
+        "text": "Give oral iron and arrange follow-up in one week"
+      },
+      {
+        "id": "D",
+        "text": "Perform endometrial biopsy"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Uterine atony is the most common cause of postpartum hemorrhage. Immediate management includes uterine massage, oxytocin, assessment of blood loss and hemodynamic status, and activation of the obstetric hemorrhage protocol for additional treatment as needed.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Treatment of active postpartum hemorrhage must not be delayed while waiting for laboratory results."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Oral iron does not treat acute hemorrhage or uterine atony."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Endometrial biopsy has no role in the immediate management of postpartum hemorrhage."
+        }
+      ]
+    },
+    "clinicalPearl": "A boggy uterus with postpartum bleeding suggests uterine atony; initiate uterine massage and oxytocin immediately while activating emergency hemorrhage care.",
+    "references": [
+      {
+        "title": "Practice Bulletin No. 183: Postpartum Hemorrhage",
+        "organization": "American College of Obstetricians and Gynecologists",
+        "url": "https://doi.org/10.1097/AOG.0000000000002351",
+        "year": 2017,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "initial management of uterine atony",
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard",
+      "bodySystems": [
+        "women-health",
+        "multisystem"
+      ]
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0051",
+    "stem": "An 18-month-old who is not toilet trained has fever without a clear source and a positive urine dipstick. A reliable clean-catch or urine-pad specimen cannot be obtained. Which specimen is appropriate for urine culture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A specimen collected from a urine bag and sent for culture"
+      },
+      {
+        "id": "B",
+        "text": "A catheterized urine specimen"
+      },
+      {
+        "id": "C",
+        "text": "A cotton ball placed in the diaper"
+      },
+      {
+        "id": "D",
+        "text": "A specimen collected after the first antibiotic dose"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "When a clean-catch specimen is not possible or practical and a reliable culture is needed, catheterization or suprapubic aspiration is appropriate. Bag specimens have a high contamination rate and should not be used to establish a positive urine culture.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Bag specimens are prone to contamination and are not reliable for confirming UTI by culture."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Cotton balls or absorbent diaper materials are not appropriate sterile urine collection methods."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Urine should be collected before antibiotics when feasible because treatment can reduce culture yield."
+        }
+      ]
+    },
+    "clinicalPearl": "For a non-toilet-trained child, obtain a clean-catch specimen when feasible; if not practical, use catheterization or suprapubic aspiration for culture.",
+    "references": [
+      {
+        "title": "Urinary Tract Infection in Under 16s: Diagnosis and Management (NG224)",
+        "organization": "National Institute for Health and Care Excellence",
+        "url": "https://www.nice.org.uk/guidance/ng224",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "urine specimen collection in young children",
+      "ageGroups": [
+        "toddler"
+      ],
+      "difficulty": "moderate",
+      "bodySystems": [
+        "women-health",
+        "pediatrics"
+      ]
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0052",
+    "stem": "A 15-year-old reports heavy menstrual bleeding since menarche, periods lasting 9–10 days, frequent flooding, fatigue, and easy bruising. Which initial evaluation is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assess anemia with CBC and ferritin and evaluate for an underlying bleeding disorder, including von Willebrand disease"
+      },
+      {
+        "id": "B",
+        "text": "Reassure the patient that heavy bleeding is always normal during adolescence"
+      },
+      {
+        "id": "C",
+        "text": "Order a pregnancy test only and stop the evaluation if it is negative"
+      },
+      {
+        "id": "D",
+        "text": "Begin long-term anticoagulation"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "ACOG recommends that adolescents with heavy menstrual bleeding be evaluated for anemia, including ferritin, endocrine causes of anovulation, and bleeding disorders. Heavy bleeding from menarche with easy bruising raises concern for an inherited bleeding disorder such as von Willebrand disease.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Heavy menstrual bleeding that causes functional impairment or anemia should not be dismissed as normal adolescent variation."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Pregnancy testing may be appropriate depending on history, but it does not evaluate anemia or an inherited bleeding disorder."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Anticoagulation can worsen bleeding and is not a treatment for heavy menstrual bleeding."
+        }
+      ]
+    },
+    "clinicalPearl": "Heavy menstrual bleeding from menarche, especially with easy bruising, warrants evaluation for iron deficiency and an inherited bleeding disorder.",
+    "references": [
+      {
+        "title": "Screening and Management of Bleeding Disorders in Adolescents With Heavy Menstrual Bleeding: ACOG Committee Opinion No. 785",
+        "organization": "American College of Obstetricians and Gynecologists",
+        "url": "https://doi.org/10.1097/AOG.0000000000003411",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "adolescent heavy menstrual bleeding evaluation",
+      "ageGroups": [
+        "adolescent"
+      ],
+      "difficulty": "moderate",
+      "bodySystems": [
+        "women-health",
+        "hematology"
+      ]
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0053",
+    "stem": "A 32-year-old at 32 weeks' gestation reports that fetal movement has become noticeably reduced since the previous evening. There is no vaginal bleeding or fluid leakage. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reassure the patient and wait until the next routine prenatal visit"
+      },
+      {
+        "id": "B",
+        "text": "Arrange prompt same-day fetal assessment, typically with a nonstress test and amniotic-fluid assessment as indicated"
+      },
+      {
+        "id": "C",
+        "text": "Recommend caffeine and reassess movement in one week"
+      },
+      {
+        "id": "D",
+        "text": "Schedule an ultrasound only after delivery"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Decreased fetal movement after viability warrants prompt assessment. ACOG supports antenatal fetal surveillance at the time of presentation, commonly with a nonstress test and assessment of amniotic fluid volume; further management depends on results and clinical context.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Reduced fetal movement can indicate fetal compromise and should not be deferred to a routine visit."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Caffeine is not a substitute for fetal assessment and delaying evaluation for a week is unsafe."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Postpartum imaging cannot assess current fetal well-being."
+        }
+      ]
+    },
+    "clinicalPearl": "A report of decreased fetal movement warrants prompt assessment at the time of presentation; do not advise waiting several days.",
+    "references": [
+      {
+        "title": "Indications for Outpatient Antenatal Fetal Surveillance: ACOG Committee Opinion No. 828",
+        "organization": "American College of Obstetricians and Gynecologists",
+        "url": "https://doi.org/10.1097/AOG.0000000000004407",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "evaluation of decreased fetal movement",
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate",
+      "bodySystems": [
+        "women-health",
+        "obstetrics"
+      ]
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0054",
+    "stem": "A 37-year-old at 11 weeks' gestation has a cell-free DNA screening result reported as high risk for trisomy 21. The patient asks whether this confirms the fetus has the condition. What is the most appropriate response?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The screening result is diagnostic and no further testing is needed"
+      },
+      {
+        "id": "B",
+        "text": "Offer genetic counseling and diagnostic testing, such as chorionic villus sampling or amniocentesis, to confirm the result"
+      },
+      {
+        "id": "C",
+        "text": "Repeat cell-free DNA weekly until the result becomes negative"
+      },
+      {
+        "id": "D",
+        "text": "Recommend pregnancy termination based on the screening result alone"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Cell-free DNA is a highly sensitive screening test but is not diagnostic. A positive result should prompt genetic counseling, comprehensive ultrasound evaluation, and an offer of diagnostic testing such as chorionic villus sampling or amniocentesis before irreversible decisions are made.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A positive cell-free DNA result is not a definitive fetal diagnosis and requires confirmatory diagnostic testing."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Repeating a screening test does not replace diagnostic confirmation and may delay appropriate counseling."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Irreversible decisions should not be based on a screening result alone; diagnostic confirmation should be offered."
+        }
+      ]
+    },
+    "clinicalPearl": "Cell-free DNA is screening, not diagnosis; confirm a positive result with CVS or amniocentesis after counseling.",
+    "references": [
+      {
+        "title": "Screening for Fetal Chromosomal Abnormalities: ACOG Practice Bulletin No. 226",
+        "organization": "American College of Obstetricians and Gynecologists",
+        "url": "https://doi.org/10.1097/AOG.0000000000004084",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "follow-up of positive cell-free DNA screening",
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate",
+      "bodySystems": [
+        "women-health",
+        "genetics"
+      ]
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0055",
+    "stem": "A 25-year-old at 24 weeks' gestation presents with fever, nausea, right flank pain, and costovertebral-angle tenderness. Urinalysis shows pyuria. What is the most appropriate initial management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Treat as uncomplicated cystitis with outpatient nitrofurantoin alone"
+      },
+      {
+        "id": "B",
+        "text": "Admit for initial inpatient management with parenteral antibiotics and urine culture"
+      },
+      {
+        "id": "C",
+        "text": "Delay antibiotics until the urine culture result returns"
+      },
+      {
+        "id": "D",
+        "text": "Use cranberry supplements and increase oral fluids only"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Pyelonephritis in pregnancy is associated with maternal and fetal complications. ACOG recommends initial inpatient management with parenteral antibiotics, urine culture, and adjustment of therapy based on susceptibility results. Antibiotics are continued until clinical improvement, followed by an appropriate oral course to complete treatment.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Nitrofurantoin does not achieve adequate renal tissue levels for pyelonephritis and outpatient treatment is not the recommended initial approach in pregnancy."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Treatment should begin promptly after obtaining cultures; waiting for results risks progression to sepsis and obstetric complications."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Supportive measures alone are inadequate for pyelonephritis during pregnancy."
+        }
+      ]
+    },
+    "clinicalPearl": "Suspected pyelonephritis in pregnancy generally requires initial inpatient treatment with parenteral antibiotics and urine culture.",
+    "references": [
+      {
+        "title": "Urinary Tract Infections in Pregnant Individuals: ACOG Clinical Consensus",
+        "organization": "American College of Obstetricians and Gynecologists",
+        "url": "https://doi.org/10.1097/AOG.0000000000005269",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "pyelonephritis during pregnancy",
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard",
+      "bodySystems": [
+        "women-health",
+        "renal",
+        "infectious"
+      ]
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0056",
+    "stem": "A 28-year-old who is breastfeeding is 10 days postpartum and requests a combined estrogen-progestin oral contraceptive. There are no other contraindications. Which recommendation is most appropriate at this time?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Start the combined oral contraceptive today because breastfeeding eliminates postpartum thrombosis risk"
+      },
+      {
+        "id": "B",
+        "text": "Avoid combined hormonal contraception during the first 21 days postpartum; discuss an appropriate progestin-only or nonhormonal method"
+      },
+      {
+        "id": "C",
+        "text": "Use no contraception until breastfeeding is completed"
+      },
+      {
+        "id": "D",
+        "text": "Recommend an estrogen patch because it has no postpartum thrombotic risk"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Under the 2024 U.S. Medical Eligibility Criteria, combined hormonal contraception is contraindicated during the first 21 days postpartum because venous thromboembolism risk is highest during this period. Progestin-only and nonhormonal methods are appropriate options depending on individual circumstances and patient preference.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Breastfeeding does not eliminate the elevated postpartum venous thromboembolism risk, and combined hormonal contraception is contraindicated during the first 21 days."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Effective contraception can be initiated postpartum; the patient does not need to wait until breastfeeding is complete."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The estrogen-containing patch is also combined hormonal contraception and does not avoid the postpartum VTE restriction."
+        }
+      ]
+    },
+    "clinicalPearl": "Avoid estrogen-containing combined contraception during the first 21 days postpartum; offer a suitable progestin-only or nonhormonal alternative.",
+    "references": [
+      {
+        "title": "U.S. Medical Eligibility Criteria for Contraceptive Use, 2024",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/contraception/hcp/usmec/",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "postpartum contraception during breastfeeding",
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate",
+      "bodySystems": [
+        "women-health",
+        "reproductive"
+      ]
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0057",
+    "stem": "A 34-year-old presents three months postpartum with palpitations, heat intolerance, and tremor. TSH is suppressed and free T4 is elevated. The thyroid is painless, and TSH-receptor antibodies are negative. Which treatment is most appropriate for the symptomatic thyrotoxic phase of postpartum thyroiditis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Methimazole to block new thyroid hormone synthesis"
+      },
+      {
+        "id": "B",
+        "text": "A beta blocker for troublesome symptoms, with monitoring for a later hypothyroid phase"
+      },
+      {
+        "id": "C",
+        "text": "Immediate radioactive iodine ablation"
+      },
+      {
+        "id": "D",
+        "text": "High-dose levothyroxine"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Postpartum thyroiditis is a destructive thyroiditis in which preformed thyroid hormone is released from the gland. Antithyroid drugs such as methimazole are not effective in the thyrotoxic phase. A beta blocker can control symptoms, and thyroid function should be monitored for transition to hypothyroidism.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Methimazole inhibits new hormone synthesis and is not effective for the destructive release of preformed hormone in postpartum thyroiditis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Radioactive iodine is not appropriate during breastfeeding and is not indicated for transient destructive postpartum thyroiditis."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Levothyroxine would worsen the thyrotoxic phase and is considered only if clinically significant hypothyroidism develops."
+        }
+      ]
+    },
+    "clinicalPearl": "Postpartum thyroiditis is usually destructive; use symptom control with a beta blocker during the thyrotoxic phase rather than antithyroid medication.",
+    "references": [
+      {
+        "title": "2017 Guidelines of the American Thyroid Association for the Diagnosis and Management of Thyroid Disease During Pregnancy and the Postpartum",
+        "organization": "American Thyroid Association",
+        "url": "https://doi.org/10.1089/thy.2016.0457",
+        "year": 2017,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "postpartum thyroiditis",
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard",
+      "bodySystems": [
+        "women-health",
+        "endocrine"
+      ]
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
