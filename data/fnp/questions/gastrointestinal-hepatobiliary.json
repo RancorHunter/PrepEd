@@ -3534,5 +3534,236 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0049",
+    "stem": "A 29-year-old with established ulcerative colitis reports 7 bloody stools in 24 hours. Temperature is 38.1°C (100.6°F), heart rate is 106/min, and hemoglobin is 10.2 g/dL. Which is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increase oral mesalamine and arrange routine follow-up in one week"
+      },
+      {
+        "id": "B",
+        "text": "Begin outpatient oral prednisone and defer further evaluation unless symptoms persist"
+      },
+      {
+        "id": "C",
+        "text": "Arrange hospital admission for urgent evaluation, intravenous corticosteroids, Clostridioides difficile testing, and venous thromboembolism prophylaxis"
+      },
+      {
+        "id": "D",
+        "text": "Prescribe an antimotility agent and broad-spectrum oral antibiotics"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "At least 6 bloody stools per day plus systemic toxicity—such as tachycardia, fever, anemia, or elevated inflammatory markers—meets the conventional criteria for acute severe ulcerative colitis. This is a potentially life-threatening flare requiring hospital admission, urgent evaluation including stool testing for Clostridioides difficile, intravenous corticosteroids, and pharmacologic venous thromboembolism prophylaxis. Response should be reassessed promptly with gastroenterology and surgical input when indicated.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Routine outpatient escalation is unsafe when the patient has frequent bloody stools and systemic toxicity; acute severe ulcerative colitis requires inpatient assessment and treatment."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Outpatient oral prednisone is not an appropriate substitute for hospital-based management of acute severe disease, which includes intravenous corticosteroids, infection evaluation, and thromboprophylaxis."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antimotility agents may worsen severe colitis and increase concern for toxic megacolon; broad-spectrum antibiotics are not routine initial treatment for acute severe ulcerative colitis without a specific infection."
+        }
+      ]
+    },
+    "clinicalPearl": "Six or more bloody stools daily plus at least one systemic toxicity feature should prompt hospital admission for acute severe ulcerative colitis.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Ulcerative Colitis in Adults",
+        "organization": "American College of Gastroenterology",
+        "url": "https://gi.org/guideline/ulcerative-colitis-in-adults",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "British Society of Gastroenterology Guidelines on Inflammatory Bowel Disease in Adults: 2025",
+        "organization": "British Society of Gastroenterology",
+        "url": "https://gut.bmj.com/content/74/Suppl_2/s1",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "recognition and initial inpatient management of acute severe ulcerative colitis",
+      "bodySystems": [
+        "gastrointestinal",
+        "hematologic",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0050",
+    "stem": "A 62-year-old with cirrhosis presents to the emergency department with large-volume hematemesis and melena. After initial hemodynamic resuscitation, acute variceal bleeding is strongly suspected. Which initial management is recommended while arranging urgent endoscopy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Give a proton pump inhibitor alone and schedule elective endoscopy after 24–48 hours"
+      },
+      {
+        "id": "B",
+        "text": "Start vasoactive therapy and preventive antibiotics at presentation, provide intensive or intermediate-care monitoring, and arrange upper endoscopy within 12 hours after resuscitation"
+      },
+      {
+        "id": "C",
+        "text": "Transfuse fresh frozen plasma and platelets routinely until the INR and platelet count normalize before endoscopy"
+      },
+      {
+        "id": "D",
+        "text": "Start an oral nonselective beta blocker and discharge the patient once the bleeding slows"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Baveno VIII recommends starting vasoactive medication such as octreotide or terlipressin as soon as variceal bleeding is suspected and initiating preventive antibiotic therapy at presentation. Patients should receive intensive or intermediate-care monitoring, and upper endoscopy should be performed within 12 hours after hemodynamic resuscitation. Routine fresh frozen plasma or platelet transfusion to normalize coagulation tests is not recommended.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A proton pump inhibitor alone does not address portal-pressure-driven variceal bleeding. Vasoactive therapy and preventive antibiotics should begin promptly, with endoscopy after resuscitation rather than elective delay."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Routine fresh frozen plasma or platelet transfusion to normalize INR or platelet count is not recommended in acute variceal bleeding; these measures may cause harm and do not replace portal-pressure-directed treatment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Acute variceal hemorrhage is a medical emergency requiring hospital-level monitoring, vasoactive therapy, antibiotics, and urgent endoscopic hemostasis; oral beta blockers are not acute treatment and discharge is unsafe."
+        }
+      ]
+    },
+    "clinicalPearl": "In suspected acute variceal bleeding, begin vasoactive therapy and preventive antibiotics at presentation; arrange endoscopy within 12 hours after hemodynamic resuscitation.",
+    "references": [
+      {
+        "title": "Baveno VIII – Advancing Consensus in Portal Hypertension",
+        "organization": "Baveno Cooperation; European Association for the Study of the Liver",
+        "url": "https://doi.org/10.1016/j.jhep.2026.07.030",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "initial management of acute variceal bleeding in cirrhosis",
+      "bodySystems": [
+        "gastrointestinal",
+        "hepatic",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0051",
+    "stem": "A 28-year-old at 22 weeks of pregnancy presents with progressive right lower-quadrant pain, nausea, and fever. Graded-compression ultrasonography is nondiagnostic, and clinical concern for appendicitis remains. Which imaging study is the most appropriate next step if available?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Contrast-enhanced CT of the abdomen and pelvis as the immediate next study"
+      },
+      {
+        "id": "B",
+        "text": "MRI of the abdomen and pelvis without gadolinium"
+      },
+      {
+        "id": "C",
+        "text": "Repeat ultrasonography in one week without additional assessment"
+      },
+      {
+        "id": "D",
+        "text": "Proceed directly to diagnostic laparoscopy without further imaging in this stable patient"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "For suspected appendicitis during pregnancy, ultrasonography is an appropriate initial imaging study. When ultrasound is inconclusive and suspicion remains, MRI is a sensitive and highly specific next imaging option without ionizing radiation. A negative or inconclusive MRI does not completely exclude appendicitis if clinical concern remains high; persistent or progressive symptoms require urgent surgical evaluation.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "CT may be necessary in selected circumstances when timely diagnosis cannot otherwise be achieved, but MRI is the preferred next imaging option after nondiagnostic ultrasound during pregnancy when available."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Delaying reassessment for a week is unsafe when appendicitis remains a concern; timely additional imaging and clinical evaluation are recommended."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Immediate diagnostic laparoscopy without further imaging is not the usual next step in a stable pregnant patient with nondiagnostic ultrasound when MRI is available; surgical consultation remains important if suspicion persists."
+        }
+      ]
+    },
+    "clinicalPearl": "In pregnancy with suspected appendicitis, use ultrasound first and MRI when ultrasound is inconclusive; do not dismiss persistent clinical suspicion after negative imaging.",
+    "references": [
+      {
+        "title": "Diagnosis and Treatment of Acute Appendicitis: 2020 Update of the WSES Jerusalem Guidelines",
+        "organization": "World Society of Emergency Surgery",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7386163/",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "MRI after nondiagnostic ultrasound for suspected appendicitis during pregnancy",
+      "bodySystems": [
+        "gastrointestinal",
+        "reproductive"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

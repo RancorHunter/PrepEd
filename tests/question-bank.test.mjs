@@ -446,6 +446,28 @@ test("new febrile-infant and Kawasaki questions follow AAP/AHA guidance and rema
   }
 });
 
+
+test("new GI emergency questions use current guideline actions and remain draft", () => {
+  const questions = read("data/fnp/questions/gastrointestinal-hepatobiliary.json");
+  const byId = id => questions.find(question => question.questionId === id);
+  const asuc = byId("FNP-GI-0049");
+  assert.equal(asuc.correctOptionId, "C");
+  assert.match(asuc.rationale.correctAnswer, /acute severe ulcerative colitis/i);
+  assert.match(asuc.rationale.correctAnswer, /intravenous corticosteroids/i);
+  const variceal = byId("FNP-GI-0050");
+  assert.equal(variceal.correctOptionId, "B");
+  assert.match(variceal.rationale.correctAnswer, /Baveno VIII/);
+  assert.match(variceal.rationale.correctAnswer, /vasoactive medication/i);
+  const appendicitis = byId("FNP-GI-0051");
+  assert.equal(appendicitis.correctOptionId, "B");
+  assert.match(appendicitis.rationale.correctAnswer, /MRI/);
+  assert.match(appendicitis.rationale.correctAnswer, /pregnancy/i);
+  for (const id of ["FNP-GI-0049","FNP-GI-0050","FNP-GI-0051"]) {
+    assert.equal(byId(id).reviewStatus, "draft");
+    assert.equal(byId(id).rationale.distractors.length, 3);
+  }
+});
+
 test("clinical subtopics are unique across all 13 categories", () => {
   const metadata = read("data/fnp/metadata.json");
   const subtopics = new Map();
