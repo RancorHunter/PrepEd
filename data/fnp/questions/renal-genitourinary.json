@@ -661,5 +661,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0010",
+    "stem": "A 29-year-old pregnant patient at 18 weeks' gestation has a urine culture showing significant bacteriuria but denies dysuria, frequency, fever, or flank pain. What is the most appropriate approach?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Treat asymptomatic bacteriuria with a pregnancy-appropriate antibiotic based on culture"
+      },
+      {
+        "id": "B",
+        "text": "Do not treat because there are no symptoms"
+      },
+      {
+        "id": "C",
+        "text": "Wait until pyelonephritis develops"
+      },
+      {
+        "id": "D",
+        "text": "Treat with an NSAID"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Pregnancy is a key exception to the general rule against treating asymptomatic bacteriuria. Screen and treat confirmed bacteriuria with an appropriate antibiotic to reduce the risk of pyelonephritis and adverse pregnancy outcomes.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Asymptomatic bacteriuria in pregnancy should be treated even without urinary symptoms."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Waiting for pyelonephritis exposes the pregnant patient to preventable risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "NSAIDs do not eradicate bacteriuria and may be inappropriate during pregnancy."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen for and treat asymptomatic bacteriuria during pregnancy with culture-directed, pregnancy-appropriate antibiotics.",
+    "references": [
+      {
+        "title": "Urinary Tract Infections in Pregnant Individuals",
+        "organization": "ACOG",
+        "url": "https://www.acog.org/clinical/clinical-guidance/clinical-consensus/articles/2023/08/urinary-tract-infections-in-pregnant-individuals",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "bodySystems": [
+        "genitourinary",
+        "reproductive",
+        "infectious"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
