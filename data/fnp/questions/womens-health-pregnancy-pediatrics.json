@@ -366,5 +366,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0006",
+    "stem": "A 3-year-old has a barking cough, hoarseness, and inspiratory stridor only when agitated. The child is alert and has no drooling. Which treatment is appropriate for mild croup?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Single dose of dexamethasone"
+      },
+      {
+        "id": "B",
+        "text": "Routine antibiotics for all cases"
+      },
+      {
+        "id": "C",
+        "text": "Immediate intubation"
+      },
+      {
+        "id": "D",
+        "text": "No treatment because corticosteroids are contraindicated"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "A single dose of dexamethasone is recommended for croup across severity levels; mild cases without stridor at rest generally do not require nebulized epinephrine.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Most croup is viral, so routine antibiotics are not indicated."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "There are no signs of impending respiratory failure requiring intubation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Corticosteroids are standard evidence-based treatment for croup."
+        }
+      ]
+    },
+    "clinicalPearl": "Give dexamethasone for croup; reserve nebulized epinephrine for more significant respiratory distress.",
+    "references": [
+      {
+        "title": "Croup: Diagnosis and Management",
+        "organization": "Canadian Paediatric Society",
+        "url": "https://cps.ca/en/documents/position/acute-management-of-croup",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "mild viral croup",
+      "bodySystems": [
+        "respiratory",
+        "pediatrics"
+      ],
+      "ageGroups": [
+        "child"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
