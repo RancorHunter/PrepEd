@@ -1826,5 +1826,77 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0026",
+    "stem": "A 65-year-old with hypertension asks how to obtain the most reliable home blood-pressure readings. Which instruction is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use a validated upper-arm cuff, rest quietly for five minutes, and take two readings one minute apart at consistent times"
+      },
+      {
+        "id": "B",
+        "text": "Measure immediately after exercise or caffeine"
+      },
+      {
+        "id": "C",
+        "text": "Use a wrist cuff over clothing"
+      },
+      {
+        "id": "D",
+        "text": "Take one reading only when symptoms occur"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Accurate home BP monitoring uses a validated upper-arm device with correct cuff size, seated rest, back and feet supported, arm at heart level, and repeated readings under consistent conditions.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Exercise and caffeine can transiently raise blood pressure and should be avoided shortly before measurement."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Wrist devices are more position-sensitive and should not be used over clothing; validated upper-arm devices are preferred for most patients."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Blood pressure monitoring should be scheduled consistently rather than only when symptoms occur."
+        }
+      ]
+    },
+    "clinicalPearl": "Use a validated upper-arm monitor and standardized technique; take two readings one minute apart after resting.",
+    "references": [
+      {
+        "title": "Monitoring Your Blood Pressure at Home",
+        "organization": "American Heart Association",
+        "url": "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/monitoring-your-blood-pressure-at-home",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
