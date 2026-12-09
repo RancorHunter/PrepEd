@@ -1011,3 +1011,19 @@ test("new pharmacogenomic medication-safety questions use current guidance", () 
   assert.match(clopidogrel.rationale.correctAnswer, /CYP2C19 poor metabolizers/);
   for (const question of [allopurinol, carbamazepine, clopidogrel]) assert.equal(question.reviewStatus, "draft");
 });
+
+
+test("new renal questions follow current lupus nephritis and kidney-stone guidance", () => {
+  const renal = read("data/fnp/questions/renal-genitourinary.json");
+  const byId = id => renal.find(question => question.questionId === id);
+  const lupus = byId("FNP-RGU-0045");
+  assert.equal(lupus.correctOptionId, "B");
+  assert.match(lupus.rationale.correctAnswer, /proteinuria greater than 0.5 g\/g/);
+  const pregnancy = byId("FNP-RGU-0046");
+  assert.equal(pregnancy.correctOptionId, "A");
+  assert.match(pregnancy.rationale.correctAnswer, /MRI without gadolinium/);
+  const thiazide = byId("FNP-RGU-0047");
+  assert.equal(thiazide.correctOptionId, "A");
+  assert.match(thiazide.rationale.correctAnswer, /within 4 weeks/);
+  for (const question of [lupus, pregnancy, thiazide]) assert.equal(question.reviewStatus, "draft");
+});

@@ -1525,10 +1525,10 @@
     "clinicalPearl": "Prevent recurrent calcium stones by increasing fluid intake to achieve urine output of at least 2.5 L/day, maintaining normal dietary calcium, and limiting excess sodium.",
     "references": [
       {
-        "title": "Medical Management of Kidney Stones: AUA Guideline",
+        "title": "Medical Management of Kidney Stones: AUA Guideline (2026), Part I: Evaluation and Dietary Management",
         "organization": "American Urological Association",
-        "url": "https://www.auanet.org/documents/Guidelines/PDF/clinical-guidance/Medical-Management-of-Kidney-Stones.pdf",
-        "year": 2019,
+        "url": "https://doi.org/10.1097/JU.0000000000005227",
+        "year": 2026,
         "accessedOn": "2026-12-09"
       }
     ],
@@ -3248,6 +3248,229 @@
       "anccFnpBc": {
         "eligible": true,
         "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0045",
+    "stem": "A 28-year-old woman with systemic lupus erythematosus develops new proteinuria with a urine protein-to-creatinine ratio of 0.8 g/g and a decline in estimated GFR that is not otherwise explained. Which action is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Repeat the urine protein measurement in 12 months without further evaluation"
+      },
+      {
+        "id": "B",
+        "text": "Arrange prompt nephrology/rheumatology evaluation and kidney biopsy to assess for lupus nephritis"
+      },
+      {
+        "id": "C",
+        "text": "Assume the proteinuria is due to exercise and recommend bed rest"
+      },
+      {
+        "id": "D",
+        "text": "Start an NSAID and avoid kidney biopsy in all cases"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2024 ACR lupus nephritis guideline recommends prompt kidney biopsy when lupus nephritis is suspected and conditionally recommends biopsy in patients with proteinuria greater than 0.5 g/g and/or otherwise unexplained impaired kidney function. Histology establishes the class of nephritis and guides timely immunosuppressive treatment. Collaboration between rheumatology and nephrology is important.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A protein-to-creatinine ratio of 0.8 g/g and declining kidney function in a patient with SLE require prompt evaluation, not annual surveillance."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The degree of proteinuria and reduced kidney function cannot be attributed to exercise without evaluation; lupus nephritis is a time-sensitive possibility."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "NSAIDs can worsen kidney function, and biopsy is an important diagnostic tool when lupus nephritis is suspected unless contraindicated or not feasible."
+        }
+      ]
+    },
+    "clinicalPearl": "In SLE, proteinuria >0.5 g/g or otherwise unexplained impaired kidney function warrants prompt nephrology evaluation and consideration of kidney biopsy.",
+    "references": [
+      {
+        "title": "2024 American College of Rheumatology Guideline for the Screening, Treatment, and Management of Lupus Nephritis",
+        "organization": "American College of Rheumatology",
+        "url": "https://doi.org/10.1002/acr.25528",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "kidney biopsy threshold for suspected lupus nephritis",
+      "bodySystems": [
+        "renal",
+        "immune",
+        "rheumatologic"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0046",
+    "stem": "A 29-year-old woman at 24 weeks of pregnancy presents with severe unilateral flank pain and microscopic hematuria. Renal ultrasound does not identify a stone, but clinical suspicion for ureterolithiasis remains high. Which imaging study is the preferred next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "MRI without gadolinium as a second-line study after ultrasound"
+      },
+      {
+        "id": "B",
+        "text": "Immediate routine contrast-enhanced CT of the abdomen and pelvis"
+      },
+      {
+        "id": "C",
+        "text": "Intravenous pyelography as the preferred pregnancy imaging test"
+      },
+      {
+        "id": "D",
+        "text": "No further imaging under any circumstances during pregnancy"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 EAU urolithiasis guideline recommends ultrasound as the primary imaging modality for suspected stones during pregnancy. If ultrasound is nondiagnostic and further imaging is needed, MRI without gadolinium is a second-line option. Low-dose CT may be considered only as a last-line study when the diagnostic benefit justifies fetal radiation exposure; clinically necessary imaging should not be withheld when it changes care.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Routine CT is not the preferred next study in pregnancy; ultrasound and then MRI are favored to limit fetal radiation exposure."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Intravenous pyelography is not the preferred imaging approach during pregnancy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Further imaging may be necessary when the diagnosis affects maternal or fetal care; ultrasound is first-line and MRI is an accepted second-line modality."
+        }
+      ]
+    },
+    "clinicalPearl": "For suspected urinary stones in pregnancy, use ultrasound first, MRI without gadolinium second, and low-dose CT only as a last-line option when justified.",
+    "references": [
+      {
+        "title": "EAU Guidelines on Urolithiasis: Management of Urinary Stones During Pregnancy",
+        "organization": "European Association of Urology",
+        "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "second-line MRI imaging for suspected nephrolithiasis during pregnancy",
+      "bodySystems": [
+        "renal",
+        "reproductive"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0047",
+    "stem": "A 57-year-old man with recurrent calcium kidney stones begins chlorthalidone for prevention. According to the 2026 AUA medical-management guideline, when should serum electrolytes and kidney function first be reassessed after starting or adjusting the dose?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Within 4 weeks, with ongoing monitoring every 6–12 months or more often when risk is increased"
+      },
+      {
+        "id": "B",
+        "text": "Only after 2 years of treatment"
+      },
+      {
+        "id": "C",
+        "text": "Daily for the first month in every patient"
+      },
+      {
+        "id": "D",
+        "text": "No laboratory monitoring is needed if the patient has no symptoms"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 AUA guideline advises checking a basic metabolic panel within 4 weeks of starting a thiazide or changing its dose, then every 6–12 months or more frequently in patients with chronic kidney disease or other risks. The guideline also recommends repeat metabolic testing within 3–6 months after starting or modifying dietary or pharmacologic prevention therapy.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Thiazides can cause hypokalemia, hyponatremia, and changes in kidney function; waiting 2 years is unsafe."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Daily laboratory testing is not routinely required for every stable outpatient; the guideline specifies an early check within 4 weeks and periodic follow-up."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Electrolyte and kidney-function changes may be asymptomatic, so scheduled laboratory monitoring is necessary."
+        }
+      ]
+    },
+    "clinicalPearl": "After starting or adjusting a thiazide for stone prevention, check a basic metabolic panel within 4 weeks and periodically thereafter.",
+    "references": [
+      {
+        "title": "Medical Management of Kidney Stones: AUA Guideline (2026), Part II: Treatment and Follow-up",
+        "organization": "American Urological Association",
+        "url": "https://doi.org/10.1097/JU.0000000000005228",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "laboratory monitoring after thiazide initiation for recurrent nephrolithiasis",
+      "bodySystems": [
+        "renal",
+        "pharmacological"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
       }
     },
     "reviewStatus": "draft"
