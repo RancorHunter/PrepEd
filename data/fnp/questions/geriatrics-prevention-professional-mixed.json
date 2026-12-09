@@ -367,5 +367,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0006",
+    "stem": "An 82-year-old with frailty is prescribed a new medication. Which approach best reduces medication-related harm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Start at the highest usual adult dose"
+      },
+      {
+        "id": "B",
+        "text": "Reconcile prescription, OTC, and supplement use; assess renal function and interactions; use cautious individualized dosing"
+      },
+      {
+        "id": "C",
+        "text": "Ignore OTC products"
+      },
+      {
+        "id": "D",
+        "text": "Avoid discussing adherence"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Medication safety in frail older adults requires reconciliation of all products, assessment of renal/hepatic function, interactions, goals, and monitoring, with cautious individualized dosing.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "High starting doses increase adverse-effect risk in frailty and reduced clearance."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "OTC medications and supplements can cause interactions and toxicity."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Adherence barriers and understanding are essential to safe prescribing."
+        }
+      ]
+    },
+    "clinicalPearl": "Medication review and cautious individualized dosing reduce harm in frail older adults.",
+    "references": [
+      {
+        "title": "2023 AGS Beers Criteria",
+        "organization": "AGS",
+        "url": "https://www.americangeriatrics.org/clinical-practice/clinical-guidelines-recommendations",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "safe prescribing in frailty",
+      "bodySystems": [
+        "geriatrics",
+        "pharmacology"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
