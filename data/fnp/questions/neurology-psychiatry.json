@@ -951,5 +951,77 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0014",
+    "stem": "A 36-year-old has migraine without aura on 8 days per month and uses acute medication frequently. There are no cardiovascular contraindications. Which strategy should be discussed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Consider preventive migraine therapy because headache frequency and impact warrant it"
+      },
+      {
+        "id": "B",
+        "text": "Avoid preventive therapy until headaches occur daily"
+      },
+      {
+        "id": "C",
+        "text": "Use opioids as first-line acute and preventive treatment"
+      },
+      {
+        "id": "D",
+        "text": "Take triptans every day to prevent attacks"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Preventive migraine therapy should be considered when attacks are frequent, disabling, or acute medication use is high. Choice is individualized based on comorbidities, preferences, and adverse-effect profiles.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Prevention can be appropriate well before daily headaches develop."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Opioids are not first-line migraine therapy and can promote medication-overuse headache."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Daily triptan use increases medication-overuse risk and is not a preventive strategy."
+        }
+      ]
+    },
+    "clinicalPearl": "Consider migraine prevention when attacks are frequent or disabling or acute medication use is approaching overuse thresholds.",
+    "references": [
+      {
+        "title": "Migraine Prevention",
+        "organization": "American Headache Society",
+        "url": "https://americanheadachesociety.org/resources/primary-care/migraine-prevention",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "bodySystems": [
+        "neurological"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
