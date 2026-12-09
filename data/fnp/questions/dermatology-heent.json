@@ -733,5 +733,77 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0011",
+    "stem": "A 67-year-old develops sudden severe unilateral eye pain, blurred vision, halos around lights, nausea, and a fixed mid-dilated pupil. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Immediate emergency ophthalmology referral for suspected acute angle-closure glaucoma"
+      },
+      {
+        "id": "B",
+        "text": "Treat with routine allergy eye drops"
+      },
+      {
+        "id": "C",
+        "text": "Schedule routine optometry follow-up in one month"
+      },
+      {
+        "id": "D",
+        "text": "Patch the eye and observe"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Severe eye pain, visual disturbance, halos, nausea, and a fixed mid-dilated pupil suggest acute angle-closure glaucoma, a sight-threatening emergency requiring immediate pressure-lowering treatment and ophthalmologic intervention.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Allergic conjunctivitis does not cause severe pain, fixed pupil, or acute visual loss."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A month-long delay risks permanent vision loss."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Patching does not lower intraocular pressure and delays emergency care."
+        }
+      ]
+    },
+    "clinicalPearl": "Acute painful red eye with halos, nausea, and a fixed mid-dilated pupil is an ophthalmic emergency.",
+    "references": [
+      {
+        "title": "Acute Angle-Closure Glaucoma",
+        "organization": "AAO",
+        "url": "https://www.aao.org/eye-health/diseases/what-is-angle-closure-glaucoma",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "bodySystems": [
+        "ophthalmic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
