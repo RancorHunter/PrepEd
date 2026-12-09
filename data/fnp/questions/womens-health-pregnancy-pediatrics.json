@@ -2666,56 +2666,56 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-WHP-0037",
-    "stem": "A 15-year-old presents for a routine preventive visit and denies depressive symptoms. Which preventive-care approach is supported for this age group?",
+    "stem": "A healthy 16-year-old received one dose of meningococcal ACWY vaccine at age 11 years and has no high-risk conditions. Which vaccine is recommended now?",
     "options": [
       {
         "id": "A",
-        "text": "Screen only if the adolescent reports sadness"
+        "text": "No further meningococcal vaccination is needed until adulthood"
       },
       {
         "id": "B",
-        "text": "Screen all children younger than 8 years"
+        "text": "Give the routine meningococcal ACWY booster now"
       },
       {
         "id": "C",
-        "text": "Screen adolescents ages 12 to 18 for major depressive disorder when systems are in place for diagnosis, treatment, and follow-up"
+        "text": "Repeat the primary series with two doses 8 weeks apart"
       },
       {
         "id": "D",
-        "text": "Do not screen asymptomatic adolescents"
+        "text": "Give meningococcal B vaccine instead of the ACWY booster"
       }
     ],
-    "correctOptionId": "C",
+    "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "The USPSTF recommends screening adolescents ages 12 to 18 for major depressive disorder. Screening should be implemented when adequate systems are in place to ensure accurate diagnosis, effective treatment, and appropriate follow-up. The USPSTF finds insufficient evidence to assess the balance of benefits and harms of screening children 11 years or younger.",
+      "correctAnswer": "The CDC recommends a routine MenACWY dose at age 11 to 12 years and a booster at age 16 years. The booster maintains protection during the period of increased meningococcal disease risk in late adolescence.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "The recommendation supports screening adolescents even when they do not report symptoms."
+          "whyIncorrect": "A booster at age 16 is recommended after the routine 11- to 12-year dose."
         },
         {
-          "optionId": "B",
-          "whyIncorrect": "The recommendation does not support universal depression screening in children younger than 12 years."
+          "optionId": "C",
+          "whyIncorrect": "A two-dose primary series is not required for a healthy adolescent who received the routine dose at age 11."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "The USPSTF recommends screening adolescents ages 12 to 18 for major depressive disorder."
+          "whyIncorrect": "MenB vaccination is a separate shared clinical decision for ages 16 to 23; it does not replace the routine MenACWY booster."
         }
       ]
     },
-    "clinicalPearl": "Screen adolescents ages 12 to 18 for depression when systems are available for diagnostic assessment, treatment, and follow-up.",
+    "clinicalPearl": "Give the routine MenACWY booster at age 16 after the first dose at age 11 to 12; MenB vaccination is a separate shared clinical decision.",
     "references": [
       {
-        "title": "Depression and Suicide Risk in Children and Adolescents: Screening",
-        "organization": "U.S. Preventive Services Task Force",
-        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-depression-suicide-risk-children-adolescents",
-        "year": 2022,
+        "title": "Child and Adolescent Immunization Schedule Notes: Meningococcal Vaccination",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-notes.html",
+        "year": 2025,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "womens-health-pregnancy-pediatrics",
-      "subtopic": "routine depression screening in adolescents",
+      "subtopic": "meningococcal ACWY booster at age 16",
       "bodySystems": [
         "pediatric",
         "psychiatric",
@@ -2729,11 +2729,11 @@
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "assess"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "assessment"
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "draft"
