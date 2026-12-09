@@ -68,7 +68,7 @@ The stored answer-key positions were highly imbalanced before display randomizat
 `RancorHunter/xtool` is a fork of the Xtool SwiftPM/Xcode replacement used to build, sign, and deploy iOS apps. PrepEd is currently a browser-based HTML/JavaScript app, so Xtool is not a suitable build or test dependency for the present FNP work. It was inspected but not modified. It may become relevant only if PrepEd later gains a native iOS app.
 
 ## Remaining release blockers
-- The FNP bank is 276/1,000; 724 questions remain.
+- The FNP bank is 276/1,000; 724 questions remain. The ANCC blueprint source URL was corrected to the current PDF linked from the official certification page after identifying an older duplicate PDF with conflicting counts.
 - All existing items remain drafts and require clinical review before release.
 - Reference URLs have not all been independently opened and checked for currentness.
 - The FNP page has passed JavaScript syntax and repository CI checks, but a real browser/device end-to-end test is still required.
