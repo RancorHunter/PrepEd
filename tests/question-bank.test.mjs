@@ -401,6 +401,30 @@ test("all stored taxonomy body-system and age-group tags are non-empty strings",
 });
 
 
+
+test("new hematology and pituitary questions preserve current guideline distinctions and draft status", () => {
+  const questions = read("data/fnp/questions/endocrine-metabolic-hematology.json");
+  const byId = id => questions.find(question => question.questionId === id);
+  const itp = byId("FNP-EMH-0046");
+  assert.equal(itp.correctOptionId, "C");
+  assert.match(itp.rationale.correctAnswer, /at least 30/);
+  assert.match(itp.references[0].organization, /American Society of Hematology/);
+  const ttp = byId("FNP-EMH-0047");
+  assert.equal(ttp.correctOptionId, "B");
+  assert.match(ttp.rationale.correctAnswer, /ADAMTS-13/);
+  assert.match(ttp.rationale.correctAnswer, /plasma exchange/);
+  const centralThyroid = byId("FNP-EMH-0048");
+  assert.equal(centralThyroid.correctOptionId, "B");
+  assert.match(centralThyroid.rationale.correctAnswer, /inappropriately normal TSH/);
+  const centralAdrenal = byId("FNP-EMH-0049");
+  assert.equal(centralAdrenal.correctOptionId, "C");
+  assert.match(centralAdrenal.rationale.correctAnswer, /8–9 AM/);
+  for (const id of ["FNP-EMH-0046","FNP-EMH-0047","FNP-EMH-0048","FNP-EMH-0049"]) {
+    assert.equal(byId(id).reviewStatus, "draft");
+    assert.equal(byId(id).rationale.distractors.length, 3);
+  }
+});
+
 test("clinical subtopics are unique across all 13 categories", () => {
   const metadata = read("data/fnp/metadata.json");
   const subtopics = new Map();

@@ -3,7 +3,7 @@
 PrepEd is a nursing exam-preparation app prototype. The existing `index.html` interface is preserved.
 
 ## FNP bank foundation
-- Current authoring milestone: 558/1,000 questions (55.8%); all authored items remain `draft` pending clinical review.
+- Current authoring milestone: 562/1,000 questions (56.2%); all authored items remain `draft` pending clinical review.
 - Automated structural validation, Node tests, overlap screening, and a Playwright Chromium browser smoke test run in GitHub Actions. Passing software checks does not establish clinical accuracy or release readiness.
 - Shared original-question architecture with independent AANPCB FNP-C and ANCC FNP-BC mappings.
 - AANPCB scored practice sets now dynamically satisfy both the published domain and age-group marginals without inventing a fixed domain-by-age cross-tab. Questions tagged only as generic `adult` are not used for scored age slots until explicitly classified.

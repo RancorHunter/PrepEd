@@ -3241,5 +3241,309 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0046",
+    "stem": "A 46-year-old with newly diagnosed primary immune thrombocytopenia has a platelet count of 46 × 10⁹/L and scattered petechiae but no mucosal bleeding. Hemoglobin and leukocyte counts are normal. The patient takes no anticoagulant or antiplatelet medication and has no upcoming procedure. What is the most appropriate initial management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Begin a prolonged course of oral prednisone"
+      },
+      {
+        "id": "B",
+        "text": "Transfuse platelets prophylactically"
+      },
+      {
+        "id": "C",
+        "text": "Observe with bleeding precautions and close hematology follow-up"
+      },
+      {
+        "id": "D",
+        "text": "Refer for immediate splenectomy"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The 2026 American Society of Hematology guideline recommends observation rather than corticosteroids for adults with newly diagnosed primary ITP who have a platelet count of at least 30 × 10⁹/L and are asymptomatic or have only minor mucocutaneous bleeding. This patient has no additional risk factors that would favor treatment.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "For a newly diagnosed adult with a platelet count above 30 × 10⁹/L and only minor skin findings, routine corticosteroids are not recommended; they add toxicity without the expected net benefit."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Prophylactic platelet transfusion is not indicated for a stable patient with ITP and minor petechiae; platelet transfusion is generally reserved for life-threatening bleeding or selected urgent situations."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Splenectomy is not initial treatment for newly diagnosed ITP and is considered only in selected patients with persistent or refractory disease after specialist evaluation."
+        }
+      ]
+    },
+    "clinicalPearl": "In newly diagnosed adult ITP, platelet count, bleeding severity, age, comorbidities, antithrombotic use, and planned procedures all influence the choice between observation and treatment.",
+    "references": [
+      {
+        "title": "American Society of Hematology 2026 Guidelines for Immune Thrombocytopenia: Initial and Second-Line Therapy for Adults with Primary ITP",
+        "organization": "American Society of Hematology",
+        "url": "https://ashpublications.org/bloodadvances/article/10/20/7076/570274/American-Society-of-Hematology-2026-guidelines-for",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "observation threshold in newly diagnosed adult immune thrombocytopenia",
+      "bodySystems": [
+        "hematologic",
+        "immune"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0047",
+    "stem": "A 39-year-old presents with headache, confusion, and new bruising. Laboratory testing shows platelets 14 × 10⁹/L, hemoglobin 8.7 g/dL, elevated LDH and indirect bilirubin, schistocytes on peripheral smear, and a mildly elevated creatinine. PT and aPTT are normal. What is the most appropriate immediate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Manage as uncomplicated immune thrombocytopenia with outpatient observation"
+      },
+      {
+        "id": "B",
+        "text": "Arrange emergency transfer to a center capable of therapeutic plasma exchange for suspected thrombotic thrombocytopenic purpura"
+      },
+      {
+        "id": "C",
+        "text": "Wait for the ADAMTS13 result before initiating any treatment"
+      },
+      {
+        "id": "D",
+        "text": "Give routine platelet transfusion and arrange outpatient hematology follow-up"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Severe thrombocytopenia with microangiopathic hemolytic anemia, schistocytes, neurologic findings, and renal involvement raises urgent concern for thrombotic thrombocytopenic purpura. The patient needs emergency specialist care and prompt therapeutic plasma exchange when suspicion is high. Obtain a plasma sample for ADAMTS13 testing before plasma exchange when feasible, but do not delay emergency treatment while awaiting the result.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The schistocytes and hemolytic anemia indicate a thrombotic microangiopathy rather than isolated ITP; neurologic involvement makes outpatient observation unsafe."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "When clinical suspicion for immune-mediated TTP is high, treatment and transfer for plasma exchange should not wait for ADAMTS13 results; the sample should be obtained before plasma therapy when feasible."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Routine platelet transfusion is generally avoided in TTP because it may worsen microvascular thrombosis; it is reserved for exceptional circumstances such as life-threatening bleeding under specialist direction."
+        }
+      ]
+    },
+    "clinicalPearl": "Thrombocytopenia plus microangiopathic hemolytic anemia and neurologic or renal findings is a hematologic emergency; suspected TTP requires urgent expert care and plasma exchange.",
+    "references": [
+      {
+        "title": "2025 Focused Update of the 2020 ISTH Guidelines for Management of Thrombotic Thrombocytopenic Purpura",
+        "organization": "International Society on Thrombosis and Haemostasis",
+        "url": "https://www.jthjournal.org/article/S1538-7836(25)00360-5/fulltext",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "ISTH Guidelines for the Diagnosis of Thrombotic Thrombocytopenic Purpura",
+        "organization": "International Society on Thrombosis and Haemostasis",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8146131/",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "emergency recognition and referral for suspected thrombotic thrombocytopenic purpura",
+      "bodySystems": [
+        "hematologic",
+        "neurological",
+        "renal"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0048",
+    "stem": "A 43-year-old with a known pituitary macroadenoma reports fatigue and cold intolerance. Free T4 is below the laboratory reference range, but TSH is 2.0 mIU/L (within the laboratory reference range). Which interpretation is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Subclinical primary hypothyroidism"
+      },
+      {
+        "id": "B",
+        "text": "Central hypothyroidism due to pituitary dysfunction"
+      },
+      {
+        "id": "C",
+        "text": "Overt primary hypothyroidism"
+      },
+      {
+        "id": "D",
+        "text": "A normal thyroid profile that excludes hypothyroidism"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "In a patient with pituitary disease, a free T4 below the reference range with a low, normal, or mildly elevated TSH is the characteristic biochemical pattern of central hypothyroidism. TSH may be inappropriately normal because pituitary stimulation of the thyroid is impaired.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Subclinical primary hypothyroidism is characterized by an elevated TSH with a free T4 within the reference range, not a low free T4 in a patient with pituitary disease."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Overt primary hypothyroidism usually produces a clearly elevated TSH in response to low free T4; the pituitary lesion and inappropriately normal TSH favor a central cause."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A normal-range TSH does not exclude central hypothyroidism when pituitary function is impaired; free T4 must be interpreted with the clinical context."
+        }
+      ]
+    },
+    "clinicalPearl": "When pituitary disease is present, interpret TSH together with free T4; a normal TSH can be inappropriately low for the degree of hypothyroxinemia.",
+    "references": [
+      {
+        "title": "Hormone Replacement in Hypopituitarism: An Endocrine Society Clinical Practice Guideline",
+        "organization": "Endocrine Society",
+        "url": "https://www.endocrine.org/clinical-practice-guidelines/hormone-replacement-in-hypopituitarism",
+        "year": 2016,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "diagnosis of central hypothyroidism in pituitary disease",
+      "bodySystems": [
+        "endocrine",
+        "neurological"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0049",
+    "stem": "A 52-year-old with a pituitary macroadenoma reports fatigue, nausea, and intermittent lightheadedness. The clinician suspects central adrenal insufficiency. Which initial laboratory test is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Random serum cortisol at any time of day"
+      },
+      {
+        "id": "B",
+        "text": "24-hour urinary free cortisol"
+      },
+      {
+        "id": "C",
+        "text": "Serum cortisol collected at 8–9 AM"
+      },
+      {
+        "id": "D",
+        "text": "Late-night salivary cortisol"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The Endocrine Society recommends an 8–9 AM serum cortisol as the first-line test when evaluating suspected central adrenal insufficiency. Random cortisol measurements should not be used to establish the diagnosis; an indeterminate morning result may require corticotropin stimulation testing.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Random cortisol varies with circadian timing and is specifically not recommended as the initial diagnostic test for adrenal insufficiency."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Twenty-four-hour urinary free cortisol is used in evaluating suspected endogenous Cushing syndrome, not as the first-line test for central adrenal insufficiency."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Late-night salivary cortisol is a screening test for hypercortisolism and does not evaluate suspected cortisol deficiency."
+        }
+      ]
+    },
+    "clinicalPearl": "For suspected central adrenal insufficiency, begin with an 8–9 AM serum cortisol; interpret indeterminate results with an appropriate stimulation test and specialist input.",
+    "references": [
+      {
+        "title": "Hormone Replacement in Hypopituitarism: An Endocrine Society Clinical Practice Guideline",
+        "organization": "Endocrine Society",
+        "url": "https://www.endocrine.org/clinical-practice-guidelines/hormone-replacement-in-hypopituitarism",
+        "year": 2016,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "first-line morning cortisol testing for central adrenal insufficiency",
+      "bodySystems": [
+        "endocrine",
+        "neurological"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
