@@ -1030,5 +1030,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0015",
+    "stem": "A healthy 22-year-old has not received any HPV vaccine doses. Which recommendation is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Initiate the HPV vaccine series as catch-up vaccination"
+      },
+      {
+        "id": "B",
+        "text": "Do not vaccinate after age 18"
+      },
+      {
+        "id": "C",
+        "text": "Vaccinate only after an abnormal Pap test"
+      },
+      {
+        "id": "D",
+        "text": "Give a single dose only regardless of age at initiation"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Catch-up HPV vaccination is recommended through age 26 for people not adequately vaccinated earlier. The number of doses depends on age at initiation and immune status.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Catch-up vaccination is recommended through age 26 for those not adequately vaccinated."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "HPV vaccination is preventive and does not require an abnormal cervical screening result."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The schedule is generally two or three doses depending on age at initiation and immune status, not one dose for all."
+        }
+      ]
+    },
+    "clinicalPearl": "Complete catch-up HPV vaccination through age 26 for patients not adequately vaccinated earlier.",
+    "references": [
+      {
+        "title": "HPV Vaccine Recommendations",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/vaccines/vpd/hpv/hcp/recommendations.html",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "bodySystems": [
+        "reproductive",
+        "population-health"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
