@@ -804,5 +804,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0013",
+    "stem": "A 72-year-old with COPD and chronic heart disease develops fever, myalgias, and cough during influenza season. Symptoms began 36 hours ago. Which treatment principle is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Start antiviral treatment promptly because the patient is at high risk for influenza complications"
+      },
+      {
+        "id": "B",
+        "text": "Wait for symptoms to persist seven days before considering antivirals"
+      },
+      {
+        "id": "C",
+        "text": "Use antibiotics for every suspected influenza infection"
+      },
+      {
+        "id": "D",
+        "text": "Avoid antivirals because the patient is older"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Patients at increased risk for influenza complications should receive antiviral treatment as soon as possible when influenza is suspected or confirmed; treatment should not be delayed for testing when clinically indicated.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "High-risk patients benefit from prompt treatment; waiting can reduce benefit."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Antibiotics do not treat influenza virus and are reserved for suspected bacterial coinfection."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Older age and chronic disease increase, rather than reduce, the importance of timely antiviral treatment."
+        }
+      ]
+    },
+    "clinicalPearl": "Treat suspected influenza promptly in high-risk patients; do not delay antiviral therapy while awaiting test results when indicated.",
+    "references": [
+      {
+        "title": "Influenza Antiviral Medications: Summary for Clinicians",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/flu/hcp/antivirals/summary-clinicians.html",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "bodySystems": [
+        "respiratory",
+        "infectious"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
