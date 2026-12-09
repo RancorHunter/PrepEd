@@ -657,5 +657,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0010",
+    "stem": "A 55-year-old has left lower quadrant pain, fever, and localized tenderness. The patient is stable and has no peritoneal signs. Which test is commonly used to confirm suspected acute diverticulitis and assess complications?",
+    "options": [
+      {
+        "id": "A",
+        "text": "CT of the abdomen and pelvis with contrast when appropriate"
+      },
+      {
+        "id": "B",
+        "text": "Routine colonoscopy during the acute painful episode"
+      },
+      {
+        "id": "C",
+        "text": "Plain abdominal radiograph alone"
+      },
+      {
+        "id": "D",
+        "text": "Serum lipase alone"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "CT abdomen and pelvis is commonly used to confirm suspected acute diverticulitis and identify complications such as abscess, perforation, or obstruction, especially when the diagnosis is uncertain or disease is severe.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Colonoscopy is generally deferred during acute diverticulitis because of perforation risk and is considered later based on history and prior evaluation."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Plain radiography is insufficient to confirm diverticulitis or assess many complications."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Lipase evaluates pancreatic injury and does not diagnose diverticulitis."
+        }
+      ]
+    },
+    "clinicalPearl": "Use CT when needed to confirm diverticulitis and assess complications; defer colonoscopy until after the acute episode when indicated.",
+    "references": [
+      {
+        "title": "AGA Clinical Practice Update on Medical Management of Colonic Diverticulitis",
+        "organization": "AGA",
+        "url": "https://gastro.org/clinical-guidance/medical-management-of-colonic-diverticulitis/",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "acute diverticulitis evaluation",
+      "bodySystems": [
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
