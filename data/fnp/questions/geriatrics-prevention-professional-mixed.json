@@ -1667,33 +1667,34 @@
     },
     "clinicalPearl": "For adults aged 76–85, individualize colorectal cancer screening based on health, prior screening, and preferences; stop after age 85.",
     "references": [
-      "geriatrics",
-      "population-health"
+      {
+        "title": "Colorectal Cancer: Screening — Final Recommendation Statement",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "colorectal cancer screening in adults older than 75",
-      "subtopic": "older-adult",
-      "ageGroups": [
-        "moderate"
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "colorectal cancer screening in adults older than 75",
+      "bodySystems": [
+        "geriatrics",
+        "population-health"
       ],
-      "difficulty": "evaluate"
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "evaluation"
+        "practiceDomain": "evaluate"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "Colorectal Cancer: Screening — Final Recommendation Statement",
-            "organization": "U.S. Preventive Services Task Force",
-            "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening",
-            "year": 2021,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "evaluation"
       }
     },
     "reviewStatus": "draft"
@@ -1740,33 +1741,34 @@
     },
     "clinicalPearl": "Offer one-time abdominal ultrasound for AAA screening to men aged 65–75 who have ever smoked.",
     "references": [
-      "geriatrics",
-      "cardiovascular"
+      {
+        "title": "Abdominal Aortic Aneurysm: Screening — Final Recommendation Statement",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/abdominal-aortic-aneurysm-screening",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "abdominal aortic aneurysm screening",
-      "subtopic": "older-adult",
-      "ageGroups": [
-        "easy"
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "abdominal aortic aneurysm screening",
+      "bodySystems": [
+        "geriatrics",
+        "cardiovascular"
       ],
-      "difficulty": "assess"
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "easy"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "assessment"
+        "practiceDomain": "assess"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "Abdominal Aortic Aneurysm: Screening — Final Recommendation Statement",
-            "organization": "U.S. Preventive Services Task Force",
-            "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/abdominal-aortic-aneurysm-screening",
-            "year": 2019,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "assessment"
       }
     },
     "reviewStatus": "draft"
@@ -1813,33 +1815,34 @@
     },
     "clinicalPearl": "Adults aged 75 years and older should receive one RSV vaccine dose if not previously vaccinated; additional annual doses are not currently recommended.",
     "references": [
-      "geriatrics",
-      "infectious"
+      {
+        "title": "RSV Vaccine Guidance for Adults",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/older-adults.html",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "RSV vaccination in older adults",
-      "subtopic": "older-adult",
-      "ageGroups": [
-        "easy"
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "RSV vaccination in older adults",
+      "bodySystems": [
+        "geriatrics",
+        "infectious"
       ],
-      "difficulty": "plan"
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "easy"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "implementation"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "RSV Vaccine Guidance for Adults",
-            "organization": "Centers for Disease Control and Prevention",
-            "url": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/older-adults.html",
-            "year": 2026,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "draft"
@@ -1886,33 +1889,34 @@
     },
     "clinicalPearl": "Give the two-dose recombinant zoster vaccine series to immunocompetent adults aged 50 years and older, regardless of prior shingles history.",
     "references": [
-      "geriatrics",
-      "infectious"
+      {
+        "title": "Shingles Vaccine Recommendations",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/vaccines/vpd/shingles/hcp/index.html",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "recombinant zoster vaccination",
-      "subtopic": "older-adult",
-      "ageGroups": [
-        "easy"
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "recombinant zoster vaccination",
+      "bodySystems": [
+        "geriatrics",
+        "infectious"
       ],
-      "difficulty": "plan"
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "easy"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "implementation"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "Shingles Vaccine Recommendations",
-            "organization": "Centers for Disease Control and Prevention",
-            "url": "https://www.cdc.gov/vaccines/vpd/shingles/hcp/index.html",
-            "year": 2025,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "draft"
@@ -1959,33 +1963,34 @@
     },
     "clinicalPearl": "For pneumococcal-naïve adults aged 50 years and older, offer PCV15, PCV20, or PCV21 based on history; PCV15 requires subsequent PPSV23.",
     "references": [
-      "geriatrics",
-      "infectious"
+      {
+        "title": "Pneumococcal Vaccine Recommendations",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/pneumococcal/hcp/vaccine-recommendations/index.html",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "pneumococcal vaccination in adults 50 and older",
-      "subtopic": "older-adult",
-      "ageGroups": [
-        "moderate"
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "pneumococcal vaccination in adults 50 and older",
+      "bodySystems": [
+        "geriatrics",
+        "infectious"
       ],
-      "difficulty": "plan"
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "implementation"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "Pneumococcal Vaccine Recommendations",
-            "organization": "Centers for Disease Control and Prevention",
-            "url": "https://www.cdc.gov/pneumococcal/hcp/vaccine-recommendations/index.html",
-            "year": 2026,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "draft"
@@ -2032,33 +2037,34 @@
     },
     "clinicalPearl": "Screen all women aged 65 years and older for osteoporosis with DXA, even when they have no symptoms.",
     "references": [
-      "geriatrics",
-      "musculoskeletal"
+      {
+        "title": "Osteoporosis to Prevent Fractures: Screening — Final Recommendation Statement",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "osteoporosis screening in women 65 and older",
-      "subtopic": "older-adult",
-      "ageGroups": [
-        "easy"
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "osteoporosis screening in women 65 and older",
+      "bodySystems": [
+        "geriatrics",
+        "musculoskeletal"
       ],
-      "difficulty": "assess"
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "easy"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "assessment"
+        "practiceDomain": "assess"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "Osteoporosis to Prevent Fractures: Screening — Final Recommendation Statement",
-            "organization": "U.S. Preventive Services Task Force",
-            "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening",
-            "year": 2025,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "assessment"
       }
     },
     "reviewStatus": "draft"
@@ -2105,33 +2111,34 @@
     },
     "clinicalPearl": "For long-term benzodiazepine use in older adults, use a shared, individualized gradual taper; do not stop abruptly.",
     "references": [
-      "geriatrics",
-      "pharmacology"
+      {
+        "title": "Joint Clinical Practice Guideline on Benzodiazepine Tapering: Considerations When Risks Outweigh Benefits",
+        "organization": "American Society of Addiction Medicine and partner organizations",
+        "url": "https://doi.org/10.1007/s11606-025-09499-2",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "benzodiazepine deprescribing in older adults",
-      "subtopic": "older-adult",
-      "ageGroups": [
-        "moderate"
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "benzodiazepine deprescribing in older adults",
+      "bodySystems": [
+        "geriatrics",
+        "pharmacology"
       ],
-      "difficulty": "plan"
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "planning"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "Joint Clinical Practice Guideline on Benzodiazepine Tapering: Considerations When Risks Outweigh Benefits",
-            "organization": "American Society of Addiction Medicine and partner organizations",
-            "url": "https://doi.org/10.1007/s11606-025-09499-2",
-            "year": 2025,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "planning"
       }
     },
     "reviewStatus": "draft"
@@ -2178,33 +2185,34 @@
     },
     "clinicalPearl": "The Medicare Annual Wellness Visit is a preventive-planning visit, not a required comprehensive physical examination.",
     "references": [
-      "geriatrics",
-      "professional-practice"
+      {
+        "title": "Yearly Wellness Visits",
+        "organization": "Centers for Medicare & Medicaid Services",
+        "url": "https://www.medicare.gov/coverage/yearly-wellness-visits",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "Medicare Annual Wellness Visit components",
-      "subtopic": "older-adult",
-      "ageGroups": [
-        "easy"
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "Medicare Annual Wellness Visit components",
+      "bodySystems": [
+        "geriatrics",
+        "professional-practice"
       ],
-      "difficulty": "evaluate"
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "easy"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "evaluation"
+        "practiceDomain": "evaluate"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "Yearly Wellness Visits",
-            "organization": "Centers for Medicare & Medicaid Services",
-            "url": "https://www.medicare.gov/coverage/yearly-wellness-visits",
-            "year": 2026,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "evaluation"
       }
     },
     "reviewStatus": "draft"

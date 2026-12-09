@@ -1819,33 +1819,34 @@
     },
     "clinicalPearl": "Provide SGLT2 sick-day instructions: hold during significant illness or inability to maintain intake, monitor glucose/ketones as indicated, and restart after recovery.",
     "references": [
-      "pharmacology",
-      "endocrine"
+      {
+        "title": "Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://doi.org/10.2337/dc26-S006",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "SGLT2 inhibitor sick-day management",
-      "subtopic": "middle-adult",
-      "ageGroups": [
-        "moderate"
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "SGLT2 inhibitor sick-day management",
+      "bodySystems": [
+        "pharmacology",
+        "endocrine"
       ],
-      "difficulty": "plan"
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "implementation"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2026",
-            "organization": "American Diabetes Association",
-            "url": "https://doi.org/10.2337/dc26-S006",
-            "year": 2026,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "draft"
@@ -1892,33 +1893,34 @@
     },
     "clinicalPearl": "Avoid the ACE inhibitor/ARB–diuretic–NSAID combination when possible because it increases acute kidney injury risk.",
     "references": [
-      "pharmacology",
-      "renal"
+      {
+        "title": "Concurrent Use of Diuretics, ACE Inhibitors, and NSAIDs and Risk of Acute Kidney Injury",
+        "organization": "British Medical Journal",
+        "url": "https://doi.org/10.1136/bmj.f6780",
+        "year": 2013,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "triple-whammy acute kidney injury interaction",
-      "subtopic": "middle-adult",
-      "ageGroups": [
-        "moderate"
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "triple-whammy acute kidney injury interaction",
+      "bodySystems": [
+        "pharmacology",
+        "renal"
       ],
-      "difficulty": "assess"
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "assessment"
+        "practiceDomain": "assess"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "Concurrent Use of Diuretics, ACE Inhibitors, and NSAIDs and Risk of Acute Kidney Injury",
-            "organization": "British Medical Journal",
-            "url": "https://doi.org/10.1136/bmj.f6780",
-            "year": 2013,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "assessment"
       }
     },
     "reviewStatus": "draft"
@@ -1965,33 +1967,34 @@
     },
     "clinicalPearl": "Avoid glyburide in older adults because its long action can cause prolonged hypoglycemia; if a sulfonylurea is necessary, glipizide is preferred.",
     "references": [
-      "pharmacology",
-      "geriatrics"
+      {
+        "title": "American Geriatrics Society 2023 Updated AGS Beers Criteria for Potentially Inappropriate Medication Use in Older Adults",
+        "organization": "American Geriatrics Society",
+        "url": "https://doi.org/10.1111/jgs.18372",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "glyburide avoidance in older adults",
-      "subtopic": "older-adult",
-      "ageGroups": [
-        "moderate"
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "glyburide avoidance in older adults",
+      "bodySystems": [
+        "pharmacology",
+        "geriatrics"
       ],
-      "difficulty": "plan"
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "planning"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "American Geriatrics Society 2023 Updated AGS Beers Criteria for Potentially Inappropriate Medication Use in Older Adults",
-            "organization": "American Geriatrics Society",
-            "url": "https://doi.org/10.1111/jgs.18372",
-            "year": 2023,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "planning"
       }
     },
     "reviewStatus": "draft"
@@ -2038,33 +2041,34 @@
     },
     "clinicalPearl": "Concurrent opioids and benzodiazepines increase respiratory-depression risk; reassess the combination and offer naloxone when appropriate.",
     "references": [
-      "pharmacology",
-      "respiratory"
+      {
+        "title": "Morphine Sulfate Extended-Release Tablets: Prescribing Information",
+        "organization": "U.S. Food and Drug Administration",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/019516s062lbl.pdf",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "opioid and benzodiazepine co-prescribing safety",
-      "subtopic": "middle-adult",
-      "ageGroups": [
-        "moderate"
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "opioid and benzodiazepine co-prescribing safety",
+      "bodySystems": [
+        "pharmacology",
+        "respiratory"
       ],
-      "difficulty": "evaluate"
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "planning"
+        "practiceDomain": "evaluate"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "Morphine Sulfate Extended-Release Tablets: Prescribing Information",
-            "organization": "U.S. Food and Drug Administration",
-            "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/019516s062lbl.pdf",
-            "year": 2025,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "planning"
       }
     },
     "reviewStatus": "draft"
@@ -2111,33 +2115,34 @@
     },
     "clinicalPearl": "Avoid clarithromycin with simvastatin or lovastatin; select an alternative antibiotic or suspend the statin for the antibiotic course when appropriate.",
     "references": [
-      "pharmacology",
-      "cardiovascular"
+      {
+        "title": "Clarithromycin Tablets: Prescribing Information",
+        "organization": "U.S. National Library of Medicine, DailyMed",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5047246b-310f-5ae0-e054-00144ff8d46c",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "clarithromycin and simvastatin interaction",
-      "subtopic": "older-adult",
-      "ageGroups": [
-        "moderate"
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "clarithromycin and simvastatin interaction",
+      "bodySystems": [
+        "pharmacology",
+        "cardiovascular"
       ],
-      "difficulty": "plan"
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "implementation"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "Clarithromycin Tablets: Prescribing Information",
-            "organization": "U.S. National Library of Medicine, DailyMed",
-            "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5047246b-310f-5ae0-e054-00144ff8d46c",
-            "year": 2024,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "draft"
@@ -2184,33 +2189,34 @@
     },
     "clinicalPearl": "Review QT-prolonging drug combinations; avoid azithromycin in patients with marked QT prolongation who take sotalol when an alternative is available.",
     "references": [
-      "pharmacology",
-      "cardiovascular"
+      {
+        "title": "Azithromycin and the Risk of Potentially Fatal Heart Rhythms",
+        "organization": "U.S. Food and Drug Administration",
+        "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-azithromycin-zithromax-or-zmax-and-risk-potentially-fatal-heart",
+        "year": 2013,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "additive QT prolongation with sotalol and azithromycin",
-      "subtopic": "older-adult",
-      "ageGroups": [
-        "hard"
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "additive QT prolongation with sotalol and azithromycin",
+      "bodySystems": [
+        "pharmacology",
+        "cardiovascular"
       ],
-      "difficulty": "plan"
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "implementation"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "Azithromycin and the Risk of Potentially Fatal Heart Rhythms",
-            "organization": "U.S. Food and Drug Administration",
-            "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-azithromycin-zithromax-or-zmax-and-risk-potentially-fatal-heart",
-            "year": 2013,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "draft"
@@ -2257,33 +2263,34 @@
     },
     "clinicalPearl": "For life-threatening apixaban-associated bleeding, consider andexanet alfa; four-factor PCC is an alternative when it is unavailable.",
     "references": [
-      "pharmacology",
-      "hematology"
+      {
+        "title": "2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants",
+        "organization": "American College of Cardiology",
+        "url": "https://doi.org/10.1016/j.jacc.2020.04.053",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "reversal of apixaban-associated major bleeding",
-      "subtopic": "older-adult",
-      "ageGroups": [
-        "hard"
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "reversal of apixaban-associated major bleeding",
+      "bodySystems": [
+        "pharmacology",
+        "hematology"
       ],
-      "difficulty": "plan"
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "implementation"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants",
-            "organization": "American College of Cardiology",
-            "url": "https://doi.org/10.1016/j.jacc.2020.04.053",
-            "year": 2020,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "draft"
@@ -2330,33 +2337,34 @@
     },
     "clinicalPearl": "Methotrexate for inflammatory disease is a once-weekly medication; explicitly verify the day of the week to prevent fatal daily-dosing errors.",
     "references": [
-      "pharmacology",
-      "rheumatology"
+      {
+        "title": "Methotrexate: Once-Weekly Dosing Safety",
+        "organization": "Institute for Safe Medication Practices",
+        "url": "https://www.ismp.org/resources/methotrexate-once-weekly-error",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "once-weekly methotrexate administration safety",
-      "subtopic": "middle-adult",
-      "ageGroups": [
-        "moderate"
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "once-weekly methotrexate administration safety",
+      "bodySystems": [
+        "pharmacology",
+        "rheumatology"
       ],
-      "difficulty": "evaluate"
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "implementation"
+        "practiceDomain": "evaluate"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "Methotrexate: Once-Weekly Dosing Safety",
-            "organization": "Institute for Safe Medication Practices",
-            "url": "https://www.ismp.org/resources/methotrexate-once-weekly-error",
-            "year": 2024,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "draft"
@@ -2403,33 +2411,34 @@
     },
     "clinicalPearl": "U-500 insulin is five times as concentrated as U-100; use the dedicated pen or U-500 syringe and prescribe in actual units.",
     "references": [
-      "pharmacology",
-      "endocrine"
+      {
+        "title": "Humulin R U-500: Prescribing Information and Medication Safety",
+        "organization": "U.S. Food and Drug Administration",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018780s165lbl.pdf",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
     ],
     "taxonomy": {
-      "subjectId": "U-500 insulin concentration and device safety",
-      "subtopic": "middle-adult",
-      "ageGroups": [
-        "hard"
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "U-500 insulin concentration and device safety",
+      "bodySystems": [
+        "pharmacology",
+        "endocrine"
       ],
-      "difficulty": "plan"
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "implementation"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "Humulin R U-500: Prescribing Information and Medication Safety",
-            "organization": "U.S. Food and Drug Administration",
-            "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018780s165lbl.pdf",
-            "year": 2023,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "draft"
@@ -2477,37 +2486,38 @@
     "clinicalPearl": "When prescribing trimethoprim-sulfamethoxazole to a patient taking warfarin, anticipate an increased INR and arrange early, closer monitoring.",
     "references": [
       {
-        "title": "BACTRIM (sulfamethoxazole and trimethoprim): Prescribing Information",
-        "organization": "U.S. Food and Drug Administration",
-        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/018374s029lbl.pdf",
-        "year": 2025,
+        "title": "Evidence-Based Management of Anticoagulant Therapy: CHEST Guideline",
+        "organization": "American College of Chest Physicians",
+        "url": "https://doi.org/10.1378/chest.11-2295",
+        "year": 2012,
         "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
-      "subjectId": "warfarin interaction with trimethoprim-sulfamethoxazole",
-      "subtopic": "older-adult",
-      "ageGroups": [
-        "moderate"
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "warfarin interaction with trimethoprim-sulfamethoxazole",
+      "bodySystems": [
+        {
+          "title": "BACTRIM (sulfamethoxazole and trimethoprim): Prescribing Information",
+          "organization": "U.S. Food and Drug Administration",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/018374s029lbl.pdf",
+          "year": 2025,
+          "accessedOn": "2026-12-09"
+        }
       ],
-      "difficulty": "plan"
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "implementation"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": [
-          {
-            "title": "Evidence-Based Management of Anticoagulant Therapy: CHEST Guideline",
-            "organization": "American College of Chest Physicians",
-            "url": "https://doi.org/10.1378/chest.11-2295",
-            "year": 2012,
-            "accessedOn": "2026-12-09"
-          }
-        ]
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "draft"
