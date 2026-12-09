@@ -520,6 +520,28 @@ test("new croup, CKD, denosumab, and meningitis questions preserve guideline act
   }
 });
 
+
+test("new ocular and autoimmune blistering questions preserve urgent management and draft status", () => {
+  const questions = read("data/fnp/questions/dermatology-heent.json");
+  const byId = id => questions.find(question => question.questionId === id);
+  const chemical = byId("FNP-DH-0034");
+  assert.equal(chemical.correctOptionId, "A");
+  assert.match(chemical.rationale.correctAnswer, /immediate copious irrigation/i);
+  assert.match(chemical.rationale.correctAnswer, /physiologic range/i);
+  const keratitis = byId("FNP-DH-0035");
+  assert.equal(keratitis.correctOptionId, "C");
+  assert.match(keratitis.rationale.correctAnswer, /urgent ophthalmologic assessment/i);
+  assert.match(keratitis.rationale.correctAnswer, /corticosteroids should not be started/i);
+  const pemphigoid = byId("FNP-DH-0036");
+  assert.equal(pemphigoid.correctOptionId, "B");
+  assert.match(pemphigoid.rationale.correctAnswer, /perilesional/i);
+  assert.match(pemphigoid.rationale.correctAnswer, /direct immunofluorescence/i);
+  for (const q of [chemical,keratitis,pemphigoid]) {
+    assert.equal(q.reviewStatus, "draft");
+    assert.equal(q.rationale.distractors.length, 3);
+  }
+});
+
 test("clinical subtopics are unique across all 13 categories", () => {
   const metadata = read("data/fnp/metadata.json");
   const subtopics = new Map();

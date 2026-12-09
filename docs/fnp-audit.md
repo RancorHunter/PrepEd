@@ -25,14 +25,14 @@ Audit baseline commit: `7ebbe10bdbaa34bb80c084084a1d52d0d692e6c1`
 | Neurology / Psychiatry | 51 | 80 |
 | Musculoskeletal / Rheumatology | 43 | 65 |
 | Renal / Genitourinary | 36 | 65 |
-| Dermatology / HEENT | 33 | 60 |
+| Dermatology / HEENT | 36 | 60 |
 | Geriatrics / Prevention / Professional Practice | 31 | 60 |
 | Advanced Pharmacology / Medication Safety | 34 | 60 |
 | Integrated Multisystem | 26 | 60 |
 | Population Health / Screening / Prevention | 40 | 40 |
-| **Total** | **575** | **1,000** |
+| **Total** | **578** | **1,000** |
 
-The bank is 57.5% complete; 425 questions remain. These are PrepEd content-development targets, not official board-exam percentages. All 546 existing questions remain `draft`; none is approved for release.
+The bank is 57.8% complete; 422 questions remain. These are PrepEd content-development targets, not official board-exam percentages. All 546 existing questions remain `draft`; none is approved for release.
 
 ## Certification blueprints
 
@@ -44,8 +44,8 @@ The bank is 57.5% complete; 425 questions remain. These are PrepEd content-devel
 ## Structural and automated QA
 
 At the audit baseline:
-- All 575 questions parse from the 13 JSON category files.
-- All 575 question IDs and all 575 normalized subtopics are unique.
+- All 578 questions parse from the 13 JSON category files.
+- All 578 question IDs and all 578 normalized subtopics are unique.
 - Metadata authored counts match the category file counts.
 - The scanned questions have four distinct A-D options and exactly three distractor explanations mapped to the incorrect option IDs.
 - Taxonomy `bodySystems` and `ageGroups` values are non-empty string arrays.
@@ -53,7 +53,7 @@ At the audit baseline:
 - The validator checks question structure, category mapping, answer/distractor mapping, references, review statuses, exam-domain mappings, and blueprint arithmetic.
 - The overlap screening script flags repeated normalized subtopics across categories as well as similar stems. A broader manual token-overlap review identified high-confidence near-duplicate learning objectives. The following were rewritten into distinct competencies: normal-colonoscopy interval vs starting age; RSV age 75+ vs adults 50–74 at increased risk; RZV routine age 50+ vs immunosuppression; primary aldosteronism screening vs adrenal incidentaloma follow-up; levothyroxine dose adjustment vs pregnancy monitoring; IDA evaluation vs oral iron dosing; nonvalvular AF anticoagulation vs mechanical-valve anticoagulation; AAA screening vs aneurysm surveillance. Related-but-distinct pairs remain under review. Subsequent new items add HCM treatment and maternal RSV vaccination in subsequent pregnancies. This is a screening aid, not proof that semantic duplicates do not exist.
 
-Latest verified GitHub Actions run before this respiratory/renal/neurology/musculoskeletal batch: [48416622440](https://github.com/RancorHunter/PrepEd/actions/runs/48416622440) (run 427) — success. The workflow ran `npm run check`; 29 automated tests passed, 0 failed, the overlap screen flagged 0 pairs, and the Playwright Chromium smoke test passed. The overlap screen previously flagged `FNP-IMS-0010` and `FNP-IMS-0018` as a likely near-duplicate pair; `FNP-IMS-0018` was rewritten around a distinct serotonin-toxicity competency. The subsequent run flagged zero pairs. Four hematology/pituitary questions, two pediatric questions, three GI questions, three cardiovascular questions, and five additional respiratory/renal/neurologic/musculoskeletal questions (croup, SGLT2 and finerenone for CKD, denosumab transition, and bacterial meningitis evaluation) were added in later content batches; all remain `draft`.
+Latest verified GitHub Actions run before this dermatology/HEENT batch: [48417108499](https://github.com/RancorHunter/PrepEd/actions/runs/48417108499) (run 428) — success. The workflow ran `npm run check`; 30 automated tests passed, 0 failed, the overlap screen flagged 0 pairs, and the Playwright Chromium smoke test passed. The overlap screen previously flagged `FNP-IMS-0010` and `FNP-IMS-0018` as a likely near-duplicate pair; `FNP-IMS-0018` was rewritten around a distinct serotonin-toxicity competency. The subsequent run flagged zero pairs. Four hematology/pituitary questions, two pediatric questions, three GI questions, three cardiovascular questions, five respiratory/renal/neurologic/musculoskeletal questions, and three dermatology/HEENT questions (chemical eye injury, microbial keratitis, and bullous pemphigoid) were added in later content batches; all remain `draft`.
 
 A prior failure exposed a test expectation error: attempt totals count repeat attempts, while the missed-question list counts distinct question IDs. The test now derives the expected unique missed count from stored attempts.
 

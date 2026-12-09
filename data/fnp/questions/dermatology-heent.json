@@ -2425,5 +2425,227 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0034",
+    "stem": "A 29-year-old splashes alkaline drain cleaner into one eye and reports severe pain and blurred vision. What is the first action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Begin copious irrigation immediately with saline or clean water, then measure ocular pH and continue irrigation until it is physiologic"
+      },
+      {
+        "id": "B",
+        "text": "Obtain a detailed exposure history and visual acuity before beginning any treatment"
+      },
+      {
+        "id": "C",
+        "text": "Apply a pressure patch and arrange an eye examination the next day"
+      },
+      {
+        "id": "D",
+        "text": "Instill topical corticosteroid drops before irrigating the eye"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "An ocular chemical burn is an emergency. Immediate copious irrigation with saline or clean water takes priority over a detailed history or examination. Remove contact lenses if present, check ocular surface pH after initial irrigation, and continue irrigation until the pH is in the physiologic range; arrange urgent ophthalmologic evaluation after decontamination.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "History and visual acuity are important, but they must not delay immediate irrigation because ongoing chemical exposure can rapidly worsen ocular injury."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Patching does not remove the chemical and delays decontamination; chemical eye exposure requires immediate irrigation and urgent assessment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Topical corticosteroids are not the first action and should not be instilled before the chemical is removed; immediate irrigation is the priority."
+        }
+      ]
+    },
+    "clinicalPearl": "For an ocular chemical exposure, irrigate immediately before completing the history or examination; then reassess ocular pH and arrange urgent ophthalmologic care.",
+    "references": [
+      {
+        "title": "Chemical Eye Burns",
+        "organization": "American Academy of Ophthalmology",
+        "url": "https://www.aao.org/eye-health/diseases/chemical-eye-burns",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "immediate irrigation and pH-guided decontamination after ocular chemical exposure",
+      "bodySystems": [
+        "ophthalmic",
+        "chemical-injury"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0035",
+    "stem": "A 22-year-old contact lens wearer develops severe unilateral eye pain, photophobia, and decreased vision. Examination shows a focal corneal infiltrate with an overlying epithelial defect. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Treat as uncomplicated conjunctivitis with topical antihistamine drops"
+      },
+      {
+        "id": "B",
+        "text": "Start topical corticosteroid drops and arrange routine follow-up in one week"
+      },
+      {
+        "id": "C",
+        "text": "Arrange urgent same-day ophthalmology evaluation for suspected microbial keratitis and avoid topical corticosteroids until infection is controlled"
+      },
+      {
+        "id": "D",
+        "text": "Reassure the patient and recommend stopping contact lens use for one week"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Pain, photophobia, reduced vision, and a corneal infiltrate with an epithelial defect in a contact lens wearer are concerning for microbial keratitis, which can threaten vision and requires urgent ophthalmologic assessment. Treatment generally involves prompt topical antimicrobial therapy directed by the eye specialist; topical corticosteroids should not be started before infection is appropriately treated and specialist-directed.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Uncomplicated conjunctivitis does not usually cause a focal corneal infiltrate, epithelial defect, severe pain, or reduced vision; these findings suggest a sight-threatening corneal infection."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Topical corticosteroids can worsen or mask an active corneal infection and should not be started before appropriate antimicrobial treatment and ophthalmology guidance."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Stopping contact lens use is appropriate but is not sufficient treatment. Suspected microbial keratitis requires urgent same-day ophthalmology assessment."
+        }
+      ]
+    },
+    "clinicalPearl": "A painful red eye with photophobia and a corneal infiltrate in a contact lens wearer is microbial keratitis until proven otherwise; arrange urgent ophthalmology evaluation.",
+    "references": [
+      {
+        "title": "Bacterial Keratitis Preferred Practice Pattern",
+        "organization": "American Academy of Ophthalmology",
+        "url": "https://www.aao.org/education/preferred-practice-pattern/bacterial-keratitis-ppp",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "urgent recognition and referral for contact lens-associated microbial keratitis",
+      "bodySystems": [
+        "ophthalmic",
+        "infectious"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0036",
+    "stem": "A 78-year-old has several weeks of intense pruritus followed by tense blisters on the trunk and flexural extremities. The oral mucosa is spared. Which diagnostic test is most appropriate to confirm suspected bullous pemphigoid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Patch testing for allergic contact dermatitis"
+      },
+      {
+        "id": "B",
+        "text": "A perilesional skin biopsy for direct immunofluorescence, with a separate biopsy of a fresh blister for routine histology"
+      },
+      {
+        "id": "C",
+        "text": "Viral PCR testing of blister fluid alone"
+      },
+      {
+        "id": "D",
+        "text": "Serum antinuclear antibody testing alone"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The clinical pattern of intense pruritus and tense blisters in an older adult with little or no mucosal involvement suggests bullous pemphigoid. Confirmation requires compatible histopathology and direct immunofluorescence; the direct immunofluorescence specimen should be taken from perilesional erythematous or normal-appearing skin close to an active blister. Linear IgG and/or C3 deposits along the dermal-epidermal junction support the diagnosis.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Patch testing evaluates allergic contact dermatitis and does not establish an autoimmune subepidermal blistering disorder such as bullous pemphigoid."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Viral PCR may be useful when a viral blistering disorder is suspected, but it does not confirm bullous pemphigoid; direct immunofluorescence is essential."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "ANA testing is not diagnostic for bullous pemphigoid. Diagnosis relies on compatible clinical findings, histology, and direct immunofluorescence of perilesional skin."
+        }
+      ]
+    },
+    "clinicalPearl": "For suspected bullous pemphigoid, obtain a perilesional biopsy for direct immunofluorescence; a biopsy from the blister itself is used for routine histology.",
+    "references": [
+      {
+        "title": "Updated S2K Guidelines for the Management of Bullous Pemphigoid Initiated by the European Academy of Dermatology and Venereology",
+        "organization": "European Academy of Dermatology and Venereology",
+        "url": "https://doi.org/10.1111/jdv.18220",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "perilesional direct immunofluorescence biopsy for suspected bullous pemphigoid",
+      "bodySystems": [
+        "dermatologic",
+        "immune"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
