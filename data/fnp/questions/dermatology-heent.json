@@ -512,5 +512,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0008",
+    "stem": "A 55-year-old has a painful unilateral vesicular rash in a thoracic band that began yesterday. What treatment should be considered?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Start an oral antiviral promptly, ideally within 72 hours, after assessing contraindications"
+      },
+      {
+        "id": "B",
+        "text": "Use topical antibiotic alone"
+      },
+      {
+        "id": "C",
+        "text": "Wait until all lesions crust before treating"
+      },
+      {
+        "id": "D",
+        "text": "Prescribe systemic corticosteroid alone"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Antiviral therapy for herpes zoster is most effective when started within 72 hours of rash onset and is generally recommended for older adults, severe disease, or patients at risk of complications.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Topical antibiotics do not treat varicella-zoster virus replication."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Waiting forfeits the period of greatest antiviral benefit."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Corticosteroid monotherapy does not treat the viral infection."
+        }
+      ]
+    },
+    "clinicalPearl": "Start antiviral treatment early in appropriate patients with herpes zoster.",
+    "references": [
+      {
+        "title": "Clinical Overview of Shingles",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/shingles/hcp/clinical-overview/index.html",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "acute herpes zoster treatment",
+      "bodySystems": [
+        "dermatology",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
