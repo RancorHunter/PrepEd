@@ -71,5 +71,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-PH-0002",
+    "stem": "A 48-year-old adult with no immunocompromising condition asks about HPV vaccination and has never been vaccinated. Which response is most accurate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "HPV vaccine is routinely recommended for all adults through age 48"
+      },
+      {
+        "id": "B",
+        "text": "For adults aged 27 through 45, vaccination is based on shared clinical decision-making because benefit varies with prior exposure and future risk"
+      },
+      {
+        "id": "C",
+        "text": "HPV vaccine treats existing HPV infection"
+      },
+      {
+        "id": "D",
+        "text": "Vaccination is contraindicated in all adults older than 26"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Catch-up HPV vaccination is routinely recommended through age 26. For some adults aged 27 through 45, shared clinical decision-making is appropriate because population benefit is smaller and prior exposure varies. The vaccine prevents new infection but does not treat existing infection.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Routine vaccination is not universally recommended for all adults up to age 48."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "HPV vaccination is preventive and does not clear established infection."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Adults older than 26 are not categorically contraindicated; selected adults may benefit after shared decision-making."
+        }
+      ]
+    },
+    "clinicalPearl": "HPV vaccination prevents new infections; ages 27-45 require shared decision-making rather than universal catch-up vaccination.",
+    "references": [
+      {
+        "title": "HPV Vaccination Recommendations",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/vaccines/vpd/hpv/hcp/recommendations.html",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "HPV vaccination",
+      "bodySystems": [
+        "population-health-screening-prevention"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

@@ -71,5 +71,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0002",
+    "stem": "A 37-year-old completes treatment for Helicobacter pylori infection and reports symptom improvement. Which follow-up is recommended to confirm eradication?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No testing if symptoms resolve"
+      },
+      {
+        "id": "B",
+        "text": "Urea breath test or stool antigen at least four weeks after antibiotics, with appropriate PPI washout"
+      },
+      {
+        "id": "C",
+        "text": "Repeat serology one week after therapy"
+      },
+      {
+        "id": "D",
+        "text": "Upper endoscopy in every treated patient"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Eradication should be confirmed with urea breath, stool antigen, or biopsy-based testing at least four weeks after antibiotics. PPIs are generally held for two weeks before testing to reduce false-negative results.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Symptom resolution does not reliably prove eradication."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Serology may remain positive after cure and is not suitable for test of cure."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Endoscopy is not required in every patient solely to confirm eradication."
+        }
+      ]
+    },
+    "clinicalPearl": "Confirm H. pylori eradication with an active-infection test timed after antibiotics and PPI washout.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Treatment of Helicobacter pylori Infection",
+        "organization": "American College of Gastroenterology",
+        "url": "https://gi.org/journals-publications/ebgi/schoenfeld_sep2024/",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "H pylori test of cure",
+      "bodySystems": [
+        "gastrointestinal-hepatobiliary"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

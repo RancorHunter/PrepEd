@@ -71,5 +71,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0003",
+    "stem": "A 19-year-old with type 1 diabetes presents with vomiting, abdominal pain, deep rapid respirations, dehydration, and fruity breath. Point-of-care glucose is 465 mg/dL. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Give a correction dose of insulin and send home"
+      },
+      {
+        "id": "B",
+        "text": "Arrange emergency department evaluation for suspected diabetic ketoacidosis"
+      },
+      {
+        "id": "C",
+        "text": "Recommend oral fluids and repeat glucose next week"
+      },
+      {
+        "id": "D",
+        "text": "Start metformin as outpatient monotherapy"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Hyperglycemia with dehydration, gastrointestinal symptoms, and Kussmaul respirations suggests diabetic ketoacidosis, a medical emergency requiring hospital evaluation, fluids, insulin, and electrolyte monitoring.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Outpatient correction insulin alone is unsafe when DKA is suspected."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Oral fluids and delayed follow-up are inadequate for a potentially life-threatening metabolic emergency."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Metformin does not treat DKA and is not a substitute for insulin in type 1 diabetes."
+        }
+      ]
+    },
+    "clinicalPearl": "Suspect DKA when hyperglycemia accompanies dehydration, abdominal symptoms, and Kussmaul respirations; arrange emergency care.",
+    "references": [
+      {
+        "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report",
+        "organization": "ADA and partner organizations",
+        "url": "https://diabetesjournals.org/care/article/47/8/1257/156808/Hyperglycemic-Crises-in-Adults-With-Diabetes-A",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "diabetic ketoacidosis recognition",
+      "bodySystems": [
+        "endocrine-metabolic-hematology"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
