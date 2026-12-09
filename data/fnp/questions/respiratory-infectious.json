@@ -731,5 +731,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0012",
+    "stem": "A 22-year-old with asthma has severe dyspnea, speaks only in short phrases, uses accessory muscles, and has oxygen saturation of 90% on room air. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Urgent emergency treatment with inhaled rapid-acting bronchodilator, systemic corticosteroid, oxygen as needed, and reassessment"
+      },
+      {
+        "id": "B",
+        "text": "Routine outpatient follow-up in one week"
+      },
+      {
+        "id": "C",
+        "text": "Use a long-acting beta agonist alone as rescue treatment"
+      },
+      {
+        "id": "D",
+        "text": "Delay treatment until spirometry can be performed"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Severe asthma features, including difficulty speaking, accessory muscle use, and hypoxemia, require urgent treatment and escalation. Administer rapid-acting inhaled bronchodilator, systemic corticosteroid, oxygen as needed, and reassess response.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The patient has signs of a severe exacerbation and should not wait for routine follow-up."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "LABA monotherapy is not a rescue strategy and is unsafe as asthma monotherapy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Do not delay emergency treatment for spirometry in a patient with respiratory distress."
+        }
+      ]
+    },
+    "clinicalPearl": "Severe asthma exacerbation with speech limitation or hypoxemia requires immediate treatment and reassessment.",
+    "references": [
+      {
+        "title": "Global Strategy for Asthma Management and Prevention",
+        "organization": "GINA",
+        "url": "https://ginasthma.org/2025-gina-strategy-report/",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "acute asthma exacerbation escalation",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
