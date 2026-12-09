@@ -62,9 +62,11 @@ function startMode(mode) {
     start("Weakest Subject",q(shuffle(pool({subjectIds:[by[0][0]]})).slice(0,10)));return;
   }
   if(mode==="level"){
-    const order=["easy","moderate","hard"];const found=order.map(d=>pool({difficulty:d})).find(a=>a.length);
-    if(!found){notice("No questions are available for a difficulty level in this certification.");return;}
-    start("Level Up · "+found[0].taxonomy.difficulty,q(shuffle(found).slice(0,10)));return;
+    const summary=getProgressSummary({examId:state.examId});
+    const target=summary.attempts&&summary.accuracyPercent>=85?"hard":summary.attempts&&summary.accuracyPercent>=70?"moderate":"easy";
+    const found=pool({difficulty:target});
+    if(!found.length){notice("No questions are currently available at the "+target+" level.");return;}
+    start("Level Up · "+target,q(shuffle(found).slice(0,10)));return;
   }
   if(mode==="mock"){
     try{const mock=buildMockExam(state.questions,state.blueprints[state.examId],{examId:state.examId,reviewStatuses:statuses});start("Mock Exam",mock.items,mock,true);}
@@ -84,7 +86,9 @@ function renderQuestion(){
   $("qMeta").textContent=question.taxonomy.subjectId+" · "+question.taxonomy.subtopic+" · "+question.taxonomy.difficulty;
   $("position").textContent=(state.index+1)+" / "+state.session.length;
   $("stem").textContent=question.stem; $("options").replaceChildren(); state.optionDisplay=new Map();
-  const displayed=shuffle(question.options);
+  let order=state.optionOrder[question.questionId];
+  if(!order){order=shuffle(question.options).map(option=>option.id);state.optionOrder[question.questionId]=order;}
+  const displayed=order.map(id=>question.options.find(option=>option.id===id)).filter(Boolean);
   displayed.forEach((option,index)=>{
     const label=letters[index];state.optionDisplay.set(option.id,label);
     const button=document.createElement("button");button.className="option";button.dataset.optionId=option.id;
