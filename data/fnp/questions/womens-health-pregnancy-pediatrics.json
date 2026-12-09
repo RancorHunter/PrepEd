@@ -1476,5 +1476,80 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0021",
+    "stem": "A 32-year-old, 10 days postpartum, reports hearing voices telling her to harm the infant and believes the baby has been replaced. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arrange immediate emergency psychiatric evaluation and ensure the parent and infant are kept safe"
+      },
+      {
+        "id": "B",
+        "text": "Schedule routine postpartum follow-up in six weeks"
+      },
+      {
+        "id": "C",
+        "text": "Reassure that unusual beliefs are a normal postpartum adjustment"
+      },
+      {
+        "id": "D",
+        "text": "Treat only with sleep hygiene advice"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Hallucinations and delusions in the early postpartum period suggest postpartum psychosis, a psychiatric emergency with risk of harm to the parent or infant. Immediate emergency evaluation and safety measures are required.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A six-week delay is unsafe when psychosis and potential harm are present."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Delusions and hallucinations are not normal postpartum adjustment symptoms."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Sleep hygiene alone is inadequate for an acute psychiatric emergency."
+        }
+      ]
+    },
+    "clinicalPearl": "Postpartum hallucinations or delusions are an emergency; ensure immediate psychiatric assessment and parent-infant safety.",
+    "references": [
+      {
+        "title": "Postpartum Psychosis",
+        "organization": "ACOG",
+        "url": "https://www.acog.org/programs/perinatal-mental-health",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "postpartum psychosis emergency",
+      "bodySystems": [
+        "reproductive",
+        "psychiatric",
+        "emergency"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
