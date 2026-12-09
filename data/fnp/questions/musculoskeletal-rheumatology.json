@@ -437,5 +437,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0007",
+    "stem": "A 39-year-old reports six weeks of symmetric swelling and morning stiffness in the MCP and PIP joints. Examination confirms synovitis. Which action is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prompt rheumatology referral for suspected inflammatory arthritis, even if rheumatoid factor is negative"
+      },
+      {
+        "id": "B",
+        "text": "Reassure that symptoms are typical osteoarthritis"
+      },
+      {
+        "id": "C",
+        "text": "Wait six months before any further evaluation"
+      },
+      {
+        "id": "D",
+        "text": "Treat only with topical antifungal medication"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Persistent small-joint synovitis with prolonged morning stiffness suggests inflammatory arthritis such as rheumatoid arthritis. Early rheumatology referral is appropriate; negative rheumatoid factor or anti-CCP does not exclude disease.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The pattern and duration suggest inflammatory synovitis rather than typical OA."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Delaying referral can postpone disease-modifying treatment and worsen outcomes."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antifungal therapy does not treat inflammatory polyarthritis."
+        }
+      ]
+    },
+    "clinicalPearl": "Refer early for persistent synovitis suggestive of rheumatoid arthritis; do not wait for positive serology before referral.",
+    "references": [
+      {
+        "title": "Rheumatoid Arthritis in Adults: Management",
+        "organization": "NICE",
+        "url": "https://www.nice.org.uk/guidance/ng100",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "rheumatoid arthritis early referral",
+      "bodySystems": [
+        "musculoskeletal",
+        "immune"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
