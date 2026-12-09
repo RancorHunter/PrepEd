@@ -492,6 +492,34 @@ test("new 2026 dyslipidemia questions reflect ApoB, Lp(a) cascade, and FH guidan
   }
 });
 
+
+test("new croup, CKD, denosumab, and meningitis questions preserve guideline actions", () => {
+  const ri = read("data/fnp/questions/respiratory-infectious.json");
+  const croup = ri.find(question => question.questionId === "FNP-RI-0050");
+  assert.equal(croup.correctOptionId, "A");
+  assert.match(croup.rationale.correctAnswer, /nebulized epinephrine/i);
+  assert.match(croup.rationale.correctAnswer, /2–4 hours/);
+  const renal = read("data/fnp/questions/renal-genitourinary.json");
+  const sglt2 = renal.find(question => question.questionId === "FNP-RGU-0035");
+  assert.equal(sglt2.correctOptionId, "A");
+  assert.match(sglt2.rationale.correctAnswer, /eGFR of at least 20/);
+  const finerenone = renal.find(question => question.questionId === "FNP-RGU-0036");
+  assert.equal(finerenone.correctOptionId, "A");
+  assert.match(finerenone.rationale.correctAnswer, /eGFR greater than 25/);
+  const msk = read("data/fnp/questions/musculoskeletal-rheumatology.json");
+  const denosumab = msk.find(question => question.questionId === "FNP-MSK-0043");
+  assert.equal(denosumab.correctOptionId, "C");
+  assert.match(denosumab.rationale.correctAnswer, /zoledronate/i);
+  const neuro = read("data/fnp/questions/neurology-psychiatry.json");
+  const meningitis = neuro.find(question => question.questionId === "FNP-NP-0051");
+  assert.equal(meningitis.correctOptionId, "B");
+  assert.match(meningitis.rationale.correctAnswer, /within 1 hour/);
+  for (const q of [croup,sglt2,finerenone,denosumab,meningitis]) {
+    assert.equal(q.reviewStatus, "draft");
+    assert.equal(q.rationale.distractors.length, 3);
+  }
+});
+
 test("clinical subtopics are unique across all 13 categories", () => {
   const metadata = read("data/fnp/metadata.json");
   const subtopics = new Map();

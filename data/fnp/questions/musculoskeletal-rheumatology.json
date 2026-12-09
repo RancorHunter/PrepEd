@@ -3096,5 +3096,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0043",
+    "stem": "A 68-year-old woman with osteoporosis has received denosumab every 6 months for 4 years. Because of an insurance change, she plans to stop and asks whether she can simply skip the next dose. What is the most appropriate response?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stop denosumab without replacement and begin a drug holiday"
+      },
+      {
+        "id": "B",
+        "text": "Delay the next dose until a repeat DXA scan shows bone loss"
+      },
+      {
+        "id": "C",
+        "text": "Do not stop or delay without a transition plan; if discontinuing, arrange alternative antiresorptive therapy such as IV zoledronate about 6 months after the last dose"
+      },
+      {
+        "id": "D",
+        "text": "Replace denosumab with calcium and vitamin D alone"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Denosumab cessation can cause a rapid rebound in bone turnover, loss of bone mineral density, and increased risk of multiple vertebral fractures. NOGG 2024 recommends that denosumab should not be stopped without considering alternative antiresorptive therapy; IV zoledronate is generally given 6 months after the last denosumab injection, with follow-up monitoring to guide further treatment.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "An unplanned drug holiday after denosumab can lead to rapid bone loss and multiple vertebral fractures; a sequential antiresorptive plan is needed."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Waiting for bone loss on DXA risks allowing the rebound increase in bone turnover and fracture risk to occur; the transition plan should be arranged when denosumab is stopped."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Calcium and vitamin D support bone health but do not prevent the rebound bone turnover and vertebral-fracture risk after denosumab cessation."
+        }
+      ]
+    },
+    "clinicalPearl": "Avoid unplanned denosumab cessation or delay; arrange sequential antiresorptive treatment, commonly IV zoledronate 6 months after the final injection.",
+    "references": [
+      {
+        "title": "NOGG 2024: Clinical Guideline for the Prevention and Treatment of Osteoporosis",
+        "organization": "National Osteoporosis Guideline Group",
+        "url": "https://www.nogg.org.uk/sites/nogg/download/NOGG-Guideline-2024.pdf",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "sequential antiresorptive therapy after denosumab discontinuation",
+      "bodySystems": [
+        "musculoskeletal",
+        "metabolic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

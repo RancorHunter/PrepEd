@@ -2507,5 +2507,154 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0035",
+    "stem": "A 63-year-old without diabetes or heart failure has chronic kidney disease with an eGFR of 32 mL/min/1.73 m² and a urine albumin-to-creatinine ratio of 260 mg/g. Which medication class is recommended to reduce the risk of CKD progression?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A sodium-glucose cotransporter-2 (SGLT2) inhibitor"
+      },
+      {
+        "id": "B",
+        "text": "A nonsteroidal anti-inflammatory drug"
+      },
+      {
+        "id": "C",
+        "text": "A sulfonylurea"
+      },
+      {
+        "id": "D",
+        "text": "A thiazolidinedione"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "KDIGO 2024 recommends an SGLT2 inhibitor for adults with CKD who have an eGFR of at least 20 mL/min/1.73 m² and urine albumin-to-creatinine ratio of at least 200 mg/g, even when diabetes is absent. This patient meets both criteria and should be considered for an SGLT2 inhibitor unless contraindicated.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "NSAIDs can reduce renal perfusion and worsen kidney injury; they do not slow CKD progression."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Sulfonylureas lower glucose in diabetes but do not provide the recommended kidney-protective benefit for a patient without diabetes."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Thiazolidinediones are glucose-lowering drugs and do not provide the recommended kidney-protective effect in this patient; they may also cause fluid retention."
+        }
+      ]
+    },
+    "clinicalPearl": "KDIGO recommends SGLT2 inhibition in adults with CKD and eGFR ≥20 mL/min/1.73 m² when urine ACR is ≥200 mg/g, whether or not diabetes is present.",
+    "references": [
+      {
+        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease: Executive Summary",
+        "organization": "Kidney Disease: Improving Global Outcomes",
+        "url": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-2024-CKD-Guideline-Executive-Summary.pdf",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "SGLT2 inhibitor use for albuminuric CKD without diabetes",
+      "bodySystems": [
+        "renal",
+        "metabolic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0036",
+    "stem": "A 58-year-old with type 2 diabetes and CKD has an eGFR of 34 mL/min/1.73 m² and persistent urine albumin-to-creatinine ratio of 180 mg/g despite a maximally tolerated ACE inhibitor and an SGLT2 inhibitor. Serum potassium is 4.4 mmol/L. Which additional medication can reduce kidney and cardiovascular risk?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Finerenone"
+      },
+      {
+        "id": "B",
+        "text": "Spironolactone as a substitute for the ACE inhibitor"
+      },
+      {
+        "id": "C",
+        "text": "Amiloride"
+      },
+      {
+        "id": "D",
+        "text": "Furosemide as the only additional kidney-protective therapy"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "KDIGO 2024 suggests a nonsteroidal mineralocorticoid receptor antagonist with proven kidney or cardiovascular benefit for adults with type 2 diabetes, eGFR greater than 25 mL/min/1.73 m², normal serum potassium, and persistent albuminuria greater than 30 mg/g despite a maximally tolerated renin-angiotensin system inhibitor. Finerenone can be added to an ACE inhibitor or ARB and an SGLT2 inhibitor; potassium must be monitored.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Spironolactone is a steroidal mineralocorticoid receptor antagonist and is not a substitute for the ACE inhibitor or ARB in this kidney-protection strategy; it also carries a substantial hyperkalemia risk in CKD."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Amiloride is a potassium-sparing diuretic and does not have the established kidney and cardiovascular outcome benefit of finerenone in diabetic CKD."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A loop diuretic may be used for volume management but does not replace a nonsteroidal mineralocorticoid receptor antagonist for persistent albuminuria and cardiorenal risk reduction."
+        }
+      ]
+    },
+    "clinicalPearl": "Consider finerenone for type 2 diabetes with persistent albuminuria despite maximally tolerated RAS blockade when eGFR is >25 and potassium is normal; monitor potassium after initiation.",
+    "references": [
+      {
+        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease: Executive Summary",
+        "organization": "Kidney Disease: Improving Global Outcomes",
+        "url": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-2024-CKD-Guideline-Executive-Summary.pdf",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "finerenone for persistent albuminuria in type 2 diabetic CKD",
+      "bodySystems": [
+        "renal",
+        "metabolic",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

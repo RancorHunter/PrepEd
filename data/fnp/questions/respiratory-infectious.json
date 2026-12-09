@@ -3541,5 +3541,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0050",
+    "stem": "A 2-year-old has a barking cough, hoarseness, inspiratory stridor at rest, and mild chest-wall retractions. The child is alert and has no drooling or toxic appearance. Which treatment is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Give dexamethasone and nebulized epinephrine, then observe for recurrence of stridor"
+      },
+      {
+        "id": "B",
+        "text": "Give inhaled albuterol and an oral antibiotic"
+      },
+      {
+        "id": "C",
+        "text": "Use humidified air alone and discharge immediately"
+      },
+      {
+        "id": "D",
+        "text": "Give nebulized epinephrine alone and discharge as soon as the stridor improves"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Stridor at rest indicates at least moderate croup. Corticosteroids are recommended for children with croup, and nebulized epinephrine is indicated for moderate-to-severe symptoms. Because the effect of epinephrine wanes, the child should be observed after treatment—typically for 2–4 hours—and discharged only if symptoms do not recur and the child remains clinically stable.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Croup is usually viral upper-airway inflammation. Albuterol targets lower-airway bronchospasm and does not treat subglottic edema; antibiotics are not routinely indicated without evidence of bacterial infection."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Humidified air has not shown benefit, and stridor at rest requires active treatment with corticosteroid and nebulized epinephrine rather than immediate discharge."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Nebulized epinephrine can provide rapid temporary relief but does not replace corticosteroid treatment. The child also requires observation because symptoms can recur as the epinephrine effect wanes."
+        }
+      ]
+    },
+    "clinicalPearl": "For croup with stridor at rest, give a corticosteroid and nebulized epinephrine; observe for at least 2 hours after epinephrine before considering discharge.",
+    "references": [
+      {
+        "title": "Acute Management of Croup in the Emergency Department",
+        "organization": "Canadian Paediatric Society",
+        "url": "https://cps.ca/en/documents/position/acute-management-of-croup",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "moderate croup treatment with dexamethasone and nebulized epinephrine",
+      "bodySystems": [
+        "respiratory",
+        "infectious"
+      ],
+      "ageGroups": [
+        "toddler"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

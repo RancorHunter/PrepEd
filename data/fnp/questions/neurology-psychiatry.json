@@ -3697,5 +3697,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0051",
+    "stem": "A 23-year-old in the emergency department has fever, severe headache, neck stiffness, photophobia, and confusion. The patient is hemodynamically stable, has a Glasgow Coma Scale score of 15, and has no focal neurologic deficit, seizure, or abnormal pupillary response. Bacterial meningitis is suspected. Which initial diagnostic and treatment sequence is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Obtain routine head CT before lumbar puncture in every suspected case, then wait for cerebrospinal fluid culture before starting antibiotics"
+      },
+      {
+        "id": "B",
+        "text": "Obtain blood cultures and perform prompt lumbar puncture before antibiotics if safe and without clinically significant delay; start IV antibiotics promptly, within 1 hour of hospital arrival"
+      },
+      {
+        "id": "C",
+        "text": "Start oral antibiotics and arrange outpatient follow-up if the headache improves"
+      },
+      {
+        "id": "D",
+        "text": "Delay antibiotics until MRI and cerebrospinal fluid PCR results are available"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "NICE guideline NG240 recommends blood testing and prompt lumbar puncture before antibiotics when it is safe and will not cause a clinically significant delay. Routine neuroimaging is not required before lumbar puncture in patients without features suggesting raised intracranial pressure or an evolving space-occupying lesion. Give intravenous antibiotics as soon as bacterial meningitis is suspected and within 1 hour of hospital arrival; if lumbar puncture is unsafe or would cause a significant delay, give antibiotics first.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Routine neuroimaging before lumbar puncture is not recommended. Imaging is reserved for specific red flags such as new focal neurologic features, abnormal pupils, seizures, or a Glasgow Coma Scale score of 9 or less or a sustained decline in consciousness."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Suspected bacterial meningitis is a medical emergency requiring hospital-level assessment and prompt intravenous antibiotics, not outpatient oral therapy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antibiotics must not be delayed for MRI or final cerebrospinal fluid results. Lumbar puncture should precede antibiotics only when safe and when it does not cause a clinically significant delay."
+        }
+      ]
+    },
+    "clinicalPearl": "Do not obtain routine CT before lumbar puncture in every suspected meningitis case; perform LP first when safe and without delay, but do not postpone IV antibiotics beyond 1 hour.",
+    "references": [
+      {
+        "title": "Meningitis (Bacterial) and Meningococcal Disease: Recognition, Diagnosis and Management (NG240)",
+        "organization": "National Institute for Health and Care Excellence",
+        "url": "https://www.nice.org.uk/guidance/ng240/chapter/Recommendations",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "initial diagnostic sequence and antibiotic timing for suspected bacterial meningitis",
+      "bodySystems": [
+        "neurological",
+        "infectious"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
