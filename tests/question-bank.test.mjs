@@ -468,6 +468,27 @@ test("new GI emergency questions use current guideline actions and remain draft"
   }
 });
 
+
+test("new 2026 dyslipidemia questions reflect ApoB, Lp(a) cascade, and FH guidance", () => {
+  const questions = read("data/fnp/questions/cardiovascular.json");
+  const byId = id => questions.find(question => question.questionId === id);
+  const apoB = byId("FNP-CV-0070");
+  assert.equal(apoB.correctOptionId, "A");
+  assert.match(apoB.rationale.correctAnswer, /ApoB measurement/i);
+  assert.match(apoB.rationale.correctAnswer, /at least 150 mg\/dL/);
+  const lpa = byId("FNP-CV-0071");
+  assert.equal(lpa.correctOptionId, "B");
+  assert.match(lpa.rationale.correctAnswer, /cascade testing of first-degree family members/i);
+  const fh = byId("FNP-CV-0072");
+  assert.equal(fh.correctOptionId, "C");
+  assert.match(fh.rationale.correctAnswer, /LDL-C of at least 190 mg\/dL/);
+  assert.match(fh.rationale.correctAnswer, /genetic testing/i);
+  for (const id of ["FNP-CV-0070","FNP-CV-0071","FNP-CV-0072"]) {
+    assert.equal(byId(id).reviewStatus, "draft");
+    assert.equal(byId(id).rationale.distractors.length, 3);
+  }
+});
+
 test("clinical subtopics are unique across all 13 categories", () => {
   const metadata = read("data/fnp/metadata.json");
   const subtopics = new Map();

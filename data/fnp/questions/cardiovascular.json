@@ -5054,5 +5054,226 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0070",
+    "stem": "A 52-year-old with type 2 diabetes is taking maximally tolerated statin therapy. LDL-C is 64 mg/dL and non-HDL-C is 91 mg/dL, both at the patient's treatment goals, but fasting triglycerides remain 185 mg/dL. Which additional test may help identify residual atherogenic particle risk and guide further therapy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Apolipoprotein B (ApoB) measurement"
+      },
+      {
+        "id": "B",
+        "text": "Serial high-sensitivity troponin measurement"
+      },
+      {
+        "id": "C",
+        "text": "D-dimer measurement"
+      },
+      {
+        "id": "D",
+        "text": "Repeat lipoprotein(a) testing every month"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 ACC/AHA dyslipidemia guideline states that ApoB measurement can be useful to improve risk assessment and guide therapy once LDL-C and non-HDL-C goals are met, particularly in adults with triglycerides at least 150 mg/dL, diabetes, or low achieved LDL-C below 70 mg/dL. ApoB can reveal residual atherogenic particle burden that is not fully reflected by the standard lipid panel.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Troponin evaluates myocardial injury in an acute clinical context; it does not quantify residual atherogenic lipoprotein particle burden."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "D-dimer is used in selected evaluations for venous thromboembolism and is not a test for residual ASCVD-related lipoprotein risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The 2026 guideline recommends measuring Lp(a) at least once for risk assessment; repeated monthly testing is not recommended. ApoB is the more relevant additional measure in this patient with diabetes and persistent triglyceride elevation after LDL-C and non-HDL-C goals are met."
+        }
+      ]
+    },
+    "clinicalPearl": "Consider ApoB after LDL-C and non-HDL-C goals are met when residual risk may be underestimated, especially with triglycerides ≥150 mg/dL, diabetes, or LDL-C <70 mg/dL.",
+    "references": [
+      {
+        "title": "2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Dyslipidemia",
+        "organization": "American College of Cardiology and American Heart Association",
+        "url": "https://doi.org/10.1161/CIR.0000000000001423",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "ApoB measurement for residual atherogenic risk after LDL and non-HDL goals are met",
+      "bodySystems": [
+        "cardiovascular",
+        "metabolic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0071",
+    "stem": "A 35-year-old has a lipoprotein(a) level of 265 nmol/L and a parent who experienced a myocardial infarction at age 45. Which additional screening approach is recommended to identify other family members with elevated lipoprotein(a)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Measure troponin in all relatives annually"
+      },
+      {
+        "id": "B",
+        "text": "Offer cascade lipoprotein(a) testing to first-degree relatives"
+      },
+      {
+        "id": "C",
+        "text": "Order genetic sequencing of the LPA gene for every relative instead of measuring lipoprotein(a)"
+      },
+      {
+        "id": "D",
+        "text": "Do not screen relatives because lipoprotein(a) is not modifiable"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2026 ACC/AHA dyslipidemia guideline recommends cascade testing of first-degree family members when an individual has familial hypercholesterolemia, premature ASCVD, or a high lipoprotein(a) level. Lp(a) is largely genetically determined, and measuring it in parents, siblings, and offspring can identify relatives who may benefit from earlier risk-factor management.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Troponin is a marker of myocardial injury and is not a screening test for inherited lipoprotein(a)-related risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The guideline recommends measuring Lp(a) concentration for cascade screening; genetic testing of the LPA gene is not advised for routine clinical risk assessment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Although there is no routine therapy that specifically normalizes Lp(a), identifying elevated levels can guide earlier and more intensive control of modifiable ASCVD risk factors."
+        }
+      ]
+    },
+    "clinicalPearl": "When Lp(a) is high, offer cascade measurement to first-degree relatives; elevated Lp(a) is inherited and adds to lifetime ASCVD risk.",
+    "references": [
+      {
+        "title": "2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Dyslipidemia",
+        "organization": "American College of Cardiology and American Heart Association",
+        "url": "https://doi.org/10.1161/CIR.0000000000001423",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "cascade lipoprotein(a) testing in first-degree relatives",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0072",
+    "stem": "A 39-year-old has repeated untreated LDL-C measurements of 226 mg/dL, no identified secondary cause, and a father who had a myocardial infarction at age 43. In addition to initiating maximally tolerated statin therapy, which evaluation can help clarify inherited risk and identify affected relatives?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Defer further evaluation until the patient develops clinical ASCVD"
+      },
+      {
+        "id": "B",
+        "text": "Order serial cardiac troponin levels and repeat them annually"
+      },
+      {
+        "id": "C",
+        "text": "Consider panel-based genetic testing for familial hypercholesterolemia and cascade lipid screening of first-degree relatives"
+      },
+      {
+        "id": "D",
+        "text": "Use a fibrate instead of statin therapy and do not screen family members"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "An untreated LDL-C of at least 190 mg/dL without a secondary cause, together with a strong family history of premature ASCVD, raises concern for familial hypercholesterolemia. The 2026 ACC/AHA dyslipidemia guideline states that panel-based genetic testing can be useful in adults with severe hypercholesterolemia without an identified secondary cause and recommends cascade screening of first-degree relatives when familial hypercholesterolemia is suspected or established. Maximally tolerated statin therapy should also be initiated.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Severe hypercholesterolemia is itself an indication for active evaluation and treatment; waiting for a clinical ASCVD event would miss an opportunity to reduce lifetime risk."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Troponin is not a diagnostic test for familial hypercholesterolemia and does not identify inherited lipid risk in asymptomatic relatives."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A fibrate is not a substitute for maximally tolerated statin therapy in severe LDL-C elevation, and family screening is important when familial hypercholesterolemia is suspected."
+        }
+      ]
+    },
+    "clinicalPearl": "In adults with LDL-C ≥190 mg/dL and no secondary cause, assess for familial hypercholesterolemia, initiate maximally tolerated statin therapy, and consider genetic testing and family cascade screening.",
+    "references": [
+      {
+        "title": "2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Dyslipidemia",
+        "organization": "American College of Cardiology and American Heart Association",
+        "url": "https://doi.org/10.1161/CIR.0000000000001423",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "familial hypercholesterolemia genetic evaluation and cascade screening",
+      "bodySystems": [
+        "cardiovascular",
+        "metabolic"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

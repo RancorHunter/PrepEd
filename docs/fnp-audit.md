@@ -17,7 +17,7 @@ Audit baseline commit: `7ebbe10bdbaa34bb80c084084a1d52d0d692e6c1`
 
 | Category | Current | Target |
 |---|---:|---:|
-| Cardiovascular | 69 | 130 |
+| Cardiovascular | 72 | 130 |
 | Respiratory / Infectious | 48 | 90 |
 | Endocrine / Metabolic / Hematology | 48 | 100 |
 | GI / Hepatobiliary | 51 | 80 |
@@ -30,9 +30,9 @@ Audit baseline commit: `7ebbe10bdbaa34bb80c084084a1d52d0d692e6c1`
 | Advanced Pharmacology / Medication Safety | 34 | 60 |
 | Integrated Multisystem | 26 | 60 |
 | Population Health / Screening / Prevention | 40 | 40 |
-| **Total** | **567** | **1,000** |
+| **Total** | **570** | **1,000** |
 
-The bank is 56.7% complete; 433 questions remain. These are PrepEd content-development targets, not official board-exam percentages. All 546 existing questions remain `draft`; none is approved for release.
+The bank is 57.0% complete; 430 questions remain. These are PrepEd content-development targets, not official board-exam percentages. All 546 existing questions remain `draft`; none is approved for release.
 
 ## Certification blueprints
 
@@ -44,8 +44,8 @@ The bank is 56.7% complete; 433 questions remain. These are PrepEd content-devel
 ## Structural and automated QA
 
 At the audit baseline:
-- All 567 questions parse from the 13 JSON category files.
-- All 567 question IDs and all 567 normalized subtopics are unique.
+- All 570 questions parse from the 13 JSON category files.
+- All 570 question IDs and all 570 normalized subtopics are unique.
 - Metadata authored counts match the category file counts.
 - The scanned questions have four distinct A-D options and exactly three distractor explanations mapped to the incorrect option IDs.
 - Taxonomy `bodySystems` and `ageGroups` values are non-empty string arrays.
@@ -53,7 +53,7 @@ At the audit baseline:
 - The validator checks question structure, category mapping, answer/distractor mapping, references, review statuses, exam-domain mappings, and blueprint arithmetic.
 - The overlap screening script flags repeated normalized subtopics across categories as well as similar stems. A broader manual token-overlap review identified high-confidence near-duplicate learning objectives. The following were rewritten into distinct competencies: normal-colonoscopy interval vs starting age; RSV age 75+ vs adults 50–74 at increased risk; RZV routine age 50+ vs immunosuppression; primary aldosteronism screening vs adrenal incidentaloma follow-up; levothyroxine dose adjustment vs pregnancy monitoring; IDA evaluation vs oral iron dosing; nonvalvular AF anticoagulation vs mechanical-valve anticoagulation; AAA screening vs aneurysm surveillance. Related-but-distinct pairs remain under review. Subsequent new items add HCM treatment and maternal RSV vaccination in subsequent pregnancies. This is a screening aid, not proof that semantic duplicates do not exist.
 
-Latest verified GitHub Actions run before this GI content batch: [48415645768](https://github.com/RancorHunter/PrepEd/actions/runs/48415645768) (run 423) — success. The workflow ran `npm run check`; 27 automated tests passed, 0 failed, the overlap screen flagged 0 pairs, and the Playwright Chromium smoke test passed. The overlap screen previously flagged `FNP-IMS-0010` and `FNP-IMS-0018` as a likely near-duplicate pair; `FNP-IMS-0018` was rewritten around a distinct serotonin-toxicity competency. The subsequent run flagged zero pairs. Four hematology/pituitary questions, two pediatric questions (febrile infant 8–21 days and Kawasaki disease), and three GI questions (acute severe ulcerative colitis, acute variceal bleeding, and appendicitis imaging during pregnancy) were added in later content batches; all remain `draft`.
+Latest verified GitHub Actions run before this cardiovascular content batch: [48415919540](https://github.com/RancorHunter/PrepEd/actions/runs/48415919540) (run 424) — success. The workflow ran `npm run check`; 28 automated tests passed, 0 failed, the overlap screen flagged 0 pairs, and the Playwright Chromium smoke test passed. The overlap screen previously flagged `FNP-IMS-0010` and `FNP-IMS-0018` as a likely near-duplicate pair; `FNP-IMS-0018` was rewritten around a distinct serotonin-toxicity competency. The subsequent run flagged zero pairs. Four hematology/pituitary questions, two pediatric questions (febrile infant 8–21 days and Kawasaki disease), three GI questions (acute severe ulcerative colitis, acute variceal bleeding, and appendicitis imaging during pregnancy), and three cardiovascular questions (ApoB residual-risk assessment, Lp(a) cascade testing, and familial-hypercholesterolemia genetic evaluation) were added in later content batches; all remain `draft`.
 
 A prior failure exposed a test expectation error: attempt totals count repeat attempts, while the missed-question list counts distinct question IDs. The test now derives the expected unique missed count from stored attempts.
 
