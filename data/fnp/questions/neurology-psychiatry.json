@@ -1538,5 +1538,370 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0022",
+    "stem": "A 29-year-old has a generalized tonic-clonic seizure that has continued for 7 minutes. The patient remains convulsing, and intravenous access has not yet been established. Which medication is the preferred initial treatment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oral levetiracetam"
+      },
+      {
+        "id": "B",
+        "text": "Intramuscular midazolam"
+      },
+      {
+        "id": "C",
+        "text": "Intravenous phenytoin before a benzodiazepine"
+      },
+      {
+        "id": "D",
+        "text": "Wait until the seizure has lasted 20 minutes"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Convulsive status epilepticus is treated when a convulsive seizure lasts at least 5 minutes. A benzodiazepine is first-line; intramuscular midazolam is particularly effective in adults when IV access is not established.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Oral medication is not appropriate during ongoing convulsive status epilepticus because the patient cannot safely swallow and rapid treatment is required."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A benzodiazepine is the recommended initial treatment; phenytoin or fosphenytoin is a later-line option if seizures persist."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Treatment should begin at 5 minutes rather than waiting for further seizure prolongation."
+        }
+      ]
+    },
+    "clinicalPearl": "Treat convulsive seizures lasting 5 minutes or longer as status epilepticus; give a benzodiazepine promptly. Use IM midazolam when IV access is unavailable.",
+    "references": [
+      {
+        "title": "Evidence-Based Guideline: Treatment of Convulsive Status Epilepticus in Children and Adults",
+        "organization": "American Epilepsy Society",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4749120/",
+        "year": 2016,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "initial benzodiazepine treatment for convulsive status epilepticus",
+      "bodySystems": [
+        "neurological"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0023",
+    "stem": "A 54-year-old describes an urge to move both legs with uncomfortable crawling sensations that begin during rest, worsen in the evening, and improve temporarily with walking. Which laboratory assessment should be included in the evaluation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Serum iron studies including ferritin and transferrin saturation"
+      },
+      {
+        "id": "B",
+        "text": "Serum ammonia and lactate"
+      },
+      {
+        "id": "C",
+        "text": "Antinuclear antibody and rheumatoid factor"
+      },
+      {
+        "id": "D",
+        "text": "Routine cerebrospinal fluid analysis"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2025 AASM guideline recommends regular iron studies, including ferritin and transferrin saturation, in clinically significant restless legs syndrome. Iron status can guide oral or intravenous iron treatment.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Ammonia and lactate are not routine tests for the characteristic clinical syndrome described."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Autoimmune serologies are not routine tests for restless legs syndrome without other findings suggesting systemic inflammatory disease."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Lumbar puncture is not indicated for typical restless legs symptoms without signs of central nervous system infection or inflammation."
+        }
+      ]
+    },
+    "clinicalPearl": "In restless legs syndrome, assess ferritin and transferrin saturation and address exacerbating factors such as caffeine and selected medications.",
+    "references": [
+      {
+        "title": "Treatment of Restless Legs Syndrome and Periodic Limb Movement Disorder: An AASM Clinical Practice Guideline",
+        "organization": "American Academy of Sleep Medicine",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11701286/",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "iron studies in restless legs syndrome",
+      "bodySystems": [
+        "neurological"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0024",
+    "stem": "A 62-year-old reports recurrent, brief, electric-shock-like pain over one side of the face. Attacks are triggered by brushing the teeth and chewing. Neurologic examination is otherwise normal. Which medication is recommended as first-line long-term pharmacologic treatment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sumatriptan"
+      },
+      {
+        "id": "B",
+        "text": "Amitriptyline"
+      },
+      {
+        "id": "C",
+        "text": "Carbamazepine or oxcarbazepine"
+      },
+      {
+        "id": "D",
+        "text": "Long-term opioid therapy"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Carbamazepine or oxcarbazepine are recommended first-choice medications for long-term treatment of trigeminal neuralgia. Brain MRI is also recommended as part of the diagnostic work-up to evaluate for secondary causes.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Sumatriptan is used for acute migraine, not as first-line long-term therapy for trigeminal neuralgia."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Amitriptyline is not the recommended first-line long-term medication for classic trigeminal neuralgia."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Long-term opioid therapy is not recommended as first-line treatment for trigeminal neuralgia and is unlikely to provide reliable control."
+        }
+      ]
+    },
+    "clinicalPearl": "Carbamazepine or oxcarbazepine is first-line long-term therapy for trigeminal neuralgia; obtain MRI to assess for secondary causes.",
+    "references": [
+      {
+        "title": "European Academy of Neurology Guideline on Trigeminal Neuralgia",
+        "organization": "European Academy of Neurology",
+        "url": "https://doi.org/10.1111/ene.13950",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "first-line pharmacotherapy for trigeminal neuralgia",
+      "bodySystems": [
+        "neurological"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0025",
+    "stem": "A 71-year-old has a bilateral postural and kinetic hand tremor that interferes with eating. There is no rigidity or bradykinesia. The patient has asthma and a resting pulse of 54/min. Which first-line medication is most appropriate if pharmacologic treatment is desired?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Propranolol"
+      },
+      {
+        "id": "B",
+        "text": "Primidone"
+      },
+      {
+        "id": "C",
+        "text": "Levodopa"
+      },
+      {
+        "id": "D",
+        "text": "Haloperidol"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Primidone is a first-line treatment for functionally impairing essential tremor. Propranolol is also first-line but is a poor choice in a patient with asthma and baseline bradycardia.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Propranolol may worsen bronchospasm and bradycardia, making it inappropriate in this patient."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Levodopa is used for Parkinson disease, which is not suggested by this bilateral action tremor without bradykinesia or rigidity."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Haloperidol is not a treatment for essential tremor and may cause extrapyramidal adverse effects."
+        }
+      ]
+    },
+    "clinicalPearl": "Primidone or propranolol are first-line for essential tremor; choose based on comorbidities and adverse-effect risk.",
+    "references": [
+      {
+        "title": "AAN Evidence-Based Guideline Update: Treatment of Essential Tremor",
+        "organization": "American Academy of Neurology",
+        "url": "https://www.aan.com/guidelines/home/getguidelinecontent/493",
+        "year": 2011,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "essential tremor medication selection with asthma and bradycardia",
+      "bodySystems": [
+        "neurological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0026",
+    "stem": "A 72-year-old with newly diagnosed Parkinson disease has bradykinesia and rigidity that now interfere with dressing and walking. Which initial dopaminergic therapy is generally preferred for motor symptoms in this patient?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A dopamine agonist as the routine first choice in adults older than 70 years"
+      },
+      {
+        "id": "B",
+        "text": "Immediate-release carbidopa/levodopa at the lowest effective dose"
+      },
+      {
+        "id": "C",
+        "text": "Long-term anticholinergic monotherapy"
+      },
+      {
+        "id": "D",
+        "text": "No pharmacologic treatment until severe disability develops"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The AAN recommends levodopa as the preferential initial dopaminergic therapy for patients with early Parkinson disease who seek treatment for motor symptoms. Dopamine agonists should generally be avoided in patients older than 70 years or those at increased risk of cognitive, sleep, or impulse-control adverse effects.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Dopamine agonists carry greater risks of impulse-control disorders, hallucinations, and excessive daytime sleepiness and should not be used routinely in patients older than 70 years."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Anticholinergic monotherapy is not preferred for an older adult because of cognitive and other anticholinergic adverse effects."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "When motor symptoms impair function or quality of life, treatment should be offered rather than delaying therapy until severe disability."
+        }
+      ]
+    },
+    "clinicalPearl": "For early Parkinson disease with functionally significant motor symptoms, immediate-release levodopa is generally preferred; use the lowest effective dose and monitor response and adverse effects.",
+    "references": [
+      {
+        "title": "Dopaminergic Therapy for Motor Symptoms in Early Parkinson Disease: AAN Practice Guideline Summary",
+        "organization": "American Academy of Neurology",
+        "url": "https://www.neurology.org/doi/10.1212/WNL.0000000000012868",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "initial levodopa therapy for functionally significant early Parkinson disease",
+      "bodySystems": [
+        "neurological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
