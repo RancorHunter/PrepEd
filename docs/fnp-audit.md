@@ -12,26 +12,39 @@ Audit baseline commit: `837e92b02057a5a47b4f50ea7a85a1133e55dd75`
 - The main library links to `fnp.html`. The other certification tiles in the main library remain a prototype and are not part of this FNP release.
 - No merge to `main` has been made or authorized.
 
+
+## Current repository snapshot (2026-12-09)
+
+- Verified feature-branch head: `2e55e981fb08ffebc680e10fafdff6d8100fcb32`.
+- The feature branch is 512 commits ahead of `main` and 0 commits behind it; `main` remains unchanged.
+- Current inventory: 696 questions across 13 category files; metadata authored counts match file counts; all items are `draft`.
+- Static cross-file scan found no duplicate question IDs or exact duplicate stems. All 696 items have four A–D options, one correct-option ID, exactly three distractor explanations mapped to the other options, non-empty clinical pearls, and both exam mappings.
+- All 735 reference entries have the required title, organization, HTTP(S) URL shape, integer year, and accessed date. This checks metadata shape only—not URL reachability or whether each citation supports the associated clinical claim.
+- Latest workflow run #507 is green; it ran `npm run check` and the Playwright Chromium smoke test. The Node test suite reported 65 passed and 0 failed.
+- The overlap screen flags one high-similarity pair: `FNP-APM-0040` (finerenone + clarithromycin) and `FNP-APM-0041` (colchicine + clarithromycin in renal impairment). They address distinct drug-specific interaction mechanisms and remain on the editorial review list.
+- The 527 distinct reference URLs are not all independently confirmed reachable or current. The 211 reference instances dated before 2022 require case-by-case currency review.
+- The connected `RancorHunter/xtool` repository is a fork of `xtool-org/xtool`, a cross-platform Xcode/Swift Package Manager tool for building and deploying iOS apps. It is not a general-purpose JavaScript/HTML project build tool and is not part of the current PrepEd web-app pipeline. No Xtool files were changed.
+
 ## Question inventory
 
 | Category | Current | Target |
 |---|---:|---:|
-| Cardiovascular | 80 | 130 |
-| Respiratory / Infectious | 57 | 90 |
-| Endocrine / Metabolic / Hematology | 56 | 100 |
+| Cardiovascular | 85 | 130 |
+| Respiratory / Infectious | 58 | 90 |
+| Endocrine / Metabolic / Hematology | 57 | 100 |
 | GI / Hepatobiliary | 61 | 80 |
 | Women's Health / Pregnancy / Pediatrics | 73 | 110 |
-| Neurology / Psychiatry | 60 | 80 |
+| Neurology / Psychiatry | 61 | 80 |
 | Musculoskeletal / Rheumatology | 54 | 65 |
 | Renal / Genitourinary | 48 | 65 |
 | Dermatology / HEENT | 41 | 60 |
-| Geriatrics / Prevention / Professional Practice | 40 | 60 |
+| Geriatrics / Prevention / Professional Practice | 41 | 60 |
 | Advanced Pharmacology / Medication Safety | 41 | 60 |
-| Integrated Multisystem | 34 | 60 |
+| Integrated Multisystem | 36 | 60 |
 | Population Health / Screening / Prevention | 40 | 40 |
-| **Total** | **685** | **1,000** |
+| **Total** | **696** | **1,000** |
 
-The bank is 68.5% complete; 315 questions remain. These are PrepEd content-development targets, not official board-exam percentages. All 685 current questions remain `draft`; none is approved for release.
+The bank is 69.6% complete; 304 questions remain. These are PrepEd content-development targets, not official board-exam percentages. All 696 current questions remain `draft`; none is approved for release.
 
 ## Certification blueprints
 
@@ -49,11 +62,11 @@ At the current validation checkpoint:
 - The scanned questions have four distinct A-D options and exactly three distractor explanations mapped to the incorrect option IDs.
 - Taxonomy `bodySystems` and `ageGroups` values are non-empty string arrays.
 - All current items are `draft`.
-- AANPCB eligible question pools currently contain Assess 174, Diagnose 85, Plan 337, and Evaluate 77 questions. ANCC eligible pools currently contain Assessment 169, Diagnosis 83, Planning 107, Implementation 270, and Evaluation 58 questions; each pool exceeds its current scored-domain quota.
+- AANPCB eligible question pools currently contain Assess 179, Diagnose 86, Plan 351, and Evaluate 80 questions. ANCC eligible pools currently contain Assessment 171, Diagnosis 84, Planning 109, Implementation 274, and Evaluation 58 questions; each pool exceeds its current scored-domain quota.
 - The validator checks question structure, category mapping, answer/distractor mapping, references, review statuses, exam-domain mappings, and blueprint arithmetic.
 - The overlap screening script flags repeated normalized subtopics across categories as well as similar stems. A broader manual token-overlap review identified high-confidence near-duplicate learning objectives. The following were rewritten into distinct competencies: normal-colonoscopy interval vs starting age; RSV age 75+ vs adults 50–74 at increased risk; RZV routine age 50+ vs immunosuppression; primary aldosteronism screening vs adrenal incidentaloma follow-up; levothyroxine dose adjustment vs pregnancy monitoring; IDA evaluation vs oral iron dosing; nonvalvular AF anticoagulation vs mechanical-valve anticoagulation; AAA screening vs aneurysm surveillance. Related-but-distinct pairs remain under review. Subsequent new items add HCM treatment and maternal RSV vaccination in subsequent pregnancies. This is a screening aid, not proof that semantic duplicates do not exist.
 
-Latest verified CI is [GitHub Actions run 490](https://github.com/RancorHunter/PrepEd/actions/runs/48440107241): question validation passed, all 65 automated tests passed (0 failed), the overlap screen flagged 1 pair for manual review, and the Playwright Chromium browser smoke test passed. The workflow includes JavaScript syntax checks, schema/metadata validation, simulated-DOM tests, and a real Chromium smoke test. All new content remains `draft`.
+Latest verified CI is [GitHub Actions run 507](https://github.com/RancorHunter/PrepEd/actions/runs/48442411829): question validation passed for 696 questions, all 65 automated tests passed (0 failed), the overlap screen flagged 1 pair for manual review (FNP-APM-0040 / FNP-APM-0041), and the Playwright Chromium browser smoke test passed. The workflow includes JavaScript syntax checks, schema/metadata validation, simulated-DOM tests, and a real Chromium smoke test. All new content remains `draft`.
 
 A prior failure exposed a test expectation error: attempt totals count repeat attempts, while the missed-question list counts distinct question IDs. The test now derives the expected unique missed count from stored attempts.
 
@@ -79,7 +92,7 @@ A prior failure exposed a test expectation error: attempt totals count repeat at
 
 Automated validation is not clinical review. No question has been marked clinically reviewed or approved. Each answer, distractor, clinical pearl, and reference must be reviewed against current authoritative guidance before release.
 
-The bank contains 516 distinct reference URLs and 721 reference instances, 205 of which were published before 2022. Since the 558-question baseline, 127 additional original questions have been added across hematology/pituitary, pediatrics, GI, cardiovascular, respiratory, renal, neurology, musculoskeletal, dermatology/HEENT, geriatrics, advanced pharmacology, and integrated multisystem topics. These additions remain `draft`. A number of reference entries cite guidance published before 2022; age alone does not make a guideline obsolete, but each older citation needs an individual currency check. Specific source maintenance performed during this audit:
+The bank contains 527 distinct reference URLs and 735 reference instances, 211 of which were published before 2022. Since the 558-question baseline, 138 additional original questions have been added across hematology/pituitary, pediatrics, GI, cardiovascular, respiratory, renal, neurology, musculoskeletal, dermatology/HEENT, geriatrics, advanced pharmacology, and integrated multisystem topics. These additions remain `draft`. A number of reference entries cite guidance published before 2022; age alone does not make a guideline obsolete, but each older citation needs an individual currency check. Specific source maintenance performed during this audit:
 - `FNP-MSK-0052`: MRI-first imaging for suspected axial spondyloarthritis checked against the 2025 EULAR imaging update published in 2026.
 - `FNP-MSK-0053`: individualized aerobic and strengthening activity checked against the 2025 EULAR physical-activity update published in 2026.
 - `FNP-MSK-0054`: biologic escalation for persistent enthesitis in psoriatic arthritis checked against the 2023 EULAR PsA recommendations.
