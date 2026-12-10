@@ -16,22 +16,22 @@ Audit baseline commit: `837e92b02057a5a47b4f50ea7a85a1133e55dd75`
 
 | Category | Current | Target |
 |---|---:|---:|
-| Cardiovascular | 78 | 130 |
-| Respiratory / Infectious | 55 | 90 |
-| Endocrine / Metabolic / Hematology | 54 | 100 |
-| GI / Hepatobiliary | 58 | 80 |
-| Women's Health / Pregnancy / Pediatrics | 72 | 110 |
-| Neurology / Psychiatry | 58 | 80 |
+| Cardiovascular | 80 | 130 |
+| Respiratory / Infectious | 57 | 90 |
+| Endocrine / Metabolic / Hematology | 56 | 100 |
+| GI / Hepatobiliary | 61 | 80 |
+| Women's Health / Pregnancy / Pediatrics | 73 | 110 |
+| Neurology / Psychiatry | 60 | 80 |
 | Musculoskeletal / Rheumatology | 54 | 65 |
-| Renal / Genitourinary | 47 | 65 |
-| Dermatology / HEENT | 39 | 60 |
-| Geriatrics / Prevention / Professional Practice | 39 | 60 |
-| Advanced Pharmacology / Medication Safety | 39 | 60 |
+| Renal / Genitourinary | 48 | 65 |
+| Dermatology / HEENT | 41 | 60 |
+| Geriatrics / Prevention / Professional Practice | 40 | 60 |
+| Advanced Pharmacology / Medication Safety | 41 | 60 |
 | Integrated Multisystem | 34 | 60 |
 | Population Health / Screening / Prevention | 40 | 40 |
-| **Total** | **667** | **1,000** |
+| **Total** | **685** | **1,000** |
 
-The bank is 66.7% complete; 333 questions remain. These are PrepEd content-development targets, not official board-exam percentages. All 667 current questions remain `draft`; none is approved for release.
+The bank is 68.5% complete; 315 questions remain. These are PrepEd content-development targets, not official board-exam percentages. All 685 current questions remain `draft`; none is approved for release.
 
 ## Certification blueprints
 
@@ -43,17 +43,17 @@ The bank is 66.7% complete; 333 questions remain. These are PrepEd content-devel
 ## Structural and automated QA
 
 At the current validation checkpoint:
-- All 667 questions parse from the 13 JSON category files.
-- All 667 question IDs and all 667 normalized subtopics are unique.
+- All 685 questions parse from the 13 JSON category files.
+- All 685 question IDs and all 685 normalized subtopics are unique.
 - Metadata authored counts match the category file counts.
 - The scanned questions have four distinct A-D options and exactly three distractor explanations mapped to the incorrect option IDs.
 - Taxonomy `bodySystems` and `ageGroups` values are non-empty string arrays.
 - All current items are `draft`.
-- AANPCB eligible question pools currently contain Assess 174, Diagnose 85, Plan 323, and Evaluate 73 questions. ANCC eligible pools currently contain Assessment 169, Diagnosis 83, Planning 99, Implementation 264, and Evaluation 54 questions; each pool exceeds its current scored-domain quota.
+- AANPCB eligible question pools currently contain Assess 174, Diagnose 85, Plan 337, and Evaluate 77 questions. ANCC eligible pools currently contain Assessment 169, Diagnosis 83, Planning 107, Implementation 270, and Evaluation 58 questions; each pool exceeds its current scored-domain quota.
 - The validator checks question structure, category mapping, answer/distractor mapping, references, review statuses, exam-domain mappings, and blueprint arithmetic.
 - The overlap screening script flags repeated normalized subtopics across categories as well as similar stems. A broader manual token-overlap review identified high-confidence near-duplicate learning objectives. The following were rewritten into distinct competencies: normal-colonoscopy interval vs starting age; RSV age 75+ vs adults 50–74 at increased risk; RZV routine age 50+ vs immunosuppression; primary aldosteronism screening vs adrenal incidentaloma follow-up; levothyroxine dose adjustment vs pregnancy monitoring; IDA evaluation vs oral iron dosing; nonvalvular AF anticoagulation vs mechanical-valve anticoagulation; AAA screening vs aneurysm surveillance. Related-but-distinct pairs remain under review. Subsequent new items add HCM treatment and maternal RSV vaccination in subsequent pregnancies. This is a screening aid, not proof that semantic duplicates do not exist.
 
-Latest verified CI is [GitHub Actions run 474](https://github.com/RancorHunter/PrepEd/actions/runs/48432680240): question validation passed, all 63 automated tests passed (0 failed), the overlap screen flagged 0 pairs, and the Playwright Chromium browser smoke test passed. The workflow includes JavaScript syntax checks, schema/metadata validation, simulated-DOM tests, and a real Chromium smoke test. All new content remains `draft`.
+Latest verified CI is [GitHub Actions run 490](https://github.com/RancorHunter/PrepEd/actions/runs/48440107241): question validation passed, all 65 automated tests passed (0 failed), the overlap screen flagged 1 pair for manual review, and the Playwright Chromium browser smoke test passed. The workflow includes JavaScript syntax checks, schema/metadata validation, simulated-DOM tests, and a real Chromium smoke test. All new content remains `draft`.
 
 A prior failure exposed a test expectation error: attempt totals count repeat attempts, while the missed-question list counts distinct question IDs. The test now derives the expected unique missed count from stored attempts.
 
@@ -79,7 +79,7 @@ A prior failure exposed a test expectation error: attempt totals count repeat at
 
 Automated validation is not clinical review. No question has been marked clinically reviewed or approved. Each answer, distractor, clinical pearl, and reference must be reviewed against current authoritative guidance before release.
 
-The bank contains 502 distinct reference URLs and 695 reference instances, 205 of which were published before 2022. Since the 558-question baseline, 109 additional original questions have been added across hematology/pituitary, pediatrics, GI, cardiovascular, respiratory, renal, neurology, musculoskeletal, dermatology/HEENT, geriatrics, advanced pharmacology, and integrated multisystem topics. These additions remain `draft`. A number of reference entries cite guidance published before 2022; age alone does not make a guideline obsolete, but each older citation needs an individual currency check. Specific source maintenance performed during this audit:
+The bank contains 516 distinct reference URLs and 721 reference instances, 205 of which were published before 2022. Since the 558-question baseline, 127 additional original questions have been added across hematology/pituitary, pediatrics, GI, cardiovascular, respiratory, renal, neurology, musculoskeletal, dermatology/HEENT, geriatrics, advanced pharmacology, and integrated multisystem topics. These additions remain `draft`. A number of reference entries cite guidance published before 2022; age alone does not make a guideline obsolete, but each older citation needs an individual currency check. Specific source maintenance performed during this audit:
 - `FNP-MSK-0052`: MRI-first imaging for suspected axial spondyloarthritis checked against the 2025 EULAR imaging update published in 2026.
 - `FNP-MSK-0053`: individualized aerobic and strengthening activity checked against the 2025 EULAR physical-activity update published in 2026.
 - `FNP-MSK-0054`: biologic escalation for persistent enthesitis in psoriatic arthritis checked against the 2023 EULAR PsA recommendations.
@@ -152,7 +152,18 @@ The bank contains 502 distinct reference URLs and 695 reference instances, 205 o
 - `FNP-CV-0031`: updated cardiac tamponade/pericardial disease reference to the 2025 ESC myocarditis and pericarditis guideline.
 - `FNP-EMH-0021`: the 2008 Endocrine Society Cushing syndrome guideline remains listed on the Society's official guideline page; it was not replaced by a narrower 2026 consensus statement.
 
-These targeted checks do not establish that all 667 questions have been clinically validated. Qualified clinical review remains required.
+- `FNP-CV-0079` and `FNP-CV-0080`: normoxic ACS oxygen use checked against the 2025 ACC/AHA ACS guideline; reassessment of long-term beta-blocker therapy checked against the 2023 chronic coronary disease guideline and metoprolol taper instructions checked against DailyMed.
+- `FNP-EMH-0056` and `FNP-EMH-0057`: continuation of SGLT2 inhibitor therapy as eGFR falls below 20 and GLP-1 receptor agonist use in diabetic CKD checked against the 2026 ADA Standards of Care.
+- `FNP-GI-0059`: EoE response assessment with symptoms, endoscopy, and histology checked against the 2025 ACG guideline.
+- `FNP-NP-0059` and `FNP-NP-0060`: post-thrombectomy blood-pressure strategy and avoidance of intensive glucose targets checked against the 2026 AHA/ASA acute ischemic stroke guideline.
+- `FNP-RI-0057` and `FNP-RI-0058`: antibiotic decisions in viral-positive outpatient CAP and minimum duration for clinically stable nonsevere inpatient CAP checked against the 2025 ATS guideline.
+- `FNP-GPP-0040`: exercise interventions for community-dwelling older adults at increased fall risk checked against the 2024 USPSTF recommendation.
+- `FNP-WHP-0073`: acute treatment timing and immediate-release oral nifedipine for postpartum severe hypertension without IV access checked against ACOG Committee Opinion 767.
+- `FNP-DH-0040` and `FNP-DH-0041`: proactive intermittent topical corticosteroid maintenance and roflumilast cream use in adult atopic dermatitis checked against the AAD topical-therapy guideline and 2025 focused update.
+- `FNP-RGU-0048`: potassium monitoring after finerenone initiation checked against KDIGO 2024 and current DailyMed prescribing information.
+- `FNP-APM-0040` and `FNP-APM-0041`: finerenone with strong CYP3A4 inhibitors and colchicine with clarithromycin in renal impairment checked against current DailyMed prescribing information. The overlap tool flags this pair because both involve CYP3A4 inhibitor interactions; manual review found distinct drugs, contraindication contexts, and clinical risks, so they remain related-but-distinct rather than duplicate questions.
+
+These targeted checks do not establish that all 685 questions have been clinically validated. Qualified clinical review remains required.
 
 ## Development tool assessment
 
@@ -161,7 +172,7 @@ These targeted checks do not establish that all 667 questions have been clinical
 
 ## Remaining work and release blockers
 
-1. Complete the remaining 333 original FNP questions while maintaining the 13-category targets and separate AANPCB/ANCC mappings.
+1. Complete the remaining 315 original FNP questions while maintaining the 13-category targets and separate AANPCB/ANCC mappings.
 2. Continue item-by-item clinical and reference-currency review; retain draft status until qualified review is completed.
 3. Expand real-browser testing to Safari/Firefox and physical devices; the current automated browser test uses Chromium and a mobile viewport emulation.
 4. Recheck all mock exam quotas, scoring, progress persistence, and UI behavior after content changes.
