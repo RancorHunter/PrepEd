@@ -3128,5 +3128,450 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0043",
+    "stem": "A 55-year-old with cirrhosis from metabolic dysfunction-associated steatotic liver disease has no history of hepatitis A infection or vaccination. Which preventive-care action is recommended by the 2026 ACG guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Test for hepatitis A immunity and vaccinate if the patient is not immune"
+      },
+      {
+        "id": "B",
+        "text": "Avoid hepatitis A vaccination because chronic liver disease increases vaccine toxicity"
+      },
+      {
+        "id": "C",
+        "text": "Wait for a hepatitis A exposure before discussing vaccination"
+      },
+      {
+        "id": "D",
+        "text": "Use antiviral medication instead of vaccination"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 ACG guideline recommends testing patients with cirrhosis for hepatitis A immunity and vaccinating those who are not immune to prevent acute hepatitis A, which can cause severe illness in chronic liver disease.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Testing for HAV immunity and vaccination of nonimmune patients are recommended in cirrhosis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Chronic liver disease is an indication for vaccination, not a reason to avoid it."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Preventive vaccination should occur before exposure rather than waiting for an exposure event."
+        }
+      ]
+    },
+    "clinicalPearl": "Assess hepatitis A immunity in cirrhosis and vaccinate nonimmune patients to prevent acute hepatitis.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Preventive Care in Cirrhosis",
+        "organization": "American College of Gastroenterology",
+        "url": "https://doi.org/10.14309/ajg.0000000000004186",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "hepatitis A immunity testing and vaccination in cirrhosis",
+      "bodySystems": [
+        "hepatic",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0044",
+    "stem": "A 52-year-old with cirrhosis has never received an RSV vaccine. The patient has no chronic lung or heart disease and asks whether cirrhosis changes vaccine recommendations. Which approach is recommended by the 2026 ACG preventive-care guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Offer a single dose of RSV vaccine because adults with cirrhosis aged 50 years and older are eligible"
+      },
+      {
+        "id": "B",
+        "text": "Wait until age 75 because cirrhosis does not affect RSV risk"
+      },
+      {
+        "id": "C",
+        "text": "Give RSV vaccine every year"
+      },
+      {
+        "id": "D",
+        "text": "Give two doses four weeks apart"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 ACG guideline recommends RSV immunization for patients with cirrhosis aged 50 years and older. The CDC adult RSV recommendation includes adults aged 50 to 74 at increased risk of severe RSV illness; chronic liver disease is a risk factor. RSV vaccine is currently a single dose, not an annual vaccine.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Patients with cirrhosis aged 50 years and older are included in the ACG recommendation for RSV immunization."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Waiting until age 75 overlooks the increased-risk recommendation for adults aged 50–74."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "RSV vaccine is not currently an annual vaccine."
+        }
+      ]
+    },
+    "clinicalPearl": "Cirrhosis is a risk factor for severe RSV illness; offer a single RSV vaccine dose to eligible adults aged 50 years and older.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Preventive Care in Cirrhosis",
+        "organization": "American College of Gastroenterology",
+        "url": "https://doi.org/10.14309/ajg.0000000000004186",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "RSV immunization in adults aged 50 years and older with cirrhosis",
+      "bodySystems": [
+        "hepatic",
+        "respiratory",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0045",
+    "stem": "A 68-year-old with cirrhosis has unintentional weight loss and reduced muscle mass. Dietary history suggests inadequate calorie and protein intake. Which intervention is suggested by the 2026 ACG preventive-care guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dietitian-guided nutrition interventions with adequate individualized protein and calorie targets"
+      },
+      {
+        "id": "B",
+        "text": "Severe protein restriction to prevent hepatic encephalopathy"
+      },
+      {
+        "id": "C",
+        "text": "A fixed low-calorie diet regardless of nutritional status"
+      },
+      {
+        "id": "D",
+        "text": "Avoid dietitian referral because nutritional interventions do not affect cirrhosis outcomes"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 ACG guideline suggests dietitian-guided nutrition interventions that include adequate protein and calorie targets for patients with cirrhosis. Protein restriction is not recommended as a routine strategy because it can worsen sarcopenia and malnutrition.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Dietitian-guided nutrition with adequate protein and calories is recommended to address malnutrition and muscle loss."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Routine protein restriction can worsen sarcopenia and is not recommended for hepatic encephalopathy prevention."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Calorie targets should be individualized to nutritional status and clinical needs."
+        }
+      ]
+    },
+    "clinicalPearl": "In cirrhosis, use dietitian-guided nutrition with adequate protein and calories; avoid routine protein restriction.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Preventive Care in Cirrhosis",
+        "organization": "American College of Gastroenterology",
+        "url": "https://doi.org/10.14309/ajg.0000000000004186",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "dietitian-guided nutrition with adequate protein and calories in cirrhosis",
+      "bodySystems": [
+        "hepatic",
+        "nutrition"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0046",
+    "stem": "A 70-year-old with compensated cirrhosis and sarcopenia is ambulatory and medically stable. The patient asks which activity program can improve muscle health and physical function. Which intervention is suggested by the 2026 ACG guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Structured aerobic and resistance exercise"
+      },
+      {
+        "id": "B",
+        "text": "Complete avoidance of resistance activity"
+      },
+      {
+        "id": "C",
+        "text": "Bed rest with passive range of motion only"
+      },
+      {
+        "id": "D",
+        "text": "High-intensity exercise without assessing clinical stability"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 ACG guideline suggests structured aerobic and resistance exercise for ambulatory patients with cirrhosis to improve muscle health and physical function. Exercise should be individualized to functional capacity, comorbidities, and safety.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The guideline suggests both aerobic and resistance exercise for ambulatory patients with cirrhosis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Avoiding resistance activity does not address sarcopenia and muscle loss."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Bed rest promotes deconditioning and does not improve muscle health."
+        }
+      ]
+    },
+    "clinicalPearl": "For ambulatory patients with cirrhosis, structured aerobic and resistance exercise can improve muscle health and physical function.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Preventive Care in Cirrhosis",
+        "organization": "American College of Gastroenterology",
+        "url": "https://doi.org/10.14309/ajg.0000000000004186",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "structured aerobic and resistance exercise to improve muscle health in cirrhosis",
+      "bodySystems": [
+        "hepatic",
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0047",
+    "stem": "A 64-year-old with cirrhosis has osteoporosis confirmed by DXA and a high fracture risk. There is no contraindication to bisphosphonate therapy. Which treatment is suggested by the 2026 ACG preventive-care guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Treat osteoporosis with a bisphosphonate to reduce fracture risk"
+      },
+      {
+        "id": "B",
+        "text": "Avoid all osteoporosis medication because cirrhosis is present"
+      },
+      {
+        "id": "C",
+        "text": "Use calcium supplements alone as the only treatment"
+      },
+      {
+        "id": "D",
+        "text": "Use chronic systemic corticosteroids to improve bone density"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 ACG guideline suggests treatment of osteoporosis with bisphosphonates in patients with cirrhosis to reduce fracture risk. Treatment should be individualized based on renal function, fracture risk, contraindications, and the patient's overall clinical status.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Bisphosphonates are suggested for osteoporosis in cirrhosis to reduce fracture risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Cirrhosis does not automatically contraindicate osteoporosis treatment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Calcium alone is not adequate treatment for established osteoporosis at high fracture risk."
+        }
+      ]
+    },
+    "clinicalPearl": "Cirrhosis does not preclude osteoporosis treatment; consider bisphosphonates when indicated to reduce fracture risk.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Preventive Care in Cirrhosis",
+        "organization": "American College of Gastroenterology",
+        "url": "https://doi.org/10.14309/ajg.0000000000004186",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "bisphosphonate treatment of osteoporosis in patients with cirrhosis",
+      "bodySystems": [
+        "hepatic",
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0048",
+    "stem": "A 59-year-old with cirrhosis and alcohol use disorder is hospitalized for decompensation. The patient is medically stabilized and plans to continue outpatient care after discharge. Which intervention is suggested by the 2026 ACG preventive-care guideline to reduce alcohol use after discharge?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arrange post-discharge behavioral therapy for alcohol use reduction"
+      },
+      {
+        "id": "B",
+        "text": "Rely only on written advice to stop drinking"
+      },
+      {
+        "id": "C",
+        "text": "Delay all alcohol-use treatment until the next annual visit"
+      },
+      {
+        "id": "D",
+        "text": "Recommend alcohol use in moderation to prevent withdrawal"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 ACG guideline suggests post-discharge behavioral therapy for reduction of alcohol use in patients hospitalized with cirrhosis and alcohol use disorder. Ongoing treatment and coordination of addiction care are important components of reducing recurrent decompensation.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Post-discharge behavioral therapy is suggested to reduce alcohol use in hospitalized patients with cirrhosis and AUD."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Written advice alone is insufficient and does not replace structured behavioral treatment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Treatment should be arranged during the transition from hospital to outpatient care rather than delayed for a year."
+        }
+      ]
+    },
+    "clinicalPearl": "For patients hospitalized with cirrhosis and AUD, arrange post-discharge behavioral therapy to support alcohol-use reduction.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Preventive Care in Cirrhosis",
+        "organization": "American College of Gastroenterology",
+        "url": "https://doi.org/10.14309/ajg.0000000000004186",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "post-discharge behavioral therapy for alcohol use disorder in cirrhosis",
+      "bodySystems": [
+        "hepatic",
+        "behavioral"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
