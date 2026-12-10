@@ -4444,5 +4444,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0061",
+    "stem": "A 28-year-old has experienced a first unprovoked generalized tonic-clonic seizure. Neurologic examination, brain MRI, and EEG are normal, and there is no prior brain injury, nocturnal seizure, or other identified recurrence risk factor. Which approach to long-term antiseizure medication is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Start lifelong antiseizure medication because any first unprovoked seizure establishes epilepsy"
+      },
+      {
+        "id": "B",
+        "text": "Use shared decision-making about recurrence risk and treatment benefits and harms; deferring immediate medication is reasonable in this lower-risk patient"
+      },
+      {
+        "id": "C",
+        "text": "Never prescribe antiseizure medication after a first unprovoked seizure"
+      },
+      {
+        "id": "D",
+        "text": "Start two antiseizure medications to eliminate the risk of recurrence"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The AAN/AES guideline recommends individualized decision-making after a first unprovoked seizure. Immediate antiseizure medication reduces the risk of recurrence during the first 2 years but does not improve the likelihood of long-term sustained remission. Risk factors such as epileptiform EEG findings, a significant imaging abnormality, prior brain insult, or a nocturnal seizure increase recurrence risk. With normal MRI and EEG and no additional risk factors, deferring medication after informed discussion is reasonable.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A single unprovoked seizure does not automatically establish epilepsy in every patient, and lifelong treatment is not mandatory; recurrence risk and patient preferences guide the decision."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Antiseizure medication can be appropriate after a first seizure when recurrence risk or patient circumstances justify treatment; it should not be categorically withheld."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Starting two medications is not appropriate routine treatment after a first unprovoked seizure and would add adverse-effect burden without established benefit."
+        }
+      ]
+    },
+    "clinicalPearl": "After a first unprovoked seizure, individualize antiseizure medication decisions: immediate treatment lowers short-term recurrence but does not improve long-term sustained remission.",
+    "references": [
+      {
+        "title": "Evidence-Based Guideline: Management of an Unprovoked First Seizure in Adults",
+        "organization": "American Academy of Neurology and American Epilepsy Society",
+        "url": "https://doi.org/10.1212/WNL.0000000000001487",
+        "year": 2015,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "individualized antiseizure medication decision after a first unprovoked seizure",
+      "bodySystems": [
+        "neurological"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

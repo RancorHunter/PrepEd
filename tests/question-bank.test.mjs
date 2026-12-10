@@ -430,6 +430,7 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   const roflumilast = dermatology.find(item => item.questionId === "FNP-DH-0041");
   const adMaintenance = dermatology.find(item => item.questionId === "FNP-DH-0040");
   const strokeGlucose = neurology.find(item => item.questionId === "FNP-NP-0060");
+  const firstSeizureDecision = neurology.find(item => item.questionId === "FNP-NP-0061");
   const respiratory = read("data/fnp/questions/respiratory-infectious.json");
   const geriatrics = read("data/fnp/questions/geriatrics-prevention-professional-mixed.json");
   const women = read("data/fnp/questions/womens-health-pregnancy-pediatrics.json");
@@ -495,6 +496,8 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   assert.match(adMaintenance.rationale.correctAnswer, /intermittent use of medium-potency topical corticosteroids/i);
   assert.equal(strokeGlucose.correctOptionId, "B");
   assert.match(strokeGlucose.rationale.correctAnswer, /does not recommend intensive glucose control/i);
+  assert.equal(firstSeizureDecision.correctOptionId, "B");
+  assert.match(firstSeizureDecision.rationale.correctAnswer, /does not improve the likelihood of long-term sustained remission/i);
   assert.equal(finerenoneMonitoring.correctOptionId, "B");
   assert.match(finerenoneMonitoring.rationale.correctAnswer, /1 month after initiation and then every 4 months/i);
   assert.equal(finerenoneInteraction.correctOptionId, "B");
