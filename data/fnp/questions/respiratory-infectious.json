@@ -4200,5 +4200,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0059",
+    "stem": "A 50-year-old with loud snoring, witnessed apneas, and excessive daytime sleepiness has a high clinical probability of obstructive sleep apnea. A technically adequate home sleep apnea test is negative. What is the most appropriate next diagnostic step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Exclude obstructive sleep apnea because the home test was negative"
+      },
+      {
+        "id": "B",
+        "text": "Obtain in-laboratory polysomnography because a negative home sleep apnea test does not exclude OSA when clinical suspicion remains high"
+      },
+      {
+        "id": "C",
+        "text": "Repeat home testing annually without further evaluation"
+      },
+      {
+        "id": "D",
+        "text": "Diagnose OSA based only on the STOP-BANG score and begin CPAP without objective testing"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The AASM diagnostic guideline recommends polysomnography after a single negative, inconclusive, or technically inadequate home sleep apnea test when OSA is still suspected. Home testing can underestimate disease severity and should not be used to rule out OSA in a patient with persistent high clinical suspicion.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A negative home sleep apnea test does not rule out OSA when symptoms and pretest probability remain high; in-laboratory polysomnography is the next step."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Repeating home testing without resolving persistent clinical suspicion delays diagnosis and is not the recommended next step after a negative study."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Risk-screening tools such as STOP-BANG estimate pretest probability but do not establish the diagnosis; objective sleep testing is required."
+        }
+      ]
+    },
+    "clinicalPearl": "If a home sleep apnea test is negative or inconclusive but clinical suspicion for OSA remains high, obtain in-laboratory polysomnography.",
+    "references": [
+      {
+        "title": "Clinical Practice Guideline for Diagnostic Testing for Adult Obstructive Sleep Apnea",
+        "organization": "American Academy of Sleep Medicine",
+        "url": "https://doi.org/10.5664/jcsm.6506",
+        "year": 2017,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "in-laboratory polysomnography after a negative home sleep apnea test with persistent clinical suspicion",
+      "bodySystems": [
+        "respiratory",
+        "neurological"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
