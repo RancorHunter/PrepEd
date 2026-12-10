@@ -3,7 +3,7 @@
 Audit date: 2026-12-09  
 Repository: `RancorHunter/PrepEd`  
 Working branch: `feat/fnp-question-bank-foundation`  
-Audit baseline commit: `7ebbe10bdbaa34bb80c084084a1d52d0d692e6c1`
+Audit baseline commit: `837e92b02057a5a47b4f50ea7a85a1133e55dd75`
 
 ## Repository and branch status
 
@@ -44,7 +44,7 @@ The bank is 66.7% complete; 333 questions remain. These are PrepEd content-devel
 
 At the current validation checkpoint:
 - All 667 questions parse from the 13 JSON category files.
-- All 655 question IDs and all 655 normalized subtopics are unique.
+- All 667 question IDs and all 667 normalized subtopics are unique.
 - Metadata authored counts match the category file counts.
 - The scanned questions have four distinct A-D options and exactly three distractor explanations mapped to the incorrect option IDs.
 - Taxonomy `bodySystems` and `ageGroups` values are non-empty string arrays.
@@ -53,7 +53,7 @@ At the current validation checkpoint:
 - The validator checks question structure, category mapping, answer/distractor mapping, references, review statuses, exam-domain mappings, and blueprint arithmetic.
 - The overlap screening script flags repeated normalized subtopics across categories as well as similar stems. A broader manual token-overlap review identified high-confidence near-duplicate learning objectives. The following were rewritten into distinct competencies: normal-colonoscopy interval vs starting age; RSV age 75+ vs adults 50–74 at increased risk; RZV routine age 50+ vs immunosuppression; primary aldosteronism screening vs adrenal incidentaloma follow-up; levothyroxine dose adjustment vs pregnancy monitoring; IDA evaluation vs oral iron dosing; nonvalvular AF anticoagulation vs mechanical-valve anticoagulation; AAA screening vs aneurysm surveillance. Related-but-distinct pairs remain under review. Subsequent new items add HCM treatment and maternal RSV vaccination in subsequent pregnancies. This is a screening aid, not proof that semantic duplicates do not exist.
 
-Latest verified CI is [GitHub Actions run 468](https://github.com/RancorHunter/PrepEd/actions/runs/48431804588): question validation passed, all 59 automated tests passed (0 failed), the overlap screen flagged 0 pairs, and the Playwright Chromium browser smoke test passed. The workflow includes JavaScript syntax checks, schema/metadata validation, simulated-DOM tests, and a real Chromium smoke test. All new content remains `draft`.
+Latest verified CI is [GitHub Actions run 474](https://github.com/RancorHunter/PrepEd/actions/runs/48432680240): question validation passed, all 63 automated tests passed (0 failed), the overlap screen flagged 0 pairs, and the Playwright Chromium browser smoke test passed. The workflow includes JavaScript syntax checks, schema/metadata validation, simulated-DOM tests, and a real Chromium smoke test. All new content remains `draft`.
 
 A prior failure exposed a test expectation error: attempt totals count repeat attempts, while the missed-question list counts distinct question IDs. The test now derives the expected unique missed count from stored attempts.
 
@@ -161,7 +161,7 @@ These targeted checks do not establish that all 667 questions have been clinical
 
 ## Remaining work and release blockers
 
-1. Complete the remaining 345 original FNP questions while maintaining the 13-category targets and separate AANPCB/ANCC mappings.
+1. Complete the remaining 333 original FNP questions while maintaining the 13-category targets and separate AANPCB/ANCC mappings.
 2. Continue item-by-item clinical and reference-currency review; retain draft status until qualified review is completed.
 3. Expand real-browser testing to Safari/Firefox and physical devices; the current automated browser test uses Chromium and a mobile viewport emulation.
 4. Recheck all mock exam quotas, scoring, progress persistence, and UI behavior after content changes.
