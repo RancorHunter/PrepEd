@@ -4536,5 +4536,86 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0063",
+    "stem": "A 58-year-old with compensated cirrhosis has subtle attention and processing-speed difficulties. Psychometric testing supports minimal hepatic encephalopathy; the patient has never had an episode of overt hepatic encephalopathy. Lactulose was started 6 weeks ago. The patient reports taking it consistently, having 2–3 soft stools daily, and making fewer work-related errors without diarrhea or dehydration. Which follow-up approach is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Add rifaximin now to prevent the first episode of overt hepatic encephalopathy"
+      },
+      {
+        "id": "B",
+        "text": "Continue lactulose because the patient is benefiting and tolerating it, and reassess adherence and cognitive or functional response"
+      },
+      {
+        "id": "C",
+        "text": "Stop lactulose because treatment is not recommended for minimal hepatic encephalopathy"
+      },
+      {
+        "id": "D",
+        "text": "Increase lactulose until the patient has at least 5–6 watery stools each day"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2026 ACG preventive-care guideline suggests lactulose rather than no treatment for patients with cirrhosis and minimal hepatic encephalopathy. Response should be reassessed after an initial therapeutic trial, including adherence and symptom or functional improvement. In a patient who is benefiting and tolerating therapy, continuing lactulose is reasonable. Rifaximin is not recommended as primary prevention of a first episode of overt hepatic encephalopathy.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Rifaximin is used as an adjunct to reduce recurrence in patients with overt hepatic encephalopathy despite lactulose; it is not recommended for primary prevention of a first overt episode in minimal disease."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The 2026 ACG guideline conditionally suggests lactulose for minimal hepatic encephalopathy rather than no treatment, with reassessment of response."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The goal is not profuse diarrhea. Excessive lactulose can cause dehydration and electrolyte disturbances; this patient already has a reasonable stool response without adverse effects."
+        }
+      ]
+    },
+    "clinicalPearl": "For minimal hepatic encephalopathy, consider a therapeutic trial of lactulose and reassess adherence and functional response; do not add rifaximin solely to prevent a first overt episode.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Preventive Care for Patients With Cirrhosis",
+        "organization": "American College of Gastroenterology",
+        "url": "https://doi.org/10.14309/ajg.0000000000004186",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      },
+      {
+        "title": "ACG Guideline Highlights: Preventive Care for Patients with Cirrhosis",
+        "organization": "American College of Gastroenterology",
+        "url": "https://webfiles.gi.org/GuidelineHighlights/PreventiveCareCirrhosisGH.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "follow-up assessment of lactulose response in minimal hepatic encephalopathy",
+      "bodySystems": [
+        "gastrointestinal",
+        "neurologic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
