@@ -4156,5 +4156,87 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0058",
+    "stem": "A 46-year-old reports progressively increasing shoe and ring size, coarsening facial features, excessive sweating, obstructive sleep apnea, and newly diagnosed type 2 diabetes. Which initial biochemical test is most appropriate to evaluate for acromegaly?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Measure serum insulin-like growth factor 1 (IGF-1) using an age-adjusted reference range"
+      },
+      {
+        "id": "B",
+        "text": "Obtain a single random growth hormone level as the definitive screening test"
+      },
+      {
+        "id": "C",
+        "text": "Order pituitary MRI before biochemical testing"
+      },
+      {
+        "id": "D",
+        "text": "Perform a growth hormone suppression test before measuring IGF-1"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Age-adjusted serum IGF-1 is the preferred initial biochemical test when acromegaly is suspected because it reflects integrated growth hormone secretion and is more stable than random GH. If IGF-1 is elevated or equivocal, repeat testing and/or an oral glucose tolerance test with GH suppression can help confirm the diagnosis. Pituitary imaging follows biochemical evaluation.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Random GH secretion is pulsatile and a single random value is not recommended as the initial diagnostic test; it can be misleading."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Pituitary MRI should follow biochemical evidence of acromegaly; imaging first can identify incidental lesions that do not establish hormone excess."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "An oral glucose tolerance test assessing GH suppression is a confirmatory test for elevated or equivocal IGF-1, not the preferred initial screening test."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen suspected acromegaly with age-adjusted serum IGF-1; do not rely on a random GH level, and obtain pituitary imaging after biochemical evaluation.",
+    "references": [
+      {
+        "title": "Consensus on criteria for acromegaly diagnosis and remission",
+        "organization": "Pituitary Society and Growth Hormone Research Society consensus group",
+        "url": "https://doi.org/10.1007/s11102-023-01360-1",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "Acromegaly: An Endocrine Society Clinical Practice Guideline",
+        "organization": "Endocrine Society",
+        "url": "https://doi.org/10.1210/jc.2014-2700",
+        "year": 2014,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "age-adjusted IGF-1 as the initial biochemical test for suspected acromegaly",
+      "bodySystems": [
+        "endocrine",
+        "musculoskeletal",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

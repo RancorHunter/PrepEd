@@ -441,6 +441,7 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   const hfimpEF = cardiovascular.find(item => item.questionId === "FNP-CV-0081");
   const betaBlocker = cardiovascular.find(item => item.questionId === "FNP-CV-0080");
   const sglt2 = endocrine.find(item => item.questionId === "FNP-EMH-0056");
+  const acromegaly = endocrine.find(item => item.questionId === "FNP-EMH-0058");
   const glp1 = endocrine.find(item => item.questionId === "FNP-EMH-0057");
   const eoe = gastrointestinal.find(item => item.questionId === "FNP-GI-0059");
   const hPyloriCure = gastrointestinal.find(item => item.questionId === "FNP-GI-0061");
@@ -454,6 +455,8 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   assert.match(hfimpEF.rationale.correctAnswer, /continuing guideline-directed medical therapy/i);
   assert.ok(betaBlocker.references.some(reference => reference.url.includes("dailymed.nlm.nih.gov")));
   assert.equal(sglt2.correctOptionId, "A");
+  assert.equal(acromegaly.correctOptionId, "A");
+  assert.match(acromegaly.rationale.correctAnswer, /age-adjusted serum IGF-1/i);
   assert.match(sglt2.rationale.correctAnswer, /continued safely until kidney failure/i);
   assert.equal(sglt2.reviewStatus, "draft");
   assert.equal(glp1.correctOptionId, "A");
