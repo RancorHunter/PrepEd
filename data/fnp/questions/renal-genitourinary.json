@@ -3474,5 +3474,86 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0048",
+    "stem": "A 59-year-old with type 2 diabetes and albuminuric chronic kidney disease starts finerenone 10 mg daily. Baseline eGFR is 42 mL/min/1.73 m² and serum potassium is 4.6 mmol/L. According to KDIGO guidance and the prescribing information, when should serum potassium be rechecked?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only if muscle weakness or palpitations develop"
+      },
+      {
+        "id": "B",
+        "text": "At approximately 4 weeks (1 month) after initiation and then periodically, with KDIGO suggesting every 4 months if stable"
+      },
+      {
+        "id": "C",
+        "text": "After 12 months because finerenone does not affect potassium"
+      },
+      {
+        "id": "D",
+        "text": "Every 24 hours indefinitely in all stable outpatients"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Finerenone can cause hyperkalemia. KDIGO 2024 recommends checking serum potassium 1 month after initiation and then every 4 months when stable. The U.S. prescribing information also directs clinicians to measure potassium 4 weeks after initiation and after dose adjustments, then periodically throughout treatment.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Hyperkalemia may be asymptomatic until it becomes clinically significant; monitoring should be scheduled rather than triggered only by symptoms."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Waiting 12 months is too long and does not follow KDIGO or the prescribing information; early monitoring is needed after initiation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Daily monitoring is not required for a stable outpatient; the recommended initial check is at 4 weeks, followed by periodic monitoring."
+        }
+      ]
+    },
+    "clinicalPearl": "Check serum potassium 4 weeks after starting or adjusting finerenone; if stable, KDIGO suggests monitoring every 4 months.",
+    "references": [
+      {
+        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "organization": "Kidney Disease: Improving Global Outcomes",
+        "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "Kerendia (finerenone) tablets: U.S. prescribing information",
+        "organization": "U.S. National Library of Medicine, DailyMed",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fc726765-5d5a-4d6e-b037-b847bda9fb7c",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "serum potassium monitoring after finerenone initiation for diabetic chronic kidney disease",
+      "bodySystems": [
+        "renal",
+        "endocrine"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

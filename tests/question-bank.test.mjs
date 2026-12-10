@@ -418,6 +418,8 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   const endocrine = read("data/fnp/questions/endocrine-metabolic-hematology.json");
   const gastrointestinal = read("data/fnp/questions/gastrointestinal-hepatobiliary.json");
   const neurology = read("data/fnp/questions/neurology-psychiatry.json");
+  const renal = read("data/fnp/questions/renal-genitourinary.json");
+  const finerenoneMonitoring = renal.find(item => item.questionId === "FNP-RGU-0048");
   const dermatology = read("data/fnp/questions/dermatology-heent.json");
   const adMaintenance = dermatology.find(item => item.questionId === "FNP-DH-0040");
   const strokeGlucose = neurology.find(item => item.questionId === "FNP-NP-0060");
@@ -468,6 +470,8 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   assert.match(adMaintenance.rationale.correctAnswer, /intermittent use of medium-potency topical corticosteroids/i);
   assert.equal(strokeGlucose.correctOptionId, "B");
   assert.match(strokeGlucose.rationale.correctAnswer, /does not recommend intensive glucose control/i);
+  assert.equal(finerenoneMonitoring.correctOptionId, "B");
+  assert.match(finerenoneMonitoring.rationale.correctAnswer, /1 month after initiation and then every 4 months/i);
 });
 
 test("AANPCB-eligible questions have one age tag and mock exams match published age marginals", () => {
