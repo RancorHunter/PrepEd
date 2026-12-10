@@ -3054,5 +3054,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0042",
+    "stem": "A 78-year-old with a stage 3 sacral pressure injury has poor oral intake and unintentional weight loss. A nutrition assessment identifies inadequate calorie and protein intake. Which nutritional intervention is suggested by the 2026 VA/DoD pressure injury guideline to support wound improvement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oral nutritional supplements that combine calories, protein, and micronutrients"
+      },
+      {
+        "id": "B",
+        "text": "A high-protein diet alone without assessing calorie or micronutrient intake"
+      },
+      {
+        "id": "C",
+        "text": "Routine fluid restriction to dry the wound"
+      },
+      {
+        "id": "D",
+        "text": "Avoid all oral supplements because they delay healing"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 VA/DoD pressure injury guideline suggests oral nutritional supplements that combine energy (calories), protein, and micronutrients to improve pressure injury healing. Nutrition support should be individualized to the patient's intake, nutritional status, comorbidities, and preferences.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The guideline specifically suggests oral supplements combining calories, protein, and micronutrients for pressure injury improvement."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The guideline found insufficient evidence to recommend for or against high-protein diets or other modified diets compared with standard diet; the recommendation is for combined oral nutritional supplements when appropriate."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Routine fluid restriction can worsen dehydration and does not promote wound healing unless another clinical indication exists."
+        }
+      ]
+    },
+    "clinicalPearl": "For pressure injury healing when dietary intake is inadequate, consider oral supplements combining calories, protein, and micronutrients after nutritional assessment.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for the Prevention and Management of Pressure Injuries",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/WRC/PIP/PIP-CPG_2026-Guideline_Final_20261020.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "oral nutritional supplements combining energy protein and micronutrients for pressure injury healing",
+      "bodySystems": [
+        "integumentary",
+        "nutrition"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
