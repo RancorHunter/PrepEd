@@ -6174,5 +6174,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0085",
+    "stem": "A 63-year-old is admitted with a CT-confirmed acute type B aortic dissection. Blood pressure is 210/116 mm Hg and heart rate is 122/min. There is no contraindication to beta-blocker therapy. Which initial medical strategy best reduces aortic wall stress?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Start an intravenous vasodilator before rate control to rapidly lower systolic pressure"
+      },
+      {
+        "id": "B",
+        "text": "Begin intravenous beta-blockade first, titrate toward a heart rate of 60 to 80/min and systolic pressure below 120 mm Hg or the lowest pressure that preserves organ perfusion, then add a vasodilator if needed"
+      },
+      {
+        "id": "C",
+        "text": "Use oral antihypertensive therapy and arrange outpatient follow-up within 24 hours"
+      },
+      {
+        "id": "D",
+        "text": "Administer systemic thrombolysis to reduce aortic wall stress"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2022 ACC/AHA aortic disease guideline recommends prompt anti-impulse therapy for acute aortic syndrome, with intravenous beta blockers as initial treatment unless contraindicated. Targets are a heart rate of 60 to 80/min and systolic blood pressure below 120 mm Hg or the lowest level that maintains end-organ perfusion. An intravenous vasodilator may be added if blood pressure remains uncontrolled after beta-blockade; starting a vasodilator first can cause reflex tachycardia and increase aortic wall stress.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A vasodilator should not be started before beta-blockade or another appropriate rate-control agent because reflex tachycardia can increase aortic shear stress."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Acute aortic dissection requires immediate monitored hospital treatment with anti-impulse therapy, not outpatient oral treatment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Thrombolysis does not treat aortic dissection and can cause catastrophic bleeding."
+        }
+      ]
+    },
+    "clinicalPearl": "In acute aortic syndrome, start IV beta-blockade before adding a vasodilator; target HR 60–80/min and SBP below 120 mm Hg or the lowest pressure that preserves perfusion.",
+    "references": [
+      {
+        "title": "2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease",
+        "organization": "American Heart Association and American College of Cardiology",
+        "url": "https://doi.org/10.1161/CIR.0000000000001106",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "initial anti-impulse therapy and beta-blocker-first sequence for acute aortic dissection",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
