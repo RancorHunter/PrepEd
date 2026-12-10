@@ -6,22 +6,22 @@ Audit scope: live question JSON files, metadata, schema, blueprint mappings, ref
 
 ## Verified bank inventory
 
-- Authored questions: **702** (696 baseline + 6 new drafts).
+- Authored questions: **703** (696 baseline + 7 new drafts).
 - Target: **1,000**.
-- Remaining: **298**.
+- Remaining: **297**.
 - All questions remain `draft`; no question has been clinically approved.
 - Machine-readable question inventory: `data/fnp/coverage-inventory.json`.
 - Legacy reference inventory: `data/fnp/reference-audit.json`.
 
 ## Reference-count reconciliation
 
-The baseline of 696 questions contained 737 reference instances. Six new questions have since been added: two renal questions share the 2025 IDSA complicated UTI guideline URL; the cardiovascular question adds a 2026 dyslipidemia guideline DOI; the neurology question adds the 2023 SAEM GRACE-3 guideline; the respiratory question adds the 2027 GOLD COPD report; and the latest GI question adds the 2026 ACG cirrhosis preventive-care guideline and its official highlights. The current count is:
+The baseline of 696 questions contained 737 reference instances. Seven new questions have since been added: two renal questions share the 2025 IDSA complicated UTI guideline URL; the cardiovascular question adds a 2026 dyslipidemia guideline DOI; the neurology question adds the 2023 SAEM GRACE-3 guideline; the respiratory question adds the 2027 GOLD COPD report; the GI question adds the 2026 ACG cirrhosis preventive-care guideline and its official highlights; and the latest musculoskeletal question adds the 2023 SANJO septic arthritis guideline. The current count is:
 
-- **744** reference instances.
-- **533** unique normalized URLs.
+- **745** reference instances.
+- **534** unique normalized URLs.
 - **211** repeated URL instances (reference instances beyond the first use of each URL).
 - **208** reference instances published before 2022, across **169** unique normalized URLs.
-- **536** reference instances dated 2022 or later.
+- **537** reference instances dated 2022 or later.
 
 Therefore, the previously disputed pre-2022 count of **208** was correct for the baseline and remains 208 after the new question. A repeated URL is not inherently a defect; one guideline can legitimately support several questions.
 
@@ -44,7 +44,7 @@ These are source-status checks, not a completed line-by-line validation of all 1
 
 ## Overlap screen
 
-The last recorded deterministic overlap screen was run against 697 questions and flagged one pair at the configured threshold. The next CI run will rerun the screen against the updated 702-question bank:
+The latest completed deterministic overlap screen ran against all 703 questions and flagged one pair at the configured threshold:
 
 - `FNP-APM-0040`: avoidance of strong CYP3A4 inhibitors with finerenone.
 - `FNP-APM-0041`: avoidance of clarithromycin with colchicine in renal impairment.
@@ -58,14 +58,14 @@ Each question has separate AANPCB and ANCC mapping. Current eligible item counts
 | AANPCB practice domain | Questions |
 |---|---:|
 | Assess | 179 |
-| Diagnose | 87 |
+| Diagnose | 88 |
 | Plan | 355 |
 | Evaluate | 81 |
 
 | ANCC content domain | Questions |
 |---|---:|
 | Assessment | 171 |
-| Diagnosis | 85 |
+| Diagnosis | 86 |
 | Planning | 112 |
 | Implementation | 275 |
 | Evaluation | 59 |
@@ -74,12 +74,13 @@ These are bank mapping counts, not exam blueprint quotas. They show a relatively
 
 ## New questions added
 
-Added `FNP-RGU-0049` and `FNP-RGU-0050` for distinct complicated UTI antibiotic-selection and IV-to-oral transition objectives; `FNP-CV-0086` on 30-year PREVENT-ASCVD risk and primary-prevention statin decisions; `FNP-NP-0062` on central HINTS findings in acute vestibular syndrome; `FNP-RI-0060` on inhaled corticosteroid de-escalation after recurrent pneumonia in COPD; and `FNP-GI-0063` on follow-up assessment of lactulose response in minimal hepatic encephalopathy. The new source set includes the 2026 ACC/AHA dyslipidemia guideline, 2023 SAEM GRACE-3 guideline, GOLD 2027 COPD report, and 2026 ACG cirrhosis preventive-care guideline.
+Added `FNP-RGU-0049` and `FNP-RGU-0050` for distinct complicated UTI antibiotic-selection and IV-to-oral transition objectives; `FNP-CV-0086` on 30-year PREVENT-ASCVD risk and primary-prevention statin decisions; `FNP-NP-0062` on central HINTS findings in acute vestibular syndrome; `FNP-RI-0060` on inhaled corticosteroid de-escalation after recurrent pneumonia in COPD; `FNP-GI-0063` on follow-up assessment of lactulose response in minimal hepatic encephalopathy; and `FNP-MSK-0055` on the diagnostic pitfall that crystals do not exclude concomitant septic arthritis. The new source set includes the 2026 ACC/AHA dyslipidemia guideline, 2023 SAEM GRACE-3 guideline, GOLD 2027 COPD report, 2026 ACG cirrhosis preventive-care guideline, and 2023 SANJO septic arthritis guideline.
 
 - The cardiovascular item maps to AANPCB Plan / ANCC Planning.
 - The neurology item maps to AANPCB Diagnose / ANCC Diagnosis.
 - The respiratory item maps to AANPCB Plan / ANCC Planning.
 - The latest GI item maps to AANPCB Evaluate / ANCC Evaluation.
+- The latest musculoskeletal item maps to AANPCB Diagnose / ANCC Diagnosis.
 - All six additions remain `draft`; none has received clinical approval.
 
 ## First new question added
@@ -94,4 +95,4 @@ Added `FNP-RGU-0049` (IV-to-oral transition in improving bacteremic complicated 
 
 ## Remaining audit work
 
-The full inventory and the overlap screen are now in the repository. The 169 older unique URLs still require individual currentness/claim validation; this report does not claim that all 169 have been cleared. The broader semantic/editorial review of all 702 learning objectives and their rationales also remains a human review task. Keep all affected questions in draft status until that work is completed.
+The full inventory and the overlap screen are now in the repository. The 169 older unique URLs still require individual currentness/claim validation; this report does not claim that all 169 have been cleared. The broader semantic/editorial review of all 703 learning objectives and their rationales also remains a human review task. Keep all affected questions in draft status until that work is completed.
