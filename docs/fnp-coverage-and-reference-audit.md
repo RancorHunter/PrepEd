@@ -15,7 +15,7 @@ Audit scope: live question JSON files, metadata, schema, blueprint mappings, ref
 
 ## Reference-count reconciliation
 
-The baseline of 696 questions contained 737 reference instances. Three new questions have since been added; the two renal questions share the 2025 IDSA guideline URL, and the new cardiovascular question adds one distinct 2026 dyslipidemia guideline DOI. The current count is:
+The baseline of 696 questions contained 737 reference instances. Five new questions have since been added: two renal questions share the 2025 IDSA complicated UTI guideline URL; the cardiovascular question adds a 2026 dyslipidemia guideline DOI; the neurology question adds the 2023 SAEM GRACE-3 guideline; and the respiratory question adds the 2027 GOLD COPD report. The current count is:
 
 - **742** reference instances.
 - **531** unique normalized URLs.
