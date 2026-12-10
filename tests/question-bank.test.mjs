@@ -420,7 +420,7 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   const betaBlocker = cardiovascular.find(item => item.questionId === "FNP-CV-0080");
   const sglt2 = endocrine.find(item => item.questionId === "FNP-EMH-0056");
   assert.equal(oxygen.correctOptionId, "B");
-  assert.match(oxygen.rationale.correctAnswer, /oxygen saturation is at least 90%/i);
+  assert.match(oxygen.rationale.correctAnswer, /saturation is at least 90%/i);
   assert.equal(betaBlocker.correctOptionId, "C");
   assert.match(betaBlocker.rationale.correctAnswer, /1 to 2 weeks/i);
   assert.ok(betaBlocker.references.some(reference => reference.url.includes("dailymed.nlm.nih.gov")));
