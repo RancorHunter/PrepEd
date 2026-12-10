@@ -2622,5 +2622,87 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0036",
+    "stem": "A 59-year-old develops a temperature of 39.6°C, confusion, diaphoresis, labile blood pressure, severe generalized muscle rigidity, and a creatine kinase level of 5,200 U/L. Haloperidol was started 4 days ago. There is no clonus or hyperreflexia. What is the most appropriate immediate management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue haloperidol and add cyproheptadine"
+      },
+      {
+        "id": "B",
+        "text": "Stop haloperidol immediately and begin urgent supportive care with cooling, intravenous fluids, and close monitoring; escalate to intensive care as needed"
+      },
+      {
+        "id": "C",
+        "text": "Administer naloxone and observe for 30 minutes"
+      },
+      {
+        "id": "D",
+        "text": "Give acetaminophen for fever and discharge when the temperature decreases"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The recent dopamine-antagonist exposure, hyperthermia, severe generalized rigidity, altered mental status, autonomic instability, and elevated CK are characteristic of neuroleptic malignant syndrome. The offending antipsychotic must be stopped immediately, followed by urgent supportive management, including active cooling, volume resuscitation, and monitoring for rhabdomyolysis, acute kidney injury, respiratory failure, and dysrhythmias. Bromocriptine or dantrolene may be considered in severe cases with specialist guidance.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Continuing the dopamine antagonist can worsen or prolong neuroleptic malignant syndrome. Cyproheptadine is used in selected cases of serotonin toxicity, which more often features clonus and hyperreflexia."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Naloxone reverses opioid effects and does not treat dopamine-antagonist toxicity or neuroleptic malignant syndrome."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Neuroleptic malignant syndrome is a life-threatening emergency requiring drug discontinuation, supportive care, and close monitoring; antipyretics and discharge are inadequate."
+        }
+      ]
+    },
+    "clinicalPearl": "Recent dopamine-antagonist exposure plus hyperthermia, severe rigidity, autonomic instability, and elevated CK should prompt immediate antipsychotic discontinuation and emergency supportive care.",
+    "references": [
+      {
+        "title": "Guideline for pharmacological treatment of schizophrenia 2022: treatment and prevention of malignant neuroleptic syndrome",
+        "organization": "Japanese Society of Neuropsychopharmacology",
+        "url": "https://doi.org/10.1002/npr2.12497",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "Neuroleptic malignant syndrome",
+        "organization": "Peer-reviewed clinical review, National Library of Medicine PubMed Central",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10627565/",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "recognition and immediate management of neuroleptic malignant syndrome",
+      "bodySystems": [
+        "neurological",
+        "musculoskeletal",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

@@ -421,6 +421,7 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   const renal = read("data/fnp/questions/renal-genitourinary.json");
   const integrated = read("data/fnp/questions/integrated-multisystem.json");
   const naloxoneRelapse = integrated.find(item => item.questionId === "FNP-IMS-0035");
+  const neurolepticMalignant = integrated.find(item => item.questionId === "FNP-IMS-0036");
   const finerenoneMonitoring = renal.find(item => item.questionId === "FNP-RGU-0048");
   const dermatology = read("data/fnp/questions/dermatology-heent.json");
   const apm = read("data/fnp/questions/advanced-pharmacology-medication-safety.json");
@@ -493,6 +494,8 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   assert.match(colchicineInteraction.rationale.correctAnswer, /contraindicated in patients with renal impairment/i);
   assert.equal(naloxoneRelapse.correctOptionId, "B");
   assert.match(naloxoneRelapse.rationale.correctAnswer, /every 2 to 3 minutes/i);
+  assert.equal(neurolepticMalignant.correctOptionId, "B");
+  assert.match(neurolepticMalignant.rationale.correctAnswer, /must be stopped immediately/i);
   assert.equal(roflumilast.correctOptionId, "A");
   assert.match(roflumilast.rationale.correctAnswer, /2025 AAD focused update/i);
 });
