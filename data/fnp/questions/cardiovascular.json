@@ -5946,5 +5946,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0082",
+    "stem": "A 32-year-old asymptomatic adult is the first-degree relative of a patient with hypertrophic cardiomyopathy. No familial pathogenic variant has been identified. According to the 2024 AHA/ACC guideline, which clinical screening plan is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No cardiac screening is needed unless the relative develops exertional symptoms"
+      },
+      {
+        "id": "B",
+        "text": "Obtain a 12-lead ECG and transthoracic echocardiogram now, then repeat clinical screening every 3 to 5 years in adulthood or sooner if clinical status changes"
+      },
+      {
+        "id": "C",
+        "text": "Obtain a cardiac MRI every year as the only screening test"
+      },
+      {
+        "id": "D",
+        "text": "Obtain a single ECG now and discontinue screening if it is normal"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2024 AHA/ACC multisociety guideline recommends clinical screening of first-degree relatives of patients with HCM using ECG and transthoracic echocardiography. For asymptomatic adults, repeat ECG and echocardiographic screening every 3 to 5 years is recommended, with earlier reassessment if symptoms develop or family circumstances warrant.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "HCM can develop later in life in an initially phenotype-negative relative; screening should begin when HCM is diagnosed in a family member rather than waiting for symptoms."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Cardiac MRI can be useful when echocardiography is inconclusive or for selected clinical questions, but it is not recommended as the sole routine screening test every year."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A single normal ECG does not exclude future phenotypic expression; periodic ECG and echocardiographic screening are recommended."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen first-degree relatives of patients with HCM using ECG and transthoracic echocardiography; asymptomatic adults generally repeat screening every 3 to 5 years.",
+    "references": [
+      {
+        "title": "2024 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy",
+        "organization": "American Heart Association and American College of Cardiology",
+        "url": "https://doi.org/10.1016/j.jacc.2024.02.014",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "ECG and echocardiographic screening intervals for adult first-degree relatives of patients with hypertrophic cardiomyopathy",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

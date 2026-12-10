@@ -440,6 +440,7 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   const anticholinergic = geriatrics.find(item => item.questionId === "FNP-GPP-0041");
   const oxygen = cardiovascular.find(item => item.questionId === "FNP-CV-0079");
   const hfimpEF = cardiovascular.find(item => item.questionId === "FNP-CV-0081");
+  const hcmFamilyScreening = cardiovascular.find(item => item.questionId === "FNP-CV-0082");
   const betaBlocker = cardiovascular.find(item => item.questionId === "FNP-CV-0080");
   const sglt2 = endocrine.find(item => item.questionId === "FNP-EMH-0056");
   const acromegaly = endocrine.find(item => item.questionId === "FNP-EMH-0058");
@@ -454,6 +455,8 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   assert.match(betaBlocker.rationale.correctAnswer, /1 to 2 weeks/i);
   assert.equal(hfimpEF.correctOptionId, "B");
   assert.match(hfimpEF.rationale.correctAnswer, /continuing guideline-directed medical therapy/i);
+  assert.equal(hcmFamilyScreening.correctOptionId, "B");
+  assert.match(hcmFamilyScreening.rationale.correctAnswer, /every 3 to 5 years/i);
   assert.ok(betaBlocker.references.some(reference => reference.url.includes("dailymed.nlm.nih.gov")));
   assert.equal(sglt2.correctOptionId, "A");
   assert.equal(acromegaly.correctOptionId, "A");
