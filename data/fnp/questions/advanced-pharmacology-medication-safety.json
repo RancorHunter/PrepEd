@@ -3052,5 +3052,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0042",
+    "stem": "A 59-year-old with established atherosclerotic cardiovascular disease has a BMI of 32 kg/m² despite structured lifestyle treatment. The patient asks about medication-assisted weight management. Which option is most consistent with the 2026 AHA/ACC/ADA/ASN CKM guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A GLP-1–based therapy with demonstrated cardiovascular benefit, alongside dietary and physical-activity counseling"
+      },
+      {
+        "id": "B",
+        "text": "A phentermine-containing medication as the preferred option because it reduces appetite rapidly"
+      },
+      {
+        "id": "C",
+        "text": "Naltrexone/bupropion as the preferred option because it has no cardiovascular effects"
+      },
+      {
+        "id": "D",
+        "text": "Avoid all weight-management pharmacotherapy in patients with established ASCVD"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For adults with CKM stage 4, overweight or obesity (BMI ≥27 kg/m²), and ASCVD, the guideline recommends a GLP-1–based therapy with proven cardiovascular benefit in addition to counseling on healthy dietary intake and regular physical activity to reduce cardiovascular events. It identifies phentermine-containing agents and naltrexone/bupropion as potentially harmful in this group because they can increase blood pressure and heart rate.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A GLP-1–based therapy with demonstrated cardiovascular benefit is recommended for adults with overweight or obesity and established ASCVD, alongside lifestyle counseling."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The guideline identifies phentermine-containing agents as potentially harmful in this group because they can increase blood pressure and heart rate."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Naltrexone/bupropion is also identified as potentially harmful in this group because it can increase blood pressure and heart rate."
+        }
+      ]
+    },
+    "clinicalPearl": "In adults with established ASCVD and BMI ≥27 kg/m², select weight-management medication with demonstrated cardiovascular benefit; avoid sympathomimetic and naltrexone/bupropion options identified as potentially harmful in this setting.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for the Prevention, Detection, Evaluation, and Management of Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "American Heart Association, American College of Cardiology, American Diabetes Association, and American Society of Nephrology",
+        "url": "https://doi.org/10.1161/CIR.0000000000001453",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "weight-management pharmacotherapy selection in obesity with established ASCVD",
+      "bodySystems": [
+        "cardiovascular",
+        "metabolic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
