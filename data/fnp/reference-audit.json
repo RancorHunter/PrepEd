@@ -2,8 +2,8 @@
   "auditVersion": "1.0.0",
   "generatedOn": "2026-12-10",
   "branch": "feat/fnp-question-bank-foundation",
-  "questionCount": 789,
-  "referenceInstances": 835,
+  "questionCount": 800,
+  "referenceInstances": 847,
   "pre2022ReferenceInstances": 208,
   "pre2022UniqueNormalizedUrls": 169,
   "statusDefinition": "All entries are pending individual currency/supersession review unless specifically identified in docs/fnp-coverage-and-reference-audit.md. Publication age alone does not establish obsolescence.",
@@ -3388,17 +3388,35 @@
       "titles": [
         "ACG Clinical Guideline: Preventive Care for Patients With Cirrhosis"
       ],
-      "referenceInstances": 1,
+      "referenceInstances": 10,
       "questionIds": [
-        "FNP-GI-0063"
+        "FNP-GI-0063",
+        "FNP-GI-0082",
+        "FNP-GI-0083",
+        "FNP-GI-0084",
+        "FNP-GPP-0043",
+        "FNP-GPP-0044",
+        "FNP-GPP-0045",
+        "FNP-GPP-0046",
+        "FNP-GPP-0047",
+        "FNP-GI-0025"
       ],
       "subtopics": [
-        "follow-up assessment of lactulose response in minimal hepatic encephalopathy"
+        "follow-up assessment of lactulose response in minimal hepatic encephalopathy",
+        "short-course antibiotic prophylaxis for gastrointestinal bleeding in cirrhosis",
+        "early outpatient follow-up within 14 days after hospitalization for cirrhosis",
+        "avoidance of aspirin solely for hepatocellular carcinoma prevention in cirrhosis",
+        "hepatitis A immunity testing and vaccination in cirrhosis",
+        "RSV immunization in adults aged 50 years and older with cirrhosis",
+        "dietitian-guided nutrition with adequate protein and calories in cirrhosis",
+        "structured aerobic and resistance exercise to improve muscle health in cirrhosis",
+        "bisphosphonate treatment of osteoporosis in patients with cirrhosis",
+        "HCC surveillance in cirrhosis"
       ],
       "currencyStatus": "current_2026_guideline",
       "priority": "standard",
       "reviewedOn": "2026-12-10",
-      "reviewNotes": "The 2026 ACG guideline suggests lactulose for minimal hepatic encephalopathy, recommends reassessing adherence and response, and does not suggest rifaximin for primary prevention of overt hepatic encephalopathy."
+      "reviewNotes": "The 2026 ACG guideline suggests lactulose for minimal hepatic encephalopathy, recommends reassessing adherence and response, and does not suggest rifaximin for primary prevention of overt hepatic encephalopathy. The 2026 ACG preventive-care guideline supports short-course 2-3 day antibiotic prophylaxis for cirrhosis with GI bleeding, outpatient follow-up within 14 days after hospitalization, against aspirin solely for HCC prevention, HAV immunity testing and vaccination, RSV vaccination for cirrhosis age 50+, dietitian-guided adequate protein/calorie targets, structured aerobic/resistance exercise, bisphosphonate treatment for osteoporosis, and post-discharge behavioral therapy for AUD."
     },
     {
       "url": "https://webfiles.gi.org/GuidelineHighlights/PreventiveCareCirrhosisGH.pdf",
@@ -4022,11 +4040,36 @@
       "priority": "standard",
       "reviewedOn": "2026-12-10",
       "reviewNotes": "The 2026 ACG diverticulitis guideline recommends colonoscopy after complicated diverticulitis, suggests colonoscopy after uncomplicated disease only with alarm symptoms or overdue screening, supports a healthy diet without avoiding nuts/seeds/corn/popcorn, and recommends surgical consultation for recurrent uncomplicated disease that significantly affects quality of life."
+    },
+    {
+      "url": "https://doi.org/10.1161/CIR.0000000000001423",
+      "publicationYear": 2026,
+      "organizations": [
+        "American College of Cardiology and American Heart Association"
+      ],
+      "titles": [
+        "2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Dyslipidemia"
+      ],
+      "referenceInstances": 3,
+      "questionIds": [
+        "FNP-GPP-0048",
+        "FNP-CV-0091",
+        "FNP-CV-0092"
+      ],
+      "subtopics": [
+        "post-discharge behavioral therapy for alcohol use disorder in cirrhosis",
+        "one-time lipoprotein(a) measurement for ASCVD risk assessment in adults",
+        "apoB measurement to guide lipid-lowering intensification after LDL-C and non-HDL-C goals"
+      ],
+      "currencyStatus": "current_2026_guideline",
+      "priority": "standard",
+      "reviewedOn": "2026-12-10",
+      "reviewNotes": "The 2026 ACC/AHA dyslipidemia guideline recommends measuring Lp(a) at least once in all adults and considers apoB measurement reasonable in patients on lipid-lowering therapy with ASCVD, CKM syndrome, type 2 diabetes, or elevated triglycerides after LDL-C/non-HDL-C goals are achieved."
     }
   ],
   "uniqueNormalizedUrlCount": 552,
   "duplicateUrlInstances": 283,
-  "post2021ReferenceInstances": 627,
+  "post2021ReferenceInstances": 639,
   "spotCheckCount": 11,
   "spotCheckMethod": "Official organization guideline/resource pages and current FDA labeling checked on 2026-12-10; this is a targeted spot check, not a full review of all 169 older URLs."
 }
