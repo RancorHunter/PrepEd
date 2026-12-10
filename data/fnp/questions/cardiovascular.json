@@ -5719,5 +5719,152 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0079",
+    "stem": "A 58-year-old presents with chest pressure and diaphoresis and is being evaluated for acute coronary syndrome. Oxygen saturation is 96% on room air, and there is no respiratory distress. Which oxygen strategy is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Start supplemental oxygen routinely to maintain saturation at 98% to 100%"
+      },
+      {
+        "id": "B",
+        "text": "Do not give routine supplemental oxygen while the patient remains normoxic; monitor saturation and treat if hypoxemia develops"
+      },
+      {
+        "id": "C",
+        "text": "Use high-flow oxygen because myocardial ischemia always increases oxygen demand"
+      },
+      {
+        "id": "D",
+        "text": "Withhold oxygen even if saturation later falls below 90%"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2025 ACS guideline recommends supplemental oxygen for confirmed hypoxia, generally an oxygen saturation below 90%, but does not recommend routine oxygen when saturation is at least 90% because it does not improve cardiovascular outcomes.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Routine oxygen in a normoxic patient has not improved cardiovascular outcomes; targeting supranormal saturation is not indicated."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Myocardial ischemia alone is not an indication for high-flow oxygen when oxygen saturation is adequate."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Supplemental oxygen is recommended when ACS is accompanied by confirmed hypoxia; oxygen should not be withheld if clinically significant hypoxemia develops."
+        }
+      ]
+    },
+    "clinicalPearl": "In ACS, give supplemental oxygen for confirmed hypoxia (SpO₂ below 90%); do not administer it routinely when SpO₂ is 90% or higher.",
+    "references": [
+      {
+        "title": "2025 ACC/AHA Guideline for the Management of Patients With Acute Coronary Syndromes",
+        "organization": "American College of Cardiology and American Heart Association",
+        "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2024.11.009",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "supplemental oxygen use in normoxic acute coronary syndrome",
+      "bodySystems": [
+        "cardiovascular",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0080",
+    "stem": "A 68-year-old with chronic coronary disease had a myocardial infarction 3 years ago. Left ventricular ejection fraction is 58%, and the patient has no angina, arrhythmia, or uncontrolled hypertension. Metoprolol was started during the infarction admission and is continued only for secondary prevention. What is the most appropriate approach at today's follow-up?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assume beta-blocker therapy must continue indefinitely after every myocardial infarction"
+      },
+      {
+        "id": "B",
+        "text": "Stop metoprolol abruptly today because the ejection fraction is preserved"
+      },
+      {
+        "id": "C",
+        "text": "Reassess the indication for long-term beta-blocker therapy through shared decision-making; if stopping is appropriate, taper rather than abruptly discontinue"
+      },
+      {
+        "id": "D",
+        "text": "Increase the metoprolol dose until the resting heart rate is below 50 beats/min"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The 2023 chronic coronary disease guideline supports reassessing long-term beta-blocker therapy more than 1 year after myocardial infarction when left ventricular ejection fraction is above 50% and there is no angina, arrhythmia, uncontrolled hypertension, or other primary indication. The decision should be individualized, and beta-blockers should not be stopped abruptly.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Indefinite beta-blocker therapy is not automatically required solely because a remote myocardial infarction occurred; the ongoing indication should be reassessed."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Abrupt beta-blocker withdrawal can cause rebound tachycardia, hypertension, or ischemia; if discontinuation is chosen, it should be tapered."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "There is no indication to escalate the dose to produce marked bradycardia in an asymptomatic patient without another beta-blocker indication."
+        }
+      ]
+    },
+    "clinicalPearl": "After remote MI, reassess long-term beta-blocker need when LVEF is above 50% and no other indication exists; taper if discontinuing.",
+    "references": [
+      {
+        "title": "2023 AHA/ACC Guideline for the Management of Patients With Chronic Coronary Disease",
+        "organization": "American Heart Association and American College of Cardiology",
+        "url": "https://professional.heart.org/en/science-news/2023-guideline-for-the-management-of-patients-with-chronic-coronary-disease/top-things-to-know",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "reassessment of long-term beta-blocker therapy after remote myocardial infarction",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
