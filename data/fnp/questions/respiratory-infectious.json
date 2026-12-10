@@ -4274,5 +4274,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0060",
+    "stem": "A 71-year-old with COPD has been taking fluticasone/umeclidinium/vilanterol for 18 months. The patient has had two radiographically confirmed pneumonias in the past 10 months, no COPD exacerbations requiring steroids or antibiotics during the past 2 years, no history or features of asthma, and repeated blood eosinophil counts of 60–80 cells/µL. The patient is clinically stable today. Which maintenance-treatment change is most appropriate to discuss?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue triple therapy without reassessment because inhaled corticosteroids should never be withdrawn after initiation"
+      },
+      {
+        "id": "B",
+        "text": "Consider withdrawing the inhaled corticosteroid and continuing dual long-acting bronchodilation with a LABA/LAMA, with follow-up monitoring"
+      },
+      {
+        "id": "C",
+        "text": "Stop all maintenance inhalers and use a short-acting bronchodilator only"
+      },
+      {
+        "id": "D",
+        "text": "Continue the inhaled corticosteroid and add chronic oral prednisone to prevent further exacerbations"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The GOLD 2027 report advises against routine withdrawal of inhaled corticosteroids from triple therapy, but identifies inappropriate initiation, lack of response, significant adverse effects, or severe/recurrent pneumonia as reasons to consider withdrawal. Recurrent pneumonia is a meaningful reason to reassess ICS risk and benefit. This patient's lack of asthma, absence of recent exacerbations, and low blood eosinophil count make transition to LABA/LAMA reasonable, with individualized follow-up. Eosinophils ≥300 cells/µL would signal greater exacerbation risk with de-escalation.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "GOLD does not recommend automatic lifelong ICS continuation. Severe or recurrent pneumonia is specifically identified as a reason to consider ICS withdrawal after weighing risks and benefits."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Stopping all maintenance therapy would remove long-acting bronchodilation and is not supported by the patient's stable COPD management needs."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Chronic oral prednisone is not an appropriate maintenance strategy for stable COPD and would add substantial systemic adverse-effect risk."
+        }
+      ]
+    },
+    "clinicalPearl": "In COPD, reassess the indication and harms of ICS-containing therapy. GOLD 2027 lists severe or recurrent pneumonia as a reason to consider ICS withdrawal; low eosinophils and no asthma or recent exacerbations may support LABA/LAMA continuation, while eosinophils ≥300 cells/µL increase concern for exacerbations after withdrawal.",
+    "references": [
+      {
+        "title": "Global Strategy for the Diagnosis, Management, and Prevention of Chronic Obstructive Pulmonary Disease: 2027 Report",
+        "organization": "Global Initiative for Chronic Obstructive Lung Disease",
+        "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.0-15Nov2026_WMV.pdf",
+        "year": 2027,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "inhaled corticosteroid de-escalation after recurrent pneumonia in COPD",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
