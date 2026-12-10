@@ -4591,5 +4591,371 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0063",
+    "stem": "A 43-year-old with chronic migraine has medication-overuse headache from frequent use of acute medications. The patient is willing to begin a preventive medication. Which approach is supported by the 2026 AAN/AHS guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Offer preventive therapy and prioritize options with evidence in medication overuse, such as a CGRP monoclonal antibody, atogepant, onabotulinumtoxinA, or topiramate"
+      },
+      {
+        "id": "B",
+        "text": "Withhold preventive therapy until all acute medication use has stopped for six months"
+      },
+      {
+        "id": "C",
+        "text": "Use opioids daily as the preventive medication"
+      },
+      {
+        "id": "D",
+        "text": "Treat only with repeated corticosteroid tapers"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 AAN/AHS guideline recommends offering preventive medication to patients who meet criteria for medication overuse or medication-overuse headache. It advises considering preventives with evidence in this population, including CGRP monoclonal antibodies, atogepant, onabotulinumtoxinA, and topiramate, before options without such evidence.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The guideline recommends offering prevention in medication overuse and identifies several options with evidence in this population."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Preventive therapy should not be withheld for six months while waiting for acute medication use to stop."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Opioids are not recommended migraine preventive therapy and can worsen medication-overuse headache."
+        }
+      ]
+    },
+    "clinicalPearl": "Medication overuse is an indication to offer preventive therapy; consider agents with evidence in this population, including CGRP-targeted therapies, atogepant, onabotulinumtoxinA, or topiramate.",
+    "references": [
+      {
+        "title": "Pharmacologic Treatment for Migraine Prevention in Adults: Practice Guideline Recommendations",
+        "organization": "American Academy of Neurology and American Headache Society",
+        "url": "https://doi.org/10.1212/WNL.0000000000214881",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "preventive migraine therapy in medication-overuse headache",
+      "bodySystems": [
+        "neurological"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0064",
+    "stem": "A 37-year-old with episodic migraine starts an oral preventive medication at the recommended tolerated dose. At the first follow-up after four weeks, the patient reports no clear reduction in headache days and asks to stop treatment. There are no intolerable adverse effects. According to the 2026 AAN/AHS guideline, when should efficacy of most oral preventive medications generally be assessed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "After at least 8 to 12 weeks at the recommended tolerated dose"
+      },
+      {
+        "id": "B",
+        "text": "After 48 hours"
+      },
+      {
+        "id": "C",
+        "text": "Only after one year"
+      },
+      {
+        "id": "D",
+        "text": "After 24 months"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 AAN/AHS guideline recommends waiting at least 8 to 12 weeks at the recommended tolerated dose of most migraine preventive medications before assessing efficacy. Some early improvement may occur sooner, but the usual assessment window allows adequate time for the preventive effect to develop.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The guideline recommends waiting at least 8–12 weeks at the recommended tolerated dose for most preventive medications."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Forty-eight hours is too soon to assess the full preventive effect of most medications."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A year is unnecessarily long for the initial efficacy assessment."
+        }
+      ]
+    },
+    "clinicalPearl": "For most oral migraine preventives, assess efficacy after at least 8–12 weeks at the recommended tolerated dose.",
+    "references": [
+      {
+        "title": "Pharmacologic Treatment for Migraine Prevention in Adults: Practice Guideline Recommendations",
+        "organization": "American Academy of Neurology and American Headache Society",
+        "url": "https://doi.org/10.1212/WNL.0000000000214881",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "timing of efficacy assessment after starting oral migraine preventive medication",
+      "bodySystems": [
+        "neurological"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0065",
+    "stem": "A 46-year-old with chronic migraine receives onabotulinumtoxinA injections for prevention. At 12 weeks, the patient reports only modest improvement and asks to declare treatment failure. There are no serious adverse effects. When should efficacy generally be assessed under the 2026 AAN/AHS guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "After 24 weeks at the recommended dose"
+      },
+      {
+        "id": "B",
+        "text": "After 2 weeks"
+      },
+      {
+        "id": "C",
+        "text": "After 4 weeks"
+      },
+      {
+        "id": "D",
+        "text": "Only after 18 months"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 AAN/AHS guideline recommends waiting 24 weeks at the recommended dose before assessing efficacy of onabotulinumtoxinA for migraine prevention. This differs from the usual 8- to 12-week assessment interval for most oral preventive medications.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The guideline specifies 24 weeks before assessing onabotulinumtoxinA efficacy."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Two weeks is too early to evaluate the preventive response."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Four weeks is too early for the recommended efficacy assessment."
+        }
+      ]
+    },
+    "clinicalPearl": "Assess onabotulinumtoxinA migraine prevention after 24 weeks at the recommended dose; most other preventive medications are assessed after 8–12 weeks.",
+    "references": [
+      {
+        "title": "Pharmacologic Treatment for Migraine Prevention in Adults: Practice Guideline Recommendations",
+        "organization": "American Academy of Neurology and American Headache Society",
+        "url": "https://doi.org/10.1212/WNL.0000000000214881",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "24-week efficacy assessment for onabotulinumtoxinA migraine prevention",
+      "bodySystems": [
+        "neurological"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0066",
+    "stem": "A 34-year-old with episodic migraine has taken a preventive medication for eight weeks with partial improvement and no significant adverse effects. The dose is below the maximum tolerated dose. Which action is recommended by the 2026 AAN/AHS guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Optimize the dose to the maximum tolerated or predetermined maximum before declaring treatment failure"
+      },
+      {
+        "id": "B",
+        "text": "Stop the medication immediately and conclude that the drug class is ineffective"
+      },
+      {
+        "id": "C",
+        "text": "Add daily opioid therapy"
+      },
+      {
+        "id": "D",
+        "text": "Switch to an unrelated medication without discussing adherence or triggers"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 AAN/AHS guideline recommends optimizing the dose to the maximum tolerated or predetermined maximum when a suboptimal response is observed by eight weeks. Adherence, trigger exposure, tolerability, and patient preferences should also be reviewed before deciding whether to continue, switch, or add another option.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Dose optimization is recommended when the response is suboptimal at eight weeks and the medication is tolerated."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Immediate discontinuation is not required when partial benefit is present and the dose has not been optimized."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Opioids are not migraine preventive medications and may worsen medication-overuse headache."
+        }
+      ]
+    },
+    "clinicalPearl": "If response is suboptimal at eight weeks and the medication is tolerated, optimize the dose to the maximum tolerated or evidence-based maximum before changing therapy.",
+    "references": [
+      {
+        "title": "Pharmacologic Treatment for Migraine Prevention in Adults: Practice Guideline Recommendations",
+        "organization": "American Academy of Neurology and American Headache Society",
+        "url": "https://doi.org/10.1212/WNL.0000000000214881",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "dose optimization after suboptimal response to migraine preventive therapy",
+      "bodySystems": [
+        "neurological"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0067",
+    "stem": "A 55-year-old with episodic migraine and hypertension is choosing a preventive medication. The patient strongly prefers an oral medication and is concerned about adverse effects and cost. Which approach is consistent with the 2026 AAN/AHS guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use shared decision-making that considers medical history, comorbidities, contraindications, adverse-effect preferences, route, and cost"
+      },
+      {
+        "id": "B",
+        "text": "Select the medication with the highest acquisition cost because it is always most effective"
+      },
+      {
+        "id": "C",
+        "text": "Choose an injectable medication even though the patient strongly prefers oral treatment"
+      },
+      {
+        "id": "D",
+        "text": "Ignore hypertension and current medications when selecting a preventive"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 AAN/AHS guideline emphasizes shared and informed decision-making. Clinicians should consider medical and psychiatric history, current medications, contraindications, patient preferences about adverse effects and oral versus injectable treatment, strength of evidence, and cost. No single preventive medication is clearly superior for every patient.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "This reflects the guideline's shared decision-making recommendations and patient-specific selection principles."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Higher cost does not guarantee greater efficacy; cost and evidence should be discussed."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The guideline recommends incorporating patient preferences about oral versus injectable treatment."
+        }
+      ]
+    },
+    "clinicalPearl": "Choose migraine prevention collaboratively, considering comorbidities, current medications, contraindications, adverse-effect preferences, route, evidence strength, and cost.",
+    "references": [
+      {
+        "title": "Pharmacologic Treatment for Migraine Prevention in Adults: Practice Guideline Recommendations",
+        "organization": "American Academy of Neurology and American Headache Society",
+        "url": "https://doi.org/10.1212/WNL.0000000000214881",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "shared decision-making for migraine preventive medication selection",
+      "bodySystems": [
+        "neurological",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
