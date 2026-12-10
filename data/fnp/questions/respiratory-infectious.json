@@ -4639,5 +4639,224 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0065",
+    "stem": "A 68-year-old with a substantial smoking history has chronic exertional dyspnea, daily cough, and a clinical presentation strongly suggestive of COPD. The patient is stable, has no acute exacerbation, and post-bronchodilator spirometry cannot be obtained until next week. Which interim approach is consistent with the 2026 VA/DoD COPD algorithm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Withhold all inhaled treatment until spirometry is available"
+      },
+      {
+        "id": "B",
+        "text": "Treat the patient and arrange post-bronchodilator spirometry when feasible; provide a short-acting bronchodilator for rescue and do not delay indicated maintenance therapy"
+      },
+      {
+        "id": "C",
+        "text": "Diagnose COPD definitively from the smoking history and begin long-term oxygen without testing"
+      },
+      {
+        "id": "D",
+        "text": "Begin chronic oral corticosteroids while awaiting spirometry"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2026 VA/DoD algorithm states that when spirometry results are not yet available, clinicians should treat the patient, obtain post-bronchodilator spirometry when possible, prescribe a short-acting bronchodilator as needed for rescue, and not delay maintenance therapy. Spirometry remains important to confirm the diagnosis, but its unavailability should not automatically delay symptom management.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The algorithm specifically advises against delaying maintenance therapy solely because spirometry is not yet available."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Post-bronchodilator spirometry remains the recommended confirmatory test; clinical suspicion alone should not be presented as definitive confirmation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Chronic systemic corticosteroids are not routine maintenance therapy for stable COPD and carry substantial adverse effects."
+        }
+      ]
+    },
+    "clinicalPearl": "In suspected COPD, arrange post-bronchodilator spirometry to confirm the diagnosis, but do not delay appropriate symptom and maintenance treatment while awaiting testing.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for the Management of Chronic Obstructive Pulmonary Disease",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/copd/COPD-CPG_2026-CPG_final_20261007.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "initiation of COPD treatment while awaiting post-bronchodilator spirometry",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0066",
+    "stem": "A 72-year-old with confirmed COPD is clinically stable on appropriate maintenance pharmacotherapy but remains limited by exertional dyspnea and reduced exercise capacity. The patient has not participated in a structured rehabilitation program. Which intervention should be offered?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pulmonary rehabilitation"
+      },
+      {
+        "id": "B",
+        "text": "Long-term oral prednisone"
+      },
+      {
+        "id": "C",
+        "text": "Routine prophylactic antibiotics for all patients with COPD"
+      },
+      {
+        "id": "D",
+        "text": "Strict bed rest to reduce oxygen consumption"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 VA/DoD COPD guideline recommends offering pulmonary rehabilitation to stable, symptomatic patients receiving pharmacotherapy and to patients after hospitalization for a COPD exacerbation. Programs include exercise training and may include education and psychosocial support.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Pulmonary rehabilitation is specifically recommended for stable symptomatic patients receiving pharmacotherapy and after hospitalization for exacerbation."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Long-term oral prednisone is not a routine treatment for stable COPD and exposes the patient to systemic toxicity."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Routine prophylactic antibiotics are not recommended for all patients with COPD; antibiotic use is individualized to specific indications."
+        }
+      ]
+    },
+    "clinicalPearl": "Offer pulmonary rehabilitation to symptomatic patients with COPD who are stable on pharmacotherapy and after hospitalization for an exacerbation.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for the Management of Chronic Obstructive Pulmonary Disease",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/copd/COPD-CPG_2026-CPG_final_20261007.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "pulmonary rehabilitation for stable symptomatic COPD",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0067",
+    "stem": "A 70-year-old with COPD has normal resting oxygen saturation of 94% on room air but desaturates to 86% during a six-minute walk. There is no chronic resting hypoxemia or evidence of hypoxia-related cardiopulmonary or hematologic complications. Which oxygen strategy is recommended by the 2026 VA/DoD guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prescribe long-term oxygen therapy solely because of isolated exercise desaturation"
+      },
+      {
+        "id": "B",
+        "text": "Do not prescribe long-term oxygen therapy for isolated exercise hypoxemia; reassess if resting oxygenation or clinical status changes"
+      },
+      {
+        "id": "C",
+        "text": "Prescribe continuous oxygen at 2 L/min indefinitely"
+      },
+      {
+        "id": "D",
+        "text": "Prescribe oxygen only during sleep without further assessment"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2026 VA/DoD COPD guideline suggests against long-term oxygen therapy for isolated exercise hypoxemia. Long-term oxygen is recommended for chronic severe resting hypoxemia or moderate resting hypoxemia accompanied by signs of chronic hypoxia-related cardiopulmonary or hematologic complications.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The guideline specifically suggests against long-term oxygen therapy for isolated exercise hypoxemia."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Continuous long-term oxygen is not indicated without qualifying resting hypoxemia or complications."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "No guideline recommendation supports automatic nocturnal oxygen in a patient with normal resting oxygenation and isolated exercise desaturation."
+        }
+      ]
+    },
+    "clinicalPearl": "Isolated exertional desaturation alone is not an indication for long-term oxygen therapy under the 2026 VA/DoD COPD guideline.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for the Management of Chronic Obstructive Pulmonary Disease",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/copd/COPD-CPG_2026-CPG_final_20261007.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "long-term oxygen therapy decision in isolated exercise hypoxemia",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
