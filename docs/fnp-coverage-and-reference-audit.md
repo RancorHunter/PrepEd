@@ -25,7 +25,7 @@ The baseline of 696 questions contained 737 reference instances. Adding two ques
 
 Therefore, the previously disputed pre-2022 count of **208** was correct for the baseline and remains 208 after the new question. A repeated URL is not inherently a defect; one guideline can legitimately support several questions.
 
-The file `data/fnp/reference-audit.json` enumerates all 169 older unique URLs, with publication year, organization, title, associated question IDs/subtopics, number of instances, and a currency-review status. All 169 are conservatively marked `pending_individual_review` until their claims and supersession status are checked individually. Publication age alone is not proof that a recommendation is obsolete.
+The file `data/fnp/reference-audit.json` enumerates all 169 older unique URLs, with publication year, organization, title, associated question IDs/subtopics, number of instances, and a currency-review status. All 169 are conservatively inventoried; 11 older source records now have targeted official-page spot-check notes, while the remaining 158 are still marked `pending_individual_review` until their claims and supersession status are checked individually. Publication age alone is not proof that a recommendation is obsolete.
 
 ## Source spot-check findings
 
@@ -36,6 +36,11 @@ These are source-status checks, not a completed line-by-line validation of all 1
 3. **Skin and soft tissue infection:** IDSA continues to publish the 2014 SSTI guideline as its guideline page. It remains a candidate current source for relevant recommendations, subject to checking the exact recommendation and any corrections.
 4. **Acromegaly:** The Endocrine Society's current clinical-practice-guideline page still lists its 2014 acromegaly guideline.
 5. **Linezolid interactions:** FDA labeling from 2025 continues to include serotonin-syndrome warnings and advice regarding serotonergic medicines. The 2011 FDA safety communication should not be used alone when current labeling is available.
+6. **Cushing syndrome:** The Endocrine Society still hosts the 2008 diagnostic guideline resource page; its currentness was not conclusively established, so the related question remains flagged.
+7. **Acute otitis media:** AAP's guideline collection still lists the 2013 AOM guideline. No replacement AOM guideline was identified in this spot check; verify the specific diagnostic/treatment claims before clinical approval.
+8. **Hypothyroidism and acromegaly:** ATA still lists its 2014 adult hypothyroidism guideline, and the Endocrine Society still lists its 2014 acromegaly guideline. These remain source-page spot checks, not a guarantee that every recommendation is current.
+9. **Acute otitis externa and adult SVT:** AAO-HNS continues to list its 2014 acute otitis externa update, and ACC's current SVT guideline hub still lists the 2015 adult SVT guideline.
+10. **First unprovoked seizure:** The AAN/AES 2015 guideline source remains accessible; no replacement was established in this targeted check.
 
 ## Overlap screen
 
