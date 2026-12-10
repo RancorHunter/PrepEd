@@ -4617,5 +4617,736 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0064",
+    "stem": "A 36-year-old with progressive solid-food dysphagia undergoes upper endoscopy for suspected eosinophilic esophagitis. The esophagus has rings and furrows. Which biopsy strategy is recommended by the 2025 ACG guideline to improve diagnostic sensitivity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Obtain at least six targeted biopsies from at least two esophageal levels and quantify eosinophils"
+      },
+      {
+        "id": "B",
+        "text": "Obtain one biopsy from the distal esophagus only"
+      },
+      {
+        "id": "C",
+        "text": "Obtain gastric biopsies only"
+      },
+      {
+        "id": "D",
+        "text": "Avoid biopsies if the endoscopic appearance is typical"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2025 ACG guideline recommends obtaining at least six targeted biopsies from two esophageal levels and quantifying eosinophils on biopsies from every endoscopy. The EoE Endoscopic Reference Score (EREFS) should be used systematically to document endoscopic findings.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The guideline recommends at least six biopsies from two esophageal levels to improve diagnostic sensitivity and quantify eosinophils."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A single distal biopsy can miss patchy disease and does not meet the recommended sampling strategy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Gastric biopsies do not establish esophageal eosinophilic inflammation."
+        }
+      ]
+    },
+    "clinicalPearl": "For suspected EoE, obtain at least six biopsies from two esophageal levels, quantify eosinophils, and document endoscopic findings using EREFS.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Diagnosis and Management of Eosinophilic Esophagitis",
+        "organization": "American College of Gastroenterology",
+        "url": "https://doi.org/10.14309/ajg.0000000000003194",
+        "year": 2025,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "biopsy sampling and EREFS documentation in suspected eosinophilic esophagitis",
+      "bodySystems": [
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0065",
+    "stem": "A 44-year-old with eosinophilic esophagitis has a focal esophageal stricture and persistent dysphagia despite anti-inflammatory treatment. Endoscopic dilation is being considered. Which approach is recommended by the 2025 ACG guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use dilation in parallel with anti-inflammatory therapy, not as monotherapy"
+      },
+      {
+        "id": "B",
+        "text": "Use dilation alone and discontinue all anti-inflammatory treatment"
+      },
+      {
+        "id": "C",
+        "text": "Avoid dilation in every patient with EoE-related stricture"
+      },
+      {
+        "id": "D",
+        "text": "Replace dilation with chronic systemic corticosteroids"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2025 ACG guideline recommends esophageal dilation in parallel with anti-inflammatory therapy in patients with strictures and dysphagia. Dilation treats the mechanical narrowing but does not treat the underlying eosinophilic inflammation and should not be used as monotherapy.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Dilation should be combined with anti-inflammatory therapy because it does not address the underlying inflammation."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Dilation alone leaves active eosinophilic inflammation untreated and is not recommended as monotherapy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Dilation is an option for strictures and dysphagia; it is not categorically avoided."
+        }
+      ]
+    },
+    "clinicalPearl": "In EoE with stricture and dysphagia, dilation addresses narrowing but must be paired with anti-inflammatory treatment.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Diagnosis and Management of Eosinophilic Esophagitis",
+        "organization": "American College of Gastroenterology",
+        "url": "https://doi.org/10.14309/ajg.0000000000003194",
+        "year": 2025,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "endoscopic dilation combined with anti-inflammatory therapy for EoE stricture",
+      "bodySystems": [
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0066",
+    "stem": "A 28-year-old with eosinophilic esophagitis achieves symptom improvement and histologic remission after an empiric elimination diet. The patient asks whether the diet can be stopped because swallowing is normal. What is the most appropriate recommendation under the 2025 ACG guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue the effective dietary or pharmacologic maintenance therapy to prevent recurrence"
+      },
+      {
+        "id": "B",
+        "text": "Stop treatment permanently once symptoms resolve"
+      },
+      {
+        "id": "C",
+        "text": "Use dilation alone as long-term disease control"
+      },
+      {
+        "id": "D",
+        "text": "Switch to chronic systemic prednisone to maintain remission"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2025 ACG guideline recommends continuing effective dietary or pharmacologic therapy as maintenance to prevent recurrence of symptoms, histologic inflammation, and endoscopic abnormalities. Symptom improvement alone does not establish that inflammation will remain controlled after stopping treatment.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The guideline recommends maintaining effective therapy to prevent recurrence across symptoms, histology, and endoscopic findings."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Stopping treatment can allow inflammation and symptoms to recur."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Dilation treats strictures but does not control underlying inflammation and is not maintenance monotherapy."
+        }
+      ]
+    },
+    "clinicalPearl": "EoE is chronic; continue effective dietary or pharmacologic maintenance therapy even after symptoms and histology improve.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Diagnosis and Management of Eosinophilic Esophagitis",
+        "organization": "American College of Gastroenterology",
+        "url": "https://doi.org/10.14309/ajg.0000000000003194",
+        "year": 2025,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "maintenance therapy to prevent recurrence in eosinophilic esophagitis",
+      "bodySystems": [
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0067",
+    "stem": "A 12-year-old with known eosinophilic esophagitis reports dysphagia and avoids eating meat and bread. The family reports prolonged meals and food avoidance. Which additional evaluation is specifically suggested by the 2025 ACG guideline for a child with EoE and dysphagia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Consider an esophagram"
+      },
+      {
+        "id": "B",
+        "text": "Order routine abdominal CT"
+      },
+      {
+        "id": "C",
+        "text": "Perform gastric emptying scintigraphy as the first test"
+      },
+      {
+        "id": "D",
+        "text": "Discontinue all EoE treatment before reassessment"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2025 ACG guideline highlights considering an esophagram in a child with EoE who has dysphagia. The clinician should also assess feeding dysfunction and consider feeding therapy or dietitian involvement as adjunctive interventions when indicated.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The guideline specifically suggests considering an esophagram for a child with EoE and dysphagia."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Routine abdominal CT does not assess esophageal narrowing or dysphagia and is not the recommended test."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Gastric emptying scintigraphy evaluates gastric emptying and does not assess the esophageal problem described."
+        }
+      ]
+    },
+    "clinicalPearl": "In children with EoE and dysphagia, consider an esophagram to assess esophageal caliber and structural narrowing.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Diagnosis and Management of Eosinophilic Esophagitis",
+        "organization": "American College of Gastroenterology",
+        "url": "https://doi.org/10.14309/ajg.0000000000003194",
+        "year": 2025,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "esophagram consideration for pediatric eosinophilic esophagitis with dysphagia",
+      "bodySystems": [
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "adolescent"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0068",
+    "stem": "A 9-year-old with eosinophilic esophagitis has food refusal, prolonged meals, and poor variety in the diet despite medical treatment. Which adjunctive intervention is suggested by the 2025 ACG guideline for feeding dysfunction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Referral to a feeding therapist and/or dietitian"
+      },
+      {
+        "id": "B",
+        "text": "Long-term antibiotic therapy"
+      },
+      {
+        "id": "C",
+        "text": "Routine nasogastric feeding for every child with EoE"
+      },
+      {
+        "id": "D",
+        "text": "Discontinue all dietary treatment"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2025 ACG guideline suggests considering evaluation by a feeding therapist and/or dietitian as an adjunctive intervention in children with EoE who have feeding dysfunction. This can address learned feeding adaptations, nutritional adequacy, and age-appropriate feeding skills alongside disease-directed treatment.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Feeding therapy and/or dietitian assessment are suggested adjuncts for children with EoE and feeding dysfunction."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Antibiotics do not treat EoE or feeding dysfunction in the absence of infection."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Routine tube feeding is not recommended for every child with EoE; nutritional support is individualized."
+        }
+      ]
+    },
+    "clinicalPearl": "For children with EoE and feeding dysfunction, consider feeding therapy and dietitian support alongside anti-inflammatory treatment.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Diagnosis and Management of Eosinophilic Esophagitis",
+        "organization": "American College of Gastroenterology",
+        "url": "https://doi.org/10.14309/ajg.0000000000003194",
+        "year": 2025,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "feeding therapist and dietitian support for pediatric eosinophilic esophagitis feeding dysfunction",
+      "bodySystems": [
+        "gastrointestinal",
+        "nutrition"
+      ],
+      "ageGroups": [
+        "child"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0069",
+    "stem": "A 52-year-old with no colorectal cancer symptoms and average risk completes a high-sensitivity fecal immunochemical test (FIT), which is positive. The patient asks whether repeating the FIT in several weeks is sufficient. Which next step is recommended by the 2026 American Cancer Society guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arrange a timely diagnostic colonoscopy to complete the screening process"
+      },
+      {
+        "id": "B",
+        "text": "Repeat FIT annually and disregard the positive result"
+      },
+      {
+        "id": "C",
+        "text": "Obtain a blood-based screening test to confirm the FIT"
+      },
+      {
+        "id": "D",
+        "text": "Begin empiric treatment for colorectal cancer without further evaluation"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "A positive result on any non-colonoscopy colorectal cancer screening test requires timely follow-up colonoscopy to complete the screening process. The 2026 ACS guideline prefers follow-up colonoscopy within six months of the initial positive test when feasible.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A positive FIT requires colonoscopy to complete the screening process; repeating the stool test does not replace diagnostic evaluation."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A positive test should not be ignored or deferred to the next annual interval."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A second screening test does not replace colonoscopy after a positive FIT."
+        }
+      ]
+    },
+    "clinicalPearl": "A positive non-colonoscopy CRC screening test requires timely follow-up colonoscopy, preferably within six months.",
+    "references": [
+      {
+        "title": "Colorectal cancer screening: An update to the American Cancer Society guideline, 2026",
+        "organization": "American Cancer Society",
+        "url": "https://doi.org/10.3322/caac.70083",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "colonoscopy follow-up after positive non-colonoscopy colorectal cancer screening test",
+      "bodySystems": [
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0070",
+    "stem": "A 60-year-old at average risk for colorectal cancer declines both stool-based testing and colonoscopy but asks for a blood-based colorectal cancer screening test. Which counseling statement is most consistent with the 2026 American Cancer Society guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Blood-based screening is not preferred and should be considered only for people who decline or have not completed a preferred stool-based or structural test"
+      },
+      {
+        "id": "B",
+        "text": "Blood-based tests are preferred over colonoscopy and high-sensitivity stool tests"
+      },
+      {
+        "id": "C",
+        "text": "A negative blood-based test eliminates the need for future screening"
+      },
+      {
+        "id": "D",
+        "text": "Blood-based testing does not require colonoscopy if the result is positive"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 ACS guideline states that blood-based tests are not preferred screening options because of lower sensitivity for advanced precancerous lesions and stage I colorectal cancer and uncertainty about optimal screening intervals. They should be offered only to people who decline or have not completed preferred high-sensitivity stool-based or structural examinations, with counseling that a positive result requires colonoscopy.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "This is the guideline-supported role for blood-based screening tests."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The guideline identifies high-sensitivity stool-based tests and structural examinations as preferred options."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A negative blood-based test does not remove the need for ongoing screening; intervals and performance limitations must be discussed."
+        }
+      ]
+    },
+    "clinicalPearl": "Blood-based CRC screening is a fallback option when preferred tests are declined or not completed; explain its lower sensitivity and need for colonoscopy if positive.",
+    "references": [
+      {
+        "title": "Colorectal cancer screening: An update to the American Cancer Society guideline, 2026",
+        "organization": "American Cancer Society",
+        "url": "https://doi.org/10.3322/caac.70083",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "counseling about nonpreferred blood-based colorectal cancer screening tests",
+      "bodySystems": [
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0071",
+    "stem": "A 79-year-old in good health has an estimated life expectancy of more than 10 years and asks whether colorectal cancer screening should continue. The patient had a normal colonoscopy 11 years ago and no prior colorectal neoplasia. According to the 2026 American Cancer Society guideline, how should screening be approached at ages 76 through 85?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Individualize the decision using health status, life expectancy, prior screening history, and patient preferences"
+      },
+      {
+        "id": "B",
+        "text": "Continue annual colonoscopy regardless of prior findings or health"
+      },
+      {
+        "id": "C",
+        "text": "Stop screening automatically at age 76"
+      },
+      {
+        "id": "D",
+        "text": "Use a blood-based test as the preferred method for all adults over 75"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 ACS guideline recommends individualizing colorectal cancer screening decisions for adults aged 76 through 85 based on patient preferences, life expectancy, health status, and prior screening history. Adults in good health with life expectancy greater than 10 years may continue screening through age 75; decisions beyond that age are individualized.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The guideline recommends individualizing screening decisions from ages 76 to 85 using these factors."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Annual colonoscopy is not recommended; screening intervals depend on the test and prior findings."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Screening is not automatically stopped at age 76; the decision is individualized through age 85."
+        }
+      ]
+    },
+    "clinicalPearl": "For adults aged 76–85, individualize CRC screening based on life expectancy, health, prior screening, and patient preferences.",
+    "references": [
+      {
+        "title": "Colorectal cancer screening: An update to the American Cancer Society guideline, 2026",
+        "organization": "American Cancer Society",
+        "url": "https://doi.org/10.3322/caac.70083",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "individualized colorectal cancer screening decisions for adults aged 76 through 85",
+      "bodySystems": [
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0072",
+    "stem": "An 88-year-old with multiple serious comorbidities and a life expectancy under five years asks to continue routine average-risk colorectal cancer screening. The patient has no symptoms. Which recommendation is consistent with the 2026 American Cancer Society guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Discourage continued routine colorectal cancer screening after age 85"
+      },
+      {
+        "id": "B",
+        "text": "Continue colonoscopy every 10 years regardless of life expectancy"
+      },
+      {
+        "id": "C",
+        "text": "Order annual FIT because it is harmless at any age"
+      },
+      {
+        "id": "D",
+        "text": "Use a blood-based screening test as the preferred strategy"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 ACS guideline recommends discouraging colorectal cancer screening in individuals older than 85 years. In this case, the patient's age, substantial comorbidity burden, and limited life expectancy further reduce the likelihood that screening will provide benefit.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The guideline recommends discouraging screening after age 85."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Routine screening is not continued regardless of age or life expectancy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "FIT is not risk-free or beneficial when screening is unlikely to provide meaningful benefit; the guideline discourages screening after 85."
+        }
+      ]
+    },
+    "clinicalPearl": "Discourage routine CRC screening after age 85; consider life expectancy and likely time to benefit when discussing screening in older adults.",
+    "references": [
+      {
+        "title": "Colorectal cancer screening: An update to the American Cancer Society guideline, 2026",
+        "organization": "American Cancer Society",
+        "url": "https://doi.org/10.3322/caac.70083",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "discontinuation of routine colorectal cancer screening after age 85",
+      "bodySystems": [
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0073",
+    "stem": "A 47-year-old at average risk for colorectal cancer asks about stool-based screening options. The patient prefers a noninvasive test and is willing to complete follow-up colonoscopy if the result is positive. Which option was added as a preferred stool-based screening test in the 2026 American Cancer Society update?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Multitarget stool RNA testing every 3 years"
+      },
+      {
+        "id": "B",
+        "text": "Blood-based cell-free DNA testing every year as the preferred option"
+      },
+      {
+        "id": "C",
+        "text": "A single guaiac stool test once in a lifetime"
+      },
+      {
+        "id": "D",
+        "text": "Stool culture every 5 years"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 ACS update adds multitarget stool RNA testing (mt-sRNA) every three years as a preferred stool-based screening option for average-risk adults. High-sensitivity FIT or guaiac-based stool testing is performed annually; multitarget stool DNA testing is performed every three years.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Multitarget stool RNA testing every three years is a new preferred stool-based option in the 2026 ACS update."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Blood-based tests are not preferred and are recommended only when a person declines or has not completed a preferred test."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A single lifetime stool test is inadequate; screening requires regular testing at the recommended interval."
+        }
+      ]
+    },
+    "clinicalPearl": "The 2026 ACS update adds multitarget stool RNA testing every three years as a preferred stool-based colorectal cancer screening option.",
+    "references": [
+      {
+        "title": "Colorectal cancer screening: An update to the American Cancer Society guideline, 2026",
+        "organization": "American Cancer Society",
+        "url": "https://doi.org/10.3322/caac.70083",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "multitarget stool RNA testing interval in the 2026 colorectal cancer screening update",
+      "bodySystems": [
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
