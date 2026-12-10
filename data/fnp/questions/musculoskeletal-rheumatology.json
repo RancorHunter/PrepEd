@@ -4080,5 +4080,297 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0056",
+    "stem": "A 64-year-old has chronic activity-related knee pain, brief morning stiffness, and bony enlargement without warmth or systemic symptoms. The clinical presentation is typical of knee osteoarthritis. The patient asks for an MRI to confirm the diagnosis before beginning treatment. Which response is consistent with the 2026 VA/DoD guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "MRI is required to confirm all cases of knee osteoarthritis"
+      },
+      {
+        "id": "B",
+        "text": "CT is the preferred first-line diagnostic test"
+      },
+      {
+        "id": "C",
+        "text": "MRI, CT, and ultrasound are not recommended for routine diagnosis of typical hip or knee osteoarthritis"
+      },
+      {
+        "id": "D",
+        "text": "Ultrasound is required before any exercise program can begin"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The 2026 VA/DoD guideline suggests against MRI, CT, and ultrasound for diagnosis of hip and knee osteoarthritis. Diagnosis is generally based on the clinical presentation; imaging may be appropriate for selected alternative diagnoses or later surgical planning, but advanced imaging is not routinely needed to confirm typical OA.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "MRI is not required for routine diagnosis of typical hip or knee OA."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "CT is not recommended as a routine diagnostic test for hip or knee OA."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This is the guideline-supported approach for typical hip and knee OA."
+        }
+      ]
+    },
+    "clinicalPearl": "Typical hip and knee osteoarthritis is a clinical diagnosis; the 2026 VA/DoD guideline suggests against routine MRI, CT, or ultrasound for diagnosis.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for the Non-Surgical Management of Hip and Knee Osteoarthritis",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://healthquality.va.gov/HEALTHQUALITY/guidelines/CD/OA/Osteoarthritis-CPG_2026-Guideline_final_20260618.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "avoidance of advanced imaging for typical hip and knee osteoarthritis diagnosis",
+      "bodySystems": [
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0057",
+    "stem": "A 69-year-old with symptomatic knee osteoarthritis has persistent localized pain despite exercise, weight-management counseling, and physical therapy. Kidney function is normal, and there is no history of peptic ulcer disease, anticoagulant use, or NSAID allergy. Which medication option is specifically supported by the 2026 VA/DoD guideline for knee OA?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Topical nonsteroidal anti-inflammatory medication"
+      },
+      {
+        "id": "B",
+        "text": "Long-term oxycodone as first-line pharmacotherapy"
+      },
+      {
+        "id": "C",
+        "text": "Routine systemic glucocorticoids"
+      },
+      {
+        "id": "D",
+        "text": "An intra-articular hyaluronic acid injection as the preferred initial medication"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 VA/DoD guideline suggests topical NSAIDs for osteoarthritis of the knee. Topical treatment can provide local symptom relief while limiting systemic exposure compared with oral NSAIDs, although individual risks and patient preferences should still be assessed.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The guideline specifically suggests topical NSAIDs for knee OA pain."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The guideline suggests against initiating opioids, including tramadol, for hip or knee OA."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Systemic glucocorticoids are not recommended as routine treatment for localized OA."
+        }
+      ]
+    },
+    "clinicalPearl": "For knee OA, topical NSAIDs are a guideline-supported option; consider renal, gastrointestinal, cardiovascular, and medication risks when selecting oral alternatives.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for the Non-Surgical Management of Hip and Knee Osteoarthritis",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://healthquality.va.gov/HEALTHQUALITY/guidelines/CD/OA/Osteoarthritis-CPG_2026-Guideline_final_20260618.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "topical NSAID treatment for symptomatic knee osteoarthritis",
+      "bodySystems": [
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0058",
+    "stem": "A 72-year-old with chronic hip and knee osteoarthritis asks for tramadol because acetaminophen and exercise have not provided adequate relief. There is no acute injury or cancer-related pain. Which recommendation is most consistent with the 2026 VA/DoD guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Initiate tramadol because it is safer than all other opioids"
+      },
+      {
+        "id": "B",
+        "text": "Initiate a long-acting opioid to prevent pain flares"
+      },
+      {
+        "id": "C",
+        "text": "Avoid initiating opioids, including tramadol, for hip or knee osteoarthritis and reassess an individualized multimodal plan"
+      },
+      {
+        "id": "D",
+        "text": "Use an opioid before trying physical therapy or other nonopioid options"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The 2026 VA/DoD guideline suggests against initiating opioids, including tramadol, for osteoarthritis of the hip and knee. The plan should be individualized and can include exercise, physical therapy, weight management when appropriate, topical or oral nonopioid medications, and selected injections or specialist referral when symptoms persist.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Tramadol is explicitly included among opioids the guideline suggests against initiating for hip or knee OA."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Long-acting opioids are not recommended as routine OA treatment and increase risks of dependence, overdose, and other harms."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This is the guideline-consistent approach; continue to optimize nonopioid, nonpharmacologic, and patient-centered treatment options."
+        }
+      ]
+    },
+    "clinicalPearl": "The 2026 VA/DoD guideline suggests against initiating opioids, including tramadol, for hip or knee osteoarthritis.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for the Non-Surgical Management of Hip and Knee Osteoarthritis",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://healthquality.va.gov/HEALTHQUALITY/guidelines/CD/OA/Osteoarthritis-CPG_2026-Guideline_final_20260618.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "avoidance of initiating opioids for hip and knee osteoarthritis",
+      "bodySystems": [
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0059",
+    "stem": "A 66-year-old with severe hip osteoarthritis has persistent pain and functional limitation despite an individualized exercise program, physical therapy, and appropriate nonopioid medication trials. The patient elects to try an intra-articular corticosteroid injection. Which procedural approach is recommended by the 2026 VA/DoD guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Perform the hip injection without imaging guidance"
+      },
+      {
+        "id": "B",
+        "text": "Use image guidance for the intra-articular hip corticosteroid injection"
+      },
+      {
+        "id": "C",
+        "text": "Substitute an intra-articular hyaluronic acid injection because it is preferred for hip OA"
+      },
+      {
+        "id": "D",
+        "text": "Initiate an opioid before considering an injection"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "For patients with persistent pain due to hip osteoarthritis inadequately relieved by other interventions, the 2026 VA/DoD guideline suggests an image-guided intra-articular corticosteroid injection. Image guidance is recommended for hip injections to improve accurate placement.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The guideline specifies image guidance for intra-articular corticosteroid injection of the hip."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Image guidance is recommended for hip injection rather than a blind procedure."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The guideline suggests against viscosupplementation for hip OA."
+        }
+      ]
+    },
+    "clinicalPearl": "For persistent hip OA pain not adequately relieved by other interventions, consider an image-guided intra-articular corticosteroid injection.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for the Non-Surgical Management of Hip and Knee Osteoarthritis",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://healthquality.va.gov/HEALTHQUALITY/guidelines/CD/OA/Osteoarthritis-CPG_2026-Guideline_final_20260618.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "image-guided intra-articular corticosteroid injection for persistent hip osteoarthritis",
+      "bodySystems": [
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
