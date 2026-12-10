@@ -6,22 +6,22 @@ Audit scope: live question JSON files, metadata, schema, blueprint mappings, ref
 
 ## Verified bank inventory
 
-- Authored questions: **736** (696 baseline + 40 new drafts).
+- Authored questions: **746** (696 baseline + 50 new drafts).
 - Target: **1,000**.
-- Remaining: **264**.
+- Remaining: **254**.
 - All questions remain `draft`; no question has been clinically approved.
 - Machine-readable question inventory: `data/fnp/coverage-inventory.json`.
 - Legacy reference inventory: `data/fnp/reference-audit.json`.
 
 ## Reference-count reconciliation
 
-The baseline of 696 questions contained 737 reference instances. Since then, 40 original questions have been added across the bank. Their sources include the 2025 IDSA complicated UTI guideline; the 2026 ACC/AHA dyslipidemia guideline; the 2023 SAEM GRACE-3 guideline; the GOLD 2027 COPD report; the 2026 ACG cirrhosis preventive-care guideline; the 2023 SANJO septic arthritis guideline; the 2025 VA/DoD asthma guideline; the 2026 AHA/ACC/ADA/ASN CKM guideline; and 2026 VA/DoD guidelines for COPD, hypertension, hip and knee osteoarthritis, menopause, and tobacco-use treatment. Some questions legitimately share a guideline URL when it supports distinct learning objectives. The current count is:
+The baseline of 696 questions contained 737 reference instances. Since then, 40 original questions have been added across the bank. Their sources include the 2025 IDSA complicated UTI guideline; the 2026 ACC/AHA dyslipidemia guideline; the 2023 SAEM GRACE-3 guideline; the GOLD 2027 COPD report; the 2026 ACG cirrhosis preventive-care guideline; the 2023 SANJO septic arthritis guideline; the 2025 VA/DoD asthma guideline; the 2026 AHA/ACC/ADA/ASN CKM guideline; and 2026 VA/DoD guidelines for COPD, hypertension, hip and knee osteoarthritis, menopause, tobacco-use treatment, and pressure injury prevention/management; plus the AAD 2025 focused update for adult atopic dermatitis. Some questions legitimately share a guideline URL when it supports distinct learning objectives. The current count is:
 
-- **778** reference instances.
-- **541** unique normalized URLs.
-- **237** repeated URL instances (reference instances beyond the first use of each URL).
+- **788** reference instances.
+- **543** unique normalized URLs.
+- **245** repeated URL instances (reference instances beyond the first use of each URL).
 - **208** reference instances published before 2022, across **169** unique normalized URLs.
-- **570** reference instances dated 2022 or later.
+- **580** reference instances dated 2022 or later.
 
 Therefore, the previously disputed pre-2022 count of **208** was correct for the baseline and remains 208 after the new question. A repeated URL is not inherently a defect; one guideline can legitimately support several questions.
 
@@ -44,7 +44,7 @@ These are source-status checks, not a completed line-by-line validation of all 1
 
 ## Overlap screen
 
-The latest completed deterministic overlap screen ran against 702 questions and flagged one pair at the configured threshold. CI is rerunning the screen against the updated 736-question bank:
+The latest completed deterministic overlap screen ran against 702 questions and flagged one pair at the configured threshold. CI is rerunning the screen against the updated 746-question bank:
 
 - `FNP-APM-0040`: avoidance of strong CYP3A4 inhibitors with finerenone.
 - `FNP-APM-0041`: avoidance of clarithromycin with colchicine in renal impairment.
@@ -57,16 +57,16 @@ Each question has separate AANPCB and ANCC mapping. Current eligible item counts
 
 | AANPCB practice domain | Questions |
 |---|---:|
-| Assess | 181 |
+| Assess | 183 |
 | Diagnose | 90 |
-| Plan | 382 |
+| Plan | 390 |
 | Evaluate | 83 |
 
 | ANCC content domain | Questions |
 |---|---:|
-| Assessment | 173 |
+| Assessment | 175 |
 | Diagnosis | 88 |
-| Planning | 139 |
+| Planning | 147 |
 | Implementation | 275 |
 | Evaluation | 61 |
 
@@ -81,7 +81,7 @@ Added `FNP-RGU-0049` and `FNP-RGU-0050` for distinct complicated UTI antibiotic-
 - The respiratory item maps to AANPCB Plan / ANCC Planning.
 - The latest GI item maps to AANPCB Evaluate / ANCC Evaluation.
 - The latest musculoskeletal item maps to AANPCB Diagnose / ANCC Diagnosis.
-- All forty additions remain `draft`; none has received clinical approval.
+- All fifty additions remain `draft`; none has received clinical approval.
 
 ## First new question added
 
@@ -95,4 +95,4 @@ Added `FNP-RGU-0049` (IV-to-oral transition in improving bacteremic complicated 
 
 ## Remaining audit work
 
-The full inventory and the overlap screen are now in the repository. The 169 older unique URLs still require individual currentness/claim validation; this report does not claim that all 169 have been cleared. The broader semantic/editorial review of all 736 learning objectives and their rationales also remains a human review task. Keep all affected questions in draft status until that work is completed.
+The full inventory and the overlap screen are now in the repository. The 169 older unique URLs still require individual currentness/claim validation; this report does not claim that all 169 have been cleared. The broader semantic/editorial review of all 746 learning objectives and their rationales also remains a human review task. Keep all affected questions in draft status until that work is completed.
