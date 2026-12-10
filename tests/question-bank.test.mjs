@@ -418,7 +418,7 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   const endocrine = read("data/fnp/questions/endocrine-metabolic-hematology.json");
   const oxygen = cardiovascular.find(item => item.questionId === "FNP-CV-0079");
   const betaBlocker = cardiovascular.find(item => item.questionId === "FNP-CV-0080");
-  const sglt2 = endocrine.find(item => item.questionId === "FNP-EMH-0055");
+  const sglt2 = endocrine.find(item => item.questionId === "FNP-EMH-0056");
   assert.equal(oxygen.correctOptionId, "B");
   assert.match(oxygen.rationale.correctAnswer, /oxygen saturation is at least 90%/i);
   assert.equal(betaBlocker.correctOptionId, "C");
