@@ -3126,5 +3126,226 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0043",
+    "stem": "A 48-year-old who smokes one pack of cigarettes daily has chosen a quit date and requests nicotine replacement therapy. The patient has no contraindication to nicotine replacement and wants help controlling both baseline cravings and breakthrough urges. Which regimen is more effective for increasing abstinence than a single form of nicotine replacement, according to the 2026 VA/DoD guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nicotine patch plus a short-acting nicotine product such as gum or lozenge"
+      },
+      {
+        "id": "B",
+        "text": "Nicotine patch alone in every patient"
+      },
+      {
+        "id": "C",
+        "text": "Short-acting nicotine gum alone in every patient"
+      },
+      {
+        "id": "D",
+        "text": "Use of an electronic cigarette as the recommended FDA-approved cessation medication"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For patients using nicotine replacement therapy, the 2026 VA/DoD guideline recommends combination treatment with a nicotine patch plus short-acting NRT because it is more effective for increasing abstinence than a single NRT form. The regimen should be individualized and paired with behavioral support.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Combination NRT with a patch plus short-acting NRT is more effective than single-form NRT for increasing abstinence."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Patch monotherapy is an option but is less effective than combination NRT for many patients."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Short-acting NRT alone is also a single-form approach and is less effective than combination NRT."
+        }
+      ]
+    },
+    "clinicalPearl": "When using NRT for smoking cessation, combine a nicotine patch for baseline control with short-acting NRT for breakthrough cravings when clinically appropriate.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for Tobacco Use Treatment",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/tobacco/Tobacco-Cessation-CPG_2026-Guideline_final_20260109.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "combination nicotine replacement therapy for combustible tobacco cessation",
+      "bodySystems": [
+        "cardiovascular",
+        "behavioral"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0044",
+    "stem": "A 42-year-old who smokes cigarettes wants to quit and prefers a single medication rather than combination nicotine replacement. There are no contraindications to varenicline, bupropion, or nicotine replacement. Which single-agent pharmacotherapy is recommended over other monotherapies by the 2026 VA/DoD guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Varenicline"
+      },
+      {
+        "id": "B",
+        "text": "Bupropion sustained release"
+      },
+      {
+        "id": "C",
+        "text": "Nicotine patch alone"
+      },
+      {
+        "id": "D",
+        "text": "No pharmacotherapy because counseling alone is always more effective"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For patients receiving a single medication, the 2026 VA/DoD guideline recommends varenicline over other monotherapies, including bupropion sustained release or single-agent NRT, for increasing abstinence from combustible tobacco. Combination NRT is also an effective option when a patient chooses NRT.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Varenicline is recommended over other single-agent pharmacotherapies for combustible tobacco cessation."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Bupropion SR is FDA-approved and can help with cessation, but the guideline recommends varenicline over it when choosing a single medication."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Single-agent NRT is less effective than varenicline in the comparative evidence summarized by the guideline; combination NRT is a separate option."
+        }
+      ]
+    },
+    "clinicalPearl": "When selecting one cessation medication, the 2026 VA/DoD guideline recommends varenicline over bupropion SR or single-agent NRT; combination NRT remains an effective alternative.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for Tobacco Use Treatment",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/tobacco/Tobacco-Cessation-CPG_2026-Guideline_final_20260109.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "varenicline preference over other single-agent tobacco cessation medications",
+      "bodySystems": [
+        "behavioral",
+        "neurological"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0045",
+    "stem": "A 57-year-old successfully stopped smoking for 3 weeks with counseling and nicotine replacement but has resumed smoking during a stressful period. The patient remains motivated to quit. What is the recommended next step under the 2026 VA/DoD tobacco treatment guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Discontinue all cessation support because the first attempt was unsuccessful"
+      },
+      {
+        "id": "B",
+        "text": "Offer immediate repeat treatment with pharmacotherapy and counseling"
+      },
+      {
+        "id": "C",
+        "text": "Wait at least 12 months before discussing another quit attempt"
+      },
+      {
+        "id": "D",
+        "text": "Recommend switching to electronic cigarettes as the preferred cessation treatment"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "For patients who return to tobacco use, the 2026 VA/DoD guideline suggests immediate repeat treatment with pharmacotherapy and counseling. Tobacco cessation often requires repeated attempts; relapse should prompt renewed support rather than abandonment of treatment.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A return to tobacco use is not a reason to discontinue care; immediate repeat treatment is suggested."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This is the guideline-supported approach after return to tobacco use."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "There is no recommendation to delay treatment for a year; prompt re-engagement is encouraged."
+        }
+      ]
+    },
+    "clinicalPearl": "After a lapse or relapse, promptly re-offer pharmacotherapy and behavioral counseling; repeated quit attempts are part of evidence-based tobacco treatment.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for Tobacco Use Treatment",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/tobacco/Tobacco-Cessation-CPG_2026-Guideline_final_20260109.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "immediate repeat pharmacotherapy and counseling after return to tobacco use",
+      "bodySystems": [
+        "behavioral"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
