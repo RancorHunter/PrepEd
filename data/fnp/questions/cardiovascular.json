@@ -6247,5 +6247,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0086",
+    "stem": "A 42-year-old adult without clinical ASCVD, diabetes, chronic kidney disease, or tobacco use has an LDL-C of 148 mg/dL. The 10-year PREVENT-ASCVD estimate is 2.1%, but the 30-year estimate is 12%. Which lipid-lowering approach is reasonable to discuss?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Offer a moderate-intensity statin through shared decision-making to reduce cumulative exposure to atherogenic lipoproteins"
+      },
+      {
+        "id": "B",
+        "text": "Do not consider medication because a 10-year risk below 3% rules out pharmacotherapy"
+      },
+      {
+        "id": "C",
+        "text": "Begin high-intensity statin therapy because every 30-year risk estimate above 10% requires at least a 50% LDL-C reduction"
+      },
+      {
+        "id": "D",
+        "text": "Begin a PCSK9 monoclonal antibody as first-line therapy"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For adults aged 30 to 59 years with a low (<3%) 10-year PREVENT-ASCVD risk but a 30-year ASCVD risk of at least 10%, the 2026 ACC/AHA dyslipidemia guideline considers a moderate-intensity statin reasonable to reduce cumulative exposure to atherogenic lipoproteins. This is a shared decision that complements, rather than replaces, lifestyle interventions.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A low 10-year estimate does not end the assessment in adults aged 30 to 59 years; the 30-year estimate can identify substantial cumulative risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The guideline considers moderate-intensity statin therapy reasonable in this specific low-10-year/high-30-year-risk group; it does not mandate high-intensity therapy for every such patient."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A PCSK9 monoclonal antibody is not first-line primary-prevention therapy for this patient without established ASCVD or severe hypercholesterolemia."
+        }
+      ]
+    },
+    "clinicalPearl": "In adults aged 30–59 years, a low 10-year PREVENT-ASCVD estimate can coexist with elevated 30-year risk; a 30-year risk ≥10% makes moderate-intensity statin therapy reasonable after shared decision-making.",
+    "references": [
+      {
+        "title": "2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Dyslipidemia",
+        "organization": "American College of Cardiology and American Heart Association",
+        "url": "https://doi.org/10.1161/CIR.0000000000001423",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "30-year PREVENT-ASCVD risk and primary-prevention statin consideration",
+      "bodySystems": [
+        "cardiovascular",
+        "metabolic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
