@@ -1838,11 +1838,11 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-GI-0026",
-    "stem": "A 61-year-old with cirrhosis develops disorientation and asterixis. Infection, gastrointestinal bleeding, constipation, and medication effects are being evaluated as possible precipitants. Which medication is first-line for overt hepatic encephalopathy?",
+    "stem": "A 61-year-old with cirrhosis develops disorientation and asterixis. Infection, gastrointestinal bleeding, constipation, and medication effects are being evaluated as possible precipitants. Which medication is first-line for acute overt hepatic encephalopathy, and how should it be titrated?",
     "options": [
       {
         "id": "A",
-        "text": "Lactulose, titrated to produce approximately 2 to 3 soft bowel movements daily"
+        "text": "Lactulose, titrated to approximately 2 to 4 soft bowel movements daily"
       },
       {
         "id": "B",
@@ -1859,11 +1859,11 @@
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Lactulose is first-line therapy for overt hepatic encephalopathy. For prevention of recurrence, it is titrated to approximately 2 to 3 soft bowel movements daily while precipitating factors are identified and treated.",
+      "correctAnswer": "Lactulose is first-line therapy for acute overt hepatic encephalopathy and is typically titrated to 2 to 4 soft bowel movements daily while precipitating factors are identified and treated. Early adjunctive rifaximin may be considered in acute episodes under the 2026 ACG guideline.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Loperamide can worsen constipation and does not reduce ammonia burden."
+          "whyIncorrect": "Loperamide can worsen constipation and does not treat hepatic encephalopathy."
         },
         {
           "optionId": "C",
@@ -1875,14 +1875,14 @@
         }
       ]
     },
-    "clinicalPearl": "Treat overt hepatic encephalopathy with lactulose and correct precipitating factors; titrate maintenance dosing to 2–3 soft stools daily.",
+    "clinicalPearl": "Treat acute overt hepatic encephalopathy with lactulose, titrated to 2–4 soft bowel movements daily, while identifying and correcting precipitating factors.",
     "references": [
       {
         "title": "ACG Clinical Guideline: Hepatic Encephalopathy",
         "organization": "American College of Gastroenterology",
         "url": "https://doi.org/10.14309/ajg.0000000000003899",
-        "year": 2025,
-        "accessedOn": "2026-12-09"
+        "year": 2026,
+        "accessedOn": "2026-12-10"
       }
     ],
     "taxonomy": {
@@ -3485,7 +3485,7 @@
     ],
     "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "Hepatic encephalopathy is a clinical diagnosis that requires consideration of other causes of altered mental status. The 2026 ACG guideline notes that a normal or low ammonia level has negative predictive value for overt hepatic encephalopathy and should prompt consideration of alternative diagnoses. A normal result does not independently exclude every possibility of hepatic encephalopathy, so the clinical picture and other causes must still be assessed.",
+      "correctAnswer": "The 2026 ACG guideline advises against routine serum ammonia testing to diagnose overt hepatic encephalopathy or guide inpatient treatment. A normal ammonia result should prompt evaluation for alternative causes of altered mentation; HE remains a clinical diagnosis based on history, examination, and evaluation for precipitants.",
       "distractors": [
         {
           "optionId": "A",
@@ -3501,14 +3501,14 @@
         }
       ]
     },
-    "clinicalPearl": "In a patient with cirrhosis and altered mental status, a normal or low ammonia should prompt evaluation for alternative causes rather than automatic attribution to hepatic encephalopathy.",
+    "clinicalPearl": "Do not use serum ammonia alone to diagnose HE or guide treatment; a normal result should prompt consideration of alternative causes of confusion.",
     "references": [
       {
         "title": "ACG Clinical Guideline: Hepatic Encephalopathy",
         "organization": "American College of Gastroenterology",
-        "url": "https://doi.org/10.14309/AJG.0000000000003899",
+        "url": "https://doi.org/10.14309/ajg.0000000000003899",
         "year": 2026,
-        "accessedOn": "2026-12-09"
+        "accessedOn": "2026-12-10"
       }
     ],
     "taxonomy": {
@@ -5336,6 +5336,593 @@
         "middle-adult"
       ],
       "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0074",
+    "stem": "A 72-year-old with cirrhosis presents with new confusion but no focal neurologic deficits, seizure, recent head trauma, or failure to improve with initial hepatic encephalopathy treatment. Which approach is consistent with the 2026 ACG guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Do not obtain routine brain imaging solely for confusion; evaluate clinically for HE and alternative causes"
+      },
+      {
+        "id": "B",
+        "text": "Obtain brain CT for every patient with cirrhosis and confusion"
+      },
+      {
+        "id": "C",
+        "text": "Obtain brain MRI before assessing for infection or metabolic precipitants"
+      },
+      {
+        "id": "D",
+        "text": "Use routine head imaging to confirm hepatic encephalopathy"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 ACG guideline suggests against routine brain imaging in patients with cirrhosis and confusion when there are no new focal neurologic deficits. Imaging is appropriate when there are focal findings, seizures, concern for intracranial pathology, or lack of response to initial HE treatment.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Routine imaging is not recommended in cirrhosis-associated confusion without new focal deficits; evaluate the clinical context and precipitants."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Routine CT for every patient is not recommended and exposes patients to unnecessary testing."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Brain MRI is not required before evaluating common precipitants such as infection, bleeding, constipation, or medication effects."
+        }
+      ]
+    },
+    "clinicalPearl": "Avoid routine brain imaging in cirrhosis-associated confusion without new focal deficits; image when focal findings, seizures, or another clinical indication is present.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Hepatic Encephalopathy",
+        "organization": "American College of Gastroenterology",
+        "url": "https://doi.org/10.14309/ajg.0000000000003899",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "avoidance of routine brain imaging in cirrhosis-associated confusion without focal neurologic deficits",
+      "bodySystems": [
+        "gastrointestinal",
+        "neurological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0075",
+    "stem": "A 64-year-old hospitalized with acute overt hepatic encephalopathy is receiving lactulose titrated to 3 soft bowel movements daily. The patient remains disoriented, and no alternative cause has been identified. Which adjunctive treatment is suggested by the 2026 ACG guideline for acute overt HE?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Add rifaximin to lactulose therapy"
+      },
+      {
+        "id": "B",
+        "text": "Stop lactulose and use loperamide"
+      },
+      {
+        "id": "C",
+        "text": "Add a benzodiazepine to improve sleep"
+      },
+      {
+        "id": "D",
+        "text": "Use a proton-pump inhibitor as the primary HE treatment"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 ACG guideline suggests adding rifaximin to lactulose therapy in acute overt hepatic encephalopathy. Lactulose remains first-line and should be titrated appropriately while precipitating factors are treated; early adjunctive rifaximin may improve reversal and clinical outcomes.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The guideline suggests adding rifaximin to lactulose for acute overt HE."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Loperamide can worsen constipation and does not treat HE."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Benzodiazepines may worsen encephalopathy and are not treatment."
+        }
+      ]
+    },
+    "clinicalPearl": "For acute overt HE, use lactulose as first-line treatment and consider early adjunctive rifaximin while treating precipitants.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Hepatic Encephalopathy",
+        "organization": "American College of Gastroenterology",
+        "url": "https://doi.org/10.14309/ajg.0000000000003899",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "adjunctive rifaximin with lactulose for acute overt hepatic encephalopathy",
+      "bodySystems": [
+        "gastrointestinal",
+        "neurological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0076",
+    "stem": "A 59-year-old hospitalized with overt hepatic encephalopathy has severe lactulose intolerance with vomiting and poor oral tolerance. The clinical team wants a cathartic alternative for rapid bowel clearance. Which option is suggested by the 2026 ACG guideline as an alternative strategy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "High-volume polyethylene glycol (PEG 3350) preparation"
+      },
+      {
+        "id": "B",
+        "text": "Loperamide"
+      },
+      {
+        "id": "C",
+        "text": "Chronic oral opioid therapy"
+      },
+      {
+        "id": "D",
+        "text": "A proton-pump inhibitor"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 ACG guideline suggests high-volume polyethylene glycol preparations, such as a 4-L PEG regimen, as an alternative cathartic strategy for acute overt hepatic encephalopathy. This is a conditional option and does not replace lactulose as the usual first-line therapy for most patients.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "High-volume PEG is suggested as an alternative strategy, particularly when rapid catharsis is desired or lactulose is not tolerated."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Loperamide slows bowel transit and can worsen constipation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Opioids can worsen mental status and constipation and are not HE therapy."
+        }
+      ]
+    },
+    "clinicalPearl": "High-volume PEG may be considered as an alternative cathartic strategy for selected patients with acute overt HE, while lactulose remains usual first-line therapy.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Hepatic Encephalopathy",
+        "organization": "American College of Gastroenterology",
+        "url": "https://doi.org/10.14309/ajg.0000000000003899",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "high-volume polyethylene glycol as an alternative cathartic strategy for acute overt hepatic encephalopathy",
+      "bodySystems": [
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0077",
+    "stem": "A 67-year-old with cirrhosis is taking lactulose after a hospitalization for overt hepatic encephalopathy. The patient reports variable stool consistency and occasional diarrhea. Which outpatient monitoring approach is suggested by the 2026 ACG guideline to improve lactulose titration and reduce readmissions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use the Bristol Stool Scale together with bowel movement frequency"
+      },
+      {
+        "id": "B",
+        "text": "Titrate only to serum ammonia concentration"
+      },
+      {
+        "id": "C",
+        "text": "Increase lactulose until watery diarrhea occurs"
+      },
+      {
+        "id": "D",
+        "text": "Stop lactulose whenever the patient has one soft bowel movement"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 ACG guideline suggests using the Bristol Stool Scale together with bowel movement frequency for outpatient lactulose titration. This approach helps avoid undertreatment and overtreatment, including diarrhea, dehydration, and electrolyte disturbances that can precipitate recurrent HE.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The guideline suggests combining stool form assessment using the Bristol Stool Scale with bowel movement frequency."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Serum ammonia should not be used routinely to guide HE treatment decisions."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Watery diarrhea can cause dehydration and electrolyte disturbances and is not the treatment target."
+        }
+      ]
+    },
+    "clinicalPearl": "Use stool frequency and the Bristol Stool Scale together when titrating outpatient lactulose; avoid excessive diarrhea and dehydration.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Hepatic Encephalopathy",
+        "organization": "American College of Gastroenterology",
+        "url": "https://doi.org/10.14309/ajg.0000000000003899",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "Bristol Stool Scale use with bowel movement frequency for outpatient lactulose titration",
+      "bodySystems": [
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0078",
+    "stem": "A 62-year-old with cirrhosis and acute overt hepatic encephalopathy has received adequate lactulose, is producing 3 soft bowel movements daily, and has had identified precipitants treated. Mental status has not improved after 72 hours. Which next step is most appropriate under the 2026 ACG guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reassess for alternative diagnoses, undertreated precipitants, and possible portosystemic shunts"
+      },
+      {
+        "id": "B",
+        "text": "Continue increasing lactulose until severe diarrhea occurs"
+      },
+      {
+        "id": "C",
+        "text": "Assume irreversible dementia and stop all evaluation"
+      },
+      {
+        "id": "D",
+        "text": "Order serum ammonia repeatedly until it normalizes"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 ACG guideline advises reassessing for alternative diagnoses, undertreated precipitants, and spontaneous portosystemic shunts when mental status does not improve after 48 to 72 hours despite adequate bowel movements and precipitant management. Specialist consultation may be appropriate when imaging identifies a potentially embolizable shunt.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Persistent symptoms despite adequate catharsis and precipitant treatment require reassessment for other causes or a portosystemic shunt."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Excessive lactulose can cause dehydration and electrolyte disturbances that may worsen HE."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A lack of response at 72 hours does not establish irreversible dementia and warrants further evaluation."
+        }
+      ]
+    },
+    "clinicalPearl": "If HE does not improve after 48–72 hours despite adequate bowel movements and precipitant management, reassess alternative diagnoses, unresolved triggers, and portosystemic shunts.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Hepatic Encephalopathy",
+        "organization": "American College of Gastroenterology",
+        "url": "https://doi.org/10.14309/ajg.0000000000003899",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "reassessment for alternative causes and portosystemic shunts after inadequate response to acute HE treatment",
+      "bodySystems": [
+        "gastrointestinal",
+        "neurological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0079",
+    "stem": "A 58-year-old recovers from complicated sigmoid diverticulitis with a pericolic abscess treated nonoperatively. The patient is now asymptomatic and is current with colorectal cancer screening. Which follow-up is recommended by the 2026 ACG diverticulitis guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Colonoscopy after recovery to evaluate for missed colorectal cancer or premalignant lesions"
+      },
+      {
+        "id": "B",
+        "text": "No colonoscopy is ever needed after complicated diverticulitis"
+      },
+      {
+        "id": "C",
+        "text": "Repeat CT every month indefinitely"
+      },
+      {
+        "id": "D",
+        "text": "Colonoscopy during the acute inflammatory episode"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 ACG guideline recommends colonoscopy after recovery from complicated diverticulitis to rule out a missed cancer or premalignant lesion. Colonoscopy is deferred until the acute episode has resolved. For uncomplicated diverticulitis, colonoscopy is suggested only when alarm symptoms are present or colorectal cancer screening is not current.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Colonoscopy after recovery is recommended following complicated diverticulitis even when screening is otherwise current."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The guideline recommends colonoscopy after complicated diverticulitis because malignancy can mimic diverticulitis."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Routine monthly CT is not recommended after uncomplicated recovery and is not a substitute for indicated colonoscopy."
+        }
+      ]
+    },
+    "clinicalPearl": "After complicated diverticulitis, arrange colonoscopy after recovery; after uncomplicated disease, consider it when alarm symptoms or overdue screening are present.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Colonic Diverticulitis",
+        "organization": "American College of Gastroenterology",
+        "url": "https://doi.org/10.14309/ajg.0000000000004047",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "colonoscopy after recovery from complicated diverticulitis",
+      "bodySystems": [
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0080",
+    "stem": "A 63-year-old with a history of recurrent uncomplicated diverticulitis asks whether nuts, seeds, corn, and popcorn should be avoided permanently. Which dietary counseling is consistent with the 2026 ACG guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Recommend a healthy diet rich in fruits, vegetables, whole grains, and legumes; routine avoidance of nuts, seeds, corn, and popcorn is unnecessary"
+      },
+      {
+        "id": "B",
+        "text": "Recommend avoiding all fiber-containing foods"
+      },
+      {
+        "id": "C",
+        "text": "Recommend a high intake of processed red meat and refined grains"
+      },
+      {
+        "id": "D",
+        "text": "Recommend chronic antibiotics after every meal"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 ACG guideline suggests a healthy diet high in fruits, vegetables, whole grains, and legumes, while limiting red meat, processed grains, trans fats, and sweets to reduce recurrence risk. It does not recommend avoiding nuts, seeds, corn, or popcorn. Regular physical activity, weight management, smoking cessation, limiting heavy alcohol use, and avoiding regular NSAID use when possible may also reduce risk.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A healthy, fiber-rich dietary pattern is suggested, and nuts, seeds, corn, and popcorn do not need to be avoided."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The guideline supports a healthy diet with fruits, vegetables, whole grains, and legumes rather than avoiding all fiber."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The guideline advises limiting red meat and processed grains rather than increasing them."
+        }
+      ]
+    },
+    "clinicalPearl": "A healthy diet and lifestyle can reduce diverticulitis recurrence risk; patients do not need to avoid nuts, seeds, corn, or popcorn.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Colonic Diverticulitis",
+        "organization": "American College of Gastroenterology",
+        "url": "https://doi.org/10.14309/ajg.0000000000004047",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "healthy diet and no routine avoidance of nuts seeds corn or popcorn after diverticulitis",
+      "bodySystems": [
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0081",
+    "stem": "A 55-year-old has had several episodes of uncomplicated diverticulitis that significantly impair quality of life despite appropriate nonoperative management. The patient asks whether elective colectomy should be discussed. Which approach is recommended by the 2026 ACG guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Refer for surgical consultation to discuss the risks and benefits of elective colon resection based on quality-of-life impact"
+      },
+      {
+        "id": "B",
+        "text": "Recommend colectomy automatically after exactly two episodes"
+      },
+      {
+        "id": "C",
+        "text": "Avoid surgical consultation regardless of symptom burden"
+      },
+      {
+        "id": "D",
+        "text": "Recommend surgery only if the patient develops colorectal cancer"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 ACG guideline suggests referral for surgical consultation in patients with recurrent uncomplicated diverticulitis that significantly affects quality of life, to discuss the risks and benefits of elective colon resection. The decision should be individualized rather than based solely on a fixed number of episodes.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The guideline supports surgical consultation when recurrent uncomplicated disease significantly affects quality of life."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The decision is individualized and is not automatically triggered by exactly two episodes."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Surgical consultation is appropriate for selected patients with recurrent symptoms and quality-of-life impairment."
+        }
+      ]
+    },
+    "clinicalPearl": "Consider surgical consultation for recurrent uncomplicated diverticulitis that significantly affects quality of life; do not base the decision solely on episode count.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Colonic Diverticulitis",
+        "organization": "American College of Gastroenterology",
+        "url": "https://doi.org/10.14309/ajg.0000000000004047",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "elective surgical consultation for recurrent uncomplicated diverticulitis with quality-of-life impairment",
+      "bodySystems": [
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
     },
     "examMappings": {
       "aanpcbFnpC": {
