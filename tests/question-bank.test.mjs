@@ -418,6 +418,9 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   const endocrine = read("data/fnp/questions/endocrine-metabolic-hematology.json");
   const gastrointestinal = read("data/fnp/questions/gastrointestinal-hepatobiliary.json");
   const neurology = read("data/fnp/questions/neurology-psychiatry.json");
+  const dermatology = read("data/fnp/questions/dermatology-heent.json");
+  const adMaintenance = dermatology.find(item => item.questionId === "FNP-DH-0040");
+  const strokeGlucose = neurology.find(item => item.questionId === "FNP-NP-0060");
   const respiratory = read("data/fnp/questions/respiratory-infectious.json");
   const geriatrics = read("data/fnp/questions/geriatrics-prevention-professional-mixed.json");
   const women = read("data/fnp/questions/womens-health-pregnancy-pediatrics.json");
@@ -452,6 +455,10 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   assert.equal(fallExercise.reviewStatus, "draft");
   assert.equal(postpartumSevereHypertension.correctOptionId, "A");
   assert.match(postpartumSevereHypertension.rationale.correctAnswer, /30 to 60 minutes/i);
+  assert.equal(adMaintenance.correctOptionId, "A");
+  assert.match(adMaintenance.rationale.correctAnswer, /intermittent use of medium-potency topical corticosteroids/i);
+  assert.equal(strokeGlucose.correctOptionId, "B");
+  assert.match(strokeGlucose.rationale.correctAnswer, /does not recommend intensive glucose control/i);
 });
 
 test("AANPCB-eligible questions have one age tag and mock exams match published age marginals", () => {

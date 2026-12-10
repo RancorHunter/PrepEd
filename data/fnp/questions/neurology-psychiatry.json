@@ -4370,5 +4370,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0060",
+    "stem": "A 71-year-old admitted with acute ischemic stroke has a serum glucose of 246 mg/dL. The team proposes continuous intravenous insulin to maintain glucose between 80 and 130 mg/dL solely to improve 3-month neurologic outcomes. According to the 2026 AHA/ASA guideline, what is the most appropriate response?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Agree because intensive glucose control to 80–130 mg/dL improves functional outcomes in all patients with acute ischemic stroke"
+      },
+      {
+        "id": "B",
+        "text": "Avoid intensive glucose targeting of 80–130 mg/dL solely to improve stroke outcomes because it has no demonstrated functional benefit and increases severe hypoglycemia risk"
+      },
+      {
+        "id": "C",
+        "text": "Allow glucose to remain above 300 mg/dL because glucose-lowering treatment is contraindicated after stroke"
+      },
+      {
+        "id": "D",
+        "text": "Administer intravenous dextrose to maintain glucose above 200 mg/dL"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2026 AHA/ASA acute ischemic stroke guideline does not recommend intensive glucose control to 80–130 mg/dL to improve clinical outcomes because it has not improved functional outcomes and increases the risk of severe hypoglycemia. Hyperglycemia should still be managed using appropriate inpatient protocols while avoiding hypoglycemia.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The 2026 guideline specifically states that intensive glucose control to 80–130 mg/dL is not recommended to improve clinical outcomes and increases severe hypoglycemia risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The absence of benefit from intensive glucose lowering does not mean severe hyperglycemia should be ignored; glucose should be monitored and managed appropriately."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Giving dextrose to maintain hyperglycemia is not an appropriate stroke management strategy and may worsen metabolic stress."
+        }
+      ]
+    },
+    "clinicalPearl": "In acute ischemic stroke, avoid intensive glucose targets of 80–130 mg/dL solely to improve neurologic outcomes; prevent severe hyperglycemia while avoiding hypoglycemia.",
+    "references": [
+      {
+        "title": "2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke",
+        "organization": "American Heart Association and American Stroke Association",
+        "url": "https://doi.org/10.1161/STR.0000000000000513",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "avoidance of intensive glucose control in acute ischemic stroke",
+      "bodySystems": [
+        "neurological",
+        "endocrine"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

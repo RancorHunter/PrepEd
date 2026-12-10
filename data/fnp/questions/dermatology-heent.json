@@ -2871,5 +2871,86 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0040",
+    "stem": "A 29-year-old with recurrent atopic dermatitis on the trunk achieves remission after an appropriate topical corticosteroid course, but flares repeatedly when treatment is stopped. Which maintenance strategy is supported by the American Academy of Dermatology guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Apply a medium-potency topical corticosteroid intermittently, such as twice weekly, to recurrent sites and continue regular moisturizer use"
+      },
+      {
+        "id": "B",
+        "text": "Apply a high-potency topical corticosteroid daily indefinitely to all previously affected skin"
+      },
+      {
+        "id": "C",
+        "text": "Stop all anti-inflammatory topical treatment and use topical antibiotics prophylactically"
+      },
+      {
+        "id": "D",
+        "text": "Use intermittent oral prednisone as long-term maintenance therapy"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The AAD guideline strongly recommends intermittent use of medium-potency topical corticosteroids as maintenance therapy, commonly twice weekly, to reduce flares and relapse in adults with atopic dermatitis. Moisturizers remain foundational. Prolonged continuous use of high-potency corticosteroids, particularly on sensitive sites, increases the risk of skin atrophy and other local adverse effects.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Prolonged daily high-potency corticosteroid use is not the recommended proactive maintenance strategy and increases the risk of skin atrophy, striae, and telangiectasia."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Topical antibiotics are not indicated for routine prophylaxis in atopic dermatitis without clinical evidence of infection; stopping anti-inflammatory maintenance can allow recurrent inflammation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Systemic corticosteroids are not recommended as routine long-term atopic dermatitis maintenance because of adverse effects and potential rebound flares."
+        }
+      ]
+    },
+    "clinicalPearl": "For recurrent adult atopic dermatitis, proactive intermittent medium-potency topical corticosteroid use (often twice weekly) on previously affected sites can reduce relapse; maintain regular moisturization.",
+    "references": [
+      {
+        "title": "Guidelines of Care for the Management of Atopic Dermatitis in Adults With Topical Therapies",
+        "organization": "American Academy of Dermatology",
+        "url": "https://doi.org/10.1016/j.jaad.2022.12.029",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "Atopic Dermatitis Clinical Guideline",
+        "organization": "American Academy of Dermatology",
+        "url": "https://www.aad.org/member/clinical-quality/guidelines/atopic-dermatitis",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "proactive intermittent topical corticosteroid maintenance for recurrent adult atopic dermatitis",
+      "bodySystems": [
+        "integumentary",
+        "immune"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
