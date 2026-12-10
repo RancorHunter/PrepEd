@@ -4467,5 +4467,370 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0061",
+    "stem": "A 60-year-old man has bothersome moderate lower urinary tract symptoms attributed to benign prostatic hyperplasia. He has no erectile dysfunction but would prefer a medication that can improve urinary symptoms without requiring a separate ED diagnosis. Which medication is recommended as an option by the 2026 AUA guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tadalafil 5 mg once daily"
+      },
+      {
+        "id": "B",
+        "text": "Sildenafil 100 mg as needed"
+      },
+      {
+        "id": "C",
+        "text": "Finasteride 1 mg once weekly"
+      },
+      {
+        "id": "D",
+        "text": "Doxazosin 1 mg only when symptoms occur"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 AUA guideline recommends offering daily tadalafil 5 mg to patients with LUTS/BPH with or without erectile dysfunction. The medication can be considered within shared decision-making after reviewing contraindications, interactions, and patient preferences.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Daily tadalafil 5 mg is recommended for LUTS/BPH whether or not ED is present."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "As-needed sildenafil is not the AUA-recommended daily regimen for LUTS/BPH."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Finasteride 1 mg weekly is not a recommended BPH regimen; 5-alpha reductase inhibitors use different dosing and are selected for prostate enlargement."
+        }
+      ]
+    },
+    "clinicalPearl": "Daily tadalafil 5 mg is an option for bothersome LUTS/BPH even in patients without erectile dysfunction.",
+    "references": [
+      {
+        "title": "Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA Guideline (2026), Part II: Medical Management",
+        "organization": "American Urological Association",
+        "url": "https://doi.org/10.1097/JU.0000000000005098",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "daily tadalafil 5 mg for LUTS/BPH with or without erectile dysfunction",
+      "bodySystems": [
+        "genitourinary"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0062",
+    "stem": "A 72-year-old man with bothersome moderate-to-severe LUTS has a prostate volume of 48 mL and PSA of 2.3 ng/mL. He is starting a uroselective alpha blocker for symptom relief and wants to reduce the risk of future urinary retention and BPH surgery. Which additional therapy should be offered under the 2026 AUA guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A 5-alpha reductase inhibitor in combination with the alpha blocker"
+      },
+      {
+        "id": "B",
+        "text": "Long-term antibiotic prophylaxis"
+      },
+      {
+        "id": "C",
+        "text": "A loop diuretic"
+      },
+      {
+        "id": "D",
+        "text": "A second alpha blocker from a different class"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For men with LUTS/BPH and demonstrable prostatic enlargement, defined by prostate volume greater than 30 cc and/or PSA greater than 1.5 ng/mL, the 2026 AUA guideline recommends offering a 5-alpha reductase inhibitor in combination with an alpha blocker. Combination treatment can improve symptoms and reduce clinical progression, including acute urinary retention and need for BPH surgery.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The patient meets the prostate enlargement threshold for offering combination 5-ARI and alpha-blocker therapy."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Antibiotics do not treat BPH without a bacterial infection."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Loop diuretics do not treat prostate enlargement and may worsen urinary frequency."
+        }
+      ]
+    },
+    "clinicalPearl": "Offer alpha blocker plus 5-ARI combination therapy when LUTS/BPH is accompanied by demonstrable prostate enlargement (>30 cc and/or PSA >1.5 ng/mL).",
+    "references": [
+      {
+        "title": "Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA Guideline (2026), Part II: Medical Management",
+        "organization": "American Urological Association",
+        "url": "https://doi.org/10.1097/JU.0000000000005098",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "combination alpha blocker and 5-alpha reductase inhibitor therapy for enlarged prostate",
+      "bodySystems": [
+        "genitourinary"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0063",
+    "stem": "A 67-year-old man taking tamsulosin for BPH has persistent urgency and frequency despite improvement in his weak stream. Urinalysis is negative, postvoid residual is 58 mL, and there is no history of urinary retention. Which additional medication class may be offered for bothersome storage symptoms under the AUA/SUFU overactive bladder guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A beta-3 agonist or an antimuscarinic medication, alone or in combination with the alpha blocker"
+      },
+      {
+        "id": "B",
+        "text": "A chronic antibiotic"
+      },
+      {
+        "id": "C",
+        "text": "A loop diuretic"
+      },
+      {
+        "id": "D",
+        "text": "A second alpha blocker added to tamsulosin"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For patients with BPH and bothersome overactive bladder symptoms, the AUA/SUFU guideline states clinicians may offer antimuscarinic medication or a beta-3 agonist as monotherapy, or in combination with an alpha blocker. Assess postvoid residual and counsel about potential urinary retention and other class-specific adverse effects.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A beta-3 agonist or antimuscarinic may be used for bothersome storage symptoms, including in combination with an alpha blocker, after individualized assessment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Antibiotics are not indicated without evidence of infection."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Loop diuretics can worsen urinary frequency and do not treat overactive bladder."
+        }
+      ]
+    },
+    "clinicalPearl": "For persistent storage symptoms with BPH, consider an antimuscarinic or beta-3 agonist after assessing residual urine and discussing adverse effects.",
+    "references": [
+      {
+        "title": "The AUA/SUFU Guideline on the Diagnosis and Treatment of Idiopathic Overactive Bladder (2024)",
+        "organization": "American Urological Association and Society of Urodynamics, Female Pelvic Medicine & Urogenital Reconstruction",
+        "url": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/OAB%202024%20Unabridgedv2.pdf",
+        "year": 2024,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "beta-3 agonist or antimuscarinic add-on for persistent storage symptoms with BPH",
+      "bodySystems": [
+        "genitourinary"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0064",
+    "stem": "A 66-year-old man with an enlarged prostate is starting finasteride for LUTS/BPH. He asks what adverse effects and monitoring issues should be discussed before treatment. Which counseling point is most appropriate under the 2026 AUA guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Discuss possible sexual adverse effects and explain that 5-alpha reductase inhibitors affect PSA interpretation"
+      },
+      {
+        "id": "B",
+        "text": "Explain that finasteride has no sexual adverse effects and does not affect PSA"
+      },
+      {
+        "id": "C",
+        "text": "Tell the patient that finasteride rapidly relieves symptoms within hours"
+      },
+      {
+        "id": "D",
+        "text": "Advise that PSA testing is permanently unnecessary once finasteride is started"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 AUA guideline emphasizes counseling patients about potential adverse effects of 5-alpha reductase inhibitors and their implications for prostate cancer diagnosis. These agents can cause sexual adverse effects and lower PSA, so clinicians should explain how treatment affects interpretation of subsequent PSA results and screening discussions.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Patients should be counseled about sexual adverse effects and the impact of 5-ARI therapy on PSA and prostate cancer assessment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This incorrectly dismisses recognized adverse effects and the impact on PSA."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "5-ARIs work gradually by reducing prostate volume; they do not provide rapid symptom relief within hours."
+        }
+      ]
+    },
+    "clinicalPearl": "Before prescribing a 5-ARI, counsel about sexual adverse effects and the medication's effect on PSA interpretation.",
+    "references": [
+      {
+        "title": "Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA Guideline (2026), Part II: Medical Management",
+        "organization": "American Urological Association",
+        "url": "https://doi.org/10.1097/JU.0000000000005098",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "counseling about sexual adverse effects and PSA interpretation with 5-alpha reductase inhibitors",
+      "bodySystems": [
+        "genitourinary"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0065",
+    "stem": "A 70-year-old man with low-risk prostate cancer is being managed with active surveillance. He also has bothersome LUTS and demonstrable prostate enlargement that otherwise meets criteria for 5-alpha reductase inhibitor therapy. He asks whether a 5-ARI will necessarily increase his prostate cancer progression risk. Which response is consistent with the 2026 AUA guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Explain that 5-ARI therapy is unlikely to increase prostate cancer progression risk in men on active surveillance, while discussing benefits, risks, and PSA effects"
+      },
+      {
+        "id": "B",
+        "text": "Tell him that 5-ARI therapy is absolutely contraindicated in every patient on active surveillance"
+      },
+      {
+        "id": "C",
+        "text": "Assure him that 5-ARI therapy eliminates the need for prostate cancer surveillance"
+      },
+      {
+        "id": "D",
+        "text": "Start a 5-ARI without discussing its effects on PSA"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 AUA guideline states that patients on active surveillance for prostate cancer should be counseled that 5-ARI treatment is unlikely to increase the risk of prostate cancer progression. Treatment decisions should still consider the BPH indication, potential adverse effects, PSA changes, and ongoing surveillance plan.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "This reflects the 2026 AUA counseling statement while preserving shared decision-making and continued cancer surveillance."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The guideline does not state that 5-ARIs are absolutely contraindicated in all patients on active surveillance."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "5-ARI therapy does not replace prostate cancer surveillance."
+        }
+      ]
+    },
+    "clinicalPearl": "A 5-ARI is not automatically contraindicated during active surveillance, but patients need counseling about PSA changes, adverse effects, and continued surveillance.",
+    "references": [
+      {
+        "title": "Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA Guideline (2026), Part II: Medical Management",
+        "organization": "American Urological Association",
+        "url": "https://doi.org/10.1097/JU.0000000000005098",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "5-alpha reductase inhibitor counseling for men on active surveillance for prostate cancer",
+      "bodySystems": [
+        "genitourinary"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
