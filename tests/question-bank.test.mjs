@@ -451,7 +451,7 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   assert.equal(betaBlocker.correctOptionId, "C");
   assert.match(betaBlocker.rationale.correctAnswer, /1 to 2 weeks/i);
   assert.equal(hfimpEF.correctOptionId, "B");
-  assert.match(hfimpEF.rationale.correctAnswer, /continue guideline-directed medical therapy/i);
+  assert.match(hfimpEF.rationale.correctAnswer, /continuing guideline-directed medical therapy/i);
   assert.ok(betaBlocker.references.some(reference => reference.url.includes("dailymed.nlm.nih.gov")));
   assert.equal(sglt2.correctOptionId, "A");
   assert.match(sglt2.rationale.correctAnswer, /continued safely until kidney failure/i);
