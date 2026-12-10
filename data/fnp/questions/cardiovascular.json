@@ -6019,5 +6019,86 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0083",
+    "stem": "A 54-year-old with a documented history of infective endocarditis is scheduled for a dental extraction that will manipulate gingival tissue. The patient has no penicillin allergy and can take oral medication. Which antibiotic prophylaxis regimen is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Amoxicillin 2 g orally as a single dose 30 to 60 minutes before the procedure"
+      },
+      {
+        "id": "B",
+        "text": "Amoxicillin 500 mg orally once daily for 7 days after the procedure"
+      },
+      {
+        "id": "C",
+        "text": "No prophylaxis because prior infective endocarditis is not a high-risk condition"
+      },
+      {
+        "id": "D",
+        "text": "Clindamycin 600 mg orally 30 to 60 minutes before the procedure"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "A prior history of infective endocarditis is one of the cardiac conditions associated with the highest risk of an adverse outcome from viridans-group streptococcal endocarditis. For a dental procedure involving gingival manipulation, the AHA recommends a single 2-g oral dose of amoxicillin 30 to 60 minutes before the procedure in adults who can take oral medication and are not allergic to penicillin.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The recommended regimen is a single preprocedure dose, not a multi-day course started after the procedure."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A previous episode of infective endocarditis is specifically included among the high-risk cardiac conditions for which dental prophylaxis is reasonable."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Clindamycin is no longer recommended by the AHA as an alternative for dental endocarditis prophylaxis because of more frequent and severe adverse reactions, including C. difficile infection."
+        }
+      ]
+    },
+    "clinicalPearl": "For patients with prior infective endocarditis undergoing dental procedures that manipulate gingival tissue, give amoxicillin 2 g orally once, 30 to 60 minutes before the procedure if there is no penicillin allergy.",
+    "references": [
+      {
+        "title": "Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association",
+        "organization": "American Heart Association",
+        "url": "https://doi.org/10.1161/CIR.0000000000000969",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "Prevention of Infective Endocarditis: AHA Wallet Card",
+        "organization": "American Heart Association",
+        "url": "https://www.heart.org/-/media/files/health-topics/infective-endocarditis/infective-endocarditis-wallet-card.pdf",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "antibiotic prophylaxis for dental procedures in patients with prior infective endocarditis",
+      "bodySystems": [
+        "cardiovascular",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
