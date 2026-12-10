@@ -6,9 +6,9 @@ Audit scope: live question JSON files, metadata, schema, blueprint mappings, ref
 
 ## Verified bank inventory
 
-- Authored questions: **699** (696 baseline + 3 new drafts).
+- Authored questions: **700** (696 baseline + 4 new drafts).
 - Target: **1,000**.
-- Remaining: **301**.
+- Remaining: **300**.
 - All questions remain `draft`; no question has been clinically approved.
 - Machine-readable question inventory: `data/fnp/coverage-inventory.json`.
 - Legacy reference inventory: `data/fnp/reference-audit.json`.
@@ -17,11 +17,11 @@ Audit scope: live question JSON files, metadata, schema, blueprint mappings, ref
 
 The baseline of 696 questions contained 737 reference instances. Three new questions have since been added; the two renal questions share the 2025 IDSA guideline URL, and the new cardiovascular question adds one distinct 2026 dyslipidemia guideline DOI. The current count is:
 
-- **740** reference instances.
-- **529** unique normalized URLs.
+- **741** reference instances.
+- **530** unique normalized URLs.
 - **211** repeated URL instances (reference instances beyond the first use of each URL).
 - **208** reference instances published before 2022, across **169** unique normalized URLs.
-- **532** reference instances dated 2022 or later.
+- **533** reference instances dated 2022 or later.
 
 Therefore, the previously disputed pre-2022 count of **208** was correct for the baseline and remains 208 after the new question. A repeated URL is not inherently a defect; one guideline can legitimately support several questions.
 
@@ -58,14 +58,14 @@ Each question has separate AANPCB and ANCC mapping. Current eligible item counts
 | AANPCB practice domain | Questions |
 |---|---:|
 | Assess | 179 |
-| Diagnose | 86 |
+| Diagnose | 87 |
 | Plan | 354 |
 | Evaluate | 80 |
 
 | ANCC content domain | Questions |
 |---|---:|
 | Assessment | 171 |
-| Diagnosis | 84 |
+| Diagnosis | 85 |
 | Planning | 111 |
 | Implementation | 275 |
 | Evaluation | 58 |
@@ -74,12 +74,13 @@ These are bank mapping counts, not exam blueprint quotas. They show a relatively
 
 ## New questions added
 
-Added `FNP-RGU-0049` and `FNP-RGU-0050` for distinct complicated UTI antibiotic-selection and IV-to-oral transition objectives, plus `FNP-CV-0086` on using 30-year PREVENT-ASCVD risk to inform primary-prevention statin decisions in adults aged 30–59 years. The cardiovascular item uses the 2026 ACC/AHA dyslipidemia guideline.
+Added `FNP-RGU-0049` and `FNP-RGU-0050` for distinct complicated UTI antibiotic-selection and IV-to-oral transition objectives; `FNP-CV-0086` on 30-year PREVENT-ASCVD risk and primary-prevention statin decisions; and `FNP-NP-0062` on central HINTS findings in acute vestibular syndrome. The cardiovascular item uses the 2026 ACC/AHA dyslipidemia guideline, and the neurology item uses the 2023 SAEM GRACE-3 guideline.
 
 - Category for the new item: Cardiovascular.
 - AANPCB mapping: Plan.
 - ANCC mapping: Planning.
 - Status: `draft`.
+- The new neurology item maps to AANPCB Diagnose and ANCC Diagnosis.
 - No new item has received clinical approval.
 
 ## First new question added
