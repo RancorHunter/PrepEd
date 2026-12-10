@@ -137,7 +137,7 @@ try{
   // Timed Quiz starts a 10-question timed session and completes normally.
   await page.locator('[data-mode="timed"]').click();
   assert.equal(await page.locator("#position").textContent(),"1 / 10");
-  assert.match(await page.locator("#timer").textContent(),/^\d{1,2}:\d{2}$/);
+  assert.match(await page.locator("#timer").textContent(),/Time \d{1,2}:\d{2}/);
   await completeSession(page,answerIndex);
   await resetSession(page);
 
