@@ -421,6 +421,9 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   const renal = read("data/fnp/questions/renal-genitourinary.json");
   const finerenoneMonitoring = renal.find(item => item.questionId === "FNP-RGU-0048");
   const dermatology = read("data/fnp/questions/dermatology-heent.json");
+  const apm = read("data/fnp/questions/advanced-pharmacology-medication-safety.json");
+  const finerenoneInteraction = apm.find(item => item.questionId === "FNP-APM-0040");
+  const roflumilast = dermatology.find(item => item.questionId === "FNP-DH-0041");
   const adMaintenance = dermatology.find(item => item.questionId === "FNP-DH-0040");
   const strokeGlucose = neurology.find(item => item.questionId === "FNP-NP-0060");
   const respiratory = read("data/fnp/questions/respiratory-infectious.json");
@@ -472,6 +475,10 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   assert.match(strokeGlucose.rationale.correctAnswer, /does not recommend intensive glucose control/i);
   assert.equal(finerenoneMonitoring.correctOptionId, "B");
   assert.match(finerenoneMonitoring.rationale.correctAnswer, /1 month after initiation and then every 4 months/i);
+  assert.equal(finerenoneInteraction.correctOptionId, "B");
+  assert.match(finerenoneInteraction.rationale.correctAnswer, /strong CYP3A4 inhibitors/i);
+  assert.equal(roflumilast.correctOptionId, "A");
+  assert.match(roflumilast.rationale.correctAnswer, /2025 AAD focused update/i);
 });
 
 test("AANPCB-eligible questions have one age tag and mock exams match published age marginals", () => {

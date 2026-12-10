@@ -2904,5 +2904,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0040",
+    "stem": "A 58-year-old with type 2 diabetes and chronic kidney disease takes finerenone daily. An urgent-care clinician prescribes clarithromycin for a respiratory infection. Which medication-safety action is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue both medications without changes and check potassium at the next annual visit"
+      },
+      {
+        "id": "B",
+        "text": "Avoid concomitant clarithromycin and finerenone; select an alternative antimicrobial or coordinate a different treatment plan because clarithromycin is a strong CYP3A4 inhibitor"
+      },
+      {
+        "id": "C",
+        "text": "Double the finerenone dose to overcome the interaction"
+      },
+      {
+        "id": "D",
+        "text": "Separate the two medications by 12 hours because this prevents the interaction"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The finerenone prescribing information advises avoiding concomitant use with strong CYP3A4 inhibitors because they increase finerenone exposure and the risk of hyperkalemia. Clarithromycin is a strong CYP3A4 inhibitor, so the combination should be avoided rather than managed by dose separation.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Routine annual potassium monitoring does not prevent the increased finerenone exposure and hyperkalemia risk caused by a strong CYP3A4 inhibitor."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Increasing the finerenone dose would further increase exposure and could worsen the risk of hyperkalemia."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The interaction is caused by enzyme inhibition and is not prevented by separating administration times."
+        }
+      ]
+    },
+    "clinicalPearl": "Avoid finerenone with strong CYP3A4 inhibitors such as clarithromycin; dose separation does not prevent this pharmacokinetic interaction.",
+    "references": [
+      {
+        "title": "Kerendia (finerenone) tablets: U.S. prescribing information",
+        "organization": "U.S. National Library of Medicine, DailyMed",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fc726765-5d5a-4d6e-b037-b847bda9fb7c",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "avoidance of strong CYP3A4 inhibitors with finerenone",
+      "bodySystems": [
+        "renal",
+        "endocrine"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

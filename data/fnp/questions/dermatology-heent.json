@@ -2952,5 +2952,86 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0041",
+    "stem": "A 31-year-old adult with mild-to-moderate atopic dermatitis has persistent plaques despite regular moisturization and prefers a nonsteroidal topical anti-inflammatory. Which treatment is strongly recommended in the 2025 American Academy of Dermatology focused update?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Roflumilast 0.15% cream, a topical phosphodiesterase-4 inhibitor"
+      },
+      {
+        "id": "B",
+        "text": "Mupirocin ointment applied routinely to all affected areas"
+      },
+      {
+        "id": "C",
+        "text": "Repeated oral prednisone courses as maintenance therapy"
+      },
+      {
+        "id": "D",
+        "text": "Continuous daily clobetasol use on all affected areas"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2025 AAD focused update made a strong recommendation for roflumilast cream in adults with mild-to-moderate atopic dermatitis. Roflumilast is a topical phosphodiesterase-4 inhibitor and provides a nonsteroidal anti-inflammatory option.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Mupirocin is a topical antibiotic for selected bacterial skin infections, not a routine anti-inflammatory treatment for atopic dermatitis without infection."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Systemic corticosteroids are not recommended for routine long-term atopic dermatitis management because of adverse effects and risk of rebound flares."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Clobetasol is a super-high-potency topical corticosteroid, not a nonsteroidal option, and continuous use increases the risk of local adverse effects."
+        }
+      ]
+    },
+    "clinicalPearl": "The 2025 AAD focused update strongly recommends roflumilast cream as a topical nonsteroidal option for adults with mild-to-moderate atopic dermatitis.",
+    "references": [
+      {
+        "title": "Focused Update: Guidelines of Care for the Management of Atopic Dermatitis in Adults",
+        "organization": "American Academy of Dermatology",
+        "url": "https://doi.org/10.1016/j.jaad.2025.05.1386",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "Atopic Dermatitis Clinical Guideline",
+        "organization": "American Academy of Dermatology",
+        "url": "https://www.aad.org/member/clinical-quality/guidelines/atopic-dermatitis",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "roflumilast cream as a nonsteroidal topical treatment for adult atopic dermatitis",
+      "bodySystems": [
+        "integumentary",
+        "immune"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
