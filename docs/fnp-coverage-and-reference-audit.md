@@ -15,11 +15,11 @@ Audit scope: live question JSON files, metadata, schema, blueprint mappings, ref
 
 ## Reference-count reconciliation
 
-The baseline of 696 questions contained 737 reference instances. Since then, 40 original questions have been added across the bank. Their sources include the 2025 IDSA complicated UTI guideline; the 2026 ACC/AHA dyslipidemia guideline; the 2023 SAEM GRACE-3 guideline; the GOLD 2027 COPD report; the 2026 ACG cirrhosis preventive-care guideline; the 2023 SANJO septic arthritis guideline; the 2025 VA/DoD asthma guideline; the 2026 AHA/ACC/ADA/ASN CKM guideline; and 2026 VA/DoD guidelines for COPD, hypertension, hip and knee osteoarthritis, menopause, tobacco-use treatment, and pressure injury prevention/management; plus the AAD 2025 focused update for adult atopic dermatitis. Some questions legitimately share a guideline URL when it supports distinct learning objectives. The current count is:
+The baseline of 696 questions contained 737 reference instances. Since then, 104 original questions have been added across the bank. Their sources include the 2025 IDSA complicated UTI guideline; the 2026 ACC/AHA dyslipidemia guideline; the 2023 SAEM GRACE-3 guideline; the GOLD 2027 COPD report; the 2026 ACG cirrhosis preventive-care guideline; the 2023 SANJO septic arthritis guideline; the 2025 VA/DoD asthma guideline; the 2026 AHA/ACC/ADA/ASN CKM guideline; and 2026 VA/DoD guidelines for COPD, hypertension, hip and knee osteoarthritis, menopause, tobacco-use treatment, and pressure injury prevention/management; plus the AAD 2025 focused update for adult atopic dermatitis. Some questions legitimately share a guideline URL when it supports distinct learning objectives. The current count is:
 
 - **847** reference instances.
-- **547** unique normalized URLs.
-- **295** repeated URL instances (reference instances beyond the first use of each URL).
+- **549** unique normalized URLs.
+- **298** repeated URL instances (reference instances beyond the first use of each URL).
 - **208** reference instances published before 2022, across **169** unique normalized URLs.
 - **639** reference instances dated 2022 or later.
 
