@@ -6,9 +6,9 @@ Audit scope: live question JSON files, metadata, schema, blueprint mappings, ref
 
 ## Verified bank inventory
 
-- Authored questions: **697** (696 baseline + 1 new draft).
+- Authored questions: **698** (696 baseline + 2 new drafts).
 - Target: **1,000**.
-- Remaining: **303**.
+- Remaining: **302**.
 - All questions remain `draft`; no question has been clinically approved.
 - Machine-readable question inventory: `data/fnp/coverage-inventory.json`.
 - Legacy reference inventory: `data/fnp/reference-audit.json`.
@@ -17,11 +17,11 @@ Audit scope: live question JSON files, metadata, schema, blueprint mappings, ref
 
 The baseline of 696 questions contained 737 reference instances. Adding one question with one new reference produces the current count:
 
-- **738** reference instances.
+- **739** reference instances.
 - **528** unique normalized URLs.
 - **210** repeated URL instances (reference instances beyond the first use of each URL).
 - **208** reference instances published before 2022, across **169** unique normalized URLs.
-- **530** reference instances dated 2022 or later.
+- **531** reference instances dated 2022 or later.
 
 Therefore, the previously disputed pre-2022 count of **208** was correct for the baseline and remains 208 after the new question. A repeated URL is not inherently a defect; one guideline can legitimately support several questions.
 
@@ -69,13 +69,13 @@ These are bank mapping counts, not exam blueprint quotas. They show a relatively
 
 ## First new question added
 
-Added `FNP-RGU-0049`, a draft on IV-to-oral antibiotic transition in improving bacteremic complicated UTI, based on the published 2025 IDSA guideline. It tests a different learning objective from the existing acute pyelonephritis, uncomplicated cystitis, pregnancy UTI, and antibiotic-selection items.
+Added `FNP-RGU-0049` (IV-to-oral transition in improving bacteremic complicated UTI) and `FNP-RGU-0050` (empiric antibiotic selection using prior culture resistance and recent fluoroquinolone exposure), both based on the published 2025 IDSA guideline. These test distinct learning objectives from existing acute pyelonephritis, uncomplicated cystitis, pregnancy UTI, and other renal topics.
 
 - Category: Renal / Genitourinary.
 - AANPCB mapping: Plan.
 - ANCC mapping: Implementation.
 - Status: `draft`.
-- This question has not received clinical approval.
+- These questions have not received clinical approval.
 
 ## Remaining audit work
 
