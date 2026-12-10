@@ -3705,5 +3705,772 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0051",
+    "stem": "A 67-year-old with hypertension and heart failure has no known chronic kidney disease, diabetes, or urinary symptoms. Serum creatinine has not been checked in 18 months. According to the 2025 VA/DoD CKD guideline, which screening approach is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Obtain both an estimated glomerular filtration rate and a urine albumin-to-creatinine ratio"
+      },
+      {
+        "id": "B",
+        "text": "Obtain a urine culture only if dysuria develops"
+      },
+      {
+        "id": "C",
+        "text": "Order renal biopsy as a screening test"
+      },
+      {
+        "id": "D",
+        "text": "Screen only if the patient develops edema"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2025 VA/DoD guideline suggests testing for CKD with both eGFR and urine albumin-to-creatinine ratio in patients with risk factors including age over 60 years, hypertension, diabetes, and cardiovascular disease including heart failure. The patient has multiple risk factors despite having no urinary symptoms.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Both eGFR and UACR are recommended for CKD testing in patients with risk factors such as age over 60, hypertension, and cardiovascular disease."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Urine culture does not screen for chronic kidney disease."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Renal biopsy is not a screening test for asymptomatic at-risk adults."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen at-risk adults for CKD using both eGFR and urine albumin-to-creatinine ratio; normal symptoms do not exclude early disease.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for the Primary Care Management of Chronic Kidney Disease",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://www.healthquality.va.gov/guidelines/CD/ckd/CKD-CPG_2025-Guideline_final_20250509.pdf",
+        "year": 2025,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "CKD screening with both eGFR and UACR in adults with age, hypertension, or cardiovascular risk",
+      "bodySystems": [
+        "renal",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0052",
+    "stem": "A 74-year-old with albuminuric chronic kidney disease has an eGFR that has gradually declined to 24 mL/min/1.73 m². The patient is taking a tolerated ACE inhibitor, potassium is stable, and there is no symptomatic hypotension or other adverse effect. What is the most appropriate approach under the 2025 VA/DoD CKD guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Discontinue the ACE inhibitor solely because eGFR is below 30"
+      },
+      {
+        "id": "B",
+        "text": "Continue the ACE inhibitor unless drug intolerance or another adverse event develops"
+      },
+      {
+        "id": "C",
+        "text": "Replace the ACE inhibitor with an NSAID"
+      },
+      {
+        "id": "D",
+        "text": "Add an ARB to the ACE inhibitor for dual renin-angiotensin blockade"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "For patients with advanced CKD (eGFR below 30 mL/min/1.73 m²) who are already taking an ACE inhibitor or ARB, the 2025 VA/DoD guideline suggests continuing therapy unless there is drug intolerance or another adverse event. A low eGFR alone is not a reason to stop a tolerated renin-angiotensin system inhibitor.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The guideline suggests continuing an ACE inhibitor or ARB in advanced CKD unless intolerance or an adverse event occurs."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This is the guideline-supported approach."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "NSAIDs can worsen kidney function and are not a substitute for renin-angiotensin system blockade in albuminuric CKD."
+        }
+      ]
+    },
+    "clinicalPearl": "Do not stop a tolerated ACE inhibitor or ARB solely because eGFR falls below 30 mL/min/1.73 m²; reassess for intolerance or adverse events.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for the Primary Care Management of Chronic Kidney Disease",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://www.healthquality.va.gov/guidelines/CD/ckd/CKD-CPG_2025-Guideline_final_20250509.pdf",
+        "year": 2025,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "continuation of tolerated ACE inhibitor or ARB in advanced chronic kidney disease",
+      "bodySystems": [
+        "renal",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0053",
+    "stem": "A 63-year-old with stage G3b chronic kidney disease is not receiving dialysis and has no contraindication to statin therapy. LDL cholesterol is 126 mg/dL. Which intervention is recommended by the 2025 VA/DoD CKD guideline to reduce major cardiovascular events and mortality?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Initiate statin therapy"
+      },
+      {
+        "id": "B",
+        "text": "Avoid all lipid-lowering medication until dialysis begins"
+      },
+      {
+        "id": "C",
+        "text": "Use a fibrate as the only recommended cardiovascular prevention medication"
+      },
+      {
+        "id": "D",
+        "text": "Start aspirin as a substitute for statin therapy"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2025 VA/DoD guideline recommends initiating statins in patients with CKD who are not on dialysis to reduce major adverse cardiovascular events and mortality. The decision should still consider patient characteristics, medication interactions, and shared decision-making.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Statin initiation is recommended for patients with CKD not on dialysis to reduce major cardiovascular events and mortality."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The guideline does not advise withholding statins until dialysis; the recommendation applies to nondialysis CKD."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Fibrates are not the guideline-recommended substitute for statin therapy in this setting."
+        }
+      ]
+    },
+    "clinicalPearl": "For patients with CKD who are not on dialysis, the 2025 VA/DoD guideline recommends statin therapy to reduce cardiovascular events and mortality.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for the Primary Care Management of Chronic Kidney Disease",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://www.healthquality.va.gov/guidelines/CD/ckd/CKD-CPG_2025-Guideline_final_20250509.pdf",
+        "year": 2025,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "statin therapy for cardiovascular risk reduction in nondialysis chronic kidney disease",
+      "bodySystems": [
+        "renal",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0054",
+    "stem": "A 69-year-old with stage G4 chronic kidney disease has persistent potassium levels of 5.5-5.7 mmol/L despite review of diet, medication contributors, and correction of reversible causes. The patient is asymptomatic, ECG is normal, and there is no immediate life-threatening hyperkalemia. Which management option is suggested by the 2025 VA/DoD CKD guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Consider a potassium binder for persistent non-life-threatening hyperkalemia"
+      },
+      {
+        "id": "B",
+        "text": "Use intravenous calcium gluconate as chronic outpatient therapy"
+      },
+      {
+        "id": "C",
+        "text": "Stop all kidney-protective medications automatically"
+      },
+      {
+        "id": "D",
+        "text": "Use sodium polystyrene sulfonate indefinitely without reassessment"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2025 VA/DoD CKD guideline suggests using potassium binders in the management of persistent, non-life-threatening hyperkalemia. The clinician should continue to assess reversible causes, medication risks and benefits, kidney function, and potassium trends; acute ECG changes or severe hyperkalemia require emergency management rather than this chronic strategy.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Potassium binders are suggested for persistent, non-life-threatening hyperkalemia in CKD."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Intravenous calcium is an emergency membrane-stabilizing intervention for selected acute severe hyperkalemia with ECG changes, not chronic outpatient treatment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Kidney-protective medications should not be stopped automatically; address contributors and consider potassium-lowering strategies when appropriate."
+        }
+      ]
+    },
+    "clinicalPearl": "For persistent, non-life-threatening hyperkalemia in CKD, consider a potassium binder while reassessing contributing medications and reversible causes.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for the Primary Care Management of Chronic Kidney Disease",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://www.healthquality.va.gov/guidelines/CD/ckd/CKD-CPG_2025-Guideline_final_20250509.pdf",
+        "year": 2025,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "potassium binders for persistent non-life-threatening hyperkalemia in chronic kidney disease",
+      "bodySystems": [
+        "renal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0055",
+    "stem": "A 52-year-old bodybuilder has a serum creatinine that suggests an eGFR of 52 mL/min/1.73 m², but the patient has unusually high muscle mass and no albuminuria. The clinician needs a more accurate assessment of kidney function before making a medication-dosing decision. Which additional test is recommended in the 2025 VA/DoD CKD monitoring table?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cystatin C"
+      },
+      {
+        "id": "B",
+        "text": "Urine culture"
+      },
+      {
+        "id": "C",
+        "text": "Serum amylase"
+      },
+      {
+        "id": "D",
+        "text": "A 24-hour urine protein electrophoresis for every patient"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2025 VA/DoD CKD guideline recommends measuring cystatin C at least once and repeating it when a more accurate assessment than creatinine-based eGFR is needed, such as in people with extremes of creatinine generation, including high muscle mass, spinal cord injury, neuromuscular disease, or malnutrition.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Cystatin C can improve eGFR estimation when creatinine generation is atypical, such as in a person with very high muscle mass."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Urine culture does not measure glomerular filtration."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Serum amylase is not a kidney function assessment."
+        }
+      ]
+    },
+    "clinicalPearl": "Consider cystatin C when muscle mass or other factors make creatinine-based eGFR less reliable; the guideline recommends obtaining cystatin C at least once.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for the Primary Care Management of Chronic Kidney Disease",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://www.healthquality.va.gov/guidelines/CD/ckd/CKD-CPG_2025-Guideline_final_20250509.pdf",
+        "year": 2025,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "cystatin C use when creatinine-based eGFR may be inaccurate due to high muscle mass",
+      "bodySystems": [
+        "renal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0056",
+    "stem": "A 71-year-old man reports weak urinary stream, hesitancy, and nocturia. Urinalysis shows no infection or hematuria. The clinician suspects lower urinary tract symptoms attributed to benign prostatic hyperplasia, but the symptom pattern could also reflect incomplete bladder emptying or another voiding disorder. Which additional assessment is emphasized in the 2026 AUA guideline's initial workup?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Postvoid residual measurement and/or uroflowmetry"
+      },
+      {
+        "id": "B",
+        "text": "Routine renal biopsy"
+      },
+      {
+        "id": "C",
+        "text": "Prostate MRI in every patient before treatment"
+      },
+      {
+        "id": "D",
+        "text": "Cystoscopy as the mandatory first test for all patients"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 AUA BPH guideline highlights postvoid residual measurement and/or uroflowmetry in the initial workup to evaluate retention and help distinguish lower urinary tract symptoms from other voiding disorders. LUTS attributed to BPH do not automatically prove bladder outlet obstruction; evaluation should include history, examination, symptom assessment, and appropriate testing.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Postvoid residual and/or uroflowmetry are emphasized in the 2026 initial evaluation to assess retention and clarify the source of LUTS."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Renal biopsy has no role in routine BPH evaluation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Prostate MRI is not required in every patient with LUTS/BPH."
+        }
+      ]
+    },
+    "clinicalPearl": [
+      {
+        "title": "Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA Guideline (2026), Part I: Presentation and Evaluation",
+        "organization": "American Urological Association",
+        "url": "https://doi.org/10.1097/JU.0000000000005097",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "references": [
+      "postvoid residual and uroflowmetry in initial evaluation of male lower urinary tract symptoms"
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": [
+        "genitourinary"
+      ],
+      "bodySystems": [
+        "older-adult"
+      ],
+      "ageGroups": "hard",
+      "difficulty": "assess"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assessment"
+      },
+      "anccFnpBc": {
+        "eligible": true
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0057",
+    "stem": "A 66-year-old man with bothersome urgency, frequency, and nocturia attributed to lower urinary tract symptoms/BPH asks whether medication is the only reasonable first step. There is no acute retention, infection, or renal impairment. Which approach is consistent with the 2026 AUA guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Offer behavioral and lifestyle interventions before or alongside medication, tailored to storage symptoms and patient goals"
+      },
+      {
+        "id": "B",
+        "text": "Avoid all lifestyle changes and proceed directly to surgery"
+      },
+      {
+        "id": "C",
+        "text": "Restrict all fluids throughout the day regardless of hydration status"
+      },
+      {
+        "id": "D",
+        "text": "Use chronic antibiotics to reduce urinary frequency"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 AUA guideline emphasizes behavioral and lifestyle interventions before or alongside medications for LUTS/BPH, particularly for storage symptoms. These measures are individualized and may include fluid timing, reducing bladder irritants, and other self-management strategies; they should be selected through shared decision-making.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Behavioral and lifestyle interventions are recommended before or alongside medications and can be especially useful for storage symptoms."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Surgery is not the only option and is not automatically required before conservative or medical management."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A blanket all-day fluid restriction is inappropriate; counseling should be individualized, for example adjusting fluid timing before bedtime or travel."
+        }
+      ]
+    },
+    "clinicalPearl": [
+      {
+        "title": "Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA Guideline (2026), Part I: Presentation and Evaluation",
+        "organization": "American Urological Association",
+        "url": "https://doi.org/10.1097/JU.0000000000005097",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      },
+      {
+        "title": "Road Map to the AUA 2026 Benign Prostatic Hyperplasia Management Guideline",
+        "organization": "American Urological Association",
+        "url": "https://www.auanews.net/issues/articles/2026/october-2026/road-map-to-the-aua-2026-benign-prostatic-hyperplasia-management-guideline",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "references": [
+      "behavioral and lifestyle interventions before or alongside medication for storage lower urinary tract symptoms"
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": [
+        "genitourinary"
+      ],
+      "bodySystems": [
+        "older-adult"
+      ],
+      "ageGroups": "moderate",
+      "difficulty": "plan"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "planning"
+      },
+      "anccFnpBc": {
+        "eligible": true
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0058",
+    "stem": "A 73-year-old man with bothersome moderate-to-severe LUTS attributed to BPH is considering medication. He is scheduled for cataract surgery in six weeks. Which counseling point is important if a uroselective alpha blocker is initiated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Discuss the risk of intraoperative floppy iris syndrome and advise the patient to inform the ophthalmologist"
+      },
+      {
+        "id": "B",
+        "text": "Tell the patient that alpha blockers prevent all cataract complications"
+      },
+      {
+        "id": "C",
+        "text": "Avoid informing the ophthalmologist because the medication has no ocular effects"
+      },
+      {
+        "id": "D",
+        "text": "Choose a nonselective alpha blocker specifically to eliminate floppy iris risk"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 AUA BPH guideline recommends counseling patients about the risk of intraoperative floppy iris syndrome with alpha blockers and advising them to discuss this with their ophthalmologist before cataract surgery. Uroselective alpha blockers such as alfuzosin, silodosin, and tamsulosin may be offered; selection should consider comorbidities and adverse-effect profiles.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "This is the recommended safety counseling for patients taking alpha blockers who are planning cataract surgery."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Alpha blockers do not prevent cataract complications."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The ophthalmologist should be informed because alpha blocker exposure is relevant to intraoperative iris behavior."
+        }
+      ]
+    },
+    "clinicalPearl": [
+      {
+        "title": "Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA Guideline (2026), Part II: Medical Management",
+        "organization": "American Urological Association",
+        "url": "https://doi.org/10.1097/JU.0000000000005098",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      },
+      {
+        "title": "Road Map to the AUA 2026 Benign Prostatic Hyperplasia Management Guideline",
+        "organization": "American Urological Association",
+        "url": "https://www.auanews.net/issues/articles/2026/october-2026/road-map-to-the-aua-2026-benign-prostatic-hyperplasia-management-guideline",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "references": [
+      "intraoperative floppy iris syndrome counseling when starting an alpha blocker before cataract surgery"
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": [
+        "genitourinary",
+        "ophthalmic"
+      ],
+      "bodySystems": [
+        "older-adult"
+      ],
+      "ageGroups": "hard",
+      "difficulty": "plan"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "planning"
+      },
+      "anccFnpBc": {
+        "eligible": true
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0059",
+    "stem": "A 68-year-old man has bothersome LUTS attributed to BPH. Digital rectal examination suggests an enlarged prostate, ultrasound estimates prostate volume at 42 mL, and PSA is 2.0 ng/mL. The patient wants to reduce the risk of future urinary retention or BPH surgery. Which medication class should be offered under the 2026 AUA guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A 5-alpha reductase inhibitor"
+      },
+      {
+        "id": "B",
+        "text": "An antibiotic for long-term prophylaxis"
+      },
+      {
+        "id": "C",
+        "text": "A loop diuretic"
+      },
+      {
+        "id": "D",
+        "text": "A short-acting anticholinergic as the only treatment for prostate enlargement"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 AUA guideline recommends offering a 5-alpha reductase inhibitor for symptom relief when prostate volume is greater than 30 cc and/or PSA is greater than 1.5 ng/mL, and to reduce the risk of clinical progression such as worsening symptoms, acute urinary retention, or need for BPH surgery.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The patient meets the prostate enlargement and PSA criteria for a 5-alpha reductase inhibitor."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Antibiotics do not treat BPH in the absence of infection."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Loop diuretics can worsen urinary frequency and do not treat prostate enlargement."
+        }
+      ]
+    },
+    "clinicalPearl": [
+      {
+        "title": "Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA Guideline (2026), Part II: Medical Management",
+        "organization": "American Urological Association",
+        "url": "https://doi.org/10.1097/JU.0000000000005098",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "references": [
+      "5-alpha reductase inhibitor use for enlarged prostate and prevention of BPH progression"
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": [
+        "genitourinary"
+      ],
+      "bodySystems": [
+        "older-adult"
+      ],
+      "ageGroups": "hard",
+      "difficulty": "plan"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "planning"
+      },
+      "anccFnpBc": {
+        "eligible": true
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0060",
+    "stem": "A 70-year-old man with bothersome LUTS attributed to BPH has started medical therapy. He is clinically stable and has no adverse effects requiring earlier review. According to the 2026 AUA guideline, which follow-up approach best assesses treatment efficacy and tolerability?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Follow up within 6 months using a standardized symptom score and assessment of medication adverse effects"
+      },
+      {
+        "id": "B",
+        "text": "Wait several years unless acute urinary retention occurs"
+      },
+      {
+        "id": "C",
+        "text": "Repeat PSA alone and do not reassess symptoms"
+      },
+      {
+        "id": "D",
+        "text": "Discontinue follow-up once the medication is prescribed"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 AUA guideline formalizes follow-up within six months of initiating treatment, using a standardized patient-reported symptom score and assessment and management of adverse effects. This helps identify inadequate response, adverse effects, and factors contributing to nonadherence or early discontinuation.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A structured follow-up within six months with symptom scoring and adverse-effect review is the guideline-supported approach."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Waiting several years risks missing treatment failure, adverse effects, or worsening symptoms."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "PSA alone does not measure symptom response or medication tolerability."
+        }
+      ]
+    },
+    "clinicalPearl": [
+      {
+        "title": "Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA Guideline (2026), Part I: Presentation and Evaluation",
+        "organization": "American Urological Association",
+        "url": "https://doi.org/10.1097/JU.0000000000005097",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      },
+      {
+        "title": "Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA Guideline (2026), Part II: Medical Management",
+        "organization": "American Urological Association",
+        "url": "https://doi.org/10.1097/JU.0000000000005098",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      },
+      {
+        "title": "Road Map to the AUA 2026 Benign Prostatic Hyperplasia Management Guideline",
+        "organization": "American Urological Association",
+        "url": "https://www.auanews.net/issues/articles/2026/october-2026/road-map-to-the-aua-2026-benign-prostatic-hyperplasia-management-guideline",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "references": [
+      "six-month follow-up using symptom scores and adverse-effect assessment after BPH treatment initiation"
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": [
+        "genitourinary"
+      ],
+      "bodySystems": [
+        "older-adult"
+      ],
+      "ageGroups": "moderate",
+      "difficulty": "evaluate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluation"
+      },
+      "anccFnpBc": {
+        "eligible": true
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
