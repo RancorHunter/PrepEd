@@ -15,11 +15,11 @@ Audit scope: live question JSON files, metadata, schema, blueprint mappings, ref
 
 ## Reference-count reconciliation
 
-The baseline of 696 questions contained 737 reference instances. Adding one question with one new reference produces the current count:
+The baseline of 696 questions contained 737 reference instances. Adding two questions, each with one reference to the same new guideline URL, produces the current count:
 
 - **739** reference instances.
 - **528** unique normalized URLs.
-- **210** repeated URL instances (reference instances beyond the first use of each URL).
+- **211** repeated URL instances (reference instances beyond the first use of each URL).
 - **208** reference instances published before 2022, across **169** unique normalized URLs.
 - **531** reference instances dated 2022 or later.
 
