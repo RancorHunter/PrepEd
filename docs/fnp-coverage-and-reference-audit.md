@@ -59,16 +59,16 @@ Each question has separate AANPCB and ANCC mapping. Current eligible item counts
 |---|---:|
 | Assess | 181 |
 | Diagnose | 90 |
-| Plan | 379 |
-| Evaluate | 85 |
+| Plan | 382 |
+| Evaluate | 83 |
 
 | ANCC content domain | Questions |
 |---|---:|
 | Assessment | 173 |
 | Diagnosis | 88 |
-| Planning | 136 |
+| Planning | 139 |
 | Implementation | 275 |
-| Evaluation | 63 |
+| Evaluation | 61 |
 
 These are bank mapping counts, not exam blueprint quotas. They show a relatively plan/implementation-heavy current bank, especially for AANPCB Plan; new content should deliberately strengthen assessment, diagnosis, and evaluation/follow-up coverage where clinically appropriate. The 13 PrepEd category allocations remain the separate content-production plan and must not be mistaken for official exam-domain weights.
 
