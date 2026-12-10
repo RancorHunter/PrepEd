@@ -391,6 +391,44 @@ test("manually audited distractor explanations match their answer choices", () =
 });
 
 
+test("previously flagged distractor mappings remain aligned with the actual wrong options", () => {
+  const cases = [
+    ["data/fnp/questions/respiratory-infectious.json","FNP-RI-0020", {B:/Active TB must be excluded/i,C:/Repeating the IGRA/i,D:/pneumonia antibiotics/i}],
+    ["data/fnp/questions/gastrointestinal-hepatobiliary.json","FNP-GI-0019", {B:/formed stool/i,C:/Ova and parasite/i,D:/Antimotility therapy/i}],
+    ["data/fnp/questions/womens-health-pregnancy-pediatrics.json","FNP-WHP-0019", {B:/ulipristal/i,C:/5 days/i,D:/pregnancy test/i}],
+    ["data/fnp/questions/womens-health-pregnancy-pediatrics.json","FNP-WHP-0020", {B:/future pregnancy/i,C:/maternal anemia/i,D:/Rh-positive/i}],
+    ["data/fnp/questions/musculoskeletal-rheumatology.json","FNP-MSK-0016", {B:/too high/i,C:/Higher serum urate/i,D:/Treat-to-target/i}],
+    ["data/fnp/questions/renal-genitourinary.json","FNP-RGU-0016", {B:/NSAIDs/i,C:/Antibiotic selection/i,D:/Delaying treatment/i}],
+    ["data/fnp/questions/population-health-screening-prevention.json","FNP-PH-0018", {B:/visible/i,C:/Routine screening/i,D:/pregnancy/i}]
+  ];
+  for (const [path, id, expected] of cases) {
+    const question = read(path).find(item => item.questionId === id);
+    assert.ok(question, "missing audited question " + id);
+    const wrongIds = ["A","B","C","D"].filter(optionId => optionId !== question.correctOptionId).sort();
+    assert.deepEqual(question.rationale.distractors.map(item => item.optionId).sort(), wrongIds, id + " must explain exactly the three incorrect options");
+    for (const [optionId, pattern] of Object.entries(expected)) {
+      const explanation = question.rationale.distractors.find(item => item.optionId === optionId)?.whyIncorrect ?? "";
+      assert.match(explanation, pattern, id + " option " + optionId);
+    }
+  }
+});
+
+test("new cardiovascular and endocrine questions retain their source-specific answer decisions", () => {
+  const cardiovascular = read("data/fnp/questions/cardiovascular.json");
+  const endocrine = read("data/fnp/questions/endocrine-metabolic-hematology.json");
+  const oxygen = cardiovascular.find(item => item.questionId === "FNP-CV-0079");
+  const betaBlocker = cardiovascular.find(item => item.questionId === "FNP-CV-0080");
+  const sglt2 = endocrine.find(item => item.questionId === "FNP-EMH-0055");
+  assert.equal(oxygen.correctOptionId, "B");
+  assert.match(oxygen.rationale.correctAnswer, /oxygen saturation is at least 90%/i);
+  assert.equal(betaBlocker.correctOptionId, "C");
+  assert.match(betaBlocker.rationale.correctAnswer, /1 to 2 weeks/i);
+  assert.ok(betaBlocker.references.some(reference => reference.url.includes("dailymed.nlm.nih.gov")));
+  assert.equal(sglt2.correctOptionId, "A");
+  assert.match(sglt2.rationale.correctAnswer, /continued safely until kidney failure/i);
+  assert.equal(sglt2.reviewStatus, "draft");
+});
+
 test("AANPCB-eligible questions have one age tag and mock exams match published age marginals", () => {
   const metadata = read("data/fnp/metadata.json");
   const questions = metadata.categories.flatMap(category => read(category.file));

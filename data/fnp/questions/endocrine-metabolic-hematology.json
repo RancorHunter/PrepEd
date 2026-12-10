@@ -4007,5 +4007,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0055",
+    "stem": "A 67-year-old with type 2 diabetes and albuminuric chronic kidney disease started empagliflozin when the eGFR was 32 mL/min/1.73 m². The eGFR has gradually declined to 17, the patient tolerates the medication, and dialysis has not begun. According to the 2026 ADA Standards of Care, what is the most appropriate approach?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue empagliflozin if tolerated; do not stop it solely because the eGFR has fallen below 20"
+      },
+      {
+        "id": "B",
+        "text": "Discontinue empagliflozin automatically whenever eGFR falls below 20"
+      },
+      {
+        "id": "C",
+        "text": "Increase the empagliflozin dose to reverse the decline in eGFR"
+      },
+      {
+        "id": "D",
+        "text": "Replace empagliflozin with metformin because metformin provides the same kidney-protective effect"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 ADA Standards of Care recommend initiating an SGLT2 inhibitor with demonstrated benefit in people with type 2 diabetes and CKD when eGFR is at least 20 mL/min/1.73 m², and state that it can be continued safely until kidney failure. A patient who started therapy above the initiation threshold and remains on treatment should not have it stopped solely because eGFR later falls below 20.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The eGFR threshold of 20 mL/min/1.73 m² is an initiation threshold; the 2026 ADA guidance supports continuation until kidney failure when therapy is tolerated."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Increasing the dose to reverse CKD progression is not recommended and does not address the reason for the eGFR decline."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Metformin does not provide the same kidney and cardiovascular outcome benefits as an SGLT2 inhibitor, and its use is also limited by declining eGFR."
+        }
+      ]
+    },
+    "clinicalPearl": "For type 2 diabetes with CKD, initiate an SGLT2 inhibitor when eGFR is at least 20; if tolerated, continue it as eGFR declines until kidney failure.",
+    "references": [
+      {
+        "title": "11. Chronic Kidney Disease and Risk Management: Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://doi.org/10.2337/dc26-s011",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "continuation of SGLT2 inhibitor therapy as eGFR falls below 20 in diabetic CKD",
+      "bodySystems": [
+        "endocrine",
+        "renal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
