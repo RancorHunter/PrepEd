@@ -4081,5 +4081,80 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0057",
+    "stem": "A 62-year-old with type 2 diabetes and chronic kidney disease has an eGFR of 38 mL/min/1.73 m² and persistent albuminuria despite an ACE inhibitor and an SGLT2 inhibitor. The A1C is 7.6%, and there is no contraindication to incretin-based therapy. Which additional glucose-lowering class is recommended by the 2026 ADA Standards of Care to reduce kidney disease progression and cardiovascular risk?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A GLP-1 receptor agonist with demonstrated benefit in people with type 2 diabetes and CKD"
+      },
+      {
+        "id": "B",
+        "text": "A DPP-4 inhibitor selected solely for its glucose-lowering effect"
+      },
+      {
+        "id": "C",
+        "text": "A sulfonylurea as the preferred medication for kidney protection"
+      },
+      {
+        "id": "D",
+        "text": "A thiazolidinedione to prevent CKD progression"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 ADA Standards of Care recommend a GLP-1 receptor agonist with demonstrated benefit in people with type 2 diabetes and CKD to reduce kidney disease progression and cardiovascular risk. This recommendation is distinct from the use of an SGLT2 inhibitor and complements comprehensive CKD risk reduction.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "DPP-4 inhibitors can lower glucose but do not have the same demonstrated kidney disease progression and cardiovascular risk-reduction benefits described in ADA recommendation 11.7b."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Sulfonylureas may lower A1C but are not recommended as the preferred organ-protective therapy for diabetic CKD and can increase hypoglycemia risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Thiazolidinediones are not recommended as the preferred therapy to reduce CKD progression and cardiovascular risk in this setting and may cause fluid retention."
+        }
+      ]
+    },
+    "clinicalPearl": "For type 2 diabetes with CKD, the 2026 ADA Standards recommend a GLP-1 receptor agonist with demonstrated benefit to reduce kidney disease progression and cardiovascular risk.",
+    "references": [
+      {
+        "title": "11. Chronic Kidney Disease and Risk Management: Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://doi.org/10.2337/dc26-s011",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "GLP-1 receptor agonist with demonstrated benefit in type 2 diabetes and CKD",
+      "bodySystems": [
+        "endocrine",
+        "renal",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

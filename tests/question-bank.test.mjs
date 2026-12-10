@@ -416,9 +416,12 @@ test("previously flagged distractor mappings remain aligned with the actual wron
 test("new cardiovascular and endocrine questions retain their source-specific answer decisions", () => {
   const cardiovascular = read("data/fnp/questions/cardiovascular.json");
   const endocrine = read("data/fnp/questions/endocrine-metabolic-hematology.json");
+  const gastrointestinal = read("data/fnp/questions/gastrointestinal-hepatobiliary.json");
   const oxygen = cardiovascular.find(item => item.questionId === "FNP-CV-0079");
   const betaBlocker = cardiovascular.find(item => item.questionId === "FNP-CV-0080");
   const sglt2 = endocrine.find(item => item.questionId === "FNP-EMH-0056");
+  const glp1 = endocrine.find(item => item.questionId === "FNP-EMH-0057");
+  const eoe = gastrointestinal.find(item => item.questionId === "FNP-GI-0059");
   assert.equal(oxygen.correctOptionId, "B");
   assert.match(oxygen.rationale.correctAnswer, /saturation is at least 90%/i);
   assert.equal(betaBlocker.correctOptionId, "C");
@@ -427,6 +430,11 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   assert.equal(sglt2.correctOptionId, "A");
   assert.match(sglt2.rationale.correctAnswer, /continued safely until kidney failure/i);
   assert.equal(sglt2.reviewStatus, "draft");
+  assert.equal(glp1.correctOptionId, "A");
+  assert.match(glp1.rationale.correctAnswer, /kidney disease progression and cardiovascular risk/i);
+  assert.equal(eoe.correctOptionId, "A");
+  assert.match(eoe.rationale.correctAnswer, /symptoms, endoscopic findings, and histologic outcomes/i);
+  assert.ok(eoe.references.some(reference => reference.url.includes("10.14309/ajg.0000000000003194")));
 });
 
 test("AANPCB-eligible questions have one age tag and mock exams match published age marginals", () => {
