@@ -1786,7 +1786,7 @@
     ],
     "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "AASLD recommends hepatocellular carcinoma surveillance in patients with cirrhosis using liver ultrasound and alpha-fetoprotein at approximately 6-month intervals. Routine CT or MRI is not recommended for all patients unless ultrasound visualization is inadequate or a concerning finding requires diagnostic evaluation.",
+      "correctAnswer": "AASLD recommends hepatocellular carcinoma surveillance in patients with cirrhosis using liver ultrasound and alpha-fetoprotein at approximately 6-month intervals. Routine CT or MRI is not recommended for all patients unless ultrasound visualization is inadequate or a concerning finding requires diagnostic evaluation. The 2026 ACG preventive-care guideline also recommends ultrasound with AFP every six months in patients with cirrhosis who are candidates for HCC therapies.",
       "distractors": [
         {
           "optionId": "A",
@@ -1802,7 +1802,7 @@
         }
       ]
     },
-    "clinicalPearl": "Patients with cirrhosis should undergo HCC surveillance with liver ultrasound and AFP every 6 months.",
+    "clinicalPearl": "Continue HCC surveillance with liver ultrasound and AFP every 6 months in patients with cirrhosis who are candidates for HCC therapy.",
     "references": [
       {
         "title": "AASLD Practice Guidance on Prevention, Diagnosis, and Treatment of Hepatocellular Carcinoma",
@@ -1810,6 +1810,13 @@
         "url": "https://doi.org/10.1097/HEP.0000000000000466",
         "year": 2023,
         "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "ACG Clinical Guideline: Preventive Care in Cirrhosis",
+        "organization": "American College of Gastroenterology",
+        "url": "https://doi.org/10.14309/ajg.0000000000004186",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
       }
     ],
     "taxonomy": {
@@ -5923,6 +5930,228 @@
         "middle-adult"
       ],
       "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0082",
+    "stem": "A 58-year-old with cirrhosis is hospitalized for an upper gastrointestinal bleed. After endoscopic management and stabilization, the patient is receiving prophylactic antibiotics. According to the 2026 ACG preventive-care guideline, what duration is appropriate for prophylactic antibiotics in this setting?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A short course of approximately 2 to 3 days"
+      },
+      {
+        "id": "B",
+        "text": "Indefinite antibiotic therapy after discharge"
+      },
+      {
+        "id": "C",
+        "text": "A single dose only before endoscopy, with no further therapy"
+      },
+      {
+        "id": "D",
+        "text": "At least 6 weeks of prophylactic antibiotics"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 ACG guideline recommends a short course of prophylactic antibiotics, approximately 2 to 3 days, for patients with cirrhosis and gastrointestinal bleeding. Duration should be individualized to the clinical course, infection risk, and local protocols.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The guideline recommends a short 2- to 3-day prophylactic course in cirrhosis with GI bleeding."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Indefinite antibiotics increase adverse effects and antimicrobial resistance and are not recommended."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A single pre-endoscopy dose is not the guideline's recommended prophylactic course."
+        }
+      ]
+    },
+    "clinicalPearl": "For cirrhosis with GI bleeding, the 2026 ACG preventive-care guideline recommends a short 2–3-day prophylactic antibiotic course.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Preventive Care in Cirrhosis",
+        "organization": "American College of Gastroenterology",
+        "url": "https://doi.org/10.14309/ajg.0000000000004186",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "short-course antibiotic prophylaxis for gastrointestinal bleeding in cirrhosis",
+      "bodySystems": [
+        "gastrointestinal",
+        "hepatic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0083",
+    "stem": "A 66-year-old with decompensated cirrhosis is discharged after hospitalization for ascites and hepatic encephalopathy. The patient is clinically stable and has a family member available to assist with medications. When should early outpatient follow-up be arranged under the 2026 ACG preventive-care guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Within 14 days after hospitalization"
+      },
+      {
+        "id": "B",
+        "text": "At the next annual physical examination"
+      },
+      {
+        "id": "C",
+        "text": "Only if ascites or confusion recurs"
+      },
+      {
+        "id": "D",
+        "text": "After 3 months, once all laboratory values normalize"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 ACG guideline recommends early outpatient follow-up within 14 days after hospitalization for cirrhosis. Prompt follow-up supports medication reconciliation, reassessment of complications, nutrition and alcohol-use interventions, and coordination of specialty care.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The guideline recommends early outpatient follow-up within 14 days after hospitalization."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "An annual visit is too delayed after a decompensation-related hospitalization."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Follow-up is recommended even if the patient feels well, to reduce preventable readmissions and identify complications early."
+        }
+      ]
+    },
+    "clinicalPearl": "Arrange outpatient follow-up within 14 days after hospitalization for cirrhosis, with medication reconciliation and review of complications and preventive care.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Preventive Care in Cirrhosis",
+        "organization": "American College of Gastroenterology",
+        "url": "https://doi.org/10.14309/ajg.0000000000004186",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "early outpatient follow-up within 14 days after hospitalization for cirrhosis",
+      "bodySystems": [
+        "gastrointestinal",
+        "hepatic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0084",
+    "stem": "A 62-year-old with cirrhosis asks whether starting daily low-dose aspirin will prevent hepatocellular carcinoma. The patient has no cardiovascular indication for aspirin and no other reason to take it. Which recommendation is consistent with the 2026 ACG preventive-care guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Do not prescribe aspirin solely for hepatocellular carcinoma prevention"
+      },
+      {
+        "id": "B",
+        "text": "Start aspirin in every patient with cirrhosis"
+      },
+      {
+        "id": "C",
+        "text": "Use aspirin instead of ultrasound and AFP surveillance"
+      },
+      {
+        "id": "D",
+        "text": "Use high-dose aspirin because it is more effective for HCC prevention"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 ACG guideline suggests against using aspirin solely to prevent hepatocellular carcinoma in patients with cirrhosis. Aspirin should be prescribed only when there is another established indication after individualized assessment of bleeding risk.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The guideline specifically advises against aspirin solely for HCC prevention."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Aspirin is not recommended for all patients with cirrhosis; bleeding risk must be considered and another indication is needed."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Aspirin does not replace recommended HCC surveillance with ultrasound and AFP every six months in eligible patients."
+        }
+      ]
+    },
+    "clinicalPearl": "Do not use aspirin solely for HCC prevention in cirrhosis; prescribe it only for another valid indication after risk assessment.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Preventive Care in Cirrhosis",
+        "organization": "American College of Gastroenterology",
+        "url": "https://doi.org/10.14309/ajg.0000000000004186",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "avoidance of aspirin solely for hepatocellular carcinoma prevention in cirrhosis",
+      "bodySystems": [
+        "gastrointestinal",
+        "hematologic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
