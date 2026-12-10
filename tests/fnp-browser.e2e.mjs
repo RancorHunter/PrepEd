@@ -9,6 +9,55 @@ const pageErrors=[];
 page.on("pageerror",error=>pageErrors.push(error.message));
 context.on("page",openedPage=>{if(openedPage!==page)openedPage.on("pageerror",error=>pageErrors.push(error.message));});
 
+async function loadAnswerIndex(targetPage){
+  return targetPage.evaluate(async()=>{
+    const metadata=await(await fetch("./data/fnp/metadata.json")).json();
+    const files=await Promise.all(metadata.categories.map(category=>fetch("./"+category.file).then(response=>{
+      if(!response.ok)throw new Error("Unable to load "+category.file);
+      return response.json();
+    })));
+    return Object.fromEntries(files.flat().map(question=>[question.stem,question.correctOptionId]));
+  });
+}
+
+async function answerCurrent(targetPage,answerIndex,{wrong=false}={}){
+  const stem=await targetPage.locator("#stem").textContent();
+  const correctId=answerIndex[stem];
+  assert.ok(correctId,"question stem must resolve to its source answer key");
+  const optionId=wrong
+    ? await targetPage.locator(".option").evaluateAll((buttons,id)=>buttons.find(button=>button.dataset.optionId!==id)?.dataset.optionId,correctId)
+    : correctId;
+  assert.ok(optionId,"an answer option must be available");
+  await targetPage.locator('.option[data-option-id="'+optionId+'"]').click();
+  await targetPage.locator("#submit").click();
+  await targetPage.locator("#feedback.show").waitFor();
+  const feedback=await targetPage.locator("#feedback").textContent();
+  assert.match(feedback,/Correct answer/);
+  assert.match(feedback,/Clinical pearl:/);
+  assert.match(feedback,/References/);
+  assert.equal(await targetPage.locator("#feedback ul li").count(),3,"each incorrect option receives an explanation");
+  return await targetPage.locator("#feedback h3").textContent();
+}
+
+async function completeSession(targetPage,answerIndex,{wrongAt=-1}={}){
+  const position=await targetPage.locator("#position").textContent();
+  const total=Number(position.split("/")[1]?.trim());
+  assert.ok(total>0,"study mode must load at least one question");
+  for(let index=0;index<total;index++){
+    const heading=await answerCurrent(targetPage,answerIndex,{wrong:index===wrongAt});
+    if(index===wrongAt)assert.match(heading,/Not quite/);
+    else assert.equal(heading,"Correct");
+    await targetPage.locator("#next").click();
+    if(index===total-1)await targetPage.locator("#results.show").waitFor();
+  }
+  return total;
+}
+
+async function resetSession(targetPage){
+  await targetPage.locator("#newSession").click();
+  await targetPage.locator("#questionArea.active").waitFor({state:"detached"});
+}
+
 try{
   await page.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
   await page.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
@@ -19,32 +68,77 @@ try{
   });
   assert.equal(actual,expected,"all authored FNP questions load in the development preview");
   assert.ok(actual>=1);
+  const answerIndex=await loadAnswerIndex(page);
 
+  // Quick 10: intentionally miss one item, bookmark it, and verify complete feedback.
   await page.locator('[data-mode="quick"]').click();
   assert.equal(await page.locator("#position").textContent(),"1 / 10");
   await page.locator("#bookmark").click();
-  assert.match(await page.locator("#bookmark").textContent(),/Bookmarked/);
-  for(let index=0;index<10;index++){
-    await page.locator(".option").first().click();
-    await page.locator("#submit").click();
-    await page.locator("#feedback.show").waitFor();
-    const feedback=await page.locator("#feedback").textContent();
-    assert.match(feedback,/Correct answer/);
-    assert.match(feedback,/Clinical pearl:/);
-    assert.match(feedback,/References/);
-    assert.equal(await page.locator("#feedback ul li").count(),3,"each incorrect option receives an explanation");
-    await page.locator("#next").click();
-  }
-  await page.locator("#results.show").waitFor();
-  assert.match(await page.locator("#resultSummary").textContent(),/across 10 questions/);
-  const saved=await page.evaluate(()=>JSON.parse(localStorage.getItem("preped:fnp:v1:progress")||"{\"attempts\":[]}"));
+  await completeSession(page,answerIndex,{wrongAt:0});
+  assert.equal(await page.locator("#attemptCount").textContent(),"10");
+  assert.equal(await page.locator("#missedCount").textContent(),"1");
+  const saved=await page.evaluate(()=>JSON.parse(localStorage.getItem("preped:fnp:v1:progress")||"{\\"attempts\\":[]}"));
   assert.equal(saved.attempts.length,10,"each answered question is persisted");
 
+  // Reload: progress and bookmark state must survive.
   await page.reload({waitUntil:"networkidle"});
   await page.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
   assert.equal(await page.locator("#attemptCount").textContent(),"10","progress survives a real browser reload");
   assert.match(await page.locator("#progressDetails").textContent(),/1 bookmarked/,"bookmarks survive a real browser reload");
 
+  // Missed Questions: the deliberately missed item appears and leaves the list after a correct retry.
+  await page.locator('[data-mode="missed"]').click();
+  assert.equal(await page.locator("#position").textContent(),"1 / 1");
+  await completeSession(page,answerIndex);
+  assert.equal(await page.locator("#missedCount").textContent(),"0","a missed question clears after its latest attempt is correct");
+  await resetSession(page);
+
+  // Bookmarks and Question of the Day.
+  await page.locator('[data-mode="bookmarks"]').click();
+  assert.equal(await page.locator("#position").textContent(),"1 / 1");
+  await completeSession(page,answerIndex);
+  await resetSession(page);
+  await page.locator('[data-mode="daily"]').click();
+  assert.equal(await page.locator("#position").textContent(),"1 / 1");
+  await completeSession(page,answerIndex);
+  await resetSession(page);
+
+  // Weakest Subject and Level Up use the learner's saved attempt history.
+  await page.locator('[data-mode="weakest"]').click();
+  await page.locator("#questionArea.active").waitFor();
+  assert.match(await page.locator("#modePill").textContent(),/WEAKEST SUBJECT/i);
+  await completeSession(page,answerIndex);
+  await resetSession(page);
+  await page.locator('[data-mode="level"]').click();
+  await page.locator("#questionArea.active").waitFor();
+  assert.match(await page.locator("#modePill").textContent(),/LEVEL UP/i);
+  await completeSession(page,answerIndex);
+  await resetSession(page);
+
+  // Build Your Own respects the selected subject and question count.
+  await page.locator("#customCount").fill("5");
+  await page.locator("#customSubject").selectOption("cardiovascular");
+  await page.locator("#buildCustom").click();
+  assert.equal(await page.locator("#position").textContent(),"1 / 5");
+  await completeSession(page,answerIndex);
+  await resetSession(page);
+
+  // Concept Quiz searches the bank by clinical concept/subtopic.
+  await page.locator("#conceptTerm").fill("hypertension");
+  await page.locator("#buildConcept").click();
+  await page.locator("#questionArea.active").waitFor();
+  assert.match(await page.locator("#modePill").textContent(),/CONCEPT QUIZ/i);
+  await completeSession(page,answerIndex);
+  await resetSession(page);
+
+  // Timed Quiz starts a 10-question timed session and completes normally.
+  await page.locator('[data-mode="timed"]').click();
+  assert.equal(await page.locator("#position").textContent(),"1 / 10");
+  assert.match(await page.locator("#timer").textContent(),/^\d{1,2}:\d{2}$/);
+  await completeSession(page,answerIndex);
+  await resetSession(page);
+
+  // ANCC mock exam uses its 175-question blueprint and locks certification during the exam.
   await page.locator("#examSelect").selectOption("ancc-fnp-bc");
   await page.locator('[data-mode="mock"]').click();
   await page.waitForFunction(()=>document.querySelector("#position")?.textContent==="1 / 175");
@@ -52,17 +146,19 @@ try{
   assert.equal(await page.locator("#examSelect").isDisabled(),true,"certification is locked during an active mock exam");
   await page.close();
 
+  // Mobile layout remains usable without horizontal overflow.
   const mobile=await context.newPage();
   await mobile.setViewportSize({width:390,height:844});
   await mobile.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
   await mobile.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
   await mobile.locator('[data-mode="quick"]').click();
-  const dimensions=await mobile.evaluate(()=>{
-    const offenders=[...document.querySelectorAll("body *")].map(element=>({tag:element.tagName,id:element.id,className:typeof element.className==="string"?element.className:"",left:Math.round(element.getBoundingClientRect().left),right:Math.round(element.getBoundingClientRect().right),width:Math.round(element.getBoundingClientRect().width),text:(element.textContent||"").trim().slice(0,60)})).filter(element=>element.right>window.innerWidth+1||element.left< -1).slice(0,12);
-    return {viewport:document.documentElement.clientWidth,document:document.documentElement.scrollWidth,offenders};
-  });
+  const dimensions=await mobile.evaluate(()=>({
+    viewport:document.documentElement.clientWidth,
+    document:document.documentElement.scrollWidth
+  }));
   assert.ok(dimensions.document<=dimensions.viewport+1,"mobile layout should not overflow horizontally: "+JSON.stringify(dimensions));
 
+  // Release mode must never expose draft questions.
   const release=await context.newPage();
   await release.goto(baseURL+"/fnp.html",{waitUntil:"networkidle"});
   await release.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("none are approved for release yet"));
