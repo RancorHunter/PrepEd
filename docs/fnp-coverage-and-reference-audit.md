@@ -44,7 +44,7 @@ These are source-status checks, not a completed line-by-line validation of all 1
 
 ## Overlap screen
 
-The latest completed deterministic overlap screen ran against all 703 questions and flagged one pair at the configured threshold:
+The latest completed deterministic overlap screen ran against 702 questions and flagged one pair at the configured threshold. CI is rerunning the screen against the updated 703-question bank:
 
 - `FNP-APM-0040`: avoidance of strong CYP3A4 inhibitors with finerenone.
 - `FNP-APM-0041`: avoidance of clarithromycin with colchicine in renal impairment.
@@ -81,7 +81,7 @@ Added `FNP-RGU-0049` and `FNP-RGU-0050` for distinct complicated UTI antibiotic-
 - The respiratory item maps to AANPCB Plan / ANCC Planning.
 - The latest GI item maps to AANPCB Evaluate / ANCC Evaluation.
 - The latest musculoskeletal item maps to AANPCB Diagnose / ANCC Diagnosis.
-- All six additions remain `draft`; none has received clinical approval.
+- All seven additions remain `draft`; none has received clinical approval.
 
 ## First new question added
 
