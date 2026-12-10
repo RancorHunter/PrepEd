@@ -6,22 +6,22 @@ Audit scope: live question JSON files, metadata, schema, blueprint mappings, ref
 
 ## Verified bank inventory
 
-- Authored questions: **727** (696 baseline + 31 new drafts).
+- Authored questions: **736** (696 baseline + 40 new drafts).
 - Target: **1,000**.
-- Remaining: **273**.
+- Remaining: **264**.
 - All questions remain `draft`; no question has been clinically approved.
 - Machine-readable question inventory: `data/fnp/coverage-inventory.json`.
 - Legacy reference inventory: `data/fnp/reference-audit.json`.
 
 ## Reference-count reconciliation
 
-The baseline of 696 questions contained 737 reference instances. Thirty-one new questions have since been added: two renal questions share the 2025 IDSA complicated UTI guideline URL; the cardiovascular question adds a 2026 dyslipidemia guideline DOI; the neurology question adds the 2023 SAEM GRACE-3 guideline; the respiratory question adds the 2027 GOLD COPD report; the GI question adds the 2026 ACG cirrhosis preventive-care guideline and its official highlights; the musculoskeletal question adds the 2023 SANJO septic arthritis guideline; and four asthma questions three COPD questions and four hypertension questions add the 2026 VA/DoD COPD and hypertension guidelines; four osteoarthritis questions, three menopause questions, and three tobacco-treatment questions add the 2026 VA/DoD osteoarthritis, menopause, and tobacco-use guidelines. The current count is:
+The baseline of 696 questions contained 737 reference instances. Forty new questions have since been added: two renal questions share the 2025 IDSA complicated UTI guideline URL; the cardiovascular question adds a 2026 dyslipidemia guideline DOI; the neurology question adds the 2023 SAEM GRACE-3 guideline; the respiratory question adds the 2027 GOLD COPD report; the GI question adds the 2026 ACG cirrhosis preventive-care guideline and its official highlights; the musculoskeletal question adds the 2023 SANJO septic arthritis guideline; and four asthma questions three COPD questions and four hypertension questions add the 2026 VA/DoD COPD and hypertension guidelines; four osteoarthritis questions, three menopause questions, and three tobacco-treatment questions add the 2026 VA/DoD osteoarthritis, menopause, and tobacco-use guidelines. The current count is:
 
-- **769** reference instances.
+- **778** reference instances.
 - **541** unique normalized URLs.
-- **228** repeated URL instances (reference instances beyond the first use of each URL).
+- **237** repeated URL instances (reference instances beyond the first use of each URL).
 - **208** reference instances published before 2022, across **169** unique normalized URLs.
-- **561** reference instances dated 2022 or later.
+- **570** reference instances dated 2022 or later.
 
 Therefore, the previously disputed pre-2022 count of **208** was correct for the baseline and remains 208 after the new question. A repeated URL is not inherently a defect; one guideline can legitimately support several questions.
 
@@ -44,7 +44,7 @@ These are source-status checks, not a completed line-by-line validation of all 1
 
 ## Overlap screen
 
-The latest completed deterministic overlap screen ran against 702 questions and flagged one pair at the configured threshold. CI is rerunning the screen against the updated 727-question bank:
+The latest completed deterministic overlap screen ran against 702 questions and flagged one pair at the configured threshold. CI is rerunning the screen against the updated 736-question bank:
 
 - `FNP-APM-0040`: avoidance of strong CYP3A4 inhibitors with finerenone.
 - `FNP-APM-0041`: avoidance of clarithromycin with colchicine in renal impairment.
@@ -59,16 +59,16 @@ Each question has separate AANPCB and ANCC mapping. Current eligible item counts
 |---|---:|
 | Assess | 181 |
 | Diagnose | 90 |
-| Plan | 371 |
-| Evaluate | 84 |
+| Plan | 379 |
+| Evaluate | 85 |
 
 | ANCC content domain | Questions |
 |---|---:|
 | Assessment | 173 |
 | Diagnosis | 88 |
-| Planning | 128 |
+| Planning | 136 |
 | Implementation | 275 |
-| Evaluation | 62 |
+| Evaluation | 63 |
 
 These are bank mapping counts, not exam blueprint quotas. They show a relatively plan/implementation-heavy current bank, especially for AANPCB Plan; new content should deliberately strengthen assessment, diagnosis, and evaluation/follow-up coverage where clinically appropriate. The 13 PrepEd category allocations remain the separate content-production plan and must not be mistaken for official exam-domain weights.
 
@@ -81,7 +81,7 @@ Added `FNP-RGU-0049` and `FNP-RGU-0050` for distinct complicated UTI antibiotic-
 - The respiratory item maps to AANPCB Plan / ANCC Planning.
 - The latest GI item maps to AANPCB Evaluate / ANCC Evaluation.
 - The latest musculoskeletal item maps to AANPCB Diagnose / ANCC Diagnosis.
-- All thirty-one additions remain `draft`; none has received clinical approval.
+- All forty additions remain `draft`; none has received clinical approval.
 
 ## First new question added
 
@@ -95,4 +95,4 @@ Added `FNP-RGU-0049` (IV-to-oral transition in improving bacteremic complicated 
 
 ## Remaining audit work
 
-The full inventory and the overlap screen are now in the repository. The 169 older unique URLs still require individual currentness/claim validation; this report does not claim that all 169 have been cleared. The broader semantic/editorial review of all 727 learning objectives and their rationales also remains a human review task. Keep all affected questions in draft status until that work is completed.
+The full inventory and the overlap screen are now in the repository. The 169 older unique URLs still require individual currentness/claim validation; this report does not claim that all 169 have been cleared. The broader semantic/editorial review of all 736 learning objectives and their rationales also remains a human review task. Keep all affected questions in draft status until that work is completed.
