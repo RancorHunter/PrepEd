@@ -4006,5 +4006,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0055",
+    "stem": "A 66-year-old with rheumatoid arthritis treated with methotrexate and low-dose prednisone presents with an acutely painful, hot, swollen knee and a temperature of 38.1°C. Arthrocentesis yields cloudy fluid with 46,000 leukocytes/µL, 91% neutrophils, and monosodium urate crystals; the Gram stain is negative. Which interpretation and action are most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The crystals establish gout as the sole diagnosis, so treat the flare and discontinue the infectious workup"
+      },
+      {
+        "id": "B",
+        "text": "The negative Gram stain excludes bacterial arthritis; begin outpatient gout treatment while awaiting symptom improvement"
+      },
+      {
+        "id": "C",
+        "text": "Crystal arthritis may coexist with septic arthritis; ensure synovial fluid culture is performed and arrange urgent hospital-level evaluation for possible infection"
+      },
+      {
+        "id": "D",
+        "text": "A synovial leukocyte count below 50,000/µL rules out septic arthritis, so no further evaluation is needed"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Monosodium urate crystals support crystal arthritis but do not exclude concomitant native-joint infection. A negative Gram stain and a synovial leukocyte count below 50,000/µL also cannot reliably rule out septic arthritis, particularly in an immunosuppressed patient. Synovial fluid should be sent for bacterial culture, and this febrile patient requires urgent hospital-level assessment and management for possible septic arthritis.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Crystals do not rule out infection; gout and septic arthritis can occur in the same joint. Stopping the infectious evaluation risks missing a joint-threatening emergency."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Synovial Gram stain has limited sensitivity. A negative result does not exclude septic arthritis, and outpatient gout-only treatment is unsafe in this febrile, immunosuppressed patient."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A synovial leukocyte count above 50,000/µL is suggestive but not required for septic arthritis. Lower counts reduce probability but do not exclude infection; thresholds may be less reliable in immunosuppressed patients."
+        }
+      ]
+    },
+    "clinicalPearl": "Finding urate or CPP crystals in synovial fluid does not exclude septic arthritis; always obtain synovial fluid culture when infection remains possible, and do not use a negative Gram stain or a leukocyte count below 50,000/µL to rule it out.",
+    "references": [
+      {
+        "title": "Guideline for management of septic arthritis in native joints (SANJO)",
+        "organization": "European Bone and Joint Infection Society",
+        "url": "https://doi.org/10.5194/jbji-8-29-2023",
+        "year": 2023,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "crystal arthritis does not exclude concomitant septic arthritis",
+      "bodySystems": [
+        "musculoskeletal",
+        "immune"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
