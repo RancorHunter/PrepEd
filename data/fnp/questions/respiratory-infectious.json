@@ -4052,5 +4052,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0057",
+    "stem": "A 54-year-old with no chronic heart, lung, liver, or renal disease, diabetes, or immunocompromising condition presents with fever and cough. Chest imaging shows a nonsevere infiltrate, and respiratory PCR is positive for influenza A. The patient is clinically stable for outpatient care. According to the 2025 ATS guideline, which approach to empiric antibacterial therapy is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prescribe empiric antibacterial therapy to every patient with viral-positive CAP because bacterial coinfection is assumed"
+      },
+      {
+        "id": "B",
+        "text": "Do not routinely prescribe empiric antibiotics in this low-risk outpatient; individualize the decision and arrange appropriate reassessment"
+      },
+      {
+        "id": "C",
+        "text": "Prescribe broad-spectrum antibiotics for at least 14 days regardless of clinical course"
+      },
+      {
+        "id": "D",
+        "text": "Replace antiviral assessment and supportive care with systemic corticosteroids"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2025 ATS guideline conditionally suggests not prescribing empiric antibiotics for adult outpatients without comorbidities who have clinical and imaging evidence of CAP and a positive respiratory-virus test. The evidence quality is very low, so the decision should be individualized using clinical findings, bacterial coinfection risk, and the ability to reassess if the patient worsens.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The ATS guideline does not recommend routine empiric antibiotics for every low-risk, virus-positive outpatient; it distinguishes patients with and without comorbidities that increase the risk of serious bacterial coinfection."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A routine 14-day broad-spectrum course is not recommended for all uncomplicated outpatients and would expose the patient to avoidable antibiotic harms."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Systemic corticosteroids do not replace appropriate influenza management or antibacterial treatment when bacterial infection is suspected, and they are not routinely recommended for nonsevere CAP."
+        }
+      ]
+    },
+    "clinicalPearl": "For stable adult outpatients with viral-positive CAP and no important comorbidities, the 2025 ATS guideline suggests avoiding routine empiric antibiotics; individualize and reassess if the course changes.",
+    "references": [
+      {
+        "title": "Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline",
+        "organization": "American Thoracic Society",
+        "url": "https://doi.org/10.1164/rccm.202507-1692ST",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "withholding empiric antibiotics in low-risk outpatient viral-positive community-acquired pneumonia",
+      "bodySystems": [
+        "respiratory",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

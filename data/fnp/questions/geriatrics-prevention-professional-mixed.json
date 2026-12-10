@@ -2905,5 +2905,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0040",
+    "stem": "A 76-year-old community-dwelling adult has had two falls in the past year and reports unsteady gait. The patient does not have Parkinson disease or dementia. Which preventive intervention is specifically recommended by the USPSTF for older adults at increased risk for falls?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Refer for an exercise intervention emphasizing gait, balance, and functional training, with strength and resistance exercises as appropriate"
+      },
+      {
+        "id": "B",
+        "text": "Refer every older adult to a comprehensive multifactorial fall-prevention program regardless of risk or patient preference"
+      },
+      {
+        "id": "C",
+        "text": "Use medication review alone as the only fall-prevention intervention"
+      },
+      {
+        "id": "D",
+        "text": "Recommend avoiding walking and other physical activity to reduce exposure to falls"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2024 USPSTF recommendation gives a B grade to exercise interventions for community-dwelling adults aged 65 years or older who are at increased risk for falls. Common components include gait, balance, and functional training, often with strength and resistance training. The decision to offer multifactorial interventions should be individualized because their overall net benefit is small.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The USPSTF gives multifactorial interventions a C grade and recommends individualizing their use rather than routinely referring every older adult regardless of risk, circumstances, or preferences."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Medication review may be part of a multifactorial plan, but the USPSTF recommendation with a demonstrated moderate net benefit is an exercise intervention, not medication review alone."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Activity restriction can worsen deconditioning and does not provide the balance, gait, and strength benefits of structured exercise interventions."
+        }
+      ]
+    },
+    "clinicalPearl": "For community-dwelling adults aged 65 years or older at increased fall risk, USPSTF recommends exercise interventions; individualize any additional multifactorial program.",
+    "references": [
+      {
+        "title": "Falls Prevention in Community-Dwelling Older Adults: Interventions",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/falls-prevention-community-dwelling-older-adults-interventions",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "exercise interventions for fall prevention in community-dwelling older adults at increased risk",
+      "bodySystems": [
+        "geriatric",
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

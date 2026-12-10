@@ -418,6 +418,10 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   const endocrine = read("data/fnp/questions/endocrine-metabolic-hematology.json");
   const gastrointestinal = read("data/fnp/questions/gastrointestinal-hepatobiliary.json");
   const neurology = read("data/fnp/questions/neurology-psychiatry.json");
+  const respiratory = read("data/fnp/questions/respiratory-infectious.json");
+  const geriatrics = read("data/fnp/questions/geriatrics-prevention-professional-mixed.json");
+  const viralCap = respiratory.find(item => item.questionId === "FNP-RI-0057");
+  const fallExercise = geriatrics.find(item => item.questionId === "FNP-GPP-0040");
   const oxygen = cardiovascular.find(item => item.questionId === "FNP-CV-0079");
   const betaBlocker = cardiovascular.find(item => item.questionId === "FNP-CV-0080");
   const sglt2 = endocrine.find(item => item.questionId === "FNP-EMH-0056");
@@ -439,6 +443,11 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   assert.ok(eoe.references.some(reference => reference.url.includes("10.14309/ajg.0000000000003194")));
   assert.equal(thrombectomy.correctOptionId, "C");
   assert.match(thrombectomy.rationale.correctAnswer, /harmful and not recommended/i);
+  assert.equal(viralCap.correctOptionId, "B");
+  assert.match(viralCap.rationale.correctAnswer, /conditionally suggests not prescribing empiric antibiotics/i);
+  assert.equal(fallExercise.correctOptionId, "A");
+  assert.match(fallExercise.rationale.correctAnswer, /exercise interventions/i);
+  assert.equal(fallExercise.reviewStatus, "draft");
 });
 
 test("AANPCB-eligible questions have one age tag and mock exams match published age marginals", () => {
