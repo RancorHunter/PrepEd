@@ -1766,7 +1766,7 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-EMH-0026",
-    "stem": "A 34-year-old with untreated Graves disease presents with fever of 40.1°C, heart rate of 158 beats/min, agitation, diarrhea, and atrial fibrillation. Thyroid storm is suspected. Which treatment sequence is most appropriate?",
+    "stem": "A 34-year-old with untreated Graves disease presents with fever of 40.1°C, heart rate of 158 beats/min, agitation, diarrhea, and atrial fibrillation. Blood pressure is 128/76 mm Hg, and there is no known systolic heart failure or cardiogenic shock. Thyroid storm is suspected. Which treatment sequence is most appropriate?",
     "options": [
       {
         "id": "A",
@@ -1787,7 +1787,7 @@
     ],
     "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "Thyroid storm is a life-threatening endocrine emergency requiring intensive supportive care. Treatment includes beta-adrenergic blockade, a thionamide (often propylthiouracil initially), iodine administered at least 1 hour after the thionamide to inhibit hormone release, and glucocorticoids. Treat the precipitating cause and monitor in an intensive-care setting.",
+      "correctAnswer": "Thyroid storm is a life-threatening emergency requiring high-dependency or intensive-care management, supportive care, and treatment of the precipitating cause. In a hemodynamically stable patient without significant systolic dysfunction, initiate beta-adrenergic blockade and a thionamide, then administer iodine at least 1 hour after the thionamide to inhibit hormone release; add glucocorticoids. Beta-blockade requires particular caution in decompensated heart failure or cardiogenic shock, where a titratable short-acting agent and specialist/critical-care input may be preferable.",
       "distractors": [
         {
           "optionId": "A",
@@ -1803,13 +1803,20 @@
         }
       ]
     },
-    "clinicalPearl": "In thyroid storm, use beta blockade, a thionamide, iodine at least 1 hour after the thionamide, glucocorticoids, and intensive supportive care.",
+    "clinicalPearl": "In thyroid storm, use supportive critical care, a thionamide before iodine (wait at least 1 hour), glucocorticoids, and appropriate beta-blockade; use caution with beta-blockers in heart failure or shock.",
     "references": [
       {
         "title": "2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis",
         "organization": "American Thyroid Association",
         "url": "https://doi.org/10.1089/thy.2016.0229",
         "year": 2016,
+        "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "Management of thyroid emergencies: joint consensus statement on management of thyroid storm",
+        "organization": "European Thyroid Association, British Thyroid Association, Society for Endocrinology, and Welsh Endocrine and Diabetes Society",
+        "url": "https://doi.org/10.1530/ETJ-26-0043",
+        "year": 2026,
         "accessedOn": "2026-12-09"
       }
     ],

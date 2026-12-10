@@ -1266,3 +1266,27 @@ test("new musculoskeletal questions follow current EULAR imaging, activity, and 
   assert.match(enthesitis.rationale.correctAnswer, /biologic DMARD/);
   for (const question of [imaging, activity, enthesitis]) assert.equal(question.reviewStatus, "draft");
 });
+
+
+test("2026 guideline refreshes update diverticulitis, cervical screening, and thyroid-storm content", () => {
+  const gi = read("data/fnp/questions/gastrointestinal-hepatobiliary.json");
+  const whp = read("data/fnp/questions/womens-health-pregnancy-pediatrics.json");
+  const emh = read("data/fnp/questions/endocrine-metabolic-hematology.json");
+  const giImaging = gi.find(q => q.questionId === "FNP-GI-0010");
+  const giAntibiotics = gi.find(q => q.questionId === "FNP-GI-0018");
+  const cervical = whp.find(q => q.questionId === "FNP-WHP-0010");
+  const storm = emh.find(q => q.questionId === "FNP-EMH-0026");
+  const acg = "https://doi.org/10.14309/ajg.0000000000004047";
+  assert.equal(giImaging.correctOptionId, "A");
+  assert.equal(giAntibiotics.correctOptionId, "A");
+  assert.ok(giImaging.references.some(r => r.url === acg && r.year === 2026));
+  assert.ok(giAntibiotics.references.some(r => r.url === acg && r.year === 2026));
+  assert.match(giAntibiotics.stem, /immunocompetent/);
+  assert.match(giAntibiotics.rationale.correctAnswer, /high-risk features/);
+  assert.ok(cervical.references.some(r => r.url === "https://doi.org/10.1097/AOG.0000000000006257" && r.year === 2026));
+  assert.ok(cervical.references.some(r => r.url === "https://www.womenspreventivehealth.org/recommendations/cervical-cancer/" && r.year === 2026));
+  assert.match(cervical.options.find(o => o.id === cervical.correctOptionId).text, /patient-collected/);
+  assert.ok(storm.references.some(r => r.url === "https://doi.org/10.1530/ETJ-26-0043" && r.year === 2026));
+  assert.match(storm.stem, /no known systolic heart failure/);
+  assert.match(storm.rationale.correctAnswer, /cardiogenic shock/);
+});

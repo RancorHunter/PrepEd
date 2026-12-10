@@ -19,10 +19,10 @@ Audit baseline commit: `837e92b02057a5a47b4f50ea7a85a1133e55dd75`
 - The feature branch is 512 commits ahead of `main` and 0 commits behind it; `main` remains unchanged.
 - Current inventory: 696 questions across 13 category files; metadata authored counts match file counts; all items are `draft`.
 - Static cross-file scan found no duplicate question IDs or exact duplicate stems. All 696 items have four A–D options, one correct-option ID, exactly three distractor explanations mapped to the other options, non-empty clinical pearls, and both exam mappings.
-- All 735 reference entries have the required title, organization, HTTP(S) URL shape, integer year, and accessed date. This checks metadata shape only—not URL reachability or whether each citation supports the associated clinical claim.
+- All 737 reference entries have the required title, organization, HTTP(S) URL shape, integer year, and accessed date. This checks metadata shape only—not URL reachability or whether each citation supports the associated clinical claim.
 - Latest workflow run #507 is green; it ran `npm run check` and the Playwright Chromium smoke test. The Node test suite reported 65 passed and 0 failed.
 - The overlap screen flags one high-similarity pair: `FNP-APM-0040` (finerenone + clarithromycin) and `FNP-APM-0041` (colchicine + clarithromycin in renal impairment). They address distinct drug-specific interaction mechanisms and remain on the editorial review list.
-- The 527 distinct reference URLs are not all independently confirmed reachable or current. The 211 reference instances dated before 2022 require case-by-case currency review.
+- The 529 distinct reference URLs are not all independently confirmed reachable or current. The 208 reference instances dated before 2022 require case-by-case currency review.
 - The connected `RancorHunter/xtool` repository is a fork of `xtool-org/xtool`, a cross-platform Xcode/Swift Package Manager tool for building and deploying iOS apps. It is not a general-purpose JavaScript/HTML project build tool and is not part of the current PrepEd web-app pipeline. No Xtool files were changed.
 
 ## Question inventory
@@ -66,7 +66,7 @@ At the current validation checkpoint:
 - The validator checks question structure, category mapping, answer/distractor mapping, references, review statuses, exam-domain mappings, and blueprint arithmetic.
 - The overlap screening script flags repeated normalized subtopics across categories as well as similar stems. A broader manual token-overlap review identified high-confidence near-duplicate learning objectives. The following were rewritten into distinct competencies: normal-colonoscopy interval vs starting age; RSV age 75+ vs adults 50–74 at increased risk; RZV routine age 50+ vs immunosuppression; primary aldosteronism screening vs adrenal incidentaloma follow-up; levothyroxine dose adjustment vs pregnancy monitoring; IDA evaluation vs oral iron dosing; nonvalvular AF anticoagulation vs mechanical-valve anticoagulation; AAA screening vs aneurysm surveillance. Related-but-distinct pairs remain under review. Subsequent new items add HCM treatment and maternal RSV vaccination in subsequent pregnancies. This is a screening aid, not proof that semantic duplicates do not exist.
 
-Latest verified CI is [GitHub Actions run 507](https://github.com/RancorHunter/PrepEd/actions/runs/48442411829): question validation passed for 696 questions, all 65 automated tests passed (0 failed), the overlap screen flagged 1 pair for manual review (FNP-APM-0040 / FNP-APM-0041), and the Playwright Chromium browser smoke test passed. The workflow includes JavaScript syntax checks, schema/metadata validation, simulated-DOM tests, and a real Chromium smoke test. All new content remains `draft`.
+Latest verified CI before the current content refresh is [GitHub Actions run 508](https://github.com/RancorHunter/PrepEd/actions/runs/48446040260), which passed. The current content-refresh commit adds a focused test for the 2026 guideline updates; verify its triggered workflow before relying on the updated test count. The workflow includes JavaScript syntax checks, schema/metadata validation, simulated-DOM tests, and a real Chromium smoke test. All new content remains `draft`.
 
 A prior failure exposed a test expectation error: attempt totals count repeat attempts, while the missed-question list counts distinct question IDs. The test now derives the expected unique missed count from stored attempts.
 
@@ -83,6 +83,9 @@ A prior failure exposed a test expectation error: attempt totals count repeat at
 - Automated UI coverage includes the simulated-DOM suite and a real Playwright Chromium smoke test. The browser test verifies bank loading against metadata, Quick 10 answer/feedback display (including all three distractor explanations), bookmark and progress persistence across reload, ANCC mock-exam launch and timer, draft exclusion in release mode, no browser runtime errors, and no horizontal overflow at a 390-pixel mobile viewport. This is an emulated mobile viewport, not a physical-device test; Safari/Firefox cross-browser testing remains outstanding.
 
 ### Additional source checks in this update
+- `FNP-GI-0010` and `FNP-GI-0018`: diverticulitis imaging and selective-antibiotic content refreshed against the 2026 ACG Colonic Diverticulitis guideline; the low-risk case now states the clinical features supporting outpatient care without routine antibiotics.
+- `FNP-WHP-0010`: average-risk cervical screening ages 30–65 refreshed against the 2026 HRSA/WPSI recommendation and ACOG Committee Statement No. 28, including patient-collected hrHPV intervals.
+- `FNP-EMH-0026`: thyroid-storm treatment sequence cross-checked against the 2026 joint ETA/BTA/Society for Endocrinology consensus; the vignette now specifies hemodynamic stability and the rationale flags beta-blocker caution in heart failure or shock.
 - `FNP-RGU-0038`: risk-based nephrology referral uses KDIGO 2024's 5-year KFRE 3%–5% practice point.
 - `FNP-RGU-0039`: nondialysis CKD iron-initiation thresholds were checked against KDIGO 2026 Recommendation 2.3.
 - `FNP-RGU-0040`: dialysis ESA initiation range and adult hemoglobin ceiling were checked against KDIGO 2026 Recommendations 3.2.1 and 3.3.1.
