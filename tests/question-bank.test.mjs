@@ -423,6 +423,7 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   const dermatology = read("data/fnp/questions/dermatology-heent.json");
   const apm = read("data/fnp/questions/advanced-pharmacology-medication-safety.json");
   const finerenoneInteraction = apm.find(item => item.questionId === "FNP-APM-0040");
+  const colchicineInteraction = apm.find(item => item.questionId === "FNP-APM-0041");
   const roflumilast = dermatology.find(item => item.questionId === "FNP-DH-0041");
   const adMaintenance = dermatology.find(item => item.questionId === "FNP-DH-0040");
   const strokeGlucose = neurology.find(item => item.questionId === "FNP-NP-0060");
@@ -477,6 +478,8 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   assert.match(finerenoneMonitoring.rationale.correctAnswer, /1 month after initiation and then every 4 months/i);
   assert.equal(finerenoneInteraction.correctOptionId, "B");
   assert.match(finerenoneInteraction.rationale.correctAnswer, /strong CYP3A4 inhibitors/i);
+  assert.equal(colchicineInteraction.correctOptionId, "B");
+  assert.match(colchicineInteraction.rationale.correctAnswer, /contraindicated in patients with renal impairment/i);
   assert.equal(roflumilast.correctOptionId, "A");
   assert.match(roflumilast.rationale.correctAnswer, /2025 AAD focused update/i);
 });

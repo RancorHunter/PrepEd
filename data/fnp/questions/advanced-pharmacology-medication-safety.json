@@ -2978,5 +2978,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0041",
+    "stem": "A 68-year-old with stage 3b chronic kidney disease and gout takes colchicine 0.6 mg daily for prophylaxis. A clinician prescribes clarithromycin for a respiratory infection. Which medication-safety action is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue both medications and monitor only for mild gastrointestinal symptoms"
+      },
+      {
+        "id": "B",
+        "text": "Avoid the combination and select an alternative antibiotic because clarithromycin inhibits CYP3A4 and P-glycoprotein, markedly increasing colchicine toxicity risk"
+      },
+      {
+        "id": "C",
+        "text": "Separate colchicine and clarithromycin administration by 12 hours to eliminate the interaction"
+      },
+      {
+        "id": "D",
+        "text": "Increase the colchicine dose because clarithromycin reduces its absorption"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Colchicine is a substrate of CYP3A4 and P-glycoprotein. Clarithromycin inhibits both pathways and can markedly increase colchicine exposure. Concomitant use with strong CYP3A4/P-glycoprotein inhibitors is contraindicated in patients with renal impairment because severe, potentially fatal colchicine toxicity has occurred.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The interaction can cause life-threatening toxicity, including neuromuscular and hematologic effects; monitoring only for gastrointestinal symptoms is not an adequate mitigation strategy in a patient with CKD."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The interaction is caused by enzyme and transporter inhibition and is not prevented by separating administration times."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Clarithromycin increases colchicine exposure rather than reducing absorption; increasing colchicine would worsen toxicity risk."
+        }
+      ]
+    },
+    "clinicalPearl": "Avoid colchicine with clarithromycin in patients with renal impairment; CYP3A4/P-glycoprotein inhibition can cause life-threatening colchicine toxicity.",
+    "references": [
+      {
+        "title": "Colchicine tablets: U.S. prescribing information",
+        "organization": "U.S. National Library of Medicine, DailyMed",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a4284783-fea6-4af2-9a8d-79c929176c05",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "avoidance of clarithromycin with colchicine in renal impairment",
+      "bodySystems": [
+        "renal",
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
