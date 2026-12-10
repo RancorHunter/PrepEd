@@ -4517,5 +4517,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0062",
+    "stem": "A 67-year-old presents to the emergency department with sudden-onset, continuous vertigo, nausea, and spontaneous horizontal nystagmus that has persisted for 10 hours. A clinician trained in the HINTS examination performs it and finds a normal head-impulse test, direction-changing gaze-evoked nystagmus, and skew deviation. The patient is hemodynamically stable. Which diagnostic approach is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diagnose vestibular neuritis and discharge because there is no limb weakness"
+      },
+      {
+        "id": "B",
+        "text": "Obtain a noncontrast head CT as the definitive test to exclude posterior-circulation ischemia"
+      },
+      {
+        "id": "C",
+        "text": "Treat the findings as central or equivocal and obtain stroke-protocol MRI with diffusion-weighted imaging and vascular imaging"
+      },
+      {
+        "id": "D",
+        "text": "Perform the Dix-Hallpike maneuver and treat with an Epley maneuver"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "In acute vestibular syndrome with nystagmus, a central HINTS pattern—normal head impulse, direction-changing nystagmus, or skew deviation—raises concern for a central cause such as posterior-circulation stroke. GRACE-3 recommends MRI/MRA when HINTS is central or equivocal. The examination should be used only by clinicians trained in its performance and interpretation.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Absence of limb weakness does not exclude posterior-circulation stroke. The central HINTS findings require urgent evaluation."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Noncontrast CT has poor sensitivity for distinguishing central from peripheral causes of acute vestibular syndrome and is not the definitive test in this setting."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Dix-Hallpike and Epley are used for triggered episodic positional vertigo due to posterior-canal BPPV, not continuous acute vestibular syndrome with central eye findings."
+        }
+      ]
+    },
+    "clinicalPearl": "Use HINTS only in the appropriate acute vestibular syndrome patient and only when trained. A central or equivocal result warrants stroke-protocol MRI-DWI and vascular imaging; a normal limb motor examination does not rule out posterior stroke.",
+    "references": [
+      {
+        "title": "GRACE-3: Acute Dizziness and Vertigo in the Emergency Department",
+        "organization": "Society for Academic Emergency Medicine",
+        "url": "https://doi.org/10.1111/acem.14728",
+        "year": 2023,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "central HINTS findings and MRI evaluation in acute vestibular syndrome",
+      "bodySystems": [
+        "neurologic",
+        "vestibular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
