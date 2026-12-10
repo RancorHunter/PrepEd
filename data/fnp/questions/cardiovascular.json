@@ -6100,5 +6100,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0084",
+    "stem": "A 36-year-old presents with sharp pleuritic chest pain that improves when leaning forward. Examination reveals a pericardial friction rub, and ECG shows diffuse ST-segment elevation with PR depression. Troponin is normal, renal function is normal, and there is no contraindication to anti-inflammatory therapy. What is the preferred initial treatment for a first episode of acute pericarditis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A full anti-inflammatory dose of an NSAID or aspirin plus colchicine, with proton pump inhibitor gastroprotection when an NSAID is used"
+      },
+      {
+        "id": "B",
+        "text": "High-dose systemic corticosteroid monotherapy as first-line treatment"
+      },
+      {
+        "id": "C",
+        "text": "Empiric broad-spectrum antibiotics for 14 days"
+      },
+      {
+        "id": "D",
+        "text": "Therapeutic anticoagulation to prevent pericardial constriction"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2025 ESC guideline identifies full anti-inflammatory doses of aspirin or an NSAID plus colchicine as the mainstay of treatment for a first episode of acute pericarditis. A proton pump inhibitor is recommended for gastroprotection when an NSAID is used. Corticosteroids are generally reserved for patients with contraindications to NSAIDs or specific indications, or as an add-on for incomplete response.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Corticosteroids are not preferred first-line monotherapy when NSAIDs can be used; they are reserved for selected situations and may increase recurrence risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Most first episodes of acute pericarditis are treated with anti-inflammatory therapy; antibiotics are indicated only when a bacterial cause is identified or strongly suspected."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Anticoagulation is not routine treatment for uncomplicated acute pericarditis and may increase concern for hemorrhagic pericardial effusion in selected patients."
+        }
+      ]
+    },
+    "clinicalPearl": "Treat a first episode of acute pericarditis with full-dose aspirin or an NSAID plus colchicine; add PPI gastroprotection with NSAIDs and reserve corticosteroids for selected indications.",
+    "references": [
+      {
+        "title": "2025 ESC Guidelines for the management of myocarditis and pericarditis",
+        "organization": "European Society of Cardiology",
+        "url": "https://doi.org/10.1093/eurheartj/ehaf192",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "first-line anti-inflammatory treatment of a first episode of acute pericarditis",
+      "bodySystems": [
+        "cardiovascular",
+        "immune"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

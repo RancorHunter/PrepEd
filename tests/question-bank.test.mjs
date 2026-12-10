@@ -442,6 +442,7 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   const hfimpEF = cardiovascular.find(item => item.questionId === "FNP-CV-0081");
   const hcmFamilyScreening = cardiovascular.find(item => item.questionId === "FNP-CV-0082");
   const endocarditisProphylaxis = cardiovascular.find(item => item.questionId === "FNP-CV-0083");
+  const acutePericarditis = cardiovascular.find(item => item.questionId === "FNP-CV-0084");
   const betaBlocker = cardiovascular.find(item => item.questionId === "FNP-CV-0080");
   const sglt2 = endocrine.find(item => item.questionId === "FNP-EMH-0056");
   const acromegaly = endocrine.find(item => item.questionId === "FNP-EMH-0058");
@@ -460,6 +461,8 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   assert.match(hcmFamilyScreening.rationale.correctAnswer, /every 3 to 5 years/i);
   assert.equal(endocarditisProphylaxis.correctOptionId, "A");
   assert.match(endocarditisProphylaxis.rationale.correctAnswer, /single 2-g oral dose of amoxicillin 30 to 60 minutes before the procedure/i);
+  assert.equal(acutePericarditis.correctOptionId, "A");
+  assert.match(acutePericarditis.rationale.correctAnswer, /aspirin or an NSAID plus colchicine/i);
   assert.ok(betaBlocker.references.some(reference => reference.url.includes("dailymed.nlm.nih.gov")));
   assert.equal(sglt2.correctOptionId, "A");
   assert.equal(acromegaly.correctOptionId, "A");
