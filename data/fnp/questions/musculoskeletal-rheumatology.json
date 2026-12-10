@@ -4372,5 +4372,152 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0060",
+    "stem": "A 67-year-old with knee osteoarthritis continues to have pain despite exercise, weight management, and topical treatment. There is no contraindication to duloxetine, and the patient prefers to avoid opioids. Which additional medication option may be considered under the 2026 VA/DoD guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Duloxetine, depending on patient characteristics and preferences"
+      },
+      {
+        "id": "B",
+        "text": "Long-term tramadol as the preferred next step"
+      },
+      {
+        "id": "C",
+        "text": "Chronic oral prednisone"
+      },
+      {
+        "id": "D",
+        "text": "A routine course of antibiotics"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 VA/DoD guideline suggests duloxetine for osteoarthritis of the knee depending on patient characteristics and preferences. It may be considered as an alternative or adjunct to initial treatments when symptoms persist.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Duloxetine is a guideline-supported option for knee OA depending on patient characteristics and preferences."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The guideline suggests against initiating opioids, including tramadol, for hip or knee OA."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Systemic glucocorticoids are not routine treatment for OA."
+        }
+      ]
+    },
+    "clinicalPearl": "Duloxetine may be considered for persistent knee OA symptoms after initial treatment, based on patient-specific factors and preferences.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for the Non-Surgical Management of Hip and Knee Osteoarthritis",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://healthquality.va.gov/HEALTHQUALITY/guidelines/CD/OA/Osteoarthritis-CPG_2026-Guideline_final_20260618.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "duloxetine as an option for persistent knee osteoarthritis symptoms",
+      "bodySystems": [
+        "musculoskeletal",
+        "neurological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-MSK-0061",
+    "stem": "A 70-year-old with radiographically confirmed hip osteoarthritis has persistent pain despite physical therapy and nonopioid medication. The patient asks about an intra-articular hyaluronic acid (viscosupplementation) injection. Which recommendation is most consistent with the 2026 VA/DoD guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Recommend viscosupplementation because it is preferred over corticosteroid injection for hip OA"
+      },
+      {
+        "id": "B",
+        "text": "Suggest against intra-articular viscosupplementation for hip osteoarthritis"
+      },
+      {
+        "id": "C",
+        "text": "Use repeated hyaluronic acid injections as first-line treatment before exercise"
+      },
+      {
+        "id": "D",
+        "text": "Recommend platelet-rich plasma because it is proven superior to standard care"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2026 VA/DoD guideline suggests against intra-articular viscosupplementation injection for hip osteoarthritis. The guideline instead supports individualized nonpharmacologic and nonopioid care, and considers image-guided corticosteroid injection for persistent hip OA pain inadequately relieved by other interventions.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The guideline suggests against viscosupplementation for hip OA."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This is the guideline-supported recommendation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Repeated hyaluronic acid injection is not recommended as first-line hip OA care."
+        }
+      ]
+    },
+    "clinicalPearl": "The 2026 VA/DoD guideline suggests against intra-articular viscosupplementation for hip osteoarthritis.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for the Non-Surgical Management of Hip and Knee Osteoarthritis",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://healthquality.va.gov/HEALTHQUALITY/guidelines/CD/OA/Osteoarthritis-CPG_2026-Guideline_final_20260618.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal-rheumatology",
+      "subtopic": "avoidance of intra-articular viscosupplementation for hip osteoarthritis",
+      "bodySystems": [
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
