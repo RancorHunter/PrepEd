@@ -6321,5 +6321,299 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0087",
+    "stem": "A 56-year-old attends a primary care visit for hypertension assessment. The clinic has a fully automated office blood pressure device. Which measurement protocol is consistent with the 2026 VA/DoD guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Take one reading immediately after the patient sits down"
+      },
+      {
+        "id": "B",
+        "text": "Program the device to wait 5 minutes, then average three readings separated by at least 30 seconds"
+      },
+      {
+        "id": "C",
+        "text": "Take three readings 5 seconds apart and use the highest value"
+      },
+      {
+        "id": "D",
+        "text": "Measure blood pressure while the patient is standing and talking"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2026 VA/DoD guideline suggests attended or unattended fully automated office blood pressure measurement programmed to wait five minutes and record the average of three measurements separated by at least 30 seconds.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A single immediate reading does not follow the recommended automated protocol and may be affected by inadequate rest."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The recommended protocol is a five-minute wait followed by three readings separated by at least 30 seconds, averaged."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The readings should be separated by at least 30 seconds and averaged, not taken five seconds apart with the highest selected."
+        }
+      ]
+    },
+    "clinicalPearl": "For automated office BP, allow a 5-minute rest and average three readings separated by at least 30 seconds.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for Diagnosis and Management of Hypertension in Primary Care",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://healthquality.va.gov/HEALTHQUALITY/guidelines/CD/htn/HTN-CPG_2026-Guideline_final_20261027.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "standardized automated office blood pressure measurement protocol",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0088",
+    "stem": "A 64-year-old with hypertension remains above goal despite confirmed adherence to maximally tolerated doses of a thiazide-type diuretic, a dihydropyridine calcium channel blocker, and an ACE inhibitor. Potassium is 4.1 mmol/L and kidney function is stable. According to the 2026 VA/DoD guideline, which additional medication may be considered?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Spironolactone or amiloride"
+      },
+      {
+        "id": "B",
+        "text": "A second ACE inhibitor"
+      },
+      {
+        "id": "C",
+        "text": "A short-acting oral nifedipine regimen taken only when the pressure is elevated"
+      },
+      {
+        "id": "D",
+        "text": "A loop diuretic as the universal next step regardless of volume status"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For patients whose blood pressure remains uncontrolled on maximally tolerated triple therapy consisting of a thiazide-type diuretic, a calcium channel blocker, and an ACE inhibitor or ARB, the 2026 VA/DoD guideline suggests adding spironolactone or amiloride. Electrolytes and renal function require monitoring when these agents are initiated.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The guideline identifies spironolactone or amiloride as potential add-on therapy after maximally tolerated triple therapy."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Combining two ACE inhibitors is not a recommended strategy and increases adverse-effect risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Short-acting immediate-release nifedipine used reactively can cause abrupt blood pressure reductions and is not the recommended chronic strategy."
+        }
+      ]
+    },
+    "clinicalPearl": "When BP remains uncontrolled on maximally tolerated thiazide, calcium channel blocker, and ACEi/ARB therapy, the 2026 VA/DoD guideline suggests adding spironolactone or amiloride.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for Diagnosis and Management of Hypertension in Primary Care",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://healthquality.va.gov/HEALTHQUALITY/guidelines/CD/htn/HTN-CPG_2026-Guideline_final_20261027.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "fourth-line medication after maximally tolerated triple therapy for resistant hypertension",
+      "bodySystems": [
+        "cardiovascular",
+        "renal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0089",
+    "stem": "A 67-year-old with hypertension is found to have unilateral atherosclerotic renal artery stenosis on vascular imaging. Kidney function is stable, there is no recurrent flash pulmonary edema, and blood pressure can be managed medically. Which treatment approach is recommended by the 2026 VA/DoD guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Proceed directly to renal artery stenting as first-line treatment"
+      },
+      {
+        "id": "B",
+        "text": "Use pharmacotherapy rather than renal artery angioplasty or stenting"
+      },
+      {
+        "id": "C",
+        "text": "Avoid all antihypertensive medication because renal artery stenosis is present"
+      },
+      {
+        "id": "D",
+        "text": "Perform bilateral nephrectomy to control blood pressure"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "For individuals with hypertension and co-occurring renal artery stenosis, the 2026 VA/DoD guideline recommends pharmacotherapy over renal artery angioplasty or stenting. The scenario does not describe a special circumstance requiring an individualized procedural discussion.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The guideline recommends pharmacotherapy over routine angioplasty or stenting in patients with hypertension and renal artery stenosis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Renal artery stenosis does not contraindicate all antihypertensive treatment; medication selection and monitoring should be individualized."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Nephrectomy is not a routine treatment for atherosclerotic renal artery stenosis or hypertension."
+        }
+      ]
+    },
+    "clinicalPearl": "For hypertension with renal artery stenosis, the 2026 VA/DoD guideline favors pharmacotherapy over routine renal artery angioplasty or stenting.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for Diagnosis and Management of Hypertension in Primary Care",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://healthquality.va.gov/HEALTHQUALITY/guidelines/CD/htn/HTN-CPG_2026-Guideline_final_20261027.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "pharmacotherapy rather than renal artery intervention for hypertension with renal artery stenosis",
+      "bodySystems": [
+        "cardiovascular",
+        "renal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0090",
+    "stem": "A 51-year-old with hypertension asks which lifestyle changes have specific support in the 2026 VA/DoD primary care guideline. Which combined recommendation is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A low-sodium diet with less than 2,300 mg sodium daily and more than 120 minutes of physical activity per week"
+      },
+      {
+        "id": "B",
+        "text": "A high-sodium diet and less than 30 minutes of activity per week"
+      },
+      {
+        "id": "C",
+        "text": "Avoid all dietary sodium and perform high-intensity exercise daily regardless of health status"
+      },
+      {
+        "id": "D",
+        "text": "Use dietary supplements instead of dietary modification and physical activity"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 VA/DoD guideline recommends a healthy low-sodium diet containing less than 2,300 mg of sodium per day combined with more than 120 minutes per week of physical activity to improve blood pressure control.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "This is the combined dietary and activity recommendation in the 2026 guideline."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Higher sodium intake and inactivity do not support blood pressure control."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The guideline specifies less than 2,300 mg/day, not complete sodium elimination, and does not require high-intensity exercise daily regardless of patient characteristics."
+        }
+      ]
+    },
+    "clinicalPearl": "The 2026 VA/DoD guideline recommends sodium intake below 2,300 mg/day together with more than 120 minutes of physical activity weekly for BP control.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for Diagnosis and Management of Hypertension in Primary Care",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://healthquality.va.gov/HEALTHQUALITY/guidelines/CD/htn/HTN-CPG_2026-Guideline_final_20261027.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "combined sodium restriction and physical activity recommendation for hypertension",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
