@@ -6615,5 +6615,152 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0091",
+    "stem": "A 41-year-old adult without known cardiovascular disease asks whether an inherited lipoprotein risk marker should be checked. The patient has never had a lipoprotein(a) measurement. Which testing approach is recommended by the 2026 ACC/AHA dyslipidemia guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Measure lipoprotein(a) at least once in adulthood for ASCVD risk assessment"
+      },
+      {
+        "id": "B",
+        "text": "Measure lipoprotein(a) monthly in all adults"
+      },
+      {
+        "id": "C",
+        "text": "Test only after a myocardial infarction"
+      },
+      {
+        "id": "D",
+        "text": "Do not measure lipoprotein(a) because it is not inherited"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 ACC/AHA dyslipidemia guideline recommends measuring lipoprotein(a) concentration at least once in all adults for ASCVD risk assessment. Elevated Lp(a) is a risk-enhancing factor and can support more intensive control of modifiable risk factors, particularly LDL-C.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The guideline recommends at least one Lp(a) measurement in all adults for ASCVD risk assessment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Monthly measurement is not recommended; Lp(a) is largely genetically determined and generally stable."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Testing is useful for risk assessment before a cardiovascular event occurs."
+        }
+      ]
+    },
+    "clinicalPearl": "Measure Lp(a) at least once in adulthood to identify inherited ASCVD risk; optimize modifiable risk factors if elevated.",
+    "references": [
+      {
+        "title": "2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Dyslipidemia",
+        "organization": "American College of Cardiology and American Heart Association",
+        "url": "https://doi.org/10.1161/CIR.0000000000001423",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "one-time lipoprotein(a) measurement for ASCVD risk assessment in adults",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0092",
+    "stem": "A 62-year-old with type 2 diabetes and hypertriglyceridemia is receiving maximally tolerated lipid-lowering therapy. LDL-C and non-HDL-C goals have been achieved, but residual atherogenic risk remains a concern. Which additional laboratory assessment is reasonable under the 2026 ACC/AHA dyslipidemia guideline to guide possible treatment intensification?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Apolipoprotein B (apoB) measurement"
+      },
+      {
+        "id": "B",
+        "text": "Monthly lipoprotein(a) measurement"
+      },
+      {
+        "id": "C",
+        "text": "Routine serum troponin testing in an asymptomatic patient"
+      },
+      {
+        "id": "D",
+        "text": "Routine coronary angiography"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 ACC/AHA dyslipidemia guideline states that apoB measurement is reasonable in adults receiving lipid-lowering therapy, particularly those with ASCVD, CKM syndrome, type 2 diabetes, and/or elevated triglycerides, to guide decisions about further intensification once LDL-C and/or non-HDL-C goals have been achieved.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "ApoB measurement is reasonable in patients on lipid-lowering therapy with diabetes, CKM syndrome, ASCVD, or elevated triglycerides after LDL-C/non-HDL-C goals are met."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Lp(a) is recommended at least once for risk assessment, not monthly as a routine treatment-intensification test."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Troponin is not a routine risk-refinement test in an asymptomatic patient."
+        }
+      ]
+    },
+    "clinicalPearl": "In patients on lipid-lowering therapy with diabetes, CKM syndrome, ASCVD, or elevated triglycerides, apoB can help guide intensification after LDL-C/non-HDL-C goals are reached.",
+    "references": [
+      {
+        "title": "2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Dyslipidemia",
+        "organization": "American College of Cardiology and American Heart Association",
+        "url": "https://doi.org/10.1161/CIR.0000000000001423",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "apoB measurement to guide lipid-lowering intensification after LDL-C and non-HDL-C goals",
+      "bodySystems": [
+        "cardiovascular",
+        "metabolic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
