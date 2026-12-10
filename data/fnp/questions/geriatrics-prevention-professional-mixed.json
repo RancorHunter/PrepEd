@@ -2979,5 +2979,80 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPP-0041",
+    "stem": "An 82-year-old with mild cognitive impairment and two falls in the past year takes diphenhydramine nightly for insomnia. Family members report new confusion, dry mouth, and urinary hesitancy. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue diphenhydramine because over-the-counter medications are generally safer in older adults"
+      },
+      {
+        "id": "B",
+        "text": "Discontinue diphenhydramine, review the medication list for anticholinergic burden, and use safer nonpharmacologic sleep strategies"
+      },
+      {
+        "id": "C",
+        "text": "Add oxybutynin to treat the urinary hesitancy while continuing diphenhydramine"
+      },
+      {
+        "id": "D",
+        "text": "Replace diphenhydramine with hydroxyzine because hydroxyzine has minimal anticholinergic activity"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2023 AGS Beers Criteria identify first-generation antihistamines such as diphenhydramine and hydroxyzine as highly anticholinergic and potentially inappropriate in older adults. Anticholinergic exposure can contribute to confusion, delirium, dry mouth, constipation, urinary retention, and falls. The medication should be discontinued when possible, and the overall anticholinergic burden should be reviewed.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Over-the-counter status does not make diphenhydramine safe for older adults; it remains strongly anticholinergic and can worsen cognition and fall risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Oxybutynin adds further anticholinergic burden and may worsen confusion and urinary retention rather than addressing the medication-related cause."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Hydroxyzine is also a first-generation antihistamine with substantial anticholinergic activity and is not a safer substitute for diphenhydramine in this setting."
+        }
+      ]
+    },
+    "clinicalPearl": "Avoid first-generation antihistamines such as diphenhydramine and hydroxyzine in older adults when possible; assess the total anticholinergic burden when confusion or falls occur.",
+    "references": [
+      {
+        "title": "American Geriatrics Society 2023 Updated AGS Beers Criteria for Potentially Inappropriate Medication Use in Older Adults",
+        "organization": "American Geriatrics Society",
+        "url": "https://doi.org/10.1111/jgs.18372",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "anticholinergic medication burden from first-generation antihistamines in older adults",
+      "bodySystems": [
+        "geriatric",
+        "neurological",
+        "genitourinary"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

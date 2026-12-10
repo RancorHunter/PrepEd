@@ -436,6 +436,7 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   const viralCap = respiratory.find(item => item.questionId === "FNP-RI-0057");
   const nonsevereCap = respiratory.find(item => item.questionId === "FNP-RI-0058");
   const fallExercise = geriatrics.find(item => item.questionId === "FNP-GPP-0040");
+  const anticholinergic = geriatrics.find(item => item.questionId === "FNP-GPP-0041");
   const oxygen = cardiovascular.find(item => item.questionId === "FNP-CV-0079");
   const hfimpEF = cardiovascular.find(item => item.questionId === "FNP-CV-0081");
   const betaBlocker = cardiovascular.find(item => item.questionId === "FNP-CV-0080");
@@ -473,6 +474,8 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   assert.equal(fallExercise.correctOptionId, "A");
   assert.match(fallExercise.rationale.correctAnswer, /exercise interventions/i);
   assert.equal(fallExercise.reviewStatus, "draft");
+  assert.equal(anticholinergic.correctOptionId, "B");
+  assert.match(anticholinergic.rationale.correctAnswer, /highly anticholinergic/i);
   assert.equal(postpartumSevereHypertension.correctOptionId, "A");
   assert.match(postpartumSevereHypertension.rationale.correctAnswer, /30 to 60 minutes/i);
   assert.equal(adMaintenance.correctOptionId, "A");
