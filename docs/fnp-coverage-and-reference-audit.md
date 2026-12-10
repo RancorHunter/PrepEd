@@ -6,22 +6,22 @@ Audit scope: live question JSON files, metadata, schema, blueprint mappings, ref
 
 ## Verified bank inventory
 
-- Authored questions: **698** (696 baseline + 2 new drafts).
+- Authored questions: **699** (696 baseline + 3 new drafts).
 - Target: **1,000**.
-- Remaining: **302**.
+- Remaining: **301**.
 - All questions remain `draft`; no question has been clinically approved.
 - Machine-readable question inventory: `data/fnp/coverage-inventory.json`.
 - Legacy reference inventory: `data/fnp/reference-audit.json`.
 
 ## Reference-count reconciliation
 
-The baseline of 696 questions contained 737 reference instances. Adding two questions, each with one reference to the same new guideline URL, produces the current count:
+The baseline of 696 questions contained 737 reference instances. Three new questions have since been added; the two renal questions share the 2025 IDSA guideline URL, and the new cardiovascular question adds one distinct 2026 dyslipidemia guideline DOI. The current count is:
 
-- **739** reference instances.
-- **528** unique normalized URLs.
+- **740** reference instances.
+- **529** unique normalized URLs.
 - **211** repeated URL instances (reference instances beyond the first use of each URL).
 - **208** reference instances published before 2022, across **169** unique normalized URLs.
-- **531** reference instances dated 2022 or later.
+- **532** reference instances dated 2022 or later.
 
 Therefore, the previously disputed pre-2022 count of **208** was correct for the baseline and remains 208 after the new question. A repeated URL is not inherently a defect; one guideline can legitimately support several questions.
 
@@ -66,11 +66,21 @@ Each question has separate AANPCB and ANCC mapping. Current eligible item counts
 |---|---:|
 | Assessment | 171 |
 | Diagnosis | 84 |
-| Planning | 110 |
+| Planning | 111 |
 | Implementation | 275 |
 | Evaluation | 58 |
 
 These are bank mapping counts, not exam blueprint quotas. They show a relatively plan/implementation-heavy current bank, especially for AANPCB Plan; new content should deliberately strengthen assessment, diagnosis, and evaluation/follow-up coverage where clinically appropriate. The 13 PrepEd category allocations remain the separate content-production plan and must not be mistaken for official exam-domain weights.
+
+## New questions added
+
+Added `FNP-RGU-0049` and `FNP-RGU-0050` for distinct complicated UTI antibiotic-selection and IV-to-oral transition objectives, plus `FNP-CV-0086` on using 30-year PREVENT-ASCVD risk to inform primary-prevention statin decisions in adults aged 30–59 years. The cardiovascular item uses the 2026 ACC/AHA dyslipidemia guideline.
+
+- Category for the new item: Cardiovascular.
+- AANPCB mapping: Plan.
+- ANCC mapping: Planning.
+- Status: `draft`.
+- No new item has received clinical approval.
 
 ## First new question added
 
@@ -84,4 +94,4 @@ Added `FNP-RGU-0049` (IV-to-oral transition in improving bacteremic complicated 
 
 ## Remaining audit work
 
-The full inventory and the overlap screen are now in the repository. The 169 older unique URLs still require individual currentness/claim validation; this report does not claim that all 169 have been cleared. The broader semantic/editorial review of all 697 learning objectives and their rationales also remains a human review task. Keep all affected questions in draft status until that work is completed.
+The full inventory and the overlap screen are now in the repository. The 169 older unique URLs still require individual currentness/claim validation; this report does not claim that all 169 have been cleared. The broader semantic/editorial review of all 699 learning objectives and their rationales also remains a human review task. Keep all affected questions in draft status until that work is completed.
