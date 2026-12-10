@@ -432,6 +432,8 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   const sglt2 = endocrine.find(item => item.questionId === "FNP-EMH-0056");
   const glp1 = endocrine.find(item => item.questionId === "FNP-EMH-0057");
   const eoe = gastrointestinal.find(item => item.questionId === "FNP-GI-0059");
+  const hPyloriCure = gastrointestinal.find(item => item.questionId === "FNP-GI-0061");
+  const hPyloriRegimen = gastrointestinal.find(item => item.questionId === "FNP-GI-0062");
   const thrombectomy = neurology.find(item => item.questionId === "FNP-NP-0059");
   assert.equal(oxygen.correctOptionId, "B");
   assert.match(oxygen.rationale.correctAnswer, /saturation is at least 90%/i);
@@ -446,6 +448,10 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   assert.equal(eoe.correctOptionId, "A");
   assert.match(eoe.rationale.correctAnswer, /symptoms, endoscopic findings, and histologic outcomes/i);
   assert.ok(eoe.references.some(reference => reference.url.includes("10.14309/ajg.0000000000003194")));
+  assert.equal(hPyloriCure.correctOptionId, "A");
+  assert.match(hPyloriCure.rationale.correctAnswer, /at least 4 weeks after completion of therapy/i);
+  assert.equal(hPyloriRegimen.correctOptionId, "B");
+  assert.match(hPyloriRegimen.rationale.correctAnswer, /optimized bismuth quadruple therapy for 14 days/i);
   assert.equal(thrombectomy.correctOptionId, "C");
   assert.match(thrombectomy.rationale.correctAnswer, /harmful and not recommended/i);
   assert.equal(viralCap.correctOptionId, "B");

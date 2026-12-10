@@ -4374,5 +4374,167 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0061",
+    "stem": "A 46-year-old completed 14 days of bismuth quadruple therapy for Helicobacter pylori infection. Symptoms have improved, and the patient is still taking omeprazole. Which plan best confirms eradication?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Wait at least 4 weeks after completing antibiotics, withhold the proton pump inhibitor for 2 weeks before testing, and obtain a urea breath test or fecal antigen test"
+      },
+      {
+        "id": "B",
+        "text": "Order an H. pylori antibody test today while the patient is taking omeprazole"
+      },
+      {
+        "id": "C",
+        "text": "Obtain a stool antigen test 1 week after antibiotics while continuing the proton pump inhibitor"
+      },
+      {
+        "id": "D",
+        "text": "Do not perform testing if dyspepsia has resolved"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2024 ACG guideline recommends a test of cure for every treated patient using a urea breath test, fecal antigen test, or biopsy-based test at least 4 weeks after completion of therapy. Proton pump inhibitors should be withheld for 2 weeks before testing, and antibiotics and bismuth should be withheld for at least 4 weeks, to reduce false-negative results.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Serology may remain positive for months or years after successful eradication and cannot reliably distinguish active from previously treated infection; PPI use can also reduce the sensitivity of active-infection tests."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Testing only 1 week after antibiotics is too early, and continuing a proton pump inhibitor can cause a false-negative urea breath or fecal antigen result."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Symptom improvement does not prove eradication; all treated patients should undergo a test of cure."
+        }
+      ]
+    },
+    "clinicalPearl": "Confirm H. pylori eradication in every treated patient: test at least 4 weeks after antibiotics and hold PPIs for 2 weeks before urea breath or stool antigen testing.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Treatment of Helicobacter pylori Infection",
+        "organization": "American College of Gastroenterology",
+        "url": "https://doi.org/10.14309/ajg.0000000000002968",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "ACG Guideline Highlights: Treatment of Helicobacter pylori Infection",
+        "organization": "American College of Gastroenterology",
+        "url": "https://webfiles.gi.org/links/journals/ACG-Hpylori-Guidelines-Highlights-2024-FINAL.pdf",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "test of cure timing and medication washout after Helicobacter pylori eradication",
+      "bodySystems": [
+        "gastrointestinal",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0062",
+    "stem": "A 42-year-old with newly diagnosed Helicobacter pylori infection has no penicillin allergy, has never received eradication therapy, and has no antibiotic susceptibility results available. Which empiric regimen is preferred by the 2024 ACG guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Proton pump inhibitor, clarithromycin, and amoxicillin for 14 days without susceptibility testing"
+      },
+      {
+        "id": "B",
+        "text": "Optimized bismuth quadruple therapy for 14 days"
+      },
+      {
+        "id": "C",
+        "text": "Levofloxacin-based triple therapy for 7 days without susceptibility testing"
+      },
+      {
+        "id": "D",
+        "text": "Amoxicillin monotherapy for 14 days"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "For treatment-naive patients with H. pylori infection and unknown antibiotic susceptibility, the 2024 ACG guideline prefers optimized bismuth quadruple therapy for 14 days. Clarithromycin- or levofloxacin-containing regimens should be avoided empirically unless susceptibility has been demonstrated.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Empiric clarithromycin triple therapy is not recommended when susceptibility is unknown because clarithromycin resistance is common and can reduce eradication success."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Levofloxacin-containing regimens should be reserved for infections with demonstrated quinolone susceptibility; a 7-day empiric course is not the preferred regimen."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Amoxicillin monotherapy does not provide an adequate multidrug eradication regimen for H. pylori."
+        }
+      ]
+    },
+    "clinicalPearl": "When H. pylori susceptibility is unknown, use optimized bismuth quadruple therapy for 14 days; avoid empiric clarithromycin or levofloxacin regimens without documented susceptibility.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Treatment of Helicobacter pylori Infection",
+        "organization": "American College of Gastroenterology",
+        "url": "https://doi.org/10.14309/ajg.0000000000002968",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "ACG Guideline Highlights: Treatment of Helicobacter pylori Infection",
+        "organization": "American College of Gastroenterology",
+        "url": "https://webfiles.gi.org/links/journals/ACG-Hpylori-Guidelines-Highlights-2024-FINAL.pdf",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "empiric first-line eradication regimen for Helicobacter pylori with unknown antibiotic susceptibility",
+      "bodySystems": [
+        "gastrointestinal",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
