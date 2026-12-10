@@ -17,11 +17,11 @@ Audit scope: live question JSON files, metadata, schema, blueprint mappings, ref
 
 The baseline of 696 questions contained 737 reference instances. Since then, 40 original questions have been added across the bank. Their sources include the 2025 IDSA complicated UTI guideline; the 2026 ACC/AHA dyslipidemia guideline; the 2023 SAEM GRACE-3 guideline; the GOLD 2027 COPD report; the 2026 ACG cirrhosis preventive-care guideline; the 2023 SANJO septic arthritis guideline; the 2025 VA/DoD asthma guideline; the 2026 AHA/ACC/ADA/ASN CKM guideline; and 2026 VA/DoD guidelines for COPD, hypertension, hip and knee osteoarthritis, menopause, tobacco-use treatment, and pressure injury prevention/management; plus the AAD 2025 focused update for adult atopic dermatitis. Some questions legitimately share a guideline URL when it supports distinct learning objectives. The current count is:
 
-- **801** reference instances.
+- **802** reference instances.
 - **547** unique normalized URLs.
-- **254** repeated URL instances (reference instances beyond the first use of each URL).
+- **255** repeated URL instances (reference instances beyond the first use of each URL).
 - **208** reference instances published before 2022, across **169** unique normalized URLs.
-- **593** reference instances dated 2022 or later.
+- **594** reference instances dated 2022 or later.
 
 Therefore, the previously disputed pre-2022 count of **208** was correct for the baseline and remains 208 after the new question. A repeated URL is not inherently a defect; one guideline can legitimately support several questions.
 
@@ -57,18 +57,18 @@ Each question has separate AANPCB and ANCC mapping. Current eligible item counts
 
 | AANPCB practice domain | Questions |
 |---|---:|
-| Assess | 185 |
+| Assess | 186 |
 | Diagnose | 90 |
 | Plan | 396 |
-| Evaluate | 85 |
+| Evaluate | 84 |
 
 | ANCC content domain | Questions |
 |---|---:|
-| Assessment | 177 |
+| Assessment | 178 |
 | Diagnosis | 88 |
 | Planning | 153 |
 | Implementation | 275 |
-| Evaluation | 63 |
+| Evaluation | 62 |
 
 These are bank mapping counts, not exam blueprint quotas. They show a relatively plan/implementation-heavy current bank, especially for AANPCB Plan; new content should deliberately strengthen assessment, diagnosis, and evaluation/follow-up coverage where clinically appropriate. The 13 PrepEd category allocations remain the separate content-production plan and must not be mistaken for official exam-domain weights.
 
