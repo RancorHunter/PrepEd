@@ -4245,5 +4245,375 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0059",
+    "stem": "A 58-year-old with type 2 diabetes has had two consecutive annual dilated eye examinations without evidence of diabetic retinopathy. Glycemic indicators have remained within the individualized target range. According to the 2026 ADA Standards of Care, what screening interval may now be considered?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every 1 to 2 years"
+      },
+      {
+        "id": "B",
+        "text": "Every 5 years"
+      },
+      {
+        "id": "C",
+        "text": "Only when visual symptoms develop"
+      },
+      {
+        "id": "D",
+        "text": "No further eye examinations are needed"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For people with diabetes who have no evidence of retinopathy on one or more annual eye examinations and whose glycemic indicators are within the goal range, the 2026 ADA Standards state that screening every 1 to 2 years may be considered. If any retinopathy is present, subsequent dilated examinations should occur at least annually, with more frequent review for progressing or sight-threatening disease.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The ADA allows a 1- to 2-year interval after one or more normal annual exams when glycemic indicators are at goal."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A five-year interval is not recommended for adults with type 2 diabetes and normal examinations."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Diabetic retinopathy may be asymptomatic; screening should not wait for visual symptoms."
+        }
+      ]
+    },
+    "clinicalPearl": "After one or more normal annual retinal exams with glycemic indicators at goal, screening every 1–2 years may be considered; any retinopathy generally requires at least annual review.",
+    "references": [
+      {
+        "title": "Retinopathy, Neuropathy, and Foot Care: Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://doi.org/10.2337/dc26-S012",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "retinal screening interval after repeated normal examinations in type 2 diabetes",
+      "bodySystems": [
+        "endocrine",
+        "ophthalmic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0060",
+    "stem": "A 29-year-old is newly diagnosed with type 2 diabetes. The patient denies numbness, burning, or tingling in the feet and has no known microvascular complications. When should screening for diabetic peripheral neuropathy begin under the 2026 ADA Standards of Care?",
+    "options": [
+      {
+        "id": "A",
+        "text": "At the time of type 2 diabetes diagnosis and at least annually thereafter"
+      },
+      {
+        "id": "B",
+        "text": "Five years after diagnosis, then every five years"
+      },
+      {
+        "id": "C",
+        "text": "Only if the patient develops foot pain"
+      },
+      {
+        "id": "D",
+        "text": "Only after diabetic retinopathy is diagnosed"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 ADA Standards recommend assessment for diabetic peripheral neuropathy beginning at the time of type 2 diabetes diagnosis and at least annually thereafter. Neuropathy can be present at diagnosis because hyperglycemia may have preceded recognition of diabetes.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Screening begins at diagnosis of type 2 diabetes and continues at least annually."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The five-year delay applies to type 1 diabetes, not type 2 diabetes."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Peripheral neuropathy can be asymptomatic or present with loss of protective sensation; screening should not wait for pain."
+        }
+      ]
+    },
+    "clinicalPearl": "Assess for diabetic peripheral neuropathy at type 2 diabetes diagnosis and at least annually; for type 1 diabetes, begin five years after diagnosis.",
+    "references": [
+      {
+        "title": "Retinopathy, Neuropathy, and Foot Care: Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://doi.org/10.2337/dc26-S012",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "timing of diabetic peripheral neuropathy screening in type 2 diabetes",
+      "bodySystems": [
+        "endocrine",
+        "neurological"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0061",
+    "stem": "A 61-year-old with type 2 diabetes and chronic kidney disease reports intermittent orthostatic dizziness, early satiety, and erectile dysfunction. The patient has no acute illness. Which complication should be assessed as part of routine diabetes follow-up under the 2026 ADA Standards of Care?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diabetic autonomic neuropathy"
+      },
+      {
+        "id": "B",
+        "text": "Acute angle-closure glaucoma"
+      },
+      {
+        "id": "C",
+        "text": "Thyroid storm"
+      },
+      {
+        "id": "D",
+        "text": "Diabetic ketoacidosis"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 ADA Standards recommend assessing symptoms and signs of autonomic neuropathy starting at diagnosis of type 2 diabetes and at least annually thereafter, particularly when other microvascular complications such as kidney disease or peripheral neuropathy are present. Symptoms may include orthostatic dizziness, syncope, early satiety, erectile dysfunction, and changes in sweating.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The patient's orthostatic symptoms, early satiety, and erectile dysfunction are recognized symptoms of diabetic autonomic neuropathy."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Angle-closure glaucoma causes acute ocular symptoms and does not explain this autonomic symptom cluster."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Thyroid storm is an acute severe thyrotoxic state and does not fit the chronic autonomic symptom pattern."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen for autonomic neuropathy symptoms at type 2 diabetes diagnosis and at least annually, especially with kidney disease or peripheral neuropathy.",
+    "references": [
+      {
+        "title": "Retinopathy, Neuropathy, and Foot Care: Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://doi.org/10.2337/dc26-S012",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "screening for diabetic autonomic neuropathy symptoms",
+      "bodySystems": [
+        "endocrine",
+        "neurological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0062",
+    "stem": "A 54-year-old with type 2 diabetes lives in a rural area and has difficulty accessing an eye-care specialist. The patient has not had a retinal examination in 18 months. Which screening approach is considered appropriate by the 2026 ADA Standards of Care to improve access to diabetic retinopathy screening?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Validated retinal photography with remote reading or an FDA-approved artificial intelligence screening algorithm"
+      },
+      {
+        "id": "B",
+        "text": "A visual acuity chart alone performed during the primary care visit"
+      },
+      {
+        "id": "C",
+        "text": "Routine head CT without ophthalmic evaluation"
+      },
+      {
+        "id": "D",
+        "text": "Wait until visual impairment develops before screening"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 ADA Standards state that programs using retinal photography with remote reading or FDA-approved artificial intelligence algorithms are appropriate strategies to improve access to diabetic retinopathy screening. Abnormal findings require appropriate referral and follow-up.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Validated retinal photography with remote reading or an FDA-approved AI algorithm is an appropriate screening strategy to improve access."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Visual acuity alone does not adequately screen for diabetic retinopathy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Head CT does not screen for retinal microvascular disease."
+        }
+      ]
+    },
+    "clinicalPearl": "Validated retinal photography with remote reading or FDA-approved AI can improve access to diabetic retinopathy screening; abnormal findings require appropriate follow-up.",
+    "references": [
+      {
+        "title": "Retinopathy, Neuropathy, and Foot Care: Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://doi.org/10.2337/dc26-S012",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "retinal photography and FDA-approved AI for diabetic retinopathy screening access",
+      "bodySystems": [
+        "endocrine",
+        "ophthalmic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0063",
+    "stem": "A 68-year-old with type 2 diabetes has loss of protective sensation on monofilament testing and a history of a healed plantar ulcer. The patient has no current open wound. How often should the feet be inspected under the 2026 ADA Standards of Care?",
+    "options": [
+      {
+        "id": "A",
+        "text": "At every health care visit"
+      },
+      {
+        "id": "B",
+        "text": "Only once every five years"
+      },
+      {
+        "id": "C",
+        "text": "Only when the patient reports new pain"
+      },
+      {
+        "id": "D",
+        "text": "Only during annual influenza vaccination visits"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 ADA Standards recommend that people with diabetes who have evidence of sensory loss or a prior ulceration or amputation have their feet inspected at every visit. More frequent surveillance and preventive foot care are appropriate for patients with higher ulcer risk.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Loss of protective sensation and a prior ulcer place the patient at increased risk; foot inspection is recommended at every visit."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A five-year interval is inadequate for a patient with established loss of protective sensation and prior ulceration."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Neuropathy can eliminate pain sensation, so waiting for pain is unsafe."
+        }
+      ]
+    },
+    "clinicalPearl": "For patients with diabetes and loss of protective sensation or prior ulceration/amputation, inspect the feet at every visit.",
+    "references": [
+      {
+        "title": "Retinopathy, Neuropathy, and Foot Care: Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://doi.org/10.2337/dc26-S012",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "foot inspection at every visit for diabetes with loss of protective sensation or prior ulcer",
+      "bodySystems": [
+        "endocrine",
+        "integumentary"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
