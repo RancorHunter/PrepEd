@@ -3033,5 +3033,666 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0042",
+    "stem": "A 79-year-old in a long-term care facility has limited mobility, urinary incontinence, poor nutritional intake, and reduced sensation. The skin is currently intact. Which approach is recommended by the 2026 VA/DoD pressure injury guideline to predict risk?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use a validated pressure injury risk assessment instrument"
+      },
+      {
+        "id": "B",
+        "text": "Rely only on serum albumin to determine risk"
+      },
+      {
+        "id": "C",
+        "text": "Wait for nonblanchable erythema before documenting risk"
+      },
+      {
+        "id": "D",
+        "text": "Order routine MRI of the sacrum"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 VA/DoD guideline suggests using a validated risk assessment tool to predict pressure injury risk. Risk assessment should be repeated at appropriate intervals based on policy and the patient's changing condition, and should be combined with clinical judgment and skin inspection.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The guideline suggests use of a validated risk assessment tool to predict pressure injury risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The guideline does not recommend serum biomarkers as a substitute for validated risk assessment; evidence is insufficient for serum biomarkers."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Waiting for visible injury misses the purpose of risk prediction and prevention."
+        }
+      ]
+    },
+    "clinicalPearl": "Use a validated risk assessment instrument together with clinical assessment and regular skin inspection to identify patients at risk for pressure injury.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for the Prevention and Management of Pressure Injuries",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/WRC/PIP/PIP-CPG_2026-Guideline_Final_20261020.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "validated risk assessment tool for pressure injury risk prediction",
+      "bodySystems": [
+        "integumentary"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0043",
+    "stem": "An 82-year-old with limited mobility is at high risk for pressure injury but has intact skin over the sacrum. The patient is receiving an individualized prevention plan. Which additional intervention may be used to prevent sacral pressure injury under the 2026 VA/DoD guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A foam dressing over the sacral area, based on patient characteristics and preferences"
+      },
+      {
+        "id": "B",
+        "text": "Routine topical antibiotic ointment over intact skin"
+      },
+      {
+        "id": "C",
+        "text": "Daily systemic corticosteroids"
+      },
+      {
+        "id": "D",
+        "text": "A tight adhesive dressing that restricts all skin movement"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For patients at risk of pressure injuries, the 2026 VA/DoD guideline suggests foam dressings for prevention of sacral pressure injuries, based on patient characteristics and preferences. This is an adjunct to a broader prevention plan, not a replacement for skin assessment, moisture management, nutrition, and repositioning.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The guideline suggests foam dressings for prevention of sacral pressure injuries in at-risk patients, individualized to the patient."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Topical antibiotics are not a routine preventive intervention for intact skin and can cause contact dermatitis or antimicrobial resistance."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Systemic corticosteroids do not prevent pressure injuries and can impair skin integrity and wound healing."
+        }
+      ]
+    },
+    "clinicalPearl": "Consider prophylactic sacral foam dressings for selected at-risk patients as part of a comprehensive individualized prevention plan.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for the Prevention and Management of Pressure Injuries",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/WRC/PIP/PIP-CPG_2026-Guideline_Final_20261020.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "prophylactic foam dressing for sacral pressure injury prevention",
+      "bodySystems": [
+        "integumentary"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0044",
+    "stem": "A 76-year-old hospitalized after a stroke has reduced mobility and persistent pressure over both heels. There is no current heel ulcer. Which intervention is suggested by the 2026 VA/DoD pressure injury guideline to prevent heel pressure injuries?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Heel offloading devices in addition to standard care"
+      },
+      {
+        "id": "B",
+        "text": "Massage the heels vigorously every shift"
+      },
+      {
+        "id": "C",
+        "text": "Apply a heating pad continuously to improve circulation"
+      },
+      {
+        "id": "D",
+        "text": "Use a tight compression wrap over the heels"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 VA/DoD guideline suggests using heel offloading devices in addition to standard care to prevent heel pressure injuries. The goal is to remove sustained pressure from the calcaneal area while continuing routine skin assessment and mobility planning.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Heel offloading devices are specifically suggested in addition to standard care for prevention of heel pressure injuries."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Vigorous massage over pressure areas can injure fragile tissue and is not the recommended preventive intervention."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Continuous heat can cause burns and does not offload pressure."
+        }
+      ]
+    },
+    "clinicalPearl": "Use heel offloading devices alongside standard preventive care for patients at risk of heel pressure injuries.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for the Prevention and Management of Pressure Injuries",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/WRC/PIP/PIP-CPG_2026-Guideline_Final_20261020.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "heel offloading devices for prevention of heel pressure injuries",
+      "bodySystems": [
+        "integumentary"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0045",
+    "stem": "A 71-year-old in the intensive care unit is hemodynamically stable, awake, and able to participate in supervised activity. The patient is at increased risk for pressure injuries because of immobility. Which intervention is suggested by the 2026 VA/DoD guideline to reduce pressure injury incidence in the ICU?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Early mobilization with an appropriately trained team"
+      },
+      {
+        "id": "B",
+        "text": "Prolonged bed rest until transfer out of the ICU"
+      },
+      {
+        "id": "C",
+        "text": "Routine prone positioning solely to prevent pressure injuries"
+      },
+      {
+        "id": "D",
+        "text": "Avoid all range-of-motion activity"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 VA/DoD guideline suggests early mobilization in the ICU to decrease pressure injury incidence. Mobilization should be individualized to clinical stability and performed safely with trained staff and appropriate equipment when needed.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Early mobilization is the guideline-supported intervention for reducing pressure injury incidence in the ICU."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Prolonged immobility increases pressure injury risk and does not reflect the recommendation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The guideline suggests against routine prone positioning solely for pressure injury prevention."
+        }
+      ]
+    },
+    "clinicalPearl": "For eligible ICU patients, early mobilization with appropriate safety assessment can reduce pressure injury incidence and other immobility-related harms.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for the Prevention and Management of Pressure Injuries",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/WRC/PIP/PIP-CPG_2026-Guideline_Final_20261020.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "early mobilization to reduce pressure injury incidence in the ICU",
+      "bodySystems": [
+        "integumentary",
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0046",
+    "stem": "A 68-year-old with severe immobility is being repositioned to prevent pressure injuries. A staff member proposes routine prone positioning as the default prevention strategy. Which response is consistent with the 2026 VA/DoD guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Routine prone positioning is recommended for all at-risk patients"
+      },
+      {
+        "id": "B",
+        "text": "Routine prone positioning should be avoided when used solely for pressure injury prevention"
+      },
+      {
+        "id": "C",
+        "text": "Prone positioning should replace individualized repositioning and offloading"
+      },
+      {
+        "id": "D",
+        "text": "Prone positioning is required before use of a pressure-redistributing mattress"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2026 VA/DoD guideline suggests against routine use of prone positioning techniques for prevention of pressure injuries. Positioning should be individualized to the patient's clinical needs, risk factors, and tolerance; prone positioning may still be used for separate medical indications when appropriate.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The guideline suggests against routine prone positioning solely for pressure injury prevention."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This is the guideline-supported recommendation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Prone positioning does not replace individualized repositioning, offloading, skin inspection, and pressure-redistributing surfaces."
+        }
+      ]
+    },
+    "clinicalPearl": "Do not use prone positioning routinely solely to prevent pressure injuries; use individualized repositioning and offloading strategies.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for the Prevention and Management of Pressure Injuries",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/WRC/PIP/PIP-CPG_2026-Guideline_Final_20261020.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "avoidance of routine prone positioning for pressure injury prevention",
+      "bodySystems": [
+        "integumentary"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0047",
+    "stem": "A 34-year-old with presumed atopic dermatitis has persistent, atypical plaques despite optimized topical treatment and good adherence. Some lesions are sharply demarcated and worsen after exposure to a new workplace product. Which next step is supported by the AAD guideline for adults with treatment-resistant atopic dermatitis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reassess the diagnosis and consider targeted testing such as patch testing, skin biopsy, or skin scraping based on the differential"
+      },
+      {
+        "id": "B",
+        "text": "Escalate directly to chronic oral prednisone without reconsidering the diagnosis"
+      },
+      {
+        "id": "C",
+        "text": "Assume treatment resistance proves the diagnosis is correct and add an antibiotic"
+      },
+      {
+        "id": "D",
+        "text": "Order routine serum IgE testing as the only diagnostic reassessment"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The AAD guideline addressing diagnostic testing in adults with treatment-resistant atopic dermatitis supports diagnostic reassessment when presumed AD does not respond to optimized treatment. Depending on the clinical scenario, patch testing, skin biopsy, or skin scraping can help identify mimics or coexisting conditions, including allergic contact dermatitis or infection.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The AAD guideline supports reassessing the diagnosis and considering patch testing, biopsy, or scraping according to the clinical differential."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Systemic corticosteroids are strongly recommended against for AD, and escalating without diagnostic reassessment may miss a mimic such as allergic contact dermatitis."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Treatment failure does not confirm the diagnosis and does not justify empiric antibiotics without evidence of infection."
+        }
+      ]
+    },
+    "clinicalPearl": "In adults with presumed atopic dermatitis that remains treatment-resistant despite optimized care, reconsider the diagnosis and use targeted testing for mimics or coexisting disease.",
+    "references": [
+      {
+        "title": "Atopic Dermatitis Clinical Guideline: 2025 Focused Update and Adult Treatment Recommendations",
+        "organization": "American Academy of Dermatology",
+        "url": "https://www.aad.org/member/clinical-quality/guidelines/atopic-dermatitis",
+        "year": 2025,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "diagnostic reassessment and targeted testing in treatment-resistant adult atopic dermatitis",
+      "bodySystems": [
+        "integumentary",
+        "immune"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0048",
+    "stem": "A 29-year-old with severe atopic dermatitis has frequent flares and asks for repeated courses of oral prednisone as long-term control. There is no acute indication for systemic corticosteroids. Which recommendation is consistent with the AAD guideline for adult atopic dermatitis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use chronic systemic corticosteroids as the preferred maintenance treatment"
+      },
+      {
+        "id": "B",
+        "text": "Avoid systemic corticosteroids for routine atopic dermatitis treatment and optimize recommended topical or steroid-sparing therapies"
+      },
+      {
+        "id": "C",
+        "text": "Replace all topical therapy with oral antibiotics"
+      },
+      {
+        "id": "D",
+        "text": "Use systemic corticosteroids indefinitely to prevent rebound"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The AAD guideline strongly recommends against systemic corticosteroids for adult atopic dermatitis. Management should be optimized with evidence-supported topical therapies and, when indicated for more severe disease, phototherapy or systemic agents with guideline support.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The AAD guideline recommends against systemic corticosteroids for atopic dermatitis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This is the guideline-consistent approach."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antibiotics are not routine anti-inflammatory treatment for AD and should be used only when bacterial infection is present."
+        }
+      ]
+    },
+    "clinicalPearl": "Avoid routine systemic corticosteroids for atopic dermatitis; use evidence-supported topical therapies and appropriate steroid-sparing options for persistent moderate-to-severe disease.",
+    "references": [
+      {
+        "title": "Atopic Dermatitis Clinical Guideline: 2025 Focused Update and Adult Treatment Recommendations",
+        "organization": "American Academy of Dermatology",
+        "url": "https://www.aad.org/member/clinical-quality/guidelines/atopic-dermatitis",
+        "year": 2025,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "avoidance of systemic corticosteroids for adult atopic dermatitis",
+      "bodySystems": [
+        "integumentary",
+        "immune"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0049",
+    "stem": "A 41-year-old with moderate-to-severe atopic dermatitis remains inadequately controlled despite appropriate topical therapy. The clinician is considering newer adult therapies. Which group includes therapies receiving strong evidence-based recommendations in the AAD 2025 focused update?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tapinarof cream, roflumilast cream, lebrikizumab, and nemolizumab with concomitant topical therapy"
+      },
+      {
+        "id": "B",
+        "text": "Oral prednisone, chronic antibiotics, and topical antihistamines"
+      },
+      {
+        "id": "C",
+        "text": "Topical antiseptics and systemic glucocorticoids"
+      },
+      {
+        "id": "D",
+        "text": "Hydroxychloroquine and long-term oral antifungal therapy"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The AAD's 2025 focused update identifies strong evidence-based recommendations for tapinarof cream, roflumilast cream, lebrikizumab, and nemolizumab used with concomitant topical therapy for adult atopic dermatitis. Selection depends on disease severity, patient factors, availability, and shared decision-making.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "These four therapies are specifically identified in the AAD 2025 focused update as strongly recommended options for adults with AD."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Systemic corticosteroids are recommended against, and chronic antibiotics or topical antihistamines are not the recommended disease-modifying strategy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The AAD recommends against topical antiseptics and systemic corticosteroids for AD."
+        }
+      ]
+    },
+    "clinicalPearl": "The 2025 AAD focused update added strong recommendations for tapinarof, roflumilast, lebrikizumab, and nemolizumab with topical therapy in adults with AD.",
+    "references": [
+      {
+        "title": "Atopic Dermatitis Clinical Guideline: 2025 Focused Update and Adult Treatment Recommendations",
+        "organization": "American Academy of Dermatology",
+        "url": "https://www.aad.org/member/clinical-quality/guidelines/atopic-dermatitis",
+        "year": 2025,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "newly recommended adult atopic dermatitis therapies in the 2025 AAD focused update",
+      "bodySystems": [
+        "integumentary",
+        "immune"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-DH-0050",
+    "stem": "A 37-year-old with atopic dermatitis asks whether an over-the-counter topical antihistamine and antiseptic cream should be applied daily to prevent flares. There is no evidence of secondary infection. Which response best reflects the AAD guideline for adult atopic dermatitis topical therapy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Routine topical antimicrobials, antiseptics, and antihistamines are recommended for maintenance"
+      },
+      {
+        "id": "B",
+        "text": "The guideline recommends against topical antimicrobials, antiseptics, and antihistamines for routine AD treatment"
+      },
+      {
+        "id": "C",
+        "text": "Use topical antihistamines as the primary anti-inflammatory treatment"
+      },
+      {
+        "id": "D",
+        "text": "Apply topical antiseptics to all eczematous skin indefinitely"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The AAD topical therapy guideline recommends against topical antimicrobials, antiseptics, and antihistamines for routine adult atopic dermatitis treatment. Core evidence-supported topical care includes moisturizers, topical corticosteroids, topical calcineurin inhibitors, and topical PDE-4 or JAK inhibitors when appropriate.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The AAD guideline recommends against routine topical antimicrobials, antiseptics, and antihistamines for AD."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This is the guideline-supported response."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Topical antihistamines are not recommended as primary anti-inflammatory treatment for AD and may cause contact sensitization."
+        }
+      ]
+    },
+    "clinicalPearl": "Do not use topical antimicrobials, antiseptics, or antihistamines routinely for atopic dermatitis; choose guideline-supported anti-inflammatory and barrier therapies.",
+    "references": [
+      {
+        "title": "Atopic Dermatitis Clinical Guideline: 2025 Focused Update and Adult Treatment Recommendations",
+        "organization": "American Academy of Dermatology",
+        "url": "https://www.aad.org/member/clinical-quality/guidelines/atopic-dermatitis",
+        "year": 2025,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "avoidance of topical antimicrobials antiseptics and antihistamines in adult atopic dermatitis",
+      "bodySystems": [
+        "integumentary"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
