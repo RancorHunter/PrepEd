@@ -437,6 +437,7 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   const nonsevereCap = respiratory.find(item => item.questionId === "FNP-RI-0058");
   const fallExercise = geriatrics.find(item => item.questionId === "FNP-GPP-0040");
   const oxygen = cardiovascular.find(item => item.questionId === "FNP-CV-0079");
+  const hfimpEF = cardiovascular.find(item => item.questionId === "FNP-CV-0081");
   const betaBlocker = cardiovascular.find(item => item.questionId === "FNP-CV-0080");
   const sglt2 = endocrine.find(item => item.questionId === "FNP-EMH-0056");
   const glp1 = endocrine.find(item => item.questionId === "FNP-EMH-0057");
@@ -448,6 +449,8 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   assert.match(oxygen.rationale.correctAnswer, /saturation is at least 90%/i);
   assert.equal(betaBlocker.correctOptionId, "C");
   assert.match(betaBlocker.rationale.correctAnswer, /1 to 2 weeks/i);
+  assert.equal(hfimpEF.correctOptionId, "B");
+  assert.match(hfimpEF.rationale.correctAnswer, /continue guideline-directed medical therapy/i);
   assert.ok(betaBlocker.references.some(reference => reference.url.includes("dailymed.nlm.nih.gov")));
   assert.equal(sglt2.correctOptionId, "A");
   assert.match(sglt2.rationale.correctAnswer, /continued safely until kidney failure/i);

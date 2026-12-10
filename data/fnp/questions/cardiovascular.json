@@ -5873,5 +5873,78 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-0081",
+    "stem": "A 60-year-old with nonischemic cardiomyopathy had a left ventricular ejection fraction of 28% when heart failure was diagnosed. After 18 months of guideline-directed medical therapy, the ejection fraction is 52%, and the patient is asymptomatic. What is the most appropriate medication plan?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Discontinue all heart failure medications because the ejection fraction has normalized"
+      },
+      {
+        "id": "B",
+        "text": "Continue guideline-directed medical therapy to prevent relapse of heart failure and left ventricular dysfunction, even while asymptomatic"
+      },
+      {
+        "id": "C",
+        "text": "Stop the beta-blocker and renin-angiotensin system therapy but continue a loop diuretic indefinitely"
+      },
+      {
+        "id": "D",
+        "text": "Replace all disease-modifying therapy with a daily loop diuretic"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2022 AHA/ACC/HFSA guideline recommends continuing guideline-directed medical therapy in patients with heart failure with improved ejection fraction to prevent relapse of heart failure and left ventricular dysfunction, even when patients become asymptomatic. Improvement generally represents remission rather than a permanent cure; withdrawal can lead to recurrent ventricular dysfunction.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Normalization or improvement of ejection fraction does not mean the underlying cardiomyopathy is cured; stopping guideline-directed therapy increases the risk of relapse."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Stopping disease-modifying therapy removes therapies that reduce relapse risk; loop diuretics treat congestion but do not replace guideline-directed disease-modifying treatment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Loop diuretics relieve fluid congestion but do not replace the disease-modifying benefits of guideline-directed medical therapy."
+        }
+      ]
+    },
+    "clinicalPearl": "In heart failure with improved ejection fraction, continue guideline-directed medical therapy even when asymptomatic; improved EF is usually remission, not cure.",
+    "references": [
+      {
+        "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+        "organization": "American Heart Association, American College of Cardiology, and Heart Failure Society of America",
+        "url": "https://doi.org/10.1016/j.jacc.2021.12.012",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "continuation of guideline-directed therapy in heart failure with improved ejection fraction",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
