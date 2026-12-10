@@ -3555,5 +3555,80 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0049",
+    "stem": "A 56-year-old man is hospitalized with complicated urinary tract infection and bacteremic Escherichia coli pyelonephritis. After 48 hours of intravenous ceftriaxone, he is afebrile, hemodynamically stable, tolerating oral intake, and improving clinically. Blood and urine isolates are susceptible to trimethoprim-sulfamethoxazole, and there is no contraindication to its use. What is the most appropriate antimicrobial strategy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue intravenous ceftriaxone for the entire treatment course because bacteremia precludes oral step-down therapy"
+      },
+      {
+        "id": "B",
+        "text": "Transition to an effective oral trimethoprim-sulfamethoxazole regimen to complete an individualized treatment course"
+      },
+      {
+        "id": "C",
+        "text": "Broaden therapy to a carbapenem despite documented susceptibility to a narrower agent"
+      },
+      {
+        "id": "D",
+        "text": "Stop all antibiotics because the patient is afebrile and clinically improving"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2025 IDSA complicated UTI guideline suggests transitioning from parenteral to oral therapy when the patient is clinically improving, can take oral medication, and an effective oral option is available. For bacteremic complicated UTI, the oral agent must achieve therapeutic bloodstream, urinary, and tissue concentrations and be active against the pathogen. The decision should also account for source control and patient-specific factors.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Bacteremia does not automatically require completion of the entire course intravenously when the patient is stable and an effective oral agent with adequate systemic exposure is available."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Escalating to a broader-spectrum carbapenem is not indicated when cultures identify a susceptible organism and a narrower effective option is available."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Clinical improvement supports route transition, not premature discontinuation before an appropriate treatment course is completed."
+        }
+      ]
+    },
+    "clinicalPearl": "For improving patients with complicated UTI, use culture results to narrow therapy and consider IV-to-oral transition when an effective oral agent achieves adequate serum and tissue exposure.",
+    "references": [
+      {
+        "title": "IDSA 2025 Guideline Update on Complicated Urinary Tract Infections: Timing of Intravenous to Oral Antibiotics Transition",
+        "organization": "Infectious Diseases Society of America",
+        "url": "https://www.idsociety.org/practice-guideline/complicated-urinary-tract-infections",
+        "year": 2025,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "intravenous-to-oral antibiotic transition for improving bacteremic complicated urinary tract infection",
+      "bodySystems": [
+        "renal",
+        "urinary",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
