@@ -3630,5 +3630,80 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-0050",
+    "stem": "A 63-year-old man is evaluated for complicated urinary tract infection with fever and flank pain. He is hemodynamically stable without sepsis. A urine culture obtained during a similar infection 4 months ago grew Escherichia coli resistant to ciprofloxacin, and he completed a fluoroquinolone course 3 months ago. Which principle should guide initial empiric antibiotic selection while current cultures are pending?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use ciprofloxacin because prior fluoroquinolone exposure increases the likelihood of susceptibility"
+      },
+      {
+        "id": "B",
+        "text": "Avoid empiric fluoroquinolone therapy and select an appropriate alternative using illness severity, prior culture results, and patient-specific factors"
+      },
+      {
+        "id": "C",
+        "text": "Start a carbapenem in every patient with complicated UTI, regardless of severity or resistance history"
+      },
+      {
+        "id": "D",
+        "text": "Withhold all antimicrobial therapy until the current urine culture is finalized"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2025 IDSA complicated UTI guideline recommends considering illness severity, prior urine culture results, and patient-specific resistance risks when selecting empiric therapy. It suggests avoiding an antibiotic to which a prior urine isolate was resistant and avoiding fluoroquinolones when the patient has received that class within the preceding 12 months. In a patient without sepsis, an appropriately selected narrower empiric option is generally preferred over routine use of carbapenems or newer broad-spectrum agents.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A prior resistant isolate and recent fluoroquinolone exposure are reasons to avoid empiric fluoroquinolone use, not to favor it."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The guideline does not recommend routine carbapenem therapy for every complicated UTI; severity and resistance risks should guide empiric breadth."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A symptomatic complicated UTI requires timely empiric treatment after appropriate cultures are obtained; therapy can be narrowed when susceptibility results return."
+        }
+      ]
+    },
+    "clinicalPearl": "For empiric complicated UTI therapy, review prior urine cultures and antibiotic exposure—particularly fluoroquinolone use in the previous 12 months—and narrow treatment when current susceptibilities are available.",
+    "references": [
+      {
+        "title": "IDSA 2025 Guideline Update on Complicated Urinary Tract Infections: Selection of Antibiotic Therapy",
+        "organization": "Infectious Diseases Society of America",
+        "url": "https://www.idsociety.org/practice-guideline/complicated-urinary-tract-infections",
+        "year": 2025,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "empiric complicated UTI antibiotic selection using prior culture resistance and recent fluoroquinolone exposure",
+      "bodySystems": [
+        "renal",
+        "urinary",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
