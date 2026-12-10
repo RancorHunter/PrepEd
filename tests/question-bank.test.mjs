@@ -1281,7 +1281,7 @@ test("2026 guideline refreshes update diverticulitis, cervical screening, and th
   assert.equal(giAntibiotics.correctOptionId, "A");
   assert.ok(giImaging.references.some(r => r.url === acg && r.year === 2026));
   assert.ok(giAntibiotics.references.some(r => r.url === acg && r.year === 2026));
-  assert.match(giAntibiotics.stem, /immunocompetent/);
+  assert.match(giAntibiotics.stem, /immunocompetent/);\n  assert.match(giAntibiotics.stem, /short segment.*without a fluid collection/);\n  assert.match(giAntibiotics.stem, /C-reactive protein is 42 mg\/L/);
   assert.match(giAntibiotics.rationale.correctAnswer, /high-risk features/);
   assert.ok(cervical.references.some(r => r.url === "https://doi.org/10.1097/AOG.0000000000006257" && r.year === 2026));
   assert.ok(cervical.references.some(r => r.url === "https://www.womenspreventivehealth.org/recommendations/cervical-cancer/" && r.year === 2026));
