@@ -2548,5 +2548,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0035",
+    "stem": "A 24-year-old is found unresponsive with a respiratory rate of 4/min and pinpoint pupils. The patient briefly resumes breathing after intranasal naloxone but then develops recurrent hypoventilation before emergency medical services arrive. What is the most appropriate immediate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Allow the patient to rest because the initial response indicates the overdose has been fully reversed"
+      },
+      {
+        "id": "B",
+        "text": "Provide ventilatory support, summon emergency medical assistance, and administer another naloxone dose using a new device; repeat every 2 to 3 minutes as needed"
+      },
+      {
+        "id": "C",
+        "text": "Administer flumazenil to reverse the opioid effect"
+      },
+      {
+        "id": "D",
+        "text": "Withhold additional naloxone because repeat doses are contraindicated after an initial response"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The duration of action of many opioids exceeds that of naloxone, so respiratory depression can recur after an initial response. The current naloxone nasal-spray labeling directs caregivers to seek emergency medical assistance, maintain surveillance, provide supportive or resuscitative measures, and administer another dose with a new device every 2 to 3 minutes if the patient relapses into respiratory depression.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "An initial response does not ensure sustained reversal; recurrent respiratory depression can occur when the opioid lasts longer than naloxone."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Flumazenil reverses benzodiazepines, not opioids, and is not the appropriate antidote for opioid-induced respiratory depression."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Repeat naloxone dosing is specifically recommended when the patient does not respond or responds and then relapses into respiratory depression."
+        }
+      ]
+    },
+    "clinicalPearl": "Because naloxone may wear off before the opioid, continue surveillance and repeat naloxone every 2 to 3 minutes as needed while awaiting emergency care.",
+    "references": [
+      {
+        "title": "NARCAN (naloxone hydrochloride) nasal spray: U.S. prescribing information",
+        "organization": "U.S. National Library of Medicine, DailyMed",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=724df050-5332-4d0a-9a5f-17bf08a547e1&version=24",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "repeat naloxone dosing and surveillance for recurrent opioid-induced respiratory depression",
+      "bodySystems": [
+        "respiratory",
+        "neurological"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
