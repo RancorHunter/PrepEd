@@ -5470,5 +5470,227 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0074",
+    "stem": "A 52-year-old with an intact uterus reports frequent, severe hot flashes and night sweats that disrupt sleep and work. She is within several years of her final menstrual period and has no history of breast or endometrial cancer, venous thromboembolism, stroke, or active liver disease. After shared decision-making, she chooses systemic hormone therapy. Which regimen is recommended by the 2026 VA/DoD menopause guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Systemic estradiol alone"
+      },
+      {
+        "id": "B",
+        "text": "Systemic estradiol combined with progesterone"
+      },
+      {
+        "id": "C",
+        "text": "Progesterone monotherapy"
+      },
+      {
+        "id": "D",
+        "text": "Testosterone monotherapy"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "For women with a uterus who choose systemic hormone therapy for vasomotor symptoms, the 2026 VA/DoD guideline recommends systemic estradiol with progesterone. Progestogen is included to protect the endometrium from unopposed systemic estrogen exposure.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Systemic estrogen alone in a patient with an intact uterus increases endometrial hyperplasia and cancer risk; the guideline recommends combined estradiol and progesterone."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This is the recommended systemic hormone regimen for vasomotor symptoms in women with a uterus."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The guideline suggests against progestogen monotherapy for vasomotor symptoms."
+        }
+      ]
+    },
+    "clinicalPearl": "When systemic estrogen is used for vasomotor symptoms in a patient with an intact uterus, include progestogen for endometrial protection.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for Menopause",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/WH/menopause/Menopause-CPG_2026-Guideline_v1_20260930.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "systemic estradiol plus progesterone for vasomotor symptoms in women with a uterus",
+      "bodySystems": [
+        "reproductive",
+        "endocrine"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0075",
+    "stem": "A 50-year-old experiencing menopause reports bothersome hot flashes and night sweats. She prefers to avoid medication and asks whether a structured behavioral intervention can help. Which nonpharmacologic treatment is strongly recommended by the 2026 VA/DoD menopause guideline for vasomotor symptoms?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cognitive behavioral therapy"
+      },
+      {
+        "id": "B",
+        "text": "Routine long-term benzodiazepine therapy"
+      },
+      {
+        "id": "C",
+        "text": "Progesterone monotherapy"
+      },
+      {
+        "id": "D",
+        "text": "Thyroid hormone supplementation despite normal thyroid testing"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 VA/DoD menopause guideline recommends cognitive behavioral therapy to manage vasomotor symptoms related to menopause. CBT is an evidence-supported nonpharmacologic option that can help reduce symptom burden and improve coping and functioning.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "CBT is strongly recommended by the guideline for vasomotor symptoms."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Benzodiazepines are not a recommended routine treatment for menopausal vasomotor symptoms and carry risks of dependence, sedation, and falls."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The guideline suggests against progestogen monotherapy for vasomotor symptoms."
+        }
+      ]
+    },
+    "clinicalPearl": "Cognitive behavioral therapy is a strongly recommended nonpharmacologic treatment option for menopausal vasomotor symptoms.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for Menopause",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/WH/menopause/Menopause-CPG_2026-Guideline_v1_20260930.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "cognitive behavioral therapy for menopausal vasomotor symptoms",
+      "bodySystems": [
+        "reproductive",
+        "psychological"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0076",
+    "stem": "A 55-year-old who underwent total hysterectomy several years ago reports severe menopausal hot flashes. She has no contraindications to systemic hormone therapy and elects treatment after shared decision-making. Which systemic hormone approach is suggested by the 2026 VA/DoD menopause guideline for a woman without a uterus?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Systemic estradiol monotherapy"
+      },
+      {
+        "id": "B",
+        "text": "Systemic estradiol plus progesterone is required in all patients regardless of uterine status"
+      },
+      {
+        "id": "C",
+        "text": "Progesterone monotherapy"
+      },
+      {
+        "id": "D",
+        "text": "Combined oral contraceptives as the required first-line therapy"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For women without a uterus, the 2026 VA/DoD menopause guideline suggests systemic estradiol monotherapy for vasomotor symptoms. Progesterone is generally not needed for endometrial protection after hysterectomy, although individual clinical factors and contraindications must be assessed.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Systemic estradiol monotherapy is the guideline-supported approach for vasomotor symptoms in women without a uterus."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The guideline distinguishes women with a uterus, who need endometrial protection with progesterone, from women without a uterus."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The guideline suggests against progestogen monotherapy for vasomotor symptoms."
+        }
+      ]
+    },
+    "clinicalPearl": "After hysterectomy, systemic estradiol monotherapy may be used for vasomotor symptoms when hormone therapy is appropriate and no contraindication exists.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for Menopause",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/WH/menopause/Menopause-CPG_2026-Guideline_v1_20260930.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "systemic estradiol monotherapy for vasomotor symptoms after hysterectomy",
+      "bodySystems": [
+        "reproductive",
+        "endocrine"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
