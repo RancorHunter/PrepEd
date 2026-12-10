@@ -420,6 +420,8 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   const neurology = read("data/fnp/questions/neurology-psychiatry.json");
   const respiratory = read("data/fnp/questions/respiratory-infectious.json");
   const geriatrics = read("data/fnp/questions/geriatrics-prevention-professional-mixed.json");
+  const women = read("data/fnp/questions/womens-health-pregnancy-pediatrics.json");
+  const postpartumSevereHypertension = women.find(item => item.questionId === "FNP-WHP-0073");
   const viralCap = respiratory.find(item => item.questionId === "FNP-RI-0057");
   const fallExercise = geriatrics.find(item => item.questionId === "FNP-GPP-0040");
   const oxygen = cardiovascular.find(item => item.questionId === "FNP-CV-0079");
@@ -448,6 +450,8 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   assert.equal(fallExercise.correctOptionId, "A");
   assert.match(fallExercise.rationale.correctAnswer, /exercise interventions/i);
   assert.equal(fallExercise.reviewStatus, "draft");
+  assert.equal(postpartumSevereHypertension.correctOptionId, "A");
+  assert.match(postpartumSevereHypertension.rationale.correctAnswer, /30 to 60 minutes/i);
 });
 
 test("AANPCB-eligible questions have one age tag and mock exams match published age marginals", () => {

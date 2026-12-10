@@ -5382,5 +5382,86 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-0073",
+    "stem": "A 32-year-old is 4 days postpartum and has a blood pressure of 168/112 mm Hg that remains in the severe range on repeat measurement 15 minutes later. Intravenous access is not yet available. Which immediate antihypertensive approach is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Administer immediate-release oral nifedipine promptly while arranging continued monitoring and escalation if severe hypertension persists"
+      },
+      {
+        "id": "B",
+        "text": "Give extended-release nifedipine and reassess the blood pressure at the next-day visit"
+      },
+      {
+        "id": "C",
+        "text": "Observe for 2 hours because postpartum hypertension commonly resolves without treatment"
+      },
+      {
+        "id": "D",
+        "text": "Use oral lisinopril as the sole emergency treatment and discharge if the headache improves"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Sustained acute-onset severe hypertension (systolic blood pressure at least 160 mm Hg or diastolic blood pressure at least 110 mm Hg for 15 minutes or more) during pregnancy or postpartum is an obstetric emergency. ACOG recommends prompt treatment, as soon as possible within 30 to 60 minutes, to reduce maternal stroke risk. Immediate-release oral nifedipine is an accepted first-line option when intravenous access is not available; intravenous labetalol or hydralazine are also first-line options when access is available.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Extended-release nifedipine is not the immediate-release formulation used for acute severe hypertension; waiting until the next day delays emergency treatment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Sustained severe-range blood pressure is an obstetric emergency and should not be observed without prompt antihypertensive treatment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Lisinopril is not a first-line acute rescue medication for severe postpartum hypertension; treatment should use an established rapid-acting first-line agent and close monitoring."
+        }
+      ]
+    },
+    "clinicalPearl": "Treat sustained postpartum blood pressure ≥160 systolic or ≥110 diastolic urgently, ideally within 30–60 minutes; use immediate-release oral nifedipine when IV access is unavailable.",
+    "references": [
+      {
+        "title": "Committee Opinion No. 767: Emergent Therapy for Acute-Onset, Severe Hypertension During Pregnancy and the Postpartum Period",
+        "organization": "American College of Obstetricians and Gynecologists",
+        "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/01/emergent-therapy-for-acute-onset-severe-hypertension-during-pregnancy-and-the-postpartum-period",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "ACOG Committee Opinion No. 767: Emergent Therapy for Acute-Onset, Severe Hypertension During Pregnancy and the Postpartum Period",
+        "organization": "National Library of Medicine, PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30575639/",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "immediate-release oral nifedipine for postpartum severe hypertension without IV access",
+      "bodySystems": [
+        "reproductive",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
