@@ -15,7 +15,7 @@ Audit scope: live question JSON files, metadata, schema, blueprint mappings, ref
 
 ## Reference-count reconciliation
 
-The baseline of 696 questions contained 737 reference instances. Since then, 104 original questions have been added across the bank. Their sources include the 2025 IDSA complicated UTI guideline; the 2026 ACC/AHA dyslipidemia guideline; the 2023 SAEM GRACE-3 guideline; the GOLD 2027 COPD report; the 2026 ACG cirrhosis preventive-care guideline; the 2023 SANJO septic arthritis guideline; the 2025 VA/DoD asthma guideline; the 2026 AHA/ACC/ADA/ASN CKM guideline; and 2026 VA/DoD guidelines for COPD, hypertension, hip and knee osteoarthritis, menopause, tobacco-use treatment, and pressure injury prevention/management; plus the AAD 2025 focused update for adult atopic dermatitis. Some questions legitimately share a guideline URL when it supports distinct learning objectives. The current count is:
+The baseline of 696 questions contained 737 reference instances. Since then, 104 original questions have been added across all 13 categories. Current sources include the 2025 IDSA complicated UTI guideline; 2023 SAEM GRACE-3 and SANJO guidelines; the GOLD 2027 COPD report; 2025 and 2026 ACG guidelines for eosinophilic esophagitis, cirrhosis preventive care, hepatic encephalopathy, and diverticulitis; the 2026 ACC/AHA dyslipidemia and multisociety CKM guidelines; the 2026 ADA Standards of Care; the 2026 AAN/AHS migraine prevention guideline; the 2026 AUA BPH guideline and 2024 AUA/SUFU OAB guideline; the 2026 American Cancer Society colorectal screening update; 2025/2026 VA/DoD guidelines for asthma, COPD, CKD, hypertension, osteoarthritis, menopause, tobacco treatment, and pressure injury prevention; and the AAD 2025 focused update for adult atopic dermatitis. Some questions legitimately share a guideline URL when it supports distinct learning objectives. The current count is:
 
 - **847** reference instances.
 - **549** unique normalized URLs.
@@ -44,7 +44,7 @@ These are source-status checks, not a completed line-by-line validation of all 1
 
 ## Overlap screen
 
-The latest completed deterministic overlap screen ran against 702 questions and flagged one pair at the configured threshold. CI is rerunning the screen against the updated 800-question bank:
+The latest completed deterministic overlap screen ran against all **800 questions** and flagged one pair at the configured threshold:
 
 - `FNP-APM-0040`: avoidance of strong CYP3A4 inhibitors with finerenone.
 - `FNP-APM-0041`: avoidance of clarithromycin with colchicine in renal impairment.
@@ -74,14 +74,22 @@ These are bank mapping counts, not exam blueprint quotas. They show a relatively
 
 ## New questions added
 
-Added `FNP-RGU-0049` and `FNP-RGU-0050` for distinct complicated UTI antibiotic-selection and IV-to-oral transition objectives; `FNP-CV-0086` on 30-year PREVENT-ASCVD risk and primary-prevention statin decisions; `FNP-NP-0062` on central HINTS findings in acute vestibular syndrome; `FNP-RI-0060` on inhaled corticosteroid de-escalation after recurrent pneumonia in COPD; `FNP-GI-0063` on follow-up assessment of lactulose response in minimal hepatic encephalopathy; `FNP-MSK-0055` on the diagnostic pitfall that crystals do not exclude concomitant septic arthritis; `FNP-RI-0061` through `FNP-RI-0064` on asthma controller/reliever therapy, LAMA add-on, pregnancy-related step-down risk, and stable-asthma spirometry; `FNP-IMS-0037` and `FNP-IMS-0038` on CKM prevention and risk-based staging; `FNP-APM-0042` on weight-management medication selection in established ASCVD; `FNP-RI-0065` through `FNP-RI-0067` on COPD treatment pending spirometry, pulmonary rehabilitation, and isolated exercise hypoxemia; and `FNP-CV-0087` through `FNP-CV-0090` on automated office BP measurement, resistant hypertension add-on therapy, renal artery stenosis management, and lifestyle recommendations. The new source set also includes the 2025 VA/DoD asthma guideline, 2026 multisociety CKM guideline, and 2026 VA/DoD COPD, hypertension, osteoarthritis, menopause, and tobacco-use treatment guidelines.
+The 104 questions added since the 696-question baseline are indexed in the machine-readable coverage inventory. Their ID ranges and principal coverage areas are:
 
-- The cardiovascular item maps to AANPCB Plan / ANCC Planning.
-- The neurology item maps to AANPCB Diagnose / ANCC Diagnosis.
-- The respiratory item maps to AANPCB Plan / ANCC Planning.
-- The latest GI item maps to AANPCB Evaluate / ANCC Evaluation.
-- The latest musculoskeletal item maps to AANPCB Diagnose / ANCC Diagnosis.
-- All one hundred four additions remain `draft`; none has received clinical approval.
+- `FNP-RGU-0049`–`FNP-RGU-0065`: complicated UTI, CKD screening and treatment, and updated BPH/LUTS evaluation and management.
+- `FNP-CV-0086`–`FNP-CV-0092`: PREVENT-ASCVD risk, updated hypertension management, Lp(a), and apoB assessment.
+- `FNP-NP-0062`–`FNP-NP-0067`: central HINTS findings and updated migraine prevention, monitoring, and dose optimization.
+- `FNP-RI-0060`–`FNP-RI-0067`: COPD inhaled therapy, asthma controller/reliever treatment, pulmonary rehabilitation, oxygen decisions, and spirometry.
+- `FNP-EMH-0059`–`FNP-EMH-0063`: updated diabetic retinal, neuropathy, autonomic neuropathy, and foot screening.
+- `FNP-GI-0063`–`FNP-GI-0084`: minimal and overt hepatic encephalopathy, EoE, colorectal screening, and diverticulitis.
+- `FNP-MSK-0055`–`FNP-MSK-0061`: septic arthritis diagnostic safety and updated hip/knee osteoarthritis care.
+- `FNP-IMS-0037`–`FNP-IMS-0038`: CKM prevention and risk-based staging.
+- `FNP-APM-0042`–`FNP-APM-0049`: obesity pharmacotherapy with ASCVD and tobacco-cessation medication safety.
+- `FNP-WHP-0074`–`FNP-WHP-0079`: menopause diagnosis, hormone therapy, and genitourinary symptoms.
+- `FNP-DH-0042`–`FNP-DH-0050`: pressure-injury prevention and adult atopic dermatitis diagnosis and treatment.
+- `FNP-GPP-0042`–`FNP-GPP-0048`: pressure-injury nutrition and preventive care for cirrhosis.
+
+All 104 additions remain `draft`; none has received clinical approval. The full stems, rationales, references, taxonomies, and exam mappings are in the category JSON files and `data/fnp/coverage-inventory.json`.
 
 ## First new question added
 
