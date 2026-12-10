@@ -4374,5 +4374,86 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GI-0060",
+    "stem": "A 42-year-old with biopsy-confirmed eosinophilic esophagitis begins high-dose proton pump inhibitor therapy. Dysphagia improves after 10 weeks. Which approach best determines whether the disease has responded adequately?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Repeat a peripheral blood eosinophil count and use it as the sole measure of esophageal inflammation"
+      },
+      {
+        "id": "B",
+        "text": "Repeat upper endoscopy with systematic endoscopic assessment and esophageal biopsies to evaluate histologic response alongside symptoms"
+      },
+      {
+        "id": "C",
+        "text": "Use symptom improvement alone and defer all further assessment unless dysphagia returns"
+      },
+      {
+        "id": "D",
+        "text": "Stop anti-inflammatory therapy as soon as swallowing improves"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2025 ACG guideline recommends assessing eosinophilic esophagitis treatment response using symptoms, endoscopic findings, and histologic outcomes. Symptoms may improve without histologic remission, so follow-up endoscopy with esophageal biopsies is appropriate after approximately 8 to 12 weeks of proton pump inhibitor or topical steroid therapy.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A peripheral blood eosinophil count is not a substitute for esophageal tissue assessment and does not reliably establish histologic response."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Symptoms alone do not reliably correlate with endoscopic and histologic disease activity; relying only on symptoms can miss ongoing inflammation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "EoE is chronic, and maintenance anti-inflammatory therapy is generally needed after response; symptom improvement alone is not a reason to stop treatment."
+        }
+      ]
+    },
+    "clinicalPearl": "Assess EoE response with symptoms, endoscopic findings, and esophageal histology; symptoms alone can miss persistent inflammation.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Diagnosis and Management of Eosinophilic Esophagitis",
+        "organization": "American College of Gastroenterology",
+        "url": "https://doi.org/10.14309/ajg.0000000000003194",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "A Look at the Updated ACG Eosinophilic Esophagitis Clinical Guidelines",
+        "organization": "American College of Gastroenterology",
+        "url": "https://gi.org/journals-publications/ebgi/eluri_feb2025/",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "endoscopic and histologic monitoring of eosinophilic esophagitis after initial therapy",
+      "bodySystems": [
+        "gastrointestinal",
+        "immune"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]

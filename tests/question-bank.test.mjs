@@ -417,11 +417,14 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   const cardiovascular = read("data/fnp/questions/cardiovascular.json");
   const endocrine = read("data/fnp/questions/endocrine-metabolic-hematology.json");
   const gastrointestinal = read("data/fnp/questions/gastrointestinal-hepatobiliary.json");
+  const neurology = read("data/fnp/questions/neurology-psychiatry.json");
   const oxygen = cardiovascular.find(item => item.questionId === "FNP-CV-0079");
   const betaBlocker = cardiovascular.find(item => item.questionId === "FNP-CV-0080");
   const sglt2 = endocrine.find(item => item.questionId === "FNP-EMH-0056");
-  const glp1 = endocrine.find(item => item.questionId === "FNP-EMH-0057");
+  const glp1 = endocrine.find(item => item.questionId === "FNP-EMH-0058");
   const eoe = gastrointestinal.find(item => item.questionId === "FNP-GI-0059");
+  const eoeMonitoring = gastrointestinal.find(item => item.questionId === "FNP-GI-0060");
+  const thrombectomy = neurology.find(item => item.questionId === "FNP-NP-0059");
   assert.equal(oxygen.correctOptionId, "B");
   assert.match(oxygen.rationale.correctAnswer, /saturation is at least 90%/i);
   assert.equal(betaBlocker.correctOptionId, "C");
@@ -435,6 +438,10 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   assert.equal(eoe.correctOptionId, "A");
   assert.match(eoe.rationale.correctAnswer, /symptoms, endoscopic findings, and histologic outcomes/i);
   assert.ok(eoe.references.some(reference => reference.url.includes("10.14309/ajg.0000000000003194")));
+  assert.equal(eoeMonitoring.correctOptionId, "B");
+  assert.match(eoeMonitoring.rationale.correctAnswer, /symptoms, endoscopic findings, and histologic outcomes/i);
+  assert.equal(thrombectomy.correctOptionId, "C");
+  assert.match(thrombectomy.rationale.correctAnswer, /harmful and not recommended/i);
 });
 
 test("AANPCB-eligible questions have one age tag and mock exams match published age marginals", () => {

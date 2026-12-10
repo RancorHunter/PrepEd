@@ -4296,5 +4296,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-NP-0059",
+    "stem": "A 71-year-old with an anterior-circulation large-vessel ischemic stroke undergoes endovascular thrombectomy with successful recanalization (mTICI 3). There is no other indication for a lower blood pressure target. Which postprocedure blood pressure strategy is most consistent with the 2026 AHA/ASA guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Target systolic blood pressure below 120 mm Hg for the first 72 hours"
+      },
+      {
+        "id": "B",
+        "text": "Target systolic blood pressure below 140 mm Hg for the first 72 hours to prevent reperfusion injury"
+      },
+      {
+        "id": "C",
+        "text": "Maintain blood pressure at or below 180/105 mm Hg during and for 24 hours after thrombectomy; avoid intensive systolic reduction below 140 mm Hg for 72 hours after successful recanalization"
+      },
+      {
+        "id": "D",
+        "text": "Allow blood pressure above 220/120 mm Hg for 72 hours regardless of clinical circumstances"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The 2026 AHA/ASA guideline considers it reasonable to maintain blood pressure at or below 180/105 mm Hg during and for 24 hours after endovascular thrombectomy. In patients with anterior-circulation large-vessel occlusion who are successfully recanalized and have no other indication for a lower target, intensive systolic blood pressure reduction below 140 mm Hg for the first 72 hours is harmful and not recommended.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A systolic target below 120 mm Hg is more intensive than recommended and may worsen cerebral perfusion and clinical outcomes after successful thrombectomy."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "The 2026 guideline identifies an intensive systolic target below 140 mm Hg for the first 72 hours after successful recanalization as harmful and not recommended."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Permissive hypertension thresholds used in selected patients who do not receive reperfusion therapy do not justify allowing severe hypertension after thrombectomy without regard to the procedure-specific blood pressure recommendations."
+        }
+      ]
+    },
+    "clinicalPearl": "After EVT, maintain BP ≤180/105 mm Hg during and for 24 hours; after successful anterior-circulation recanalization, avoid intensive SBP lowering below 140 mm Hg for 72 hours.",
+    "references": [
+      {
+        "title": "2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke",
+        "organization": "American Heart Association and American Stroke Association",
+        "url": "https://doi.org/10.1161/STR.0000000000000513",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurology-psychiatry",
+      "subtopic": "blood pressure management after successful endovascular thrombectomy for anterior-circulation stroke",
+      "bodySystems": [
+        "neurological",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
