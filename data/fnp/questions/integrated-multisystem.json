@@ -2704,5 +2704,154 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0037",
+    "stem": "A 58-year-old with obesity has no diabetes, chronic kidney disease, or clinical cardiovascular disease. Blood pressure, glucose, and lipid testing are currently normal. The patient asks what intervention should be prioritized to reduce the likelihood of progressing along the cardiovascular-kidney-metabolic (CKM) spectrum. Which approach is recommended by the 2026 multisociety guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lifestyle modification as the first-line strategy, with an initial weight-loss goal of at least 5% to 10% of baseline weight"
+      },
+      {
+        "id": "B",
+        "text": "Immediate high-intensity statin and antihypertensive therapy regardless of measured risk factors"
+      },
+      {
+        "id": "C",
+        "text": "Routine coronary angiography to identify occult coronary disease"
+      },
+      {
+        "id": "D",
+        "text": "No intervention until diabetes or hypertension develops"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For adults with overweight or obesity, the 2026 AHA/ACC/ADA/ASN CKM guideline recommends lifestyle modification as the first-line strategy to facilitate weight loss of at least 5% to 10% of baseline weight. The approach should be individualized and may be supplemented with pharmacotherapy or metabolic/bariatric surgery when appropriate.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The guideline identifies lifestyle modification as first-line for adults with overweight or obesity, with a target of at least 5% to 10% weight loss; medications or surgery are additional options when appropriate."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Drug treatment should be based on specific risk factors and indications, not prescribed indiscriminately in the absence of hypertension or dyslipidemia."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Routine invasive coronary angiography is not a screening strategy for an asymptomatic adult without a clinical indication."
+        }
+      ]
+    },
+    "clinicalPearl": "For adults with overweight or obesity, the 2026 CKM guideline recommends lifestyle modification first, targeting at least 5% to 10% weight loss to reduce CKM-related risk.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for the Prevention, Detection, Evaluation, and Management of Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "American Heart Association, American College of Cardiology, American Diabetes Association, and American Society of Nephrology",
+        "url": "https://doi.org/10.1161/CIR.0000000000001453",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "first-line lifestyle and weight-loss target for early CKM risk reduction",
+      "bodySystems": [
+        "cardiovascular",
+        "metabolic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-IMS-0038",
+    "stem": "A 63-year-old has obesity, hypertension, and stage 3 chronic kidney disease but no history of myocardial infarction, stroke, heart failure, or peripheral artery disease. The 10-year PREVENT-CVD estimate is 22%. Under the 2026 AHA/ACC/ADA/ASN guideline, which CKM syndrome stage is indicated by this risk estimate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stage 1"
+      },
+      {
+        "id": "B",
+        "text": "Stage 2"
+      },
+      {
+        "id": "C",
+        "text": "Stage 3"
+      },
+      {
+        "id": "D",
+        "text": "Stage 4"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "A 10-year PREVENT-CVD risk of at least 20% is a risk equivalent used to identify CKM syndrome stage 3, even in the absence of clinically manifest cardiovascular disease. Stage 4 requires clinical CVD such as coronary heart disease, heart failure, stroke, peripheral artery disease, or atrial fibrillation.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Stage 1 is characterized by excess or dysfunctional adiposity without the more advanced risk profile described here."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Stage 2 includes metabolic risk factors and/or moderate- to high-risk CKD, but a PREVENT-CVD estimate below 20% distinguishes it from the stage 3 risk-equivalent pathway."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Stage 3 is the stage associated with subclinical CVD or its risk equivalents, including a 10-year PREVENT-CVD estimate of at least 20%."
+        }
+      ]
+    },
+    "clinicalPearl": "A 10-year PREVENT-CVD estimate ≥20% is a stage 3 CKM risk equivalent; stage 4 requires clinical cardiovascular disease.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for the Prevention, Detection, Evaluation, and Management of Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "American Heart Association, American College of Cardiology, American Diabetes Association, and American Society of Nephrology",
+        "url": "https://doi.org/10.1161/CIR.0000000000001453",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "CKM stage 3 classification using PREVENT-CVD risk threshold",
+      "bodySystems": [
+        "cardiovascular",
+        "renal",
+        "metabolic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
