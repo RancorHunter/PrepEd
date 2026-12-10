@@ -3347,5 +3347,298 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0046",
+    "stem": "A 46-year-old who smokes cigarettes is ready to quit and asks how many behavioral counseling sessions are useful. Which intervention is strongly recommended by the 2026 VA/DoD tobacco treatment guideline to increase abstinence?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Intensive behavioral counseling with four or more sessions"
+      },
+      {
+        "id": "B",
+        "text": "One brief counseling session only, with no follow-up"
+      },
+      {
+        "id": "C",
+        "text": "Counseling only after pharmacotherapy has failed"
+      },
+      {
+        "id": "D",
+        "text": "Avoid counseling because medication alone is more effective"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 VA/DoD guideline finds that intensive behavioral counseling consisting of four or more sessions increases abstinence and gives this intervention a strong-for recommendation. Counseling can be combined with FDA-approved pharmacotherapy to improve the likelihood of success.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The guideline identifies four or more counseling sessions as intensive behavioral counseling that increases abstinence."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A single brief session does not meet the recommended intensive counseling approach."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Counseling should be offered as part of treatment rather than withheld until medication failure."
+        }
+      ]
+    },
+    "clinicalPearl": "Offer intensive behavioral counseling (at least four sessions) and combine it with appropriate pharmacotherapy for tobacco cessation.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for Tobacco Use Treatment",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/tobacco/Tobacco-Cessation-CPG_2026-Guideline_final_20260109.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "intensive behavioral counseling with four or more sessions for tobacco cessation",
+      "bodySystems": [
+        "behavioral"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0047",
+    "stem": "A 53-year-old smokes daily but says she is not ready to set a quit date within the next 30 days. She is willing to discuss ways to reduce cravings and increase the likelihood of a future quit attempt. According to the 2026 VA/DoD guideline, which approach may be offered?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Offer nicotine replacement therapy or varenicline to increase quit attempts and improve abstinence"
+      },
+      {
+        "id": "B",
+        "text": "Withhold all treatment until the patient independently chooses a quit date"
+      },
+      {
+        "id": "C",
+        "text": "Recommend an electronic cigarette as the only evidence-based option"
+      },
+      {
+        "id": "D",
+        "text": "Prescribe chronic oral corticosteroids to reduce nicotine cravings"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For patients not yet ready to quit, the 2026 VA/DoD guideline suggests offering nicotine replacement therapy or varenicline to increase quit attempts and improve abstinence. Treatment engagement can begin before the patient commits to a near-term quit date, using shared decision-making and counseling.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The guideline suggests offering NRT or varenicline to patients who are not yet ready to quit to increase quit attempts and improve abstinence."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The guideline does not require withholding all treatment until a quit date is selected."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The guideline suggests against ENDS as a tobacco cessation treatment; they are not FDA-approved for this use."
+        }
+      ]
+    },
+    "clinicalPearl": "Treatment can begin before a patient is ready to quit within 30 days; NRT or varenicline may help increase quit attempts and eventual abstinence.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for Tobacco Use Treatment",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/tobacco/Tobacco-Cessation-CPG_2026-Guideline_final_20260109.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "pharmacotherapy options for patients not yet ready to quit tobacco",
+      "bodySystems": [
+        "behavioral"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0048",
+    "stem": "A 39-year-old who smokes combustible cigarettes asks whether switching to an electronic nicotine delivery system is the preferred evidence-based treatment for tobacco cessation. Which response reflects the 2026 VA/DoD guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Recommend ENDS as the preferred FDA-approved cessation medication"
+      },
+      {
+        "id": "B",
+        "text": "Suggest against using ENDS products to improve abstinence from tobacco and nicotine products; offer evidence-based counseling and FDA-approved pharmacotherapy instead"
+      },
+      {
+        "id": "C",
+        "text": "Recommend dual use of cigarettes and ENDS indefinitely"
+      },
+      {
+        "id": "D",
+        "text": "Explain that ENDS are required before varenicline or nicotine replacement can be prescribed"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2026 VA/DoD guideline suggests against electronic nicotine delivery systems (ENDS) for improving abstinence from tobacco and nicotine products; ENDS are not FDA-approved for treatment of tobacco dependence. Evidence-based treatment includes behavioral counseling and FDA-approved pharmacotherapies such as varenicline, bupropion SR, and NRT.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "ENDS are not FDA-approved cessation medications, and the guideline suggests against their use to improve abstinence."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This is the guideline-supported recommendation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Dual use does not represent abstinence and is not a recommended cessation strategy."
+        }
+      ]
+    },
+    "clinicalPearl": "Do not recommend ENDS as a tobacco cessation treatment; offer behavioral counseling and FDA-approved pharmacotherapy.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for Tobacco Use Treatment",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/tobacco/Tobacco-Cessation-CPG_2026-Guideline_final_20260109.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "avoidance of electronic nicotine delivery systems as tobacco cessation treatment",
+      "bodySystems": [
+        "behavioral",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0049",
+    "stem": "A 44-year-old uses smokeless tobacco daily and wants to stop. The patient has no contraindication to varenicline and is willing to participate in counseling. Which medication is recommended by the 2026 VA/DoD guideline to increase abstinence from smokeless tobacco?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Varenicline"
+      },
+      {
+        "id": "B",
+        "text": "Chronic oral prednisone"
+      },
+      {
+        "id": "C",
+        "text": "An inhaled corticosteroid"
+      },
+      {
+        "id": "D",
+        "text": "A nicotine-containing electronic cigarette"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 VA/DoD tobacco guideline recommends varenicline for increasing abstinence from smokeless tobacco. It also suggests nicotine replacement therapy as an option, but varenicline carries the stronger recommendation in the guideline.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Varenicline is recommended for increasing abstinence from smokeless tobacco."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Systemic corticosteroids do not treat nicotine dependence."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Inhaled corticosteroids have no role in tobacco cessation."
+        }
+      ]
+    },
+    "clinicalPearl": "Varenicline is recommended for cessation of smokeless tobacco; NRT is also a possible option with a weaker recommendation.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for Tobacco Use Treatment",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/tobacco/Tobacco-Cessation-CPG_2026-Guideline_final_20260109.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "varenicline for cessation of smokeless tobacco",
+      "bodySystems": [
+        "behavioral"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
