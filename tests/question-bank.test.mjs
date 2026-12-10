@@ -426,6 +426,7 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   const women = read("data/fnp/questions/womens-health-pregnancy-pediatrics.json");
   const postpartumSevereHypertension = women.find(item => item.questionId === "FNP-WHP-0073");
   const viralCap = respiratory.find(item => item.questionId === "FNP-RI-0057");
+  const nonsevereCap = respiratory.find(item => item.questionId === "FNP-RI-0058");
   const fallExercise = geriatrics.find(item => item.questionId === "FNP-GPP-0040");
   const oxygen = cardiovascular.find(item => item.questionId === "FNP-CV-0079");
   const betaBlocker = cardiovascular.find(item => item.questionId === "FNP-CV-0080");
@@ -456,6 +457,8 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   assert.match(thrombectomy.rationale.correctAnswer, /harmful and not recommended/i);
   assert.equal(viralCap.correctOptionId, "B");
   assert.match(viralCap.rationale.correctAnswer, /conditionally suggests not prescribing empiric antibiotics/i);
+  assert.equal(nonsevereCap.correctOptionId, "B");
+  assert.match(nonsevereCap.rationale.correctAnswer, /minimum of 3 days/i);
   assert.equal(fallExercise.correctOptionId, "A");
   assert.match(fallExercise.rationale.correctAnswer, /exercise interventions/i);
   assert.equal(fallExercise.reviewStatus, "draft");

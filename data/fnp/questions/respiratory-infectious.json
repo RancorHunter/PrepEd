@@ -4126,5 +4126,79 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0058",
+    "stem": "A 60-year-old hospitalized with nonsevere community-acquired pneumonia has received appropriate antibiotics for 3 days and now meets clinical stability criteria. There is no bacteremia, empyema, abscess, necrotizing infection, or pathogen known to require prolonged therapy. According to the 2025 ATS guideline, what antibiotic duration is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue antibiotics for at least 7 days in every hospitalized patient"
+      },
+      {
+        "id": "B",
+        "text": "Consider a total course of at least 3 days but less than 5 days, guided by ongoing clinical stability and individual risk factors"
+      },
+      {
+        "id": "C",
+        "text": "Stop antibiotics after 24 hours regardless of clinical stability"
+      },
+      {
+        "id": "D",
+        "text": "Continue antibiotics until the chest radiograph has completely normalized"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2025 ATS guideline conditionally suggests less than 5 days of antibiotics, with a minimum of 3 days, for adults hospitalized with nonsevere CAP who reach clinical stability. Duration should be individualized and reassessed daily. Severe CAP, complications, certain pathogens, pregnancy, underlying lung disease, or other risk factors may require longer treatment.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A routine 7-day course is not required for every patient with nonsevere CAP who has reached clinical stability; the guideline supports shorter courses in selected patients."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The guideline specifies a minimum 3-day course and requires clinical stability; stopping after 24 hours is too early."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Radiographic resolution often lags behind clinical recovery and is not the criterion for determining antibiotic duration."
+        }
+      ]
+    },
+    "clinicalPearl": "For nonsevere inpatient CAP that has reached clinical stability, the 2025 ATS guideline suggests less than 5 days of antibiotics, with a minimum of 3 days; individualize for complications and higher-risk features.",
+    "references": [
+      {
+        "title": "Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline",
+        "organization": "American Thoracic Society",
+        "url": "https://doi.org/10.1164/rccm.202507-1692ST",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "short-course antibiotic duration for clinically stable nonsevere inpatient community-acquired pneumonia",
+      "bodySystems": [
+        "respiratory",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "draft"
   }
 ]
