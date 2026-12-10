@@ -54,14 +54,14 @@ Each question has separate AANPCB and ANCC mapping. Current eligible item counts
 |---|---:|
 | Assess | 179 |
 | Diagnose | 86 |
-| Plan | 352 |
+| Plan | 353 |
 | Evaluate | 80 |
 
 | ANCC content domain | Questions |
 |---|---:|
 | Assessment | 171 |
 | Diagnosis | 84 |
-| Planning | 109 |
+| Planning | 110 |
 | Implementation | 275 |
 | Evaluation | 58 |
 
