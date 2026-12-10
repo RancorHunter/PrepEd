@@ -77,7 +77,10 @@ try{
   await completeSession(page,answerIndex,{wrongAt:0});
   assert.equal(await page.locator("#attemptCount").textContent(),"10");
   assert.equal(await page.locator("#missedCount").textContent(),"1");
-  const saved=await page.evaluate(()=>JSON.parse(localStorage.getItem("preped:fnp:v1:progress")||"{}"));
+  const saved=await page.evaluate(()=>{
+    const raw=localStorage.getItem("preped:fnp:v1:progress");
+    return raw?JSON.parse(raw):{};
+  });
   assert.equal(saved.attempts.length,10,"each answered question is persisted");
 
   // Reload: progress and bookmark state must survive.
