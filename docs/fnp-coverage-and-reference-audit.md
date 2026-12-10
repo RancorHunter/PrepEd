@@ -6,22 +6,22 @@ Audit scope: live question JSON files, metadata, schema, blueprint mappings, ref
 
 ## Verified bank inventory
 
-- Authored questions: **703** (696 baseline + 7 new drafts).
+- Authored questions: **710** (696 baseline + 14 new drafts).
 - Target: **1,000**.
-- Remaining: **297**.
+- Remaining: **290**.
 - All questions remain `draft`; no question has been clinically approved.
 - Machine-readable question inventory: `data/fnp/coverage-inventory.json`.
 - Legacy reference inventory: `data/fnp/reference-audit.json`.
 
 ## Reference-count reconciliation
 
-The baseline of 696 questions contained 737 reference instances. Seven new questions have since been added: two renal questions share the 2025 IDSA complicated UTI guideline URL; the cardiovascular question adds a 2026 dyslipidemia guideline DOI; the neurology question adds the 2023 SAEM GRACE-3 guideline; the respiratory question adds the 2027 GOLD COPD report; the GI question adds the 2026 ACG cirrhosis preventive-care guideline and its official highlights; and the latest musculoskeletal question adds the 2023 SANJO septic arthritis guideline. The current count is:
+The baseline of 696 questions contained 737 reference instances. Fourteen new questions have since been added: two renal questions share the 2025 IDSA complicated UTI guideline URL; the cardiovascular question adds a 2026 dyslipidemia guideline DOI; the neurology question adds the 2023 SAEM GRACE-3 guideline; the respiratory question adds the 2027 GOLD COPD report; the GI question adds the 2026 ACG cirrhosis preventive-care guideline and its official highlights; the musculoskeletal question adds the 2023 SANJO septic arthritis guideline; and four asthma questions and three CKM-related questions add the 2025 VA/DoD asthma guideline and 2026 multisociety CKM guideline. The current count is:
 
-- **745** reference instances.
-- **534** unique normalized URLs.
-- **211** repeated URL instances (reference instances beyond the first use of each URL).
+- **752** reference instances.
+- **536** unique normalized URLs.
+- **216** repeated URL instances (reference instances beyond the first use of each URL).
 - **208** reference instances published before 2022, across **169** unique normalized URLs.
-- **537** reference instances dated 2022 or later.
+- **544** reference instances dated 2022 or later.
 
 Therefore, the previously disputed pre-2022 count of **208** was correct for the baseline and remains 208 after the new question. A repeated URL is not inherently a defect; one guideline can legitimately support several questions.
 
@@ -44,7 +44,7 @@ These are source-status checks, not a completed line-by-line validation of all 1
 
 ## Overlap screen
 
-The latest completed deterministic overlap screen ran against 702 questions and flagged one pair at the configured threshold. CI is rerunning the screen against the updated 703-question bank:
+The latest completed deterministic overlap screen ran against 702 questions and flagged one pair at the configured threshold. CI is rerunning the screen against the updated 710-question bank:
 
 - `FNP-APM-0040`: avoidance of strong CYP3A4 inhibitors with finerenone.
 - `FNP-APM-0041`: avoidance of clarithromycin with colchicine in renal impairment.
@@ -57,31 +57,31 @@ Each question has separate AANPCB and ANCC mapping. Current eligible item counts
 
 | AANPCB practice domain | Questions |
 |---|---:|
-| Assess | 179 |
-| Diagnose | 88 |
-| Plan | 355 |
-| Evaluate | 81 |
+| Assess | 180 |
+| Diagnose | 89 |
+| Plan | 357 |
+| Evaluate | 83 |
 
 | ANCC content domain | Questions |
 |---|---:|
-| Assessment | 171 |
-| Diagnosis | 86 |
-| Planning | 112 |
+| Assessment | 172 |
+| Diagnosis | 87 |
+| Planning | 114 |
 | Implementation | 275 |
-| Evaluation | 59 |
+| Evaluation | 61 |
 
 These are bank mapping counts, not exam blueprint quotas. They show a relatively plan/implementation-heavy current bank, especially for AANPCB Plan; new content should deliberately strengthen assessment, diagnosis, and evaluation/follow-up coverage where clinically appropriate. The 13 PrepEd category allocations remain the separate content-production plan and must not be mistaken for official exam-domain weights.
 
 ## New questions added
 
-Added `FNP-RGU-0049` and `FNP-RGU-0050` for distinct complicated UTI antibiotic-selection and IV-to-oral transition objectives; `FNP-CV-0086` on 30-year PREVENT-ASCVD risk and primary-prevention statin decisions; `FNP-NP-0062` on central HINTS findings in acute vestibular syndrome; `FNP-RI-0060` on inhaled corticosteroid de-escalation after recurrent pneumonia in COPD; `FNP-GI-0063` on follow-up assessment of lactulose response in minimal hepatic encephalopathy; and `FNP-MSK-0055` on the diagnostic pitfall that crystals do not exclude concomitant septic arthritis. The new source set includes the 2026 ACC/AHA dyslipidemia guideline, 2023 SAEM GRACE-3 guideline, GOLD 2027 COPD report, 2026 ACG cirrhosis preventive-care guideline, and 2023 SANJO septic arthritis guideline.
+Added `FNP-RGU-0049` and `FNP-RGU-0050` for distinct complicated UTI antibiotic-selection and IV-to-oral transition objectives; `FNP-CV-0086` on 30-year PREVENT-ASCVD risk and primary-prevention statin decisions; `FNP-NP-0062` on central HINTS findings in acute vestibular syndrome; `FNP-RI-0060` on inhaled corticosteroid de-escalation after recurrent pneumonia in COPD; `FNP-GI-0063` on follow-up assessment of lactulose response in minimal hepatic encephalopathy; `FNP-MSK-0055` on the diagnostic pitfall that crystals do not exclude concomitant septic arthritis; `FNP-RI-0061` through `FNP-RI-0064` on asthma controller/reliever therapy, LAMA add-on, pregnancy-related step-down risk, and stable-asthma spirometry; `FNP-IMS-0037` and `FNP-IMS-0038` on CKM prevention and risk-based staging; and `FNP-APM-0042` on weight-management medication selection in established ASCVD. The new source set includes the 2026 ACC/AHA dyslipidemia guideline, 2023 SAEM GRACE-3 guideline, GOLD 2027 COPD report, 2026 ACG cirrhosis preventive-care guideline, and 2023 SANJO septic arthritis guideline.
 
 - The cardiovascular item maps to AANPCB Plan / ANCC Planning.
 - The neurology item maps to AANPCB Diagnose / ANCC Diagnosis.
 - The respiratory item maps to AANPCB Plan / ANCC Planning.
 - The latest GI item maps to AANPCB Evaluate / ANCC Evaluation.
 - The latest musculoskeletal item maps to AANPCB Diagnose / ANCC Diagnosis.
-- All seven additions remain `draft`; none has received clinical approval.
+- All fourteen additions remain `draft`; none has received clinical approval.
 
 ## First new question added
 
@@ -95,4 +95,4 @@ Added `FNP-RGU-0049` (IV-to-oral transition in improving bacteremic complicated 
 
 ## Remaining audit work
 
-The full inventory and the overlap screen are now in the repository. The 169 older unique URLs still require individual currentness/claim validation; this report does not claim that all 169 have been cleared. The broader semantic/editorial review of all 703 learning objectives and their rationales also remains a human review task. Keep all affected questions in draft status until that work is completed.
+The full inventory and the overlap screen are now in the repository. The 169 older unique URLs still require individual currentness/claim validation; this report does not claim that all 169 have been cleared. The broader semantic/editorial review of all 710 learning objectives and their rationales also remains a human review task. Keep all affected questions in draft status until that work is completed.
