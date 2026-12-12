@@ -3107,56 +3107,63 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-PHP-0948",
-    "stem": "A 59-year-old woman with a 25-pack-year smoking history quit smoking 10 years ago. She has no symptoms of lung cancer and has never undergone lung cancer screening. Which recommendation is most appropriate?",
+    "stem": "A 59-year-old woman with a 25-pack-year smoking history quit 10 years ago and undergoes annual low-dose CT lung cancer screening. The current scan shows a new solid nodule categorized as Lung-RADS 4A. What follow-up is generally recommended?",
     "options": [
       {
         "id": "A",
-        "text": "Annual low-dose CT screening"
+        "text": "Repeat low-dose CT in 3 months; consider PET/CT if the solid nodule or component is at least 8 mm"
       },
       {
         "id": "B",
-        "text": "Annual chest radiography"
+        "text": "Return to routine annual screening in 12 months without interim evaluation"
       },
       {
         "id": "C",
-        "text": "Screening with serum tumor markers"
+        "text": "Obtain a chest radiograph in 1 year"
       },
       {
         "id": "D",
-        "text": "No screening because she stopped smoking more than five years ago"
+        "text": "No further imaging because she quit smoking"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "The USPSTF recommends annual low-dose CT lung cancer screening for adults aged 50–80 years with at least a 20-pack-year smoking history who currently smoke or quit within the past 15 years. Screening should be discontinued once a person has been abstinent for 15 years or develops a health problem substantially limiting life expectancy or ability to undergo curative lung surgery. Shared decision-making should address benefits, harms, false-positive findings, and the importance of smoking cessation. Why the other options are incorrect:",
+      "correctAnswer": "Under ACR Lung-RADS v2022, category 4A findings generally warrant 3-month LDCT. PET/CT may be considered when the solid nodule or solid component is at least 8 mm. Management should incorporate the full radiology report, prior imaging, and multidisciplinary judgment.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Chest radiography has not demonstrated the mortality benefit associated with low-dose CT screening."
+          "whyIncorrect": "Annual screening alone is not appropriate for a category 4A finding that requires short-interval follow-up."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Serum tumor markers are not recommended for lung cancer screening."
+          "whyIncorrect": "Chest radiography is not an adequate follow-up for a suspicious screening CT nodule."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "She remains eligible because she quit within the past 15 years."
+          "whyIncorrect": "Eligibility is based on age and smoking history; quitting 10 years ago does not remove her from the screening group."
         }
       ]
     },
-    "clinicalPearl": "Pending clinical review. Tested objective: lung cancer screening eligibility.",
+    "clinicalPearl": "Lung-RADS 4A generally requires 3-month LDCT; consider PET/CT for a solid component ≥8 mm.",
     "references": [
       {
-        "title": "Source provenance only—item-specific clinical reference pending",
-        "organization": "PrepEd editorial source archive",
-        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
-        "year": 2026,
+        "title": "ACR Lung-RADS v2022 Assessment Categories and Management Recommendations",
+        "organization": "American College of Radiology",
+        "url": "https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/Lung-RADS",
+        "year": 2022,
+        "accessedOn": "2026-12-12"
+      },
+      {
+        "title": "ACR Lung-RADS v2022: Assessment Categories and Management Recommendations",
+        "organization": "CHEST",
+        "url": "https://journal.chestnet.org/article/S0012-3692%2823%2905673-8/fulltext",
+        "year": 2023,
         "accessedOn": "2026-12-12"
       }
     ],
     "taxonomy": {
       "subjectId": "population-health-screening-prevention",
-      "subtopic": "lung cancer screening eligibility",
+      "subtopic": "Lung-RADS 4A nodule management after screening LDCT",
       "bodySystems": [
         "multisystem"
       ],
