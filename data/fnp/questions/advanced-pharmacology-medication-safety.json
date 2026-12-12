@@ -4299,5 +4299,77 @@
       }
     },
     "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-1020",
+    "stem": "A 70-year-old patient with a mechanical heart valve takes warfarin. A urine culture confirms uncomplicated cystitis, and the organism is susceptible to both nitrofurantoin and trimethoprim-sulfamethoxazole. Which antibiotic is generally preferable from a medication-safety perspective?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nitrofurantoin, if renal function is adequate, because trimethoprim-sulfamethoxazole can substantially increase the INR with warfarin"
+      },
+      {
+        "id": "B",
+        "text": "Trimethoprim-sulfamethoxazole because it reliably lowers INR"
+      },
+      {
+        "id": "C",
+        "text": "Either drug without additional monitoring because antibiotics do not interact with warfarin"
+      },
+      {
+        "id": "D",
+        "text": "Stop warfarin for the entire antibiotic course without consulting the anticoagulation prescriber"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Trimethoprim-sulfamethoxazole can markedly increase warfarin effect and INR, increasing bleeding risk. For uncomplicated lower UTI, choose an effective alternative with less interaction when clinically appropriate; if an interacting antibiotic is necessary, coordinate warfarin management and arrange early, more frequent INR monitoring.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Trimethoprim-sulfamethoxazole generally increases, not decreases, INR in patients taking warfarin."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The interaction is clinically important and requires medication reconciliation and monitoring."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Warfarin interruption in a patient with a mechanical valve can cause valve thrombosis and must not be done without a coordinated plan."
+        }
+      ]
+    },
+    "clinicalPearl": "Avoid trimethoprim-sulfamethoxazole when a suitable alternative exists in warfarin-treated patients; if required, coordinate early INR monitoring and dose management.",
+    "references": [
+      {
+        "title": "Warfarin: Drug Interactions and Monitoring",
+        "organization": "U.S. Food and Drug Administration",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/009218s117lbl.pdf",
+        "year": 2017,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "antibiotic selection to minimize warfarin interaction and INR elevation",
+      "bodySystems": [
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
   }
 ]
