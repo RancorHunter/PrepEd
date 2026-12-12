@@ -6047,5 +6047,77 @@
       }
     },
     "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-1004",
+    "stem": "A 7-month-old infant has 3 days of cough, rhinorrhea, diffuse wheezing, and mild subcostal retractions. Oxygen saturation is 95% on room air, and the infant is feeding adequately. What is the most appropriate management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Supportive care with nasal suction, hydration, and monitoring; do not routinely use albuterol, corticosteroids, or antibiotics"
+      },
+      {
+        "id": "B",
+        "text": "Routine albuterol nebulizers and systemic corticosteroids for every infant"
+      },
+      {
+        "id": "C",
+        "text": "Start antibiotics for presumed bacterial pneumonia despite no focal findings"
+      },
+      {
+        "id": "D",
+        "text": "Obtain chest radiography and viral testing in every uncomplicated case"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Typical bronchiolitis in a well-appearing infant is managed supportively. Nasal suction and maintaining hydration are central. Routine bronchodilators, systemic corticosteroids, antibiotics, chest radiographs, and viral testing are not recommended in uncomplicated cases.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Antibiotics are not indicated without evidence of bacterial infection."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Routine imaging and viral testing can lead to unnecessary interventions and are not required in typical bronchiolitis."
+        },
+        {
+          "optionId": "D"
+        }
+      ]
+    },
+    "clinicalPearl": "Manage uncomplicated infant bronchiolitis with supportive care; avoid routine albuterol, systemic steroids, antibiotics, and imaging.",
+    "references": [
+      {
+        "title": "Bronchiolitis in Children: Diagnosis and Management",
+        "organization": "National Institute for Health and Care Excellence",
+        "url": "https://www.nice.org.uk/guidance/ng9",
+        "year": 2021,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "supportive management of uncomplicated infant bronchiolitis",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "infant"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
   }
 ]
