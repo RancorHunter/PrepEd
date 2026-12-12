@@ -132,7 +132,8 @@ Twenty questions do not state a patient age and therefore cannot be assigned a d
 ## Completed implementation artifacts in this review branch
 
 - `docs/clinical-review/fnp-801-1000-application-ready-replacements.json` contains schema-shaped, review-pending replacements for Q956, Q962, Q991, and Q994. The JSON was fetched back from GitHub and structurally checked for four options, one correct key, three distinct incorrect-option explanations, references, valid ID pattern, and permitted review status. These are not yet appended to the live category arrays.
-- `docs/clinical-review/fnp-801-1000-category-reclassification.csv` maps all 108 source questions currently carrying a generic Category 12 heading (Q846–850 and Q898–1000) to the most relevant PrepEd subject category and objective. The map is an editorial proposal and requires final confirmation during import.
+- `docs/clinical-review/fnp-801-1000-category-reclassification.csv` maps the 108 source questions carrying a generic Category 12 heading (Q846–850 and Q898–1000) to the most relevant PrepEd subject category and objective.
+- `docs/clinical-review/fnp-801-1000-full-category-mapping.csv` now provides a complete 200-row subject-category/objective mapping for every item Q801–1000. It was fetched back from GitHub and checked for exactly 200 unique question numbers, no missing numbers, no malformed rows, and only valid PrepEd category IDs. The mapping remains an editorial classification proposal and must be applied to the actual question records during import.
 - The source backup remains unchanged. The review artifacts do not constitute a completed application import or clinical sign-off.
 
 ## Remaining release gates
