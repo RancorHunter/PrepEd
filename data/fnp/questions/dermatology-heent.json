@@ -3698,75 +3698,75 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-DH-0837",
-    "stem": "A 19-year-old patient presents with an annular, scaly lesion with central clearing on the forearm. Which treatment is most appropriate for localized disease?",
+    "stem": "A 7-year-old child has patchy scalp hair loss with scale, broken hairs, and black dots. Posterior cervical lymph nodes are mildly enlarged. Which treatment is most appropriate for suspected tinea capitis?",
     "options": [
       {
         "id": "A",
-        "text": "Topical terbinafine"
+        "text": "An oral antifungal such as terbinafine or griseofulvin, selected for the likely organism and patient factors"
       },
       {
         "id": "B",
-        "text": "Topical corticosteroid alone"
+        "text": "Topical terbinafine cream alone"
       },
       {
         "id": "C",
-        "text": "Oral acyclovir"
+        "text": "Topical corticosteroid monotherapy"
       },
       {
         "id": "D",
-        "text": "Topical antibiotic ointment"
+        "text": "No treatment because scalp dermatophyte infection resolves without therapy"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "The presentation is consistent with tinea corporis, a superficial dermatophyte infection. Localized disease is generally treated with a topical antifungal.",
+      "correctAnswer": "Tinea capitis involves hair shafts and follicles; topical therapy alone does not reliably eradicate infection. Systemic antifungal therapy is required. Choice and duration depend on organism, weight, and response; adjunctive antifungal shampoo may reduce transmission but is not sufficient alone.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Steroids alone may mask or worsen fungal infection."
+          "whyIncorrect": "Topical creams do not adequately penetrate infected hair follicles and are not curative as monotherapy."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Treats selected viral infections."
+          "whyIncorrect": "Corticosteroids alone can worsen or mask fungal infection."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Does not treat dermatophytes."
+          "whyIncorrect": "Untreated tinea capitis can spread and may progress to inflammatory kerion and scarring alopecia."
         }
       ]
     },
-    "clinicalPearl": "This source item repeats localized tinea corporis. Replace it with scalp dermatophyte diagnosis and systemic treatment; not approved for learning use.",
+    "clinicalPearl": "Tinea capitis requires systemic antifungal treatment; topical agents or shampoo alone are inadequate.",
     "references": [
       {
-        "title": "Source provenance only—item-specific clinical reference pending",
-        "organization": "PrepEd editorial source archive",
-        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
-        "year": 2026,
+        "title": "Tinea Capitis",
+        "organization": "Merck Manual Professional Edition",
+        "url": "https://www.merckmanuals.com/professional/dermatologic-disorders/fungal-skin-infections/dermatophytosis",
+        "year": 2024,
         "accessedOn": "2026-12-12"
       }
     ],
     "taxonomy": {
       "subjectId": "dermatology-heent",
-      "subtopic": "REWRITE REQUIRED — tinea capitis systemic treatment",
+      "subtopic": "systemic treatment of tinea capitis involving hair shafts",
       "bodySystems": [
         "integumentary"
       ],
       "ageGroups": [
-        "adolescent"
+        "child"
       ],
       "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "diagnose"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "diagnosis"
+        "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "needs_revision"
+    "reviewStatus": "pending_clinical_review"
   },
   {
     "schemaVersion": "1.0.0",
