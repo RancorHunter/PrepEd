@@ -6545,5 +6545,77 @@
       }
     },
     "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-1014",
+    "stem": "A 52-year-old patient with type 2 diabetes started a new glucose-lowering medication 3 months ago. Hemoglobin A1c has decreased from 9.2% to 7.4%, the individualized goal is below 7%, and there has been no hypoglycemia or limiting adverse effect. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Review adherence and lifestyle, discuss the small remaining gap, and individualize whether to continue or intensify therapy based on benefits, risks, and patient preference"
+      },
+      {
+        "id": "B",
+        "text": "Stop the medication because A1c has improved"
+      },
+      {
+        "id": "C",
+        "text": "Declare treatment failure and immediately add multiple medications"
+      },
+      {
+        "id": "D",
+        "text": "Repeat A1c the next day to confirm the result"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "A1c is generally reassessed about every 3 months after a treatment change. The improvement is substantial but remains slightly above the stated individualized goal. Confirm adherence and preferences, then use shared decision-making to decide whether further intensification is appropriate.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Immediate multiple-drug escalation is not justified without assessing adherence, tolerability, and patient goals."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A1c reflects average glycemia over preceding months; repeating the next day adds no value."
+        },
+        {
+          "optionId": "D"
+        }
+      ]
+    },
+    "clinicalPearl": "Reassess A1c about every 3 months after therapy changes and individualize intensification to the patient's goal, response, and preferences.",
+    "references": [
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://diabetesjournals.org/care/issue/49/Supplement_1",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "three-month glycemic response assessment after diabetes medication change",
+      "bodySystems": [
+        "endocrine"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
   }
 ]
