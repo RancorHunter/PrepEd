@@ -5183,59 +5183,58 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-NP-0875",
-    "stem": "A 48-year-old patient reports a sudden, severe headache described as the worst headache of their life. The headache reached maximum intensity within seconds. Which action is most appropriate?",
+    "stem": "A 48-year-old patient presents 8 hours after a sudden, maximal-intensity headache. Neurologic examination is normal. Noncontrast head CT is negative, but clinical suspicion for subarachnoid hemorrhage remains high. Which diagnostic step is recommended?",
     "options": [
       {
         "id": "A",
-        "text": "Immediate emergency evaluation for subarachnoid hemorrhage and other vascular causes"
+        "text": "Lumbar puncture to evaluate for subarachnoid blood/xanthochromia"
       },
       {
         "id": "B",
-        "text": "Prescribe an over-the-counter analgesic and reassess in one week"
+        "text": "Discharge because a negative CT excludes subarachnoid hemorrhage at any time after onset"
       },
       {
         "id": "C",
-        "text": "Diagnose tension headache"
+        "text": "Routine outpatient MRI in 6 weeks"
       },
       {
         "id": "D",
-        "text": "Recommend increased caffeine intake"
+        "text": "Treat as migraine without further evaluation"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "A thunderclap headache requires emergency evaluation for subarachnoid hemorrhage and other dangerous causes. Initial evaluation commonly includes urgent noncontrast head CT, with further testing based on timing and findings.",
+      "correctAnswer": "For acute severe headache presenting more than 6 hours after onset, the 2023 AHA/ASA guideline recommends noncontrast CT and, if negative, lumbar puncture to diagnose or exclude aneurysmal subarachnoid hemorrhage when suspicion remains.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Delays potentially lifesaving evaluation."
+          "whyIncorrect": "The high sensitivity of CT within 6 hours does not apply to later presentations; a negative CT after 6 hours requires further evaluation when suspicion remains."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "A sudden maximal-onset headache is not typical of tension headache."
+          "whyIncorrect": "Delayed outpatient imaging is unsafe when a sentinel or aneurysmal hemorrhage is possible."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Does not address the emergency differential."
+          "whyIncorrect": "A normal neurologic examination does not exclude subarachnoid hemorrhage."
         }
       ]
     },
-    "clinicalPearl": "Pending clinical review. Tested objective: thunderclap headache.",
+    "clinicalPearl": "For suspected aneurysmal SAH presenting more than 6 hours after onset, a negative noncontrast CT should be followed by LP when suspicion remains.",
     "references": [
       {
-        "title": "Source provenance only—item-specific clinical reference pending",
-        "organization": "PrepEd editorial source archive",
-        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
-        "year": 2026,
+        "title": "2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage",
+        "organization": "American Heart Association/American Stroke Association",
+        "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000436",
+        "year": 2023,
         "accessedOn": "2026-12-12"
       }
     ],
     "taxonomy": {
       "subjectId": "neurology-psychiatry",
-      "subtopic": "thunderclap headache",
+      "subtopic": "subarachnoid hemorrhage workup after negative CT beyond six hours",
       "bodySystems": [
-        "neurological",
-        "psychiatric"
+        "neurological"
       ],
       "ageGroups": [
         "middle-adult"
