@@ -202,7 +202,7 @@ test("metadata authored counts match all stored questions", () => {
     total += questions.length;
   }
   assert.equal(total, metadata.categories.reduce((sum, category) => sum + category.authoredCount, 0));
-  assert.ok(total <= metadata.targetQuestionCount);
+  assert.equal(metadata.initialMilestoneCount, 1000);\n  assert.equal(metadata.maximumQuestionCount, null);\n  assert.match(metadata.expansionPolicy, /No fixed maximum/);
 });
 
 test("every question explains exactly the three incorrect options once", () => {
