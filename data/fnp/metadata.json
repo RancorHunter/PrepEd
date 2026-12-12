@@ -1,7 +1,6 @@
 {
   "questionBankVersion": "1.0.0",
   "schema": "data/fnp/schema/question.schema.json",
-  "targetQuestionCount": 1000,
   "allocationStatus": "in_progress",
   "certifications": {
     "aanpcbFnpC": "data/fnp/blueprints/aanpcb-fnp-c.json",
@@ -108,5 +107,8 @@
     "needs_revision"
   ],
   "releasePolicy": "Only approved_for_release questions are eligible for standard learner sessions. Software validation is not clinical review.",
-  "note": "The 1,000-item subject allocation is PrepEd's content plan, not an official certification blueprint. Every item has independent AANPCB and ANCC mapping."
+  "note": "The original 1,000-item subject allocation is PrepEd's initial authoring baseline, not an official certification blueprint or a hard maximum. Every item has independent AANPCB and ANCC mapping.",
+  "initialMilestoneCount": 1000,
+  "maximumQuestionCount": null,
+  "expansionPolicy": "No fixed maximum. Expand beyond the 1,000-item milestone when needed to close meaningful AANPCB/ANCC blueprint or life-span coverage gaps; do not add low-value or duplicate questions merely to increase count."
 }
