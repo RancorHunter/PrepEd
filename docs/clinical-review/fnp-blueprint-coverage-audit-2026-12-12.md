@@ -8,7 +8,7 @@ All 200 imported records have:
 - A subject category and unique subtopic mapping.
 - One AANPCB life-span age tag (neutral ages were added to 19 originally age-unspecified stems; Q807 was also rewritten with an explicit age).
 - Separate preliminary AANPCB and ANCC primary-domain mappings.
-- A source-provenance reference. **This is not a clinical reference.** 80 questions in Q801–1000 and all 20 expansion items now have item-specific clinical citations; the remaining 120 imported items require authoritative, item-specific clinical references.
+- A source-provenance reference. **This is not a clinical reference.** 93 questions in Q801–1000 and all 20 expansion items now have item-specific clinical citations; the remaining 107 imported items require authoritative, item-specific clinical references.
 - Four options, one keyed answer, and three distractor explanations.
 
 The question records are marked eligible for their exam-domain classifications, but their review statuses prevent release. The development preview can load all 1,000; normal release mode remains closed until clinical approval.
