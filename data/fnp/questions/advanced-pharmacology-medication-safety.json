@@ -4332,11 +4332,11 @@
         },
         {
           "optionId": "C",
-          "whyIncorrect": "The interaction is clinically important and requires medication reconciliation and monitoring."
+          "whyIncorrect": "The interaction is clinically important and requires medication reconciliation and INR monitoring."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Warfarin interruption in a patient with a mechanical valve can cause valve thrombosis and must not be done without a coordinated plan."
+          "whyIncorrect": "Interrupting warfarin in a patient with a mechanical valve can cause valve thrombosis and must not occur without a coordinated plan."
         }
       ]
     },
@@ -4367,7 +4367,8 @@
         "practiceDomain": "plan"
       },
       "anccFnpBc": {
-        "eligible": true
+        "eligible": true,
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "pending_clinical_review"
