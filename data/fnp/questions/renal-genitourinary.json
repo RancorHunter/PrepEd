@@ -5128,63 +5128,63 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-RGU-0883",
-    "stem": "A 31-year-old patient presents with dysuria, urinary frequency, and urgency. The patient is afebrile and denies flank pain. Urinalysis demonstrates leukocyte esterase and nitrites. Which diagnosis is most likely?",
+    "stem": "An 82-year-old woman in a long-term care facility has a urine culture obtained during routine testing that grows Escherichia coli. She has no dysuria, urgency, frequency, suprapubic pain, flank pain, fever, or hemodynamic instability. What is the most appropriate management?",
     "options": [
       {
         "id": "A",
-        "text": "Acute uncomplicated cystitis"
+        "text": "Do not prescribe antibiotics; observe and evaluate only if localizing or systemic symptoms develop"
       },
       {
         "id": "B",
-        "text": "Acute pyelonephritis"
+        "text": "Prescribe a fluoroquinolone for 7 days"
       },
       {
         "id": "C",
-        "text": "Nephrotic syndrome"
+        "text": "Prescribe suppressive antibiotics indefinitely"
       },
       {
         "id": "D",
-        "text": "Renal cell carcinoma"
+        "text": "Repeat urine cultures weekly until sterile"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Dysuria, frequency, urgency, and supportive urinalysis without systemic or upper-tract symptoms are consistent with acute uncomplicated cystitis in an otherwise healthy nonpregnant woman.",
+      "correctAnswer": "This is asymptomatic bacteriuria. IDSA recommends against screening for or treating asymptomatic bacteriuria in older long-term-care residents because treatment offers no demonstrated benefit and increases adverse drug effects, C. difficile infection, and antimicrobial resistance.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Usually includes fever, flank pain, or systemic illness."
+          "whyIncorrect": "Antibiotics are not indicated without urinary symptoms or systemic signs of infection."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Is characterized by significant proteinuria and edema."
+          "whyIncorrect": "Suppressive therapy exposes the patient to harm without benefit."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "May cause hematuria but does not typically produce this acute lower urinary syndrome."
+          "whyIncorrect": "Routine repeat cultures are not indicated in an asymptomatic patient."
         }
       ]
     },
-    "clinicalPearl": "Pending clinical review. Tested objective: acute uncomplicated cystitis.",
+    "clinicalPearl": "Do not treat asymptomatic bacteriuria in older adults or long-term-care residents unless a specific exception applies, such as pregnancy or selected invasive urologic procedures.",
     "references": [
       {
-        "title": "Source provenance only—item-specific clinical reference pending",
-        "organization": "PrepEd editorial source archive",
-        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
-        "year": 2026,
+        "title": "IDSA 2019 Clinical Practice Guideline Update for the Management of Asymptomatic Bacteriuria",
+        "organization": "Infectious Diseases Society of America",
+        "url": "https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria/",
+        "year": 2019,
         "accessedOn": "2026-12-12"
       }
     ],
     "taxonomy": {
       "subjectId": "renal-genitourinary",
-      "subtopic": "acute uncomplicated cystitis",
+      "subtopic": "asymptomatic bacteriuria in older long-term-care residents",
       "bodySystems": [
         "genitourinary-and-renal"
       ],
       "ageGroups": [
-        "young-adult"
+        "older-adult"
       ],
-      "difficulty": "hard"
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
@@ -5201,56 +5201,56 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-RGU-0884",
-    "stem": "A 68-year-old patient reports weak urinary stream, hesitancy, nocturia, and incomplete bladder emptying. Digital rectal examination reveals a symmetrically enlarged, smooth prostate. Which diagnosis is most likely?",
+    "stem": "A 68-year-old man has bothersome lower urinary tract symptoms despite lifestyle measures. Ultrasound estimates prostate volume at 55 mL, and PSA is 2.4 ng/mL after appropriate evaluation. He wants medication that reduces the risk of future urinary retention and BPH-related surgery, understanding that benefit develops gradually. Which medication class is most appropriate?",
     "options": [
       {
         "id": "A",
-        "text": "Benign prostatic hyperplasia"
+        "text": "A 5-alpha-reductase inhibitor such as finasteride"
       },
       {
         "id": "B",
-        "text": "Acute prostatitis"
+        "text": "An antibiotic such as ciprofloxacin"
       },
       {
         "id": "C",
-        "text": "Prostate cancer confirmed by examination"
+        "text": "An antimuscarinic as sole therapy despite prominent obstruction"
       },
       {
         "id": "D",
-        "text": "Testicular torsion"
+        "text": "A loop diuretic"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Lower urinary tract symptoms with a symmetrically enlarged, smooth prostate are consistent with BPH. Evaluation should consider symptom severity, urinalysis, complications, and patient preferences.",
+      "correctAnswer": "A 5-alpha-reductase inhibitor is appropriate for LUTS/BPH with demonstrable prostate enlargement (for example, volume >30 g or PSA >1.5 ng/mL). It reduces prostate volume and the risk of progression, acute urinary retention, and surgery, but symptom improvement is gradual. Discuss sexual adverse effects and the approximately 50% reduction in measured PSA during treatment.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Usually causes pain, tenderness, and often systemic infectious symptoms."
+          "whyIncorrect": "Antibiotics are not indicated without evidence of bacterial prostatitis or UTI."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "A digital rectal examination cannot establish or exclude prostate cancer."
+          "whyIncorrect": "Antimuscarinics may help selected storage symptoms but do not reduce prostate size or progression risk and require attention to retention risk."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Causes acute scrotal pain and is a surgical emergency."
+          "whyIncorrect": "Loop diuretics do not treat prostatic obstruction and may worsen urinary frequency."
         }
       ]
     },
-    "clinicalPearl": "Pending clinical review. Tested objective: benign prostatic hyperplasia.",
+    "clinicalPearl": "Use a 5-alpha-reductase inhibitor for symptomatic BPH with prostate enlargement; counsel that onset is slow and PSA values are reduced by about half.",
     "references": [
       {
-        "title": "Source provenance only—item-specific clinical reference pending",
-        "organization": "PrepEd editorial source archive",
-        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
-        "year": 2026,
+        "title": "Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA Guideline Amendment 2023",
+        "organization": "American Urological Association",
+        "url": "https://www.auanet.org/documents/Guidelines/PDF/2023%20Guidelines/BPH%20Unabridged%2009-05-23%20Final.pdf",
+        "year": 2023,
         "accessedOn": "2026-12-12"
       }
     ],
     "taxonomy": {
       "subjectId": "renal-genitourinary",
-      "subtopic": "benign prostatic hyperplasia",
+      "subtopic": "5-alpha-reductase inhibitor selection for enlarged prostate and progression prevention",
       "bodySystems": [
         "genitourinary-and-renal"
       ],
