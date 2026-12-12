@@ -6191,5 +6191,76 @@
       }
     },
     "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-1017",
+    "stem": "A 71-year-old patient with COPD was discharged on supplemental oxygen after an exacerbation. At a stable follow-up visit 6 weeks later, resting room-air oxygen saturation is 92%, and the patient reports improved exercise tolerance. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reassess oxygen requirement after recovery, including resting and exertional oxygenation, and discontinue oxygen if criteria are no longer met"
+      },
+      {
+        "id": "B",
+        "text": "Continue oxygen indefinitely because it was prescribed at discharge"
+      },
+      {
+        "id": "C",
+        "text": "Increase oxygen flow without reassessing saturation or symptoms"
+      },
+      {
+        "id": "D",
+        "text": "Stop all COPD maintenance inhalers because oxygenation has improved"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Oxygen needs may improve after an acute COPD exacerbation. Reassess oxygenation after stabilization, commonly within 1–3 months, and discontinue long-term oxygen if the patient no longer meets criteria. Avoid unnecessary oxygen exposure and ensure ongoing evidence-based COPD therapy.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Increasing oxygen without assessment can cause harm, particularly in patients at risk for hypercapnia."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Improved oxygenation does not remove the need for maintenance COPD treatment."
+        },
+        {
+          "optionId": "D"
+        }
+      ]
+    },
+    "clinicalPearl": "Reassess oxygen need after COPD exacerbation recovery; discontinue supplemental oxygen if stable-state criteria are no longer met.",
+    "references": [
+      {
+        "title": "Home Oxygen Therapy for Adults with Chronic Lung Disease: An Official ATS Clinical Practice Guideline",
+        "organization": "American Thoracic Society",
+        "url": "https://www.atsjournals.org/doi/10.1164/rccm.202009-3608ST",
+        "year": 2020,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "reassessment of oxygen requirement after COPD exacerbation",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
   }
 ]
