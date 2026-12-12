@@ -5818,56 +5818,63 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-RI-0947",
-    "stem": "A 72-year-old man with chronic obstructive pulmonary disease presents with worsening dyspnea, increased sputum volume, and purulent sputum for three days. Oxygen saturation is 89% on room air, compared with his usual 93%. He is alert and hemodynamically stable. Which initial treatment approach is most appropriate?",
+    "stem": "A 72-year-old patient with stable COPD is reassessed 8 weeks after recovery from an exacerbation. Resting room-air oxygen saturation is 86% on repeated measurements, and arterial PaO2 is 54 mm Hg. Which long-term management is indicated?",
     "options": [
       {
         "id": "A",
-        "text": "Short-acting inhaled bronchodilators, systemic corticosteroids when appropriate, controlled oxygen, and antibiotics when indicated"
+        "text": "Prescribe long-term oxygen therapy for at least 15 hours per day and reassess oxygen need after stabilization"
       },
       {
         "id": "B",
-        "text": "High-flow oxygen targeting 100% saturation in every patient"
+        "text": "Prescribe oxygen only during acute exacerbations"
       },
       {
         "id": "C",
-        "text": "Routine long-term oral corticosteroids"
+        "text": "Avoid oxygen because it is contraindicated in all patients with COPD"
       },
       {
         "id": "D",
-        "text": "Immediate lung transplantation evaluation as the only intervention"
+        "text": "Prescribe oxygen only if saturation falls below 70%"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "The presentation suggests an acute COPD exacerbation. Initial management includes short-acting beta-agonist therapy with or without a short-acting anticholinergic, systemic corticosteroids for an appropriate short course, and controlled supplemental oxygen. In patients at risk of hypercapnic respiratory failure, oxygen is generally titrated to a target saturation of 88–92% pending further assessment. Antibiotics are appropriate when increased sputum purulence accompanies other cardinal symptoms or when ventilatory support is required. Severe cases may require hospital assessment and blood gas evaluation. Why the other options are incorrect:",
+      "correctAnswer": "Stable COPD with severe chronic resting hypoxemia (PaO2 ≤55 mm Hg or SpO2 ≤88%) is an indication for long-term oxygen therapy, generally for at least 15 hours daily. Reassess after an exacerbation because oxygen needs may improve as the patient stabilizes; titrate and monitor for hypercapnia when relevant.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Excessive oxygen can worsen hypercapnia in susceptible patients."
+          "whyIncorrect": "Long-term oxygen is indicated for severe chronic resting hypoxemia, not only during exacerbations."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Long-term systemic corticosteroids are generally avoided because of substantial adverse effects."
+          "whyIncorrect": "Oxygen is not contraindicated in COPD; it should be prescribed and titrated appropriately."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Lung transplantation is not the immediate treatment for an acute exacerbation."
+          "whyIncorrect": "Waiting for profound desaturation is unsafe; guideline thresholds are substantially higher."
         }
       ]
     },
-    "clinicalPearl": "This source item repeats COPD exacerbation treatment. Replace it with stable-state oxygen eligibility and reassessment; not approved for learning use.",
+    "clinicalPearl": "Stable COPD with resting SpO2 ≤88% or PaO2 ≤55 mm Hg qualifies for long-term oxygen therapy; reassess after recovery from exacerbation.",
     "references": [
       {
-        "title": "Source provenance only—item-specific clinical reference pending",
-        "organization": "PrepEd editorial source archive",
-        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "title": "Home Oxygen Therapy for Adults with Chronic Lung Disease: An Official ATS Clinical Practice Guideline",
+        "organization": "American Thoracic Society",
+        "url": "https://www.atsjournals.org/doi/10.1164/rccm.202009-3608ST",
+        "year": 2020,
+        "accessedOn": "2026-12-12"
+      },
+      {
+        "title": "GOLD 2026 Report",
+        "organization": "Global Initiative for Chronic Obstructive Lung Disease",
+        "url": "https://goldcopd.org/2026-gold-report/",
         "year": 2026,
         "accessedOn": "2026-12-12"
       }
     ],
     "taxonomy": {
       "subjectId": "respiratory-infectious",
-      "subtopic": "REWRITE REQUIRED — long-term oxygen therapy eligibility in stable COPD",
+      "subtopic": "long-term oxygen therapy eligibility in stable COPD",
       "bodySystems": [
         "respiratory"
       ],
@@ -5879,14 +5886,14 @@
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "plan"
+        "practiceDomain": "assess"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "implementation"
+        "contentDomain": "assessment"
       }
     },
-    "reviewStatus": "needs_revision"
+    "reviewStatus": "pending_clinical_review"
   },
   {
     "schemaVersion": "1.0.0",
