@@ -6182,14 +6182,15 @@
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Dose escalation does not reverse the hemodynamic effect and may increase adverse effects."
+          "whyIncorrect": "A modest early eGFR dip is expected and does not by itself require discontinuation."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "NSAIDs can worsen kidney perfusion and precipitate acute kidney injury."
+          "whyIncorrect": "Doubling the dose does not reverse the hemodynamic effect and may increase adverse effects."
         },
         {
-          "optionId": "D"
+          "optionId": "D",
+          "whyIncorrect": "NSAIDs can worsen renal perfusion and precipitate acute kidney injury."
         }
       ]
     },
@@ -6220,7 +6221,8 @@
         "practiceDomain": "evaluate"
       },
       "anccFnpBc": {
-        "eligible": true
+        "eligible": true,
+        "contentDomain": "evaluation"
       }
     },
     "reviewStatus": "pending_clinical_review"
