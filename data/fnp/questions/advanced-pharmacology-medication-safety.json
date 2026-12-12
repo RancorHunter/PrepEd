@@ -3640,5 +3640,662 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0843",
+    "stem": "A patient taking warfarin presents with an INR of 6.2 and no active bleeding. What is the most appropriate management principle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assess bleeding risk, hold warfarin as appropriate, and manage according to the INR and clinical context"
+      },
+      {
+        "id": "B",
+        "text": "Double the next warfarin dose"
+      },
+      {
+        "id": "C",
+        "text": "Add aspirin routinely"
+      },
+      {
+        "id": "D",
+        "text": "Ignore the result because the patient has no symptoms"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "A markedly supratherapeutic INR requires prompt assessment and individualized management. For an INR between 4.5 and 10 without bleeding, temporary warfarin interruption is generally considered; routine vitamin K is not indicated for every patient.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Increases bleeding risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Adds bleeding risk without a clear indication."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A high INR can increase bleeding risk even without current symptoms."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: warfarin-associated elevated INR without bleeding.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "warfarin-associated elevated INR without bleeding",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "age-not-specified"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0844",
+    "stem": "A patient with hypertension is prescribed spironolactone. Which laboratory abnormality is most important to monitor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hyperkalemia"
+      },
+      {
+        "id": "B",
+        "text": "Hypoglycemia"
+      },
+      {
+        "id": "C",
+        "text": "Hypernatremia"
+      },
+      {
+        "id": "D",
+        "text": "Increased hemoglobin"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Spironolactone is a potassium-sparing mineralocorticoid receptor antagonist and can cause hyperkalemia, particularly in patients with renal impairment or concomitant renin-angiotensin system medications.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Is not a typical direct adverse effect."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Is not the characteristic electrolyte concern."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Is not a typical medication-related complication."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: spironolactone monitoring.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "spironolactone monitoring",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "age-not-specified"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0845",
+    "stem": "A patient taking an opioid for chronic pain is also prescribed a benzodiazepine. Which safety concern is most important?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increased risk of respiratory depression and overdose"
+      },
+      {
+        "id": "B",
+        "text": "Increased risk of iron deficiency"
+      },
+      {
+        "id": "C",
+        "text": "Reduced risk of sedation"
+      },
+      {
+        "id": "D",
+        "text": "Improved respiratory drive"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Combining opioids with benzodiazepines can produce additive central nervous system depression and increase the risk of respiratory depression, profound sedation, and overdose.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Is not the primary interaction concern."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Sedation risk increases rather than decreases."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Respiratory drive may be suppressed."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: opioid and benzodiazepine safety (rewrite objective).",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "opioid and benzodiazepine safety (rewrite objective)",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "age-not-specified"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "needs_revision"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0895",
+    "stem": "A 64-year-old patient taking levothyroxine reports palpitations and insomnia. TSH is suppressed and free T4 is elevated. Which action is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assess for excessive thyroid hormone replacement and adjust the dose as clinically indicated"
+      },
+      {
+        "id": "B",
+        "text": "Increase the levothyroxine dose"
+      },
+      {
+        "id": "C",
+        "text": "Add an iron supplement to increase thyroid hormone levels"
+      },
+      {
+        "id": "D",
+        "text": "Discontinue all monitoring"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Suppressed TSH and elevated free T4 in a patient taking levothyroxine suggest over-replacement. Dose adjustment and follow-up thyroid testing are appropriate, considering age, cardiac risk, and clinical status.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Could worsen iatrogenic thyrotoxicosis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Iron can impair levothyroxine absorption when taken together."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Monitoring is necessary to prevent complications."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: levothyroxine over-replacement.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "levothyroxine over-replacement",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0896",
+    "stem": "A patient taking an SSRI develops agitation, diaphoresis, diarrhea, hyperreflexia, and inducible clonus after starting another serotonergic medication. Which adverse reaction is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Serotonin syndrome"
+      },
+      {
+        "id": "B",
+        "text": "Neuroleptic malignant syndrome"
+      },
+      {
+        "id": "C",
+        "text": "Anticholinergic toxicity"
+      },
+      {
+        "id": "D",
+        "text": "Opioid withdrawal"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Serotonergic medication exposure with agitation, autonomic symptoms, hyperreflexia, and clonus strongly suggests serotonin syndrome. Stop offending agents and arrange urgent assessment and supportive treatment.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Typically involves severe rigidity, hyperthermia, and elevated creatine kinase, often after dopamine antagonist exposure."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Typically causes dry skin, urinary retention, mydriasis, and reduced bowel sounds."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Usually causes mydriasis, yawning, piloerection, and gastrointestinal symptoms."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: serotonin syndrome (rewrite objective).",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "serotonin syndrome (rewrite objective)",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "age-not-specified"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "needs_revision"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0897",
+    "stem": "A patient with type 2 diabetes taking an SGLT2 inhibitor presents with nausea, abdominal pain, and rapid breathing. Blood glucose is 185 mg/dL, bicarbonate is decreased, and serum ketones are elevated. Which condition should be suspected?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Euglycemic diabetic ketoacidosis"
+      },
+      {
+        "id": "B",
+        "text": "Hyperosmolar hyperglycemic state"
+      },
+      {
+        "id": "C",
+        "text": "Simple medication-related hypoglycemia"
+      },
+      {
+        "id": "D",
+        "text": "Uncomplicated gastroesophageal reflux"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "SGLT2 inhibitors are associated with ketoacidosis that may occur without marked hyperglycemia. The combination of symptoms, ketones, and metabolic acidosis requires emergency evaluation and treatment.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Usually involves more profound hyperglycemia and hyperosmolality with limited ketosis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Glucose is not low, and the acidosis and ketones require a different explanation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Does not explain metabolic acidosis and ketonemia."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: SGLT2-associated euglycemic DKA.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "SGLT2-associated euglycemic DKA",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "age-not-specified"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0940",
+    "stem": "A 58-year-old woman with hypertension is prescribed lisinopril. Two weeks later, she develops swelling of the lips and tongue without urticaria. She reports difficulty swallowing but is currently maintaining oxygen saturation. Which action is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Discontinue lisinopril and arrange emergency evaluation of the airway"
+      },
+      {
+        "id": "B",
+        "text": "Continue lisinopril and prescribe an oral antihistamine"
+      },
+      {
+        "id": "C",
+        "text": "Reduce the lisinopril dose and monitor at home"
+      },
+      {
+        "id": "D",
+        "text": "Add a second ACE inhibitor"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "ACE inhibitor-associated angioedema can occur even after prolonged therapy and may involve the tongue, lips, pharynx, or larynx. Airway compromise is potentially fatal. The ACE inhibitor must be discontinued permanently, and urgent emergency assessment is required when tongue swelling or swallowing difficulty is present. Standard allergic reaction treatments may be ineffective because ACE inhibitor angioedema is largely bradykinin-mediated. Future ACE inhibitor use is contraindicated. Why the other options are incorrect:",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Antihistamines alone are not adequate management for potentially life-threatening ACE inhibitor angioedema."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Dose reduction does not eliminate the risk of recurrent angioedema."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Combining ACE inhibitors is unsafe and does not address the adverse reaction."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: ACE-inhibitor-associated angioedema.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "ACE-inhibitor-associated angioedema",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0942",
+    "stem": "A 67-year-old man with chronic kidney disease and hypertension is prescribed spironolactone for resistant hypertension. Ten days later, laboratory results show potassium of 6.2 mEq/L and creatinine has increased significantly from baseline. He feels weak. Which action is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue spironolactone and repeat laboratory testing in three months"
+      },
+      {
+        "id": "B",
+        "text": "Hold spironolactone and arrange urgent evaluation and management of hyperkalemia"
+      },
+      {
+        "id": "C",
+        "text": "Increase spironolactone to improve blood pressure control"
+      },
+      {
+        "id": "D",
+        "text": "Add potassium supplementation"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Spironolactone can cause clinically significant hyperkalemia, particularly in patients with impaired kidney function. A potassium level of 6.2 mEq/L with weakness and worsening renal function requires urgent assessment, including an ECG and evaluation for acute kidney injury. The medication should be held while hyperkalemia is addressed. Additional management depends on ECG findings, potassium level, and clinical stability. Why the other options are incorrect:",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Delaying evaluation risks potentially fatal cardiac arrhythmias."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Increasing spironolactone would worsen potassium retention."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Potassium supplementation is contraindicated in this setting."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: spironolactone-associated hyperkalemia.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "spironolactone-associated hyperkalemia",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-APM-0964",
+    "stem": "A 70-year-old man with atrial fibrillation takes apixaban. He is scheduled for an elective procedure with a substantial bleeding risk. His renal function is moderately reduced. Which approach is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Develop a procedure-specific interruption plan based on bleeding risk, renal function, and thromboembolic risk"
+      },
+      {
+        "id": "B",
+        "text": "Continue apixaban without modification for every procedure"
+      },
+      {
+        "id": "C",
+        "text": "Stop apixaban permanently"
+      },
+      {
+        "id": "D",
+        "text": "Replace apixaban with aspirin for the week before surgery in every patient"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Periprocedural anticoagulation management requires balancing bleeding risk against thromboembolic risk. The timing of apixaban interruption depends on the procedure, renal function, and individual patient factors. Routine heparin bridging is generally not recommended for most patients taking direct oral anticoagulants. Resumption should occur after adequate hemostasis, with timing individualized according to procedural bleeding risk. Why the other options are incorrect:",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Continuing anticoagulation through every procedure can create unacceptable bleeding risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Permanent discontinuation unnecessarily exposes the patient to thromboembolism."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Aspirin does not provide equivalent stroke prevention for atrial fibrillation and is not a universal substitute."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: peri-procedural apixaban management (rewrite to nonduplicate objective).",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "peri-procedural apixaban management (rewrite to nonduplicate objective)",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "needs_revision"
   }
 ]
