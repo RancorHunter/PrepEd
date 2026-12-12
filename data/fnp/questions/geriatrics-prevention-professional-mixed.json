@@ -3573,5 +3573,589 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPM-0840",
+    "stem": "An 82-year-old patient reports two falls in the previous six months. The patient takes several antihypertensive medications and a sedative. What is the most appropriate initial approach?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Perform a multifactorial fall-risk assessment, including medication review, gait, balance, vision, and orthostatic blood pressure"
+      },
+      {
+        "id": "B",
+        "text": "Recommend complete bed rest"
+      },
+      {
+        "id": "C",
+        "text": "Add another sedative for sleep"
+      },
+      {
+        "id": "D",
+        "text": "Reassure the patient that falls are inevitable with aging"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Recurrent falls require evaluation of modifiable risk factors, including medication effects, orthostatic hypotension, mobility, vision, and environmental hazards.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Promotes deconditioning and further fall risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "May worsen sedation and increase fall risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Dismisses potentially preventable injuries."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: falls risk assessment.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "falls risk assessment",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPM-0841",
+    "stem": "A 76-year-old patient has progressive memory difficulty affecting medication management and finances. Which next step is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Evaluate cognition, functional status, medications, mood, and potentially reversible contributors"
+      },
+      {
+        "id": "B",
+        "text": "Diagnose dementia without further assessment"
+      },
+      {
+        "id": "C",
+        "text": "Assume the changes are normal aging"
+      },
+      {
+        "id": "D",
+        "text": "Immediately prescribe an antipsychotic"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Cognitive impairment affecting instrumental activities of daily living warrants a structured evaluation. Consider medication effects, depression, metabolic abnormalities, sensory impairment, and neurodegenerative disease.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Requires a more complete assessment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Functional decline is not an inevitable part of normal aging."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antipsychotics are not routine treatment for memory impairment and carry important risks."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: cognitive decline assessment.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "cognitive decline assessment",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPM-0842",
+    "stem": "A 67-year-old patient asks whether colorectal cancer screening is still necessary. The patient has never been screened and has no symptoms or major hereditary risk factors. Which response is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Discuss screening options and individual benefits and risks, recognizing that routine screening is recommended through age 75"
+      },
+      {
+        "id": "B",
+        "text": "Explain that screening is contraindicated after age 50"
+      },
+      {
+        "id": "C",
+        "text": "Recommend colonoscopy every year for all patients"
+      },
+      {
+        "id": "D",
+        "text": "Explain that screening is unnecessary because the patient has no symptoms"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Average-risk colorectal cancer screening is recommended for adults ages 45–75. Screening decisions should account for prior screening history, health status, and patient preferences.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Incorrectly excludes eligible older adults."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Annual colonoscopy is not a standard screening interval."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Screening is intended to detect disease before symptoms occur."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: colorectal cancer screening.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "colorectal cancer screening",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPM-0891",
+    "stem": "A 79-year-old patient taking several medications reports dizziness when standing. Blood pressure is 138/78 mmHg while supine and 112/64 mmHg after standing for three minutes. Which finding is present?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Orthostatic hypotension"
+      },
+      {
+        "id": "B",
+        "text": "Hypertensive emergency"
+      },
+      {
+        "id": "C",
+        "text": "Normal blood pressure response"
+      },
+      {
+        "id": "D",
+        "text": "Isolated systolic hypertension"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Orthostatic hypotension is defined by a sustained decrease in systolic blood pressure of at least 20 mmHg or diastolic pressure of at least 10 mmHg within three minutes of standing. Medication review and assessment for volume depletion and autonomic dysfunction are important.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Requires severe hypertension with acute target-organ injury."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The blood pressure reduction meets diagnostic criteria."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Does not describe the positional blood pressure change."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: orthostatic hypotension and falls.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "orthostatic hypotension and falls",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPM-0892",
+    "stem": "A 75-year-old patient with osteoporosis asks about reducing fracture risk. Which intervention is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Weight-bearing and resistance exercise, adequate calcium and vitamin D intake, fall prevention, and appropriate pharmacologic treatment based on fracture risk"
+      },
+      {
+        "id": "B",
+        "text": "Avoid all physical activity"
+      },
+      {
+        "id": "C",
+        "text": "Stop all calcium-containing foods"
+      },
+      {
+        "id": "D",
+        "text": "Use prolonged bed rest to protect the bones"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Osteoporosis management combines lifestyle measures, adequate nutritional intake, fall prevention, and pharmacotherapy when fracture risk or diagnostic criteria indicate treatment.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Promotes muscle and bone loss."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Inadequate calcium intake may worsen bone health."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Increases deconditioning and fall risk."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: osteoporosis fracture prevention.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "osteoporosis fracture prevention",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPM-0893",
+    "stem": "A 66-year-old patient who has never smoked asks whether abdominal aortic aneurysm screening is necessary. The patient has no family history of AAA. Which recommendation is most consistent with USPSTF guidance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Routine one-time screening is not recommended for never-smoking men without other risk factors"
+      },
+      {
+        "id": "B",
+        "text": "Annual abdominal ultrasound is required for all adults older than 60"
+      },
+      {
+        "id": "C",
+        "text": "CT screening is recommended every year for all women"
+      },
+      {
+        "id": "D",
+        "text": "Screening is required every six months regardless of risk"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends one-time ultrasound screening for AAA in men aged 65–75 who have ever smoked, selective screening for men in that age group who have never smoked, and recommends against routine screening in women who have never smoked and have no family history. Individual risk factors and other guideline recommendations may alter the clinical discussion.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Overstates screening recommendations."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Routine annual CT screening is not recommended."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Does not reflect evidence-based screening intervals."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: abdominal aortic aneurysm screening.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "abdominal aortic aneurysm screening",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPM-0894",
+    "stem": "An 81-year-old patient has a new prescription for a medication with significant anticholinergic properties. The patient also takes several sedatives and reports constipation and confusion. Which concern is most important?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increased risk of cognitive impairment, falls, and anticholinergic adverse effects"
+      },
+      {
+        "id": "B",
+        "text": "Reduced risk of urinary retention"
+      },
+      {
+        "id": "C",
+        "text": "Improved attention and memory"
+      },
+      {
+        "id": "D",
+        "text": "Reduced medication-related fall risk"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Anticholinergic medications can contribute to confusion, constipation, urinary retention, blurred vision, and falls in older adults. Medication review and deprescribing of inappropriate agents should be considered.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Anticholinergic medications can worsen urinary retention."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "These medications may impair cognition."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Sedative and anticholinergic burden can increase fall risk."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: anticholinergic burden and deprescribing.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "anticholinergic burden and deprescribing",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPM-0981",
+    "stem": "A 68-year-old man presents for a routine visit. During the interview, he becomes tearful and reports that his adult son frequently threatens him, takes his money, and prevents him from accessing his medications. He asks the clinician not to tell anyone because he is afraid of retaliation. Which response is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Interview the patient privately, assess immediate safety and decision-making capacity, and follow applicable reporting requirements"
+      },
+      {
+        "id": "B",
+        "text": "Confront the son immediately in the examination room"
+      },
+      {
+        "id": "C",
+        "text": "Ignore the disclosure because the patient is an adult"
+      },
+      {
+        "id": "D",
+        "text": "Discharge the patient without documenting the concern"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The disclosure raises concern for elder abuse, including psychological abuse, financial exploitation, and neglect. The clinician should interview the patient privately, document objective findings and statements, assess immediate safety, and evaluate capacity when indicated. Reporting requirements for suspected abuse of vulnerable adults vary by jurisdiction and should be followed. Resources such as adult protective services and social work may be appropriate. The clinician should avoid actions that could increase danger or retaliation. Why the other options are incorrect:",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Confronting the suspected abuser may increase risk and compromise patient safety."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Adult patients may still be protected under vulnerable-adult reporting laws."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Failure to document and address suspected abuse can place the patient at continued risk."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: suspected elder abuse and reporting.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "suspected elder abuse and reporting",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
   }
 ]
