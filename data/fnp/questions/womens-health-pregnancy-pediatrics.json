@@ -7372,5 +7372,653 @@
       }
     },
     "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-1001",
+    "stem": "A 3-day-old term newborn is visibly jaundiced. The infant is feeding, has normal vital signs, and has no signs of acute bilirubin encephalopathy. What is the most appropriate next step to determine whether treatment is needed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Obtain a total serum bilirubin and interpret it by age in hours, gestational age, and neurotoxicity risk factors"
+      },
+      {
+        "id": "B",
+        "text": "Begin phototherapy based on visual assessment alone"
+      },
+      {
+        "id": "C",
+        "text": "Wait until the 2-week visit because physiologic jaundice never requires testing"
+      },
+      {
+        "id": "D",
+        "text": "Order a direct Coombs test as the only bilirubin assessment"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2022 AAP guideline recommends measuring bilirubin and using the hour-specific phototherapy threshold adjusted for gestational age and neurotoxicity risk factors. Visual assessment alone is insufficient to determine treatment.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Some newborns require treatment or close follow-up before 2 weeks; waiting may delay recognition of dangerous hyperbilirubinemia."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A direct antiglobulin test may help evaluate hemolysis in selected infants but does not replace bilirubin measurement and threshold assessment."
+        },
+        {
+          "optionId": "D"
+        }
+      ]
+    },
+    "clinicalPearl": "Use total serum bilirubin plotted by age in hours, gestational age, and neurotoxicity risk factors to determine phototherapy and follow-up.",
+    "references": [
+      {
+        "title": "Management of Hyperbilirubinemia in the Newborn Infant 35 or More Weeks of Gestation",
+        "organization": "American Academy of Pediatrics",
+        "url": "https://publications.aap.org/pediatrics/article/150/3/e2022058859/188726/Clinical-Practice-Guideline-Revision-Management",
+        "year": 2022,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "newborn hyperbilirubinemia measurement and hour-specific treatment thresholds",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "newborn"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-1002",
+    "stem": "A 2-day-old newborn does not pass the initial automated auditory brainstem response screen in the right ear. The infant is otherwise well. What is the appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arrange prompt outpatient rescreening and ensure diagnostic audiology follow-up if the rescreen is not passed"
+      },
+      {
+        "id": "B",
+        "text": "Diagnose permanent hearing loss and begin hearing aids immediately without diagnostic testing"
+      },
+      {
+        "id": "C",
+        "text": "Wait until school entry to repeat hearing testing"
+      },
+      {
+        "id": "D",
+        "text": "Reassure the parents because newborn hearing screening has a high false-positive rate"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "A newborn who does not pass the initial hearing screen needs timely rescreening and, if still referred, diagnostic audiologic evaluation. Early hearing detection systems target screening by 1 month, diagnosis by 3 months, and intervention by 6 months.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Delaying until school age misses the critical period for language development and early intervention."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "False-positive results occur, but follow-up is essential rather than dismissing the result."
+        },
+        {
+          "optionId": "D"
+        }
+      ]
+    },
+    "clinicalPearl": "A failed newborn hearing screen requires timely rescreening and diagnostic follow-up; follow the 1-3-6 early hearing detection benchmarks.",
+    "references": [
+      {
+        "title": "Year 2019 Position Statement: Principles and Guidelines for Early Hearing Detection and Intervention Programs",
+        "organization": "Joint Committee on Infant Hearing",
+        "url": "https://www.jcih.org/posstatemts.htm",
+        "year": 2019,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "newborn hearing-screen follow-up and early intervention timeline",
+      "bodySystems": [
+        "head-eyes-ears-nose-throat"
+      ],
+      "ageGroups": [
+        "newborn"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-1003",
+    "stem": "A 1-day-old newborn has a critical congenital heart disease screen with right-hand oxygen saturation of 88% and foot saturation of 90%. The infant appears comfortable. What is the most appropriate response?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Treat the screen as failed and arrange immediate clinical evaluation for hypoxemia and possible congenital heart disease"
+      },
+      {
+        "id": "B",
+        "text": "Repeat the screen in one week at the routine newborn visit"
+      },
+      {
+        "id": "C",
+        "text": "Document a pass because the foot saturation is 90%"
+      },
+      {
+        "id": "D",
+        "text": "Discharge without evaluation because the newborn has no murmur"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "A preductal or postductal saturation below 90% is an immediate failed CCHD screen and requires prompt evaluation. A normal examination or absence of a murmur does not exclude critical congenital heart disease.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The screen fails if either saturation is below 90%; both values need to meet pass criteria."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Critical congenital heart disease may be present without an audible murmur in the newborn period."
+        },
+        {
+          "optionId": "D"
+        }
+      ]
+    },
+    "clinicalPearl": "Any preductal or postductal oxygen saturation below 90% is an immediate failed newborn CCHD screen requiring evaluation.",
+    "references": [
+      {
+        "title": "Newborn Screening for Critical Congenital Heart Defects",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/heart-defects/hcp/screening/index.html",
+        "year": 2025,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "newborn critical congenital heart disease screen failure",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "newborn"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-1005",
+    "stem": "A healthy 2-month-old infant is due for routine immunizations and has no contraindications. Which group of vaccines is generally recommended at this visit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "DTaP, IPV, Hib, pneumococcal conjugate, rotavirus, and hepatitis B if due by the current schedule"
+      },
+      {
+        "id": "B",
+        "text": "MMR and varicella as the only vaccines"
+      },
+      {
+        "id": "C",
+        "text": "HPV and meningococcal vaccines"
+      },
+      {
+        "id": "D",
+        "text": "No vaccines until the infant begins daycare"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The routine infant schedule includes primary-series vaccines beginning at 2 months, including DTaP, IPV, Hib, pneumococcal conjugate, and rotavirus, with hepatitis B given according to the schedule and prior doses.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "HPV and meningococcal vaccines are for older age groups or specific indications."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Routine vaccination is based on age and schedule, not daycare attendance."
+        },
+        {
+          "optionId": "D"
+        }
+      ]
+    },
+    "clinicalPearl": "At 2 months, administer the first primary-series infant vaccines according to the current CDC schedule and prior-dose history.",
+    "references": [
+      {
+        "title": "Child and Adolescent Immunization Schedule by Age",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "routine 2-month infant immunization schedule",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "infant"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-1006",
+    "stem": "A 18-month-old toddler has a positive autism-specific screening result at a well-child visit. The child has limited eye contact and no consistent pointing to share interest. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Refer for developmental evaluation and early-intervention services while continuing diagnostic assessment"
+      },
+      {
+        "id": "B",
+        "text": "Wait until age 4 because autism cannot be assessed in toddlers"
+      },
+      {
+        "id": "C",
+        "text": "Reassure the family that a positive screen is diagnostic and no further evaluation is needed"
+      },
+      {
+        "id": "D",
+        "text": "Order brain MRI as the routine first diagnostic test"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "A positive autism screen is not itself a diagnosis but warrants timely developmental evaluation and referral to early-intervention services. Services should not be delayed while awaiting a definitive diagnostic assessment.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A screening tool is not diagnostic, and further developmental assessment is needed."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Neuroimaging is not a routine first-line diagnostic test for autism without specific neurologic indications."
+        },
+        {
+          "optionId": "D"
+        }
+      ]
+    },
+    "clinicalPearl": "A positive autism screen warrants prompt developmental evaluation and early-intervention referral; do not wait for a definitive diagnosis before services.",
+    "references": [
+      {
+        "title": "Autism Spectrum Disorder: Screening and Diagnosis",
+        "organization": "American Academy of Pediatrics",
+        "url": "https://www.aap.org/en/patient-care/autism/",
+        "year": 2024,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "follow-up of positive autism screening at 18 months",
+      "bodySystems": [
+        "neurological"
+      ],
+      "ageGroups": [
+        "toddler"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-1007",
+    "stem": "A 24-month-old toddler has a capillary blood lead level of 4.2 µg/dL during screening. The child is asymptomatic. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Obtain a confirmatory venous blood lead level and begin exposure-reduction counseling"
+      },
+      {
+        "id": "B",
+        "text": "Repeat the capillary test in 5 years"
+      },
+      {
+        "id": "C",
+        "text": "Start chelation therapy immediately"
+      },
+      {
+        "id": "D",
+        "text": "Reassure the family because the level is below 10 µg/dL"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The CDC blood lead reference value is 3.5 µg/dL. A capillary result at or above this level requires confirmatory venous testing within the recommended interval, plus exposure history, prevention counseling, and follow-up based on the venous result.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Chelation is reserved for substantially higher confirmed blood lead levels and specialist-guided indications."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "There is no known safe blood lead level in children; 4.2 µg/dL is above the current CDC reference value."
+        },
+        {
+          "optionId": "D"
+        }
+      ]
+    },
+    "clinicalPearl": "A capillary blood lead level ≥3.5 µg/dL requires confirmatory venous testing and exposure-reduction counseling.",
+    "references": [
+      {
+        "title": "Recommended Actions Based on Blood Lead Level",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/lead-prevention/hcp/clinical-guidance/index.html",
+        "year": 2025,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "confirmatory testing after elevated capillary lead screening",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "toddler"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-1008",
+    "stem": "A 9-year-old child has a BMI at the 97th percentile. The family is interested in treatment. Which intervention has the strongest evidence for clinically meaningful improvement in weight status?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Refer to or provide family-based intensive health behavior and lifestyle treatment with at least 26 contact hours over 3–12 months"
+      },
+      {
+        "id": "B",
+        "text": "Recommend weight loss through unsupervised calorie restriction alone"
+      },
+      {
+        "id": "C",
+        "text": "Wait until adulthood because treatment is ineffective in childhood"
+      },
+      {
+        "id": "D",
+        "text": "Prescribe an adult weight-loss medication as first-line treatment"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2023 AAP obesity guideline recommends intensive health behavior and lifestyle treatment for children with obesity. The most effective programs provide at least 26 hours of face-to-face, family-based, multicomponent treatment over 3–12 months.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Treatment in childhood improves health and can reduce progression of obesity-related complications."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Medication may be considered in selected older children/adolescents as an adjunct, but family-based intensive behavioral treatment is foundational."
+        },
+        {
+          "optionId": "D"
+        }
+      ]
+    },
+    "clinicalPearl": "For children with obesity, offer family-based intensive health behavior treatment; the most effective programs provide ≥26 contact hours over 3–12 months.",
+    "references": [
+      {
+        "title": "Clinical Practice Guideline for the Evaluation and Treatment of Children and Adolescents With Obesity",
+        "organization": "American Academy of Pediatrics",
+        "url": "https://publications.aap.org/pediatrics/article/151/2/e2022060640/190443/Clinical-Practice-Guideline-for-the-Evaluation-and",
+        "year": 2023,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "intensive health behavior treatment for childhood obesity",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "child"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-1009",
+    "stem": "A 15-year-old adolescent has a positive depression screen and reports feeling hopeless. The adolescent denies a current plan when asked briefly in front of a parent. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Conduct a private, developmentally appropriate suicide-risk assessment, clarify intent, plan, access to lethal means, and protective factors, and determine safety disposition"
+      },
+      {
+        "id": "B",
+        "text": "Accept the brief denial and end the assessment"
+      },
+      {
+        "id": "C",
+        "text": "Tell the parent all details before interviewing the adolescent privately"
+      },
+      {
+        "id": "D",
+        "text": "Start an antidepressant without assessing suicide risk"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "A positive depression screen requires further evaluation, including direct suicide-risk assessment in a confidential, developmentally appropriate interview. Assess current thoughts, intent, plan, access to lethal means, prior behavior, protective factors, and need for urgent safety intervention.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Adolescents should be interviewed privately when appropriate; confidentiality limits should be explained, with disclosure when safety requires it."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Treatment decisions should follow a comprehensive assessment, including suicide risk and safety planning."
+        },
+        {
+          "optionId": "D"
+        }
+      ]
+    },
+    "clinicalPearl": "A positive adolescent depression screen requires a private suicide-risk assessment and safety disposition before routine treatment planning.",
+    "references": [
+      {
+        "title": "Depression and Suicide Risk in Children and Adolescents: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-depression-suicide-risk-children-adolescents",
+        "year": 2022,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "suicide-risk assessment after positive adolescent depression screening",
+      "bodySystems": [
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "adolescent"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-WHP-1010",
+    "stem": "A 15-year-old adolescent presents for the first dose of HPV vaccine. The patient is immunocompetent and has not previously received HPV vaccine. Which schedule is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A 3-dose series at 0, 1–2, and 6 months because the series is initiated at age 15 or older"
+      },
+      {
+        "id": "B",
+        "text": "A single dose only"
+      },
+      {
+        "id": "C",
+        "text": "A 2-dose series at 0 and 6 months because all adolescents receive two doses regardless of starting age"
+      },
+      {
+        "id": "D",
+        "text": "A 4-dose series at 0, 1, 2, and 6 months"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For immunocompetent adolescents who start HPV vaccination at age 15 or older, the recommended series is 3 doses at 0, 1–2, and 6 months. Those who start before age 15 generally receive 2 doses at least 5 months apart; immunocompromised patients require 3 doses regardless of starting age.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The two-dose schedule applies to immunocompetent patients who start before their 15th birthday."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Four doses are not recommended in the routine schedule."
+        },
+        {
+          "optionId": "D"
+        }
+      ]
+    },
+    "clinicalPearl": "Start HPV vaccine before age 15 for a 2-dose series; starting at 15 or later requires 3 doses at 0, 1–2, and 6 months.",
+    "references": [
+      {
+        "title": "HPV Vaccination Recommendations",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/vaccines/vpd/hpv/hcp/recommendations.html",
+        "year": 2025,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "HPV vaccine dose schedule when series begins at age 15",
+      "bodySystems": [
+        "reproductive"
+      ],
+      "ageGroups": [
+        "adolescent"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
   }
 ]
