@@ -6617,5 +6617,76 @@
       }
     },
     "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-1018",
+    "stem": "A 48-year-old patient with iron-deficiency anemia begins oral ferrous sulfate. After 4 weeks, hemoglobin has increased from 9.8 to 11.0 g/dL, and fatigue is improving. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue iron therapy and continue it for about 3 months after hemoglobin normalizes to replenish iron stores"
+      },
+      {
+        "id": "B",
+        "text": "Stop iron immediately because hemoglobin has increased"
+      },
+      {
+        "id": "C",
+        "text": "Double the dose because any increase below 2 g/dL indicates treatment failure"
+      },
+      {
+        "id": "D",
+        "text": "Switch to lifelong parenteral iron without evaluating adherence or tolerance"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "An increase in hemoglobin of about 1 g/dL over 2–4 weeks supports an appropriate response to oral iron. Continue therapy until hemoglobin normalizes and for approximately 3 months afterward to replenish iron stores, while addressing the cause of iron deficiency and monitoring response.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The observed response is appropriate; dose escalation is not indicated solely on this basis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "IV iron is reserved for selected situations such as intolerance, malabsorption, ongoing loss, or inadequate response."
+        },
+        {
+          "optionId": "D"
+        }
+      ]
+    },
+    "clinicalPearl": "A hemoglobin rise of about 1 g/dL within 2–4 weeks supports response; continue oral iron for roughly 3 months after hemoglobin normalizes.",
+    "references": [
+      {
+        "title": "British Society of Gastroenterology guidelines for the management of iron deficiency anaemia in adults",
+        "organization": "British Society of Gastroenterology",
+        "url": "https://gut.bmj.com/content/70/11/2030",
+        "year": 2021,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "monitoring hematologic response and duration of oral iron therapy",
+      "bodySystems": [
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
   }
 ]
