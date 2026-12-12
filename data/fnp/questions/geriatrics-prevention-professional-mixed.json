@@ -4157,5 +4157,76 @@
       }
     },
     "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-GPM-1019",
+    "stem": "A 74-year-old woman has taken alendronate for 5 years. She has had no fragility fractures, her current femoral-neck T-score is −2.1, and she has no major ongoing fracture-risk factors. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reassess fracture risk and consider a monitored bisphosphonate holiday if she is now at low-to-moderate risk"
+      },
+      {
+        "id": "B",
+        "text": "Continue alendronate indefinitely without reassessment"
+      },
+      {
+        "id": "C",
+        "text": "Stop all calcium and vitamin D because the T-score has improved"
+      },
+      {
+        "id": "D",
+        "text": "Switch automatically to denosumab without reassessing fracture risk"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "After 3–5 years of bisphosphonate therapy, reassess fracture risk. Patients at low-to-moderate risk may be considered for a temporary bisphosphonate holiday with periodic reassessment; patients at high risk generally continue therapy or use an alternative strategy.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Calcium and vitamin D adequacy remain important; discontinuation is not indicated solely because BMD improved."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Switching to another agent is not automatic and should be based on fracture risk and treatment response."
+        },
+        {
+          "optionId": "D"
+        }
+      ]
+    },
+    "clinicalPearl": "After 3–5 years of bisphosphonate therapy, reassess fracture risk and consider a monitored holiday only in patients no longer at high risk.",
+    "references": [
+      {
+        "title": "Pharmacological Management of Osteoporosis in Postmenopausal Women: An Endocrine Society Clinical Practice Guideline",
+        "organization": "Endocrine Society",
+        "url": "https://academic.oup.com/jcem/article/104/5/1595/5418884",
+        "year": 2019,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "reassessment of fracture risk after five years of bisphosphonate therapy",
+      "bodySystems": [
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
   }
 ]
