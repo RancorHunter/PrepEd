@@ -25,9 +25,9 @@ function inferredPrepEdAgeGroup(stem) {
 }
 let totalQuestions = 0;
 
-if (metadata.targetQuestionCount !== 1000) errors.push("targetQuestionCount must be 1,000.");
+if (metadata.initialMilestoneCount !== 1000 || metadata.maximumQuestionCount !== null || typeof metadata.expansionPolicy !== "string" || !metadata.expansionPolicy.includes("No fixed maximum")) errors.push("Question-bank expansion policy must preserve the 1,000-item milestone without imposing a maximum.");
 if (!fs.existsSync(path.join(root, metadata.schema))) errors.push("Missing question schema: " + metadata.schema);
-if (sum(metadata.categories, "targetCount") !== metadata.targetQuestionCount) errors.push("Category targets must sum to targetQuestionCount.");
+if (sum(metadata.categories, "targetCount") !== metadata.initialMilestoneCount) errors.push("Category baseline targets must sum to initialMilestoneCount.");
 
 for (const category of metadata.categories) {
   if (!fs.existsSync(path.join(root, category.file))) {
@@ -105,7 +105,7 @@ for (const [file, expected] of [
 if (sum(read("data/fnp/blueprints/aanpcb-fnp-c.json").ageDistribution, "scoredItems") !== 135) {
   errors.push("AANPCB age-group counts must total 135.");
 }
-if (totalQuestions < metadata.targetQuestionCount) warnings.push("Total authored questions: " + totalQuestions + "/1,000.");
+if (totalQuestions < metadata.initialMilestoneCount) warnings.push("Total authored questions: " + totalQuestions + "/" + metadata.initialMilestoneCount + " initial milestone.");
 for (const warning of warnings) console.warn("WARN:", warning);
 for (const error of errors) console.error("ERROR:", error);
 if (errors.length) process.exitCode = 1;
