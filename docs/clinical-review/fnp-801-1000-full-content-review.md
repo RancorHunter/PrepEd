@@ -8,10 +8,10 @@
 ## Disposition summary
 
 - Retain all 200 question numbers; no question is to be deleted solely because it overlaps.
-- 21 high-confidence duplicate/near-duplicate candidates require a distinct-objective rewrite before release.
+- 19 items remain marked `needs_revision` because their original objective still overlaps an existing question; Q805 was added during the cross-bank test audit.
 - 8 additional items need targeted wording or rationale clarification.
-- The remaining items have no obvious incorrect key or unsafe distractor identified in this content pass; they still require current reference verification and schema review.
-- The source JSON contains no structured per-question clinical references or exam-domain metadata. All 200 source items have now been imported into the 13 category arrays as draft-only, non-eligible records; no imported item is marked `approved_for_release`.
+- 17 source items have now received distinct-objective rewrites or replacements with item-specific references: Q807, Q808, Q839, Q842, Q852, Q872, Q874, Q875, Q883, Q884, Q917, Q929, Q948, Q956, Q962, Q991, and Q994. These still require independent clinical sign-off.
+- The source JSON contains no structured per-question clinical references or exam-domain metadata. All 200 source items have now been imported into the 13 category arrays. They have separate AANPCB/ANCC domain tags and age tags, but the domain assignments are preliminary. 181 are `pending_clinical_review`, 19 are `needs_revision`, and none is `approved_for_release`.
 
 ## Required duplicate rewrites
 
@@ -129,11 +129,12 @@ The source stems contain an explicit age in 180 of 200 questions. Applying PrepE
 
 Twenty questions do not state a patient age and therefore cannot be assigned a defensible single AANPCB age group without editing the stem: **Q802, Q804, Q806, Q807, Q811, Q812, Q814, Q816, Q817, Q818, Q819, Q822, Q835, Q843, Q844, Q845, Q855, Q863, Q896, and Q897.** Add clinically neutral ages to these stems where appropriate, then apply exactly one AANPCB age tag matching the stem. Do not use a generic adult tag as a substitute. The source contains no newborn item and very few infant/toddler/child/adolescent items; later expansion must materially improve these life-span gaps.
 
-## Completed implementation artifacts in this review branch
+## Completed implementation artifacts in the active FNP feature branch
 
-- `docs/clinical-review/fnp-801-1000-application-ready-replacements.json` contains schema-shaped, review-pending replacements for Q956, Q962, Q991, and Q994. The JSON was fetched back from GitHub and structurally checked for four options, one correct key, three distinct incorrect-option explanations, references, valid ID pattern, and permitted review status. These are not yet appended to the live category arrays.
+- `docs/clinical-review/fnp-801-1000-application-ready-replacements.json` contains schema-shaped replacement candidates for Q956, Q962, Q991, and Q994. These were applied to the live category arrays; additional rewrites are recorded in the question data.
 - `docs/clinical-review/fnp-801-1000-category-reclassification.csv` maps the 108 source questions carrying a generic Category 12 heading (Q846–850 and Q898–1000) to the most relevant PrepEd subject category and objective.
-- `docs/clinical-review/fnp-801-1000-full-category-mapping.csv` now provides a complete 200-row subject-category/objective mapping for every item Q801–1000. It was fetched back from GitHub and checked for exactly 200 unique question numbers, no missing numbers, no malformed rows, and only valid PrepEd category IDs. The mapping remains an editorial classification proposal and must be applied to the actual question records during import.
+- `docs/clinical-review/fnp-801-1000-full-category-mapping.csv` provides the complete 200-row subject-category/objective mapping; it has been applied to the live records.
+- `docs/clinical-review/fnp-801-1000-exam-domain-mapping.csv` provides separate AANPCB and ANCC primary-domain tags for all 200 items. The tags are applied to the live records but remain preliminary pending item-level clinical audit.
 - The source backup remains unchanged. The review artifacts do not constitute a completed application import or clinical sign-off.
 
 ## Remaining release gates
