@@ -4,8 +4,8 @@
 
 - Contains exactly 200 numbered source questions, their original stems, A–D choices, keyed answers, rationales, distractor explanations, raw source blocks, and source text.
 - Numbering audit: no missing, duplicate, or out-of-range question numbers.
-- This file is an immutable source archive. All 200 items have now been transformed into the 13 application category arrays as question IDs FNP-*-0801 through FNP-*-1000; this source archive remains unchanged.
-- The 200 imported items remain excluded from both exam mappings (eligible=false; domains null) pending individual domain assignment. They are marked pending_clinical_review or needs_revision. The archive URL is stored as provenance only, not as a clinical reference. Item-specific clinical references, final domain mappings, duplicate rewrites, and clinician sign-off remain required.
+- This file is an immutable source archive. All 200 items have now been transformed into the 13 application category arrays as question IDs FNP-*-0801 through FNP-*-1000; the 19 originally age-unspecified stems now have neutral explicit age anchors, and every imported item has one life-span tag. This source archive remains unchanged.
+- All 200 imported items have one life-span age tag. They remain excluded from both exam mappings (eligible=false; domains null) pending individual domain assignment. They are marked pending_clinical_review or needs_revision. The archive URL is stored as provenance only, not as a clinical reference. Item-specific clinical references, final domain mappings, duplicate rewrites, and clinician sign-off remain required.
 - The review artifacts are maintained under `docs/clinical-review/`.
 
 Do not edit this archive to apply corrections. Apply changes to derived application records so the original source remains auditable.
