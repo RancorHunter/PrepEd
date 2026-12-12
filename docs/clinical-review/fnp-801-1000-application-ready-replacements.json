@@ -1,0 +1,340 @@
+{
+  "schemaVersion": "1.0.0",
+  "purpose": "Review-only application-schema patches; not yet merged into production question arrays.",
+  "sourceRange": "801-1000",
+  "reviewedOn": "2026-12-12",
+  "questions": [
+    {
+      "sourceQuestionNumber": 956,
+      "action": "replace_duplicate_objective",
+      "question": {
+        "schemaVersion": "1.0.0",
+        "questionId": "FNP-RI-REVIEW-0956",
+        "stem": "A 39-year-old immunocompetent woman had close household exposure to a person with infectious pulmonary tuberculosis; her last exposure was 3 weeks ago. She has no symptoms, and her chest radiograph is normal. An IGRA obtained 2 weeks after the last exposure was negative. What is the most appropriate next step?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Repeat the IGRA 8–10 weeks after the last exposure"
+          },
+          {
+            "id": "B",
+            "text": "Diagnose active pulmonary tuberculosis and begin multidrug treatment"
+          },
+          {
+            "id": "C",
+            "text": "Begin a full latent-tuberculosis regimen immediately despite the early negative test"
+          },
+          {
+            "id": "D",
+            "text": "Repeat the IGRA weekly until it becomes positive"
+          }
+        ],
+        "correctOptionId": "A",
+        "rationale": {
+          "correctAnswer": "A negative IGRA obtained during the post-exposure window period does not exclude newly acquired infection. CDC recommends repeat testing 8–10 weeks after the last exposure. Reassess immediately if symptoms develop; selected high-risk contacts may require window-period preventive treatment in consultation with public health/TB specialists.",
+          "distractors": [
+            {
+              "optionId": "B",
+              "whyIncorrect": "The patient has no symptoms and a normal chest radiograph; the early negative test calls for repeat testing, not an unsupported diagnosis of active TB."
+            },
+            {
+              "optionId": "C",
+              "whyIncorrect": "Preventive treatment during the window period is reserved for selected high-risk contacts and is not automatic for every immunocompetent adult."
+            },
+            {
+              "optionId": "D",
+              "whyIncorrect": "Weekly testing is not recommended; the repeat test is timed 8–10 weeks after the final exposure."
+            }
+          ]
+        },
+        "clinicalPearl": "For a recent TB contact, an initially negative IGRA obtained before the end of the window period must be repeated 8–10 weeks after last exposure.",
+        "references": [
+          {
+            "title": "Module 8—Contact Investigations for Tuberculosis",
+            "organization": "Centers for Disease Control and Prevention",
+            "url": "https://www.cdc.gov/tb/media/pdfs/Self_Study_Module_8_Contact_Investigations_for_Tuberculosis.pdf",
+            "year": 2024,
+            "accessedOn": "2026-12-12"
+          },
+          {
+            "title": "Clinical Testing Guidance for Tuberculosis: Interferon Gamma Release Assay",
+            "organization": "Centers for Disease Control and Prevention",
+            "url": "https://www.cdc.gov/tb/hcp/testing-diagnosis/interferon-gamma-release-assay.html",
+            "year": 2024,
+            "accessedOn": "2026-12-12"
+          }
+        ],
+        "taxonomy": {
+          "subjectId": "respiratory-infectious",
+          "subtopic": "tuberculosis window-period testing after exposure",
+          "bodySystems": [
+            "respiratory",
+            "immune"
+          ],
+          "ageGroups": [
+            "young-adult"
+          ],
+          "difficulty": "moderate"
+        },
+        "examMappings": {
+          "aanpcbFnpC": {
+            "eligible": true,
+            "practiceDomain": "diagnose"
+          },
+          "anccFnpBc": {
+            "eligible": true,
+            "contentDomain": "diagnosis"
+          }
+        },
+        "reviewStatus": "pending_clinical_review"
+      }
+    },
+    {
+      "sourceQuestionNumber": 962,
+      "action": "replace_ambiguous_primary_itp_objective",
+      "question": {
+        "schemaVersion": "1.0.0",
+        "questionId": "FNP-EMH-REVIEW-0962",
+        "stem": "A 64-year-old woman presents with new petechiae and easy bruising. She began trimethoprim-sulfamethoxazole 8 days ago. Her platelet count is 18,000/µL; hemoglobin and leukocyte counts are normal. Peripheral smear shows no schistocytes. Creatinine, bilirubin, and coagulation studies are unremarkable. Which diagnosis is most likely?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Drug-induced immune thrombocytopenia"
+          },
+          {
+            "id": "B",
+            "text": "Acute leukemia"
+          },
+          {
+            "id": "C",
+            "text": "Disseminated intravascular coagulation"
+          },
+          {
+            "id": "D",
+            "text": "Hemolytic uremic syndrome"
+          }
+        ],
+        "correctOptionId": "A",
+        "rationale": {
+          "correctAnswer": "Severe isolated thrombocytopenia arising 5–10 days after starting a recognized culprit such as trimethoprim-sulfamethoxazole strongly suggests drug-induced immune thrombocytopenia. Stop the suspected medication, document the reaction and avoid re-exposure, assess bleeding and stability urgently, and obtain specialist input. Do not delay withdrawal while awaiting specialized antibody testing.",
+          "distractors": [
+            {
+              "optionId": "B",
+              "whyIncorrect": "Acute leukemia more often produces abnormal immature cells and/or additional cytopenias; the medication timeline and isolated thrombocytopenia favor a drug reaction."
+            },
+            {
+              "optionId": "C",
+              "whyIncorrect": "DIC is usually associated with systemic illness and consumptive coagulation abnormalities, which are not present in this vignette."
+            },
+            {
+              "optionId": "D",
+              "whyIncorrect": "HUS is a thrombotic microangiopathy characterized by microangiopathic hemolytic anemia and acute kidney injury in addition to thrombocytopenia; neither is supported here."
+            }
+          ]
+        },
+        "clinicalPearl": "A new medication started 5–10 days before abrupt severe thrombocytopenia should trigger a drug-induced cause review; stop the suspected agent promptly.",
+        "references": [
+          {
+            "title": "Treatment of drug-induced immune thrombocytopenias",
+            "organization": "Journal of Clinical Medicine",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9152960/",
+            "year": 2022,
+            "accessedOn": "2026-12-12"
+          },
+          {
+            "title": "Sudden-Onset Severe Thrombocytopenia Secondary to Trimethoprim-Sulfamethoxazole",
+            "organization": "Cureus",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12416223/",
+            "year": 2025,
+            "accessedOn": "2026-12-12"
+          }
+        ],
+        "taxonomy": {
+          "subjectId": "endocrine-metabolic-hematology",
+          "subtopic": "drug-induced immune thrombocytopenia",
+          "bodySystems": [
+            "hematopoietic",
+            "immune"
+          ],
+          "ageGroups": [
+            "middle-adult"
+          ],
+          "difficulty": "hard"
+        },
+        "examMappings": {
+          "aanpcbFnpC": {
+            "eligible": true,
+            "practiceDomain": "diagnose"
+          },
+          "anccFnpBc": {
+            "eligible": true,
+            "contentDomain": "diagnosis"
+          }
+        },
+        "reviewStatus": "pending_clinical_review"
+      }
+    },
+    {
+      "sourceQuestionNumber": 991,
+      "action": "replace_duplicate_pheochromocytoma_screening",
+      "question": {
+        "schemaVersion": "1.0.0",
+        "questionId": "FNP-EMH-REVIEW-0991",
+        "stem": "A 42-year-old woman with known primary adrenal insufficiency develops vomiting and diarrhea and cannot retain her prescribed glucocorticoid. She presents with blood pressure 78/46 mm Hg, sodium 126 mEq/L, potassium 5.8 mEq/L, and glucose 58 mg/dL. Which immediate treatment is most appropriate?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Immediate parenteral hydrocortisone and rapid isotonic IV fluid resuscitation, with dextrose for hypoglycemia"
+          },
+          {
+            "id": "B",
+            "text": "Oral fludrocortisone alone and discharge"
+          },
+          {
+            "id": "C",
+            "text": "Fluid restriction and a loop diuretic"
+          },
+          {
+            "id": "D",
+            "text": "Delay glucocorticoid treatment until cortisol and ACTH results return"
+          }
+        ],
+        "correctOptionId": "A",
+        "rationale": {
+          "correctAnswer": "This is adrenal crisis until proven otherwise. Give IV or IM hydrocortisone immediately and begin isotonic saline resuscitation; administer dextrose for hypoglycemia. Obtain cortisol, ACTH, electrolytes, and other investigations if feasible, but never delay emergency treatment for test results. The patient requires emergency hospital-level monitoring and treatment of the precipitating illness.",
+          "distractors": [
+            {
+              "optionId": "B",
+              "whyIncorrect": "Oral medication cannot be relied on during vomiting and shock, and fludrocortisone alone does not replace emergency glucocorticoid and fluid therapy."
+            },
+            {
+              "optionId": "C",
+              "whyIncorrect": "Fluid restriction and diuresis would worsen hypotension and volume depletion."
+            },
+            {
+              "optionId": "D",
+              "whyIncorrect": "Treatment of suspected adrenal crisis is time-critical and must not wait for confirmatory laboratory results."
+            }
+          ]
+        },
+        "clinicalPearl": "Suspected adrenal crisis requires immediate parenteral hydrocortisone and isotonic fluid resuscitation; treat hypoglycemia and do not wait for labs.",
+        "references": [
+          {
+            "title": "Adrenal insufficiency: identification and management (NG243)",
+            "organization": "National Institute for Health and Care Excellence",
+            "url": "https://www.nice.org.uk/guidance/NG243/chapter/recommendations",
+            "year": 2024,
+            "accessedOn": "2026-12-12"
+          }
+        ],
+        "taxonomy": {
+          "subjectId": "endocrine-metabolic-hematology",
+          "subtopic": "acute adrenal crisis treatment",
+          "bodySystems": [
+            "endocrine",
+            "cardiovascular"
+          ],
+          "ageGroups": [
+            "middle-adult"
+          ],
+          "difficulty": "hard"
+        },
+        "examMappings": {
+          "aanpcbFnpC": {
+            "eligible": true,
+            "practiceDomain": "plan"
+          },
+          "anccFnpBc": {
+            "eligible": true,
+            "contentDomain": "implementation"
+          }
+        },
+        "reviewStatus": "pending_clinical_review"
+      }
+    },
+    {
+      "sourceQuestionNumber": 994,
+      "action": "replace_duplicate_renal_colic_imaging",
+      "question": {
+        "schemaVersion": "1.0.0",
+        "questionId": "FNP-RGU-REVIEW-0994",
+        "stem": "A 61-year-old man has had three calcium oxalate kidney stones in 2 years. Stone analysis confirms calcium oxalate. He drinks little water and frequently eats high-sodium processed foods. Kidney function is stable. Which prevention strategy is most appropriate?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Increase fluid intake to achieve a urine volume of at least 2.5 L/day, maintain normal dietary calcium, reduce sodium, and obtain metabolic evaluation for recurrent stones"
+          },
+          {
+            "id": "B",
+            "text": "Restrict dietary calcium to near zero"
+          },
+          {
+            "id": "C",
+            "text": "Increase sodium intake to increase urine output"
+          },
+          {
+            "id": "D",
+            "text": "Avoid all fruits and vegetables"
+          }
+        ],
+        "correctOptionId": "A",
+        "rationale": {
+          "correctAnswer": "Recurrent calcium oxalate stones warrant evaluation of stone composition and metabolic risk, commonly including one or two 24-hour urine collections. Increase fluid intake to achieve at least 2.5 L of urine daily, maintain normal dietary calcium (approximately 1,000–1,200 mg/day), and reduce sodium. Additional measures such as oxalate moderation, citrate, or thiazide therapy should be individualized to stone analysis and urine findings.",
+          "distractors": [
+            {
+              "optionId": "B",
+              "whyIncorrect": "Severe dietary calcium restriction can increase intestinal oxalate absorption and stone risk; normal dietary calcium is recommended."
+            },
+            {
+              "optionId": "C",
+              "whyIncorrect": "High sodium intake can increase urinary calcium excretion and worsen calcium-stone risk."
+            },
+            {
+              "optionId": "D",
+              "whyIncorrect": "A blanket prohibition on fruits and vegetables is not evidence-based; dietary advice should be tailored to urinary risk factors."
+            }
+          ]
+        },
+        "clinicalPearl": "For recurrent calcium stones, target urine output ≥2.5 L/day, normal dietary calcium, lower sodium intake, and metabolic evaluation to guide individualized prevention.",
+        "references": [
+          {
+            "title": "Medical Management of Kidney Stones: AUA Guideline",
+            "organization": "American Urological Association",
+            "url": "https://www.auanet.org/documents/Guidelines/PDF/Kidney-Stones-Medica-Management-Guideline-JU.pdf",
+            "year": 2019,
+            "accessedOn": "2026-12-12"
+          },
+          {
+            "title": "Metabolic Evaluation and Recurrence Prevention—EAU Guidelines on Urolithiasis",
+            "organization": "European Association of Urology",
+            "url": "https://uroweb.org/guidelines/urolithiasis/chapter/metabolic-evaluation-and-recurrence-prevention",
+            "year": 2026,
+            "accessedOn": "2026-12-12"
+          }
+        ],
+        "taxonomy": {
+          "subjectId": "renal-genitourinary",
+          "subtopic": "recurrent calcium oxalate nephrolithiasis prevention",
+          "bodySystems": [
+            "genitourinary-and-renal"
+          ],
+          "ageGroups": [
+            "middle-adult"
+          ],
+          "difficulty": "moderate"
+        },
+        "examMappings": {
+          "aanpcbFnpC": {
+            "eligible": true,
+            "practiceDomain": "plan"
+          },
+          "anccFnpBc": {
+            "eligible": true,
+            "contentDomain": "planning"
+          }
+        },
+        "reviewStatus": "pending_clinical_review"
+      }
+    }
+  ]
+}
