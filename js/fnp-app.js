@@ -6,7 +6,7 @@ const $ = id => document.getElementById(id);
 const examSelect = $("examSelect");
 const params = new URLSearchParams(window.location.search);
 const previewDrafts = params.get("preview") === "drafts";
-const statuses = previewDrafts ? ["draft", "pending_clinical_review", "clinically_reviewed", "approved_for_release"] : ["approved_for_release"];
+const statuses = previewDrafts ? ["draft", "pending_clinical_review", "needs_revision", "clinically_reviewed", "approved_for_release"] : ["approved_for_release"];
 const state = { metadata:null, blueprints:{}, questions:[], examId:examSelect.value, session:[], index:0, responses:{}, selected:null, submitted:false, timerSeconds:0, timerId:null, mode:"", mock:null, optionDisplay:new Map(), optionOrder:{} };
 const letters = ["A","B","C","D"];
 let loadError = null;
@@ -22,7 +22,7 @@ async function loadBank() {
     const groups=await Promise.all(state.metadata.categories.map(category=>jsonFile("./"+category.file)));
     state.questions=groups.flat();
     const actual=state.questions.length;
-    $("bankCount").textContent=String(filterQuestions(state.questions,{examId:state.examId,reviewStatuses:statuses}).length);
+    $("bankCount").textContent=String(previewDrafts ? state.questions.filter(q=>statuses.includes(q.reviewStatus)).length : filterQuestions(state.questions,{examId:state.examId,reviewStatuses:statuses}).length);
     $("categories").replaceChildren();
     state.metadata.categories.forEach(category=>{
       const row=document.createElement("div"); row.className="cat";
@@ -31,13 +31,22 @@ async function loadBank() {
       row.append(name,count); $("categories").append(row);
       const option=document.createElement("option"); option.value=category.id; option.textContent=category.label; $("customSubject").append(option);
     });
-    if(previewDrafts) notice("DEVELOPMENT PREVIEW · "+actual+" questions loaded. All draft questions remain unapproved for clinical use. This preview is for testing the application, not a claim of clinical review.","");
-    else if(!filterQuestions(state.questions,{examId:state.examId,reviewStatuses:statuses}).length) notice("The FNP bank contains "+actual+" draft questions, but none are approved for release yet. For internal testing only, open this page with ?preview=drafts.","");
+    if(previewDrafts) notice("DEVELOPMENT PREVIEW · "+actual+" questions loaded. Questions not marked approved_for_release remain unapproved for clinical use. This preview is for testing the application, not a claim of clinical review.","");
+    else if(!filterQuestions(state.questions,{examId:state.examId,reviewStatuses:statuses}).length) notice("The FNP bank contains "+actual+" draft or review-pending questions, but none are approved for release yet. For internal testing only, open this page with ?preview=drafts.","");
     else notice(actual+" original FNP questions loaded. Only clinically approved questions are available in release mode.","good");
     updateMetrics(); renderProgress();
   } catch(error) { loadError=error; notice("The question bank could not be loaded: "+error.message,"error"); }
 }
-function pool(filters={}) { return filterQuestions(state.questions,{examId:state.examId,reviewStatuses:statuses,...filters}); }
+function pool(filters={}) {
+  if(!previewDrafts) return filterQuestions(state.questions,{examId:state.examId,reviewStatuses:statuses,...filters});
+  const allowedStatuses=new Set(filters.reviewStatuses||statuses);
+  const subjects=filters.subjectIds?new Set(filters.subjectIds):null;
+  const ages=filters.ageGroups?new Set(filters.ageGroups):null;
+  return state.questions.filter(q=>allowedStatuses.has(q.reviewStatus)
+    &&(!subjects||subjects.has(q.taxonomy?.subjectId))
+    &&(!filters.difficulty||q.taxonomy?.difficulty===filters.difficulty)
+    &&(!ages||q.taxonomy?.ageGroups?.some(age=>ages.has(age))));
+}
 function stopTimer(){ if(state.timerId){clearInterval(state.timerId);state.timerId=null;} state.timerSeconds=0; $("timer").textContent=""; }
 function startTimer(seconds){ stopTimer(); state.timerSeconds=seconds; const tick=()=>{const m=String(Math.floor(state.timerSeconds/60)).padStart(2,"0"),s=String(state.timerSeconds%60).padStart(2,"0");$("timer").textContent="Time "+m+":"+s;if(state.timerSeconds<=0){stopTimer();finishSession(true);}else state.timerSeconds--;};tick();state.timerId=setInterval(tick,1000); }
 function start(mode, questions, mock=null, timed=false) {
