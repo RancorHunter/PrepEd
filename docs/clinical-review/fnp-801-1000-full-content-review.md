@@ -10,7 +10,7 @@
 - Retain all 200 question numbers; no question is to be deleted solely because it overlaps.
 - All 19 identified duplicate/near-duplicate items have now been rewritten to distinct objectives. Q805 was added during the cross-bank test audit and was also rewritten.
 - 8 additional items need targeted wording or rationale clarification.
-- 36 source items have now received distinct-objective rewrites or replacements with item-specific references. These include the original proposed replacements (Q956, Q962, Q991, Q994) and additional cross-bank rewrites discovered by automated subtopic checks. All remain pending independent clinical sign-off.
+- 36 source items have now received distinct-objective rewrites or replacements, and 29 additional source items have had item-specific clinical references added. These include the original proposed replacements (Q956, Q962, Q991, Q994) and additional cross-bank rewrites discovered by automated subtopic checks. All remain pending independent clinical sign-off.
 - The source JSON contains no structured per-question clinical references or exam-domain metadata. All 200 source items have now been imported into the 13 category arrays. They have separate AANPCB/ANCC domain tags and age tags, but the domain assignments are preliminary. All 200 are `pending_clinical_review`; none is `approved_for_release`.
 
 ## Required duplicate rewrites
