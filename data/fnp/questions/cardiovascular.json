@@ -7930,5 +7930,77 @@
       }
     },
     "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-CV-1015",
+    "stem": "A 76-year-old patient with HFrEF had sacubitril/valsartan and spironolactone doses adjusted 2 weeks ago. The patient reports no dizziness or worsening dyspnea. Which monitoring is most important at this follow-up?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assess blood pressure, volume status, serum potassium, and renal function"
+      },
+      {
+        "id": "B",
+        "text": "Repeat troponin and CK-MB in an asymptomatic stable patient"
+      },
+      {
+        "id": "C",
+        "text": "Stop all guideline-directed therapy if creatinine changes slightly"
+      },
+      {
+        "id": "D",
+        "text": "Assess only heart rate because renal function is unrelated to these medications"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "After initiation or titration of renin-angiotensin system inhibitors/ARNI and mineralocorticoid receptor antagonists, reassess blood pressure, symptoms, volume status, potassium, and renal function. Small creatinine changes may be expected, but clinically significant hyperkalemia or renal deterioration requires action.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A modest creatinine change does not automatically require stopping all guideline-directed therapy; interpret magnitude and clinical context."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "These therapies can affect renal function and potassium, so laboratory monitoring is essential."
+        },
+        {
+          "optionId": "D"
+        }
+      ]
+    },
+    "clinicalPearl": "After HFrEF medication titration, monitor blood pressure, volume status, potassium, and renal function promptly.",
+    "references": [
+      {
+        "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+        "organization": "American Heart Association/American College of Cardiology/Heart Failure Society of America",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001063",
+        "year": 2022,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "monitoring renal function and potassium after HFrEF guideline-directed therapy titration",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
   }
 ]
