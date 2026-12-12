@@ -4862,56 +4862,63 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-RI-0808",
-    "stem": "A 24-year-old patient with asthma uses an albuterol inhaler several times daily and awakens with symptoms three nights per week. Which management approach is most appropriate?",
+    "stem": "A 24-year-old woman with asthma has maintained good symptom control and stable lung function for 4 months on low-dose inhaled corticosteroid-formoterol maintenance-and-reliever therapy. She has had no exacerbations and asks whether she can stop her controller. What is the most appropriate approach?",
     "options": [
       {
         "id": "A",
-        "text": "Continue albuterol alone"
+        "text": "Consider a gradual 25–50% reduction in the inhaled corticosteroid dose, maintain an ICS-containing regimen, provide an action plan, and arrange close follow-up"
       },
       {
         "id": "B",
-        "text": "Initiate an inhaled corticosteroid-containing treatment regimen"
+        "text": "Stop all inhaled corticosteroid treatment immediately and use albuterol alone"
       },
       {
         "id": "C",
-        "text": "Discontinue all inhalers"
+        "text": "Continue the same dose indefinitely because step-down is never appropriate"
       },
       {
         "id": "D",
-        "text": "Prescribe antibiotics for chronic airway inflammation"
+        "text": "Replace the controller with daily oral prednisone"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Frequent symptoms and nighttime awakening indicate inadequate asthma control. Treatment should include an inhaled corticosteroid-containing regimen, with the specific approach based on severity and current asthma guidance.",
+      "correctAnswer": "After good asthma control has been maintained for at least 2–3 months, GINA recommends considering gradual step-down to find the minimum effective treatment. Reduce the ICS dose in a controlled trial (often 25–50%), document baseline control and lung function, provide a written action plan, monitor closely, and schedule follow-up. Do not completely withdraw ICS in adults and adolescents.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "Short-acting bronchodilator monotherapy does not adequately address airway inflammation."
+          "optionId": "B",
+          "whyIncorrect": "Stopping ICS entirely increases exacerbation risk; SABA-only treatment is not recommended for adults and adolescents with asthma."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Discontinuing therapy increases exacerbation risk."
+          "whyIncorrect": "Carefully supervised step-down is appropriate after sustained control to minimize medication burden and adverse effects."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Antibiotics do not treat the underlying inflammation of asthma."
+          "whyIncorrect": "Maintenance oral corticosteroids have substantial harms and are reserved as a last resort for selected severe asthma cases."
         }
       ]
     },
-    "clinicalPearl": "Pending clinical review. Tested objective: asthma controller therapy.",
+    "clinicalPearl": "After at least 3 months of sustained asthma control, step down gradually to the minimum effective ICS-containing regimen; do not stop ICS completely.",
     "references": [
       {
-        "title": "Source provenance only—item-specific clinical reference pending",
-        "organization": "PrepEd editorial source archive",
-        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "title": "GINA 2026 Strategy Report: Global Strategy for Asthma Management and Prevention",
+        "organization": "Global Initiative for Asthma",
+        "url": "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      },
+      {
+        "title": "GINA 2026 Summary Guide for Asthma Management and Prevention",
+        "organization": "Global Initiative for Asthma",
+        "url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf",
         "year": 2026,
         "accessedOn": "2026-12-12"
       }
     ],
     "taxonomy": {
       "subjectId": "respiratory-infectious",
-      "subtopic": "asthma controller therapy",
+      "subtopic": "asthma controller step-down after sustained control",
       "bodySystems": [
         "respiratory"
       ],
