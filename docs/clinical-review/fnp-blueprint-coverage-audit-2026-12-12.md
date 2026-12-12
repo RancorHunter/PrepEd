@@ -1,10 +1,19 @@
 # PrepEd FNP blueprint coverage audit — 2026-12-12
 
-## Scope and limitations
+## Scope and status
 
-This audit is calculated from the **800 questions currently integrated** in the feature branch `feat/fnp-question-bank-foundation`. The separate source backup contains questions 801–1000, but those 200 have not yet been imported, categorized, mapped, or included in these counts. Therefore, this is a baseline gap analysis, not a final 1,000+ item distribution.
+The active feature branch now contains **1,000 FNP question records** across the 13 PrepEd subject categories. This is the original 800 plus all source questions numbered 801–1000. The 200 imported records are not release-approved: 181 are `pending_clinical_review` and 19 are `needs_revision`. The original 200-question JSON source archive is preserved under `data/fnp/source-archive/`.
 
-The exam-domain and age-group proportions below are planning targets derived from the published scored-item blueprint. They are not a requirement that a question bank mirror an actual exam's exact question order or quota. A question should receive one defensible primary domain per certification, not a domain label chosen merely to fill a numerical gap.
+All 200 imported records have:
+- A subject category and unique subtopic mapping.
+- One AANPCB life-span age tag (neutral ages were added to 19 originally age-unspecified stems; Q807 was also rewritten with an explicit age).
+- Separate preliminary AANPCB and ANCC primary-domain mappings.
+- A source-provenance reference. **This is not a clinical reference.** Only 17 rewritten/replacement items currently have item-specific clinical citations; the remaining 183 require authoritative, item-specific clinical references.
+- Four options, one keyed answer, and three distractor explanations.
+
+The question records are marked eligible for their exam-domain classifications, but their review statuses prevent release. The development preview can load all 1,000; normal release mode remains closed until clinical approval.
+
+The exam-domain and age proportions below are planning targets derived from the published scored-item blueprints. They are not a requirement that a question bank mirror the exact order or quotas of a live exam. Domain mappings must reflect the actual tested objective, not be selected merely to fill numerical gaps.
 
 ## Current official exam blueprints
 
@@ -35,69 +44,69 @@ Official current Test Content Outline, effective October 30, 2026: https://www.n
 
 | Subject category | Current | Original 1,000-item target | Difference |
 |---|---:|---:|---:|
-| Cardiovascular | 92 | 130 | -38 |
-| Respiratory/Infectious | 66 | 90 | -24 |
-| Endocrine/Metabolic/Hematology | 62 | 100 | -38 |
-| Gastrointestinal/Hepatobiliary | 83 | 80 | +3 |
-| Women's Health/Pregnancy/Pediatrics | 79 | 110 | -31 |
-| Neurology/Psychiatry | 67 | 80 | -13 |
-| Musculoskeletal/Rheumatology | 61 | 65 | -4 |
-| Renal/Genitourinary | 65 | 65 | 0 |
-| Dermatology/HEENT | 50 | 60 | -10 |
-| Geriatrics/Prevention/Professional/Mixed | 48 | 60 | -12 |
-| Advanced Pharmacology/Medication Safety | 49 | 60 | -11 |
-| Integrated Multisystem | 38 | 60 | -22 |
-| Population Health/Screening/Prevention | 40 | 40 | 0 |
-| **Total** | **800** | **1,000** | **-200** |
+| Cardiovascular | 108 | 130 | -22 |
+| Respiratory/Infectious | 82 | 90 | -8 |
+| Endocrine/Metabolic/Hematology | 88 | 100 | -12 |
+| Gastrointestinal/Hepatobiliary | 103 | 80 | +23 |
+| Women's Health/Pregnancy/Pediatrics | 99 | 110 | -11 |
+| Neurology/Psychiatry | 82 | 80 | +2 |
+| Musculoskeletal/Rheumatology | 75 | 65 | +10 |
+| Renal/Genitourinary | 83 | 65 | +18 |
+| Dermatology/HEENT | 73 | 60 | +13 |
+| Geriatrics/Prevention/Professional/Mixed | 56 | 60 | -4 |
+| Advanced Pharmacology/Medication Safety | 58 | 60 | -2 |
+| Integrated Multisystem | 42 | 60 | -18 |
+| Population Health/Screening/Prevention | 51 | 40 | +11 |
+| **Total** | **1,000** | **1,000** | **0** |
 
-These category goals remain the original planning baseline. The user has since clarified that 1,000 is a milestone, not a ceiling; categories may expand beyond these values if blueprint coverage and clinical value justify it.
+These category goals are PrepEd's authoring baseline, not official exam percentages. The user has clarified that 1,000 is a milestone, not a ceiling. Categories may expand beyond these values where blueprint coverage and clinical value justify it.
 
-## AANPCB primary-domain mapping — integrated 800
+## Preliminary primary-domain distribution — integrated 1,000
 
-| Domain | Current | Approximate 800-item proportional target | Difference |
+### AANPCB
+
+| Domain | Current | Approximate 1,000-item proportional target | Difference |
 |---|---:|---:|---:|
-| Assess | 197 | 255 | -58 |
-| Diagnose | 91 | 213 | -122 |
-| Plan | 422 | 213 | +209 |
-| Evaluate | 90 | 119 | -29 |
-| **Total** | **800** | **800** | **0** |
+| Assess | 241 | 320 | -79 |
+| Diagnose | 191 | 265 | -74 |
+| Plan | 473 | 265 | +208 |
+| Evaluate | 95 | 150 | -55 |
+| **Total** | **1,000** | **1,000** | **0** |
 
-The largest AANPCB imbalance is over-assignment to Plan and substantial under-assignment to Diagnose. Future questions should test history/physical findings, test selection and interpretation, differential diagnosis, and evaluation of outcomes—not simply add another treatment recommendation.
+The largest AANPCB imbalance remains over-assignment to Plan and underrepresentation of Assess, Diagnose, and Evaluate. This is partly an inherited mapping issue in the first 800 and requires a question-by-question remapping audit. The 200 new domain tags are preliminary editorial mappings, not independent clinician validation.
 
-## ANCC primary-domain mapping — integrated 800
+### ANCC
 
-| Domain | Current | Approximate 800-item proportional target | Difference |
+| Domain | Current | Approximate 1,000-item proportional target | Difference |
 |---|---:|---:|---:|
-| Assessment | 189 | 155 | +34 |
-| Diagnosis | 89 | 139 | -50 |
-| Planning | 179 | 155 | +24 |
-| Implementation | 275 | 229 | +46 |
-| Evaluation | 68 | 123 | -55 |
-| **Total** | **800** | **800** | **0** |
+| Assessment | 233 | 190 | +43 |
+| Diagnosis | 189 | 170 | +19 |
+| Planning | 198 | 190 | +8 |
+| Implementation | 307 | 290 | +17 |
+| Evaluation | 73 | 150 | -77 |
+| **Total** | **1,000** | **1,000** | **0** |
 
-The largest ANCC gaps are Evaluation and Diagnosis. New questions should include outcome measurement, adverse-effect monitoring, patient-reported outcomes, and clinical data interpretation. The current ANCC outline also explicitly includes ethical/responsible technology use, including AI, voice recognition, and EHR documentation.
+ANCC Evaluation is the largest remaining domain gap. Additional questions should emphasize response-to-treatment measurement, adverse-effect monitoring, longitudinal clinical data, patient-reported outcomes, and treatment adjustment. The current ANCC outline also explicitly includes responsible technology use, including AI, voice recognition, and EHR documentation.
 
-## AANPCB patient-age distribution — integrated 800
+## AANPCB patient-age distribution — integrated 1,000
 
-| Age group | Current | Approximate 800-item proportional target | Difference |
+| Age group | Current | Approximate 1,000-item proportional target | Difference |
 |---|---:|---:|---:|
-| Newborn | 5 | 18 | -13 |
-| Infant | 4 | 24 | -20 |
-| Toddler | 10 | 30 | -20 |
-| Child | 13 | 36 | -23 |
-| Adolescent | 20 | 71 | -51 |
-| Young adult | 176 | 178 | -2 |
-| Middle adult | 337 | 207 | +130 |
-| Older adult | 235 | 237 | -2 |
-| **Total** | **800** | **800** | **0** |
+| Newborn | 5 | 22 | -17 |
+| Infant | 8 | 30 | -22 |
+| Toddler | 12 | 37 | -25 |
+| Child | 18 | 44 | -26 |
+| Adolescent | 23 | 89 | -66 |
+| Young adult | 222 | 222 | 0 |
+| Middle adult | 429 | 259 | +170 |
+| Older adult | 283 | 296 | -13 |
+| **Total** | **1,000** | **999*** | **+1** |
 
-Pediatric age groups—especially adolescent, infant, toddler, and child—are underrepresented in the integrated 800. Middle-adult tagging is substantially overrepresented. The 200-question source includes pediatric and prenatal items, but its age tags must be assigned and audited before recalculating the final distribution. AANPCB cautions that age parameters are developmental rather than fixed chronological cutoffs.
+*Rounded proportional targets do not sum exactly to 1,000.
 
-## Preliminary age profile of the 200 source questions (not yet integrated)
+The pediatric life-span groups remain substantially underrepresented, especially adolescents, newborns, infants, toddlers, and children. Middle-adult items remain overrepresented. The source 200 contributes 0 newborn, 4 infant, 2 toddler, 5 child, 3 adolescent, 46 young-adult, 92 middle-adult, and 48 older-adult items. The next expansion should prioritize newborn through adolescent care rather than add more middle-adult vignettes.
 
-A stem-level age scan finds explicit ages in 180 of the 200 source items. Under the current PrepEd tagging convention, those 180 distribute as follows: newborn 0, infant 4, toddler 2, child 5, adolescent 3, young adult 42, middle adult 80, and older adult 44. Twenty source stems do not state an age and need a deliberate edit before a single AANPCB age tag can be assigned. This means the 200-item source does not solve the newborn and broader pediatric coverage gaps; additional life-span content will still be required after integration.
-
-## Cross-cutting gaps to address after integrating 801–1000
+## Cross-cutting gaps still requiring question development
 
 1. Professional practice, legal and ethical duties: HIPAA, consent/capacity, minors, guardianship, mandatory reporting, reportable diseases, APRN scope and standards, justice/bioethics.
 2. Responsible clinical technology: AI decision support, voice recognition, EHR documentation, confidentiality, automation bias, and clinician accountability.
@@ -106,9 +115,16 @@ A stem-level age scan finds explicit ages in 180 of the 200 source items. Under 
 5. Procedures and practical clinical skills: suturing, I&D, biopsy, splinting, joint procedures, foreign-body removal, and imaging choice.
 6. Therapeutic communication, motivational interviewing, shared decision-making, behavior change, pain management, and end-of-life conversations.
 7. Pharmacogenetics, medication reconciliation, deprescribing, polypharmacy, renal/hepatic dose adjustment, and adverse-effect monitoring.
-8. Assessment/diagnosis/evaluation domain balance, particularly diagnostic test interpretation and response-to-treatment measurement.
+8. AANPCB Assess/Diagnose/Evaluate and ANCC Evaluation, especially diagnostic test interpretation and response-to-treatment measurement.
 9. Pediatric and adolescent preventive care, development, acute illness, mental health, and family-centered counseling.
 
-## Next authoring priorities
+## Remaining release gates
 
-Do not mechanically generate a fixed number of extra questions. First map the 200 source items into the 13 subject categories and both exam domains, apply duplicate rewrites, and then recompute all coverage metrics. Generate additional batches only where meaningful blueprint gaps remain. Every new item must have a defensible key, plausible distractors, three explanations, current item-specific references, a unique tested objective, appropriate age/body-system/drug-agent tags, and independent AANPCB and ANCC domain mappings. Keep items draft-only until clinical review is complete.
+1. Rewrite the 19 items still marked `needs_revision` so their stems, answer choices, keys, and rationales test distinct objectives rather than repeating existing questions.
+2. Replace the source-provenance-only citation on the other 183 imported items with current, item-specific clinical references. Verify every key, rationale, distractor, dose, threshold, and escalation instruction against authoritative sources.
+3. Independently audit the preliminary AANPCB and ANCC domain mappings for all 200 imported items and remap the inherited 800 where the current domain distribution indicates misclassification.
+4. Complete independent clinical review of all 1,000 questions. No item is release-approved at this checkpoint.
+5. Expand beyond 1,000 to close newborn, infant, toddler, child, adolescent, and evaluation-domain gaps, and to cover the cross-cutting competencies above. Do not add low-value questions merely to raise the count.
+6. Run schema validation, duplicate detection, answer/rationale integrity checks, source URL checks, full automated tests, and real-browser smoke tests after each import batch.
+7. Keep all questions out of release mode until clinician review and final approval are recorded.
+
