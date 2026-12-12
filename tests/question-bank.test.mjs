@@ -302,8 +302,8 @@ test("all current FNP questions remain non-release until clinical approval", () 
   const questions = metadata.categories.flatMap(category => read(category.file));
   assert.ok(questions.length > 0);
   assert.ok(questions.every(question => question.reviewStatus !== "approved_for_release"));
-  const eligibleAANPCB = questions.filter(question => question.examMappings.aanpcbFnpC.eligible).length;
-  const eligibleANCC = questions.filter(question => question.examMappings.anccFnpBc.eligible).length;
+  const eligibleAANPCB = questions.filter(question => question.examMappings.aanpcbFnpC.eligible && question.reviewStatus === "draft").length;
+  const eligibleANCC = questions.filter(question => question.examMappings.anccFnpBc.eligible && question.reviewStatus === "draft").length;
   assert.equal(filterQuestions(questions, { examId: "aanpcb-fnp-c" }).length, 0);
   assert.equal(filterQuestions(questions, { examId: "ancc-fnp-bc" }).length, 0);
   assert.equal(filterQuestions(questions, { examId: "aanpcb-fnp-c", reviewStatuses: ["draft"] }).length, eligibleAANPCB);
