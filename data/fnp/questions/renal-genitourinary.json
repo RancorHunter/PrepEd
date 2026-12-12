@@ -6153,5 +6153,76 @@
       }
     },
     "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RGU-1016",
+    "stem": "A 73-year-old patient with type 2 diabetes and CKD starts empagliflozin. Two weeks later, eGFR decreases from 40 to 32 mL/min/1.73 m² (20% decline). Blood pressure is stable, and there is no orthostasis or evidence of volume depletion. What is the most appropriate response?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue the SGLT2 inhibitor and monitor; a modest early eGFR dip is expected, while assessing for volume depletion or other causes if the decline progresses"
+      },
+      {
+        "id": "B",
+        "text": "Stop the SGLT2 inhibitor permanently because any eGFR decrease indicates kidney injury"
+      },
+      {
+        "id": "C",
+        "text": "Double the dose to reverse the eGFR decline"
+      },
+      {
+        "id": "D",
+        "text": "Add an NSAID to improve renal perfusion"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "SGLT2 inhibitors commonly cause a small, early, reversible eGFR decline from altered intraglomerular hemodynamics. A decline of this magnitude without symptoms or volume depletion is generally not a reason to stop therapy. Reassess volume status, concurrent medications, and kidney function if the decline is larger or progressive.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Dose escalation does not reverse the hemodynamic effect and may increase adverse effects."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "NSAIDs can worsen kidney perfusion and precipitate acute kidney injury."
+        },
+        {
+          "optionId": "D"
+        }
+      ]
+    },
+    "clinicalPearl": "After SGLT2 inhibitor initiation, a modest early eGFR dip is expected; assess volume status and continue unless decline is excessive or another cause is present.",
+    "references": [
+      {
+        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "organization": "Kidney Disease: Improving Global Outcomes",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "year": 2024,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal-genitourinary",
+      "subtopic": "evaluation of early eGFR dip after SGLT2 inhibitor initiation",
+      "bodySystems": [
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
   }
 ]
