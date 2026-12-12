@@ -11,7 +11,7 @@
 - 21 high-confidence duplicate/near-duplicate candidates require a distinct-objective rewrite before release.
 - 8 additional items need targeted wording or rationale clarification.
 - The remaining items have no obvious incorrect key or unsafe distractor identified in this content pass; they still require current reference verification and schema review.
-- The source JSON contains no structured per-question references or application metadata. No question from this source should be marked `approved_for_release` or loaded into the release pool yet.
+- The source JSON contains no structured per-question clinical references or exam-domain metadata. All 200 source items have now been imported into the 13 category arrays as draft-only, non-eligible records; no imported item is marked `approved_for_release`.
 
 ## Required duplicate rewrites
 
