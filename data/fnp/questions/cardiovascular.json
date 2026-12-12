@@ -7058,56 +7058,56 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-CV-0805",
-    "stem": "A 72-year-old patient with atrial fibrillation has hypertension, diabetes, and a history of ischemic stroke. Which approach is most appropriate for stroke prevention?",
+    "stem": "A 72-year-old patient with atrial fibrillation has a mechanical mitral valve. The patient asks whether apixaban can replace warfarin to avoid frequent INR testing. Which recommendation is most appropriate?",
     "options": [
       {
         "id": "A",
-        "text": "Aspirin alone"
+        "text": "Continue a vitamin K antagonist such as warfarin with appropriate INR monitoring"
       },
       {
         "id": "B",
-        "text": "Oral anticoagulation unless contraindicated"
+        "text": "Switch to apixaban because all patients with atrial fibrillation should receive a direct oral anticoagulant"
       },
       {
         "id": "C",
-        "text": "No treatment if the ventricular rate is controlled"
+        "text": "Use aspirin alone for stroke prevention"
       },
       {
         "id": "D",
-        "text": "Clopidogrel alone"
+        "text": "Stop anticoagulation because the valve is mechanical"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "A history of ischemic stroke and additional risk factors places this patient at high thromboembolic risk. Oral anticoagulation is generally indicated after assessment of bleeding risk, renal function, contraindications, and patient preferences.",
+      "correctAnswer": "Patients with mechanical heart valves require vitamin K antagonist anticoagulation. Direct oral anticoagulants, including apixaban, are not recommended for mechanical prosthetic valves. The target INR depends on valve type, position, and patient risk factors.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "Aspirin alone is inadequate stroke prevention for most patients with atrial fibrillation who warrant anticoagulation."
+          "optionId": "B",
+          "whyIncorrect": "DOACs are not appropriate for mechanical prosthetic valves; trials have shown harm or lack of efficacy compared with warfarin."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Rate control does not eliminate embolic risk."
+          "whyIncorrect": "Aspirin alone does not provide adequate protection against valve thrombosis or cardioembolic stroke."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Clopidogrel alone is not an equivalent substitute for anticoagulation."
+          "whyIncorrect": "Mechanical valves carry substantial thrombosis risk without anticoagulation."
         }
       ]
     },
-    "clinicalPearl": "This source item repeats routine AF stroke-prevention content. Replace it with a distinct anticoagulant-selection decision; not approved for learning use.",
+    "clinicalPearl": "Use warfarin, not a DOAC, for mechanical prosthetic valves; individualize INR target to valve and risk factors.",
     "references": [
       {
-        "title": "Source provenance only—item-specific clinical reference pending",
-        "organization": "PrepEd editorial source archive",
-        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
-        "year": 2026,
+        "title": "2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease",
+        "organization": "American College of Cardiology/American Heart Association",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923",
+        "year": 2020,
         "accessedOn": "2026-12-12"
       }
     ],
     "taxonomy": {
       "subjectId": "cardiovascular",
-      "subtopic": "REWRITE REQUIRED — anticoagulant selection in atrial fibrillation with a mechanical valve",
+      "subtopic": "warfarin selection for atrial fibrillation with a mechanical mitral valve",
       "bodySystems": [
         "cardiovascular"
       ],
@@ -7119,14 +7119,14 @@
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "diagnose"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "diagnosis"
+        "contentDomain": "planning"
       }
     },
-    "reviewStatus": "needs_revision"
+    "reviewStatus": "pending_clinical_review"
   },
   {
     "schemaVersion": "1.0.0",
@@ -7277,61 +7277,61 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-CV-0851",
-    "stem": "A 61-year-old patient reports calf discomfort after walking approximately two blocks. The discomfort resolves within several minutes of rest. Pedal pulses are diminished bilaterally. Which diagnostic test is most appropriate initially?",
+    "stem": "A 68-year-old patient with diabetes reports exertional calf discomfort. Ankle-brachial indices are 1.48 bilaterally, suggesting noncompressible, calcified arteries. Which test is most appropriate to assess for peripheral artery disease?",
     "options": [
       {
         "id": "A",
-        "text": "Venous duplex ultrasound"
+        "text": "Toe-brachial index with toe pressures"
       },
       {
         "id": "B",
-        "text": "Ankle-brachial index (ABI)"
+        "text": "Repeat the same ABI with a higher cuff pressure"
       },
       {
         "id": "C",
-        "text": "D-dimer"
+        "text": "Exercise treadmill ECG as the sole vascular test"
       },
       {
         "id": "D",
-        "text": "Echocardiogram"
+        "text": "Venous duplex ultrasonography"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Exertional calf pain relieved by rest and diminished pulses suggest peripheral artery disease. ABI is the standard initial noninvasive test to assess for PAD.",
+      "correctAnswer": "Diabetes and chronic kidney disease can cause medial arterial calcification and falsely elevated, noncompressible ABI values. Toe arteries are less affected; toe-brachial index and toe pressures help assess PAD when ABI is greater than 1.40.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "Evaluates venous pathology rather than arterial insufficiency."
+          "optionId": "B",
+          "whyIncorrect": "Repeated ABI measurements do not overcome noncompressibility from medial arterial calcification."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Assesses possible thromboembolic disease but does not diagnose chronic PAD."
+          "whyIncorrect": "Exercise ECG evaluates myocardial ischemia, not lower-extremity arterial perfusion."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Evaluates cardiac structure and function."
+          "whyIncorrect": "Venous duplex evaluates venous thrombosis or reflux, not arterial disease."
         }
       ]
     },
-    "clinicalPearl": "This source item repeats initial PAD/ABI assessment. Replace it with interpretation of noncompressible ABI and toe-brachial index; not approved for learning use.",
+    "clinicalPearl": "When ABI is noncompressible (>1.40), obtain toe pressures/toe-brachial index to evaluate suspected PAD.",
     "references": [
       {
-        "title": "Source provenance only—item-specific clinical reference pending",
-        "organization": "PrepEd editorial source archive",
-        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
-        "year": 2026,
+        "title": "2024 ACC/AHA Guideline for the Management of Lower Extremity Peripheral Artery Disease",
+        "organization": "American College of Cardiology/American Heart Association",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001251",
+        "year": 2024,
         "accessedOn": "2026-12-12"
       }
     ],
     "taxonomy": {
       "subjectId": "cardiovascular",
-      "subtopic": "REWRITE REQUIRED — toe-brachial index for noncompressible arteries",
+      "subtopic": "toe-brachial index for suspected PAD with noncompressible ABI",
       "bodySystems": [
         "cardiovascular"
       ],
       "ageGroups": [
-        "middle-adult"
+        "older-adult"
       ],
       "difficulty": "moderate"
     },
@@ -7345,7 +7345,7 @@
         "contentDomain": "assessment"
       }
     },
-    "reviewStatus": "needs_revision"
+    "reviewStatus": "pending_clinical_review"
   },
   {
     "schemaVersion": "1.0.0",
