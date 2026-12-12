@@ -4961,59 +4961,58 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-NP-0829",
-    "stem": "A 64-year-old patient develops sudden facial drooping, unilateral arm weakness, and difficulty speaking. What is the most appropriate action?",
+    "stem": "A 64-year-old patient develops abrupt vertigo, diplopia, dysarthria, and severe gait ataxia. The patient cannot stand without support. Which diagnosis must be urgently considered?",
     "options": [
       {
         "id": "A",
-        "text": "Activate emergency stroke evaluation immediately"
+        "text": "Posterior-circulation ischemic stroke"
       },
       {
         "id": "B",
-        "text": "Schedule an outpatient neurology appointment"
+        "text": "Benign positional vertigo without further evaluation"
       },
       {
         "id": "C",
-        "text": "Administer oral fluids and observe for several hours"
+        "text": "Tension-type headache"
       },
       {
         "id": "D",
-        "text": "Prescribe an antibiotic"
+        "text": "Chronic peripheral neuropathy"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Sudden focal neurologic deficits suggest acute stroke. Emergency assessment, rapid brain imaging, glucose assessment, and evaluation for reperfusion treatment are time-sensitive.",
+      "correctAnswer": "Acute vertigo accompanied by diplopia, dysarthria, and severe truncal or gait ataxia is concerning for posterior-circulation stroke. Activate the emergency stroke pathway and obtain urgent brain and vascular imaging; do not assume a peripheral vestibular disorder.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Delays potentially lifesaving treatment."
+          "whyIncorrect": "BPPV causes brief positional vertigo but does not explain diplopia, dysarthria, or profound truncal ataxia."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Does not address the suspected emergency and may create aspiration risk."
+          "whyIncorrect": "Tension headache does not explain acute focal brainstem/cerebellar signs."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Antibiotics do not treat acute ischemic stroke."
+          "whyIncorrect": "Chronic neuropathy does not cause this abrupt focal neurologic syndrome."
         }
       ]
     },
-    "clinicalPearl": "This source item repeats generic acute stroke recognition. Replace it with posterior-circulation signs and appropriate emergency imaging/activation; not approved for learning use.",
+    "clinicalPearl": "Acute vertigo with diplopia, dysarthria, or severe ataxia is a posterior-circulation stroke warning pattern requiring emergency stroke evaluation.",
     "references": [
       {
-        "title": "Source provenance only—item-specific clinical reference pending",
-        "organization": "PrepEd editorial source archive",
-        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "title": "2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke",
+        "organization": "American Heart Association/American Stroke Association",
+        "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513",
         "year": 2026,
         "accessedOn": "2026-12-12"
       }
     ],
     "taxonomy": {
       "subjectId": "neurology-psychiatry",
-      "subtopic": "REWRITE REQUIRED — posterior-circulation stroke recognition",
+      "subtopic": "posterior-circulation stroke recognition with acute brainstem and cerebellar signs",
       "bodySystems": [
-        "neurological",
-        "psychiatric"
+        "neurological"
       ],
       "ageGroups": [
         "middle-adult"
@@ -5030,7 +5029,7 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "needs_revision"
+    "reviewStatus": "pending_clinical_review"
   },
   {
     "schemaVersion": "1.0.0",
