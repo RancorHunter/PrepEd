@@ -4186,14 +4186,15 @@
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Calcium and vitamin D adequacy remain important; discontinuation is not indicated solely because BMD improved."
+          "whyIncorrect": "Bisphosphonate therapy should be periodically reassessed because fracture risk and rare long-term adverse effects change over time."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Switching to another agent is not automatic and should be based on fracture risk and treatment response."
+          "whyIncorrect": "Calcium and vitamin D adequacy remain important; stopping them is not indicated solely because bone density improved."
         },
         {
-          "optionId": "D"
+          "optionId": "D",
+          "whyIncorrect": "Switching to another agent is not automatic and should be based on fracture risk and treatment response."
         }
       ]
     },
@@ -4224,7 +4225,8 @@
         "practiceDomain": "evaluate"
       },
       "anccFnpBc": {
-        "eligible": true
+        "eligible": true,
+        "contentDomain": "evaluation"
       }
     },
     "reviewStatus": "pending_clinical_review"
