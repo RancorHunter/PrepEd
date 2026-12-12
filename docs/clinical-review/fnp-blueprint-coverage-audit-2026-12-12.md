@@ -2,13 +2,13 @@
 
 ## Scope and status
 
-The active feature branch now contains **1,000 FNP question records** across the 13 PrepEd subject categories. This is the original 800 plus all source questions numbered 801–1000. The 200 imported records are not release-approved: 181 are `pending_clinical_review` and 19 are `needs_revision`. The original 200-question JSON source archive is preserved under `data/fnp/source-archive/`.
+The active feature branch now contains **1,000 FNP question records** across the 13 PrepEd subject categories. This is the original 800 plus all source questions numbered 801–1000. The 200 imported records are not release-approved: All 200 imported records are now `pending_clinical_review`; none is release-approved. The original 200-question JSON source archive is preserved under `data/fnp/source-archive/`.
 
 All 200 imported records have:
 - A subject category and unique subtopic mapping.
 - One AANPCB life-span age tag (neutral ages were added to 19 originally age-unspecified stems; Q807 was also rewritten with an explicit age).
 - Separate preliminary AANPCB and ANCC primary-domain mappings.
-- A source-provenance reference. **This is not a clinical reference.** Only 17 rewritten/replacement items currently have item-specific clinical citations; the remaining 183 require authoritative, item-specific clinical references.
+- A source-provenance reference. **This is not a clinical reference.** 36 rewritten/replacement items currently have item-specific clinical citations; the remaining 164 require authoritative, item-specific clinical references.
 - Four options, one keyed answer, and three distractor explanations.
 
 The question records are marked eligible for their exam-domain classifications, but their review statuses prevent release. The development preview can load all 1,000; normal release mode remains closed until clinical approval.
@@ -67,10 +67,10 @@ These category goals are PrepEd's authoring baseline, not official exam percenta
 
 | Domain | Current | Approximate 1,000-item proportional target | Difference |
 |---|---:|---:|---:|
-| Assess | 241 | 320 | -79 |
-| Diagnose | 191 | 265 | -74 |
-| Plan | 473 | 265 | +208 |
-| Evaluate | 95 | 150 | -55 |
+| Assess | 246 | 320 | -74 |
+| Diagnose | 183 | 265 | -82 |
+| Plan | 474 | 265 | +209 |
+| Evaluate | 97 | 150 | -53 |
 | **Total** | **1,000** | **1,000** | **0** |
 
 The largest AANPCB imbalance remains over-assignment to Plan and underrepresentation of Assess, Diagnose, and Evaluate. This is partly an inherited mapping issue in the first 800 and requires a question-by-question remapping audit. The 200 new domain tags are preliminary editorial mappings, not independent clinician validation.
@@ -79,11 +79,11 @@ The largest AANPCB imbalance remains over-assignment to Plan and underrepresenta
 
 | Domain | Current | Approximate 1,000-item proportional target | Difference |
 |---|---:|---:|---:|
-| Assessment | 233 | 190 | +43 |
-| Diagnosis | 189 | 170 | +19 |
-| Planning | 198 | 190 | +8 |
-| Implementation | 307 | 290 | +17 |
-| Evaluation | 73 | 150 | -77 |
+| Assessment | 238 | 190 | +48 |
+| Diagnosis | 181 | 170 | +11 |
+| Planning | 197 | 190 | +7 |
+| Implementation | 309 | 290 | +19 |
+| Evaluation | 75 | 150 | -75 |
 | **Total** | **1,000** | **1,000** | **0** |
 
 ANCC Evaluation is the largest remaining domain gap. Additional questions should emphasize response-to-treatment measurement, adverse-effect monitoring, longitudinal clinical data, patient-reported outcomes, and treatment adjustment. The current ANCC outline also explicitly includes responsible technology use, including AI, voice recognition, and EHR documentation.
@@ -120,8 +120,8 @@ The pediatric life-span groups remain substantially underrepresented, especially
 
 ## Remaining release gates
 
-1. Rewrite the 19 items still marked `needs_revision` so their stems, answer choices, keys, and rationales test distinct objectives rather than repeating existing questions.
-2. Replace the source-provenance-only citation on the other 183 imported items with current, item-specific clinical references. Verify every key, rationale, distractor, dose, threshold, and escalation instruction against authoritative sources.
+1. The 19 duplicate/near-duplicate items identified during review have now been rewritten to distinct objectives and returned to `pending_clinical_review`; the broader 1,000-item bank still requires a final semantic duplicate review.
+2. Replace the source-provenance-only citation on the other 164 imported items with current, item-specific clinical references. Verify every key, rationale, distractor, dose, threshold, and escalation instruction against authoritative sources.
 3. Independently audit the preliminary AANPCB and ANCC domain mappings for all 200 imported items and remap the inherited 800 where the current domain distribution indicates misclassification.
 4. Complete independent clinical review of all 1,000 questions. No item is release-approved at this checkpoint.
 5. Expand beyond 1,000 to close newborn, infant, toddler, child, adolescent, and evaluation-domain gaps, and to cover the cross-cutting competencies above. Do not add low-value questions merely to raise the count.
