@@ -2930,75 +2930,83 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-IMS-0849",
-    "stem": "A 69-year-old patient with COPD and heart failure presents with worsening dyspnea, bilateral crackles, peripheral edema, and oxygen saturation of 86% on room air. What is the most appropriate next step?",
+    "stem": "A 61-year-old patient with COPD and known heart failure presents with worsening dyspnea. The patient reports new orthopnea and a 3-kg weight gain. Examination shows elevated jugular venous pressure and bilateral inspiratory crackles. Which additional finding would most strongly support acute heart-failure congestion as a major contributor?",
     "options": [
       {
         "id": "A",
-        "text": "Arrange emergency evaluation for acute cardiopulmonary decompensation"
+        "text": "Diffuse bilateral B-lines on lung ultrasound with an elevated natriuretic peptide interpreted in clinical context"
       },
       {
         "id": "B",
-        "text": "Increase oral fluids and reassess in one week"
+        "text": "A normal jugular venous pressure and absence of edema"
       },
       {
         "id": "C",
-        "text": "Attribute all symptoms to COPD without further assessment"
+        "text": "Isolated expiratory wheezing without orthopnea or weight gain"
       },
       {
         "id": "D",
-        "text": "Recommend exercise to improve oxygen saturation immediately"
+        "text": "A normal chest radiograph and low natriuretic peptide"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Hypoxemia, crackles, edema, and worsening dyspnea suggest significant acute cardiopulmonary deterioration, potentially including decompensated heart failure and COPD exacerbation. Immediate assessment and stabilization are necessary.",
+      "correctAnswer": "COPD and heart failure can coexist and produce dyspnea. Orthopnea, weight gain, elevated JVP, crackles, bilateral B-lines, and elevated natriuretic peptide support pulmonary congestion. Natriuretic peptides must be interpreted with age, renal function, obesity, and other clinical factors; urgent assessment is warranted.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Could worsen fluid overload and delays care."
+          "whyIncorrect": "Normal JVP and absent edema would weaken, not strengthen, the evidence for volume overload."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Fails to consider concurrent heart failure."
+          "whyIncorrect": "Isolated wheezing may occur in COPD but does not explain orthopnea, weight gain, and systemic congestion."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Exercise is inappropriate during acute respiratory and cardiovascular instability."
+          "whyIncorrect": "A low natriuretic peptide and normal imaging would make acute HF less likely, though no single finding is definitive."
         }
       ]
     },
-    "clinicalPearl": "This source item repeats COPD plus heart-failure decompensation. Replace it with a distinct cardiopulmonary diagnostic or management decision; not approved for learning use.",
+    "clinicalPearl": "In dyspnea with COPD and HF, integrate volume status, lung ultrasound, imaging, and natriuretic peptides rather than attributing symptoms to COPD alone.",
     "references": [
       {
-        "title": "Source provenance only—item-specific clinical reference pending",
-        "organization": "PrepEd editorial source archive",
-        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+        "organization": "American Heart Association/American College of Cardiology/Heart Failure Society of America",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001063",
+        "year": 2022,
+        "accessedOn": "2026-12-12"
+      },
+      {
+        "title": "GOLD 2026 Report: Global Strategy for the Diagnosis, Management, and Prevention of COPD",
+        "organization": "Global Initiative for Chronic Obstructive Lung Disease",
+        "url": "https://goldcopd.org/2026-gold-report/",
         "year": 2026,
         "accessedOn": "2026-12-12"
       }
     ],
     "taxonomy": {
       "subjectId": "integrated-multisystem",
-      "subtopic": "REWRITE REQUIRED — acute cardiopulmonary decompensation differential",
+      "subtopic": "diagnostic differentiation of acute heart-failure congestion from COPD symptoms",
       "bodySystems": [
-        "multisystem"
+        "cardiovascular",
+        "respiratory"
       ],
       "ageGroups": [
-        "older-adult"
+        "middle-adult"
       ],
       "difficulty": "hard"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "diagnose"
+        "practiceDomain": "assess"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "diagnosis"
+        "contentDomain": "assessment"
       }
     },
-    "reviewStatus": "needs_revision"
+    "reviewStatus": "pending_clinical_review"
   },
   {
     "schemaVersion": "1.0.0",
