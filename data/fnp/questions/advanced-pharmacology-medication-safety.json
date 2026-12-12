@@ -3936,15 +3936,15 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-APM-0896",
-    "stem": "A 32-year-old patient taking serotonergic medications develops agitation, diaphoresis, tremor, and inducible clonus after a recent medication change. Which diagnosis is most likely?",
+    "stem": "A 32-year-old patient recently had a haloperidol dose increase. Two days later, the patient develops high fever, severe generalized muscle rigidity, altered mental status, autonomic instability, and markedly elevated creatine kinase. Which diagnosis is most likely?",
     "options": [
       {
         "id": "A",
-        "text": "Serotonin syndrome"
+        "text": "Neuroleptic malignant syndrome"
       },
       {
         "id": "B",
-        "text": "Neuroleptic malignant syndrome"
+        "text": "Serotonin syndrome"
       },
       {
         "id": "C",
@@ -3952,47 +3952,48 @@
       },
       {
         "id": "D",
-        "text": "Opioid withdrawal"
+        "text": "Benzodiazepine withdrawal"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Serotonergic medication exposure with agitation, autonomic symptoms, hyperreflexia, and clonus strongly suggests serotonin syndrome. Stop offending agents and arrange urgent assessment and supportive treatment.",
+      "correctAnswer": "Neuroleptic malignant syndrome follows dopamine-antagonist exposure and classically causes hyperthermia, severe lead-pipe rigidity, altered mental status, autonomic instability, and elevated CK. Stop the offending agent and arrange emergency hospital management with supportive care and specialist-directed treatment.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Typically involves severe rigidity, hyperthermia, and elevated creatine kinase, often after dopamine antagonist exposure."
+          "whyIncorrect": "Serotonin syndrome is more associated with clonus, hyperreflexia, tremor, and serotonergic exposure, often with more rapid onset."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Typically causes dry skin, urinary retention, mydriasis, and reduced bowel sounds."
+          "whyIncorrect": "Anticholinergic toxicity causes dry skin, mydriasis, urinary retention, and delirium rather than severe lead-pipe rigidity."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Usually causes mydriasis, yawning, piloerection, and gastrointestinal symptoms."
+          "whyIncorrect": "Benzodiazepine withdrawal can cause agitation and seizures but does not fit the dopamine-antagonist exposure and rigidity pattern."
         }
       ]
     },
-    "clinicalPearl": "This source item repeats serotonin syndrome. Replace it with a distinct medication-induced hyperthermic syndrome differential; not approved for learning use.",
+    "clinicalPearl": "Recent dopamine-antagonist exposure plus hyperthermia, lead-pipe rigidity, and elevated CK suggests neuroleptic malignant syndrome.",
     "references": [
       {
-        "title": "Source provenance only—item-specific clinical reference pending",
-        "organization": "PrepEd editorial source archive",
-        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
-        "year": 2026,
+        "title": "Neuroleptic Malignant Syndrome",
+        "organization": "NCBI Bookshelf / StatPearls",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK482282/",
+        "year": 2024,
         "accessedOn": "2026-12-12"
       }
     ],
     "taxonomy": {
       "subjectId": "advanced-pharmacology-medication-safety",
-      "subtopic": "REWRITE REQUIRED — neuroleptic malignant syndrome versus serotonin syndrome",
+      "subtopic": "neuroleptic malignant syndrome recognition after dopamine antagonist exposure",
       "bodySystems": [
+        "neurological",
         "multisystem"
       ],
       "ageGroups": [
         "young-adult"
       ],
-      "difficulty": "moderate"
+      "difficulty": "hard"
     },
     "examMappings": {
       "aanpcbFnpC": {
@@ -4004,7 +4005,7 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "needs_revision"
+    "reviewStatus": "pending_clinical_review"
   },
   {
     "schemaVersion": "1.0.0",
@@ -4228,63 +4229,64 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-APM-0964",
-    "stem": "A 70-year-old man with atrial fibrillation takes apixaban. He is scheduled for an elective procedure with a substantial bleeding risk. His renal function is moderately reduced. Which approach is most appropriate?",
+    "stem": "A 70-year-old patient taking apixaban for atrial fibrillation presents with hemodynamically unstable gastrointestinal bleeding. The last apixaban dose was taken 2 hours ago. After immediate resuscitation and source-control measures are initiated, which reversal strategy is appropriate for life-threatening bleeding?",
     "options": [
       {
         "id": "A",
-        "text": "Develop a procedure-specific interruption plan based on bleeding risk, renal function, and thromboembolic risk"
+        "text": "Use andexanet alfa when available, or 4-factor prothrombin complex concentrate when it is not available or appropriate"
       },
       {
         "id": "B",
-        "text": "Continue apixaban without modification for every procedure"
+        "text": "Give vitamin K alone"
       },
       {
         "id": "C",
-        "text": "Stop apixaban permanently"
+        "text": "Give protamine sulfate"
       },
       {
         "id": "D",
-        "text": "Replace apixaban with aspirin for the week before surgery in every patient"
+        "text": "Continue apixaban because the patient has atrial fibrillation"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Periprocedural anticoagulation management requires balancing bleeding risk against thromboembolic risk. The timing of apixaban interruption depends on the procedure, renal function, and individual patient factors. Routine heparin bridging is generally not recommended for most patients taking direct oral anticoagulants. Resumption should occur after adequate hemostasis, with timing individualized according to procedural bleeding risk. Why the other options are incorrect:",
+      "correctAnswer": "Life-threatening or uncontrolled bleeding on apixaban requires immediate drug cessation, resuscitation, source control, and consideration of specific factor-Xa inhibitor reversal with andexanet alfa. Four-factor PCC is an alternative when andexanet is unavailable or unsuitable. Management should follow institutional protocols and specialist consultation.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Continuing anticoagulation through every procedure can create unacceptable bleeding risk."
+          "whyIncorrect": "Vitamin K reverses vitamin K antagonists such as warfarin, not apixaban."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Permanent discontinuation unnecessarily exposes the patient to thromboembolism."
+          "whyIncorrect": "Protamine reverses heparin, not direct factor-Xa inhibitors."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Aspirin does not provide equivalent stroke prevention for atrial fibrillation and is not a universal substitute."
+          "whyIncorrect": "Continuing apixaban during life-threatening bleeding worsens hemorrhage."
         }
       ]
     },
-    "clinicalPearl": "This source item repeats routine peri-procedural DOAC interruption. Replace it with major bleeding and reversal decision-making; not approved for learning use.",
+    "clinicalPearl": "For life-threatening apixaban-associated bleeding, stop the drug and consider andexanet alfa or 4-factor PCC with emergency resuscitation and source control.",
     "references": [
       {
-        "title": "Source provenance only—item-specific clinical reference pending",
-        "organization": "PrepEd editorial source archive",
-        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
-        "year": 2026,
+        "title": "2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants",
+        "organization": "American College of Cardiology",
+        "url": "https://www.jacc.org/doi/10.1016/j.jacc.2020.04.053",
+        "year": 2020,
         "accessedOn": "2026-12-12"
       }
     ],
     "taxonomy": {
       "subjectId": "advanced-pharmacology-medication-safety",
-      "subtopic": "REWRITE REQUIRED — emergency factor-Xa inhibitor reversal for major bleeding",
+      "subtopic": "emergency reversal of apixaban in life-threatening bleeding",
       "bodySystems": [
-        "multisystem"
+        "hematopoietic",
+        "cardiovascular"
       ],
       "ageGroups": [
         "older-adult"
       ],
-      "difficulty": "moderate"
+      "difficulty": "hard"
     },
     "examMappings": {
       "aanpcbFnpC": {
@@ -4296,6 +4298,6 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "needs_revision"
+    "reviewStatus": "pending_clinical_review"
   }
 ]
