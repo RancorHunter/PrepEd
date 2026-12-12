@@ -93,6 +93,10 @@ The largest ANCC gaps are Evaluation and Diagnosis. New questions should include
 
 Pediatric age groups—especially adolescent, infant, toddler, and child—are underrepresented in the integrated 800. Middle-adult tagging is substantially overrepresented. The 200-question source includes pediatric and prenatal items, but its age tags must be assigned and audited before recalculating the final distribution. AANPCB cautions that age parameters are developmental rather than fixed chronological cutoffs.
 
+## Preliminary age profile of the 200 source questions (not yet integrated)
+
+A stem-level age scan finds explicit ages in 180 of the 200 source items. Under the current PrepEd tagging convention, those 180 distribute as follows: newborn 0, infant 4, toddler 2, child 5, adolescent 3, young adult 42, middle adult 80, and older adult 44. Twenty source stems do not state an age and need a deliberate edit before a single AANPCB age tag can be assigned. This means the 200-item source does not solve the newborn and broader pediatric coverage gaps; additional life-span content will still be required after integration.
+
 ## Cross-cutting gaps to address after integrating 801–1000
 
 1. Professional practice, legal and ethical duties: HIPAA, consent/capacity, minors, guardianship, mandatory reporting, reportable diseases, APRN scope and standards, justice/bioethics.
