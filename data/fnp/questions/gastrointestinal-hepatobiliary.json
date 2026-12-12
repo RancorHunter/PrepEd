@@ -6606,61 +6606,61 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-GI-0868",
-    "stem": "A 41-year-old patient has chronic diarrhea, bloating, iron deficiency, and unintended weight loss. Which diagnostic test is appropriate when celiac disease is suspected and the patient is still consuming gluten?",
+    "stem": "A 38-year-old woman with chronic diarrhea, bloating, and iron-deficiency anemia has a negative tissue-transglutaminase IgA test. Total serum IgA is markedly low. She continues to eat gluten. Which test is most appropriate to further evaluate for celiac disease?",
     "options": [
       {
         "id": "A",
-        "text": "Tissue transglutaminase IgA with total IgA measurement"
+        "text": "IgG-based celiac serology, such as deamidated gliadin peptide IgG or tissue-transglutaminase IgG"
       },
       {
         "id": "B",
-        "text": "Serum troponin"
+        "text": "Repeat tissue-transglutaminase IgA without measuring total IgA"
       },
       {
         "id": "C",
-        "text": "Urine culture"
+        "text": "Stop gluten immediately and repeat the same IgA test in one week"
       },
       {
         "id": "D",
-        "text": "Serum lipase alone"
+        "text": "Use a positive HLA-DQ2 result alone to establish the diagnosis"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Tissue transglutaminase IgA is a preferred initial serologic test for celiac disease. Total IgA helps identify IgA deficiency, which may produce a falsely negative IgA-based test.",
+      "correctAnswer": "Selective IgA deficiency can cause false-negative IgA-based celiac serology. In patients with low total IgA, use IgG-based tests such as deamidated gliadin peptide IgG or tTG-IgG while the patient is consuming gluten. Positive serology or persistent high suspicion may require upper endoscopy with duodenal biopsies.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Evaluates myocardial injury."
+          "whyIncorrect": "Repeating an IgA-based test in a patient with IgA deficiency may remain falsely negative."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Evaluates urinary infection."
+          "whyIncorrect": "Starting a gluten-free diet before completing testing can reduce test sensitivity."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Does not establish celiac disease."
+          "whyIncorrect": "HLA-DQ2/DQ8 testing has high negative predictive value but a positive result is not diagnostic because these alleles are common."
         }
       ]
     },
-    "clinicalPearl": "This source item repeats celiac testing while consuming gluten. Replace it with interpretation of IgA deficiency and appropriate IgG-based serology; not approved for learning use.",
+    "clinicalPearl": "When total IgA is deficient, use IgG-based celiac serology while the patient remains on a gluten-containing diet.",
     "references": [
       {
-        "title": "Source provenance only—item-specific clinical reference pending",
-        "organization": "PrepEd editorial source archive",
-        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
-        "year": 2026,
+        "title": "American College of Gastroenterology Guidelines Update: Diagnosis and Management of Celiac Disease",
+        "organization": "American College of Gastroenterology",
+        "url": "https://journals.lww.com/ajg/fulltext/2023/01000/american_college_of_gastroenterology_guidelines.17.aspx",
+        "year": 2023,
         "accessedOn": "2026-12-12"
       }
     ],
     "taxonomy": {
       "subjectId": "gastrointestinal-hepatobiliary",
-      "subtopic": "REWRITE REQUIRED — celiac serology in selective IgA deficiency",
+      "subtopic": "celiac serology selection in selective IgA deficiency",
       "bodySystems": [
         "gastrointestinal"
       ],
       "ageGroups": [
-        "middle-adult"
+        "young-adult"
       ],
       "difficulty": "moderate"
     },
@@ -6674,7 +6674,7 @@
         "contentDomain": "assessment"
       }
     },
-    "reviewStatus": "needs_revision"
+    "reviewStatus": "pending_clinical_review"
   },
   {
     "schemaVersion": "1.0.0",
