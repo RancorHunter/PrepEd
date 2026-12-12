@@ -3790,56 +3790,56 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-APM-0845",
-    "stem": "A 57-year-old patient receives chronic opioid therapy and a benzodiazepine from another prescriber. Which safety concern and management principle are most important?",
+    "stem": "A 57-year-old patient receives 90 morphine milligram equivalents of opioid medication daily and also takes a benzodiazepine. The patient has a history of a prior nonfatal overdose. Which risk-reduction intervention is most appropriate?",
     "options": [
       {
         "id": "A",
-        "text": "Increased risk of respiratory depression and overdose"
+        "text": "Offer naloxone, teach the patient and household how to use it, and coordinate a safer medication plan with prescribers"
       },
       {
         "id": "B",
-        "text": "Increased risk of iron deficiency"
+        "text": "Withhold naloxone because the patient is receiving a prescribed opioid"
       },
       {
         "id": "C",
-        "text": "Reduced risk of sedation"
+        "text": "Abruptly discontinue the benzodiazepine without a taper or coordination"
       },
       {
         "id": "D",
-        "text": "Improved respiratory drive"
+        "text": "Increase the opioid dose to prevent withdrawal without reassessing risk"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Combining opioids with benzodiazepines can produce additive central nervous system depression and increase the risk of respiratory depression, profound sedation, and overdose.",
+      "correctAnswer": "High opioid dosage, concurrent benzodiazepine use, and prior overdose are major overdose-risk factors. Offer naloxone and overdose-response education to the patient and household, coordinate care among prescribers, reassess benefits and harms, and avoid abrupt benzodiazepine discontinuation in a physically dependent patient.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Is not the primary interaction concern."
+          "whyIncorrect": "Naloxone should be offered to patients at increased overdose risk, including those with prior overdose or concurrent benzodiazepines."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Sedation risk increases rather than decreases."
+          "whyIncorrect": "Abrupt benzodiazepine cessation can cause severe withdrawal, including seizures; taper collaboratively when indicated."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Respiratory drive may be suppressed."
+          "whyIncorrect": "Dose escalation increases overdose risk and is inappropriate without a careful reassessment."
         }
       ]
     },
-    "clinicalPearl": "This source item repeats opioid/benzodiazepine respiratory-depression warnings. Replace it with risk mitigation and naloxone prescribing; not approved for learning use.",
+    "clinicalPearl": "Offer naloxone and household training when opioid overdose risk is elevated; coordinate gradual, patient-centered medication changes.",
     "references": [
       {
-        "title": "Source provenance only—item-specific clinical reference pending",
-        "organization": "PrepEd editorial source archive",
-        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
-        "year": 2026,
+        "title": "CDC Clinical Practice Guideline for Prescribing Opioids for Pain—United States, 2022",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/mmwr/volumes/71/rr/rr7103a1.htm",
+        "year": 2022,
         "accessedOn": "2026-12-12"
       }
     ],
     "taxonomy": {
       "subjectId": "advanced-pharmacology-medication-safety",
-      "subtopic": "REWRITE REQUIRED — naloxone co-prescribing and overdose prevention",
+      "subtopic": "naloxone co-prescribing and overdose prevention for high-risk opioid therapy",
       "bodySystems": [
         "multisystem"
       ],
@@ -3858,7 +3858,7 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "needs_revision"
+    "reviewStatus": "pending_clinical_review"
   },
   {
     "schemaVersion": "1.0.0",
