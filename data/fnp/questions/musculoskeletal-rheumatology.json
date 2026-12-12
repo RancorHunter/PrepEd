@@ -4669,75 +4669,75 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-MSK-0879",
-    "stem": "A 55-year-old patient reports bilateral shoulder and hip girdle stiffness that is worse in the morning and lasts approximately 90 minutes. ESR and CRP are elevated. Which diagnosis is most likely?",
+    "stem": "A 68-year-old patient with established polymyalgia rheumatica has recurrent bilateral shoulder and hip-girdle stiffness while tapering prednisone from 10 mg to 7.5 mg daily. ESR and CRP have risen. The patient denies new headache, jaw claudication, scalp tenderness, or visual symptoms. What is the most appropriate management?",
     "options": [
       {
         "id": "A",
-        "text": "Polymyalgia rheumatica"
+        "text": "Reassess for relapse and alternative diagnoses, then increase prednisone to the last effective dose before attempting a slower individualized taper"
       },
       {
         "id": "B",
-        "text": "Osteoarthritis"
+        "text": "Stop prednisone immediately because any relapse means treatment failure"
       },
       {
         "id": "C",
-        "text": "Carpal tunnel syndrome"
+        "text": "Continue tapering at the same rate despite recurrent symptoms and rising inflammatory markers"
       },
       {
         "id": "D",
-        "text": "Plantar fasciitis"
+        "text": "Start high-dose glucocorticoids for giant cell arteritis without assessing for its symptoms"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Polymyalgia rheumatica typically affects adults older than 50 and causes bilateral shoulder and hip girdle pain with prolonged morning stiffness and elevated inflammatory markers.",
+      "correctAnswer": "Relapse during glucocorticoid taper requires reassessment for alternative diagnoses and screening for giant cell arteritis. In a confirmed PMR relapse without GCA features, increase glucocorticoid to the last effective dose, regain control, and then resume an individualized slower taper while monitoring toxicity and considering specialist input or steroid-sparing therapy for recurrent relapse.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Usually produces activity-related pain and brief morning stiffness."
+          "whyIncorrect": "Abrupt discontinuation can precipitate adrenal insufficiency and uncontrolled inflammatory disease."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Causes median nerve distribution paresthesias."
+          "whyIncorrect": "Continuing the taper despite clinical relapse risks persistent inflammation and functional impairment."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Causes localized plantar heel pain."
+          "whyIncorrect": "High-dose GCA treatment is urgent when GCA is suspected, but the vignette specifically lacks GCA symptoms; evaluate rather than assume."
         }
       ]
     },
-    "clinicalPearl": "This source item repeats PMR diagnosis. Replace it with relapse assessment and steroid-taper monitoring; not approved for learning use.",
+    "clinicalPearl": "For PMR relapse during taper, reassess diagnosis and GCA symptoms, return to the last effective glucocorticoid dose, then taper more slowly.",
     "references": [
       {
-        "title": "Source provenance only—item-specific clinical reference pending",
-        "organization": "PrepEd editorial source archive",
-        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "title": "The 2026 British Society for Rheumatology guideline for the treatment of polymyalgia rheumatica",
+        "organization": "British Society for Rheumatology",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42869454/",
         "year": 2026,
         "accessedOn": "2026-12-12"
       }
     ],
     "taxonomy": {
       "subjectId": "musculoskeletal-rheumatology",
-      "subtopic": "REWRITE REQUIRED — polymyalgia rheumatica relapse and glucocorticoid taper monitoring",
+      "subtopic": "polymyalgia rheumatica relapse management during glucocorticoid taper",
       "bodySystems": [
         "musculoskeletal"
       ],
       "ageGroups": [
-        "middle-adult"
+        "older-adult"
       ],
-      "difficulty": "moderate"
+      "difficulty": "hard"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "diagnose"
+        "practiceDomain": "evaluate"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "diagnosis"
+        "contentDomain": "evaluation"
       }
     },
-    "reviewStatus": "needs_revision"
+    "reviewStatus": "pending_clinical_review"
   },
   {
     "schemaVersion": "1.0.0",
