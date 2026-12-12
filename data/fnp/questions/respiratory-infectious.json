@@ -6119,5 +6119,77 @@
       }
     },
     "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-1013",
+    "stem": "A 10-year-old child with asthma returns 6 weeks after starting low-dose inhaled corticosteroid therapy. Daytime symptoms occur once weekly, there are no nighttime awakenings or activity limits, rescue use is rare, inhaler technique is correct, and spirometry is normal. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue the current regimen, reinforce the written asthma action plan, and schedule ongoing control assessment"
+      },
+      {
+        "id": "B",
+        "text": "Increase to high-dose inhaled corticosteroid because any asthma symptom means poor control"
+      },
+      {
+        "id": "C",
+        "text": "Stop the inhaled corticosteroid because symptoms have improved"
+      },
+      {
+        "id": "D",
+        "text": "Add a daily oral corticosteroid"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The child has good symptom control and normal lung function on the current controller. Continue the effective regimen, reinforce adherence and the action plan, and reassess control periodically; step-down is considered only after sustained control for at least 3 months.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Stopping ICS entirely increases exacerbation risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Daily oral corticosteroids are not appropriate for well-controlled mild asthma."
+        },
+        {
+          "optionId": "D"
+        }
+      ]
+    },
+    "clinicalPearl": "At asthma follow-up, assess symptoms, activity, rescue use, technique, adherence, and lung function; maintain effective therapy when control is good.",
+    "references": [
+      {
+        "title": "2020 Focused Updates to the Asthma Management Guidelines",
+        "organization": "National Heart, Lung, and Blood Institute",
+        "url": "https://www.nhlbi.nih.gov/health-topics/asthma-management-guidelines-2020-updates",
+        "year": 2020,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "evaluation of pediatric asthma control after controller initiation",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "child"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
   }
 ]
