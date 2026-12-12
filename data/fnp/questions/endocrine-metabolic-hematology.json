@@ -4615,5 +4615,1936 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0813",
+    "stem": "A 52-year-old patient has a fasting plasma glucose of 132 mg/dL on two separate occasions. The patient has no classic hyperglycemic symptoms. How should these results be interpreted?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Normal glucose regulation"
+      },
+      {
+        "id": "B",
+        "text": "Prediabetes"
+      },
+      {
+        "id": "C",
+        "text": "Diabetes mellitus"
+      },
+      {
+        "id": "D",
+        "text": "Reactive hypoglycemia"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "A fasting plasma glucose of at least 126 mg/dL on two separate occasions meets diagnostic criteria for diabetes in an asymptomatic patient.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Normal fasting glucose is below the diabetes threshold."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Prediabetes fasting glucose is 100–125 mg/dL."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Reactive hypoglycemia involves postprandial low glucose, not elevated fasting values."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: diabetes diagnostic criteria.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "diabetes diagnostic criteria",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0814",
+    "stem": "A patient with type 2 diabetes taking metformin develops vomiting and diarrhea with poor oral intake. Which instruction is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue metformin regardless of hydration status"
+      },
+      {
+        "id": "B",
+        "text": "Temporarily hold metformin during significant dehydration or acute illness and contact the treating clinician for guidance"
+      },
+      {
+        "id": "C",
+        "text": "Double the metformin dose"
+      },
+      {
+        "id": "D",
+        "text": "Add an over-the-counter potassium supplement"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Significant dehydration and acute illness can increase the risk of acute kidney injury and metformin accumulation. Temporary withholding may be appropriate, with renal function and clinical status reassessed before restarting.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Ignores the risk of acute kidney injury and metformin-associated lactic acidosis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Increases medication exposure without clinical justification."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Potassium supplementation does not address the problem and may be harmful."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: metformin sick-day management.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "metformin sick-day management",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "age-not-specified"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0815",
+    "stem": "A 45-year-old patient reports fatigue, constipation, cold intolerance, and weight gain. TSH is elevated and free T4 is decreased. Which diagnosis is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Primary hypothyroidism"
+      },
+      {
+        "id": "B",
+        "text": "Hyperthyroidism"
+      },
+      {
+        "id": "C",
+        "text": "Central diabetes insipidus"
+      },
+      {
+        "id": "D",
+        "text": "Primary hyperaldosteronism"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Elevated TSH with decreased free T4 indicates overt primary hypothyroidism.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Typically causes suppressed TSH and elevated thyroid hormone levels."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Causes impaired water conservation and excessive dilute urine."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Commonly presents with hypertension and sometimes hypokalemia."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: primary hypothyroidism (rewrite objective).",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "primary hypothyroidism (rewrite objective)",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "needs_revision"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0816",
+    "stem": "A patient with type 1 diabetes presents with abdominal pain, vomiting, deep rapid respirations, and elevated blood glucose. Which laboratory finding most strongly supports diabetic ketoacidosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Metabolic alkalosis with elevated bicarbonate"
+      },
+      {
+        "id": "B",
+        "text": "High-anion-gap metabolic acidosis with ketonemia"
+      },
+      {
+        "id": "C",
+        "text": "Low serum osmolality without ketones"
+      },
+      {
+        "id": "D",
+        "text": "Isolated hypercalcemia"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "DKA involves ketone production and metabolic acidosis, usually with elevated anion gap. It requires urgent hospital-level treatment and assessment of potassium and volume status.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Contradicts the typical acid-base disturbance."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Does not support DKA."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Does not establish DKA."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: diabetic ketoacidosis.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "diabetic ketoacidosis",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "age-not-specified"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0817",
+    "stem": "A patient has fatigue, pallor, and microcytic anemia. Ferritin is decreased. Which additional finding is most consistent with iron deficiency anemia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increased total iron-binding capacity"
+      },
+      {
+        "id": "B",
+        "text": "Increased serum ferritin"
+      },
+      {
+        "id": "C",
+        "text": "Increased mean corpuscular volume"
+      },
+      {
+        "id": "D",
+        "text": "Increased serum iron"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Iron deficiency typically produces low ferritin, low serum iron, increased total iron-binding capacity, and reduced transferrin saturation.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Ferritin is generally decreased unless inflammation or another confounding condition is present."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Iron deficiency is characteristically microcytic."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Serum iron is usually decreased."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: iron-deficiency anemia workup.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "iron-deficiency anemia workup",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "age-not-specified"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0818",
+    "stem": "A patient with diabetes has an HbA1c of 9.4% despite taking metformin consistently. The patient also has established atherosclerotic cardiovascular disease. Which additional treatment consideration is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Add a GLP-1 receptor agonist with demonstrated cardiovascular benefit, if appropriate"
+      },
+      {
+        "id": "B",
+        "text": "Discontinue all glucose-lowering medications"
+      },
+      {
+        "id": "C",
+        "text": "Prescribe aspirin as the sole treatment for hyperglycemia"
+      },
+      {
+        "id": "D",
+        "text": "Avoid all medications that affect cardiovascular outcomes"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "GLP-1 receptor agonists with demonstrated cardiovascular benefit are important treatment options for patients with type 2 diabetes and established ASCVD, independent of baseline HbA1c in appropriate patients.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Worsens glycemic control."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Aspirin does not lower glucose."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Contradicts evidence-based cardiometabolic risk reduction."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: type 2 diabetes treatment intensification.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "type 2 diabetes treatment intensification",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "age-not-specified"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0819",
+    "stem": "A patient presents with episodic palpitations, sweating, headaches, and severe paroxysmal hypertension. Which condition should be considered?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pheochromocytoma"
+      },
+      {
+        "id": "B",
+        "text": "Hypothyroidism"
+      },
+      {
+        "id": "C",
+        "text": "Iron deficiency anemia"
+      },
+      {
+        "id": "D",
+        "text": "Osteoarthritis"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Pheochromocytoma can cause episodic catecholamine excess, producing headaches, sweating, palpitations, and hypertension. Initial biochemical evaluation generally includes plasma free metanephrines or urinary fractionated metanephrines.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Does not typically cause episodic catecholamine symptoms."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "May cause fatigue and tachycardia but not this characteristic syndrome."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Does not explain episodic hypertension."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: pheochromocytoma screening.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "pheochromocytoma screening",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "age-not-specified"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0861",
+    "stem": "A 39-year-old patient reports recurrent kidney stones, constipation, fatigue, and increased thirst. Laboratory testing reveals elevated serum calcium and an inappropriately elevated parathyroid hormone level. Which diagnosis is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Primary hyperparathyroidism"
+      },
+      {
+        "id": "B",
+        "text": "Hypoparathyroidism"
+      },
+      {
+        "id": "C",
+        "text": "Primary hypothyroidism"
+      },
+      {
+        "id": "D",
+        "text": "Addison disease"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Hypercalcemia with an elevated or inappropriately normal PTH indicates PTH-dependent hypercalcemia. Primary hyperparathyroidism is a common cause and may produce nephrolithiasis, constipation, fatigue, and polyuria.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Usually produces low calcium and elevated phosphate."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Does not produce this characteristic biochemical pattern."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "May cause hypotension and electrolyte abnormalities but does not typically cause PTH-dependent hypercalcemia."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: primary hyperparathyroidism.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "primary hyperparathyroidism",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0862",
+    "stem": "A 45-year-old patient presents with fatigue, unexplained weight loss, salt craving, hypotension, and hyperpigmentation of the skin. Laboratory testing reveals hyponatremia and hyperkalemia. Which condition is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Primary adrenal insufficiency"
+      },
+      {
+        "id": "B",
+        "text": "Cushing syndrome"
+      },
+      {
+        "id": "C",
+        "text": "Hyperthyroidism"
+      },
+      {
+        "id": "D",
+        "text": "Primary hyperaldosteronism"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Primary adrenal insufficiency causes deficient cortisol and aldosterone production. Characteristic findings include hypotension, hyperpigmentation, hyponatremia, and hyperkalemia.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Results from excess glucocorticoid exposure."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "More commonly causes heat intolerance, tremor, and tachycardia."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Typically causes hypertension and hypokalemia."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: primary adrenal insufficiency recognition.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "primary adrenal insufficiency recognition",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0863",
+    "stem": "A patient with diabetes presents with profound dehydration, altered mental status, glucose of 820 mg/dL, elevated serum osmolality, and minimal ketones. Which condition is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hyperosmolar hyperglycemic state"
+      },
+      {
+        "id": "B",
+        "text": "Diabetic ketoacidosis"
+      },
+      {
+        "id": "C",
+        "text": "Insulinoma"
+      },
+      {
+        "id": "D",
+        "text": "Reactive hypoglycemia"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Severe hyperglycemia, hyperosmolality, dehydration, and neurologic changes with absent or limited significant ketosis suggest HHS. This is a medical emergency requiring hospital treatment and careful fluid, electrolyte, and insulin management.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Typically includes significant ketonemia and metabolic acidosis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Causes inappropriate insulin secretion and hypoglycemia."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Produces postprandial hypoglycemia rather than profound hyperglycemia."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: hyperosmolar hyperglycemic state.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "hyperosmolar hyperglycemic state",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "age-not-specified"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0864",
+    "stem": "A 36-year-old patient reports episodic palpitations, tremor, heat intolerance, and unexplained weight loss. Examination reveals a diffuse enlarged thyroid and a fine hand tremor. Which initial laboratory pattern is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Suppressed TSH and elevated free T4"
+      },
+      {
+        "id": "B",
+        "text": "Elevated TSH and decreased free T4"
+      },
+      {
+        "id": "C",
+        "text": "Elevated TSH and elevated prolactin only"
+      },
+      {
+        "id": "D",
+        "text": "Normal TSH with decreased calcium"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Primary hyperthyroidism typically causes suppressed TSH with elevated circulating thyroid hormones. Additional testing may identify the underlying cause.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Suggests primary hypothyroidism."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Does not establish hyperthyroidism."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Does not represent the typical biochemical pattern."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: hyperthyroidism.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "hyperthyroidism",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0865",
+    "stem": "A 50-year-old patient with obesity and type 2 diabetes has an elevated triglyceride concentration of 720 mg/dL. Which management priority is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Address severe hypertriglyceridemia promptly to reduce pancreatitis risk and evaluate secondary causes"
+      },
+      {
+        "id": "B",
+        "text": "Ignore the result because triglycerides do not cause complications"
+      },
+      {
+        "id": "C",
+        "text": "Recommend unrestricted alcohol consumption"
+      },
+      {
+        "id": "D",
+        "text": "Treat only the LDL cholesterol and disregard triglycerides"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Triglycerides of at least 500 mg/dL increase pancreatitis concern, with risk increasing further at very high concentrations. Management includes dietary intervention, glycemic control, evaluation of secondary causes, alcohol avoidance, and consideration of triglyceride-lowering medication.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Severe hypertriglyceridemia is clinically important."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Alcohol can substantially increase triglycerides."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Focusing only on LDL ignores the pancreatitis risk."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: severe hypertriglyceridemia.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "severe hypertriglyceridemia",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0899",
+    "stem": "A 43-year-old patient presents with fatigue, muscle weakness, and generalized bone pain. Laboratory findings reveal low phosphate, low vitamin D, elevated alkaline phosphatase, and secondary hyperparathyroidism. Which condition is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin D deficiency with osteomalacia"
+      },
+      {
+        "id": "B",
+        "text": "Primary hyperthyroidism"
+      },
+      {
+        "id": "C",
+        "text": "Acute gout"
+      },
+      {
+        "id": "D",
+        "text": "Iron deficiency anemia"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Vitamin D deficiency can impair bone mineralization, producing osteomalacia. Typical findings include bone pain, proximal muscle weakness, low vitamin D, elevated alkaline phosphatase, and secondary increases in PTH.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Does not explain the characteristic mineral abnormalities."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Causes acute inflammatory joint symptoms."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "May cause fatigue but does not produce this biochemical pattern."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: osteomalacia and mineral metabolism.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "osteomalacia and mineral metabolism",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0901",
+    "stem": "A 52-year-old man presents for evaluation of hypertension that remains uncontrolled despite adherence to lisinopril 40 mg daily, amlodipine 10 mg daily, and chlorthalidone 25 mg daily. His blood pressure is 158/96 mmHg. Serum potassium is 3.1 mEq/L, and bicarbonate is 30 mEq/L. Renal function is normal. Which diagnostic test is most appropriate to investigate a potentially treatable secondary cause of hypertension?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Plasma free metanephrines"
+      },
+      {
+        "id": "B",
+        "text": "Plasma aldosterone-to-renin ratio"
+      },
+      {
+        "id": "C",
+        "text": "Serum cortisol after dexamethasone suppression"
+      },
+      {
+        "id": "D",
+        "text": "Renal artery Doppler ultrasonography"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Resistant hypertension accompanied by spontaneous or diuretic-associated hypokalemia raises suspicion for primary aldosteronism. Excess aldosterone causes sodium retention, potassium wasting, and suppression of renin. The aldosterone-to-renin ratio is the recommended initial screening test. Potassium should be corrected before testing because hypokalemia can suppress aldosterone and produce misleading results. Antihypertensive medications can also affect interpretation, so medication adjustments should be planned according to the testing protocol. Why the other options are incorrect:",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Metanephrines screen for pheochromocytoma, which typically presents with episodic headache, diaphoresis, palpitations, and paroxysmal hypertension."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Dexamethasone suppression testing evaluates for endogenous hypercortisolism, which is not the most likely explanation for this presentation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Renal artery imaging evaluates renovascular hypertension, but the hypokalemia and resistant hypertension particularly suggest aldosterone excess."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: primary aldosteronism evaluation.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "primary aldosteronism evaluation",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0902",
+    "stem": "A 68-year-old woman with type 2 diabetes reports several episodes of sweating, tremors, and confusion before breakfast. She takes insulin glargine nightly and insulin lispro with meals. Her fasting glucose readings are frequently between 55 and 65 mg/dL. Which intervention is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increase the evening insulin glargine dose"
+      },
+      {
+        "id": "B",
+        "text": "Discontinue all insulin permanently"
+      },
+      {
+        "id": "C",
+        "text": "Reduce the evening basal insulin dose and reassess glucose patterns"
+      },
+      {
+        "id": "D",
+        "text": "Add a sulfonylurea to improve overnight glucose control"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Recurrent fasting hypoglycemia suggests excessive overnight basal insulin. Insulin doses should be adjusted to reduce hypoglycemia while maintaining individualized glycemic targets. Older adults are particularly vulnerable to serious consequences of hypoglycemia, including falls, cognitive impairment, and cardiovascular events. Review meal timing, insulin administration, renal function, and glucose monitoring data before making additional adjustments. Why the other options are incorrect:",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Increasing basal insulin would worsen overnight hypoglycemia."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Permanent discontinuation of insulin is not indicated without evaluating the patient's insulin requirements and diabetes status."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Sulfonylureas increase hypoglycemia risk and are inappropriate as an addition in this situation."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: insulin-associated fasting hypoglycemia.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "insulin-associated fasting hypoglycemia",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0905",
+    "stem": "A 47-year-old woman presents with persistent fatigue and numbness in both feet. She follows a strict vegan diet and has a history of taking metformin for eight years. Laboratory testing reveals hemoglobin of 10.2 g/dL, mean corpuscular volume of 112 fL, and an elevated methylmalonic acid level. Which deficiency is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Iron"
+      },
+      {
+        "id": "B",
+        "text": "Folate"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin B12"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin B6"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Macrocytic anemia, peripheral neuropathy, and elevated methylmalonic acid strongly support vitamin B12 deficiency. Long-term metformin use and inadequate dietary intake are recognized risk factors. Vitamin B12 deficiency can cause neurologic injury that may become irreversible if treatment is delayed. Treatment generally involves vitamin B12 replacement, with route and duration determined by severity, absorption, and clinical circumstances. Why the other options are incorrect:",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Iron deficiency typically produces microcytic anemia."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Folate deficiency can cause macrocytic anemia but does not typically produce elevated methylmalonic acid or the characteristic neurologic findings."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Vitamin B6 deficiency is not the typical cause of this combination of macrocytosis and elevated methylmalonic acid."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: vitamin B12 deficiency.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "vitamin B12 deficiency",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0941",
+    "stem": "A 69-year-old woman presents with worsening fatigue, cold intolerance, constipation, and dry skin. She takes levothyroxine 100 mcg daily. She reports taking her medication with breakfast and calcium supplements. TSH is elevated. Which intervention is most appropriate before increasing the levothyroxine dose?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Review administration technique and separate levothyroxine from calcium supplementation"
+      },
+      {
+        "id": "B",
+        "text": "Discontinue levothyroxine permanently"
+      },
+      {
+        "id": "C",
+        "text": "Take levothyroxine simultaneously with calcium to improve absorption"
+      },
+      {
+        "id": "D",
+        "text": "Add liothyronine immediately without reviewing adherence"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Calcium supplements can interfere with levothyroxine absorption, and taking the medication with food may reduce its bioavailability. Levothyroxine should generally be taken consistently on an empty stomach, 30–60 minutes before breakfast, or at bedtime several hours after the last meal. Calcium and iron supplements should be separated by at least four hours. TSH should be reassessed after an appropriate interval following administration changes or dose adjustments. Why the other options are incorrect:",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The elevated TSH and symptoms suggest inadequate replacement rather than a reason to discontinue therapy."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Simultaneous calcium administration can further impair absorption."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Combination thyroid hormone therapy is not routinely indicated and should not precede correction of administration problems."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: levothyroxine administration and absorption.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "levothyroxine administration and absorption",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0961",
+    "stem": "A 35-year-old man presents with fatigue and jaundice after taking a medication for a respiratory infection. Laboratory results show elevated indirect bilirubin, increased lactate dehydrogenase, low haptoglobin, and reticulocytosis. His peripheral blood smear demonstrates bite cells. Which underlying condition is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glucose-6-phosphate dehydrogenase deficiency"
+      },
+      {
+        "id": "B",
+        "text": "Iron-deficiency anemia"
+      },
+      {
+        "id": "C",
+        "text": "Aplastic anemia"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin B12 deficiency"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "G6PD deficiency can cause episodic oxidative hemolysis after exposure to certain medications, infections, or foods. Laboratory findings include increased indirect bilirubin and LDH, decreased haptoglobin, and increased reticulocytes. Bite cells and blister cells may be seen on peripheral smear because splenic macrophages remove oxidized hemoglobin inclusions. Management includes removing the triggering agent and providing supportive care. Severe cases may require hospitalization and transfusion. Why the other options are incorrect:",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Iron deficiency produces impaired hemoglobin synthesis and typically causes microcytic anemia rather than acute oxidative hemolysis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Aplastic anemia causes decreased production of blood cells and usually produces pancytopenia."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Vitamin B12 deficiency typically produces macrocytic anemia and may cause neurologic abnormalities."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: G6PD-associated oxidative hemolysis.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "G6PD-associated oxidative hemolysis",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0962",
+    "stem": "A 64-year-old woman presents with new petechiae and easy bruising. She began trimethoprim-sulfamethoxazole 8 days ago. Her platelet count is 18,000/µL; hemoglobin and leukocyte counts are normal. Peripheral smear shows no schistocytes. Creatinine, bilirubin, and coagulation studies are unremarkable. Which diagnosis is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Drug-induced immune thrombocytopenia"
+      },
+      {
+        "id": "B",
+        "text": "Acute leukemia"
+      },
+      {
+        "id": "C",
+        "text": "Disseminated intravascular coagulation"
+      },
+      {
+        "id": "D",
+        "text": "Hemolytic uremic syndrome"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Severe isolated thrombocytopenia arising 5–10 days after starting a recognized culprit such as trimethoprim-sulfamethoxazole strongly suggests drug-induced immune thrombocytopenia. Stop the suspected medication, document the reaction and avoid re-exposure, assess bleeding and stability urgently, and obtain specialist input. Do not delay withdrawal while awaiting specialized antibody testing.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Acute leukemia more often produces abnormal immature cells and/or additional cytopenias; the medication timeline and isolated thrombocytopenia favor a drug reaction."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "DIC is usually associated with systemic illness and consumptive coagulation abnormalities, which are not present in this vignette."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "HUS is a thrombotic microangiopathy characterized by microangiopathic hemolytic anemia and acute kidney injury in addition to thrombocytopenia; neither is supported here."
+        }
+      ]
+    },
+    "clinicalPearl": "A new medication started 5–10 days before abrupt severe thrombocytopenia should trigger a drug-induced cause review; stop the suspected agent promptly.",
+    "references": [
+      {
+        "title": "Treatment of drug-induced immune thrombocytopenias",
+        "organization": "Journal of Clinical Medicine",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9152960/",
+        "year": 2022,
+        "accessedOn": "2026-12-12"
+      },
+      {
+        "title": "Sudden-Onset Severe Thrombocytopenia Secondary to Trimethoprim-Sulfamethoxazole",
+        "organization": "Cureus",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12416223/",
+        "year": 2025,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "drug-induced immune thrombocytopenia (replacement)",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0963",
+    "stem": "A 58-year-old man presents with persistent headaches, facial redness, and itching after taking warm showers. Laboratory testing reveals hemoglobin of 19.1 g/dL, hematocrit of 58%, and a platelet count of 520,000/µL. Oxygen saturation is normal. Which test would most strongly support the suspected underlying diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "JAK2 mutation testing"
+      },
+      {
+        "id": "B",
+        "text": "Serum ferritin alone"
+      },
+      {
+        "id": "C",
+        "text": "Antinuclear antibody testing"
+      },
+      {
+        "id": "D",
+        "text": "Serum troponin"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The combination of elevated hemoglobin and hematocrit, thrombocytosis, headaches, and aquagenic pruritus suggests polycythemia vera, a myeloproliferative neoplasm. JAK2 mutations are present in the vast majority of patients. Serum erythropoietin is typically low. Evaluation should include assessment for secondary causes of erythrocytosis and hematology referral. Management may involve phlebotomy, low-dose aspirin when appropriate, and cytoreductive therapy for selected high-risk patients. Why the other options are incorrect:",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Ferritin helps assess iron stores but cannot establish polycythemia vera."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "ANA evaluates certain autoimmune conditions and does not diagnose a myeloproliferative neoplasm."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Troponin evaluates myocardial injury rather than the cause of erythrocytosis."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: polycythemia vera.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "polycythemia vera",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0965",
+    "stem": "A 57-year-old man presents with severe fatigue, pallor, and recurrent infections. Laboratory testing shows a hemoglobin of 8.2 g/dL, leukocyte count of 2,100/µL, and platelet count of 42,000/µL. Peripheral smear shows abnormal immature cells. Which action is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arrange urgent hematology evaluation for suspected bone marrow malignancy or failure"
+      },
+      {
+        "id": "B",
+        "text": "Prescribe oral iron and repeat the CBC in six months"
+      },
+      {
+        "id": "C",
+        "text": "Diagnose uncomplicated viral illness"
+      },
+      {
+        "id": "D",
+        "text": "Begin aspirin therapy to improve platelet production"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Pancytopenia with abnormal immature cells raises concern for a serious bone marrow disorder, including acute leukemia, myelodysplastic syndrome, or aplastic anemia. Urgent hematology assessment is required, often including bone marrow examination and additional diagnostic testing. Fever, bleeding, or clinical instability requires immediate emergency evaluation. Empiric treatment without determining the underlying cause can delay appropriate care. Why the other options are incorrect:",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Iron supplementation does not address pancytopenia and may delay diagnosis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A viral illness can cause transient cytopenias, but abnormal immature cells and significant multilineage abnormalities require urgent investigation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Aspirin impairs platelet function and increases bleeding risk in severe thrombocytopenia."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: pancytopenia and suspected marrow disorder.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "pancytopenia and suspected marrow disorder",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0987",
+    "stem": "A 59-year-old man with type 2 diabetes presents with decreased libido, reduced morning erections, and persistent fatigue. Two separate early-morning total testosterone measurements are below the laboratory reference range. He is interested in testosterone therapy. Which additional assessment is most important before initiating treatment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Evaluate the cause of hypogonadism and assess contraindications, including prostate and hematologic risk"
+      },
+      {
+        "id": "B",
+        "text": "Begin testosterone immediately without additional testing"
+      },
+      {
+        "id": "C",
+        "text": "Prescribe testosterone solely because he reports fatigue"
+      },
+      {
+        "id": "D",
+        "text": "Discontinue all diabetes medications"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Testosterone therapy should be considered only when compatible symptoms coexist with consistently low testosterone levels. Evaluation should include determining the cause, with LH and FSH testing and additional studies when indicated. Baseline hematocrit and prostate risk assessment are important. Testosterone therapy may cause erythrocytosis and is inappropriate in selected patients, including those with certain prostate or breast cancers, elevated hematocrit, or plans for fertility. Exogenous testosterone suppresses spermatogenesis. Why the other options are incorrect:",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Treatment without evaluating the cause and contraindications may expose the patient to avoidable harm."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Fatigue alone is nonspecific and does not establish hypogonadism."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Diabetes medications should not be stopped simply because testosterone is low."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: male hypogonadism.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "male hypogonadism",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0991",
+    "stem": "A 42-year-old woman with known primary adrenal insufficiency develops vomiting and diarrhea and cannot retain her prescribed glucocorticoid. She presents with blood pressure 78/46 mm Hg, sodium 126 mEq/L, potassium 5.8 mEq/L, and glucose 58 mg/dL. Which immediate treatment is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Immediate parenteral hydrocortisone and rapid isotonic IV fluid resuscitation, with dextrose for hypoglycemia"
+      },
+      {
+        "id": "B",
+        "text": "Oral fludrocortisone alone and discharge"
+      },
+      {
+        "id": "C",
+        "text": "Fluid restriction and a loop diuretic"
+      },
+      {
+        "id": "D",
+        "text": "Delay glucocorticoid treatment until cortisol and ACTH results return"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "This is adrenal crisis until proven otherwise. Give IV or IM hydrocortisone immediately and begin isotonic saline resuscitation; administer dextrose for hypoglycemia. Obtain cortisol, ACTH, electrolytes, and other investigations if feasible, but never delay emergency treatment for test results. The patient requires emergency hospital-level monitoring and treatment of the precipitating illness.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Oral medication cannot be relied on during vomiting and shock, and fludrocortisone alone does not replace emergency glucocorticoid and fluid therapy."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Fluid restriction and diuresis would worsen hypotension and volume depletion."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Treatment of suspected adrenal crisis is time-critical and must not wait for confirmatory laboratory results."
+        }
+      ]
+    },
+    "clinicalPearl": "Suspected adrenal crisis requires immediate parenteral hydrocortisone and isotonic fluid resuscitation; treat hypoglycemia and do not wait for labs.",
+    "references": [
+      {
+        "title": "Adrenal insufficiency: identification and management (NG243)",
+        "organization": "National Institute for Health and Care Excellence",
+        "url": "https://www.nice.org.uk/guidance/NG243/chapter/recommendations",
+        "year": 2024,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "acute adrenal crisis treatment (replacement)",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0996",
+    "stem": "A 55-year-old woman presents with fatigue, muscle weakness, and bone discomfort. Laboratory testing reveals elevated alkaline phosphatase, low 25-hydroxyvitamin D, low-normal calcium, and elevated parathyroid hormone. She has limited sun exposure and poor dietary intake. Which treatment is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin D replacement with appropriate calcium intake and follow-up monitoring"
+      },
+      {
+        "id": "B",
+        "text": "High-dose calcitonin as the only treatment"
+      },
+      {
+        "id": "C",
+        "text": "Long-term systemic corticosteroids"
+      },
+      {
+        "id": "D",
+        "text": "Restrict all dietary calcium"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The findings suggest vitamin D deficiency with secondary hyperparathyroidism and possible osteomalacia. Treatment involves vitamin D replacement and ensuring adequate calcium intake, with dosing individualized to severity, renal function, and absorption. Calcium, phosphate, alkaline phosphatase, PTH, and vitamin D should be monitored as appropriate. The underlying cause, including malabsorption or inadequate intake, should also be addressed. Why the other options are incorrect:",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Calcitonin does not correct the underlying vitamin D deficiency."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Corticosteroids can worsen bone loss and are not indicated."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Restricting calcium may worsen secondary hyperparathyroidism and bone mineralization problems."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: vitamin D deficiency and osteomalacia.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "vitamin D deficiency and osteomalacia",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-0999",
+    "stem": "A 59-year-old woman presents with fatigue, pallor, and exertional dyspnea. Her CBC reveals a hemoglobin of 9.1 g/dL, MCV of 72 fL, and elevated red cell distribution width. Ferritin is low. She reports no visible blood loss and has been postmenopausal for eight years. Which evaluation is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gastrointestinal evaluation for occult blood loss, including bidirectional endoscopy when appropriate"
+      },
+      {
+        "id": "B",
+        "text": "Reassurance that iron deficiency is expected after menopause"
+      },
+      {
+        "id": "C",
+        "text": "Empiric estrogen therapy"
+      },
+      {
+        "id": "D",
+        "text": "Repeat CBC in five years without further investigation"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Iron-deficiency anemia in a postmenopausal woman requires evaluation for occult gastrointestinal blood loss, including possible gastrointestinal malignancy. Bidirectional endoscopy is generally recommended in appropriate patients. Iron replacement should begin while the underlying cause is investigated. Additional testing may be needed depending on initial results, including evaluation for celiac disease or other causes of impaired absorption. Why the other options are incorrect:",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Iron-deficiency anemia is not a normal consequence of menopause."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Estrogen therapy does not treat iron deficiency or identify the source of blood loss."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Delayed investigation risks missing a potentially serious gastrointestinal condition."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: iron-deficiency anemia after menopause.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "iron-deficiency anemia after menopause",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-EMH-1000",
+    "stem": "A 45-year-old man presents with recurrent episodes of severe headaches, palpitations, sweating, and markedly elevated blood pressure. He recently underwent evaluation for a suspected adrenal tumor. Before definitive treatment, he is started on a beta-blocker alone to control tachycardia. Several hours later, his blood pressure rises dramatically. Which mechanism best explains this deterioration?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Unopposed alpha-adrenergic stimulation caused by beta-blockade"
+      },
+      {
+        "id": "B",
+        "text": "Excessive insulin secretion"
+      },
+      {
+        "id": "C",
+        "text": "Reduced aldosterone production"
+      },
+      {
+        "id": "D",
+        "text": "Increased parasympathetic stimulation"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The presentation suggests pheochromocytoma, a catecholamine-secreting tumor. Beta-blockade before adequate alpha-blockade can leave alpha-adrenergic vasoconstriction unopposed, precipitating a hypertensive crisis. When treating pheochromocytoma, alpha-adrenergic blockade must be established before beta-blockade is introduced for persistent tachycardia. Definitive treatment generally involves surgical resection after appropriate preoperative preparation. Why the other options are incorrect:",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Insulin secretion does not explain the sudden severe hypertension following beta-blockade."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Reduced aldosterone production does not explain the acute catecholamine-mediated deterioration."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Increased parasympathetic activity would not produce this pattern of severe vasoconstrictive hypertension."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: pheochromocytoma preoperative alpha blockade.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "pheochromocytoma preoperative alpha blockade",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
   }
 ]
