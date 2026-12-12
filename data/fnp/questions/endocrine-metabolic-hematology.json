@@ -4767,64 +4767,63 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-EMH-0815",
-    "stem": "A 45-year-old patient reports fatigue, constipation, cold intolerance, and weight gain. TSH is elevated and free T4 is decreased. Which diagnosis is most likely?",
+    "stem": "A 52-year-old patient with a history of pituitary surgery reports fatigue and cold intolerance. Free T4 is below the reference range, while TSH is 1.8 mIU/L (within the laboratory reference range). Which interpretation is most appropriate?",
     "options": [
       {
         "id": "A",
-        "text": "Primary hypothyroidism"
+        "text": "Central hypothyroidism due to inadequate pituitary TSH response"
       },
       {
         "id": "B",
-        "text": "Hyperthyroidism"
+        "text": "Normal thyroid function because TSH is within range"
       },
       {
         "id": "C",
-        "text": "Central diabetes insipidus"
+        "text": "Primary hyperthyroidism"
       },
       {
         "id": "D",
-        "text": "Primary hyperaldosteronism"
+        "text": "Subclinical primary hypothyroidism"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Elevated TSH with decreased free T4 indicates overt primary hypothyroidism.",
+      "correctAnswer": "Low free T4 with an inappropriately normal or low TSH in a patient with pituitary disease indicates central hypothyroidism. TSH is unreliable for diagnosis and dose monitoring; levothyroxine is generally titrated using free T4 and clinical context after assessing adrenal function.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Typically causes suppressed TSH and elevated thyroid hormone levels."
+          "whyIncorrect": "A normal-range TSH is inappropriate when free T4 is low, particularly with pituitary disease."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Causes impaired water conservation and excessive dilute urine."
+          "whyIncorrect": "Hyperthyroidism generally produces suppressed TSH with elevated free T4 and/or T3."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Commonly presents with hypertension and sometimes hypokalemia."
+          "whyIncorrect": "Subclinical primary hypothyroidism is characterized by elevated TSH with normal free T4."
         }
       ]
     },
-    "clinicalPearl": "This source item repeats primary hypothyroidism. Replace it with a central-hypothyroidism diagnostic interpretation item; not approved for learning use.",
+    "clinicalPearl": "Low free T4 with a non-elevated TSH in pituitary disease suggests central hypothyroidism; monitor replacement with free T4, not TSH alone.",
     "references": [
       {
-        "title": "Source provenance only—item-specific clinical reference pending",
-        "organization": "PrepEd editorial source archive",
-        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
-        "year": 2026,
+        "title": "2018 European Thyroid Association Guidelines on the Diagnosis and Management of Central Hypothyroidism",
+        "organization": "European Thyroid Association",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6198777/",
+        "year": 2018,
         "accessedOn": "2026-12-12"
       }
     ],
     "taxonomy": {
       "subjectId": "endocrine-metabolic-hematology",
-      "subtopic": "REWRITE REQUIRED — central hypothyroidism and TSH interpretation",
+      "subtopic": "central hypothyroidism and interpretation of inappropriately normal TSH",
       "bodySystems": [
-        "endocrine",
-        "hematopoietic"
+        "endocrine"
       ],
       "ageGroups": [
         "middle-adult"
       ],
-      "difficulty": "moderate"
+      "difficulty": "hard"
     },
     "examMappings": {
       "aanpcbFnpC": {
@@ -4836,7 +4835,7 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "needs_revision"
+    "reviewStatus": "pending_clinical_review"
   },
   {
     "schemaVersion": "1.0.0",
