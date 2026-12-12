@@ -7350,56 +7350,56 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-CV-0852",
-    "stem": "A 54-year-old patient presents with sudden severe chest pain radiating between the shoulder blades. The patient has a history of poorly controlled hypertension. Which diagnosis must be urgently excluded?",
+    "stem": "A 58-year-old man has a confirmed acute Stanford type B aortic dissection without rupture, malperfusion, or other complication. Blood pressure is 190/108 mm Hg and heart rate is 112/min. Which initial medical strategy is most appropriate while the patient is monitored in the hospital?",
     "options": [
       {
         "id": "A",
-        "text": "Gastroesophageal reflux disease"
+        "text": "Begin IV beta-blockade for impulse control, then add a vasodilator if needed to reach the lowest safe systolic pressure"
       },
       {
         "id": "B",
-        "text": "Acute aortic syndrome"
+        "text": "Begin IV nitroprusside before beta-blockade to rapidly reduce afterload"
       },
       {
         "id": "C",
-        "text": "Costochondritis"
+        "text": "Use oral amlodipine alone and arrange outpatient follow-up"
       },
       {
         "id": "D",
-        "text": "Stable angina"
+        "text": "Avoid antihypertensive treatment to preserve aortic perfusion"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Sudden severe chest or back pain in a patient with hypertension raises concern for acute aortic syndrome, including aortic dissection. Emergency evaluation and appropriate imaging are required.",
+      "correctAnswer": "Uncomplicated acute type B dissection is initially managed with anti-impulse therapy and close monitored care. IV beta-blockade (such as esmolol or labetalol) reduces heart rate and aortic wall shear stress; add a vasodilator only after rate control if blood pressure remains above target. Analgesia and urgent specialist involvement are also essential.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "May cause chest discomfort but does not explain the characteristic sudden severe presentation."
+          "optionId": "B",
+          "whyIncorrect": "A vasodilator given before beta-blockade can cause reflex tachycardia and increase aortic shear stress."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Usually produces reproducible localized chest-wall tenderness."
+          "whyIncorrect": "Oral outpatient monotherapy is inadequate for an acute aortic dissection requiring monitored, titratable treatment."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Typically produces predictable exertional symptoms."
+          "whyIncorrect": "Blood pressure and impulse control are essential; permissive severe hypertension increases the risk of propagation or rupture."
         }
       ]
     },
-    "clinicalPearl": "Pending clinical review. Tested objective: acute aortic syndrome.",
+    "clinicalPearl": "For acute uncomplicated type B dissection, use monitored anti-impulse therapy: IV beta-blocker first, then add a vasodilator if needed.",
     "references": [
       {
-        "title": "Source provenance only—item-specific clinical reference pending",
-        "organization": "PrepEd editorial source archive",
-        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
-        "year": 2026,
+        "title": "2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease",
+        "organization": "American College of Cardiology/American Heart Association",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001106",
+        "year": 2022,
         "accessedOn": "2026-12-12"
       }
     ],
     "taxonomy": {
       "subjectId": "cardiovascular",
-      "subtopic": "acute aortic syndrome",
+      "subtopic": "acute type B aortic dissection anti-impulse therapy",
       "bodySystems": [
         "cardiovascular"
       ],
