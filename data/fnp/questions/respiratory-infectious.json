@@ -4858,5 +4858,1180 @@
       }
     },
     "reviewStatus": "draft"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0808",
+    "stem": "A 24-year-old patient with asthma uses an albuterol inhaler several times daily and awakens with symptoms three nights per week. Which management approach is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue albuterol alone"
+      },
+      {
+        "id": "B",
+        "text": "Initiate an inhaled corticosteroid-containing treatment regimen"
+      },
+      {
+        "id": "C",
+        "text": "Discontinue all inhalers"
+      },
+      {
+        "id": "D",
+        "text": "Prescribe antibiotics for chronic airway inflammation"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Frequent symptoms and nighttime awakening indicate inadequate asthma control. Treatment should include an inhaled corticosteroid-containing regimen, with the specific approach based on severity and current asthma guidance.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Short-acting bronchodilator monotherapy does not adequately address airway inflammation."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Discontinuing therapy increases exacerbation risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antibiotics do not treat the underlying inflammation of asthma."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: asthma controller therapy.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "asthma controller therapy",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0809",
+    "stem": "A 70-year-old patient with COPD presents with increased dyspnea, increased sputum volume, and purulent sputum compared with baseline. Which intervention should be considered?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Immediate discontinuation of maintenance inhalers"
+      },
+      {
+        "id": "B",
+        "text": "Assessment for an acute COPD exacerbation and consideration of short-acting bronchodilators, systemic corticosteroids, and antibiotics when indicated"
+      },
+      {
+        "id": "C",
+        "text": "Long-term oxygen for every patient with increased sputum"
+      },
+      {
+        "id": "D",
+        "text": "Routine treatment with an oral antifungal"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Increased dyspnea, sputum volume, and purulence are characteristic exacerbation features. Treatment depends on severity, oxygenation, comorbidities, and likelihood of bacterial infection.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Maintenance therapy should not automatically be discontinued."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Long-term oxygen requires documented qualifying hypoxemia."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antifungals are not routine COPD exacerbation treatment."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: COPD exacerbation antibiotic criteria.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "COPD exacerbation antibiotic criteria",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0810",
+    "stem": "A 35-year-old patient has fever, cough, pleuritic chest pain, and focal crackles in the right lower lung field. Which diagnostic study is most appropriate to evaluate suspected community-acquired pneumonia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chest radiograph"
+      },
+      {
+        "id": "B",
+        "text": "Electroencephalogram"
+      },
+      {
+        "id": "C",
+        "text": "Abdominal ultrasound"
+      },
+      {
+        "id": "D",
+        "text": "Bone density scan"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Chest radiography is commonly used to establish the presence of an infiltrate in suspected pneumonia, particularly when clinical uncertainty or significant illness is present.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Evaluates cerebral electrical activity."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Does not evaluate pulmonary infiltrates."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Evaluates bone mineral density."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: community-acquired pneumonia evaluation.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "community-acquired pneumonia evaluation",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0811",
+    "stem": "A patient has a positive rapid antigen detection test for group A streptococcal pharyngitis. The patient has no penicillin allergy. Which treatment is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Amoxicillin"
+      },
+      {
+        "id": "B",
+        "text": "Acyclovir"
+      },
+      {
+        "id": "C",
+        "text": "Fluconazole"
+      },
+      {
+        "id": "D",
+        "text": "No treatment is ever indicated for a positive test"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Penicillin or amoxicillin is standard first-line treatment for confirmed group A streptococcal pharyngitis in patients without relevant contraindications.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Treats selected herpesvirus infections."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Treats fungal infections."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Confirmed group A streptococcal pharyngitis should be treated to reduce complications and transmission."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: streptococcal pharyngitis.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "streptococcal pharyngitis",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "age-not-specified"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0812",
+    "stem": "A patient with suspected pulmonary tuberculosis has chronic cough, weight loss, night sweats, and hemoptysis. What is the most appropriate immediate infection-control action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Place the patient in airborne isolation and arrange appropriate diagnostic testing"
+      },
+      {
+        "id": "B",
+        "text": "Use contact precautions only"
+      },
+      {
+        "id": "C",
+        "text": "Allow the patient to remain in a crowded waiting area"
+      },
+      {
+        "id": "D",
+        "text": "Begin treatment for seasonal allergies"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Suspected infectious pulmonary tuberculosis requires airborne infection-control precautions and prompt evaluation, including appropriate respiratory specimens for molecular testing and culture.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Contact precautions alone are insufficient."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Increases exposure risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Does not address the suspected infectious disease."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: suspected pulmonary tuberculosis.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "suspected pulmonary tuberculosis",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "age-not-specified"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0857",
+    "stem": "A 42-year-old patient develops sudden pleuritic chest pain and dyspnea after a long-distance flight. Heart rate is 118 beats/minute and oxygen saturation is 90%. Which diagnosis requires urgent evaluation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pulmonary embolism"
+      },
+      {
+        "id": "B",
+        "text": "Allergic rhinitis"
+      },
+      {
+        "id": "C",
+        "text": "Chronic bronchitis"
+      },
+      {
+        "id": "D",
+        "text": "Gastroesophageal reflux"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Recent prolonged immobility, tachycardia, hypoxemia, and sudden pleuritic chest pain raise concern for pulmonary embolism. Immediate assessment using clinical probability and appropriate diagnostic testing is indicated.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Does not explain hypoxemia or acute pleuritic pain."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Usually presents with chronic cough and sputum production."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "May cause chest discomfort but does not explain the hypoxemia and thromboembolic risk."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: pulmonary embolism emergency evaluation.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "pulmonary embolism emergency evaluation",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0858",
+    "stem": "A 33-year-old patient presents with fever, cough, myalgias, headache, and fatigue beginning approximately 24 hours ago. Influenza is circulating locally. The patient has no significant comorbidities. Which statement regarding antiviral treatment is most accurate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Antiviral treatment is never appropriate in otherwise healthy adults"
+      },
+      {
+        "id": "B",
+        "text": "Early antiviral treatment may be considered through shared decision-making, with the greatest benefit when initiated promptly"
+      },
+      {
+        "id": "C",
+        "text": "Antibiotics are the preferred treatment for all influenza infections"
+      },
+      {
+        "id": "D",
+        "text": "Antiviral treatment is effective only after seven days of symptoms"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Antiviral therapy offers the greatest benefit when started early. Treatment is particularly recommended for patients at increased risk of complications, those with severe or progressive illness, and hospitalized patients. For otherwise healthy patients with uncomplicated influenza, treatment may be considered based on timing and clinical circumstances.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Incorrectly excludes patients who may benefit from treatment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Antibiotics do not treat influenza viruses."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antiviral effectiveness is generally greatest when treatment begins within 48 hours."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: influenza antiviral decision.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "influenza antiviral decision",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0859",
+    "stem": "A 29-year-old patient presents with fever, unilateral facial pain, purulent nasal drainage, and symptoms that initially improved but then significantly worsened. Which diagnosis is most consistent with this pattern?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acute bacterial rhinosinusitis"
+      },
+      {
+        "id": "B",
+        "text": "Seasonal allergic rhinitis"
+      },
+      {
+        "id": "C",
+        "text": "Viral conjunctivitis"
+      },
+      {
+        "id": "D",
+        "text": "Otitis externa"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Double worsening after an initial improvement is a clinical pattern supporting acute bacterial rhinosinusitis. Other diagnostic features include persistent symptoms without improvement or severe onset with high fever and purulent drainage.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Usually causes itching, sneezing, and clear rhinorrhea."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Causes conjunctival inflammation rather than sinus symptoms."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Causes external ear canal inflammation and pain."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: acute bacterial rhinosinusitis.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "acute bacterial rhinosinusitis",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0860",
+    "stem": "A 46-year-old patient has a positive HIV screening immunoassay. Which action is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Explain that the screening result is preliminary and complete the recommended supplemental diagnostic algorithm"
+      },
+      {
+        "id": "B",
+        "text": "Diagnose AIDS immediately"
+      },
+      {
+        "id": "C",
+        "text": "Begin lifelong treatment without confirming the diagnosis or assessing the patient"
+      },
+      {
+        "id": "D",
+        "text": "Repeat screening in five years"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "A reactive HIV antigen/antibody screening test requires supplemental testing, generally an HIV-1/HIV-2 differentiation assay, with HIV nucleic acid testing when indicated. A reactive screening result alone should not be treated as a definitive diagnosis.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "AIDS requires specific clinical or immunologic criteria."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Treatment should be initiated promptly after diagnosis, but the diagnostic process must be completed."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Delays necessary confirmation and care."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: HIV diagnostic algorithm.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "HIV diagnostic algorithm",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0898",
+    "stem": "A 59-year-old patient presents with fever, severe headache, neck stiffness, photophobia, and confusion. Which action is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arrange immediate emergency evaluation for suspected meningitis"
+      },
+      {
+        "id": "B",
+        "text": "Prescribe an oral antihistamine"
+      },
+      {
+        "id": "C",
+        "text": "Recommend rest and reassessment in one week"
+      },
+      {
+        "id": "D",
+        "text": "Diagnose migraine without further assessment"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Fever, headache, meningismus, photophobia, and altered mental status raise concern for meningitis or another central nervous system infection. Emergency evaluation is necessary. Blood cultures and prompt empiric antimicrobial therapy should not be delayed for imaging or lumbar puncture when bacterial meningitis is suspected.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Does not treat a potential central nervous system infection."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Delays time-sensitive treatment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Does not adequately account for fever, neck stiffness, and confusion."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: suspected meningitis.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "suspected meningitis",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0918",
+    "stem": "A 5-month-old infant is brought to the clinic in January for cough, rhinorrhea, and increasing difficulty feeding. Examination reveals tachypnea, diffuse wheezing, mild subcostal retractions, and oxygen saturation of 94% on room air. The infant is alert and has no focal lung findings. Which management approach is most appropriate for uncomplicated bronchiolitis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Routine systemic corticosteroids and antibiotics"
+      },
+      {
+        "id": "B",
+        "text": "Supportive care, nasal suctioning, hydration assessment, and monitoring of respiratory status"
+      },
+      {
+        "id": "C",
+        "text": "Scheduled albuterol nebulizations for every infant"
+      },
+      {
+        "id": "D",
+        "text": "Immediate chest CT imaging"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Bronchiolitis is a common viral lower respiratory tract infection in infants. Management is primarily supportive, including maintaining hydration, clearing nasal secretions, and monitoring respiratory effort and oxygenation. Routine bronchodilators, systemic corticosteroids, antibiotics, and chest imaging are not recommended for typical uncomplicated bronchiolitis. Admission or escalation is considered for significant respiratory distress, apnea, hypoxemia, dehydration, or inability to maintain adequate intake. Why the other options are incorrect:",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Corticosteroids and antibiotics do not routinely improve uncomplicated viral bronchiolitis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Routine albuterol treatment is not recommended because it does not consistently improve clinically important outcomes."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Chest CT is unnecessary and exposes the infant to avoidable radiation."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: infant bronchiolitis.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "infant bronchiolitis",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "infant"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0924",
+    "stem": "A 6-year-old child presents with fever, sore throat, and malaise. Examination reveals exudative tonsils, tender anterior cervical lymph nodes, and absence of cough. A rapid antigen detection test for group A Streptococcus is negative. Which next step is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Obtain a backup throat culture"
+      },
+      {
+        "id": "B",
+        "text": "Prescribe antibiotics based solely on the clinical presentation"
+      },
+      {
+        "id": "C",
+        "text": "Diagnose viral pharyngitis without additional testing"
+      },
+      {
+        "id": "D",
+        "text": "Obtain a serum antistreptolysin O titer to diagnose acute infection"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "In symptomatic children aged three years and older, a negative rapid antigen detection test should generally be followed by a throat culture unless a sufficiently sensitive molecular assay is used. Clinical findings can suggest streptococcal pharyngitis but cannot reliably establish the diagnosis. Antibiotics are indicated for confirmed group A streptococcal infection, not simply a high clinical suspicion when appropriate testing is negative. Why the other options are incorrect:",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Antibiotics should not routinely be prescribed without microbiologic confirmation."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A negative rapid test does not definitively exclude group A streptococcal infection in children."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antistreptolysin O titers reflect prior immune exposure and are not appropriate for diagnosing acute pharyngitis."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: group A streptococcal pharyngitis.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "group A streptococcal pharyngitis",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "child"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0932",
+    "stem": "A 38-year-old woman presents with an expanding erythematous lesion on her thigh approximately two weeks after hiking in an endemic region. The lesion measures 12 cm, has gradually enlarged, and is not particularly painful or itchy. She denies other symptoms. Which management is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Treat clinically for early localized Lyme disease"
+      },
+      {
+        "id": "B",
+        "text": "Obtain a skin biopsy before initiating any treatment"
+      },
+      {
+        "id": "C",
+        "text": "Reassure her that the lesion is a typical allergic reaction"
+      },
+      {
+        "id": "D",
+        "text": "Prescribe topical antifungal medication"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "An expanding erythema migrans lesion in an epidemiologically compatible setting is sufficient for a clinical diagnosis of early localized Lyme disease. Serologic testing may be negative during early infection and is not required for a classic lesion. Appropriate oral treatment includes doxycycline, amoxicillin, or cefuroxime, with selection and duration based on patient characteristics and current recommendations. Doxycycline is generally avoided in pregnancy when an appropriate alternative is available. Why the other options are incorrect:",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Biopsy is not routinely necessary for a characteristic erythema migrans lesion."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The progressive expansion and exposure history are more consistent with Lyme disease than a localized allergic reaction."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antifungal treatment does not address Borrelia infection."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: erythema migrans and early Lyme disease.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "erythema migrans and early Lyme disease",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0947",
+    "stem": "A 72-year-old man with chronic obstructive pulmonary disease presents with worsening dyspnea, increased sputum volume, and purulent sputum for three days. Oxygen saturation is 89% on room air, compared with his usual 93%. He is alert and hemodynamically stable. Which initial treatment approach is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Short-acting inhaled bronchodilators, systemic corticosteroids when appropriate, controlled oxygen, and antibiotics when indicated"
+      },
+      {
+        "id": "B",
+        "text": "High-flow oxygen targeting 100% saturation in every patient"
+      },
+      {
+        "id": "C",
+        "text": "Routine long-term oral corticosteroids"
+      },
+      {
+        "id": "D",
+        "text": "Immediate lung transplantation evaluation as the only intervention"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The presentation suggests an acute COPD exacerbation. Initial management includes short-acting beta-agonist therapy with or without a short-acting anticholinergic, systemic corticosteroids for an appropriate short course, and controlled supplemental oxygen. In patients at risk of hypercapnic respiratory failure, oxygen is generally titrated to a target saturation of 88–92% pending further assessment. Antibiotics are appropriate when increased sputum purulence accompanies other cardinal symptoms or when ventilatory support is required. Severe cases may require hospital assessment and blood gas evaluation. Why the other options are incorrect:",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Excessive oxygen can worsen hypercapnia in susceptible patients."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Long-term systemic corticosteroids are generally avoided because of substantial adverse effects."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Lung transplantation is not the immediate treatment for an acute exacerbation."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: COPD exacerbation treatment and oxygen titration.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "COPD exacerbation treatment and oxygen titration",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "needs_revision"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0956",
+    "stem": "A 39-year-old immunocompetent woman had close household exposure to a person with infectious pulmonary tuberculosis; her last exposure was 3 weeks ago. She has no symptoms, and her chest radiograph is normal. An IGRA obtained 2 weeks after the last exposure was negative. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Repeat the IGRA 8–10 weeks after the last exposure"
+      },
+      {
+        "id": "B",
+        "text": "Diagnose active pulmonary tuberculosis and begin multidrug treatment"
+      },
+      {
+        "id": "C",
+        "text": "Begin a full latent-tuberculosis regimen immediately despite the early negative test"
+      },
+      {
+        "id": "D",
+        "text": "Repeat the IGRA weekly until it becomes positive"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "A negative IGRA obtained during the post-exposure window period does not exclude newly acquired infection. CDC recommends repeat testing 8–10 weeks after the last exposure. Reassess immediately if symptoms develop; selected high-risk contacts may require window-period preventive treatment in consultation with public health/TB specialists.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The patient has no symptoms and a normal chest radiograph; the early negative test calls for repeat testing, not an unsupported diagnosis of active TB."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Preventive treatment during the window period is reserved for selected high-risk contacts and is not automatic for every immunocompetent adult."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Weekly testing is not recommended; the repeat test is timed 8–10 weeks after the final exposure."
+        }
+      ]
+    },
+    "clinicalPearl": "For a recent TB contact, an initially negative IGRA obtained before the end of the window period must be repeated 8–10 weeks after last exposure.",
+    "references": [
+      {
+        "title": "Module 8—Contact Investigations for Tuberculosis",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/tb/media/pdfs/Self_Study_Module_8_Contact_Investigations_for_Tuberculosis.pdf",
+        "year": 2024,
+        "accessedOn": "2026-12-12"
+      },
+      {
+        "title": "Clinical Testing Guidance for Tuberculosis: Interferon Gamma Release Assay",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/tb/hcp/testing-diagnosis/interferon-gamma-release-assay.html",
+        "year": 2024,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "tuberculosis window-period testing after exposure",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "FNP-RI-0975",
+    "stem": "A 54-year-old man presents with loud snoring, witnessed episodes of breathing cessation during sleep, morning headaches, and daytime somnolence. His BMI is 36 kg/m², and his neck circumference is increased. Which diagnostic test is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Polysomnography or an appropriate home sleep apnea test in an uncomplicated patient"
+      },
+      {
+        "id": "B",
+        "text": "Routine chest radiography"
+      },
+      {
+        "id": "C",
+        "text": "Electroencephalography alone"
+      },
+      {
+        "id": "D",
+        "text": "Pulmonary function testing as the definitive diagnostic test"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The symptoms and risk factors suggest obstructive sleep apnea. Diagnosis requires objective sleep testing. In otherwise uncomplicated adults with a high pretest probability, a technically adequate home sleep apnea test may be appropriate. In-laboratory polysomnography is preferred for patients with significant cardiopulmonary disease, suspected hypoventilation, certain neuromuscular conditions, chronic opioid use, or other complicating factors. Positive airway pressure therapy and weight management are common treatment components. Why the other options are incorrect:",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Chest radiography does not diagnose obstructive sleep apnea."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "EEG alone does not assess the respiratory events required for diagnosis."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Pulmonary function tests may identify other respiratory conditions but cannot establish obstructive sleep apnea."
+        }
+      ]
+    },
+    "clinicalPearl": "Pending clinical review. Tested objective: obstructive sleep apnea.",
+    "references": [
+      {
+        "title": "Source provenance only—item-specific clinical reference pending",
+        "organization": "PrepEd editorial source archive",
+        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "year": 2026,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "obstructive sleep apnea",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": false,
+        "contentDomain": null
+      }
+    },
+    "reviewStatus": "pending_clinical_review"
   }
 ]
