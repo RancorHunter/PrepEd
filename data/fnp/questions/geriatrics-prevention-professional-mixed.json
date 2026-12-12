@@ -3723,56 +3723,56 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-GPM-0842",
-    "stem": "A 67-year-old patient asks whether colorectal cancer screening is still necessary. The patient has never been screened and has no symptoms or major hereditary risk factors. Which response is most appropriate?",
+    "stem": "A 67-year-old patient completes a fecal immunochemical test (FIT) as part of colorectal cancer screening. The result is positive. The patient feels well and asks whether repeating the FIT in a few months is sufficient. What is the most appropriate next step?",
     "options": [
       {
         "id": "A",
-        "text": "Discuss screening options and individual benefits and risks, recognizing that routine screening is recommended through age 75"
+        "text": "Arrange diagnostic colonoscopy to evaluate the positive FIT"
       },
       {
         "id": "B",
-        "text": "Explain that screening is contraindicated after age 50"
+        "text": "Repeat FIT annually and proceed only if it remains positive"
       },
       {
         "id": "C",
-        "text": "Recommend colonoscopy every year for all patients"
+        "text": "Reassure the patient because absence of symptoms excludes colorectal cancer"
       },
       {
         "id": "D",
-        "text": "Explain that screening is unnecessary because the patient has no symptoms"
+        "text": "Order a screening abdominal ultrasound instead"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Average-risk colorectal cancer screening is recommended for adults ages 45–75. Screening decisions should account for prior screening history, health status, and patient preferences.",
+      "correctAnswer": "A positive stool-based colorectal screening test requires diagnostic colonoscopy to complete the screening process. Repeating FIT instead of evaluating a positive result can delay diagnosis of advanced adenomas or colorectal cancer.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Incorrectly excludes eligible older adults."
+          "whyIncorrect": "A positive FIT is not resolved by repeating the stool test; colonoscopy is the required diagnostic follow-up."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Annual colonoscopy is not a standard screening interval."
+          "whyIncorrect": "Screening is intended for asymptomatic people; lack of symptoms does not negate a positive result."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Screening is intended to detect disease before symptoms occur."
+          "whyIncorrect": "Ultrasound is not an appropriate diagnostic follow-up test for a positive FIT."
         }
       ]
     },
-    "clinicalPearl": "Pending clinical review. Tested objective: colorectal cancer screening.",
+    "clinicalPearl": "A positive FIT requires colonoscopy; repeating stool testing is not an adequate substitute.",
     "references": [
       {
-        "title": "Source provenance only—item-specific clinical reference pending",
-        "organization": "PrepEd editorial source archive",
-        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
-        "year": 2026,
+        "title": "Colorectal Cancer: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening",
+        "year": 2021,
         "accessedOn": "2026-12-12"
       }
     ],
     "taxonomy": {
       "subjectId": "geriatrics-prevention-professional-mixed",
-      "subtopic": "colorectal cancer screening",
+      "subtopic": "diagnostic colonoscopy after positive FIT",
       "bodySystems": [
         "multisystem"
       ],
