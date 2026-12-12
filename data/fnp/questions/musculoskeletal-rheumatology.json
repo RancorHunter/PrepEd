@@ -4742,56 +4742,56 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-MSK-0880",
-    "stem": "A 46-year-old patient reports numbness and tingling in the thumb, index finger, middle finger, and radial half of the ring finger. Symptoms worsen at night. Which condition is most likely?",
+    "stem": "A 44-year-old patient has progressive median-nerve paresthesias, persistent numbness, thenar weakness, and visible thenar atrophy despite appropriate night splinting. Electrodiagnostic testing confirms severe median neuropathy at the wrist. What is the most appropriate next step?",
     "options": [
       {
         "id": "A",
-        "text": "Carpal tunnel syndrome"
+        "text": "Refer for hand-surgery evaluation for carpal tunnel release"
       },
       {
         "id": "B",
-        "text": "Ulnar neuropathy"
+        "text": "Continue splinting alone indefinitely despite motor weakness and atrophy"
       },
       {
         "id": "C",
-        "text": "Cervical myelopathy"
+        "text": "Prescribe an oral antibiotic"
       },
       {
         "id": "D",
-        "text": "Rotator cuff tear"
+        "text": "Reassure the patient that thenar atrophy is a normal finding"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Compression of the median nerve within the carpal tunnel causes paresthesias in the thumb, index, middle, and radial half of the ring finger. Nighttime symptoms are common.",
+      "correctAnswer": "Progressive motor deficit and thenar atrophy indicate severe median neuropathy and risk of irreversible dysfunction. When symptoms persist or there is objective motor loss, referral for surgical decompression is appropriate; conservative therapy alone is insufficient.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Usually affects the little finger and ulnar half of the ring finger."
+          "whyIncorrect": "Splinting may help mild-to-moderate symptoms but is inadequate for progressive motor deficit and thenar atrophy."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "May cause broader neurologic findings, including gait disturbance and upper motor neuron signs."
+          "whyIncorrect": "Carpal tunnel syndrome is compressive neuropathy, not bacterial infection."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Produces shoulder pain and weakness rather than this characteristic sensory distribution."
+          "whyIncorrect": "Thenar atrophy is a sign of advanced median nerve dysfunction, not a normal finding."
         }
       ]
     },
-    "clinicalPearl": "This source item repeats classic carpal tunnel recognition. Replace it with severity assessment and referral for decompression; not approved for learning use.",
+    "clinicalPearl": "Thenar atrophy or progressive motor weakness in carpal tunnel syndrome warrants prompt surgical evaluation.",
     "references": [
       {
-        "title": "Source provenance only—item-specific clinical reference pending",
-        "organization": "PrepEd editorial source archive",
-        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
-        "year": 2026,
+        "title": "Management of Carpal Tunnel Syndrome: Evidence-Based Clinical Practice Guideline",
+        "organization": "American Academy of Orthopaedic Surgeons",
+        "url": "https://www.aaos.org/quality/quality-programs/upper-extremity-programs/carpal-tunnel-syndrome/",
+        "year": 2024,
         "accessedOn": "2026-12-12"
       }
     ],
     "taxonomy": {
       "subjectId": "musculoskeletal-rheumatology",
-      "subtopic": "REWRITE REQUIRED — severe carpal tunnel syndrome and escalation to surgery",
+      "subtopic": "surgical referral for severe carpal tunnel syndrome with thenar atrophy",
       "bodySystems": [
         "musculoskeletal"
       ],
@@ -4803,14 +4803,14 @@
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "diagnose"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "diagnosis"
+        "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "needs_revision"
+    "reviewStatus": "pending_clinical_review"
   },
   {
     "schemaVersion": "1.0.0",
