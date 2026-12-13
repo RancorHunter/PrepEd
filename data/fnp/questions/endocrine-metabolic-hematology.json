@@ -5494,11 +5494,11 @@
     "clinicalPearl": "For persistent TG ≥500 mg/dL, evaluate secondary causes, reduce alcohol and dietary fat/simple sugars, optimize glycemia, and consider fibrate or prescription omega-3 therapy to reduce pancreatitis risk.",
     "references": [
       {
-        "title": "2021 ACC Expert Consensus Decision Pathway on the Management of ASCVD Risk Reduction in Patients With Persistent Hypertriglyceridemia",
-        "organization": "American College of Cardiology",
-        "url": "https://www.jacc.org/doi/10.1016/j.jacc.2021.06.011",
-        "year": 2021,
-        "accessedOn": "2026-12-12"
+        "title": "2026 ACC/AHA Guideline on the Management of Dyslipidemia",
+        "organization": "American College of Cardiology and American Heart Association",
+        "url": "https://www.acc.org/Guidelines/Hubs/Management-of-Dyslipidemia",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
@@ -5824,56 +5824,63 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-EMH-0941",
-    "stem": "A 69-year-old woman with hypothyroidism takes levothyroxine with breakfast and calcium supplements. TSH is elevated. Before increasing the dose, what is the most appropriate next step?",
+    "stem": "A 37-year-old with primary hypothyroidism takes levothyroxine and a 10-mg biotin supplement daily for hair and nail health. Routine testing shows a suppressed TSH and elevated free T4, but the patient has no symptoms of thyrotoxicosis and the levothyroxine dose has been stable. What is the most appropriate next step?",
     "options": [
       {
         "id": "A",
-        "text": "Correct administration: take levothyroxine consistently on an empty stomach and separate calcium by at least 4 hours, then recheck TSH after 6–8 weeks"
+        "text": "Withhold biotin for at least 48–72 hours (or the laboratory-recommended interval) and repeat thyroid function testing before changing levothyroxine"
       },
       {
         "id": "B",
-        "text": "Take levothyroxine simultaneously with calcium to improve absorption"
+        "text": "Immediately reduce levothyroxine by 50% based only on the current results"
       },
       {
         "id": "C",
-        "text": "Discontinue levothyroxine permanently"
+        "text": "Start methimazole for presumed Graves disease"
       },
       {
         "id": "D",
-        "text": "Add liothyronine immediately without reviewing adherence"
+        "text": "Order radioactive iodine ablation without confirming the laboratory results"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Food and calcium can reduce levothyroxine absorption and contribute to an elevated TSH. Correct the administration routine first: take levothyroxine consistently with water on an empty stomach 30–60 minutes before breakfast (or at bedtime several hours after the last meal) and separate calcium or iron by at least four hours. Recheck TSH about 6–8 weeks after the administration change before increasing the dose, unless clinical circumstances require another approach.",
+      "correctAnswer": "High-dose biotin can interfere with biotin-streptavidin immunoassays used by some laboratories, producing a falsely low TSH and falsely elevated free T4 that can mimic thyrotoxicosis. In an asymptomatic patient taking 10 mg daily, do not change levothyroxine based on potentially spurious results. Withhold biotin for an interval appropriate to the dose and assay (often at least 48–72 hours for thyroid testing), then repeat testing; consult the laboratory if assay-specific guidance is needed.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Calcium taken at the same time can reduce levothyroxine absorption and worsen under-replacement."
+          "whyIncorrect": "Reducing levothyroxine before excluding assay interference risks causing true hypothyroidism; first repeat testing after biotin washout."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "The patient has hypothyroidism and needs ongoing thyroid hormone replacement; the issue is likely impaired absorption, not a reason to stop treatment."
+          "whyIncorrect": "There is no clinical evidence of Graves disease, and the abnormal results may be due to biotin assay interference rather than true thyrotoxicosis."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Combination T4/T3 therapy is not routine and should not precede correction of a clear administration problem."
+          "whyIncorrect": "Radioactive iodine treatment is inappropriate without confirming genuine hyperthyroidism and establishing its cause."
         }
       ]
     },
-    "clinicalPearl": "Before escalating levothyroxine for elevated TSH, correct timing with food and calcium/iron; recheck TSH after approximately 6–8 weeks.",
+    "clinicalPearl": "High-dose biotin may cause falsely low TSH and falsely high free T4 on susceptible assays; withhold biotin for the laboratory-recommended washout (often 48–72 hours) and repeat tests before changing thyroid therapy.",
     "references": [
       {
-        "title": "Guidelines for the Treatment of Hypothyroidism: Prepared by the American Thyroid Association Task Force on Thyroid Hormone Replacement",
+        "title": "AACC Guidance Document on Biotin Interference in Laboratory Tests",
+        "organization": "American Association for Clinical Chemistry",
+        "url": "https://doi.org/10.1093/jalm/jfz010",
+        "year": 2020,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Biotin Supplement Use Is Common and Can Lead to the False Measurement of Thyroid Hormone in Some Laboratory Tests",
         "organization": "American Thyroid Association",
-        "url": "https://www.liebertpub.com/doi/10.1089/thy.2014.0028",
-        "year": 2014,
-        "accessedOn": "2026-12-12"
+        "url": "https://www.thyroid.org/patient-thyroid-information/ct-for-patients/december-2018/vol-11-issue-12-p-3-4/",
+        "year": 2018,
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "endocrine-metabolic-hematology",
-      "subtopic": "levothyroxine administration and absorption",
+      "subtopic": "biotin interference causing discordant thyroid function tests",
       "bodySystems": [
         "endocrine",
         "hematopoietic"
