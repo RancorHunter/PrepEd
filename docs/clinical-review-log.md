@@ -112,3 +112,42 @@ FNP-GI-0076 through FNP-GI-0084.
 - FNP-GI-0082 through FNP-GI-0084 were checked against the 2026 ACG preventive-care guideline for cirrhosis: short-course (2–3 day) antibiotic prophylaxis for upper GI bleeding; early outpatient follow-up within 14 days after hospitalization; and no aspirin solely for HCC prevention.
 - These items were distinct from earlier GI questions on initial acute HE management, variceal hemorrhage, and diverticular abscess drainage.
 
+## Review pass: Remaining legacy GI objects (20 questions)
+
+- Branch: `feat/fnp-question-bank-foundation`
+- Review date: 2026-12-13
+- Scope: all 20 remaining question objects in the GI category, including stems, keyed answers, options, distractor explanations, rationales, pearls, references, taxonomy, and objective overlap.
+- Outcome: 20 objects reviewed; 3 redundant dysphagia objectives were replaced with distinct objectives, 1 diagnostic stem was strengthened to meet Rome IV criteria, and multiple rationale/reference/taxonomy fields were improved.
+- This is an editorial clinical-content review, not independent sign-off by a licensed clinician.
+
+### Question objects reviewed
+
+FNP-GI-0820, FNP-GI-0821, FNP-GI-0822, FNP-GI-0848, FNP-GI-0866, FNP-GI-0867, FNP-GI-0868, FNP-GI-0869, FNP-GI-0906, FNP-GI-0907, FNP-GI-0908, FNP-GI-0909, FNP-GI-0910, FNP-GI-0911, FNP-GI-0912, FNP-GI-0950, FNP-GI-0982, FNP-GI-0989, FNP-GI-0990, and FNP-GI-0998.
+
+### Corrections and objective differentiation
+
+| Question | Finding | Action |
+|---|---|---|
+| FNP-GI-0821 | Duplicated the existing esophageal alarm-dysphagia objective in FNP-GI-0007. | Replaced with a distinct oropharyngeal dysphagia/aspiration scenario testing videofluoroscopic swallowing study and speech-language pathology assessment. |
+| FNP-GI-0867 | Duplicated the alarm-feature/urgent-endoscopy objective already represented by FNP-GI-0007 and FNP-GI-0982. | Replaced with complete esophageal food-bolus obstruction (drooling, unable to manage secretions), requiring emergent endoscopy after airway assessment; clarified that glucagon or imaging must not delay intervention. |
+| FNP-GI-0982 | Duplicated the alarm-dysphagia/urgent-endoscopy objective. | Replaced with suspected esophageal motility disorder after unrevealing endoscopy, testing the role of high-resolution esophageal manometry. |
+| FNP-GI-0908 | The original IBS stem did not specify the Rome IV frequency threshold or required symptom association. | Added abdominal pain at least one day per week over the prior three months, relation to defecation and stool changes, and onset at least six months earlier; clarified IBS-mixed. |
+| FNP-GI-0848 | The original jaundice/transaminitis rationale was overly broad and did not describe core initial labs, synthetic function, or imaging. | Expanded the workup and added a 2025 adult-jaundice review while retaining the ACG abnormal-liver-chemistries guideline. |
+| FNP-GI-0910 | The cited diverticulitis imaging reference predated the current 2026 ACG guideline. | Updated reference to the 2026 ACG colonic diverticulitis guideline. |
+| FNP-GI-0998 | The cited ACR reference addressed imaging, not definitive management of symptomatic gallstones. | Replaced it with NICE gallstone disease guidance supporting laparoscopic cholecystectomy for symptomatic gallbladder stones. |
+| FNP-GI-0909 | The clinical pearl was truncated after “H.” | Completed the H. pylori test-and-treat pearl, including medication washout before testing. |
+| FNP-GI-0021 | Taxonomy still labeled the revised GERD question as an alarm-symptom objective despite the stem explicitly having no alarm symptoms. | Corrected the subtopic to PPI optimization for persistent typical GERD without alarm features. |
+
+### Other items reviewed without a content change in this pass
+
+FNP-GI-0820, FNP-GI-0822, FNP-GI-0866, FNP-GI-0868, FNP-GI-0869, FNP-GI-0906, FNP-GI-0907, FNP-GI-0911, FNP-GI-0912, FNP-GI-0950, FNP-GI-0989, and FNP-GI-0990.
+
+### Reference notes
+
+- The revised oropharyngeal dysphagia item uses ASHA material on VFSS and adult dysphagia.
+- The revised esophageal food-impaction item uses ASGE guidance and a 2026 endoscopic-management review; complete obstruction with inability to manage secretions requires emergent endoscopy, and medical therapy should not delay it.
+- The revised manometry item uses the ACG esophageal physiologic-testing guideline, which recommends high-resolution manometry for obstructive esophageal symptoms when endoscopy is unrevealing.
+- FNP-GI-0908 now aligns with Rome IV IBS symptom frequency, association, and duration requirements.
+- FNP-GI-0910 now cites the 2026 ACG diverticulitis guideline. FNP-GI-0998 cites NICE CG188 for symptomatic gallstones and laparoscopic cholecystectomy.
+- Older but still applicable sources remain flagged for final currency review; age alone is not treated as proof of invalidity.
+
