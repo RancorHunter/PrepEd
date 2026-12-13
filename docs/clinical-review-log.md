@@ -151,3 +151,23 @@ FNP-GI-0820, FNP-GI-0822, FNP-GI-0866, FNP-GI-0868, FNP-GI-0869, FNP-GI-0906, FN
 - FNP-GI-0910 now cites the 2026 ACG diverticulitis guideline. FNP-GI-0998 cites NICE CG188 for symptomatic gallstones and laparoscopic cholecystectomy.
 - Older but still applicable sources remain flagged for final currency review; age alone is not treated as proof of invalidity.
 
+## Cardiovascular review pass: FNP-CV-0001 through FNP-CV-0010
+
+- Review date: 2026-12-13
+- Scope: item-level review of stems, keyed answers, options, distractor explanations, rationale, clinical pearl, references, and objective overlap.
+- Outcome: 10 questions reviewed; no correction required in this pass.
+- This is an editorial clinical-content review, not independent sign-off by a licensed clinician.
+
+### Items reviewed
+
+FNP-CV-0001 through FNP-CV-0010.
+
+### Source verification
+
+- FNP-CV-0001 through FNP-CV-0003 were checked against the 2025 AHA/ACC multisociety hypertension guideline: stage 2 hypertension is treated with two first-line agents (preferably a single-pill combination); lower-risk stage 1 hypertension that persists after 3–6 months of lifestyle intervention warrants medication; and severe hypertension without acute target-organ injury is managed with timely oral therapy and close follow-up.
+- FNP-CV-0004 was checked against the 2022 AHA/ACC/HFSA heart-failure guideline for SGLT2 inhibitor use in symptomatic HFrEF regardless of diabetes status.
+- FNP-CV-0005 and FNP-CV-0008 were checked against the 2023 ACC/AHA/ACCP/HRS atrial fibrillation guideline: DOACs are preferred in eligible nonvalvular AF, while warfarin remains indicated for mechanical valves.
+- FNP-CV-0006 and FNP-CV-0007 were checked against current ACS and chronic coronary disease guidance for emergency response to suspected ACS and the nitrate/PDE-5 inhibitor interaction.
+- FNP-CV-0009 was checked against the 2022 ACC/AHA aortic disease guideline.
+- FNP-CV-0010 was checked against the 2023 ESC endocarditis guideline for obtaining multiple blood-culture sets before antibiotics in a clinically stable patient.
+
