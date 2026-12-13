@@ -750,3 +750,47 @@ All other objects in the 59-question category were reviewed without substantive 
 - Opioid safety items were checked against CDC 2022 guidance, including naloxone, collaborative tapering, and opioid-induced constipation management.
 - Several retained references are older but remain relevant (e.g., AHA/ACC/HFSA 2022, ATA hypothyroidism 2014, CHEST warfarin guidance 2012); recheck currency before release.
 
+## Integrated multisystem review: all 42 category objects
+
+- Review date: 2026-12-13
+- Scope: item-level review of all 42 objects in `data/fnp/questions/integrated-multisystem.json`, including stems, keyed answers, options, distractor explanations, rationales, clinical pearls, references, taxonomy, and objective overlap.
+- Outcome: 42 objects reviewed; several overlapping emergency, infection, electrolyte, and medication-toxicity objectives were replaced with distinct integrated clinical scenarios; taxonomy and references were updated.
+- This is an editorial clinical-content review, not independent sign-off by a licensed clinician.
+
+### Objective differentiation and corrections
+
+| Question | Finding | Action |
+|---|---|---|
+| FNP-IMS-0002 | Duplicated diabetic foot infection/osteomyelitis recognition already covered in MSK and dermatology. | Replaced with chronic limb-threatening ischemia in a diabetic foot ulcer, including noncompressible ABI, low toe pressure, and urgent revascularization assessment. |
+| FNP-IMS-0003 | Duplicated severe hyperkalemia with ECG changes already tested in RGU. | Replaced with seizure due to severe hypotonic hyponatremia, requiring immediate 3% hypertonic saline. |
+| FNP-IMS-0004 | Duplicated iron-deficiency anemia GI evaluation in the GI category. | Replaced with IV iron for iron deficiency in symptomatic HFrEF with CKD. |
+| FNP-IMS-0005 | Duplicated the NSAID/ACEi/diuretic triple-whammy AKI item in APM. | Replaced with NSAID-induced sodium retention and acute heart-failure decompensation. |
+| FNP-IMS-0010 | Duplicated SGLT2-associated euglycemic DKA in APM. | Replaced with metformin-associated lactic acidosis in AKI/sepsis. |
+| FNP-IMS-0011 | Duplicated severe symptomatic SIADH hyponatremia after FNP-IMS-0003 was revised. | Replaced with hypovolemic thiazide-associated hyponatremia requiring thiazide cessation and isotonic saline. |
+| FNP-IMS-0012 | Duplicated orthostatic hypotension assessment in geriatrics. | Replaced with gabapentin accumulation/neurotoxicity in advanced CKD. |
+| FNP-IMS-0018 | Duplicated serotonin syndrome already represented in APM. | Replaced with acute metoclopramide-induced dystonia and treatment. |
+| FNP-IMS-0022 | Duplicated adrenal crisis already represented in endocrine content. | Replaced with thyroid storm and correct sequencing of thionamide, iodine, beta-blocker, glucocorticoid, and supportive therapy. |
+| FNP-IMS-0027 | Duplicated acute liver failure in GI content. | Replaced with spontaneous bacterial peritonitis diagnosis and prompt treatment in cirrhosis. |
+| FNP-IMS-0029 | Duplicated HHS management in endocrine content. | Replaced with euglycemic DKA in pregnancy and maternal-fetal management. |
+| FNP-IMS-0036 | Duplicated neuroleptic malignant syndrome already represented in APM. | Replaced with malignant hyperthermia recognition and immediate dantrolene-based management. |
+| FNP-IMS-0846 | Duplicated infected obstructed urinary system management already represented in RGU. | Replaced with hepatorenal syndrome–AKI recognition and terlipressin/albumin consideration. |
+| FNP-IMS-0850 | Duplicated SLE/lupus nephritis evaluation in MSK content. | Replaced with antiphospholipid syndrome recognition, antibody testing, and persistence criteria. |
+
+### Other reviewed items
+
+All other objects in the 42-question category were reviewed without substantive content change, including sepsis, septic shock, hypoglycemia, heat stroke, carbon monoxide poisoning, acetaminophen toxicity, DIC, HHS, tumor lysis syndrome, febrile neutropenia, anaphylaxis, PE/DVT, COPD/HF overlap, and cardiovascular-kidney-metabolic risk.
+
+### Source verification
+
+- Sepsis recognition, crystalloid resuscitation, norepinephrine, peripheral vasopressor initiation, and reassessment were checked against the 2026 Surviving Sepsis Campaign guideline.
+- Diabetic foot ischemia was checked against 2024 ACC/AHA PAD and 2023 IWGDF PAD guidance.
+- Severe and hypovolemic hyponatremia were checked against the European hyponatremia guideline and current reviews, with hypertonic saline distinguished from isotonic saline treatment.
+- IV iron in HFrEF was checked against AHA/ACC/HFSA 2022 and ESC 2023 heart-failure guidance.
+- Metformin-associated lactic acidosis was checked against EXTRIP recommendations and FDA labeling.
+- Gabapentin accumulation, NSAID-associated HF decompensation, and medication-related toxidromes were checked against FDA labeling and specialty guidance.
+- Thyroid storm was checked against ATA and 2024 Japanese thyroid storm guidance; SBP against AASLD ascites guidance; HRS-AKI against the 2024 ADQI/ICA consensus and terlipressin labeling.
+- DKA in pregnancy was checked against ADA 2026 and ACOG guidance; malignant hyperthermia against MHAUS emergency protocols.
+- APS was checked against EULAR management recommendations and 2023 ACR/EULAR classification criteria.
+- Tumor lysis, febrile neutropenia, DIC, heat stroke, carbon monoxide poisoning, acetaminophen toxicity, anaphylaxis, and CKM staging were checked against the cited specialty society and federal guidance.
+- Several retained sources are older but remain relevant (e.g., European hyponatremia guideline 2014, ACOG DKA pregnancy bulletin 2018, EULAR APS 2019); recheck currency before release.
+
