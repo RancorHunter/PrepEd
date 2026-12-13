@@ -533,3 +533,47 @@ All other objects in the 108-question category were reviewed without substantive
 - FNP-WHP-1002 through FNP-WHP-1010 were checked against JCIH early-hearing benchmarks, CDC CCHD/lead/immunization/HPV guidance, AAP autism/obesity guidance, and USPSTF adolescent depression screening guidance.
 - Several retained specialty references are older (e.g., AOM 2013, bronchiolitis 2014, ectopic pregnancy 2018, dysmenorrhea 2018); they were retained only where no newer replacement guideline was identified and their recommendations remain consistent with current practice. Recheck currency before release.
 
+## Neurology and psychiatry review: all 84 category objects
+
+- Review date: 2026-12-13
+- Scope: item-level review of all 84 objects in `data/fnp/questions/neurology-psychiatry.json`, including stems, keyed answers, options, distractor explanations, rationales, clinical pearls, references, taxonomy, and objective overlap.
+- Outcome: 84 objects reviewed; multiple duplicated objectives were replaced with distinct clinical concepts; one taxonomy correction and several reference/rationale refinements were committed.
+- This is an editorial clinical-content review, not independent sign-off by a licensed clinician.
+
+### Objective differentiation and corrections
+
+| Question | Finding | Action |
+|---|---|---|
+| FNP-NP-0015 | Duplicated the TIA emergency-evaluation objective in FNP-NP-0001. | Replaced with giant cell arteritis with visual ischemia, requiring immediate high-dose glucocorticoids and urgent biopsy/imaging without delaying treatment. |
+| FNP-NP-0028 | Taxonomy described posterior-canal BPPV, but the stem tests horizontal-canal BPPV. | Corrected the subtopic. |
+| FNP-NP-0034 | Duplicated delirium screening/recognition in FNP-NP-0002. | Replaced with multicomponent supportive management of established delirium and avoidance of routine antipsychotics/benzodiazepines/restraints. |
+| FNP-NP-0044 | Duplicated autism screening/referral in women's health/pediatrics content. | Replaced with evaluation and management of a simple febrile seizure in a toddler. |
+| FNP-NP-0829 | Duplicated posterior-circulation stroke recognition in FNP-NP-0058. | Replaced with cervical artery dissection after neck trauma, including urgent CTA/MRA head and neck. |
+| FNP-NP-0830 | Duplicated basic migraine diagnosis/management. | Replaced with nonvasoconstrictive acute migraine treatment (gepant) in established coronary artery disease, where triptans/ergots are contraindicated. |
+| FNP-NP-0877 | Duplicated delirium supportive management in FNP-NP-0034. | Replaced with evidence-based treatment of moderate acute alcohol withdrawal using benzodiazepines, thiamine, monitoring, and escalation as indicated. |
+| FNP-NP-0921 | Duplicated ADHD diagnostic criteria already covered in women's health/pediatrics. | Replaced with growth, cardiovascular, and adverse-effect monitoring during pediatric stimulant therapy. |
+| FNP-NP-0922 | Duplicated autism screening. | Replaced with Tourette syndrome diagnosis and CBIT/habit-reversal therapy. |
+| FNP-NP-0988 | Reference was only a placeholder source archive. | Replaced with ADA 2026 and AAN 2022 painful diabetic neuropathy guidance. |
+| FNP-NP-1011 | Duplicated general ADHD stimulant growth monitoring in FNP-NP-0921. | Replaced with stimulant treatment counseling for ADHD with comorbid tic disorder; stimulants are not automatically contraindicated, and alpha-2 agonists may help both conditions. |
+| FNP-NP-0980 | Correct-answer rationale contained an unfinished redundant heading. | Removed the fragment and strengthened the pearl with adolescent medical-instability criteria. |
+
+### Other reviewed items
+
+All other objects in the 84-question category were reviewed without substantive content change, including stroke/TIA, seizure, headache, movement disorders, dementia, mood/anxiety disorders, sleep disorders, neuromuscular disease, and substance-use disorders.
+
+### Source verification
+
+- FNP-NP-0001, FNP-NP-0012, FNP-NP-0031, FNP-NP-0032, and FNP-NP-0053 through FNP-NP-0060 were checked against current AHA/ASA acute ischemic stroke guidance, including DAPT selection, thrombolysis, thrombectomy, BP targets, and glucose management.
+- FNP-NP-0014 and migraine-related items were checked against the 2026 AAN/AHS prevention guideline and International Headache Society acute-treatment recommendations.
+- FNP-NP-0015 was checked against the 2021 ACR/Vasculitis Foundation GCA guideline and 2023 EULAR imaging recommendations.
+- FNP-NP-0022, FNP-NP-0033, FNP-NP-0040, and FNP-NP-0054 were checked against current status epilepticus, GBS, and neuromuscular emergency guidance.
+- FNP-NP-0034 and FNP-NP-0877 were checked against NICE delirium and ASAM alcohol-withdrawal guidance.
+- FNP-NP-0044 was checked against the AAP simple febrile seizure guideline; routine EEG/neuroimaging is not recommended for a simple febrile seizure in an otherwise neurologically healthy child.
+- FNP-NP-0041, FNP-NP-0042, FNP-NP-0043, FNP-NP-0921, and FNP-NP-1011 were checked against dementia, PTSD, ADHD, and tic-disorder guidance.
+- FNP-NP-0055 was checked against current FDA lecanemab MRI monitoring requirements.
+- FNP-NP-0829 was checked against the 2024 AHA cervical artery dissection scientific statement.
+- FNP-NP-0830 was checked against 2024 International Headache Society and 2025 AAFP acute migraine recommendations for nonvasoconstrictive options when triptans are contraindicated.
+- FNP-NP-0922 was checked against the 2019 AAN tic-disorder guideline for CBIT and treatment selection.
+- FNP-NP-0988 was checked against ADA 2026 and AAN 2022 painful diabetic neuropathy recommendations.
+- FNP-NP-0980 was checked against the 2022 Society for Adolescent Health and Medicine eating-disorder medical-stability criteria.
+
