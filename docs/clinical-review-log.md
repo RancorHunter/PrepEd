@@ -413,3 +413,48 @@ FNP-CV-0801 through FNP-CV-0804, FNP-CV-0806 through FNP-CV-0807, FNP-CV-0851, F
 - FNP-CV-0946 was checked against the 2020 valvular guideline for low-dose dobutamine stress echocardiography in suspected low-flow, low-gradient AS with reduced LVEF.
 - FNP-CV-0997 and FNP-CV-1015 were checked against the 2022 AHA/ACC/HFSA heart-failure guideline for natriuretic peptide use in diagnostic evaluation and laboratory/hemodynamic monitoring after GDMT titration.
 
+## Respiratory and infectious disease review: all 85 category objects
+
+- Review date: 2026-12-13
+- Scope: item-level review of all 85 question objects in `data/fnp/questions/respiratory-infectious.json`, including stems, keyed answers, options, all distractor explanations, rationales, clinical pearls, references, taxonomy, and objective overlap.
+- Outcome: 85 objects reviewed; multiple source updates, taxonomy corrections, distractor/rationale improvements, and five objective differentiations were committed.
+- This is an editorial clinical-content review, not independent sign-off by a licensed clinician.
+
+### Corrections and objective differentiation
+
+| Question | Finding | Action |
+|---|---|---|
+| FNP-RI-0001, 0003, 0012, 0018, 0021 | Asthma references were dated 2025 despite the available 2026 GINA strategy. | Updated to GINA 2026. |
+| FNP-RI-0004, 0024, 0025, 0040, 0049, 0060, 0809, 0947 | COPD items used a mixture of older GOLD reports or a superseded 2027 draft URL. | Updated selected items to the current GOLD 2027 report v1.1; preserved still-applicable BTS/ATS references where useful. |
+| FNP-RI-0008 | CAP disposition referenced only older guidance. | Added the 2025 ATS CAP guideline and 2025 NICE pneumonia guidance. |
+| FNP-RI-0016 | Spacer pearl omitted breath-hold instruction. | Added a slow deep inhalation and approximately 10-second breath hold if able. |
+| FNP-RI-0019 | Duplicated OSA diagnostic testing already covered by FNP-RI-0010. | Replaced with first-line PAP treatment for objectively confirmed symptomatic OSA. |
+| FNP-RI-0027 | Duplicated the PAP-treatment objective after FNP-RI-0019 was revised. | Replaced with selection of in-laboratory polysomnography in patients with significant cardiorespiratory disease/chronic opioid use. |
+| FNP-RI-0031 | Pregnancy asthma reference was dated 2025. | Updated to GINA 2026. |
+| FNP-RI-0046 | Symptoms described as 3–4 days/week did not unambiguously meet the GINA 2026 Step 3 threshold. | Clarified symptoms on most days (about five days/week) and weekly night waking to support low-dose MART. |
+| FNP-RI-0059 | Duplicated OSA diagnostic test selection. | Replaced with custom titratable oral appliance therapy for a patient unable to tolerate CPAP, including dental oversight and follow-up sleep testing. |
+| FNP-RI-0060 | GOLD reference used an earlier 2027 draft version. | Updated to GOLD 2027 v1.1. |
+| FNP-RI-0062 | Three distractor explanations did not match their actual options. | Rewrote explanations for LABA monotherapy, chronic oral corticosteroids, and SAMA as sole controller. |
+| FNP-RI-0809 | Taxonomy described antibiotic criteria, but the item tests the systemic corticosteroid regimen for COPD exacerbation. | Corrected subtopic and updated source to GOLD 2027 v1.1. |
+| FNP-RI-0811 | CDC GAS pharyngitis reference was older than the current clinical guidance page. | Updated reference date and accessed metadata. |
+| FNP-RI-0918 | Correct-answer rationale ended with a redundant unfinished "Why the other options are incorrect" heading; pearl was too generic. | Removed the fragment and rewrote the pearl with actionable supportive-care recommendations. |
+| FNP-RI-0924 | Correct-answer rationale contained a redundant unfinished heading. | Removed the fragment. |
+| FNP-RI-0932 | Lyme treatment option did not specify an evidence-based regimen; rationale contained a redundant unfinished heading. | Specified doxycycline 100 mg twice daily for 10 days in a nonpregnant adult without contraindication and clarified alternative durations. |
+| FNP-RI-0947 | Taxonomy described oxygen eligibility rather than home oxygen safety; GOLD source was outdated. | Corrected taxonomy and updated to GOLD 2027 v1.1 plus ATS home-oxygen guidance. |
+| FNP-RI-0975 | Duplicated the complex-comorbidity PSG selection objective in FNP-RI-0027. | Replaced with objective PAP adherence/device-download interpretation and mask-leak troubleshooting. |
+| FNP-RI-1013 | Reference set did not include the current GINA strategy. | Added GINA 2026 while retaining the NHLBI focused update. |
+| FNP-RI-1017 | Duplicated post-exacerbation oxygen reassessment already tested in FNP-RI-0047. | Replaced with smoking-cessation counseling plus pharmacotherapy for COPD. |
+
+### Other reviewed items
+
+All remaining respiratory/infectious question objects were reviewed without a substantive content change in this pass. The full 85-object category was examined, including items FNP-RI-0001 through FNP-RI-0067 and the retained legacy IDs FNP-RI-0808 through FNP-RI-1017.
+
+### Source and identifier notes
+
+- The 2026 GINA strategy was used for asthma management, exacerbation care, and step selection.
+- GOLD 2027 v1.1 was used for current COPD treatment, oxygen, exacerbation, and inhaled-corticosteroid de-escalation items.
+- The 2025 ATS CAP guideline was used for lung ultrasound, antibiotic duration by severity/setting, corticosteroid use in severe CAP, and antibiotic stewardship in viral-positive CAP.
+- The 2026 AHA/ACC PE guideline was used for high-probability PE imaging and emergency management.
+- The 2025 VA/DoD asthma and 2026 VA/DoD COPD guidelines were checked for the items explicitly mapped to those recommendations.
+- The respiratory file contains 85 objects but no object with identifier FNP-RI-0002. This is recorded as an identifier gap, not assumed to be a missing question; reconcile against source history before renumbering or release.
+
