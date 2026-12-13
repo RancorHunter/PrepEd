@@ -388,7 +388,7 @@ test("manually audited distractor explanations match their answer choices", () =
     ["data/fnp/questions/advanced-pharmacology-medication-safety.json","FNP-APM-0006","B",/hypoglycemia/i],
     ["data/fnp/questions/advanced-pharmacology-medication-safety.json","FNP-APM-0006","C",/renal failure/i],
     ["data/fnp/questions/advanced-pharmacology-medication-safety.json","FNP-APM-0006","D",/SSRI efficacy/i],
-    ["data/fnp/questions/integrated-multisystem.json","FNP-IMS-0002","C",/debridement/i],
+    ["data/fnp/questions/integrated-multisystem.json","FNP-IMS-0002","C",/aggressive debridement/i],
     ["data/fnp/questions/integrated-multisystem.json","FNP-IMS-0002","D",/absence of fever/i]
   ];
   for (const [path, id, optionId, pattern] of checks) assert.match(getWhy(path, id, optionId), pattern, `${id} option ${optionId}`);
@@ -525,8 +525,8 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   assert.match(colchicineInteraction.rationale.correctAnswer, /contraindicated in patients with renal impairment/i);
   assert.equal(naloxoneRelapse.correctOptionId, "B");
   assert.match(naloxoneRelapse.rationale.correctAnswer, /every 2 to 3 minutes/i);
-  assert.equal(neurolepticMalignant.correctOptionId, "B");
-  assert.match(neurolepticMalignant.rationale.correctAnswer, /must be stopped immediately/i);
+  assert.equal(neurolepticMalignant.correctOptionId, "A");
+  assert.match(neurolepticMalignant.rationale.correctAnswer, /IV dantrolene/i);
   assert.equal(roflumilast.correctOptionId, "A");
   assert.match(roflumilast.rationale.correctAnswer, /2025 AAD focused update/i);
 });
@@ -704,7 +704,7 @@ test("new ocular and autoimmune blistering questions preserve urgent management 
 });
 
 
-test("new dementia, perioperative GLP-1, acute liver failure, and febrile neutropenia items match guideline actions", () => {
+test("new dementia, perioperative GLP-1, spontaneous bacterial peritonitis, and febrile neutropenia items match guideline actions", () => {
   const geriatrics = read("data/fnp/questions/geriatrics-prevention-professional-mixed.json");
   const dementia = geriatrics.find(question => question.questionId === "FNP-GPP-0032");
   assert.equal(dementia.correctOptionId, "C");
@@ -714,15 +714,15 @@ test("new dementia, perioperative GLP-1, acute liver failure, and febrile neutro
   assert.equal(glp1.correctOptionId, "B");
   assert.match(glp1.rationale.correctAnswer, /most patients can continue/i);
   const integrated = read("data/fnp/questions/integrated-multisystem.json");
-  const liverFailure = integrated.find(question => question.questionId === "FNP-IMS-0027");
-  assert.equal(liverFailure.correctOptionId, "C");
-  assert.match(liverFailure.rationale.correctAnswer, /INR at least 1.5/i);
-  assert.match(liverFailure.rationale.correctAnswer, /liver transplant center/i);
+  const sbp = integrated.find(question => question.questionId === "FNP-IMS-0027");
+  assert.equal(sbp.correctOptionId, "A");
+  assert.match(sbp.rationale.correctAnswer, /PMN count ≥250 cells\/mm³/i);
+  assert.match(sbp.rationale.correctAnswer, /third-generation cephalosporin/i);
   const hematology = read("data/fnp/questions/endocrine-metabolic-hematology.json");
   const neutropenia = hematology.find(question => question.questionId === "FNP-EMH-0050");
   assert.equal(neutropenia.correctOptionId, "A");
   assert.match(neutropenia.rationale.correctAnswer, /within 1 hour/i);
-  for (const q of [dementia,glp1,liverFailure,neutropenia]) {
+  for (const q of [dementia,glp1,sbp,neutropenia]) {
     assert.equal(q.reviewStatus, "clinically_reviewed");
     assert.equal(q.rationale.distractors.length, 3);
   }
@@ -962,13 +962,13 @@ test("geriatric updates use current cognitive-care, benzodiazepine-taper, and 4M
   const taper = byId("FNP-GPP-0034");
   assert.equal(taper.correctOptionId, "A");
   assert.match(taper.rationale.correctAnswer, /paused or slowed/i);
-  const matters = byId("FNP-GPP-0035");
-  assert.equal(matters.correctOptionId, "B");
-  assert.match(matters.rationale.correctAnswer, /health outcome goals and care preferences/);
+  const frailty = byId("FNP-GPP-0035");
+  assert.equal(frailty.correctOptionId, "A");
+  assert.match(frailty.rationale.correctAnswer, /Clinical Frailty Scale/i);
   const falls = byId("FNP-GPP-0036");
   assert.equal(falls.correctOptionId, "A");
   assert.match(falls.rationale.correctAnswer, /affirmative response to any/);
-  for (const question of [mci, taper, matters, falls]) assert.equal(question.reviewStatus, "clinically_reviewed");
+  for (const question of [mci, taper, frailty, falls]) assert.equal(question.reviewStatus, "clinically_reviewed");
 });
 
 
@@ -1064,19 +1064,20 @@ test("new osteoarthritis and PMR questions reflect 2026 ACR/EULAR guidance", () 
 });
 
 
-test("integrated emergencies use current HHS, tumor-lysis, and febrile-neutropenia guidance", () => {
+test("integrated emergencies use pregnancy DKA, tumor-lysis, and febrile-neutropenia guidance", () => {
   const integrated = read("data/fnp/questions/integrated-multisystem.json");
   const byId = id => integrated.find(question => question.questionId === id);
-  const hhs = byId("FNP-IMS-0029");
-  assert.equal(hhs.correctOptionId, "A");
-  assert.match(hhs.rationale.correctAnswer, /isotonic crystalloid/);
+  const pregnancyDka = byId("FNP-IMS-0029");
+  assert.equal(pregnancyDka.correctOptionId, "A");
+  assert.match(pregnancyDka.rationale.correctAnswer, /IV insulin/i);
+  assert.match(pregnancyDka.rationale.correctAnswer, /fetal monitoring/i);
   const tls = byId("FNP-IMS-0030");
   assert.equal(tls.correctOptionId, "B");
   assert.match(tls.rationale.correctAnswer, /hyperkalemia, hyperphosphatemia, hyperuricemia/);
   const neutropenia = byId("FNP-IMS-0031");
   assert.equal(neutropenia.correctOptionId, "B");
   assert.match(neutropenia.rationale.correctAnswer, /within 1 hour of triage/);
-  for (const question of [hhs, tls, neutropenia]) assert.equal(question.reviewStatus, "clinically_reviewed");
+  for (const question of [pregnancyDka, tls, neutropenia]) assert.equal(question.reviewStatus, "clinically_reviewed");
 });
 
 
@@ -1200,7 +1201,7 @@ test("new geriatric prevention questions follow current RSV, influenza, and oste
   assert.match(flu.rationale.correctAnswer, /aged 65 years and older/);
   const osteoporosis = byId("FNP-GPP-0039");
   assert.equal(osteoporosis.correctOptionId, "A");
-  assert.match(osteoporosis.rationale.correctAnswer, /all women aged 65 years and older/);
+  assert.match(osteoporosis.rationale.correctAnswer, /women aged 65 years or older should be screened directly with DXA/i);
   for (const question of [rsv, flu, osteoporosis]) assert.equal(question.reviewStatus, "clinically_reviewed");
 });
 
