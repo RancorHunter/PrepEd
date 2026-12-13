@@ -5992,56 +5992,56 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-RI-0975",
-    "stem": "A 54-year-old with loud snoring, witnessed apneas, and daytime sleepiness has chronic systolic heart failure with an LVEF of 30% and takes long-term opioid therapy for chronic pain. Which diagnostic test is most appropriate for suspected sleep-disordered breathing?",
+    "stem": "A 64-year-old with obstructive sleep apnea started auto-adjusting PAP therapy six weeks ago but continues to report daytime sleepiness. Device download shows average use of 2.1 hours per night, a large mask leak, and a residual apnea-hypopnea index of 3 events per hour when the device is worn. What is the most appropriate next step?",
     "options": [
       {
         "id": "A",
-        "text": "In-laboratory polysomnography"
+        "text": "Increase PAP pressure immediately without addressing mask leak or limited nightly use"
       },
       {
         "id": "B",
-        "text": "Home sleep apnea testing as the preferred first test in every patient"
+        "text": "Review barriers and objective device data, refit the mask, provide education/troubleshooting, and reassess adherence and symptoms"
       },
       {
         "id": "C",
-        "text": "Chest radiography"
+        "text": "Discontinue PAP because the residual AHI is normal during the hours it is used"
       },
       {
         "id": "D",
-        "text": "Pulmonary function testing alone"
+        "text": "Switch directly to supplemental oxygen as sole therapy"
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "In-laboratory polysomnography is preferred in patients with significant cardiorespiratory disease, chronic opioid use, or suspected sleep-related hypoventilation or central sleep apnea. These conditions increase the likelihood of complex sleep-disordered breathing that may not be adequately characterized by a home sleep apnea test.",
+      "correctAnswer": "The device download shows effective control of obstructive events when PAP is worn (residual AHI 3), but use averages only 2.1 hours nightly and a large mask leak is present. The priority is to troubleshoot mask fit and leak, address comfort or behavioral barriers, reinforce education, and monitor objective usage and efficacy data. Increasing pressure before correcting leak or adherence may worsen tolerance and is unlikely to solve the main problem.",
       "distractors": [
         {
-          "optionId": "B",
-          "whyIncorrect": "Home sleep apnea testing is intended for selected uncomplicated adults; significant heart failure and chronic opioid use favor in-laboratory polysomnography."
+          "optionId": "A",
+          "whyIncorrect": "Pressure escalation does not address the large leak or limited nightly use and may worsen discomfort; correct mask fit and adherence barriers first."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Chest radiography does not diagnose obstructive or central sleep apnea."
+          "whyIncorrect": "A low residual AHI only during use does not mean OSA is treated for the entire sleep period; nightly use is inadequate and requires troubleshooting."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Pulmonary function testing does not measure sleep-related respiratory events and cannot establish OSA."
+          "whyIncorrect": "Oxygen does not correct upper-airway obstruction and is not a substitute for effective PAP in uncomplicated OSA."
         }
       ]
     },
-    "clinicalPearl": "Use in-laboratory polysomnography rather than home sleep apnea testing when significant heart failure, chronic opioid use, or suspected hypoventilation/central apnea is present.",
+    "clinicalPearl": "Use PAP-device downloads to review nightly use, residual AHI, and leak. When residual AHI is controlled but use is low, troubleshoot mask fit, comfort, education, and adherence before changing pressure.",
     "references": [
       {
         "title": "Treatment of Adult Obstructive Sleep Apnea With Positive Airway Pressure: AASM Clinical Practice Guideline",
         "organization": "American Academy of Sleep Medicine",
-        "url": "https://jcsm.aasm.org/doi/10.5664/jcsm.7640",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6374094/",
         "year": 2019,
-        "accessedOn": "2026-12-12"
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "respiratory-infectious",
-      "subtopic": "obstructive sleep apnea",
+      "subtopic": "PAP adherence and mask-leak troubleshooting using objective device data",
       "bodySystems": [
         "respiratory"
       ],
@@ -6178,11 +6178,18 @@
     "clinicalPearl": "At asthma follow-up, assess symptoms, activity, rescue use, technique, adherence, and lung function; maintain effective therapy when control is good.",
     "references": [
       {
+        "title": "GINA 2026 Strategy Report: Global Strategy for Asthma Management and Prevention",
+        "organization": "Global Initiative for Asthma",
+        "url": "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
         "title": "2020 Focused Updates to the Asthma Management Guidelines",
         "organization": "National Heart, Lung, and Blood Institute",
         "url": "https://www.nhlbi.nih.gov/health-topics/asthma-management-guidelines-2020-updates",
         "year": 2020,
-        "accessedOn": "2026-12-12"
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
@@ -6211,56 +6218,63 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-RI-1017",
-    "stem": "A 71-year-old patient with COPD was discharged on supplemental oxygen after an exacerbation. At a stable follow-up visit 6 weeks later, resting room-air oxygen saturation is 92%, and the patient reports improved exercise tolerance. What is the most appropriate next step?",
+    "stem": "A 58-year-old with COPD has a 35-pack-year smoking history and continues to smoke 10 cigarettes daily. The patient is motivated to quit but has not succeeded with unaided attempts. There is no contraindication to varenicline or nicotine replacement therapy. Which intervention offers the best evidence-based approach?",
     "options": [
       {
         "id": "A",
-        "text": "Reassess oxygen requirement after recovery, including resting and exertional oxygenation, and discontinue oxygen if criteria are no longer met"
+        "text": "Recommend behavioral counseling combined with first-line pharmacotherapy such as varenicline or combination nicotine replacement therapy, with follow-up support"
       },
       {
         "id": "B",
-        "text": "Continue oxygen indefinitely because it was prescribed at discharge"
+        "text": "Advise the patient to stop abruptly without medication or follow-up because pharmacotherapy reduces quit rates"
       },
       {
         "id": "C",
-        "text": "Increase oxygen flow without reassessing saturation or symptoms"
+        "text": "Delay smoking cessation until COPD symptoms become severe"
       },
       {
         "id": "D",
-        "text": "Stop all COPD maintenance inhalers because oxygenation has improved"
+        "text": "Recommend e-cigarettes as the established first-line treatment instead of approved cessation medications"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Oxygen needs may improve after an acute COPD exacerbation. Reassess oxygenation after stabilization, commonly within 1–3 months, and discontinue long-term oxygen if the patient no longer meets criteria. Avoid unnecessary oxygen exposure and ensure ongoing evidence-based COPD therapy.",
+      "correctAnswer": "Smoking cessation is the most important intervention to slow COPD progression and reduce future morbidity. Combining behavioral counseling with evidence-based pharmacotherapy improves abstinence compared with unaided attempts or either intervention alone. Varenicline, combination nicotine replacement (long-acting patch plus a short-acting form), and bupropion are established options; select treatment through shared decision-making, screen for contraindications and interactions, and arrange follow-up to support adherence and manage withdrawal.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "A discharge oxygen prescription may be temporary; oxygen need must be reassessed after clinical stabilization."
+          "whyIncorrect": "Unaided quitting is less effective than combining behavioral support with pharmacotherapy for patients who are willing to use treatment."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Increasing oxygen without reassessment can cause harm, particularly in patients at risk for hypercapnia."
+          "whyIncorrect": "There is no reason to delay cessation; stopping smoking benefits patients with COPD at every stage and reduces ongoing lung injury."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Improved oxygenation does not eliminate the need for maintenance COPD treatment."
+          "whyIncorrect": "E-cigarettes are not established as the first-line evidence-based cessation treatment in COPD; approved pharmacotherapies and behavioral counseling should be offered."
         }
       ]
     },
-    "clinicalPearl": "Reassess oxygen need after COPD exacerbation recovery; discontinue supplemental oxygen if stable-state criteria are no longer met.",
+    "clinicalPearl": "For patients with COPD who smoke, combine behavioral counseling with an evidence-based cessation medication (e.g., varenicline or combination NRT) and provide follow-up; smoking cessation is the most effective intervention to slow COPD progression.",
     "references": [
       {
-        "title": "Home Oxygen Therapy for Adults with Chronic Lung Disease: An Official ATS Clinical Practice Guideline",
-        "organization": "American Thoracic Society",
-        "url": "https://www.atsjournals.org/doi/10.1164/rccm.202009-3608ST",
+        "title": "Global Strategy for Prevention, Diagnosis and Management of COPD: 2027 Report",
+        "organization": "Global Initiative for Chronic Obstructive Lung Disease",
+        "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf",
+        "year": 2027,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Smoking Cessation: A Report of the Surgeon General",
+        "organization": "U.S. Department of Health and Human Services",
+        "url": "https://www.hhs.gov/surgeongeneral/reports-and-publications/tobacco/index.html",
         "year": 2020,
-        "accessedOn": "2026-12-12"
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "respiratory-infectious",
-      "subtopic": "reassessment of oxygen requirement after COPD exacerbation",
+      "subtopic": "smoking cessation counseling and pharmacotherapy in COPD",
       "bodySystems": [
         "respiratory"
       ],
