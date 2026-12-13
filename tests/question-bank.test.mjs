@@ -513,8 +513,8 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   assert.match(firstSeizureDecision.rationale.correctAnswer, /does not improve the likelihood of long-term sustained remission/i);
   assert.equal(finerenoneMonitoring.correctOptionId, "B");
   assert.match(finerenoneMonitoring.rationale.correctAnswer, /1 month after initiation and then every 4 months/i);
-  assert.equal(finerenoneInteraction.correctOptionId, "B");
-  assert.match(finerenoneInteraction.rationale.correctAnswer, /strong CYP3A4 inhibitors/i);
+  assert.equal(finerenoneInteraction.correctOptionId, "A");
+  assert.match(finerenoneInteraction.rationale.correctAnswer, /potassium is above 5.0 mEq\/L/i);
   assert.equal(colchicineInteraction.correctOptionId, "B");
   assert.match(colchicineInteraction.rationale.correctAnswer, /contraindicated in patients with renal impairment/i);
   assert.equal(naloxoneRelapse.correctOptionId, "B");
