@@ -1631,56 +1631,63 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-IMS-0022",
-    "stem": "A 46-year-old with known primary adrenal insufficiency presents with vomiting, abdominal pain, profound weakness, and blood pressure of 78/44 mm Hg after a febrile illness. Which immediate treatment is most appropriate?",
+    "stem": "A 46-year-old with untreated Graves disease presents with fever of 40°C, agitation, vomiting, diarrhea, atrial fibrillation with a ventricular rate of 160/min, and heart failure symptoms. Thyroid storm is suspected. Which treatment strategy is most appropriate?",
     "options": [
       {
         "id": "A",
-        "text": "Wait for the morning cortisol result before treating"
+        "text": "Begin multimodal emergency treatment with beta-blockade, a thionamide, iodine at least 1 hour after the thionamide, glucocorticoids, and supportive care"
       },
       {
         "id": "B",
-        "text": "Give oral fludrocortisone only and arrange routine follow-up"
+        "text": "Give iodine first, then wait 24 hours before starting a thionamide"
       },
       {
         "id": "C",
-        "text": "Administer emergency parenteral hydrocortisone and isotonic intravenous fluids while evaluating and treating the precipitating illness"
+        "text": "Treat with levothyroxine and discharge when the heart rate improves"
       },
       {
         "id": "D",
-        "text": "Restrict fluids and administer a loop diuretic"
+        "text": "Use a beta-blocker alone and defer antithyroid therapy"
       }
     ],
-    "correctOptionId": "C",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "This is consistent with adrenal crisis, a life-threatening emergency. Give immediate parenteral hydrocortisone and rapid isotonic fluid resuscitation; do not delay treatment for confirmatory testing.",
+      "correctAnswer": "Thyroid storm is a life-threatening endocrine emergency. Treatment is multimodal and should begin immediately in a monitored hospital/ICU setting: beta-blockade for adrenergic symptoms (selected carefully in heart failure), a thionamide to block new hormone synthesis, iodine at least one hour after the thionamide to block hormone release, glucocorticoids to reduce peripheral T4-to-T3 conversion and address possible relative adrenal insufficiency, and supportive treatment of the precipitating illness and organ dysfunction. Do not delay therapy for confirmatory testing when the clinical picture is compelling.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "Treatment must not be delayed for cortisol testing when adrenal crisis is suspected."
+          "optionId": "B",
+          "whyIncorrect": "Iodine should be administered after a thionamide, not before, to avoid providing substrate for new thyroid hormone synthesis."
         },
         {
-          "optionId": "B",
-          "whyIncorrect": "Oral mineralocorticoid alone is inadequate for acute crisis, especially when vomiting and hypotensive."
+          "optionId": "C",
+          "whyIncorrect": "Levothyroxine would worsen thyrotoxicosis and is contraindicated in thyroid storm."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Fluid restriction and diuresis worsen hypovolemia and hypotension."
+          "whyIncorrect": "Beta-blockade alone does not stop thyroid hormone synthesis or release and is inadequate treatment for thyroid storm."
         }
       ]
     },
-    "clinicalPearl": "Suspected adrenal crisis requires immediate parenteral glucocorticoid and isotonic fluid resuscitation.",
+    "clinicalPearl": "Thyroid storm requires immediate multimodal therapy: beta-blocker, thionamide, iodine at least 1 hour later, glucocorticoid, and supportive treatment of the trigger.",
     "references": [
       {
-        "title": "Diagnosis and Treatment of Primary Adrenal Insufficiency: An Endocrine Society Clinical Practice Guideline",
-        "organization": "Endocrine Society",
-        "url": "https://academic.oup.com/jcem/article/101/2/364/2810222",
+        "title": "2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis",
+        "organization": "American Thyroid Association",
         "year": 2016,
-        "accessedOn": "2026-12-09"
+        "url": "https://doi.org/10.1089/thy.2016.0229",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Japan Thyroid Association/Japan Endocrine Society Guidelines for the Management of Thyroid Storm",
+        "organization": "Japan Thyroid Association and Japan Endocrine Society",
+        "year": 2024,
+        "url": "https://www.jstage.jst.go.jp/article/endocrj/71/2/71_EJ23-0531/_article",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "integrated-multisystem",
-      "subtopic": "recognition and emergency treatment of adrenal crisis",
+      "subtopic": "multimodal emergency treatment of thyroid storm",
       "bodySystems": [
         "endocrine",
         "cardiovascular",
@@ -2003,56 +2010,63 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-IMS-0027",
-    "stem": "A 46-year-old with no history of chronic liver disease develops acute jaundice and progressive disorientation over 10 days. Laboratory testing shows markedly elevated aminotransferases and an INR of 2.2. Which is the most appropriate next step?",
+    "stem": "A 58-year-old with cirrhosis and ascites is admitted with fever, diffuse abdominal discomfort, and new confusion. Diagnostic paracentesis shows an ascitic fluid polymorphonuclear leukocyte count of 420 cells/mm³; cultures are pending. What is the most appropriate management?",
     "options": [
       {
         "id": "A",
-        "text": "Repeat liver tests as an outpatient in 48 hours"
+        "text": "Start empiric intravenous third-generation cephalosporin promptly and give intravenous albumin when indicated, while monitoring renal function"
       },
       {
         "id": "B",
-        "text": "Begin oral lactulose and discharge if the patient can tolerate fluids"
+        "text": "Wait for ascitic fluid cultures before starting antibiotics"
       },
       {
         "id": "C",
-        "text": "Arrange immediate transfer to a liver transplant center for urgent evaluation and management"
+        "text": "Treat with oral lactulose alone and discharge"
       },
       {
         "id": "D",
-        "text": "Wait until the INR exceeds 3.0 before requesting specialist evaluation"
+        "text": "Perform repeated large-volume paracentesis without antimicrobial therapy"
       }
     ],
-    "correctOptionId": "C",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Acute liver failure is characterized by acute liver injury in a patient without preexisting cirrhosis, coagulopathy (typically INR at least 1.5), and hepatic encephalopathy. This patient has acute jaundice, INR 2.2, and new disorientation, meeting the clinical pattern of acute liver failure. Early transfer to a liver transplant center is essential because deterioration can be rapid and transplant evaluation may be time-sensitive.",
+      "correctAnswer": "An ascitic fluid PMN count ≥250 cells/mm³ establishes spontaneous bacterial peritonitis (SBP), even when culture is negative or pending. Start empiric antibiotics promptly, commonly a third-generation cephalosporin for community-acquired SBP when local resistance patterns permit. Intravenous albumin is recommended in selected patients, particularly those with renal dysfunction or high-risk laboratory features, to reduce renal impairment and mortality. Assess for healthcare-associated/resistant infection and tailor therapy to cultures.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "Acute liver injury with coagulopathy and encephalopathy is a medical emergency; outpatient monitoring risks rapid deterioration and delays transplant-center assessment."
+          "optionId": "B",
+          "whyIncorrect": "Antibiotics should not be delayed when ascitic PMN is ≥250 cells/mm³; waiting for culture results increases risk."
         },
         {
-          "optionId": "B",
-          "whyIncorrect": "Lactulose alone does not address acute liver failure or replace urgent specialist and transplant-center evaluation; outpatient discharge is unsafe."
+          "optionId": "C",
+          "whyIncorrect": "Lactulose may treat hepatic encephalopathy but does not treat SBP, the likely precipitant of decompensation."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Referral should not be delayed until the INR rises further. The current combination of acute liver injury, coagulopathy, and encephalopathy warrants immediate transfer."
+          "whyIncorrect": "Paracentesis is diagnostic and may relieve tense ascites, but it does not replace antibiotic treatment for SBP."
         }
       ]
     },
-    "clinicalPearl": "Acute liver injury with INR ≥1.5 and hepatic encephalopathy in a patient without preexisting cirrhosis is acute liver failure; refer immediately to a transplant center.",
+    "clinicalPearl": "In cirrhosis with ascites, ascitic PMN ≥250 cells/mm³ warrants prompt empiric antibiotics for SBP; add IV albumin for patients meeting high-risk criteria.",
     "references": [
       {
-        "title": "AASLD/AST Practice Guideline on Adult Liver Transplantation: Candidate Evaluation",
-        "organization": "American Association for the Study of Liver Diseases and American Society of Transplantation",
-        "url": "https://doi.org/10.1097/HEP.0000000000001644",
-        "year": 2026,
-        "accessedOn": "2026-12-09"
+        "title": "Diagnosis, Evaluation, and Management of Ascites, Spontaneous Bacterial Peritonitis and Hepatorenal Syndrome",
+        "organization": "American Association for the Study of Liver Diseases",
+        "year": 2021,
+        "url": "https://doi.org/10.1002/hep.31884",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "AASLD Practice Guidance on the Management of Ascites and Related Complications in Cirrhosis",
+        "organization": "American Association for the Study of Liver Diseases",
+        "year": 2024,
+        "url": "https://www.aasld.org/practice-guidelines",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "integrated-multisystem",
-      "subtopic": "urgent transplant-center referral for acute liver failure",
+      "subtopic": "diagnosis and prompt treatment of spontaneous bacterial peritonitis in cirrhosis",
       "bodySystems": [
         "hepatic",
         "neurological",
@@ -2153,63 +2167,77 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-IMS-0029",
-    "stem": "A 71-year-old man with type 2 diabetes presents with profound dehydration and confusion. Glucose is 980 mg/dL, effective serum osmolality is 330 mOsm/kg, venous pH is 7.36, bicarbonate is 22 mmol/L, and beta-hydroxybutyrate is 0.8 mmol/L. He has no heart failure or advanced kidney disease. What is the most appropriate initial management?",
+    "stem": "A 28-year-old at 30 weeks' gestation with type 1 diabetes presents with vomiting, abdominal pain, and tachypnea. Glucose is 188 mg/dL, pH is 7.21, bicarbonate is 12 mEq/L, anion gap is 22, and beta-hydroxybutyrate is 5.2 mmol/L. Which management is most appropriate?",
     "options": [
       {
         "id": "A",
-        "text": "Begin isotonic intravenous crystalloid resuscitation, assess potassium and other electrolytes, and then initiate insulin according to the HHS protocol after initial fluid and potassium assessment"
+        "text": "Admit for urgent maternal stabilization with intravenous fluids, insulin plus dextrose as needed, potassium-guided electrolyte replacement, and continuous fetal assessment"
       },
       {
         "id": "B",
-        "text": "Give an immediate large intravenous insulin bolus before starting fluids or checking potassium"
+        "text": "Discharge because glucose is below 200 mg/dL"
       },
       {
         "id": "C",
-        "text": "Administer intravenous sodium bicarbonate as the primary treatment"
+        "text": "Treat with oral glucose and stop insulin until the vomiting resolves"
       },
       {
         "id": "D",
-        "text": "Start dextrose-containing fluids before correcting the volume deficit"
+        "text": "Delay treatment until fetal ultrasound confirms distress"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "The marked hyperglycemia and hyperosmolality with minimal ketonemia and no significant acidosis are consistent with hyperglycemic hyperosmolar state (HHS). Initial treatment prioritizes isotonic crystalloid to restore intravascular volume, with close assessment of potassium, renal function, and osmolality. Insulin is then administered according to the HHS protocol after initial fluid replacement and potassium assessment; older adults require careful monitoring for fluid overload and overly rapid osmotic shifts.",
+      "correctAnswer": "This is diabetic ketoacidosis in pregnancy, which can occur at lower glucose concentrations than in nonpregnant patients and poses serious risks to both mother and fetus. Management requires hospital admission and urgent maternal stabilization with IV isotonic fluids, IV insulin, dextrose added as glucose falls (often from the outset when glucose is not markedly elevated), potassium and other electrolyte monitoring/replacement, and treatment of the precipitating cause. Continuous fetal monitoring is appropriate after maternal stabilization begins; maternal resuscitation should not be delayed for fetal testing.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Insulin should not precede initial fluid resuscitation and potassium assessment; premature insulin can cause rapid osmotic shifts and dangerous hypokalemia."
+          "whyIncorrect": "Pregnancy-associated DKA can be euglycemic or occur with glucose <200 mg/dL; the acidosis and ketonemia establish the emergency."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "The patient has no severe metabolic acidosis, and bicarbonate is not the primary treatment for HHS."
+          "whyIncorrect": "Oral glucose and stopping insulin would worsen ketogenesis and acidosis; IV insulin is essential to suppress ketone production."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Dextrose is added later when glucose falls to the protocol threshold; it is not the initial resuscitation fluid for severe dehydration."
+          "whyIncorrect": "Treatment must begin immediately to stabilize the mother; fetal assessment should occur alongside, not before, maternal resuscitation."
         }
       ]
     },
-    "clinicalPearl": "In HHS, begin with isotonic fluid resuscitation and careful electrolyte assessment; initiate insulin after initial fluids and potassium evaluation, while avoiding rapid osmotic correction.",
+    "clinicalPearl": "DKA in pregnancy may be euglycemic; treat urgently with IV fluids, insulin plus dextrose as needed, potassium-guided replacement, and fetal monitoring after maternal stabilization begins.",
     "references": [
       {
+        "title": "Management of Diabetes in Pregnancy: Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "year": 2026,
+        "url": "https://doi.org/10.2337/dc26-S015",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Diabetes Mellitus in Pregnancy: ACOG Practice Bulletin",
+        "organization": "American College of Obstetricians and Gynecologists",
+        "year": 2018,
+        "url": "https://doi.org/10.1097/AOG.0000000000002702",
+        "accessedOn": "2026-12-13"
+      },
+      {
         "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report",
-        "organization": "American Diabetes Association, European Association for the Study of Diabetes, Joint British Diabetes Societies, American Association of Clinical Endocrinology, and Diabetes Technology Society",
-        "url": "https://doi.org/10.2337/dci24-0032",
+        "organization": "ADA, EASD, JBDS, AACE, and Diabetes Technology Society",
         "year": 2024,
-        "accessedOn": "2026-12-09"
+        "url": "https://doi.org/10.2337/dci24-0032",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "integrated-multisystem",
-      "subtopic": "initial fluid-first management of hyperosmolar hyperglycemic state",
+      "subtopic": "recognition and maternal-fetal management of diabetic ketoacidosis in pregnancy",
       "bodySystems": [
         "endocrine",
         "renal",
         "neurological"
       ],
       "ageGroups": [
-        "older-adult"
+        "young-adult"
       ],
       "difficulty": "hard"
     },
