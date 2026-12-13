@@ -5493,61 +5493,68 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-MSK-0992",
-    "stem": "A 75-year-old man presents with new-onset temporal headaches, scalp tenderness, jaw pain while chewing, and transient episodes of blurred vision. ESR and CRP are markedly elevated. Which action is most appropriate?",
+    "stem": "A 32-year-old woman reports progressive fatigue and exertional pain in her left arm when carrying groceries. Examination reveals a diminished left radial pulse, a left supraclavicular bruit, and a 24-mmHg systolic blood pressure difference between arms. ESR and CRP are elevated. Which diagnostic approach is most appropriate?",
     "options": [
       {
         "id": "A",
-        "text": "Initiate high-dose glucocorticoid treatment immediately and arrange urgent specialist evaluation"
+        "text": "Obtain CTA or MRA of the aorta and major branch vessels to evaluate for Takayasu arteritis"
       },
       {
         "id": "B",
-        "text": "Delay treatment until temporal artery biopsy results return"
+        "text": "Order temporal artery biopsy as the only diagnostic test"
       },
       {
         "id": "C",
-        "text": "Prescribe an oral antihistamine"
+        "text": "Diagnose primary Raynaud phenomenon and provide reassurance"
       },
       {
         "id": "D",
-        "text": "Reassure the patient that the symptoms are consistent with tension headache"
+        "text": "Order a serum uric acid level and joint radiographs"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "The presentation strongly suggests giant cell arteritis with threatened ocular ischemia. When visual symptoms are present, initiate immediate high-dose glucocorticoid therapy—typically IV methylprednisolone 500–1,000 mg daily for up to 3 days, followed by high-dose oral glucocorticoids—while arranging emergency ophthalmologic and rheumatologic assessment. Do not delay treatment for temporal artery biopsy or vascular imaging; confirmation should proceed in parallel.",
+      "correctAnswer": "A young woman with limb claudication, diminished pulse, bruit, inter-arm blood pressure difference, and elevated inflammatory markers has features concerning for Takayasu arteritis, a large-vessel vasculitis involving the aorta and its major branches. CTA or MRA of the aorta and branch vessels is appropriate to assess vessel-wall inflammation, stenosis, occlusion, and aneurysmal change. Refer urgently to rheumatology/vascular specialists for confirmation and management.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Delaying treatment while awaiting biopsy risks permanent vision loss."
+          "whyIncorrect": "Temporal artery biopsy is used in suspected giant cell arteritis, typically in older adults with cranial symptoms; it does not evaluate aortic and branch-vessel disease in a young woman."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Antihistamines do not treat vascular inflammation."
+          "whyIncorrect": "Primary Raynaud phenomenon causes episodic digital color changes and does not explain pulse deficits, a bruit, or a substantial inter-arm blood pressure difference."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Jaw claudication, scalp tenderness, elevated inflammatory markers, and visual symptoms are red flags for giant cell arteritis."
+          "whyIncorrect": "Serum uric acid and joint radiographs do not evaluate large-vessel vasculitis or arterial insufficiency."
         }
       ]
     },
-    "clinicalPearl": "Suspected GCA with transient visual symptoms requires immediate IV pulse glucocorticoids and emergency specialist evaluation to prevent permanent vision loss; do not wait for biopsy.",
+    "clinicalPearl": "In a young woman with limb claudication, diminished pulses, bruits, and inter-arm BP difference, consider Takayasu arteritis and obtain CTA/MRA of the aorta and major branches.",
     "references": [
       {
         "title": "2021 American College of Rheumatology/Vasculitis Foundation Guideline for the Management of Giant Cell Arteritis and Takayasu Arteritis",
-        "organization": "American College of Rheumatology/Vasculitis Foundation",
-        "url": "https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/art.41774",
+        "organization": "American College of Rheumatology and Vasculitis Foundation",
         "year": 2021,
-        "accessedOn": "2026-12-12"
+        "url": "https://doi.org/10.1002/art.41774",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "EULAR Recommendations for the Use of Imaging in Large Vessel Vasculitis in Clinical Practice: 2023 Update",
+        "organization": "European Alliance of Associations for Rheumatology",
+        "year": 2023,
+        "url": "https://doi.org/10.1136/ard-2023-224543",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "musculoskeletal-rheumatology",
-      "subtopic": "giant cell arteritis",
+      "subtopic": "recognition and vascular imaging of Takayasu arteritis",
       "bodySystems": [
         "musculoskeletal"
       ],
       "ageGroups": [
-        "older-adult"
+        "young-adult"
       ],
       "difficulty": "moderate"
     },
