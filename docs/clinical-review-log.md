@@ -376,3 +376,40 @@ FNP-CV-0081, FNP-CV-0083, FNP-CV-0085 through FNP-CV-0087, and FNP-CV-0089 throu
 - FNP-CV-0086 was checked against the 2026 dyslipidemia guideline: in adults aged 30–59 with low (<3%) 10-year risk but 30-year risk ≥10%, moderate-intensity statin therapy is reasonable.
 - FNP-CV-0087 through FNP-CV-0090 were checked against the 2026 VA/DoD hypertension guideline: automated office BP after a five-minute wait with three readings ≥30 seconds apart; spironolactone or amiloride after maximally tolerated triple therapy; pharmacotherapy over routine renal artery intervention; and sodium <2,300 mg/day plus >120 minutes/week of physical activity.
 
+## Cardiovascular review pass: final 19 objects in category
+
+- Review date: 2026-12-13
+- Scope: item-level review of stems, keyed answers, options, distractor explanations, rationale, clinical pearls, references, taxonomy, and objective overlap.
+- Outcome: 19 objects reviewed; one overlapping DVT diagnostic objective was replaced with acute DVT treatment; several taxonomy fields and distractor explanations were corrected.
+- This is an editorial clinical-content review, not independent sign-off by a licensed clinician.
+
+### Question objects reviewed
+
+FNP-CV-0091, FNP-CV-0092, FNP-CV-0801 through FNP-CV-0807, FNP-CV-0851 through FNP-CV-0856, FNP-CV-0945, FNP-CV-0946, FNP-CV-0997, and FNP-CV-1015.
+
+### Corrections and objective differentiation
+
+| Question | Finding | Action |
+|---|---|---|
+| FNP-CV-0091 | Taxonomy described one-time Lp(a) measurement, while the item tests risk management after markedly elevated Lp(a) is identified. | Corrected subtopic. |
+| FNP-CV-0092 | Taxonomy described ApoB measurement, while the item tests icosapent ethyl for residual risk in diabetes with persistent moderate hypertriglyceridemia. | Corrected subtopic. |
+| FNP-CV-0805 | Taxonomy described warfarin selection in AF with a mechanical valve, while the item tests the target INR for a mechanical mitral valve. | Corrected subtopic. |
+| FNP-CV-0852 | Taxonomy described anti-impulse therapy, while the item tests complications of type B dissection requiring urgent intervention assessment. | Corrected subtopic. |
+| FNP-CV-0854 | Several distractor explanations were overly generic and did not fully explain why stopping therapy, dual ACE-inhibitor use, or symptom-triggered short-acting treatment is inappropriate. | Rewrote all three distractor explanations with clinically specific reasoning. |
+| FNP-CV-0856 | Taxonomy described MRA eligibility, while the item tests all four foundational HFrEF medication classes. | Corrected subtopic. |
+| FNP-CV-0945 | The original item repeated the general DVT diagnostic pathway already tested in low- and high-pretest-probability questions. | Replaced with treatment of ultrasound-confirmed acute proximal DVT, testing apixaban 10 mg twice daily for 7 days followed by 5 mg twice daily and the fact that apixaban does not require a heparin lead-in. |
+| FNP-CV-0946 | Taxonomy described generic symptomatic severe AS, while the item tests low-flow, low-gradient AS with reduced LVEF. | Corrected subtopic. |
+
+### Other items reviewed without a content change in this pass
+
+FNP-CV-0801 through FNP-CV-0804, FNP-CV-0806 through FNP-CV-0807, FNP-CV-0851, FNP-CV-0853, FNP-CV-0855, FNP-CV-0997, and FNP-CV-1015.
+
+### Source verification
+
+- FNP-CV-0091 and FNP-CV-0092 were checked against the 2026 dyslipidemia guideline for elevated Lp(a) risk management and icosapent ethyl eligibility in selected adults ≥50 years with diabetes plus another ASCVD risk factor, TG 150–499 mg/dL, LDL-C <100 mg/dL, and maximally tolerated statin therapy.
+- FNP-CV-0801 through FNP-CV-0807 were checked against chronic coronary disease, heart-failure, valvular, hypertension, and endocarditis guidance. FNP-CV-0806 uses the 2025 hypertension guideline's systolic BP reduction target (≤25% in the first hour for most hypertensive emergencies without a compelling condition-specific target).
+- FNP-CV-0851 through FNP-CV-0856 were checked against the 2024 PAD, 2022 aortic disease, 2020 valvular, 2025 hypertension, and 2022 heart-failure guidelines.
+- FNP-CV-0945 was checked against CHEST VTE guidance and FDA apixaban labeling for acute DVT treatment dosing.
+- FNP-CV-0946 was checked against the 2020 valvular guideline for low-dose dobutamine stress echocardiography in suspected low-flow, low-gradient AS with reduced LVEF.
+- FNP-CV-0997 and FNP-CV-1015 were checked against the 2022 AHA/ACC/HFSA heart-failure guideline for natriuretic peptide use in diagnostic evaluation and laboratory/hemodynamic monitoring after GDMT titration.
+
