@@ -1,6 +1,6 @@
 [
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0001",
     "stem": "A 70-year-old with diabetes and CKD presents with fever, confusion, blood pressure 86/52 mm Hg, heart rate 124/min, and a suspected urinary infection. What is the most appropriate immediate action?",
     "options": [
@@ -72,10 +72,25 @@
         "contentDomain": "assessment"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "genitourinary-and-renal",
+        "head-eyes-ears-nose-throat",
+        "immune",
+        "neurological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "anti-infective"
+      ]
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0002",
     "stem": "A 63-year-old with diabetes and CKD has a nonhealing plantar ulcer with a dry black toe, absent pedal pulses, and rest pain. The ankle-brachial index is 1.52 and therefore noncompressible; toe pressure is 22 mm Hg. There is no purulence or systemic infection. What is the most appropriate priority?",
     "options": [
@@ -154,10 +169,27 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine",
+        "gastrointestinal",
+        "genitourinary-and-renal",
+        "immune",
+        "integumentary",
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "eye-ear-nose-skin"
+      ]
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0003",
     "stem": "A 68-year-old hospitalized with pneumonia develops a generalized seizure. Serum sodium is 112 mEq/L, serum osmolality is low, and the patient appears euvolemic. SIADH is suspected. What is the most appropriate immediate treatment?",
     "options": [
@@ -235,10 +267,23 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine",
+        "genitourinary-and-renal",
+        "neurological",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": []
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0004",
     "stem": "A 68-year-old with HFrEF (LVEF 30%), CKD stage 3, persistent fatigue, and exertional limitation has hemoglobin 10.8 g/dL, ferritin 82 ng/mL, and transferrin saturation 16%. There is no active bleeding. Which treatment should be considered to improve functional status?",
     "options": [
@@ -316,10 +361,23 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "gastrointestinal",
+        "genitourinary-and-renal",
+        "head-eyes-ears-nose-throat",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": []
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0005",
     "stem": "A 74-year-old with HFrEF and CKD starts taking naproxen several times daily for arthritis. Within one week, the patient gains 3 kg, develops worsening leg edema and orthopnea, and has elevated jugular venous pressure. Which medication-related mechanism most likely contributed to this deterioration?",
     "options": [
@@ -397,10 +455,25 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine",
+        "genitourinary-and-renal",
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "analgesic",
+        "cardiovascular"
+      ]
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0006",
     "stem": "A 61-year-old with diabetes has a plantar ulcer, spreading erythema, purulent drainage, fever, and tachycardia. What is the best disposition?",
     "options": [
@@ -472,10 +545,27 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine",
+        "gastrointestinal",
+        "immune",
+        "integumentary",
+        "neurological"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "anti-infective",
+        "eye-ear-nose-skin"
+      ]
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0007",
     "stem": "A 67-year-old with long-standing diabetes and CKD has exertional calf discomfort. Ankle-brachial index is 1.48 bilaterally, and pedal pulses are diminished. Which test is most useful next to assess lower-extremity perfusion?",
     "options": [
@@ -546,10 +636,21 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "genitourinary-and-renal",
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": []
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0008",
     "stem": "A 69-year-old with HFrEF and CKD has lisinopril titrated and spironolactone added. Which laboratory tests are most important to monitor soon after these medication changes?",
     "options": [
@@ -621,10 +722,24 @@
         "contentDomain": "evaluation"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine",
+        "genitourinary-and-renal",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0009",
     "stem": "A 42-year-old develops severe muscle pain and dark urine after an unusually strenuous workout in hot weather. Creatine kinase is 14,000 U/L, and serum creatinine is elevated. Which initial management is most appropriate?",
     "options": [
@@ -695,10 +810,22 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "genitourinary-and-renal",
+        "head-eyes-ears-nose-throat",
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0010",
     "stem": "A 57-year-old with type 2 diabetes taking metformin presents with sepsis, acute kidney injury, profound fatigue, tachypnea, and hypotension. Glucose is 168 mg/dL, pH is 7.08, bicarbonate is 8 mEq/L, anion gap is 28, lactate is 12 mmol/L, and serum ketones are not elevated. Which diagnosis should be suspected?",
     "options": [
@@ -777,10 +904,24 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "genitourinary-and-renal",
+        "immune",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "endocrine"
+      ]
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0011",
     "stem": "A 76-year-old taking chlorthalidone has had two days of diarrhea and poor oral intake. The patient reports nausea and dizziness when standing. Blood pressure falls on standing, mucous membranes are dry, serum sodium is 126 mEq/L, serum osmolality is low, urine sodium is 12 mEq/L, and urine osmolality is 450 mOsm/kg. What is the most appropriate initial management?",
     "options": [
@@ -858,10 +999,26 @@
         "contentDomain": "assessment"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine",
+        "gastrointestinal",
+        "genitourinary-and-renal",
+        "head-eyes-ears-nose-throat",
+        "neurological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0012",
     "stem": "An 82-year-old with stage 4 CKD (eGFR 18 mL/min/1.73 m²) takes gabapentin 600 mg three times daily for neuropathic pain. The patient develops new confusion, multifocal myoclonus, and gait instability after a recent decline in renal function. Which medication-related problem is most likely?",
     "options": [
@@ -940,10 +1097,25 @@
         "contentDomain": "evaluation"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "genitourinary-and-renal",
+        "musculoskeletal",
+        "neurological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "analgesic",
+        "neurological"
+      ]
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0013",
     "stem": "A 65-year-old with type 2 diabetes, albuminuric CKD, and hypertension is taking an ACE inhibitor and an SGLT2 inhibitor. The patient develops diarrhea and poor intake with dizziness. Which issue requires prompt assessment?",
     "options": [
@@ -1015,10 +1187,25 @@
         "contentDomain": "evaluation"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine",
+        "gastrointestinal",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "cardiovascular",
+        "endocrine"
+      ]
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0014",
     "stem": "A 63-year-old with recent hip surgery develops sudden dyspnea, pleuritic chest pain, tachycardia, and oxygen saturation of 88%. What is the most appropriate action?",
     "options": [
@@ -1090,10 +1277,23 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "head-eyes-ears-nose-throat",
+        "immune",
+        "musculoskeletal",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0015",
     "stem": "A 73-year-old with COPD and heart failure presents with worsening dyspnea, wheezing, peripheral edema, and oxygen saturation of 86% on room air. What is the most appropriate initial approach?",
     "options": [
@@ -1165,10 +1365,22 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "genitourinary-and-renal",
+        "head-eyes-ears-nose-throat",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": []
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0016",
     "stem": "A 74-year-old with HFrEF increases furosemide for worsening edema and dyspnea. Three days later, the patient reports dizziness and weakness. Which assessment is most important?",
     "options": [
@@ -1239,10 +1451,24 @@
         "contentDomain": "evaluation"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine",
+        "genitourinary-and-renal",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0017",
     "stem": "A 35-year-old is stung by a bee and rapidly develops generalized urticaria, lip swelling, wheezing, and a blood pressure of 78/44 mm Hg. What is the immediate first-line treatment?",
     "options": [
@@ -1321,10 +1547,26 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "head-eyes-ears-nose-throat",
+        "immune",
+        "integumentary",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "endocrine",
+        "respiratory"
+      ]
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0018",
     "stem": "A 24-year-old receives intravenous metoclopramide for migraine-associated nausea. Within 30 minutes, the patient develops painful neck twisting, jaw tightness, and upward deviation of the eyes but remains alert and has no fever or autonomic instability. Which adverse reaction is most likely, and what is the appropriate treatment?",
     "options": [
@@ -1403,10 +1645,27 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "gastrointestinal",
+        "head-eyes-ears-nose-throat",
+        "neurological",
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "drugAgents": [
+        "analgesic",
+        "gastrointestinal",
+        "neurological",
+        "psychiatric"
+      ]
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0019",
     "stem": "A 64-year-old returns from a long flight and develops unilateral calf swelling, warmth, and tenderness. The calf circumference is 3 cm greater than the opposite side. What is the most appropriate next step?",
     "options": [
@@ -1477,10 +1736,19 @@
         "contentDomain": "assessment"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0020",
     "stem": "An 83-year-old with diabetes presents with new confusion, weakness, respiratory rate 26/min, oxygen saturation 89%, and no prominent cough. Chest radiograph shows a lower-lobe infiltrate. Which diagnosis and action are most appropriate?",
     "options": [
@@ -1552,10 +1820,21 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "immune",
+        "neurological",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": []
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0021",
     "stem": "A 70-year-old with septic shock remains hypotensive with a mean arterial pressure of 56 mm Hg after initial fluid resuscitation. Which vasopressor is recommended as the first-line agent?",
     "options": [
@@ -1626,10 +1905,22 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "immune"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0022",
     "stem": "A 46-year-old with untreated Graves disease presents with fever of 40°C, agitation, vomiting, diarrhea, atrial fibrillation with a ventricular rate of 160/min, and heart failure symptoms. Thyroid storm is suspected. Which treatment strategy is most appropriate?",
     "options": [
@@ -1708,10 +1999,24 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine",
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "cardiovascular",
+        "endocrine"
+      ]
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0023",
     "stem": "A 70-year-old is found confused after working outdoors in extreme heat. Core temperature is 40.6°C (105.1°F), and the patient is tachycardic with hot skin. What is the most appropriate immediate management?",
     "options": [
@@ -1782,10 +2087,24 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "head-eyes-ears-nose-throat",
+        "integumentary",
+        "neurological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "analgesic"
+      ]
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0024",
     "stem": "A 46-year-old and two family members develop headache, nausea, and dizziness while inside a home heated by a malfunctioning generator. Conventional pulse oximetry reads 99%. What is the most appropriate immediate action?",
     "options": [
@@ -1857,10 +2176,22 @@
         "contentDomain": "assessment"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "head-eyes-ears-nose-throat",
+        "neurological",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0025",
     "stem": "A 25-year-old presents 10 hours after a potentially hepatotoxic acute acetaminophen ingestion. The serum acetaminophen concentration is not yet available. Which action is most appropriate?",
     "options": [
@@ -1931,10 +2262,22 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "gastrointestinal",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "drugAgents": [
+        "analgesic"
+      ]
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0026",
     "stem": "A 63-year-old with diabetes treated with insulin is found unconscious. A finger-stick glucose is 31 mg/dL, and intravenous access is not immediately available. Which treatment should be given?",
     "options": [
@@ -2005,10 +2348,23 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "head-eyes-ears-nose-throat",
+        "neurological"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "endocrine"
+      ]
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0027",
     "stem": "A 58-year-old with cirrhosis and ascites is admitted with fever, diffuse abdominal discomfort, and new confusion. Diagnostic paracentesis shows an ascitic fluid polymorphonuclear leukocyte count of 420 cells/mm³; cultures are pending. What is the most appropriate management?",
     "options": [
@@ -2087,10 +2443,27 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "gastrointestinal",
+        "genitourinary-and-renal",
+        "head-eyes-ears-nose-throat",
+        "hematopoietic",
+        "immune",
+        "neurological"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "anti-infective",
+        "gastrointestinal"
+      ]
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0028",
     "stem": "A 62-year-old in the intensive care unit has septic shock from pneumonia. Platelets are 55,000/µL, PT is prolonged, D-dimer is markedly elevated, and fibrinogen is 110 mg/dL. There is no active bleeding and no planned invasive procedure. Which management is most appropriate?",
     "options": [
@@ -2162,10 +2535,22 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "hematopoietic",
+        "immune",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0029",
     "stem": "A 28-year-old at 30 weeks' gestation with type 1 diabetes presents with vomiting, abdominal pain, and tachypnea. Glucose is 188 mg/dL, pH is 7.21, bicarbonate is 12 mEq/L, anion gap is 22, and beta-hydroxybutyrate is 5.2 mmol/L. Which management is most appropriate?",
     "options": [
@@ -2251,10 +2636,25 @@
         "contentDomain": "assessment"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "genitourinary-and-renal",
+        "head-eyes-ears-nose-throat",
+        "neurological",
+        "reproductive"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "endocrine"
+      ]
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0030",
     "stem": "A 62-year-old with high-grade lymphoma develops weakness and nausea 24 hours after starting chemotherapy. Laboratory results show potassium 6.1 mmol/L, phosphate 6.2 mg/dL, uric acid 11.8 mg/dL, calcium 7.2 mg/dL, and creatinine 2.1 mg/dL (baseline 0.9 mg/dL). Which complication best explains this pattern?",
     "options": [
@@ -2326,10 +2726,21 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "genitourinary-and-renal",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0031",
     "stem": "A 55-year-old receiving cytotoxic chemotherapy 10 days ago presents to an urgent care clinic with an oral temperature of 38.4°C (101.1°F). The absolute neutrophil count is 350 cells/µL. Blood pressure is currently stable. What is the most appropriate action?",
     "options": [
@@ -2400,10 +2811,25 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "head-eyes-ears-nose-throat",
+        "hematopoietic",
+        "immune"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "analgesic",
+        "anti-infective"
+      ]
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0032",
     "stem": "A 66-year-old with suspected pyelonephritis has a blood pressure of 86/50 mm Hg, lactate of 4.2 mmol/L, and signs of poor peripheral perfusion. There is no history of heart failure or advanced kidney disease. Which initial fluid-resuscitation approach is consistent with the 2026 Surviving Sepsis Campaign guideline?",
     "options": [
@@ -2475,10 +2901,22 @@
         "contentDomain": "assessment"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "genitourinary-and-renal",
+        "immune",
+        "neurological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": []
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0033",
     "stem": "A 59-year-old with septic shock remains hypotensive after initial crystalloid resuscitation. Norepinephrine is indicated, but central venous access has not yet been placed. What is the most appropriate action?",
     "options": [
@@ -2549,10 +2987,23 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "head-eyes-ears-nose-throat",
+        "immune"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0034",
     "stem": "A 71-year-old with septic shock has received initial crystalloid resuscitation. Blood pressure and capillary refill have improved, but lactate remains 3.8 mmol/L. Which approach is most appropriate?",
     "options": [
@@ -2624,10 +3075,22 @@
         "contentDomain": "evaluation"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine",
+        "genitourinary-and-renal",
+        "immune"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": []
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0035",
     "stem": "A 24-year-old is found unresponsive with a respiratory rate of 4/min and pinpoint pupils. The patient briefly resumes breathing after intranasal naloxone but then develops recurrent hypoventilation before emergency medical services arrive. What is the most appropriate immediate action?",
     "options": [
@@ -2698,10 +3161,24 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "head-eyes-ears-nose-throat",
+        "neurological",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "drugAgents": [
+        "analgesic",
+        "psychiatric"
+      ]
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0036",
     "stem": "A 38-year-old undergoing surgery with sevoflurane and succinylcholine develops rapidly rising end-tidal CO₂, tachycardia, generalized muscle rigidity, hyperkalemia, and a rapidly increasing core temperature. Which immediate treatment is most important?",
     "options": [
@@ -2780,10 +3257,26 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "musculoskeletal",
+        "neurological",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "analgesic",
+        "neurological",
+        "psychiatric"
+      ]
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0037",
     "stem": "A 58-year-old with obesity has no diabetes, chronic kidney disease, or clinical cardiovascular disease. Blood pressure, glucose, and lipid testing are currently normal. The patient asks what intervention should be prioritized to reduce the likelihood of progressing along the cardiovascular-kidney-metabolic (CKM) spectrum. Which approach is recommended by the 2026 multisociety guideline?",
     "options": [
@@ -2854,10 +3347,23 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0038",
     "stem": "A 63-year-old has obesity, hypertension, and stage 3 chronic kidney disease but no history of myocardial infarction, stroke, heart failure, or peripheral artery disease. The 10-year PREVENT-CVD estimate is 22%. Under the 2026 AHA/ACC/ADA/ASN guideline, which CKM syndrome stage is indicated by this risk estimate?",
     "options": [
@@ -2929,10 +3435,22 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine",
+        "genitourinary-and-renal",
+        "neurological"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0846",
     "stem": "A 59-year-old with decompensated cirrhosis and ascites develops acute kidney injury, with creatinine rising from 0.9 to 2.1 mg/dL. There is no shock, nephrotoxin exposure, obstruction, or evidence of intrinsic renal disease. Diuretics are held and kidney function does not improve after appropriate volume assessment and albumin expansion. Which diagnosis and treatment should be considered?",
     "options": [
@@ -3009,10 +3527,23 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "gastrointestinal",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "endocrine",
+        "genitourinary"
+      ]
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0849",
     "stem": "A 61-year-old patient with COPD and known heart failure presents with worsening dyspnea. The patient reports new orthopnea and a 3-kg weight gain. Examination shows elevated jugular venous pressure and bilateral inspiratory crackles. Which additional finding would most strongly support acute heart-failure congestion as a major contributor?",
     "options": [
@@ -3090,10 +3621,22 @@
         "contentDomain": "assessment"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine",
+        "genitourinary-and-renal",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0850",
     "stem": "A 32-year-old woman has an unprovoked deep venous thrombosis and a history of three consecutive early pregnancy losses. Her activated partial thromboplastin time is prolonged and does not correct with a mixing study. Which diagnosis should be considered and which laboratory tests are appropriate?",
     "options": [
@@ -3170,10 +3713,22 @@
         "contentDomain": "assessment"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "hematopoietic",
+        "immune",
+        "reproductive"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
   },
   {
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0935",
     "stem": "A 24-year-old develops anaphylaxis after eating peanuts, with urticaria, wheezing, throat tightness, and hypotension. The patient receives two doses of intramuscular epinephrine and IV fluids, with complete resolution of symptoms. Which disposition and discharge plan are most appropriate?",
     "options": [
@@ -3243,6 +3798,17 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "clinically_reviewed"
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "head-eyes-ears-nose-throat",
+        "immune",
+        "integumentary"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "drugAgents": []
+    }
   }
 ]
