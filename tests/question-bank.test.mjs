@@ -920,8 +920,9 @@ test("new renal questions use KDIGO 2024/2026 and EAU guideline thresholds", () 
   assert.equal(esa.correctOptionId, "A");
   assert.match(esa.rationale.correctAnswer, /below 11.5 g\/dL/);
   const stones = byId("FNP-RGU-0041");
-  assert.equal(stones.correctOptionId, "D");
-  assert.match(stones.rationale.correctAnswer, /greater than 2.5 L/);
+  assert.equal(stones.correctOptionId, "A");
+  assert.match(stones.rationale.correctAnswer, /hypocitraturia/i);
+  assert.match(stones.rationale.correctAnswer, /potassium citrate/i);
   for (const question of [referral, iron, esa, stones]) {
     assert.equal(question.reviewStatus, "clinically_reviewed");
     assert.equal(question.rationale.distractors.length, 3);
