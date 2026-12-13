@@ -318,3 +318,32 @@ FNP-CV-0061 through FNP-CV-0063 and FNP-CV-0065 through FNP-CV-0070.
 - FNP-CV-0069 was checked against the 2024 HCM guideline for ECG/echocardiographic screening of adult first-degree relatives every 3–5 years when no familial pathogenic variant is identified.
 - FNP-CV-0070 was checked against the 2026 dyslipidemia guideline for ApoB assessment in diabetes or persistent triglyceride elevation after LDL-C and non-HDL-C goals are achieved.
 
+## Cardiovascular review pass: FNP-CV-0071 through FNP-CV-0080
+
+- Review date: 2026-12-13
+- Scope: item-level review of stems, keyed answers, options, distractor explanations, rationale, clinical pearl, references, and objective overlap.
+- Outcome: 10 questions reviewed; 1 clinical eligibility clarification committed.
+- This is an editorial clinical-content review, not independent sign-off by a licensed clinician.
+
+### Correction made
+
+| Question | Finding | Action |
+|---|---|---|
+| FNP-CV-0080 | The chronic coronary disease guideline's long-term beta-blocker reassessment recommendation applies when there is no history of or current LVEF ≤50%. The stem gave only the current EF. | Clarified that LVEF has remained >50% since the MI, removing ambiguity about prior systolic dysfunction. |
+
+### Other items reviewed without a content change in this pass
+
+FNP-CV-0071 through FNP-CV-0079.
+
+### Source verification
+
+- FNP-CV-0071 was checked against the 2026 dyslipidemia guideline, which recommends cascade Lp(a) testing of first-degree relatives when the proband has FH, premature ASCVD, or high Lp(a).
+- FNP-CV-0072 was checked against the 2026 dyslipidemia guideline for genetic evaluation of severe hypercholesterolemia without a secondary cause and cascade screening when FH is suspected.
+- FNP-CV-0073 was checked against the 2024 ACC myocarditis consensus: symptomatic stage C/D myocarditis requires 3–6 months without strenuous activity, followed by imaging, rhythm monitoring, and exercise assessment before return.
+- FNP-CV-0074 was checked against the 2022 ESC/ERS pulmonary hypertension guideline for right-heart catheterization to confirm and classify pulmonary hypertension.
+- FNP-CV-0075 was checked against the 2022 ACC/AHA aortic disease guideline for the 5.5-cm repair threshold in sporadic ascending thoracic aortic aneurysm.
+- FNP-CV-0076 and FNP-CV-0077 were checked against the 2025 ACS guideline for individualized transfusion to a hemoglobin ≥10 g/dL in ACS with anemia/no active bleeding and early oral beta-blocker initiation in eligible patients.
+- FNP-CV-0078 was checked against the 2025 hypertension guideline for potassium-based salt-substitute precautions in CKD and with drugs that reduce potassium excretion.
+- FNP-CV-0079 was checked against the 2025 ACS guideline: oxygen for confirmed hypoxia (SpO₂ <90%), not routinely when SpO₂ is ≥90%.
+- FNP-CV-0080 was checked against the 2023 chronic coronary disease guideline for reassessment of long-term beta-blocker therapy >1 year after MI when LVEF has not been ≤50% and there is no other indication; metoprolol should be tapered rather than abruptly stopped.
+
