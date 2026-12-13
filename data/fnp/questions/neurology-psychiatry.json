@@ -1036,51 +1036,58 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-NP-0015",
-    "stem": "A 71-year-old has sudden transient monocular vision loss lasting 10 minutes that has resolved. Neurologic examination is currently normal. What is the most appropriate action?",
+    "stem": "A 71-year-old reports a new temporal headache, scalp tenderness, jaw pain while chewing, and a brief episode of transient monocular visual loss. ESR is 82 mm/hour and CRP is elevated. What is the most appropriate immediate action?",
     "options": [
       {
         "id": "A",
-        "text": "Urgent same-day evaluation for possible retinal or cerebral transient ischemia"
+        "text": "Start high-dose glucocorticoid treatment immediately for suspected giant cell arteritis and arrange urgent temporal artery biopsy or vascular imaging"
       },
       {
         "id": "B",
-        "text": "Reassure because symptoms resolved"
+        "text": "Wait for temporal artery biopsy results before starting treatment"
       },
       {
         "id": "C",
-        "text": "Schedule routine eye examination in six months"
+        "text": "Treat as uncomplicated migraine with a triptan and reassess in one month"
       },
       {
         "id": "D",
-        "text": "Diagnose migraine without further assessment"
+        "text": "Start low-dose aspirin alone and observe"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Transient monocular vision loss can represent retinal ischemia or a TIA and requires urgent vascular and ophthalmologic evaluation even when symptoms have resolved.",
+      "correctAnswer": "New headache, jaw claudication, scalp tenderness, elevated inflammatory markers, and transient visual loss in an older adult strongly suggest giant cell arteritis (GCA) with threatened vision. Start high-dose glucocorticoids immediately; do not delay treatment for temporal artery biopsy or imaging. Because visual ischemia is present, urgent specialist assessment is required and intravenous pulse glucocorticoids may be considered for threatened or evolving visual loss. Arrange temporal artery biopsy promptly, ideally within two weeks after glucocorticoids are started, or use appropriate vascular imaging according to local expertise.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Resolution of symptoms does not eliminate the risk of subsequent stroke or retinal vascular disease."
+          "whyIncorrect": "Delaying glucocorticoids while awaiting biopsy risks irreversible blindness; treatment should begin immediately when GCA with visual symptoms is suspected."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "A six-month delay is inappropriate for a possible TIA."
+          "whyIncorrect": "A new headache with jaw claudication and transient visual loss in an older adult is a GCA emergency, not an uncomplicated migraine presentation."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Migraine is a differential diagnosis, but a first or atypical transient monocular loss in an older adult requires urgent evaluation."
+          "whyIncorrect": "Aspirin alone does not suppress the arterial inflammation and cannot prevent imminent ischemic visual complications; urgent glucocorticoid therapy is required."
         }
       ]
     },
-    "clinicalPearl": "Transient monocular vision loss is a vascular warning symptom and warrants urgent evaluation even after resolution.",
+    "clinicalPearl": "Suspected giant cell arteritis with visual symptoms is an emergency: start high-dose glucocorticoids immediately and arrange urgent biopsy/imaging without delaying treatment.",
     "references": [
       {
-        "title": "Management of Transient Ischemic Attack",
-        "organization": "AHA/ASA",
-        "url": "https://www.heart.org/en/professional/quality-improvement/clinical-practice-guidelines",
+        "title": "2021 American College of Rheumatology/Vasculitis Foundation Guideline for the Management of Giant Cell Arteritis and Takayasu Arteritis",
+        "organization": "American College of Rheumatology and Vasculitis Foundation",
+        "url": "https://doi.org/10.1002/art.41774",
+        "year": 2021,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "EULAR Recommendations for the Use of Imaging in Large Vessel Vasculitis in Clinical Practice: 2023 Update",
+        "organization": "European Alliance of Associations for Rheumatology",
+        "url": "https://doi.org/10.1136/ard-2023-224543",
         "year": 2023,
-        "accessedOn": "2026-12-09"
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
@@ -1093,7 +1100,7 @@
         "older-adult"
       ],
       "difficulty": "hard",
-      "subtopic": "Transient monocular vision loss is a vascular warning symptom and warrants urgent evaluation even af"
+      "subtopic": "immediate glucocorticoid treatment for suspected giant cell arteritis with visual ischemia"
     },
     "examMappings": {
       "aanpcbFnpC": {
