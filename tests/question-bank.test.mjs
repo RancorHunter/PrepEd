@@ -469,7 +469,7 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   assert.equal(endocarditisProphylaxis.correctOptionId, "A");
   assert.match(endocarditisProphylaxis.rationale.correctAnswer, /single 2-g oral dose of amoxicillin 30 to 60 minutes before the procedure/i);
   assert.equal(acutePericarditis.correctOptionId, "B");
-  assert.match(acutePericarditis.rationale.correctAnswer, /aspirin or an NSAID plus colchicine/i);
+  assert.match(acutePericarditis.rationale.correctAnswer, /large pericardial effusion greater than 20 mm and fever above 38°C/i);
   assert.equal(aorticDissection.correctOptionId, "B");
   assert.match(aorticDissection.rationale.correctAnswer, /intravenous beta blockers as initial treatment/i);
   assert.ok(betaBlocker.references.some(reference => reference.url.includes("dailymed.nlm.nih.gov")));
