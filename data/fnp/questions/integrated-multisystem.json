@@ -2703,70 +2703,70 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-IMS-0036",
-    "stem": "A 59-year-old develops a temperature of 39.6°C, confusion, diaphoresis, labile blood pressure, severe generalized muscle rigidity, and a creatine kinase level of 5,200 U/L. Haloperidol was started 4 days ago. There is no clonus or hyperreflexia. What is the most appropriate immediate management?",
+    "stem": "A 38-year-old undergoing surgery with sevoflurane and succinylcholine develops rapidly rising end-tidal CO₂, tachycardia, generalized muscle rigidity, hyperkalemia, and a rapidly increasing core temperature. Which immediate treatment is most important?",
     "options": [
       {
         "id": "A",
-        "text": "Continue haloperidol and add cyproheptadine"
+        "text": "Stop triggering anesthetic agents, administer IV dantrolene immediately, provide 100% oxygen, and begin active cooling and complication management"
       },
       {
         "id": "B",
-        "text": "Stop haloperidol immediately and begin urgent supportive care with cooling, intravenous fluids, and close monitoring; escalate to intensive care as needed"
+        "text": "Continue the anesthetic and administer acetaminophen"
       },
       {
         "id": "C",
-        "text": "Administer naloxone and observe for 30 minutes"
+        "text": "Give naloxone and observe"
       },
       {
         "id": "D",
-        "text": "Give acetaminophen for fever and discharge when the temperature decreases"
+        "text": "Administer flumazenil and wait for the temperature to normalize"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "The recent dopamine-antagonist exposure, hyperthermia, severe generalized rigidity, altered mental status, autonomic instability, and elevated CK are characteristic of neuroleptic malignant syndrome. The offending antipsychotic must be stopped immediately, followed by urgent supportive management, including active cooling, volume resuscitation, and monitoring for rhabdomyolysis, acute kidney injury, respiratory failure, and dysrhythmias. Bromocriptine or dantrolene may be considered in severe cases with specialist guidance.",
+      "correctAnswer": "This is malignant hyperthermia, a life-threatening hypermetabolic reaction triggered by volatile anesthetics and succinylcholine in susceptible individuals. Immediately stop triggering agents, call for the malignant hyperthermia response/cart, administer IV dantrolene, provide 100% oxygen with increased ventilation, actively cool when indicated, and treat hyperkalemia, acidosis, and dysrhythmias. Continue close monitoring and arrange ICU-level care.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "Continuing the dopamine antagonist can worsen or prolong neuroleptic malignant syndrome. Cyproheptadine is used in selected cases of serotonin toxicity, which more often features clonus and hyperreflexia."
+          "optionId": "B",
+          "whyIncorrect": "Continuing the triggering anesthetic can worsen the crisis; acetaminophen does not treat the underlying skeletal-muscle hypermetabolism."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Naloxone reverses opioid effects and does not treat dopamine-antagonist toxicity or neuroleptic malignant syndrome."
+          "whyIncorrect": "Naloxone reverses opioid effects and has no role in malignant hyperthermia."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Neuroleptic malignant syndrome is a life-threatening emergency requiring drug discontinuation, supportive care, and close monitoring; antipyretics and discharge are inadequate."
+          "whyIncorrect": "Flumazenil reverses benzodiazepines and does not treat malignant hyperthermia."
         }
       ]
     },
-    "clinicalPearl": "Recent dopamine-antagonist exposure plus hyperthermia, severe rigidity, autonomic instability, and elevated CK should prompt immediate antipsychotic discontinuation and emergency supportive care.",
+    "clinicalPearl": "Malignant hyperthermia after volatile anesthetic/succinylcholine exposure requires immediate trigger cessation, 100% oxygen, IV dantrolene, active supportive care, and treatment of hyperkalemia/acidosis.",
     "references": [
       {
-        "title": "Guideline for pharmacological treatment of schizophrenia 2022: treatment and prevention of malignant neuroleptic syndrome",
-        "organization": "Japanese Society of Neuropsychopharmacology",
-        "url": "https://doi.org/10.1002/npr2.12497",
-        "year": 2024,
-        "accessedOn": "2026-12-09"
+        "title": "Managing a Malignant Hyperthermia Crisis",
+        "organization": "Malignant Hyperthermia Association of the United States",
+        "year": 2025,
+        "url": "https://www.mhaus.org/healthcare-professionals/managing-a-crisis/",
+        "accessedOn": "2026-12-13"
       },
       {
-        "title": "Neuroleptic malignant syndrome",
-        "organization": "Peer-reviewed clinical review, National Library of Medicine PubMed Central",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10627565/",
-        "year": 2023,
-        "accessedOn": "2026-12-09"
+        "title": "Malignant Hyperthermia: Diagnosis and Management",
+        "organization": "U.S. National Library of Medicine, StatPearls",
+        "year": 2024,
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK430828/",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "integrated-multisystem",
-      "subtopic": "recognition and immediate management of neuroleptic malignant syndrome",
+      "subtopic": "recognition and emergency treatment of malignant hyperthermia",
       "bodySystems": [
         "neurological",
         "musculoskeletal",
         "cardiovascular"
       ],
       "ageGroups": [
-        "middle-adult"
+        "young-adult"
       ],
       "difficulty": "hard"
     },
@@ -2934,61 +2934,68 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-IMS-0846",
-    "stem": "A 72-year-old with diabetes presents with fever, flank pain, hypotension, and confusion. CT shows an obstructing ureteral stone with hydronephrosis and perinephric stranding. After immediate resuscitation and empiric IV antibiotics are initiated, which additional intervention is essential for source control?",
+    "stem": "A 59-year-old with decompensated cirrhosis and ascites develops acute kidney injury, with creatinine rising from 0.9 to 2.1 mg/dL. There is no shock, nephrotoxin exposure, obstruction, or evidence of intrinsic renal disease. Diuretics are held and kidney function does not improve after appropriate volume assessment and albumin expansion. Which diagnosis and treatment should be considered?",
     "options": [
       {
         "id": "A",
-        "text": "Urgent urinary decompression with a ureteral stent or percutaneous nephrostomy, coordinated with urology"
+        "text": "Hepatorenal syndrome–AKI; initiate terlipressin with albumin in an appropriately monitored hospital setting after confirming diagnostic criteria"
       },
       {
         "id": "B",
-        "text": "Delay drainage until the full antibiotic course is completed"
+        "text": "Prerenal azotemia from dehydration; restart diuretics immediately"
       },
       {
         "id": "C",
-        "text": "Treat with oral antibiotics alone and repeat imaging in one month"
+        "text": "Acute postrenal obstruction; begin tamsulosin without imaging"
       },
       {
         "id": "D",
-        "text": "Perform definitive stone fragmentation before treating sepsis"
+        "text": "Chronic diabetic nephropathy; no acute evaluation is needed"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Sepsis with an infected obstructed collecting system is a urologic emergency. Start prompt IV antimicrobials and resuscitation, but urgent decompression by ureteral stent or percutaneous nephrostomy is essential source control. Definitive stone treatment is delayed until infection and sepsis are controlled.",
+      "correctAnswer": "In a patient with cirrhosis and ascites, AKI that does not improve after appropriate volume assessment/expansion and withdrawal of diuretics, without shock, nephrotoxins, obstruction, or evidence of structural kidney disease, should prompt evaluation for hepatorenal syndrome–AKI. Terlipressin plus albumin is recommended where available, with close monitoring for respiratory failure, ischemia, and volume overload. Management requires hospital and hepatology involvement, and transplant candidacy should be assessed.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Antibiotics alone cannot reliably sterilize an obstructed infected system; delaying decompression increases risk of persistent sepsis and organ failure."
+          "whyIncorrect": "The patient has not improved after volume assessment and diuretic withdrawal; restarting diuretics without addressing suspected HRS-AKI may worsen renal perfusion."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Oral outpatient therapy is unsafe in septic shock with an obstructed urinary tract."
+          "whyIncorrect": "There is no evidence of obstruction, and tamsulosin does not treat hepatorenal syndrome."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Definitive stone manipulation during uncontrolled infection can worsen bacteremia; decompress first and defer stone removal until stabilization."
+          "whyIncorrect": "The rapid creatinine rise is acute and requires urgent evaluation; it should not be attributed to chronic diabetic nephropathy."
         }
       ]
     },
-    "clinicalPearl": "An infected obstructed urinary system requires urgent decompression plus IV antibiotics; definitive stone treatment is delayed until sepsis resolves.",
+    "clinicalPearl": "In cirrhosis with ascites, persistent AKI after volume assessment and diuretic withdrawal without another cause should prompt HRS-AKI evaluation; terlipressin plus albumin requires close respiratory monitoring.",
     "references": [
       {
-        "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021",
-        "organization": "Society of Critical Care Medicine/European Society of Intensive Care Medicine",
-        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-guidelines-2021",
-        "year": 2021,
-        "accessedOn": "2026-12-12"
+        "title": "Acute Kidney Injury in Patients With Cirrhosis: ADQI and International Club of Ascites Joint Multidisciplinary Consensus Meeting",
+        "organization": "Journal of Hepatology",
+        "year": 2024,
+        "url": "https://doi.org/10.1016/j.jhep.2024.03.031",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Terlivaz (terlipressin) Prescribing Information",
+        "organization": "U.S. Food and Drug Administration",
+        "year": 2022,
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/022231s000lbl.pdf",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "integrated-multisystem",
-      "subtopic": "sepsis with suspected urinary source",
+      "subtopic": "recognition and treatment of hepatorenal syndrome–AKI in decompensated cirrhosis",
       "bodySystems": [
         "multisystem"
       ],
       "ageGroups": [
-        "older-adult"
+        "middle-adult"
       ],
       "difficulty": "moderate"
     },
@@ -3088,61 +3095,68 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-IMS-0850",
-    "stem": "A 47-year-old patient presents with fatigue, joint pain, photosensitive rash, and new proteinuria. Which underlying condition should be considered?",
+    "stem": "A 32-year-old woman has an unprovoked deep venous thrombosis and a history of three consecutive early pregnancy losses. Her activated partial thromboplastin time is prolonged and does not correct with a mixing study. Which diagnosis should be considered and which laboratory tests are appropriate?",
     "options": [
       {
         "id": "A",
-        "text": "Systemic lupus erythematosus with possible renal involvement"
+        "text": "Antiphospholipid syndrome; test lupus anticoagulant, anticardiolipin antibodies, and anti-β2-glycoprotein I antibodies, with repeat confirmation at least 12 weeks later"
       },
       {
         "id": "B",
-        "text": "Uncomplicated seasonal allergic rhinitis"
+        "text": "Systemic lupus erythematosus alone; order only an ANA"
       },
       {
         "id": "C",
-        "text": "Isolated mechanical back pain"
+        "text": "Hemophilia A; order factor VIII level only"
       },
       {
         "id": "D",
-        "text": "Simple tension headache"
+        "text": "Von Willebrand disease; order a platelet count only"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Photosensitivity, arthralgia, rash, and proteinuria suggest systemic lupus erythematosus with possible lupus nephritis. Evaluation may include urinalysis, urine protein quantification, renal function, ANA, anti-dsDNA, and complement levels, with specialist referral as indicated.",
+      "correctAnswer": "Unprovoked venous thrombosis, recurrent pregnancy loss, and a prolonged aPTT that fails to correct on mixing suggest antiphospholipid syndrome (APS), an acquired autoimmune thrombophilia. Evaluate with lupus anticoagulant, anticardiolipin IgG/IgM, and anti-β2-glycoprotein I IgG/IgM. Laboratory positivity must be persistent on repeat testing at least 12 weeks apart for classification. Coordinate hematology/rheumatology and obstetric care; thrombotic APS often requires long-term anticoagulation, typically with a vitamin K antagonist in high-risk or triple-positive disease.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Does not explain proteinuria or systemic inflammatory features."
+          "whyIncorrect": "ANA may help evaluate SLE but does not establish APS; the specific antiphospholipid antibody panel is required."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Does not explain the multisystem presentation."
+          "whyIncorrect": "Hemophilia A causes bleeding and typically corrects on mixing study; it does not explain thrombosis and recurrent pregnancy loss."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Does not explain renal or dermatologic findings."
+          "whyIncorrect": "Von Willebrand disease is a bleeding disorder and does not explain the thrombotic and pregnancy-loss pattern."
         }
       ]
     },
-    "clinicalPearl": "Photosensitivity, arthralgia, rash, and proteinuria suggest systemic lupus erythematosus with possible lupus nephritis.",
+    "clinicalPearl": "Unprovoked thrombosis plus recurrent pregnancy loss and a noncorrecting prolonged aPTT suggests APS; test all three criteria antibody groups and confirm persistence ≥12 weeks apart.",
     "references": [
       {
-        "title": "2024 American College of Rheumatology Guideline for the Screening, Treatment, and Management of Lupus Nephritis",
-        "organization": "American College of Rheumatology",
-        "url": "https://rheumatology.org/clinical-practice-guidelines/lupus-nephritis",
-        "year": 2024,
-        "accessedOn": "2026-12-12"
+        "title": "EULAR Recommendations for the Management of Antiphospholipid Syndrome in Adults",
+        "organization": "European League Against Rheumatism",
+        "year": 2019,
+        "url": "https://doi.org/10.1136/annrheumdis-2019-215213",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "2023 ACR/EULAR Antiphospholipid Syndrome Classification Criteria",
+        "organization": "American College of Rheumatology and European Alliance of Associations for Rheumatology",
+        "year": 2023,
+        "url": "https://doi.org/10.1002/art.42624",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "integrated-multisystem",
-      "subtopic": "suspected systemic autoimmune disease with proteinuria",
+      "subtopic": "recognition and laboratory evaluation of antiphospholipid syndrome",
       "bodySystems": [
         "multisystem"
       ],
       "ageGroups": [
-        "middle-adult"
+        "young-adult"
       ],
       "difficulty": "moderate"
     },
