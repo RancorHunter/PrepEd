@@ -713,3 +713,40 @@ All remaining objects were reviewed without substantive content change, includin
 - HIPAA confidentiality was checked against HHS Office for Civil Rights guidance.
 - Several retained recommendations rely on older specialty guidance where still current; recheck before release.
 
+## Advanced pharmacology and medication safety review: all 59 category objects
+
+- Review date: 2026-12-13
+- Scope: item-level review of all 59 objects in `data/fnp/questions/advanced-pharmacology-medication-safety.json`, including stems, keyed answers, options, distractor explanations, rationales, clinical pearls, references, taxonomy, and objective overlap.
+- Outcome: 59 objects reviewed; multiple duplicate interaction/toxicity objectives were differentiated; current medication-safety sources and taxonomy were refined.
+- This is an editorial clinical-content review, not independent sign-off by a licensed clinician.
+
+### Objective differentiation and corrections
+
+| Question | Finding | Action |
+|---|---|---|
+| FNP-APM-0019 | Duplicated the linezolid/SSRI serotonin-syndrome interaction in FNP-APM-0006. | Replaced with neuroleptic malignant syndrome after dopamine-antagonist exposure, including emergency recognition and management. |
+| FNP-APM-0028 | Duplicated opioid/benzodiazepine overdose mitigation in FNP-APM-0009. | Replaced with initial laxative treatment of opioid-induced constipation. |
+| FNP-APM-0034 | Duplicated warfarin/TMP-SMX interaction in FNP-APM-0002. | Replaced with management of supratherapeutic INR 4.5–10 without bleeding. |
+| FNP-APM-0040 | Taxonomy described avoidance of strong CYP3A4 inhibitors, while the item tests finerenone initiation with hyperkalemia and potassium monitoring. | Corrected subtopic. |
+| FNP-APM-0843 | Duplicated supratherapeutic INR management after FNP-APM-0034 was revised. | Replaced with consistent dietary vitamin K counseling during warfarin therapy. |
+| FNP-APM-0845 | Duplicated naloxone co-prescribing in FNP-APM-0009. | Replaced with collaborative, gradual tapering of long-term opioid therapy when risks outweigh benefits. |
+| FNP-APM-0896 | Duplicated neuroleptic malignant syndrome after FNP-APM-0019 was revised. | Replaced with serotonin syndrome recognition after SSRI/tramadol coadministration. |
+| FNP-APM-0940 | Duplicated acute ACE-inhibitor angioedema in FNP-APM-0011. | Replaced with cautious ARB consideration after prior ACE-inhibitor angioedema when a compelling renal/cardiac indication exists. |
+| FNP-APM-0964 | Duplicated apixaban reversal in FNP-APM-0031. | Replaced with specific dabigatran reversal using idarucizumab 5 g IV. |
+| FNP-APM-1020 | Duplicated warfarin/TMP-SMX interaction in FNP-APM-0002. | Replaced with nitrofurantoin renal-function threshold and culture-directed UTI treatment when eGFR is <30. |
+
+### Other reviewed items
+
+All other objects in the 59-question category were reviewed without substantive content change, including pregnancy medication safety, anticoagulant interactions/reversal, contrast and AKI holds, SGLT2 perioperative/sick-day management, ACEi/ARB safety, statin adverse effects, opioid risk mitigation, acetaminophen safety, digoxin toxicity, methotrexate weekly dosing/monitoring, valproate teratogenicity, amiodarone toxicity, pharmacogenomics, tobacco cessation, and medication monitoring.
+
+### Source verification
+
+- Anticoagulant interactions, perioperative DOAC interruption, warfarin reversal, and DOAC reversal were checked against FDA labeling, ACC 2020/2026 pathways, CHEST guidance, and current U.S. availability of reversal agents.
+- Andexanet alfa withdrawal from the U.S. market in December 2025 was checked against FDA/AstraZeneca safety communications; PCC-based reversal was distinguished from specific dabigatran reversal with idarucizumab.
+- SGLT2 sick-day/perioperative holds, metformin AKI/contrast precautions, and finerenone potassium thresholds were checked against ADA 2026, FDA labeling, and KDIGO 2024.
+- Methotrexate once-weekly dosing and monitoring, colchicine CYP3A4/P-glycoprotein interactions, HLA-B*58:01/allopurinol, HLA-B*15:02/carbamazepine, and CYP2C19/clopidogrel were checked against FDA, ACR, and CPIC sources.
+- The 2026 CKM guideline was used for obesity pharmacotherapy in established ASCVD; the 2026 VA/DoD tobacco guideline was used for combination NRT, varenicline, counseling intensity, relapse treatment, treatment before quit readiness, ENDS, and smokeless tobacco.
+- Serotonin syndrome and neuroleptic malignant syndrome were reviewed as distinct toxidromes with different medication triggers and neuromuscular findings.
+- Opioid safety items were checked against CDC 2022 guidance, including naloxone, collaborative tapering, and opioid-induced constipation management.
+- Several retained references are older but remain relevant (e.g., AHA/ACC/HFSA 2022, ATA hypothyroidism 2014, CHEST warfarin guidance 2012); recheck currency before release.
+
