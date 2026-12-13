@@ -268,3 +268,25 @@ FNP-CV-0041 through FNP-CV-0050.
 - FNP-CV-0049 was checked against the 2025 ESC myocarditis/pericarditis guideline for aspirin or NSAID plus colchicine as initial treatment for uncomplicated acute pericarditis.
 - FNP-CV-0050 was checked against the 2026 ACC/AHA dyslipidemia guideline: for persistent TG 500–999 mg/dL despite dietary intervention, a fibrate or prescription omega-3 fatty acid is reasonable to lower TG and reduce pancreatitis risk; fenofibrate is preferred over gemfibrozil with statins because of fewer interactions and lower myopathy risk.
 
+## Cardiovascular review pass: FNP-CV-0051 through FNP-CV-0060
+
+- Review date: 2026-12-13
+- Scope: item-level review of stems, keyed answers, options, distractor explanations, rationale, clinical pearl, references, and objective overlap.
+- Outcome: 10 questions reviewed; no content correction required in this pass.
+- This is an editorial clinical-content review, not independent sign-off by a licensed clinician.
+
+### Items reviewed
+
+FNP-CV-0051 through FNP-CV-0060.
+
+### Source verification
+
+- FNP-CV-0051 was checked against ASH VTE diagnostic guidance for use of a negative high-sensitivity D-dimer in a patient with low pretest probability.
+- FNP-CV-0052 was checked against the 2025 AHA adult advanced life support guideline for atropine-refractory symptomatic bradycardia with hemodynamic compromise.
+- FNP-CV-0053 was checked against the 2025 ACS guideline for early aspirin discontinuation (1–4 weeks after PCI) and continuation of oral anticoagulation plus a P2Y12 inhibitor, preferably clopidogrel, in patients with an ongoing anticoagulation indication.
+- FNP-CV-0054 was checked against the 2026 dyslipidemia guideline for CAC=0-based deferral of lipid-lowering medication in selected patients without high-risk conditions and repeat CAC in 3–7 years.
+- FNP-CV-0055 was checked against the 2022 AHA/ACC/HFSA guideline for MRA use in symptomatic HFrEF when eGFR >30 mL/min/1.73 m² and potassium <5.0 mEq/L.
+- FNP-CV-0056 through FNP-CV-0058 were checked against the 2024 PAD guideline for antiplatelet therapy in symptomatic PAD, cilostazol avoidance in heart failure, and structured exercise therapy for claudication.
+- FNP-CV-0059 was checked against the 2026 dyslipidemia guideline for once-in-adulthood Lp(a) measurement and the ≥125 nmol/L (50 mg/dL) risk-enhancing threshold.
+- FNP-CV-0060 was checked against the 2026 dyslipidemia guideline for evaluating severe statin-associated muscle symptoms/weakness, including strength assessment and CK measurement.
+
