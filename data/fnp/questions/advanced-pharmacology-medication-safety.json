@@ -2915,44 +2915,44 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-APM-0040",
-    "stem": "A 58-year-old with type 2 diabetes and chronic kidney disease takes finerenone daily. An urgent-care clinician prescribes clarithromycin for a respiratory infection. Which medication-safety action is most appropriate?",
+    "stem": "A 58-year-old with type 2 diabetes and albuminuric chronic kidney disease is being considered for finerenone. eGFR is 42 mL/min/1.73 m², but serum potassium is 5.3 mEq/L on repeat testing. What is the most appropriate action?",
     "options": [
       {
         "id": "A",
-        "text": "Continue both medications without changes and check potassium at the next annual visit"
+        "text": "Defer initiation, address hyperkalemia, and reconsider finerenone when potassium is within the recommended initiation range"
       },
       {
         "id": "B",
-        "text": "Avoid concomitant clarithromycin and finerenone; select an alternative antimicrobial or coordinate a different treatment plan because clarithromycin is a strong CYP3A4 inhibitor"
+        "text": "Start finerenone at the maximum dose because eGFR is above 25"
       },
       {
         "id": "C",
-        "text": "Double the finerenone dose to overcome the interaction"
+        "text": "Start finerenone and add a potassium supplement"
       },
       {
         "id": "D",
-        "text": "Separate the two medications by 12 hours because this prevents the interaction"
+        "text": "Start finerenone and recheck potassium in one year"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "The finerenone prescribing information advises avoiding concomitant use with strong CYP3A4 inhibitors because they increase finerenone exposure and the risk of hyperkalemia. Clarithromycin is a strong CYP3A4 inhibitor, so the combination should be avoided rather than managed by dose separation.",
+      "correctAnswer": "Finerenone is indicated for selected patients with type 2 diabetes and CKD, but it should not be initiated when serum potassium is above 5.0 mEq/L. This patient has potassium 5.3 mEq/L, so address reversible contributors and reassess potassium before starting. If potassium is acceptable and eGFR is at least 25 mL/min/1.73 m², initiate at the appropriate dose and recheck potassium and eGFR about 4 weeks later.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "Routine annual potassium monitoring does not prevent the increased finerenone exposure and hyperkalemia risk caused by a strong CYP3A4 inhibitor."
+          "optionId": "B",
+          "whyIncorrect": "An eGFR above 25 does not override the potassium initiation threshold; starting with potassium 5.3 increases hyperkalemia risk."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Increasing the finerenone dose would further increase exposure and could worsen the risk of hyperkalemia."
+          "whyIncorrect": "Potassium supplementation would worsen hyperkalemia and is contraindicated in this scenario."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "The interaction is caused by enzyme inhibition and is not prevented by separating administration times."
+          "whyIncorrect": "Potassium and renal function require early monitoring after initiation, not annual-only testing."
         }
       ]
     },
-    "clinicalPearl": "Avoid finerenone with strong CYP3A4 inhibitors such as clarithromycin; dose separation does not prevent this pharmacokinetic interaction.",
+    "clinicalPearl": "Do not initiate finerenone when serum potassium is >5.0 mEq/L; correct hyperkalemia first and recheck potassium/eGFR after initiation.",
     "references": [
       {
         "title": "Kerendia (finerenone) tablets: U.S. prescribing information",
