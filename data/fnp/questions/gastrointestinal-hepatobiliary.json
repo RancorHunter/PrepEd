@@ -978,7 +978,7 @@
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "A first-degree relative diagnosed with colorectal cancer before age 60 places the patient at increased risk; colonoscopy is generally started at age 40 or 10 years before the youngest diagnosis, whichever comes first, with repeat interval guided by family history and findings.",
+      "correctAnswer": "A first-degree relative diagnosed with colorectal cancer before age 60 places the patient at increased risk. Colonoscopy should begin at age 40 or 10 years before the youngest diagnosis, whichever comes first. Because this relative was diagnosed at 48, screening should have begun at 38; this 43-year-old is overdue and should start now.",
       "distractors": [
         {
           "optionId": "B",
@@ -994,7 +994,7 @@
         }
       ]
     },
-    "clinicalPearl": "Family history of early colorectal cancer in a first-degree relative warrants earlier colonoscopy than average-risk screening.",
+    "clinicalPearl": "With a first-degree relative diagnosed before age 60, begin colonoscopy at age 40 or 10 years before that relative's diagnosis, whichever comes first; do not delay once the patient is past that age.",
     "references": [
       {
         "title": "Colorectal Cancer Screening and Family History",
@@ -1472,51 +1472,51 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-GI-0021",
-    "stem": "A 59-year-old with longstanding heartburn reports progressive difficulty swallowing solid food. Symptoms persist despite an adequate trial of proton-pump inhibitor therapy. What is the most appropriate next step?",
+    "stem": "A 59-year-old has persistent typical heartburn and regurgitation despite taking omeprazole 20 mg each morning 30 minutes before breakfast. There are no alarm symptoms. What is the appropriate next step before labeling the condition PPI-refractory?",
     "options": [
       {
         "id": "A",
-        "text": "Continue empiric antacid therapy without further evaluation"
+        "text": "Optimize acid suppression with a twice-daily PPI taken 30–60 minutes before breakfast and the evening meal, then reassess"
       },
       {
         "id": "B",
-        "text": "Recommend avoiding all fluids with meals and reassess in one year"
+        "text": "Start long-term antibiotics"
       },
       {
         "id": "C",
-        "text": "Order routine stool culture"
+        "text": "Stop all acid suppression and avoid diagnostic reassessment"
       },
       {
         "id": "D",
-        "text": "Arrange upper endoscopy to evaluate an alarm symptom"
+        "text": "Diagnose esophageal cancer without further evaluation"
       }
     ],
-    "correctOptionId": "D",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Dysphagia is an alarm feature in a patient with reflux symptoms. Upper endoscopy is indicated to evaluate for structural disease, erosive esophagitis, stricture, or malignancy rather than continuing empiric therapy alone.",
+      "correctAnswer": "For persistent typical GERD symptoms despite correctly timed once-daily PPI, first optimize PPI therapy, commonly by increasing to twice-daily dosing before breakfast and the evening meal, then reassess response. Persistent symptoms after optimized therapy may warrant endoscopy and/or reflux monitoring based on the clinical context.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "Persistent dysphagia is an alarm symptom and should not be managed with indefinite empiric treatment alone."
-        },
-        {
           "optionId": "B",
-          "whyIncorrect": "Dietary adjustments do not replace diagnostic evaluation of progressive dysphagia."
+          "whyIncorrect": "Antibiotics do not treat uncomplicated GERD and are not an appropriate response to persistent reflux symptoms."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Stool culture does not evaluate esophageal dysphagia or suspected upper gastrointestinal structural disease."
+          "whyIncorrect": "Stopping therapy without a plan does not address persistent symptoms; first confirm adherence and optimize acid suppression, then investigate if symptoms persist."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Persistent typical reflux without alarm features does not establish esophageal cancer; evaluation should follow a stepwise guideline-based approach."
         }
       ]
     },
-    "clinicalPearl": "Dysphagia, gastrointestinal bleeding, anemia, weight loss, or persistent vomiting in a patient with reflux warrants diagnostic evaluation, often with upper endoscopy.",
+    "clinicalPearl": "Before calling GERD PPI-refractory, confirm adherence and timing and optimize PPI therapy, often to twice-daily dosing before meals.",
     "references": [
       {
         "title": "ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease",
         "organization": "American College of Gastroenterology",
         "url": "https://gi.org/guideline/diagnosis-and-management-of-gastroesophageal-reflux-disease/",
         "year": 2022,
-        "accessedOn": "2026-12-09"
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
