@@ -646,3 +646,36 @@ All remaining objects were reviewed without substantive correction, including RA
 - Low-back pain, compartment syndrome, rotator cuff, carpal tunnel, and spine red-flag items were checked against VA/DoD, AAOS, ACR, and specialty guidance.
 - Several retained sources are older where no newer replacement guideline was identified (e.g., EULAR fibromyalgia 2017, CPPD management 2011, NASS lumbar stenosis 2011); recheck currency before release.
 
+## Dermatology and HEENT review: all 73 category objects
+
+- Review date: 2026-12-13
+- Scope: item-level review of all 73 objects in `data/fnp/questions/dermatology-heent.json`, including stems, keyed answers, options, distractor explanations, rationales, pearls, references, taxonomy, and objective overlap.
+- Outcome: 73 objects reviewed; duplicate melanoma, otitis externa, and retinal vascular objectives were differentiated; several rationale fragments were cleaned; references and taxonomy were refined.
+- This is an editorial clinical-content review, not independent sign-off by a licensed clinician.
+
+### Objective differentiation and corrections
+
+| Question | Finding | Action |
+|---|---|---|
+| FNP-DH-0017 | Duplicated diagnostic melanoma biopsy technique in FNP-DH-0001. | Replaced with Breslow-based wide local excision margin selection for thin invasive melanoma (1-cm margin for ≤1.0 mm). |
+| FNP-DH-0024 | Duplicated uncomplicated otitis externa topical-treatment considerations in FNP-DH-0007. | Replaced with necrotizing otitis externa recognition in a diabetic older adult, requiring urgent ENT evaluation, imaging/culture, and systemic antipseudomonal treatment; updated references to current peer-reviewed reviews. |
+| FNP-DH-0917 | Duplicated necrotizing otitis externa after FNP-DH-0024 was revised. | Replaced with sudden sensorineural hearing loss, urgent audiometry/ENT assessment, and time-sensitive corticosteroid consideration. |
+| FNP-DH-0936 | Duplicated central retinal artery occlusion in FNP-DH-0890 and described a fundus pattern inconsistent with the keyed diagnosis. | Replaced with central retinal vein occlusion, including the 'blood and thunder' fundus and urgent ophthalmology management. |
+| FNP-DH-0904 | Correct-answer rationale ended with an unfinished distractor heading. | Removed the fragment. |
+| FNP-DH-0934, 0937, 0967, 0969, 0970, 0971, and 0993 | Correct-answer rationales contained unfinished 'Why the other options are incorrect' headings despite separate distractor explanations. | Removed the fragments. |
+
+### Other reviewed items
+
+All remaining objects in the 73-question category were reviewed without substantive content change, including melanoma, BCC, cellulitis, abscess, Lyme disease, atopic dermatitis, psoriasis, scabies, urticaria, acne, pressure injury prevention/staging, burns, bites, diabetic foot infection, retinal emergencies, hearing loss, and vestibular disorders.
+
+### Source verification
+
+- Melanoma biopsy, staging, excision margins, and sentinel-node considerations were checked against AAD guidance.
+- Cellulitis, abscess, impetigo, necrotizing soft-tissue infection, and diabetic foot infection were checked against IDSA/IWGDF guidance; the 2014 IDSA SSTI guideline remains the current society guideline for several of these items.
+- Atopic dermatitis items were checked against the 2023 AAD topical therapy guideline and 2025 AAD focused update, including roflumilast, tapinarof, lebrikizumab, and nemolizumab.
+- Pressure injury prevention and staging items were checked against the 2026 VA/DoD guideline and NPIAP staging guidance.
+- Ocular emergencies were checked against AAO guidance for chemical burns, microbial keratitis, anterior uveitis, retinal artery occlusion, and retinal vein occlusion; the RVO source includes the 2026 AAO update.
+- Sudden sensorineural hearing loss and Ménière disease were checked against AAO-HNS guidance; conductive hearing loss was checked against formal audiometry standards.
+- Scabies, herpes zoster/postherpetic neuralgia, onychomycosis, bullous pemphigoid, DRESS, and stasis dermatitis were checked against CDC, AAD, and specialty guidance.
+- Several retained specialty guidelines are older (e.g., AOM 2013, otitis externa 2014, melanoma 2019, sudden hearing loss 2019); recheck currency before release.
+
