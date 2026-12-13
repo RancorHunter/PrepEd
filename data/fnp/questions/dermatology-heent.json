@@ -1179,56 +1179,56 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-DH-0017",
-    "stem": "A 58-year-old has a changing pigmented lesion with asymmetry, irregular borders, color variation, and recent enlargement. Melanoma is suspected. Which diagnostic approach is preferred when feasible?",
+    "stem": "A 52-year-old has a biopsy-confirmed invasive cutaneous melanoma on the upper arm with a Breslow thickness of 0.7 mm, no ulceration, and no other high-risk features. What clinical excision margin is generally recommended for definitive wide local excision?",
     "options": [
       {
         "id": "A",
-        "text": "Observe with annual photographs without tissue diagnosis"
+        "text": "A 0.5-cm clinical margin"
       },
       {
         "id": "B",
-        "text": "Destruct the lesion with cryotherapy before diagnosis"
+        "text": "A 1-cm clinical margin"
       },
       {
         "id": "C",
-        "text": "Perform a superficial shave of only the darkest portion in every case"
+        "text": "A 2-cm clinical margin for every melanoma regardless of thickness"
       },
       {
         "id": "D",
-        "text": "Perform a complete excisional biopsy with narrow margins and adequate depth for histopathologic assessment"
+        "text": "No additional excision is required after diagnostic biopsy"
       }
     ],
-    "correctOptionId": "D",
+    "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "When melanoma is suspected and anatomically feasible, a complete excisional biopsy with narrow margins and sufficient depth is preferred so the pathologist can assess the full lesion and Breslow thickness. The biopsy approach should be adapted to the site and clinical circumstances.",
+      "correctAnswer": "For invasive melanoma with a Breslow thickness of 1.0 mm or less, a 1-cm clinical margin is generally recommended for wide local excision. Margin width is determined by tumor thickness and should be planned with the treating melanoma specialist. This is distinct from the diagnostic biopsy, which establishes Breslow depth and other staging features.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "A changing lesion with multiple melanoma warning features requires timely diagnostic assessment rather than observation alone."
-        },
-        {
-          "optionId": "B",
-          "whyIncorrect": "Destructive treatment prevents histopathologic evaluation and should not be used for a lesion suspicious for melanoma."
+          "whyIncorrect": "A 0.5-cm margin is generally insufficient for invasive melanoma of this thickness."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Sampling only a portion may compromise accurate assessment of tumor depth and staging; biopsy technique should aim to obtain an adequate specimen."
+          "whyIncorrect": "A 2-cm margin is generally used for thicker melanomas, not every lesion regardless of Breslow depth."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A diagnostic biopsy establishes the diagnosis but does not replace definitive wide local excision with the recommended margin."
         }
       ]
     },
-    "clinicalPearl": "A changing lesion with ABCDE warning features requires prompt evaluation; obtain an adequate biopsy specimen before definitive treatment.",
+    "clinicalPearl": "For invasive melanoma with Breslow thickness ≤1.0 mm, the usual wide local excision clinical margin is 1 cm; margin width increases with tumor thickness.",
     "references": [
       {
         "title": "Guidelines of Care for the Management of Primary Cutaneous Melanoma",
         "organization": "American Academy of Dermatology",
-        "url": "https://www.aad.org/member/clinical-quality/guidelines/melanoma",
         "year": 2019,
-        "accessedOn": "2026-12-09"
+        "url": "https://www.aad.org/member/clinical-quality/guidelines/melanoma",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "dermatology-heent",
-      "subtopic": "biopsy of a lesion suspicious for melanoma",
+      "subtopic": "wide local excision margin for thin invasive cutaneous melanoma",
       "bodySystems": [
         "integumentary"
       ],
