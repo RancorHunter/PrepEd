@@ -5977,7 +5977,7 @@
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "The presentation suggests anorexia nervosa with potential cardiovascular instability. Severe bradycardia, orthostatic symptoms, significant weight loss, and restrictive behaviors require urgent medical assessment. Evaluation should include vital signs, orthostatic measurements, electrolytes, glucose, renal function, ECG, and assessment for other complications. Treatment generally requires a multidisciplinary approach involving medical stabilization when necessary, nutritional rehabilitation, and specialized mental health care. Why the other options are incorrect:",
+      "correctAnswer": "The presentation suggests anorexia nervosa with potential cardiovascular instability. Severe bradycardia, orthostatic symptoms, significant weight loss, and restrictive behaviors require urgent medical assessment. Evaluation should include vital signs, orthostatic measurements, electrolytes, glucose, renal function, ECG, and assessment for other complications. Treatment generally requires a multidisciplinary approach involving medical stabilization when necessary, nutritional rehabilitation, and specialized mental health care.",
       "distractors": [
         {
           "optionId": "B",
@@ -5993,7 +5993,7 @@
         }
       ]
     },
-    "clinicalPearl": "The presentation suggests anorexia nervosa with potential cardiovascular instability.",
+    "clinicalPearl": "A daytime resting heart rate <50 beats/minute or marked orthostatic changes in an adolescent with restrictive eating are signs of medical instability and warrant urgent evaluation/hospital-level assessment.",
     "references": [
       {
         "title": "The American Psychiatric Association Practice Guideline for the Treatment of Patients With Eating Disorders",
@@ -6070,11 +6070,18 @@
     "clinicalPearl": "Duloxetine is an evidence-based medication option for painful diabetic peripheral neuropathy.",
     "references": [
       {
-        "title": "Source provenance only—item-specific clinical reference pending",
-        "organization": "PrepEd editorial source archive",
-        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
+        "title": "Retinopathy, Neuropathy, and Foot Care: Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
         "year": 2026,
-        "accessedOn": "2026-12-12"
+        "url": "https://doi.org/10.2337/dc26-S012",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Oral and Topical Treatment of Painful Diabetic Polyneuropathy: Practice Guideline Update Summary",
+        "organization": "American Academy of Neurology",
+        "year": 2022,
+        "url": "https://doi.org/10.1212/WNL.0000000000200010",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
@@ -6104,56 +6111,63 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-NP-1011",
-    "stem": "A 9-year-old child with ADHD has taken methylphenidate for 3 months. Teachers report improved attention, but the family notes reduced appetite and weight crossing downward through two percentile lines. What is the most appropriate follow-up action?",
+    "stem": "A 9-year-old with ADHD has persistent academic impairment and chronic motor and vocal tics. The family is concerned that stimulant treatment will worsen the tics. The child has no cardiac contraindication and has previously benefited from methylphenidate. Which counseling is most accurate?",
     "options": [
       {
         "id": "A",
-        "text": "Review growth trajectory, appetite, sleep, symptom response, and dose timing; adjust the treatment plan to protect nutrition and growth"
+        "text": "Stimulants are absolutely contraindicated in all children with tic disorders"
       },
       {
         "id": "B",
-        "text": "Continue the same dose without monitoring because stimulant adverse effects are temporary"
+        "text": "Methylphenidate can be used when ADHD impairment warrants treatment; stimulants do not generally worsen tics, and an alpha-2 agonist may be considered if tics also need treatment"
       },
       {
         "id": "C",
-        "text": "Stop all ADHD treatment permanently without reassessing function"
+        "text": "Only antipsychotics are effective for ADHD when tics are present"
       },
       {
         "id": "D",
-        "text": "Increase the dose because teacher reports improved attention"
+        "text": "Stop all ADHD treatment and wait for tics to resolve spontaneously"
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "Stimulant follow-up includes symptom/function response, appetite, sleep, blood pressure/heart rate, and serial height and weight. A downward growth trajectory warrants reassessment and individualized adjustment, such as nutritional strategies, dose timing or dose modification, and consideration of alternatives.",
+      "correctAnswer": "Comorbid tic disorders do not automatically contraindicate stimulant treatment for ADHD. Evidence indicates that methylphenidate generally does not worsen tics for most children, and untreated ADHD may cause substantial functional impairment. Discuss expected benefits and monitor tic severity over time. Guanfacine or clonidine may be useful alternatives or adjuncts when both ADHD symptoms and tics require treatment; select therapy through shared decision-making.",
       "distractors": [
         {
-          "optionId": "B",
-          "whyIncorrect": "The downward growth trajectory requires reassessment rather than simply continuing unchanged."
+          "optionId": "A",
+          "whyIncorrect": "Stimulants are not absolutely contraindicated in tic disorders; methylphenidate can be used when ADHD impairment warrants treatment, with monitoring."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Abruptly stopping effective ADHD treatment without reassessing impairment and alternatives is not appropriate."
+          "whyIncorrect": "Antipsychotics are not ADHD treatments and carry significant adverse effects; alpha-2 agonists and stimulants are commonly used options."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Dose escalation may worsen appetite suppression and growth effects."
+          "whyIncorrect": "Stopping effective ADHD treatment solely because tics are present may leave significant impairment untreated; assess whether tics actually worsen and individualize therapy."
         }
       ]
     },
-    "clinicalPearl": "Monitor ADHD treatment response and stimulant adverse effects at follow-up, including serial height, weight, appetite, sleep, and blood pressure.",
+    "clinicalPearl": "Tic disorders do not automatically preclude methylphenidate for ADHD; monitor symptoms, and consider guanfacine or clonidine when both ADHD and tics need treatment.",
     "references": [
       {
         "title": "Clinical Practice Guideline for the Diagnosis, Evaluation, and Treatment of ADHD in Children and Adolescents",
         "organization": "American Academy of Pediatrics",
-        "url": "https://publications.aap.org/pediatrics/article/144/4/e20192528/38578/Clinical-Practice-Guideline-for-the-Diagnosis",
         "year": 2019,
-        "accessedOn": "2026-12-12"
+        "url": "https://doi.org/10.1542/peds.2019-2528",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Practice Guideline Recommendations Summary: Treatment of Tics in People With Tourette Syndrome and Chronic Tic Disorders",
+        "organization": "American Academy of Neurology",
+        "year": 2019,
+        "url": "https://doi.org/10.1212/WNL.0000000000007466",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "neurology-psychiatry",
-      "subtopic": "growth and adverse-effect monitoring during pediatric stimulant therapy",
+      "subtopic": "ADHD pharmacotherapy in children with comorbid tic disorders",
       "bodySystems": [
         "neurological",
         "psychiatric"
