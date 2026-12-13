@@ -4055,11 +4055,18 @@
     "clinicalPearl": "Use shared, prioritized deprescribing: reconcile medications, identify high-risk or unnecessary drugs, taper when needed, and monitor after each change.",
     "references": [
       {
-        "title": "Source provenance only—item-specific clinical reference pending",
-        "organization": "PrepEd editorial source archive",
-        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
-        "year": 2026,
-        "accessedOn": "2026-12-12"
+        "title": "2023 American Geriatrics Society Beers Criteria for Potentially Inappropriate Medication Use in Older Adults",
+        "organization": "American Geriatrics Society",
+        "year": 2023,
+        "url": "https://doi.org/10.1111/jgs.18372",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Deprescribing: A Practical Approach to Reducing Polypharmacy",
+        "organization": "American Family Physician",
+        "year": 2019,
+        "url": "https://www.aafp.org/pubs/afp/issues/2019/0101/p7.html",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
@@ -4088,56 +4095,56 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-GPM-0981",
-    "stem": "A 68-year-old man presents for a routine visit. During the interview, he becomes tearful and reports that his adult son frequently threatens him, takes his money, and prevents him from accessing his medications. He asks the clinician not to tell anyone because he is afraid of retaliation. Which response is most appropriate?",
+    "stem": "A 74-year-old patient with intact decision-making capacity is accompanied by an adult daughter who asks the clinician to provide the visit summary and medication list. The patient has not authorized disclosure and privately asks that the information remain confidential. What is the most appropriate response?",
     "options": [
       {
         "id": "A",
-        "text": "Interview the patient privately, assess immediate safety and decision-making capacity, and follow applicable reporting requirements"
+        "text": "Respect the patient's preference and do not disclose protected health information to the daughter without the patient's authorization or another valid legal basis"
       },
       {
         "id": "B",
-        "text": "Confront the son immediately in the examination room"
+        "text": "Provide the records because adult children automatically have access to a parent's medical information"
       },
       {
         "id": "C",
-        "text": "Ignore the disclosure because the patient is an adult"
+        "text": "Provide the records whenever a family member asks, even if the patient objects"
       },
       {
         "id": "D",
-        "text": "Discharge the patient without documenting the concern"
+        "text": "Refuse to discuss the issue with the patient because HIPAA prohibits explaining privacy rights"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "The disclosure raises concern for elder abuse, including psychological abuse, financial exploitation, and neglect. The clinician should interview the patient privately, document objective findings and statements, assess immediate safety, and evaluate capacity when indicated. Reporting requirements for suspected abuse of vulnerable adults vary by jurisdiction and should be followed. Resources such as adult protective services and social work may be appropriate. The clinician should avoid actions that could increase danger or retaliation. Why the other options are incorrect:",
+      "correctAnswer": "An adult patient with decision-making capacity controls disclosure of their protected health information. A family relationship alone does not grant automatic access to records. The clinician should respect the patient's stated preference, explain how the patient may authorize disclosure if desired, and document the request and response. HIPAA permits limited disclosure to family involved in care when the patient agrees or does not object, but it does not override a capable patient's explicit refusal.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Confronting the suspected abuser may increase risk and compromise patient safety."
+          "whyIncorrect": "Adult children are not automatically personal representatives or authorized recipients of a capable adult's health information."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Adult patients may still be protected under vulnerable-adult reporting laws."
+          "whyIncorrect": "A patient's explicit objection to disclosure must be respected unless a specific legal exception applies."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Failure to document and address suspected abuse can place the patient at continued risk."
+          "whyIncorrect": "HIPAA does not prohibit discussing privacy rights; clinicians should explain the patient's options and confidentiality protections."
         }
       ]
     },
-    "clinicalPearl": "The disclosure raises concern for elder abuse, including psychological abuse, financial exploitation, and neglect.",
+    "clinicalPearl": "A capable adult controls disclosure of their health information; family members do not have automatic access, and an explicit refusal should be respected unless a legal exception applies.",
     "references": [
       {
-        "title": "Elder Abuse and Neglect: Prevention and Response",
-        "organization": "Centers for Disease Control and Prevention",
-        "url": "https://www.cdc.gov/elder-abuse/about/index.html",
+        "title": "HIPAA Privacy Rule: Disclosures to Family and Friends",
+        "organization": "U.S. Department of Health and Human Services, Office for Civil Rights",
         "year": 2024,
-        "accessedOn": "2026-12-12"
+        "url": "https://www.hhs.gov/hipaa/for-professionals/faq/511/does-hipaa-permit-health-care-providers-to-share-information-with-patients-family-and-friends/index.html",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "geriatrics-prevention-professional-mixed",
-      "subtopic": "suspected elder abuse and reporting",
+      "subtopic": "HIPAA confidentiality and patient control of disclosure to family members",
       "bodySystems": [
         "multisystem"
       ],
@@ -4161,56 +4168,63 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-GPM-1019",
-    "stem": "A 74-year-old woman has taken alendronate for 5 years. She has had no fragility fractures, her current femoral-neck T-score is −2.1, and she has no major ongoing fracture-risk factors. What is the most appropriate next step?",
+    "stem": "A 74-year-old woman has osteopenia with a femoral-neck T-score of −2.3 and no prior fragility fracture. Her FRAX 10-year probability is 4.2% for hip fracture and 18% for major osteoporotic fracture. What is the most appropriate recommendation?",
     "options": [
       {
         "id": "A",
-        "text": "Reassess fracture risk and consider a monitored bisphosphonate holiday if she is now at low-to-moderate risk"
+        "text": "Offer pharmacologic osteoporosis treatment because the 10-year hip-fracture probability exceeds the 3% treatment threshold used in U.S. guidance"
       },
       {
         "id": "B",
-        "text": "Continue alendronate indefinitely without reassessment"
+        "text": "Do not treat because pharmacotherapy is indicated only when the T-score is −2.5 or lower"
       },
       {
         "id": "C",
-        "text": "Stop all calcium and vitamin D because the T-score has improved"
+        "text": "Wait until a fragility fracture occurs before discussing medication"
       },
       {
         "id": "D",
-        "text": "Switch automatically to denosumab without reassessing fracture risk"
+        "text": "Use calcium supplements alone because FRAX is not used in patients with osteopenia"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "After 3–5 years of bisphosphonate therapy, reassess fracture risk. Patients at low-to-moderate risk may be considered for a temporary bisphosphonate holiday with periodic reassessment; patients at high risk generally continue therapy or use an alternative strategy.",
+      "correctAnswer": "In the United States, pharmacologic treatment may be considered in postmenopausal women and men aged 50 years or older with osteopenia (T-score between −1.0 and −2.5) when FRAX 10-year risk is at least 3% for hip fracture or at least 20% for major osteoporotic fracture. This patient's hip-fracture probability is 4.2%, exceeding the 3% threshold. Discuss benefits, risks, patient preferences, secondary causes, adequate calcium/vitamin D, and fall prevention.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Bisphosphonate therapy should be periodically reassessed because fracture risk and rare long-term adverse effects change over time."
+          "whyIncorrect": "A T-score ≤−2.5 is one treatment indication, but patients with osteopenia may also qualify based on elevated FRAX fracture probability."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Calcium and vitamin D adequacy remain important; stopping them is not indicated solely because bone density improved."
+          "whyIncorrect": "Waiting for a fracture is inappropriate when calculated fracture risk already meets a treatment threshold."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Switching to another agent is not automatic and should be based on fracture risk and treatment response."
+          "whyIncorrect": "FRAX is specifically used to estimate fracture probability in people with osteopenia and helps identify those who may benefit from medication."
         }
       ]
     },
-    "clinicalPearl": "After 3–5 years of bisphosphonate therapy, reassess fracture risk and consider a monitored holiday only in patients no longer at high risk.",
+    "clinicalPearl": "In U.S. guidance, consider pharmacotherapy for osteopenia when FRAX 10-year hip-fracture risk is ≥3% or major osteoporotic fracture risk is ≥20%.",
     "references": [
       {
-        "title": "Pharmacological Management of Osteoporosis in Postmenopausal Women: An Endocrine Society Clinical Practice Guideline",
-        "organization": "Endocrine Society",
-        "url": "https://academic.oup.com/jcem/article/104/5/1595/5418884",
-        "year": 2019,
-        "accessedOn": "2026-12-12"
+        "title": "The Clinician's Guide to Prevention and Treatment of Osteoporosis",
+        "organization": "Bone Health and Osteoporosis Foundation",
+        "year": 2022,
+        "url": "https://doi.org/10.1007/s00198-021-05900-y",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "AACE/ACE Clinical Practice Guidelines for the Diagnosis and Treatment of Postmenopausal Osteoporosis—2020 Update",
+        "organization": "American Association of Clinical Endocrinology",
+        "year": 2020,
+        "url": "https://doi.org/10.4158/GL-2020-0524SUPPL",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "geriatrics-prevention-professional-mixed",
-      "subtopic": "reassessment of fracture risk after five years of bisphosphonate therapy",
+      "subtopic": "FRAX-based pharmacotherapy threshold for osteopenia",
       "bodySystems": [
         "musculoskeletal"
       ],
