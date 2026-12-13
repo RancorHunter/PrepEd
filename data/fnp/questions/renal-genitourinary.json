@@ -4836,44 +4836,44 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-RGU-0834",
-    "stem": "A 62-year-old man with diabetes is hospitalized with fever, flank pain, and pyelonephritis. Blood pressure is stable, imaging shows no obstruction or abscess, and he improves after initial IV therapy. Urine culture grows ESBL-producing E. coli susceptible to trimethoprim-sulfamethoxazole. He can take oral medication. Which antimicrobial strategy is most appropriate?",
+    "stem": "A 62-year-old man with diabetes is hospitalized with fever, flank pain, hypotension, and sepsis due to suspected complicated pyelonephritis. He previously had an ESBL-producing E. coli urinary isolate resistant to fluoroquinolones and trimethoprim-sulfamethoxazole. Current cultures are pending. Which empiric antimicrobial approach is most appropriate while urgent source-control assessment proceeds?",
     "options": [
       {
         "id": "A",
-        "text": "Use culture-directed oral trimethoprim-sulfamethoxazole as step-down therapy when clinically appropriate"
+        "text": "Use an empiric carbapenem such as meropenem, guided by prior ESBL susceptibility and illness severity, then de-escalate when current cultures return"
       },
       {
         "id": "B",
-        "text": "Switch to nitrofurantoin because it is preferred for renal parenchymal infection"
+        "text": "Use nitrofurantoin because it is preferred for bacteremic pyelonephritis"
       },
       {
         "id": "C",
-        "text": "Ignore susceptibility results and continue an inactive empiric antibiotic"
+        "text": "Use ciprofloxacin despite documented prior resistance and recent exposure"
       },
       {
         "id": "D",
-        "text": "Stop antibiotics immediately because fever has improved"
+        "text": "Withhold antibiotics until final culture results are available"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "For a clinically improving patient with complicated UTI/pyelonephritis who can take oral therapy, step down to an effective culture-directed oral agent with adequate renal tissue penetration. Nitrofurantoin does not achieve adequate renal parenchymal concentrations and is not appropriate for pyelonephritis.",
+      "correctAnswer": "In severe complicated UTI with sepsis and a history of ESBL-producing organisms resistant to oral options, empiric carbapenem therapy is appropriate while cultures are pending, selected according to prior susceptibility and local resistance patterns. Obtain cultures, assess for obstruction or abscess, and de-escalate promptly to the narrowest effective agent once current results and clinical response are known.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Nitrofurantoin is suitable for selected lower-tract cystitis but not pyelonephritis because tissue penetration is inadequate."
+          "whyIncorrect": "Nitrofurantoin does not achieve adequate renal parenchymal or bloodstream concentrations and is not appropriate for pyelonephritis with sepsis."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Therapy should be narrowed or adjusted to an active agent based on culture and susceptibility results."
+          "whyIncorrect": "Prior resistance and recent exposure make empiric ciprofloxacin inappropriate."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Clinical improvement does not justify stopping before an effective course is completed."
+          "whyIncorrect": "Sepsis requires prompt empiric antimicrobial therapy after cultures are obtained; waiting for final results is unsafe."
         }
       ]
     },
-    "clinicalPearl": "For improving pyelonephritis, use culture-directed therapy with adequate renal tissue penetration; avoid nitrofurantoin for upper-tract infection.",
+    "clinicalPearl": "For severe ESBL complicated UTI with sepsis and prior resistance to oral agents, begin an empiric carbapenem guided by prior susceptibility, then de-escalate when current cultures return.",
     "references": [
       {
         "title": "IDSA 2025 Guideline Update on Complicated Urinary Tract Infections",
@@ -4909,7 +4909,7 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-RGU-0835",
-    "stem": "A 63-year-old patient with longstanding diabetes and hypertension has a persistently reduced estimated glomerular filtration rate. Which additional information is most important for CKD staging and risk stratification?",
+    "stem": "A 63-year-old patient with longstanding diabetes and hypertension has a persistently reduced eGFR of 22 mL/min/1.73 m² for more than 3 months. Which GFR category describes this level of kidney function?",
     "options": [
       {
         "id": "A",
@@ -4930,23 +4930,23 @@
     ],
     "correctOptionId": "D",
     "rationale": {
-      "correctAnswer": "An eGFR of 15–29 mL/min/1.73 m² is classified as G4 CKD when chronicity is established.",
+      "correctAnswer": "An eGFR of 15–29 mL/min/1.73 m² is classified as G4 CKD when chronicity is established. Albuminuria category should also be assessed to complete CKD risk stratification.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "G2 corresponds to eGFR 60–89."
+          "whyIncorrect": "G2 corresponds to eGFR 60–89 mL/min/1.73 m²."
         },
         {
           "optionId": "B",
-          "whyIncorrect": "G3a corresponds to eGFR 45–59."
+          "whyIncorrect": "G3a corresponds to eGFR 45–59 mL/min/1.73 m²."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "G3b corresponds to eGFR 30–44."
+          "whyIncorrect": "G3b corresponds to eGFR 30–44 mL/min/1.73 m²."
         }
       ]
     },
-    "clinicalPearl": "Pending clinical review. Tested objective: advanced chronic kidney disease.",
+    "clinicalPearl": "CKD G4 is eGFR 15–29 mL/min/1.73 m²; complete risk classification also requires urine albumin category.",
     "references": [
       {
         "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
@@ -5055,44 +5055,44 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-RGU-0847",
-    "stem": "A 63-year-old patient with diabetes and chronic kidney disease presents with weakness. Laboratory results reveal potassium of 6.8 mEq/L and electrocardiographic changes consistent with hyperkalemia. What is the most appropriate action?",
+    "stem": "A 63-year-old with diabetes and CKD presents with potassium 6.8 mEq/L and peaked T waves. IV calcium gluconate has been administered to stabilize the myocardium. Which intervention should be given next to rapidly shift potassium into cells while definitive potassium removal is arranged?",
     "options": [
       {
         "id": "A",
-        "text": "Arrange immediate emergency treatment for hyperkalemia"
+        "text": "IV regular insulin with dextrose, with nebulized albuterol as an adjunct when appropriate"
       },
       {
         "id": "B",
-        "text": "Recommend eating potassium-rich foods"
+        "text": "Oral potassium chloride"
       },
       {
         "id": "C",
-        "text": "Schedule repeat laboratory testing in one month"
+        "text": "A loop diuretic as the only immediate treatment despite unknown volume status"
       },
       {
         "id": "D",
-        "text": "Prescribe an oral iron supplement"
+        "text": "Repeat ECG in one month without further treatment"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Severe hyperkalemia with ECG changes is a life-threatening emergency. Immediate cardiac stabilization and potassium-shifting/removal therapies are needed in an appropriately monitored setting.",
+      "correctAnswer": "After IV calcium stabilizes the cardiac membrane in severe hyperkalemia with ECG changes, administer insulin with dextrose to shift potassium intracellularly; nebulized beta-2 agonist can be added. Arrange definitive potassium removal with appropriate therapy and monitor glucose, potassium, and ECG. Calcium does not lower serum potassium itself.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Could worsen hyperkalemia."
+          "whyIncorrect": "Potassium supplementation would worsen life-threatening hyperkalemia."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Delays potentially lifesaving intervention."
+          "whyIncorrect": "A loop diuretic may assist potassium removal in selected patients with adequate renal function and volume status, but it is not a substitute for immediate intracellular shifting."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Does not address the electrolyte emergency."
+          "whyIncorrect": "Severe hyperkalemia with ECG changes requires immediate monitored treatment; waiting is unsafe."
         }
       ]
     },
-    "clinicalPearl": "Pending clinical review. Tested objective: severe hyperkalemia in CKD with ECG changes.",
+    "clinicalPearl": "After IV calcium for hyperkalemic ECG changes, shift potassium intracellularly with insulin/dextrose (and often nebulized albuterol) while arranging definitive potassium removal.",
     "references": [
       {
         "title": "Potassium Homeostasis and Management of Dyskalemia in Kidney Diseases: Conclusions From a KDIGO Controversies Conference",
@@ -5128,44 +5128,44 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-RGU-0883",
-    "stem": "An 82-year-old woman in a long-term care facility has a urine culture obtained during routine testing that grows Escherichia coli. She has no dysuria, urgency, frequency, suprapubic pain, flank pain, fever, or hemodynamic instability. What is the most appropriate management?",
+    "stem": "A 70-year-old with asymptomatic bacteriuria is scheduled for an endoscopic urologic procedure expected to cause mucosal trauma. What is the most appropriate management of the positive urine culture?",
     "options": [
       {
         "id": "A",
-        "text": "Do not prescribe antibiotics; observe and evaluate only if localizing or systemic symptoms develop"
+        "text": "Obtain a urine culture and give targeted antimicrobial therapy shortly before the procedure, generally as a short peri-procedural course"
       },
       {
         "id": "B",
-        "text": "Prescribe a fluoroquinolone for 7 days"
+        "text": "Ignore the culture because asymptomatic bacteriuria is never treated in any circumstance"
       },
       {
         "id": "C",
-        "text": "Prescribe suppressive antibiotics indefinitely"
+        "text": "Give indefinite suppressive antibiotics for several months"
       },
       {
         "id": "D",
-        "text": "Repeat urine cultures weekly until sterile"
+        "text": "Repeat cultures weekly until the urine is sterile before scheduling any procedure"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "This is asymptomatic bacteriuria. IDSA recommends against screening for or treating asymptomatic bacteriuria in older long-term-care residents because treatment offers no demonstrated benefit and increases adverse drug effects, C. difficile infection, and antimicrobial resistance.",
+      "correctAnswer": "IDSA recommends screening for and treating asymptomatic bacteriuria before endoscopic urologic procedures associated with mucosal trauma because bacteriuria increases the risk of postoperative sepsis. Use a culture-directed antimicrobial and a short peri-procedural course, typically one or two doses started 30–60 minutes before the procedure, rather than prolonged therapy.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Antibiotics are not indicated without urinary symptoms or systemic signs of infection."
+          "whyIncorrect": "Although most asymptomatic bacteriuria should not be treated, an important exception is before endoscopic urologic procedures that cause mucosal trauma."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Suppressive therapy exposes the patient to harm without benefit."
+          "whyIncorrect": "Indefinite suppressive antibiotics are unnecessary and increase resistance and adverse-effect risk; use short targeted peri-procedural therapy."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Routine repeat cultures are not indicated in an asymptomatic patient."
+          "whyIncorrect": "Repeated weekly cultures to document sterile urine are not required; use culture-directed peri-procedural treatment."
         }
       ]
     },
-    "clinicalPearl": "Do not treat asymptomatic bacteriuria in older adults or long-term-care residents unless a specific exception applies, such as pregnancy or selected invasive urologic procedures.",
+    "clinicalPearl": "Treat asymptomatic bacteriuria before endoscopic urologic procedures with mucosal trauma using targeted short-course peri-procedural antibiotics; do not treat most other asymptomatic adults.",
     "references": [
       {
         "title": "IDSA 2019 Clinical Practice Guideline Update for the Management of Asymptomatic Bacteriuria",
