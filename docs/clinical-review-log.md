@@ -577,3 +577,38 @@ All other objects in the 84-question category were reviewed without substantive 
 - FNP-NP-0988 was checked against ADA 2026 and AAN 2022 painful diabetic neuropathy recommendations.
 - FNP-NP-0980 was checked against the 2022 Society for Adolescent Health and Medicine eating-disorder medical-stability criteria.
 
+## Renal and genitourinary review: all 84 category objects
+
+- Review date: 2026-12-13
+- Scope: item-level review of all 84 objects in `data/fnp/questions/renal-genitourinary.json`, including stems, keyed answers, options, distractor explanations, rationales, clinical pearls, references, taxonomy, and objective overlap.
+- Outcome: 84 objects reviewed; one stone-prevention objective was differentiated, multiple taxonomy/reference refinements were committed, and one rationale fragment was removed.
+- This is an editorial clinical-content review, not independent sign-off by a licensed clinician.
+
+### Corrections and refinements
+
+| Question | Finding | Action |
+|---|---|---|
+| FNP-RGU-0041 | Duplicated the urine-volume target already tested in FNP-RGU-0021. | Replaced with potassium citrate for documented hypocitraturia in recurrent calcium oxalate nephrolithiasis, including potassium/renal monitoring. |
+| FNP-RGU-0834 | Taxonomy described IV-to-oral step-down, while the item tests empiric carbapenem therapy for severe ESBL complicated UTI with sepsis. | Corrected subtopic. |
+| FNP-RGU-0939 | Correct-answer rationale ended with a redundant unfinished "Why the other options are incorrect" heading. | Removed the fragment. |
+| FNP-RGU-0943 | Taxonomy described SGLT2 inhibitor therapy, while the item tests GLP-1 receptor agonist use for residual glycemic/cardiovascular risk in diabetic CKD; source list lacked the current ADA standard. | Corrected subtopic and added ADA 2026 and KDIGO 2024 references. |
+| FNP-RGU-0986 | BPH alpha-blocker counseling reference was superseded by the 2026 AUA BPH guideline. | Updated to AUA 2026. |
+| FNP-RGU-0994 | Calcium-stone thiazide prevention reference was the 2019 AUA guideline and taxonomy contained an editorial placeholder. | Updated to AUA 2026 and EAU 2026 guidance; corrected the subtopic. |
+
+### Other reviewed items
+
+All other objects in the 84-question category were reviewed without substantive content change, including CKD staging and treatment, AKI, hyperkalemia, urinary infection, nephrolithiasis, hematuria, BPH/LUTS, testicular emergencies, nephrotic syndrome, lupus nephritis, CKD anemia, and ADPKD.
+
+### Source verification
+
+- CKD staging, albuminuria, ACEi/ARB use, SGLT2 inhibitors, finerenone, KFRE referral, and metabolic acidosis were checked against KDIGO 2024.
+- Anemia evaluation and iron/ESA thresholds were checked against KDIGO 2026.
+- CKD screening, continuation of RAS blockade at low eGFR, statin use, potassium binders, and cystatin C use were checked against the 2025 VA/DoD CKD guideline.
+- ADPKD intracranial aneurysm screening was checked against KDIGO 2025.
+- Microhematuria risk stratification was checked against the 2025 AUA/SUFU amendment; gross hematuria remains a high-risk finding requiring urologic evaluation.
+- BPH/LUTS questions were checked against the 2026 AUA guideline, including evaluation, medication selection, 5-ARI use, tadalafil, IFIS counseling, and follow-up.
+- Recurrent UTI, asymptomatic bacteriuria, and complicated UTI management were checked against the 2025 AUA recurrent UTI and 2025 IDSA complicated UTI guidance, plus the 2019 IDSA asymptomatic bacteriuria guideline.
+- Stone evaluation and prevention were checked against AUA 2026 and EAU 2026 guidance, including two 24-hour urine collections, urine-volume targets, citrate and thiazide therapy, pregnancy imaging, and post-infection definitive stone timing.
+- Testicular torsion, testicular mass, epididymitis, and prostatitis were checked against AUA, EAU, and CDC guidance.
+- Several retained sources are older where no newer specialty guideline was identified (e.g., KDIGO AKI 2012, AUA testicular cancer 2019, AUA stress incontinence 2023); verify currency before release.
+
