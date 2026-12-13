@@ -6389,11 +6389,18 @@
     "clinicalPearl": "The findings suggest vitamin D deficiency with secondary hyperparathyroidism and possible osteomalacia.",
     "references": [
       {
-        "title": "Vitamin D for the Prevention of Disease: An Endocrine Society Clinical Practice Guideline",
-        "organization": "Endocrine Society",
-        "url": "https://doi.org/10.1210/clinem/dgae290",
-        "year": 2024,
-        "accessedOn": "2026-12-12"
+        "title": "Osteomalacia: Evidence-Based Clinical Review",
+        "organization": "BMJ Best Practice",
+        "url": "https://bestpractice.bmj.com/topics/en-us/517",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Osteomalacia",
+        "organization": "Merck Manual Professional Edition",
+        "url": "https://www.merckmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-d-deficiency-and-dependency",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
@@ -6423,56 +6430,63 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-EMH-0999",
-    "stem": "A 59-year-old woman presents with fatigue, pallor, and exertional dyspnea. Her CBC reveals a hemoglobin of 9.1 g/dL, MCV of 72 fL, and elevated red cell distribution width. Ferritin is low. She reports no visible blood loss and has been postmenopausal for eight years. Which evaluation is most appropriate?",
+    "stem": "A 59-year-old postmenopausal woman has confirmed iron-deficiency anemia. Upper endoscopy and colonoscopy are unrevealing, celiac serology and noninvasive Helicobacter pylori testing are negative, and she has no overt bleeding or other symptoms. She has not yet received an adequate trial of iron replacement. What is the most appropriate next step?",
     "options": [
       {
         "id": "A",
-        "text": "Gastrointestinal evaluation for occult blood loss, including bidirectional endoscopy when appropriate"
+        "text": "Begin iron replacement and monitor the hematologic response; reserve small-bowel capsule endoscopy for inadequate response or recurrent anemia"
       },
       {
         "id": "B",
-        "text": "Reassurance that iron deficiency is expected after menopause"
+        "text": "Order video capsule endoscopy immediately in every patient after negative bidirectional endoscopy"
       },
       {
         "id": "C",
-        "text": "Empiric estrogen therapy"
+        "text": "Repeat colonoscopy in one month despite a recent high-quality examination"
       },
       {
         "id": "D",
-        "text": "Repeat CBC in five years without further investigation"
+        "text": "Begin erythropoietin without treating the iron deficiency"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Iron-deficiency anemia in a postmenopausal woman requires evaluation for occult gastrointestinal blood loss, including possible gastrointestinal malignancy. Bidirectional endoscopy is generally recommended in appropriate patients. Iron replacement should begin while the underlying cause is investigated. Additional testing may be needed depending on initial results, including evaluation for celiac disease or other causes of impaired absorption. Why the other options are incorrect:",
+      "correctAnswer": "For an uncomplicated, asymptomatic patient with iron-deficiency anemia and negative bidirectional endoscopy, the AGA recommends a trial of iron supplementation rather than routine immediate video capsule endoscopy. Confirm adherence and an appropriate response, investigate ongoing blood loss or malabsorption if the anemia fails to improve, and consider small-bowel evaluation for recurrent or refractory iron deficiency or when another clinical indication exists.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Iron-deficiency anemia is not a normal consequence of menopause."
+          "whyIncorrect": "Routine capsule endoscopy is not recommended as the immediate next step in every uncomplicated patient after negative bidirectional endoscopy; an iron trial is appropriate first."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Estrogen therapy does not treat iron deficiency or identify the source of blood loss."
+          "whyIncorrect": "Repeating a recent high-quality colonoscopy without a new indication is not the recommended next step; monitor response to iron and reassess if anemia persists or recurs."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Delayed investigation risks missing a potentially serious gastrointestinal condition."
+          "whyIncorrect": "Erythropoietin does not correct the underlying iron deficiency and is not indicated as a substitute for iron replacement in this setting."
         }
       ]
     },
-    "clinicalPearl": "Iron-deficiency anemia in a postmenopausal woman requires evaluation for occult gastrointestinal blood loss, including possible gastrointestinal malignancy.",
+    "clinicalPearl": "After negative bidirectional endoscopy in an uncomplicated asymptomatic patient with iron-deficiency anemia, give an iron-replacement trial before routine capsule endoscopy; investigate further if response is inadequate or anemia recurs.",
     "references": [
       {
-        "title": "Source provenance only—item-specific clinical reference pending",
-        "organization": "PrepEd editorial source archive",
-        "url": "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/fnp-question-bank-foundation/data/fnp/source-archive/PrepEd_FNP_Questions_801-1000_Backup.json",
-        "year": 2026,
-        "accessedOn": "2026-12-12"
+        "title": "AGA Clinical Practice Guidelines on the Gastrointestinal Evaluation of Iron Deficiency Anemia",
+        "organization": "American Gastroenterological Association",
+        "url": "https://doi.org/10.1053/j.gastro.2020.06.046",
+        "year": 2020,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "AGA Technical Review on Gastrointestinal Evaluation of Iron Deficiency Anemia",
+        "organization": "American Gastroenterological Association",
+        "url": "https://doi.org/10.1053/j.gastro.2020.06.045",
+        "year": 2020,
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "endocrine-metabolic-hematology",
-      "subtopic": "iron-deficiency anemia after menopause",
+      "subtopic": "iron trial before small-bowel capsule endoscopy after negative bidirectional endoscopy",
       "bodySystems": [
         "endocrine",
         "hematopoietic"
