@@ -679,3 +679,37 @@ All remaining objects in the 73-question category were reviewed without substant
 - Scabies, herpes zoster/postherpetic neuralgia, onychomycosis, bullous pemphigoid, DRESS, and stasis dermatitis were checked against CDC, AAD, and specialty guidance.
 - Several retained specialty guidelines are older (e.g., AOM 2013, otitis externa 2014, melanoma 2019, sudden hearing loss 2019); recheck currency before release.
 
+## Geriatrics, prevention, and professional practice review: all 57 category objects
+
+- Review date: 2026-12-13
+- Scope: item-level review of all 57 objects in `data/fnp/questions/geriatrics-prevention-professional-mixed.json`, including stems, keyed answers, options, distractor explanations, rationales, clinical pearls, references, taxonomy, and objective overlap.
+- Outcome: 57 objects reviewed; several overlapping sleep, 4Ms, osteoporosis, elder-abuse, and medication-safety objectives were differentiated; placeholder references were replaced.
+- This is an editorial clinical-content review, not independent sign-off by a licensed clinician.
+
+### Objective differentiation and corrections
+
+| Question | Finding | Action |
+|---|---|---|
+| FNP-GPP-0017 | Duplicated CBT-I as first-line insomnia therapy already tested in FNP-NP-0016. | Replaced with zolpidem/Z-drug safety and gradual deprescribing in an older adult with falls and confusion. |
+| FNP-GPP-0035 | Duplicated the 4Ms 'What Matters' concept already tested in FNP-GPP-0028. | Replaced with Clinical Frailty Scale use for frailty assessment and care planning. |
+| FNP-GPP-0039 | Duplicated universal DXA screening at age 65 already tested in MSK content. | Replaced with risk-based osteoporosis screening in postmenopausal women younger than 65, followed by DXA when clinical risk is increased; corrected age-group tag. |
+| FNP-GPM-0894 | Reference was only a source-archive placeholder. | Replaced with AGS Beers 2023 and AAFP deprescribing guidance. |
+| FNP-GPM-0981 | Duplicated elder-abuse recognition/reporting already tested in FNP-GPP-0012 and FNP-GPP-0020. | Replaced with HIPAA confidentiality and a capable adult patient's control over disclosure to family. |
+| FNP-GPM-1019 | Duplicated bisphosphonate holiday after five years already tested in MSK content. | Replaced with FRAX-based pharmacotherapy threshold for osteopenia (hip risk ≥3% or major osteoporotic risk ≥20%). |
+
+### Other reviewed items
+
+All remaining objects were reviewed without substantive content change, including delirium, falls, orthostatic hypotension, cognitive impairment, caregiver support, driving safety, abuse/neglect, medication reconciliation, immunizations, cancer screening, advance care planning, and preventive care.
+
+### Source verification
+
+- Delirium, falls, cognitive impairment, driving safety, caregiver support, and frailty items were checked against AGS, NICE, CDC, and British Geriatrics Society guidance.
+- Medication-risk and deprescribing items were checked against the 2023 AGS Beers Criteria and current deprescribing guidance.
+- RSV, influenza, pneumococcal, zoster, and other adult vaccine items were checked against CDC/ACIP recommendations current for the 2026–2027 season.
+- CRC and AAA screening items were checked against USPSTF guidance, including age-specific recommendations and follow-up after positive FIT.
+- Osteoporosis screening and treatment thresholds were checked against the 2025 USPSTF recommendation and BHOF 2022 clinician guide.
+- Orthostatic hypotension was checked against the 2024 AHA scientific statement.
+- Benzodiazepine tapering was checked against the 2025 ASAM joint clinical practice guideline.
+- HIPAA confidentiality was checked against HHS Office for Civil Rights guidance.
+- Several retained recommendations rely on older specialty guidance where still current; recheck before release.
+
