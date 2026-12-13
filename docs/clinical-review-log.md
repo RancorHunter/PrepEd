@@ -492,3 +492,44 @@ All remaining category objects were reviewed without substantive content change,
 - TTP, febrile neutropenia, sickle-cell fever, adrenal crisis, hypercalcemia of malignancy, osteoporosis, and iron-deficiency anemia items were checked against the cited specialty guidance.
 - The category contains 90 objects but no object with identifier FNP-EMH-0002. This is recorded as an identifier gap, not assumed to be a missing question; reconcile against source history before renumbering or release.
 
+## Women's health, pregnancy, and pediatrics review: all 108 category objects
+
+- Review date: 2026-12-13
+- Scope: item-level review of all 108 objects in `data/fnp/questions/womens-health-pregnancy-pediatrics.json`, including stems, keyed answers, options, distractor explanations, rationales, pearls, references, taxonomy, and objective overlap.
+- Outcome: 108 objects reviewed; nine overlapping objectives were revised into distinct, testable concepts; multiple clinical details and references were updated.
+- This is an editorial clinical-content review, not independent sign-off by a licensed clinician.
+
+### Objective differentiation and corrections
+
+| Question | Finding | Action |
+|---|---|---|
+| FNP-WHP-0026 | Duplicated the migraine-with-aura estrogen contraindication objective in FNP-WHP-0007. | Replaced with contraceptive selection in a patient taking carbamazepine, testing the reduced effectiveness of systemic hormonal methods and suitability of an IUD/DMPA. |
+| FNP-WHP-0065 | Duplicated initial uterine-atony management in FNP-WHP-0050. | Replaced with persistent postpartum bleeding despite a firm uterus, testing genital tract trauma/laceration assessment and repair. |
+| FNP-WHP-0066 | Duplicated routine 28-week Rh(D) prophylaxis in FNP-WHP-0020. | Replaced with Rh(D) immune globulin after a sensitizing event (trauma-associated bleeding) in an unsensitized RhD-negative pregnancy. |
+| FNP-WHP-0068 | Duplicated early postpartum OGTT in FNP-WHP-0048. | Replaced with lifelong diabetes/prediabetes screening every 1–3 years after GDM despite a normal postpartum OGTT. |
+| FNP-WHP-0872 | Duplicated lifelong post-GDM screening after FNP-WHP-0068 was revised. | Replaced with the diagnostic 100-g, 3-hour OGTT after a positive 1-hour 50-g gestational diabetes screen. |
+| FNP-WHP-0915 | Duplicated migraine-with-aura contraception in FNP-WHP-0007. | Replaced with LNG-IUD treatment of heavy menstrual bleeding while providing highly effective contraception. |
+| FNP-WHP-0916 | Duplicated postpartum depression recognition/screening in FNP-WHP-0013. | Replaced with first-line sertraline treatment for moderate postpartum depression during breastfeeding. |
+| FNP-WHP-0919 | Duplicated generic febrile-infant evaluation already represented by FNP-WHP-0032 and FNP-WHP-0060. | Replaced with the low-risk 29–60-day AAP pathway: normal urinalysis and inflammatory markers, blood culture obtained, no routine empiric antibiotics/CSF in selected infants, and reliable 24-hour follow-up. |
+| FNP-WHP-0920 | Duplicated complete Kawasaki disease treatment in FNP-WHP-0061. | Replaced with the incomplete Kawasaki disease algorithm using prolonged fever, inflammatory markers, supplemental laboratory criteria, echocardiography, and IVIG-based treatment. Corrected age-group tag to infant. |
+
+### Other reviewed items
+
+All other objects in the 108-question category were reviewed without substantive correction, including ectopic pregnancy, hypertensive disorders of pregnancy, postpartum care, contraception, STI screening/treatment, pediatric infections, developmental screening, immunizations, newborn care, menopause, and adolescent health.
+
+### Source verification and currency notes
+
+- FNP-WHP-0010 was checked against the updated 2026 WPSI/HRSA cervical screening recommendation and ACOG's qualified endorsement, including primary hrHPV and patient-collected options.
+- FNP-WHP-0012 was checked against the 2026 ACOG update for postmenopausal bleeding, which recommends both TVUS and endometrial sampling for most patients, with ultrasound-only evaluation reserved for carefully selected low-risk patients.
+- FNP-WHP-0025 was checked against the 2026 ASRM fertility evaluation guidance for initiating evaluation after six months at age 35 or older.
+- FNP-WHP-0027 was checked against the 2026 ACC postpartum cardiovascular care pathway for early blood-pressure evaluation after severe pregnancy-associated hypertension.
+- FNP-WHP-0031 through FNP-WHP-0040 were checked against CDC immunization schedules, AAP developmental and acute-care guidance, AAP febrile-infant guidance, and AAP pediatric obesity/ADHD guidance.
+- FNP-WHP-0048, FNP-WHP-0068, FNP-WHP-0069, and FNP-WHP-0872 were checked against ADA 2026 and ACOG gestational-diabetes screening and postpartum follow-up guidance.
+- FNP-WHP-0050 and FNP-WHP-0065 were checked against the 2025 WHO postpartum hemorrhage first-response bundle and ACOG hemorrhage guidance.
+- FNP-WHP-0057 through FNP-WHP-0059 and FNP-WHP-0074 through FNP-WHP-0079 were checked against the 2026 ATA pregnancy/postpartum thyroid guideline and 2026 VA/DoD menopause guideline.
+- FNP-WHP-0061 and FNP-WHP-0920 were checked against the 2024 AHA Kawasaki disease scientific statement.
+- FNP-WHP-0070 was checked against the 2025 USPSTF universal syphilis-in-pregnancy screening recommendation.
+- FNP-WHP-0919 and FNP-WHP-0060 were checked against the AAP 8–60-day febrile-infant guideline, with the age-specific 29–60-day and 8–21-day pathways distinguished.
+- FNP-WHP-1002 through FNP-WHP-1010 were checked against JCIH early-hearing benchmarks, CDC CCHD/lead/immunization/HPV guidance, AAP autism/obesity guidance, and USPSTF adolescent depression screening guidance.
+- Several retained specialty references are older (e.g., AOM 2013, bronchiolitis 2014, ectopic pregnancy 2018, dysmenorrhea 2018); they were retained only where no newer replacement guideline was identified and their recommendations remain consistent with current practice. Recheck currency before release.
+
