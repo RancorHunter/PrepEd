@@ -347,3 +347,32 @@ FNP-CV-0071 through FNP-CV-0079.
 - FNP-CV-0079 was checked against the 2025 ACS guideline: oxygen for confirmed hypoxia (SpO₂ <90%), not routinely when SpO₂ is ≥90%.
 - FNP-CV-0080 was checked against the 2023 chronic coronary disease guideline for reassessment of long-term beta-blocker therapy >1 year after MI when LVEF has not been ≤50% and there is no other indication; metoprolol should be tapered rather than abruptly stopped.
 
+## Cardiovascular review pass: FNP-CV-0081 through FNP-CV-0090
+
+- Review date: 2026-12-13
+- Scope: item-level review of stems, keyed answers, options, distractor explanations, rationale, clinical pearl, references, and objective overlap.
+- Outcome: 10 questions reviewed; 3 taxonomy/clinical-eligibility refinements committed.
+- This is an editorial clinical-content review, not independent sign-off by a licensed clinician.
+
+### Corrections made
+
+| Question | Finding | Action |
+|---|---|---|
+| FNP-CV-0082 | Taxonomy described ECG/echocardiography screening intervals, while the item tests targeted cascade testing for a known pathogenic familial MYBPC3 variant. | Corrected the subtopic to targeted cascade genetic testing for a known pathogenic familial HCM variant. |
+| FNP-CV-0084 | Taxonomy described first-line anti-inflammatory treatment, while the item tests hospital admission for high-risk acute pericarditis. | Corrected the subtopic to admission for high-risk acute pericarditis features. |
+| FNP-CV-0088 | Resistant-hypertension fourth-line therapy carries additional hyperkalemia/renal risk; the original stem gave potassium but not a specific eGFR. | Added eGFR 62 mL/min/1.73 m² to make the renal-safety context explicit. |
+
+### Other items reviewed without a content change in this pass
+
+FNP-CV-0081, FNP-CV-0083, FNP-CV-0085 through FNP-CV-0087, and FNP-CV-0089 through FNP-CV-0090.
+
+### Source verification
+
+- FNP-CV-0081 was checked against the 2022 AHA/ACC/HFSA guideline for continuing GDMT in HF with improved EF to prevent relapse.
+- FNP-CV-0082 was checked against the 2024 HCM guideline for cascade testing of first-degree relatives when a pathogenic familial variant is known.
+- FNP-CV-0083 was checked against the 2021 AHA endocarditis prevention statement and AHA wallet card: prior infective endocarditis is a high-risk indication for dental prophylaxis; amoxicillin 2 g orally 30–60 minutes before the procedure is appropriate in an adult without penicillin allergy; clindamycin is no longer recommended.
+- FNP-CV-0084 was checked against the 2025 ESC myocarditis/pericarditis guideline: fever >38°C and a large effusion >20 mm are high-risk features warranting admission and etiologic evaluation.
+- FNP-CV-0085 was checked against the 2022 ACC/AHA aortic disease guideline for beta-blocker-first anti-impulse therapy and HR/SBP targets in acute aortic syndrome.
+- FNP-CV-0086 was checked against the 2026 dyslipidemia guideline: in adults aged 30–59 with low (<3%) 10-year risk but 30-year risk ≥10%, moderate-intensity statin therapy is reasonable.
+- FNP-CV-0087 through FNP-CV-0090 were checked against the 2026 VA/DoD hypertension guideline: automated office BP after a five-minute wait with three readings ≥30 seconds apart; spironolactone or amiloride after maximally tolerated triple therapy; pharmacotherapy over routine renal artery intervention; and sodium <2,300 mg/day plus >120 minutes/week of physical activity.
+
