@@ -458,3 +458,37 @@ All remaining respiratory/infectious question objects were reviewed without a su
 - The 2025 VA/DoD asthma and 2026 VA/DoD COPD guidelines were checked for the items explicitly mapped to those recommendations.
 - The respiratory file contains 85 objects but no object with identifier FNP-RI-0002. This is recorded as an identifier gap, not assumed to be a missing question; reconcile against source history before renumbering or release.
 
+## Endocrine, metabolic, and hematology review: all 90 category objects
+
+- Review date: 2026-12-13
+- Scope: item-level review of all 90 question objects in `data/fnp/questions/endocrine-metabolic-hematology.json`, including stems, keyed answers, options, distractor explanations, rationales, clinical pearls, references, taxonomy, and objective overlap.
+- Outcome: 90 objects reviewed; several source/rationale updates and two objective differentiations committed.
+- This is an editorial clinical-content review, not independent sign-off by a licensed clinician.
+
+### Corrections and objective differentiation
+
+| Question | Finding | Action |
+|---|---|---|
+| FNP-EMH-0001 | Diabetic albuminuric CKD question cited KDIGO but not the current ADA diabetes-CKD standard. | Added ADA 2026 CKD reference. |
+| FNP-EMH-0032 | Pregnancy levothyroxine dose increase was stated as 20–30%, while the 2026 ATA guideline specifies approximately 25% at a positive pregnancy test, individualized to preconception TSH and dose. | Updated the option, rationale, and pearl to approximately 25%. |
+| FNP-EMH-0046 | The item attributed the ≥30 × 10⁹/L observation threshold to the 2026 ASH update, but the 2026 focused update did not revise that threshold. | Clarified that the observation threshold remains from the 2019 ASH guideline and is not revised by the 2026 update; added both sources. |
+| FNP-EMH-0865 | Severe hypertriglyceridemia management cited the 2021 ACC pathway despite the available 2026 dyslipidemia guideline. | Updated reference to the 2026 ACC/AHA dyslipidemia guideline. |
+| FNP-EMH-0941 | Duplicated the levothyroxine/calcium/iron separation objective already tested in FNP-EMH-0041. | Replaced with biotin interference causing falsely low TSH and falsely high free T4; added assay-specific washout guidance and AACC/ATA references. |
+| FNP-EMH-0996 | The cited 2024 Endocrine Society guideline concerned vitamin D prevention rather than treatment of symptomatic deficiency/osteomalacia. | Replaced with current osteomalacia/vitamin D treatment references. |
+| FNP-EMH-0999 | Duplicated the bidirectional endoscopy objective in FNP-EMH-0042 for adult iron-deficiency anemia. | Replaced with management after negative bidirectional endoscopy: trial iron replacement and reserve small-bowel capsule endoscopy for inadequate response or recurrent anemia. Replaced placeholder provenance with AGA guideline and technical review. |
+
+### Other reviewed items
+
+All remaining category objects were reviewed without substantive content change, including FNP-EMH-0062 (retinal photography/remote reading or FDA-approved AI for improved diabetic retinopathy screening access).
+
+### Source verification
+
+- Diabetes and CKD items were checked against ADA Standards of Care 2026 and KDIGO 2024.
+- DKA/HHS items were checked against the 2024 international hyperglycemic-crisis consensus.
+- Thyroid pregnancy care was checked against the 2026 ATA pregnancy guideline; thyroid nodule and replacement items were checked against ATA guidance.
+- Primary aldosteronism items were checked against the 2025 Endocrine Society guideline, including its broader screening recommendation for people with hypertension.
+- Thyroid storm and myxedema coma items were checked against the 2026 joint endocrine emergency consensus statements.
+- ITP observation threshold was checked against the still-current 2019 ASH recommendation and the 2026 focused update, which did not revise that threshold.
+- TTP, febrile neutropenia, sickle-cell fever, adrenal crisis, hypercalcemia of malignancy, osteoporosis, and iron-deficiency anemia items were checked against the cited specialty guidance.
+- The category contains 90 objects but no object with identifier FNP-EMH-0002. This is recorded as an identifier gap, not assumed to be a missing question; reconcile against source history before renumbering or release.
+
