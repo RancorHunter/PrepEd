@@ -10,7 +10,7 @@ A shared original-question bank serves both certifications. Every question maps 
 
 ## Question lifecycle
 
-`draft` -> `pending_clinical_review` -> `clinically_reviewed` -> `approved_for_release`. `needs_revision` returns an item to revision. The default selector includes only `approved_for_release`. A script passing is not a clinical endorsement.
+`draft` -> `pending_clinical_review` -> `clinically_reviewed` -> `approved_for_release`. `needs_revision` returns an item to revision. The default selector includes only `approved_for_release`. A script passing is not a clinical endorsement. Clinical-content review is not equivalent to independent licensed-clinician sign-off or release approval.
 
 ## Content requirements
 
@@ -18,7 +18,7 @@ Each question includes a clinical vignette, four A-D options, one best answer, a
 
 ## Planned 1,000-item subject allocation
 
-See `data/fnp/metadata.json` for all 13 categories and their targets. The current bank is a partial draft bank; the validator reports per-category shortfalls. Do not interpret draft items as clinically approved.
+See `data/fnp/metadata.json` for all 13 categories and their targets. The current bank contains 1,020 authored questions. All 1,020 are marked `clinically_reviewed` after structured item-level clinical-content review; zero are `approved_for_release`. This review status is not an independent sign-off by a licensed clinician and does not authorize learner release.
 
 ## Exam simulation
 
@@ -33,4 +33,4 @@ The dedicated FNP experience is `fnp.html`, linked from the main `index.html` li
 
 ## Validation
 
-Run `npm run check`. The workflow performs JavaScript syntax checks, structural validation, automated tests, a cross-category question-overlap screening pass, and a Playwright Chromium smoke test covering real page loading, answer/rationale display, persistence, mock-exam launch, release filtering, and mobile viewport overflow. Automated validation does not establish clinical accuracy, guideline currency, originality, or clinical review.
+Run `npm run check`. The workflow performs JavaScript syntax checks, structural validation, automated tests, a cross-category question-overlap screening pass, and a Playwright Chromium smoke test covering real page loading, answer/rationale display, persistence, mock-exam launch, release filtering, and mobile viewport overflow. Automated validation does not establish clinical accuracy, guideline currency, originality, or independent clinical sign-off. All authored questions have been marked clinically_reviewed, but release approval remains zero.
