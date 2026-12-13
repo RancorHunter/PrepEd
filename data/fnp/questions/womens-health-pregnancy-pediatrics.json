@@ -6500,56 +6500,63 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-WHP-0872",
-    "stem": "A 28-year-old had gestational diabetes during pregnancy and completed a normal 75-g oral glucose tolerance test at 6 weeks postpartum. What ongoing screening is recommended?",
+    "stem": "A 27-year-old at 26 weeks' gestation has a 1-hour 50-g glucose challenge result of 152 mg/dL. She has no known pregestational diabetes. Using the common U.S. two-step screening approach, what is the next step?",
     "options": [
       {
         "id": "A",
-        "text": "Screen for diabetes or prediabetes every 1–3 years lifelong"
+        "text": "Diagnose gestational diabetes from the screening result alone"
       },
       {
         "id": "B",
-        "text": "No further testing is needed after one normal postpartum OGTT"
+        "text": "Perform a diagnostic 100-g, 3-hour oral glucose tolerance test"
       },
       {
         "id": "C",
-        "text": "Repeat the OGTT only if symptoms develop"
+        "text": "Repeat the 50-g screening test after delivery"
       },
       {
         "id": "D",
-        "text": "Screen every 10 years"
+        "text": "Order a random urine glucose test"
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "A history of gestational diabetes confers increased lifetime risk of type 2 diabetes. After the recommended postpartum 75-g OGTT, lifelong screening for diabetes or prediabetes should continue every 1–3 years, even when the initial postpartum test is normal.",
+      "correctAnswer": "In the common U.S. two-step approach, a nonfasting 50-g, 1-hour glucose challenge is used for screening at 24–28 weeks. A result above the practice's screening threshold (commonly 130, 135, or 140 mg/dL) is followed by a fasting 100-g, 3-hour oral glucose tolerance test for diagnosis. A positive screening test alone does not establish gestational diabetes.",
       "distractors": [
         {
-          "optionId": "B",
-          "whyIncorrect": "A normal postpartum OGTT does not eliminate the increased lifetime risk of type 2 diabetes after GDM."
+          "optionId": "A",
+          "whyIncorrect": "The 50-g challenge is a screening test, not a diagnostic test; diagnosis requires the confirmatory 100-g, 3-hour OGTT in the two-step approach."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Screening should continue at regular intervals even when the patient is asymptomatic."
+          "whyIncorrect": "The abnormal screen requires timely diagnostic testing during pregnancy, not postponement until after delivery."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "A 10-year interval is too long for someone with a history of GDM; the recommended interval is every 1–3 years."
+          "whyIncorrect": "Urine glucose is not a diagnostic substitute for the confirmatory OGTT."
         }
       ]
     },
-    "clinicalPearl": "After GDM, continue lifelong diabetes screening every 1–3 years even when the 4–12-week postpartum OGTT is normal.",
+    "clinicalPearl": "In the two-step GDM approach, a positive 1-hour 50-g glucose challenge is followed by a fasting 100-g, 3-hour OGTT; the screen alone is not diagnostic.",
     "references": [
       {
-        "title": "Standards of Care in Diabetes—2026: Management of Diabetes in Pregnancy",
+        "title": "Gestational Diabetes Mellitus: Screening and Diagnosis",
+        "organization": "American College of Obstetricians and Gynecologists",
+        "year": 2024,
+        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2018/02/gestational-diabetes-mellitus",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Management of Diabetes in Pregnancy: Standards of Care in Diabetes—2026",
         "organization": "American Diabetes Association",
-        "url": "https://diabetesjournals.org/care/issue/49/Supplement_1",
         "year": 2026,
-        "accessedOn": "2026-12-12"
+        "url": "https://doi.org/10.2337/dc26-S015",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "womens-health-pregnancy-pediatrics",
-      "subtopic": "postpartum dysglycemia screening after gestational diabetes",
+      "subtopic": "diagnostic 100-g oral glucose tolerance test after positive 50-g gestational diabetes screen",
       "bodySystems": [
         "reproductive"
       ],
