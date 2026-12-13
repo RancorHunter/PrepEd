@@ -221,3 +221,27 @@ FNP-CV-0022 through FNP-CV-0029.
 - FNP-CV-0029 was checked against the USPSTF one-time ultrasound recommendation for men aged 65–75 years who have ever smoked.
 - FNP-CV-0030 was checked against the 2024 PAD guideline definition of CLTI as chronic (>2 weeks) ischemic rest pain, nonhealing wounds/ulcers, or gangrene attributable to objectively proven arterial occlusive disease.
 
+## Cardiovascular review pass: FNP-CV-0031 through FNP-CV-0040
+
+- Review date: 2026-12-13
+- Scope: item-level review of stems, keyed answers, options, distractor explanations, rationale, clinical pearl, references, and objective overlap.
+- Outcome: 10 questions reviewed; no content correction required in this pass.
+- This is an editorial clinical-content review, not independent sign-off by a licensed clinician.
+
+### Items reviewed
+
+FNP-CV-0031 through FNP-CV-0040.
+
+### Source verification
+
+- FNP-CV-0031 was checked against the 2025 ESC myocarditis/pericarditis guideline: cardiac tamponade requires hospital admission and urgent drainage, without delay in unstable patients.
+- FNP-CV-0032 was checked against ASH venous thromboembolism diagnostic guidance for postoperative unilateral leg swelling and tenderness.
+- FNP-CV-0033 was checked against the 2018 ACC/AHA/HRS bradycardia guideline for symptomatic bradycardia assessment and medication/reversible-cause review.
+- FNP-CV-0034 was checked against current nitroglycerin safety instructions, including seated administration and emergency response for persistent or concerning chest pain.
+- FNP-CV-0035 was checked against the 2023 AF guideline for warfarin use with mechanical valves.
+- FNP-CV-0036 was checked against acute-care hypertension guidance: severe BP elevation with acute neurologic/retinal target-organ injury is a hypertensive emergency requiring monitored hospital treatment.
+- FNP-CV-0037 was checked against the 2015 ACC/AHA/HRS SVT guideline, which recommends vagal maneuvers as first-line acute treatment for stable regular SVT and adenosine if unsuccessful.
+- FNP-CV-0038 was checked against the 2021 AHA scientific statement on viridans-group streptococcal endocarditis prevention; isolated mitral valve prolapse is not an indication for dental prophylaxis.
+- FNP-CV-0039 was checked against the 2024 hypertrophic cardiomyopathy guideline for transthoracic echocardiography in initial evaluation.
+- FNP-CV-0040 was checked against the 2022 AHA/ACC/HFSA guideline, which states SGLT2 inhibitors can reduce HF hospitalizations and cardiovascular mortality in HFpEF irrespective of diabetes status.
+
