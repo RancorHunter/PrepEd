@@ -6423,15 +6423,15 @@
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "The guideline identifies spironolactone or amiloride as potential add-on therapy after maximally tolerated triple therapy."
+          "whyIncorrect": "Using two ACE inhibitors together is not appropriate; it increases adverse effects without improving blood-pressure control."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Combining two ACE inhibitors is not a recommended strategy and increases adverse-effect risk."
+          "whyIncorrect": "Short-acting immediate-release nifedipine used reactively can cause abrupt, excessive blood-pressure reduction and is not a safe chronic strategy."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Short-acting immediate-release nifedipine used reactively can cause abrupt blood pressure reductions and is not the recommended chronic strategy."
+          "whyIncorrect": "A loop diuretic is not the universal fourth-line choice in a patient without a volume-overload indication; spironolactone is preferred and amiloride is a reasonable alternative after optimized triple therapy."
         }
       ]
     },
@@ -6467,7 +6467,7 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -6541,7 +6541,7 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -6571,15 +6571,15 @@
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "This is the combined dietary and activity recommendation in the 2026 guideline."
+          "whyIncorrect": "A high-sodium diet and minimal activity oppose the recommended lifestyle measures for blood-pressure control."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Higher sodium intake and inactivity do not support blood pressure control."
+          "whyIncorrect": "The guideline recommends sodium below 2,300 mg/day, not complete elimination, and more than 120 minutes of activity weekly rather than mandatory high-intensity exercise every day."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "The guideline specifies less than 2,300 mg/day, not complete sodium elimination, and does not require high-intensity exercise daily regardless of patient characteristics."
+          "whyIncorrect": "Supplements do not replace the recommended low-sodium dietary pattern and regular physical activity."
         }
       ]
     },
@@ -6614,49 +6614,49 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-CV-0091",
-    "stem": "A 41-year-old adult without known cardiovascular disease asks whether an inherited lipoprotein risk marker should be checked. The patient has never had a lipoprotein(a) measurement. Which testing approach is recommended by the 2026 ACC/AHA dyslipidemia guideline?",
+    "stem": "A 41-year-old adult has a lipoprotein(a) level of 265 nmol/L. The patient asks what can be done to lower cardiovascular risk. Which counseling is most appropriate?",
     "options": [
       {
         "id": "A",
-        "text": "Measure lipoprotein(a) at least once in adulthood for ASCVD risk assessment"
+        "text": "Treat elevated Lp(a) as a risk-enhancing factor and intensify management of LDL-C and other modifiable ASCVD risks according to the patient's overall risk"
       },
       {
         "id": "B",
-        "text": "Measure lipoprotein(a) monthly in all adults"
+        "text": "Stop statin therapy because statins may not lower Lp(a)"
       },
       {
         "id": "C",
-        "text": "Test only after a myocardial infarction"
+        "text": "Start niacin solely to lower Lp(a), because it is proven to reduce cardiovascular events in this setting"
       },
       {
         "id": "D",
-        "text": "Do not measure lipoprotein(a) because it is not inherited"
+        "text": "Repeat Lp(a) every month and adjust medication based only on that value"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "The 2026 ACC/AHA dyslipidemia guideline recommends measuring lipoprotein(a) concentration at least once in all adults for ASCVD risk assessment. Elevated Lp(a) is a risk-enhancing factor and can support more intensive control of modifiable risk factors, particularly LDL-C.",
+      "correctAnswer": "An Lp(a) concentration of 265 nmol/L is well above the 2026 ACC/AHA risk-enhancing threshold of 125 nmol/L. Lp(a) is largely genetically determined. Management focuses on aggressive control of modifiable risk factors, particularly LDL-C, blood pressure, diabetes, and tobacco exposure, based on overall ASCVD risk. Routine niacin solely to lower Lp(a) is not an evidence-based outcome strategy, and repeated monthly testing is not useful.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "The guideline recommends at least one Lp(a) measurement in all adults for ASCVD risk assessment."
+          "whyIncorrect": "Do not stop an indicated statin because Lp(a) is elevated; LDL-C lowering and overall risk reduction remain important even if statins do not lower Lp(a) itself."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Monthly measurement is not recommended; Lp(a) is largely genetically determined and generally stable."
+          "whyIncorrect": "Niacin is not recommended solely to lower Lp(a) because lowering the laboratory value has not established cardiovascular outcome benefit and adverse effects are relevant."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Testing is useful for risk assessment before a cardiovascular event occurs."
+          "whyIncorrect": "Lp(a) is largely genetically determined and generally stable; monthly measurement is not recommended to guide therapy."
         }
       ]
     },
-    "clinicalPearl": "Measure Lp(a) at least once in adulthood to identify inherited ASCVD risk; optimize modifiable risk factors if elevated.",
+    "clinicalPearl": "For elevated Lp(a), intensify control of LDL-C and other modifiable ASCVD risks; do not stop indicated statins or use niacin solely to lower the Lp(a) number.",
     "references": [
       {
         "title": "2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Dyslipidemia",
@@ -6687,49 +6687,49 @@
         "contentDomain": "assessment"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-CV-0092",
-    "stem": "A 62-year-old with type 2 diabetes and hypertriglyceridemia is receiving maximally tolerated lipid-lowering therapy. LDL-C and non-HDL-C goals have been achieved, but residual atherogenic risk remains a concern. Which additional laboratory assessment is reasonable under the 2026 ACC/AHA dyslipidemia guideline to guide possible treatment intensification?",
+    "stem": "A 62-year-old with type 2 diabetes and hypertension has persistent fasting triglycerides of 230 mg/dL despite lifestyle intervention and maximally tolerated statin therapy. LDL-C is 68 mg/dL. Which additional medication may be considered to reduce ASCVD risk under the 2026 ACC/AHA dyslipidemia guideline?",
     "options": [
       {
         "id": "A",
-        "text": "Apolipoprotein B (apoB) measurement"
+        "text": "Icosapent ethyl 2 g orally twice daily"
       },
       {
         "id": "B",
-        "text": "Monthly lipoprotein(a) measurement"
+        "text": "Gemfibrozil plus the current statin as routine combination therapy"
       },
       {
         "id": "C",
-        "text": "Routine serum troponin testing in an asymptomatic patient"
+        "text": "Niacin as a routine cardiovascular event-reduction therapy"
       },
       {
         "id": "D",
-        "text": "Routine coronary angiography"
+        "text": "Over-the-counter fish oil at an unspecified dose as an equivalent substitute"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "The 2026 ACC/AHA dyslipidemia guideline states that apoB measurement is reasonable in adults receiving lipid-lowering therapy, particularly those with ASCVD, CKM syndrome, type 2 diabetes, and/or elevated triglycerides, to guide decisions about further intensification once LDL-C and/or non-HDL-C goals have been achieved.",
+      "correctAnswer": "For adults aged 50 years or older with diabetes and at least one additional ASCVD risk factor, persistent triglycerides of 150–499 mg/dL, LDL-C below 100 mg/dL, and maximally tolerated statin therapy, the 2026 ACC/AHA guideline states that adding icosapent ethyl may be reasonable to lower ASCVD risk. The recommended prescription dose is 2 g twice daily with food.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "ApoB measurement is reasonable in patients on lipid-lowering therapy with diabetes, CKM syndrome, ASCVD, or elevated triglycerides after LDL-C/non-HDL-C goals are met."
+          "whyIncorrect": "Gemfibrozil is not the routine add-on for ASCVD risk reduction in this setting and can increase statin-associated myopathy risk."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Lp(a) is recommended at least once for risk assessment, not monthly as a routine treatment-intensification test."
+          "whyIncorrect": "Niacin is not recommended as routine add-on therapy to reduce cardiovascular events in statin-treated patients with moderate hypertriglyceridemia."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Troponin is not a routine risk-refinement test in an asymptomatic patient."
+          "whyIncorrect": "Nonprescription fish-oil supplements are not interchangeable with prescription icosapent ethyl; dose, purity, and outcome evidence differ."
         }
       ]
     },
-    "clinicalPearl": "In patients on lipid-lowering therapy with diabetes, CKM syndrome, ASCVD, or elevated triglycerides, apoB can help guide intensification after LDL-C/non-HDL-C goals are reached.",
+    "clinicalPearl": "Consider prescription icosapent ethyl for selected adults ≥50 years with diabetes plus another ASCVD risk factor, TG 150–499 mg/dL, LDL-C <100 mg/dL, and maximally tolerated statin therapy.",
     "references": [
       {
         "title": "2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Dyslipidemia",
@@ -6761,7 +6761,7 @@
         "contentDomain": "assessment"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -6834,12 +6834,12 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "pending_clinical_review"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-CV-0802",
-    "stem": "68-year-old patient with heart failure reports worsening orthopnea, bilateral lower-extremity edema, and a 6-pound weight gain over four days.",
+    "stem": "A 68-year-old patient with heart failure reports worsening orthopnea, bilateral lower-extremity edema, and a 6-pound weight gain over four days. Which physical finding most strongly supports increased cardiac filling pressures and systemic congestion?",
     "options": [
       {
         "id": "A",
@@ -6876,7 +6876,7 @@
         }
       ]
     },
-    "clinicalPearl": "Pending clinical review. Tested objective: heart failure congestion.",
+    "clinicalPearl": "Elevated jugular venous pressure is a key bedside sign of increased right-sided filling pressure and systemic congestion in heart failure.",
     "references": [
       {
         "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
@@ -6907,7 +6907,7 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "pending_clinical_review"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -6916,15 +6916,15 @@
     "options": [
       {
         "id": "A",
-        "text": "Lifestyle modification alone regardless of cardiovascular risk"
+        "text": "Lifestyle modification alone, regardless of cardiovascular risk"
       },
       {
         "id": "B",
-        "text": "Initiate a moderate- to high-intensity statin based on risk assessment and guideline indications"
+        "text": "Offer a high-intensity statin as a reasonable option because diabetes plus hypertension are multiple ASCVD risk factors; individualize through shared decision-making"
       },
       {
         "id": "C",
-        "text": "Begin a fibrate as first-line therapy"
+        "text": "Begin a fibrate as first-line LDL-lowering therapy"
       },
       {
         "id": "D",
@@ -6933,23 +6933,23 @@
     ],
     "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "Diabetes and additional cardiovascular risk factors support statin therapy. The intensity should reflect age, risk factors, established disease, and shared decision-making.",
+      "correctAnswer": "For adults aged 40–75 years with diabetes and no clinical ASCVD, at least moderate-intensity statin therapy is indicated. In those with multiple ASCVD risk factors, including diabetes and hypertension, high-intensity statin therapy is reasonable to achieve at least a 50% LDL-C reduction and an LDL-C goal below 70 mg/dL, with shared decision-making.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "Lifestyle modification is important but may not be sufficient."
+          "whyIncorrect": "Lifestyle measures are essential but do not replace indicated statin therapy in adults aged 40–75 years with diabetes."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Fibrates primarily address selected triglyceride-related indications."
+          "whyIncorrect": "Fibrates primarily address selected triglyceride-related indications and are not first-line LDL-C-lowering therapy for this patient."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Delays appropriate cardiovascular risk management."
+          "whyIncorrect": "Waiting five years would delay guideline-directed primary prevention; lipid response and adherence should be reassessed after treatment initiation or adjustment."
         }
       ]
     },
-    "clinicalPearl": "Pending clinical review. Tested objective: statin therapy in diabetes.",
+    "clinicalPearl": "In adults 40–75 with diabetes, moderate-intensity statin therapy is indicated; high-intensity therapy is reasonable when multiple ASCVD risk factors are present.",
     "references": [
       {
         "title": "2026 ACC/AHA Guideline on the Management of Dyslipidemia",
@@ -6980,7 +6980,7 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "pending_clinical_review"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -7053,49 +7053,49 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "pending_clinical_review"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-CV-0805",
-    "stem": "A 72-year-old patient with atrial fibrillation has a mechanical mitral valve. The patient asks whether apixaban can replace warfarin to avoid frequent INR testing. Which recommendation is most appropriate?",
+    "stem": "A 72-year-old patient with a mechanical mitral valve takes warfarin. The patient asks what INR target is generally recommended to reduce valve thrombosis and embolic risk. Which target is appropriate?",
     "options": [
       {
         "id": "A",
-        "text": "Continue a vitamin K antagonist such as warfarin with appropriate INR monitoring"
+        "text": "INR 1.5 (range 1.0–2.0)"
       },
       {
         "id": "B",
-        "text": "Switch to apixaban because all patients with atrial fibrillation should receive a direct oral anticoagulant"
+        "text": "INR 2.0 (range 1.5–2.5)"
       },
       {
         "id": "C",
-        "text": "Use aspirin alone for stroke prevention"
+        "text": "INR 3.0 (range 2.5–3.5)"
       },
       {
         "id": "D",
-        "text": "Stop anticoagulation because the valve is mechanical"
+        "text": "INR 4.5 (range 4.0–5.0) for every patient"
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "rationale": {
-      "correctAnswer": "Patients with mechanical heart valves require vitamin K antagonist anticoagulation. Direct oral anticoagulants, including apixaban, are not recommended for mechanical prosthetic valves. The target INR depends on valve type, position, and patient risk factors.",
+      "correctAnswer": "The 2020 ACC/AHA valvular heart disease guideline recommends vitamin K antagonist therapy with a target INR of 3.0 (range 2.5–3.5) for patients with a mechanical mitral valve. The target should be confirmed against the specific valve and patient factors by the treating cardiology team.",
       "distractors": [
         {
-          "optionId": "B",
-          "whyIncorrect": "DOACs are not appropriate for mechanical prosthetic valves; trials have shown harm or lack of efficacy compared with warfarin."
+          "optionId": "A",
+          "whyIncorrect": "This is below the recommended therapeutic range and would expose a mechanical mitral valve patient to valve thrombosis and embolism."
         },
         {
-          "optionId": "C",
-          "whyIncorrect": "Aspirin alone does not provide adequate protection against valve thrombosis or cardioembolic stroke."
+          "optionId": "B",
+          "whyIncorrect": "This target is below the guideline-recommended INR target for a mechanical mitral valve."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Mechanical valves carry substantial thrombosis risk without anticoagulation."
+          "whyIncorrect": "An INR target of 4.5 is unnecessarily high for routine management and would substantially increase bleeding risk."
         }
       ]
     },
-    "clinicalPearl": "Use warfarin, not a DOAC, for mechanical prosthetic valves; individualize INR target to valve and risk factors.",
+    "clinicalPearl": "For a mechanical mitral valve, the usual warfarin target is INR 3.0 (range 2.5–3.5).",
     "references": [
       {
         "title": "2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease",
@@ -7126,49 +7126,49 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "pending_clinical_review"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-CV-0806",
-    "stem": "A 60-year-old patient presents with blood pressure of 218/124 mmHg, acute confusion, and new visual disturbances. What is the most appropriate next step?",
+    "stem": "A 60-year-old patient presents with blood pressure of 218/124 mmHg and acute confusion with new visual disturbances. The patient has no acute aortic syndrome, stroke, or other condition requiring a different target. After ICU admission and initiation of monitored therapy, what is the recommended initial blood-pressure reduction?",
     "options": [
       {
         "id": "A",
-        "text": "Prescribe an oral antihypertensive and schedule follow-up in one week"
+        "text": "Lower systolic blood pressure by no more than 25% during the first hour, then if stable to below 160/100 mmHg over the next 2–6 hours"
       },
       {
         "id": "B",
-        "text": "Recommend dietary sodium restriction and home monitoring"
+        "text": "Normalize blood pressure to 120/80 mmHg within 15 minutes"
       },
       {
         "id": "C",
-        "text": "Arrange immediate emergency evaluation for suspected hypertensive emergency"
+        "text": "Lower systolic blood pressure below 120 mmHg in the first hour in every hypertensive emergency"
       },
       {
         "id": "D",
-        "text": "Recheck blood pressure in one month"
+        "text": "Avoid treatment for 24 hours despite acute target-organ injury"
       }
     ],
-    "correctOptionId": "C",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Severe hypertension accompanied by acute neurologic or other target-organ symptoms suggests a hypertensive emergency. The patient needs immediate hospital evaluation and controlled blood pressure management.",
+      "correctAnswer": "For most hypertensive emergencies without a compelling condition such as acute aortic dissection or stroke, the 2025 AHA/ACC guideline recommends reducing systolic blood pressure by no more than 25% within the first hour; if stable, lower it to below 160/100 mmHg over the next 2–6 hours, followed by cautious reduction over the next 24–48 hours. Management requires continuous monitoring and condition-specific individualization.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "Outpatient treatment is unsafe with suspected acute target-organ injury."
+          "optionId": "B",
+          "whyIncorrect": "Rapid normalization can cause cerebral, coronary, and renal hypoperfusion."
         },
         {
-          "optionId": "B",
-          "whyIncorrect": "Lifestyle measures do not address the immediate emergency."
+          "optionId": "C",
+          "whyIncorrect": "A target below 120 mmHg in the first hour is reserved for selected compelling conditions such as acute aortic dissection, not every hypertensive emergency."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Delays potentially lifesaving treatment."
+          "whyIncorrect": "Acute target-organ injury requires immediate monitored treatment; withholding therapy is unsafe."
         }
       ]
     },
-    "clinicalPearl": "Pending clinical review. Tested objective: hypertensive emergency.",
+    "clinicalPearl": "In most hypertensive emergencies without a special condition-specific target, reduce SBP by no more than 25% in the first hour, then to <160/100 mmHg over 2–6 hours if stable.",
     "references": [
       {
         "title": "2025 High Blood Pressure Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults",
@@ -7199,7 +7199,7 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "pending_clinical_review"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -7225,7 +7225,7 @@
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Prosthetic-valve endocarditis and persistent bacteremia with ongoing clinical suspicion warrant transesophageal echocardiography when transthoracic imaging is nondiagnostic. TEE has greater sensitivity for prosthetic-valve vegetations and periannular complications. Continue urgent specialist-directed evaluation; do not delay indicated antimicrobial therapy in an unstable patient.",
+      "correctAnswer": "In suspected prosthetic-valve endocarditis with persistent Staphylococcus aureus bacteremia and a nondiagnostic transthoracic echocardiogram, transesophageal echocardiography is the next study because it is more sensitive for prosthetic-valve vegetations and periannular complications. Obtain urgent specialist input and do not delay indicated antimicrobial therapy.",
       "distractors": [
         {
           "optionId": "B",
@@ -7272,7 +7272,7 @@
         "contentDomain": "assessment"
       }
     },
-    "reviewStatus": "pending_clinical_review"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -7345,49 +7345,49 @@
         "contentDomain": "assessment"
       }
     },
-    "reviewStatus": "pending_clinical_review"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-CV-0852",
-    "stem": "A 58-year-old man has a confirmed acute Stanford type B aortic dissection without rupture, malperfusion, or other complication. Blood pressure is 190/108 mm Hg and heart rate is 112/min. Which initial medical strategy is most appropriate while the patient is monitored in the hospital?",
+    "stem": "A 58-year-old man with an acute type B aortic dissection is receiving monitored anti-impulse therapy. Which new finding would classify the dissection as complicated and prompt urgent evaluation for endovascular or surgical intervention?",
     "options": [
       {
         "id": "A",
-        "text": "Begin IV beta-blockade for impulse control, then add a vasodilator if needed to reach the lowest safe systolic pressure"
+        "text": "New renal or mesenteric malperfusion from branch-vessel obstruction"
       },
       {
         "id": "B",
-        "text": "Begin IV nitroprusside before beta-blockade to rapidly reduce afterload"
+        "text": "Blood pressure and heart rate reach target with IV beta-blockade"
       },
       {
         "id": "C",
-        "text": "Use oral amlodipine alone and arrange outpatient follow-up"
+        "text": "Pain resolves with appropriate analgesia and anti-impulse therapy"
       },
       {
         "id": "D",
-        "text": "Avoid antihypertensive treatment to preserve aortic perfusion"
+        "text": "Stable aortic dimensions on repeat imaging"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Uncomplicated acute type B dissection is initially managed with anti-impulse therapy and close monitored care. IV beta-blockade (such as esmolol or labetalol) reduces heart rate and aortic wall shear stress; add a vasodilator only after rate control if blood pressure remains above target. Analgesia and urgent specialist involvement are also essential.",
+      "correctAnswer": "Branch-vessel occlusion with renal, mesenteric, or limb malperfusion is a defining complication of acute type B aortic dissection and warrants urgent multidisciplinary evaluation for intervention, commonly thoracic endovascular aortic repair when anatomically suitable. Other complications include rupture, extension, progressive aortic enlargement, intractable pain, and uncontrolled hypertension.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "A vasodilator given before beta-blockade can cause reflex tachycardia and increase aortic shear stress."
+          "whyIncorrect": "Achieving blood-pressure and heart-rate targets indicates successful initial medical anti-impulse control rather than a complication."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Oral outpatient monotherapy is inadequate for an acute aortic dissection requiring monitored, titratable treatment."
+          "whyIncorrect": "Pain resolution with therapy supports an uncomplicated course; intractable pain despite treatment is a high-risk or complicated feature."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Blood pressure and impulse control are essential; permissive severe hypertension increases the risk of propagation or rupture."
+          "whyIncorrect": "Stable aortic dimensions do not indicate progression or a complication requiring urgent intervention."
         }
       ]
     },
-    "clinicalPearl": "For acute uncomplicated type B dissection, use monitored anti-impulse therapy: IV beta-blocker first, then add a vasodilator if needed.",
+    "clinicalPearl": "Acute type B dissection with rupture, branch-vessel malperfusion, extension, enlargement, intractable pain, or uncontrolled hypertension requires urgent specialist intervention assessment.",
     "references": [
       {
         "title": "2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease",
@@ -7418,49 +7418,49 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "pending_clinical_review"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-CV-0853",
-    "stem": "A 67-year-old patient presents with progressive exertional dyspnea, fatigue, and a systolic crescendo-decrescendo murmur heard best at the right upper sternal border with radiation to the carotids. Which condition is most likely?",
+    "stem": "A 67-year-old has exertional dyspnea. Echocardiography shows an aortic valve area of 0.9 cm², peak aortic velocity of 4.2 m/s, and mean gradient of 44 mmHg. How should the aortic stenosis be classified?",
     "options": [
       {
         "id": "A",
-        "text": "Aortic stenosis"
+        "text": "Mild aortic stenosis"
       },
       {
         "id": "B",
-        "text": "Mitral stenosis"
+        "text": "Moderate aortic stenosis"
       },
       {
         "id": "C",
-        "text": "Mitral regurgitation"
+        "text": "Severe high-gradient aortic stenosis"
       },
       {
         "id": "D",
-        "text": "Tricuspid regurgitation"
+        "text": "The findings are insufficient to suggest aortic stenosis"
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "rationale": {
-      "correctAnswer": "Aortic stenosis classically produces a systolic ejection murmur at the right upper sternal border that radiates to the carotids. Echocardiography confirms severity and evaluates ventricular function.",
+      "correctAnswer": "Severe high-gradient aortic stenosis is supported by peak aortic velocity at least 4.0 m/s and/or mean gradient at least 40 mmHg, with an aortic valve area typically 1.0 cm² or less. This patient's velocity, gradient, and valve area are all in the severe range.",
       "distractors": [
         {
-          "optionId": "B",
-          "whyIncorrect": "Typically produces a diastolic rumbling murmur at the apex."
+          "optionId": "A",
+          "whyIncorrect": "Mild aortic stenosis has substantially lower velocities and gradients and a larger valve area."
         },
         {
-          "optionId": "C",
-          "whyIncorrect": "Usually produces a holosystolic murmur at the apex radiating toward the axilla."
+          "optionId": "B",
+          "whyIncorrect": "Moderate aortic stenosis generally has peak velocity 3.0–3.9 m/s and mean gradient 20–39 mmHg."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Typically produces a holosystolic murmur at the lower left sternal border that increases with inspiration."
+          "whyIncorrect": "The echocardiographic measurements meet established criteria for severe high-gradient aortic stenosis."
         }
       ]
     },
-    "clinicalPearl": "Pending clinical review. Tested objective: aortic stenosis assessment.",
+    "clinicalPearl": "Severe high-gradient aortic stenosis is characterized by Vmax ≥4.0 m/s or mean gradient ≥40 mmHg, typically with AVA ≤1.0 cm².",
     "references": [
       {
         "title": "2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease",
@@ -7491,12 +7491,12 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "pending_clinical_review"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-CV-0854",
-    "stem": "A 58-year-old patient with hypertension has a blood pressure of 158/96 mmHg despite taking an ACE inhibitor and a thiazide diuretic. Medication adherence is confirmed. Which approach is most appropriate?",
+    "stem": "A 58-year-old patient with hypertension has a blood pressure of 158/96 mmHg despite taking an ACE inhibitor and a thiazide diuretic. Medication adherence and measurement technique are confirmed. Which step best completes standard three-drug combination therapy?",
     "options": [
       {
         "id": "A",
@@ -7517,7 +7517,7 @@
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "A long-acting dihydropyridine calcium channel blocker is a standard component of combination antihypertensive therapy. Before intensification, assess measurement accuracy, adherence, secondary causes, and lifestyle factors.",
+      "correctAnswer": "A long-acting dihydropyridine calcium channel blocker is a standard third component of combination therapy with an ACE inhibitor or ARB and a thiazide-type diuretic. This patient is not yet classified as having resistant hypertension because the usual definition requires uncontrolled BP despite maximally tolerated triple therapy including these classes. Before intensification, assess secondary causes and lifestyle factors.",
       "distractors": [
         {
           "optionId": "B",
@@ -7533,7 +7533,7 @@
         }
       ]
     },
-    "clinicalPearl": "Pending clinical review. Tested objective: resistant hypertension treatment.",
+    "clinicalPearl": "Before labeling hypertension resistant, optimize the standard combination of ACEi/ARB, thiazide-type diuretic, and long-acting dihydropyridine calcium channel blocker.",
     "references": [
       {
         "title": "2025 High Blood Pressure Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults",
@@ -7564,49 +7564,49 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "pending_clinical_review"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-CV-0855",
-    "stem": "A 60-year-old patient presents with unilateral lower-extremity swelling, warmth, and tenderness after a recent prolonged hospitalization. Which condition should be considered first?",
+    "stem": "A 60-year-old patient develops unilateral leg swelling, warmth, and tenderness after a recent prolonged hospitalization. Clinical assessment indicates a high pretest probability for DVT. What is the most appropriate initial diagnostic test?",
     "options": [
       {
         "id": "A",
-        "text": "Deep vein thrombosis"
+        "text": "Compression ultrasonography of the symptomatic lower extremity"
       },
       {
         "id": "B",
-        "text": "Chronic venous insufficiency only"
+        "text": "D-dimer alone to rule out DVT"
       },
       {
         "id": "C",
-        "text": "Plantar fasciitis"
+        "text": "Plain radiography of the lower leg"
       },
       {
         "id": "D",
-        "text": "Peripheral neuropathy"
+        "text": "Venous compression stockings without diagnostic testing"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Recent hospitalization and unilateral swelling with warmth and tenderness raise concern for DVT. Clinical probability assessment and appropriate diagnostic testing, generally compression ultrasonography, are indicated.",
+      "correctAnswer": "In patients with high clinical pretest probability for lower-extremity DVT, compression ultrasonography is the appropriate initial diagnostic study. D-dimer alone should not be used to rule out DVT in a high-probability patient. If the initial proximal ultrasound is negative but suspicion remains high, follow the validated pathway for additional or repeat imaging.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "More commonly causes chronic bilateral edema and skin changes."
+          "whyIncorrect": "A negative D-dimer is not sufficient to exclude DVT in a patient with high pretest probability."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Causes localized heel pain."
+          "whyIncorrect": "Plain radiography does not visualize venous thrombus."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Typically causes sensory abnormalities rather than acute unilateral swelling."
+          "whyIncorrect": "Compression stockings do not establish the diagnosis and should not delay appropriate imaging."
         }
       ]
     },
-    "clinicalPearl": "Pending clinical review. Tested objective: DVT clinical assessment.",
+    "clinicalPearl": "With high pretest probability for lower-extremity DVT, proceed to compression ultrasonography rather than relying on D-dimer alone.",
     "references": [
       {
         "title": "Antithrombotic Therapy for VTE Disease: Second Update of the CHEST Guideline and Expert Panel Report",
@@ -7637,49 +7637,49 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "pending_clinical_review"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-CV-0856",
-    "stem": "A 73-year-old patient with heart failure with reduced ejection fraction has persistent symptoms despite appropriate foundational therapy. Which medication class has demonstrated mortality and hospitalization benefits in eligible patients?",
+    "stem": "A 73-year-old with symptomatic heart failure and an LVEF of 30% is not taking disease-modifying therapy beyond a loop diuretic. Which combination represents the four foundational medication classes of guideline-directed therapy for HFrEF, when tolerated and not contraindicated?",
     "options": [
       {
         "id": "A",
-        "text": "Mineralocorticoid receptor antagonists"
+        "text": "ARNI (or ACE inhibitor/ARB when appropriate), an evidence-based beta blocker, a mineralocorticoid receptor antagonist, and an SGLT2 inhibitor"
       },
       {
         "id": "B",
-        "text": "Nondihydropyridine calcium channel blockers as routine HFrEF therapy"
+        "text": "Loop diuretic, digoxin, nitrate, and aspirin"
       },
       {
         "id": "C",
-        "text": "Chronic NSAID therapy"
+        "text": "Verapamil, diltiazem, a thiazolidinedione, and an NSAID"
       },
       {
         "id": "D",
-        "text": "Class IC antiarrhythmic medications"
+        "text": "A statin, fibrate, aspirin, and a calcium supplement"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Mineralocorticoid receptor antagonists, such as spironolactone or eplerenone, are part of guideline-directed HFrEF treatment for eligible patients with appropriate renal function and potassium levels.",
+      "correctAnswer": "The four foundational medication classes for HFrEF are renin-angiotensin system inhibition preferably with an ARNI (or ACE inhibitor/ARB when ARNI is not feasible), an evidence-based beta blocker, a mineralocorticoid receptor antagonist, and an SGLT2 inhibitor. Initiation and titration should be individualized to blood pressure, renal function, potassium, symptoms, and contraindications.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "These medications may worsen systolic heart failure and are not routine HFrEF therapy."
+          "whyIncorrect": "Loop diuretics relieve congestion but do not replace the four foundational disease-modifying classes; digoxin and nitrates are used only in selected circumstances."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "NSAIDs can worsen fluid retention and renal function."
+          "whyIncorrect": "Nondihydropyridine calcium channel blockers, thiazolidinediones, and NSAIDs may worsen HFrEF and are not foundational disease-modifying therapy."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Class IC agents are generally avoided in significant structural heart disease."
+          "whyIncorrect": "These agents do not constitute guideline-directed foundational HFrEF therapy."
         }
       ]
     },
-    "clinicalPearl": "Pending clinical review. Tested objective: HFrEF mineralocorticoid receptor antagonist eligibility.",
+    "clinicalPearl": "The four HFrEF pillars are ARNI/ACEi/ARB, evidence-based beta blocker, MRA, and SGLT2 inhibitor; loop diuretics treat congestion but are not a substitute.",
     "references": [
       {
         "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
@@ -7710,7 +7710,7 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "pending_clinical_review"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -7783,49 +7783,49 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "pending_clinical_review"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-CV-0946",
-    "stem": "A 63-year-old man presents with fatigue and intermittent chest discomfort when walking uphill. His ECG shows left ventricular hypertrophy. Echocardiography reveals aortic valve area of 0.8 cm², mean gradient of 42 mmHg, and reduced exercise tolerance. Which management approach is most appropriate?",
+    "stem": "A 63-year-old man has exertional dyspnea and an LVEF of 35%. Echocardiography shows an aortic valve area of 0.8 cm² but a mean gradient of only 28 mmHg and peak velocity of 3.3 m/s. Which test is most appropriate to clarify whether this represents true severe low-flow, low-gradient aortic stenosis?",
     "options": [
       {
         "id": "A",
-        "text": "Refer for evaluation for aortic valve replacement"
+        "text": "Low-dose dobutamine stress echocardiography"
       },
       {
         "id": "B",
-        "text": "Reassure the patient that severe aortic stenosis is benign if the blood pressure is normal"
+        "text": "Exercise ECG without imaging"
       },
       {
         "id": "C",
-        "text": "Begin routine high-intensity exercise training without further evaluation"
+        "text": "Coronary artery calcium scoring"
       },
       {
         "id": "D",
-        "text": "Prescribe a vasodilator as definitive treatment"
+        "text": "Repeat resting ECG in six months"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Aortic valve area below 1.0 cm² and mean gradient of at least 40 mmHg are consistent with severe aortic stenosis in the appropriate clinical context. Symptoms such as exertional chest discomfort, dyspnea, syncope, or heart failure indicate clinically significant disease and warrant prompt cardiology evaluation for valve intervention. Options may include surgical or transcatheter aortic valve replacement, depending on anatomy, age, comorbidities, and procedural risk. Why the other options are incorrect:",
+      "correctAnswer": "In suspected low-flow, low-gradient severe aortic stenosis with reduced LVEF, low-dose dobutamine stress testing with echocardiographic or invasive hemodynamic measurements is reasonable to further define valve severity and assess contractile reserve. It helps distinguish true severe stenosis from pseudo-severe stenosis.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Symptomatic severe aortic stenosis carries substantial morbidity and mortality without intervention."
+          "whyIncorrect": "Exercise ECG does not resolve the discordance between valve area and transvalvular gradient in low-flow, low-gradient aortic stenosis."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Unsupervised strenuous exercise may be dangerous in symptomatic severe aortic stenosis."
+          "whyIncorrect": "Coronary calcium scoring evaluates coronary atherosclerotic burden and does not establish aortic valve severity."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Medication cannot correct the fixed mechanical obstruction and is not definitive treatment."
+          "whyIncorrect": "A resting ECG cannot clarify the hemodynamic severity of aortic stenosis; the patient needs targeted valve assessment."
         }
       ]
     },
-    "clinicalPearl": "Pending clinical review. Tested objective: symptomatic severe aortic stenosis.",
+    "clinicalPearl": "For suspected low-flow, low-gradient severe AS with reduced LVEF, use low-dose dobutamine stress echocardiography to clarify true versus pseudo-severe disease.",
     "references": [
       {
         "title": "2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease",
@@ -7856,12 +7856,12 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "pending_clinical_review"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-CV-0997",
-    "stem": "A 64-year-old man presents with gradually progressive shortness of breath and fatigue. He reports that his symptoms worsen when lying flat and that he has begun sleeping with three pillows. Examination reveals elevated jugular venous pressure and bilateral lower-extremity edema. Which diagnostic test is most appropriate to evaluate suspected heart failure when the diagnosis is uncertain?",
+    "stem": "A 64-year-old man presents with gradually progressive shortness of breath and fatigue, orthopnea requiring three pillows, elevated jugular venous pressure, and bilateral lower-extremity edema. The diagnosis of heart failure remains uncertain. Which initial test is most appropriate to support the evaluation?",
     "options": [
       {
         "id": "A",
@@ -7929,7 +7929,7 @@
         "contentDomain": "assessment"
       }
     },
-    "reviewStatus": "pending_clinical_review"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -8002,6 +8002,6 @@
         "contentDomain": "evaluation"
       }
     },
-    "reviewStatus": "pending_clinical_review"
+    "reviewStatus": "clinically_reviewed"
   }
 ]
