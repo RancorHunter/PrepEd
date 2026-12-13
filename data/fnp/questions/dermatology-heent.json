@@ -1691,56 +1691,63 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-DH-0024",
-    "stem": "A 6-year-old has patchy scalp scaling, broken hairs, focal alopecia, and posterior cervical lymphadenopathy. Potassium hydroxide examination supports dermatophyte infection of the scalp. Which treatment is required?",
+    "stem": "A 68-year-old with poorly controlled diabetes has severe, persistent nocturnal otalgia, purulent otorrhea, granulation tissue in the external auditory canal, and new facial weakness. Which action is most appropriate?",
     "options": [
       {
         "id": "A",
-        "text": "Topical clotrimazole alone"
+        "text": "Treat as uncomplicated swimmer's ear with routine topical drops and no further evaluation"
       },
       {
         "id": "B",
-        "text": "An oral systemic antifungal such as terbinafine or griseofulvin, with antifungal shampoo as an adjunct"
+        "text": "Arrange urgent emergency/ENT evaluation for necrotizing otitis externa, imaging and culture, and systemic antipseudomonal therapy"
       },
       {
         "id": "C",
-        "text": "Topical corticosteroid monotherapy"
+        "text": "Use oral amoxicillin alone for 5 days"
       },
       {
         "id": "D",
-        "text": "Oral antibiotics for six weeks"
+        "text": "Irrigate the ear canal forcefully and discharge"
       }
     ],
     "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "Tinea capitis involves the hair shaft and follicle, so topical therapy alone is insufficient. Current guidance recommends systemic antifungal treatment selected according to the likely or identified dermatophyte; adjunctive antifungal shampoo may reduce spore transmission.",
+      "correctAnswer": "Severe persistent otalgia (often worse at night), granulation tissue, diabetes or immunocompromise, and cranial neuropathy raise concern for necrotizing (malignant) otitis externa with skull-base osteomyelitis. This is a potentially life-threatening invasive infection requiring urgent ENT/infectious-disease assessment, culture, imaging to define extent, and prolonged systemic antipseudomonal therapy. Do not manage as uncomplicated otitis externa.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "Topical antifungal agents do not adequately penetrate the hair follicle and are not sufficient as monotherapy for tinea capitis."
+          "whyIncorrect": "Topical therapy alone is inadequate when invasive infection, skull-base involvement, or cranial neuropathy is suspected."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "A topical corticosteroid alone does not treat the dermatophyte infection and may obscure or worsen infection."
+          "whyIncorrect": "Amoxicillin does not reliably cover Pseudomonas aeruginosa, a major pathogen in necrotizing otitis externa, and short-course oral therapy is inadequate."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Antibiotics do not treat dermatophytes and are reserved only for a documented secondary bacterial infection."
+          "whyIncorrect": "Forceful irrigation can cause trauma and does not treat invasive infection; urgent specialist evaluation is required."
         }
       ]
     },
-    "clinicalPearl": "Tinea capitis requires systemic antifungal therapy; shampoo may reduce transmission but does not replace oral treatment.",
+    "clinicalPearl": "Severe nocturnal otalgia, canal granulation, diabetes/immunocompromise, or cranial neuropathy suggests necrotizing otitis externa; arrange urgent ENT evaluation, imaging/culture, and systemic antipseudomonal treatment.",
     "references": [
       {
-        "title": "Consensus-based Guideline on Tinea Capitis",
-        "organization": "German Dermatological Society",
-        "url": "https://doi.org/10.1111/ddg.70395x",
-        "year": 2026,
-        "accessedOn": "2026-12-09"
+        "title": "Necrotizing (Malignant) External Otitis: Clinical Practice Guideline and Review",
+        "organization": "American Academy of Otolaryngology–Head and Neck Surgery",
+        "year": 2025,
+        "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Necrotizing Otitis Externa",
+        "organization": "Merck Manual Professional Edition",
+        "year": 2025,
+        "url": "https://www.merckmanuals.com/professional/ear-nose-and-throat-disorders/external-ear-disorders/necrotizing-otitis-externa",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "dermatology-heent",
-      "subtopic": "systemic treatment of tinea capitis",
+      "subtopic": "recognition and urgent management of necrotizing otitis externa",
       "bodySystems": [
         "dermatology",
         "infectious"
