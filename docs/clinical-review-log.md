@@ -245,3 +245,26 @@ FNP-CV-0031 through FNP-CV-0040.
 - FNP-CV-0039 was checked against the 2024 hypertrophic cardiomyopathy guideline for transthoracic echocardiography in initial evaluation.
 - FNP-CV-0040 was checked against the 2022 AHA/ACC/HFSA guideline, which states SGLT2 inhibitors can reduce HF hospitalizations and cardiovascular mortality in HFpEF irrespective of diabetes status.
 
+## Cardiovascular review pass: FNP-CV-0041 through FNP-CV-0050
+
+- Review date: 2026-12-13
+- Scope: item-level review of stems, keyed answers, options, distractor explanations, rationale, clinical pearl, references, and objective overlap.
+- Outcome: 10 questions reviewed; no content correction required in this pass.
+- This is an editorial clinical-content review, not independent sign-off by a licensed clinician.
+
+### Items reviewed
+
+FNP-CV-0041 through FNP-CV-0050.
+
+### Source verification
+
+- FNP-CV-0041 was checked against the 2017 ACC/AHA/HRS syncope guideline for initial history, physical examination, orthostatic measurements, and resting ECG.
+- FNP-CV-0042 was checked against the 2015 ACC/AHA/HRS SVT guideline for stable pre-excited AF: procainamide or ibutilide; avoid AV-nodal blockers.
+- FNP-CV-0043 was checked against the 2023 AF guideline, which recommends anticoagulation for atrial flutter according to the same thromboembolic risk profile used for AF.
+- FNP-CV-0044 was checked against the 2022 ESC ventricular arrhythmia guideline for avoiding QT-prolonging drugs and correcting electrolyte abnormalities in congenital long QT syndrome.
+- FNP-CV-0045 and FNP-CV-0047 were checked against the 2025 ACS guideline: refer eligible patients to outpatient cardiac rehabilitation before discharge; default DAPT after ACS is at least 12 months when bleeding risk is not high, with individualized alternatives when indicated.
+- FNP-CV-0046 was checked against the 2023 AF guideline for immediate synchronized cardioversion when AF with rapid ventricular response causes hemodynamic instability.
+- FNP-CV-0048 was checked against the 2021 AHA/ACC chest pain guideline for CCTA or stress imaging in intermediate-to-high risk stable chest pain without known CAD.
+- FNP-CV-0049 was checked against the 2025 ESC myocarditis/pericarditis guideline for aspirin or NSAID plus colchicine as initial treatment for uncomplicated acute pericarditis.
+- FNP-CV-0050 was checked against the 2026 ACC/AHA dyslipidemia guideline: for persistent TG 500–999 mg/dL despite dietary intervention, a fibrate or prescription omega-3 fatty acid is reasonable to lower TG and reduce pancreatitis risk; fenofibrate is preferred over gemfibrozil with statins because of fewer interactions and lower myopathy risk.
+
