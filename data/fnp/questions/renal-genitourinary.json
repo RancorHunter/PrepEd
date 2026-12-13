@@ -2962,56 +2962,63 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-RGU-0041",
-    "stem": "A 44-year-old woman has had three calcium oxalate kidney stones in 2 years. She has no heart failure, cirrhosis, or other condition requiring fluid restriction. Which preventive recommendation is most appropriate?",
+    "stem": "A 45-year-old with recurrent calcium oxalate stones has a 24-hour urine citrate of 240 mg/day, consistent with hypocitraturia. Serum potassium is 4.1 mmol/L and eGFR is 85 mL/min/1.73 m². Which preventive medication is most appropriate?",
     "options": [
       {
         "id": "A",
-        "text": "Limit total fluid intake to less than 1 L daily to reduce urinary mineral delivery"
+        "text": "Potassium citrate to increase urinary citrate and reduce calcium oxalate crystallization"
       },
       {
         "id": "B",
-        "text": "Avoid dietary calcium completely to prevent calcium oxalate crystallization"
+        "text": "Chronic antibiotic prophylaxis"
       },
       {
         "id": "C",
-        "text": "Increase sodium intake to promote urinary calcium excretion and dilute the urine"
+        "text": "High-dose calcium restriction as the only preventive therapy"
       },
       {
         "id": "D",
-        "text": "Maintain generous fluid intake, preferably water, sufficient to produce more than 2.5 L of urine per 24 hours"
+        "text": "Loop diuretic therapy to increase urinary calcium excretion"
       }
     ],
-    "correctOptionId": "D",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "The European Association of Urology recommends generous fluid intake, preferably water, to achieve a 24-hour urine volume greater than 2.5 L as a strong general measure to reduce stone recurrence. Fluid goals should be individualized when comorbidities or fluid restrictions are present.",
+      "correctAnswer": "Hypocitraturia is a risk factor for calcium stone formation because citrate binds urinary calcium and inhibits crystal formation. Potassium citrate is recommended for recurrent calcium stone formers with low urinary citrate when kidney function and serum potassium permit. Monitor serum potassium, renal function, and urine pH after initiation; use caution in patients at risk for hyperkalemia or with advanced CKD.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "Fluid restriction concentrates the urine and increases the risk of recurrent stone formation in a patient without a medical indication for restriction."
-        },
-        {
           "optionId": "B",
-          "whyIncorrect": "Complete dietary calcium avoidance is not recommended; normal dietary calcium intake is generally maintained, while other dietary risks are addressed."
+          "whyIncorrect": "Antibiotics do not prevent calcium oxalate stones in the absence of a urease-producing infection or another infectious indication."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "High sodium intake is not a stone-prevention strategy and can increase urinary calcium excretion; it may worsen calcium-stone risk."
+          "whyIncorrect": "Severe dietary calcium restriction can increase intestinal oxalate absorption and worsen calcium oxalate stone risk; maintain normal dietary calcium and address the specific metabolic abnormality."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Loop diuretics increase urinary calcium excretion and are not used to prevent recurrent calcium stones; thiazides may be considered in selected hypercalciuria."
         }
       ]
     },
-    "clinicalPearl": "For recurrent stone prevention, aim for a 24-hour urine volume above 2.5 L when clinically safe; water is the preferred fluid.",
+    "clinicalPearl": "For recurrent calcium stones with hypocitraturia, consider potassium citrate when renal function and serum potassium allow; monitor potassium, kidney function, and urine pH.",
     "references": [
+      {
+        "title": "Medical Management of Kidney Stones: AUA Guideline (2026), Part II: Pharmacologic Prevention",
+        "organization": "American Urological Association",
+        "url": "https://doi.org/10.1097/JU.0000000000005228",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
       {
         "title": "EAU Guidelines on Urolithiasis: Metabolic Evaluation and Recurrence Prevention",
         "organization": "European Association of Urology",
         "url": "https://uroweb.org/guidelines/urolithiasis/chapter/metabolic-evaluation-and-recurrence-prevention",
         "year": 2026,
-        "accessedOn": "2026-12-09"
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "renal-genitourinary",
-      "subtopic": "fluid target for recurrent calcium nephrolithiasis prevention",
+      "subtopic": "potassium citrate for hypocitraturia in recurrent calcium nephrolithiasis",
       "bodySystems": [
         "genitourinary-and-renal"
       ],
