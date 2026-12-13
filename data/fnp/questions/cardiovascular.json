@@ -5274,7 +5274,7 @@
         "contentDomain": "assessment"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -5348,7 +5348,7 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -5422,7 +5422,7 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -5496,7 +5496,7 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -5570,7 +5570,7 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -5643,7 +5643,7 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -5718,7 +5718,7 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -5792,7 +5792,7 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -5872,7 +5872,7 @@
         "contentDomain": "evaluation"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -5945,49 +5945,49 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-CV-0082",
-    "stem": "A 32-year-old asymptomatic adult is the first-degree relative of a patient with hypertrophic cardiomyopathy. No familial pathogenic variant has been identified. According to the 2024 AHA/ACC guideline, which clinical screening plan is most appropriate?",
+    "stem": "A 32-year-old asymptomatic adult is the first-degree relative of a patient with hypertrophic cardiomyopathy. Genetic testing in the affected family member identified a pathogenic MYBPC3 variant. What is the most appropriate next step for this relative?",
     "options": [
       {
         "id": "A",
-        "text": "No cardiac screening is needed unless the relative develops exertional symptoms"
+        "text": "Begin annual coronary angiography"
       },
       {
         "id": "B",
-        "text": "Obtain a 12-lead ECG and transthoracic echocardiogram now, then repeat clinical screening every 3 to 5 years in adulthood or sooner if clinical status changes"
+        "text": "Offer targeted testing for the known familial MYBPC3 variant with genetic counseling"
       },
       {
         "id": "C",
-        "text": "Obtain a cardiac MRI every year as the only screening test"
+        "text": "Order an unrelated broad cardiomyopathy panel without testing for the known familial variant"
       },
       {
         "id": "D",
-        "text": "Obtain a single ECG now and discontinue screening if it is normal"
+        "text": "Do not offer genetic testing because the relative has no symptoms"
       }
     ],
     "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "The 2024 AHA/ACC multisociety guideline recommends clinical screening of first-degree relatives of patients with HCM using ECG and transthoracic echocardiography. For asymptomatic adults, repeat ECG and echocardiographic screening every 3 to 5 years is recommended, with earlier reassessment if symptoms develop or family circumstances warrant.",
+      "correctAnswer": "When a pathogenic or likely pathogenic variant has been identified in the affected proband, the 2024 AHA/ACC multisociety HCM guideline supports cascade genetic testing of at-risk relatives for the known familial variant, with appropriate pre- and post-test genetic counseling. Relatives who carry the variant require clinical evaluation and ongoing surveillance; relatives who test negative for the established familial variant can generally be released from serial HCM screening, unless new family information changes the assessment.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "HCM can develop later in life in an initially phenotype-negative relative; screening should begin when HCM is diagnosed in a family member rather than waiting for symptoms."
+          "whyIncorrect": "Coronary angiography does not identify inherited HCM and is not a screening test for an asymptomatic relative."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Cardiac MRI can be useful when echocardiography is inconclusive or for selected clinical questions, but it is not recommended as the sole routine screening test every year."
+          "whyIncorrect": "Targeted testing for the known familial pathogenic variant is the most informative and efficient initial genetic approach; an unrelated broad panel is not the preferred first step."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "A single normal ECG does not exclude future phenotypic expression; periodic ECG and echocardiographic screening are recommended."
+          "whyIncorrect": "Absence of symptoms does not remove the indication to offer cascade testing when a pathogenic familial variant is known."
         }
       ]
     },
-    "clinicalPearl": "Screen first-degree relatives of patients with HCM using ECG and transthoracic echocardiography; asymptomatic adults generally repeat screening every 3 to 5 years.",
+    "clinicalPearl": "When a pathogenic HCM variant is identified in the proband, offer first-degree relatives targeted cascade testing with genetic counseling; variant-positive relatives need clinical surveillance.",
     "references": [
       {
         "title": "2024 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy",
@@ -6018,7 +6018,7 @@
         "contentDomain": "assessment"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -6099,49 +6099,49 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-CV-0084",
-    "stem": "A 36-year-old presents with sharp pleuritic chest pain that improves when leaning forward. Examination reveals a pericardial friction rub, and ECG shows diffuse ST-segment elevation with PR depression. Troponin is normal, renal function is normal, and there is no contraindication to anti-inflammatory therapy. What is the preferred initial treatment for a first episode of acute pericarditis?",
+    "stem": "A 36-year-old presents with pleuritic chest pain and a pericardial friction rub. Echocardiography shows a large pericardial effusion measuring 24 mm. Temperature is 38.6°C, but blood pressure is stable and there is no tamponade. What is the most appropriate disposition?",
     "options": [
       {
         "id": "A",
-        "text": "A full anti-inflammatory dose of an NSAID or aspirin plus colchicine, with proton pump inhibitor gastroprotection when an NSAID is used"
+        "text": "Manage as uncomplicated pericarditis with routine outpatient follow-up"
       },
       {
         "id": "B",
-        "text": "High-dose systemic corticosteroid monotherapy as first-line treatment"
+        "text": "Admit for urgent etiologic evaluation, monitoring, and specialist-guided management because high-risk features are present"
       },
       {
         "id": "C",
-        "text": "Empiric broad-spectrum antibiotics for 14 days"
+        "text": "Discharge with anticoagulation to prevent constriction"
       },
       {
         "id": "D",
-        "text": "Therapeutic anticoagulation to prevent pericardial constriction"
+        "text": "Prescribe antibiotics to every patient with pericarditis without further evaluation"
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "The 2025 ESC guideline identifies full anti-inflammatory doses of aspirin or an NSAID plus colchicine as the mainstay of treatment for a first episode of acute pericarditis. A proton pump inhibitor is recommended for gastroprotection when an NSAID is used. Corticosteroids are generally reserved for patients with contraindications to NSAIDs or specific indications, or as an add-on for incomplete response.",
+      "correctAnswer": "A large pericardial effusion greater than 20 mm and fever above 38°C are major high-risk features in acute pericarditis. These findings warrant hospital admission for etiologic evaluation, monitoring for progression or tamponade, and specialist-guided treatment rather than routine outpatient management.",
       "distractors": [
         {
-          "optionId": "B",
-          "whyIncorrect": "Corticosteroids are not preferred first-line monotherapy when NSAIDs can be used; they are reserved for selected situations and may increase recurrence risk."
+          "optionId": "A",
+          "whyIncorrect": "Outpatient management is reserved for patients without high-risk features; this patient has both fever above 38°C and a large effusion."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Most first episodes of acute pericarditis are treated with anti-inflammatory therapy; antibiotics are indicated only when a bacterial cause is identified or strongly suspected."
+          "whyIncorrect": "Anticoagulation is not routine treatment for acute pericarditis and does not prevent constriction; it may increase concern for hemorrhagic effusion in selected patients."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Anticoagulation is not routine treatment for uncomplicated acute pericarditis and may increase concern for hemorrhagic pericardial effusion in selected patients."
+          "whyIncorrect": "Most acute pericarditis is not bacterial; antibiotics should be directed by evidence of a bacterial cause rather than prescribed universally."
         }
       ]
     },
-    "clinicalPearl": "Treat a first episode of acute pericarditis with full-dose aspirin or an NSAID plus colchicine; add PPI gastroprotection with NSAIDs and reserve corticosteroids for selected indications.",
+    "clinicalPearl": "Admit acute pericarditis with high-risk features such as fever >38°C or a large effusion >20 mm for etiologic evaluation and monitoring.",
     "references": [
       {
         "title": "2025 ESC Guidelines for the management of myocarditis and pericarditis",
@@ -6173,7 +6173,7 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -6246,7 +6246,7 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -6320,7 +6320,7 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -6358,7 +6358,7 @@
         },
         {
           "optionId": "D",
-          "whyIncorrect": "The readings should be separated by at least 30 seconds and averaged, not taken five seconds apart with the highest selected."
+          "whyIncorrect": "Standing while talking does not follow standardized office blood-pressure technique; the patient should be seated quietly with back supported, feet flat, and the arm supported at heart level."
         }
       ]
     },
@@ -6393,7 +6393,7 @@
         "contentDomain": "assessment"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
