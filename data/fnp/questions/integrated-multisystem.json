@@ -782,56 +782,63 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-IMS-0011",
-    "stem": "A 76-year-old taking chlorthalidone presents with acute confusion and nausea. Serum sodium is 118 mEq/L and measured serum osmolality is low. Which action is most appropriate?",
+    "stem": "A 76-year-old taking chlorthalidone has had two days of diarrhea and poor oral intake. The patient reports nausea and dizziness when standing. Blood pressure falls on standing, mucous membranes are dry, serum sodium is 126 mEq/L, serum osmolality is low, urine sodium is 12 mEq/L, and urine osmolality is 450 mOsm/kg. What is the most appropriate initial management?",
     "options": [
       {
         "id": "A",
-        "text": "Recommend increased free-water intake at home"
+        "text": "Hold chlorthalidone, restore intravascular volume with isotonic saline, and monitor sodium and volume status closely"
       },
       {
         "id": "B",
-        "text": "Arrange routine outpatient repeat testing in one month"
+        "text": "Increase chlorthalidone to promote free-water excretion"
       },
       {
         "id": "C",
-        "text": "Arrange emergency hospital treatment for severe symptomatic hyponatremia, including carefully monitored hypertonic saline when indicated"
+        "text": "Give a large bolus of hypotonic fluid"
       },
       {
         "id": "D",
-        "text": "Give a large unmonitored bolus of hypotonic intravenous fluid"
+        "text": "Restrict all fluids and continue chlorthalidone without reassessment"
       }
     ],
-    "correctOptionId": "C",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Severe symptomatic hyponatremia with confusion and sodium below 125 mEq/L is a medical emergency. Hospital treatment may require 3% hypertonic saline with frequent sodium monitoring and careful limits on correction to reduce the risk of osmotic demyelination.",
+      "correctAnswer": "The patient has hypotonic hyponatremia with clinical volume depletion, recent gastrointestinal losses, low urine sodium, and thiazide exposure. Stop the thiazide, restore circulating volume with isotonic saline, address ongoing losses, and monitor serum sodium closely because correction may accelerate once volume is restored and the diuretic is stopped. Review the need for future thiazide therapy and recheck electrolytes.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "Increasing free-water intake can worsen hypotonic hyponatremia."
+          "optionId": "B",
+          "whyIncorrect": "Continuing or increasing the thiazide can worsen sodium loss and volume depletion."
         },
         {
-          "optionId": "B",
-          "whyIncorrect": "Confusion with sodium of 118 mEq/L requires emergency evaluation, not delayed outpatient testing."
+          "optionId": "C",
+          "whyIncorrect": "Hypotonic fluid would further lower serum sodium and worsen hyponatremia."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Hypotonic fluid can further lower serum sodium, and correction must be controlled and closely monitored."
+          "whyIncorrect": "Fluid restriction is not the initial treatment for hypovolemic hyponatremia; volume restoration and stopping the precipitating diuretic are priorities."
         }
       ]
     },
-    "clinicalPearl": "Confusion with severe hyponatremia requires emergency evaluation and controlled correction; avoid overly rapid sodium rises.",
+    "clinicalPearl": "For hypovolemic hyponatremia associated with thiazide use and GI losses, stop the thiazide, give isotonic saline, and monitor sodium closely during volume restoration.",
     "references": [
       {
-        "title": "Diagnosis and Management of Sodium Disorders: Hyponatremia and Hypernatremia",
-        "organization": "American Academy of Family Physicians",
-        "url": "https://www.aafp.org/afp/2023/1100/sodium-disorders-hyponatremia-hypernatremia",
-        "year": 2023,
-        "accessedOn": "2026-12-09"
+        "title": "Clinical Practice Guideline on Diagnosis and Treatment of Hyponatraemia",
+        "organization": "European Society of Endocrinology, European Society of Intensive Care Medicine, and European Renal Association",
+        "year": 2014,
+        "url": "https://doi.org/10.1530/EJE-13-1020",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Thiazide-Associated Hyponatremia in the Elderly: What the Clinician Needs to Know",
+        "organization": "Journal of Geriatric Cardiology",
+        "year": 2016,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4854958/",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "integrated-multisystem",
-      "subtopic": "severe symptomatic hyponatremia emergency management",
+      "subtopic": "hypovolemic thiazide-associated hyponatremia management",
       "bodySystems": [
         "renal",
         "neurological"
@@ -856,56 +863,63 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-IMS-0012",
-    "stem": "An 82-year-old with CKD takes a diuretic, an alpha blocker, and several antihypertensives. The patient reports near-syncope on standing and has a 24-mm Hg systolic pressure drop after standing. What is the best next step?",
+    "stem": "An 82-year-old with stage 4 CKD (eGFR 18 mL/min/1.73 m²) takes gabapentin 600 mg three times daily for neuropathic pain. The patient develops new confusion, multifocal myoclonus, and gait instability after a recent decline in renal function. Which medication-related problem is most likely?",
     "options": [
       {
         "id": "A",
-        "text": "Review volume status and medications as contributors to orthostatic hypotension and individualize the regimen"
+        "text": "Gabapentin accumulation from reduced renal clearance causing neurotoxicity; hold or reduce the dose and reassess using renal-adjusted dosing"
       },
       {
         "id": "B",
-        "text": "Add another antihypertensive immediately"
+        "text": "Gabapentin withdrawal caused by taking the prescribed dose"
       },
       {
         "id": "C",
-        "text": "Recommend strict bed rest"
+        "text": "Serotonin syndrome from gabapentin monotherapy"
       },
       {
         "id": "D",
-        "text": "Ignore the finding because it is common in older adults"
+        "text": "An expected therapeutic effect that requires a higher dose"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Symptomatic orthostatic hypotension in a patient taking multiple medications warrants assessment of volume status and review of agents that may contribute, including diuretics and alpha blockers. Adjust therapy to balance fall risk and cardiovascular protection.",
+      "correctAnswer": "Gabapentin is eliminated primarily by the kidneys. In advanced CKD or acute decline in renal function, standard doses can accumulate and cause somnolence, confusion, ataxia, and myoclonus. Hold or reduce the medication while evaluating the patient, then restart only if indicated at a dose and interval adjusted to current renal function. Assess for other causes of encephalopathy and fall risk.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Additional antihypertensive therapy may worsen symptomatic hypotension."
+          "whyIncorrect": "The patient is taking the medication as prescribed and has symptoms consistent with accumulation rather than withdrawal."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Bed rest worsens deconditioning and does not address the cause."
+          "whyIncorrect": "Gabapentin alone is not a serotonergic drug and does not cause serotonin syndrome through that mechanism."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Symptomatic orthostatic hypotension is clinically important and may be modifiable."
+          "whyIncorrect": "Confusion, myoclonus, and gait instability are adverse effects suggesting toxicity, not a reason to increase the dose."
         }
       ]
     },
-    "clinicalPearl": "In older adults with orthostasis and polypharmacy, review volume status and medication burden before intensifying blood-pressure treatment.",
+    "clinicalPearl": "Gabapentin is renally cleared; new confusion, ataxia, or myoclonus after renal decline should prompt dose reduction/holding and renal-adjusted dosing.",
     "references": [
       {
-        "title": "Orthostatic Hypotension in Adults",
-        "organization": "AAFP",
-        "url": "https://www.aafp.org/pubs/afp/issues/2022/0100/p39.html",
-        "year": 2022,
-        "accessedOn": "2026-12-09"
+        "title": "Neurontin (gabapentin) Prescribing Information",
+        "organization": "U.S. Food and Drug Administration",
+        "year": 2025,
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020235s074,020882s057,021129s056lbl.pdf",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "organization": "Kidney Disease: Improving Global Outcomes",
+        "year": 2024,
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "integrated-multisystem",
-      "subtopic": "orthostatic hypotension and polypharmacy",
+      "subtopic": "gabapentin neurotoxicity from renal accumulation in advanced CKD",
       "bodySystems": [
         "cardiovascular",
         "renal",
@@ -1312,70 +1326,70 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-IMS-0018",
-    "stem": "A 46-year-old taking sertraline is prescribed linezolid for a resistant skin infection. Two days later, the patient develops agitation, diaphoresis, diarrhea, a temperature of 38.6°C (101.5°F), brisk reflexes, and inducible ankle clonus. Which diagnosis best explains this presentation?",
+    "stem": "A 24-year-old receives intravenous metoclopramide for migraine-associated nausea. Within 30 minutes, the patient develops painful neck twisting, jaw tightness, and upward deviation of the eyes but remains alert and has no fever or autonomic instability. Which adverse reaction is most likely, and what is the appropriate treatment?",
     "options": [
       {
         "id": "A",
-        "text": "Neuroleptic malignant syndrome"
+        "text": "Acute dystonic reaction; stop metoclopramide and administer diphenhydramine or benztropine"
       },
       {
         "id": "B",
-        "text": "Serotonin syndrome associated with the linezolid-sertraline interaction"
+        "text": "Neuroleptic malignant syndrome; administer oral acetaminophen only"
       },
       {
         "id": "C",
-        "text": "Anticholinergic toxicity"
+        "text": "Serotonin syndrome; continue metoclopramide and add an SSRI"
       },
       {
         "id": "D",
-        "text": "An uncomplicated infection-related fever without a medication toxidrome"
+        "text": "Anticholinergic toxicity; administer another anticholinergic medication only after discharge"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Linezolid can interact with serotonergic medicines, including SSRIs, and the FDA prescribing information warns about serotonin syndrome with concomitant use. The recent drug interaction, agitation, diaphoresis, hyperthermia, hyperreflexia, and inducible clonus support serotonin toxicity. Inducible clonus with agitation or diaphoresis after a high-risk serotonergic drug interaction is a recognized clinical diagnostic pattern; the diagnosis remains clinical and alternative causes should also be assessed.",
+      "correctAnswer": "Metoclopramide blocks dopamine receptors and can cause an acute dystonic reaction, often within hours of administration. Torticollis, jaw spasm, and oculogyric crisis with preserved consciousness and no hyperthermia are characteristic. Stop the offending medication and treat promptly with diphenhydramine or benztropine; observe for resolution and assess for airway involvement if symptoms affect the tongue, jaw, or larynx.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "Neuroleptic malignant syndrome is usually associated with dopamine-antagonist exposure and prominent generalized rigidity; the serotonergic drug interaction with clonus and hyperreflexia favors serotonin toxicity."
+          "optionId": "B",
+          "whyIncorrect": "Neuroleptic malignant syndrome typically develops with hyperthermia, generalized rigidity, autonomic instability, and altered mental status rather than isolated acute dystonia."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Anticholinergic toxicity more often causes dry skin and mucosa, urinary retention, and reduced bowel sounds; diaphoresis, diarrhea, and clonus do not fit that pattern."
+          "whyIncorrect": "Serotonin syndrome is associated with serotonergic exposure and features clonus, hyperreflexia, agitation, and autonomic findings; metoclopramide-induced dystonia is more likely here."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Infection can cause fever and systemic symptoms, but it does not adequately explain the timing after a linezolid-sertraline interaction and the neuromuscular findings. Infection should still be assessed when clinically indicated."
+          "whyIncorrect": "The presentation is an acute dopamine-blockade dystonic reaction; diphenhydramine or benztropine is appropriate treatment, not delayed outpatient management."
         }
       ]
     },
-    "clinicalPearl": "Clonus and hyperreflexia after a serotonergic drug interaction are important clues to serotonin toxicity; assess promptly for progression and other causes of fever.",
+    "clinicalPearl": "Metoclopramide can cause acute dystonia (torticollis, jaw spasm, oculogyric crisis); stop the drug and treat with diphenhydramine or benztropine.",
     "references": [
       {
-        "title": "Linezolid Injection Prescribing Information, section 5.3: Serotonin Syndrome",
-        "organization": "U.S. Food and Drug Administration",
-        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/206473s013lbl.pdf",
+        "title": "Metoclopramide Prescribing Information",
+        "organization": "U.S. National Library of Medicine, DailyMed",
         "year": 2026,
-        "accessedOn": "2026-12-09"
+        "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=metoclopramide",
+        "accessedOn": "2026-12-13"
       },
       {
-        "title": "Management of serotonin syndrome (toxicity)",
-        "organization": "British Journal of Clinical Pharmacology",
-        "url": "https://bpspubs.onlinelibrary.wiley.com/doi/10.1111/bcp.16152",
+        "title": "Acute Dystonic Reactions",
+        "organization": "U.S. National Library of Medicine, StatPearls",
         "year": 2024,
-        "accessedOn": "2026-12-09"
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK531466/",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "integrated-multisystem",
-      "subtopic": "recognition of serotonin toxicity from a linezolid-SSRI interaction",
+      "subtopic": "recognition and treatment of acute metoclopramide-induced dystonia",
       "bodySystems": [
         "neurological",
         "psychiatric",
         "gastrointestinal"
       ],
       "ageGroups": [
-        "middle-adult"
+        "young-adult"
       ],
       "difficulty": "hard"
     },
