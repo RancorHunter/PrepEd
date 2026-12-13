@@ -612,3 +612,37 @@ All other objects in the 84-question category were reviewed without substantive 
 - Testicular torsion, testicular mass, epididymitis, and prostatitis were checked against AUA, EAU, and CDC guidance.
 - Several retained sources are older where no newer specialty guideline was identified (e.g., KDIGO AKI 2012, AUA testicular cancer 2019, AUA stress incontinence 2023); verify currency before release.
 
+## Musculoskeletal and rheumatology review: all 75 category objects
+
+- Review date: 2026-12-13
+- Scope: item-level review of all 75 objects in `data/fnp/questions/musculoskeletal-rheumatology.json`, including stems, keyed answers, options, distractor explanations, rationales, clinical pearls, references, taxonomy, and objective overlap.
+- Outcome: 75 objects reviewed; multiple overlapping gout, osteoporosis, OA, RA, septic arthritis, and vasculitis objectives were differentiated; several taxonomy and source refinements were committed.
+- This is an editorial clinical-content review, not independent sign-off by a licensed clinician.
+
+### Objective differentiation and corrections
+
+| Question | Finding | Action |
+|---|---|---|
+| FNP-MSK-0032 | Duplicated fragility-fracture bisphosphonate initiation already tested in FNP-MSK-0009. | Replaced with anabolic-first treatment consideration for very-high-risk osteoporosis with multiple recent vertebral fractures, followed by antiresorptive therapy. |
+| FNP-MSK-0036 | Duplicated acute gout flare treatment in CKD already tested in FNP-MSK-0003. | Replaced with low-dose allopurinol initiation and treat-to-target titration in CKD, including flare prophylaxis. |
+| FNP-MSK-0057 | Duplicated topical NSAID treatment already represented by FNP-MSK-0031. | Replaced with oral NSAID use for hip OA when renal, GI, cardiovascular, and medication risks permit. |
+| FNP-MSK-0925 | Duplicated rheumatoid arthritis diagnosis in FNP-MSK-0001. | Replaced with pre-biologic safety evaluation, including latent TB and hepatitis B screening and vaccination review before TNF inhibitor initiation. |
+| FNP-MSK-0926 | Duplicated septic arthritis treatment in FNP-MSK-0015. | Replaced with acute CPP crystal arthritis treatment in advanced CKD after infection is reasonably excluded, favoring intra-articular glucocorticoid for monoarthritis. |
+| FNP-MSK-0992 | Duplicated giant cell arteritis with visual symptoms in FNP-NP-0015. | Replaced with Takayasu arteritis recognition and CTA/MRA of the aorta and major branch vessels; corrected age-group tag. |
+
+### Other reviewed items
+
+All remaining objects were reviewed without substantive correction, including RA/PMR/psoriatic arthritis/axial spondyloarthritis, gout and CPPD, OA, osteoporosis, fibromyalgia, bursitis, carpal tunnel syndrome, spinal stenosis, rotator cuff injury, compartment syndrome, diabetic foot osteomyelitis, and acute back-pain red flags.
+
+### Source verification
+
+- Rheumatoid arthritis treatment was checked against the 2025 EULAR recommendations (published 2026) and 2021 ACR guideline, including treat-to-target monitoring, biologic escalation, and cautious DMARD tapering.
+- PMR treatment and relapse were checked against the 2025 EULAR recommendations (published 2026) and 2026 BSR guideline, including initial prednisone 15–25 mg/day and selected IL-6 receptor inhibitor use for relapsing disease.
+- GCA and Takayasu arteritis items were checked against the 2021 ACR/Vasculitis Foundation guideline and 2023 EULAR large-vessel vasculitis imaging recommendations.
+- OA items were checked against the 2026 ACR guideline (including conditional GLP-1 receptor agonist use in knee OA with obesity and methotrexate in erosive hand OA) and 2026 VA/DoD hip/knee OA guideline.
+- Gout and CPPD items were checked against the 2020 ACR gout guideline and EULAR CPPD recommendations, including urate targets, prophylaxis, allopurinol use in CKD, and crystal-arthritis treatment.
+- Osteoporosis items were checked against BHOF 2022, AACE/ACE 2020, and NOGG 2024, including anabolic-first consideration in very-high-risk patients, denosumab discontinuation, and bisphosphonate duration.
+- Septic arthritis, bursitis, and diabetic foot osteomyelitis items were checked against SANJO 2023, AAFP superficial bursitis guidance, and IWGDF/IDSA 2023.
+- Low-back pain, compartment syndrome, rotator cuff, carpal tunnel, and spine red-flag items were checked against VA/DoD, AAOS, ACR, and specialty guidance.
+- Several retained sources are older where no newer replacement guideline was identified (e.g., EULAR fibromyalgia 2017, CPPD management 2011, NASS lumbar stenosis 2011); recheck currency before release.
+
