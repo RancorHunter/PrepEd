@@ -93,3 +93,22 @@ FNP-GI-0070 through FNP-GI-0075.
 - FNP-GI-0069 through FNP-GI-0073 were checked against the 2026 ACS CRC update: positive non-colonoscopy tests require timely colonoscopy (preferably within six months); blood-based tests are not preferred and are fallback options; ages 76–85 are individualized; screening is discouraged after age 85; multitarget stool RNA is a preferred option every three years.
 - FNP-GI-0074 and FNP-GI-0075 were checked against the 2026 ACG hepatic encephalopathy guideline: avoid routine brain imaging in cirrhosis-associated confusion without new focal neurologic deficits; use lactulose for overt HE and consider adjunctive rifaximin in acute overt HE.
 
+## Review pass: Gastrointestinal and hepatobiliary questions 76–84
+
+- Branch: `feat/fnp-question-bank-foundation`
+- Review date: 2026-12-13
+- Scope: item-level review of stems, keyed answers, all options and distractor explanations, correct-answer rationale, clinical pearls, references, taxonomy, and objective overlap.
+- Outcome: 9 question objects reviewed; no content correction was required in this pass.
+- This is an editorial clinical-content review, not independent sign-off by a licensed clinician.
+
+### Items reviewed
+
+FNP-GI-0076 through FNP-GI-0084.
+
+### Source verification
+
+- FNP-GI-0076 through FNP-GI-0078 were checked against the 2026 ACG hepatic encephalopathy guideline: high-volume PEG (e.g., 4 L) as a conditional alternative to lactulose in selected overt HE patients; outpatient lactulose titration using stool frequency and Bristol Stool Scale; and reassessment for alternate diagnoses, untreated precipitants, or portosystemic shunts after failure to improve in 48–72 hours despite adequate treatment.
+- FNP-GI-0079 through FNP-GI-0081 were checked against the 2026 ACG diverticulitis guideline: colonoscopy after recovery from complicated diverticulitis; healthy dietary pattern without routine avoidance of nuts, seeds, corn, or popcorn; and surgical consultation for recurrent uncomplicated disease that significantly impairs quality of life.
+- FNP-GI-0082 through FNP-GI-0084 were checked against the 2026 ACG preventive-care guideline for cirrhosis: short-course (2–3 day) antibiotic prophylaxis for upper GI bleeding; early outpatient follow-up within 14 days after hospitalization; and no aspirin solely for HCC prevention.
+- These items were distinct from earlier GI questions on initial acute HE management, variceal hemorrhage, and diverticular abscess drainage.
+
