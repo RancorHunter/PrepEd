@@ -6668,7 +6668,7 @@
     ],
     "taxonomy": {
       "subjectId": "cardiovascular",
-      "subtopic": "one-time lipoprotein(a) measurement for ASCVD risk assessment in adults",
+      "subtopic": "risk management for markedly elevated lipoprotein(a)",
       "bodySystems": [
         "cardiovascular"
       ],
@@ -6741,7 +6741,7 @@
     ],
     "taxonomy": {
       "subjectId": "cardiovascular",
-      "subtopic": "apoB measurement to guide lipid-lowering intensification after LDL-C and non-HDL-C goals",
+      "subtopic": "icosapent ethyl for residual ASCVD risk in diabetes with persistent moderate hypertriglyceridemia",
       "bodySystems": [
         "cardiovascular",
         "metabolic"
@@ -7107,7 +7107,7 @@
     ],
     "taxonomy": {
       "subjectId": "cardiovascular",
-      "subtopic": "warfarin selection for atrial fibrillation with a mechanical mitral valve",
+      "subtopic": "target INR for warfarin therapy in a mechanical mitral valve",
       "bodySystems": [
         "cardiovascular"
       ],
@@ -7399,7 +7399,7 @@
     ],
     "taxonomy": {
       "subjectId": "cardiovascular",
-      "subtopic": "acute type B aortic dissection anti-impulse therapy",
+      "subtopic": "complicated acute type B aortic dissection and indications for urgent intervention",
       "bodySystems": [
         "cardiovascular"
       ],
@@ -7521,15 +7521,15 @@
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Increases cardiovascular risk."
+          "whyIncorrect": "Stopping the ACE inhibitor and thiazide without a replacement leaves the patient's blood pressure inadequately treated and increases long-term cardiovascular risk."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Combining ACE inhibitors is inappropriate and increases adverse effects."
+          "whyIncorrect": "Combining two ACE inhibitors provides no additional therapeutic benefit and increases the risk of hypotension, acute kidney injury, and hyperkalemia; use one renin-angiotensin system blocker with complementary classes."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Hypertension is frequently asymptomatic and requires consistent treatment."
+          "whyIncorrect": "Hypertension is often asymptomatic, so symptom-triggered short-acting treatment does not provide reliable sustained control and can cause abrupt blood-pressure fluctuations."
         }
       ]
     },
@@ -7691,7 +7691,7 @@
     ],
     "taxonomy": {
       "subjectId": "cardiovascular",
-      "subtopic": "HFrEF mineralocorticoid receptor antagonist eligibility",
+      "subtopic": "four foundational medication classes for HFrEF",
       "bodySystems": [
         "cardiovascular"
       ],
@@ -7715,56 +7715,61 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-CV-0945",
-    "stem": "A 60-year-old woman with type 2 diabetes presents with a painful, swollen, erythematous right calf. The leg is larger than the left. She recently underwent a six-hour car journey. She has no chest pain or dyspnea. Which diagnostic approach is most appropriate?",
+    "stem": "A 63-year-old man has a newly diagnosed acute proximal femoral DVT confirmed by compression ultrasonography. He is hemodynamically stable, has no active cancer or antiphospholipid syndrome, has an estimated GFR of 78 mL/min/1.73 m², and has no contraindication to anticoagulation. Which initial outpatient treatment regimen is appropriate?",
     "options": [
       {
         "id": "A",
-        "text": "Estimate clinical pretest probability and use an appropriate D-dimer or compression ultrasonography pathway"
+        "text": "Apixaban 10 mg orally twice daily for 7 days, then 5 mg twice daily"
       },
       {
         "id": "B",
-        "text": "Diagnose deep vein thrombosis based solely on calf tenderness"
+        "text": "Warfarin alone at a fixed dose without initial parenteral anticoagulation or INR monitoring"
       },
       {
         "id": "C",
-        "text": "Order a chest radiograph as the definitive test"
+        "text": "Aspirin 81 mg daily as sole treatment"
       },
       {
         "id": "D",
-        "text": "Prescribe a diuretic and reassess in two weeks"
+        "text": "Apixaban 5 mg once daily for 3 days, then discontinue"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Unilateral calf swelling, pain, and recent prolonged immobility raise concern for DVT. Estimate clinical pretest probability first. In patients with low or unlikely probability, a negative high-sensitivity D-dimer may exclude DVT. Patients with higher probability or a positive D-dimer generally require compression ultrasonography. If suspicion remains high despite an initial negative proximal study, follow the validated pathway for additional or repeat imaging.",
+      "correctAnswer": "For most adults with acute proximal DVT who are eligible for a direct oral anticoagulant, apixaban is an appropriate initial treatment. The acute VTE regimen is 10 mg orally twice daily for the first 7 days, followed by 5 mg twice daily. Apixaban does not require a heparin lead-in. Assess renal and hepatic function, bleeding risk, drug interactions, adherence, and patient-specific contraindications before prescribing.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Clinical findings alone cannot reliably confirm DVT; use a validated pretest-probability and diagnostic testing pathway."
+          "whyIncorrect": "Warfarin requires overlap with a parenteral anticoagulant for at least 5 days and until the INR is therapeutic; a fixed dose without INR monitoring is unsafe and ineffective."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Chest radiography does not diagnose lower-extremity DVT."
+          "whyIncorrect": "Aspirin is not adequate treatment for an acute proximal DVT and does not prevent clot propagation or pulmonary embolism as therapeutic anticoagulation does."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Diuretics do not treat thrombotic venous obstruction and may delay necessary care."
+          "whyIncorrect": "This is not an approved or evidence-based acute VTE dosing regimen. Apixaban requires 10 mg twice daily for 7 days before reducing to 5 mg twice daily."
         }
       ]
     },
-    "clinicalPearl": "Use a validated pretest-probability pathway for suspected DVT: D-dimer can rule out disease in low-risk patients; higher-risk patients need compression ultrasonography.",
+    "clinicalPearl": "For eligible adults with acute proximal DVT, apixaban can be started without heparin: 10 mg twice daily for 7 days, then 5 mg twice daily; verify renal function, interactions, bleeding risk, and contraindications.",
     "references": [
       {
         "title": "Antithrombotic Therapy for VTE Disease: Second Update of the CHEST Guideline and Expert Panel Report",
         "organization": "American College of Chest Physicians",
         "url": "https://journal.chestnet.org/article/S0012-3692(21)01506-3/fulltext",
-        "year": 2021,
-        "accessedOn": "2026-12-12"
+        "year": 2021
+      },
+      {
+        "title": "Eliquis (apixaban) prescribing information",
+        "organization": "U.S. Food and Drug Administration",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/202155s032lbl.pdf",
+        "year": 2021
       }
     ],
     "taxonomy": {
       "subjectId": "cardiovascular",
-      "subtopic": "DVT pretest probability and diagnostic pathway",
+      "subtopic": "initial apixaban treatment regimen for acute proximal deep vein thrombosis",
       "bodySystems": [
         "cardiovascular"
       ],
@@ -7837,7 +7842,7 @@
     ],
     "taxonomy": {
       "subjectId": "cardiovascular",
-      "subtopic": "symptomatic severe aortic stenosis",
+      "subtopic": "dobutamine stress echocardiography for low-flow low-gradient aortic stenosis with reduced LVEF",
       "bodySystems": [
         "cardiovascular"
       ],
