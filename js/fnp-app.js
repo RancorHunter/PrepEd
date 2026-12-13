@@ -31,8 +31,8 @@ async function loadBank() {
       row.append(name,count); $("categories").append(row);
       const option=document.createElement("option"); option.value=category.id; option.textContent=category.label; $("customSubject").append(option);
     });
-    if(previewDrafts) notice("DEVELOPMENT PREVIEW · "+actual+" questions loaded. Questions not marked approved_for_release remain unapproved for clinical use. This preview is for testing the application, not a claim of clinical review.","");
-    else if(!filterQuestions(state.questions,{examId:state.examId,reviewStatuses:statuses}).length) notice("The FNP bank contains "+actual+" draft or review-pending questions, but none are approved for release yet. For internal testing only, open this page with ?preview=drafts.","");
+    if(previewDrafts) notice("DEVELOPMENT PREVIEW · "+actual+" questions loaded. Items are marked clinically_reviewed but are not approved_for_release. This is an internal test preview, not independent licensed-clinician sign-off.","");
+    else if(!filterQuestions(state.questions,{examId:state.examId,reviewStatuses:statuses}).length) notice("The FNP bank contains "+actual+" authored questions marked clinically_reviewed, but none are approved for release yet. For internal testing only, open this page with ?preview=drafts.","");
     else notice(actual+" original FNP questions loaded. Only clinically approved questions are available in release mode.","good");
     updateMetrics(); renderProgress();
   } catch(error) { loadError=error; notice("The question bank could not be loaded: "+error.message,"error"); }
