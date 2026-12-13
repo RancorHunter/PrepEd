@@ -6241,58 +6241,67 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-GI-0821",
-    "stem": "A 56-year-old patient has chronic heartburn and progressive dysphagia. What is the most appropriate next step?",
+    "stem": "A 56-year-old reports coughing and choking when swallowing liquids, a wet-sounding voice immediately after drinking, and two recent episodes of aspiration pneumonia. The patient has difficulty initiating a swallow but denies food sticking after swallowing. Which evaluation is most appropriate?",
     "options": [
       {
         "id": "A",
-        "text": "Continue over-the-counter antacids indefinitely"
+        "text": "Videofluoroscopic swallowing study (modified barium swallow) with speech-language pathology assessment"
       },
       {
         "id": "B",
-        "text": "Arrange prompt upper gastrointestinal endoscopy"
+        "text": "Upper endoscopy as the sole initial test"
       },
       {
         "id": "C",
-        "text": "Recommend avoiding citrus fruits and reassess in one year"
+        "text": "High-resolution esophageal manometry as the first test"
       },
       {
         "id": "D",
-        "text": "Prescribe an antidiarrheal medication"
+        "text": "Empiric proton pump inhibitor therapy without swallowing assessment"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Progressive dysphagia is an alarm symptom requiring prompt evaluation for structural disease, malignancy, and other esophageal pathology.",
+      "correctAnswer": "Coughing or choking during the swallow, wet voice immediately after swallowing, difficulty initiating a swallow, and recurrent aspiration suggest oropharyngeal dysphagia with possible penetration or aspiration. A videofluoroscopic swallowing study (VFSS, also called a modified barium swallow) dynamically evaluates oral, pharyngeal, and upper esophageal phases, identifies aspiration and its timing, and helps guide safe consistencies and compensatory strategies. Coordinate assessment with a speech-language pathologist.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "Delays evaluation of a potentially serious condition."
+          "optionId": "B",
+          "whyIncorrect": "Upper endoscopy evaluates esophageal mucosa and structural disease but does not dynamically assess oral and pharyngeal swallowing or directly characterize aspiration during the swallow."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Dietary changes alone are insufficient."
+          "whyIncorrect": "High-resolution manometry evaluates esophageal motor function and is not the initial study for symptoms localizing to the oropharyngeal phase with coughing and choking during swallowing."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Does not address the presenting problem."
+          "whyIncorrect": "Empiric acid suppression does not assess swallowing safety or aspiration risk and could delay evaluation of a potentially serious oropharyngeal swallowing disorder."
         }
       ]
     },
-    "clinicalPearl": "Progressive dysphagia is an alarm symptom requiring prompt evaluation for structural disease, malignancy, and other esophageal pathology.",
+    "clinicalPearl": "Coughing or choking during swallowing, wet voice, and recurrent aspiration suggest oropharyngeal dysphagia; use VFSS/modified barium swallow with speech-language pathology assessment to evaluate swallowing physiology and aspiration.",
     "references": [
       {
-        "title": "ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease",
-        "organization": "American College of Gastroenterology",
-        "url": "https://journals.lww.com/ajg/fulltext/2022/01000/acg_clinical_guideline_for_the_diagnosis_and.14.aspx",
-        "year": 2022,
-        "accessedOn": "2026-12-12"
+        "title": "Videofluoroscopic Swallow Study (VFSS)",
+        "organization": "American Speech-Language-Hearing Association",
+        "url": "https://www.asha.org/practice-portal/resources/videofluoroscopic-swallow-study/",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Adult Dysphagia",
+        "organization": "American Speech-Language-Hearing Association",
+        "url": "https://www.asha.org/practice-portal/clinical-topics/adult-dysphagia/",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "gastrointestinal-hepatobiliary",
-      "subtopic": "alarm dysphagia",
+      "subtopic": "videofluoroscopic assessment of suspected oropharyngeal dysphagia and aspiration",
       "bodySystems": [
-        "gastrointestinal"
+        "gastrointestinal",
+        "neurologic",
+        "respiratory"
       ],
       "ageGroups": [
         "middle-adult"
@@ -6408,7 +6417,7 @@
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Elevated aminotransferases with jaundice require systematic evaluation of hepatocellular injury, including medication exposures, alcohol use, viral hepatitis, metabolic causes, and evidence of impaired hepatic function.",
+      "correctAnswer": "Jaundice with elevated aminotransferases requires prompt evaluation of the pattern and severity of liver injury rather than assuming cirrhosis. Obtain a detailed history (including prescription drugs, over-the-counter products, supplements, alcohol, travel, and viral risks), review total and direct bilirubin, AST, ALT, alkaline phosphatase, albumin, and prothrombin time/INR, and assess for impaired synthetic function or acute liver failure. Order targeted viral, autoimmune, metabolic, and medication-related testing based on the pattern and history; abdominal ultrasonography or contrast-enhanced CT is commonly used in the initial evaluation of jaundice to assess for biliary obstruction and structural disease.",
       "distractors": [
         {
           "optionId": "B",
@@ -6424,14 +6433,21 @@
         }
       ]
     },
-    "clinicalPearl": "Elevated aminotransferases with jaundice require systematic evaluation of hepatocellular injury, including medication exposures, alcohol use, viral hepatitis, metabolic causes, and evidence of impaired hepatic function.",
+    "clinicalPearl": "Jaundice is abnormal and warrants prompt evaluation of bilirubin fractionation, liver injury pattern, synthetic function (albumin and PT/INR), medication/alcohol exposures, viral and other causes, and appropriate initial imaging.",
     "references": [
+      {
+        "title": "Evaluation of Jaundice in Adults",
+        "organization": "American Academy of Family Physicians",
+        "url": "https://www.aafp.org/afp/2025/0100/jaundice",
+        "year": 2025,
+        "accessedOn": "2026-12-13"
+      },
       {
         "title": "ACG Clinical Guideline: Evaluation of Abnormal Liver Chemistries",
         "organization": "American College of Gastroenterology",
-        "url": "https://journals.lww.com/ajg/fulltext/2017/01000/acg_clinical_guideline__evaluation_of_abnormal.13.aspx",
+        "url": "https://gi.org/guideline/evaluation-of-abnormal-liver-chemistries/",
         "year": 2017,
-        "accessedOn": "2026-12-12"
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
@@ -6898,7 +6914,7 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-GI-0908",
-    "stem": "A 34-year-old woman reports recurrent abdominal pain associated with changes in stool frequency and consistency. She alternates between diarrhea and constipation. Symptoms have been present for eight months. She denies rectal bleeding, fever, nocturnal diarrhea, and unintentional weight loss. Examination is unremarkable. Which diagnosis is most consistent with this presentation?",
+    "stem": "A 34-year-old woman reports recurrent abdominal pain, on average at least one day per week during the past three months. The pain is related to defecation and is associated with changes in stool frequency and form, alternating between diarrhea and constipation. Symptoms began eight months ago. She denies rectal bleeding, fever, nocturnal diarrhea, and unintentional weight loss. Examination is unremarkable. Which diagnosis is most consistent with this presentation?",
     "options": [
       {
         "id": "A",
@@ -6919,7 +6935,7 @@
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Recurrent abdominal pain associated with defecation and changes in stool frequency or form is characteristic of irritable bowel syndrome (IBS). The absence of alarm features and the chronic, fluctuating course support a functional gastrointestinal disorder. Evaluation should be tailored to symptoms and risk factors. Depending on the presentation, testing may include celiac serology, inflammatory markers, and other targeted investigations. Treatment is individualized according to the predominant bowel pattern. Why the other options are incorrect:",
+      "correctAnswer": "The presentation meets the core Rome IV pattern for irritable bowel syndrome (IBS): recurrent abdominal pain, on average at least one day per week during the last three months, associated with at least two features—related to defecation, change in stool frequency, or change in stool form—with symptom onset at least six months before diagnosis. The absence of alarm features supports a positive symptom-based diagnosis after targeted evaluation as indicated. The alternating bowel pattern is consistent with IBS-mixed.",
       "distractors": [
         {
           "optionId": "B",
@@ -6935,7 +6951,7 @@
         }
       ]
     },
-    "clinicalPearl": "Recurrent abdominal pain associated with defecation and changes in stool frequency or form is characteristic of irritable bowel syndrome (IBS).",
+    "clinicalPearl": "Rome IV IBS criteria require recurrent abdominal pain at least one day per week over the past three months, associated with defecation and/or changes in stool frequency or form, with symptom onset at least six months earlier.",
     "references": [
       {
         "title": "ACG Clinical Guideline: Management of Irritable Bowel Syndrome",
@@ -6947,7 +6963,7 @@
     ],
     "taxonomy": {
       "subjectId": "gastrointestinal-hepatobiliary",
-      "subtopic": "irritable bowel syndrome",
+      "subtopic": "Rome IV diagnostic criteria for irritable bowel syndrome with mixed bowel habits",
       "bodySystems": [
         "gastrointestinal"
       ],
@@ -7008,7 +7024,7 @@
         }
       ]
     },
-    "clinicalPearl": "In a younger patient with dyspepsia and no alarm features, a test-and-treat approach for H.",
+    "clinicalPearl": "In a patient younger than 60 years with dyspepsia and no alarm features, use noninvasive H. pylori testing and treat if positive; withhold PPIs for two weeks and antibiotics or bismuth for four weeks before testing to reduce false-negative results.",
     "references": [
       {
         "title": "ACG and CAG Clinical Guideline: Management of Dyspepsia",
@@ -7084,11 +7100,11 @@
     "clinicalPearl": "CT of the abdomen and pelvis is the preferred imaging study in many adults with suspected acute diverticulitis, particularly when the diagnosis has not previously been established or complications are suspected.",
     "references": [
       {
-        "title": "AGA Clinical Practice Update on Medical Management of Colonic Diverticulitis",
-        "organization": "American Gastroenterological Association",
-        "url": "https://www.gastrojournal.org/article/S0016-5085(20)35512-8/fulltext",
-        "year": 2021,
-        "accessedOn": "2026-12-12"
+        "title": "ACG Clinical Guideline: Colonic Diverticulitis",
+        "organization": "American College of Gastroenterology",
+        "url": "https://doi.org/10.14309/ajg.0000000000004047",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
@@ -7336,56 +7352,56 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-GI-0982",
-    "stem": "A 72-year-old woman presents with progressive difficulty swallowing solid foods and an unintentional weight loss of 7 kg over three months. She has no history of stroke or neurologic disease. Which next step is most appropriate?",
+    "stem": "A 72-year-old woman reports intermittent dysphagia to both solids and liquids from the onset of symptoms over the past six months. She has no weight loss, odynophagia, or gastrointestinal bleeding. Upper endoscopy with esophageal biopsies shows no obstructing lesion, stricture, or mucosal disease. Which test is most appropriate to evaluate a possible esophageal motility disorder?",
     "options": [
       {
         "id": "A",
-        "text": "Urgent upper gastrointestinal endoscopy"
+        "text": "Repeat upper endoscopy every month"
       },
       {
         "id": "B",
-        "text": "Reassure her that swallowing difficulty is normal with aging"
+        "text": "High-resolution esophageal manometry"
       },
       {
         "id": "C",
-        "text": "Begin empiric antacid therapy and defer evaluation for six months"
+        "text": "Routine abdominal ultrasound"
       },
       {
         "id": "D",
-        "text": "Recommend a high-fiber diet as the only intervention"
+        "text": "Empiric antibiotics for presumed esophageal infection"
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "Progressive dysphagia and unintentional weight loss are alarm features that require prompt evaluation for structural disease, esophageal malignancy, strictures, and other significant pathology. Upper endoscopy allows direct visualization and biopsy when necessary. Additional testing, such as a barium esophagram or manometry, may be indicated depending on the findings. Why the other options are incorrect:",
+      "correctAnswer": "Dysphagia to both solids and liquids from the beginning of symptoms suggests an esophageal motility disorder rather than a progressively enlarging mechanical obstruction. When endoscopy and biopsies do not identify a structural or mucosal cause, high-resolution esophageal manometry is the recommended test to evaluate disorders such as achalasia, esophagogastric junction outflow obstruction, and other motility abnormalities.",
       "distractors": [
         {
-          "optionId": "B",
-          "whyIncorrect": "Dysphagia is not an expected or harmless consequence of aging."
+          "optionId": "A",
+          "whyIncorrect": "A recent endoscopy with biopsies has already excluded an obvious structural or mucosal cause; repeating it monthly is not an appropriate evaluation of suspected motility dysfunction."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Empiric reflux therapy should not delay evaluation when alarm symptoms are present."
+          "whyIncorrect": "Abdominal ultrasound does not measure esophageal peristalsis or lower esophageal sphincter relaxation and cannot diagnose an esophageal motility disorder."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Dietary fiber does not address progressive esophageal obstruction or malignancy."
+          "whyIncorrect": "There is no evidence of infectious esophagitis, and empiric antibiotics do not evaluate or treat an esophageal motor disorder."
         }
       ]
     },
-    "clinicalPearl": "Progressive dysphagia and unintentional weight loss are alarm features that require prompt evaluation for structural disease, esophageal malignancy, strictures, and other significant pathology.",
+    "clinicalPearl": "When dysphagia affects solids and liquids from symptom onset and endoscopy is unrevealing, use high-resolution esophageal manometry to evaluate for a motility disorder.",
     "references": [
       {
-        "title": "ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease",
+        "title": "ACG Clinical Guidelines: Clinical Use of Esophageal Physiologic Testing",
         "organization": "American College of Gastroenterology",
-        "url": "https://journals.lww.com/ajg/fulltext/2022/01000/acg_clinical_guideline_for_the_diagnosis_and.14.aspx",
-        "year": 2022,
-        "accessedOn": "2026-12-12"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9468980/",
+        "year": 2020,
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "gastrointestinal-hepatobiliary",
-      "subtopic": "alarm dysphagia and weight loss",
+      "subtopic": "high-resolution esophageal manometry after unrevealing endoscopy for suspected motility disorder",
       "bodySystems": [
         "gastrointestinal"
       ],
@@ -7595,11 +7611,11 @@
     "clinicalPearl": "Recurrent postprandial right upper quadrant pain radiating to the shoulder is characteristic of biliary colic caused by symptomatic cholelithiasis.",
     "references": [
       {
-        "title": "ACR Appropriateness Criteria: Right Upper Quadrant Pain",
-        "organization": "American College of Radiology",
-        "url": "https://acsearch.acr.org/docs/69474/Narrative/",
-        "year": 2022,
-        "accessedOn": "2026-12-12"
+        "title": "Gallstone Disease: Diagnosis and Management (CG188)",
+        "organization": "National Institute for Health and Care Excellence",
+        "url": "https://www.nice.org.uk/guidance/cg188",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
