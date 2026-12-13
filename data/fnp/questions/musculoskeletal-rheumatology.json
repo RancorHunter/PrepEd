@@ -4968,56 +4968,70 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-MSK-0925",
-    "stem": "A 62-year-old woman reports gradually progressive bilateral hand pain and morning stiffness lasting approximately 90 minutes. Examination reveals swelling and tenderness of the metacarpophalangeal and proximal interphalangeal joints. Her distal interphalangeal joints are relatively spared. Which diagnostic test would be most helpful in supporting the suspected diagnosis?",
+    "stem": "A 55-year-old with rheumatoid arthritis has persistent moderate disease activity despite optimized methotrexate and is preparing to start a TNF inhibitor. Which pre-treatment evaluation is most important before initiating biologic therapy?",
     "options": [
       {
         "id": "A",
-        "text": "Anti-cyclic citrullinated peptide antibody"
+        "text": "Screen for latent tuberculosis and hepatitis B infection with appropriate testing, and review vaccination status before treatment"
       },
       {
         "id": "B",
-        "text": "Serum uric acid alone"
+        "text": "Begin the TNF inhibitor immediately without infection screening if the patient has no fever"
       },
       {
         "id": "C",
-        "text": "Antinuclear antibody as the sole confirmatory test"
+        "text": "Order only a serum uric acid level"
       },
       {
         "id": "D",
-        "text": "Serum creatine kinase"
+        "text": "Administer live vaccines after the TNF inhibitor has been started"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Symmetric inflammatory polyarthritis involving the MCP and PIP joints with prolonged morning stiffness is characteristic of rheumatoid arthritis. Anti-CCP antibodies are relatively specific for rheumatoid arthritis and can help support the diagnosis. Rheumatoid factor, inflammatory markers, and imaging may also be useful. A negative anti-CCP result does not exclude rheumatoid arthritis. Early rheumatology referral is important because disease-modifying antirheumatic therapy can prevent irreversible joint damage. Why the other options are incorrect:",
+      "correctAnswer": "Before starting a TNF inhibitor or other biologic DMARD, screen for latent tuberculosis using an IGRA or tuberculin skin test and assess hepatitis B status with appropriate serologies (HBsAg, total anti-HBc, and anti-HBs). Evaluate for active infection, update indicated non-live vaccines before immunosuppression when feasible, and coordinate prophylaxis or monitoring if latent TB or prior/current HBV infection is identified. TNF inhibition can reactivate latent TB and hepatitis B.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Serum uric acid alone cannot diagnose or exclude gout and does not support this typical symmetric inflammatory pattern."
+          "whyIncorrect": "Absence of fever does not exclude latent tuberculosis or hepatitis B; baseline screening is required before biologic immunosuppression."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "ANA is nonspecific and is not a confirmatory test for rheumatoid arthritis."
+          "whyIncorrect": "Serum uric acid does not assess the infectious risks relevant to TNF inhibitor initiation."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Creatine kinase evaluates muscle injury or inflammation rather than inflammatory synovitis."
+          "whyIncorrect": "Live vaccines are generally avoided during significant biologic immunosuppression; review and update immunizations before therapy when possible."
         }
       ]
     },
-    "clinicalPearl": "Symmetric inflammatory polyarthritis involving the MCP and PIP joints with prolonged morning stiffness is characteristic of rheumatoid arthritis.",
+    "clinicalPearl": "Before a TNF inhibitor, screen for latent TB and hepatitis B, assess active infection, and update indicated vaccines; address positive results before immunosuppression.",
     "references": [
       {
         "title": "2021 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis",
         "organization": "American College of Rheumatology",
-        "url": "https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/acr.24596",
         "year": 2021,
-        "accessedOn": "2026-12-12"
+        "url": "https://doi.org/10.1002/acr.24596",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Latent Tuberculosis Infection: A Guide for Primary Health Care Providers",
+        "organization": "Centers for Disease Control and Prevention",
+        "year": 2025,
+        "url": "https://www.cdc.gov/tb/hcp/clinical-overview/latent-tuberculosis-infection.html",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Hepatitis B Virus Screening and Management Before Immunosuppressive Therapy",
+        "organization": "American Association for the Study of Liver Diseases",
+        "year": 2025,
+        "url": "https://www.aasld.org/practice-guidelines",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "musculoskeletal-rheumatology",
-      "subtopic": "rheumatoid arthritis",
+      "subtopic": "infection screening and vaccination review before TNF inhibitor initiation",
       "bodySystems": [
         "musculoskeletal"
       ],
@@ -5041,56 +5055,56 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-MSK-0926",
-    "stem": "A 48-year-old man presents with a febrile, acutely swollen knee. Arthrocentesis and blood cultures have been obtained, and the synovial Gram stain shows gram-positive cocci in clusters. What is the most appropriate next step?",
+    "stem": "A 74-year-old with stage 4 chronic kidney disease develops an acute, very painful swollen knee. Arthrocentesis shows rhomboid-shaped, weakly positively birefringent crystals; Gram stain is negative and cultures remain negative. NSAIDs are being avoided because of kidney disease. Which treatment is most appropriate for this single-joint acute CPP crystal arthritis?",
     "options": [
       {
         "id": "A",
-        "text": "Arrange urgent hospital admission, begin empiric IV antibiotics directed at likely Staphylococcus aureus after cultures, and obtain orthopedic drainage/source-control assessment"
+        "text": "Intra-articular glucocorticoid injection after infection has been reasonably excluded"
       },
       {
         "id": "B",
-        "text": "Treat with oral colchicine because crystal arthritis is the most common cause of acute monoarthritis"
+        "text": "High-dose indomethacin for 14 days"
       },
       {
         "id": "C",
-        "text": "Wait for final culture and susceptibility results before starting antibiotics"
+        "text": "Start allopurinol as the only acute anti-inflammatory treatment"
       },
       {
         "id": "D",
-        "text": "Inject intra-articular corticosteroid and arrange routine outpatient follow-up"
+        "text": "Long-term oral antibiotics"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "A febrile acute monoarthritis with gram-positive cocci in clusters on synovial Gram stain is highly concerning for staphylococcal septic arthritis. After cultures have been obtained, start prompt empiric IV antibiotics that cover Staphylococcus aureus, including MRSA when risk or local epidemiology warrants, and arrange urgent orthopedic drainage/source control. Tailor therapy to culture and susceptibility results.",
+      "correctAnswer": "Rhomboid, weakly positively birefringent crystals support acute calcium pyrophosphate crystal arthritis. For an acute monoarticular flare, joint aspiration followed by intra-articular glucocorticoid injection is an appropriate option once infection has been reasonably excluded. This avoids systemic NSAID exposure in a patient with advanced CKD. Colchicine or a short course of systemic glucocorticoid may be considered in selected patients when injection is not feasible.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Colchicine does not treat bacterial joint infection; crystal arthritis cannot be assumed in the presence of positive Gram stain findings."
+          "whyIncorrect": "Indomethacin and other NSAIDs can worsen kidney function and are generally avoided in advanced CKD."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Delaying antibiotics after cultures are obtained risks joint destruction and sepsis."
+          "whyIncorrect": "Allopurinol lowers urate and is used for gout prevention; it does not treat acute CPP crystal arthritis."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Intra-articular corticosteroids are contraindicated in suspected septic arthritis, and outpatient management is unsafe."
+          "whyIncorrect": "Cultures are negative and the crystals support CPPD; antibiotics are not indicated without evidence of infection."
         }
       ]
     },
-    "clinicalPearl": "A positive synovial Gram stain in a febrile hot joint requires immediate hospital-level septic arthritis management with IV antibiotics and urgent drainage assessment.",
+    "clinicalPearl": "For acute monoarticular CPP crystal arthritis in advanced CKD, consider intra-articular glucocorticoid after infection is excluded rather than systemic NSAIDs.",
     "references": [
       {
-        "title": "Guideline for Management of Septic Arthritis in Native Joints (SANJO)",
-        "organization": "European Bone and Joint Infection Society",
-        "url": "https://jbji.copernicus.org/articles/8/29/2023/",
-        "year": 2023,
-        "accessedOn": "2026-12-12"
+        "title": "EULAR Recommendations for Calcium Pyrophosphate Deposition. Part II: Management",
+        "organization": "European League Against Rheumatism",
+        "year": 2011,
+        "url": "https://doi.org/10.1136/ard.2010.139360",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "musculoskeletal-rheumatology",
-      "subtopic": "suspected septic arthritis",
+      "subtopic": "acute CPP crystal arthritis treatment in advanced CKD",
       "bodySystems": [
         "musculoskeletal"
       ],
