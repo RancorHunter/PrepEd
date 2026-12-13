@@ -171,3 +171,24 @@ FNP-CV-0001 through FNP-CV-0010.
 - FNP-CV-0009 was checked against the 2022 ACC/AHA aortic disease guideline.
 - FNP-CV-0010 was checked against the 2023 ESC endocarditis guideline for obtaining multiple blood-culture sets before antibiotics in a clinically stable patient.
 
+## Cardiovascular review pass: FNP-CV-0011 through FNP-CV-0020
+
+- Review date: 2026-12-13
+- Scope: item-level review of stems, keyed answers, options, distractor explanations, rationale, clinical pearl, references, and objective overlap.
+- Outcome: 10 questions reviewed; no correction required in this pass.
+- This is an editorial clinical-content review, not independent sign-off by a licensed clinician.
+
+### Items reviewed
+
+FNP-CV-0011 through FNP-CV-0020.
+
+### Source verification
+
+- FNP-CV-0011 was checked against the 2022 AHA/ACC/HFSA heart-failure guideline for emergency presentation of acute decompensated heart failure/pulmonary edema.
+- FNP-CV-0012, FNP-CV-0015, and FNP-CV-0020 were checked against the 2024 ACC/AHA lower-extremity PAD guideline: resting ABI is the initial test; ABI ≤0.90 is abnormal; and exercise ABI is recommended when exertional symptoms suggest PAD despite normal or borderline resting ABI.
+- FNP-CV-0013 and FNP-CV-0019 were checked against the 2020 ACC/AHA valvular heart disease guideline for echocardiographic evaluation of suspected aortic stenosis and characteristic mitral-regurgitation murmur findings.
+- FNP-CV-0014 was checked against the 2025 ACC pericarditis consensus for the clinical and ECG features of acute pericarditis.
+- FNP-CV-0016 was checked against the 2026 ACC/AHA dyslipidemia guideline. Prior MI plus symptomatic PAD places the patient in a very-high-risk ASCVD category; add ezetimibe and/or a PCSK9 monoclonal antibody to maximally tolerated statin therapy as needed to achieve LDL-C <55 mg/dL and non-HDL-C <85 mg/dL.
+- FNP-CV-0017 was checked against the 2023 AF guideline: anticoagulation after ablation remains based on thromboembolic risk, not symptom absence or perceived procedural success.
+- FNP-CV-0018 was checked against the 2022 AHA/ACC/HFSA heart-failure guideline for potassium and renal-function monitoring with mineralocorticoid receptor antagonists.
+
