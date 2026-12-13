@@ -1378,7 +1378,7 @@
       {
         "title": "Neuroleptic Malignant Syndrome: A Review for Neurohospitalists",
         "organization": "The Neurohospitalist",
-        "year": 2024,
+        "year": 2013,
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726098/",
         "accessedOn": "2026-12-13"
       },
@@ -2469,63 +2469,63 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-APM-0034",
-    "stem": "A 70-year-old taking warfarin for atrial fibrillation is prescribed trimethoprim-sulfamethoxazole for a urinary infection. What is the most appropriate medication-safety plan?",
+    "stem": "A 70-year-old taking warfarin for atrial fibrillation has an INR of 6.4 on routine monitoring. The patient has no bleeding, is hemodynamically stable, and has no urgent procedure planned. What is the most appropriate initial management?",
     "options": [
       {
         "id": "A",
-        "text": "No monitoring is needed because antibiotics do not affect warfarin"
+        "text": "Hold warfarin temporarily, assess for contributing factors or interactions, and repeat the INR promptly before restarting at an adjusted dose"
       },
       {
         "id": "B",
-        "text": "Recognize the interaction that can increase INR and bleeding risk; consider an alternative antibiotic when appropriate and arrange prompt INR monitoring with dose adjustment as needed"
+        "text": "Administer four-factor PCC and intravenous vitamin K immediately to every patient with INR above 5"
       },
       {
         "id": "C",
-        "text": "Double the warfarin dose while taking the antibiotic"
+        "text": "Double the warfarin dose to bring the INR down"
       },
       {
         "id": "D",
-        "text": "Stop warfarin permanently without assessing thromboembolic risk"
+        "text": "Continue the same dose and repeat the INR in three months"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Trimethoprim-sulfamethoxazole can prolong prothrombin time and increase INR in patients taking warfarin. Product labeling recommends monitoring PT/INR and reassessing coagulation time. When an appropriate alternative is available, consider avoiding this interaction; if the combination is used, arrange prompt INR monitoring and adjust warfarin based on measured response and clinical risk.",
+      "correctAnswer": "For a patient with INR 4.5–10 and no clinically significant bleeding, temporarily withhold warfarin and monitor the INR; routine vitamin K is not generally recommended for every patient in this range. Assess recent medication changes, diet, adherence, illness, and interacting drugs. Repeat the INR within an appropriate short interval and restart at an adjusted dose when safe. Oral vitamin K may be considered in selected patients at high bleeding risk or when more rapid correction is needed.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "Trimethoprim-sulfamethoxazole is a clinically important warfarin interaction and can increase bleeding risk."
+          "optionId": "B",
+          "whyIncorrect": "Four-factor PCC plus intravenous vitamin K is used for major or life-threatening bleeding, not routinely for an asymptomatic elevated INR of 6.4."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Increasing warfarin would compound the interaction and could cause major bleeding."
+          "whyIncorrect": "Increasing warfarin would worsen the supratherapeutic INR and increase bleeding risk."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Permanent discontinuation without assessing indication and thromboembolic risk is inappropriate; manage the interaction with monitoring and individualized adjustment."
+          "whyIncorrect": "An INR of 6.4 requires prompt management and repeat testing; waiting three months is unsafe."
         }
       ]
     },
-    "clinicalPearl": "Trimethoprim-sulfamethoxazole can prolong PT/INR in patients taking warfarin; arrange closer INR monitoring rather than empirically changing the warfarin dose.",
+    "clinicalPearl": "For INR 4.5–10 without bleeding, usually hold warfarin temporarily and recheck promptly; reserve PCC/IV vitamin K for major bleeding and individualize oral vitamin K for selected high-risk patients.",
     "references": [
       {
         "title": "Evidence-Based Management of Anticoagulant Therapy: CHEST Guideline",
         "organization": "American College of Chest Physicians",
-        "url": "https://doi.org/10.1378/chest.11-2295",
         "year": 2012,
-        "accessedOn": "2026-12-09"
+        "url": "https://doi.org/10.1378/chest.11-2295",
+        "accessedOn": "2026-12-13"
       },
       {
-        "title": "Sulfamethoxazole and Trimethoprim Tablets, USP — Drug Interactions",
-        "organization": "National Library of Medicine, DailyMed (FDA-submitted labeling)",
-        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d60c218c-6529-4944-af0b-a9dc720f32e9",
-        "year": 2026,
-        "accessedOn": "2026-12-09"
+        "title": "2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants",
+        "organization": "American College of Cardiology",
+        "year": 2020,
+        "url": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2020/07/15/15/34/2020-acc-expert-consensus-decision-pathway",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "advanced-pharmacology-medication-safety",
-      "subtopic": "warfarin interaction with trimethoprim-sulfamethoxazole",
+      "subtopic": "management of supratherapeutic INR without bleeding",
       "bodySystems": [
         "cardiovascular",
         "hematologic"
@@ -2978,7 +2978,7 @@
     ],
     "taxonomy": {
       "subjectId": "advanced-pharmacology-medication-safety",
-      "subtopic": "avoidance of strong CYP3A4 inhibitors with finerenone",
+      "subtopic": "finerenone initiation threshold and potassium monitoring in diabetic CKD",
       "bodySystems": [
         "renal",
         "endocrine"
