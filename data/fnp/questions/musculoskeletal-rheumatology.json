@@ -70,7 +70,7 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -143,7 +143,7 @@
         "contentDomain": "assessment"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -216,7 +216,7 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -289,7 +289,7 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -362,7 +362,7 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -435,7 +435,7 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -509,7 +509,7 @@
         "contentDomain": "assessment"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -582,7 +582,7 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -656,7 +656,7 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -730,7 +730,7 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -804,7 +804,7 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -877,7 +877,7 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -957,7 +957,7 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -1031,49 +1031,49 @@
         "contentDomain": "assessment"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-MSK-0015",
-    "stem": "A 63-year-old with diabetes develops an acutely swollen, hot knee with severe pain on passive movement and fever. What is the most appropriate next step?",
+    "stem": "A 63-year-old with diabetes has an acutely swollen, hot knee with fever. Arthrocentesis has been performed and synovial fluid and blood cultures have been collected. Septic arthritis remains strongly suspected. What is the most appropriate next step?",
     "options": [
       {
         "id": "A",
-        "text": "Urgent joint aspiration for synovial fluid cell count, Gram stain, and culture, with emergency evaluation for septic arthritis"
+        "text": "Start empiric intravenous antibiotics promptly and arrange urgent orthopedic consultation for joint drainage/source control"
       },
       {
         "id": "B",
-        "text": "Treat as osteoarthritis with topical NSAID only"
+        "text": "Wait several days for final culture results before starting treatment"
       },
       {
         "id": "C",
-        "text": "Begin physical therapy and reassess in one month"
+        "text": "Inject intra-articular corticosteroid to reduce inflammation"
       },
       {
         "id": "D",
-        "text": "Order serum uric acid alone to confirm gout"
+        "text": "Discharge with topical NSAID treatment"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Acute monoarthritis with fever, warmth, and severe pain on passive movement is concerning for septic arthritis. Prompt arthrocentesis for synovial analysis and culture is essential; do not delay emergency treatment when infection is suspected.",
+      "correctAnswer": "Once appropriate synovial fluid and blood cultures have been obtained, suspected native-joint septic arthritis requires prompt empiric antimicrobial therapy and urgent orthopedic assessment for drainage or other source control. Antibiotics should be tailored to culture results and local resistance patterns; do not delay treatment in a patient with sepsis or clinical deterioration.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Osteoarthritis does not explain fever and acute severe inflammatory findings."
+          "whyIncorrect": "Waiting for final cultures risks rapid cartilage destruction and systemic infection; begin empiric treatment after cultures are obtained when septic arthritis is strongly suspected."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Delayed outpatient therapy risks joint destruction and systemic infection."
+          "whyIncorrect": "Intra-articular corticosteroid is contraindicated when infection is suspected because it can worsen the infection."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Serum urate alone cannot diagnose gout or exclude septic arthritis."
+          "whyIncorrect": "Topical NSAIDs do not treat joint infection and outpatient discharge is unsafe."
         }
       ]
     },
-    "clinicalPearl": "A hot swollen joint with fever requires urgent evaluation for septic arthritis and synovial fluid analysis.",
+    "clinicalPearl": "After synovial and blood cultures are obtained, treat suspected septic arthritis promptly with empiric IV antibiotics and urgent orthopedic drainage assessment.",
     "references": [
       {
         "title": "Septic Arthritis: Diagnosis and Treatment",
@@ -1105,7 +1105,7 @@
         "contentDomain": "assessment"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -1178,7 +1178,7 @@
         "contentDomain": "evaluation"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -1251,49 +1251,49 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-MSK-0018",
-    "stem": "A 67-year-old has chronic knee pain that worsens with activity and improves with rest. Examination shows crepitus and bony enlargement without warmth or a large effusion. Which initial management strategy is most appropriate for knee osteoarthritis?",
+    "stem": "A 67-year-old with knee osteoarthritis continues to have localized pain despite exercise, strengthening, and weight management. There is no contraindication to a local injection, and the patient wants short-term relief to participate in rehabilitation. Which option may be considered?",
     "options": [
       {
         "id": "A",
-        "text": "Exercise and strengthening, weight reduction if appropriate, and a topical NSAID when not contraindicated"
+        "text": "An intra-articular corticosteroid injection for short-term symptom relief after discussing benefits and limitations"
       },
       {
         "id": "B",
-        "text": "Long-term systemic glucocorticoids as first-line treatment"
+        "text": "Repeated intra-articular injections every month indefinitely"
       },
       {
         "id": "C",
-        "text": "Complete avoidance of physical activity"
+        "text": "Long-term systemic prednisone as disease-modifying therapy"
       },
       {
         "id": "D",
-        "text": "Immediate total knee replacement before conservative treatment"
+        "text": "An intra-articular antibiotic injection"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Core osteoarthritis management includes therapeutic exercise, strengthening, and weight management when appropriate. Topical NSAIDs are recommended for knee osteoarthritis in many patients.",
+      "correctAnswer": "An intra-articular corticosteroid injection may provide short-term pain relief for selected patients with knee osteoarthritis when nonpharmacologic and topical treatments are insufficient. It should be used selectively, with discussion that benefit is generally temporary and repeated frequent injections are not a disease-modifying strategy.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Systemic glucocorticoids are not routine long-term osteoarthritis treatment and carry significant harms."
+          "whyIncorrect": "Routine monthly injections are not recommended; repeated frequent corticosteroid injections may have adverse joint effects and should not be used indefinitely."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Appropriate activity and strengthening improve function; prolonged inactivity causes deconditioning."
+          "whyIncorrect": "Systemic prednisone is not disease-modifying treatment for osteoarthritis and carries substantial long-term harms."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Joint replacement is considered for persistent severe symptoms despite nonsurgical management, not as the initial step."
+          "whyIncorrect": "Antibiotics are not injected into a noninfected osteoarthritic joint."
         }
       ]
     },
-    "clinicalPearl": "Exercise, strengthening, weight management when indicated, and topical NSAIDs are key initial strategies for knee osteoarthritis.",
+    "clinicalPearl": "For selected knee OA patients with persistent pain, an intra-articular corticosteroid injection may provide short-term relief to support function and rehabilitation.",
     "references": [
       {
         "title": "Osteoarthritis in Over 16s: Diagnosis and Management",
@@ -1324,7 +1324,7 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -1405,7 +1405,7 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -1485,7 +1485,7 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -1558,7 +1558,7 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -1631,7 +1631,7 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -1705,7 +1705,7 @@
         "contentDomain": "assessment"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -1779,7 +1779,7 @@
         "contentDomain": "assessment"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -1853,7 +1853,7 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -1927,7 +1927,7 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -2001,7 +2001,7 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -2077,7 +2077,7 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -2152,7 +2152,7 @@
         "contentDomain": "assessment"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -2226,7 +2226,7 @@
         "contentDomain": "assessment"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -2301,7 +2301,7 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -2375,7 +2375,7 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -2449,7 +2449,7 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -2523,7 +2523,7 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -2597,7 +2597,7 @@
         "contentDomain": "assessment"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -2671,7 +2671,7 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -2745,7 +2745,7 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -2819,7 +2819,7 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -2893,7 +2893,7 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -2968,7 +2968,7 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -3042,7 +3042,7 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -3116,7 +3116,7 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -3190,7 +3190,7 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -3264,7 +3264,7 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -3338,7 +3338,7 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -3412,7 +3412,7 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -3486,7 +3486,7 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -3560,7 +3560,7 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -3634,12 +3634,12 @@
         "contentDomain": "evaluation"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-MSK-0050",
-    "stem": "A 50-year-old with rheumatoid arthritis remains moderately active after 6 months of optimized methotrexate. There is no contraindication to biologic therapy. Which treatment strategy is most consistent with the 2025 EULAR recommendations?",
+    "stem": "A 50-year-old with seropositive, erosive rheumatoid arthritis remains moderately active after 6 months of optimized methotrexate. The patient has persistent synovitis and elevated inflammatory markers. There is no contraindication to biologic therapy. Which treatment strategy is most consistent with the 2025 EULAR recommendations?",
     "options": [
       {
         "id": "A",
@@ -3660,7 +3660,7 @@
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "When the treatment target is not achieved with a conventional synthetic DMARD strategy, the 2025 EULAR recommendations advise adding a biologic DMARD. A JAK inhibitor may also be considered, but only after careful assessment of risk factors for major adverse cardiovascular events, malignancy, and venous thromboembolism. Treatment decisions should be shared with the patient and coordinated with rheumatology.",
+      "correctAnswer": "For RA patients who do not reach the treatment target after an adequate methotrexate-based conventional synthetic DMARD strategy and who have poor prognostic factors such as autoantibodies, high disease activity, or early erosions, the 2025 EULAR recommendations support adding a biologic DMARD. A JAK inhibitor may be considered only after careful assessment of major cardiovascular, malignancy, and venous thromboembolism risks. Treatment decisions should be shared with the patient and coordinated with rheumatology.",
       "distractors": [
         {
           "optionId": "B",
@@ -3709,7 +3709,7 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -3783,7 +3783,7 @@
         "contentDomain": "evaluation"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -3857,7 +3857,7 @@
         "contentDomain": "assessment"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -3931,7 +3931,7 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -4005,7 +4005,7 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -4079,7 +4079,7 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -4109,15 +4109,15 @@
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "MRI is not required for routine diagnosis of typical hip or knee OA."
+          "whyIncorrect": "MRI is not required for routine diagnosis of typical hip or knee osteoarthritis; the diagnosis is generally clinical."
         },
         {
           "optionId": "B",
-          "whyIncorrect": "CT is not recommended as a routine diagnostic test for hip or knee OA."
+          "whyIncorrect": "CT is not recommended as a routine diagnostic test for typical hip or knee osteoarthritis."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "This is the guideline-supported approach for typical hip and knee OA."
+          "whyIncorrect": "Ultrasound is not required before starting an appropriate exercise program in a patient with a typical clinical presentation."
         }
       ]
     },
@@ -4152,7 +4152,7 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -4182,15 +4182,15 @@
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "The guideline specifically suggests topical NSAIDs for knee OA pain."
+          "whyIncorrect": "The guideline suggests against initiating opioids, including tramadol, for hip or knee osteoarthritis."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "The guideline suggests against initiating opioids, including tramadol, for hip or knee OA."
+          "whyIncorrect": "Systemic glucocorticoids are not routine treatment for localized knee osteoarthritis and carry substantial harms."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Systemic glucocorticoids are not recommended as routine treatment for localized OA."
+          "whyIncorrect": "The guideline suggests against viscosupplementation for hip OA; this option is also not the supported first-line knee OA medication in this scenario."
         }
       ]
     },
@@ -4225,7 +4225,7 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -4255,15 +4255,15 @@
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "Tramadol is explicitly included among opioids the guideline suggests against initiating for hip or knee OA."
+          "whyIncorrect": "Tramadol is an opioid and is included among medications the guideline suggests against initiating for hip or knee OA."
         },
         {
           "optionId": "B",
-          "whyIncorrect": "Long-acting opioids are not recommended as routine OA treatment and increase risks of dependence, overdose, and other harms."
+          "whyIncorrect": "Long-acting opioids are not recommended for routine OA pain because of dependence, overdose, and other harms."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "This is the guideline-consistent approach; continue to optimize nonopioid, nonpharmacologic, and patient-centered treatment options."
+          "whyIncorrect": "Opioids should not precede evidence-based nonopioid and nonpharmacologic treatment; optimize individualized multimodal care."
         }
       ]
     },
@@ -4298,7 +4298,7 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -4328,15 +4328,15 @@
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "The guideline specifies image guidance for intra-articular corticosteroid injection of the hip."
+          "whyIncorrect": "The guideline recommends image guidance for intra-articular hip corticosteroid injection to improve accurate placement."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Image guidance is recommended for hip injection rather than a blind procedure."
+          "whyIncorrect": "Hyaluronic acid viscosupplementation is not the recommended alternative for hip OA; the guideline suggests against it."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "The guideline suggests against viscosupplementation for hip OA."
+          "whyIncorrect": "Opioids are not preferred before other nonopioid options and are not the recommended procedural approach."
         }
       ]
     },
@@ -4371,7 +4371,7 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -4401,15 +4401,15 @@
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Duloxetine is a guideline-supported option for knee OA depending on patient characteristics and preferences."
-        },
-        {
-          "optionId": "C",
           "whyIncorrect": "The guideline suggests against initiating opioids, including tramadol, for hip or knee OA."
         },
         {
+          "optionId": "C",
+          "whyIncorrect": "Chronic oral prednisone is not routine treatment for osteoarthritis and carries substantial adverse effects."
+        },
+        {
           "optionId": "D",
-          "whyIncorrect": "Systemic glucocorticoids are not routine treatment for OA."
+          "whyIncorrect": "Antibiotics do not treat osteoarthritis in the absence of a separate infection."
         }
       ]
     },
@@ -4445,7 +4445,7 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -4475,15 +4475,15 @@
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "The guideline suggests against viscosupplementation for hip OA."
+          "whyIncorrect": "The 2026 VA/DoD guideline suggests against intra-articular hyaluronic acid for hip OA; it is not preferred over other approaches."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "This is the guideline-supported recommendation."
+          "whyIncorrect": "Repeated hyaluronic acid injections are not recommended as first-line treatment for hip OA."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Repeated hyaluronic acid injection is not recommended as first-line hip OA care."
+          "whyIncorrect": "Platelet-rich plasma is not established as proven superior to standard care in the guideline."
         }
       ]
     },
@@ -4518,7 +4518,7 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -4591,7 +4591,7 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "pending_clinical_review"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -4664,7 +4664,7 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "pending_clinical_review"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -4737,7 +4737,7 @@
         "contentDomain": "evaluation"
       }
     },
-    "reviewStatus": "pending_clinical_review"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -4810,7 +4810,7 @@
         "contentDomain": "implementation"
       }
     },
-    "reviewStatus": "pending_clinical_review"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -4883,49 +4883,49 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "pending_clinical_review"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-MSK-0882",
-    "stem": "A 59-year-old patient develops acute severe shoulder pain and weakness after lifting a heavy object. The patient cannot actively abduct the arm normally, but passive range of motion is relatively preserved. Which diagnosis should be considered?",
+    "stem": "A 59-year-old sustains a traumatic full-thickness rotator cuff tear confirmed by imaging. The patient is active, has substantial weakness, and wishes to regain overhead function. Which management approach is most appropriate?",
     "options": [
       {
         "id": "A",
-        "text": "Rotator cuff tear"
+        "text": "Arrange timely orthopedic evaluation to discuss repair versus nonoperative management based on tear characteristics, function, age, and patient goals"
       },
       {
         "id": "B",
-        "text": "Adhesive capsulitis"
+        "text": "Reassure that all full-thickness tears heal without follow-up"
       },
       {
         "id": "C",
-        "text": "Cervical osteoarthritis alone"
+        "text": "Use long-term oral antibiotics to prevent tendon infection"
       },
       {
         "id": "D",
-        "text": "Lateral epicondylitis"
+        "text": "Immobilize the shoulder permanently and avoid rehabilitation"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Weakness and reduced active movement with relatively preserved passive motion following an injury suggest rotator cuff pathology. Imaging and specialist evaluation depend on severity and suspected tear.",
+      "correctAnswer": "A symptomatic traumatic full-thickness rotator cuff tear with substantial weakness warrants timely orthopedic evaluation. Treatment may include surgical repair or structured nonoperative rehabilitation depending on tear size, chronicity, tissue quality, comorbidities, functional demands, and patient preferences. Early assessment helps avoid delay when repair is appropriate.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Typically causes restriction of both active and passive range of motion."
+          "whyIncorrect": "Full-thickness tears do not reliably heal spontaneously, and persistent weakness may impair function."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "May cause neck pain and radicular symptoms but does not explain the characteristic shoulder examination."
+          "whyIncorrect": "A rotator cuff tear is not a bacterial infection and does not require antibiotics."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Causes lateral elbow pain."
+          "whyIncorrect": "Permanent immobilization causes stiffness and weakness; rehabilitation is part of both operative and nonoperative management."
         }
       ]
     },
-    "clinicalPearl": "Pending clinical review. Tested objective: rotator cuff injury.",
+    "clinicalPearl": "A traumatic full-thickness rotator cuff tear with significant weakness merits timely orthopedic evaluation to discuss repair versus structured rehabilitation.",
     "references": [
       {
         "title": "Management of Rotator Cuff Injuries: Evidence-Based Clinical Practice Guideline",
@@ -4956,7 +4956,7 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "pending_clinical_review"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -5029,49 +5029,49 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "pending_clinical_review"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-MSK-0926",
-    "stem": "A 48-year-old man presents with sudden onset of severe pain, swelling, and warmth in the right knee. He has a temperature of 38.1°C (100.6°F) and cannot bear weight. He has no history of gout or trauma. Which intervention is most important before initiating treatment for presumed crystal arthritis?",
+    "stem": "A 48-year-old man presents with a febrile, acutely swollen knee. Arthrocentesis and blood cultures have been obtained, and the synovial Gram stain shows gram-positive cocci in clusters. What is the most appropriate next step?",
     "options": [
       {
         "id": "A",
-        "text": "Obtain synovial fluid for cell count, Gram stain, culture, and crystal analysis"
+        "text": "Arrange urgent hospital admission, begin empiric IV antibiotics directed at likely Staphylococcus aureus after cultures, and obtain orthopedic drainage/source-control assessment"
       },
       {
         "id": "B",
-        "text": "Prescribe colchicine and reassess in one week"
+        "text": "Treat with oral colchicine because crystal arthritis is the most common cause of acute monoarthritis"
       },
       {
         "id": "C",
-        "text": "Order serum uric acid and diagnose gout if elevated"
+        "text": "Wait for final culture and susceptibility results before starting antibiotics"
       },
       {
         "id": "D",
-        "text": "Administer an intra-articular corticosteroid immediately"
+        "text": "Inject intra-articular corticosteroid and arrange routine outpatient follow-up"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Acute monoarthritis accompanied by fever and inability to bear weight raises concern for septic arthritis, a joint-threatening emergency. Arthrocentesis is essential when septic arthritis is suspected. Synovial fluid should be evaluated for leukocyte count, differential, Gram stain, bacterial culture, and crystals. Crystal identification does not exclude simultaneous infection. If septic arthritis is strongly suspected, antimicrobial treatment and urgent specialist management should not be delayed unnecessarily after appropriate cultures are obtained. Why the other options are incorrect:",
+      "correctAnswer": "A febrile acute monoarthritis with gram-positive cocci in clusters on synovial Gram stain is highly concerning for staphylococcal septic arthritis. After cultures have been obtained, start prompt empiric IV antibiotics that cover Staphylococcus aureus, including MRSA when risk or local epidemiology warrants, and arrange urgent orthopedic drainage/source control. Tailor therapy to culture and susceptibility results.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Empiric colchicine without excluding infection may delay treatment of a serious emergency."
+          "whyIncorrect": "Colchicine does not treat bacterial joint infection; crystal arthritis cannot be assumed in the presence of positive Gram stain findings."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Serum uric acid cannot establish the diagnosis of gout during an acute episode."
+          "whyIncorrect": "Delaying antibiotics after cultures are obtained risks joint destruction and sepsis."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Intra-articular corticosteroids should not be administered before septic arthritis has been adequately excluded."
+          "whyIncorrect": "Intra-articular corticosteroids are contraindicated in suspected septic arthritis, and outpatient management is unsafe."
         }
       ]
     },
-    "clinicalPearl": "Pending clinical review. Tested objective: suspected septic arthritis.",
+    "clinicalPearl": "A positive synovial Gram stain in a febrile hot joint requires immediate hospital-level septic arthritis management with IV antibiotics and urgent drainage assessment.",
     "references": [
       {
         "title": "Guideline for Management of Septic Arthritis in Native Joints (SANJO)",
@@ -5102,49 +5102,49 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "pending_clinical_review"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-MSK-0927",
-    "stem": "A 74-year-old man presents with progressive bilateral shoulder and hip girdle stiffness. Symptoms are most severe in the morning and last approximately two hours. ESR and CRP are elevated. Muscle strength is normal when pain is overcome. He denies headache, jaw claudication, and visual symptoms. Which treatment is most appropriate for the suspected condition?",
+    "stem": "A 74-year-old with suspected polymyalgia rheumatica starts prednisone 15 mg daily. After 2 weeks, there is minimal improvement in pain or morning stiffness and ESR remains elevated. What is the most appropriate next step?",
     "options": [
       {
         "id": "A",
-        "text": "Low-dose oral glucocorticoid therapy with monitoring and reassessment"
+        "text": "Reassess the diagnosis and evaluate for mimics or associated disease rather than automatically escalating glucocorticoids"
       },
       {
         "id": "B",
-        "text": "High-dose methotrexate as initial monotherapy in every patient"
+        "text": "Assume the diagnosis is confirmed and increase prednisone to 60 mg daily without further assessment"
       },
       {
         "id": "C",
-        "text": "Long-term opioid therapy"
+        "text": "Stop all treatment and discharge from follow-up"
       },
       {
         "id": "D",
-        "text": "Immediate surgical shoulder replacement"
+        "text": "Begin long-term opioid therapy as disease-modifying treatment"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "The presentation is consistent with polymyalgia rheumatica, characterized by bilateral shoulder and hip girdle pain, prolonged morning stiffness, elevated inflammatory markers, and preserved true muscle strength. Low-dose oral glucocorticoids are generally the initial treatment, with response monitored clinically and through inflammatory markers. Glucocorticoid complications, including osteoporosis, hyperglycemia, hypertension, and infection risk, require attention. Patients must be screened for symptoms of giant cell arteritis. Why the other options are incorrect:",
+      "correctAnswer": "Most patients with true PMR improve substantially within days to a few weeks of appropriate glucocorticoid therapy. A poor or absent response should prompt reassessment for alternative diagnoses such as elderly-onset rheumatoid arthritis, malignancy, infection, endocrine or metabolic disease, or another musculoskeletal disorder, and evaluation for giant cell arteritis symptoms. Do not automatically escalate glucocorticoids without reconsidering the diagnosis.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Methotrexate may be considered as a steroid-sparing adjunct in selected patients but is not standard initial monotherapy."
+          "whyIncorrect": "Escalating to high-dose prednisone without reassessing the diagnosis risks unnecessary toxicity and may mask infection or malignancy."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Opioids do not treat the underlying inflammatory condition and carry substantial risks in older adults."
+          "whyIncorrect": "The patient needs reassessment and follow-up; stopping all care is not appropriate."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Joint replacement does not address the systemic inflammatory syndrome."
+          "whyIncorrect": "Opioids do not treat the underlying inflammatory syndrome and are not disease-modifying therapy."
         }
       ]
     },
-    "clinicalPearl": "Pending clinical review. Tested objective: polymyalgia rheumatica.",
+    "clinicalPearl": "A poor response to an appropriate initial PMR glucocorticoid dose should trigger diagnostic reassessment rather than automatic steroid escalation.",
     "references": [
       {
         "title": "The 2026 British Society for Rheumatology guideline for the treatment of polymyalgia rheumatica",
@@ -5175,7 +5175,7 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "pending_clinical_review"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -5248,49 +5248,49 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "pending_clinical_review"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-MSK-0929",
-    "stem": "A 45-year-old woman with low-back pain develops new urinary retention, saddle anesthesia, and progressive bilateral leg weakness. What is the most appropriate next step?",
+    "stem": "A 45-year-old with low-back pain has urinary retention, saddle anesthesia, and progressive bilateral leg weakness. MRI confirms severe cauda equina compression. What is the most appropriate management?",
     "options": [
       {
         "id": "A",
-        "text": "Immediate emergency evaluation and urgent lumbar MRI for suspected cauda equina syndrome"
+        "text": "Urgent spine-surgical consultation for emergency decompression; do not delay for routine outpatient follow-up"
       },
       {
         "id": "B",
-        "text": "Routine physical therapy and reassessment in 6 weeks"
+        "text": "Begin routine physical therapy and reassess in 6 weeks"
       },
       {
         "id": "C",
-        "text": "Begin a home exercise program without further evaluation"
+        "text": "Treat with oral NSAIDs alone and repeat MRI in 3 months"
       },
       {
         "id": "D",
-        "text": "Treat with an oral muscle relaxant and routine follow-up"
+        "text": "Reassure because MRI has already established the diagnosis"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "New urinary retention, saddle sensory loss, and progressive bilateral weakness are red flags for cauda equina syndrome, a time-critical compressive emergency. Arrange immediate emergency assessment and urgent MRI with spine-surgical consultation as indicated.",
+      "correctAnswer": "MRI-confirmed cauda equina compression with urinary retention, saddle anesthesia, and progressive weakness requires emergency spine-surgical assessment and prompt decompression when indicated. Delays can lead to permanent bladder, bowel, sexual, and motor dysfunction.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Delaying imaging risks irreversible neurologic and bladder dysfunction."
+          "whyIncorrect": "Routine outpatient therapy is unsafe in a confirmed compressive neurologic emergency."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Exercise is not appropriate before excluding a compressive emergency."
+          "whyIncorrect": "NSAIDs do not relieve neural compression and delaying surgery risks irreversible neurologic injury."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Symptomatic medication does not address possible cauda equina compression and must not delay imaging."
+          "whyIncorrect": "A confirmed diagnosis requires urgent definitive management; imaging alone does not treat compression."
         }
       ]
     },
-    "clinicalPearl": "New urinary retention or saddle anesthesia with back pain requires emergency evaluation for cauda equina syndrome and urgent MRI.",
+    "clinicalPearl": "MRI-confirmed cauda equina compression requires emergency spine-surgical evaluation and prompt decompression when indicated.",
     "references": [
       {
         "title": "ACR Appropriateness Criteria: Low Back Pain",
@@ -5321,7 +5321,7 @@
         "contentDomain": "assessment"
       }
     },
-    "reviewStatus": "pending_clinical_review"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -5394,7 +5394,7 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "pending_clinical_review"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -5467,7 +5467,7 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "pending_clinical_review"
+    "reviewStatus": "clinically_reviewed"
   },
   {
     "schemaVersion": "1.0.0",
@@ -5493,7 +5493,7 @@
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "The presentation strongly suggests giant cell arteritis, a medical emergency because inflammation of cranial arteries can cause irreversible blindness. Glucocorticoid treatment should begin immediately when suspicion is high, particularly with visual symptoms. Temporal artery biopsy or vascular imaging may subsequently help confirm the diagnosis, but testing must not delay treatment. Patients also require assessment for associated polymyalgia rheumatica and monitoring for glucocorticoid complications. Why the other options are incorrect:",
+      "correctAnswer": "The presentation strongly suggests giant cell arteritis with threatened ocular ischemia. When visual symptoms are present, initiate immediate high-dose glucocorticoid therapy—typically IV methylprednisolone 500–1,000 mg daily for up to 3 days, followed by high-dose oral glucocorticoids—while arranging emergency ophthalmologic and rheumatologic assessment. Do not delay treatment for temporal artery biopsy or vascular imaging; confirmation should proceed in parallel.",
       "distractors": [
         {
           "optionId": "B",
@@ -5509,7 +5509,7 @@
         }
       ]
     },
-    "clinicalPearl": "Pending clinical review. Tested objective: giant cell arteritis.",
+    "clinicalPearl": "Suspected GCA with transient visual symptoms requires immediate IV pulse glucocorticoids and emergency specialist evaluation to prevent permanent vision loss; do not wait for biopsy.",
     "references": [
       {
         "title": "2021 American College of Rheumatology/Vasculitis Foundation Guideline for the Management of Giant Cell Arteritis and Takayasu Arteritis",
@@ -5540,6 +5540,6 @@
         "contentDomain": "diagnosis"
       }
     },
-    "reviewStatus": "pending_clinical_review"
+    "reviewStatus": "clinically_reviewed"
   }
 ]
