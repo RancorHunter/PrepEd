@@ -1188,56 +1188,63 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-GPP-0017",
-    "stem": "A 79-year-old reports chronic difficulty falling asleep and asks for a sleeping pill. There is no untreated pain, depression, sleep apnea, or medication cause identified. Which first-line treatment should be offered?",
+    "stem": "An 81-year-old has taken zolpidem 10 mg nightly for several years and now reports morning confusion and two recent falls. There is no acute withdrawal risk or other indication for a sedative. Which approach is most appropriate?",
     "options": [
       {
         "id": "A",
-        "text": "Cognitive behavioral therapy for insomnia"
+        "text": "Continue zolpidem because Z-drugs are safer than benzodiazepines in older adults"
       },
       {
         "id": "B",
-        "text": "Long-term benzodiazepine therapy"
+        "text": "Discuss a gradual, individualized taper of zolpidem and offer nonpharmacologic insomnia treatment such as CBT-I"
       },
       {
         "id": "C",
-        "text": "Diphenhydramine every night"
+        "text": "Increase zolpidem to 15 mg to improve sleep continuity"
       },
       {
         "id": "D",
-        "text": "Alcohol at bedtime"
+        "text": "Add diphenhydramine to reduce the zolpidem dose needed"
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "CBT-I is first-line treatment for chronic insomnia and avoids the cognitive impairment, falls, dependence, and anticholinergic burden associated with sedative medications in older adults.",
+      "correctAnswer": "Zolpidem and other Z-drugs are potentially inappropriate for many older adults because they are associated with delirium, falls, fractures, and only modest improvement in sleep latency and duration. In a patient with confusion and falls, review ongoing benefit and harms, discuss a gradual individualized taper to reduce rebound insomnia or withdrawal symptoms, and offer CBT-I and sleep-behavior strategies. Do not substitute another sedating or anticholinergic medication.",
       "distractors": [
         {
-          "optionId": "B",
-          "whyIncorrect": "Benzodiazepines increase fall, cognitive, and dependence risks in older adults and are not first-line chronic insomnia treatment."
+          "optionId": "A",
+          "whyIncorrect": "Z-drugs are not considered reliably safer than benzodiazepines in older adults; they carry similar risks of delirium, falls, and fractures."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Diphenhydramine has anticholinergic effects and is generally best avoided in older adults."
+          "whyIncorrect": "Increasing the dose worsens sedation and fall risk and is not an appropriate response to adverse effects."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Alcohol worsens sleep quality and increases fall and medication-interaction risks."
+          "whyIncorrect": "Diphenhydramine adds anticholinergic burden and sedation, increasing confusion and fall risk."
         }
       ]
     },
-    "clinicalPearl": "Use CBT-I as first-line chronic insomnia treatment, particularly in older adults at risk from sedatives.",
+    "clinicalPearl": "Z-drugs such as zolpidem are potentially inappropriate in older adults because of delirium and fall risks; consider gradual deprescribing and CBT-I rather than adding sedatives.",
     "references": [
       {
-        "title": "Behavioral and Psychological Treatments for Chronic Insomnia Disorder in Adults",
-        "organization": "AASM",
-        "url": "https://jcsm.aasm.org/doi/10.5664/jcsm.8986",
-        "year": 2021,
-        "accessedOn": "2026-12-09"
+        "title": "2023 American Geriatrics Society Beers Criteria for Potentially Inappropriate Medication Use in Older Adults",
+        "organization": "American Geriatrics Society",
+        "year": 2023,
+        "url": "https://doi.org/10.1111/jgs.18372",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Deprescribing Benzodiazepine Receptor Agonists: Evidence-Based Clinical Practice Guideline",
+        "organization": "Canadian Family Physician",
+        "year": 2018,
+        "url": "https://www.cfp.ca/content/64/5/339",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "geriatrics-prevention-professional-mixed",
-      "subtopic": "insomnia management in older adults",
+      "subtopic": "zolpidem deprescribing in older adults with falls and confusion",
       "bodySystems": [
         "geriatrics",
         "psychiatric"
