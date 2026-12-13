@@ -468,7 +468,7 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   assert.match(hcmFamilyScreening.rationale.correctAnswer, /cascade genetic testing of at-risk relatives/i);
   assert.equal(endocarditisProphylaxis.correctOptionId, "A");
   assert.match(endocarditisProphylaxis.rationale.correctAnswer, /single 2-g oral dose of amoxicillin 30 to 60 minutes before the procedure/i);
-  assert.equal(acutePericarditis.correctOptionId, "A");
+  assert.equal(acutePericarditis.correctOptionId, "B");
   assert.match(acutePericarditis.rationale.correctAnswer, /aspirin or an NSAID plus colchicine/i);
   assert.equal(aorticDissection.correctOptionId, "B");
   assert.match(aorticDissection.rationale.correctAnswer, /intravenous beta blockers as initial treatment/i);
@@ -951,7 +951,7 @@ test("geriatric updates use current cognitive-care, benzodiazepine-taper, and 4M
   assert.ok(!mci.references.some(reference => /American Academy of Neurology/.test(reference.organization)));
   const taper = byId("FNP-GPP-0034");
   assert.equal(taper.correctOptionId, "A");
-  assert.match(taper.rationale.correctAnswer, /pause or slow the taper/i);
+  assert.match(taper.rationale.correctAnswer, /paused or slowed/i);
   const matters = byId("FNP-GPP-0035");
   assert.equal(matters.correctOptionId, "B");
   assert.match(matters.rationale.correctAnswer, /health outcome goals and care preferences/);
