@@ -1863,56 +1863,56 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-WHP-0026",
-    "stem": "A 27-year-old with migraine accompanied by visual aura requests a combined estrogen-progestin oral contraceptive. Which recommendation is most appropriate?",
+    "stem": "A 29-year-old with epilepsy has been seizure-free on carbamazepine and requests highly effective contraception. She has no contraindication to an intrauterine device. Which option is most appropriate because its contraceptive effectiveness is not reduced by hepatic enzyme induction?",
     "options": [
       {
         "id": "A",
-        "text": "Prescribe the combined pill because she is younger than 35 years"
+        "text": "Combined estrogen-progestin oral contraceptive"
       },
       {
         "id": "B",
-        "text": "Use a higher estrogen dose to reduce migraine frequency"
+        "text": "Progestin-only oral contraceptive"
       },
       {
         "id": "C",
-        "text": "Prescribe combined hormonal contraception only during the luteal phase"
+        "text": "Etonogestrel implant"
       },
       {
         "id": "D",
-        "text": "Avoid combined hormonal contraception and discuss progestin-only or nonhormonal options"
+        "text": "Levonorgestrel-releasing intrauterine device"
       }
     ],
     "correctOptionId": "D",
     "rationale": {
-      "correctAnswer": "Under the CDC U.S. Medical Eligibility Criteria, migraine with aura is category 4 for combined hormonal contraceptives, representing an unacceptable health risk. Progestin-only methods and intrauterine devices are generally acceptable options.",
+      "correctAnswer": "Carbamazepine is a strong hepatic enzyme inducer and can reduce systemic hormone concentrations, lowering the effectiveness of combined hormonal contraceptives, progestin-only pills, and the etonogestrel implant. Intrauterine contraception is not meaningfully affected by enzyme-inducing antiseizure medications; a levonorgestrel IUD or copper IUD is an appropriate highly effective option. DMPA is also not reduced by these interactions.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "The presence of migraine with aura, not age alone, makes combined hormonal contraception category 4 because of increased ischemic stroke risk."
+          "whyIncorrect": "Carbamazepine can reduce estrogen and progestin concentrations and compromise combined oral contraceptive effectiveness."
         },
         {
           "optionId": "B",
-          "whyIncorrect": "Increasing estrogen exposure does not reduce the contraindication and may increase vascular risk."
+          "whyIncorrect": "Enzyme induction can lower progestin concentrations and reduce the effectiveness of progestin-only pills."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Cyclic use does not remove the category 4 contraindication for combined hormonal contraception in migraine with aura."
+          "whyIncorrect": "Carbamazepine can reduce etonogestrel concentrations and may decrease implant contraceptive effectiveness."
         }
       ]
     },
-    "clinicalPearl": "Migraine with aura is a contraindication to combined hormonal contraception; offer a progestin-only or nonhormonal alternative.",
+    "clinicalPearl": "Strong enzyme-inducing antiseizure medications such as carbamazepine can reduce the effectiveness of pills and the etonogestrel implant; offer an IUD or DMPA.",
     "references": [
       {
-        "title": "U.S. Medical Eligibility Criteria for Contraceptive Use, 2024: Summary Classifications",
+        "title": "U.S. Medical Eligibility Criteria for Contraceptive Use, 2024",
         "organization": "Centers for Disease Control and Prevention",
-        "url": "https://www.cdc.gov/contraception/hcp/usspr/classifications-mec-contraception.html",
+        "url": "https://www.cdc.gov/contraception/hcp/usmec/index.html",
         "year": 2024,
-        "accessedOn": "2026-12-09"
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "womens-health-pregnancy-pediatrics",
-      "subtopic": "contraceptive eligibility with migraine with aura",
+      "subtopic": "contraceptive selection with enzyme-inducing antiseizure medication",
       "bodySystems": [
         "reproductive",
         "neurological"
