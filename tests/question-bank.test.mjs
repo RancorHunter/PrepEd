@@ -259,7 +259,7 @@ test("progress and bookmark readers tolerate malformed stored values", () => {
 });
 
 
-test("the complete draft bank can fill both certification blueprint simulations", () => {
+test("the clinically reviewed bank can fill both certification blueprint simulations", () => {
   const metadata = read("data/fnp/metadata.json");
   const questions = metadata.categories.flatMap(category => read(category.file));
   for (const [examId, blueprintPath] of [
@@ -267,7 +267,7 @@ test("the complete draft bank can fill both certification blueprint simulations"
     ["ancc-fnp-bc", "data/fnp/blueprints/ancc-fnp-bc.json"]
   ]) {
     const blueprint = read(blueprintPath);
-    const reviewStatuses = ["draft"];
+    const reviewStatuses = ["clinically_reviewed"];
     const practice = buildBlueprintPracticeSet(questions, blueprint, { examId, reviewStatuses });
     assert.equal(practice.length, blueprint.exam.scoredItems, examId + " scored quota");
     if (examId === "aanpcb-fnp-c") {
@@ -302,8 +302,8 @@ test("all current FNP questions remain non-release until clinical approval", () 
   const questions = metadata.categories.flatMap(category => read(category.file));
   assert.ok(questions.length > 0);
   assert.ok(questions.every(question => question.reviewStatus !== "approved_for_release"));
-  const eligibleAANPCB = questions.filter(question => question.examMappings.aanpcbFnpC.eligible && question.reviewStatus === "draft").length;
-  const eligibleANCC = questions.filter(question => question.examMappings.anccFnpBc.eligible && question.reviewStatus === "draft").length;
+  const eligibleAANPCB = questions.filter(question => question.examMappings.aanpcbFnpC.eligible && question.reviewStatus === "clinically_reviewed").length;
+  const eligibleANCC = questions.filter(question => question.examMappings.anccFnpBc.eligible && question.reviewStatus === "clinically_reviewed").length;
   assert.equal(filterQuestions(questions, { examId: "aanpcb-fnp-c" }).length, 0);
   assert.equal(filterQuestions(questions, { examId: "ancc-fnp-bc" }).length, 0);
   assert.equal(filterQuestions(questions, { examId: "aanpcb-fnp-c", reviewStatuses: ["clinically_reviewed"] }).length, eligibleAANPCB);
@@ -465,7 +465,7 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   assert.equal(hfimpEF.correctOptionId, "B");
   assert.match(hfimpEF.rationale.correctAnswer, /continuing guideline-directed medical therapy/i);
   assert.equal(hcmFamilyScreening.correctOptionId, "B");
-  assert.match(hcmFamilyScreening.rationale.correctAnswer, /every 3 to 5 years/i);
+  assert.match(hcmFamilyScreening.rationale.correctAnswer, /cascade genetic testing of at-risk relatives/i);
   assert.equal(endocarditisProphylaxis.correctOptionId, "A");
   assert.match(endocarditisProphylaxis.rationale.correctAnswer, /single 2-g oral dose of amoxicillin 30 to 60 minutes before the procedure/i);
   assert.equal(acutePericarditis.correctOptionId, "A");
@@ -831,8 +831,8 @@ test("new bronchiectasis, pheochromocytoma, mesenteric ischemia, and axial spond
   assert.match(pheochromocytoma.rationale.correctAnswer, /alpha-adrenergic blockade/i);
   const gi = read("data/fnp/questions/gastrointestinal-hepatobiliary.json");
   const mesenteric = gi.find(question => question.questionId === "FNP-GI-0055");
-  assert.equal(mesenteric.correctOptionId, "C");
-  assert.match(mesenteric.rationale.correctAnswer, /CT angiography without delay/i);
+  assert.equal(mesenteric.correctOptionId, "A");
+  assert.match(mesenteric.rationale.correctAnswer, /IV unfractionated heparin/i);
   const msk = read("data/fnp/questions/musculoskeletal-rheumatology.json");
   const axial = msk.find(question => question.questionId === "FNP-MSK-0045");
   assert.equal(axial.correctOptionId, "B");
@@ -950,8 +950,8 @@ test("geriatric updates use current cognitive-care, benzodiazepine-taper, and 4M
   assert.ok(mci.references.some(reference => reference.year === 2026 && /World Health Organization/.test(reference.organization)));
   assert.ok(!mci.references.some(reference => /American Academy of Neurology/.test(reference.organization)));
   const taper = byId("FNP-GPP-0034");
-  assert.equal(taper.correctOptionId, "C");
-  assert.match(taper.rationale.correctAnswer, /5%–10%/);
+  assert.equal(taper.correctOptionId, "A");
+  assert.match(taper.rationale.correctAnswer, /pause or slow the taper/i);
   const matters = byId("FNP-GPP-0035");
   assert.equal(matters.correctOptionId, "B");
   assert.match(matters.rationale.correctAnswer, /health outcome goals and care preferences/);
@@ -1248,7 +1248,7 @@ test("new rheumatoid arthritis questions follow the 2025 EULAR treat-to-target r
   assert.match(monitoring.rationale.correctAnswer, /no improvement by at most 3 months/);
   const escalation = byId("FNP-MSK-0050");
   assert.equal(escalation.correctOptionId, "A");
-  assert.match(escalation.rationale.correctAnswer, /major adverse cardiovascular events/);
+  assert.match(escalation.rationale.correctAnswer, /major cardiovascular, malignancy, and venous thromboembolism risks/);
   const taper = byId("FNP-MSK-0051");
   assert.equal(taper.correctOptionId, "A");
   assert.match(taper.rationale.correctAnswer, /complete discontinuation often leads to disease flare/);
