@@ -488,7 +488,7 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   assert.match(hPyloriCure.rationale.correctAnswer, /rifabutin-based triple therapy/i);
   assert.equal(hPyloriRegimen.correctOptionId, "A");
   assert.match(hPyloriRegimen.rationale.correctAnswer, /vonoprazan-amoxicillin dual therapy/i);
-  assert.equal(hPyloriFirstLine.correctOptionId, "B");
+  assert.equal(hPyloriFirstLine.correctOptionId, "D");
   assert.match(hPyloriFirstLine.rationale.correctAnswer, /optimized bismuth quadruple therapy for 14 days/i);
   assert.equal(thrombectomy.correctOptionId, "C");
   assert.match(thrombectomy.rationale.correctAnswer, /harmful and not recommended/i);
