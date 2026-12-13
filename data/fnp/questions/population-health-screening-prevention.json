@@ -148,56 +148,56 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-PH-0003",
-    "stem": "A 43-year-old who smokes one pack of cigarettes daily says they want to quit but have failed several times. Which approach best reflects evidence-based primary-care tobacco treatment?",
+    "stem": "A 38-year-old adult presents for preventive care. The patient has no symptoms or disclosed substance use. Which preventive screening approach is recommended by USPSTF?",
     "options": [
       {
         "id": "A",
-        "text": "Advise the patient to quit and provide no further support"
+        "text": "Screen adults for unhealthy drug use by asking questions when accurate diagnosis, effective treatment, and referral services are available"
       },
       {
         "id": "B",
-        "text": "Use a structured approach that includes asking, advising, assessing readiness, assisting with treatment, and arranging follow-up"
+        "text": "Screen only when signs of intoxication are present"
       },
       {
         "id": "C",
-        "text": "Recommend switching permanently to cigars"
+        "text": "Use urine drug testing as the universal first-line screen for every adult without consent"
       },
       {
         "id": "D",
-        "text": "Wait until the patient develops COPD before offering treatment"
+        "text": "Do not ask about nonmedical prescription or illicit drug use in primary care"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "The 5 A's—Ask, Advise, Assess, Assist, and Arrange—provide a structured primary-care approach to tobacco cessation. The USPSTF recommends behavioral interventions and FDA-approved cessation pharmacotherapy for nonpregnant adults who use tobacco; pregnant patients should receive behavioral interventions.",
+      "correctAnswer": "The USPSTF recommends screening adults aged 18 years or older for unhealthy drug use, including nonmedical use of prescription medications and use of illicit drugs, when accurate diagnosis, effective treatment, and appropriate referral can be provided or arranged. Screening should use questions, be conducted nonjudgmentally, and not be confused with routine biologic testing or punitive screening.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "Brief advice alone misses the opportunity to assist and arrange follow-up."
+          "optionId": "B",
+          "whyIncorrect": "Screening is intended to identify unhealthy use before intoxication or complications occur."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Cigars are not a safe alternative to cigarettes and maintain tobacco-related health risks."
+          "whyIncorrect": "The recommendation is for question-based screening, not universal urine drug testing without consent."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Tobacco cessation should be offered before disease develops; prevention is a core clinical responsibility."
+          "whyIncorrect": "Nonjudgmental inquiry about nonmedical prescription and illicit drug use is part of preventive care when treatment systems are available."
         }
       ]
     },
-    "clinicalPearl": "Use the 5 A's to structure tobacco treatment. For nonpregnant adults, offer behavioral support and FDA-approved pharmacotherapy; in pregnancy, behavioral counseling is recommended.",
+    "clinicalPearl": "Screen adults for unhealthy drug use with questions when diagnosis, treatment, and referral systems are available; do not substitute routine biologic testing for screening.",
     "references": [
       {
-        "title": "Tobacco Smoking Cessation in Adults, Including Pregnant Persons: Interventions",
+        "title": "Unhealthy Drug Use: Screening",
         "organization": "U.S. Preventive Services Task Force",
-        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/tobacco-use-in-adults-and-pregnant-women-counseling-and-interventions",
-        "year": 2021,
-        "accessedOn": "2026-12-09"
+        "year": 2020,
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/drug-use-illicit-screening",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "population-health-screening-prevention",
-      "subtopic": "five As tobacco cessation framework",
+      "subtopic": "adult screening for unhealthy drug use",
       "bodySystems": [
         "population-health-screening-prevention"
       ],
@@ -221,56 +221,56 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-PH-0004",
-    "stem": "A 53-year-old with a 22-pack-year smoking history currently smokes and has no symptoms. Which screening is recommended under USPSTF guidance?",
+    "stem": "A 68-year-old with COPD and stage 3 CKD has never received an RSV vaccine. The patient has no prior RSV vaccination and is not acutely ill. Which recommendation is appropriate under current CDC guidance?",
     "options": [
       {
         "id": "A",
-        "text": "Annual low-dose CT for adults aged 50–80 with at least 20 pack-years who currently smoke or quit within 15 years, if eligible for curative treatment"
+        "text": "Offer one dose of an RSV vaccine because adults aged 60–74 with increased risk of severe RSV disease are recommended to receive a dose"
       },
       {
         "id": "B",
-        "text": "Annual chest radiograph"
+        "text": "Give an RSV vaccine every year because immunity lasts only one season"
       },
       {
         "id": "C",
-        "text": "One-time sputum cytology"
+        "text": "Wait until age 75 because adults younger than 75 are never eligible"
       },
       {
         "id": "D",
-        "text": "No screening until symptoms develop"
+        "text": "Give RSV vaccine only after a laboratory-confirmed RSV infection"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "USPSTF recommends annual low-dose CT for adults aged 50–80 with at least 20 pack-years who currently smoke or quit within 15 years, stopping when the quit interval or health status criteria are no longer met.",
+      "correctAnswer": "CDC recommends a single dose of RSV vaccine for adults aged 60–74 years who are at increased risk of severe RSV disease, including those with chronic lung disease or chronic kidney disease. Adults aged 75 years and older are routinely recommended to receive one dose. RSV vaccination is not currently an annual vaccine, and prior infection does not remove eligibility.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Chest radiography has not shown mortality benefit as a screening test."
+          "whyIncorrect": "Current adult RSV vaccination is a single dose; routine annual revaccination is not recommended."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Sputum cytology is not the recommended screening method."
+          "whyIncorrect": "Adults aged 60–74 with increased risk of severe RSV disease are eligible before age 75."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Screening is intended for eligible asymptomatic people; waiting for symptoms is not screening."
+          "whyIncorrect": "Vaccination is preventive and is not limited to people with a prior laboratory-confirmed RSV infection."
         }
       ]
     },
-    "clinicalPearl": "Use low-dose CT—not chest radiography—for eligible asymptomatic adults in the USPSTF lung-cancer screening group.",
+    "clinicalPearl": "Offer one RSV vaccine dose to adults aged 60–74 at increased risk of severe disease (including COPD or CKD); adults 75 and older are routinely recommended one dose.",
     "references": [
       {
-        "title": "Lung Cancer: Screening",
-        "organization": "USPSTF",
-        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/lung-cancer-screening",
-        "year": 2021,
-        "accessedOn": "2026-12-09"
+        "title": "RSV Vaccine Guidance for Adults",
+        "organization": "Centers for Disease Control and Prevention",
+        "year": 2025,
+        "url": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/adults.html",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "population-health-screening-prevention",
-      "subtopic": "lung cancer screening eligibility",
+      "subtopic": "RSV vaccination in adults aged 60–74 with increased risk",
       "bodySystems": [
         "population-health",
         "respiratory"
@@ -516,56 +516,56 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-PH-0008",
-    "stem": "A healthy 67-year-old postmenopausal woman has no history of fragility fracture and has never had bone-density testing. Which screening is recommended?",
+    "stem": "A 68-year-old woman has never smoked and has no abdominal symptoms, but her brother underwent repair of an abdominal aortic aneurysm. She asks whether she should have a one-time abdominal ultrasound. What is the most accurate summary of USPSTF guidance?",
     "options": [
       {
         "id": "A",
-        "text": "Screen with DXA for osteoporosis"
+        "text": "Evidence is insufficient to recommend for or against one-time AAA screening in women aged 65–75 who have a family history but have never smoked; individualize the decision"
       },
       {
         "id": "B",
-        "text": "Wait until age 80"
+        "text": "Screen all women annually with CT angiography"
       },
       {
         "id": "C",
-        "text": "Screen only after a fracture occurs"
+        "text": "Screening is recommended only after a pulsatile abdominal mass is found"
       },
       {
         "id": "D",
-        "text": "Use routine plain radiographs instead of DXA"
+        "text": "Family history has no relevance to AAA risk"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "USPSTF recommends osteoporosis screening with bone measurement testing for women aged 65 years and older, including those without a prior fragility fracture.",
+      "correctAnswer": "The USPSTF finds insufficient evidence to determine the balance of benefits and harms of one-time AAA screening in women aged 65–75 who have a family history of AAA but have never smoked. This is an I statement, not a recommendation against individualized evaluation. Discuss family history, overall vascular risk, patient preferences, and the limitations of available evidence.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Screening is recommended beginning at age 65 for women, not delayed until 80."
+          "whyIncorrect": "Routine annual CT angiography is not recommended and would expose patients to unnecessary radiation and contrast."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Screening aims to identify osteoporosis before a fracture occurs."
+          "whyIncorrect": "A pulsatile mass requires diagnostic evaluation; screening decisions are made before symptoms or signs develop."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Plain radiographs are not an adequate screening substitute for DXA."
+          "whyIncorrect": "Family history is a recognized AAA risk factor and is relevant to individualized decision-making."
         }
       ]
     },
-    "clinicalPearl": "Screen women aged 65 and older for osteoporosis with bone measurement testing, typically DXA.",
+    "clinicalPearl": "USPSTF evidence is insufficient for one-time AAA screening in women aged 65–75 who have a family history but have never smoked; individualize discussion.",
     "references": [
       {
-        "title": "Osteoporosis to Prevent Fractures: Screening",
-        "organization": "USPSTF",
-        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening",
-        "year": 2025,
-        "accessedOn": "2026-12-09"
+        "title": "Abdominal Aortic Aneurysm: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "year": 2019,
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/abdominal-aortic-aneurysm-screening",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "population-health-screening-prevention",
-      "subtopic": "osteoporosis screening in women",
+      "subtopic": "AAA screening in women with family history who have never smoked",
       "bodySystems": [
         "population-health",
         "musculoskeletal"
@@ -590,56 +590,56 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-PH-0009",
-    "stem": "A 48-year-old who smokes one pack per day says, “I know I should quit, but I am not ready.” Which response best supports evidence-based tobacco cessation counseling?",
+    "stem": "A 67-year-old man has a 28-pack-year smoking history and quit 8 years ago. He has no abdominal symptoms and has never undergone screening for abdominal aortic aneurysm. Which preventive service is recommended?",
     "options": [
       {
         "id": "A",
-        "text": "Use a nonjudgmental motivational approach, explore ambivalence, and offer support and treatment when the patient is ready"
+        "text": "One-time abdominal ultrasonography to screen for AAA"
       },
       {
         "id": "B",
-        "text": "Tell the patient that counseling is pointless until a quit date is selected"
+        "text": "Annual CT angiography of the abdomen"
       },
       {
         "id": "C",
-        "text": "Avoid revisiting tobacco use at future visits"
+        "text": "No screening because he quit smoking more than 5 years ago"
       },
       {
         "id": "D",
-        "text": "Recommend switching to cigars as a safe alternative"
+        "text": "Screen only if a pulsatile abdominal mass is detected"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Motivational interviewing and repeated brief counseling can support readiness to quit. Offer evidence-based behavioral support and pharmacotherapy when appropriate, and revisit the conversation over time.",
+      "correctAnswer": "The USPSTF recommends one-time ultrasonography screening for AAA in men aged 65–75 years who have ever smoked. A history of at least 100 cigarettes over a lifetime qualifies as ever smoking; the patient's 28-pack-year history clearly meets this criterion. Ultrasound is the preferred screening test.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Patients do not need to have selected a quit date before receiving supportive counseling."
+          "whyIncorrect": "CT angiography is not the recommended screening modality and adds radiation and contrast exposure."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Repeated offers of assistance improve opportunities for cessation; do not abandon the topic."
+          "whyIncorrect": "The recommendation applies to men aged 65–75 who have ever smoked, regardless of how long ago they quit."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Cigars are not a safe alternative and maintain exposure to harmful tobacco products."
+          "whyIncorrect": "A pulsatile mass requires diagnostic evaluation; screening is intended for asymptomatic patients."
         }
       ]
     },
-    "clinicalPearl": "Use nonjudgmental motivational counseling and revisit tobacco cessation at future visits; offer behavioral and pharmacologic support.",
+    "clinicalPearl": "Offer one-time abdominal ultrasound for AAA to men aged 65–75 who have ever smoked, regardless of the number of years since quitting.",
     "references": [
       {
-        "title": "Tobacco Use: Primary Care Interventions",
-        "organization": "USPSTF",
-        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/tobacco-smoking-cessation-in-adults-including-pregnant-persons-interventions",
-        "year": 2021,
-        "accessedOn": "2026-12-09"
+        "title": "Abdominal Aortic Aneurysm: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "year": 2019,
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/abdominal-aortic-aneurysm-screening",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "population-health-screening-prevention",
-      "subtopic": "motivational interviewing for tobacco cessation",
+      "subtopic": "one-time AAA screening in men aged 65–75 who have ever smoked",
       "bodySystems": [
         "population-health",
         "behavioral-health"
