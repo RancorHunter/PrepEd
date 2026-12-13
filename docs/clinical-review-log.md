@@ -794,3 +794,42 @@ All other objects in the 42-question category were reviewed without substantive 
 - Tumor lysis, febrile neutropenia, DIC, heat stroke, carbon monoxide poisoning, acetaminophen toxicity, anaphylaxis, and CKM staging were checked against the cited specialty society and federal guidance.
 - Several retained sources are older but remain relevant (e.g., European hyponatremia guideline 2014, ACOG DKA pregnancy bulletin 2018, EULAR APS 2019); recheck currency before release.
 
+## Population health, screening, and prevention review: all 51 category objects
+
+- Review date: 2026-12-13
+- Scope: item-level review of all 51 objects in `data/fnp/questions/population-health-screening-prevention.json`, including stems, keyed answers, options, distractor explanations, rationales, clinical pearls, references, taxonomy, and objective overlap.
+- Outcome: 51 objects reviewed; multiple repeated tobacco, lung-screening, osteoporosis, vaccination, and HIV-prevention objectives were differentiated; age-group tags and rationale fragments were corrected.
+- This is an editorial clinical-content review, not independent sign-off by a licensed clinician.
+
+### Objective differentiation and corrections
+
+| Question | Finding | Action |
+|---|---|---|
+| FNP-PH-0003 | Duplicated tobacco cessation counseling in APM. | Replaced with question-based screening for unhealthy drug use in adults when diagnostic/treatment/referral systems are available. |
+| FNP-PH-0004 | Duplicated low-dose CT lung cancer screening eligibility in geriatrics. | Replaced with one-dose RSV vaccination for adults aged 60–74 at increased risk of severe disease (COPD/CKD). |
+| FNP-PH-0008 | Duplicated DXA osteoporosis screening in women aged 65+ already tested in MSK. | Replaced with the USPSTF I statement for AAA screening in women aged 65–75 with family history who have never smoked. |
+| FNP-PH-0009 | Duplicated motivational tobacco counseling in APM. | Replaced with one-time AAA ultrasound screening in men aged 65–75 who have ever smoked. |
+| FNP-PH-0027 | Duplicated fall-prevention exercise in geriatrics. | Replaced with USPSTF anxiety screening in adults aged 64 or younger when diagnostic/treatment systems are available. |
+| FNP-PH-0032 | Duplicated risk-based osteoporosis screening in women younger than 65 already represented in geriatrics. | Replaced with the USPSTF I statement on vitamin D screening in asymptomatic adults. |
+| FNP-PHP-0952 | Duplicated HPV catch-up vaccination in women's health. | Replaced with hepatitis B vaccination for adults aged 60+ with risk factors such as chronic liver disease. |
+| FNP-PHP-0953 | Duplicated routine RSV vaccination for adults aged 75+ in geriatrics. | Replaced with pneumococcal catch-up after prior PCV13 plus PPSV23, using shared decision-making for PCV20/PCV21 at least five years later. |
+| FNP-PHP-0954 | Duplicated single-dose PCV20/PCV21 adult vaccination. | Replaced with the two-dose MenACWY primary series and 5-year boosters for adults with anatomic/functional asplenia. |
+| FNP-PHP-0955 | Duplicated recombinant zoster vaccination after shingles. | Replaced with hepatitis A vaccination in susceptible patients with chronic liver disease. |
+| FNP-PHP-0960 | Duplicated HIV PrEP already represented in FNP-PH-0021. | Replaced with time-sensitive HIV PEP within 72 hours, including 28-day three-drug therapy and follow-up. |
+| FNP-PHP-0978 | Duplicated varenicline tobacco cessation pharmacotherapy in APM. | Replaced with discontinuation criteria for LDCT lung cancer screening after 15 years since smoking cessation. |
+| FNP-PHP-0903 and FNP-PHP-0923 | Correct-answer rationales ended with unfinished distractor headings. | Removed the fragments. |
+
+### Other reviewed items
+
+All other objects in the 51-question category were reviewed without substantive content change, including adult vaccines, HPV, CRC, breast, prostate, ovarian, pancreatic, lung, skin, and AAA prevention; HIV/HCV/HBV/TB/STI screening; hypertension, diabetes, obesity, depression, anxiety, alcohol/drug use, IPV, aspirin prevention, COPD, falls, and age-specific preventive care.
+
+### Source verification
+
+- Adult zoster, influenza, pneumococcal, RSV, hepatitis A/B, and meningococcal schedules were checked against CDC/ACIP guidance current for 2026.
+- USPSTF screening recommendations were checked for colorectal, breast, prostate, ovarian, pancreatic, lung, AAA, osteoporosis, vitamin D, thyroid dysfunction, AF, PAD, carotid stenosis, hypertension, diabetes, depression, anxiety, alcohol/drug use, IPV, HIV, HCV, syphilis, latent TB, and obesity.
+- HIV PrEP and PEP were checked against USPSTF 2023 and CDC 2025 recommendations, with prophylaxis after exposure distinguished from ongoing prevention.
+- Lung-RADS 4A follow-up was checked against ACR Lung-RADS v2022; stopping criteria were checked against USPSTF 2021.
+- Adolescent obesity was checked against AAP 2023; diabetic retinal screening against ADA 2026.
+- Hereditary breast/ovarian cancer risk assessment was checked against USPSTF recommendations for validated familial risk tools and genetic counseling.
+- Several retained recommendations are older because no newer USPSTF update was available as of this review (e.g., AAA 2019, ovarian cancer 2018, pancreatic cancer 2019, vitamin D 2021); recheck the USPSTF evidence docket before release.
+
