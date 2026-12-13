@@ -64,3 +64,32 @@ FNP-GI-0049 through FNP-GI-0051; FNP-GI-0053 through FNP-GI-0060 were not all pr
 
 The gastrointestinal-hepatobiliary question file contains 103 question objects, but the identifier sequence jumps from FNP-GI-0059 to FNP-GI-0061; no object with ID FNP-GI-0060 was present in the file at review time. This is recorded as an identifier gap, not assumed to be a missing question. Reconcile against the source archive/history before any renumbering or release.
 
+## Review pass: Gastrointestinal and hepatobiliary questions 64–75
+
+- Branch: `feat/fnp-question-bank-foundation`
+- Review date: 2026-12-13
+- Scope: item-level review of stems, keyed answers, all options, each distractor explanation, correct-answer rationale, clinical pearl, references, taxonomy, and objective overlap.
+- Outcome: 12 question objects reviewed; 17 mismatched or insufficient distractor explanations across six items corrected and committed.
+- This is an editorial clinical-content review, not independent sign-off by a licensed clinician.
+
+### Corrections made
+
+| Question | Finding | Action |
+|---|---|---|
+| FNP-GI-0064 | Several distractor explanations did not correspond to their actual options (gastric biopsy, endoscopic appearance without biopsy). | Rewrote all three distractor explanations to explain the specific incorrect choice and reinforce the recommended six biopsies from at least two esophageal levels. |
+| FNP-GI-0065 | Distractor explanations for avoiding dilation and substituting systemic corticosteroids did not match the options. | Rewrote all three explanations to distinguish dilation's role for symptomatic strictures from ongoing anti-inflammatory treatment. |
+| FNP-GI-0066 | Explanations for dilation alone and chronic systemic prednisone did not match the options. | Rewrote all three explanations to address maintenance after remission, the limits of dilation, and systemic steroid harms. |
+| FNP-GI-0067 | Explanations for CT, gastric-emptying testing, and stopping treatment were mismatched to the answer choices. | Rewrote all three explanations to address pediatric esophageal dysphagia and the role of esophagram. |
+| FNP-GI-0068 | Explanations for antibiotics, routine tube feeding, and stopping dietary treatment were mismatched. | Rewrote all three explanations to address feeding dysfunction and individualized feeding-therapy/dietitian support. |
+| FNP-GI-0069 | Explanations for blood testing and empiric cancer treatment did not directly explain why those choices were inappropriate after a positive FIT. | Rewrote both explanations to emphasize diagnostic colonoscopy after a positive FIT. |
+
+### Items reviewed without a content change in this pass
+
+FNP-GI-0070 through FNP-GI-0075.
+
+### Source verification
+
+- FNP-GI-0064 through FNP-GI-0068 were checked against the 2025 ACG EoE guideline: six biopsies from at least two levels, dilation alongside anti-inflammatory therapy for strictures, maintenance therapy, consideration of esophagram in children with dysphagia, and feeding-therapist/dietitian support for feeding dysfunction.
+- FNP-GI-0069 through FNP-GI-0073 were checked against the 2026 ACS CRC update: positive non-colonoscopy tests require timely colonoscopy (preferably within six months); blood-based tests are not preferred and are fallback options; ages 76–85 are individualized; screening is discouraged after age 85; multitarget stool RNA is a preferred option every three years.
+- FNP-GI-0074 and FNP-GI-0075 were checked against the 2026 ACG hepatic encephalopathy guideline: avoid routine brain imaging in cirrhosis-associated confusion without new focal neurologic deficits; use lactulose for overt HE and consider adjunctive rifaximin in acute overt HE.
+
