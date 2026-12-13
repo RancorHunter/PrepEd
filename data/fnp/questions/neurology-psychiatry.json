@@ -2436,56 +2436,63 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-NP-0034",
-    "stem": "An 82-year-old inpatient develops new fluctuating inattention and disorientation over several hours. Family reports normal cognition the previous day. Which assessment tool is recommended by NICE when indicators of delirium are identified?",
+    "stem": "An 82-year-old hospitalized with pneumonia has a positive 4AT assessment and fluctuating inattention. The patient is not severely agitated and poses no immediate risk to self or others. Which initial management approach is most appropriate?",
     "options": [
       {
         "id": "A",
-        "text": "Mini-Cog as the sole diagnostic test"
+        "text": "Identify and treat precipitating causes, review medications, and provide multicomponent supportive care with reorientation, hydration, mobility, sensory aids, and sleep support"
       },
       {
         "id": "B",
-        "text": "4AT assessment; in critical care or the postoperative recovery room use CAM-ICU or ICDSC instead"
+        "text": "Start scheduled haloperidol for every patient with delirium"
       },
       {
         "id": "C",
-        "text": "MoCA repeated every hour"
+        "text": "Use benzodiazepines as first-line treatment for all delirium"
       },
       {
         "id": "D",
-        "text": "A dementia staging scale without assessment for acute change"
+        "text": "Apply physical restraints and minimize family contact"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "NICE recommends that a competent practitioner assess patients with indicators of delirium using the 4AT. In critical care or the recovery room after surgery, CAM-ICU or the Intensive Care Delirium Screening Checklist should be used instead. A positive assessment supports further clinical diagnosis and evaluation of underlying causes.",
+      "correctAnswer": "Initial delirium management focuses on identifying and treating underlying causes (such as infection, hypoxia, dehydration, pain, urinary retention, constipation, or medication effects) and providing multicomponent supportive care. Reorientation, familiar people, clocks/calendars, hydration and nutrition, early mobility, hearing/visual aids, sleep hygiene, and minimizing unnecessary room changes can reduce distress and support recovery. Antipsychotics are reserved for severe distress or risk of harm after nonpharmacologic measures fail; benzodiazepines are generally avoided except for specific indications such as alcohol or benzodiazepine withdrawal.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "Mini-Cog is a brief cognitive screening tool and does not replace the recommended delirium assessment when acute fluctuating change is present."
+          "optionId": "B",
+          "whyIncorrect": "Routine scheduled antipsychotics are not recommended for all patients with delirium; use them only for severe distress or risk of harm when nonpharmacologic strategies are insufficient."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "MoCA is used to assess cognitive impairment and is not the recommended delirium assessment tool."
+          "whyIncorrect": "Benzodiazepines can worsen delirium and are not first-line except in specific withdrawal-related situations or other defined indications."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "A dementia staging scale does not assess the acute fluctuating change characteristic of delirium."
+          "whyIncorrect": "Restraints and isolation can worsen agitation and delirium; use the least restrictive supportive measures and involve familiar caregivers when appropriate."
         }
       ]
     },
-    "clinicalPearl": "When delirium indicators are present, use the 4AT; use CAM-ICU or ICDSC in critical care or postoperative recovery.",
+    "clinicalPearl": "Treat delirium by correcting precipitating causes and providing multicomponent supportive care; avoid routine antipsychotics, benzodiazepines, and restraints.",
     "references": [
       {
         "title": "Delirium: Prevention, Diagnosis and Management in Hospital and Long-Term Care",
         "organization": "National Institute for Health and Care Excellence",
-        "url": "https://www.nice.org.uk/guidance/cg103/chapter/Recommendations",
         "year": 2023,
-        "accessedOn": "2026-12-09"
+        "url": "https://www.nice.org.uk/guidance/cg103/chapter/Recommendations",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Hospital Elder Life Program (HELP): Evidence-Based Delirium Prevention and Care",
+        "organization": "American Geriatrics Society",
+        "year": 2024,
+        "url": "https://www.americangeriatrics.org/programs/geriatrics-healthcare-professionals/hospital-elder-life-program-help",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "neurology-psychiatry",
-      "subtopic": "4AT assessment for suspected delirium",
+      "subtopic": "nonpharmacologic supportive management of established delirium",
       "bodySystems": [
         "neurological",
         "geriatric"
