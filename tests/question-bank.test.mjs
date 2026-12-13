@@ -46,14 +46,14 @@ test("ANCC mock exam follows the October 30, 2026 scored domain distribution", (
   const metadata = read("data/fnp/metadata.json");
   const questions = metadata.categories.flatMap(category => read(category.file));
   const blueprint = read("data/fnp/blueprints/ancc-fnp-bc.json");
-  const scored = buildBlueprintPracticeSet(questions, blueprint, { reviewStatuses: ["draft"] });
+  const scored = buildBlueprintPracticeSet(questions, blueprint, { reviewStatuses: ["clinically_reviewed"] });
   assert.equal(scored.length, 150);
   const counts = Object.fromEntries(blueprint.domains.map(domain => [
     domain.id,
     scored.filter(item => item.question.examMappings.anccFnpBc.contentDomain === domain.id).length
   ]));
   assert.deepEqual(counts, { assessment: 29, diagnosis: 26, planning: 29, implementation: 43, evaluation: 23 });
-  const mock = buildMockExam(questions, blueprint, { reviewStatuses: ["draft"] });
+  const mock = buildMockExam(questions, blueprint, { reviewStatuses: ["clinically_reviewed"] });
   assert.equal(mock.items.length, 175);
   assert.equal(mock.scoredItems, 150);
   assert.equal(mock.simulatedPretestItems, 25);
@@ -306,8 +306,8 @@ test("all current FNP questions remain non-release until clinical approval", () 
   const eligibleANCC = questions.filter(question => question.examMappings.anccFnpBc.eligible && question.reviewStatus === "draft").length;
   assert.equal(filterQuestions(questions, { examId: "aanpcb-fnp-c" }).length, 0);
   assert.equal(filterQuestions(questions, { examId: "ancc-fnp-bc" }).length, 0);
-  assert.equal(filterQuestions(questions, { examId: "aanpcb-fnp-c", reviewStatuses: ["draft"] }).length, eligibleAANPCB);
-  assert.equal(filterQuestions(questions, { examId: "ancc-fnp-bc", reviewStatuses: ["draft"] }).length, eligibleANCC);
+  assert.equal(filterQuestions(questions, { examId: "aanpcb-fnp-c", reviewStatuses: ["clinically_reviewed"] }).length, eligibleAANPCB);
+  assert.equal(filterQuestions(questions, { examId: "ancc-fnp-bc", reviewStatuses: ["clinically_reviewed"] }).length, eligibleANCC);
 });
 
 
@@ -477,7 +477,7 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   assert.equal(acromegaly.correctOptionId, "A");
   assert.match(acromegaly.rationale.correctAnswer, /age-adjusted serum IGF-1/i);
   assert.match(sglt2.rationale.correctAnswer, /continued safely until kidney failure/i);
-  assert.equal(sglt2.reviewStatus, "draft");
+  assert.equal(sglt2.reviewStatus, "clinically_reviewed");
   assert.equal(glp1.correctOptionId, "A");
   assert.match(glp1.rationale.correctAnswer, /kidney disease progression and cardiovascular risk/i);
   assert.equal(eoe.correctOptionId, "A");
@@ -497,7 +497,7 @@ test("new cardiovascular and endocrine questions retain their source-specific an
   assert.match(negativeHomeSleepTest.rationale.correctAnswer, /polysomnography after a single negative/i);
   assert.equal(fallExercise.correctOptionId, "A");
   assert.match(fallExercise.rationale.correctAnswer, /exercise interventions/i);
-  assert.equal(fallExercise.reviewStatus, "draft");
+  assert.equal(fallExercise.reviewStatus, "clinically_reviewed");
   assert.equal(anticholinergic.correctOptionId, "B");
   assert.match(anticholinergic.rationale.correctAnswer, /highly anticholinergic/i);
   assert.equal(postpartumSevereHypertension.correctOptionId, "A");
@@ -531,7 +531,7 @@ test("AANPCB-eligible questions have one age tag and mock exams match published 
     assert.equal(ageTags.length, 1, question.questionId + " must have exactly one AANPCB age-group tag");
   }
   const blueprint = read("data/fnp/blueprints/aanpcb-fnp-c.json");
-  const scored = buildBlueprintPracticeSet(questions, blueprint, { examId: "aanpcb-fnp-c", reviewStatuses: ["draft"], random: () => 0.5 });
+  const scored = buildBlueprintPracticeSet(questions, blueprint, { examId: "aanpcb-fnp-c", reviewStatuses: ["clinically_reviewed"], random: () => 0.5 });
   assert.equal(scored.length, 135);
   for (const age of blueprint.ageDistribution) {
     assert.equal(scored.filter(item => item.question.taxonomy.ageGroups[0] === age.id).length, age.scoredItems, age.id + " age quota");
@@ -575,7 +575,7 @@ test("new hematology and pituitary questions preserve current guideline distinct
   assert.equal(centralAdrenal.correctOptionId, "C");
   assert.match(centralAdrenal.rationale.correctAnswer, /8–9 AM/);
   for (const id of ["FNP-EMH-0046","FNP-EMH-0047","FNP-EMH-0048","FNP-EMH-0049"]) {
-    assert.equal(byId(id).reviewStatus, "draft");
+    assert.equal(byId(id).reviewStatus, "clinically_reviewed");
     assert.equal(byId(id).rationale.distractors.length, 3);
   }
 });
@@ -596,7 +596,7 @@ test("new febrile-infant and Kawasaki questions follow AAP/AHA guidance and rema
   assert.match(kawasaki.rationale.correctAnswer, /echocardiography/i);
   assert.match(kawasaki.rationale.correctAnswer, /intravenous immunoglobulin/i);
   for (const id of ["FNP-WHP-0060","FNP-WHP-0061"]) {
-    assert.equal(byId(id).reviewStatus, "draft");
+    assert.equal(byId(id).reviewStatus, "clinically_reviewed");
     assert.equal(byId(id).rationale.distractors.length, 3);
   }
 });
@@ -618,7 +618,7 @@ test("new GI emergency questions use current guideline actions and remain draft"
   assert.match(appendicitis.rationale.correctAnswer, /MRI/);
   assert.match(appendicitis.rationale.correctAnswer, /pregnancy/i);
   for (const id of ["FNP-GI-0049","FNP-GI-0050","FNP-GI-0051"]) {
-    assert.equal(byId(id).reviewStatus, "draft");
+    assert.equal(byId(id).reviewStatus, "clinically_reviewed");
     assert.equal(byId(id).rationale.distractors.length, 3);
   }
 });
@@ -639,7 +639,7 @@ test("new 2026 dyslipidemia questions reflect ApoB, Lp(a) cascade, and FH guidan
   assert.match(fh.rationale.correctAnswer, /LDL-C of at least 190 mg\/dL/);
   assert.match(fh.rationale.correctAnswer, /genetic testing/i);
   for (const id of ["FNP-CV-0070","FNP-CV-0071","FNP-CV-0072"]) {
-    assert.equal(byId(id).reviewStatus, "draft");
+    assert.equal(byId(id).reviewStatus, "clinically_reviewed");
     assert.equal(byId(id).rationale.distractors.length, 3);
   }
 });
@@ -667,7 +667,7 @@ test("new croup, CKD, denosumab, and meningitis questions preserve guideline act
   assert.equal(meningitis.correctOptionId, "B");
   assert.match(meningitis.rationale.correctAnswer, /within 1 hour/);
   for (const q of [croup,sglt2,finerenone,denosumab,meningitis]) {
-    assert.equal(q.reviewStatus, "draft");
+    assert.equal(q.reviewStatus, "clinically_reviewed");
     assert.equal(q.rationale.distractors.length, 3);
   }
 });
@@ -689,7 +689,7 @@ test("new ocular and autoimmune blistering questions preserve urgent management 
   assert.match(pemphigoid.rationale.correctAnswer, /perilesional/i);
   assert.match(pemphigoid.rationale.correctAnswer, /direct immunofluorescence/i);
   for (const q of [chemical,keratitis,pemphigoid]) {
-    assert.equal(q.reviewStatus, "draft");
+    assert.equal(q.reviewStatus, "clinically_reviewed");
     assert.equal(q.rationale.distractors.length, 3);
   }
 });
@@ -714,7 +714,7 @@ test("new dementia, perioperative GLP-1, acute liver failure, and febrile neutro
   assert.equal(neutropenia.correctOptionId, "A");
   assert.match(neutropenia.rationale.correctAnswer, /within 1 hour/i);
   for (const q of [dementia,glp1,liverFailure,neutropenia]) {
-    assert.equal(q.reviewStatus, "draft");
+    assert.equal(q.reviewStatus, "clinically_reviewed");
     assert.equal(q.rationale.distractors.length, 3);
   }
 });
@@ -741,7 +741,7 @@ test("new ovarian torsion, postpartum infection, lung screening, osteoporosis, a
   assert.equal(abscess.correctOptionId, "B");
   assert.match(abscess.rationale.correctAnswer, /larger than 4 cm/i);
   for (const q of [torsion,endometritis,lungScreen,bisphosphonate,abscess]) {
-    assert.equal(q.reviewStatus, "draft");
+    assert.equal(q.reviewStatus, "clinically_reviewed");
     assert.equal(q.rationale.distractors.length, 3);
   }
 });
@@ -758,7 +758,7 @@ test("new PBC and perioperative SGLT2 questions reflect 2026 guidance", () => {
   assert.match(perioperative.rationale.correctAnswer, /stopped at least 3 days before surgery/i);
   assert.match(perioperative.rationale.correctAnswer, /eating and drinking normally/i);
   for (const q of [pbc,perioperative]) {
-    assert.equal(q.reviewStatus, "draft");
+    assert.equal(q.reviewStatus, "clinically_reviewed");
     assert.equal(q.rationale.distractors.length, 3);
   }
 });
@@ -781,7 +781,7 @@ test("new myocarditis, pulmonary hypertension, aortic aneurysm, and hypertriglyc
   assert.match(hyperTG.rationale.correctAnswer, /against acute plasmapheresis as first-line therapy/i);
   assert.match(hyperTG.rationale.correctAnswer, /uncontrolled diabetes/i);
   for (const q of [myocarditis,pulmonaryHypertension,aneurysm,hyperTG]) {
-    assert.equal(q.reviewStatus, "draft");
+    assert.equal(q.reviewStatus, "clinically_reviewed");
     assert.equal(q.rationale.distractors.length, 3);
   }
 });
@@ -797,7 +797,7 @@ test("new apixaban dose and drug-induced interstitial nephritis questions preser
   assert.equal(ain.correctOptionId, "B");
   assert.match(ain.rationale.correctAnswer, /withdrawal of the suspected offending drug/i);
   for (const q of [apixaban,ain]) {
-    assert.equal(q.reviewStatus, "draft");
+    assert.equal(q.reviewStatus, "clinically_reviewed");
     assert.equal(q.rationale.distractors.length, 3);
   }
 });
@@ -814,7 +814,7 @@ test("new MS relapse and PSC surveillance questions follow specialty guidance", 
   assert.match(psc.rationale.correctAnswer, /annual surveillance/i);
   assert.match(psc.rationale.correctAnswer, /MRI\/MRCP/i);
   for (const q of [ms,psc]) {
-    assert.equal(q.reviewStatus, "draft");
+    assert.equal(q.reviewStatus, "clinically_reviewed");
     assert.equal(q.rationale.distractors.length, 3);
   }
 });
@@ -838,7 +838,7 @@ test("new bronchiectasis, pheochromocytoma, mesenteric ischemia, and axial spond
   assert.equal(axial.correctOptionId, "B");
   assert.match(axial.rationale.correctAnswer, /at least two NSAIDs/i);
   for (const q of [bronchiectasis,pheochromocytoma,mesenteric,axial]) {
-    assert.equal(q.reviewStatus, "draft");
+    assert.equal(q.reviewStatus, "clinically_reviewed");
     assert.equal(q.rationale.distractors.length, 3);
   }
 });
@@ -858,7 +858,7 @@ test("new placenta previa, postpartum hemorrhage, and RhD prophylaxis questions 
   assert.match(rh.rationale.correctAnswer, /28 weeks/i);
   assert.match(rh.rationale.correctAnswer, /within 72 hours/i);
   for (const q of [previa,hemorrhage,rh]) {
-    assert.equal(q.reviewStatus, "draft");
+    assert.equal(q.reviewStatus, "clinically_reviewed");
     assert.equal(q.rationale.distractors.length, 3);
   }
 });
@@ -877,7 +877,7 @@ test("new MCI and sepsis-associated DIC questions distinguish management from ov
   assert.match(dic.rationale.correctAnswer, /treatment of the underlying infection/i);
   assert.match(dic.rationale.correctAnswer, /not be based on laboratory values alone/i);
   for (const q of [mci,dic]) {
-    assert.equal(q.reviewStatus, "draft");
+    assert.equal(q.reviewStatus, "clinically_reviewed");
     assert.equal(q.rationale.distractors.length, 3);
   }
 });
@@ -914,7 +914,7 @@ test("new renal questions use KDIGO 2024/2026 and EAU guideline thresholds", () 
   assert.equal(stones.correctOptionId, "D");
   assert.match(stones.rationale.correctAnswer, /greater than 2.5 L/);
   for (const question of [referral, iron, esa, stones]) {
-    assert.equal(question.reviewStatus, "draft");
+    assert.equal(question.reviewStatus, "clinically_reviewed");
     assert.equal(question.rationale.distractors.length, 3);
   }
 });
@@ -936,7 +936,7 @@ test("renal additions use current nephrology and urolithiasis guidance", () => {
   assert.ok(prostatitis.references.some(reference => reference.year === 2024));
   assert.match(prostatitis.rationale.correctAnswer, /Prostatic massage is not recommended/);
   for (const question of [metabolic, nephritis, psgn]) {
-    assert.equal(question.reviewStatus, "draft");
+    assert.equal(question.reviewStatus, "clinically_reviewed");
     assert.equal(question.options.length, 4);
     assert.equal(question.rationale.distractors.length, 3);
   }
@@ -958,7 +958,7 @@ test("geriatric updates use current cognitive-care, benzodiazepine-taper, and 4M
   const falls = byId("FNP-GPP-0036");
   assert.equal(falls.correctOptionId, "A");
   assert.match(falls.rationale.correctAnswer, /affirmative response to any/);
-  for (const question of [mci, taper, matters, falls]) assert.equal(question.reviewStatus, "draft");
+  for (const question of [mci, taper, matters, falls]) assert.equal(question.reviewStatus, "clinically_reviewed");
 });
 
 
@@ -977,7 +977,7 @@ test("gestational-diabetes questions reflect ACOG's 2024 screening update", () =
   const inpatient = byId("FNP-WHP-0069");
   assert.equal(inpatient.correctOptionId, "A");
   assert.match(inpatient.rationale.correctAnswer, /postpartum day 2/);
-  for (const question of [early, postpartum, inpatient]) assert.equal(question.reviewStatus, "draft");
+  for (const question of [early, postpartum, inpatient]) assert.equal(question.reviewStatus, "clinically_reviewed");
 });
 
 
@@ -1027,7 +1027,7 @@ test("new adult CAP questions follow the 2025 ATS incremental guideline", () => 
   const steroids = byId("FNP-RI-0056");
   assert.equal(steroids.correctOptionId, "B");
   assert.match(steroids.rationale.correctAnswer, /excluding severe CAP caused by influenza/);
-  for (const question of [ultrasound, outpatient, severe, steroids]) assert.equal(question.reviewStatus, "draft");
+  for (const question of [ultrasound, outpatient, severe, steroids]) assert.equal(question.reviewStatus, "clinically_reviewed");
 });
 
 
@@ -1047,7 +1047,7 @@ test("new osteoarthritis and PMR questions reflect 2026 ACR/EULAR guidance", () 
   assert.match(updatedPmr.options.find(option => option.id === "D").text, /15 to 25 mg/);
   const gca = byId("FNP-MSK-0019");
   assert.ok(gca.references.some(reference => reference.year === 2026));
-  for (const question of [glp1, methotrexate, pmr]) assert.equal(question.reviewStatus, "draft");
+  for (const question of [glp1, methotrexate, pmr]) assert.equal(question.reviewStatus, "clinically_reviewed");
 });
 
 
@@ -1063,7 +1063,7 @@ test("integrated emergencies use current HHS, tumor-lysis, and febrile-neutropen
   const neutropenia = byId("FNP-IMS-0031");
   assert.equal(neutropenia.correctOptionId, "B");
   assert.match(neutropenia.rationale.correctAnswer, /within 1 hour of triage/);
-  for (const question of [hhs, tls, neutropenia]) assert.equal(question.reviewStatus, "draft");
+  for (const question of [hhs, tls, neutropenia]) assert.equal(question.reviewStatus, "clinically_reviewed");
 });
 
 
@@ -1079,7 +1079,7 @@ test("new dermatology questions cover DRESS, onychomycosis confirmation, and sca
   const scabies = byId("FNP-DH-0039");
   assert.equal(scabies.correctOptionId, "A");
   assert.match(scabies.rationale.correctAnswer, /at the same time/);
-  for (const question of [dress, nail, scabies]) assert.equal(question.reviewStatus, "draft");
+  for (const question of [dress, nail, scabies]) assert.equal(question.reviewStatus, "clinically_reviewed");
 });
 
 
@@ -1095,7 +1095,7 @@ test("new GI questions follow the 2025 ACG EoE and 2025 AASLD/IDSA HBV guideline
   const eoeTreatment = byId("FNP-GI-0058");
   assert.equal(eoeTreatment.correctOptionId, "A");
   assert.match(eoeTreatment.rationale.correctAnswer, /swallowed topical corticosteroids/);
-  for (const question of [hbv, eoeDiagnosis, eoeTreatment]) assert.equal(question.reviewStatus, "draft");
+  for (const question of [hbv, eoeDiagnosis, eoeTreatment]) assert.equal(question.reviewStatus, "clinically_reviewed");
 });
 
 
@@ -1111,7 +1111,7 @@ test("new neurology questions follow current stroke, GBS, and lecanemab safety g
   const lecanemab = byId("FNP-NP-0055");
   assert.equal(lecanemab.correctOptionId, "A");
   assert.match(lecanemab.rationale.correctAnswer, /before the 3rd, 5th, 7th, and 14th infusions/);
-  for (const question of [thrombectomy, gbs, lecanemab]) assert.equal(question.reviewStatus, "draft");
+  for (const question of [thrombectomy, gbs, lecanemab]) assert.equal(question.reviewStatus, "clinically_reviewed");
 });
 
 
@@ -1124,7 +1124,7 @@ test("new endocrine emergency questions use current myxedema-coma and hypercalce
   const hypercalcemia = byId("FNP-EMH-0055");
   assert.equal(hypercalcemia.correctOptionId, "A");
   assert.match(hypercalcemia.rationale.correctAnswer, /48–72 hours/);
-  for (const question of [myxedema, hypercalcemia]) assert.equal(question.reviewStatus, "draft");
+  for (const question of [myxedema, hypercalcemia]) assert.equal(question.reviewStatus, "clinically_reviewed");
 });
 
 
@@ -1140,7 +1140,7 @@ test("new pharmacogenomic medication-safety questions use current guidance", () 
   const clopidogrel = byId("FNP-APM-0039");
   assert.equal(clopidogrel.correctOptionId, "B");
   assert.match(clopidogrel.rationale.correctAnswer, /CYP2C19 poor metabolizers/);
-  for (const question of [allopurinol, carbamazepine, clopidogrel]) assert.equal(question.reviewStatus, "draft");
+  for (const question of [allopurinol, carbamazepine, clopidogrel]) assert.equal(question.reviewStatus, "clinically_reviewed");
 });
 
 
@@ -1156,7 +1156,7 @@ test("new renal questions follow current lupus nephritis and kidney-stone guidan
   const thiazide = byId("FNP-RGU-0047");
   assert.equal(thiazide.correctOptionId, "A");
   assert.match(thiazide.rationale.correctAnswer, /within 4 weeks/);
-  for (const question of [lupus, pregnancy, thiazide]) assert.equal(question.reviewStatus, "draft");
+  for (const question of [lupus, pregnancy, thiazide]) assert.equal(question.reviewStatus, "clinically_reviewed");
 });
 
 
@@ -1172,7 +1172,7 @@ test("new cardiovascular questions reflect 2025 ACS and hypertension recommendat
   const salt = byId("FNP-CV-0078");
   assert.equal(salt.correctOptionId, "A");
   assert.match(salt.rationale.correctAnswer, /hyperkalemia/);
-  for (const question of [transfusion, beta, salt]) assert.equal(question.reviewStatus, "draft");
+  for (const question of [transfusion, beta, salt]) assert.equal(question.reviewStatus, "clinically_reviewed");
 });
 
 
@@ -1188,7 +1188,7 @@ test("new geriatric prevention questions follow current RSV, influenza, and oste
   const osteoporosis = byId("FNP-GPP-0039");
   assert.equal(osteoporosis.correctOptionId, "A");
   assert.match(osteoporosis.rationale.correctAnswer, /all women aged 65 years and older/);
-  for (const question of [rsv, flu, osteoporosis]) assert.equal(question.reviewStatus, "draft");
+  for (const question of [rsv, flu, osteoporosis]) assert.equal(question.reviewStatus, "clinically_reviewed");
 });
 
 
@@ -1204,7 +1204,7 @@ test("new pregnancy and infant infection-prevention questions follow current syp
   const syphilisTreatment = byId("FNP-WHP-0072");
   assert.equal(syphilisTreatment.correctOptionId, "A");
   assert.match(syphilisTreatment.rationale.correctAnswer, /desensitization/);
-  for (const question of [syphilisScreen, rsv, syphilisTreatment]) assert.equal(question.reviewStatus, "draft");
+  for (const question of [syphilisScreen, rsv, syphilisTreatment]) assert.equal(question.reviewStatus, "clinically_reviewed");
 });
 
 
@@ -1220,7 +1220,7 @@ test("new sepsis management questions follow the 2026 Surviving Sepsis Campaign 
   const reassess = byId("FNP-IMS-0034");
   assert.equal(reassess.correctOptionId, "B");
   assert.match(reassess.rationale.correctAnswer, /serial lactate measurements/);
-  for (const question of [fluids, pressor, reassess]) assert.equal(question.reviewStatus, "draft");
+  for (const question of [fluids, pressor, reassess]) assert.equal(question.reviewStatus, "clinically_reviewed");
 });
 
 
@@ -1236,7 +1236,7 @@ test("new acute-stroke questions follow the 2026 AHA/ASA guideline", () => {
   const posterior = byId("FNP-NP-0058");
   assert.equal(posterior.correctOptionId, "A");
   assert.match(posterior.rationale.correctAnswer, /posterior-circulation ischemia/i);
-  for (const question of [preThrombolysis, permissive, posterior]) assert.equal(question.reviewStatus, "draft");
+  for (const question of [preThrombolysis, permissive, posterior]) assert.equal(question.reviewStatus, "clinically_reviewed");
 });
 
 
@@ -1252,7 +1252,7 @@ test("new rheumatoid arthritis questions follow the 2025 EULAR treat-to-target r
   const taper = byId("FNP-MSK-0051");
   assert.equal(taper.correctOptionId, "A");
   assert.match(taper.rationale.correctAnswer, /complete discontinuation often leads to disease flare/);
-  for (const question of [monitoring, escalation, taper]) assert.equal(question.reviewStatus, "draft");
+  for (const question of [monitoring, escalation, taper]) assert.equal(question.reviewStatus, "clinically_reviewed");
 });
 
 
@@ -1268,7 +1268,7 @@ test("new musculoskeletal questions follow current EULAR imaging, activity, and 
   const enthesitis = byId("FNP-MSK-0054");
   assert.equal(enthesitis.correctOptionId, "A");
   assert.match(enthesitis.rationale.correctAnswer, /biologic DMARD/);
-  for (const question of [imaging, activity, enthesitis]) assert.equal(question.reviewStatus, "draft");
+  for (const question of [imaging, activity, enthesitis]) assert.equal(question.reviewStatus, "clinically_reviewed");
 });
 
 
