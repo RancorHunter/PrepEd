@@ -1521,7 +1521,7 @@
     ],
     "taxonomy": {
       "subjectId": "gastrointestinal-hepatobiliary",
-      "subtopic": "GERD with alarm symptoms",
+      "subtopic": "optimization of proton pump inhibitor therapy for persistent typical GERD without alarm features",
       "bodySystems": [
         "gastrointestinal"
       ],
@@ -6549,63 +6549,70 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-GI-0867",
-    "stem": "A 57-year-old patient has progressive dysphagia, initially involving solid foods and now involving liquids. The patient has unintentionally lost 15 pounds. What is the most appropriate next step?",
+    "stem": "A 57-year-old develops sudden retrosternal discomfort and inability to swallow after eating steak. The patient is drooling and cannot swallow saliva but is breathing comfortably. There is no fever, subcutaneous emphysema, or other evidence of perforation. What is the most appropriate next step?",
     "options": [
       {
         "id": "A",
-        "text": "Urgent upper endoscopy"
+        "text": "Give intravenous glucagon and observe overnight before considering endoscopy"
       },
       {
         "id": "B",
-        "text": "Reassurance and annual follow-up"
+        "text": "Arrange emergent upper endoscopy after airway assessment because the patient cannot manage secretions"
       },
       {
         "id": "C",
-        "text": "Begin a high-fiber diet without further evaluation"
+        "text": "Obtain a contrast esophagram before any intervention"
       },
       {
         "id": "D",
-        "text": "Prescribe an antidiarrheal medication"
+        "text": "Encourage the patient to induce vomiting or drink carbonated beverages"
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "Progressive dysphagia and unexplained weight loss are alarm features requiring urgent evaluation for esophageal obstruction, malignancy, and other significant pathology.",
+      "correctAnswer": "Drooling and inability to swallow saliva indicate complete esophageal obstruction from a likely food bolus impaction. Inability to manage secretions creates a substantial aspiration risk and requires emergent endoscopic intervention; assess and protect the airway as clinically indicated. Endoscopy should not be delayed for glucagon or other medical measures. After the bolus is removed, evaluate for underlying esophageal disease such as eosinophilic esophagitis, a stricture, or a ring.",
       "distractors": [
         {
-          "optionId": "B",
-          "whyIncorrect": "Delays evaluation."
+          "optionId": "A",
+          "whyIncorrect": "Glucagon has inconsistent efficacy and may be considered only as an adjunct in selected cases; it must not delay emergent endoscopy when the patient cannot manage secretions."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Does not address the swallowing disorder."
+          "whyIncorrect": "Contrast studies are generally avoided in suspected food bolus impaction because of aspiration risk and may coat the mucosa, complicating subsequent endoscopy; imaging must not delay definitive intervention."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Is unrelated to the presentation."
+          "whyIncorrect": "Inducing vomiting or attempting to force the bolus through can increase aspiration or esophageal injury risk and is not appropriate in complete obstruction."
         }
       ]
     },
-    "clinicalPearl": "Progressive dysphagia and unexplained weight loss are alarm features requiring urgent evaluation for esophageal obstruction, malignancy, and other significant pathology.",
+    "clinicalPearl": "A food bolus with drooling or inability to manage secretions is complete esophageal obstruction and requires emergent endoscopy after airway assessment; do not delay for glucagon or imaging.",
     "references": [
       {
-        "title": "ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease",
-        "organization": "American College of Gastroenterology",
-        "url": "https://journals.lww.com/ajg/fulltext/2022/01000/acg_clinical_guideline_for_the_diagnosis_and.14.aspx",
-        "year": 2022,
-        "accessedOn": "2026-12-12"
+        "title": "Management of Ingested Foreign Bodies and Food Impactions",
+        "organization": "American Society for Gastrointestinal Endoscopy",
+        "url": "https://www.asge.org/home/resources/publications/guidelines/management-of-ingested-foreign-bodies-and-food-impactions",
+        "year": 2011,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Adult Esophageal Foreign Body and Food Impaction: A Video-Based Guide to Endoscopic and Nonendoscopic Management",
+        "organization": "iGIE",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13669937/",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "gastrointestinal-hepatobiliary",
-      "subtopic": "esophageal alarm dysphagia",
+      "subtopic": "emergent endoscopic management of complete esophageal food bolus obstruction",
       "bodySystems": [
         "gastrointestinal"
       ],
       "ageGroups": [
         "middle-adult"
       ],
-      "difficulty": "moderate"
+      "difficulty": "hard"
     },
     "examMappings": {
       "aanpcbFnpC": {
