@@ -1336,7 +1336,7 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-APM-0019",
-    "stem": "A 41-year-old taking sertraline is prescribed linezolid for a resistant infection. Two days later, the patient develops agitation, diaphoresis, tremor, hyperreflexia, and inducible ankle clonus. Which adverse drug reaction is most likely?",
+    "stem": "A 66-year-old taking haloperidol has a recent dose increase and now develops fever of 40°C, severe generalized rigidity, altered mental status, diaphoresis, labile blood pressure, and markedly elevated creatine kinase. Which adverse drug reaction is most likely?",
     "options": [
       {
         "id": "A",
@@ -1344,48 +1344,55 @@
       },
       {
         "id": "B",
-        "text": "Anticholinergic toxicity"
-      },
-      {
-        "id": "C",
         "text": "Serotonin syndrome"
       },
       {
+        "id": "C",
+        "text": "Anticholinergic toxicity"
+      },
+      {
         "id": "D",
-        "text": "Opioid withdrawal"
+        "text": "Acute dystonia without systemic illness"
       }
     ],
-    "correctOptionId": "C",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Linezolid has monoamine oxidase inhibitor activity and can precipitate serotonin syndrome with serotonergic drugs. Agitation, diaphoresis, tremor, hyperreflexia, and clonus are characteristic.",
+      "correctAnswer": "The combination of recent dopamine-antagonist exposure or dose escalation, hyperthermia, severe generalized 'lead-pipe' rigidity, altered mental status, autonomic instability, and elevated creatine kinase is characteristic of neuroleptic malignant syndrome (NMS). Immediately stop the causative dopamine antagonist, arrange emergency hospital/ICU-level supportive care, manage hyperthermia and complications, and consider specialist-directed dantrolene or bromocriptine in severe cases.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "Neuroleptic malignant syndrome is associated with dopamine antagonists and typically features rigidity rather than prominent clonus and hyperreflexia."
+          "optionId": "B",
+          "whyIncorrect": "Serotonin syndrome is associated with serotonergic drugs and typically features clonus, hyperreflexia, and neuromuscular hyperactivity rather than lead-pipe rigidity after dopamine blockade."
         },
         {
-          "optionId": "B",
-          "whyIncorrect": "Anticholinergic toxicity typically causes dry skin and mucosa and urinary retention rather than diaphoresis and clonus."
+          "optionId": "C",
+          "whyIncorrect": "Anticholinergic toxicity usually causes dry skin and mucosa, mydriasis, urinary retention, and decreased bowel sounds; it does not typically cause severe lead-pipe rigidity."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Opioid withdrawal does not best explain this serotonergic drug interaction with hyperreflexia and clonus."
+          "whyIncorrect": "Acute dystonia causes focal or sustained muscle contractions but does not explain hyperthermia, autonomic instability, altered mental status, and marked CK elevation."
         }
       ]
     },
-    "clinicalPearl": "Review serotonergic drug interactions before prescribing linezolid; clonus and hyperreflexia strongly suggest serotonin toxicity.",
+    "clinicalPearl": "Suspect NMS after dopamine-antagonist exposure with hyperthermia, lead-pipe rigidity, altered mental status, autonomic instability, and elevated CK; stop the drug and arrange emergency supportive care.",
     "references": [
       {
-        "title": "FDA Drug Safety Communication: Serious CNS Reactions Possible When Linezolid Is Given to Patients Taking Certain Psychiatric Medications",
-        "organization": "U.S. Food and Drug Administration",
-        "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-serious-cns-reactions-possible-when-linezolid-zyvox-given-patients-taking",
-        "year": 2011,
-        "accessedOn": "2026-12-09"
+        "title": "Neuroleptic Malignant Syndrome: A Review for Neurohospitalists",
+        "organization": "The Neurohospitalist",
+        "year": 2024,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726098/",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Haloperidol Prescribing Information",
+        "organization": "U.S. National Library of Medicine, DailyMed",
+        "year": 2026,
+        "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=haloperidol",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "advanced-pharmacology-medication-safety",
-      "subtopic": "serotonin syndrome from a medication interaction",
+      "subtopic": "recognition and emergency management of neuroleptic malignant syndrome",
       "bodySystems": [
         "neurologic",
         "pharmacologic"
@@ -2002,56 +2009,63 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-APM-0028",
-    "stem": "A 59-year-old receives long-term opioid therapy for chronic pain and also takes alprazolam daily. The patient has COPD and reports daytime somnolence. What risk-reduction action is most appropriate?",
+    "stem": "A 65-year-old taking scheduled oxycodone for chronic noncancer pain reports hard stools and no bowel movement for four days. The abdomen is soft without vomiting, distention, or signs of obstruction. Which initial management is most appropriate for opioid-induced constipation?",
     "options": [
       {
         "id": "A",
-        "text": "Continue both medications without reassessment because they were prescribed by different clinicians"
+        "text": "Begin a scheduled stimulant laxative such as senna, often with an osmotic agent such as polyethylene glycol, and reassess response"
       },
       {
         "id": "B",
-        "text": "Reassess the need for concurrent CNS depressants, avoid the combination when possible, use the lowest effective doses if unavoidable, and provide naloxone education"
+        "text": "Recommend fiber supplements alone as the only treatment"
       },
       {
         "id": "C",
-        "text": "Increase both doses to prevent withdrawal"
+        "text": "Stop the opioid abruptly without discussing pain control or withdrawal"
       },
       {
         "id": "D",
-        "text": "Add an additional sedative for sleep"
+        "text": "Use loperamide to reduce bowel frequency"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "FDA labeling warns that concomitant opioids and benzodiazepines can cause profound sedation, respiratory depression, coma, and death. The combination should be reserved for situations where alternatives are inadequate, using the lowest effective doses and shortest duration, with patient/caregiver education about respiratory depression and access to an opioid reversal agent.",
+      "correctAnswer": "Opioids activate peripheral mu receptors in the gastrointestinal tract, reducing motility and secretion and causing opioid-induced constipation. A scheduled bowel regimen with a stimulant laxative (such as senna or bisacodyl), often combined with an osmotic laxative such as polyethylene glycol, is an appropriate initial strategy. Fiber alone is often insufficient and may worsen bloating in some patients. If constipation remains refractory despite an adequate laxative trial, consider a peripherally acting mu-opioid receptor antagonist after assessing for obstruction and contraindications.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "Different prescribers do not eliminate the pharmacologic interaction or the increased risk of respiratory depression."
+          "optionId": "B",
+          "whyIncorrect": "Fiber alone is often ineffective for opioid-induced constipation and may worsen bloating or discomfort; use an appropriate laxative regimen."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Increasing both medications increases sedation and overdose risk."
+          "whyIncorrect": "Abrupt opioid discontinuation can cause withdrawal and uncontrolled pain; address constipation while reassessing opioid necessity and dose."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Adding another sedative compounds CNS depression and is unsafe."
+          "whyIncorrect": "Loperamide slows intestinal transit and would worsen constipation."
         }
       ]
     },
-    "clinicalPearl": "Concurrent opioids and benzodiazepines increase respiratory-depression risk; reassess the combination and offer naloxone when appropriate.",
+    "clinicalPearl": "Start a scheduled stimulant laxative, often with PEG, for opioid-induced constipation; consider a PAMORA if constipation is refractory to laxatives.",
     "references": [
       {
-        "title": "Morphine Sulfate Extended-Release Tablets: Prescribing Information",
-        "organization": "U.S. Food and Drug Administration",
-        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/019516s062lbl.pdf",
-        "year": 2025,
-        "accessedOn": "2026-12-09"
+        "title": "American Gastroenterological Association Institute Technical Review on the Medical Management of Opioid-Induced Constipation",
+        "organization": "American Gastroenterological Association",
+        "year": 2019,
+        "url": "https://doi.org/10.1053/j.gastro.2018.08.018",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "AGA Institute Guideline on the Medical Management of Opioid-Induced Constipation",
+        "organization": "American Gastroenterological Association",
+        "year": 2019,
+        "url": "https://doi.org/10.1053/j.gastro.2018.07.016",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "advanced-pharmacology-medication-safety",
-      "subtopic": "opioid and benzodiazepine co-prescribing safety",
+      "subtopic": "initial laxative treatment of opioid-induced constipation",
       "bodySystems": [
         "pharmacology",
         "respiratory"
