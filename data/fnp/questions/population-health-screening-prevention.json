@@ -3333,56 +3333,63 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-PHP-0952",
-    "stem": "A 26-year-old woman presents for a preventive visit. She received one dose of the human papillomavirus (HPV) vaccine at age 13 but never completed the series. She is otherwise healthy and has no history of immunocompromise. What is the most appropriate recommendation?",
+    "stem": "A 64-year-old with diabetes and chronic liver disease has no documentation of hepatitis B vaccination and is not known to have current or prior hepatitis B infection. Which preventive recommendation is appropriate?",
     "options": [
       {
         "id": "A",
-        "text": "Restart the entire HPV vaccine series"
+        "text": "Offer hepatitis B vaccination because adults aged 60 years or older with risk factors should be vaccinated"
       },
       {
         "id": "B",
-        "text": "Administer the remaining dose needed to complete the two-dose series"
+        "text": "Do not vaccinate anyone older than 60 years"
       },
       {
         "id": "C",
-        "text": "Do not administer additional HPV vaccine because she is older than 18"
+        "text": "Vaccinate only after a positive hepatitis B surface antigen result"
       },
       {
         "id": "D",
-        "text": "Perform HPV antibody testing before administering another dose"
+        "text": "Give a single dose of hepatitis B vaccine only after an acute exposure"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Patients who initiate HPV vaccination before their 15th birthday generally require two doses separated by at least five months. Extended intervals do not require restarting the series. This patient received the first dose at age 13 and can complete the series with the remaining dose, provided the required minimum interval has been met. HPV vaccination is recommended through age 26 for individuals who are not adequately vaccinated. Why the other options are incorrect:",
+      "correctAnswer": "CDC recommends hepatitis B vaccination for adults aged 60 years or older who have risk factors for hepatitis B infection, including chronic liver disease. Adults aged 60 years or older without known risk factors may also receive vaccine if they seek protection. Review prior vaccine records and hepatitis B serology as appropriate; do not delay indicated vaccination solely because of age.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "Interrupted vaccine series do not need to be restarted."
+          "optionId": "B",
+          "whyIncorrect": "Adults aged 60 years or older with risk factors are recommended to receive hepatitis B vaccination."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Catch-up HPV vaccination is recommended through age 26."
+          "whyIncorrect": "A positive HBsAg indicates current infection and is not an indication for vaccination; vaccination is for susceptible individuals."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "HPV antibody testing is not recommended to determine vaccine eligibility or immunity."
+          "whyIncorrect": "Hepatitis B vaccination is preventive and can be offered before exposure; postexposure prophylaxis is a separate pathway."
         }
       ]
     },
-    "clinicalPearl": "Patients who initiate HPV vaccination before their 15th birthday generally require two doses separated by at least five months.",
+    "clinicalPearl": "Adults aged 60 years or older with risk factors such as chronic liver disease should receive hepatitis B vaccination if not adequately vaccinated.",
     "references": [
       {
-        "title": "HPV Vaccination Recommendations",
+        "title": "Hepatitis B Vaccine Recommendations for Adults",
         "organization": "Centers for Disease Control and Prevention",
-        "url": "https://www.cdc.gov/vaccines/vpd/hpv/hcp/recommendations.html",
-        "year": 2025,
-        "accessedOn": "2026-12-12"
+        "year": 2026,
+        "url": "https://www.cdc.gov/hepatitis-b/hcp/vaccine-administration/index.html",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Adult Immunization Schedule by Medical Condition",
+        "organization": "Centers for Disease Control and Prevention",
+        "year": 2026,
+        "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-medical-condition.html",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "population-health-screening-prevention",
-      "subtopic": "HPV vaccine catch-up",
+      "subtopic": "hepatitis B vaccination in adults aged 60 and older with risk factors",
       "bodySystems": [
         "multisystem"
       ],
@@ -3406,56 +3413,56 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-PHP-0953",
-    "stem": "A 76-year-old man presents for a preventive visit in August. He has never received an RSV vaccine. His medical history includes hypertension and hyperlipidemia, both well controlled. He has no major immunocompromising condition or chronic lung disease. Which recommendation is most appropriate under current CDC adult immunization guidance?",
+    "stem": "A 72-year-old received PCV13 at age 65 and PPSV23 at age 66. The patient is immunocompetent and has had no pneumococcal vaccine since then. Which option may be considered under current CDC guidance?",
     "options": [
       {
         "id": "A",
-        "text": "Administer one dose of RSV vaccine"
+        "text": "A dose of PCV20 or PCV21 at least 5 years after the last pneumococcal vaccine, using shared clinical decision-making"
       },
       {
         "id": "B",
-        "text": "Administer RSV vaccine annually"
+        "text": "Repeat PPSV23 every year"
       },
       {
         "id": "C",
-        "text": "Administer two RSV vaccine doses separated by one month"
+        "text": "No further pneumococcal vaccine can ever be considered after PCV13 and PPSV23"
       },
       {
         "id": "D",
-        "text": "Defer RSV vaccination until he develops respiratory symptoms"
+        "text": "Restart the entire pneumococcal series with PCV15 and PPSV23 on the same day"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "CDC guidance recommends a single dose of RSV vaccine for adults aged 75 years and older who have not previously received it. RSV vaccination is not currently an annual vaccine. For adults aged 50–74 years, vaccination is recommended for those at increased risk of severe RSV disease. Timing in late summer or early fall is generally preferred in most of the continental United States. Why the other options are incorrect:",
+      "correctAnswer": "For adults aged 65 years or older who received PCV13 and PPSV23 at age 65 years or older, a dose of PCV20 or PCV21 may be considered through shared clinical decision-making at least 5 years after the last pneumococcal vaccine. Review the exact prior vaccine dates and current CDC schedule before administering an additional dose.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Current guidance does not recommend annual RSV vaccination."
+          "whyIncorrect": "PPSV23 is not given annually; routine annual revaccination is not recommended."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "The adult RSV vaccine schedule consists of a single dose, not a two-dose series."
+          "whyIncorrect": "Current guidance allows consideration of PCV20 or PCV21 at least five years after the prior series in selected adults."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "RSV vaccination is preventive and should not be delayed until symptomatic infection develops."
+          "whyIncorrect": "The patient does not need to restart the series, and PCV15 and PPSV23 are not administered on the same day."
         }
       ]
     },
-    "clinicalPearl": "CDC guidance recommends a single dose of RSV vaccine for adults aged 75 years and older who have not previously received it.",
+    "clinicalPearl": "After PCV13 plus PPSV23 at age 65 or older, consider PCV20 or PCV21 through shared decision-making at least 5 years after the last pneumococcal vaccine.",
     "references": [
       {
-        "title": "RSV Vaccine Guidance for Adults",
+        "title": "Pneumococcal Vaccine Recommendations for Adults",
         "organization": "Centers for Disease Control and Prevention",
-        "url": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/adults.html",
         "year": 2026,
-        "accessedOn": "2026-12-12"
+        "url": "https://www.cdc.gov/pneumococcal/hcp/vaccine-recommendations/index.html",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "population-health-screening-prevention",
-      "subtopic": "RSV immunization",
+      "subtopic": "pneumococcal catch-up vaccination after PCV13 and PPSV23 in older adults",
       "bodySystems": [
         "multisystem"
       ],
@@ -3479,56 +3486,63 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-PHP-0954",
-    "stem": "A 67-year-old woman presents for preventive care. She has no history of pneumococcal vaccination. Her medical history includes hypertension and osteoarthritis. She is otherwise healthy. Which recommendation is most appropriate?",
+    "stem": "A 38-year-old with anatomic asplenia has never received a meningococcal ACWY vaccine. Which primary vaccination schedule is recommended?",
     "options": [
       {
         "id": "A",
-        "text": "Administer PCV20 as a single-dose pneumococcal vaccination option"
+        "text": "Two doses of MenACWY separated by at least 8 weeks, followed by a booster every 5 years while risk persists"
       },
       {
         "id": "B",
-        "text": "Administer PPSV23 alone and never consider a conjugate vaccine"
+        "text": "One dose of MenACWY with no further doses or boosters"
       },
       {
         "id": "C",
-        "text": "Delay vaccination until age 75"
+        "text": "Annual MenACWY vaccination"
       },
       {
         "id": "D",
-        "text": "Administer a pneumococcal vaccine every year"
+        "text": "MenACWY only after a documented meningococcal exposure"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Adults aged 50 years and older who have not previously received a pneumococcal conjugate vaccine or whose vaccination history is unknown are eligible for pneumococcal vaccination. PCV20 is one appropriate single-dose option. PCV21 is another option under current guidance. PCV15 followed by PPSV23 is an alternative schedule. Vaccine selection should account for previous doses and current CDC recommendations. Why the other options are incorrect:",
+      "correctAnswer": "Anatomic or functional asplenia is an indication for a two-dose MenACWY primary series, with doses separated by at least 8 weeks. A booster is recommended every 5 years while the increased-risk condition persists. MenB vaccination is also recommended for people with asplenia, using the product-specific primary series and booster schedule.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "PPSV23 alone is not the preferred complete approach for an unvaccinated adult when conjugate vaccine options are available."
+          "whyIncorrect": "A single dose is not the complete primary MenACWY series for adults with asplenia."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Routine pneumococcal vaccination eligibility begins before age 75."
+          "whyIncorrect": "MenACWY boosters are given every 5 years while risk persists, not annually."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Pneumococcal vaccines are not administered annually."
+          "whyIncorrect": "Asplenia is an ongoing risk condition and warrants preventive vaccination before exposure."
         }
       ]
     },
-    "clinicalPearl": "Adults aged 50 years and older who have not previously received a pneumococcal conjugate vaccine or whose vaccination history is unknown are eligible for pneumococcal vaccination.",
+    "clinicalPearl": "Adults with anatomic or functional asplenia need a two-dose MenACWY primary series at least 8 weeks apart and boosters every 5 years while risk persists; also assess MenB vaccination.",
     "references": [
       {
-        "title": "Pneumococcal Vaccine Recommendations",
+        "title": "Adult Immunization Schedule by Medical Condition",
         "organization": "Centers for Disease Control and Prevention",
-        "url": "https://www.cdc.gov/pneumococcal/hcp/vaccine-recommendations/",
         "year": 2026,
-        "accessedOn": "2026-12-12"
+        "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-medical-condition.html",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Meningococcal Vaccine Recommendations",
+        "organization": "Centers for Disease Control and Prevention",
+        "year": 2025,
+        "url": "https://www.cdc.gov/meningococcal/hcp/vaccine-recommendations/index.html",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "population-health-screening-prevention",
-      "subtopic": "pneumococcal immunization",
+      "subtopic": "MenACWY vaccination schedule for adults with anatomic or functional asplenia",
       "bodySystems": [
         "multisystem"
       ],
@@ -3552,56 +3566,63 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-PHP-0955",
-    "stem": "A 61-year-old woman presents for a routine examination. She reports having had shingles approximately 10 years ago. She has never received the recombinant zoster vaccine. She is currently healthy and has no contraindications to vaccination. Which recommendation is most appropriate?",
+    "stem": "A 56-year-old with chronic hepatitis C and compensated cirrhosis has no documented hepatitis A vaccination and is not immune to hepatitis A. Which preventive intervention is recommended?",
     "options": [
       {
         "id": "A",
-        "text": "Do not vaccinate because previous shingles provides lifelong protection"
+        "text": "Administer the hepatitis A vaccine series because chronic liver disease is an indication for vaccination"
       },
       {
         "id": "B",
-        "text": "Administer the two-dose recombinant zoster vaccine series"
+        "text": "Avoid hepatitis A vaccination because chronic liver disease is a contraindication"
       },
       {
         "id": "C",
-        "text": "Administer a single dose of live zoster vaccine"
+        "text": "Vaccinate only after acute hepatitis A develops"
       },
       {
         "id": "D",
-        "text": "Wait until another shingles outbreak occurs"
+        "text": "Use hepatitis B vaccine as a substitute for hepatitis A vaccination"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Adults aged 50 years and older should receive two doses of recombinant zoster vaccine (Shingrix), even if they have previously experienced shingles. Prior infection does not reliably prevent recurrence. The second dose is generally administered two to six months after the first. Vaccination is recommended after the acute episode has resolved. Why the other options are incorrect:",
+      "correctAnswer": "People with chronic liver disease, including chronic hepatitis C and cirrhosis, are at increased risk of severe outcomes from hepatitis A and should receive hepatitis A vaccination if susceptible. Use an age-appropriate two-dose single-antigen series or an approved combined hepatitis A/B schedule when appropriate. Vaccination is preventive and should be offered before exposure.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "Previous shingles does not eliminate the risk of recurrence."
+          "optionId": "B",
+          "whyIncorrect": "Chronic liver disease is an indication for hepatitis A vaccination, not a contraindication."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Recombinant zoster vaccine is the preferred vaccine; the older live vaccine is no longer the routine recommendation."
+          "whyIncorrect": "Vaccination is intended to prevent infection and should not be delayed until disease develops."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Waiting for another episode exposes the patient to preventable disease and complications."
+          "whyIncorrect": "Hepatitis B vaccine does not protect against hepatitis A; separate or combined hepatitis A/B vaccine may be used."
         }
       ]
     },
-    "clinicalPearl": "Adults aged 50 years and older should receive two doses of recombinant zoster vaccine (Shingrix), even if they have previously experienced shingles.",
+    "clinicalPearl": "Vaccinate susceptible patients with chronic liver disease against hepatitis A because infection can cause severe outcomes; use an approved hepatitis A or combined A/B series.",
     "references": [
       {
-        "title": "Shingles Vaccine Recommendations",
+        "title": "Hepatitis A Vaccine Recommendations",
         "organization": "Centers for Disease Control and Prevention",
-        "url": "https://www.cdc.gov/shingles/hcp/vaccine-considerations/index.html",
         "year": 2025,
-        "accessedOn": "2026-12-12"
+        "url": "https://www.cdc.gov/hepatitis-a/hcp/vaccine-administration/index.html",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Adult Immunization Schedule by Medical Condition",
+        "organization": "Centers for Disease Control and Prevention",
+        "year": 2026,
+        "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-medical-condition.html",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "population-health-screening-prevention",
-      "subtopic": "recombinant zoster immunization",
+      "subtopic": "hepatitis A vaccination in chronic liver disease",
       "bodySystems": [
         "multisystem"
       ],
@@ -3625,56 +3646,63 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-PHP-0960",
-    "stem": "A 30-year-old man presents requesting information about HIV preexposure prophylaxis (PrEP). He reports multiple sexual partners and inconsistent condom use. His HIV antigen/antibody test is negative, and he has no symptoms of acute HIV infection. Which intervention is most appropriate?",
+    "stem": "A 30-year-old presents 36 hours after a condom broke during sex with a partner known to have HIV. The patient is not taking PrEP, has no symptoms of acute HIV infection, and the baseline HIV test is negative. What is the most appropriate intervention?",
     "options": [
       {
         "id": "A",
-        "text": "Discuss and offer an appropriate PrEP regimen after baseline evaluation"
+        "text": "Start a 28-day three-drug HIV postexposure prophylaxis regimen immediately, without delaying for additional source testing"
       },
       {
         "id": "B",
-        "text": "Prescribe HIV treatment with a three-drug regimen"
+        "text": "Begin PrEP only after waiting 3 months"
       },
       {
         "id": "C",
-        "text": "Recommend PrEP only after a positive HIV test"
+        "text": "No intervention is indicated because the baseline HIV test is negative"
       },
       {
         "id": "D",
-        "text": "Reassure him that PrEP is unnecessary if he has no symptoms"
+        "text": "Start a single antiretroviral medication for 7 days"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "HIV PrEP is recommended for individuals with ongoing potential HIV exposure. Before initiation, HIV-negative status must be confirmed, and the patient should be assessed for acute HIV symptoms, renal function when relevant, hepatitis B status, and other regimen-specific considerations. Oral and injectable PrEP options are available. Follow-up testing and adherence support are essential. Patients should receive counseling about other sexually transmitted infections and condom use. Why the other options are incorrect:",
+      "correctAnswer": "HIV PEP is time-sensitive and should be initiated as soon as possible, ideally within 24 hours and no later than 72 hours after a substantial exposure. A 28-day, three-drug regimen is recommended. Obtain baseline HIV and other indicated testing, assess hepatitis B and renal function as appropriate, counsel about adherence and adverse effects, and arrange follow-up testing. Do not delay the first dose while waiting for additional source information when the exposure warrants PEP.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Antiretroviral treatment is for people diagnosed with HIV, not HIV-negative individuals seeking prevention."
+          "whyIncorrect": "Waiting three months misses the PEP window; PrEP is a prevention strategy for ongoing risk, whereas this patient needs immediate postexposure management."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "PrEP is preventive and should be initiated before HIV acquisition."
+          "whyIncorrect": "A negative baseline test does not exclude acquisition from the recent exposure; PEP is indicated based on exposure risk and timing."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "HIV infection can be asymptomatic, and risk assessment should guide prevention."
+          "whyIncorrect": "PEP uses a recommended three-drug regimen for 28 days, not a single medication for seven days."
         }
       ]
     },
-    "clinicalPearl": "HIV PrEP is recommended for individuals with ongoing potential HIV exposure.",
+    "clinicalPearl": "Start HIV PEP as soon as possible and no later than 72 hours after a substantial exposure; use a 28-day three-drug regimen and arrange follow-up testing.",
     "references": [
       {
-        "title": "Clinical Guidance for PrEP",
+        "title": "Antiretroviral Postexposure Prophylaxis After Sexual, Injection Drug Use, or Other Nonoccupational Exposure to HIV — CDC Recommendations, United States, 2025",
         "organization": "Centers for Disease Control and Prevention",
-        "url": "https://www.cdc.gov/hivnexus/hcp/prep/",
         "year": 2025,
-        "accessedOn": "2026-12-12"
+        "url": "https://www.cdc.gov/mmwr/volumes/74/rr/rr7401a1.htm",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Clinical Guidance for PEP",
+        "organization": "Centers for Disease Control and Prevention",
+        "year": 2025,
+        "url": "https://www.cdc.gov/hivnexus/hcp/pep/index.html",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "population-health-screening-prevention",
-      "subtopic": "HIV pre-exposure prophylaxis",
+      "subtopic": "time-sensitive HIV postexposure prophylaxis within 72 hours",
       "bodySystems": [
         "multisystem"
       ],
@@ -3698,56 +3726,56 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-PHP-0978",
-    "stem": "A 49-year-old woman who smokes one pack of cigarettes daily expresses interest in quitting. She has previously attempted cessation using nicotine gum but relapsed. She has no seizure disorder or eating disorder. Which pharmacologic option is appropriate to discuss?",
+    "stem": "A 77-year-old has a 25-pack-year smoking history but quit 16 years ago. The patient has no respiratory symptoms and asks whether annual low-dose CT lung cancer screening should continue. What is the most appropriate recommendation under USPSTF guidance?",
     "options": [
       {
         "id": "A",
-        "text": "Varenicline combined with behavioral support"
+        "text": "Stop routine annual screening because the patient quit more than 15 years ago; evaluate any new symptoms diagnostically"
       },
       {
         "id": "B",
-        "text": "Long-term oral prednisone"
+        "text": "Continue annual low-dose CT indefinitely because any past smoking history qualifies"
       },
       {
         "id": "C",
-        "text": "Daily opioid therapy"
+        "text": "Switch to annual chest radiographs"
       },
       {
         "id": "D",
-        "text": "Antibiotic prophylaxis during smoking cessation"
+        "text": "Continue screening only if a sputum cytology test is positive"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Varenicline is an effective smoking cessation medication that reduces cravings and the rewarding effects of nicotine. It is commonly initiated before the planned quit date and combined with behavioral counseling. Renal function should be considered because dose adjustment may be necessary in significant renal impairment. Other appropriate options include combination nicotine replacement therapy and bupropion when not contraindicated. Why the other options are incorrect:",
+      "correctAnswer": "USPSTF recommends annual low-dose CT for eligible adults aged 50–80 with at least 20 pack-years who currently smoke or quit within the past 15 years. Screening should be discontinued once a person has not smoked for 15 years or develops a health problem that substantially limits life expectancy or the ability or willingness to undergo curative lung surgery. New symptoms require diagnostic evaluation rather than screening.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Corticosteroids do not treat nicotine dependence and carry unnecessary risks."
+          "whyIncorrect": "The USPSTF eligibility criteria include a 15-year quit limit; screening is not continued indefinitely for all former smokers."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Opioids have no role in smoking cessation and carry significant risks."
+          "whyIncorrect": "Chest radiography is not an effective substitute for low-dose CT lung cancer screening."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Antibiotics do not prevent nicotine withdrawal or relapse."
+          "whyIncorrect": "Sputum cytology is not a recommended screening strategy."
         }
       ]
     },
-    "clinicalPearl": "Varenicline is an effective smoking cessation medication that reduces cravings and the rewarding effects of nicotine.",
+    "clinicalPearl": "Stop annual LDCT when a former smoker has been abstinent for 15 years or when health status precludes curative treatment; evaluate symptoms diagnostically.",
     "references": [
       {
-        "title": "Interventions for Tobacco Smoking Cessation in Adults, Including Pregnant Persons: US Preventive Services Task Force Recommendation Statement",
+        "title": "Lung Cancer: Screening",
         "organization": "U.S. Preventive Services Task Force",
-        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/tobacco-use-in-adults-and-pregnant-women-counseling-and-interventions",
         "year": 2021,
-        "accessedOn": "2026-12-12"
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/lung-cancer-screening",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "population-health-screening-prevention",
-      "subtopic": "tobacco cessation",
+      "subtopic": "discontinuation of lung cancer screening after 15 years since smoking cessation",
       "bodySystems": [
         "multisystem"
       ],
