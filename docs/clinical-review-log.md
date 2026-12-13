@@ -290,3 +290,31 @@ FNP-CV-0051 through FNP-CV-0060.
 - FNP-CV-0059 was checked against the 2026 dyslipidemia guideline for once-in-adulthood Lp(a) measurement and the ≥125 nmol/L (50 mg/dL) risk-enhancing threshold.
 - FNP-CV-0060 was checked against the 2026 dyslipidemia guideline for evaluating severe statin-associated muscle symptoms/weakness, including strength assessment and CK measurement.
 
+## Cardiovascular review pass: FNP-CV-0061 through FNP-CV-0070
+
+- Review date: 2026-12-13
+- Scope: item-level review of stems, keyed answers, options, distractor explanations, rationale, clinical pearl, references, and objective overlap.
+- Outcome: 10 questions reviewed; 1 timing clarification committed.
+- This is an editorial clinical-content review, not independent sign-off by a licensed clinician.
+
+### Correction made
+
+| Question | Finding | Action |
+|---|---|---|
+| FNP-CV-0064 | The ICD scenario specified >40 days after MI and chronic GDMT but did not explicitly address the additional ≥90-day post-revascularization waiting period when revascularization has occurred. | Clarified that the patient is >40 days post-MI and, if revascularization was performed, >90 days post-procedure. Updated rationale accordingly. |
+
+### Other items reviewed without a content change in this pass
+
+FNP-CV-0061 through FNP-CV-0063 and FNP-CV-0065 through FNP-CV-0070.
+
+### Source verification
+
+- FNP-CV-0061 was checked against the 2026 dyslipidemia guideline for the LDL-C <55 mg/dL goal and PCSK9 monoclonal antibody addition in very-high-risk ASCVD.
+- FNP-CV-0062 was checked against the 2024 PAD guideline for low-dose rivaroxaban 2.5 mg twice daily plus low-dose aspirin after lower-extremity revascularization when bleeding risk permits.
+- FNP-CV-0063 was checked against the 2021 AHA/ASA secondary stroke prevention guideline for carotid endarterectomy in recent symptomatic 70–99% stenosis, ideally within 2 weeks when perioperative risk is acceptable.
+- FNP-CV-0064 was checked against the 2022 HF guideline and 2025 ACS guideline for primary-prevention ICD eligibility and waiting periods after MI/revascularization.
+- FNP-CV-0065 through FNP-CV-0067 were checked against the 2020 valvular guideline and 2024 HCM guideline for symptomatic severe aortic stenosis, first-line obstructive HCM therapy, and serial SCD risk assessment.
+- FNP-CV-0068 was checked against the 2023 ACC cardiac amyloidosis pathway for serum free light chains plus serum and urine immunofixation before PYP imaging.
+- FNP-CV-0069 was checked against the 2024 HCM guideline for ECG/echocardiographic screening of adult first-degree relatives every 3–5 years when no familial pathogenic variant is identified.
+- FNP-CV-0070 was checked against the 2026 dyslipidemia guideline for ApoB assessment in diabetes or persistent triglyceride elevation after LDL-C and non-HDL-C goals are achieved.
+
