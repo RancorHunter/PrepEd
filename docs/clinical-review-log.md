@@ -192,3 +192,32 @@ FNP-CV-0011 through FNP-CV-0020.
 - FNP-CV-0017 was checked against the 2023 AF guideline: anticoagulation after ablation remains based on thromboembolic risk, not symptom absence or perceived procedural success.
 - FNP-CV-0018 was checked against the 2022 AHA/ACC/HFSA heart-failure guideline for potassium and renal-function monitoring with mineralocorticoid receptor antagonists.
 
+## Cardiovascular review pass: FNP-CV-0021 through FNP-CV-0030
+
+- Review date: 2026-12-13
+- Scope: item-level review of stems, keyed answers, options, distractor explanations, rationale, clinical pearl, references, and objective overlap.
+- Outcome: 10 questions reviewed; 2 refinements committed.
+- This is an editorial clinical-content review, not independent sign-off by a licensed clinician.
+
+### Corrections made
+
+| Question | Finding | Action |
+|---|---|---|
+| FNP-CV-0021 | Typographical error in the correct option ("an validated pathway"). | Corrected to "a validated pathway." |
+| FNP-CV-0030 | The stem described rest pain and a nonhealing ulcer but did not establish the >2-week chronicity required by the 2024 PAD guideline's CLTI definition. | Specified rest pain for three weeks and a nonhealing ulcer for six weeks; clarified objective arterial disease assessment and urgent limb-salvage vascular evaluation. |
+
+### Other items reviewed without a content change in this pass
+
+FNP-CV-0022 through FNP-CV-0029.
+
+### Source verification
+
+- FNP-CV-0021 was checked against the 2025 ACS guideline for serial ECG and high-sensitivity troponin evaluation using a validated pathway when the initial test is nondiagnostic.
+- FNP-CV-0022 was checked against the 2025 AHA/ACC hypertension guideline, which recommends primary aldosteronism screening in resistant hypertension regardless of hypokalemia.
+- FNP-CV-0023 was checked against the 2023 AF guideline, which advises against nondihydropyridine calcium-channel blockers when LVEF is <40%.
+- FNP-CV-0024 was checked against the 2022 AHA/ACC/HFSA heart-failure guideline for the 36-hour ACE-inhibitor washout before sacubitril/valsartan.
+- FNP-CV-0025 was checked against the 2020 valvular guideline; FNP-CV-0026 and FNP-CV-0027 against standardized home BP and out-of-office confirmation guidance.
+- FNP-CV-0028 was checked against the 2026 dyslipidemia guideline for high-intensity statin therapy after MI and risk-stratified LDL-C goals.
+- FNP-CV-0029 was checked against the USPSTF one-time ultrasound recommendation for men aged 65–75 years who have ever smoked.
+- FNP-CV-0030 was checked against the 2024 PAD guideline definition of CLTI as chronic (>2 weeks) ischemic rest pain, nonhealing wounds/ulcers, or gangrene attributable to objectively proven arterial occlusive disease.
+
