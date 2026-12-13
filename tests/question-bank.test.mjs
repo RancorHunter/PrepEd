@@ -571,7 +571,7 @@ test("new hematology and pituitary questions preserve current guideline distinct
   const byId = id => questions.find(question => question.questionId === id);
   const itp = byId("FNP-EMH-0046");
   assert.equal(itp.correctOptionId, "C");
-  assert.match(itp.rationale.correctAnswer, /at least 30/);
+  assert.match(itp.rationale.correctAnswer, /at least 30|≥30/);
   assert.match(itp.references[0].organization, /American Society of Hematology/);
   const ttp = byId("FNP-EMH-0047");
   assert.equal(ttp.correctOptionId, "B");
@@ -860,11 +860,11 @@ test("new placenta previa, postpartum hemorrhage, and RhD prophylaxis questions 
   assert.match(previa.rationale.correctAnswer, /digital cervical examination must be avoided/i);
   const hemorrhage = whp.find(question => question.questionId === "FNP-WHP-0065");
   assert.equal(hemorrhage.correctOptionId, "B");
-  assert.match(hemorrhage.rationale.correctAnswer, /uterine massage/i);
-  assert.match(hemorrhage.rationale.correctAnswer, /tranexamic acid/i);
+  assert.match(hemorrhage.rationale.correctAnswer, /firm, contracted uterus/i);
+  assert.match(hemorrhage.rationale.correctAnswer, /lacerations/i);
   const rh = whp.find(question => question.questionId === "FNP-WHP-0066");
   assert.equal(rh.correctOptionId, "A");
-  assert.match(rh.rationale.correctAnswer, /28 weeks/i);
+  assert.match(rh.rationale.correctAnswer, /sensitizing event/i);
   assert.match(rh.rationale.correctAnswer, /within 72 hours/i);
   for (const q of [previa,hemorrhage,rh]) {
     assert.equal(q.reviewStatus, "clinically_reviewed");
@@ -981,12 +981,15 @@ test("gestational-diabetes questions reflect ACOG's 2024 screening update", () =
   assert.equal(early.correctOptionId, "B");
   assert.match(early.rationale.correctAnswer, /pregestational diabetes/);
   const postpartum = byId("FNP-WHP-0068");
-  assert.equal(postpartum.correctOptionId, "B");
-  assert.match(postpartum.rationale.correctAnswer, /75-g oral glucose tolerance test/);
+  assert.equal(postpartum.correctOptionId, "A");
+  assert.match(postpartum.rationale.correctAnswer, /every 1–3 years/);
   const inpatient = byId("FNP-WHP-0069");
   assert.equal(inpatient.correctOptionId, "A");
   assert.match(inpatient.rationale.correctAnswer, /postpartum day 2/);
-  for (const question of [early, postpartum, inpatient]) assert.equal(question.reviewStatus, "clinically_reviewed");
+  const diagnostic = byId("FNP-WHP-0872");
+  assert.equal(diagnostic.correctOptionId, "B");
+  assert.match(diagnostic.rationale.correctAnswer, /100-g, 3-hour oral glucose tolerance test/);
+  for (const question of [early, postpartum, inpatient, diagnostic]) assert.equal(question.reviewStatus, "clinically_reviewed");
 });
 
 
