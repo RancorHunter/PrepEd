@@ -3665,56 +3665,63 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-APM-0843",
-    "stem": "A 71-year-old patient taking warfarin has an INR of 6.2 but no clinically significant bleeding. Which management approach is most appropriate?",
+    "stem": "A 68-year-old taking warfarin for atrial fibrillation has fluctuating INR values and reports that dietary intake of spinach and other leafy greens varies considerably from week to week. Which counseling is most appropriate?",
     "options": [
       {
         "id": "A",
-        "text": "Assess bleeding risk, hold warfarin as appropriate, and manage according to the INR and clinical context"
+        "text": "Maintain a consistent intake of vitamin K-containing foods and notify the anticoagulation team about major dietary changes"
       },
       {
         "id": "B",
-        "text": "Double the next warfarin dose"
+        "text": "Avoid all vegetables containing vitamin K permanently"
       },
       {
         "id": "C",
-        "text": "Add aspirin routinely"
+        "text": "Take extra warfarin on days when leafy greens are eaten"
       },
       {
         "id": "D",
-        "text": "Ignore the result because the patient has no symptoms"
+        "text": "Begin a high-dose vitamin K supplement without INR monitoring"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "A markedly supratherapeutic INR requires prompt assessment and individualized management. For an INR between 4.5 and 10 without bleeding, temporary warfarin interruption is generally considered; routine vitamin K is not indicated for every patient.",
+      "correctAnswer": "Vitamin K intake can influence warfarin response. Patients do not need to avoid leafy green vegetables; instead, they should maintain a reasonably consistent intake and inform the anticoagulation team about substantial dietary changes. INR monitoring and warfarin dose adjustment should be based on measured response rather than self-adjustment.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Increases bleeding risk."
+          "whyIncorrect": "Avoiding all vitamin K-containing foods is unnecessary and may create nutritional problems; consistency is more important than elimination."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Adds bleeding risk without a clear indication."
+          "whyIncorrect": "Patients should not self-adjust warfarin doses based on individual meals; dosing should be guided by INR and the anticoagulation team."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "A high INR can increase bleeding risk even without current symptoms."
+          "whyIncorrect": "High-dose vitamin K supplementation can reduce anticoagulant effect and should not be started without a specific clinical indication and monitoring."
         }
       ]
     },
-    "clinicalPearl": "A markedly supratherapeutic INR requires prompt assessment and individualized management.",
+    "clinicalPearl": "Warfarin users should maintain a consistent vitamin K intake rather than avoid leafy greens; report major dietary changes and use INR-guided dosing.",
     "references": [
       {
-        "title": "2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants",
-        "organization": "American College of Cardiology",
-        "url": "https://www.jacc.org/doi/10.1016/j.jacc.2020.04.053",
-        "year": 2020,
-        "accessedOn": "2026-12-12"
+        "title": "Warfarin Therapy: Patient Education and Dietary Considerations",
+        "organization": "National Institutes of Health, MedlinePlus",
+        "year": 2025,
+        "url": "https://medlineplus.gov/druginfo/meds/a682277.html",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Warfarin Sodium Prescribing Information",
+        "organization": "U.S. National Library of Medicine, DailyMed",
+        "year": 2026,
+        "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=warfarin",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "advanced-pharmacology-medication-safety",
-      "subtopic": "warfarin-associated elevated INR without bleeding",
+      "subtopic": "consistent dietary vitamin K intake during warfarin therapy",
       "bodySystems": [
         "multisystem"
       ],
