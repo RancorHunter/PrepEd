@@ -1,7 +1,7 @@
 {
   "questionBankVersion": "1.0.0",
   "schema": "data/fnp/schema/question.schema.json",
-  "allocationStatus": "initial_milestone_reached_pending_clinical_review",
+  "allocationStatus": "clinical_review_complete_pending_release_approval",
   "certifications": {
     "aanpcbFnpC": "data/fnp/blueprints/aanpcb-fnp-c.json",
     "anccFnpBc": "data/fnp/blueprints/ancc-fnp-bc.json"
@@ -110,5 +110,12 @@
   "note": "The original 1,000-item subject allocation is PrepEd's initial authoring baseline, not an official certification blueprint or a hard maximum. Every item has independent AANPCB and ANCC mapping.",
   "initialMilestoneCount": 1000,
   "maximumQuestionCount": null,
-  "expansionPolicy": "No fixed maximum. Expand beyond the 1,000-item milestone when needed to close meaningful AANPCB/ANCC blueprint or life-span coverage gaps; do not add low-value or duplicate questions merely to increase count."
+  "expansionPolicy": "No fixed maximum. Expand beyond the 1,000-item milestone when needed to close meaningful AANPCB/ANCC blueprint or life-span coverage gaps; do not add low-value or duplicate questions merely to increase count.",
+  "reviewSummary": {
+    "totalQuestions": 1020,
+    "clinicallyReviewed": 1020,
+    "approvedForRelease": 0,
+    "reviewedOn": "2026-12-13",
+    "note": "All 1,020 authored questions have undergone content review and are marked clinically_reviewed. Clinical review does not equal release approval; items remain ineligible for standard learner sessions until approved_for_release."
+  }
 }
