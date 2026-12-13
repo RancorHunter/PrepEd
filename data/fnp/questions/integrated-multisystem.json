@@ -77,56 +77,63 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-IMS-0002",
-    "stem": "A 62-year-old with type 2 diabetes has a plantar foot ulcer with surrounding erythema, purulent drainage, and diminished protective sensation. The patient is afebrile but has a deep ulcer near a metatarsal head. Which management priority is most appropriate?",
+    "stem": "A 63-year-old with diabetes and CKD has a nonhealing plantar ulcer with a dry black toe, absent pedal pulses, and rest pain. The ankle-brachial index is 1.52 and therefore noncompressible; toe pressure is 22 mm Hg. There is no purulence or systemic infection. What is the most appropriate priority?",
     "options": [
       {
         "id": "A",
-        "text": "Treat with topical antibiotic alone and routine annual foot screening"
+        "text": "Arrange urgent vascular evaluation for chronic limb-threatening ischemia and assessment for revascularization before aggressive wound debridement"
       },
       {
         "id": "B",
-        "text": "Promptly assess infection severity, depth, perfusion, and possible osteomyelitis; arrange urgent multidisciplinary diabetic-foot care"
+        "text": "Reassure because the ABI is above 1.0 and perfusion is normal"
       },
       {
         "id": "C",
-        "text": "Debride aggressively at home without assessing perfusion"
+        "text": "Apply topical antibiotics and reassess in three months"
       },
       {
         "id": "D",
-        "text": "Reassure because the patient has no fever"
+        "text": "Begin high-compression wrapping without vascular assessment"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "A diabetic foot ulcer with purulence and surrounding erythema requires prompt assessment of infection severity, tissue depth, perfusion, and possible bone involvement. Deep infection or ischemia warrants urgent specialty or hospital evaluation.",
+      "correctAnswer": "A noncompressible ABI in diabetes and CKD can be falsely elevated by medial arterial calcification. A very low toe pressure (22 mm Hg), absent pulses, rest pain, and tissue necrosis indicate severe ischemia/chronic limb-threatening ischemia. Arrange urgent vascular specialist assessment for limb salvage and possible revascularization. Coordinate wound care and avoid aggressive debridement of ischemic tissue until perfusion and revascularization strategy are assessed.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "Topical therapy alone is inadequate for a potentially deep infected ulcer."
+          "optionId": "B",
+          "whyIncorrect": "A high ABI may be falsely elevated by noncompressible calcified arteries; it does not establish normal perfusion."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Aggressive home debridement without training or assessment of perfusion can injure tissue and worsen a diabetic foot wound; debridement should be guided by qualified clinicians."
+          "whyIncorrect": "Topical antibiotics do not address severe ischemia or tissue loss, and delayed evaluation risks amputation."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Absence of fever does not exclude a clinically important diabetic foot infection; neuropathy and other comorbidities may blunt systemic signs."
+          "whyIncorrect": "High compression can worsen ischemia and should not be applied without evaluating arterial perfusion."
         }
       ]
     },
-    "clinicalPearl": "Diabetic foot ulcers require assessment of infection, ischemia, neuropathy, and depth; do not use fever absence to dismiss infection.",
+    "clinicalPearl": "In diabetes/CKD, a high noncompressible ABI may mask severe PAD; low toe pressure, rest pain, or gangrene requires urgent vascular evaluation before aggressive debridement or compression.",
     "references": [
       {
-        "title": "IWGDF/IDSA Guidelines on the Diagnosis and Treatment of Diabetes-related Foot Infections",
-        "organization": "IWGDF/IDSA",
-        "url": "https://www.idsociety.org/practice-guideline/diabetic-foot-infections/",
+        "title": "2024 ACC/AHA Guideline for the Management of Lower Extremity Peripheral Artery Disease",
+        "organization": "American College of Cardiology and American Heart Association",
+        "year": 2024,
+        "url": "https://doi.org/10.1161/CIR.0000000000001251",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Intersocietal IWGDF Guideline on Peripheral Artery Disease in People with Diabetes and a Foot Ulcer",
+        "organization": "International Working Group on the Diabetic Foot",
         "year": 2023,
-        "accessedOn": "2026-12-09"
+        "url": "https://iwgdfguidelines.org/pad-guideline-2023/",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "integrated-multisystem",
-      "subtopic": "diabetic foot infection",
+      "subtopic": "chronic limb-threatening ischemia and urgent revascularization assessment in diabetic foot ulcer",
       "bodySystems": [
         "endocrine",
         "integumentary",
@@ -152,62 +159,69 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-IMS-0003",
-    "stem": "A 55-year-old with CKD takes lisinopril and spironolactone. The patient reports weakness; ECG shows peaked T waves and serum potassium is 6.8 mEq/L. What is the most appropriate action?",
+    "stem": "A 68-year-old hospitalized with pneumonia develops a generalized seizure. Serum sodium is 112 mEq/L, serum osmolality is low, and the patient appears euvolemic. SIADH is suspected. What is the most appropriate immediate treatment?",
     "options": [
       {
         "id": "A",
-        "text": "Continue both medications and repeat potassium next month"
+        "text": "Administer a bolus of 3% hypertonic saline with close neurologic and sodium monitoring, then correct the underlying cause"
       },
       {
         "id": "B",
-        "text": "Arrange immediate emergency evaluation for severe hyperkalemia with ECG changes"
+        "text": "Use fluid restriction alone and reassess sodium tomorrow"
       },
       {
         "id": "C",
-        "text": "Recommend a high-potassium diet"
+        "text": "Give hypotonic intravenous fluid"
       },
       {
         "id": "D",
-        "text": "Treat with oral iron and reassess in one week"
+        "text": "Correct sodium rapidly to 140 mEq/L within several hours"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Severe hyperkalemia with ECG changes is a life-threatening emergency requiring immediate hospital treatment and cardiac monitoring. Potassium-raising medications should be reviewed and held under urgent clinical direction.",
+      "correctAnswer": "Seizure with severe hypotonic hyponatremia is a life-threatening neurologic emergency. Give 3% hypertonic saline bolus therapy to produce an initial controlled sodium rise of approximately 4–6 mEq/L and reduce cerebral edema, with frequent sodium and neurologic monitoring. Avoid overly rapid correction because of osmotic demyelination risk; treat the underlying cause of SIADH after stabilization.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "Continuing potassium-raising agents in severe hyperkalemia is dangerous."
+          "optionId": "B",
+          "whyIncorrect": "Fluid restriction is not adequate initial treatment for severe symptomatic hyponatremia with seizure."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Dietary potassium worsens the problem and does not treat ECG changes."
+          "whyIncorrect": "Hypotonic fluid would further lower serum sodium and worsen cerebral edema."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Iron does not treat hyperkalemia and delaying care is unsafe."
+          "whyIncorrect": "Rapid normalization can cause osmotic demyelination; correction must be controlled and monitored."
         }
       ]
     },
-    "clinicalPearl": "Hyperkalemia with ECG changes requires emergency treatment and cardiac monitoring, not outpatient follow-up.",
+    "clinicalPearl": "Seizure or severe neurologic symptoms with hypotonic hyponatremia require 3% hypertonic saline boluses; target an initial 4–6 mEq/L rise and avoid overly rapid correction.",
     "references": [
       {
-        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD",
-        "organization": "KDIGO",
-        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
-        "year": 2024,
-        "accessedOn": "2026-12-09"
+        "title": "Clinical Practice Guideline on Diagnosis and Treatment of Hyponatraemia",
+        "organization": "European Society of Endocrinology, European Society of Intensive Care Medicine, and European Renal Association",
+        "year": 2014,
+        "url": "https://doi.org/10.1530/EJE-13-1020",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Treatment Guidelines for Hyponatremia: Stay the Course",
+        "organization": "Kidney360",
+        "year": 2023,
+        "url": "https://doi.org/10.34067/KID.0000000000000244",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "integrated-multisystem",
-      "subtopic": "severe hyperkalemia",
+      "subtopic": "emergency treatment of severe symptomatic hypotonic hyponatremia",
       "bodySystems": [
         "renal",
         "cardiovascular"
       ],
       "ageGroups": [
-        "middle-adult"
+        "older-adult"
       ],
       "difficulty": "hard"
     },
@@ -226,62 +240,69 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-IMS-0004",
-    "stem": "A 48-year-old reports fatigue and exertional dyspnea. CBC shows hemoglobin 9.2 g/dL, MCV 70 fL, and elevated RDW. Ferritin is low. Which next step is most important in an adult man with newly identified iron-deficiency anemia?",
+    "stem": "A 68-year-old with HFrEF (LVEF 30%), CKD stage 3, persistent fatigue, and exertional limitation has hemoglobin 10.8 g/dL, ferritin 82 ng/mL, and transferrin saturation 16%. There is no active bleeding. Which treatment should be considered to improve functional status?",
     "options": [
       {
         "id": "A",
-        "text": "Assume dietary deficiency and prescribe iron without further evaluation"
+        "text": "Intravenous iron replacement after confirming iron deficiency and reviewing the cause"
       },
       {
         "id": "B",
-        "text": "Evaluate for a source of blood loss, including gastrointestinal pathology, while treating iron deficiency"
+        "text": "Erythropoiesis-stimulating agent as first-line therapy for all patients with HFrEF"
       },
       {
         "id": "C",
-        "text": "Order vitamin B12 as the only next test"
+        "text": "No treatment because hemoglobin is above 10 g/dL"
       },
       {
         "id": "D",
-        "text": "Repeat the CBC in two years"
+        "text": "Routine red blood cell transfusion"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "New iron-deficiency anemia in an adult man warrants evaluation for occult blood loss, particularly gastrointestinal sources, in addition to iron replacement. The cause should be identified rather than presumed to be dietary.",
+      "correctAnswer": "In symptomatic HFrEF, iron deficiency is commonly defined by ferritin <100 ng/mL or ferritin 100–299 ng/mL with transferrin saturation <20%. Intravenous iron can improve symptoms, exercise capacity, and quality of life in selected patients, including those with CKD. Evaluate for the cause of iron deficiency and select an IV iron formulation according to current heart-failure and renal guidance; oral iron has not shown the same functional benefit in HFrEF.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "Iron replacement alone may delay diagnosis of an underlying bleeding lesion or malignancy."
+          "optionId": "B",
+          "whyIncorrect": "ESAs are not first-line treatment for iron deficiency in HFrEF and may increase thromboembolic risk; correct iron deficiency first."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "B12 deficiency typically causes macrocytosis, not microcytosis with low ferritin."
+          "whyIncorrect": "Iron deficiency can worsen symptoms and functional status in HFrEF even without severe anemia."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "A two-year delay is inappropriate for unexplained anemia."
+          "whyIncorrect": "Transfusion is not indicated for stable mild anemia without active bleeding or hemodynamic compromise."
         }
       ]
     },
-    "clinicalPearl": "In adult men and postmenopausal women, unexplained iron-deficiency anemia warrants evaluation for gastrointestinal blood loss.",
+    "clinicalPearl": "In symptomatic HFrEF, consider IV iron when ferritin is <100 ng/mL or 100–299 ng/mL with TSAT <20%, after evaluating the cause of iron deficiency.",
     "references": [
       {
-        "title": "AGA Clinical Practice Guidelines on the Gastrointestinal Evaluation of Iron Deficiency Anemia",
-        "organization": "American Gastroenterological Association",
-        "url": "https://gastro.org/clinical-guidance/gastrointestinal-evaluation-of-iron-deficiency-anemia/",
-        "year": 2020,
-        "accessedOn": "2026-12-09"
+        "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+        "organization": "American Heart Association, American College of Cardiology, and Heart Failure Society of America",
+        "year": 2022,
+        "url": "https://doi.org/10.1161/CIR.0000000000001063",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "2023 Focused Update of the 2021 ESC Guidelines for the Diagnosis and Treatment of Acute and Chronic Heart Failure",
+        "organization": "European Society of Cardiology",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/eurheartj/ehad195",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "integrated-multisystem",
-      "subtopic": "iron deficiency anemia evaluation",
+      "subtopic": "intravenous iron therapy for iron deficiency in symptomatic HFrEF with CKD",
       "bodySystems": [
         "hematopoietic",
         "gastrointestinal"
       ],
       "ageGroups": [
-        "middle-adult"
+        "older-adult"
       ],
       "difficulty": "hard"
     },
@@ -300,56 +321,63 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-IMS-0005",
-    "stem": "A 74-year-old with diabetes, hypertension, and CKD is prescribed an NSAID for new back pain. The patient also takes an ACE inhibitor and a diuretic. Which concern is most important?",
+    "stem": "A 74-year-old with HFrEF and CKD starts taking naproxen several times daily for arthritis. Within one week, the patient gains 3 kg, develops worsening leg edema and orthopnea, and has elevated jugular venous pressure. Which medication-related mechanism most likely contributed to this deterioration?",
     "options": [
       {
         "id": "A",
-        "text": "The combination reduces risk of acute kidney injury"
+        "text": "NSAID-related sodium and water retention, reduced renal perfusion, and blunting of diuretic response"
       },
       {
         "id": "B",
-        "text": "NSAID use with ACE inhibitor and diuretic increases risk of acute kidney injury"
+        "text": "NSAID-related increase in renal prostaglandins causing excessive diuresis"
       },
       {
         "id": "C",
-        "text": "NSAIDs prevent hyperkalemia in CKD"
+        "text": "Naproxen increases ACE inhibitor efficacy and improves cardiac output"
       },
       {
         "id": "D",
-        "text": "The combination is preferred kidney-protective therapy"
+        "text": "NSAIDs have no clinically relevant effect on heart failure status"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "NSAIDs can reduce renal perfusion; combined use with an ACE inhibitor or ARB and a diuretic increases the risk of acute kidney injury, particularly in older adults and patients with CKD.",
+      "correctAnswer": "NSAIDs inhibit renal prostaglandin synthesis, which can reduce renal blood flow, promote sodium and water retention, increase blood pressure, and blunt the natriuretic effect of diuretics. In a patient with HFrEF and CKD, this can precipitate volume overload and decompensated heart failure. Stop the NSAID, assess the severity of congestion and renal function, and arrange appropriate heart-failure management.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "This combination increases, rather than reduces, AKI risk."
+          "optionId": "B",
+          "whyIncorrect": "NSAIDs inhibit prostaglandin synthesis and tend to promote sodium retention and reduced renal perfusion, not excessive diuresis."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "The ACE inhibitor-diuretic-NSAID combination is associated with increased AKI risk."
+          "whyIncorrect": "Naproxen does not improve ACE inhibitor efficacy or cardiac output; it may worsen fluid retention and kidney function."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "NSAIDs can worsen kidney function and may contribute to hyperkalemia."
+          "whyIncorrect": "NSAIDs can precipitate heart-failure decompensation, especially in patients with CKD or on diuretics."
         }
       ]
     },
-    "clinicalPearl": "Avoid or minimize NSAIDs in CKD, especially with concurrent renin-angiotensin blockade and diuretics.",
+    "clinicalPearl": "Avoid systemic NSAIDs in HFrEF when possible; they can cause sodium/water retention, blunt diuretics, worsen renal function, and precipitate decompensation.",
     "references": [
       {
-        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD",
-        "organization": "KDIGO",
-        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
-        "year": 2024,
-        "accessedOn": "2026-12-09"
+        "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+        "organization": "American Heart Association, American College of Cardiology, and Heart Failure Society of America",
+        "year": 2022,
+        "url": "https://doi.org/10.1161/CIR.0000000000001063",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Naproxen Prescribing Information",
+        "organization": "U.S. National Library of Medicine, DailyMed",
+        "year": 2026,
+        "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=naproxen",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "integrated-multisystem",
-      "subtopic": "NSAID-associated kidney injury",
+      "subtopic": "NSAID-induced sodium retention and heart failure decompensation",
       "bodySystems": [
         "renal",
         "cardiovascular"
@@ -672,15 +700,15 @@
   {
     "schemaVersion": "1.0.0",
     "questionId": "FNP-IMS-0010",
-    "stem": "A 57-year-old with type 2 diabetes taking empagliflozin presents with nausea, abdominal pain, and tachypnea after several days of poor oral intake. Glucose is 184 mg/dL, bicarbonate is 12 mEq/L, the anion gap is 22, and serum beta-hydroxybutyrate is elevated. What is the most likely diagnosis?",
+    "stem": "A 57-year-old with type 2 diabetes taking metformin presents with sepsis, acute kidney injury, profound fatigue, tachypnea, and hypotension. Glucose is 168 mg/dL, pH is 7.08, bicarbonate is 8 mEq/L, anion gap is 28, lactate is 12 mmol/L, and serum ketones are not elevated. Which diagnosis should be suspected?",
     "options": [
       {
         "id": "A",
-        "text": "Euglycemic diabetic ketoacidosis associated with an SGLT2 inhibitor"
+        "text": "Metformin-associated lactic acidosis"
       },
       {
         "id": "B",
-        "text": "Isolated starvation ketosis without metabolic acidosis"
+        "text": "Euglycemic diabetic ketoacidosis"
       },
       {
         "id": "C",
@@ -688,40 +716,47 @@
       },
       {
         "id": "D",
-        "text": "Metformin-associated lactic acidosis"
+        "text": "Uncomplicated starvation ketosis"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "SGLT2 inhibitors can precipitate diabetic ketoacidosis with only modest glucose elevation, often below 250 mg/dL. The high anion-gap metabolic acidosis, elevated beta-hydroxybutyrate, gastrointestinal symptoms, and SGLT2 exposure support euglycemic DKA. Stop the SGLT2 inhibitor and manage as DKA with fluids, insulin, dextrose as needed, and electrolyte monitoring.",
+      "correctAnswer": "Metformin-associated lactic acidosis should be suspected when a patient taking metformin develops high-anion-gap metabolic acidosis with markedly elevated lactate, especially during acute kidney injury, sepsis, shock, or tissue hypoxia. Stop metformin immediately, treat the precipitating illness and shock, and arrange urgent hospital/critical-care assessment. Severe cases may require renal replacement therapy; consult nephrology/toxicology and use established extracorporeal-treatment criteria.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Starvation ketosis generally does not produce the same degree of high-anion-gap metabolic acidosis in this clinical context; the SGLT2 exposure and marked ketonemia raise concern for euglycemic DKA."
+          "whyIncorrect": "Euglycemic DKA requires significant ketonemia; this patient has markedly elevated lactate and no elevated ketones."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Hyperosmolar hyperglycemic state usually involves much higher glucose and hyperosmolality, with less prominent ketosis."
+          "whyIncorrect": "HHS usually involves marked hyperglycemia and hyperosmolality rather than profound lactic acidosis with glucose 168 mg/dL."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Metformin-associated lactic acidosis is characterized by elevated lactate and is not established by ketonemia with this presentation."
+          "whyIncorrect": "Starvation ketosis does not explain severe lactic acidosis, shock, and acute kidney injury in a metformin-treated patient."
         }
       ]
     },
-    "clinicalPearl": "In a patient taking an SGLT2 inhibitor, nausea, abdominal pain, ketones, and anion-gap acidosis can indicate euglycemic DKA even when glucose is below 250 mg/dL.",
+    "clinicalPearl": "In a metformin-treated patient with AKI or shock, high-anion-gap acidosis and markedly elevated lactate should prompt concern for metformin-associated lactic acidosis; stop metformin and arrange emergency care.",
     "references": [
       {
-        "title": "Standards of Care in Diabetes—2026",
-        "organization": "American Diabetes Association",
-        "url": "https://diabetesjournals.org/care/issue/49/Supplement_1",
+        "title": "Extracorporeal Treatment for Metformin Poisoning: Systematic Review and Recommendations From the EXTRIP Workgroup",
+        "organization": "Critical Care Medicine",
+        "year": 2015,
+        "url": "https://doi.org/10.1097/CCM.0000000000001002",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Metformin Hydrochloride Prescribing Information",
+        "organization": "U.S. National Library of Medicine, DailyMed",
         "year": 2026,
-        "accessedOn": "2026-12-09"
+        "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=metformin",
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "integrated-multisystem",
-      "subtopic": "recognition of SGLT2-associated euglycemic diabetic ketoacidosis",
+      "subtopic": "metformin-associated lactic acidosis in acute kidney injury and sepsis",
       "bodySystems": [
         "endocrine",
         "metabolic",
