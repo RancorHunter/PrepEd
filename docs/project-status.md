@@ -1,8 +1,8 @@
 # PrepEd — current project status
 
-**Status date:** 2026-12-13  
+**Status date:** 2026-12-14  
 **Active development branch:** `feat/fnp-question-bank-foundation`  
-**Status baseline:** `38921b6be47bf40440b1cb4968e4f4638b3a01d8`
+**Status baseline:** `21677654e63311dc99800909dc7f5f0dd340c7ee`
 
 ## Executive status
 
@@ -35,7 +35,7 @@ Targets are PrepEd content-planning allocations, not official AANPCB or ANCC exa
 
 ## Quality and test status
 
-The latest verified CI run is workflow **#1170** on commit `38921b6be47bf40440b1cb4968e4f4638b3a01d8`. It passed `npm ci`, question-bank validation, all **69 Node tests**, overlap screening (0 pairs flagged), static build, Chromium installation, web-server startup, and real-browser smoke tests.
+The latest verified CI run is workflow **#1182** on commit `21677654e63311dc99800909dc7f5f0dd340c7ee`. It passed `npm ci`, question-bank validation, all **69 Node tests**, overlap screening (0 pairs flagged), static build, Chromium installation, web-server startup, and real-browser smoke tests.
 
 The browser suite covers question-bank loading, focused test presets, mock-exam launch, answer feedback/rationales, progress/bookmark persistence, release-mode filtering, runtime errors, and a narrow mobile viewport. This is automated Chromium coverage, not physical-device testing or cross-browser certification.
 
@@ -49,9 +49,13 @@ The browser suite covers question-bank loading, focused test presets, mock-exam 
 - `docs/clinical-review-log.md`: editorial review log and limitations.
 - `tests/`, `scripts/`, `.github/workflows/`: automated validation and deployment support.
 
-Historical audit snapshots are retained with explicit labels; they are evidence of prior states, not current inventory. The merged `feat/fnp-801-1000-review-package` branch corresponds to merged PR #1. The `review/fnp-801-1000-clinical-qc` branch contained a supplemental Q841–1000 review note, now copied into `docs/clinical-review/fnp-841-1000-additional-review.md` on this branch. Both source branches are being retained as archival safety refs; the connected GitHub integration exposes no branch-deletion action, so branch deletion was intentionally not simulated or attempted. No question data, source archives, or review evidence should be removed merely to reduce repository size.
+Historical audit snapshots are retained with explicit labels; they are evidence of prior states, not current inventory.
 
-The repository default branch remains `main`. Draft pull request [#2](https://github.com/RancorHunter/PrepEd/pull/2) proposes the FNP foundation as the development baseline. It is open and mergeable, but remains a draft; do not merge or publish it as a learner release while the independent clinical-review gate remains open.
+The obsolete review branches and temporary pre-cleanup backup branches have been deleted from GitHub. They are no longer active or retained as remote archival branches. The supplemental Q841–1000 review note was preserved in `docs/clinical-review/fnp-841-1000-additional-review.md` on the active development branch. The local mirror backup remains separate from the GitHub repository.
+
+No question data, source archives, or review evidence should be removed merely to reduce repository size.
+
+The repository default branch remains `main`. Draft pull request #2 proposes the FNP foundation as the development baseline. It is open and mergeable, but remains a draft; do not merge or publish it as a learner release while the independent clinical-review gate remains open.
 
 ## Outstanding release work
 
