@@ -4859,5 +4859,273 @@
         "endocrine"
       ]
     }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-GPM-1020",
+    "stem": "An 84-year-old with type 2 diabetes, moderate dementia, and inconsistent food intake has recurrent fasting glucose readings of 45–60 mg/dL while taking glipizide and basal insulin. A1C is 6.2%. What is the most appropriate plan?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deintensify hypoglycemia-causing therapy, beginning with reassessment and reduction or discontinuation of glipizide and simplification of the insulin plan"
+      },
+      {
+        "id": "B",
+        "text": "Maintain the regimen because an A1C below 6.5% is always the goal in older adults"
+      },
+      {
+        "id": "C",
+        "text": "Add mealtime insulin to prevent postprandial hyperglycemia"
+      },
+      {
+        "id": "D",
+        "text": "Continue both agents and recommend skipping meals when glucose is high"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Recurrent clinically significant hypoglycemia in an older adult with cognitive impairment and inconsistent intake indicates that treatment burden and harm exceed benefit. ADA 2026 recommends deintensifying insulin, sulfonylureas, or meglitinides in people at high hypoglycemia risk and simplifying regimens to match health status, goals, and self-management capacity. Avoid relying on a stringent A1C target in very complex health.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A low A1C does not justify recurrent hypoglycemia; individualized goals prioritize safety and function."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Adding prandial insulin increases complexity and hypoglycemia risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Skipping meals is unsafe and does not correct overtreatment; medication therapy should be adjusted to reliable intake and individualized goals."
+        }
+      ]
+    },
+    "clinicalPearl": "In older adults with recurrent hypoglycemia, deintensify insulin/sulfonylureas and simplify the regimen regardless of A1C.",
+    "references": [
+      {
+        "title": "13. Older Adults: Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S277/163928/13-Older-Adults-Standards-of-Care-in-Diabetes-2026",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S246/163927/11-Chronic-Kidney-Disease-and-Risk-Management",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "deintensification of insulin and sulfonylurea in older adult with recurrent hypoglycemia",
+      "bodySystems": [
+        "endocrine",
+        "geriatric"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "geriatric"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "endocrine"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-GPM-1021",
+    "stem": "An 82-year-old patient with mild cognitive impairment refuses a recommended colonoscopy. The patient's daughter asks the clinician to declare that the patient lacks capacity because of the diagnosis. What is the most appropriate response?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assess decision-making capacity for this specific decision by evaluating the patient's ability to understand, appreciate, reason about options, and communicate a choice"
+      },
+      {
+        "id": "B",
+        "text": "Assume incapacity because any cognitive impairment eliminates decision-making capacity"
+      },
+      {
+        "id": "C",
+        "text": "Ask the daughter to make the decision without speaking with the patient"
+      },
+      {
+        "id": "D",
+        "text": "Use age alone to determine whether the patient can consent"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Decision-making capacity is clinical, decision-specific, and may fluctuate. Assess whether the patient can understand relevant information, appreciate how it applies personally, reason about options and consequences, and communicate a choice. Mild cognitive impairment or advanced age alone does not establish incapacity. If reversible barriers exist, address them and reassess; legal competency is a separate judicial determination.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Cognitive impairment does not automatically eliminate capacity; abilities must be assessed for the particular decision."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A surrogate is involved only when the patient lacks capacity for that decision or applicable legal authority otherwise applies; the patient should be included to the greatest extent possible."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Age is not a capacity test; use a structured, decision-specific clinical assessment."
+        }
+      ]
+    },
+    "clinicalPearl": "Capacity is decision-specific: assess understanding, appreciation, reasoning, and ability to communicate a choice; do not infer incapacity from age or diagnosis alone.",
+    "references": [
+      {
+        "title": "Assessment of Patients' Competence to Consent to Treatment",
+        "organization": "American Family Physician",
+        "url": "https://www.aafp.org/pubs/afp/issues/2001/0715/p299.html",
+        "year": 2001,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "AMA Code of Medical Ethics: Decisions for Adult Patients Who Lack Capacity",
+        "organization": "American Medical Association",
+        "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/decisions-adult-patients-who-lack-capacity",
+        "year": 2024,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "decision-specific assessment of medical decision-making capacity in mild cognitive impairment",
+      "bodySystems": [
+        "geriatric",
+        "professional-practice"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "geriatric",
+        "professional-practice"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-GPM-1022",
+    "stem": "A 72-year-old man who has never smoked asks whether he should undergo screening for abdominal aortic aneurysm. He has no first-degree relative with AAA and no known vascular disease. Which recommendation is most consistent with the USPSTF?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Do not routinely screen because evidence indicates no net benefit for men who have never smoked and have no family history"
+      },
+      {
+        "id": "B",
+        "text": "Recommend one-time abdominal ultrasound for every adult older than 65 years"
+      },
+      {
+        "id": "C",
+        "text": "Recommend annual CT angiography beginning at age 70"
+      },
+      {
+        "id": "D",
+        "text": "Screen only with an abdominal radiograph"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The USPSTF recommends against routine screening for AAA in men who have never smoked (Grade D). This differs from the one-time ultrasound recommendation for men aged 65–75 years who have ever smoked and the selective recommendation for never-smokers with a family history. Ultrasound is the preferred screening test when screening is indicated.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Universal screening of all adults older than 65 is not recommended; risk factors and sex-specific evidence determine eligibility."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Annual CT angiography is not an appropriate screening strategy and creates unnecessary radiation/contrast exposure."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Plain abdominal radiography is not a screening test for AAA."
+        }
+      ]
+    },
+    "clinicalPearl": "USPSTF recommends against routine AAA screening in men aged 65–75 who have never smoked and have no family history; use ultrasound when screening is indicated.",
+    "references": [
+      {
+        "title": "Abdominal Aortic Aneurysm: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/abdominal-aortic-aneurysm-screening",
+        "year": 2019,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "USPSTF recommendation against routine AAA screening in never-smoking men aged 65 to 75 without family history",
+      "bodySystems": [
+        "cardiovascular",
+        "geriatric"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "geriatric"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": []
+    }
   }
 ]
