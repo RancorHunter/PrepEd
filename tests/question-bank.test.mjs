@@ -1357,3 +1357,31 @@ test("every AANPCB and ANCC practice-domain by life-span age pool has at least o
     }
   }
 });
+
+
+test("focused question filters respect certification domains and body systems", () => {
+  const metadata = read("data/fnp/metadata.json");
+  const questions = metadata.categories.flatMap(category => read(category.file));
+  const aanAssess = filterQuestions(questions, {
+    examId: "aanpcb-fnp-c",
+    reviewStatuses: ["clinically_reviewed"],
+    domain: "assess",
+    bodySystems: ["cardiovascular"]
+  });
+  assert.ok(aanAssess.length > 0);
+  assert.ok(aanAssess.every(q =>
+    q.examMappings.aanpcbFnpC.practiceDomain === "assess" &&
+    q.taxonomy.bodySystems.includes("cardiovascular")
+  ));
+  const anccImplementation = filterQuestions(questions, {
+    examId: "ancc-fnp-bc",
+    reviewStatuses: ["clinically_reviewed"],
+    domain: "implementation",
+    ageGroups: ["infant"]
+  });
+  assert.ok(anccImplementation.length > 0);
+  assert.ok(anccImplementation.every(q =>
+    q.examMappings.anccFnpBc.contentDomain === "implementation" &&
+    q.taxonomy.ageGroups.includes("infant")
+  ));
+});
