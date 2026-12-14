@@ -888,3 +888,5 @@ All other objects in the 51-question category were reviewed without substantive 
 - Added FNP-WHP-1026: toddler evaluation of moderate iron-deficiency anemia response at one month; an Hb rise ≥2 g/dL is adequate, and therapeutic oral iron continues for at least 3 months with follow-up iron studies, using the 2026 AAP clinical report.
 - These additions close the remaining empty ANCC joint pools for planning/infant and evaluation/toddler while also mapping to AANPCB plan/infant and evaluate/toddler.
 - Total bank count is now 1026; Women's Health/Pregnancy/Pediatrics category count is 114. Both items remain non-release until formal approval.
+
+- Regression coverage extended to include FNP-WHP-1025 (infant planning) and FNP-WHP-1026 (toddler evaluation), preserving their age tags and independent certification mappings.
