@@ -833,3 +833,11 @@ All other objects in the 51-question category were reviewed without substantive 
 - Hereditary breast/ovarian cancer risk assessment was checked against USPSTF recommendations for validated familial risk tools and genetic counseling.
 - Several retained recommendations are older because no newer USPSTF update was available as of this review (e.g., AAA 2019, ovarian cancer 2018, pancreatic cancer 2019, vitamin D 2021); recheck the USPSTF evidence docket before release.
 
+
+
+## Endocrine reference-currency correction: FNP-EMH-0021
+
+- Review date: 2026-12-13
+- Finding: The keyed answer (1-mg overnight dexamethasone suppression test) remains an accepted initial screening option, but the only cited source was the 2008 Endocrine Society guideline.
+- Action: Added the 2026 Pituitary Society Modified Delphi Panel consensus (J Clin Endocrinol Metab. 2026;111(12):3325–3345; doi:10.1210/clinem/dgag279), which lists overnight low-dose dexamethasone suppression testing, at least two late-night salivary cortisol measurements, and at least two 24-hour urinary free cortisol measurements as screening options. The original Endocrine Society guideline remains as foundational guidance; the 2026 consensus is not misrepresented as a replacement formal practice guideline.
+- Scope limitation: This correction updates source currency for the tested screening objective; it does not constitute independent clinician sign-off.
