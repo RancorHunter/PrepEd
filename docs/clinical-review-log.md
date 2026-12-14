@@ -942,3 +942,5 @@ All other objects in the 51-question category were reviewed without substantive 
 - Source-currency update: FNP-RGU-0031 now includes the KDIGO 2026 AKI/AKD public-review draft alongside the still-current 2012 final guideline. The draft is explicitly labeled as public-review material, not a final recommendation, so it is not misrepresented as an adopted guideline.
 
 - Reference-year interpretation: the GOLD 2027 report is dated for the 2027 guideline year but was released in November 2026 and is already available as of this audit date; its `year: 2027` metadata is intentional and is not a future or unavailable source.
+
+- Source-currency update: FNP-CV-0037 now includes the 2025 AHA Adult Advanced Life Support guideline for stable regular narrow-complex tachycardia; FNP-CV-0042 now includes the 2023 ACC/AHA/ACCP/HRS atrial fibrillation guideline for pre-excited AF, including the explicit contraindication to AV-nodal blockers.
