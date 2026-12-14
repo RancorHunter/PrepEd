@@ -7,7 +7,7 @@ PrepEd is a nursing exam-preparation application. The existing main-library expe
 - **Question bank:** 1,084 original question records across 13 subject categories.
 - **Certification coverage:** separate AANPCB FNP-C and ANCC FNP-BC domain mappings and blueprint-driven mock-exam construction.
 - **Content status:** 1,084 items have undergone model-assisted editorial review; **0 are independently clinician-approved for release**. Do not interpret the editorial status as external clinical sign-off.
-- **Automated quality:** the last verified feature-branch workflow was run #1157 (commit `50c7e5fcf05c042e9679de0363c6f8dfa620d3d0`), with 69 Node tests passing and Chromium browser smoke tests passing. Re-run CI after repository maintenance changes.
+- **Automated quality:** the latest verified feature-branch workflow is run #1170 (commit `38921b6be47bf40440b1cb4968e4f4638b3a01d8`), with 69 Node tests passing and Chromium browser smoke tests passing.
 - **Category allocation:** all 13 PrepEd planning targets are met or exceeded. Category targets are internal authoring goals, not official board-exam weights.
 
 See [current project status](docs/project-status.md), [question-bank architecture](docs/question-bank-architecture.md), and the [clinical review log](docs/clinical-review-log.md).
