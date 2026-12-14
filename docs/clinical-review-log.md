@@ -878,3 +878,5 @@ All other objects in the 51-question category were reviewed without substantive 
 - FNP-WHP-1024 tests adolescent PCOS diagnostic criteria: persistent menstrual irregularity based on years postmenarche plus hyperandrogenism after excluding mimics; ultrasound/AMH are not diagnostic in adolescents (2025 adolescent-specific guideline recommendations).
 - All four have four answer choices, keyed answers, option-specific distractor explanations, rationales, clinical pearls, references, and independent AANPCB/ANCC domain mappings. They remain non-release until formal release approval.
 - Category count increased from 108 to 112; total bank increased from 1,020 to 1,024. No existing item was removed.
+
+- Regression coverage: added a test asserting that FNP-WHP-1021 through FNP-WHP-1024 retain the intended newborn/infant/adolescent tags, AANPCB and ANCC domain mappings, clinical-review status, four-option format, distractor explanations, and references.
