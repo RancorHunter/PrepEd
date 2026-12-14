@@ -50,7 +50,7 @@ for (const category of metadata.categories) {
     const normalizedStem = (q.stem ?? "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
     if (normalizedStem.length && stems.has(normalizedStem)) errors.push("Duplicate stem: " + id + " duplicates " + stems.get(normalizedStem));
     stems.set(normalizedStem, id);
-    if (q.schemaVersion !== "1.0.0" || typeof q.stem !== "string" || q.stem.length < 20) errors.push(id + ": invalid schema version or stem.");
+    if (q.schemaVersion !== "1.1.0" || typeof q.stem !== "string" || q.stem.length < 20) errors.push(id + ": invalid schema version or stem.");
     if (q.taxonomy?.subjectId !== category.id) errors.push(id + ": taxonomy subjectId does not match file category " + category.id + ".");
     const ageTags = (q.taxonomy?.ageGroups ?? []).filter(age => aanpcbAgeGroups.includes(age));
     if (q.examMappings?.aanpcbFnpC?.eligible && ageTags.length !== 1) errors.push(id + ": AANPCB-eligible questions require exactly one published age-group tag.");
