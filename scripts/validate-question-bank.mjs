@@ -79,6 +79,13 @@ for (const category of metadata.categories) {
         !["easy", "moderate", "hard"].includes(q.taxonomy?.difficulty)) errors.push(id + ": incomplete rationale, clinical pearl, or taxonomy; bodySystems and ageGroups must be non-empty string arrays.");
     if (!q.references?.length || q.references.some(r => !r.title || !r.organization || !/^https?:\/\//.test(r.url) || !Number.isInteger(r.year) || !/^\d{4}-\d{2}-\d{2}$/.test(r.accessedOn ?? ""))) errors.push(id + ": missing or invalid reference metadata.");
     if (!metadata.reviewStatuses.includes(q.reviewStatus)) errors.push(id + ": invalid reviewStatus.");
+    const ancc = q.anccClassifications;
+    if (!ancc || !Array.isArray(ancc.bodySystems) || !ancc.bodySystems.length ||
+        !Array.isArray(ancc.ageGroups) || !ancc.ageGroups.length ||
+        !Array.isArray(ancc.drugAgents) ||
+        [...ancc.bodySystems, ...ancc.ageGroups, ...ancc.drugAgents].some(value => typeof value !== "string" || !value.trim())) {
+      errors.push(id + ": incomplete ANCC classification metadata.");
+    }
     for (const [key, domainKey, allowed] of [
       ["aanpcbFnpC", "practiceDomain", ["assess", "diagnose", "plan", "evaluate"]],
       ["anccFnpBc", "contentDomain", ["assessment", "diagnosis", "planning", "implementation", "evaluation"]]
