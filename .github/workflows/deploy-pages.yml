@@ -1,9 +1,6 @@
 name: Deploy PrepEd preview to GitHub Pages
 
 on:
-  push:
-    branches:
-      - "feat/fnp-question-bank-foundation"
   workflow_dispatch:
 
 permissions:
@@ -25,13 +22,21 @@ jobs:
       - name: Check out the preview branch
         uses: actions/checkout@v4
 
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Validate and build the static site
+        run: npm run check
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
       - name: Upload static PrepEd site
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: dist
 
       - name: Deploy preview
         id: deployment
