@@ -18,19 +18,19 @@ Each question includes a clinical vignette, four A-D options, one best answer, a
 
 ## Planned 1,000-item subject allocation
 
-See `data/fnp/metadata.json` for all 13 categories and their targets. The current bank contains 1,020 authored questions. All 1,020 are marked `clinically_reviewed` after structured item-level clinical-content review; zero are `approved_for_release`. This review status is not an independent sign-off by a licensed clinician and does not authorize learner release.
+See `data/fnp/metadata.json` for all 13 categories and their targets. The current bank contains 1,026 authored questions. All 1,026 are marked `clinically_reviewed` after documented editorial item-level clinical-content review; zero are `approved_for_release`. This review status is not an independent sign-off by a licensed clinician and does not authorize learner release.
 
 ## Exam simulation
 
 - `buildBlueprintPracticeSet` builds a scored set aligned to the selected certification's scored domain counts.
-- For AANPCB, a dynamic max-flow allocation satisfies both published domain and age-group marginals without inventing a domain-by-age cross-tab. Generic `adult` tags are not assigned to a published age group.
+- For AANPCB, a dynamic max-flow allocation satisfies both published domain and age-group marginals without inventing official domain-by-age percentages. As an additional internal coverage safeguard, every AANPCB and ANCC domain × life-span age-group pool is non-empty. Generic `adult` tags are not assigned to a published age group.
 - `buildMockExam` adds randomly designated simulated pretest items to reproduce total exam length.
 - Simulated pretest items are not actual board pretest questions and are excluded from the practice score.
 
 ## UI and persistence boundary
 
-The dedicated FNP experience is `fnp.html`, linked from the main `index.html` library. It is connected to the modular question, exam, progress, and storage engines. The broader 36-certification library remains a prototype outside the FNP-specific implementation. Progress and bookmarks are stored in the current browser's LocalStorage; no account sync or cloud database is configured.
+The dedicated FNP experience is `fnp.html`, linked from the main `index.html` library. It is connected to the modular question, exam, progress, and storage engines. The FNP dashboard includes nine core study modes and 36 focused test presets (13 subjects, 8 age groups, 9 certification-domain tests, and 6 major body systems). The broader 36-certification library remains a prototype outside the FNP-specific implementation. Progress and bookmarks are stored in the current browser's LocalStorage; no account sync or cloud database is configured.
 
 ## Validation
 
-Run `npm run check`. The workflow performs JavaScript syntax checks, structural validation, automated tests, a cross-category question-overlap screening pass, and a Playwright Chromium smoke test covering real page loading, answer/rationale display, persistence, mock-exam launch, release filtering, and mobile viewport overflow. Automated validation does not establish clinical accuracy, guideline currency, originality, or independent clinical sign-off. All authored questions have been marked clinically_reviewed, but release approval remains zero.
+Run `npm run check`. The workflow performs JavaScript syntax checks, structural validation, automated tests, a cross-category question-overlap screening pass, and a Playwright Chromium smoke test covering real page loading, answer/rationale display, persistence, mock-exam launch, release filtering, all 36 focused test options, and mobile viewport overflow. Automated validation does not establish clinical accuracy, guideline currency, originality, or independent clinical sign-off. All authored questions have been marked clinically_reviewed, but release approval remains zero.
