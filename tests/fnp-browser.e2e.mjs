@@ -162,6 +162,17 @@ try{
   assert.equal(await page.locator("#examSelect").isDisabled(),true,"certification is locked during an active mock exam");
   await page.close();
 
+  // AANPCB mock exam uses its 150-item blueprint and 180-minute duration.
+  const aanMock=await context.newPage();
+  await aanMock.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
+  await aanMock.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
+  await aanMock.locator("#examSelect").selectOption("aanpcb-fnp-c");
+  await aanMock.locator('[data-mode="mock"]').click();
+  await aanMock.waitForFunction(()=>document.querySelector("#position")?.textContent==="1 / 150");
+  assert.match(await aanMock.locator("#timer").textContent(),/180:00/);
+  assert.equal(await aanMock.locator("#examSelect").isDisabled(),true,"AANPCB certification is locked during an active mock exam");
+  await aanMock.close();
+
   // Mobile layout remains usable without horizontal overflow.
   const mobile=await context.newPage();
   await mobile.setViewportSize({width:390,height:844});
