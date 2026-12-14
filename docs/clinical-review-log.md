@@ -904,3 +904,12 @@ All other objects in the 51-question category were reviewed without substantive 
 - Schema follow-up: the ANCC `ageGroups` classification array is now required to contain at least one value; empty `bodySystems` remains permitted for professional-practice/prevention questions, and `drugAgents` may remain empty when no medication class is tested.
 
 - Browser regression coverage also verifies that selecting an ANCC domain preset switches the active certification to ANCC and selecting an AANPCB domain preset switches it back to AANPCB before recording attempts.
+
+
+## Semantic-overlap corrections: integrated multisystem questions
+
+- Review date: 2026-12-13
+- Automated stem-overlap screening identified two high-similarity pairs requiring item-level review.
+- FNP-GI-0029 remains the core spontaneous bacterial peritonitis recognition/initial antibiotic-treatment item. FNP-IMS-0027 was rewritten to test distinct hepatorenal syndrome–AKI recognition and early terlipressin-plus-albumin management using the 2024 ADQI–ICA consensus (including the updated 24-hour/no-mandatory-48-hour-albumin-challenge criteria).
+- FNP-EMH-0026 remains the standard thyroid-storm multimodal treatment-sequence item. FNP-IMS-0022 was rewritten to test the distinct beta-blocker safety decision in thyrotoxic cardiomyopathy with reduced ejection fraction: cautious, titratable short-acting IV esmolol under critical-care monitoring rather than reflexive high-dose propranolol, supported by the 2026 joint consensus.
+- Both question IDs and the full four-option/rationale/pearl/reference structure were retained. No question was deleted.
