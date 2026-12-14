@@ -9323,5 +9323,340 @@
         "anti-infective"
       ]
     }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-WHP-1021",
+    "stem": "A 3-week-old infant has persistent jaundice, dark urine, and pale stools. Total bilirubin is 7.2 mg/dL and direct bilirubin is 1.4 mg/dL. Which diagnosis must be urgently considered?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Physiologic unconjugated jaundice"
+      },
+      {
+        "id": "B",
+        "text": "Biliary atresia causing neonatal cholestasis"
+      },
+      {
+        "id": "C",
+        "text": "Breast-milk jaundice without further evaluation"
+      },
+      {
+        "id": "D",
+        "text": "G6PD deficiency causing isolated unconjugated hyperbilirubinemia"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Acholic stools, dark urine, persistent jaundice, and an elevated direct bilirubin are concerning for neonatal cholestasis; biliary atresia is a time-sensitive diagnosis that must be considered. At 2–4 weeks of life, a direct or conjugated bilirubin concentration of at least 1 mg/dL warrants urgent consultation with pediatric gastroenterology. The specialist should guide confirmatory testing and referral; routine imaging or liver enzyme testing before consultation can create false reassurance and delay care.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Physiologic jaundice is predominantly unconjugated, occurs earlier, and does not explain pale stools, dark urine, or an elevated direct bilirubin."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Breast-milk jaundice is generally unconjugated and does not explain acholic stools or conjugated hyperbilirubinemia; these findings must not be dismissed."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "G6PD deficiency can cause hemolysis and unconjugated hyperbilirubinemia, but it does not explain acholic stools and direct hyperbilirubinemia."
+        }
+      ]
+    },
+    "clinicalPearl": "At 2–4 weeks, direct or conjugated bilirubin ≥1 mg/dL warrants urgent pediatric gastroenterology consultation; pale stools and dark urine raise concern for biliary atresia.",
+    "references": [
+      {
+        "title": "Guidance for the Primary Care Provider in Identifying Infants With Biliary Atresia by 2–4 Weeks of Life: Clinical Report",
+        "organization": "American Academy of Pediatrics",
+        "url": "https://doi.org/10.1542/peds.2024-070077",
+        "year": 2025,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "diagnosis of suspected biliary atresia in a jaundiced 2–4-week-old infant",
+      "bodySystems": [
+        "gastrointestinal",
+        "pediatric"
+      ],
+      "ageGroups": [
+        "newborn"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "infant"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-WHP-1022",
+    "stem": "A 2-day-old term newborn with a positive direct antiglobulin test and known hemolysis has received inpatient phototherapy. The total serum bilirubin has fallen sufficiently to stop phototherapy. What follow-up bilirubin testing is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No further bilirubin testing if the infant appears less jaundiced"
+      },
+      {
+        "id": "B",
+        "text": "A transcutaneous bilirubin measurement immediately after stopping phototherapy"
+      },
+      {
+        "id": "C",
+        "text": "Total serum bilirubin 6–12 hours after stopping phototherapy and again the following day"
+      },
+      {
+        "id": "D",
+        "text": "Repeat bilirubin only at the 2-month well visit"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Infants who received phototherapy during the birth hospitalization and had a positive DAT or known/suspected hemolysis are at increased risk for rebound hyperbilirubinemia. The AAP recommends a total serum bilirubin measurement 6–12 hours after phototherapy discontinuation and another measurement the following day. Transcutaneous bilirubin is not an appropriate immediate post-phototherapy substitute.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A positive DAT and hemolysis increase rebound risk; clinical appearance alone is insufficient to determine whether bilirubin has rebounded."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Transcutaneous bilirubin can underestimate serum bilirubin after phototherapy and should not replace the recommended early serum measurement; it may be used only after an adequate interval off phototherapy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Waiting until a routine later visit risks missing rebound hyperbilirubinemia during the period of greatest risk."
+        }
+      ]
+    },
+    "clinicalPearl": "After birth-hospitalization phototherapy, newborns with a positive DAT or suspected hemolysis need a serum bilirubin 6–12 hours after stopping phototherapy and again the next day.",
+    "references": [
+      {
+        "title": "Clinical Practice Guideline Revision: Management of Hyperbilirubinemia in the Newborn Infant 35 or More Weeks of Gestation",
+        "organization": "American Academy of Pediatrics",
+        "url": "https://doi.org/10.1542/peds.2022-058859",
+        "year": 2022,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "rebound hyperbilirubinemia surveillance after phototherapy in a DAT-positive newborn",
+      "bodySystems": [
+        "pediatric",
+        "hematologic"
+      ],
+      "ageGroups": [
+        "newborn"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "hematopoietic",
+        "integumentary"
+      ],
+      "ageGroups": [
+        "infant"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-WHP-1023",
+    "stem": "A 2-month-old infant with confirmed congenital hypothyroidism started levothyroxine 12 days ago. Which laboratory follow-up is most appropriate now?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Measure serum TSH and free T4 now, then every 2 weeks until TSH normalizes"
+      },
+      {
+        "id": "B",
+        "text": "Wait until the first birthday before repeating thyroid tests"
+      },
+      {
+        "id": "C",
+        "text": "Measure TSH only once every 6 months during the first year"
+      },
+      {
+        "id": "D",
+        "text": "Stop levothyroxine if the infant appears clinically well"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The AAP recommends measuring serum TSH and free T4 1–2 weeks after initiating levothyroxine and every 2 weeks until TSH is within the age-specific reference range. Close monitoring is essential to rapidly normalize thyroid hormone levels and support neurodevelopment while avoiding under- or overtreatment. Blood should ideally be drawn at least 4 hours after the levothyroxine dose to avoid a spurious free T4 elevation.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Waiting a year would allow prolonged inadequate or excessive replacement and risks impaired neurodevelopment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "During the initial normalization phase, testing every 2 weeks is recommended; less frequent intervals are used only after TSH has normalized."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A clinically well appearance does not establish biochemical euthyroidism; treatment should continue with specialist-guided monitoring."
+        }
+      ]
+    },
+    "clinicalPearl": "After starting levothyroxine for congenital hypothyroidism, check TSH and free T4 at 1–2 weeks and every 2 weeks until TSH normalizes.",
+    "references": [
+      {
+        "title": "Congenital Hypothyroidism: Screening and Management",
+        "organization": "American Academy of Pediatrics",
+        "url": "https://doi.org/10.1542/peds.2022-060419",
+        "year": 2023,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "early biochemical monitoring of levothyroxine response in an infant with congenital hypothyroidism",
+      "bodySystems": [
+        "endocrine",
+        "pediatric"
+      ],
+      "ageGroups": [
+        "infant"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine"
+      ],
+      "ageGroups": [
+        "infant"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-WHP-1024",
+    "stem": "A 16-year-old is 4 years postmenarche and reports only 5 menstrual periods per year, with cycles every 60–90 days. She has progressive hirsutism and elevated total testosterone. Pregnancy testing, TSH, prolactin, and 17-hydroxyprogesterone are unremarkable. Which diagnosis is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Normal pubertal anovulation requiring no follow-up"
+      },
+      {
+        "id": "B",
+        "text": "Polycystic ovary syndrome"
+      },
+      {
+        "id": "C",
+        "text": "Polycystic ovarian morphology on ultrasound as the sole diagnostic criterion"
+      },
+      {
+        "id": "D",
+        "text": "Primary ovarian insufficiency"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "In adolescents, PCOS diagnosis requires both persistent menstrual irregularity defined by years since menarche and clinical or biochemical hyperandrogenism, after excluding disorders that mimic PCOS. More than 3 years after menarche, cycles longer than 35 days or fewer than 8 cycles per year are abnormal. This patient meets the menstrual criterion and has biochemical/clinical hyperandrogenism. Pelvic ultrasound morphology and anti-Müllerian hormone should not be used to diagnose PCOS in adolescents.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Some cycle irregularity is expected early after menarche, but persistent cycles every 60–90 days and fewer than 8 cycles yearly more than 3 years after menarche are abnormal, particularly with hyperandrogenism."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Polycystic ovarian morphology is not recommended as a diagnostic criterion in adolescents because normal pubertal ovaries may appear multifollicular."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Primary ovarian insufficiency more commonly causes oligomenorrhea or amenorrhea with elevated FSH and low estradiol, not this hyperandrogenic presentation."
+        }
+      ]
+    },
+    "clinicalPearl": "In adolescents, diagnose PCOS only when both persistent menstrual irregularity (based on years postmenarche) and clinical/biochemical hyperandrogenism are present after excluding mimics; do not use ultrasound or AMH for diagnosis.",
+    "references": [
+      {
+        "title": "International evidence-based recommendations for polycystic ovary syndrome in adolescents",
+        "organization": "BMC Medicine / International PCOS Guideline group",
+        "url": "https://doi.org/10.1186/s12916-025-03901-w",
+        "year": 2025,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "adolescent PCOS diagnosis using postmenarchal menstrual criteria and hyperandrogenism",
+      "bodySystems": [
+        "reproductive",
+        "endocrine",
+        "pediatric"
+      ],
+      "ageGroups": [
+        "adolescent"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "reproductive",
+        "endocrine"
+      ],
+      "ageGroups": [
+        "adolescent"
+      ],
+      "drugAgents": []
+    }
   }
 ]
