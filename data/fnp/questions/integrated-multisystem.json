@@ -1922,67 +1922,59 @@
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0022",
-    "stem": "A 46-year-old with untreated Graves disease presents with fever of 40°C, agitation, vomiting, diarrhea, atrial fibrillation with a ventricular rate of 160/min, and heart failure symptoms. Thyroid storm is suspected. Which treatment strategy is most appropriate?",
+    "stem": "A 46-year-old with severe thyrotoxicosis and atrial fibrillation develops acute pulmonary edema. Echocardiography shows a left ventricular ejection fraction of 25%. Blood pressure is 106/68 mm Hg without cardiogenic shock, and the patient is being managed in an intensive care unit. If beta-blockade is initiated for rate control, which strategy is safest?",
     "options": [
       {
         "id": "A",
-        "text": "Begin multimodal emergency treatment with beta-blockade, a thionamide, iodine at least 1 hour after the thionamide, glucocorticoids, and supportive care"
+        "text": "Give a high-dose oral propranolol loading regimen immediately"
       },
       {
         "id": "B",
-        "text": "Give iodine first, then wait 24 hours before starting a thionamide"
+        "text": "Use a cautiously titrated short-acting intravenous esmolol infusion with continuous hemodynamic monitoring and the ability to stop promptly"
       },
       {
         "id": "C",
-        "text": "Treat with levothyroxine and discharge when the heart rate improves"
+        "text": "Start full-dose long-acting metoprolol succinate without monitoring"
       },
       {
         "id": "D",
-        "text": "Use a beta-blocker alone and defer antithyroid therapy"
+        "text": "Use intravenous diltiazem as first-line because it has no negative inotropic effect"
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "Thyroid storm is a life-threatening endocrine emergency. Treatment is multimodal and should begin immediately in a monitored hospital/ICU setting: beta-blockade for adrenergic symptoms (selected carefully in heart failure), a thionamide to block new hormone synthesis, iodine at least one hour after the thionamide to block hormone release, glucocorticoids to reduce peripheral T4-to-T3 conversion and address possible relative adrenal insufficiency, and supportive treatment of the precipitating illness and organ dysfunction. Do not delay therapy for confirmatory testing when the clinical picture is compelling.",
+      "correctAnswer": "Beta-blockade is important in severe thyrotoxicosis, but acute systolic dysfunction and pulmonary edema increase the risk that beta-blockade will precipitate hemodynamic collapse. The 2026 joint consensus recommends cautious lower initial doses in patients with systolic heart failure and identifies intravenous esmolol as an option because its short half-life allows rapid discontinuation if the patient deteriorates. Initiation should occur in a high-acuity monitored setting with specialist oversight and reassessment of perfusion and cardiac function.",
       "distractors": [
         {
-          "optionId": "B",
-          "whyIncorrect": "Iodine should be administered after a thionamide, not before, to avoid providing substrate for new thyroid hormone synthesis."
+          "optionId": "A",
+          "whyIncorrect": "A high-dose, long-acting propranolol regimen can produce prolonged negative inotropy and precipitate cardiovascular collapse in thyrotoxic cardiomyopathy."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Levothyroxine would worsen thyrotoxicosis and is contraindicated in thyroid storm."
+          "whyIncorrect": "A full-dose long-acting beta-blocker cannot be rapidly withdrawn if hemodynamics worsen and is not the safest initial approach in acute systolic dysfunction."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Beta-blockade alone does not stop thyroid hormone synthesis or release and is inadequate treatment for thyroid storm."
+          "whyIncorrect": "Diltiazem has negative inotropic effects and can worsen reduced-ejection-fraction heart failure; it is not a harmless substitute in acute pulmonary edema."
         }
       ]
     },
-    "clinicalPearl": "Thyroid storm requires immediate multimodal therapy: beta-blocker, thionamide, iodine at least 1 hour later, glucocorticoid, and supportive treatment of the trigger.",
+    "clinicalPearl": "In thyrotoxic cardiomyopathy with reduced ejection fraction, avoid reflexive high-dose propranolol; if beta-blockade is appropriate, consider cautiously titrated IV esmolol in a closely monitored critical-care setting.",
     "references": [
       {
-        "title": "2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis",
-        "organization": "American Thyroid Association",
-        "year": 2016,
-        "url": "https://doi.org/10.1089/thy.2016.0229",
-        "accessedOn": "2026-12-13"
-      },
-      {
-        "title": "Japan Thyroid Association/Japan Endocrine Society Guidelines for the Management of Thyroid Storm",
-        "organization": "Japan Thyroid Association and Japan Endocrine Society",
-        "year": 2024,
-        "url": "https://www.jstage.jst.go.jp/article/endocrj/71/2/71_EJ23-0531/_article",
+        "title": "Management of thyroid emergencies: joint consensus statement on management of thyroid storm",
+        "organization": "European Thyroid Association, British Thyroid Association, Society for Endocrinology, and Welsh Endocrine and Diabetes Society",
+        "url": "https://doi.org/10.1530/ETJ-26-0043",
+        "year": 2026,
         "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "integrated-multisystem",
-      "subtopic": "multimodal emergency treatment of thyroid storm",
+      "subtopic": "cautious beta-blocker selection in thyrotoxic cardiomyopathy with reduced ejection fraction",
       "bodySystems": [
         "endocrine",
-        "cardiovascular",
-        "gastrointestinal"
+        "cardiovascular"
       ],
       "ageGroups": [
         "middle-adult"
@@ -1992,7 +1984,7 @@
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "evaluate"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
@@ -2366,67 +2358,60 @@
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0027",
-    "stem": "A 58-year-old with cirrhosis and ascites is admitted with fever, diffuse abdominal discomfort, and new confusion. Diagnostic paracentesis shows an ascitic fluid polymorphonuclear leukocyte count of 420 cells/mm³; cultures are pending. What is the most appropriate management?",
+    "stem": "A 58-year-old with decompensated cirrhosis and ascites has a serum creatinine increase from 0.8 to 1.3 mg/dL over 48 hours and urine output of 0.4 mL/kg/hour for 8 hours. There is no shock, obstruction, nephrotoxin exposure, or active urinary sediment. After volume assessment and 24 hours of appropriate resuscitation when indicated, kidney function has not improved. What is the most appropriate management?",
     "options": [
       {
         "id": "A",
-        "text": "Start empiric intravenous third-generation cephalosporin promptly and give intravenous albumin when indicated, while monitoring renal function"
+        "text": "Initiate inpatient terlipressin with 20–25% intravenous albumin and closely monitor volume status and respiratory function"
       },
       {
         "id": "B",
-        "text": "Wait for ascitic fluid cultures before starting antibiotics"
+        "text": "Continue loop diuretics despite no evidence of volume overload and repeat creatinine in one week"
       },
       {
         "id": "C",
-        "text": "Treat with oral lactulose alone and discharge"
+        "text": "Require a routine 48-hour albumin challenge before considering hepatorenal syndrome–AKI"
       },
       {
         "id": "D",
-        "text": "Perform repeated large-volume paracentesis without antimicrobial therapy"
+        "text": "Prescribe an NSAID and arrange outpatient renal testing in one month"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "An ascitic fluid PMN count ≥250 cells/mm³ establishes spontaneous bacterial peritonitis (SBP), even when culture is negative or pending. Start empiric antibiotics promptly, commonly a third-generation cephalosporin for community-acquired SBP when local resistance patterns permit. Intravenous albumin is recommended in selected patients, particularly those with renal dysfunction or high-risk laboratory features, to reduce renal impairment and mortality. Assess for healthcare-associated/resistant infection and tailor therapy to cultures.",
+      "correctAnswer": "The patient has cirrhosis with ascites and meets AKI criteria (serum creatinine increase ≥0.3 mg/dL within 48 hours and oliguria ≤0.5 mL/kg/hour for ≥6 hours). There is no strong alternative cause, and kidney function has not improved after 24 hours of appropriate volume resuscitation when indicated. These findings support hepatorenal syndrome–acute kidney injury (HRS-AKI). The 2024 ADQI–ICA consensus recommends starting vasoconstrictor therapy, with terlipressin as first-line, together with 20–25% albumin as soon as HRS-AKI is established. Manage urgently in hospital with hepatology/nephrology involvement and monitor volume status and respiratory function.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Antibiotics should not be delayed when ascitic PMN is ≥250 cells/mm³; waiting for culture results increases risk."
+          "whyIncorrect": "Diuretics can worsen effective intravascular depletion and kidney perfusion when there is no evidence of volume overload; they do not treat HRS-AKI."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Lactulose may treat hepatic encephalopathy but does not treat SBP, the likely precipitant of decompensation."
+          "whyIncorrect": "The 2024 ADQI–ICA consensus recommends against a routine 48-hour albumin challenge as a prerequisite. When volume resuscitation is clinically indicated, assess response within 24 hours to avoid delaying treatment."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Paracentesis is diagnostic and may relieve tense ascites, but it does not replace antibiotic treatment for SBP."
+          "whyIncorrect": "NSAIDs can impair renal perfusion and worsen AKI. Suspected HRS-AKI is an urgent inpatient condition, not appropriate for delayed outpatient follow-up."
         }
       ]
     },
-    "clinicalPearl": "In cirrhosis with ascites, ascitic PMN ≥250 cells/mm³ warrants prompt empiric antibiotics for SBP; add IV albumin for patients meeting high-risk criteria.",
+    "clinicalPearl": "In cirrhosis with ascites, HRS-AKI is diagnosed using AKI criteria, lack of improvement within 24 hours after volume resuscitation when indicated, and no strong alternative cause; a mandatory 48-hour albumin challenge is no longer required.",
     "references": [
       {
-        "title": "Diagnosis, Evaluation, and Management of Ascites, Spontaneous Bacterial Peritonitis and Hepatorenal Syndrome",
-        "organization": "American Association for the Study of Liver Diseases",
-        "year": 2021,
-        "url": "https://doi.org/10.1002/hep.31884",
-        "accessedOn": "2026-12-13"
-      },
-      {
-        "title": "AASLD Practice Guidance on the Management of Ascites and Related Complications in Cirrhosis",
-        "organization": "American Association for the Study of Liver Diseases",
+        "title": "Acute kidney injury in patients with cirrhosis: Acute Disease Quality Initiative (ADQI) and International Club of Ascites (ICA) joint multidisciplinary consensus meeting",
+        "organization": "ADQI and International Club of Ascites",
+        "url": "https://doi.org/10.1016/j.jhep.2024.03.031",
         "year": 2024,
-        "url": "https://www.aasld.org/practice-guidelines",
         "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "integrated-multisystem",
-      "subtopic": "diagnosis and prompt treatment of spontaneous bacterial peritonitis in cirrhosis",
+      "subtopic": "diagnosis and early vasoconstrictor treatment of hepatorenal syndrome–acute kidney injury",
       "bodySystems": [
         "hepatic",
-        "neurological",
-        "hematologic"
+        "renal",
+        "vascular"
       ],
       "ageGroups": [
         "middle-adult"
