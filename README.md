@@ -36,7 +36,7 @@ A dedicated FNP study experience is available at `fnp.html`, linked from the mai
 - Run `npm run dev` and open `http://localhost:4173/fnp.html?preview=drafts` for internal development testing.
 - Open `http://localhost:4173/fnp.html` to see standard release mode; it currently has no eligible questions because none have been approved.
 - Run `npm run check` for syntax checks, question-bank validation, automated tests, overlap screening, and static build.
-- Run `npx playwright install chromium` once to install the local browser binary, then `npm run test:browser` to run the real-browser smoke test against a locally running PrepEd server.
+- Run `node node_modules/playwright/cli.js install chromium` once to install the local browser binary, then `npm run test:browser` to run the real-browser smoke test against a locally running PrepEd server.
 
 ## Review and release policy
 
