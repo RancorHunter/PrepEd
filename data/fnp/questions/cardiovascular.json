@@ -10618,61 +10618,62 @@
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-CV-1032",
-    "stem": "AF with mechanical mitral valve; long-term anticoagulant?",
+    "stem": "An 81-year-old with nonvalvular atrial fibrillation weighs 58 kg and has a serum creatinine of 1.4 mg/dL. There is no mechanical valve or moderate-to-severe rheumatic mitral stenosis. Which apixaban dose is appropriate for stroke prevention?",
     "options": [
       {
         "id": "A",
-        "text": "Warfarin with INR monitoring"
+        "text": "Apixaban 5 mg twice daily"
       },
       {
         "id": "B",
-        "text": "Apixaban"
+        "text": "Apixaban 10 mg twice daily"
       },
       {
         "id": "C",
-        "text": "Rivaroxaban"
+        "text": "Apixaban 2.5 mg twice daily"
       },
       {
         "id": "D",
-        "text": "Aspirin"
+        "text": "Apixaban 2.5 mg once daily"
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "rationale": {
-      "correctAnswer": "Mechanical valves require vitamin K antagonist anticoagulation; DOACs are not substitutes.",
+      "correctAnswer": "For nonvalvular atrial fibrillation, reduce apixaban to 2.5 mg twice daily when at least two of the following are present: age 80 years or older, body weight 60 kg or less, and serum creatinine 1.5 mg/dL or greater. This patient meets the age and weight criteria.",
       "distractors": [
         {
-          "optionId": "B",
-          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Apixaban."
+          "optionId": "A",
+          "whyIncorrect": "The standard 5 mg twice-daily dose is reduced when at least two dose-reduction criteria are present; this patient meets two."
         },
         {
-          "optionId": "C",
-          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Rivaroxaban."
+          "optionId": "B",
+          "whyIncorrect": "The 10 mg twice-daily regimen is used initially for acute venous thromboembolism treatment, not atrial-fibrillation stroke prevention."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Aspirin."
+          "whyIncorrect": "Apixaban for atrial-fibrillation stroke prevention is administered twice daily; once-daily dosing is not the recommended regimen."
         }
       ]
     },
-    "clinicalPearl": "Mechanical valves require vitamin K antagonist anticoagulation; DOACs are not substitutes.",
+    "clinicalPearl": "For AF, apixaban is reduced to 2.5 mg twice daily when at least two dose-reduction criteria are met: age ≥80 years, weight ≤60 kg, or serum creatinine ≥1.5 mg/dL.",
     "references": [
       {
-        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
-        "organization": "AHA/ACC/ADA/ASN",
-        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
-        "year": 2026,
+        "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
+        "organization": "ACC/AHA/ACCP/HRS",
+        "url": "https://www.jacc.org/doi/10.1016/j.jacc.2023.08.017",
+        "year": 2023,
         "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "cardiovascular",
-      "subtopic": "mechanical valve anticoagulation",
+      "subtopic": "apixaban dose reduction criteria for nonvalvular atrial fibrillation",
       "bodySystems": [
-        "cardiovascular"
+        "cardiovascular",
+        "genitourinary-and-renal"
       ],
       "ageGroups": [
-        "middle-adult"
+        "older-adult"
       ],
       "difficulty": "moderate"
     },
@@ -10689,10 +10690,11 @@
     "reviewStatus": "clinically_reviewed",
     "anccClassifications": {
       "bodySystems": [
-        "cardiovascular"
+        "cardiovascular",
+        "genitourinary-and-renal"
       ],
       "ageGroups": [
-        "adult"
+        "older-adult"
       ],
       "drugAgents": [
         "cardiovascular"
