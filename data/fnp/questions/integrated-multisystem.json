@@ -3809,5 +3809,1795 @@
       ],
       "drugAgents": []
     }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-IMS-936",
+    "stem": "A patient with diabetes, CKD, and HFrEF develops vomiting and poor intake while taking an ACE inhibitor, SGLT2 inhibitor, and diuretic. Creatinine rises and orthostasis is present. What is the safest immediate outpatient action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue every medication unchanged"
+      },
+      {
+        "id": "B",
+        "text": "Assess volume depletion and acute illness, temporarily hold appropriate sick-day medicines, arrange urgent labs and close reassessment"
+      },
+      {
+        "id": "C",
+        "text": "Double the diuretic"
+      },
+      {
+        "id": "D",
+        "text": "Add an NSAID for discomfort"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Acute volume depletion can precipitate AKI and hypotension; review sick-day medication holds, restore volume when appropriate, and reassess renal function and electrolytes promptly.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Continue every medication unchanged."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Double the diuretic."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Add an NSAID for discomfort."
+        }
+      ]
+    },
+    "clinicalPearl": "Acute volume depletion can precipitate AKI and hypotension; review sick-day medication holds, restore volume when appropriate, and reassess renal function and electrolytes promptly.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://professional.diabetes.org/standards-of-care",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD",
+        "organization": "KDIGO",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "year": 2024,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "multimorbidity sick-day management and AKI",
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-IMS-937",
+    "stem": "A 67-year-old with obesity, hypertension, type 2 diabetes, and albuminuric CKD has no known ASCVD. Which approach best addresses interconnected CKM risk?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Combine lifestyle and weight management with BP and lipid control, and use indicated SGLT2/GLP-1 therapies with proven outcome benefit"
+      },
+      {
+        "id": "B",
+        "text": "Treat glucose alone and ignore kidney markers"
+      },
+      {
+        "id": "C",
+        "text": "Use aspirin instead of risk-factor treatment"
+      },
+      {
+        "id": "D",
+        "text": "Wait for symptomatic heart failure before treating CKD"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "CKM care integrates obesity, blood pressure, lipids, diabetes, eGFR, and UACR; therapies with proven cardiovascular and kidney benefit are selected by comorbidity and risk.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Treat glucose alone and ignore kidney markers."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Use aspirin instead of risk-factor treatment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Wait for symptomatic heart failure before treating CKD."
+        }
+      ]
+    },
+    "clinicalPearl": "CKM care integrates obesity, blood pressure, lipids, diabetes, eGFR, and UACR; therapies with proven cardiovascular and kidney benefit are selected by comorbidity and risk.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://professional.diabetes.org/standards-of-care",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD",
+        "organization": "KDIGO",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "year": 2024,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "integrated CKM risk management",
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-IMS-938",
+    "stem": "A 74-year-old with CKD and HF takes an ACE inhibitor and spironolactone. Potassium is 6.2 mmol/L and ECG shows peaked T waves. What is the priority?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Repeat potassium in one month"
+      },
+      {
+        "id": "B",
+        "text": "Emergency transfer for immediate hyperkalemia treatment and cardiac monitoring"
+      },
+      {
+        "id": "C",
+        "text": "Advise dietary changes only"
+      },
+      {
+        "id": "D",
+        "text": "Continue medications and schedule routine follow-up"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Severe hyperkalemia with ECG changes is a medical emergency requiring immediate monitored treatment; outpatient dietary counseling is inadequate.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Repeat potassium in one month."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Advise dietary changes only."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Continue medications and schedule routine follow-up."
+        }
+      ]
+    },
+    "clinicalPearl": "Severe hyperkalemia with ECG changes is a medical emergency requiring immediate monitored treatment; outpatient dietary counseling is inadequate.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://professional.diabetes.org/standards-of-care",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD",
+        "organization": "KDIGO",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "year": 2024,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "hyperkalemia emergency in cardiorenal multimorbidity",
+      "bodySystems": [
+        "cardiovascular",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-IMS-939",
+    "stem": "A patient with type 2 diabetes and CKD is prescribed an SGLT2 inhibitor. Which counseling best reduces preventable complications during acute illness?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue through prolonged fasting and major surgery"
+      },
+      {
+        "id": "B",
+        "text": "Stop permanently if eGFR falls below 60"
+      },
+      {
+        "id": "C",
+        "text": "Maintain hydration when possible and temporarily withhold the SGLT2 inhibitor during significant acute illness, prolonged fasting, or surgery per sick-day guidance"
+      },
+      {
+        "id": "D",
+        "text": "Take extra doses when glucose rises"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "SGLT2 inhibitors should be withheld around surgery and significant acute illness or prolonged fasting to reduce euglycemic ketoacidosis risk; provide individualized sick-day instructions.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Continue through prolonged fasting and major surgery."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Stop permanently if eGFR falls below 60."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Take extra doses when glucose rises."
+        }
+      ]
+    },
+    "clinicalPearl": "SGLT2 inhibitors should be withheld around surgery and significant acute illness or prolonged fasting to reduce euglycemic ketoacidosis risk; provide individualized sick-day instructions.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://professional.diabetes.org/standards-of-care",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD",
+        "organization": "KDIGO",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "year": 2024,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "SGLT2 inhibitor sick-day and perioperative safety",
+      "bodySystems": [
+        "endocrine",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-IMS-940",
+    "stem": "A 61-year-old with COPD, HF, and CKD presents with worsening dyspnea, edema, and hypoxemia. Which initial approach is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Urgently assess oxygenation, volume status, ECG, chest imaging, renal function, and natriuretic peptide in clinical context"
+      },
+      {
+        "id": "B",
+        "text": "Assume COPD exacerbation and prescribe antibiotics without assessment"
+      },
+      {
+        "id": "C",
+        "text": "Give large-volume IV fluids before evaluating congestion"
+      },
+      {
+        "id": "D",
+        "text": "Attribute symptoms to CKD alone"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Dyspnea in overlapping cardiopulmonary disease requires urgent integrated assessment; natriuretic peptides and imaging must be interpreted with renal function and clinical findings.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Assume COPD exacerbation and prescribe antibiotics without assessment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Give large-volume IV fluids before evaluating congestion."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Attribute symptoms to CKD alone."
+        }
+      ]
+    },
+    "clinicalPearl": "Dyspnea in overlapping cardiopulmonary disease requires urgent integrated assessment; natriuretic peptides and imaging must be interpreted with renal function and clinical findings.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://professional.diabetes.org/standards-of-care",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD",
+        "organization": "KDIGO",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "year": 2024,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "integrated dyspnea evaluation in COPD HF and CKD",
+      "bodySystems": [
+        "cardiovascular",
+        "respiratory",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "respiratory",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-IMS-941",
+    "stem": "A 33-year-old at 28 weeks' gestation with type 1 diabetes presents with nausea, abdominal pain, tachypnea, glucose 218 mg/dL, anion-gap acidosis, and elevated ketones. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hyperemesis gravidarum alone"
+      },
+      {
+        "id": "B",
+        "text": "Diabetic ketoacidosis in pregnancy, which can occur at lower glucose levels"
+      },
+      {
+        "id": "C",
+        "text": "HHS"
+      },
+      {
+        "id": "D",
+        "text": "Starvation without ketoacidosis"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Pregnancy increases DKA risk and DKA may occur at lower glucose concentrations; this is an obstetric and medical emergency requiring hospital treatment.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Hyperemesis gravidarum alone."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: HHS."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Starvation without ketoacidosis."
+        }
+      ]
+    },
+    "clinicalPearl": "Pregnancy increases DKA risk and DKA may occur at lower glucose concentrations; this is an obstetric and medical emergency requiring hospital treatment.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://professional.diabetes.org/standards-of-care",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD",
+        "organization": "KDIGO",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "year": 2024,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "euglycemic or lower-glucose DKA in pregnancy",
+      "bodySystems": [
+        "endocrine",
+        "reproductive",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "reproductive",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-IMS-942",
+    "stem": "A patient with cirrhosis, ascites, and CKD develops AKI after infection. Which step is essential before diagnosing hepatorenal syndrome-AKI?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assume all AKI in cirrhosis is HRS"
+      },
+      {
+        "id": "B",
+        "text": "Start chronic NSAIDs"
+      },
+      {
+        "id": "C",
+        "text": "Evaluate and treat precipitating causes, stop nephrotoxins/diuretics as appropriate, assess volume, and exclude structural kidney injury"
+      },
+      {
+        "id": "D",
+        "text": "Restrict all fluids without assessing volume"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "HRS-AKI is a diagnosis made after evaluating volume status, infection, nephrotoxins, and alternative causes of kidney injury; prompt specialist-level management is required.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Assume all AKI in cirrhosis is HRS."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Start chronic NSAIDs."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Restrict all fluids without assessing volume."
+        }
+      ]
+    },
+    "clinicalPearl": "HRS-AKI is a diagnosis made after evaluating volume status, infection, nephrotoxins, and alternative causes of kidney injury; prompt specialist-level management is required.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://professional.diabetes.org/standards-of-care",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD",
+        "organization": "KDIGO",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "year": 2024,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "AKI differential in decompensated cirrhosis",
+      "bodySystems": [
+        "genitourinary-and-renal",
+        "gastrointestinal",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "genitourinary-and-renal",
+        "gastrointestinal",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-IMS-943",
+    "stem": "An older adult taking warfarin for atrial fibrillation is prescribed trimethoprim-sulfamethoxazole for UTI. What is the most important safety action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assume no interaction"
+      },
+      {
+        "id": "B",
+        "text": "Double the warfarin dose"
+      },
+      {
+        "id": "C",
+        "text": "Stop anticoagulation permanently"
+      },
+      {
+        "id": "D",
+        "text": "Assess the interaction, select an alternative when appropriate, and arrange closer INR monitoring if used"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "Trimethoprim-sulfamethoxazole can substantially increase INR and bleeding risk; choose an alternative when appropriate or intensify INR monitoring and counseling.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Assume no interaction."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Double the warfarin dose."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Stop anticoagulation permanently."
+        }
+      ]
+    },
+    "clinicalPearl": "Trimethoprim-sulfamethoxazole can substantially increase INR and bleeding risk; choose an alternative when appropriate or intensify INR monitoring and counseling.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://professional.diabetes.org/standards-of-care",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD",
+        "organization": "KDIGO",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "year": 2024,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "antibiotic-anticoagulant interaction in older adult",
+      "bodySystems": [
+        "cardiovascular",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-IMS-944",
+    "stem": "A patient with obesity, diabetes, and hypertension has loud snoring, witnessed apneas, and resistant BP. What is the best next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Evaluate for obstructive sleep apnea with an appropriate sleep study"
+      },
+      {
+        "id": "B",
+        "text": "Increase antihypertensive doses without evaluating contributors"
+      },
+      {
+        "id": "C",
+        "text": "Order a routine EEG"
+      },
+      {
+        "id": "D",
+        "text": "Treat with antibiotics"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Obstructive sleep apnea is a common contributor to resistant hypertension and cardiometabolic risk; evaluate when symptoms and risk factors are present.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Increase antihypertensive doses without evaluating contributors."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Order a routine EEG."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Treat with antibiotics."
+        }
+      ]
+    },
+    "clinicalPearl": "Obstructive sleep apnea is a common contributor to resistant hypertension and cardiometabolic risk; evaluate when symptoms and risk factors are present.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://professional.diabetes.org/standards-of-care",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD",
+        "organization": "KDIGO",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "year": 2024,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "OSA in resistant hypertension and metabolic disease",
+      "bodySystems": [
+        "cardiovascular",
+        "respiratory",
+        "endocrine"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "respiratory",
+        "endocrine"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-IMS-945",
+    "stem": "A patient with diabetes, peripheral neuropathy, and a plantar ulcer has fever, spreading erythema, hypotension, and confusion. What is the priority?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Routine topical antibiotic and review in one week"
+      },
+      {
+        "id": "B",
+        "text": "Emergency hospital transfer for severe diabetic foot infection and sepsis evaluation"
+      },
+      {
+        "id": "C",
+        "text": "Debride at home and continue usual activity"
+      },
+      {
+        "id": "D",
+        "text": "Treat neuropathic pain only"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Systemic toxicity and hypotension with diabetic foot infection indicate possible sepsis and require urgent hospital-level evaluation, cultures when feasible, antimicrobial therapy, and source control.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Routine topical antibiotic and review in one week."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Debride at home and continue usual activity."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Treat neuropathic pain only."
+        }
+      ]
+    },
+    "clinicalPearl": "Systemic toxicity and hypotension with diabetic foot infection indicate possible sepsis and require urgent hospital-level evaluation, cultures when feasible, antimicrobial therapy, and source control.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://professional.diabetes.org/standards-of-care",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD",
+        "organization": "KDIGO",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "year": 2024,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "severe diabetic foot infection with sepsis",
+      "bodySystems": [
+        "endocrine",
+        "cardiovascular",
+        "integumentary",
+        "infectious"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "cardiovascular",
+        "integumentary",
+        "infectious"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-IMS-946",
+    "stem": "A 76-year-old with CKD and HF has new confusion after gabapentin was increased without renal dose adjustment. What is the likely cause and response?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Serotonin syndrome from gabapentin"
+      },
+      {
+        "id": "B",
+        "text": "Expected aging with no medication contribution"
+      },
+      {
+        "id": "C",
+        "text": "Gabapentin accumulation from reduced renal clearance; assess urgently and adjust or hold the dose"
+      },
+      {
+        "id": "D",
+        "text": "Acute stroke is impossible because symptoms followed a medication change"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Gabapentin is renally cleared and can accumulate in CKD, causing sedation, confusion, and myoclonus; evaluate other emergencies while reviewing dose and renal function.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Serotonin syndrome from gabapentin."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Expected aging with no medication contribution."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Acute stroke is impossible because symptoms followed a medication change."
+        }
+      ]
+    },
+    "clinicalPearl": "Gabapentin is renally cleared and can accumulate in CKD, causing sedation, confusion, and myoclonus; evaluate other emergencies while reviewing dose and renal function.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://professional.diabetes.org/standards-of-care",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD",
+        "organization": "KDIGO",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "year": 2024,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "renal drug accumulation causing neurologic toxicity",
+      "bodySystems": [
+        "neurological",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "neurological",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-IMS-947",
+    "stem": "A patient with diabetes, CKD, and hypertension has UACR 420 mg/g and eGFR 52. Which treatment foundation is appropriate if tolerated and not contraindicated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ACE inhibitor plus ARB combination"
+      },
+      {
+        "id": "B",
+        "text": "NSAID for renal protection"
+      },
+      {
+        "id": "C",
+        "text": "Avoid SGLT2 therapy in all CKD"
+      },
+      {
+        "id": "D",
+        "text": "Maximally tolerated ACE inhibitor or ARB, an SGLT2 inhibitor with kidney benefit, and individualized BP/glycemic management"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "Albuminuric diabetic CKD benefits from RAS inhibition and SGLT2 therapy when eligible; monitor eGFR and potassium and avoid dual ACEi/ARB therapy.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: ACE inhibitor plus ARB combination."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: NSAID for renal protection."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Avoid SGLT2 therapy in all CKD."
+        }
+      ]
+    },
+    "clinicalPearl": "Albuminuric diabetic CKD benefits from RAS inhibition and SGLT2 therapy when eligible; monitor eGFR and potassium and avoid dual ACEi/ARB therapy.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://professional.diabetes.org/standards-of-care",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD",
+        "organization": "KDIGO",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "year": 2024,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "albuminuric diabetic CKD foundational therapy",
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-IMS-948",
+    "stem": "A patient with atrial fibrillation on apixaban has a fall with head strike but no loss of consciousness and feels well. What is the safest advice?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Urgent emergency assessment for possible intracranial bleeding despite initially mild symptoms"
+      },
+      {
+        "id": "B",
+        "text": "Observe at home because there is no headache"
+      },
+      {
+        "id": "C",
+        "text": "Skip one apixaban dose and resume without assessment"
+      },
+      {
+        "id": "D",
+        "text": "Take aspirin for pain"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Anticoagulated patients with head trauma need prompt evaluation because intracranial hemorrhage can occur despite initially reassuring symptoms.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Observe at home because there is no headache."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Skip one apixaban dose and resume without assessment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Take aspirin for pain."
+        }
+      ]
+    },
+    "clinicalPearl": "Anticoagulated patients with head trauma need prompt evaluation because intracranial hemorrhage can occur despite initially reassuring symptoms.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://professional.diabetes.org/standards-of-care",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD",
+        "organization": "KDIGO",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "year": 2024,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "head injury in anticoagulated patient",
+      "bodySystems": [
+        "neurological",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "neurological",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-IMS-949",
+    "stem": "A patient with diabetes and CKD begins an ACE inhibitor for albuminuria. Which monitoring plan is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No laboratory monitoring is needed"
+      },
+      {
+        "id": "B",
+        "text": "Check blood pressure, creatinine/eGFR, and potassium within about 2–4 weeks after initiation or dose increase"
+      },
+      {
+        "id": "C",
+        "text": "Check only A1c in one year"
+      },
+      {
+        "id": "D",
+        "text": "Stop immediately for any small creatinine increase"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "RAS inhibitor initiation or titration requires follow-up BP, creatinine, and potassium assessment; interpret changes in context and investigate significant rises or hyperkalemia.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: No laboratory monitoring is needed."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Check only A1c in one year."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Stop immediately for any small creatinine increase."
+        }
+      ]
+    },
+    "clinicalPearl": "RAS inhibitor initiation or titration requires follow-up BP, creatinine, and potassium assessment; interpret changes in context and investigate significant rises or hyperkalemia.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://professional.diabetes.org/standards-of-care",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD",
+        "organization": "KDIGO",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "year": 2024,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "monitoring after ACE inhibitor initiation in CKD",
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-IMS-950",
+    "stem": "A 68-year-old with diabetes, CKD, and recurrent falls has BP 126/68 seated and 98/58 standing with dizziness. What is the best management principle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Intensify antihypertensives to achieve a lower seated BP"
+      },
+      {
+        "id": "B",
+        "text": "Ignore standing measurements"
+      },
+      {
+        "id": "C",
+        "text": "Individualize BP targets and medication regimen after assessing orthostasis, volume, and fall risk"
+      },
+      {
+        "id": "D",
+        "text": "Stop all chronic therapies abruptly"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "BP goals in multimorbidity must be balanced against symptomatic orthostasis, falls, kidney perfusion, and patient preferences.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Intensify antihypertensives to achieve a lower seated BP."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Ignore standing measurements."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Stop all chronic therapies abruptly."
+        }
+      ]
+    },
+    "clinicalPearl": "BP goals in multimorbidity must be balanced against symptomatic orthostasis, falls, kidney perfusion, and patient preferences.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://professional.diabetes.org/standards-of-care",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD",
+        "organization": "KDIGO",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "year": 2024,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "individualized BP targets in frailty and CKD",
+      "bodySystems": [
+        "cardiovascular",
+        "genitourinary-and-renal",
+        "neurological"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "genitourinary-and-renal",
+        "neurological"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-IMS-951",
+    "stem": "A patient with obesity, type 2 diabetes, and HFpEF asks whether weight reduction is relevant to heart failure treatment. What is the best response?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Weight has no relationship to HFpEF"
+      },
+      {
+        "id": "B",
+        "text": "Stop HF medications once weight begins to fall"
+      },
+      {
+        "id": "C",
+        "text": "Use a stimulant without assessing contraindications"
+      },
+      {
+        "id": "D",
+        "text": "Yes; structured weight management and evidence-based obesity treatment can improve symptoms and cardiometabolic risk alongside HF therapy"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "Obesity is a major CKM driver; weight management is an important component of HFpEF and cardiometabolic care, alongside guideline-directed HF therapy.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Weight has no relationship to HFpEF."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Stop HF medications once weight begins to fall."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Use a stimulant without assessing contraindications."
+        }
+      ]
+    },
+    "clinicalPearl": "Obesity is a major CKM driver; weight management is an important component of HFpEF and cardiometabolic care, alongside guideline-directed HF therapy.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://professional.diabetes.org/standards-of-care",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD",
+        "organization": "KDIGO",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "year": 2024,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "obesity treatment in HFpEF and CKM",
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-IMS-952",
+    "stem": "A patient with sepsis, CKD, and HF is hypotensive with elevated lactate. Which resuscitation strategy is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prompt crystalloid resuscitation with frequent reassessment of perfusion and congestion, individualizing volume to response"
+      },
+      {
+        "id": "B",
+        "text": "Withhold all fluids because HF is present"
+      },
+      {
+        "id": "C",
+        "text": "Give unlimited fluid without reassessment"
+      },
+      {
+        "id": "D",
+        "text": "Use diuretics as the only initial treatment for shock"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Septic shock requires prompt resuscitation; HF and CKD call for repeated reassessment of perfusion, fluid responsiveness, and congestion rather than reflexive fluid avoidance or unmonitored loading.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Withhold all fluids because HF is present."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Give unlimited fluid without reassessment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Use diuretics as the only initial treatment for shock."
+        }
+      ]
+    },
+    "clinicalPearl": "Septic shock requires prompt resuscitation; HF and CKD call for repeated reassessment of perfusion, fluid responsiveness, and congestion rather than reflexive fluid avoidance or unmonitored loading.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://professional.diabetes.org/standards-of-care",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD",
+        "organization": "KDIGO",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "year": 2024,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "septic shock resuscitation with HF and CKD",
+      "bodySystems": [
+        "cardiovascular",
+        "infectious",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "infectious",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-IMS-953",
+    "stem": "A patient with CKD, diabetes, and PAD has a nonhealing foot ulcer and toe pressure 22 mm Hg. What is the best next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Routine podiatry follow-up in six months"
+      },
+      {
+        "id": "B",
+        "text": "Urgent vascular specialist assessment for chronic limb-threatening ischemia and revascularization candidacy"
+      },
+      {
+        "id": "C",
+        "text": "Compression stockings as sole treatment"
+      },
+      {
+        "id": "D",
+        "text": "Treat with oral analgesics only"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "A nonhealing ulcer with markedly reduced toe pressure suggests severe ischemia and chronic limb-threatening ischemia; urgent vascular assessment can prevent limb loss.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Routine podiatry follow-up in six months."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Compression stockings as sole treatment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Treat with oral analgesics only."
+        }
+      ]
+    },
+    "clinicalPearl": "A nonhealing ulcer with markedly reduced toe pressure suggests severe ischemia and chronic limb-threatening ischemia; urgent vascular assessment can prevent limb loss.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://professional.diabetes.org/standards-of-care",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD",
+        "organization": "KDIGO",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "year": 2024,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "integrated-multisystem",
+      "subtopic": "chronic limb-threatening ischemia in diabetes and CKD",
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine",
+        "integumentary"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine",
+        "integumentary"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
   }
 ]
