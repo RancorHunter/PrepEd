@@ -940,3 +940,5 @@ All other objects in the 51-question category were reviewed without substantive 
 - Browser-test robustness: certification reset after the 36-preset sweep now uses the AANPCB domain preset itself rather than attempting to change the disabled certification selector during an active session.
 
 - Source-currency update: FNP-RGU-0031 now includes the KDIGO 2026 AKI/AKD public-review draft alongside the still-current 2012 final guideline. The draft is explicitly labeled as public-review material, not a final recommendation, so it is not misrepresented as an adopted guideline.
+
+- Reference-year interpretation: the GOLD 2027 report is dated for the 2027 guideline year but was released in November 2026 and is already available as of this audit date; its `year: 2027` metadata is intentional and is not a future or unavailable source.
