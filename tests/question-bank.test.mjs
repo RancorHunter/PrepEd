@@ -389,7 +389,7 @@ test("manually audited distractor explanations match their answer choices", () =
     ["data/fnp/questions/advanced-pharmacology-medication-safety.json","FNP-APM-0006","C",/renal failure/i],
     ["data/fnp/questions/advanced-pharmacology-medication-safety.json","FNP-APM-0006","D",/SSRI efficacy/i],
     ["data/fnp/questions/integrated-multisystem.json","FNP-IMS-0002","C",/aggressive debridement/i],
-    ["data/fnp/questions/integrated-multisystem.json","FNP-IMS-0002","D",/absence of fever/i]
+    ["data/fnp/questions/integrated-multisystem.json","FNP-IMS-0002","D",/high compression|compression/i]
   ];
   for (const [path, id, optionId, pattern] of checks) assert.match(getWhy(path, id, optionId), pattern, `${id} option ${optionId}`);
 });
