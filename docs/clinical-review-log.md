@@ -890,3 +890,5 @@ All other objects in the 51-question category were reviewed without substantive 
 - Total bank count is now 1026; Women's Health/Pregnancy/Pediatrics category count is 114. Both items remain non-release until formal approval.
 
 - Regression coverage extended to include FNP-WHP-1025 (infant planning) and FNP-WHP-1026 (toddler evaluation), preserving their age tags and independent certification mappings.
+
+- Added a regression test requiring every AANPCB and ANCC practice-domain × life-span age-group pool to remain non-empty, preventing the identified joint-pool gaps from silently returning.
