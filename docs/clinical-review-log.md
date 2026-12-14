@@ -923,3 +923,14 @@ All other objects in the 51-question category were reviewed without substantive 
 - Real-browser coverage now launches both certification mock exams: ANCC 175 items/210 minutes and AANPCB 150 items/180 minutes, and verifies certification locking during each active exam.
 
 - Source-currency update: FNP-WHP-1025 now cites the AAP's October 2026 RSV immunization policy statement in addition to CDC provider guidance, confirming first-season infant eligibility for nirsevimab or clesrovimab when maternal vaccination was not received or is unknown.
+
+
+## Full-bank structural and overlap re-audit
+
+- Audit date: 2026-12-13
+- Total questions: 1,026 across 13 categories; all 1,026 have `reviewStatus: clinically_reviewed`; `approved_for_release` remains 0.
+- Unique question IDs: 1,026/1,026. Unique exact stems: 1,026/1,026. Unique normalized subtopics: 1,026/1,026.
+- Missing core fields: 0 missing answer/rationale/distractor explanations, 0 missing clinical pearls, 0 missing references, 0 missing AANPCB/ANCC mappings, and 0 missing ANCC classification arrays.
+- The configured overlap screen (same normalized subtopic or stem Jaccard similarity ≥0.55) returns zero candidate pairs after the two integrated-multisystem objective revisions.
+- Every AANPCB practice-domain × age-group pool and every ANCC content-domain × age-group pool has at least one eligible item. This is an internal coverage safeguard, not an assertion that either board publishes joint domain-by-age quotas.
+- These checks establish data completeness and mapping coverage, not independent clinical sign-off. All 1,026 questions remain excluded from standard learner release pending formal approval.
