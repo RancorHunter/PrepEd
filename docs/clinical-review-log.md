@@ -880,3 +880,11 @@ All other objects in the 51-question category were reviewed without substantive 
 - Category count increased from 108 to 112; total bank increased from 1,020 to 1,024. No existing item was removed.
 
 - Regression coverage: added a test asserting that FNP-WHP-1021 through FNP-WHP-1024 retain the intended newborn/infant/adolescent tags, AANPCB and ANCC domain mappings, clinical-review status, four-option format, distractor explanations, and references.
+
+
+## Additional ANCC infant planning and toddler evaluation coverage
+
+- Added FNP-WHP-1025: infant planning for first-season RSV monoclonal antibody prevention (nirsevimab or clesrovimab) when maternal vaccination was not received or is unknown, using CDC 2025 guidance.
+- Added FNP-WHP-1026: toddler evaluation of moderate iron-deficiency anemia response at one month; an Hb rise ≥2 g/dL is adequate, and therapeutic oral iron continues for at least 3 months with follow-up iron studies, using the 2026 AAP clinical report.
+- These additions close the remaining empty ANCC joint pools for planning/infant and evaluation/toddler while also mapping to AANPCB plan/infant and evaluate/toddler.
+- Total bank count is now 1026; Women's Health/Pregnancy/Pediatrics category count is 114. Both items remain non-release until formal approval.
