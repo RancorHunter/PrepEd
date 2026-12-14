@@ -82,6 +82,7 @@ try{
   assert.equal(await page.locator("#examSelect").inputValue(),"aanpcb-fnp-c","AANPCB domain presets select the AANPCB certification");
   await page.locator('[data-preset-id="domain:ancc-fnp-bc:implementation"]').click();
   assert.equal(await page.locator("#examSelect").inputValue(),"ancc-fnp-bc","ANCC domain presets select the ANCC certification");
+  await page.locator("#examSelect").selectOption("aanpcb-fnp-c");
 
   // Quick 10: intentionally miss one item, bookmark it, and verify complete feedback.
   await page.locator('[data-mode="quick"]').click();
