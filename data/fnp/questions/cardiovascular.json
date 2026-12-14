@@ -9270,5 +9270,1769 @@
         "cardiovascular"
       ]
     }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-CV-1016",
+    "stem": "Diabetes, CKD, eGFR 72, UACR 180; best added cardiorenal therapy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "SGLT2 inhibitor with proven cardiorenal benefit"
+      },
+      {
+        "id": "B",
+        "text": "Sulfonylurea"
+      },
+      {
+        "id": "C",
+        "text": "Thiazolidinedione"
+      },
+      {
+        "id": "D",
+        "text": "Acarbose"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "SGLT2 inhibitors with proven benefit reduce cardiovascular and kidney events in eligible people with type 2 diabetes and CKD.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Sulfonylurea."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Thiazolidinedione."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Acarbose."
+        }
+      ]
+    },
+    "clinicalPearl": "SGLT2 inhibitors with proven benefit reduce cardiovascular and kidney events in eligible people with type 2 diabetes and CKD.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "SGLT2 therapy in diabetic CKD",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-CV-1017",
+    "stem": "Primary prevention, LDL 178, premature family history, borderline risk; if statin decision uncertain?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Routine invasive angiography"
+      },
+      {
+        "id": "B",
+        "text": "Shared risk discussion and selective coronary artery calcium scoring"
+      },
+      {
+        "id": "C",
+        "text": "Aspirin instead of LDL treatment"
+      },
+      {
+        "id": "D",
+        "text": "Defer discussion until age 65"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Primary prevention decisions integrate absolute risk, risk enhancers, preferences, and selective CAC testing.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Routine invasive angiography."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Aspirin instead of LDL treatment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Defer discussion until age 65."
+        }
+      ]
+    },
+    "clinicalPearl": "Primary prevention decisions integrate absolute risk, risk enhancers, preferences, and selective CAC testing.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "CAC for primary prevention",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-CV-1018",
+    "stem": "CKD on lisinopril, repeat potassium 5.8 without ECG changes; response?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Add spironolactone immediately"
+      },
+      {
+        "id": "B",
+        "text": "Ignore the result"
+      },
+      {
+        "id": "C",
+        "text": "Promptly assess severity, reversible contributors, diet and potassium-raising drugs; individualize RAS therapy"
+      },
+      {
+        "id": "D",
+        "text": "Permanently stop all RAS therapy without reassessment"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Hyperkalemia requires prompt evaluation and mitigation; do not reflexively abandon RAS inhibition without assessing reversible causes.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Add spironolactone immediately."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Ignore the result."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Permanently stop all RAS therapy without reassessment."
+        }
+      ]
+    },
+    "clinicalPearl": "Hyperkalemia requires prompt evaluation and mitigation; do not reflexively abandon RAS inhibition without assessing reversible causes.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "hyperkalemia with RAS inhibition",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-CV-1019",
+    "stem": "Apixaban patient scheduled for colonoscopy with possible polypectomy; plan?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue unchanged for every procedure"
+      },
+      {
+        "id": "B",
+        "text": "Bridge every interruption"
+      },
+      {
+        "id": "C",
+        "text": "Stop permanently"
+      },
+      {
+        "id": "D",
+        "text": "Procedure-specific DOAC interruption and resumption based on bleeding risk and renal function; usually no heparin bridge"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "Periprocedural DOAC management is individualized; routine heparin bridging is generally avoided.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Continue unchanged for every procedure."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Bridge every interruption."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Stop permanently."
+        }
+      ]
+    },
+    "clinicalPearl": "Periprocedural DOAC management is individualized; routine heparin bridging is generally avoided.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "periprocedural DOAC management",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-CV-1020",
+    "stem": "AF, LVEF 30%, compensated, ventricular rate 138; rate control?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Evidence-based beta blocker if stable and tolerated"
+      },
+      {
+        "id": "B",
+        "text": "Diltiazem"
+      },
+      {
+        "id": "C",
+        "text": "Flecainide for rate control"
+      },
+      {
+        "id": "D",
+        "text": "No rate control"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Avoid verapamil and diltiazem in significant HFrEF; beta blockers are used when compensated and stable.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Diltiazem."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Flecainide for rate control."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: No rate control."
+        }
+      ]
+    },
+    "clinicalPearl": "Avoid verapamil and diltiazem in significant HFrEF; beta blockers are used when compensated and stable.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "AF rate control in HFrEF",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-CV-1021",
+    "stem": "Diabetes, claudication, ABI 1.46; next vascular test?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Repeat ABI only"
+      },
+      {
+        "id": "B",
+        "text": "Toe-brachial index with toe pressures"
+      },
+      {
+        "id": "C",
+        "text": "Venous duplex"
+      },
+      {
+        "id": "D",
+        "text": "D-dimer"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "ABI above 1.40 suggests noncompressible arteries; toe pressures and TBI assess perfusion.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Repeat ABI only."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Venous duplex."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: D-dimer."
+        }
+      ]
+    },
+    "clinicalPearl": "ABI above 1.40 suggests noncompressible arteries; toe pressures and TBI assess perfusion.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "TBI with noncompressible ABI",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-CV-1022",
+    "stem": "HFrEF, eGFR 38, no contraindication; additional foundational medication class?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thiazolidinedione"
+      },
+      {
+        "id": "B",
+        "text": "Verapamil"
+      },
+      {
+        "id": "C",
+        "text": "SGLT2 inhibitor with evidence in heart failure"
+      },
+      {
+        "id": "D",
+        "text": "Chronic NSAID"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "SGLT2 inhibitors reduce HF events in HFrEF regardless of diabetes status.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Thiazolidinedione."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Verapamil."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Chronic NSAID."
+        }
+      ]
+    },
+    "clinicalPearl": "SGLT2 inhibitors reduce HF events in HFrEF regardless of diabetes status.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "SGLT2 inhibitor for HFrEF",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-CV-1023",
+    "stem": "Exertional syncope and harsh systolic murmur radiating to carotids; next test?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Exercise stress test first"
+      },
+      {
+        "id": "B",
+        "text": "Carotid duplex only"
+      },
+      {
+        "id": "C",
+        "text": "Coronary calcium score"
+      },
+      {
+        "id": "D",
+        "text": "Transthoracic echocardiography"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "Suspected symptomatic aortic stenosis requires prompt echocardiographic assessment.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Exercise stress test first."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Carotid duplex only."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Coronary calcium score."
+        }
+      ]
+    },
+    "clinicalPearl": "Suspected symptomatic aortic stenosis requires prompt echocardiographic assessment.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "echo for suspected aortic stenosis",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-CV-1024",
+    "stem": "Acute pericarditis with fever 39°C, large effusion, elevated troponin; disposition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Urgent hospital evaluation and admission"
+      },
+      {
+        "id": "B",
+        "text": "Routine outpatient NSAID only"
+      },
+      {
+        "id": "C",
+        "text": "Reassurance"
+      },
+      {
+        "id": "D",
+        "text": "Anticoagulation"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Fever, large effusion, and myocardial involvement are high-risk features requiring hospital evaluation.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Routine outpatient NSAID only."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Reassurance."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Anticoagulation."
+        }
+      ]
+    },
+    "clinicalPearl": "Fever, large effusion, and myocardial involvement are high-risk features requiring hospital evaluation.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "high-risk pericarditis",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-CV-1025",
+    "stem": "Stable exertional chest pain, interpretable ECG, can exercise; testing approach?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Invasive angiography for all"
+      },
+      {
+        "id": "B",
+        "text": "Select noninvasive functional testing or coronary CT angiography based on patient factors"
+      },
+      {
+        "id": "C",
+        "text": "Resting ECG excludes CAD"
+      },
+      {
+        "id": "D",
+        "text": "D-dimer"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Stable chest-pain testing depends on clinical likelihood, exercise ability, ECG, and need for anatomic or functional information.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Invasive angiography for all."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Resting ECG excludes CAD."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: D-dimer."
+        }
+      ]
+    },
+    "clinicalPearl": "Stable chest-pain testing depends on clinical likelihood, exercise ability, ECG, and need for anatomic or functional information.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "stable chest pain testing",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-CV-1026",
+    "stem": "Symptomatic PAD asks about improving walking function; recommend?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bed rest"
+      },
+      {
+        "id": "B",
+        "text": "Long-term opioids"
+      },
+      {
+        "id": "C",
+        "text": "Supervised or structured community-based exercise therapy"
+      },
+      {
+        "id": "D",
+        "text": "Avoid walking"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Structured exercise improves walking performance and quality of life in symptomatic PAD.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Bed rest."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Long-term opioids."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Avoid walking."
+        }
+      ]
+    },
+    "clinicalPearl": "Structured exercise improves walking performance and quality of life in symptomatic PAD.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "exercise therapy for PAD",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-CV-1027",
+    "stem": "Resistant hypertension on ACEi, CCB, thiazide-like diuretic; potassium/eGFR permit; next drug?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Second ACE inhibitor"
+      },
+      {
+        "id": "B",
+        "text": "Short-acting nifedipine"
+      },
+      {
+        "id": "C",
+        "text": "ACEi plus ARB"
+      },
+      {
+        "id": "D",
+        "text": "Mineralocorticoid receptor antagonist such as spironolactone with monitoring"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "An MRA is an effective fourth-line option after optimized triple therapy when potassium and renal function permit.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Second ACE inhibitor."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Short-acting nifedipine."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: ACEi plus ARB."
+        }
+      ]
+    },
+    "clinicalPearl": "An MRA is an effective fourth-line option after optimized triple therapy when potassium and renal function permit.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "fourth-line resistant hypertension",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-CV-1028",
+    "stem": "Paroxysmal headache, diaphoresis, palpitations, hypertension; biochemical screen?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Plasma free or 24-hour urinary fractionated metanephrines"
+      },
+      {
+        "id": "B",
+        "text": "Random catecholamines only"
+      },
+      {
+        "id": "C",
+        "text": "Aldosterone-renin ratio only"
+      },
+      {
+        "id": "D",
+        "text": "Thyroid ultrasound"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Plasma free or urinary fractionated metanephrines are recommended initial tests for suspected pheochromocytoma.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Random catecholamines only."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Aldosterone-renin ratio only."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Thyroid ultrasound."
+        }
+      ]
+    },
+    "clinicalPearl": "Plasma free or urinary fractionated metanephrines are recommended initial tests for suspected pheochromocytoma.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "pheochromocytoma screening",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-CV-1029",
+    "stem": "HFrEF LVEF improves from 28% to 52%, asymptomatic on treatment; recommendation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stop all therapy"
+      },
+      {
+        "id": "B",
+        "text": "Continue guideline-directed HF therapy"
+      },
+      {
+        "id": "C",
+        "text": "Loop diuretic only"
+      },
+      {
+        "id": "D",
+        "text": "Switch to verapamil"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "HF with improved EF is not cured; withdrawal of disease-modifying therapy can cause relapse.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Stop all therapy."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Loop diuretic only."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Switch to verapamil."
+        }
+      ]
+    },
+    "clinicalPearl": "HF with improved EF is not cured; withdrawal of disease-modifying therapy can cause relapse.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "HF with improved EF",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-CV-1030",
+    "stem": "Suspected endocarditis, nondiagnostic TTE, persistent fever and new regurgitant murmur; next imaging?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Repeat TTE in a year"
+      },
+      {
+        "id": "B",
+        "text": "Stress test"
+      },
+      {
+        "id": "C",
+        "text": "Transesophageal echocardiography"
+      },
+      {
+        "id": "D",
+        "text": "CAC"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "TEE is more sensitive for vegetations and perivalvular complications when TTE is nondiagnostic and suspicion remains high.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Repeat TTE in a year."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Stress test."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: CAC."
+        }
+      ]
+    },
+    "clinicalPearl": "TEE is more sensitive for vegetations and perivalvular complications when TTE is nondiagnostic and suspicion remains high.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "TEE after nondiagnostic TTE",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-CV-1031",
+    "stem": "Diabetes and hypertension, no HF symptoms; kidney risk tests?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Creatinine alone"
+      },
+      {
+        "id": "B",
+        "text": "Annual troponin"
+      },
+      {
+        "id": "C",
+        "text": "Urine glucose"
+      },
+      {
+        "id": "D",
+        "text": "Both eGFR and urine albumin-to-creatinine ratio"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "Both eGFR and UACR characterize CKD and guide cardiovascular and kidney risk reduction.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Creatinine alone."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Annual troponin."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Urine glucose."
+        }
+      ]
+    },
+    "clinicalPearl": "Both eGFR and UACR characterize CKD and guide cardiovascular and kidney risk reduction.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "eGFR and UACR assessment",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-CV-1032",
+    "stem": "AF with mechanical mitral valve; long-term anticoagulant?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Warfarin with INR monitoring"
+      },
+      {
+        "id": "B",
+        "text": "Apixaban"
+      },
+      {
+        "id": "C",
+        "text": "Rivaroxaban"
+      },
+      {
+        "id": "D",
+        "text": "Aspirin"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Mechanical valves require vitamin K antagonist anticoagulation; DOACs are not substitutes.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Apixaban."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Rivaroxaban."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Aspirin."
+        }
+      ]
+    },
+    "clinicalPearl": "Mechanical valves require vitamin K antagonist anticoagulation; DOACs are not substitutes.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "mechanical valve anticoagulation",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-CV-1033",
+    "stem": "Early chest pain, nondiagnostic ECG, one early negative hs-troponin, ACS remains possible; next?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Discharge"
+      },
+      {
+        "id": "B",
+        "text": "Continue emergency evaluation with serial ECGs and validated serial hs-troponin pathway"
+      },
+      {
+        "id": "C",
+        "text": "Outpatient stress test next month"
+      },
+      {
+        "id": "D",
+        "text": "Diagnose reflux"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "A single early negative troponin may not exclude MI; use validated serial testing and clinical risk assessment.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Discharge."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Outpatient stress test next month."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Diagnose reflux."
+        }
+      ]
+    },
+    "clinicalPearl": "A single early negative troponin may not exclude MI; use validated serial testing and clinical risk assessment.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "serial ACS assessment",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-CV-1034",
+    "stem": "Older adult orthostatic dizziness, multiple antihypertensives, sedative, alpha blocker; initial approach?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Add antihypertensive"
+      },
+      {
+        "id": "B",
+        "text": "Stop every medication abruptly"
+      },
+      {
+        "id": "C",
+        "text": "Orthostatic vitals, volume status, falls risk and medication review; adjust contributors collaboratively"
+      },
+      {
+        "id": "D",
+        "text": "Restrict fluids"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Orthostatic hypotension warrants medication reconciliation and volume/fall-risk assessment, not indiscriminate withdrawal.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Add antihypertensive."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Stop every medication abruptly."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Restrict fluids."
+        }
+      ]
+    },
+    "clinicalPearl": "Orthostatic hypotension warrants medication reconciliation and volume/fall-risk assessment, not indiscriminate withdrawal.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "orthostatic hypotension medication review",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-CV-1035",
+    "stem": "Diabetic CKD, albuminuria despite ACEi and SGLT2i, eGFR 48, K 4.4; add?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ACEi plus ARB"
+      },
+      {
+        "id": "B",
+        "text": "Chronic NSAID"
+      },
+      {
+        "id": "C",
+        "text": "Stop ACEi"
+      },
+      {
+        "id": "D",
+        "text": "Finerenone with potassium and renal-function monitoring"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "A nonsteroidal MRA may reduce residual cardiorenal risk in eligible type 2 diabetes with CKD; monitor potassium.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: ACEi plus ARB."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Chronic NSAID."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Stop ACEi."
+        }
+      ]
+    },
+    "clinicalPearl": "A nonsteroidal MRA may reduce residual cardiorenal risk in eligible type 2 diabetes with CKD; monitor potassium.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "finerenone in diabetic CKD",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-CV-1036",
+    "stem": "Hypertension asks if smartwatch cuffless readings replace validated home BP; advise?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use validated upper-arm cuff and standardized technique; do not rely on cuffless wearables"
+      },
+      {
+        "id": "B",
+        "text": "Smartwatch exclusively"
+      },
+      {
+        "id": "C",
+        "text": "Measure only when symptomatic"
+      },
+      {
+        "id": "D",
+        "text": "Wrist cuff over clothing"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Current guidance advises against relying on cuffless devices until accuracy and reliability are established.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Smartwatch exclusively."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Measure only when symptomatic."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Wrist cuff over clothing."
+        }
+      ]
+    },
+    "clinicalPearl": "Current guidance advises against relying on cuffless devices until accuracy and reliability are established.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "validated home BP monitoring",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
   }
 ]
