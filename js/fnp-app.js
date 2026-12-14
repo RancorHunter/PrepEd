@@ -31,6 +31,7 @@ async function loadBank() {
       row.append(name,count); $("categories").append(row);
       const option=document.createElement("option"); option.value=category.id; option.textContent=category.label; $("customSubject").append(option);
     });
+    renderPresetTests();
     if(previewDrafts) notice("DEVELOPMENT PREVIEW · "+actual+" questions loaded. Items are marked clinically_reviewed but are not approved_for_release. This is an internal test preview, not independent licensed-clinician sign-off.","");
     else if(!filterQuestions(state.questions,{examId:state.examId,reviewStatuses:statuses}).length) notice("The FNP bank contains "+actual+" authored questions marked clinically_reviewed, but none are approved for release yet. For internal testing only, open this page with ?preview=drafts.","");
     else notice(actual+" original FNP questions loaded. Only clinically approved questions are available in release mode.","good");
@@ -38,15 +39,78 @@ async function loadBank() {
   } catch(error) { loadError=error; notice("The question bank could not be loaded: "+error.message,"error"); }
 }
 function pool(filters={}) {
-  if(!previewDrafts) return filterQuestions(state.questions,{examId:state.examId,reviewStatuses:statuses,...filters});
+  const examId=filters.examId||state.examId;
+  if(!previewDrafts) return filterQuestions(state.questions,{examId,reviewStatuses:statuses,...filters});
   const allowedStatuses=new Set(filters.reviewStatuses||statuses);
   const subjects=filters.subjectIds?new Set(filters.subjectIds):null;
   const ages=filters.ageGroups?new Set(filters.ageGroups):null;
-  return state.questions.filter(q=>allowedStatuses.has(q.reviewStatus)
-    &&(!subjects||subjects.has(q.taxonomy?.subjectId))
-    &&(!filters.difficulty||q.taxonomy?.difficulty===filters.difficulty)
-    &&(!ages||q.taxonomy?.ageGroups?.some(age=>ages.has(age))));
+  const systems=filters.bodySystems?new Set(filters.bodySystems):null;
+  const mappingKey=examId==="aanpcb-fnp-c"?"aanpcbFnpC":"anccFnpBc";
+  const domainKey=examId==="aanpcb-fnp-c"?"practiceDomain":"contentDomain";
+  return state.questions.filter(q=>{
+    const mapping=q.examMappings?.[mappingKey];
+    return mapping?.eligible&&allowedStatuses.has(q.reviewStatus)
+      &&(!subjects||subjects.has(q.taxonomy?.subjectId))
+      &&(!filters.difficulty||q.taxonomy?.difficulty===filters.difficulty)
+      &&(!ages||q.taxonomy?.ageGroups?.some(age=>ages.has(age)))
+      &&(!systems||q.taxonomy?.bodySystems?.some(system=>systems.has(system)))
+      &&(!filters.domain||mapping[domainKey]===filters.domain);
+  });
 }
+
+const PRESET_AGES=[
+  ["newborn","Newborns","Newborn assessment, diagnosis, planning, and evaluation"],
+  ["infant","Infants","Infant health and developmental care"],
+  ["toddler","Toddlers","Toddler-focused clinical practice"],
+  ["child","Children","School-age pediatric practice"],
+  ["adolescent","Adolescents","Adolescent health and prevention"],
+  ["young-adult","Young Adults","Young-adult primary care"],
+  ["middle-adult","Middle Adults","Adult primary care and chronic disease"],
+  ["older-adult","Older Adults","Geriatric assessment and management"]
+];
+const PRESET_DOMAINS=[
+  ["aanpcb-fnp-c","assess","AANPCB · Assess","Clinical data gathering and assessment"],
+  ["aanpcb-fnp-c","diagnose","AANPCB · Diagnose","Clinical reasoning and diagnosis"],
+  ["aanpcb-fnp-c","plan","AANPCB · Plan","Management planning and interventions"],
+  ["aanpcb-fnp-c","evaluate","AANPCB · Evaluate","Follow-up and outcome evaluation"],
+  ["ancc-fnp-bc","assessment","ANCC · Assessment","Assessment domain practice"],
+  ["ancc-fnp-bc","diagnosis","ANCC · Diagnosis","Diagnosis domain practice"],
+  ["ancc-fnp-bc","planning","ANCC · Planning","Planning domain practice"],
+  ["ancc-fnp-bc","implementation","ANCC · Implementation","Implementation domain practice"],
+  ["ancc-fnp-bc","evaluation","ANCC · Evaluation","Evaluation domain practice"]
+];
+const PRESET_SYSTEMS=[
+  ["cardiovascular","Cardiovascular System","Heart, vascular disease, and circulation"],
+  ["respiratory","Respiratory System","Pulmonary and respiratory conditions"],
+  ["endocrine","Endocrine System","Diabetes, thyroid, and endocrine disorders"],
+  ["gastrointestinal","Gastrointestinal System","GI and hepatobiliary conditions"],
+  ["renal","Renal System","Kidney and renal conditions"],
+  ["neurological","Neurologic System","Neurology and neurologic disorders"]
+];
+function renderPresetTests(){
+  const presets=[
+    ...state.metadata.categories.map(category=>({id:"subject:"+category.id,label:category.label+" Test",description:"Focused subject test",filters:{subjectIds:[category.id]}})),
+    ...PRESET_AGES.map(([age,label,description])=>({id:"age:"+age,label:label+" Test",description,filters:{ageGroups:[age]}})),
+    ...PRESET_DOMAINS.map(([examId,domain,label,description])=>({id:"domain:"+examId+":"+domain,label,description,examId,filters:{domain}})),
+    ...PRESET_SYSTEMS.map(([system,label,description])=>({id:"system:"+system,label,description,filters:{bodySystems:[system]}}))
+  ];
+  const container=$("presetTests");container.replaceChildren();
+  presets.forEach(preset=>{
+    const button=document.createElement("button");button.type="button";button.className="mode";button.dataset.presetId=preset.id;
+    const title=document.createElement("b");title.textContent=preset.label;
+    const detail=document.createElement("span");detail.textContent=preset.description;
+    button.append(title,detail);button.addEventListener("click",()=>startPreset(preset));container.append(button);
+  });
+  if(presets.length!==36)notice("Focused test catalog configuration error: expected 36 options, found "+presets.length+".","error");
+}
+function startPreset(preset){
+  const examId=preset.examId||state.examId;
+  if(state.examId!==examId){state.examId=examId;examSelect.value=examId;updateMetrics();renderProgress();}
+  const questions=shuffle(pool({...preset.filters,examId})).slice(0,10);
+  if(!questions.length){notice("No eligible questions are currently available for "+preset.label+".","error");return;}
+  start(preset.label,questions.map(question=>({question,scoring:"scored"})));
+}
+
 function stopTimer(){ if(state.timerId){clearInterval(state.timerId);state.timerId=null;} state.timerSeconds=0; $("timer").textContent=""; }
 function startTimer(seconds){ stopTimer(); state.timerSeconds=seconds; const tick=()=>{const m=String(Math.floor(state.timerSeconds/60)).padStart(2,"0"),s=String(state.timerSeconds%60).padStart(2,"0");$("timer").textContent="Time "+m+":"+s;if(state.timerSeconds<=0){stopTimer();finishSession(true);}else state.timerSeconds--;};tick();state.timerId=setInterval(tick,1000); }
 function start(mode, questions, mock=null, timed=false) {
