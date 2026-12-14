@@ -1318,7 +1318,9 @@ test("newborn, infant, and adolescent additions close joint AANPCB/ANCC age-doma
     ["FNP-WHP-1021","newborn","diagnose","diagnosis"],
     ["FNP-WHP-1022","newborn","evaluate","evaluation"],
     ["FNP-WHP-1023","infant","evaluate","evaluation"],
-    ["FNP-WHP-1024","adolescent","diagnose","diagnosis"]
+    ["FNP-WHP-1024","adolescent","diagnose","diagnosis"],
+    ["FNP-WHP-1025","infant","plan","planning"],
+    ["FNP-WHP-1026","toddler","evaluate","evaluation"]
   ];
   for (const [id, age, aanDomain, anccDomain] of expectations) {
     const q = items.find(item => item.questionId === id);
