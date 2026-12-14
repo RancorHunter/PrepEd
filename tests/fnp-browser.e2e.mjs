@@ -69,15 +69,19 @@ try{
   assert.equal(actual,expected,"all authored FNP questions load in the development preview");
   assert.ok(actual>=1);
   const answerIndex=await loadAnswerIndex(page);
-  assert.equal(await page.locator("[data-preset-id]").count(),36,"the focused test catalog exposes 36 distinct options");
-  await page.locator('[data-preset-id="subject:cardiovascular"]').click();
-  assert.equal(await page.locator("#position").textContent(),"1 / 10");
-  assert.match(await page.locator("#modePill").textContent(),/Cardiovascular Test/);
-  await page.locator('[data-preset-id="domain:ancc-fnp-bc:implementation"]').click();
-  assert.equal(await page.locator("#examSelect").inputValue(),"ancc-fnp-bc","ANCC domain presets select the ANCC certification");
-  assert.equal(await page.locator("#position").textContent(),"1 / 10");
+  const presetIds=await page.locator("[data-preset-id]").evaluateAll(nodes=>nodes.map(node=>node.dataset.presetId));
+  assert.equal(presetIds.length,36,"the focused test catalog exposes 36 distinct options");
+  for(const presetId of presetIds){
+    await page.locator('[data-preset-id="'+presetId+'"]').click();
+    await page.locator("#questionArea.active").waitFor();
+    const total=Number((await page.locator("#position").textContent()).split("/")[1]?.trim());
+    assert.ok(total>0,presetId+" must start a non-empty test");
+    assert.ok((await page.locator("#modePill").textContent()).trim(),presetId+" must set a visible test title");
+  }
   await page.locator('[data-preset-id="domain:aanpcb-fnp-c:assess"]').click();
   assert.equal(await page.locator("#examSelect").inputValue(),"aanpcb-fnp-c","AANPCB domain presets select the AANPCB certification");
+  await page.locator('[data-preset-id="domain:ancc-fnp-bc:implementation"]').click();
+  assert.equal(await page.locator("#examSelect").inputValue(),"ancc-fnp-bc","ANCC domain presets select the ANCC certification");
 
   // Quick 10: intentionally miss one item, bookmark it, and verify complete feedback.
   await page.locator('[data-mode="quick"]').click();
