@@ -7840,5 +7840,845 @@
       ],
       "drugAgents": []
     }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-EMH-1019",
+    "stem": "A 45-year-old has fatigue, heavy menstrual bleeding, hemoglobin 9.8 g/dL, MCV 72 fL, ferritin 8 ng/mL, and a normal CRP. Which interpretation is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Iron-deficiency anemia; evaluate the source of blood loss while initiating iron replacement"
+      },
+      {
+        "id": "B",
+        "text": "Anemia of chronic inflammation"
+      },
+      {
+        "id": "C",
+        "text": "Thalassemia trait is proven by low ferritin"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin B12 deficiency"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Low ferritin with microcytosis strongly supports iron deficiency; in a menstruating patient assess menstrual loss and other causes, and investigate gastrointestinal symptoms or risk factors as indicated.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Anemia of chronic inflammation."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Thalassemia trait is proven by low ferritin."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Vitamin B12 deficiency."
+        }
+      ]
+    },
+    "clinicalPearl": "Low ferritin with microcytosis strongly supports iron deficiency; in a menstruating patient assess menstrual loss and other causes, and investigate gastrointestinal symptoms or risk factors as indicated.",
+    "references": [
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://professional.diabetes.org/standards-of-care",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "iron deficiency evaluation and source identification",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-EMH-1020",
+    "stem": "A 38-year-old with type 2 diabetes has A1c 6.2% but recurrent symptomatic hypoglycemia while taking basal insulin and a sulfonylurea. What is the best next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Add prandial insulin"
+      },
+      {
+        "id": "B",
+        "text": "Deintensify hypoglycemia-causing therapy, prioritizing reduction or discontinuation of the sulfonylurea and reassessing insulin needs"
+      },
+      {
+        "id": "C",
+        "text": "Maintain the regimen because A1c is below 7%"
+      },
+      {
+        "id": "D",
+        "text": "Increase sulfonylurea dose"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Recurrent hypoglycemia warrants prompt deintensification even when A1c appears favorable; treatment goals should prioritize safety and individualized risk.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Add prandial insulin."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Maintain the regimen because A1c is below 7%."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Increase sulfonylurea dose."
+        }
+      ]
+    },
+    "clinicalPearl": "Recurrent hypoglycemia warrants prompt deintensification even when A1c appears favorable; treatment goals should prioritize safety and individualized risk.",
+    "references": [
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://professional.diabetes.org/standards-of-care",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "deintensification for recurrent hypoglycemia",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-EMH-1021",
+    "stem": "A 29-year-old at 9 weeks' gestation has known primary hypothyroidism and takes levothyroxine. What should be done when pregnancy is confirmed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stop levothyroxine because fetal thyroid function is independent"
+      },
+      {
+        "id": "B",
+        "text": "Wait until the second trimester to check TSH"
+      },
+      {
+        "id": "C",
+        "text": "Promptly increase levothyroxine dose by about 20–30% and check TSH frequently with trimester-specific targets"
+      },
+      {
+        "id": "D",
+        "text": "Switch to liothyronine monotherapy"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Pregnancy increases thyroid hormone requirements early; patients with established hypothyroidism commonly need an immediate levothyroxine increase and close TSH monitoring.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Stop levothyroxine because fetal thyroid function is independent."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Wait until the second trimester to check TSH."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Switch to liothyronine monotherapy."
+        }
+      ]
+    },
+    "clinicalPearl": "Pregnancy increases thyroid hormone requirements early; patients with established hypothyroidism commonly need an immediate levothyroxine increase and close TSH monitoring.",
+    "references": [
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://professional.diabetes.org/standards-of-care",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "levothyroxine adjustment in early pregnancy",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-EMH-1022",
+    "stem": "A 52-year-old with obesity and type 2 diabetes has A1c 7.4%, established ASCVD, and requests weight-loss medication. Which medication class can address weight and reduce cardiovascular events when an agent with proven benefit is selected?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sulfonylurea"
+      },
+      {
+        "id": "B",
+        "text": "Meglitinide"
+      },
+      {
+        "id": "C",
+        "text": "Basal insulin solely for weight reduction"
+      },
+      {
+        "id": "D",
+        "text": "GLP-1 receptor agonist with demonstrated cardiovascular benefit"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "For type 2 diabetes with established ASCVD and obesity, GLP-1–based therapy with demonstrated cardiovascular benefit can reduce cardiovascular risk and support weight management.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Sulfonylurea."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Meglitinide."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Basal insulin solely for weight reduction."
+        }
+      ]
+    },
+    "clinicalPearl": "For type 2 diabetes with established ASCVD and obesity, GLP-1–based therapy with demonstrated cardiovascular benefit can reduce cardiovascular risk and support weight management.",
+    "references": [
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://professional.diabetes.org/standards-of-care",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "GLP-1 therapy for obesity and ASCVD in type 2 diabetes",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-EMH-1023",
+    "stem": "A 67-year-old with osteoporosis has a new low-trauma vertebral compression fracture and no contraindication to treatment. What is the most appropriate approach?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Initiate pharmacologic osteoporosis treatment after evaluating secondary causes and fracture risk"
+      },
+      {
+        "id": "B",
+        "text": "Treat with calcium alone and defer medication indefinitely"
+      },
+      {
+        "id": "C",
+        "text": "Wait for a second fragility fracture"
+      },
+      {
+        "id": "D",
+        "text": "Recommend bed rest"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "A vertebral fragility fracture establishes high fracture risk and warrants pharmacologic treatment; assess secondary causes, calcium/vitamin D adequacy, renal function, and fall risk.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Treat with calcium alone and defer medication indefinitely."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Wait for a second fragility fracture."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Recommend bed rest."
+        }
+      ]
+    },
+    "clinicalPearl": "A vertebral fragility fracture establishes high fracture risk and warrants pharmacologic treatment; assess secondary causes, calcium/vitamin D adequacy, renal function, and fall risk.",
+    "references": [
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://professional.diabetes.org/standards-of-care",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "osteoporosis treatment after vertebral fragility fracture",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-EMH-1024",
+    "stem": "A patient with type 2 diabetes has A1c 9.1%, eGFR 42, UACR 380 mg/g, and no symptoms of hyperglycemic crisis. Which treatment priority best addresses kidney and cardiovascular risk?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Avoid SGLT2 inhibitors because eGFR is below 60"
+      },
+      {
+        "id": "B",
+        "text": "Start an SGLT2 inhibitor with proven kidney benefit if not contraindicated, alongside individualized glucose and BP management"
+      },
+      {
+        "id": "C",
+        "text": "Use metformin alone as the only cardiorenal therapy"
+      },
+      {
+        "id": "D",
+        "text": "Use a thiazolidinedione to prevent CKD progression"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "SGLT2 inhibitors with proven benefit are recommended for eligible type 2 diabetes with CKD; glycemic effect may diminish at lower eGFR while cardiorenal benefit persists.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Avoid SGLT2 inhibitors because eGFR is below 60."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Use metformin alone as the only cardiorenal therapy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Use a thiazolidinedione to prevent CKD progression."
+        }
+      ]
+    },
+    "clinicalPearl": "SGLT2 inhibitors with proven benefit are recommended for eligible type 2 diabetes with CKD; glycemic effect may diminish at lower eGFR while cardiorenal benefit persists.",
+    "references": [
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://professional.diabetes.org/standards-of-care",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "SGLT2 therapy for diabetic CKD",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-EMH-1025",
+    "stem": "A 41-year-old has fatigue, constipation, TSH 8.2 mIU/L, and free T4 within reference range. Which interpretation is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Overt primary hypothyroidism"
+      },
+      {
+        "id": "B",
+        "text": "Central hypothyroidism"
+      },
+      {
+        "id": "C",
+        "text": "Subclinical hypothyroidism; confirm persistence and individualize treatment based on TSH level, symptoms, antibodies, pregnancy plans, and risk"
+      },
+      {
+        "id": "D",
+        "text": "Thyroid storm"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Elevated TSH with normal free T4 is subclinical hypothyroidism; treatment is individualized and depends on degree of elevation and clinical context.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Overt primary hypothyroidism."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Central hypothyroidism."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Thyroid storm."
+        }
+      ]
+    },
+    "clinicalPearl": "Elevated TSH with normal free T4 is subclinical hypothyroidism; treatment is individualized and depends on degree of elevation and clinical context.",
+    "references": [
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://professional.diabetes.org/standards-of-care",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "subclinical hypothyroidism management",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-EMH-1026",
+    "stem": "A patient with type 2 diabetes and chronic kidney disease has A1c 8.0%, but hemoglobin 8.5 g/dL with recent erythropoietin treatment. Which measure may better characterize current glycemia if A1c is unreliable?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rely on A1c as fully accurate despite altered red-cell turnover"
+      },
+      {
+        "id": "B",
+        "text": "Use serum potassium as a glycemic marker"
+      },
+      {
+        "id": "C",
+        "text": "Use urine ketones to estimate average glucose"
+      },
+      {
+        "id": "D",
+        "text": "Use glucose monitoring data, such as CGM metrics or structured capillary glucose, interpreted with clinical context"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "Anemia and erythropoietin can alter red-cell turnover and distort A1c; direct glucose data or CGM metrics may better guide treatment.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Rely on A1c as fully accurate despite altered red-cell turnover."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Use serum potassium as a glycemic marker."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Use urine ketones to estimate average glucose."
+        }
+      ]
+    },
+    "clinicalPearl": "Anemia and erythropoietin can alter red-cell turnover and distort A1c; direct glucose data or CGM metrics may better guide treatment.",
+    "references": [
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://professional.diabetes.org/standards-of-care",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "A1c limitations with altered red-cell turnover",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-EMH-1027",
+    "stem": "A 58-year-old with diabetes takes an SGLT2 inhibitor and is scheduled for elective surgery requiring fasting. What is the appropriate perioperative instruction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Withhold the SGLT2 inhibitor for 3 days before surgery (4 days for ertugliflozin) and resume when clinically stable and eating"
+      },
+      {
+        "id": "B",
+        "text": "Continue through the morning of surgery"
+      },
+      {
+        "id": "C",
+        "text": "Stop only after postoperative ketones rise"
+      },
+      {
+        "id": "D",
+        "text": "Double the dose the day before surgery"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "SGLT2 inhibitors are withheld before scheduled surgery to reduce perioperative euglycemic ketoacidosis risk; restart only when clinically stable and oral intake has resumed.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Continue through the morning of surgery."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Stop only after postoperative ketones rise."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Double the dose the day before surgery."
+        }
+      ]
+    },
+    "clinicalPearl": "SGLT2 inhibitors are withheld before scheduled surgery to reduce perioperative euglycemic ketoacidosis risk; restart only when clinically stable and oral intake has resumed.",
+    "references": [
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://professional.diabetes.org/standards-of-care",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "perioperative SGLT2 inhibitor withholding",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-EMH-1028",
+    "stem": "A 63-year-old with type 2 diabetes has a new diagnosis of metabolic dysfunction-associated steatotic liver disease and obesity. Which approach is most appropriate in primary care?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Order liver biopsy for every patient"
+      },
+      {
+        "id": "B",
+        "text": "Assess fibrosis risk with a validated noninvasive pathway such as FIB-4 and refer for further evaluation when risk is indeterminate or high"
+      },
+      {
+        "id": "C",
+        "text": "Assume normal aminotransferases exclude fibrosis"
+      },
+      {
+        "id": "D",
+        "text": "Treat with an herbal supplement without staging"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "MASLD in diabetes carries increased fibrosis risk; use noninvasive fibrosis risk stratification and escalate evaluation for indeterminate or high-risk results.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Order liver biopsy for every patient."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Assume normal aminotransferases exclude fibrosis."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Treat with an herbal supplement without staging."
+        }
+      ]
+    },
+    "clinicalPearl": "MASLD in diabetes carries increased fibrosis risk; use noninvasive fibrosis risk stratification and escalate evaluation for indeterminate or high-risk results.",
+    "references": [
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://professional.diabetes.org/standards-of-care",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "MASLD fibrosis risk stratification in diabetes",
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
   }
 ]
