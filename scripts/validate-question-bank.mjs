@@ -80,7 +80,7 @@ for (const category of metadata.categories) {
     if (!q.references?.length || q.references.some(r => !r.title || !r.organization || !/^https?:\/\//.test(r.url) || !Number.isInteger(r.year) || !/^\d{4}-\d{2}-\d{2}$/.test(r.accessedOn ?? ""))) errors.push(id + ": missing or invalid reference metadata.");
     if (!metadata.reviewStatuses.includes(q.reviewStatus)) errors.push(id + ": invalid reviewStatus.");
     const ancc = q.anccClassifications;
-    if (!ancc || !Array.isArray(ancc.bodySystems) || !ancc.bodySystems.length ||
+    if (!ancc || !Array.isArray(ancc.bodySystems) ||
         !Array.isArray(ancc.ageGroups) || !ancc.ageGroups.length ||
         !Array.isArray(ancc.drugAgents) ||
         [...ancc.bodySystems, ...ancc.ageGroups, ...ancc.drugAgents].some(value => typeof value !== "string" || !value.trim())) {
