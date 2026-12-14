@@ -49,7 +49,7 @@ The browser suite covers question-bank loading, focused test presets, mock-exam 
 - `docs/clinical-review-log.md`: editorial review log and limitations.
 - `tests/`, `scripts/`, `.github/workflows/`: automated validation and deployment support.
 
-Historical audit snapshots are retained with explicit labels; they are evidence of prior states, not current inventory. Review branches are retained as safety archives until their unique content is compared and all relevant artifacts are verified in the active branch. No question data, source archives, or review evidence should be removed merely to reduce repository size.
+Historical audit snapshots are retained with explicit labels; they are evidence of prior states, not current inventory. The merged `feat/fnp-801-1000-review-package` branch corresponds to merged PR #1. The `review/fnp-801-1000-clinical-qc` branch contained a supplemental Q841–1000 review note, now copied into `docs/clinical-review/fnp-841-1000-additional-review.md` on this branch. Both source branches are being retained as archival safety refs; the connected GitHub integration exposes no branch-deletion action, so branch deletion was intentionally not simulated or attempted. No question data, source archives, or review evidence should be removed merely to reduce repository size.
 
 The repository default branch remains `main`. Draft pull request [#2](https://github.com/RancorHunter/PrepEd/pull/2) proposes the FNP foundation as the development baseline. It is open and mergeable, but remains a draft; do not merge or publish it as a learner release while the independent clinical-review gate remains open.
 
