@@ -73,6 +73,11 @@ try{
   await page.locator('[data-preset-id="subject:cardiovascular"]').click();
   assert.equal(await page.locator("#position").textContent(),"1 / 10");
   assert.match(await page.locator("#modePill").textContent(),/Cardiovascular Test/);
+  await page.locator('[data-preset-id="domain:ancc-fnp-bc:implementation"]').click();
+  assert.equal(await page.locator("#examSelect").inputValue(),"ancc-fnp-bc","ANCC domain presets select the ANCC certification");
+  assert.equal(await page.locator("#position").textContent(),"1 / 10");
+  await page.locator('[data-preset-id="domain:aanpcb-fnp-c:assess"]').click();
+  assert.equal(await page.locator("#examSelect").inputValue(),"aanpcb-fnp-c","AANPCB domain presets select the AANPCB certification");
 
   // Quick 10: intentionally miss one item, bookmark it, and verify complete feedback.
   await page.locator('[data-mode="quick"]').click();
