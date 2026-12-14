@@ -902,3 +902,5 @@ All other objects in the 51-question category were reviewed without substantive 
 - Updated README and current bank count (1,026). The bank remains development-only until independent release approval.
 
 - Schema follow-up: the ANCC `ageGroups` classification array is now required to contain at least one value; empty `bodySystems` remains permitted for professional-practice/prevention questions, and `drugAgents` may remain empty when no medication class is tested.
+
+- Browser regression coverage also verifies that selecting an ANCC domain preset switches the active certification to ANCC and selecting an AANPCB domain preset switches it back to AANPCB before recording attempts.
