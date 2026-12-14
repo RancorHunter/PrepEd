@@ -921,3 +921,5 @@ All other objects in the 51-question category were reviewed without substantive 
 - Expanded the real-browser test to click all 36 focused presets individually and assert each starts a non-empty session with a visible title; it also verifies both certification-domain preset groups switch the active certification correctly.
 
 - Real-browser coverage now launches both certification mock exams: ANCC 175 items/210 minutes and AANPCB 150 items/180 minutes, and verifies certification locking during each active exam.
+
+- Source-currency update: FNP-WHP-1025 now cites the AAP's October 2026 RSV immunization policy statement in addition to CDC provider guidance, confirming first-season infant eligibility for nirsevimab or clesrovimab when maternal vaccination was not received or is unknown.
