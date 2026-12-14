@@ -5181,5 +5181,99 @@
         "anti-infective"
       ]
     }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-1021",
+    "stem": "A 79-year-old with COPD and chronic kidney disease takes oxycodone for persistent pain. A new prescription for gabapentin is being considered for neuropathic symptoms. The patient is already mildly somnolent and has had a recent fall. Which medication-safety action is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Avoid or minimize concurrent opioid and gabapentinoid use when possible; if combination is necessary, use cautious dosing and closely monitor sedation and respiratory depression"
+      },
+      {
+        "id": "B",
+        "text": "Start gabapentin at a high dose because it has no additive CNS effects with opioids"
+      },
+      {
+        "id": "C",
+        "text": "Increase oxycodone to prevent gabapentin-related withdrawal"
+      },
+      {
+        "id": "D",
+        "text": "Add a benzodiazepine to reduce the risk of respiratory depression"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Concurrent opioids and gabapentin/pregabalin can cause severe sedation-related adverse events, including respiratory depression and death. Older age, COPD, CKD, baseline somnolence, and recent falls heighten concern. Avoid the combination when possible; if there is a compelling reason, use the lowest effective doses, adjust gabapentin for renal function, educate caregivers, and monitor closely.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Gabapentinoids can potentiate opioid-related CNS and respiratory depression; they are not free of additive effects."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Increasing opioid exposure worsens sedation and respiratory-depression risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Benzodiazepines further increase CNS and respiratory depression and should not be added."
+        }
+      ]
+    },
+    "clinicalPearl": "Older adults receiving opioids should generally avoid concurrent gabapentinoids when possible because of severe sedation and respiratory-depression risk; account for renal function.",
+    "references": [
+      {
+        "title": "American Geriatrics Society 2023 Updated AGS Beers Criteria for Potentially Inappropriate Medication Use in Older Adults",
+        "organization": "American Geriatrics Society",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/",
+        "year": 2023,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "FDA Drug Safety Communication: Serious Breathing Problems With Gabapentin and Pregabalin",
+        "organization": "U.S. Food and Drug Administration",
+        "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-about-serious-breathing-problems-seizure-and-nerve-pain-medicines-gabapentin",
+        "year": 2019,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "avoidance of opioid and gabapentinoid combination due to respiratory depression in older adults",
+      "bodySystems": [
+        "respiratory",
+        "neurologic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "respiratory",
+        "neurologic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "analgesic",
+        "neurologic"
+      ]
+    }
   }
 ]
