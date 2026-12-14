@@ -900,3 +900,5 @@ All other objects in the 51-question category were reviewed without substantive 
 - Added certification-domain and taxonomy-body-system filters to the question engine, with matching filters in the development preview. Domain-specific presets automatically select the corresponding certification before recording attempts.
 - Added unit coverage for certification-domain/body-system filters and browser coverage that asserts all 36 options render and a cardiovascular-focused test starts successfully.
 - Updated README and current bank count (1,026). The bank remains development-only until independent release approval.
+
+- Schema follow-up: the ANCC `ageGroups` classification array is now required to contain at least one value; empty `bodySystems` remains permitted for professional-practice/prevention questions, and `drugAgents` may remain empty when no medication class is tested.
