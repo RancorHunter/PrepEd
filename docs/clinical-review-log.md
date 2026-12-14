@@ -849,3 +849,11 @@ All other objects in the 51-question category were reviewed without substantive 
 - Audit finding: all 1,020 question objects use `schemaVersion: 1.1.0`, but the published JSON schema and executable validator still required `1.0.0`. The schema also omitted the `anccClassifications` object now present on every question, while `additionalProperties: false` would reject it. One legacy item (FNP-EMH-0046) also retained an obsolete duplicate `pearl` property in addition to `clinicalPearl`.
 - Actions: advanced the schema identifier/constant to 1.1.0; documented the required ANCC classification arrays; aligned the validator's schema-version assertion; removed the redundant legacy pearl field.
 - This corrects a real schema/validator contract mismatch. It does not by itself prove runtime validation or clinical release readiness; the full test suite must be rerun.
+
+
+## CI regression correction: FNP-IMS-0002 distractor test
+
+- Review date: 2026-12-13
+- GitHub Actions run 1059 reached `npm run check` and passed question-bank structural validation plus 65 of 66 Node tests. The sole failure was a stale manually audited assertion expecting the former distractor explanation about absence of fever, although FNP-IMS-0002 had correctly been revised to test chronic limb-threatening ischemia and now explains why high-compression wrapping without vascular assessment is unsafe.
+- Action: Updated the regression assertion to verify the current high-compression distractor explanation. No clinical answer or rationale was changed to satisfy an obsolete test.
+- The full suite and browser smoke tests remain pending rerun.
