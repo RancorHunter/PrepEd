@@ -1,3 +1,5 @@
+> **Historical snapshot — superseded.** This audit records the repository as of 2026-12-10 (800-question stage). Its counts, reference totals, mappings, and review statuses are not current. For the live inventory and release gate, see [the current project status](project-status.md). The historical findings below are retained for provenance; do not use them as current-state claims.
+
 # FNP Question Coverage and Reference Audit
 
 Audit date: 2026-12-10  
