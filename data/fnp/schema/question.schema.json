@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://preped.app/schemas/fnp-question-v1.json",
+  "$id": "https://preped.app/schemas/fnp-question-v1.1.0.json",
   "title": "PrepEd FNP Question",
   "type": "object",
   "additionalProperties": false,
@@ -19,7 +19,7 @@
   ],
   "properties": {
     "schemaVersion": {
-      "const": "1.0.0"
+      "const": "1.1.0"
     },
     "questionId": {
       "type": "string",
@@ -236,6 +236,38 @@
         "approved_for_release",
         "needs_revision"
       ]
+    },
+    "anccClassifications": {
+      "type": "object",
+      "required": [
+        "bodySystems",
+        "ageGroups",
+        "drugAgents"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "bodySystems": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "ageGroups": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "drugAgents": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
     }
   }
 }
