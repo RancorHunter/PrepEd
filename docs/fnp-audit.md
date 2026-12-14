@@ -1,3 +1,5 @@
+> **Historical snapshot — superseded.** This audit records the repository as of 2026-12-09. Its counts, branch SHA, test run, and category gaps are not current. For the live inventory and release gate, see [the current project status](project-status.md). The historical findings below are retained for provenance; do not use them as current-state claims.
+
 # PrepEd FNP foundation audit
 
 Audit date: 2026-12-09  
