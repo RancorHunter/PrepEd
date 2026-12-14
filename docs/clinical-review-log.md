@@ -934,3 +934,5 @@ All other objects in the 51-question category were reviewed without substantive 
 - The configured overlap screen (same normalized subtopic or stem Jaccard similarity ≥0.55) returns zero candidate pairs after the two integrated-multisystem objective revisions.
 - Every AANPCB practice-domain × age-group pool and every ANCC content-domain × age-group pool has at least one eligible item. This is an internal coverage safeguard, not an assertion that either board publishes joint domain-by-age quotas.
 - These checks establish data completeness and mapping coverage, not independent clinical sign-off. All 1,026 questions remain excluded from standard learner release pending formal approval.
+
+- Browser-test correction: after exercising both ANCC and AANPCB domain presets, the persistence scenario explicitly returns to AANPCB before recording its 10 attempts. Progress is intentionally stored separately by certification; the prior test incorrectly expected ANCC-scoped attempts to appear in the default AANPCB progress view.
