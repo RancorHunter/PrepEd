@@ -917,3 +917,5 @@ All other objects in the 51-question category were reviewed without substantive 
 - Regression-test maintenance: updated the prior FNP-IMS-0027 test, which still asserted the former SBP objective, to verify the new HRS-AKI diagnosis, terlipressin treatment, and 24-hour reassessment criteria. The separate FNP-GI-0029 SBP item remains unchanged.
 
 - Overlap-screening gate: the existing Jaccard/subtopic overlap audit now fails CI when any candidate pair is found, requiring objective differentiation before merge. Current post-correction screening produced zero candidate pairs across the full 1,026-question bank.
+
+- Expanded the real-browser test to click all 36 focused presets individually and assert each starts a non-empty session with a visible title; it also verifies both certification-domain preset groups switch the active certification correctly.
