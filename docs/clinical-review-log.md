@@ -857,3 +857,5 @@ All other objects in the 51-question category were reviewed without substantive 
 - GitHub Actions run 1059 reached `npm run check` and passed question-bank structural validation plus 65 of 66 Node tests. The sole failure was a stale manually audited assertion expecting the former distractor explanation about absence of fever, although FNP-IMS-0002 had correctly been revised to test chronic limb-threatening ischemia and now explains why high-compression wrapping without vascular assessment is unsafe.
 - Action: Updated the regression assertion to verify the current high-compression distractor explanation. No clinical answer or rationale was changed to satisfy an obsolete test.
 - The full suite and browser smoke tests remain pending rerun.
+
+- Follow-up schema hardening: made `anccClassifications` a required v1.1.0 schema property and extended the executable validator to require non-empty ANCC body-system and age-group arrays plus a valid drug-agent string array (which may be empty when no drug class is relevant).
