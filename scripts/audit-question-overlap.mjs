@@ -30,3 +30,7 @@ for(const item of candidates){
     " | "+item.a.taxonomy.subtopic+" / "+item.b.taxonomy.subtopic
   );
 }
+if(candidates.length){
+  console.error("Resolve every flagged pair by confirming distinct objectives or revising the redundant objective before merging.");
+  process.exitCode=1;
+}
