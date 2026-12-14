@@ -22,7 +22,7 @@ A dedicated FNP study experience is available at `fnp.html`, linked from the mai
 - Drafts are excluded by default. Use the explicit development preview query only for internal testing.
 
 ## Browser preview deployment
-- A Render static-site blueprint is included in `render.yaml`. It runs `npm run check` before publishing the repository files.
+- A Render static-site blueprint is included in `render.yaml`. It runs `npm run check` and `npm run build:static`, then publishes only the app HTML, JavaScript, and FNP question-bank data (not the repository, test suite, or review documents).
 - To publish, create a Render Blueprint from this GitHub repository and select branch `feat/fnp-question-bank-foundation`. The resulting static site can be opened at `/fnp.html?preview=drafts` for internal testing.
 - The GitHub Pages workflow is also included at `.github/workflows/deploy-pages.yml`; it requires GitHub Pages to be enabled for this repository with GitHub Actions as the publishing source. The current connected GitHub operations cannot change that repository Pages setting.
 - Do not distribute the development preview as a learner release. It intentionally exposes content marked `clinically_reviewed` but not independently approved for release.
