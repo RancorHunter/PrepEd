@@ -3999,45 +3999,52 @@
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0938",
-    "stem": "A 74-year-old with CKD and HF takes an ACE inhibitor and spironolactone. Potassium is 6.2 mmol/L and ECG shows peaked T waves. What is the priority?",
+    "stem": "A 74-year-old with HFrEF and CKD presents with orthopnea, a 3-kg weight gain, elevated jugular venous pressure, and bilateral crackles. Creatinine is 2.1 mg/dL compared with a baseline of 1.7 mg/dL. What is the most appropriate initial management?",
     "options": [
       {
         "id": "A",
-        "text": "Repeat potassium in one month"
+        "text": "Withhold all diuretics solely because creatinine is above baseline"
       },
       {
         "id": "B",
-        "text": "Emergency transfer for immediate hyperkalemia treatment and cardiac monitoring"
+        "text": "Give a large IV fluid bolus before assessing congestion"
       },
       {
         "id": "C",
-        "text": "Advise dietary changes only"
+        "text": "Treat clinically significant congestion with an IV loop diuretic and closely monitor response, renal function, and electrolytes"
       },
       {
         "id": "D",
-        "text": "Continue medications and schedule routine follow-up"
+        "text": "Start an NSAID to improve renal perfusion"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "C",
     "rationale": {
-      "correctAnswer": "Severe hyperkalemia with ECG changes is a medical emergency requiring immediate monitored treatment; outpatient dietary counseling is inadequate.",
+      "correctAnswer": "The history and examination indicate acute decompensated heart failure with congestion. IV loop diuresis is appropriate despite a modest creatinine rise; monitor urine output, symptoms, volume status, renal function, and electrolytes. Evaluate for precipitating causes and adjust therapy to response.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Repeat potassium in one month."
+          "whyIncorrect": "A modest creatinine increase during congestion does not by itself justify withholding needed decongestion; persistent or severe renal deterioration requires reassessment."
         },
         {
-          "optionId": "C",
-          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Advise dietary changes only."
+          "optionId": "B",
+          "whyIncorrect": "A fluid bolus can worsen pulmonary and systemic congestion when the patient is volume overloaded."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Continue medications and schedule routine follow-up."
+          "whyIncorrect": "NSAIDs can cause sodium retention, worsen heart failure, and impair kidney function."
         }
       ]
     },
-    "clinicalPearl": "Severe hyperkalemia with ECG changes is a medical emergency requiring immediate monitored treatment; outpatient dietary counseling is inadequate.",
+    "clinicalPearl": "In congested acute HF with CKD, treat volume overload with loop diuresis and monitor renal function; do not withhold decongestion solely for a modest creatinine rise.",
     "references": [
+      {
+        "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+        "organization": "AHA/ACC/HFSA",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001063",
+        "year": 2022,
+        "accessedOn": "2026-12-13"
+      },
       {
         "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD",
         "organization": "KDIGO",
@@ -4048,7 +4055,7 @@
     ],
     "taxonomy": {
       "subjectId": "integrated-multisystem",
-      "subtopic": "hyperkalemia emergency in cardiorenal multimorbidity",
+      "subtopic": "decongestion with loop diuretics in acute heart failure complicated by CKD",
       "bodySystems": [
         "cardiovascular",
         "genitourinary-and-renal"
@@ -4077,7 +4084,9 @@
       "ageGroups": [
         "older-adult"
       ],
-      "drugAgents": []
+      "drugAgents": [
+        "cardiovascular"
+      ]
     }
   },
   {
@@ -4446,64 +4455,72 @@
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0943",
-    "stem": "An older adult taking warfarin for atrial fibrillation is prescribed trimethoprim-sulfamethoxazole for UTI. What is the most important safety action?",
+    "stem": "A 63-year-old with rheumatoid arthritis and stage 3 CKD takes weekly low-dose methotrexate. Trimethoprim-sulfamethoxazole is prescribed for a urinary infection. Several days later, the patient develops painful oral ulcers, fever, and easy bruising. Which complication is most concerning?",
     "options": [
       {
         "id": "A",
-        "text": "Assume no interaction"
+        "text": "Methotrexate toxicity with marrow suppression from a clinically important drug interaction"
       },
       {
         "id": "B",
-        "text": "Double the warfarin dose"
+        "text": "Expected transient effect of methotrexate with no need for evaluation"
       },
       {
         "id": "C",
-        "text": "Stop anticoagulation permanently"
+        "text": "Iron-deficiency anemia caused by the antibiotic"
       },
       {
         "id": "D",
-        "text": "Assess the interaction, select an alternative when appropriate, and arrange closer INR monitoring if used"
+        "text": "Isolated allergic rhinitis"
       }
     ],
-    "correctOptionId": "D",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Trimethoprim-sulfamethoxazole can substantially increase INR and bleeding risk; choose an alternative when appropriate or intensify INR monitoring and counseling.",
+      "correctAnswer": "Trimethoprim-sulfamethoxazole and methotrexate have additive antifolate effects and can increase methotrexate toxicity; CKD further increases risk through reduced drug clearance. Oral mucositis, fever, and bruising suggest potentially severe marrow suppression. Stop the interacting drugs pending urgent specialist assessment and obtain CBC, renal function, and other toxicity studies; severe toxicity may require folinic acid rescue and supportive care.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Assume no interaction."
-        },
-        {
           "optionId": "B",
-          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Double the warfarin dose."
+          "whyIncorrect": "Mucositis, fever, and bruising are red flags for methotrexate toxicity and possible cytopenias, not expected benign effects."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Stop anticoagulation permanently."
+          "whyIncorrect": "Iron deficiency does not explain the acute mucositis and bruising pattern after a high-risk antifolate interaction."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Allergic rhinitis does not account for oral ulceration, fever, and bleeding manifestations."
         }
       ]
     },
-    "clinicalPearl": "Trimethoprim-sulfamethoxazole can substantially increase INR and bleeding risk; choose an alternative when appropriate or intensify INR monitoring and counseling.",
+    "clinicalPearl": "Avoid trimethoprim-sulfamethoxazole with methotrexate when possible; CKD increases toxicity risk, and mucositis or bruising warrants urgent CBC and renal assessment.",
     "references": [
       {
-        "title": "Warfarin Sodium Prescribing Information",
+        "title": "Methotrexate Prescribing Information",
         "organization": "U.S. Food and Drug Administration",
-        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2011/009218s108lbl.pdf",
-        "year": 2011,
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/011719s139lbl.pdf",
+        "year": 2023,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Trimethoprim-Sulfamethoxazole Prescribing Information",
+        "organization": "U.S. Food and Drug Administration",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2013/017377s068lbl.pdf",
+        "year": 2013,
         "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "integrated-multisystem",
-      "subtopic": "antibiotic-anticoagulant interaction in older adult",
+      "subtopic": "methotrexate toxicity from trimethoprim-sulfamethoxazole interaction in CKD",
       "bodySystems": [
-        "cardiovascular",
-        "genitourinary-and-renal"
+        "hematopoietic",
+        "genitourinary-and-renal",
+        "immune"
       ],
       "ageGroups": [
-        "older-adult"
+        "middle-adult"
       ],
-      "difficulty": "moderate"
+      "difficulty": "hard"
     },
     "examMappings": {
       "aanpcbFnpC": {
@@ -4518,13 +4535,17 @@
     "reviewStatus": "clinically_reviewed",
     "anccClassifications": {
       "bodySystems": [
-        "cardiovascular",
-        "genitourinary-and-renal"
+        "hematopoietic",
+        "genitourinary-and-renal",
+        "immune"
       ],
       "ageGroups": [
-        "older-adult"
+        "adult"
       ],
-      "drugAgents": []
+      "drugAgents": [
+        "anti-infective",
+        "immunosuppressive"
+      ]
     }
   },
   {
