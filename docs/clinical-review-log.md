@@ -892,3 +892,11 @@ All other objects in the 51-question category were reviewed without substantive 
 - Regression coverage extended to include FNP-WHP-1025 (infant planning) and FNP-WHP-1026 (toddler evaluation), preserving their age tags and independent certification mappings.
 
 - Added a regression test requiring every AANPCB and ANCC practice-domain × life-span age-group pool to remain non-empty, preventing the identified joint-pool gaps from silently returning.
+
+
+## FNP study catalog expansion: 36 focused test options
+
+- Added a data-driven catalog of 36 focused 10-question test options: 13 subject/category tests, 8 life-span age-group tests, 9 independent AANPCB/ANCC domain tests, and 6 major body-system tests.
+- Added certification-domain and taxonomy-body-system filters to the question engine, with matching filters in the development preview. Domain-specific presets automatically select the corresponding certification before recording attempts.
+- Added unit coverage for certification-domain/body-system filters and browser coverage that asserts all 36 options render and a cardiovascular-focused test starts successfully.
+- Updated README and current bank count (1,026). The bank remains development-only until independent release approval.
