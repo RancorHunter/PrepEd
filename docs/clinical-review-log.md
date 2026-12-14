@@ -915,3 +915,5 @@ All other objects in the 51-question category were reviewed without substantive 
 - Both question IDs and the full four-option/rationale/pearl/reference structure were retained. No question was deleted.
 
 - Regression-test maintenance: updated the prior FNP-IMS-0027 test, which still asserted the former SBP objective, to verify the new HRS-AKI diagnosis, terlipressin treatment, and 24-hour reassessment criteria. The separate FNP-GI-0029 SBP item remains unchanged.
+
+- Overlap-screening gate: the existing Jaccard/subtopic overlap audit now fails CI when any candidate pair is found, requiring objective differentiation before merge. Current post-correction screening produced zero candidate pairs across the full 1,026-question bank.
