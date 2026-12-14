@@ -9658,5 +9658,173 @@
       ],
       "drugAgents": []
     }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-WHP-1025",
+    "stem": "A 6-month-old infant born in April is entering the first respiratory syncytial virus (RSV) season in October. The mother did not receive RSV vaccine during pregnancy, and there is no documentation of maternal vaccination. Which preventive plan is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No RSV prevention until the child is at least 2 years old"
+      },
+      {
+        "id": "B",
+        "text": "Give either nirsevimab or clesrovimab before or during the RSV season; do not routinely give both maternal RSV vaccine and infant antibody"
+      },
+      {
+        "id": "C",
+        "text": "Administer both nirsevimab and clesrovimab at the same visit"
+      },
+      {
+        "id": "D",
+        "text": "Use palivizumab for every healthy infant as the preferred routine option"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "An infant younger than 8 months who is entering the first RSV season should receive a long-acting infant RSV monoclonal antibody if the mother did not receive RSV vaccine during pregnancy, maternal vaccination status is unknown, or the infant was born within 14 days of maternal vaccination. Current CDC guidance includes nirsevimab or clesrovimab. Most infants need either maternal vaccination or infant antibody, not both.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The infant is younger than 8 months and is entering the first RSV season, so prevention is indicated now rather than waiting until age 2 years."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Routine administration of both infant monoclonal antibodies is not recommended; one appropriate product is selected."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Palivizumab is not the preferred routine option for all healthy infants; current guidance recommends nirsevimab or clesrovimab for eligible infants."
+        }
+      ]
+    },
+    "clinicalPearl": "For infants younger than 8 months entering their first RSV season, use nirsevimab or clesrovimab when maternal RSV vaccination was not received, is unknown, or occurred within 14 days of birth.",
+    "references": [
+      {
+        "title": "RSV Immunization Guidance for Infants and Young Children",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/infants-young-children.html",
+        "year": 2025,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "first-season RSV monoclonal antibody prevention for eligible infants",
+      "bodySystems": [
+        "respiratory",
+        "pediatric",
+        "preventive"
+      ],
+      "ageGroups": [
+        "infant"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "infant"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-WHP-1026",
+    "stem": "A 2-year-old with moderate iron-deficiency anemia related to excessive cow's-milk intake started therapeutic oral iron 4 weeks ago. Hemoglobin increased from 8.2 g/dL to 10.3 g/dL, and the child is clinically improved. What is the most appropriate interpretation and next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The response is inadequate; stop oral iron and obtain an immediate bone marrow biopsy"
+      },
+      {
+        "id": "B",
+        "text": "The response is appropriate for moderate anemia; continue the same therapeutic iron dose for at least 3 months and reassess CBC and iron stores"
+      },
+      {
+        "id": "C",
+        "text": "Stop iron now because hemoglobin has increased by more than 2 g/dL"
+      },
+      {
+        "id": "D",
+        "text": "Switch immediately to intravenous iron despite the adequate response and clinical stability"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "For moderate pediatric iron-deficiency anemia (baseline hemoglobin 7 to <9 g/dL), an increase of at least 2 g/dL at the 1-month follow-up is an adequate response. This child's hemoglobin increased by 2.1 g/dL. Continue the same therapeutic oral iron dose for a minimum of 3 months, address excessive milk intake and other dietary contributors, and reassess CBC and serum ferritin/iron stores at the 3-month point. If ferritin remains low, continue iron and reassess the underlying cause.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A 2.1-g/dL hemoglobin increase at 1 month meets the expected response for moderate anemia; marrow biopsy is not indicated in an improving child with a typical nutritional cause."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Hemoglobin improvement does not prove that iron stores are replenished; treatment should continue for at least 3 months and iron stores should be reassessed."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Intravenous iron is reserved for selected inadequate responses, malabsorption, or other indications; it is not warranted in a stable child responding appropriately to oral therapy."
+        }
+      ]
+    },
+    "clinicalPearl": "In moderate pediatric IDA, an Hb increase ≥2 g/dL after 1 month is an adequate response; continue therapeutic oral iron for at least 3 months and reassess iron stores.",
+    "references": [
+      {
+        "title": "Prevention, Screening, Diagnosis, and Treatment of Iron Deficiency and Iron Deficiency Anemia in Infants, Children, and Adolescents: Clinical Report",
+        "organization": "American Academy of Pediatrics",
+        "url": "https://doi.org/10.1542/peds.2026-077414",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "one-month response assessment and continued oral iron therapy in a toddler with moderate iron-deficiency anemia",
+      "bodySystems": [
+        "hematologic",
+        "pediatric",
+        "nutrition"
+      ],
+      "ageGroups": [
+        "toddler"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "toddler"
+      ],
+      "drugAgents": []
+    }
   }
 ]
