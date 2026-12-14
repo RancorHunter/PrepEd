@@ -19,7 +19,7 @@ jobs:
         run: npm ci
       - run: npm run check
       - name: Install Chromium
-        run: npx playwright install --with-deps chromium
+        run: node node_modules/playwright/cli.js install --with-deps chromium
       - name: Start PrepEd web server
         run: |
           npm run dev > /tmp/preped-server.log 2>&1 &
