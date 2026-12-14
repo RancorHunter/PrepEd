@@ -1310,3 +1310,25 @@ test("2026 guideline refreshes update diverticulitis, cervical screening, and th
   assert.match(storm.stem, /no known systolic heart failure/);
   assert.match(storm.rationale.correctAnswer, /cardiogenic shock/);
 });
+
+
+test("newborn, infant, and adolescent additions close joint AANPCB/ANCC age-domain pools", () => {
+  const items = read("data/fnp/questions/womens-health-pregnancy-pediatrics.json");
+  const expectations = [
+    ["FNP-WHP-1021","newborn","diagnose","diagnosis"],
+    ["FNP-WHP-1022","newborn","evaluate","evaluation"],
+    ["FNP-WHP-1023","infant","evaluate","evaluation"],
+    ["FNP-WHP-1024","adolescent","diagnose","diagnosis"]
+  ];
+  for (const [id, age, aanDomain, anccDomain] of expectations) {
+    const q = items.find(item => item.questionId === id);
+    assert.ok(q, id + " must be present");
+    assert.equal(q.reviewStatus, "clinically_reviewed");
+    assert.deepEqual(q.taxonomy.ageGroups, [age]);
+    assert.equal(q.examMappings.aanpcbFnpC.practiceDomain, aanDomain);
+    assert.equal(q.examMappings.anccFnpBc.contentDomain, anccDomain);
+    assert.equal(q.options.length, 4);
+    assert.equal(q.rationale.distractors.length, 3);
+    assert.ok(q.references.length > 0);
+  }
+});
