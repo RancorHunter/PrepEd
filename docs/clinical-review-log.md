@@ -858,4 +858,11 @@ All other objects in the 51-question category were reviewed without substantive 
 - Action: Updated the regression assertion to verify the current high-compression distractor explanation. No clinical answer or rationale was changed to satisfy an obsolete test.
 - The full suite and browser smoke tests remain pending rerun.
 
-- Follow-up schema hardening: made `anccClassifications` a required v1.1.0 schema property and extended the executable validator to require non-empty ANCC body-system and age-group arrays plus a valid drug-agent string array (which may be empty when no drug class is relevant).
+- Follow-up schema hardening: made `anccClassifications` a required v1.1.0 schema property and extended the executable validator to require valid ANCC body-system and drug-agent string arrays plus a non-empty age-group array; body-system arrays may be empty for professional-practice or prevention items without a single body system (which may be empty when no drug class is relevant).
+
+
+## ANCC classification validation refinement
+
+- Review date: 2026-12-13
+- The first stricter ANCC classification validator correctly exposed seven questions whose body-system arrays are empty. Inspection showed these are professional-practice/prevention items (advance care planning, medication reconciliation, elder mistreatment assessment, polypharmacy review, Medicare Annual Wellness Visit, HIPAA confidentiality, and safe infant sleep), not missing age classifications or medication classes. Forcing an arbitrary body system would create false taxonomy.
+- Action: retained explicit empty body-system arrays where no single body system is appropriate; the validator now requires the body-system array to exist and contain valid strings if present, while requiring a non-empty age-group array and a valid drug-agent array. The schema contract remains consistent.
