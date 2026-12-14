@@ -11,5 +11,11 @@
     "build:static": "node scripts/build-static.mjs",
     "audit:overlap": "node scripts/audit-question-overlap.mjs",
     "test:browser": "node tests/fnp-browser.e2e.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }
