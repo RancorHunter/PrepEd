@@ -950,3 +950,11 @@ All other objects in the 51-question category were reviewed without substantive 
 - Source-currency update: FNP-WHP-0002, FNP-WHP-0023, FNP-WHP-0874, and FNP-DH-0010 now also cite AHRQ's October 2026 Acute Otitis Media Clinician Guide, which incorporates contemporary diagnosis, observation, antibiotic-selection, and follow-up recommendations while retaining the AAP 2013 guideline as the foundational formal guideline.
 
 - Source-currency update: FNP-EMH-0040 now also cites the AAP 2024 clinical report on health supervision for children and adolescents with sickle cell disease, which reiterates urgent triage, CBC/reticulocyte count, blood culture, and prompt parenteral antibiotics for fever ≥38–38.5°C.
+
+
+## Latest validation and real-browser verification
+
+- GitHub Actions workflow: `FNP question bank validation` run #1121 (run ID `49186360400`) completed successfully on 2026-12-13/14 UTC.
+- `npm run check`: 69 tests passed, 0 failed. This includes structural validation, question schema/version checks, answer/distractor integrity, blueprint distribution, life-span × domain pool coverage, focused filters, and the strict overlap gate.
+- Playwright Chromium real-browser smoke test passed. It exercised all 36 focused presets, core study modes, answer/rationale feedback, bookmarks, missed-question retry, progress persistence after reload, timed quiz, Build Your Own, Concept Quiz, Weakest Subject, Level Up, both AANPCB (150 items/180 minutes) and ANCC (175 items/210 minutes) mock launches, certification locking, mobile overflow, release-mode filtering, and browser runtime-error checks.
+- This confirms software validation and browser behavior for the current branch; it does not replace independent clinical review/sign-off or authorize learner release.
