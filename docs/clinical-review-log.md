@@ -866,3 +866,15 @@ All other objects in the 51-question category were reviewed without substantive 
 - Review date: 2026-12-13
 - The first stricter ANCC classification validator correctly exposed seven questions whose body-system arrays are empty. Inspection showed these are professional-practice/prevention items (advance care planning, medication reconciliation, elder mistreatment assessment, polypharmacy review, Medicare Annual Wellness Visit, HIPAA confidentiality, and safe infant sleep), not missing age classifications or medication classes. Forcing an arbitrary body system would create false taxonomy.
 - Action: retained explicit empty body-system arrays where no single body system is appropriate; the validator now requires the body-system array to exist and contain valid strings if present, while requiring a non-empty age-group array and a valid drug-agent array. The schema contract remains consistent.
+
+
+## AANPCB/ANCC joint age-domain gap additions: four pediatric and adolescent items
+
+- Review date: 2026-12-13
+- Added FNP-WHP-1021 through FNP-WHP-1024 to address previously empty or thin AANPCB/ANCC joint pools: newborn diagnosis, newborn evaluation, infant evaluation, and adolescent diagnosis.
+- FNP-WHP-1021 tests suspected biliary atresia in a 3-week-old with acholic stools and direct bilirubin 1.4 mg/dL; urgent pediatric GI consultation is supported by the AAP 2025 clinical report (direct/conjugated bilirubin ≥1 mg/dL at 2–4 weeks).
+- FNP-WHP-1022 tests rebound bilirubin surveillance after birth-hospitalization phototherapy in a DAT-positive newborn: serum bilirubin 6–12 hours after stopping and again the next day (AAP 2022 KAS 16).
+- FNP-WHP-1023 tests TSH/free T4 monitoring 1–2 weeks after starting levothyroxine for congenital hypothyroidism and every 2 weeks until TSH normalizes (AAP 2023).
+- FNP-WHP-1024 tests adolescent PCOS diagnostic criteria: persistent menstrual irregularity based on years postmenarche plus hyperandrogenism after excluding mimics; ultrasound/AMH are not diagnostic in adolescents (2025 adolescent-specific guideline recommendations).
+- All four have four answer choices, keyed answers, option-specific distractor explanations, rationales, clinical pearls, references, and independent AANPCB/ANCC domain mappings. They remain non-release until formal release approval.
+- Category count increased from 108 to 112; total bank increased from 1,020 to 1,024. No existing item was removed.
