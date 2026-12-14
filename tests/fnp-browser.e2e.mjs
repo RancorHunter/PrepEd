@@ -69,6 +69,10 @@ try{
   assert.equal(actual,expected,"all authored FNP questions load in the development preview");
   assert.ok(actual>=1);
   const answerIndex=await loadAnswerIndex(page);
+  assert.equal(await page.locator("[data-preset-id]").count(),36,"the focused test catalog exposes 36 distinct options");
+  await page.locator('[data-preset-id="subject:cardiovascular"]').click();
+  assert.equal(await page.locator("#position").textContent(),"1 / 10");
+  assert.match(await page.locator("#modePill").textContent(),/Cardiovascular Test/);
 
   // Quick 10: intentionally miss one item, bookmark it, and verify complete feedback.
   await page.locator('[data-mode="quick"]').click();
