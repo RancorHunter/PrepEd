@@ -1334,3 +1334,26 @@ test("newborn, infant, and adolescent additions close joint AANPCB/ANCC age-doma
     assert.ok(q.references.length > 0);
   }
 });
+
+
+test("every AANPCB and ANCC practice-domain by life-span age pool has at least one item", () => {
+  const metadata = read("data/fnp/metadata.json");
+  const questions = metadata.categories.flatMap(category => read(category.file));
+  const ages = ["newborn","infant","toddler","child","adolescent","young-adult","middle-adult","older-adult"];
+  const mappings = [
+    ["aanpcbFnpC","practiceDomain",["assess","diagnose","plan","evaluate"]],
+    ["anccFnpBc","contentDomain",["assessment","diagnosis","planning","implementation","evaluation"]]
+  ];
+  for (const [certification, domainKey, domains] of mappings) {
+    for (const domain of domains) {
+      for (const age of ages) {
+        const pool = questions.filter(q =>
+          q.examMappings[certification].eligible &&
+          q.examMappings[certification][domainKey] === domain &&
+          q.taxonomy.ageGroups.includes(age)
+        );
+        assert.ok(pool.length > 0, certification + " " + domain + " " + age + " pool must not be empty");
+      }
+    }
+  }
+});
