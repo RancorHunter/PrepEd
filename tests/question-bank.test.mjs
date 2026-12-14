@@ -704,7 +704,7 @@ test("new ocular and autoimmune blistering questions preserve urgent management 
 });
 
 
-test("new dementia, perioperative GLP-1, spontaneous bacterial peritonitis, and febrile neutropenia items match guideline actions", () => {
+test("new dementia, perioperative GLP-1, hepatorenal syndrome-AKI, and febrile neutropenia items match guideline actions", () => {
   const geriatrics = read("data/fnp/questions/geriatrics-prevention-professional-mixed.json");
   const dementia = geriatrics.find(question => question.questionId === "FNP-GPP-0032");
   assert.equal(dementia.correctOptionId, "C");
@@ -714,15 +714,16 @@ test("new dementia, perioperative GLP-1, spontaneous bacterial peritonitis, and 
   assert.equal(glp1.correctOptionId, "B");
   assert.match(glp1.rationale.correctAnswer, /most patients can continue/i);
   const integrated = read("data/fnp/questions/integrated-multisystem.json");
-  const sbp = integrated.find(question => question.questionId === "FNP-IMS-0027");
-  assert.equal(sbp.correctOptionId, "A");
-  assert.match(sbp.rationale.correctAnswer, /PMN count ≥250 cells\/mm³/i);
-  assert.match(sbp.rationale.correctAnswer, /third-generation cephalosporin/i);
+  const hrsAki = integrated.find(question => question.questionId === "FNP-IMS-0027");
+  assert.equal(hrsAki.correctOptionId, "A");
+  assert.match(hrsAki.rationale.correctAnswer, /HRS-AKI/i);
+  assert.match(hrsAki.rationale.correctAnswer, /terlipressin/i);
+  assert.match(hrsAki.rationale.correctAnswer, /24 hours/i);
   const hematology = read("data/fnp/questions/endocrine-metabolic-hematology.json");
   const neutropenia = hematology.find(question => question.questionId === "FNP-EMH-0050");
   assert.equal(neutropenia.correctOptionId, "A");
   assert.match(neutropenia.rationale.correctAnswer, /within 1 hour/i);
-  for (const q of [dementia,glp1,sbp,neutropenia]) {
+  for (const q of [dementia,glp1,hrsAki,neutropenia]) {
     assert.equal(q.reviewStatus, "clinically_reviewed");
     assert.equal(q.rationale.distractors.length, 3);
   }
