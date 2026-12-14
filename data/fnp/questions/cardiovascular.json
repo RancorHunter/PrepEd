@@ -10282,81 +10282,83 @@
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-CV-1028",
-    "stem": "Paroxysmal headache, diaphoresis, palpitations, hypertension; biochemical screen?",
+    "stem": "A 67-year-old with untreated Graves disease develops atrial fibrillation. The patient has hypertension, no mechanical valve, and no moderate-to-severe mitral stenosis. Which stroke-prevention approach is most appropriate while treating the thyrotoxicosis?",
     "options": [
       {
         "id": "A",
-        "text": "Plasma free or 24-hour urinary fractionated metanephrines"
+        "text": "Do not anticoagulate because the arrhythmia is caused by a reversible thyroid disorder"
       },
       {
         "id": "B",
-        "text": "Random catecholamines only"
+        "text": "Use oral anticoagulation because thromboembolic risk is elevated, continuing until thyroid function is normal and sinus rhythm is maintained"
       },
       {
         "id": "C",
-        "text": "Aldosterone-renin ratio only"
+        "text": "Use aspirin alone until thyroid tests normalize"
       },
       {
         "id": "D",
-        "text": "Thyroid ultrasound"
+        "text": "Anticoagulate only if atrial fibrillation persists for more than one year"
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "Plasma free or urinary fractionated metanephrines are recommended initial tests for suspected pheochromocytoma.",
+      "correctAnswer": "In hyperthyroidism-associated atrial fibrillation, anticoagulation is recommended when the patient's standard clinical stroke risk is elevated, at least until thyroid function has normalized and sinus rhythm can be maintained. A DOAC is generally preferred when the patient is eligible and has no mechanical valve or significant rheumatic mitral stenosis.",
       "distractors": [
         {
-          "optionId": "B",
-          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Random catecholamines only."
+          "optionId": "A",
+          "whyIncorrect": "A potentially reversible trigger does not eliminate thromboembolic risk during atrial fibrillation; assess stroke risk and anticoagulate when indicated."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Aldosterone-renin ratio only."
+          "whyIncorrect": "Aspirin is not an adequate substitute for oral anticoagulation for AF-related stroke prevention when anticoagulation is indicated."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Thyroid ultrasound."
+          "whyIncorrect": "Waiting a year exposes a patient with elevated thromboembolic risk to preventable stroke; decisions are based on clinical risk and thyroid/rhythm status."
         }
       ]
     },
-    "clinicalPearl": "Plasma free or urinary fractionated metanephrines are recommended initial tests for suspected pheochromocytoma.",
+    "clinicalPearl": "For hyperthyroidism-associated AF, anticoagulate when standard stroke risk is elevated, at least until euthyroidism and sustained sinus rhythm are achieved.",
     "references": [
       {
-        "title": "Japan Endocrine Society Clinical Practice Guideline for Pheochromocytoma and Paraganglioma 2025",
-        "organization": "Japan Endocrine Society",
-        "url": "https://www.jstage.jst.go.jp/article/endocrj/73/1/73_EJ25-0165/_html/-char/en",
-        "year": 2026,
+        "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
+        "organization": "ACC/AHA/ACCP/HRS",
+        "url": "https://www.jacc.org/doi/10.1016/j.jacc.2023.08.017",
+        "year": 2023,
         "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "cardiovascular",
-      "subtopic": "pheochromocytoma screening",
+      "subtopic": "stroke prevention in hyperthyroidism-associated atrial fibrillation",
       "bodySystems": [
-        "cardiovascular"
+        "cardiovascular",
+        "endocrine"
       ],
       "ageGroups": [
-        "middle-adult"
+        "older-adult"
       ],
-      "difficulty": "moderate"
+      "difficulty": "hard"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "diagnose"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "diagnosis"
+        "contentDomain": "planning"
       }
     },
     "reviewStatus": "clinically_reviewed",
     "anccClassifications": {
       "bodySystems": [
-        "cardiovascular"
+        "cardiovascular",
+        "endocrine"
       ],
       "ageGroups": [
-        "adult"
+        "older-adult"
       ],
       "drugAgents": [
         "cardiovascular"
