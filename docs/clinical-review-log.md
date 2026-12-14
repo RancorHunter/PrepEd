@@ -919,3 +919,5 @@ All other objects in the 51-question category were reviewed without substantive 
 - Overlap-screening gate: the existing Jaccard/subtopic overlap audit now fails CI when any candidate pair is found, requiring objective differentiation before merge. Current post-correction screening produced zero candidate pairs across the full 1,026-question bank.
 
 - Expanded the real-browser test to click all 36 focused presets individually and assert each starts a non-empty session with a visible title; it also verifies both certification-domain preset groups switch the active certification correctly.
+
+- Real-browser coverage now launches both certification mock exams: ANCC 175 items/210 minutes and AANPCB 150 items/180 minutes, and verifies certification locking during each active exam.
