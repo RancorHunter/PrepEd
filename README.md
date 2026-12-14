@@ -3,19 +3,20 @@
 PrepEd is a nursing exam-preparation app prototype. The existing `index.html` interface is preserved.
 
 ## FNP bank foundation
-- Current authoring milestone: 1,020 original questions (102% of the initial 1,000-item target). All 1,020 have completed structured clinical-content review and are marked `clinically_reviewed`; none are `approved_for_release`.
+- Current authoring milestone: 1,026 original questions (102.6% of the initial 1,000-item target). All 1,026 have completed structured clinical-content review and are marked `clinically_reviewed`; none are `approved_for_release`.
 - Automated structural validation, Node tests, overlap screening, and a Playwright Chromium browser smoke test run in GitHub Actions. Passing software checks does not establish clinical accuracy or release readiness.
 - Shared original-question architecture with independent AANPCB FNP-C and ANCC FNP-BC mappings.
-- AANPCB scored practice sets now dynamically satisfy both the published domain and age-group marginals without inventing a fixed domain-by-age cross-tab. Questions tagged only as generic `adult` are not used for scored age slots until explicitly classified.
+- AANPCB and ANCC question mappings are independent. All certification practice-domain × life-span age-group pools are non-empty; mock-exam scoring continues to follow each certification's published blueprint marginals rather than inventing unsupported cross-tab percentages.
 - Versioned JSON Schema, certification-specific blueprints, 13 planned subject files, review workflow, modular engines, and validation.
-- The initial 1,000-item milestone has been exceeded by 20 items to address blueprint and coverage needs. Category counts are PrepEd planning targets, not official board exam weights.
+- The initial 1,000-item milestone has been exceeded by 26 items to address blueprint and coverage needs. Category counts are PrepEd planning targets, not official board exam weights.
 - ANCC's current official outline effective October 30, 2026 is Assessment 29, Diagnosis 26, Planning 29, Implementation 43, Evaluation 23 (150 scored items).
 
 See [question-bank architecture](docs/question-bank-architecture.md).
 
 ## FNP study experience
 A dedicated FNP study experience is available at `fnp.html`, linked from the main library.
-- The FNP page supports Question of the Day, Quick 10, Timed Quiz, Missed Questions, Weakest Subject, Build Your Own, Level Up, Concept Quiz, bookmarks, and blueprint-based mock exams.
+- The FNP page supports nine core study modes plus 36 focused test options: 13 subject tests, 8 life-span age-group tests, 9 AANPCB/ANCC domain tests, and 6 major body-system tests. Each focused option draws up to 10 eligible questions.
+- Additional core modes include Question of the Day, Quick 10, Timed Quiz, Missed Questions, Weakest Subject, Build Your Own, Level Up, Concept Quiz, bookmarks, and blueprint-based mock exams.
 - Options are shuffled for presentation while answer and distractor mappings remain attached to their source option IDs.
 - Progress and bookmarks are stored in the current browser only; there is no account sync or cloud database.
 - Drafts are excluded by default. Use the explicit development preview query only for internal testing.
