@@ -841,3 +841,11 @@ All other objects in the 51-question category were reviewed without substantive 
 - Finding: The keyed answer (1-mg overnight dexamethasone suppression test) remains an accepted initial screening option, but the only cited source was the 2008 Endocrine Society guideline.
 - Action: Added the 2026 Pituitary Society Modified Delphi Panel consensus (J Clin Endocrinol Metab. 2026;111(12):3325–3345; doi:10.1210/clinem/dgag279), which lists overnight low-dose dexamethasone suppression testing, at least two late-night salivary cortisol measurements, and at least two 24-hour urinary free cortisol measurements as screening options. The original Endocrine Society guideline remains as foundational guidance; the 2026 consensus is not misrepresented as a replacement formal practice guideline.
 - Scope limitation: This correction updates source currency for the tested screening objective; it does not constitute independent clinician sign-off.
+
+
+## Question schema integrity corrections
+
+- Review date: 2026-12-13
+- Audit finding: all 1,020 question objects use `schemaVersion: 1.1.0`, but the published JSON schema and executable validator still required `1.0.0`. The schema also omitted the `anccClassifications` object now present on every question, while `additionalProperties: false` would reject it. One legacy item (FNP-EMH-0046) also retained an obsolete duplicate `pearl` property in addition to `clinicalPearl`.
+- Actions: advanced the schema identifier/constant to 1.1.0; documented the required ANCC classification arrays; aligned the validator's schema-version assertion; removed the redundant legacy pearl field.
+- This corrects a real schema/validator contract mismatch. It does not by itself prove runtime validation or clinical release readiness; the full test suite must be rerun.
