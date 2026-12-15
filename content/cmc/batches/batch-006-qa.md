@@ -6,6 +6,7 @@ Status: complete draft; not independent clinical approval.
 ## Structural validation
 - 50 sequential items, CMC-0251–CMC-0300.
 - Four options, one keyed answer, rationale, distractor explanations, clinical pearl, and reference for every item.
+- Correct-answer positions balanced across A–D (A: 12, B: 13, C: 13, D: 12).
 - All items remain `draft_needs_independent_clinical_review`.
 - Allocation: I. Cardiovascular Conditions: 11; II. Non-Cardiovascular Conditions: 11; III. Therapeutic Interventions: 22; IV. Monitoring and Diagnostics: 6.
 
