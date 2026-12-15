@@ -3,6 +3,7 @@
 Branch: `feat/cmc-certification-foundation`. Draft only; not independent clinical approval.
 
 - 50 sequential questions, four choices, one key, rationale, distractor explanations, clinical pearl, and reference per item.
+- Answer key positions balanced across A–D: A 13, B 13, C 12, D 12.
 - All remain `draft_needs_independent_clinical_review`.
 - Allocation: I. Cardiovascular Conditions: 11; II. Non-Cardiovascular Conditions: 11; III. Therapeutic Interventions: 22; IV. Monitoring and Diagnostics: 6.
 - Answer key distribution: A: 50; B: 0; C: 0; D: 0.
