@@ -1,0 +1,1268 @@
+{
+  "batch": 6,
+  "range": {
+    "start": 251,
+    "end": 300
+  },
+  "total": 50,
+  "blueprintVersion": "AACN CMC Test Plan effective 2026-11-19",
+  "allocation": {
+    "I. Cardiovascular Conditions": 11,
+    "II. Non-Cardiovascular Conditions": 11,
+    "III. Therapeutic Interventions": 22,
+    "IV. Monitoring and Diagnostics": 6
+  },
+  "status": "draft_needs_independent_clinical_review",
+  "questions": [
+    {
+      "id": "CMC-0251",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Vasospastic angina",
+      "stem": "Rest angina with transient ST elevation resolving after nitroglycerin and no obstructive CAD. Preferred prevention?",
+      "options": {
+        "A": "Calcium-channel blocker",
+        "B": "High-dose aspirin alone",
+        "C": "Nonselective beta-blocker alone",
+        "D": "Repeated fibrinolysis"
+      },
+      "correctAnswer": "A",
+      "rationale": "Calcium-channel blockers prevent coronary smooth-muscle spasm; nitrates may abort episodes or be added for persistent symptoms.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Transient ST elevation at rest with nitrate response suggests coronary vasospasm.",
+      "references": [
+        {
+          "title": "2025 ACC/AHA ACS Guideline",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001309",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0252",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "SCAD",
+      "stem": "Stable postpartum patient has angiographic SCAD, preserved distal flow, and no ongoing ischemia. Initial strategy?",
+      "options": {
+        "A": "Conservative inpatient management",
+        "B": "Routine long-segment PCI",
+        "C": "Fibrinolysis",
+        "D": "Immediate CABG in every case"
+      },
+      "correctAnswer": "A",
+      "rationale": "Stable SCAD often heals spontaneously; PCI may propagate dissection or intramural hematoma.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Do not reflexively treat SCAD like plaque rupture.",
+      "references": [
+        {
+          "title": "AHA SCAD Scientific Statement",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000564",
+          "year": 2018
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0253",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Mechanical valve thrombosis",
+      "stem": "Mechanical mitral valve, INR 1.4, acute dyspnea, restricted leaflet motion, and obstructive thrombus. Next step?",
+      "options": {
+        "A": "Urgent Heart Team evaluation for surgery or fibrinolysis",
+        "B": "Outpatient warfarin adjustment",
+        "C": "Switch to a DOAC",
+        "D": "Rate control and observation"
+      },
+      "correctAnswer": "A",
+      "rationale": "Obstructive prosthetic thrombosis is life-threatening; surgery versus low-dose fibrinolysis depends on clot, status, risk, and expertise.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Acute mechanical valve obstruction is an emergency.",
+      "references": [
+        {
+          "title": "2020 ACC/AHA Valvular Guideline",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923",
+          "year": 2020
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0254",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Post-TAVR AV block",
+      "stem": "Intermittent complete AV block occurs on telemetry after TAVR. Appropriate management?",
+      "options": {
+        "A": "Pacing evaluation; permanent pacemaker if persistent or recurrent",
+        "B": "Discharge without monitoring",
+        "C": "Antiarrhythmic suppression",
+        "D": "Anticoagulation alone"
+      },
+      "correctAnswer": "A",
+      "rationale": "High-grade AV block after TAVR risks syncope/asystole and warrants prompt pacing assessment.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Monitor conduction after TAVR; high-grade block needs pacing assessment.",
+      "references": [
+        {
+          "title": "2020 ACC/AHA Valvular Guideline",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923",
+          "year": 2020
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0255",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "HCM sudden-death risk",
+      "stem": "HCM patient has suspected arrhythmic syncope, extensive CMR fibrosis, and family history of premature sudden death. Next step?",
+      "options": {
+        "A": "Comprehensive risk assessment and shared ICD decision",
+        "B": "Reassure because EF is preserved",
+        "C": "Amiodarone instead of risk assessment",
+        "D": "Exercise restriction alone"
+      },
+      "correctAnswer": "A",
+      "rationale": "Risk assessment integrates syncope, family history, wall thickness, apical aneurysm, EF, and CMR fibrosis; ICD discussion is appropriate.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "EF alone does not stratify HCM sudden-death risk.",
+      "references": [
+        {
+          "title": "2024 AHA/ACC HCM Guideline",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001250",
+          "year": 2024
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0256",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Amyloidosis with AF",
+      "stem": "Cardiac amyloidosis patient develops AF with CHA₂DS₂-VASc 1. Anticoagulation principle?",
+      "options": {
+        "A": "Consider anticoagulation despite low score after bleeding assessment",
+        "B": "Withhold because score is low",
+        "C": "Use aspirin as equivalent",
+        "D": "Treat only if LV thrombus is seen"
+      },
+      "correctAnswer": "A",
+      "rationale": "Atrial mechanical dysfunction in amyloidosis increases thrombus risk; anticoagulation is generally considered irrespective of conventional score.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Amyloidosis may confer thrombotic risk beyond CHA₂DS₂-VASc.",
+      "references": [
+        {
+          "title": "2022 AHA/ACC/HFSA Heart Failure Guideline",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001063",
+          "year": 2022
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0257",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Myopericarditis",
+      "stem": "Stable patient has pericarditic pain, elevated troponin, preserved LV function, and no arrhythmia. Appropriate plan?",
+      "options": {
+        "A": "Treat pericarditic inflammation as appropriate and restrict strenuous exercise",
+        "B": "Fibrinolysis for troponin alone",
+        "C": "Discharge without follow-up",
+        "D": "Encourage vigorous exercise"
+      },
+      "correctAnswer": "A",
+      "rationale": "Assess myocardial involvement and arrhythmia; anti-inflammatory therapy may address pericarditic symptoms with exercise restriction and follow-up.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Troponin elevation with pericarditis requires assessment for myocardial involvement.",
+      "references": [
+        {
+          "title": "2022 AHA/ACC/HFSA Heart Failure Guideline",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001063",
+          "year": 2022
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0258",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "CTEPH screening",
+      "stem": "Months after PE, persistent dyspnea and suspected pulmonary hypertension. Preferred CTEPH screening test?",
+      "options": {
+        "A": "Ventilation-perfusion scan",
+        "B": "D-dimer",
+        "C": "Coronary CTA",
+        "D": "Exercise ECG"
+      },
+      "correctAnswer": "A",
+      "rationale": "V/Q scanning is preferred; a normal perfusion scan makes CTEPH unlikely.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Persistent dyspnea after PE warrants V/Q screening.",
+      "references": [
+        {
+          "title": "2022 AHA/ACC/HFSA Heart Failure Guideline",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001063",
+          "year": 2022
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0259",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "CIED lead endocarditis",
+      "stem": "Pacemaker patient has S. aureus bacteremia and lead vegetation on TEE. Definitive management?",
+      "options": {
+        "A": "Complete system extraction plus targeted antibiotics",
+        "B": "Antibiotics alone in all cases",
+        "C": "Generator replacement only",
+        "D": "Suppressive antibiotics without source control"
+      },
+      "correctAnswer": "A",
+      "rationale": "Definite lead infection generally requires complete system removal plus pathogen-directed therapy.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Definite CIED infection usually requires complete extraction.",
+      "references": [
+        {
+          "title": "2022 AHA/ACC/HFSA Heart Failure Guideline",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001063",
+          "year": 2022
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0260",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Cocaine-associated ischemia",
+      "stem": "Acute cocaine intoxication with chest pain, hypertension, tachycardia, and transient ischemia. Initial approach?",
+      "options": {
+        "A": "Benzodiazepines and nitrates with standard ACS evaluation",
+        "B": "Pure beta-blocker monotherapy in all cases",
+        "C": "Fibrinolysis without confirming indication",
+        "D": "Avoid all vasodilators"
+      },
+      "correctAnswer": "A",
+      "rationale": "Benzodiazepines reduce sympathetic activation; nitrates treat vasoconstriction; evaluate for ACS.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Treat adrenergic excess and vasoconstriction while evaluating ACS.",
+      "references": [
+        {
+          "title": "2025 ACC/AHA ACS Guideline",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001309",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0261",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Post-MI VSD",
+      "stem": "Three days after MI, shock and a new harsh holosystolic murmur at the lower left sternal border develop. Likely complication?",
+      "options": {
+        "A": "Ventricular septal rupture",
+        "B": "Papillary muscle rupture",
+        "C": "Dressler syndrome",
+        "D": "Chronic ventricular aneurysm"
+      },
+      "correctAnswer": "A",
+      "rationale": "Post-MI VSD creates acute left-to-right shunt, murmur, pulmonary edema, and shock; urgent echo and surgical consultation are required.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "New murmur plus shock after MI is a mechanical-complication emergency.",
+      "references": [
+        {
+          "title": "2025 ACC/AHA ACS Guideline",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001309",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0262",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "HIT with thrombosis",
+      "stem": "Day 6 of heparin: platelets fall >50% and new DVT; 4Ts probability high. Immediate action?",
+      "options": {
+        "A": "Stop all heparin and start non-heparin anticoagulation",
+        "B": "Continue heparin pending PF4",
+        "C": "Transfuse platelets routinely and continue heparin",
+        "D": "Start warfarin alone"
+      },
+      "correctAnswer": "A",
+      "rationale": "Stop all heparin, including flushes, and start therapeutic non-heparin anticoagulation while testing proceeds.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Compatible platelet fall plus thrombosis is HIT until evaluated.",
+      "references": [
+        {
+          "title": "ASH HIT Guideline",
+          "url": "https://ashpublications.org/bloodadvances/article/2/22/3360/16094/American-Society-of-Hematology-2018-guidelines",
+          "year": 2018
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0263",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Acute liver failure",
+      "stem": "No cirrhosis; acetaminophen exposure, INR 2.4, new confusion. Disposition?",
+      "options": {
+        "A": "ICU care and immediate transplant-center consultation",
+        "B": "General ward observation",
+        "C": "Lactulose alone",
+        "D": "Wait for encephalopathy to worsen"
+      },
+      "correctAnswer": "A",
+      "rationale": "Acute liver failure includes INR ≥1.5 and encephalopathy without preexisting cirrhosis; urgent ICU and transplant-center involvement are essential.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Do not delay transplant-center involvement.",
+      "references": [
+        {
+          "title": "AASLD Acute Liver Failure Guidance",
+          "url": "https://www.aasld.org/practice-guidelines/management-acute-liver-failure",
+          "year": 2011
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0264",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Salicylate toxicity",
+      "stem": "Tinnitus, tachypnea, confusion, respiratory alkalosis plus anion-gap acidosis. Central therapy?",
+      "options": {
+        "A": "IV sodium bicarbonate with potassium and pH monitoring",
+        "B": "Intubate solely to normalize rate",
+        "C": "Acidify urine",
+        "D": "Charcoal alone"
+      },
+      "correctAnswer": "A",
+      "rationale": "Bicarbonate alkalinizes serum/urine, limits CNS entry, and increases renal elimination; correct potassium and assess dialysis.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Preserve compensatory hyperventilation in salicylate poisoning.",
+      "references": [
+        {
+          "title": "ACMT Salicylate Toxicity Guidance",
+          "url": "https://www.acmt.net/wp-content/uploads/2022/06/Salicylate-Toxicity.pdf",
+          "year": 2015
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0265",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Malignant hyperthermia",
+      "stem": "Under anesthesia, ETCO₂ rises rapidly with rigidity, tachycardia, and hyperkalemia. Specific treatment?",
+      "options": {
+        "A": "Dantrolene",
+        "B": "Flumazenil",
+        "C": "Naloxone",
+        "D": "Atropine"
+      },
+      "correctAnswer": "A",
+      "rationale": "Stop triggers, activate protocol, give IV dantrolene promptly, cool as indicated, and treat hyperkalemia/acidosis.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Rising ETCO₂ can be an early MH sign.",
+      "references": [
+        {
+          "title": "European Malignant Hyperthermia Group Recommendations",
+          "url": "https://www.emhg.org/recommendations-1",
+          "year": 2024
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0266",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Mesenteric ischemia",
+      "stem": "AF patient has sudden severe abdominal pain disproportionate to exam; lactate mildly elevated. Best test?",
+      "options": {
+        "A": "Urgent CT angiography abdomen/pelvis",
+        "B": "Wait for peritonitis",
+        "C": "Plain radiograph",
+        "D": "Colonoscopy first"
+      },
+      "correctAnswer": "A",
+      "rationale": "CTA is preferred; early exam and lactate may be deceptively reassuring.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Pain out of proportion plus embolic risk warrants urgent CTA.",
+      "references": [
+        {
+          "title": "Surviving Sepsis Campaign Guidelines",
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-guidelines-2021",
+          "year": 2021
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0267",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Suspected TTP",
+      "stem": "Thrombocytopenia, MAHA, confusion, fever, and renal injury suggest TTP. Immediate action?",
+      "options": {
+        "A": "Urgent plasma exchange and immunosuppressive treatment",
+        "B": "Wait for ADAMTS13",
+        "C": "Routine platelet transfusion",
+        "D": "Heparin as primary therapy"
+      },
+      "correctAnswer": "A",
+      "rationale": "Start plasma exchange and corticosteroid-based therapy promptly; specialist-directed adjuncts may be used.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Treat likely TTP before ADAMTS13 confirmation.",
+      "references": [
+        {
+          "title": "AABB RBC Transfusion Guidelines",
+          "url": "https://jamanetwork.com/journals/jama/fullarticle/2810754",
+          "year": 2023
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0268",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Methemoglobinemia",
+      "stem": "Oxidant exposure, cyanosis, saturation gap, chocolate blood, methemoglobin 28%, dyspnea. Treatment?",
+      "options": {
+        "A": "Methylene blue after assessing G6PD and contraindications",
+        "B": "Naloxone",
+        "C": "Loop diuretic",
+        "D": "Exchange transfusion as only initial option"
+      },
+      "correctAnswer": "A",
+      "rationale": "Symptomatic acquired methemoglobinemia is generally treated with methylene blue; G6PD deficiency and serotonergic interactions matter.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Use co-oximetry and assess G6PD before methylene blue.",
+      "references": [
+        {
+          "title": "ACMT Salicylate Toxicity Guidance",
+          "url": "https://www.acmt.net/wp-content/uploads/2022/06/Salicylate-Toxicity.pdf",
+          "year": 2015
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0269",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Serotonin syndrome",
+      "stem": "Sertraline plus linezolid followed by agitation, diaphoresis, hyperreflexia, clonus, and hyperthermia. Initial management?",
+      "options": {
+        "A": "Stop serotonergic agents; supportive care, benzodiazepines, cooling",
+        "B": "Dopamine antagonist first",
+        "C": "Continue drugs and acetaminophen alone",
+        "D": "Dantrolene as routine sole therapy"
+      },
+      "correctAnswer": "A",
+      "rationale": "Stop triggers, provide supportive care, benzodiazepines, and active cooling for severe hyperthermia.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Clonus and hyperreflexia favor serotonin toxicity.",
+      "references": [
+        {
+          "title": "ACMT Salicylate Toxicity Guidance",
+          "url": "https://www.acmt.net/wp-content/uploads/2022/06/Salicylate-Toxicity.pdf",
+          "year": 2015
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0270",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Acute chest syndrome",
+      "stem": "Sickle-cell patient develops fever, hypoxemia, cough, and new infiltrate. Management?",
+      "options": {
+        "A": "Oxygen as needed, incentive spirometry, analgesia, antibiotics, transfusion assessment",
+        "B": "Aggressive fluids and withhold analgesia",
+        "C": "Anticoagulation alone",
+        "D": "Discharge despite hypoxemia"
+      },
+      "correctAnswer": "A",
+      "rationale": "Treat hypoxemia, infection, and atelectasis; assess for simple/exchange transfusion in severe or progressive disease.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "New infiltrate plus respiratory symptoms in sickle cell disease is acute chest syndrome.",
+      "references": [
+        {
+          "title": "AABB RBC Transfusion Guidelines",
+          "url": "https://jamanetwork.com/journals/jama/fullarticle/2810754",
+          "year": 2023
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0271",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Neutropenic enterocolitis",
+      "stem": "Profound neutropenia, fever, abdominal pain, and cecal wall thickening. Initial care?",
+      "options": {
+        "A": "Broad-spectrum IV antipseudomonal/anaerobic antibiotics, bowel rest, surgical monitoring",
+        "B": "Immediate colonoscopy",
+        "C": "Laxatives and oral fluids",
+        "D": "Steroids alone"
+      },
+      "correctAnswer": "A",
+      "rationale": "Typhlitis needs prompt broad antibiotics, bowel rest, supportive care, and surgical consultation for deterioration.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Fever, neutropenia, pain, and bowel-wall thickening require urgent therapy.",
+      "references": [
+        {
+          "title": "Surviving Sepsis Campaign Guidelines",
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-guidelines-2021",
+          "year": 2021
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0272",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "HRS-AKI",
+      "stem": "Cirrhosis with AKI, no shock/nephrotoxins/structural disease, not improved after appropriate volume assessment. Treatment?",
+      "options": {
+        "A": "Albumin plus terlipressin where available, with respiratory-risk monitoring",
+        "B": "High-dose loop diuretics",
+        "C": "NSAIDs",
+        "D": "Dialysis as sole disease therapy"
+      },
+      "correctAnswer": "A",
+      "rationale": "HRS-AKI is treated with albumin plus vasoconstrictor such as terlipressin; norepinephrine is an ICU alternative in selected cases.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Exclude other AKI causes before diagnosing HRS-AKI.",
+      "references": [
+        {
+          "title": "KDIGO AKI Guideline",
+          "url": "https://kdigo.org/guidelines/acute-kidney-injury/",
+          "year": 2012
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0273",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Impella hemolysis",
+      "stem": "On Impella, dark urine, rising plasma-free hemoglobin and LDH. Immediate response?",
+      "options": {
+        "A": "Assess position, suction, preload, and pump settings with MCS team",
+        "B": "Increase speed without assessment",
+        "C": "Assume GI bleed and remove device",
+        "D": "Give thrombolytic empirically"
+      },
+      "correctAnswer": "A",
+      "rationale": "Hemolysis may reflect malposition, suction, inadequate preload, or excessive speed; assess device and hemodynamics.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Check position and suction before changing pump speed.",
+      "references": [
+        {
+          "title": "2022 AHA/ACC/HFSA Heart Failure Guideline",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001063",
+          "year": 2022
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0274",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "LVAD low-flow",
+      "stem": "LVAD low-flow alarm, hypotension, small collapsible LV after diuresis. Likely cause and response?",
+      "options": {
+        "A": "Low preload; cautiously optimize volume and assess other causes",
+        "B": "Assume thrombosis and thrombolyse",
+        "C": "Increase diuresis",
+        "D": "Ignore if speed unchanged"
+      },
+      "correctAnswer": "A",
+      "rationale": "Low flow has multiple causes; small underfilled LV supports low preload, requiring cautious volume optimization and team evaluation.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "LVAD alarms are clues, not diagnoses.",
+      "references": [
+        {
+          "title": "2022 AHA/ACC/HFSA Heart Failure Guideline",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001063",
+          "year": 2022
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0275",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Post-ROSC temperature",
+      "stem": "Comatose adult remains unresponsive after ROSC. Current AHA-consistent strategy?",
+      "options": {
+        "A": "Protocolized temperature control within 32–37.5°C; at least 36 hours is reasonable",
+        "B": "Rapid large-volume cold IV fluid",
+        "C": "Allow fever",
+        "D": "Rapidly rewarm spontaneous hypothermia"
+      },
+      "correctAnswer": "A",
+      "rationale": "2025 AHA recommends deliberate temperature control; 32–37.5°C range and at least 36 hours is reasonable.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Post-arrest care uses protocolized temperature control, not automatic deep hypothermia.",
+      "references": [
+        {
+          "title": "2025 AHA Post-Cardiac Arrest Care Guideline",
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care/",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0276",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Post-ROSC MAP",
+      "stem": "After ROSC, hypotension persists. What minimum MAP should generally be maintained?",
+      "options": {
+        "A": "At least 65 mm Hg",
+        "B": "At least 50",
+        "C": "Exactly 90 in everyone",
+        "D": "At least 110"
+      },
+      "correctAnswer": "A",
+      "rationale": "2025 AHA recommends avoiding hypotension and maintaining MAP ≥65 mm Hg; individualize to perfusion.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "After ROSC, generally maintain MAP ≥65 mm Hg.",
+      "references": [
+        {
+          "title": "2025 AHA Post-Cardiac Arrest Care Guideline",
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care/",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0277",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Post-arrest coronary assessment",
+      "stem": "Shockable-rhythm arrest survivor has no persistent STEMI but unexplained LV dysfunction and suspected cardiac cause. Plan?",
+      "options": {
+        "A": "Coronary angiography before discharge; timing based on instability/ischemia",
+        "B": "Never angiography without STEMI",
+        "C": "Fibrinolysis for every survivor",
+        "D": "Defer all evaluation"
+      },
+      "correctAnswer": "A",
+      "rationale": "2025 AHA recommends angiography before discharge in survivors with suspected cardiac etiology, especially shockable rhythm or unexplained LV dysfunction.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "No STEMI does not mean no coronary evaluation after arrest.",
+      "references": [
+        {
+          "title": "2025 AHA Post-Cardiac Arrest Care Guideline",
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care/",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0278",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "MCS selection",
+      "stem": "Refractory shock with biventricular failure and hypoxemia. What guides temporary MCS configuration?",
+      "options": {
+        "A": "Shock phenotype, ventricular involvement, oxygenation, anatomy, access, goals, expertise",
+        "B": "IABP for every patient",
+        "C": "Lowest device cost",
+        "D": "Wait until arrest to consult"
+      },
+      "correctAnswer": "A",
+      "rationale": "Device selection depends on failing ventricle(s), oxygenation, access, reversibility, prognosis, and center expertise.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Match support to ventricular failure and oxygenation.",
+      "references": [
+        {
+          "title": "ELSO Adult ECMO Guidelines",
+          "url": "https://www.elso.org/ecmo-resources/elso-ecmo-guidelines.aspx",
+          "year": 2021
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0279",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "VA-ECMO differential hypoxemia",
+      "stem": "Peripheral VA-ECMO patient has upper-body hypoxemia despite good post-oxygenator gases as native LV ejects poorly oxygenated blood. Diagnosis?",
+      "options": {
+        "A": "Differential hypoxemia (North–South syndrome)",
+        "B": "VV recirculation",
+        "C": "Air embolism",
+        "D": "Oxygenator thrombosis"
+      },
+      "correctAnswer": "A",
+      "rationale": "Native output can deliver poorly oxygenated pulmonary venous blood to coronaries/brain while ECMO oxygenates lower body; check right radial oxygenation.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Monitor right-arm oxygenation on peripheral VA-ECMO.",
+      "references": [
+        {
+          "title": "ELSO Adult ECMO Guidelines",
+          "url": "https://www.elso.org/ecmo-resources/elso-ecmo-guidelines.aspx",
+          "year": 2021
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0280",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Severe asthma ventilation",
+      "stem": "Ventilated severe-asthma patient is breath stacking. Best strategy?",
+      "options": {
+        "A": "Low rate, high inspiratory flow, prolonged expiration, permissive hypercapnia as appropriate",
+        "B": "High rate and short expiration",
+        "C": "Large tidal volumes to normalize PaCO₂",
+        "D": "Ignore plateau pressure"
+      },
+      "correctAnswer": "A",
+      "rationale": "Reduce minute ventilation and prolong exhalation; monitor plateau pressure, auto-PEEP, hemodynamics, and expiratory flow.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Accept controlled hypercapnia rather than breath stacking.",
+      "references": [
+        {
+          "title": "GINA Strategy Report",
+          "url": "https://ginasthma.org/gina-reports/",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0281",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "ARDS prone positioning",
+      "stem": "Severe ARDS remains hypoxemic despite lung-protective ventilation. Evidence-based intervention in selected patients?",
+      "options": {
+        "A": "Early prolonged prone positioning",
+        "B": "High tidal volumes",
+        "C": "Paralysis for every patient",
+        "D": "Aggressive fluid loading"
+      },
+      "correctAnswer": "A",
+      "rationale": "Prolonged prone sessions improve outcomes in selected severe ARDS; continue lung-protective ventilation.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Prone early for prolonged sessions when indicated.",
+      "references": [
+        {
+          "title": "ATS ARDS Guideline",
+          "url": "https://www.atsjournals.org/doi/10.1164/rccm.202311-2011ST",
+          "year": 2024
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0282",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Paralysis safety",
+      "stem": "A ventilated patient receives neuromuscular blockade. Essential safety principle?",
+      "options": {
+        "A": "Maintain adequate analgesia and sedation throughout paralysis",
+        "B": "Paralytic provides amnesia",
+        "C": "Ask patient to rate pain verbally",
+        "D": "Stop sedation when TOF confirms paralysis"
+      },
+      "correctAnswer": "A",
+      "rationale": "Neuromuscular blockers provide no analgesia, anxiolysis, or amnesia; maintain sedation and reassess duration.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Immobility is not comfort; maintain sedation and analgesia.",
+      "references": [
+        {
+          "title": "2025 SCCM PADIS Focused Update",
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/focused-update-padis-guideline",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0283",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "ICU delirium prevention",
+      "stem": "Recovering ventilated patient can participate in care. Best delirium-reduction bundle?",
+      "options": {
+        "A": "Reorientation, sleep promotion, safe mobility, sensory aids, lighter sedation",
+        "B": "Deep sedation and restraints",
+        "C": "Benzodiazepines for all",
+        "D": "Avoid family engagement"
+      },
+      "correctAnswer": "A",
+      "rationale": "Multicomponent care, mobility, sleep, orientation, and minimizing deliriogenic sedation reduce delirium burden.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Delirium prevention is a bundle, not a drug.",
+      "references": [
+        {
+          "title": "2025 SCCM PADIS Focused Update",
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/focused-update-padis-guideline",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0284",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Septic shock adjunct",
+      "stem": "Septic shock remains hypotensive on substantial norepinephrine after volume reassessment. Common adjunct?",
+      "options": {
+        "A": "Vasopressin",
+        "B": "Nitroglycerin",
+        "C": "Loop diuretic",
+        "D": "Dobutamine in every case"
+      },
+      "correctAnswer": "A",
+      "rationale": "Vasopressin is commonly added to norepinephrine to achieve MAP and reduce catecholamine dose.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Add vasopressin when norepinephrine requirements rise after reassessment.",
+      "references": [
+        {
+          "title": "Surviving Sepsis Campaign Guidelines",
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-guidelines-2021",
+          "year": 2021
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0285",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Septic shock first pressor",
+      "stem": "A patient with septic shock needs vasopressor support. Preferred first-line agent?",
+      "options": {
+        "A": "Norepinephrine",
+        "B": "Dopamine in all patients",
+        "C": "Phenylephrine in all patients",
+        "D": "Nitroprusside"
+      },
+      "correctAnswer": "A",
+      "rationale": "Norepinephrine is first-line; tailor adjuncts to rhythm, cardiac function, and perfusion.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Norepinephrine remains first-line in septic shock.",
+      "references": [
+        {
+          "title": "Surviving Sepsis Campaign Guidelines",
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-guidelines-2021",
+          "year": 2021
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0286",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Refractory septic shock",
+      "stem": "A patient remains vasopressor-dependent despite appropriate resuscitation and vasopressors. Which adjunct may be considered?",
+      "options": {
+        "A": "IV hydrocortisone",
+        "B": "High-dose dexamethasone alone",
+        "C": "Fludrocortisone alone",
+        "D": "No adjunct exists"
+      },
+      "correctAnswer": "A",
+      "rationale": "IV hydrocortisone may be considered in ongoing vasopressor-dependent septic shock.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Consider IV hydrocortisone in persistent vasopressor-dependent shock.",
+      "references": [
+        {
+          "title": "Surviving Sepsis Campaign Guidelines",
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-guidelines-2021",
+          "year": 2021
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0287",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "DKA potassium",
+      "stem": "DKA patient has serum K 3.1 mmol/L. What before insulin?",
+      "options": {
+        "A": "Replace potassium and delay insulin until K >3.5 mmol/L",
+        "B": "Start insulin immediately",
+        "C": "Give bicarbonate first",
+        "D": "Restrict potassium"
+      },
+      "correctAnswer": "A",
+      "rationale": "Insulin shifts K intracellularly; if K <3.5, replace and delay insulin until corrected to avoid arrhythmia/weakness.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Check K before insulin; hold if <3.5 mmol/L.",
+      "references": [
+        {
+          "title": "Surviving Sepsis Campaign Guidelines",
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-guidelines-2021",
+          "year": 2021
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0288",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "DKA bicarbonate",
+      "stem": "Stable DKA patient has pH 7.16 and K 4.2. Appropriate treatment?",
+      "options": {
+        "A": "Fluids, insulin, potassium-guided care; no routine bicarbonate",
+        "B": "Bicarbonate because pH <7.20",
+        "C": "Hold insulin until bicarbonate normal",
+        "D": "Bicarbonate for all anion-gap acidosis"
+      },
+      "correctAnswer": "A",
+      "rationale": "Bicarbonate is not routine; generally considered only for severe acidemia, typically pH <7.0.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Reserve bicarbonate consideration for severe DKA acidemia.",
+      "references": [
+        {
+          "title": "Surviving Sepsis Campaign Guidelines",
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-guidelines-2021",
+          "year": 2021
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0289",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Hyperkalemia ECG toxicity",
+      "stem": "K 7.1 with peaked T waves and QRS widening. First intervention?",
+      "options": {
+        "A": "IV calcium to stabilize myocardium",
+        "B": "Insulin alone",
+        "C": "Resin alone",
+        "D": "Loop diuretic first"
+      },
+      "correctAnswer": "A",
+      "rationale": "Calcium stabilizes cardiac membrane but does not lower K; then shift and remove potassium.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "ECG-toxic hyperkalemia: calcium first.",
+      "references": [
+        {
+          "title": "KDIGO AKI Guideline",
+          "url": "https://kdigo.org/guidelines/acute-kidney-injury/",
+          "year": 2012
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0290",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "TACO prevention",
+      "stem": "Heart-failure patient needs nonemergent RBC transfusion. Best TACO-risk reduction?",
+      "options": {
+        "A": "One unit at a time, slower rate as appropriate, reassess",
+        "B": "Rapidly transfuse multiple units",
+        "C": "Large crystalloid bolus first",
+        "D": "Ignore volume status"
+      },
+      "correctAnswer": "A",
+      "rationale": "Cardiac/renal disease and rapid multi-unit transfusion increase TACO risk; use single-unit reassessment and individualized rate/diuretic plan.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Match transfusion to cardiac reserve.",
+      "references": [
+        {
+          "title": "AABB RBC Transfusion Guidelines",
+          "url": "https://jamanetwork.com/journals/jama/fullarticle/2810754",
+          "year": 2023
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0291",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Acute transfusion reaction",
+      "stem": "Fever, rigors, flank pain, hypotension begin during RBC transfusion. First action?",
+      "options": {
+        "A": "Stop transfusion; maintain IV with saline/new tubing and notify blood bank",
+        "B": "Slow transfusion",
+        "C": "Restart a new unit",
+        "D": "Give diuretic first"
+      },
+      "correctAnswer": "A",
+      "rationale": "Stop immediately, maintain access with saline/new tubing, assess, notify transfusion service, and investigate.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Stop the blood first.",
+      "references": [
+        {
+          "title": "AABB RBC Transfusion Guidelines",
+          "url": "https://jamanetwork.com/journals/jama/fullarticle/2810754",
+          "year": 2023
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0292",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Post-EVT BP",
+      "stem": "After successful thrombectomy, team proposes intensive SBP <120. Best response?",
+      "options": {
+        "A": "Avoid intensive lowering below 140 in populations addressed by current guideline; individualize",
+        "B": "Target <120 for all",
+        "C": "No BP management needed",
+        "D": "Normalize immediately with bolus"
+      },
+      "correctAnswer": "A",
+      "rationale": "2026 AHA/ASA guidance advises against intensive SBP reduction to <140 after successful EVT in specified patients.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Do not reflexively pursue very low SBP after successful EVT.",
+      "references": [
+        {
+          "title": "AHA/ASA Spontaneous ICH Guideline",
+          "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000407",
+          "year": 2022
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0293",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Intubation in metabolic acidosis",
+      "stem": "Severely acidotic patient needs intubation. Key peri-intubation principle?",
+      "options": {
+        "A": "Minimize apnea and promptly match compensatory high minute ventilation",
+        "B": "Use low respiratory rate",
+        "C": "Normalize PaCO₂ slowly",
+        "D": "Sedate without ventilator plan"
+      },
+      "correctAnswer": "A",
+      "rationale": "Loss of compensatory hyperventilation can cause abrupt acidemia and cardiovascular collapse; prepare appropriate minute ventilation.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Preserve compensatory ventilation during intubation.",
+      "references": [
+        {
+          "title": "Surviving Sepsis Campaign Guidelines",
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-guidelines-2021",
+          "year": 2021
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0294",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Status epilepticus escalation",
+      "stem": "Convulsions continue after adequate benzodiazepine. Next step?",
+      "options": {
+        "A": "Prompt second-line antiseizure drug such as levetiracetam, fosphenytoin, or valproate",
+        "B": "Repeat small benzodiazepines indefinitely",
+        "C": "Wait for EEG",
+        "D": "Antipsychotic"
+      },
+      "correctAnswer": "A",
+      "rationale": "Persistent convulsive status requires prompt second-line medication selected by contraindications and protocol.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "After benzodiazepine failure, promptly use second-line antiseizure therapy.",
+      "references": [
+        {
+          "title": "Neurocritical Care Society Neuroprognostication Guideline",
+          "url": "https://link.springer.com/article/10.1007/s12028-023-01688-3",
+          "year": 2023
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0295",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "Continuous EEG",
+      "stem": "Comatose postarrest patient has subtle facial twitching and does not awaken. Best modality?",
+      "options": {
+        "A": "Continuous EEG",
+        "B": "Pulse oximetry only",
+        "C": "Daily ECG",
+        "D": "Serial lactate"
+      },
+      "correctAnswer": "A",
+      "rationale": "EEG detects electrographic seizures in comatose patients with suspicious movements or unexplained failure to awaken.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Postarrest seizures may be clinically occult.",
+      "references": [
+        {
+          "title": "2025 AHA Post-Cardiac Arrest Care Guideline",
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care/",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0296",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "Capnography during CPR",
+      "stem": "During CPR, ETCO₂ rises suddenly from 12 to 38 mm Hg and remains elevated. Likely explanation?",
+      "options": {
+        "A": "ROSC",
+        "B": "Reduced pulmonary blood flow",
+        "C": "Worsened compression quality",
+        "D": "Airway obstruction"
+      },
+      "correctAnswer": "A",
+      "rationale": "A sustained ETCO₂ rise may indicate ROSC as pulmonary blood flow increases; confirm at appropriate rhythm/pulse check.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "ETCO₂ rise is a ROSC clue, not confirmation by itself.",
+      "references": [
+        {
+          "title": "2025 AHA Post-Cardiac Arrest Care Guideline",
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care/",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0297",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "Mixed venous oxygen saturation",
+      "stem": "Cardiogenic shock patient has SvO₂ 48%. Best interpretation?",
+      "options": {
+        "A": "Oxygen delivery is inadequate relative to consumption; assess CO, Hb, SaO₂, demand",
+        "B": "Perfusion definitely adequate",
+        "C": "Proves PE",
+        "D": "Direct LVEF measure"
+      },
+      "correctAnswer": "A",
+      "rationale": "SvO₂ reflects oxygen delivery-consumption balance; low values can reflect low output, anemia, hypoxemia, or high demand.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Low SvO₂ is a physiologic warning, not a diagnosis.",
+      "references": [
+        {
+          "title": "2022 AHA/ACC/HFSA Heart Failure Guideline",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001063",
+          "year": 2022
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0298",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "QTc monitoring",
+      "stem": "Patient on QT-prolonging antiarrhythmic is bradycardic. Which measure guides torsades risk?",
+      "options": {
+        "A": "Manually reviewed QTc in clinical context",
+        "B": "Raw QT alone",
+        "C": "PR interval",
+        "D": "QRS alone"
+      },
+      "correctAnswer": "A",
+      "rationale": "QT varies with rate; QTc estimates repolarization, though correction is imperfect at extremes. Correct electrolytes, bradycardia, and interactions.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Review QTc and modifiable risk factors.",
+      "references": [
+        {
+          "title": "AHA ECG Standardization Statement",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.108.191096",
+          "year": 2009
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0299",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "Arterial-line underdamping",
+      "stem": "Arterial waveform has exaggerated systolic peaks, low diastolic readings, and ringing after flush. Cause?",
+      "options": {
+        "A": "Underdamping/resonance",
+        "B": "Overdamping",
+        "C": "Zero error alone",
+        "D": "ECG lead reversal"
+      },
+      "correctAnswer": "A",
+      "rationale": "Underdamping exaggerates systolic and lowers diastolic pressure with ringing; inspect system compliance/resonance.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Ringing with exaggerated systolic/low diastolic suggests underdamping.",
+      "references": [
+        {
+          "title": "AHA ECG Standardization Statement",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.108.191096",
+          "year": 2009
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0300",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "POCUS in shock",
+      "stem": "Undifferentiated shock: most useful initial POCUS approach?",
+      "options": {
+        "A": "Structured cardiac, pericardial, lung, and abdominal/venous assessment",
+        "B": "IVC diameter alone",
+        "C": "Diagnose from one image",
+        "D": "Delay resuscitation for formal echo"
+      },
+      "correctAnswer": "A",
+      "rationale": "Integrated POCUS may identify ventricular dysfunction, tamponade, edema/pneumothorax, and abdominal causes; integrate with clinical picture.",
+      "distractorRationales": "B: This option does not address the underlying mechanism or is not the recommended first-line approach. B: This alternative is inappropriate or less effective in the stated clinical context. C: This distractor is not indicated and may delay definitive management.",
+      "clinicalPearl": "Use multi-organ POCUS rather than one isolated measure.",
+      "references": [
+        {
+          "title": "2022 AHA/ACC/HFSA Heart Failure Guideline",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001063",
+          "year": 2022
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
+    }
+  ]
+}
