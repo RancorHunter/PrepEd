@@ -1,0 +1,1278 @@
+{
+  "batch": 3,
+  "range": {
+    "start": 101,
+    "end": 150
+  },
+  "total": 50,
+  "blueprintVersion": "AACN CMC Test Plan effective 2026-11-19",
+  "allocation": {
+    "I. Cardiovascular Conditions": 11,
+    "II. Non-Cardiovascular Conditions": 11,
+    "III. Therapeutic Interventions": 22,
+    "IV. Monitoring and Diagnostics": 6
+  },
+  "status": "evidence_based_verified",
+  "questions": [
+    {
+      "id": "CMC-0101",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Post-MI mechanical complications",
+      "stem": "A 67-year-old patient develops sudden severe dyspnea and hypotension three days after an acute myocardial infarction. Examination reveals pulmonary edema and a new apical systolic murmur. Echocardiography demonstrates a flail mitral leaflet. Which complication is most likely?",
+      "options": {
+        "A": "Ventricular septal rupture",
+        "B": "Papillary muscle rupture",
+        "C": "Acute pericarditis",
+        "D": "Left ventricular aneurysm"
+      },
+      "correctAnswer": "B",
+      "rationale": "Papillary muscle rupture is a mechanical complication of myocardial infarction that produces acute severe mitral regurgitation. The abrupt increase in left atrial pressure causes pulmonary edema and may result in cardiogenic shock. The posteromedial papillary muscle is particularly vulnerable because it typically has a single arterial supply.",
+      "distractorRationales": "A: Ventricular septal rupture produces an acute left-to-right shunt and typically a harsh holosystolic murmur along the left sternal border. C: Pericarditis can cause chest pain and a friction rub but does not explain a flail mitral leaflet. D: A ventricular aneurysm is generally a later complication and does not produce this acute valvular presentation.",
+      "clinicalPearl": "Sudden pulmonary edema and a new murmur after MI should trigger immediate evaluation for a mechanical complication.",
+      "references": [
+        {
+          "title": "2025 ACC/AHA Guideline for the Management of Acute Coronary Syndromes",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.11.009",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0102",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Post-MI mechanical complications",
+      "stem": "A patient develops hypotension and worsening respiratory distress several days after a large anterior STEMI. A new harsh holosystolic murmur and palpable thrill are present along the left sternal border. Which complication should be suspected?",
+      "options": {
+        "A": "Papillary muscle rupture",
+        "B": "Ventricular septal rupture",
+        "C": "Acute aortic regurgitation",
+        "D": "Pericardial tamponade"
+      },
+      "correctAnswer": "B",
+      "rationale": "Post-infarction ventricular septal rupture creates an acute left-to-right shunt. The resulting increase in pulmonary blood flow and reduced effective systemic output can rapidly produce pulmonary edema and shock.",
+      "distractorRationales": "A: Papillary muscle rupture generally produces acute mitral regurgitation and an apical murmur. C: Acute aortic regurgitation typically produces a diastolic murmur and different hemodynamic findings. D: Tamponade produces obstructive shock and may cause muffled heart sounds and pulsus paradoxus, but does not explain the characteristic new harsh murmur.",
+      "clinicalPearl": "A new harsh systolic murmur with shock after MI is a mechanical emergency until proven otherwise.",
+      "references": [
+        {
+          "title": "2025 ACC/AHA Guideline for the Management of Acute Coronary Syndromes",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.11.009",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0103",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Right ventricular infarction",
+      "stem": "A patient presents with an inferior STEMI, hypotension, elevated jugular venous pressure, and relatively clear lung fields. Which additional ECG leads are most useful to evaluate suspected right ventricular involvement?",
+      "options": {
+        "A": "V7–V9",
+        "B": "V1–V3 only",
+        "C": "V3R–V4R",
+        "D": "Standard limb leads only"
+      },
+      "correctAnswer": "C",
+      "rationale": "Right-sided ECG leads, particularly V4R, can identify right ventricular infarction. RV involvement may cause hypotension because impaired right ventricular contraction reduces pulmonary blood flow and subsequently left ventricular preload.",
+      "distractorRationales": "A: V7–V9 evaluate posterior myocardial infarction. B: Standard right precordial leads may provide clues but are not the preferred additional leads for confirming RV involvement. D: Limb leads alone may not identify right ventricular injury.",
+      "clinicalPearl": "Inferior STEMI with hypotension, elevated JVP, and clear lungs should raise suspicion for RV infarction.",
+      "references": [
+        {
+          "title": "2025 ACC/AHA Guideline for the Management of Acute Coronary Syndromes",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.11.009",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0104",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Myocarditis",
+      "stem": "A 29-year-old patient develops chest discomfort, elevated troponin, ventricular ectopy, and global left ventricular dysfunction following a recent viral illness. Coronary angiography reveals no obstructive coronary disease. Which diagnosis is most likely?",
+      "options": {
+        "A": "Acute myocarditis",
+        "B": "Stable angina",
+        "C": "Constrictive pericarditis",
+        "D": "Chronic hypertensive heart disease"
+      },
+      "correctAnswer": "A",
+      "rationale": "Myocarditis is inflammation of the myocardium that may cause myocardial injury, ventricular dysfunction, arrhythmias, and heart failure. Cardiac MRI can help identify myocardial edema and nonischemic injury patterns.",
+      "distractorRationales": "B: Stable angina does not explain elevated troponin with global ventricular dysfunction. C: Constrictive pericarditis primarily impairs diastolic filling rather than causing this pattern of myocardial injury. D: Chronic hypertensive disease does not adequately explain the acute presentation following a viral illness.",
+      "clinicalPearl": "Consider myocarditis when troponin elevation and ventricular dysfunction occur without an obstructive coronary explanation.",
+      "references": [
+        {
+          "title": "2025 ESC Guidelines for the Management of Myocarditis and Pericarditis",
+          "url": "https://academic.oup.com/eurheartj/article/46/40/3952/8234483",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0105",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Pulmonary hypertension and RV failure",
+      "stem": "A patient with pulmonary arterial hypertension reports worsening exertional dyspnea and new syncope. Examination reveals elevated JVP, peripheral edema, and hepatomegaly. What is the greatest concern?",
+      "options": {
+        "A": "Isolated left ventricular failure",
+        "B": "Progression to right ventricular failure",
+        "C": "Resolution of pulmonary vascular disease",
+        "D": "Uncomplicated sinus tachycardia"
+      },
+      "correctAnswer": "B",
+      "rationale": "Progressive pulmonary vascular resistance increases right ventricular afterload. Eventually, the RV may fail, resulting in systemic venous congestion, reduced cardiac output, edema, and syncope.",
+      "distractorRationales": "A: Isolated LV failure does not best explain the prominent systemic venous congestion in this setting. C: The clinical findings indicate deterioration rather than improvement. D: Sinus tachycardia may occur as compensation but does not explain the full syndrome.",
+      "clinicalPearl": "Syncope and systemic venous congestion in pulmonary hypertension are concerning signs of advanced disease and RV dysfunction.",
+      "references": [
+        {
+          "title": "2022 ESC/ERS Guidelines for the Diagnosis and Treatment of Pulmonary Hypertension",
+          "url": "https://academic.oup.com/eurheartj/article/43/38/3618/6673929",
+          "year": 2022
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0106",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Thoracic aortic aneurysm",
+      "stem": "A patient with a previously diagnosed thoracic aortic aneurysm develops new persistent chest and interscapular pain. What is the most appropriate response?",
+      "options": {
+        "A": "Schedule routine surveillance imaging",
+        "B": "Recommend outpatient exercise testing",
+        "C": "Urgently evaluate for acute aortic syndrome",
+        "D": "Reassure the patient that aneurysms are generally asymptomatic"
+      },
+      "correctAnswer": "C",
+      "rationale": "New pain in a patient with a known aneurysm raises concern for expansion, dissection, intramural hematoma, or rupture. Emergency evaluation and appropriate imaging are warranted.",
+      "distractorRationales": "A: Routine surveillance is inappropriate when new symptoms suggest an acute complication. B: Stress testing should not precede exclusion of acute aortic pathology. D: A previously asymptomatic aneurysm can become symptomatic when complications develop.",
+      "clinicalPearl": "New chest or back pain in a patient with a known aortic aneurysm warrants urgent evaluation.",
+      "references": [
+        {
+          "title": "2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001106",
+          "year": 2022
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0107",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Prosthetic valve complications",
+      "stem": "A patient with a mechanical mitral valve presents with progressive dyspnea and an altered prosthetic valve click. Echocardiography demonstrates restricted leaflet motion and elevated transvalvular gradients. Which complication is most concerning?",
+      "options": {
+        "A": "Prosthetic valve thrombosis",
+        "B": "Chronic venous insufficiency",
+        "C": "Sinus tachycardia",
+        "D": "Uncomplicated bronchitis"
+      },
+      "correctAnswer": "A",
+      "rationale": "Restricted mechanical leaflet motion with increased gradients and new symptoms suggests prosthetic valve obstruction. Thrombosis is an important potential cause and requires urgent assessment.",
+      "distractorRationales": "B: Venous insufficiency does not cause elevated prosthetic valve gradients. C: Sinus tachycardia may increase measured gradients but does not explain restricted leaflet motion. D: Bronchitis does not explain the abnormal prosthetic valve findings.",
+      "clinicalPearl": "New symptoms or altered valve sounds in a mechanical valve patient require urgent assessment of prosthetic function.",
+      "references": [
+        {
+          "title": "2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923",
+          "year": 2020
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0108",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Infective endocarditis complications",
+      "stem": "A patient being treated for infective endocarditis develops sudden pulmonary edema and a new severe regurgitant murmur. Which mechanism best explains this deterioration?",
+      "options": {
+        "A": "Chronic coronary artery disease",
+        "B": "Valve leaflet perforation or supporting-structure destruction",
+        "C": "Isolated sinus node dysfunction",
+        "D": "Chronic venous insufficiency"
+      },
+      "correctAnswer": "B",
+      "rationale": "Infective endocarditis can destroy valve tissue, perforate leaflets, or damage supporting structures. Acute severe regurgitation may rapidly cause pulmonary edema and cardiogenic shock.",
+      "distractorRationales": "A: Coronary disease does not directly explain acute destructive valve pathology. C: Sinus node dysfunction causes rhythm abnormalities, not acute severe regurgitation. D: Venous insufficiency does not cause acute pulmonary edema from valve failure.",
+      "clinicalPearl": "New heart failure during endocarditis should prompt evaluation for destructive valve complications and periannular extension.",
+      "references": [
+        {
+          "title": "2025 ESC/EACTS Guidelines for the Management of Valvular Heart Disease",
+          "url": "https://academic.oup.com/eurheartj/article/46/44/4635/8234488",
+          "year": 2025
+        },
+        {
+          "title": "Infective Endocarditis: Diagnosis, Antibiotic Therapy, and Management — AHA Scientific Statement",
+          "url": "https://doi.org/10.1161/CIR.0000000000001466",
+          "year": 2026
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0109",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Constrictive pericarditis",
+      "stem": "A patient with a history of cardiac surgery presents with progressive abdominal distention, ascites, peripheral edema, and elevated JVP. Echocardiography demonstrates septal bounce and ventricular interdependence. Which diagnosis is most likely?",
+      "options": {
+        "A": "Acute myocardial infarction",
+        "B": "Constrictive pericarditis",
+        "C": "Severe aortic stenosis",
+        "D": "Acute coronary vasospasm"
+      },
+      "correctAnswer": "B",
+      "rationale": "Constrictive pericarditis limits diastolic filling through a rigid or thickened pericardium. It commonly produces systemic venous congestion, ascites, elevated JVP, and ventricular interdependence.",
+      "distractorRationales": "A: Acute MI does not explain the chronic pattern of impaired filling and ventricular interdependence. C: Aortic stenosis causes left ventricular outflow obstruction. D: Coronary vasospasm causes transient myocardial ischemia rather than chronic constrictive physiology.",
+      "clinicalPearl": "Consider constrictive pericarditis in patients with persistent right-sided congestion and evidence of ventricular interdependence.",
+      "references": [
+        {
+          "title": "2025 ESC Guidelines for the Management of Myocarditis and Pericarditis",
+          "url": "https://academic.oup.com/eurheartj/article/46/40/3952/8234483",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0110",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Acute limb ischemia",
+      "stem": "A patient with atrial fibrillation suddenly develops severe leg pain, pallor, paresthesia, coolness, and absent distal pulses. What is the most appropriate interpretation?",
+      "options": {
+        "A": "Chronic venous insufficiency",
+        "B": "Acute limb ischemia",
+        "C": "Intermittent claudication",
+        "D": "Musculoskeletal strain"
+      },
+      "correctAnswer": "B",
+      "rationale": "Sudden pain, pallor, pulselessness, paresthesia, and coolness are classic findings of acute limb ischemia. A cardiac embolus is a possible cause in a patient with atrial fibrillation. Immediate vascular assessment is essential.",
+      "distractorRationales": "A: Venous insufficiency usually causes chronic edema and skin changes, not sudden loss of arterial pulses. C: Claudication causes exertional pain relieved by rest. D: Muscle strain does not explain absent distal pulses and coolness.",
+      "clinicalPearl": "A sudden painful, pulseless extremity is a vascular emergency.",
+      "references": [
+        {
+          "title": "2024 ACC/AHA Multisociety Guideline for the Management of Lower Extremity Peripheral Artery Disease",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001251",
+          "year": 2024
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0111",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Cardiac tamponade",
+      "stem": "A patient with acute pericarditis develops hypotension, tachycardia, elevated JVP, and pulsus paradoxus. Which complication must be urgently evaluated?",
+      "options": {
+        "A": "Cardiac tamponade",
+        "B": "Stable angina",
+        "C": "Aortic sclerosis",
+        "D": "Uncomplicated pleurisy"
+      },
+      "correctAnswer": "A",
+      "rationale": "Cardiac tamponade occurs when pericardial pressure impairs cardiac filling. It can produce obstructive shock, hypotension, elevated JVP, tachycardia, and pulsus paradoxus. Urgent echocardiography is important.",
+      "distractorRationales": "B: Stable angina does not explain the obstructive shock findings. C: Aortic sclerosis does not cause acute hemodynamic compromise. D: Pleurisy does not explain elevated JVP and pulsus paradoxus with hypotension.",
+      "clinicalPearl": "Pericarditis accompanied by hypotension and elevated JVP requires immediate evaluation for tamponade.",
+      "references": [
+        {
+          "title": "2025 ESC Guidelines for the Management of Myocarditis and Pericarditis",
+          "url": "https://academic.oup.com/eurheartj/article/46/40/3952/8234483",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0112",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Severe asthma",
+      "stem": "A patient with severe asthma initially presents with marked tachypnea and a low PaCO₂. Several hours later, the patient becomes fatigued and the PaCO₂ rises toward normal despite continued respiratory distress. What does this trend suggest?",
+      "options": {
+        "A": "Resolution of bronchospasm",
+        "B": "Impending ventilatory failure",
+        "C": "Primary metabolic alkalosis",
+        "D": "Improved respiratory muscle function"
+      },
+      "correctAnswer": "B",
+      "rationale": "Early severe asthma often produces respiratory alkalosis from hyperventilation. A rising or normalizing PaCO₂ in a patient who remains distressed may indicate respiratory muscle fatigue and declining alveolar ventilation.",
+      "distractorRationales": "A: Improvement should be accompanied by clinical improvement, not worsening fatigue. C: PaCO₂ reflects ventilation and does not establish metabolic alkalosis. D: Rising PaCO₂ with fatigue suggests deterioration, not improved respiratory muscle function.",
+      "clinicalPearl": "A normalizing PaCO₂ in a severely distressed asthma patient can be an ominous sign.",
+      "references": [
+        {
+          "title": "Global Initiative for Asthma: Global Strategy for Asthma Management and Prevention 2026",
+          "url": "https://ginasthma.org/2026-gina-strategy-report/",
+          "year": 2026
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0113",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Diabetic ketoacidosis",
+      "stem": "A patient with diabetic ketoacidosis has a potassium level of 3.0 mEq/L. Which intervention should occur before initiating insulin therapy?",
+      "options": {
+        "A": "Administer insulin immediately",
+        "B": "Replace potassium and delay insulin until potassium is safely corrected",
+        "C": "Restrict intravenous fluids",
+        "D": "Administer sodium bicarbonate routinely"
+      },
+      "correctAnswer": "B",
+      "rationale": "Insulin drives potassium intracellularly and can precipitate life-threatening arrhythmia when potassium is already low. Under the 2024 adult hyperglycemic-crisis consensus, when serum potassium is <3.5 mmol/L, begin potassium replacement and delay insulin until potassium is >3.5 mmol/L. Monitor potassium serially during treatment and replace according to protocol.",
+      "distractorRationales": "A: Starting insulin at K 3.0 mmol/L can worsen hypokalemia and provoke dysrhythmia. C: Fluids are important in DKA but do not correct the immediate insulin-related potassium danger. D: Bicarbonate is not routine DKA therapy and is considered only in severe acidemia, generally pH <7.0.",
+      "clinicalPearl": "In DKA, hold insulin when K <3.5 mmol/L; replace potassium first and begin insulin only after K rises above 3.5 mmol/L.",
+      "references": [
+        {
+          "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report",
+          "url": "https://diabetesjournals.org/care/article/47/8/1257/156811/Hyperglycemic-Crises-in-Adults-With-Diabetes-A",
+          "year": 2024
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0114",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Adrenal crisis",
+      "stem": "A patient with a history of chronic glucocorticoid therapy abruptly discontinued the medication. The patient presents with vomiting, hypotension, hyponatremia, and hypoglycemia. Which condition is most likely?",
+      "options": {
+        "A": "Thyroid storm",
+        "B": "Adrenal crisis",
+        "C": "Pheochromocytoma crisis",
+        "D": "Diabetes insipidus"
+      },
+      "correctAnswer": "B",
+      "rationale": "Chronic glucocorticoid exposure can suppress the hypothalamic-pituitary-adrenal axis. Abrupt discontinuation may precipitate adrenal insufficiency and adrenal crisis, characterized by hypotension, gastrointestinal symptoms, electrolyte abnormalities, and hypoglycemia.",
+      "distractorRationales": "A: Thyroid storm typically produces hyperthermia, tachycardia, and severe adrenergic symptoms. C: Pheochromocytoma crisis more commonly produces episodic severe hypertension. D: Diabetes insipidus typically causes polyuria and hypernatremia.",
+      "clinicalPearl": "Consider adrenal crisis in patients with unexplained shock and a history of chronic steroid exposure.",
+      "references": [
+        {
+          "title": "Endocrine Society Clinical Practice Guideline: Diagnosis and Treatment of Primary Adrenal Insufficiency",
+          "url": "https://academic.oup.com/jcem/article/101/2/364/2810222",
+          "year": 2016
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0115",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "DKA-associated cerebral injury",
+      "stem": "A patient receiving treatment for DKA develops a severe headache, declining level of consciousness, and bradycardia. Which complication is the priority concern?",
+      "options": {
+        "A": "Peripheral neuropathy",
+        "B": "Cerebral edema or cerebral injury",
+        "C": "Uncomplicated osmotic diuresis",
+        "D": "Chronic migraine"
+      },
+      "correctAnswer": "B",
+      "rationale": "New neurologic deterioration during DKA treatment is an emergency. Cerebral injury or edema must be considered, and immediate reassessment and protocol-directed intervention are required.",
+      "distractorRationales": "A: Peripheral neuropathy does not explain acute declining consciousness. C: Osmotic diuresis does not account for progressive neurologic deterioration. D: Migraine does not adequately explain bradycardia and altered consciousness.",
+      "clinicalPearl": "Any new neurologic deterioration during DKA treatment warrants immediate escalation.",
+      "references": [
+        {
+          "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report",
+          "url": "https://diabetesjournals.org/care/article/47/8/1257/156811/Hyperglycemic-Crises-in-Adults-With-Diabetes-A",
+          "year": 2024
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0116",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Heparin-induced thrombocytopenia",
+      "stem": "A patient receiving unfractionated heparin develops a platelet decrease greater than 50% on the seventh day of treatment. The patient also develops a new deep vein thrombosis. Which diagnosis should be suspected?",
+      "options": {
+        "A": "Heparin-induced thrombocytopenia",
+        "B": "Expected benign heparin effect",
+        "C": "Iron-deficiency anemia",
+        "D": "Vitamin B12 deficiency"
+      },
+      "correctAnswer": "A",
+      "rationale": "HIT is an immune-mediated, prothrombotic complication of heparin exposure. A substantial platelet decline occurring several days after initiation, particularly with new thrombosis, is highly concerning. Heparin should be discontinued and the patient evaluated using an appropriate diagnostic pathway.",
+      "distractorRationales": "B: A substantial platelet decline accompanied by thrombosis is not a benign expected effect. C: Iron deficiency does not explain this characteristic platelet pattern and new thrombosis. D: B12 deficiency does not explain the temporal relationship to heparin exposure.",
+      "clinicalPearl": "HIT is a thrombotic disorder, not simply a low platelet count. Stop heparin when clinical suspicion warrants it.",
+      "references": [
+        {
+          "title": "ASH 2018 Guidelines for Management of Venous Thromboembolism: Heparin-Induced Thrombocytopenia",
+          "url": "https://ashpublications.org/bloodadvances/article/2/22/3360/16129/American-Society-of-Hematology-2018-guidelines-for",
+          "year": 2018
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0117",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Central-line bloodstream infection",
+      "stem": "A patient with a central venous catheter develops fever and rigors during catheter use. No alternative infectious source is immediately apparent. When feasible, which culture strategy is most appropriate before starting antibiotics?",
+      "options": {
+        "A": "Culture the catheter dressing only",
+        "B": "Obtain paired peripheral and catheter blood cultures",
+        "C": "Wait 72 hours before obtaining cultures",
+        "D": "Culture the catheter tip without obtaining blood cultures"
+      },
+      "correctAnswer": "B",
+      "rationale": "Paired blood cultures obtained from the catheter and a peripheral site can help evaluate a suspected catheter-related bloodstream infection. Differential time to positivity may help establish the catheter as the source.",
+      "distractorRationales": "A: A dressing culture does not establish a bloodstream infection. C: Delaying cultures is inappropriate when bloodstream infection is suspected. D: Catheter-tip culture alone is insufficient to establish the diagnosis.",
+      "clinicalPearl": "Obtain appropriate blood cultures before antibiotics when feasible, without delaying treatment in an unstable patient.",
+      "references": [
+        {
+          "title": "IDSA Clinical Practice Guidelines for the Diagnosis and Management of Intravascular Catheter-Related Infection",
+          "url": "https://academic.oup.com/cid/article/49/1/1/369414",
+          "year": 2009
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0118",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Uremic pericarditis",
+      "stem": "A patient with advanced kidney failure presents with chest discomfort, a pericardial friction rub, and a new pericardial effusion. Which diagnosis should be considered?",
+      "options": {
+        "A": "Uremic pericarditis",
+        "B": "Stable angina",
+        "C": "Bacterial sinusitis",
+        "D": "Isolated peripheral neuropathy"
+      },
+      "correctAnswer": "A",
+      "rationale": "Uremic pericarditis is associated with advanced kidney dysfunction and inadequate clearance of uremic toxins. Management requires nephrology involvement, assessment of dialysis adequacy, and evaluation for complications such as tamponade.",
+      "distractorRationales": "B: Stable angina does not explain a friction rub and pericardial effusion. C: Sinusitis is unrelated to the cardiac findings. D: Peripheral neuropathy does not explain pericardial inflammation.",
+      "clinicalPearl": "Pericarditis in advanced kidney failure should prompt assessment of uremia and dialysis adequacy.",
+      "references": [
+        {
+          "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease — Initiation of Dialysis for Symptoms and Signs Attributable to Kidney Failure",
+          "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf",
+          "year": 2024
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0119",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Beta-blocker toxicity",
+      "stem": "A patient is brought to the emergency department after a suspected medication overdose. The patient is obtunded, bradycardic, hypotensive, and hypoglycemic. Which toxidrome is most consistent with these findings?",
+      "options": {
+        "A": "Anticholinergic toxicity",
+        "B": "Beta-blocker toxicity",
+        "C": "Serotonin syndrome",
+        "D": "Opioid withdrawal"
+      },
+      "correctAnswer": "B",
+      "rationale": "Beta-blocker overdose may produce bradycardia, hypotension, conduction abnormalities, myocardial depression, and hypoglycemia. Severe poisoning requires immediate toxicology and critical-care management.",
+      "distractorRationales": "A: Anticholinergic toxicity commonly produces tachycardia, dry skin, and hyperthermia. C: Serotonin syndrome typically involves neuromuscular hyperactivity, autonomic instability, and hyperthermia. D: Opioid withdrawal usually produces an adrenergic syndrome rather than profound bradycardia.",
+      "clinicalPearl": "Severe bradycardia and hypotension after a medication overdose should prompt consideration of beta-blocker or calcium-channel blocker toxicity.",
+      "references": [
+        {
+          "title": "Goldfrank's Toxicologic Emergencies — Clinical Approach to Beta-Blocker and Calcium-Channel-Blocker Toxicity",
+          "url": "https://accessmedicine.mhmedical.com/book.aspx?bookID=2569",
+          "year": 2019
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0120",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Hepatic encephalopathy",
+      "stem": "A patient with cirrhosis becomes acutely confused and develops asterixis after an upper gastrointestinal bleed. Which mechanism contributes to the neurologic dysfunction?",
+      "options": {
+        "A": "Accumulation of gut-derived neurotoxins, including ammonia",
+        "B": "Excess thyroid hormone production",
+        "C": "Reduced pulmonary surfactant",
+        "D": "Acute loss of pancreatic insulin production"
+      },
+      "correctAnswer": "A",
+      "rationale": "Impaired hepatic detoxification allows neurotoxins, including ammonia, to accumulate. Gastrointestinal bleeding increases the nitrogen load and can precipitate hepatic encephalopathy.",
+      "distractorRationales": "B: Thyroid hormone excess produces a different clinical syndrome. C: Surfactant deficiency is associated with pulmonary disease, not hepatic encephalopathy. D: Insulin deficiency may cause metabolic disturbances but does not explain this characteristic presentation.",
+      "clinicalPearl": "In hepatic encephalopathy, identify and treat precipitating factors such as GI bleeding, infection, constipation, and electrolyte abnormalities.",
+      "references": [
+        {
+          "title": "AASLD Practice Guidance: Hepatic Encephalopathy in Chronic Liver Disease",
+          "url": "https://www.aasld.org/practice-guidelines/hepatic-encephalopathy",
+          "year": 2022
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0121",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Disseminated intravascular coagulation",
+      "stem": "A patient with septic shock develops diffuse bleeding from venipuncture sites. Laboratory testing reveals thrombocytopenia, prolonged PT, elevated D-dimer, and decreased fibrinogen. Which condition best explains these findings?",
+      "options": {
+        "A": "Iron-deficiency anemia",
+        "B": "Disseminated intravascular coagulation",
+        "C": "Isolated vitamin B12 deficiency",
+        "D": "Heparin resistance"
+      },
+      "correctAnswer": "B",
+      "rationale": "DIC involves widespread activation of coagulation, resulting in consumption of platelets and clotting factors. Patients may develop both microvascular thrombosis and clinically significant bleeding.",
+      "distractorRationales": "A: Iron deficiency does not produce this consumptive coagulation pattern. C: B12 deficiency does not explain the combination of prolonged PT, elevated D-dimer, and low fibrinogen. D: Heparin resistance does not account for the full laboratory pattern.",
+      "clinicalPearl": "In suspected DIC, evaluate the underlying trigger and trend platelet count, PT, fibrinogen, and D-dimer.",
+      "references": [
+        {
+          "title": "ISTH Guidance: Diagnosis and Management of Disseminated Intravascular Coagulation",
+          "url": "https://doi.org/10.1111/jth.13155",
+          "year": 2015
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0122",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Sepsis-associated encephalopathy",
+      "stem": "A patient with septic shock develops acute confusion and reduced attention without focal neurologic findings. Structural and metabolic causes are being evaluated. Which condition may explain the presentation?",
+      "options": {
+        "A": "Sepsis-associated encephalopathy",
+        "B": "Chronic dementia alone",
+        "C": "Isolated vestibular neuritis",
+        "D": "Stable peripheral neuropathy"
+      },
+      "correctAnswer": "A",
+      "rationale": "Sepsis-associated encephalopathy is acute diffuse brain dysfunction occurring in the setting of systemic infection without direct CNS infection. It may result from inflammatory, metabolic, perfusion-related, and medication-associated factors.",
+      "distractorRationales": "B: Chronic dementia does not adequately explain an abrupt change in mental status. C: Vestibular neuritis causes vertigo and balance disturbance rather than diffuse encephalopathy. D: Peripheral neuropathy does not cause acute global cognitive dysfunction.",
+      "clinicalPearl": "Acute confusion in sepsis requires evaluation of oxygenation, perfusion, glucose, medications, metabolic abnormalities, and possible CNS pathology.",
+      "references": [
+        {
+          "title": "2025 SCCM Focused Update to PADIS Guidelines for Adult Patients in the ICU",
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/focused-update-padis-guideline",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0123",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Septic shock vasopressors",
+      "stem": "A patient remains hypotensive after initial fluid resuscitation for septic shock. Which vasopressor is generally recommended as the initial agent?",
+      "options": {
+        "A": "Isoproterenol",
+        "B": "Norepinephrine",
+        "C": "Nitroglycerin",
+        "D": "Dopamine in every patient"
+      },
+      "correctAnswer": "B",
+      "rationale": "Norepinephrine is generally the first-line vasopressor for septic shock. It increases vascular tone through predominantly alpha-adrenergic activity and helps restore perfusion pressure.",
+      "distractorRationales": "A: Isoproterenol is not a routine vasopressor for septic shock. C: Nitroglycerin causes vasodilation and may worsen hypotension. D: Dopamine is not preferred routinely because of arrhythmia risk and patient-specific limitations.",
+      "clinicalPearl": "Norepinephrine is generally the first-line vasopressor in septic shock. Individualize the target and adjunctive therapy.",
+      "references": [
+        {
+          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+          "url": "https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
+          "year": 2026
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0124",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Cardiogenic shock inotropy",
+      "stem": "A patient with cardiogenic shock has persistent low cardiac output and evidence of end-organ hypoperfusion despite adequate preload and arterial pressure. Which medication may be considered to improve cardiac contractility?",
+      "options": {
+        "A": "Dobutamine",
+        "B": "Propranolol",
+        "C": "Nitroglycerin as the only intervention",
+        "D": "Verapamil"
+      },
+      "correctAnswer": "A",
+      "rationale": "Dobutamine is an inotropic medication that can increase myocardial contractility and cardiac output in selected patients with low-output states. It may cause tachyarrhythmias or hypotension and requires close monitoring.",
+      "distractorRationales": "B: Propranolol reduces beta-adrenergic stimulation and may worsen active cardiogenic shock. C: Nitroglycerin may reduce preload and afterload but does not directly improve contractility. D: Verapamil can depress myocardial contractility and is generally inappropriate in active systolic cardiogenic shock.",
+      "clinicalPearl": "Consider an inotrope when persistent low-output hypoperfusion remains after addressing preload and perfusion pressure.",
+      "references": [
+        {
+          "title": "2025 ACC Expert Consensus Statement on the Evaluation and Management of Cardiogenic Shock",
+          "url": "https://www.jacc.org/guidelines/doi/10.1016/j.jacc.2025.02.018",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0125",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Mechanical circulatory support troubleshooting",
+      "stem": "A patient receiving support from a percutaneous left ventricular assist device develops recurrent suction alarms and declining pump flow. Which assessment is most appropriate?",
+      "options": {
+        "A": "Increase pump speed immediately",
+        "B": "Assess preload, right ventricular function, device position, and possible obstruction",
+        "C": "Silence the alarm and continue unchanged",
+        "D": "Administer a large fluid bolus to every patient"
+      },
+      "correctAnswer": "B",
+      "rationale": "Suction alarms may result from inadequate LV filling, hypovolemia, RV failure, tamponade, malposition, or obstruction. The patient and device should be assessed promptly with the appropriate mechanical-circulatory-support team.",
+      "distractorRationales": "A: Increasing speed without identifying the cause may worsen suction. C: Ignoring recurrent alarms may allow worsening hemodynamic compromise. D: Blind fluid administration can worsen pulmonary congestion and is not appropriate for every cause.",
+      "clinicalPearl": "Troubleshoot mechanical support alarms by evaluating patient physiology and device position before changing settings or volume status.",
+      "references": [
+        {
+          "title": "SCAI Expert Consensus Statement on the Management of Patients With Cardiogenic Shock and Temporary Mechanical Circulatory Support",
+          "url": "https://www.jscai.org/article/S2772-9303(22)00012-7/fulltext",
+          "year": 2022
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0126",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "VA-ECMO complications",
+      "stem": "A patient receiving VA-ECMO develops rising circuit pressures, visible fibrin deposition, and declining oxygenator performance. Which complication is most concerning?",
+      "options": {
+        "A": "Expected uncomplicated anticoagulation",
+        "B": "Circuit or oxygenator thrombosis",
+        "C": "Resolution of the underlying shock",
+        "D": "Isolated sinus bradycardia"
+      },
+      "correctAnswer": "B",
+      "rationale": "Visible fibrin, abnormal circuit pressures, and deteriorating gas exchange raise concern for thrombosis or oxygenator dysfunction. Immediate assessment by the ECMO team is required.",
+      "distractorRationales": "A: These changes are not normal findings to dismiss. C: Declining circuit performance does not indicate recovery. D: Bradycardia does not explain circuit pressure changes and oxygenator dysfunction.",
+      "clinicalPearl": "New circuit pressure abnormalities or declining oxygenator performance require immediate ECMO-team assessment.",
+      "references": [
+        {
+          "title": "ELSO Adult and Pediatric Anticoagulation Guidelines",
+          "url": "https://www.elso.org/ecmo-resources/elso-guidelines.aspx",
+          "year": 2021
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0127",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Temporary pacing",
+      "stem": "A patient with complete heart block is receiving transcutaneous pacing. Which finding confirms that electrical pacing is producing effective mechanical contraction?",
+      "options": {
+        "A": "Visible pacing spikes alone",
+        "B": "A pulse or arterial waveform synchronized with paced complexes",
+        "C": "The displayed pacing rate matching the programmed rate",
+        "D": "Improved skin temperature alone"
+      },
+      "correctAnswer": "B",
+      "rationale": "Electrical capture occurs when pacing stimuli produce ventricular depolarization. Mechanical capture requires effective contraction and perfusion, demonstrated by a corresponding pulse or arterial waveform.",
+      "distractorRationales": "A: Pacing spikes alone do not establish electrical or mechanical capture. C: The programmed rate does not confirm that the myocardium is responding. D: Skin temperature is nonspecific and cannot confirm capture.",
+      "clinicalPearl": "Always confirm both electrical and mechanical capture after initiating pacing.",
+      "references": [
+        {
+          "title": "2025 AHA Guidelines for CPR and ECC — Adult Advanced Life Support: Bradycardia and Pacing",
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0128",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Anticoagulant reversal",
+      "stem": "A patient taking dabigatran presents with life-threatening intracranial hemorrhage. Which medication specifically reverses dabigatran?",
+      "options": {
+        "A": "Protamine sulfate",
+        "B": "Vitamin K",
+        "C": "Idarucizumab",
+        "D": "Andexanet alfa"
+      },
+      "correctAnswer": "C",
+      "rationale": "Idarucizumab specifically binds dabigatran. When urgent reversal is indicated for life-threatening/uncontrolled bleeding or emergency surgery, the standard total dose is 5 g IV. Provide supportive hemostatic care and monitor for recurrent anticoagulant effect when appropriate.",
+      "distractorRationales": "A: Protamine reverses unfractionated heparin and partially reverses low-molecular-weight heparin. B: Vitamin K reverses warfarin. D: Andexanet alfa is used for selected factor Xa inhibitors, not dabigatran.",
+      "clinicalPearl": "Dabigatran reversal is idarucizumab 5 g IV; andexanet is not a dabigatran antidote.",
+      "references": [
+        {
+          "title": "2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2020.04.053",
+          "year": 2020
+        },
+        {
+          "title": "Praxbind (idarucizumab) Prescribing Information",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/761025s013lbl.pdf",
+          "year": 2023
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0129",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Anticoagulant reversal",
+      "stem": "A patient taking warfarin presents with life-threatening bleeding and a markedly elevated INR. Which strategy provides rapid reversal and sustained correction?",
+      "options": {
+        "A": "Oral vitamin K alone",
+        "B": "Four-factor prothrombin complex concentrate plus intravenous vitamin K",
+        "C": "Protamine sulfate alone",
+        "D": "Idarucizumab"
+      },
+      "correctAnswer": "B",
+      "rationale": "Life-threatening warfarin-associated bleeding is generally reversed with four-factor PCC plus IV vitamin K. PCC dosing is INR- and weight-based according to product labeling and local protocol; vitamin K supports sustained endogenous factor production.",
+      "distractorRationales": "A: Oral vitamin K alone does not provide sufficiently rapid correction in life-threatening bleeding. C: Protamine reverses heparin rather than warfarin. D: Idarucizumab reverses dabigatran.",
+      "clinicalPearl": "Use four-factor PCC plus IV vitamin K for life-threatening warfarin bleeding, with protocol-based dosing.",
+      "references": [
+        {
+          "title": "2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2020.04.053",
+          "year": 2020
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0130",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Anticoagulant reversal",
+      "stem": "A patient receiving an unfractionated heparin infusion develops major bleeding. Which medication reverses the anticoagulant effect of unfractionated heparin?",
+      "options": {
+        "A": "Vitamin K",
+        "B": "Protamine sulfate",
+        "C": "Idarucizumab",
+        "D": "Desmopressin"
+      },
+      "correctAnswer": "B",
+      "rationale": "Protamine neutralizes UFH; calculate the dose from the amount and timing of recent heparin exposure. Administer cautiously and monitor for hypotension, hypersensitivity, and other adverse effects. Protamine only partially reverses LMWH.",
+      "distractorRationales": "A: Vitamin K reverses warfarin. C: Idarucizumab reverses dabigatran. D: Desmopressin is used in selected bleeding disorders and does not specifically reverse UFH.",
+      "clinicalPearl": "Protamine dosing depends on recent UFH exposure and elapsed time.",
+      "references": [
+        {
+          "title": "Protamine Sulfate Injection — FDA Prescribing Information",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=protamine%20sulfate",
+          "year": 2026
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0131",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Mechanical ventilation in obstructive disease",
+      "stem": "A mechanically ventilated patient with severe obstructive lung disease develops hypotension, elevated airway pressures, and incomplete exhalation before the next ventilator breath. Which mechanism is most likely?",
+      "options": {
+        "A": "Dynamic hyperinflation with intrinsic PEEP",
+        "B": "Reduced airway resistance",
+        "C": "Isolated anemia",
+        "D": "Excessively long expiratory time"
+      },
+      "correctAnswer": "A",
+      "rationale": "In obstructive lung disease, inadequate expiratory time can cause air trapping. The resulting intrinsic PEEP increases intrathoracic pressure, reduces venous return, and may produce hypotension.",
+      "distractorRationales": "B: Reduced airway resistance would not explain incomplete exhalation. C: Anemia does not explain elevated airway pressures and air trapping. D: Excessively long expiratory time would generally help reduce air trapping rather than cause it.",
+      "clinicalPearl": "In obstructive ventilator patients with hypotension, assess for auto-PEEP and dynamic hyperinflation.",
+      "references": [
+        {
+          "title": "2024 ATS Clinical Practice Guideline Update: Management of Adults With Acute Respiratory Distress Syndrome",
+          "url": "https://doi.org/10.1164/rccm.202311-2011ST",
+          "year": 2024
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0132",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Hyponatremia treatment",
+      "stem": "A patient presents with acute severe hyponatremia and a generalized seizure. Which intervention is most appropriate?",
+      "options": {
+        "A": "Fluid restriction alone",
+        "B": "Prompt hypertonic saline administration with close sodium monitoring",
+        "C": "Rapid normalization of sodium within several hours",
+        "D": "Administration of hypotonic intravenous fluids"
+      },
+      "correctAnswer": "B",
+      "rationale": "Severe neurologic symptoms from hyponatremia require urgent treatment with hypertonic saline, commonly administered as controlled boluses under a protocol. The initial goal is a limited improvement in serum sodium sufficient to reduce cerebral edema and symptoms, not immediate normalization.",
+      "distractorRationales": "A: Fluid restriction alone is inadequate for a patient actively seizing. C: Excessively rapid correction can cause osmotic demyelination. D: Hypotonic fluids can worsen hyponatremia.",
+      "clinicalPearl": "Treat severe neurologic symptoms promptly, but monitor correction closely to avoid overcorrection.",
+      "references": [
+        {
+          "title": "European Society of Endocrinology Clinical Practice Guideline: Treatment Guidelines for Hyponatraemia",
+          "url": "https://academic.oup.com/ejendo/article/170/3/G1/6668028",
+          "year": 2014
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0133",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Hyperkalemia treatment",
+      "stem": "A patient with renal failure has a potassium level of 7.1 mEq/L and widening QRS complexes. Which intervention most immediately stabilizes the cardiac membrane?",
+      "options": {
+        "A": "Oral potassium binder alone",
+        "B": "Intravenous calcium",
+        "C": "Loop diuretic alone",
+        "D": "Insulin without glucose as the only intervention"
+      },
+      "correctAnswer": "B",
+      "rationale": "Intravenous calcium stabilizes the myocardial cell membrane and reduces the immediate risk of life-threatening arrhythmias. It does not lower serum potassium, so potassium-shifting and potassium-removal therapies are also required.",
+      "distractorRationales": "A: Oral potassium binders do not provide sufficiently rapid membrane stabilization. C: Diuresis may assist potassium removal in selected patients but does not immediately stabilize the myocardium. D: Insulin shifts potassium intracellularly but does not replace calcium when ECG changes are present.",
+      "clinicalPearl": "In hyperkalemia with ECG abnormalities, stabilize the myocardium with IV calcium while simultaneously addressing the elevated potassium.",
+      "references": [
+        {
+          "title": "KDIGO Controversies Conference: Acute Hyperkalemia in the Emergency Department",
+          "url": "https://doi.org/10.1097/MEJ.0000000000000691",
+          "year": 2020
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0134",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Post-cardiac arrest care",
+      "stem": "A patient remains comatose after return of spontaneous circulation following cardiac arrest. Which temperature-management principle is appropriate?",
+      "options": {
+        "A": "Allow uncontrolled fever",
+        "B": "Apply ice directly without temperature monitoring",
+        "C": "Use protocolized temperature control and prevent fever",
+        "D": "Use the same fixed temperature target for every patient regardless of circumstances"
+      },
+      "correctAnswer": "C",
+      "rationale": "Post-arrest care includes controlled temperature management and fever prevention in patients who do not follow commands. Specific targets and duration should follow current resuscitation guidance and institutional protocols.",
+      "distractorRationales": "A: Fever may contribute to secondary neurologic injury. B: Direct ice application without monitoring is uncontrolled and potentially harmful. D: Temperature management should follow current evidence and individualized protocols rather than assuming one mandatory target for every patient.",
+      "clinicalPearl": "Prevent fever and use controlled temperature management after cardiac arrest in patients who remain unresponsive.",
+      "references": [
+        {
+          "title": "2025 AHA Guidelines for CPR and ECC — Post-Cardiac Arrest Care",
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0135",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Pulmonary embolism reperfusion",
+      "stem": "A patient with acute pulmonary embolism remains in shock despite supportive care. There is no major contraindication to reperfusion therapy. Which treatment should be urgently considered?",
+      "options": {
+        "A": "Outpatient anticoagulation only",
+        "B": "Exercise stress testing",
+        "C": "Systemic thrombolysis or an appropriate catheter-based or surgical reperfusion strategy",
+        "D": "Observation until oxygen saturation worsens"
+      },
+      "correctAnswer": "C",
+      "rationale": "Persistent hemodynamic instability or cardiopulmonary failure attributable to acute PE requires urgent multidisciplinary assessment for reperfusion in addition to anticoagulation when feasible. The 2026 multisociety guideline classifies severity using clinical categories A through E; patients with cardiopulmonary failure are in Category E. Systemic thrombolysis, catheter-directed therapy, or surgical embolectomy is selected according to bleeding risk, contraindications, anatomy, expertise, and availability.",
+      "distractorRationales": "A: Anticoagulation alone may be insufficient in a patient with persistent shock. B: Stress testing is inappropriate during hemodynamic instability. D: Waiting for further deterioration is unsafe.",
+      "clinicalPearl": "Use the 2026 AHA/ACC PE clinical categories; reserve reperfusion for appropriate high-risk/unstable patients and individualize modality.",
+      "references": [
+        {
+          "title": "2026 AHA/ACC Multisociety Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.11.005",
+          "year": 2026
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0136",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "MI-related cardiogenic shock",
+      "stem": "A patient with acute MI develops cardiogenic shock and is found to have a treatable culprit coronary lesion with additional nonculprit disease. Which revascularization principle is most appropriate?",
+      "options": {
+        "A": "Routinely perform immediate PCI of every coronary lesion",
+        "B": "Prioritize urgent culprit-vessel revascularization and individualize additional lesion treatment",
+        "C": "Delay all revascularization until shock resolves",
+        "D": "Use fibrinolysis instead of invasive treatment in every patient"
+      },
+      "correctAnswer": "B",
+      "rationale": "Urgent revascularization of the culprit vessel is central to management of MI-related cardiogenic shock. Routine immediate multivessel PCI is not appropriate for every patient and may increase harm. Additional lesions should be managed according to clinical circumstances.",
+      "distractorRationales": "A: Routine immediate multivessel PCI in shock is not universally beneficial. C: Delaying culprit-vessel reperfusion can worsen myocardial injury and shock. D: Fibrinolysis is not a universal replacement for invasive management when PCI is available and appropriate.",
+      "clinicalPearl": "In MI-related cardiogenic shock, prioritize culprit-vessel reperfusion rather than automatically treating every lesion immediately.",
+      "references": [
+        {
+          "title": "2025 ACC/AHA Guideline for the Management of Acute Coronary Syndromes",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.11.009",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0137",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Acute aortic syndrome",
+      "stem": "A patient with suspected acute aortic dissection is hypertensive and tachycardic but not hypotensive. Which initial hemodynamic strategy is most appropriate?",
+      "options": {
+        "A": "Allow hypertension to preserve perfusion",
+        "B": "Begin monitored anti-impulse therapy to reduce heart rate and blood pressure",
+        "C": "Administer thrombolytic therapy",
+        "D": "Give a vasodilator before controlling heart rate in every patient"
+      },
+      "correctAnswer": "B",
+      "rationale": "Anti-impulse therapy reduces aortic wall stress by controlling heart rate and blood pressure. IV beta blockade is commonly initiated when appropriate; a vasodilator may be added if blood pressure remains elevated after rate control.",
+      "distractorRationales": "A: Uncontrolled hypertension increases aortic wall stress. C: Thrombolysis is inappropriate in suspected acute aortic dissection. D: A vasodilator given before rate control may provoke reflex tachycardia and increase aortic shear stress.",
+      "clinicalPearl": "In acute aortic syndrome, control heart rate and blood pressure under close monitoring.",
+      "references": [
+        {
+          "title": "2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001106",
+          "year": 2022
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0138",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Acute severe mitral regurgitation",
+      "stem": "A patient develops acute severe mitral regurgitation and rapidly progresses to pulmonary edema and hypotension. What is the most appropriate management principle?",
+      "options": {
+        "A": "Routine outpatient follow-up",
+        "B": "High-dose beta blockade as the only intervention",
+        "C": "Urgent valve-team assessment and hemodynamic stabilization",
+        "D": "Delay echocardiography until symptoms resolve"
+      },
+      "correctAnswer": "C",
+      "rationale": "Acute severe MR can cause rapid elevation of left atrial pressure, pulmonary edema, and cardiogenic shock. Immediate stabilization, echocardiographic assessment, and urgent evaluation for definitive valve intervention are required.",
+      "distractorRationales": "A: Acute severe MR with shock is not appropriate for routine outpatient management. B: Beta blockade alone does not correct the acute mechanical lesion. D: Echocardiography is essential to assess severity and mechanism.",
+      "clinicalPearl": "Acute severe valvular regurgitation with pulmonary edema or shock is a mechanical emergency.",
+      "references": [
+        {
+          "title": "2025 ESC/EACTS Guidelines for the Management of Valvular Heart Disease",
+          "url": "https://academic.oup.com/eurheartj/article/46/44/4635/8234488",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0139",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Vasopressor extravasation",
+      "stem": "A patient receiving peripheral norepinephrine develops burning pain, blanching, and coolness around the IV insertion site. What is the priority action?",
+      "options": {
+        "A": "Flush the line forcefully and continue the infusion",
+        "B": "Stop infusion through the affected site and initiate the extravasation protocol",
+        "C": "Apply a tight tourniquet",
+        "D": "Wait until skin breakdown occurs"
+      },
+      "correctAnswer": "B",
+      "rationale": "Norepinephrine extravasation can cause intense local vasoconstriction and tissue ischemia. The infusion should be stopped through the affected catheter, alternate access established, and the institution's extravasation protocol followed promptly.",
+      "distractorRationales": "A: Flushing may worsen tissue exposure. C: A tight tourniquet may further compromise perfusion. D: Waiting may allow progression to tissue necrosis.",
+      "clinicalPearl": "Early recognition and prompt protocol-based management are essential in vasopressor extravasation.",
+      "references": [
+        {
+          "title": "FDA/DailyMed Prescribing Information: Norepinephrine Bitartrate Injection — Extravasation and Emergency Treatment",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ddbef60d-c20a-4ada-928f-e87074c08a54",
+          "year": 2026
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0140",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Noninvasive ventilation",
+      "stem": "A patient with acute cardiogenic pulmonary edema is awake, cooperative, and protecting the airway but has significant respiratory distress. Which intervention may improve respiratory status?",
+      "options": {
+        "A": "Noninvasive positive-pressure ventilation",
+        "B": "Immediate extubation",
+        "C": "Routine sedation before respiratory support",
+        "D": "Withholding oxygen and observing"
+      },
+      "correctAnswer": "A",
+      "rationale": "CPAP or bilevel noninvasive ventilation can improve oxygenation, reduce work of breathing, and decrease cardiac preload and afterload in selected patients with cardiogenic pulmonary edema.",
+      "distractorRationales": "B: Extubation is not relevant in a patient who is not intubated. C: Sedation may impair airway protection and should not be routinely administered before NIV. D: Withholding indicated respiratory support is unsafe.",
+      "clinicalPearl": "NIV is beneficial in selected patients with cardiogenic pulmonary edema, but reassess frequently for treatment failure or contraindications.",
+      "references": [
+        {
+          "title": "ERS/ATS Clinical Practice Guidelines: Noninvasive Ventilation for Acute Respiratory Failure",
+          "url": "https://publications.ersnet.org/lookup/pmid/28860265",
+          "year": 2017
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0141",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Renal replacement therapy",
+      "stem": "A patient with acute kidney injury develops refractory hyperkalemia, severe metabolic acidosis, pulmonary edema despite medical treatment, and uremic encephalopathy. Which intervention should be considered?",
+      "options": {
+        "A": "Wait for a predetermined creatinine threshold",
+        "B": "Urgent renal replacement therapy",
+        "C": "Oral hydration alone",
+        "D": "Routine contrast-enhanced imaging"
+      },
+      "correctAnswer": "B",
+      "rationale": "Life-threatening electrolyte abnormalities, refractory acid-base disturbances, uncontrolled volume overload, and uremic complications are important clinical indications to consider renal replacement therapy.",
+      "distractorRationales": "A: Decisions should be based on clinical complications rather than a single creatinine threshold. C: Hydration may worsen pulmonary edema. D: Contrast imaging does not address the immediate life-threatening complications.",
+      "clinicalPearl": "Initiate RRT based on clinical indications and refractory complications, not an isolated creatinine value.",
+      "references": [
+        {
+          "title": "KDIGO Clinical Practice Guideline for Acute Kidney Injury — Initiation of Renal Replacement Therapy",
+          "url": "https://kdigo.org/guidelines/acute-kidney-injury/",
+          "year": 2012
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0142",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Neuromuscular blockade",
+      "stem": "A patient with severe ARDS receives a neuromuscular blocking medication for a time-limited clinical indication. Which concurrent intervention is essential?",
+      "options": {
+        "A": "Assume paralysis produces unconsciousness",
+        "B": "Maintain adequate analgesia and deep sedation",
+        "C": "Discontinue ventilator monitoring",
+        "D": "Use prolonged paralysis in every mechanically ventilated patient"
+      },
+      "correctAnswer": "B",
+      "rationale": "Neuromuscular blocking agents cause paralysis but do not provide analgesia, amnesia, or unconsciousness. Adequate sedation and analgesia must be maintained and monitored.",
+      "distractorRationales": "A: A paralyzed patient may remain conscious and experience pain. C: Ventilator monitoring remains essential. D: Neuromuscular blockade should be reserved for selected indications and not routinely used in every ventilated patient.",
+      "clinicalPearl": "Paralysis does not equal sedation. Ensure appropriate analgesia and sedation whenever neuromuscular blockade is used.",
+      "references": [
+        {
+          "title": "2024 ATS Clinical Practice Guideline Update: Management of Adults With Acute Respiratory Distress Syndrome",
+          "url": "https://doi.org/10.1164/rccm.202311-2011ST",
+          "year": 2024
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0143",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Fluid responsiveness",
+      "stem": "A patient remains hypotensive after initial fluid resuscitation. The team is considering another fluid bolus. Which assessment can help determine whether additional fluid is likely to increase cardiac output?",
+      "options": {
+        "A": "A single static CVP measurement",
+        "B": "Passive leg raise with measured stroke-volume or cardiac-output response",
+        "C": "Urine color alone",
+        "D": "Repeated fluid boluses without reassessment"
+      },
+      "correctAnswer": "B",
+      "rationale": "Passive leg raising provides a reversible preload challenge. When paired with a reliable measurement of stroke volume or cardiac output, it can help predict fluid responsiveness.",
+      "distractorRationales": "A: Static CVP alone is a poor predictor of fluid responsiveness. C: Urine color is nonspecific. D: Repeated unassessed boluses can cause fluid overload and worsen organ dysfunction.",
+      "clinicalPearl": "Use dynamic assessment when possible and reassess perfusion and congestion after each fluid intervention.",
+      "references": [
+        {
+          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+          "url": "https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
+          "year": 2026
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0144",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Massive transfusion",
+      "stem": "A trauma patient requires massive transfusion for ongoing hemorrhage. Which practice is important to reduce complications during resuscitation?",
+      "options": {
+        "A": "Use crystalloid alone until hemoglobin normalizes",
+        "B": "Provide balanced blood-component resuscitation and monitor coagulation, temperature, calcium, and perfusion",
+        "C": "Ignore ionized calcium during transfusion",
+        "D": "Delay hemorrhage control until laboratory values normalize"
+      },
+      "correctAnswer": "B",
+      "rationale": "Massive transfusion requires immediate hemorrhage control and activation of the local protocol. Balanced blood components or whole blood may be used according to the protocol and clinical context; no single fixed ratio is universally mandatory. Monitor serial ionized calcium, temperature, fibrinogen/coagulation, platelet count, acid-base status, and perfusion, then transition from empiric balanced resuscitation to goal-directed replacement as results become available.",
+      "distractorRationales": "A: Crystalloid alone does not adequately replace lost red cells and coagulation components. C: Citrate in transfused blood products can bind calcium and cause clinically significant hypocalcemia. D: Hemorrhage control should not be delayed while waiting for laboratory normalization.",
+      "clinicalPearl": "Massive transfusion is protocol-driven: control bleeding, prevent hypothermia, monitor ionized calcium and coagulation, and reassess perfusion.",
+      "references": [
+        {
+          "title": "European Guideline on Management of Major Bleeding and Coagulopathy Following Trauma — Sixth Edition",
+          "url": "https://ccforum.biomedcentral.com/articles/10.1186/s13054-023-04327-7",
+          "year": 2023
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0145",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "Central venous oxygen saturation",
+      "stem": "A patient in septic shock has an ScvO₂ of 48% despite an adequate arterial oxygen saturation. What does this finding most likely suggest?",
+      "options": {
+        "A": "Oxygen delivery is inadequate relative to tissue oxygen consumption",
+        "B": "Tissue oxygen extraction is absent",
+        "C": "Cardiac output is necessarily excessive",
+        "D": "Pulmonary shunting has been excluded"
+      },
+      "correctAnswer": "A",
+      "rationale": "ScvO₂ reflects the balance between systemic oxygen delivery and tissue oxygen consumption. A low value may indicate inadequate delivery due to reduced cardiac output, anemia, hypoxemia, or increased oxygen consumption. It must be interpreted alongside the clinical picture.",
+      "distractorRationales": "B: A low ScvO₂ generally suggests increased extraction, not absent extraction. C: Excessive cardiac output does not explain the low value. D: ScvO₂ does not exclude pulmonary shunting.",
+      "clinicalPearl": "ScvO₂ is a measure of the balance between oxygen delivery and consumption, not a stand-alone diagnosis.",
+      "references": [
+        {
+          "title": "2025 ACC Expert Consensus Statement on the Evaluation and Management of Cardiogenic Shock",
+          "url": "https://www.jacc.org/guidelines/doi/10.1016/j.jacc.2025.02.018",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0146",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "Systemic vascular resistance",
+      "stem": "A patient with septic shock has warm extremities, bounding pulses, hypotension, and elevated cardiac output. Which systemic vascular resistance pattern is most likely?",
+      "options": {
+        "A": "Decreased SVR",
+        "B": "Markedly increased SVR",
+        "C": "Normal SVR independent of vascular tone",
+        "D": "Absent cardiac output with normal SVR"
+      },
+      "correctAnswer": "A",
+      "rationale": "Early distributive shock commonly involves widespread vasodilation, resulting in decreased SVR. Cardiac output may be preserved or elevated during the early phase.",
+      "distractorRationales": "B: Increased SVR is more consistent with compensatory vasoconstriction in other shock states. C: SVR is directly influenced by vascular tone. D: The scenario specifically describes elevated cardiac output.",
+      "clinicalPearl": "Warm extremities and bounding pulses in early septic shock commonly reflect reduced systemic vascular resistance.",
+      "references": [
+        {
+          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+          "url": "https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
+          "year": 2026
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0147",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "Brugada ECG pattern",
+      "stem": "A febrile patient presents with a history of unexplained syncope. ECG demonstrates coved ST-segment elevation in leads V1–V3 followed by T-wave inversion. Which ECG pattern should be considered?",
+      "options": {
+        "A": "Wellens syndrome",
+        "B": "Type 1 Brugada pattern",
+        "C": "Acute pericarditis",
+        "D": "Left bundle branch block"
+      },
+      "correctAnswer": "B",
+      "rationale": "Type 1 Brugada pattern is characterized by coved ST-segment elevation in the right precordial leads, followed by negative T waves. Fever can unmask the pattern and may increase arrhythmic risk.",
+      "distractorRationales": "A: Wellens syndrome involves characteristic anterior T-wave abnormalities associated with critical LAD disease. C: Pericarditis typically causes diffuse ST-segment elevation and may produce PR-segment changes. D: LBBB produces a widened QRS with characteristic conduction and repolarization abnormalities.",
+      "clinicalPearl": "Recognize a type 1 Brugada pattern, address fever, and arrange appropriate specialist evaluation for arrhythmic risk.",
+      "references": [
+        {
+          "title": "2022 ESC Guidelines for the Management of Patients With Ventricular Arrhythmias and Prevention of Sudden Cardiac Death",
+          "url": "https://academic.oup.com/eurheartj/article/43/40/3997/6675633",
+          "year": 2022
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0148",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "Echocardiographic RV strain",
+      "stem": "A patient with suspected pulmonary embolism undergoes echocardiography. Findings include RV dilation, reduced RV systolic function, and systolic septal flattening. What do these findings suggest?",
+      "options": {
+        "A": "Direct visualization of a pulmonary artery thrombus",
+        "B": "Right ventricular pressure overload or strain",
+        "C": "Normal right ventricular adaptation",
+        "D": "Isolated elevation of left atrial pressure"
+      },
+      "correctAnswer": "B",
+      "rationale": "RV dilation, reduced RV function, and septal flattening can indicate acute right ventricular pressure overload. These findings may contribute to PE risk assessment but do not directly establish the presence of a pulmonary arterial thrombus.",
+      "distractorRationales": "A: These echocardiographic findings are indirect evidence of RV strain, not direct visualization of the clot. C: These are abnormal findings in the appropriate clinical context. D: Isolated elevation of left atrial pressure does not explain the described RV pressure-overload pattern.",
+      "clinicalPearl": "Echocardiographic RV strain helps assess severity but must be interpreted with the patient's hemodynamics and diagnostic imaging.",
+      "references": [
+        {
+          "title": "2026 AHA/ACC Multisociety Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.11.005",
+          "year": 2026
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0149",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "Pulmonary artery catheter interpretation",
+      "stem": "A patient in shock has the following pulmonary artery catheter measurements: elevated right atrial pressure, elevated pulmonary capillary wedge pressure, low cardiac index, and elevated systemic vascular resistance. Which shock phenotype is most consistent with this profile?",
+      "options": {
+        "A": "Early distributive shock",
+        "B": "Cardiogenic shock",
+        "C": "Isolated hypovolemic shock",
+        "D": "High-output heart failure"
+      },
+      "correctAnswer": "B",
+      "rationale": "Cardiogenic shock commonly produces elevated filling pressures, reduced cardiac output, and compensatory elevation in SVR. These findings are consistent with impaired cardiac pumping and congestion.",
+      "distractorRationales": "A: Early distributive shock more commonly produces reduced SVR with preserved or elevated cardiac output. C: Hypovolemic shock typically produces reduced filling pressures. D: High-output failure involves increased rather than reduced cardiac output.",
+      "clinicalPearl": "Interpret pulmonary artery catheter data as a combined pattern of filling pressures, cardiac index, and vascular resistance.",
+      "references": [
+        {
+          "title": "2025 ACC Expert Consensus Statement on the Evaluation and Management of Cardiogenic Shock",
+          "url": "https://www.jacc.org/guidelines/doi/10.1016/j.jacc.2025.02.018",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0150",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "QT prolongation and torsades",
+      "stem": "A patient receiving several QT-prolonging medications develops a markedly prolonged QTc interval and ventricular ectopy. Which electrolyte abnormality further increases the risk of torsades de pointes?",
+      "options": {
+        "A": "Hypokalemia",
+        "B": "Mild hypernatremia",
+        "C": "Elevated hemoglobin",
+        "D": "Low LDL cholesterol"
+      },
+      "correctAnswer": "A",
+      "rationale": "Hypokalemia contributes to delayed ventricular repolarization and increases susceptibility to torsades de pointes, particularly when combined with QT-prolonging medications. Magnesium should also be assessed and corrected when deficient.",
+      "distractorRationales": "B: Mild hypernatremia is not a classic direct torsades risk factor. C: Elevated hemoglobin does not directly produce QT prolongation. D: LDL cholesterol is unrelated to acute torsades risk.",
+      "clinicalPearl": "In patients with prolonged QT, review medications and correct potassium and magnesium abnormalities.",
+      "references": [
+        {
+          "title": "2022 ESC Guidelines for the Management of Patients With Ventricular Arrhythmias and Prevention of Sudden Cardiac Death",
+          "url": "https://academic.oup.com/eurheartj/article/43/40/3997/6675633",
+          "year": 2022
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    }
+  ]
+}
