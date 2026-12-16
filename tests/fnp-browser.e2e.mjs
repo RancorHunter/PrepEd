@@ -94,7 +94,7 @@ async function completeMockExam(targetPage,answerIndex,expectedScored,examId){
   assert.equal(Number(await targetPage.locator("#attemptCount").textContent()),startingAttempts+expectedScored,
     "only scored mock items are written to learner progress; simulated-pretest items are excluded");
   assert.equal(await targetPage.locator("#examSelect").isDisabled(),false,"certification unlocks after mock completion");
-  const stored=await targetPage.evaluate(()=>JSON.parse(localStorage.getItem("preped:fnp:v1:progress")||'{"attempts":[]}'));
+  const stored=await targetPage.evaluate(()=>JSON.parse(localStorage.getItem("preped:fnp:v1:progress:"+examId)||'{"attempts":[]}'));
   assert.equal(stored.attempts.length,startingStoredAttempts+expectedScored,"every scored mock response is persisted and pretest items are excluded");
   return {total,scored,pretest,summary};
 }
@@ -135,7 +135,7 @@ try{
   assert.equal(await page.locator("#attemptCount").textContent(),"10");
   assert.equal(await page.locator("#missedCount").textContent(),"1");
   const saved=await page.evaluate(()=>{
-    const raw=localStorage.getItem("preped:fnp:v1:progress");
+    const raw=localStorage.getItem("preped:fnp:v1:progress:aanpcb-fnp-c");
     return raw?JSON.parse(raw):{};
   });
   assert.equal(saved.attempts.length,10,"each answered question is persisted");
