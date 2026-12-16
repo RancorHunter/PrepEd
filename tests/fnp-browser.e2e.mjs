@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { rm } from "node:fs/promises";
 import { chromium } from "playwright";
 
 const baseURL=process.env.PREPED_URL||"http://127.0.0.1:4173";
@@ -56,6 +57,16 @@ async function completeSession(targetPage,answerIndex,{wrongAt=-1}={}){
 async function resetSession(targetPage){
   await targetPage.locator("#newSession").click();
   await targetPage.locator("#questionArea.active").waitFor({state:"detached"});
+}
+
+async function completeRemainingSession(targetPage,answerIndex){
+  while(await targetPage.locator("#questionArea.active").count()){
+    const submitted=await targetPage.locator("#feedback.show").count();
+    if(!submitted)await answerCurrent(targetPage,answerIndex);
+    await targetPage.locator("#next").click();
+    if(await targetPage.locator("#results.show").count())break;
+  }
+  await targetPage.locator("#results.show").waitFor();
 }
 
 async function completeMockExam(targetPage,answerIndex,expectedScored){
@@ -134,6 +145,18 @@ try{
   await page.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
   assert.equal(await page.locator("#attemptCount").textContent(),"10","progress survives a real browser reload");
   assert.match(await page.locator("#progressDetails").textContent(),/1 bookmarked/,"bookmarks survive a real browser reload");
+
+  // Interrupt a partially completed Quick 10, reload the app, and resume at the same question.
+  await page.locator('[data-mode="quick"]').click();
+  await answerCurrent(page,answerIndex);
+  await page.locator("#next").click();
+  assert.equal(await page.locator("#position").textContent(),"2 / 10");
+  await page.reload({waitUntil:"networkidle"});
+  await page.locator("#questionArea.active").waitFor();
+  assert.equal(await page.locator("#position").textContent(),"2 / 10","interrupted session resumes at its saved question");
+  assert.match(await page.locator("#modePill").textContent(),/Quick 10/,"interrupted session restores its study mode");
+  await completeRemainingSession(page,answerIndex);
+  await resetSession(page);
 
   // Missed Questions: the deliberately missed item appears and leaves the list after a correct retry.
   await page.locator('[data-mode="missed"]').click();
@@ -247,6 +270,25 @@ try{
     document:document.documentElement.scrollWidth
   }));
   assert.ok(dimensions.document<=dimensions.viewport+1,"mobile layout should not overflow horizontally: "+JSON.stringify(dimensions));
+
+  // Close and relaunch Chromium with the same user-data profile to verify browser-restart persistence.
+  const profilePath="/tmp/preped-browser-restart-"+process.pid;
+  let persistentContext=await chromium.launchPersistentContext(profilePath,{headless:true,viewport:{width:1365,height:900}});
+  let persistentPage=await persistentContext.newPage();
+  await persistentPage.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
+  await persistentPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent!=="");
+  await persistentPage.locator('[data-mode="quick"]').click();
+  await answerCurrent(persistentPage,answerIndex);
+  await persistentContext.close();
+  persistentContext=await chromium.launchPersistentContext(profilePath,{headless:true,viewport:{width:1365,height:900}});
+  persistentPage=persistentContext.pages()[0]||await persistentContext.newPage();
+  await persistentPage.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
+  await persistentPage.locator("#questionArea.active").waitFor();
+  assert.equal(await persistentPage.locator("#position").textContent(),"1 / 10","active session survives a full Chromium process restart");
+  assert.match(await persistentPage.locator("#modePill").textContent(),/Quick 10/,"study mode survives a full Chromium process restart");
+  assert.ok(Number(await persistentPage.locator("#attemptCount").textContent())>0,"completed-answer progress survives a full Chromium process restart");
+  await persistentContext.close();
+  await rm(profilePath,{recursive:true,force:true});
 
   // Release mode must never expose draft questions.
   const release=await context.newPage();
