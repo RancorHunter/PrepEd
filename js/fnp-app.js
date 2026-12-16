@@ -9,6 +9,7 @@ const previewDrafts = params.get("preview") === "drafts";
 const statuses = previewDrafts ? ["draft", "pending_clinical_review", "needs_revision", "clinically_reviewed", "approved_for_release"] : ["approved_for_release"];
 const state = { metadata:null, blueprints:{}, questions:[], examId:examSelect.value, session:[], index:0, responses:{}, selected:null, submitted:false, timerSeconds:0, timerId:null, mode:"", mock:null, optionDisplay:new Map(), optionOrder:{} };
 const letters = ["A","B","C","D"];
+const ACTIVE_SESSION_KEY = "preped:fnp:v1:activeSession";
 let loadError = null;
 
 function notice(message, kind="") { const el=$("status"); el.textContent=message; el.className="banner"+(kind?" "+kind:""); }
@@ -111,13 +112,48 @@ function startPreset(preset){
   start(preset.label,questions.map(question=>({question,scoring:"scored"})));
 }
 
+function saveActiveSession(){
+  if(!state.session.length)return;
+  try{
+    localStorage.setItem(ACTIVE_SESSION_KEY,JSON.stringify({
+      examId:state.examId,mode:state.mode,index:state.index,
+      session:state.session.map(item=>({questionId:item.question.questionId,scoring:item.scoring})),
+      responses:state.responses,selected:state.selected,submitted:state.submitted,
+      optionOrder:state.optionOrder,timerSeconds:state.timerSeconds,
+      timed:state.timerId!==null,mock:state.mock?{
+        totalItems:state.mock.totalItems,scoredItems:state.mock.scoredItems,
+        simulatedPretestItems:state.mock.simulatedPretestItems
+      }:null
+    }));
+  }catch(error){notice("The active session could not be saved for recovery: "+error.message,"error");}
+}
+function clearActiveSession(){try{localStorage.removeItem(ACTIVE_SESSION_KEY);}catch{}}
+function restoreActiveSession(){
+  let saved;
+  try{saved=JSON.parse(localStorage.getItem(ACTIVE_SESSION_KEY)||"null");}catch{return;}
+  if(!saved||!Array.isArray(saved.session)||!saved.session.length)return;
+  const byId=new Map(state.questions.map(question=>[question.questionId,question]));
+  const session=saved.session.map(item=>({question:byId.get(item.questionId),scoring:item.scoring}));
+  if(session.some(item=>!item.question)||!["aanpcb-fnp-c","ancc-fnp-bc"].includes(saved.examId))return;
+  state.examId=saved.examId;examSelect.value=saved.examId;state.mode=saved.mode||"Study Session";
+  state.session=session;state.index=Math.max(0,Math.min(session.length-1,Number(saved.index)||0));
+  state.responses=saved.responses&&typeof saved.responses==="object"?saved.responses:{};
+  state.selected=saved.selected||null;state.submitted=Boolean(saved.submitted);
+  state.optionOrder=saved.optionOrder&&typeof saved.optionOrder==="object"?saved.optionOrder:{};
+  state.mock=saved.mock?{certificationId:saved.examId,totalItems:saved.mock.totalItems,scoredItems:saved.mock.scoredItems,simulatedPretestItems:saved.mock.simulatedPretestItems,items:session}:null;
+  $("questionArea").classList.add("active");$("results").classList.remove("show");examSelect.disabled=true;
+  renderQuestion();
+  if(saved.timed&&Number(saved.timerSeconds)>0)startTimer(Number(saved.timerSeconds));
+  notice("Interrupted session restored. You can continue where you left off.","good");
+}
 function stopTimer(){ if(state.timerId){clearInterval(state.timerId);state.timerId=null;} state.timerSeconds=0; $("timer").textContent=""; }
-function startTimer(seconds){ stopTimer(); state.timerSeconds=seconds; const tick=()=>{const m=String(Math.floor(state.timerSeconds/60)).padStart(2,"0"),s=String(state.timerSeconds%60).padStart(2,"0");$("timer").textContent="Time "+m+":"+s;if(state.timerSeconds<=0){stopTimer();finishSession(true);}else state.timerSeconds--;};tick();state.timerId=setInterval(tick,1000); }
+function startTimer(seconds){ stopTimer(); state.timerSeconds=seconds; const tick=()=>{const m=String(Math.floor(state.timerSeconds/60)).padStart(2,"0"),s=String(state.timerSeconds%60).padStart(2,"0");$("timer").textContent="Time "+m+":"+s;if(state.timerSeconds<=0){stopTimer();finishSession(true);}else state.timerSeconds--;saveActiveSession();};tick();state.timerId=setInterval(tick,1000);saveActiveSession(); }
 function start(mode, questions, mock=null, timed=false) {
   if(!questions.length){notice("No eligible questions were found for this mode. Try another mode or check the selected certification and review status.","error");return;}
   stopTimer(); examSelect.disabled=true; state.mode=mode; state.session=questions; state.mock=mock; state.index=0; state.responses={}; state.selected=null; state.submitted=false; state.optionOrder={};
   $("results").classList.remove("show"); $("questionArea").classList.add("active"); renderQuestion();
   if(timed) startTimer(mock?state.blueprints[state.examId].exam.durationMinutes*60:15*60);
+  saveActiveSession();
   $("questionArea").scrollIntoView({behavior:"smooth",block:"start"});
 }
 function startMode(mode) {
@@ -178,6 +214,7 @@ function renderQuestion(){
   $("next").textContent=state.index===state.session.length-1?"Finish session":state.submitted?"Next":"Skip";
   $("feedback").classList.toggle("show",state.submitted);
   if(state.submitted)renderFeedback(question,state.selected);
+  saveActiveSession();
 }
 function renderFeedback(question,selected){
   const box=$("feedback");box.replaceChildren();
@@ -204,7 +241,7 @@ function submitAnswer(){
 }
 function nextQuestion(){if(state.index<state.session.length-1){state.index++;renderQuestion();return;}finishSession(false);}
 function finishSession(timeExpired=false){
-  stopTimer();examSelect.disabled=false;
+  stopTimer();examSelect.disabled=false;clearActiveSession();
   for(const item of state.session){if(item.scoring==="simulated-pretest"||Object.hasOwn(state.responses,item.question.questionId))continue;try{recordAttempt(item.question,null,{examId:state.examId});}catch(error){notice("An unanswered question could not be saved: "+error.message,"error");}}
   const items=state.session.map(x=>x.question);
   const score=state.mock?scoreMockExam(state.mock,state.responses):scoreAttempt(items,state.responses);
@@ -234,6 +271,7 @@ $("submit").addEventListener("click",submitAnswer);$("next").addEventListener("c
 $("previous").addEventListener("click",()=>{if(state.index>0){state.index--;renderQuestion();}});
 $("bookmark").addEventListener("click",()=>{const question=state.session[state.index]?.question;if(!question)return;const on=!getBookmarkedQuestionIds().includes(question.questionId);try{setBookmarked(question.questionId,on);$("bookmark").textContent=on?"★ Bookmarked":"☆ Bookmark";renderProgress();}catch(error){notice(error.message,"error");}});
 $("reviewMissed").addEventListener("click",()=>{ $("results").classList.remove("show");startMode("missed");});
-$("newSession").addEventListener("click",()=>{$("results").classList.remove("show");$("questionArea").classList.remove("active");examSelect.disabled=false;window.scrollTo({top:0,behavior:"smooth"});});
-window.addEventListener("beforeunload",stopTimer);
-loadBank();
+$("newSession").addEventListener("click",()=>{clearActiveSession();stopTimer();state.session=[];$("results").classList.remove("show");$("questionArea").classList.remove("active");examSelect.disabled=false;window.scrollTo({top:0,behavior:"smooth"});});
+window.addEventListener("beforeunload",()=>{saveActiveSession();if(state.timerId){clearInterval(state.timerId);state.timerId=null;}});
+async function initialize(){await loadBank();if(!loadError)restoreActiveSession();}
+initialize();
