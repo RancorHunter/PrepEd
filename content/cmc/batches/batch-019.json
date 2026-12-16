@@ -372,25 +372,27 @@
     {
       "id": "CMC-0913",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "A patient with acute coronary syndrome and a history of acute hepatic porphyria requires analgesia and antiemetic treatment. What is the safest medication approach?",
-      "stem": "Check each candidate medication in a current porphyria drug-safety database while ensuring time-critical ACS therapy is not unnecessarily delayed|Assume all drugs are safe because the patient is hospitalized|Withhold all analgesia and antiemetics|Stop antiplatelet therapy solely because porphyria is present",
+      "subcategory": "Porphyria medication safety during ACS",
+      "stem": "A patient with acute coronary syndrome has a history of acute hepatic porphyria. Which medication-safety approach is most appropriate?",
       "options": {
-        "A": "A"
+        "A": "Check each proposed medication against a current porphyria drug-safety database while ensuring essential ACS treatment is not delayed",
+        "B": "Withhold all antiplatelet therapy automatically",
+        "C": "Assume every medication is safe",
+        "D": "Use prolonged fasting to prevent an attack"
       },
-      "correctAnswer": "",
-      "rationale": "The clinical priority is to stabilize the patient and address the acute cardiac critical-care threat described. Management should be individualized to hemodynamics, comorbidities, and current specialist guidance.",
+      "correctAnswer": "A",
+      "rationale": "Verify medication safety individually; some drugs precipitate attacks, but time-critical ACS treatment should not be reflexively withheld.",
       "distractorRationales": {
-        "A": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
-        "B": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
-        "C": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
-        "D": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario."
+        "B": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk.",
+        "C": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk.",
+        "D": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk."
       },
-      "clinicalPearl": "Prioritize stabilization, serial reassessment, and coordination with the appropriate critical-care specialists.",
+      "clinicalPearl": "Reconcile drug safety without delaying emergency cardiac care.",
       "references": [
         {
-          "title": "AACN CMC Test Plan (effective November 19, 2026)",
-          "url": "https://www.aacn.org/~/media/aacn-website/certification/get-certified/cmc-test-plan.pdf",
-          "year": 2026
+          "title": "American Porphyria Foundation Drug Database",
+          "url": "https://porphyriafoundation.org/drug-database/",
+          "year": 2024
         }
       ],
       "authoringStatus": "complete_draft",
@@ -429,25 +431,27 @@
     {
       "id": "CMC-0915",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "A patient develops hyperthermia, severe autonomic instability, and ventricular dysrhythmia after a medication interaction. Which immediate critical-care action is appropriate while the cause is clarified?",
-      "stem": "Stop suspected offending agents, stabilize airway and circulation, actively manage hyperthermia, and treat dysrhythmias using monitored protocols|Continue suspected agents until confirmatory testing returns|Use physical restraints as definitive therapy|Give a beta-blocker without evaluating shock or rhythm",
+      "subcategory": "Hyperthermia and dysrhythmia in medication toxicity",
+      "stem": "A critically ill patient develops hyperthermia, autonomic instability, and wide-complex tachycardia after a suspected medication interaction. What is the immediate priority?",
       "options": {
-        "A": "A"
+        "A": "Stop suspected agents, stabilize airway and circulation, cool actively, and treat the dysrhythmia using monitored resuscitation protocols",
+        "B": "Continue suspected agents pending confirmatory testing",
+        "C": "Use physical restraints as definitive treatment",
+        "D": "Give an unmonitored beta-blocker without identifying the rhythm"
       },
-      "correctAnswer": "",
-      "rationale": "The clinical priority is to stabilize the patient and address the acute cardiac critical-care threat described. Management should be individualized to hemodynamics, comorbidities, and current specialist guidance.",
+      "correctAnswer": "A",
+      "rationale": "Medication-related hyperthermic syndromes can cause severe autonomic instability and dysrhythmias. Stabilization, drug withdrawal, cooling, and rhythm-specific treatment take priority.",
       "distractorRationales": {
-        "A": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
-        "B": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
-        "C": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
-        "D": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario."
+        "B": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk.",
+        "C": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk.",
+        "D": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk."
       },
-      "clinicalPearl": "Prioritize stabilization, serial reassessment, and coordination with the appropriate critical-care specialists.",
+      "clinicalPearl": "Treat the unstable rhythm and hyperthermia while clarifying the toxidrome.",
       "references": [
         {
-          "title": "AACN CMC Test Plan (effective November 19, 2026)",
-          "url": "https://www.aacn.org/~/media/aacn-website/certification/get-certified/cmc-test-plan.pdf",
-          "year": 2026
+          "title": "AHA Adult Tachycardia With a Pulse Algorithm",
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines",
+          "year": 2020
         }
       ],
       "authoringStatus": "complete_draft",
@@ -486,25 +490,27 @@
     {
       "id": "CMC-0917",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "A postoperative cardiac patient develops marked colonic dilation and worsening abdominal distention. Which factor should be corrected as part of initial supportive management?",
-      "stem": "Correct potassium and magnesium abnormalities, review opioids and other precipitating drugs, and assess for ischemia or perforation|Give potassium-wasting diuretics|Start antidiarrheals|Assume mechanical obstruction is excluded without imaging or examination",
+      "subcategory": "Electrolyte-related ileus and dysrhythmia risk",
+      "stem": "A postoperative cardiac patient on loop diuretics develops colonic dilation without obstruction. Potassium is 2.7 mmol/L and magnesium 1.4 mg/dL. What is most appropriate?",
       "options": {
-        "A": "A"
+        "A": "Replace potassium and magnesium, review contributing medications, and monitor ECG and bowel function",
+        "B": "Give additional loop diuretic",
+        "C": "Start antidiarrheal therapy",
+        "D": "Ignore the abnormalities because bowel dilation is noncardiac"
       },
-      "correctAnswer": "",
-      "rationale": "The clinical priority is to stabilize the patient and address the acute cardiac critical-care threat described. Management should be individualized to hemodynamics, comorbidities, and current specialist guidance.",
+      "correctAnswer": "A",
+      "rationale": "Hypokalemia and hypomagnesemia can contribute to ileus and ventricular dysrhythmia. Repletion with ECG and laboratory reassessment addresses both risks.",
       "distractorRationales": {
-        "A": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
-        "B": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
-        "C": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
-        "D": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario."
+        "B": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk.",
+        "C": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk.",
+        "D": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk."
       },
-      "clinicalPearl": "Prioritize stabilization, serial reassessment, and coordination with the appropriate critical-care specialists.",
+      "clinicalPearl": "Electrolyte abnormalities can cause simultaneous gastrointestinal and cardiac complications.",
       "references": [
         {
-          "title": "AACN CMC Test Plan (effective November 19, 2026)",
-          "url": "https://www.aacn.org/~/media/aacn-website/certification/get-certified/cmc-test-plan.pdf",
-          "year": 2026
+          "title": "AHA Statement on Prevention of Torsade de Pointes",
+          "url": "https://doi.org/10.1161/CIRCULATIONAHA.109.192704",
+          "year": 2010
         }
       ],
       "authoringStatus": "complete_draft",
@@ -573,25 +579,27 @@
     {
       "id": "CMC-0920",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "A patient with severe hypophosphatemia develops generalized weakness, respiratory muscle dysfunction, and ventricular ectopy. Which intervention is appropriate?",
-      "stem": "Urgently assess severity and replace phosphate with cardiac and renal monitoring, correcting associated electrolyte abnormalities|Ignore phosphate because it does not affect cardiac function|Give phosphate without monitoring in advanced kidney failure|Treat with calcium alone",
+      "subcategory": "Severe hypophosphatemia with respiratory and cardiac effects",
+      "stem": "A critically ill patient receiving insulin develops profound weakness, hypophosphatemia, and ventricular ectopy. Which action is appropriate?",
       "options": {
-        "A": "A"
+        "A": "Replace phosphate according to severity and renal function with ECG and electrolyte monitoring",
+        "B": "Ignore phosphate because it does not affect cardiac function",
+        "C": "Give unrestricted phosphate without monitoring in advanced kidney disease",
+        "D": "Treat with calcium alone"
       },
-      "correctAnswer": "",
-      "rationale": "The clinical priority is to stabilize the patient and address the acute cardiac critical-care threat described. Management should be individualized to hemodynamics, comorbidities, and current specialist guidance.",
+      "correctAnswer": "A",
+      "rationale": "Severe hypophosphatemia can impair diaphragmatic function and myocardial energetics and contribute to dysrhythmias. Replacement requires monitoring for associated electrolyte shifts.",
       "distractorRationales": {
-        "A": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
-        "B": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
-        "C": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
-        "D": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario."
+        "B": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk.",
+        "C": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk.",
+        "D": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk."
       },
-      "clinicalPearl": "Prioritize stabilization, serial reassessment, and coordination with the appropriate critical-care specialists.",
+      "clinicalPearl": "Phosphate depletion can impair respiratory muscle and cardiac performance.",
       "references": [
         {
-          "title": "AACN CMC Test Plan (effective November 19, 2026)",
-          "url": "https://www.aacn.org/~/media/aacn-website/certification/get-certified/cmc-test-plan.pdf",
-          "year": 2026
+          "title": "Merck Manual: Hypophosphatemia",
+          "url": "https://www.merckmanuals.com/professional/endocrine-and-metabolic-disorders/electrolyte-disorders/hypophosphatemia",
+          "year": 2024
         }
       ],
       "authoringStatus": "complete_draft",
@@ -600,25 +608,27 @@
     {
       "id": "CMC-0921",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "A patient receiving high-dose vasopressors develops a tense painful limb with worsening perfusion. Which action is most appropriate?",
-      "stem": "Urgent assessment for acute compartment syndrome and vascular compromise, including surgical consultation; do not rely on palpable pulses alone|Reassure because a distal pulse is present|Apply a tight compression wrap|Wait for paralysis before escalation",
+      "subcategory": "Vasopressor-associated limb ischemia and compartment syndrome",
+      "stem": "A patient receiving high-dose vasopressors develops a tense painful extremity with worsening perfusion. What is the appropriate action?",
       "options": {
-        "A": "A"
+        "A": "Urgently assess for acute limb ischemia and compartment syndrome and obtain surgical/vascular consultation",
+        "B": "Reassure because a distal pulse is present",
+        "C": "Apply a tight compression wrap",
+        "D": "Wait for paralysis before escalation"
       },
-      "correctAnswer": "",
-      "rationale": "The clinical priority is to stabilize the patient and address the acute cardiac critical-care threat described. Management should be individualized to hemodynamics, comorbidities, and current specialist guidance.",
+      "correctAnswer": "A",
+      "rationale": "Vasopressor-related ischemia and compartment syndrome are limb-threatening. Pain and tense compartments require urgent evaluation; pulses may remain palpable.",
       "distractorRationales": {
-        "A": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
-        "B": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
-        "C": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
-        "D": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario."
+        "B": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk.",
+        "C": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk.",
+        "D": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk."
       },
-      "clinicalPearl": "Prioritize stabilization, serial reassessment, and coordination with the appropriate critical-care specialists.",
+      "clinicalPearl": "Do not wait for late neurologic deficits or pulse loss.",
       "references": [
         {
-          "title": "AACN CMC Test Plan (effective November 19, 2026)",
-          "url": "https://www.aacn.org/~/media/aacn-website/certification/get-certified/cmc-test-plan.pdf",
-          "year": 2026
+          "title": "AAOS Acute Compartment Syndrome Guideline",
+          "url": "https://www.aaos.org/quality/quality-programs/acute-compartment-syndrome/",
+          "year": 2025
         }
       ],
       "authoringStatus": "complete_draft",
@@ -627,25 +637,27 @@
     {
       "id": "CMC-0922",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "A patient with bacteremia develops new back pain, leg weakness, and urinary retention. Which CMC-relevant concern requires urgent evaluation?",
-      "stem": "Spinal epidural infection with evolving neurologic compromise; obtain urgent imaging and specialist assessment while treating sepsis|Routine outpatient evaluation|Lumbar puncture before spinal imaging in a patient with focal deficits|Assume symptoms are due to deconditioning",
+      "subcategory": "Sepsis with neurologic compromise and spinal infection",
+      "stem": "A bacteremic patient develops severe back pain, leg weakness, and urinary retention. Which action best addresses the immediate threat?",
       "options": {
-        "A": "A"
+        "A": "Obtain urgent spinal MRI and specialist assessment while continuing sepsis stabilization and antimicrobial therapy",
+        "B": "Arrange routine outpatient imaging",
+        "C": "Perform lumbar puncture before imaging despite focal deficits",
+        "D": "Attribute symptoms to deconditioning"
       },
-      "correctAnswer": "",
-      "rationale": "The clinical priority is to stabilize the patient and address the acute cardiac critical-care threat described. Management should be individualized to hemodynamics, comorbidities, and current specialist guidance.",
+      "correctAnswer": "A",
+      "rationale": "Spinal epidural infection can cause irreversible neurologic injury and coexist with sepsis. Urgent MRI and specialist evaluation are needed while treating systemic infection.",
       "distractorRationales": {
-        "A": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
-        "B": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
-        "C": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
-        "D": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario."
+        "B": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk.",
+        "C": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk.",
+        "D": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk."
       },
-      "clinicalPearl": "Prioritize stabilization, serial reassessment, and coordination with the appropriate critical-care specialists.",
+      "clinicalPearl": "Neurologic red flags in bacteremia require urgent imaging and source evaluation.",
       "references": [
         {
-          "title": "AACN CMC Test Plan (effective November 19, 2026)",
-          "url": "https://www.aacn.org/~/media/aacn-website/certification/get-certified/cmc-test-plan.pdf",
-          "year": 2026
+          "title": "IDSA Native Vertebral Osteomyelitis Guideline",
+          "url": "https://www.idsociety.org/practice-guideline/vertebral-osteomyelitis/",
+          "year": 2015
         }
       ],
       "authoringStatus": "complete_draft",
@@ -1164,25 +1176,27 @@
     {
       "id": "CMC-0940",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "A patient with suspected variceal hemorrhage is hypotensive and has hemoglobin 6.7 g/dL with known coronary artery disease. Which initial strategy is most appropriate?",
-      "stem": "Resuscitate hemorrhagic shock, use a cautious transfusion strategy individualized for active ischemia and hemodynamics, and initiate urgent bleeding control|Withhold red-cell transfusion regardless of ischemia or shock|Transfuse to hemoglobin 15 g/dL routinely|Give antiplatelet loading before hemorrhage control",
+      "subcategory": "Hemorrhagic shock with concurrent coronary ischemia",
+      "stem": "A patient with suspected variceal hemorrhage is hypotensive, hemoglobin 6.7 g/dL, and has ischemic ECG changes with known CAD. What is appropriate?",
       "options": {
-        "A": "A"
+        "A": "Resuscitate shock and individualize red-cell transfusion to active ischemia and hemodynamics while initiating urgent bleeding control",
+        "B": "Withhold transfusion regardless of shock or ischemia",
+        "C": "Transfuse routinely to hemoglobin 15 g/dL",
+        "D": "Give antiplatelet loading before hemorrhage control"
       },
-      "correctAnswer": "",
-      "rationale": "The clinical priority is to stabilize the patient and address the acute cardiac critical-care threat described. Management should be individualized to hemodynamics, comorbidities, and current specialist guidance.",
+      "correctAnswer": "A",
+      "rationale": "Hemorrhagic shock requires resuscitation and source control. A restrictive threshold used in stable GI bleeding may not apply unchanged with active myocardial ischemia or profound instability.",
       "distractorRationales": {
-        "A": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
-        "B": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
-        "C": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
-        "D": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario."
+        "B": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk.",
+        "C": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk.",
+        "D": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk."
       },
-      "clinicalPearl": "Prioritize stabilization, serial reassessment, and coordination with the appropriate critical-care specialists.",
+      "clinicalPearl": "Individualize transfusion when active cardiac ischemia complicates bleeding.",
       "references": [
         {
-          "title": "AACN CMC Test Plan (effective November 19, 2026)",
-          "url": "https://www.aacn.org/~/media/aacn-website/certification/get-certified/cmc-test-plan.pdf",
-          "year": 2026
+          "title": "AABB Red Blood Cell Transfusion Guidelines",
+          "url": "https://doi.org/10.1001/jama.2023.12914",
+          "year": 2023
         }
       ],
       "authoringStatus": "complete_draft",
@@ -1191,25 +1205,27 @@
     {
       "id": "CMC-0941",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "A patient with septic shock remains hypotensive despite fluids and norepinephrine. Which vasopressor strategy is generally appropriate?",
-      "stem": "Add vasopressin to norepinephrine when additional MAP support is required, while reassessing perfusion and source control|Replace norepinephrine with dopamine routinely|Use a beta-blocker as the primary vasopressor|Stop vasopressors when lactate is elevated",
+      "subcategory": "Vasopressor escalation in septic shock",
+      "stem": "A patient with septic shock remains hypotensive despite fluids and norepinephrine. Which next step is generally appropriate when additional MAP support is required?",
       "options": {
-        "A": "A"
+        "A": "Add vasopressin to norepinephrine while reassessing perfusion and source control",
+        "B": "Replace norepinephrine with dopamine routinely",
+        "C": "Use a beta-blocker as the primary vasopressor",
+        "D": "Stop vasopressors because lactate is elevated"
       },
-      "correctAnswer": "",
-      "rationale": "The clinical priority is to stabilize the patient and address the acute cardiac critical-care threat described. Management should be individualized to hemodynamics, comorbidities, and current specialist guidance.",
+      "correctAnswer": "A",
+      "rationale": "Vasopressin may be added to norepinephrine when MAP remains inadequate. Continue source control and serial perfusion assessment.",
       "distractorRationales": {
-        "A": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
-        "B": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
-        "C": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
-        "D": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario."
+        "B": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk.",
+        "C": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk.",
+        "D": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk."
       },
-      "clinicalPearl": "Prioritize stabilization, serial reassessment, and coordination with the appropriate critical-care specialists.",
+      "clinicalPearl": "Norepinephrine is first-line; vasopressin is a common adjunct.",
       "references": [
         {
-          "title": "AACN CMC Test Plan (effective November 19, 2026)",
-          "url": "https://www.aacn.org/~/media/aacn-website/certification/get-certified/cmc-test-plan.pdf",
-          "year": 2026
+          "title": "Surviving Sepsis Campaign Guidelines",
+          "url": "https://doi.org/10.1007/s00134-021-06506-y",
+          "year": 2021
         }
       ],
       "authoringStatus": "complete_draft",
