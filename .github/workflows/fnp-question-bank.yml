@@ -22,7 +22,7 @@ jobs:
         run: node node_modules/playwright/cli.js install --with-deps chromium
       - name: Start PrepEd web server
         run: |
-          npm run dev > /tmp/preped-server.log 2>&1 &
+          PREPED_ROOT=dist npm run dev > /tmp/preped-server.log 2>&1 &
           echo $! > /tmp/preped-server.pid
           for i in $(seq 1 30); do
             if curl -fsS http://127.0.0.1:4173/fnp.html >/dev/null; then exit 0; fi
