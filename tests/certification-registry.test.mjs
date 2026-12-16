@@ -53,10 +53,10 @@ test("CMC blueprint allocates 75 scored questions proportionally across its four
   const blueprint = JSON.parse(await readFile(new URL("../data/cmc/blueprint.json", import.meta.url), "utf8"));
   const quotas = allocateDomainQuotas(blueprint.domains, blueprint.exam.scoredItems);
   assert.deepEqual(quotas, {
-    "cardiovascular-conditions": 16,
+    "cardiovascular-conditions": 15,
     "non-cardiovascular-conditions": 16,
     "therapeutic-interventions": 33,
-    "monitoring-and-diagnostics": 10
+    "monitoring-and-diagnostics": 11
   });
 });
 

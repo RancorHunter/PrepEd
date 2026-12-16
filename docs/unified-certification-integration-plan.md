@@ -27,8 +27,8 @@ Deliver one app-driven PrepEd application that supports independent certificatio
 - The registry now defines the two FNP certifications and CMC as independent configurations.
 - CMC has a versioned AACN blueprint configuration and an explicit source-format adapter.
 - CMC adapter preserves source IDs, correct answer, rationale, all three distractor explanations, clinical pearl, references, and evidence-review status.
-- CMC core blueprint counts remain 210 / 210 / 440 / 140. Its 25 supplemental items remain outside the 1,000-item core blueprint denominator.
-- The CMC source batch loader is designed to load 21 source batches (1,025 items) and rejects duplicate IDs or unexpected totals.
+- CMC core blueprint now includes all 1,025 questions, including former supplemental IDs CMC-1001 through CMC-1025. Domain counts are 211 / 216 / 453 / 145; no CMC questions are excluded from the core blueprint.
+- The CMC source batch loader is designed to load 21 source batches (1,025 core blueprint items) and rejects duplicate IDs or unexpected totals.
 - These are integration-layer foundations, not a completed CMC application route or learner-ready release.
 
 ## Implementation sequence

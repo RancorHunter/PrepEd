@@ -1,5 +1,5 @@
 {
-  "blueprintVersion": "AACN CMC Test Plan effective 2026-11-19",
+  "blueprintVersion": "AACN CMC Test Plan effective 2026-11-19; integrated 1,025-question bank",
   "certificationId": "cmc",
   "certificationName": "AACN Cardiac Medicine Certification (CMC)",
   "source": {
@@ -13,18 +13,42 @@
     "durationMinutes": 120
   },
   "domains": [
-    { "id": "cardiovascular-conditions", "label": "I. Cardiovascular Conditions", "scoredItems": 210, "publishedPercent": 21 },
-    { "id": "non-cardiovascular-conditions", "label": "II. Non-Cardiovascular Conditions", "scoredItems": 210, "publishedPercent": 21 },
-    { "id": "therapeutic-interventions", "label": "III. Therapeutic Interventions", "scoredItems": 440, "publishedPercent": 44 },
-    { "id": "monitoring-and-diagnostics", "label": "IV. Monitoring and Diagnostics", "scoredItems": 140, "publishedPercent": 14 }
+    {
+      "id": "cardiovascular-conditions",
+      "label": "I. Cardiovascular Conditions",
+      "scoredItems": 211,
+      "publishedPercent": 20.5853658537
+    },
+    {
+      "id": "non-cardiovascular-conditions",
+      "label": "II. Non-Cardiovascular Conditions",
+      "scoredItems": 216,
+      "publishedPercent": 21.0731707317
+    },
+    {
+      "id": "therapeutic-interventions",
+      "label": "III. Therapeutic Interventions",
+      "scoredItems": 453,
+      "publishedPercent": 44.1951219512
+    },
+    {
+      "id": "monitoring-and-diagnostics",
+      "label": "IV. Monitoring and Diagnostics",
+      "scoredItems": 145,
+      "publishedPercent": 14.1463414634
+    }
   ],
   "questionBank": {
-    "coreQuestions": 1000,
-    "supplementalQuestions": 25,
+    "coreQuestions": 1025,
+    "supplementalQuestions": 0,
     "totalSourceQuestions": 1025,
-    "supplementalIds": "CMC-1001 through CMC-1025",
-    "supplementalExcludedFromBlueprint": true
+    "formerSupplementalIds": "CMC-1001 through CMC-1025",
+    "supplementalExcludedFromBlueprint": false,
+    "allocationNote": "The 25 formerly supplemental questions are included in the core question bank and domain allocation. Domain counts reflect all 1,025 questions."
   },
   "releasePolicy": "Only questions marked release_approved may be used in learner sessions. evidence_based_verified is an editorial evidence-review status, not release approval.",
-  "previewReviewStatuses": ["evidence_based_verified", "release_approved"]
+  "previewReviewStatuses": [
+    "evidence_based_verified",
+    "release_approved"
+  ]
 }

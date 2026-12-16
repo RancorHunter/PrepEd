@@ -5,21 +5,23 @@ CMC Prep is a standalone certification-preparation product inside PrepEd. It is 
 
 ## Governing blueprint
 Use the AACN Cardiac Medicine Certification (CMC) Test Plan effective November 19, 2026:
-- I. Cardiovascular Conditions — 21% (210 of 1,000)
-- II. Non-Cardiovascular Conditions — 21% (210 of 1,000)
-- III. Therapeutic Interventions — 44% (440 of 1,000)
-- IV. Monitoring and Diagnostics — 14% (140 of 1,000)
+- I. Cardiovascular Conditions — 211 questions (20.59% of 1,025)
+- II. Non-Cardiovascular Conditions — 216 questions (21.07% of 1,025)
+- III. Therapeutic Interventions — 453 questions (44.20% of 1,025)
+- IV. Monitoring and Diagnostics — 145 questions (14.15% of 1,025)
+
+The 25 questions formerly labeled supplemental (CMC-1001 through CMC-1025) are included in these counts and are core blueprint questions.
 
 Official test plan: https://www.aacn.org/~/media/aacn-website/certification/get-certified/cmc-test-plan.pdf
 
 AACN states the updated plan applies to exams taken on or after November 19, 2026. Do not substitute older blueprint weights.
 
 ## Bank production
-- Target: 1,000 original questions.
+- Target: 1,025 original questions, including all 25 items previously labeled supplemental.
 - Production batch: 50 questions.
 - Batch allocation should rotate across all four domains while maintaining cumulative targets exactly by completion.
 - Every item: original scenario, four options, one best answer, rationale, rationale for each distractor, clinical pearl, references with publication year and URL, domain and subcategory.
-- Preserve stable sequential IDs CMC-0001 through CMC-1000.
+- Preserve stable sequential IDs CMC-0001 through CMC-1025. All 1,025 IDs are part of the core blueprint; none are excluded as supplemental.
 - Avoid duplicate tested objectives and superficial scenario rewrites.
 
 ## Review states
@@ -38,7 +40,7 @@ No question is to be represented as clinician-reviewed or release-approved solel
 5. Commit the batch and audit report separately from production app integration.
 
 ## Examination configuration
-AACN's handbook describes a 90-question exam, of which 75 are scored and 15 are unscored pretest items, with a two-hour time limit. Use 90 questions / 120 minutes for mock-exam configuration, while explaining that practice allocation is approximate and not a promise of exact scored-item distribution.
+The bank blueprint now includes all 1,025 source questions. AACN's handbook describes a 90-question exam, of which 75 are scored and 15 are unscored pretest items, with a two-hour time limit. Use 90 questions / 120 minutes for mock-exam configuration, while explaining that practice allocation is approximate and not a promise of exact scored-item distribution.
 
 ## First batch
 Batch 001 covers questions 1–50 with the following allocation:
