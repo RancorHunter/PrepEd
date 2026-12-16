@@ -1,3 +1,7 @@
+# Integrated core-bank disposition
+
+The 25 items in this report (CMC-1001 through CMC-1025) were originally authored as a supplemental extension. In the unified PrepEd integration, all 25 are included in the 1,025-question core bank and are eligible for blueprint-based practice according to the official AACN domain weights. The word “supplemental” in this historical report title describes their origin only; they are not excluded from the integrated core bank.
+
 # CMC Supplemental Extension — Questions 1001–1025
 
 **Date:** 2026-12-16  

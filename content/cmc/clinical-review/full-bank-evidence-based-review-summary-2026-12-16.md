@@ -62,8 +62,8 @@ All 21 batch files were fetched from the target branch and parsed. The audit con
 - Every question has four answer options, a valid keyed answer, rationale, distractor explanations, clinical pearl, and at least one reference.
 - No generic placeholder answer options remain.
 - No generic distractor-explanation templates remain in the final pattern audit.
-- The original 1,000-question core domain allocation is unchanged.
-- Batch 21 remains a separate 25-question supplement.
+- The original 1,000-item allocation continues to represent the AACN exam blueprint weights.
+- The 25 questions CMC-1001 through CMC-1025, originally maintained as a supplemental extension, are now included in the integrated 1,025-question core bank. The official exam weights remain 21% / 21% / 44% / 14%.
 
 ## Important content corrections during review
 
@@ -75,7 +75,7 @@ All 21 batch files were fetched from the target branch and parsed. The audit con
 - Batch 9: corrected option-to-rationale mapping errors in CMC-0438, CMC-0439, and CMC-0440.
 - Batch 10: corrected a substantive cross-assignment error between CTEPH and TTP rationales in CMC-0497 and CMC-0498.
 - Batch 12 and 13: replaced generic distractor explanations and remediated multiple topic-mismatched references.
-- Batch 14: replaced placeholder incorrect answer options and generic explanations with 150 clinically relevant distractors and item-specific explanations; rewrote the main rationales.
+- Batch 14: replaced placeholder incorrect answer options and generic explanations with 150 clinically relevant distractors and item-specific explanations; rewrote the main rationales. A subsequent integration pass also corrected CMC-0663's mismatched answer key, duplicate option wording, and incomplete distractor explanations.
 - Batch 15–20: corrected remaining generic distractor explanations, source mismatches, and individual clinical-content errors, including CMC-0893's mislabeled variceal-bleeding item.
 - Batch 21: completed evidence-based review and updated the LDL/PCSK9 reference to the 2026 multisociety dyslipidemia guideline.
 
@@ -83,6 +83,8 @@ All 21 batch files were fetched from the target branch and parsed. The audit con
 
 Detailed reports are stored under `content/cmc/clinical-review/` as `batch-001-evidence-based-review-2026-12-15.md` and `batch-002` through `batch-020-evidence-based-review-2026-12-16.md`. The supplemental report is `supplemental-extension-questions-1001-1025-2026-12-16.md`.
 
-## Remaining work outside this review
+## Integration follow-up — 2026-12-16
 
-Evidence-based question verification is complete. This report does not claim that the separate application engine, scoring, persistence, mock exams, UI, or end-to-end test workflows have been validated. Those remain a distinct application QA phase.
+All 1,025 questions, including the former supplemental IDs CMC-1001 through CMC-1025, are included in the integrated core bank. CMC-0663 received a further answer-key and distractor correction during adapter integration; see the Batch 14 follow-up note above.
+
+The shared application engine, CMC adapter, scoring, persistence, mock exams, UI, and browser workflows were subsequently validated in CI run 1232 on commit 315530ed942486668ca6fa7a5e69ac6005fbd4ee. The run passed 90 Node tests and the Chromium end-to-end regression. This validates application behavior; question release status remains controlled separately by `release_approved`.

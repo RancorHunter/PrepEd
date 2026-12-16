@@ -13,3 +13,14 @@ Systemic vasculitis/coronary aneurysm, septic coronary embolism, aortic intramur
 Fetched back and verified 50 records, CMC-0651–CMC-0700; all 50 have four meaningful options, specific distractor explanations, and `clinicalReviewStatus: evidence_based_verified`. No placeholder options remain.
 
 **Batch 14 is closed.**
+
+## Post-audit integration correction — CMC-0663
+
+During runtime normalization, a second pass identified an inconsistency in CMC-0663 that the original batch audit had not caught: the stored answer key pointed to the option describing a fall in ETCO2, while the stem and rationale described a sustained abrupt rise suggesting ROSC; options A and C also duplicated the ROSC answer. The integrated question was corrected:
+
+- Correct answer: A, Return of spontaneous circulation.
+- Option C was changed to an immediate need to increase ventilation rate.
+- The B, C, and D distractors now each have a distinct explanation.
+- The rationale and clinical pearl clarify that an abrupt sustained ETCO2 increase may indicate ROSC, but rhythm and pulse confirmation are required.
+
+Evidence checked: 2025 AHA Guidelines for CPR and ECC, Part 9: Adult Advanced Life Support. The AHA describes ETCO2 as a surrogate for cardiac output and reports that an abrupt increase is associated with ROSC; it does not establish one absolute ETCO2 cutoff. The corrected question retains `evidence_based_verified` status.
