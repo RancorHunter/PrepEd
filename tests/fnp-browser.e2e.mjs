@@ -58,6 +58,35 @@ async function resetSession(targetPage){
   await targetPage.locator("#questionArea.active").waitFor({state:"detached"});
 }
 
+async function completeMockExam(targetPage,answerIndex,expectedScored){
+  const total=Number((await targetPage.locator("#position").textContent()).split("/")[1]?.trim());
+  assert.ok(total>expectedScored,"mock exam includes scored and simulated-pretest items");
+  let scored=0,pretest=0,wrongUsed=false;
+  const startingAttempts=Number(await targetPage.locator("#attemptCount").textContent());
+  for(let index=0;index<total;index++){
+    const isPretest=(await targetPage.locator("#modePill").textContent()).includes("SIMULATED PRETEST");
+    if(isPretest)pretest++;else scored++;
+    const intentionallyWrong=!isPretest&&!wrongUsed;
+    const heading=await answerCurrent(targetPage,answerIndex,{wrong:intentionallyWrong});
+    if(intentionallyWrong){assert.match(heading,/Not quite/);wrongUsed=true;}
+    else assert.equal(heading,"Correct");
+    await targetPage.locator("#next").click();
+    if(index===total-1)await targetPage.locator("#results.show").waitFor();
+  }
+  assert.equal(scored,expectedScored,"the full mock contains the blueprint's scored-item count");
+  assert.ok(pretest>0,"simulated-pretest items are present");
+  assert.ok(wrongUsed,"one scored response was deliberately incorrect");
+  const expectedPercent=Math.round((expectedScored-1)/expectedScored*1000)/10;
+  const summary=await targetPage.locator("#resultSummary").textContent();
+  assert.match(summary,new RegExp("^"+(expectedScored-1)+" correct · 1 incorrect or unanswered · "+expectedPercent+"% across "+expectedScored+" scored questions"));
+  assert.equal(Number(await targetPage.locator("#attemptCount").textContent()),startingAttempts+expectedScored,
+    "only scored mock items are written to learner progress; simulated-pretest items are excluded");
+  assert.equal(await targetPage.locator("#examSelect").isDisabled(),false,"certification unlocks after mock completion");
+  const stored=await targetPage.evaluate(()=>JSON.parse(localStorage.getItem("preped:fnp:v1:progress")||'{"attempts":[]}'));
+  assert.equal(stored.attempts.length,startingAttempts+expectedScored,"every scored mock response is persisted");
+  return {total,scored,pretest,summary};
+}
+
 try{
   await page.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
   await page.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
@@ -155,15 +184,33 @@ try{
   await completeSession(page,answerIndex);
   await resetSession(page);
 
-  // ANCC mock exam uses its 175-question blueprint and locks certification during the exam.
-  await page.locator("#examSelect").selectOption("ancc-fnp-bc");
-  await page.locator('[data-mode="mock"]').click();
-  await page.waitForFunction(()=>document.querySelector("#position")?.textContent==="1 / 175");
-  assert.match(await page.locator("#timer").textContent(),/210:00/);
-  assert.equal(await page.locator("#examSelect").isDisabled(),true,"certification is locked during an active mock exam");
+  // Close the original page and reopen the local app in the same browser profile.
   await page.close();
+  const reopened=await context.newPage();
+  await reopened.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
+  await reopened.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
+  assert.equal(await reopened.locator("#attemptCount").textContent(),"10","progress survives closing and reopening the app page");
+  assert.equal(await reopened.locator("#accuracy").textContent(),"90%","saved score accuracy is restored after reopening");
+  assert.equal(await reopened.locator("#missedCount").textContent(),"1","missed-question state is restored after reopening");
+  await reopened.close();
 
-  // AANPCB mock exam uses its 150-item blueprint and 180-minute duration.
+  // ANCC: complete all 175 items, verify 150 scored + 25 simulated pretest,
+  // one intentionally incorrect scored response, exact score, and persisted progress.
+  const anccMock=await context.newPage();
+  await anccMock.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
+  await anccMock.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
+  await anccMock.locator("#examSelect").selectOption("ancc-fnp-bc");
+  await anccMock.locator('[data-mode="mock"]').click();
+  await anccMock.waitForFunction(()=>document.querySelector("#position")?.textContent==="1 / 175");
+  assert.match(await anccMock.locator("#timer").textContent(),/210:00/);
+  assert.equal(await anccMock.locator("#examSelect").isDisabled(),true,"ANCC certification is locked during an active mock exam");
+  const anccResult=await completeMockExam(anccMock,answerIndex,150);
+  assert.equal(anccResult.total,175);
+  assert.equal(anccResult.pretest,25);
+  await anccMock.close();
+
+  // AANPCB: complete all 150 items, verify 135 scored + 15 simulated pretest,
+  // one intentionally incorrect scored response, exact score, and persisted progress.
   const aanMock=await context.newPage();
   await aanMock.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
   await aanMock.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
@@ -172,6 +219,9 @@ try{
   await aanMock.waitForFunction(()=>document.querySelector("#position")?.textContent==="1 / 150");
   assert.match(await aanMock.locator("#timer").textContent(),/180:00/);
   assert.equal(await aanMock.locator("#examSelect").isDisabled(),true,"AANPCB certification is locked during an active mock exam");
+  const aanResult=await completeMockExam(aanMock,answerIndex,135);
+  assert.equal(aanResult.total,150);
+  assert.equal(aanResult.pretest,15);
   await aanMock.close();
 
   // Mobile layout remains usable without horizontal overflow.
