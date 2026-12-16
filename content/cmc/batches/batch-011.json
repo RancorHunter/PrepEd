@@ -347,23 +347,27 @@
     {
       "id": "CMC-0514",
       "domain": "II. Non-Cardiovascular Conditions",
-      "subcategory": "Myasthenic crisis",
-      "stem": "A patient with myasthenia gravis develops weak cough, dysphagia, pooling secretions, and declining vital capacity. What is the immediate concern?",
+      "subcategory": "Impending ventilatory failure in a cardiac ICU patient with myasthenic crisis",
+      "stem": "A patient with myasthenia gravis admitted for acute decompensated heart failure develops dysphagia, a weak cough, pooling secretions, and a rapidly declining forced vital capacity. Which action is most appropriate?",
       "options": {
-        "A": "Impending ventilatory failure",
-        "B": "Acute coronary occlusion",
-        "C": "Nephrotic syndrome",
-        "D": "Periodic paralysis"
+        "A": "Arrange early controlled airway management and ICU ventilatory support",
+        "B": "Wait for oxygen saturation to fall below 90%",
+        "C": "Give magnesium for neuromuscular weakness",
+        "D": "Continue oral intake to maintain strength"
       },
       "correctAnswer": "A",
-      "rationale": "Bulbar weakness and declining respiratory mechanics indicate impending crisis with aspiration and ventilatory failure risk.",
-      "distractorRationales": "B: Does not explain progressive bulbar weakness. C: Unrelated. D: Does not cause this bulbar pattern.",
-      "clinicalPearl": "Trend vital capacity and inspiratory force; oxygen saturation alone may not reveal impending failure.",
+      "rationale": "Bulbar dysfunction and declining respiratory mechanics signal impending ventilatory failure; pulse oximetry may remain reassuring until late. Plan airway support early and coordinate treatment of the myasthenic crisis.",
+      "distractorRationales": {
+        "B": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario.",
+        "C": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario.",
+        "D": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario."
+      },
+      "clinicalPearl": "Oxygen saturation alone is not a reliable early marker of neuromuscular ventilatory failure.",
       "references": [
         {
-          "title": "International Consensus Guidance for Myasthenia Gravis",
-          "url": "https://n.neurology.org/content/87/4/419",
-          "year": 2016
+          "title": "2024 International Consensus Guidance for Management of Myasthenia Gravis",
+          "url": "https://www.neurology.org/doi/10.1212/WNL.0000000000209324",
+          "year": 2024
         }
       ],
       "clinicalReviewStatus": "draft_needs_independent_clinical_review",
@@ -372,21 +376,25 @@
     {
       "id": "CMC-0515",
       "domain": "II. Non-Cardiovascular Conditions",
-      "subcategory": "Guillain-Barre dysautonomia",
-      "stem": "A patient with Guillain-Barre syndrome develops episodic severe hypertension alternating with hypotension and marked heart-rate variability. What complication is likely?",
+      "subcategory": "Autonomic instability and arrhythmia monitoring in Guillain-Barré syndrome",
+      "stem": "A patient with Guillain-Barré syndrome in a cardiac ICU has alternating severe hypertension and hypotension with episodic bradycardia. Which monitoring strategy is most appropriate?",
       "options": {
-        "A": "Autonomic dysfunction",
-        "B": "Adrenal adenoma",
-        "C": "Vestibular neuritis",
-        "D": "Venous insufficiency"
+        "A": "Continuous ECG and close or invasive hemodynamic monitoring in a high-acuity setting",
+        "B": "Intermittent vital signs every eight hours",
+        "C": "Routine outpatient Holter monitoring",
+        "D": "Treat each hypertensive episode with an unmonitored long-acting vasodilator"
       },
       "correctAnswer": "A",
-      "rationale": "GBS can involve autonomic nerves, causing labile pressure, arrhythmias, and potentially life-threatening instability.",
-      "distractorRationales": "B: Does not explain acute autonomic lability. C: Causes vertigo. D: Unrelated.",
-      "clinicalPearl": "Severe GBS warrants continuous cardiac and hemodynamic monitoring.",
+      "rationale": "Autonomic dysfunction in severe Guillain-Barré syndrome can cause abrupt blood-pressure swings and life-threatening brady- or tachyarrhythmias. Continuous rhythm and hemodynamic monitoring permits prompt recognition and treatment.",
+      "distractorRationales": {
+        "B": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario.",
+        "C": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario.",
+        "D": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario."
+      },
+      "clinicalPearl": "Avoid reflexively treating isolated pressure readings without accounting for rapidly changing autonomic tone.",
       "references": [
         {
-          "title": "EAN/PNS Guillain-Barre Syndrome Guideline",
+          "title": "EAN/PNS Guideline on Diagnosis and Treatment of Guillain-Barré Syndrome",
           "url": "https://onlinelibrary.wiley.com/doi/10.1111/ene.16073",
           "year": 2023
         }
@@ -447,23 +455,27 @@
     {
       "id": "CMC-0518",
       "domain": "II. Non-Cardiovascular Conditions",
-      "subcategory": "Febrile neutropenia",
-      "stem": "A chemotherapy patient has ANC 300/µL and a single oral temperature of 38.4°C. The patient is stable. What is the appropriate response?",
+      "subcategory": "Sepsis resuscitation in febrile neutropenia with cardiac dysfunction",
+      "stem": "A patient receiving chemotherapy presents with fever, ANC 300/µL, hypotension, and known LVEF 25%. After cultures are obtained, which initial management principle is most appropriate?",
       "options": {
-        "A": "Prompt empiric antipseudomonal antibiotics",
-        "B": "Antipyretics and reassessment in 48 hours",
-        "C": "Antifungal monotherapy",
-        "D": "Wait for positive cultures"
+        "A": "Give prompt empiric antipseudomonal antibiotics and reassessed, individualized crystalloid resuscitation with early vasopressors if needed",
+        "B": "Delay antibiotics until cultures identify an organism",
+        "C": "Avoid all fluid and vasopressor therapy because the patient has HFrEF",
+        "D": "Use prophylactic antifungal monotherapy as the only initial treatment"
       },
       "correctAnswer": "A",
-      "rationale": "Fever with severe neutropenia requires rapid evaluation and prompt empiric broad-spectrum antibacterial therapy.",
-      "distractorRationales": "B: Delay risks sepsis. C: Does not cover likely bacterial pathogens. D: Antibiotics should not await culture positivity.",
-      "clinicalPearl": "Obtain cultures promptly but do not delay empiric antibiotics.",
+      "rationale": "Febrile neutropenia with hypotension is a time-critical sepsis emergency. Broad-spectrum antibiotics should be prompt; fluid resuscitation must be individualized with frequent reassessment in severe LV dysfunction, and vasopressors are appropriate when hypotension persists.",
+      "distractorRationales": {
+        "B": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario.",
+        "C": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario.",
+        "D": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario."
+      },
+      "clinicalPearl": "Do not withhold sepsis treatment because of heart failure; titrate resuscitation to perfusion and congestion.",
       "references": [
         {
-          "title": "ASCO/IDSA Febrile Neutropenia Guideline",
-          "url": "https://ascopubs.org/doi/10.1200/JCO.2017.77.6211",
-          "year": 2018
+          "title": "Surviving Sepsis Campaign International Guidelines 2021",
+          "url": "https://doi.org/10.1007/s00134-021-06506-y",
+          "year": 2021
         }
       ],
       "clinicalReviewStatus": "draft_needs_independent_clinical_review",
@@ -497,22 +509,26 @@
     {
       "id": "CMC-0520",
       "domain": "II. Non-Cardiovascular Conditions",
-      "subcategory": "Fulminant C. difficile infection",
-      "stem": "A hospitalized patient after antibiotics develops diarrhea, abdominal distention, hypotension, leukocytosis, and colonic dilation. What is most concerning?",
+      "subcategory": "Septic shock from fulminant C. difficile in a patient with heart failure",
+      "stem": "A patient with HFrEF develops fulminant C. difficile colitis, hypotension, rising lactate, and colonic dilation. Which approach best balances immediate priorities?",
       "options": {
-        "A": "Fulminant C. difficile infection with toxic megacolon",
-        "B": "Lactose intolerance",
-        "C": "Irritable bowel syndrome",
-        "D": "Pancreatic insufficiency"
+        "A": "Start guideline-directed fulminant C. difficile therapy, obtain urgent surgical input, and resuscitate shock with frequent perfusion and congestion reassessment",
+        "B": "Restrict all fluids and defer antibiotics until stool culture returns",
+        "C": "Treat with antidiarrheals and observe",
+        "D": "Give a large fixed fluid volume without reassessment and delay vasopressors"
       },
       "correctAnswer": "A",
-      "rationale": "Hypotension and colonic dilation in suspected C. difficile indicate fulminant disease and possible toxic megacolon.",
-      "distractorRationales": "B: Does not cause shock. C: Does not cause systemic toxicity. D: Causes malabsorption, not toxic colitis.",
-      "clinicalPearl": "Fulminant C. difficile requires prompt treatment and early surgical consultation when complications are suspected.",
+      "rationale": "Fulminant infection with shock requires immediate antimicrobial therapy and early surgical evaluation. In HFrEF, resuscitation should be guided by repeated assessment rather than withholding fluids or administering an unmonitored fixed volume.",
+      "distractorRationales": {
+        "B": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario.",
+        "C": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario.",
+        "D": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario."
+      },
+      "clinicalPearl": "Shock treatment and prevention of pulmonary edema must proceed together; reassess frequently.",
       "references": [
         {
-          "title": "IDSA/SHEA C. difficile Focused Update",
-          "url": "https://academic.oup.com/cid/article/73/5/e1029/6298219",
+          "title": "IDSA/SHEA Clinical Practice Guidelines for Clostridioides difficile Infection",
+          "url": "https://www.idsociety.org/practice-guideline/clostridioides-difficile-2021-focused-update/",
           "year": 2021
         }
       ],
@@ -522,21 +538,25 @@
     {
       "id": "CMC-0521",
       "domain": "II. Non-Cardiovascular Conditions",
-      "subcategory": "Heat stroke",
-      "stem": "A worker collapses in extreme heat. Core temperature is 40.6°C, with confusion and ataxia. Which diagnosis is most likely?",
+      "subcategory": "Heat stroke with cardiovascular instability",
+      "stem": "A patient with exertional heat stroke arrives confused, core temperature 40.5°C, hypotensive, and in atrial fibrillation with rapid ventricular response. Which intervention should not be delayed?",
       "options": {
-        "A": "Heat stroke",
-        "B": "Heat cramps",
-        "C": "Mild heat exhaustion",
-        "D": "Hypothermia"
+        "A": "Immediate active whole-body cooling while supporting airway, circulation, and rhythm",
+        "B": "Wait for confirmatory laboratory testing before cooling",
+        "C": "Use antipyretics as the primary cooling method",
+        "D": "Apply ice only to the hands and feet and observe"
       },
       "correctAnswer": "A",
-      "rationale": "Heat stroke is severe heat illness with CNS dysfunction and usually marked hyperthermia; rapid cooling is lifesaving.",
-      "distractorRationales": "B: Does not cause altered mental status. C: CNS dysfunction distinguishes heat stroke. D: Temperature is elevated.",
-      "clinicalPearl": "Begin rapid whole-body cooling immediately; do not wait for laboratory confirmation.",
+      "rationale": "Heat stroke is a time-critical hyperthermic emergency; rapid active cooling reduces ongoing cellular injury. Simultaneously support circulation and evaluate/treat dysrhythmia and electrolyte abnormalities.",
+      "distractorRationales": {
+        "B": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario.",
+        "C": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario.",
+        "D": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario."
+      },
+      "clinicalPearl": "Cooling is the definitive immediate intervention; antipyretics do not adequately treat heat-stroke hyperthermia.",
       "references": [
         {
-          "title": "Wilderness Medical Society Heat Illness Guideline",
+          "title": "Wilderness Medical Society Clinical Practice Guidelines for the Prevention and Treatment of Heat Illness",
           "url": "https://www.wemjournal.org/article/S1080-6032(18)30054-8/fulltext",
           "year": 2019
         }
@@ -796,22 +816,26 @@
     },
     {
       "id": "CMC-0532",
-      "domain": "III. Therapeutic Interventions",
-      "subcategory": "Ethylene glycol poisoning",
-      "stem": "A patient has high-anion-gap acidosis, AKI, and calcium oxalate crystals after ingesting an unknown liquid. Which medication blocks toxic alcohol metabolism?",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Toxic alcohol poisoning with severe acidosis and dysrhythmia risk",
+      "stem": "A critically ill patient has suspected ethylene glycol ingestion, pH 7.08, high-anion-gap metabolic acidosis, acute kidney injury, and ventricular ectopy. Which management principle is most appropriate?",
       "options": {
-        "A": "Fomepizole",
-        "B": "Naloxone",
-        "C": "Atropine",
-        "D": "Digoxin immune Fab"
+        "A": "Start fomepizole promptly, correct life-threatening physiologic derangements, and obtain urgent toxicology/nephrology assessment for hemodialysis",
+        "B": "Wait for the ethylene glycol level before initiating antidotal therapy",
+        "C": "Treat the acidosis with bicarbonate alone and ignore the toxic exposure",
+        "D": "Give ethanol without monitoring or specialist input"
       },
       "correctAnswer": "A",
-      "rationale": "Fomepizole inhibits alcohol dehydrogenase and limits formation of toxic metabolites; dialysis may be needed based on severity.",
-      "distractorRationales": "B: Reverses opioids. C: Treats muscarinic toxicity. D: Treats digoxin toxicity.",
-      "clinicalPearl": "Treat suspected toxic alcohol ingestion promptly; do not wait for confirmatory levels when suspicion is high.",
+      "rationale": "Fomepizole blocks alcohol dehydrogenase and limits toxic metabolite formation. Severe acidosis, kidney injury, and clinical instability warrant urgent assessment for extracorporeal treatment; correct associated electrolyte and rhythm threats.",
+      "distractorRationales": {
+        "B": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario.",
+        "C": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario.",
+        "D": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario."
+      },
+      "clinicalPearl": "Do not delay antidote when suspicion is high; dialysis decisions depend on severity and current EXTRIP criteria.",
       "references": [
         {
-          "title": "EXTRIP Ethylene Glycol Recommendations",
+          "title": "EXTRIP Workgroup Recommendations: Ethylene Glycol Poisoning",
           "url": "https://www.extrip-workgroup.org/ethylene-glycol",
           "year": 2023
         }
@@ -822,23 +846,27 @@
     {
       "id": "CMC-0533",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Acetaminophen toxicity",
-      "stem": "A patient presents after acetaminophen ingestion with a serum concentration above the treatment line on the nomogram. Which antidote is indicated?",
+      "subcategory": "Life-threatening anticoagulant-associated bleeding in a cardiac patient",
+      "stem": "A patient taking warfarin for a mechanical mitral valve develops hemodynamically significant gastrointestinal bleeding. INR is 6.8. Which immediate reversal strategy is generally indicated while definitive hemorrhage control is arranged?",
       "options": {
-        "A": "N-acetylcysteine",
-        "B": "Pralidoxime",
-        "C": "Methylene blue",
-        "D": "Flumazenil"
+        "A": "Four-factor prothrombin complex concentrate with intravenous vitamin K",
+        "B": "Fresh frozen plasma only after waiting for repeat INR tomorrow",
+        "C": "Protamine sulfate",
+        "D": "Vitamin K by mouth as the sole treatment for life-threatening bleeding"
       },
       "correctAnswer": "A",
-      "rationale": "NAC replenishes glutathione and enhances detoxification of NAPQI; it is most effective early but remains indicated in appropriate late presentations.",
-      "distractorRationales": "B: Organophosphate antidote. C: Methemoglobinemia therapy. D: Benzodiazepine antagonist.",
-      "clinicalPearl": "Do not delay NAC when history, timing, or laboratory findings indicate treatment; consult poison control for complex cases.",
+      "rationale": "For life-threatening warfarin-associated bleeding, rapid reversal with four-factor PCC plus IV vitamin K is generally recommended. The mechanical valve creates a subsequent thrombosis-risk problem requiring coordinated specialist planning after hemostasis.",
+      "distractorRationales": {
+        "B": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario.",
+        "C": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario.",
+        "D": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario."
+      },
+      "clinicalPearl": "Separate immediate hemorrhage control from the later decision about when and how to resume anticoagulation.",
       "references": [
         {
-          "title": "ACMT Position Statements on Acetaminophen Toxicity",
-          "url": "https://www.acmt.net/position-statements/",
-          "year": 2023
+          "title": "2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2020.04.053",
+          "year": 2020
         }
       ],
       "clinicalReviewStatus": "draft_needs_independent_clinical_review",
@@ -922,22 +950,26 @@
     {
       "id": "CMC-0537",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Temperature management after traumatic brain injury",
-      "stem": "A patient with severe TBI develops fever and intracranial hypertension. Which temperature strategy is most appropriate?",
+      "subcategory": "Targeted temperature control after cardiac arrest",
+      "stem": "A comatose adult remains unresponsive after return of spontaneous circulation following out-of-hospital cardiac arrest. Which temperature-management strategy is appropriate?",
       "options": {
-        "A": "Prevent fever and maintain normothermia",
-        "B": "Profound hypothermia for every patient",
-        "C": "Allow fever to reduce metabolism",
-        "D": "Treat only if patient reports chills"
+        "A": "Use a deliberate protocolized temperature-control strategy and prevent fever, selecting a target within the recommended range",
+        "B": "Allow uncontrolled fever unless the patient shivers",
+        "C": "Induce profound hypothermia in every patient regardless of context",
+        "D": "Stop temperature monitoring after ROSC"
       },
       "correctAnswer": "A",
-      "rationale": "Fever can worsen secondary brain injury; active temperature monitoring and fever prevention are important. Routine prophylactic hypothermia is not universal standard.",
-      "distractorRationales": "B: No universal benefit and potential harms. C: Fever increases metabolic demand. D: Sedated patients cannot reliably report symptoms.",
-      "clinicalPearl": "Temperature management is individualized and prioritizes prevention of fever and secondary insults.",
+      "rationale": "Post-arrest care includes protocolized temperature control and active fever prevention in adults who remain unresponsive after ROSC. A controlled target is selected within the evidence-based range and maintained according to protocol.",
+      "distractorRationales": {
+        "B": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario.",
+        "C": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario.",
+        "D": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario."
+      },
+      "clinicalPearl": "Avoid fever after cardiac arrest; temperature control is part of comprehensive post-arrest care.",
       "references": [
         {
-          "title": "ELSO Adult Respiratory Failure Guidelines",
-          "url": "https://www.elso.org/ecmo-resources/elso-ecmo-guidelines.aspx",
+          "title": "2023 AHA Focused Update on Adult Advanced Cardiovascular Life Support",
+          "url": "https://doi.org/10.1161/CIR.0000000000001194",
           "year": 2023
         }
       ],
