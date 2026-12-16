@@ -372,27 +372,27 @@
     {
       "id": "CMC-0913",
       "domain": "II. Non-Cardiovascular Conditions",
-      "subcategory": "Porphyria medication safety during ACS",
-      "stem": "A patient with acute coronary syndrome has a history of acute hepatic porphyria. Which medication-safety approach is most appropriate?",
+      "subcategory": "Antithrombotic management after PCI in a patient with major bleeding risk",
+      "stem": "A patient with atrial fibrillation undergoes PCI for acute coronary syndrome and has a recent major gastrointestinal bleed. Which strategy best limits bleeding while protecting the stent?",
       "options": {
-        "A": "Check each proposed medication against a current porphyria drug-safety database while ensuring essential ACS treatment is not delayed",
-        "B": "Withhold all antiplatelet therapy automatically",
-        "C": "Assume every medication is safe",
-        "D": "Use prolonged fasting to prevent an attack"
+        "A": "Use the shortest guideline-supported duration of triple therapy, then transition to oral anticoagulant plus a P2Y12 inhibitor according to ischemic and bleeding risk",
+        "B": "Continue indefinite triple therapy in every patient",
+        "C": "Stop all antithrombotic therapy immediately after PCI",
+        "D": "Use oral anticoagulant alone from the day of PCI in every patient"
       },
       "correctAnswer": "A",
-      "rationale": "Verify medication safety individually; some drugs precipitate attacks, but time-critical ACS treatment should not be reflexively withheld.",
+      "rationale": "Patients who require oral anticoagulation after PCI generally need individualized antithrombotic therapy. Minimizing triple-therapy duration reduces bleeding while preserving early stent protection; regimen and duration depend on ischemic and bleeding risk.",
       "distractorRationales": {
-        "B": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk.",
-        "C": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk.",
-        "D": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk."
+        "B": "This is not appropriate because it delays or omits the immediate evidence-based diagnostic or treatment step.",
+        "C": "This is not appropriate because it risks harm or does not address the acute clinical priority.",
+        "D": "This is not appropriate because it is not supported by the clinical presentation and may delay definitive care."
       },
-      "clinicalPearl": "Reconcile drug safety without delaying emergency cardiac care.",
+      "clinicalPearl": "Reassess both stent-thrombosis and bleeding risk; avoid routine prolonged triple therapy.",
       "references": [
         {
-          "title": "American Porphyria Foundation Drug Database",
-          "url": "https://porphyriafoundation.org/drug-database/",
-          "year": 2024
+          "title": "2020 ACC Expert Consensus Pathway for Anticoagulant and Antiplatelet Therapy",
+          "url": "https://doi.org/10.1161/CIR.0000000000000969",
+          "year": 2021
         }
       ],
       "authoringStatus": "complete_draft",
@@ -431,27 +431,27 @@
     {
       "id": "CMC-0915",
       "domain": "II. Non-Cardiovascular Conditions",
-      "subcategory": "Hyperthermia and dysrhythmia in medication toxicity",
-      "stem": "A critically ill patient develops hyperthermia, autonomic instability, and wide-complex tachycardia after a suspected medication interaction. What is the immediate priority?",
+      "subcategory": "Post-cardiac-arrest seizure management",
+      "stem": "A comatose patient after cardiac arrest develops intermittent myoclonic movements. Which approach is most appropriate?",
       "options": {
-        "A": "Stop suspected agents, stabilize airway and circulation, cool actively, and treat the dysrhythmia using monitored resuscitation protocols",
-        "B": "Continue suspected agents pending confirmatory testing",
-        "C": "Use physical restraints as definitive treatment",
-        "D": "Give an unmonitored beta-blocker without identifying the rhythm"
+        "A": "Obtain EEG to assess for electrographic seizures and treat documented seizures while continuing protocolized post-arrest care",
+        "B": "Assume all myoclonus proves a uniformly poor neurologic prognosis",
+        "C": "Give prophylactic antiseizure medication to every post-arrest patient without assessment",
+        "D": "Withdraw life support based on myoclonus alone"
       },
       "correctAnswer": "A",
-      "rationale": "Medication-related hyperthermic syndromes can cause severe autonomic instability and dysrhythmias. Stabilization, drug withdrawal, cooling, and rhythm-specific treatment take priority.",
+      "rationale": "Post-arrest myoclonus may or may not correlate with electrographic seizures or prognosis. EEG helps identify treatable seizures; neurologic prognostication should be multimodal and delayed until confounders are addressed.",
       "distractorRationales": {
-        "B": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk.",
-        "C": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk.",
-        "D": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk."
+        "B": "This is not appropriate because it delays or omits the immediate evidence-based diagnostic or treatment step.",
+        "C": "This is not appropriate because it risks harm or does not address the acute clinical priority.",
+        "D": "This is not appropriate because it is not supported by the clinical presentation and may delay definitive care."
       },
-      "clinicalPearl": "Treat the unstable rhythm and hyperthermia while clarifying the toxidrome.",
+      "clinicalPearl": "Do not use early myoclonus alone to determine neurologic prognosis.",
       "references": [
         {
-          "title": "AHA Adult Tachycardia With a Pulse Algorithm",
-          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines",
-          "year": 2020
+          "title": "AHA Focused Update on Adult Advanced Cardiovascular Life Support",
+          "url": "https://doi.org/10.1161/CIR.0000000000001194",
+          "year": 2023
         }
       ],
       "authoringStatus": "complete_draft",
@@ -490,25 +490,25 @@
     {
       "id": "CMC-0917",
       "domain": "II. Non-Cardiovascular Conditions",
-      "subcategory": "Electrolyte-related ileus and dysrhythmia risk",
-      "stem": "A postoperative cardiac patient on loop diuretics develops colonic dilation without obstruction. Potassium is 2.7 mmol/L and magnesium 1.4 mg/dL. What is most appropriate?",
+      "subcategory": "Acquired long-QT syndrome and torsades prevention",
+      "stem": "A patient receiving loop diuretics has potassium 2.7 mmol/L, magnesium 1.3 mg/dL, QTc 560 ms, and frequent ventricular ectopy. Which intervention is most appropriate?",
       "options": {
-        "A": "Replace potassium and magnesium, review contributing medications, and monitor ECG and bowel function",
-        "B": "Give additional loop diuretic",
-        "C": "Start antidiarrheal therapy",
-        "D": "Ignore the abnormalities because bowel dilation is noncardiac"
+        "A": "Promptly replace potassium and magnesium, review QT-prolonging medications, and maintain continuous ECG monitoring",
+        "B": "Continue the diuretic and wait for torsades to occur",
+        "C": "Give a QT-prolonging antiemetic",
+        "D": "Treat with anticoagulation"
       },
       "correctAnswer": "A",
-      "rationale": "Hypokalemia and hypomagnesemia can contribute to ileus and ventricular dysrhythmia. Repletion with ECG and laboratory reassessment addresses both risks.",
+      "rationale": "Hypokalemia and hypomagnesemia increase risk of torsades in acquired long-QT syndrome. Correct electrolytes, remove contributing medications, and monitor continuously.",
       "distractorRationales": {
-        "B": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk.",
-        "C": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk.",
-        "D": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk."
+        "B": "This is not appropriate because it delays or omits the immediate evidence-based diagnostic or treatment step.",
+        "C": "This is not appropriate because it risks harm or does not address the acute clinical priority.",
+        "D": "This is not appropriate because it is not supported by the clinical presentation and may delay definitive care."
       },
-      "clinicalPearl": "Electrolyte abnormalities can cause simultaneous gastrointestinal and cardiac complications.",
+      "clinicalPearl": "Correct potassium and magnesium and remove avoidable QT-prolonging exposures.",
       "references": [
         {
-          "title": "AHA Statement on Prevention of Torsade de Pointes",
+          "title": "AHA Statement on Prevention of Torsade de Pointes in Hospital Settings",
           "url": "https://doi.org/10.1161/CIRCULATIONAHA.109.192704",
           "year": 2010
         }
@@ -637,27 +637,27 @@
     {
       "id": "CMC-0922",
       "domain": "II. Non-Cardiovascular Conditions",
-      "subcategory": "Sepsis with neurologic compromise and spinal infection",
-      "stem": "A bacteremic patient develops severe back pain, leg weakness, and urinary retention. Which action best addresses the immediate threat?",
+      "subcategory": "Acute ischemic stroke with anticoagulant exposure",
+      "stem": "A patient taking apixaban develops sudden hemiparesis and neglect. Which immediate action is appropriate?",
       "options": {
-        "A": "Obtain urgent spinal MRI and specialist assessment while continuing sepsis stabilization and antimicrobial therapy",
-        "B": "Arrange routine outpatient imaging",
-        "C": "Perform lumbar puncture before imaging despite focal deficits",
-        "D": "Attribute symptoms to deconditioning"
+        "A": "Activate the stroke pathway, establish last-dose and renal-function history, and obtain urgent brain and vascular imaging before reperfusion decisions",
+        "B": "Give thrombolytic therapy before imaging",
+        "C": "Administer heparin to prevent clot propagation",
+        "D": "Wait for an apixaban-calibrated level before obtaining brain imaging"
       },
       "correctAnswer": "A",
-      "rationale": "Spinal epidural infection can cause irreversible neurologic injury and coexist with sepsis. Urgent MRI and specialist evaluation are needed while treating systemic infection.",
+      "rationale": "Acute focal deficits require immediate imaging. Anticoagulant exposure and timing affect reperfusion eligibility, but should not delay stroke activation and diagnostic imaging.",
       "distractorRationales": {
-        "B": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk.",
-        "C": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk.",
-        "D": "This choice does not address the immediate CMC-level priority and may delay stabilization or introduce avoidable risk."
+        "B": "This is not appropriate because it delays or omits the immediate evidence-based diagnostic or treatment step.",
+        "C": "This is not appropriate because it risks harm or does not address the acute clinical priority.",
+        "D": "This is not appropriate because it is not supported by the clinical presentation and may delay definitive care."
       },
-      "clinicalPearl": "Neurologic red flags in bacteremia require urgent imaging and source evaluation.",
+      "clinicalPearl": "Determine anticoagulant exposure in parallel with urgent imaging; do not delay the stroke pathway.",
       "references": [
         {
-          "title": "IDSA Native Vertebral Osteomyelitis Guideline",
-          "url": "https://www.idsociety.org/practice-guideline/vertebral-osteomyelitis/",
-          "year": 2015
+          "title": "AHA/ASA Acute Ischemic Stroke Guideline",
+          "url": "https://doi.org/10.1161/STR.0000000000000211",
+          "year": 2019
         }
       ],
       "authoringStatus": "complete_draft",
