@@ -113,7 +113,7 @@ function startPreset(preset){
 }
 
 function saveActiveSession(){
-  if(!state.session.length)return;
+  if(!state.session.length||!$("questionArea").classList.contains("active")||$("results").classList.contains("show"))return;
   try{
     localStorage.setItem(ACTIVE_SESSION_KEY,JSON.stringify({
       examId:state.examId,mode:state.mode,index:state.index,
