@@ -337,49 +337,61 @@
     },
     {
       "id": "CMC-0565",
-      "domain": "II. Non-Cardiovascular Conditions",
-      "subcategory": "DRESS syndrome",
-      "stem": "Three weeks after starting an anticonvulsant, a patient develops fever, rash, facial edema, eosinophilia, lymphadenopathy, and hepatitis. Which diagnosis is most likely?",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Anaphylactic shock during cardiac catheterization",
+      "stem": "During coronary angiography, a patient develops generalized urticaria, bronchospasm, and profound hypotension shortly after contrast administration. What is the first-line treatment?",
       "options": {
-        "A": "Drug reaction with eosinophilia and systemic symptoms",
-        "B": "Immediate uncomplicated urticaria",
-        "C": "Acute rheumatic fever",
-        "D": "Contact dermatitis"
+        "A": "Immediate intramuscular epinephrine, with airway and circulatory support",
+        "B": "Intravenous diphenhydramine as sole initial therapy",
+        "C": "Wait for serum tryptase before treatment",
+        "D": "Give a beta-blocker to suppress tachycardia"
       },
       "correctAnswer": "A",
-      "rationale": "DRESS is a delayed severe drug hypersensitivity reaction with eosinophilia and internal-organ involvement.",
-      "distractorRationales": "B: Immediate uncomplicated urticaria does not fit the described presentation. C: Acute rheumatic fever does not explain the defining clinical findings. D: Contact dermatitis is not the best response in this context.",
-      "clinicalPearl": "Stop the suspected culprit and urgently assess organ injury; do not rechallenge.",
+      "rationale": "Anaphylaxis with cardiovascular compromise requires prompt epinephrine; antihistamines are adjuncts and must not delay it. Provide airway support and IV crystalloid, with careful reassessment in patients with cardiac dysfunction.",
+      "distractorRationales": {
+        "B": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario.",
+        "C": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario.",
+        "D": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario."
+      },
+      "clinicalPearl": "Do not delay epinephrine for laboratory confirmation or substitute antihistamines for it.",
       "references": [
         {
-          "title": "DRESS diagnostic review",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5838752/"
+          "title": "World Allergy Organization Anaphylaxis Guidance 2020",
+          "url": "https://doi.org/10.1016/j.waojou.2020.100472",
+          "year": 2020
         }
       ],
-      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
     },
     {
       "id": "CMC-0566",
-      "domain": "II. Non-Cardiovascular Conditions",
-      "subcategory": "Stevens-Johnson syndrome",
-      "stem": "A patient develops fever, painful dusky lesions, mucosal erosions, and epidermal detachment after a new medication. What is the priority?",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Major bleeding during antiplatelet therapy after PCI",
+      "stem": "A patient 10 days after drug-eluting stent placement develops life-threatening intracranial hemorrhage while taking aspirin and ticagrelor. What is the most appropriate immediate approach?",
       "options": {
-        "A": "Stop the suspected drug and arrange urgent specialist supportive care",
-        "B": "Continue the drug and add an antihistamine",
-        "C": "Treat as contact dermatitis",
-        "D": "Defer evaluation to outpatient follow-up"
+        "A": "Activate emergency hemorrhage and neurosurgical pathways and coordinate antiplatelet interruption/reversal decisions with cardiology and neurosurgery",
+        "B": "Continue both agents without reassessment because the stent is recent",
+        "C": "Give therapeutic heparin to protect the stent",
+        "D": "Delay intracranial hemorrhage treatment until the planned DAPT course is complete"
       },
       "correctAnswer": "A",
-      "rationale": "SJS/TEN is life-threatening; immediate culprit-drug withdrawal and specialized supportive care are essential.",
-      "distractorRationales": "B: Continue the drug and add an antihistamine does not fit the described presentation. C: Treat as contact dermatitis does not explain the defining clinical findings. D: Defer evaluation to outpatient follow-up is not the best response in this context.",
-      "clinicalPearl": "Painful skin and mucosal erosions after a new drug are emergency warning signs.",
+      "rationale": "Life-threatening bleeding requires immediate stabilization and definitive hemorrhage management. Very early interruption of dual antiplatelet therapy carries substantial stent-thrombosis risk, so decisions must be individualized urgently with the treating specialists.",
+      "distractorRationales": {
+        "B": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario.",
+        "C": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario.",
+        "D": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario."
+      },
+      "clinicalPearl": "Balance catastrophic bleeding against acute stent thrombosis; do not make an isolated medication decision without multidisciplinary coordination.",
       "references": [
         {
-          "title": "British Association of Dermatologists SJS/TEN Guidance",
-          "url": "https://www.bad.org.uk/clinical-services/clinical-guidelines/"
+          "title": "2022 AHA/ASA Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage",
+          "url": "https://doi.org/10.1161/STR.0000000000000407",
+          "year": 2022
         }
       ],
-      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
     },
     {
       "id": "CMC-0567",
@@ -407,71 +419,89 @@
     {
       "id": "CMC-0568",
       "domain": "II. Non-Cardiovascular Conditions",
-      "subcategory": "Acute hepatic porphyria",
-      "stem": "A patient has severe recurrent abdominal pain, constipation, tachycardia, hypertension, and motor neuropathy with unrevealing imaging. Which test is most useful during symptoms?",
+      "subcategory": "Severe hyponatremia with seizure in a cardiac critical-care patient",
+      "stem": "A patient with acute decompensated heart failure develops a generalized seizure. Serum sodium is 112 mmol/L and the patient is clinically deteriorating. Which immediate therapy is indicated?",
       "options": {
-        "A": "Urine porphobilinogen",
-        "B": "Serum troponin",
-        "C": "Fecal occult blood",
-        "D": "Serum lipase"
+        "A": "Carefully administered 3% hypertonic saline bolus with frequent sodium and neurologic reassessment",
+        "B": "Fluid restriction alone while awaiting repeat sodium",
+        "C": "Rapid correction to a normal sodium concentration within two hours",
+        "D": "Demeclocycline as emergency seizure treatment"
       },
       "correctAnswer": "A",
-      "rationale": "Urine porphobilinogen elevated during symptoms supports an acute hepatic porphyria attack.",
-      "distractorRationales": "B: Serum troponin does not fit the described presentation. C: Fecal occult blood does not explain the defining clinical findings. D: Serum lipase is not the best response in this context.",
-      "clinicalPearl": "Collect urine PBG during the symptomatic episode when feasible.",
+      "rationale": "Severe symptomatic hyponatremia with seizure requires prompt hypertonic saline to reduce cerebral edema risk. Correction must be controlled with frequent monitoring to avoid osmotic demyelination; the underlying heart-failure-related water imbalance is addressed concurrently.",
+      "distractorRationales": {
+        "B": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario.",
+        "C": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario.",
+        "D": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario."
+      },
+      "clinicalPearl": "Treat neurologic emergency first, but avoid overcorrection; monitor sodium closely.",
       "references": [
         {
-          "title": "AGA Clinical Practice Update on Acute Hepatic Porphyrias",
-          "url": "https://www.gastrojournal.org/article/S0016-5085(23)00134-4/fulltext"
+          "title": "European Clinical Practice Guideline on Diagnosis and Treatment of Hyponatraemia",
+          "url": "https://doi.org/10.1530/EJE-13-1020",
+          "year": 2014
         }
       ],
-      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
     },
     {
       "id": "CMC-0569",
-      "domain": "II. Non-Cardiovascular Conditions",
-      "subcategory": "Pheochromocytoma testing",
-      "stem": "An adrenal incidentaloma patient has episodic headache, palpitations, diaphoresis, and paroxysmal hypertension. Which test is appropriate?",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Hypertensive emergency with acute aortic syndrome",
+      "stem": "A patient presents with abrupt tearing chest pain, unequal arm pressures, and CT-confirmed acute aortic dissection. BP is 218/116 mm Hg and heart rate 122/min. Which initial pharmacologic strategy is preferred?",
       "options": {
-        "A": "Plasma free or urinary fractionated metanephrines",
-        "B": "Troponin only",
-        "C": "Random cortisol only",
-        "D": "Urine ketones"
+        "A": "IV beta-blockade to reduce heart rate and aortic shear, followed by vasodilator if needed",
+        "B": "Start a vasodilator alone before controlling heart rate",
+        "C": "Give an oral long-acting calcium-channel blocker and discharge",
+        "D": "Use an inotrope to increase cardiac output"
       },
       "correctAnswer": "A",
-      "rationale": "Plasma free or urinary fractionated metanephrines are recommended biochemical tests for suspected pheochromocytoma.",
-      "distractorRationales": "B: Troponin only does not fit the described presentation. C: Random cortisol only does not explain the defining clinical findings. D: Urine ketones is not the best response in this context.",
-      "clinicalPearl": "Biochemical evaluation should precede biopsy or unprepared intervention.",
+      "rationale": "Acute aortic syndrome requires rapid anti-impulse therapy. IV beta-blockade is initiated first to reduce heart rate and contractility; a vasodilator may be added if pressure remains above target after rate control.",
+      "distractorRationales": {
+        "B": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario.",
+        "C": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario.",
+        "D": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario."
+      },
+      "clinicalPearl": "Avoid isolated vasodilation before rate control because reflex tachycardia can increase aortic wall stress.",
       "references": [
         {
-          "title": "Endocrine Society Pheochromocytoma Guideline",
-          "url": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
+          "title": "2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease",
+          "url": "https://doi.org/10.1161/CIR.0000000000001106",
+          "year": 2022
         }
       ],
-      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
     },
     {
       "id": "CMC-0570",
-      "domain": "II. Non-Cardiovascular Conditions",
-      "subcategory": "Acute angle-closure glaucoma",
-      "stem": "A patient has sudden unilateral eye pain, halos, nausea, blurred vision, and a fixed mid-dilated pupil. Which diagnosis is an emergency?",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Unstable bradycardia with hemodynamic compromise",
+      "stem": "A patient after cardiac surgery develops sinus bradycardia at 32/min, hypotension, altered mentation, and cool extremities. Atropine is ineffective. What is the next appropriate intervention?",
       "options": {
-        "A": "Acute angle-closure glaucoma",
-        "B": "Chronic open-angle glaucoma",
-        "C": "Conjunctivitis",
-        "D": "Presbyopia"
+        "A": "Initiate transcutaneous pacing while preparing for transvenous pacing and treating reversible causes",
+        "B": "Observe because sinus bradycardia is usually benign",
+        "C": "Administer a beta-blocker",
+        "D": "Delay intervention until cardiac arrest occurs"
       },
       "correctAnswer": "A",
-      "rationale": "Acute angle closure rapidly elevates intraocular pressure and threatens vision; immediate pressure-lowering care and ophthalmology involvement are required.",
-      "distractorRationales": "B: Chronic open-angle glaucoma does not fit the described presentation. C: Conjunctivitis does not explain the defining clinical findings. D: Presbyopia is not the best response in this context.",
-      "clinicalPearl": "A painful eye with halos and a fixed mid-dilated pupil is an ophthalmic emergency.",
+      "rationale": "Bradycardia with hypotension and altered mentation is symptomatic and unstable. When atropine is ineffective, pacing and/or vasoactive support should be initiated while reversible causes are addressed.",
+      "distractorRationales": {
+        "B": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario.",
+        "C": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario.",
+        "D": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario."
+      },
+      "clinicalPearl": "Treat the perfusion problem, not the heart-rate number alone; escalate promptly when instability persists.",
       "references": [
         {
-          "title": "AAO Primary Angle-Closure Disease PPP",
-          "url": "https://www.aao.org/education/preferred-practice-pattern/primary-angle-closure-disease-ppp"
+          "title": "2020 AHA Guidelines for CPR and ECC: Adult Bradycardia With a Pulse Algorithm",
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines",
+          "year": 2020
         }
       ],
-      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
     },
     {
       "id": "CMC-0571",
@@ -613,26 +643,32 @@
     },
     {
       "id": "CMC-0577",
-      "domain": "III. Therapeutic Interventions",
-      "subcategory": "Calciphylaxis",
-      "stem": "A dialysis patient taking warfarin develops exquisitely painful retiform plaques progressing to necrosis. Which complication should be considered?",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Severe hyperkalemia with ECG changes in acute kidney injury",
+      "stem": "A patient with acute kidney injury has potassium 7.1 mmol/L, peaked T waves, and QRS widening. Which intervention is the immediate priority?",
       "options": {
-        "A": "Calciphylaxis",
-        "B": "Dependent edema",
-        "C": "Acute gout",
-        "D": "Contact dermatitis"
+        "A": "Administer IV calcium to stabilize the myocardium, then initiate potassium-shifting and potassium-removal therapies",
+        "B": "Give sodium polystyrene sulfonate alone and wait for repeat ECG",
+        "C": "Administer potassium replacement",
+        "D": "Treat only if ventricular fibrillation develops"
       },
       "correctAnswer": "A",
-      "rationale": "Calciphylaxis causes painful ischemic skin lesions in advanced kidney disease; warfarin is an associated risk factor.",
-      "distractorRationales": "B: Dependent edema does not fit the described presentation. C: Acute gout does not explain the defining clinical findings. D: Contact dermatitis is not the best response in this context.",
-      "clinicalPearl": "Painful retiform purpura in dialysis warrants urgent evaluation.",
+      "rationale": "IV calcium rapidly stabilizes the cardiac membrane in hyperkalemia with ECG changes but does not lower serum potassium. Insulin with glucose and other shifting measures follow, alongside definitive potassium removal and close glucose/ECG monitoring.",
+      "distractorRationales": {
+        "B": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario.",
+        "C": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario.",
+        "D": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario."
+      },
+      "clinicalPearl": "Calcium is the immediate membrane-stabilizing intervention; it is not a potassium-lowering treatment.",
       "references": [
         {
-          "title": "KDIGO CKD-MBD Guideline",
-          "url": "https://kdigo.org/guidelines/ckd-mbd/"
+          "title": "KDIGO Controversies Conference: Acute Hyperkalemia in the Emergency Department",
+          "url": "https://doi.org/10.1016/j.kint.2020.06.017",
+          "year": 2020
         }
       ],
-      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review",
+      "authoringStatus": "complete_draft"
     },
     {
       "id": "CMC-0578",
