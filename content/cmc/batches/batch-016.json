@@ -1,0 +1,1375 @@
+{
+  "batch": 16,
+  "range": {
+    "start": 751,
+    "end": 800
+  },
+  "total": 50,
+  "allocation": {
+    "I. Cardiovascular Conditions": 11,
+    "II. Non-Cardiovascular Conditions": 11,
+    "III. Therapeutic Interventions": 22,
+    "IV. Monitoring and Diagnostics": 6
+  },
+  "newQuestionsThisBatch": 41,
+  "newQuestionAllocation": {
+    "I. Cardiovascular Conditions": 11,
+    "II. Non-Cardiovascular Conditions": 10,
+    "III. Therapeutic Interventions": 14,
+    "IV. Monitoring and Diagnostics": 6
+  },
+  "status": "complete_draft_requires_independent_clinical_review",
+  "notes": "Nine reserved seed questions CMC-0751–0759 plus 41 new questions CMC-0760–0800. New-question allocation 11/10/14/6; combined batch allocation 11/11/22/6. All remain drafts pending independent clinical review.",
+  "questions": [
+    {
+      "id": "CMC-0751",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Acute severe hypercalcemia",
+      "stem": "A patient with malignancy has calcium 15.2 mg/dL, confusion, and volume depletion. What is the initial treatment?",
+      "options": {
+        "A": "IV isotonic fluid resuscitation, with calcitonin and antiresorptive therapy as indicated",
+        "B": "Fluid restriction",
+        "C": "Thiazide diuretic",
+        "D": "Oral calcium"
+      },
+      "correctAnswer": "A",
+      "rationale": "Restore intravascular volume and reduce calcium. Calcitonin provides a rapid, temporary effect while antiresorptive therapy takes effect; select therapy with renal function and cause in mind.",
+      "distractorRationales": {
+        "B": "Worsens volume depletion and reduces renal calcium clearance.",
+        "C": "Can increase serum calcium.",
+        "D": "Is contraindicated in severe hypercalcemia."
+      },
+      "clinicalPearl": "Treat symptomatic severe hypercalcemia promptly while evaluating the malignancy-related mechanism.",
+      "references": [
+        {
+          "title": "Endocrine Society Hypercalcemia of Malignancy Guideline",
+          "url": "https://doi.org/10.1210/clinem/dgac621"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0752",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "LVAD driveline infection",
+      "stem": "An LVAD recipient has purulent exit-site drainage but no shock. What is the best initial approach?",
+      "options": {
+        "A": "Obtain cultures, assess infection depth, and begin targeted antimicrobials with the LVAD team",
+        "B": "Remove the driveline at bedside",
+        "C": "Ignore the finding if blood cultures are negative",
+        "D": "Give one antibiotic dose and arrange no follow-up"
+      },
+      "correctAnswer": "A",
+      "rationale": "Culture-directed treatment and assessment for tunnel or pocket involvement help prevent progression and device-related complications.",
+      "distractorRationales": {
+        "B": "Bedside removal risks device damage and is not routine management.",
+        "C": "Localized device infection may occur without bacteremia.",
+        "D": "A single dose without follow-up is inadequate."
+      },
+      "clinicalPearl": "Distinguish exit-site infection from tunnel or pocket involvement and assess for bacteremia.",
+      "references": [
+        {
+          "title": "ISHLT Mechanical Circulatory Support Guidelines",
+          "url": "https://www.ishlt.org/education-and-publications/standards-guidelines"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0753",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Post-bypass vasoplegia",
+      "stem": "After cardiopulmonary bypass, a patient has hypotension, low systemic vascular resistance, and preserved or high cardiac output despite norepinephrine. Which adjunct is commonly considered?",
+      "options": {
+        "A": "Vasopressin",
+        "B": "Dobutamine alone",
+        "C": "Nitroglycerin",
+        "D": "High-dose loop diuretic"
+      },
+      "correctAnswer": "A",
+      "rationale": "Vasopressin may be added for post-bypass vasoplegia after confirming adequate preload and cardiac output.",
+      "distractorRationales": {
+        "B": "Dobutamine may further lower systemic vascular resistance and is not the primary treatment for isolated vasoplegia.",
+        "C": "Nitroglycerin can worsen hypotension.",
+        "D": "Diuresis does not correct vasodilatory shock and may worsen preload."
+      },
+      "clinicalPearl": "Confirm adequate preload and cardiac output before escalating vasoconstrictors.",
+      "references": [
+        {
+          "title": "STS/SCA/AmSECT Blood Management Guideline",
+          "url": "https://doi.org/10.1016/j.athoracsur.2021.03.033"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0754",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Acute severe mitral regurgitation bridge therapy",
+      "stem": "A hypertensive patient with acute severe mitral regurgitation and pulmonary edema is awaiting urgent surgery. Which bridge therapy can reduce regurgitant volume if blood pressure permits?",
+      "options": {
+        "A": "IV nitroprusside with close monitoring",
+        "B": "Pure alpha agonist alone",
+        "C": "High-dose beta agonist",
+        "D": "Routine fluid bolus"
+      },
+      "correctAnswer": "A",
+      "rationale": "Afterload reduction can improve forward output and reduce regurgitant volume while definitive intervention is arranged, provided perfusion and blood pressure permit.",
+      "distractorRationales": {
+        "B": "Pure alpha agonism raises afterload and may worsen regurgitation.",
+        "C": "A beta agonist may increase contractility and myocardial oxygen demand without correcting the lesion.",
+        "D": "A routine fluid bolus can worsen pulmonary edema."
+      },
+      "clinicalPearl": "Medical therapy is a bridge; acute severe MR requires urgent definitive evaluation.",
+      "references": [
+        {
+          "title": "2020 ACC/AHA Valvular Heart Disease Guideline",
+          "url": "https://doi.org/10.1161/CIR.0000000000000923"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0755",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Scar-mediated ventricular tachycardia ablation",
+      "stem": "A patient with prior MI has recurrent monomorphic VT and repeated ICD therapies despite antiarrhythmic medication. What should be considered?",
+      "options": {
+        "A": "Catheter ablation plus optimization of ischemia, HF, and device programming",
+        "B": "Disable ICD shocks permanently",
+        "C": "Long-term antibiotics",
+        "D": "Verapamil routinely for scar-mediated VT"
+      },
+      "correctAnswer": "A",
+      "rationale": "Recurrent scar-related VT despite medication warrants consideration of catheter ablation at an experienced center, alongside trigger management and device optimization.",
+      "distractorRationales": {
+        "B": "Disabling lifesaving ICD therapy exposes the patient to preventable sudden death.",
+        "C": "Antibiotics do not treat scar-mediated ventricular arrhythmia absent infection.",
+        "D": "Verapamil is not routine treatment for ischemic scar-mediated VT."
+      },
+      "clinicalPearl": "Address reversible triggers and ICD programming while considering ablation for recurrent VT.",
+      "references": [
+        {
+          "title": "2019 HRS VT Ablation Consensus",
+          "url": "https://doi.org/10.1016/j.hrthm.2019.03.002"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0756",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Atrial fibrillation after PCI on anticoagulation",
+      "stem": "A patient with AF undergoes PCI and requires long-term oral anticoagulation. After the peri-PCI period, which common strategy minimizes bleeding while maintaining antithrombotic protection?",
+      "options": {
+        "A": "Oral anticoagulant plus clopidogrel, with aspirin duration minimized",
+        "B": "Indefinite triple therapy",
+        "C": "Aspirin alone",
+        "D": "DOAC plus prasugrel and aspirin indefinitely"
+      },
+      "correctAnswer": "A",
+      "rationale": "Most patients transition to oral anticoagulation plus a P2Y12 inhibitor, minimizing aspirin duration according to ischemic and bleeding risk.",
+      "distractorRationales": {
+        "B": "Indefinite triple therapy increases bleeding and is not routine.",
+        "C": "Aspirin alone does not provide adequate AF-related stroke prevention and may not protect the stent adequately.",
+        "D": "Prolonged triple therapy with potent P2Y12 inhibition increases bleeding risk."
+      },
+      "clinicalPearl": "Individualize aspirin duration and reassess bleeding and ischemic risk.",
+      "references": [
+        {
+          "title": "2023 ACC/AHA Atrial Fibrillation Guideline",
+          "url": "https://doi.org/10.1161/CIR.0000000000001193"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0757",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Fulminant myocarditis mechanical support",
+      "stem": "A patient with fulminant myocarditis develops refractory cardiogenic shock despite vasoactive therapy. What is the appropriate escalation?",
+      "options": {
+        "A": "Early referral to an advanced shock center for temporary mechanical circulatory support assessment",
+        "B": "Delay transfer until EF is below 10%",
+        "C": "Routine outpatient beta-blocker titration",
+        "D": "High-dose exercise rehabilitation"
+      },
+      "correctAnswer": "A",
+      "rationale": "Fulminant myocarditis may recover with temporary support. Early shock-team referral enables timely mechanical support and transplant evaluation when needed.",
+      "distractorRationales": {
+        "B": "Waiting for a particular EF threshold delays potentially lifesaving support.",
+        "C": "Outpatient medication titration is inappropriate in refractory shock.",
+        "D": "Exercise rehabilitation is contraindicated during active shock."
+      },
+      "clinicalPearl": "Consider temporary mechanical support as a bridge to recovery or decision in refractory myocarditis shock.",
+      "references": [
+        {
+          "title": "2024 ACC Myocarditis Expert Consensus",
+          "url": "https://doi.org/10.1016/j.jacc.2024.10.080"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0758",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Anticoagulation in acute pericarditis",
+      "stem": "A patient with uncomplicated acute idiopathic pericarditis has no AF, VTE, or mechanical valve. What is appropriate regarding anticoagulation?",
+      "options": {
+        "A": "Do not initiate anticoagulation solely for pericarditis",
+        "B": "Start therapeutic heparin in every case",
+        "C": "Use warfarin to prevent recurrence",
+        "D": "Use dual antiplatelet therapy"
+      },
+      "correctAnswer": "A",
+      "rationale": "Pericarditis alone is not an indication for anticoagulation. Assess separate thromboembolic indications and individualize hemorrhagic-effusion risk.",
+      "distractorRationales": {
+        "B": "Routine heparin has no established role solely for uncomplicated pericarditis.",
+        "C": "Warfarin does not prevent pericarditis recurrence.",
+        "D": "Dual antiplatelet therapy is not a treatment for pericarditis."
+      },
+      "clinicalPearl": "Anticoagulate only for a separate established indication after individualized risk assessment.",
+      "references": [
+        {
+          "title": "2015 ESC Pericardial Disease Guideline",
+          "url": "https://doi.org/10.1093/eurheartj/ehv318"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0759",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Severe PAH and elective noncardiac surgery",
+      "stem": "A patient with severe pulmonary arterial hypertension requires elective noncardiac surgery. What is the best planning step?",
+      "options": {
+        "A": "Preoperative assessment and optimization at a center experienced in PH, with multidisciplinary anesthesia and cardiology planning",
+        "B": "Proceed without assessment if resting oxygen saturation is normal",
+        "C": "Stop all PAH therapy before surgery",
+        "D": "Give routine large fluid boluses"
+      },
+      "correctAnswer": "A",
+      "rationale": "Severe PAH increases perioperative right-ventricular failure risk. Optimize therapy and plan hemodynamic and postoperative care with experienced clinicians.",
+      "distractorRationales": {
+        "B": "Normal resting oxygen saturation does not eliminate perioperative RV risk.",
+        "C": "Abrupt interruption of targeted PAH therapy may precipitate deterioration.",
+        "D": "Large fluid boluses may worsen RV dilation and congestion."
+      },
+      "clinicalPearl": "Avoid interruption of targeted PAH therapy unless specifically directed by the PH team.",
+      "references": [
+        {
+          "title": "2022 ESC/ERS Pulmonary Hypertension Guideline",
+          "url": "https://doi.org/10.1093/eurheartj/ehac237"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0760",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Arrhythmogenic RV cardiomyopathy",
+      "stem": "Young athlete has exertional syncope, ventricular ectopy with LBBB morphology, RV regional akinesia, and compatible CMR. Diagnosis?",
+      "options": {
+        "A": "Arrhythmogenic RV cardiomyopathy",
+        "B": "Acute pericarditis",
+        "C": "Sinus-node dysfunction",
+        "D": "Hypertensive heart disease"
+      },
+      "correctAnswer": "A",
+      "rationale": "Ventricular arrhythmia with characteristic RV structural and CMR abnormalities supports arrhythmogenic cardiomyopathy.",
+      "distractorRationales": {
+        "B": "Acute pericarditis is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "C": "Sinus-node dysfunction is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "D": "Hypertensive heart disease is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Assess family history and sudden-death risk; restrict high-intensity exercise during evaluation.",
+      "references": [
+        {
+          "title": "2023 ESC Cardiomyopathy Guideline",
+          "url": "https://doi.org/10.1093/eurheartj/ehad194"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0761",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Spontaneous coronary artery dissection",
+      "stem": "Postpartum patient has ACS; angiography shows long smooth coronary narrowing without focal plaque. Mechanism?",
+      "options": {
+        "A": "Transient spasm only",
+        "B": "Intramural hematoma compressing the true lumen",
+        "C": "Calcific left-main stenosis",
+        "D": "Air embolism"
+      },
+      "correctAnswer": "B",
+      "rationale": "SCAD commonly involves intramural hematoma or intimal disruption compressing the true lumen.",
+      "distractorRationales": {
+        "A": "Transient spasm only is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "C": "Calcific left-main stenosis is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "D": "Air embolism is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Conservative management is often preferred in stable SCAD because PCI can propagate dissection.",
+      "references": [
+        {
+          "title": "AHA SCAD Scientific Statement",
+          "url": "https://doi.org/10.1161/CIR.0000000000000564"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0762",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Coronary microvascular dysfunction",
+      "stem": "Angina persists despite nonobstructive epicardial arteries; coronary flow reserve is reduced. Mechanism?",
+      "options": {
+        "A": "Acute total epicardial occlusion",
+        "B": "Severe aortic regurgitation",
+        "C": "Coronary microvascular dysfunction",
+        "D": "Pulmonary embolism"
+      },
+      "correctAnswer": "C",
+      "rationale": "Reduced flow reserve without obstructive epicardial disease supports microvascular dysfunction.",
+      "distractorRationales": {
+        "A": "Acute total epicardial occlusion is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "B": "Severe aortic regurgitation is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "D": "Pulmonary embolism is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Consider INOCA endotypes when symptoms persist despite nonobstructive angiography.",
+      "references": [
+        {
+          "title": "2023 AHA/ACC Chronic Coronary Disease Guideline",
+          "url": "https://doi.org/10.1161/CIR.0000000000001168"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0763",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "MINOCA",
+      "stem": "Patient meets MI criteria but angiography shows no stenosis ≥50%. Best next step?",
+      "options": {
+        "A": "Dismiss troponin as noncardiac",
+        "B": "Assume plaque rupture and stop evaluation",
+        "C": "Exclude myocarditis without imaging",
+        "D": "Treat MINOCA as a working diagnosis and investigate mechanism"
+      },
+      "correctAnswer": "D",
+      "rationale": "MINOCA requires evaluation for plaque disruption, spasm, embolism, SCAD, myocarditis, takotsubo, and other causes.",
+      "distractorRationales": {
+        "A": "Dismiss troponin as noncardiac is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "B": "Assume plaque rupture and stop evaluation is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "C": "Exclude myocarditis without imaging is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Early CMR can distinguish ischemic injury from myocarditis and takotsubo.",
+      "references": [
+        {
+          "title": "2023 ESC ACS Guideline",
+          "url": "https://doi.org/10.1093/eurheartj/ehad191"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0764",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Coronary-subclavian steal",
+      "stem": "Prior LIMA-LAD patient develops angina and left-arm fatigue; proximal left subclavian stenosis is severe. Mechanism?",
+      "options": {
+        "A": "Pulmonary venous reflux",
+        "B": "Increased RCA flow",
+        "C": "Flow diversion from LIMA toward arm",
+        "D": "Mitral inflow obstruction"
+      },
+      "correctAnswer": "C",
+      "rationale": "Proximal subclavian stenosis can reverse flow through LIMA toward the arm, reducing coronary perfusion.",
+      "distractorRationales": {
+        "A": "Pulmonary venous reflux is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "B": "Increased RCA flow is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "D": "Mitral inflow obstruction is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Check bilateral arm pressures and subclavian patency in post-LIMA patients with angina and arm symptoms.",
+      "references": [
+        {
+          "title": "2021 ACC/AHA/SCAI Revascularization Guideline",
+          "url": "https://doi.org/10.1161/CIR.0000000000001038"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0765",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Amyloidosis with aortic stenosis",
+      "stem": "Older adult with severe AS has LV thickening, low ECG voltage, carpal tunnel history, and apical-sparing strain. Consider?",
+      "options": {
+        "A": "Acute rheumatic myocarditis",
+        "B": "Coexisting cardiac amyloidosis",
+        "C": "Hypertensive remodeling alone",
+        "D": "ARVC"
+      },
+      "correctAnswer": "B",
+      "rationale": "Voltage-mass discordance, extracardiac clues, and apical-sparing strain suggest coexisting cardiac amyloidosis.",
+      "distractorRationales": {
+        "A": "Acute rheumatic myocarditis is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "C": "Hypertensive remodeling alone is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "D": "ARVC is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Recognition of transthyretin amyloidosis can alter evaluation and treatment planning in AS.",
+      "references": [
+        {
+          "title": "2023 ACC Amyloidosis Consensus",
+          "url": "https://doi.org/10.1016/j.jacc.2022.11.022"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0766",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Chagas cardiomyopathy",
+      "stem": "Patient from rural Central America has dilated cardiomyopathy, LV apical aneurysm, and conduction disease. Cause?",
+      "options": {
+        "A": "Borrelia burgdorferi",
+        "B": "Corynebacterium diphtheriae",
+        "C": "Streptococcus pyogenes",
+        "D": "Trypanosoma cruzi"
+      },
+      "correctAnswer": "D",
+      "rationale": "Chronic Chagas disease causes dilated cardiomyopathy, apical aneurysm, conduction disease, and ventricular arrhythmias.",
+      "distractorRationales": {
+        "A": "Borrelia burgdorferi is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "B": "Corynebacterium diphtheriae is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "C": "Streptococcus pyogenes is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Ask about endemic exposure and obtain serology when suspected.",
+      "references": [
+        {
+          "title": "AHA Chagas Cardiomyopathy Statement",
+          "url": "https://doi.org/10.1161/CIR.0000000000000599"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0767",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Post-MI ventricular septal rupture",
+      "stem": "Several days after MI, patient develops shock and new holosystolic murmur; echo shows left-to-right septal shunt. Complication?",
+      "options": {
+        "A": "Papillary muscle rupture",
+        "B": "Free-wall rupture",
+        "C": "Ventricular septal rupture",
+        "D": "Chronic LV aneurysm"
+      },
+      "correctAnswer": "C",
+      "rationale": "A new septal shunt with shock after MI indicates ventricular septal rupture, a mechanical emergency.",
+      "distractorRationales": {
+        "A": "Papillary muscle rupture is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "B": "Free-wall rupture is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "D": "Chronic LV aneurysm is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Urgent echo and cardiac surgical consultation are required.",
+      "references": [
+        {
+          "title": "2023 ESC ACS Guideline",
+          "url": "https://doi.org/10.1093/eurheartj/ehad191"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0768",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Dynamic LVOT obstruction",
+      "stem": "Obstructive HCM patient becomes hypotensive after aggressive diuresis; echo shows SAM and high LVOT gradient. Best intervention?",
+      "options": {
+        "A": "Cautiously restore preload and support afterload",
+        "B": "Give dobutamine",
+        "C": "Give potent arterial vasodilator",
+        "D": "Continue diuresis"
+      },
+      "correctAnswer": "A",
+      "rationale": "Reduced preload worsens dynamic obstruction; cautious preload restoration and afterload support can reduce the gradient.",
+      "distractorRationales": {
+        "B": "Give dobutamine is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "C": "Give potent arterial vasodilator is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "D": "Continue diuresis is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Avoid increased contractility or reduced afterload in hypotensive obstructive HCM.",
+      "references": [
+        {
+          "title": "2024 AHA/ACC HCM Guideline",
+          "url": "https://doi.org/10.1161/CIR.0000000000001250"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0769",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "LV hypertrabeculation",
+      "stem": "Patient with mildly reduced LVEF has prominent apical trabeculations. Best interpretation?",
+      "options": {
+        "A": "Any trabeculation mandates ICD",
+        "B": "Trabeculation excludes other causes",
+        "C": "Trabeculation alone is insufficient; integrate phenotype and context",
+        "D": "Anticoagulation is mandatory"
+      },
+      "correctAnswer": "C",
+      "rationale": "Hypertrabeculation can be a morphologic trait; diagnosis requires clinical, functional, familial, and imaging context.",
+      "distractorRationales": {
+        "A": "Any trabeculation mandates ICD is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "B": "Trabeculation excludes other causes is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "D": "Anticoagulation is mandatory is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Do not diagnose cardiomyopathy from a single trabeculation ratio alone.",
+      "references": [
+        {
+          "title": "2023 ESC Cardiomyopathy Guideline",
+          "url": "https://doi.org/10.1093/eurheartj/ehad194"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0770",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Left atrial myxoma",
+      "stem": "Positional dyspnea and syncope; echo shows mobile septal-based LA mass prolapsing through mitral valve. Diagnosis?",
+      "options": {
+        "A": "Aortic fibroelastoma",
+        "B": "Pericardial cyst",
+        "C": "Right atrial thrombus",
+        "D": "Left atrial myxoma"
+      },
+      "correctAnswer": "D",
+      "rationale": "A mobile septal-based LA mass causing intermittent mitral inflow obstruction is characteristic of myxoma.",
+      "distractorRationales": {
+        "A": "Aortic fibroelastoma is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "B": "Pericardial cyst is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "C": "Right atrial thrombus is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Prompt surgical assessment is warranted because of embolic and obstructive risk.",
+      "references": [
+        {
+          "title": "2022 ESC Cardio-Oncology Guideline",
+          "url": "https://doi.org/10.1093/eurheartj/ehac244"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0771",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Thyrotoxicosis and AF",
+      "stem": "New AF with weight loss, tremor, heat intolerance, and suppressed TSH. Which tests characterize thyroid excess?",
+      "options": {
+        "A": "D-dimer",
+        "B": "Free T4 and total or free T3",
+        "C": "Aldosterone alone",
+        "D": "Troponin without ischemic symptoms"
+      },
+      "correctAnswer": "B",
+      "rationale": "Free T4 and T3 establish degree of overt thyrotoxicosis and guide etiologic evaluation.",
+      "distractorRationales": {
+        "A": "D-dimer is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "C": "Aldosterone alone is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "D": "Troponin without ischemic symptoms is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Evaluate reversible causes of new AF when clinical features suggest thyroid disease.",
+      "references": [
+        {
+          "title": "2023 ACC/AHA AF Guideline",
+          "url": "https://doi.org/10.1161/CIR.0000000000001193"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0772",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "OSA diagnosis",
+      "stem": "Resistant hypertension with loud snoring, witnessed apneas, and daytime sleepiness. Which test establishes OSA?",
+      "options": {
+        "A": "Spot oximetry alone",
+        "B": "Chest radiograph",
+        "C": "Polysomnography or appropriate home sleep apnea testing",
+        "D": "Resting ECG"
+      },
+      "correctAnswer": "C",
+      "rationale": "Sleep testing establishes OSA; home testing is appropriate for selected uncomplicated adults.",
+      "distractorRationales": {
+        "A": "Spot oximetry alone is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "B": "Chest radiograph is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "D": "Resting ECG is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Consider OSA in resistant hypertension with compatible symptoms.",
+      "references": [
+        {
+          "title": "AASM Diagnostic Testing Guideline",
+          "url": "https://doi.org/10.5664/jcsm.6506"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0773",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Pheochromocytoma",
+      "stem": "Episodic severe hypertension, headache, diaphoresis, and palpitations. Initial biochemical test?",
+      "options": {
+        "A": "Random cortisol",
+        "B": "Aldosterone without renin",
+        "C": "Troponin",
+        "D": "Plasma free or urinary fractionated metanephrines"
+      },
+      "correctAnswer": "D",
+      "rationale": "Plasma free or urinary fractionated metanephrines are sensitive initial tests for catecholamine-secreting tumors.",
+      "distractorRationales": {
+        "A": "Random cortisol is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "B": "Aldosterone without renin is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "C": "Troponin is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Use appropriate collection conditions and supine rest for plasma testing.",
+      "references": [
+        {
+          "title": "Endocrine Society Pheochromocytoma Guideline",
+          "url": "https://doi.org/10.1210/jc.2014-1498"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0774",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Primary aldosteronism",
+      "stem": "Resistant hypertension and spontaneous hypokalemia. Appropriate screening approach?",
+      "options": {
+        "A": "Potassium alone",
+        "B": "Metanephrines",
+        "C": "Measure aldosterone and renin and interpret ratio in context",
+        "D": "Random urine sodium"
+      },
+      "correctAnswer": "C",
+      "rationale": "Aldosterone-to-renin ratio interpreted with absolute values, potassium, and medication effects is the screening approach.",
+      "distractorRationales": {
+        "A": "Potassium alone is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "B": "Metanephrines is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "D": "Random urine sodium is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Correct hypokalemia and account for interfering medications when feasible.",
+      "references": [
+        {
+          "title": "Endocrine Society Primary Aldosteronism Guideline",
+          "url": "https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0775",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Troponin in CKD",
+      "stem": "Advanced CKD with chronically elevated hs-troponin, no ischemic symptoms or ECG changes. How assess acute MI?",
+      "options": {
+        "A": "Any value above 99th percentile proves MI",
+        "B": "Ignore troponin in CKD",
+        "C": "Use CK-MB alone",
+        "D": "Serial change plus ischemic symptoms, ECG, and clinical context"
+      },
+      "correctAnswer": "D",
+      "rationale": "CKD may cause chronic elevation; acute MI requires rise/fall plus evidence of ischemia.",
+      "distractorRationales": {
+        "A": "Any value above 99th percentile proves MI is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "B": "Ignore troponin in CKD is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "C": "Use CK-MB alone is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Use serial assay-specific change rather than a single isolated result.",
+      "references": [
+        {
+          "title": "Fourth Universal Definition of MI",
+          "url": "https://doi.org/10.1161/CIR.0000000000000617"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0776",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Sepsis myocardial dysfunction",
+      "stem": "Septic shock with new global LV dysfunction and no regional wall-motion abnormality. Best interpretation?",
+      "options": {
+        "A": "Proves plaque rupture",
+        "B": "Sepsis-associated myocardial dysfunction is possible; evaluate alternatives and reassess",
+        "C": "Establishes chronic DCM",
+        "D": "Excludes myocardial injury"
+      },
+      "correctAnswer": "B",
+      "rationale": "Sepsis can cause reversible global myocardial depression; evaluate other causes and reassess after stabilization.",
+      "distractorRationales": {
+        "A": "Proves plaque rupture is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "C": "Establishes chronic DCM is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "D": "Excludes myocardial injury is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Repeat cardiac assessment after recovery if dysfunction may be reversible.",
+      "references": [
+        {
+          "title": "2021 Surviving Sepsis Campaign",
+          "url": "https://doi.org/10.1007/s00134-021-06506-y"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0777",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Iron deficiency in HF",
+      "stem": "Symptomatic HFrEF with ferritin 75 ng/mL and TSAT 16%. Which statement is correct?",
+      "options": {
+        "A": "Ferritin must be below 15",
+        "B": "Oral iron has equivalent trial evidence to IV iron",
+        "C": "Meets commonly used HF iron-deficiency criteria",
+        "D": "Normal hemoglobin excludes deficiency"
+      },
+      "correctAnswer": "C",
+      "rationale": "HF iron deficiency commonly means ferritin <100 or ferritin 100–299 with TSAT <20%; IV iron may improve symptoms in selected patients.",
+      "distractorRationales": {
+        "A": "Ferritin must be below 15 is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "B": "Oral iron has equivalent trial evidence to IV iron is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "D": "Normal hemoglobin excludes deficiency is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Check ferritin and TSAT in symptomatic HF and investigate the cause.",
+      "references": [
+        {
+          "title": "2022 AHA/ACC/HFSA HF Guideline",
+          "url": "https://doi.org/10.1161/CIR.0000000000001063"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0778",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Contrast and STEMI in CKD",
+      "stem": "CKD patient with STEMI requires urgent angiography. Best renal-risk strategy?",
+      "options": {
+        "A": "Defer reperfusion until creatinine normalizes",
+        "B": "Large fluid bolus regardless of congestion",
+        "C": "Prophylactic dialysis before every contrast study",
+        "D": "Do not delay reperfusion; minimize contrast and individualize renal protection"
+      },
+      "correctAnswer": "D",
+      "rationale": "Timely reperfusion benefit outweighs contrast risk in STEMI; minimize contrast and tailor hydration to volume status.",
+      "distractorRationales": {
+        "A": "Defer reperfusion until creatinine normalizes is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "B": "Large fluid bolus regardless of congestion is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "C": "Prophylactic dialysis before every contrast study is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Renal mitigation should not delay urgent ACS reperfusion.",
+      "references": [
+        {
+          "title": "2021 ACC/AHA/SCAI Revascularization Guideline",
+          "url": "https://doi.org/10.1161/CIR.0000000000001038"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0779",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Peripartum cardiomyopathy",
+      "stem": "Three weeks postpartum, patient develops pulmonary edema and LVEF 30% without prior cardiomyopathy. Diagnosis to consider?",
+      "options": {
+        "A": "Normal postpartum volume shift",
+        "B": "Peripartum cardiomyopathy after excluding other causes",
+        "C": "Constrictive pericarditis by default",
+        "D": "Pulmonary valve stenosis"
+      },
+      "correctAnswer": "B",
+      "rationale": "PPCM presents near the end of pregnancy or postpartum with otherwise unexplained systolic dysfunction.",
+      "distractorRationales": {
+        "A": "Normal postpartum volume shift is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "C": "Constrictive pericarditis by default is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "D": "Pulmonary valve stenosis is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Urgently evaluate postpartum dyspnea for PPCM, PE, and hypertensive disorders.",
+      "references": [
+        {
+          "title": "2022 ESC Pregnancy Guideline",
+          "url": "https://doi.org/10.1093/eurheartj/ehac270"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0780",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Pseudo-resistant hypertension",
+      "stem": "Apparent resistant hypertension on four agents, but refill history shows gaps. Best next step before adding medication?",
+      "options": {
+        "A": "Assume refractory hypertension",
+        "B": "Add fifth agent immediately",
+        "C": "Assess adherence, measurement technique, and interfering substances",
+        "D": "Stop all antihypertensives"
+      },
+      "correctAnswer": "C",
+      "rationale": "Nonadherence, inaccurate measurement, and interfering substances can cause apparent resistance and should be assessed first.",
+      "distractorRationales": {
+        "A": "Assume refractory hypertension is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "B": "Add fifth agent immediately is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "D": "Stop all antihypertensives is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Confirm true resistant hypertension with adherence and out-of-office BP assessment.",
+      "references": [
+        {
+          "title": "AHA Resistant Hypertension Statement",
+          "url": "https://doi.org/10.1161/HYP.0000000000000084"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0781",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Inpatient SGLT2 initiation",
+      "stem": "Stabilized acute HFrEF inpatient is eating, eGFR 28, and has no ketoacidosis. Appropriate approach?",
+      "options": {
+        "A": "Avoid SGLT2 inhibitors in every hospitalized patient",
+        "B": "Consider initiation if agent-specific renal criteria and safety conditions are met",
+        "C": "Wait for EF normalization",
+        "D": "Use instead of all other HF therapy"
+      },
+      "correctAnswer": "B",
+      "rationale": "SGLT2 inhibitors are foundational HFrEF therapy and can be started after stabilization, considering agent-specific renal thresholds and safety.",
+      "distractorRationales": {
+        "A": "Avoid SGLT2 inhibitors in every hospitalized patient is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "C": "Wait for EF normalization is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "D": "Use instead of all other HF therapy is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Assess volume status, renal function, intake, and ketoacidosis risk.",
+      "references": [
+        {
+          "title": "2022 AHA/ACC/HFSA HF Guideline",
+          "url": "https://doi.org/10.1161/CIR.0000000000001063"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0782",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "ACEi to ARNI transition",
+      "stem": "Patient taking lisinopril is switched to sacubitril/valsartan. Required washout?",
+      "options": {
+        "A": "6 hours",
+        "B": "No washout",
+        "C": "At least 36 hours",
+        "D": "7 days in every patient"
+      },
+      "correctAnswer": "C",
+      "rationale": "A minimum 36-hour washout reduces angioedema risk when switching from ACE inhibitor to ARNI.",
+      "distractorRationales": {
+        "A": "6 hours is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "B": "No washout is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "D": "7 days in every patient is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Never overlap an ACE inhibitor with sacubitril/valsartan.",
+      "references": [
+        {
+          "title": "2022 AHA/ACC/HFSA HF Guideline",
+          "url": "https://doi.org/10.1161/CIR.0000000000001063"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0783",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "RV infarction shock",
+      "stem": "Acute RV infarction with hypotension, elevated JVP, clear lungs, and low output. Initial hemodynamic principle?",
+      "options": {
+        "A": "Aggressive diuresis",
+        "B": "Nitrates regardless of BP",
+        "C": "High PEEP without assessment",
+        "D": "Assess fluid responsiveness and support perfusion while arranging urgent reperfusion"
+      },
+      "correctAnswer": "D",
+      "rationale": "RV infarction may be preload-sensitive; cautiously optimize preload and maintain systemic pressure while restoring coronary flow.",
+      "distractorRationales": {
+        "A": "Aggressive diuresis is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "B": "Nitrates regardless of BP is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "C": "High PEEP without assessment is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Avoid indiscriminate fluid loading; tailor support to hemodynamics and congestion.",
+      "references": [
+        {
+          "title": "2023 ESC ACS Guideline",
+          "url": "https://doi.org/10.1093/eurheartj/ehad191"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0784",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "ECMO UFH monitoring",
+      "stem": "VA-ECMO patient on UFH has discordant aPTT and anti-Xa. Best response?",
+      "options": {
+        "A": "Increase heparin automatically based on lower value",
+        "B": "Stop anticoagulation permanently",
+        "C": "Use INR alone",
+        "D": "Review assay limits, antithrombin, factor levels, hemolysis, and circuit status with ECMO team"
+      },
+      "correctAnswer": "D",
+      "rationale": "ECMO alters coagulation assays through factor consumption, inflammation, hemolysis, and antithrombin changes; integrate laboratory and clinical/circuit assessment.",
+      "distractorRationales": {
+        "A": "Increase heparin automatically based on lower value is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "B": "Stop anticoagulation permanently is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "C": "Use INR alone is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Use protocolized multimodal anticoagulation monitoring on ECMO.",
+      "references": [
+        {
+          "title": "ELSO Anticoagulation Guidelines",
+          "url": "https://www.elso.org/ecmo-resources/elso-ecmo-guidelines.aspx"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0785",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Tachycardia-mediated cardiomyopathy",
+      "stem": "Persistent atrial flutter at 130/min with new global LV dysfunction and nonobstructive coronaries. Key treatment?",
+      "options": {
+        "A": "Defer rhythm treatment until EF worsens",
+        "B": "Control arrhythmia and consider definitive ablation for typical flutter",
+        "C": "Use class Ic drug despite structural disease",
+        "D": "Diuretics alone"
+      },
+      "correctAnswer": "B",
+      "rationale": "Sustained tachyarrhythmia can cause reversible LV dysfunction; effective rhythm control can permit ventricular recovery.",
+      "distractorRationales": {
+        "A": "Defer rhythm treatment until EF worsens is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "C": "Use class Ic drug despite structural disease is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "D": "Diuretics alone is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Reassess ventricular function after durable rhythm control.",
+      "references": [
+        {
+          "title": "2023 ACC/AHA AF Guideline",
+          "url": "https://doi.org/10.1161/CIR.0000000000001193"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0786",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Antiplatelet after CABG",
+      "stem": "CABG for stable CAD without recent ACS or stent. Usual long-term antiplatelet regimen?",
+      "options": {
+        "A": "Indefinite DAPT for everyone",
+        "B": "Two P2Y12 inhibitors",
+        "C": "Low-dose aspirin indefinitely unless contraindicated",
+        "D": "No antiplatelet therapy"
+      },
+      "correctAnswer": "C",
+      "rationale": "Aspirin is recommended after CABG and continued indefinitely; DAPT is reserved for selected indications.",
+      "distractorRationales": {
+        "A": "Indefinite DAPT for everyone is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "B": "Two P2Y12 inhibitors is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "D": "No antiplatelet therapy is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Use DAPT only for separate indication or selected graft-patency strategy.",
+      "references": [
+        {
+          "title": "2021 ACC/AHA/SCAI Revascularization Guideline",
+          "url": "https://doi.org/10.1161/CIR.0000000000001038"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0787",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Acute aortic syndrome",
+      "stem": "Suspected acute dissection with hypertension and tachycardia, no beta-blocker contraindication. Preferred medication sequence?",
+      "options": {
+        "A": "Hydralazine first",
+        "B": "IV beta blockade first, then vasodilator if BP remains high",
+        "C": "Pure vasodilator alone",
+        "D": "Avoid analgesia"
+      },
+      "correctAnswer": "B",
+      "rationale": "Beta blockade reduces heart rate and aortic wall impulse; add vasodilator only after rate control if BP remains elevated.",
+      "distractorRationales": {
+        "A": "Hydralazine first is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "C": "Pure vasodilator alone is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "D": "Avoid analgesia is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Control shear stress before adding vasodilation and obtain urgent definitive evaluation.",
+      "references": [
+        {
+          "title": "2022 ACC/AHA Aortic Disease Guideline",
+          "url": "https://doi.org/10.1161/CIR.0000000000001106"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0788",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "TAVR leaflet thrombosis",
+      "stem": "Post-TAVR patient has new dyspnea and rising gradient; CT shows hypoattenuated leaflet thickening and restricted motion. Likely mechanism?",
+      "options": {
+        "A": "Fixed patient-prosthesis mismatch",
+        "B": "Anemia alone",
+        "C": "Endocarditis proven by CT",
+        "D": "Bioprosthetic leaflet thrombosis"
+      },
+      "correctAnswer": "D",
+      "rationale": "Hypoattenuated leaflet thickening with restricted motion and increased gradients supports bioprosthetic valve thrombosis.",
+      "distractorRationales": {
+        "A": "Fixed patient-prosthesis mismatch is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "B": "Anemia alone is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "C": "Endocarditis proven by CT is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Compare baseline imaging and distinguish thrombosis, degeneration, mismatch, and infection.",
+      "references": [
+        {
+          "title": "2021 ESC/EACTS Valvular Guideline",
+          "url": "https://doi.org/10.1093/eurheartj/ehab395"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0789",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Cardiac rehabilitation",
+      "stem": "Stable patient discharged after uncomplicated ACS and PCI. Which secondary-prevention intervention should be offered?",
+      "options": {
+        "A": "Avoid activity indefinitely",
+        "B": "Wait for recurrent angina",
+        "C": "Structured cardiac rehabilitation referral",
+        "D": "Unsupervised maximal exercise immediately"
+      },
+      "correctAnswer": "C",
+      "rationale": "Comprehensive cardiac rehabilitation improves functional capacity and cardiovascular outcomes through exercise, education, and risk-factor management.",
+      "distractorRationales": {
+        "A": "Avoid activity indefinitely is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "B": "Wait for recurrent angina is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "D": "Unsupervised maximal exercise immediately is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Place referral before discharge and address barriers to participation.",
+      "references": [
+        {
+          "title": "2023 AHA/ACC Chronic Coronary Disease Guideline",
+          "url": "https://doi.org/10.1161/CIR.0000000000001168"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0790",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Perioperative SGLT2 hold",
+      "stem": "Patient taking empagliflozin is scheduled for major elective surgery. Usual preoperative hold?",
+      "options": {
+        "A": "Continue through morning of surgery",
+        "B": "Withhold at least 3 days before surgery",
+        "C": "Stop only if glucose >300",
+        "D": "Replace with ketogenic diet"
+      },
+      "correctAnswer": "B",
+      "rationale": "SGLT2 inhibitors are generally withheld at least 3 days before scheduled surgery to reduce euglycemic ketoacidosis risk.",
+      "distractorRationales": {
+        "A": "Continue through morning of surgery is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "C": "Stop only if glucose >300 is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "D": "Replace with ketogenic diet is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Restart when clinically stable, eating normally, and ketoacidosis risk has resolved.",
+      "references": [
+        {
+          "title": "FDA SGLT2 Safety Communication",
+          "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-revises-labels-sglt2-inhibitors-diabetes-include-warnings-about-ketoacidosis"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0791",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Anticoagulation around AF ablation",
+      "stem": "AF patient taking apixaban is scheduled for catheter ablation. Preferred peri-procedural strategy?",
+      "options": {
+        "A": "Stop apixaban 10 days in all patients",
+        "B": "Bridge every DOAC patient with LMWH",
+        "C": "Uninterrupted or minimally interrupted DOAC per center protocol",
+        "D": "Substitute aspirin"
+      },
+      "correctAnswer": "C",
+      "rationale": "Uninterrupted or minimally interrupted DOAC therapy is standard around AF ablation to reduce thromboembolic risk.",
+      "distractorRationales": {
+        "A": "Stop apixaban 10 days in all patients is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "B": "Bridge every DOAC patient with LMWH is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "D": "Substitute aspirin is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Continue long-term anticoagulation according to stroke risk, not apparent rhythm success.",
+      "references": [
+        {
+          "title": "2023 ACC/AHA AF Guideline",
+          "url": "https://doi.org/10.1161/CIR.0000000000001193"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0792",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Hypertensive pulmonary edema",
+      "stem": "Severe hypertension with acute pulmonary edema and respiratory distress. Immediate strategy?",
+      "options": {
+        "A": "Rapid normalization with oral nifedipine",
+        "B": "Monitored IV titratable vasodilator and ventilatory support as indicated",
+        "C": "Large crystalloid bolus",
+        "D": "Defer to outpatient monitoring"
+      },
+      "correctAnswer": "B",
+      "rationale": "This is a hypertensive emergency; titratable IV vasodilator therapy and noninvasive ventilation when indicated reduce loading conditions and distress.",
+      "distractorRationales": {
+        "A": "Rapid normalization with oral nifedipine is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "C": "Large crystalloid bolus is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "D": "Defer to outpatient monitoring is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Lower BP in a controlled monitored fashion while treating pulmonary edema.",
+      "references": [
+        {
+          "title": "2017 ACC/AHA Hypertension Guideline",
+          "url": "https://doi.org/10.1161/HYP.0000000000000065"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0793",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Endocarditis with acute valve failure",
+      "stem": "Left-sided endocarditis patient develops acute severe AR and pulmonary edema despite antibiotics. Key management principle?",
+      "options": {
+        "A": "Wait until antibiotics are complete before surgical consultation",
+        "B": "Treat edema alone",
+        "C": "Active infection absolutely prohibits surgery",
+        "D": "Urgent Endocarditis Team and surgical evaluation while continuing antimicrobials"
+      },
+      "correctAnswer": "D",
+      "rationale": "Heart failure from acute valve destruction is a major indication for urgent surgery; antimicrobial therapy continues alongside surgery.",
+      "distractorRationales": {
+        "A": "Wait until antibiotics are complete before surgical consultation is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "B": "Treat edema alone is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "C": "Active infection absolutely prohibits surgery is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Acute valve failure with heart failure requires urgent surgical assessment.",
+      "references": [
+        {
+          "title": "2023 ESC Endocarditis Guideline",
+          "url": "https://doi.org/10.1093/eurheartj/ehad193"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0794",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Restart anticoagulation after AF stroke",
+      "stem": "AF patient has ischemic stroke without hemorrhagic transformation. What guides anticoagulation restart timing?",
+      "options": {
+        "A": "Fixed 24-hour restart for all",
+        "B": "Infarct size, imaging, hemorrhagic risk, and current evidence",
+        "C": "Permanent cessation after any stroke",
+        "D": "Indefinite DAPT instead"
+      },
+      "correctAnswer": "B",
+      "rationale": "Restart timing is individualized by stroke severity, imaging, hemorrhagic transformation, and bleeding risk; recent trials support earlier initiation in selected patients.",
+      "distractorRationales": {
+        "A": "Fixed 24-hour restart for all is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "C": "Permanent cessation after any stroke is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "D": "Indefinite DAPT instead is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Coordinate neurology and cardiology decisions using brain imaging and individual risk.",
+      "references": [
+        {
+          "title": "2023 ACC/AHA AF Guideline",
+          "url": "https://doi.org/10.1161/CIR.0000000000001193"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0795",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "Wedge V waves",
+      "stem": "Right-heart catheterization shows large wedge V waves without mitral stenosis. What do these suggest?",
+      "options": {
+        "A": "Normal PA systolic waveform",
+        "B": "Elevated systolic LA pressure, often significant MR or reduced LA compliance",
+        "C": "Isolated elevated RA pressure",
+        "D": "Direct LVEDP measurement"
+      },
+      "correctAnswer": "B",
+      "rationale": "Large wedge V waves reflect systolic transmission of elevated LA pressure, commonly with MR or reduced LA compliance.",
+      "distractorRationales": {
+        "A": "Normal PA systolic waveform is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "C": "Isolated elevated RA pressure is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "D": "Direct LVEDP measurement is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Interpret waveform with respiratory timing, leveling, and clinical context.",
+      "references": [
+        {
+          "title": "2022 ESC/ERS Pulmonary Hypertension Guideline",
+          "url": "https://doi.org/10.1093/eurheartj/ehac237"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0796",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "Echo tamponade physiology",
+      "stem": "Hypotensive patient has large pericardial effusion. Which echo finding supports tamponade physiology?",
+      "options": {
+        "A": "Isolated LV hypertrophy",
+        "B": "RA systolic or RV early-diastolic collapse with supportive Doppler respiratory variation",
+        "C": "Small collapsible IVC alone",
+        "D": "Mitral annular calcification"
+      },
+      "correctAnswer": "B",
+      "rationale": "Right-sided chamber collapse and exaggerated respiratory variation support tamponade when interpreted with clinical findings.",
+      "distractorRationales": {
+        "A": "Isolated LV hypertrophy is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "C": "Small collapsible IVC alone is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "D": "Mitral annular calcification is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Tamponade remains a clinical-hemodynamic diagnosis supported by multiple echo findings.",
+      "references": [
+        {
+          "title": "2015 ESC Pericardial Disease Guideline",
+          "url": "https://doi.org/10.1093/eurheartj/ehv318"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0797",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "FFR interpretation",
+      "stem": "Intermediate coronary stenosis has FFR 0.86 during adequate hyperemia. Usual interpretation?",
+      "options": {
+        "A": "Definitively ischemic; PCI required",
+        "B": "Not physiologically significant by conventional threshold; PCI can generally be deferred",
+        "C": "Excludes microvascular disease",
+        "D": "Invalid unless measured at rest"
+      },
+      "correctAnswer": "B",
+      "rationale": "FFR above 0.80 generally indicates an intermediate epicardial lesion is not flow-limiting under hyperemia.",
+      "distractorRationales": {
+        "A": "Definitively ischemic; PCI required is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "C": "Excludes microvascular disease is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "D": "Invalid unless measured at rest is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Use coronary physiology to avoid PCI for intermediate but non-flow-limiting lesions.",
+      "references": [
+        {
+          "title": "2021 ACC/AHA/SCAI Revascularization Guideline",
+          "url": "https://doi.org/10.1161/CIR.0000000000001038"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0798",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "CMR myocarditis pattern",
+      "stem": "Chest pain and troponin elevation with nonobstructive coronaries; CMR shows T2 edema and subepicardial nonischemic LGE. Diagnosis?",
+      "options": {
+        "A": "Transmural coronary-territory infarction",
+        "B": "Acute myocarditis",
+        "C": "Isolated constrictive pericarditis",
+        "D": "Normal myocardium"
+      },
+      "correctAnswer": "B",
+      "rationale": "Myocardial edema plus nonischemic-pattern LGE supports myocardial inflammation under updated Lake Louise criteria.",
+      "distractorRationales": {
+        "A": "Transmural coronary-territory infarction is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "C": "Isolated constrictive pericarditis is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "D": "Normal myocardium is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "CMR tissue characterization helps distinguish myocarditis from ischemic injury.",
+      "references": [
+        {
+          "title": "2018 Updated Lake Louise Criteria",
+          "url": "https://doi.org/10.1016/j.jacc.2018.09.072"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0799",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "Ambulatory ECG duration",
+      "stem": "Palpitations occur every 3–4 weeks; 24-hour Holter is negative. Best monitoring strategy?",
+      "options": {
+        "A": "Repeat 24-hour Holter indefinitely",
+        "B": "Longer-duration event monitor or mobile telemetry",
+        "C": "Stress test regardless of symptoms",
+        "D": "Single resting ECG"
+      },
+      "correctAnswer": "B",
+      "rationale": "Monitoring duration should match symptom frequency; longer monitoring improves symptom-rhythm correlation for infrequent events.",
+      "distractorRationales": {
+        "A": "Repeat 24-hour Holter indefinitely is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "C": "Stress test regardless of symptoms is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "D": "Single resting ECG is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Select monitor based on symptom frequency and patient ability to activate it.",
+      "references": [
+        {
+          "title": "2017 ISHNE-HRS Ambulatory ECG Consensus",
+          "url": "https://doi.org/10.1111/anec.12447"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    },
+    {
+      "id": "CMC-0800",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "Retroperitoneal bleed after femoral access",
+      "stem": "After femoral angiography, patient develops flank pain, hypotension, and falling hemoglobin without groin swelling. Suspect?",
+      "options": {
+        "A": "Radial artery occlusion",
+        "B": "Contrast-induced thyroiditis",
+        "C": "Retroperitoneal hemorrhage",
+        "D": "Coronary air embolism"
+      },
+      "correctAnswer": "C",
+      "rationale": "Retroperitoneal bleeding after femoral access may cause flank/back pain, hypotension, and anemia without visible groin hematoma.",
+      "distractorRationales": {
+        "A": "Radial artery occlusion is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "B": "Contrast-induced thyroiditis is incorrect because it does not explain the defining clinical or physiologic finding in this vignette.",
+        "D": "Coronary air embolism is incorrect because it does not explain the defining clinical or physiologic finding in this vignette."
+      },
+      "clinicalPearl": "Unexplained hypotension and hemoglobin decline after femoral access require urgent evaluation for concealed bleeding.",
+      "references": [
+        {
+          "title": "SCAI Catheterization Lab Best Practices",
+          "url": "https://scai.org/quality-improvement-tools/quality-improvement-toolkits"
+        }
+      ],
+      "clinicalReviewStatus": "draft_needs_independent_clinical_review"
+    }
+  ]
+}
