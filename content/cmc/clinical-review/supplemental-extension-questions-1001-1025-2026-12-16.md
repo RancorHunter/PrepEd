@@ -62,12 +62,12 @@ After the file was committed, it was fetched back from the target branch and par
 - IDs are unique and sequential: CMC-1001 through CMC-1025.
 - Each question has four answer options and a valid answer key.
 - Each question has a rationale, four substantive distractor explanations, a clinical pearl, and at least one reference.
-- All 25 are marked `draft_needs_independent_clinical_review`.
+- All 25 are marked as drafts pending evidence-based verification of clinical accuracy, answer keys, explanations, and reference support.
 - No existing question in batches 001–020 was changed by this extension.
 
 ## Clinical-review limitations
 
-These are authored drafts, not independently clinician-approved items. Before release, a qualified clinician should verify the answer keys, contraindications, thresholds, treatment selection, and reference currency—especially for venous thrombolysis selection, IVC filter use, MRA potassium thresholds, finerenone eligibility, carotid intervention timing, and endoleak management.
+These are authored drafts. The clinical verification standard is evidence-based accuracy: confirm that each stem, keyed answer, rationale, distractor explanation, and clinical pearl is supported by current authoritative evidence and that recommendations, contraindications, and thresholds are correctly represented. Particular attention is needed for venous thrombolysis selection, IVC filter use, MRA potassium thresholds, finerenone eligibility, carotid intervention timing, and endoleak management.
 
 ## Principal references
 
