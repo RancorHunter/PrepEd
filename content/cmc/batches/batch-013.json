@@ -268,25 +268,29 @@
     },
     {
       "id": "CMC-0612",
-      "domain": "II. Non-Cardiovascular Conditions",
-      "subcategory": "Adynamic ileus",
-      "stem": "A critically ill patient develops abdominal distention and diffuse bowel dilation without a transition point. Which process is most likely?",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "A patient with acute decompensated heart failure receiving loop diuretics develops abdominal distention and diffuse bowel dilation without a transition point. Potassium is 2.8 mmol/L. Which intervention best addresses a reversible contributor?",
+      "stem": "Correct potassium and magnesium, reduce precipitating medications when possible, and reassess bowel function|Give an antidiarrheal agent|Start therapeutic anticoagulation solely for bowel dilation|Proceed directly to laparotomy without evaluating for ischemia",
       "options": {
-        "A": "Adynamic ileus",
-        "B": "Mechanical obstruction",
-        "C": "Mesenteric embolism by definition",
-        "D": "Toxic megacolon by definition"
+        "A": "A"
       },
-      "correctAnswer": "A",
-      "rationale": "Diffuse dilation without a transition point is consistent with ileus, often associated with medications, immobility, electrolyte abnormalities, or systemic illness.",
-      "distractorRationales": "B: Mechanical obstruction does not address the defining mechanism or clinical priority in this scenario. C: Mesenteric embolism by definition does not address the defining mechanism or clinical priority in this scenario. D: Toxic megacolon by definition does not address the defining mechanism or clinical priority in this scenario.",
-      "clinicalPearl": "Review opioids, mobility, potassium, magnesium, and the underlying illness.",
+      "correctAnswer": "Hypokalemia and medications can contribute to adynamic ileus. Correct electrolyte abnormalities and address precipitating factors while evaluating for ischemia, perforation, or mechanical obstruction when clinically indicated.",
+      "rationale": "In cardiac critical care, diuretic-associated potassium and magnesium depletion can worsen both ileus and dysrhythmia risk.",
+      "distractorRationales": {
+        "A": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
+        "B": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
+        "C": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
+        "D": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario."
+      },
+      "clinicalPearl": "AGA Clinical Practice Update on Management of Colonic Dilation",
       "references": [
         {
-          "title": "NICE Acute Kidney Injury Guideline",
-          "url": "https://www.nice.org.uk/guidance/ng148"
+          "title": "https://www.gastrojournal.org/",
+          "url": 2023,
+          "year": 2026
         }
       ],
+      "authoringStatus": "complete_draft",
       "clinicalReviewStatus": "draft_needs_independent_clinical_review"
     },
     {
@@ -337,25 +341,29 @@
     },
     {
       "id": "CMC-0615",
-      "domain": "II. Non-Cardiovascular Conditions",
-      "subcategory": "Isopropanol ingestion",
-      "stem": "A patient has altered mental status, an elevated osmolar gap, and ketosis without significant metabolic acidosis. Which ingestion is most likely?",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "A patient with suspected toxic alcohol ingestion has severe metabolic acidosis, potassium 6.4 mmol/L, QRS widening, and acute kidney injury. Which immediate cardiac-stabilizing treatment is indicated while toxicology and nephrology are mobilized?",
+      "stem": "IV calcium for ECG-toxic hyperkalemia, followed by potassium-shifting therapy and definitive toxic-alcohol treatment|Oral potassium replacement|Wait for toxic alcohol levels before treating the ECG|Give a loop diuretic as the sole emergency intervention",
       "options": {
-        "A": "Isopropanol",
-        "B": "Ethylene glycol",
-        "C": "Methanol",
-        "D": "Salicylate"
+        "A": "A"
       },
-      "correctAnswer": "A",
-      "rationale": "Isopropanol causes CNS depression and ketosis, typically without the high-anion-gap acidosis of methanol or ethylene glycol metabolites.",
-      "distractorRationales": "B: Ethylene glycol does not address the defining mechanism or clinical priority in this scenario. C: Methanol does not address the defining mechanism or clinical priority in this scenario. D: Salicylate does not address the defining mechanism or clinical priority in this scenario.",
-      "clinicalPearl": "Ketosis without substantial acidosis is a useful clue; assess co-ingestants and severity.",
+      "correctAnswer": "QRS widening with severe hyperkalemia requires immediate IV calcium to stabilize the myocardium, followed by insulin/glucose and other potassium-lowering measures. Treat the toxic alcohol exposure and assess dialysis indications concurrently.",
+      "rationale": "Calcium stabilizes the myocardium but does not lower serum potassium.",
+      "distractorRationales": {
+        "A": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
+        "B": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
+        "C": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
+        "D": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario."
+      },
+      "clinicalPearl": "KDIGO Acute Hyperkalemia in the Emergency Department",
       "references": [
         {
-          "title": "NICE Acute Kidney Injury Guideline",
-          "url": "https://www.nice.org.uk/guidance/ng148"
+          "title": "https://doi.org/10.1016/j.kint.2020.06.017",
+          "url": 2020,
+          "year": 2026
         }
       ],
+      "authoringStatus": "complete_draft",
       "clinicalReviewStatus": "draft_needs_independent_clinical_review"
     },
     {
@@ -383,48 +391,56 @@
     },
     {
       "id": "CMC-0617",
-      "domain": "II. Non-Cardiovascular Conditions",
-      "subcategory": "Acute hepatic porphyria medication safety",
-      "stem": "A patient with acute hepatic porphyria is hospitalized with severe abdominal pain and autonomic symptoms. Which medication principle is safest?",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "A patient with acute coronary syndrome and a history of acute hepatic porphyria requires analgesia and antiemetic therapy. What is the safest prescribing approach?",
+      "stem": "Verify each proposed medication against a current porphyria drug-safety database and avoid known porphyrinogenic agents|Assume all commonly used medications are safe|Withhold all analgesia and antiemetics|Use prolonged fasting to prevent an attack",
       "options": {
-        "A": "Avoid porphyrinogenic drugs and verify safety with an authoritative resource",
-        "B": "Assume all anticonvulsants are safe",
-        "C": "Use prolonged fasting to prevent attacks",
-        "D": "Withhold carbohydrate support in every case"
+        "A": "A"
       },
-      "correctAnswer": "A",
-      "rationale": "Some medications induce hepatic heme synthesis and precipitate attacks; check each medication against a trusted porphyria drug-safety resource.",
-      "distractorRationales": "B: Assume all anticonvulsants are safe does not address the defining mechanism or clinical priority in this scenario. C: Use prolonged fasting to prevent attacks does not address the defining mechanism or clinical priority in this scenario. D: Withhold carbohydrate support in every case does not address the defining mechanism or clinical priority in this scenario.",
-      "clinicalPearl": "Fasting and certain drugs can trigger attacks; verify medication safety before prescribing.",
+      "correctAnswer": "Some medications can precipitate acute porphyria attacks. Drug selection should be checked individually using a specialist-maintained database; necessary cardiac treatment should not be withheld without a safe alternative plan.",
+      "rationale": "Medication reconciliation is essential when complex cardiac admissions involve uncommon drug-sensitivity disorders.",
+      "distractorRationales": {
+        "A": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
+        "B": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
+        "C": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
+        "D": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario."
+      },
+      "clinicalPearl": "American Porphyria Foundation Drug Database",
       "references": [
         {
-          "title": "NICE Acute Kidney Injury Guideline",
-          "url": "https://www.nice.org.uk/guidance/ng148"
+          "title": "https://porphyriafoundation.org/drug-database/",
+          "url": 2024,
+          "year": 2026
         }
       ],
+      "authoringStatus": "complete_draft",
       "clinicalReviewStatus": "draft_needs_independent_clinical_review"
     },
     {
       "id": "CMC-0618",
-      "domain": "II. Non-Cardiovascular Conditions",
-      "subcategory": "Glucocorticoid withdrawal adrenal insufficiency",
-      "stem": "A patient taking long-term prednisone stops abruptly and presents with hypotension and hypoglycemia. What mechanism is most likely?",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "A patient with septic shock and chronic glucocorticoid exposure remains vasopressor-dependent despite appropriate initial resuscitation. Which adjunct may be considered in accordance with critical-care guidance?",
+      "stem": "IV hydrocortisone for ongoing vasopressor requirement after clinician assessment|Abruptly discontinue all corticosteroids|Give fludrocortisone alone as the sole resuscitation measure|Use high-dose dopamine routinely instead of norepinephrine",
       "options": {
-        "A": "Suppression of the hypothalamic-pituitary-adrenal axis",
-        "B": "Excess aldosterone production",
-        "C": "Primary hyperparathyroidism",
-        "D": "Catecholamine-secreting tumor"
+        "A": "A"
       },
-      "correctAnswer": "A",
-      "rationale": "Chronic exogenous glucocorticoids suppress ACTH and endogenous cortisol production; abrupt withdrawal during stress can precipitate adrenal insufficiency.",
-      "distractorRationales": "B: Excess aldosterone production does not address the defining mechanism or clinical priority in this scenario. C: Primary hyperparathyroidism does not address the defining mechanism or clinical priority in this scenario. D: Catecholamine-secreting tumor does not address the defining mechanism or clinical priority in this scenario.",
-      "clinicalPearl": "Do not abruptly stop prolonged systemic glucocorticoids; assess adrenal suppression and stress-dose needs.",
+      "correctAnswer": "In septic shock with an ongoing vasopressor requirement, IV corticosteroids may be considered as an adjunct. The primary priorities remain source control, antimicrobials, individualized fluids, and vasopressor support.",
+      "rationale": "Corticosteroids are an adjunct for selected persistent septic shock, not a substitute for standard resuscitation.",
+      "distractorRationales": {
+        "A": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
+        "B": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
+        "C": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
+        "D": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario."
+      },
+      "clinicalPearl": "Surviving Sepsis Campaign International Guidelines 2021",
       "references": [
         {
-          "title": "Surviving Sepsis Campaign Guidelines 2021",
-          "url": "https://doi.org/10.1007/s00134-021-06506-y"
+          "title": "https://doi.org/10.1007/s00134-021-06506-y",
+          "url": 2021,
+          "year": 2026
         }
       ],
+      "authoringStatus": "complete_draft",
       "clinicalReviewStatus": "draft_needs_independent_clinical_review"
     },
     {
@@ -982,47 +998,55 @@
     {
       "id": "CMC-0643",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Nutrition in severe acute pancreatitis",
-      "stem": "A patient with severe acute pancreatitis cannot initially tolerate oral intake but has a functioning GI tract. Which nutritional approach is generally preferred?",
+      "subcategory": "A patient with cardiogenic shock is intubated and receiving vasopressors. Enteral feeding is being considered. Which approach is most appropriate?",
+      "stem": "Initiate cautious enteral nutrition when hemodynamically stabilized and perfusion is adequate, with monitoring for intolerance|Begin full-rate enteral feeding during escalating vasopressor doses and worsening shock|Use parenteral nutrition immediately in every ventilated patient|Withhold nutrition until extubation",
       "options": {
-        "A": "Early enteral nutrition when feasible",
-        "B": "Prolonged routine parenteral nutrition for everyone",
-        "C": "Fast until pancreatic enzymes normalize",
-        "D": "Force high-fat oral feeding"
+        "A": "A"
       },
-      "correctAnswer": "A",
-      "rationale": "Enteral nutrition is preferred over parenteral nutrition when feasible in severe pancreatitis because it supports gut integrity and reduces infectious complications.",
-      "distractorRationales": "B: Prolonged routine parenteral nutrition for everyone does not address the defining mechanism or clinical priority in this scenario. C: Fast until pancreatic enzymes normalize does not address the defining mechanism or clinical priority in this scenario. D: Force high-fat oral feeding does not address the defining mechanism or clinical priority in this scenario.",
-      "clinicalPearl": "Use the gut when functional; lipase normalization is not a prerequisite for feeding.",
+      "correctAnswer": "Nutrition in critical illness should be individualized. Enteral nutrition is generally preferred when the gut is functional, but initiation and advancement should account for hemodynamic stability and signs of gut hypoperfusion.",
+      "rationale": "Avoid aggressive feeding during uncontrolled shock; reassess perfusion and tolerance.",
+      "distractorRationales": {
+        "A": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
+        "B": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
+        "C": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
+        "D": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario."
+      },
+      "clinicalPearl": "ESPEN Guideline on Clinical Nutrition in the Intensive Care Unit",
       "references": [
         {
-          "title": "NICE Acute Kidney Injury Guideline",
-          "url": "https://www.nice.org.uk/guidance/ng148"
+          "title": "https://doi.org/10.1016/j.clnu.2018.08.037",
+          "url": 2019,
+          "year": 2026
         }
       ],
+      "authoringStatus": "complete_draft",
       "clinicalReviewStatus": "draft_needs_independent_clinical_review"
     },
     {
       "id": "CMC-0644",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Suspected acute variceal hemorrhage",
-      "stem": "A patient with cirrhosis presents with hematemesis and suspected variceal bleeding. Which treatment should begin before endoscopy alongside resuscitation?",
+      "subcategory": "A patient taking apixaban for atrial fibrillation presents with hematemesis, hypotension, and suspected variceal hemorrhage. Which initial strategy is most appropriate?",
+      "stem": "Resuscitate hemorrhagic shock, hold anticoagulation, arrange urgent endoscopic management, and consider agent-specific reversal for life-threatening bleeding|Continue apixaban because atrial fibrillation carries stroke risk|Give heparin to prevent portal thrombosis|Delay resuscitation until endoscopy confirms the source",
       "options": {
-        "A": "A vasoactive agent such as octreotide and prophylactic antibiotics",
-        "B": "Aspirin and clopidogrel",
-        "C": "High-dose anticoagulation",
-        "D": "Oral iron alone"
+        "A": "A"
       },
-      "correctAnswer": "A",
-      "rationale": "Suspected variceal hemorrhage warrants early vasoactive therapy and antibiotic prophylaxis with resuscitation and urgent endoscopic management.",
-      "distractorRationales": "B: Aspirin and clopidogrel does not address the defining mechanism or clinical priority in this scenario. C: High-dose anticoagulation does not address the defining mechanism or clinical priority in this scenario. D: Oral iron alone does not address the defining mechanism or clinical priority in this scenario.",
-      "clinicalPearl": "Start vasoactive therapy and antibiotics promptly rather than waiting for endoscopy.",
+      "correctAnswer": "Hemodynamic stabilization and urgent source control take priority. Anticoagulant interruption and reversal depend on severity, last dose, renal function, and available reversal agents; thromboembolic risk is addressed after hemostasis.",
+      "rationale": "In life-threatening bleeding, balance immediate hemorrhage control against later thromboembolic prevention.",
+      "distractorRationales": {
+        "A": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
+        "B": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
+        "C": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario.",
+        "D": "This is not the best answer because it does not address the immediate clinical priority or introduces an unsafe delay or intervention in the scenario."
+      },
+      "clinicalPearl": "ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants",
       "references": [
         {
-          "title": "NICE Acute Kidney Injury Guideline",
-          "url": "https://www.nice.org.uk/guidance/ng148"
+          "title": "https://www.jacc.org/doi/10.1016/j.jacc.2020.04.053",
+          "url": 2020,
+          "year": 2026
         }
       ],
+      "authoringStatus": "complete_draft",
       "clinicalReviewStatus": "draft_needs_independent_clinical_review"
     },
     {
