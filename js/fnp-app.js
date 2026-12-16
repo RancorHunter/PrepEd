@@ -206,7 +206,7 @@ function renderQuestion(){
     button.textContent=label+". "+option.text;
     if(state.selected===option.id)button.classList.add("selected");
     if(state.submitted){button.disabled=true;if(option.id===question.correctOptionId)button.classList.add("correct");else if(option.id===state.selected)button.classList.add("wrong");}
-    button.addEventListener("click",()=>{if(state.submitted)return;state.selected=option.id;document.querySelectorAll(".option").forEach(x=>x.classList.toggle("selected",x===button));});
+    button.addEventListener("click",()=>{if(state.submitted)return;state.selected=option.id;document.querySelectorAll(".option").forEach(x=>x.classList.toggle("selected",x===button));saveActiveSession();});
     $("options").append(button);
   });
   const bookmarked=getBookmarkedQuestionIds().includes(question.questionId);$("bookmark").textContent=bookmarked?"★ Bookmarked":"☆ Bookmark";
