@@ -26,7 +26,7 @@ async function loadBank() {
     state.banks["ancc-fnp-bc"]=state.banks["aanpcb-fnp-c"];
     await Promise.all(listCertifications().map(async config=>{
       state.blueprints[config.id]=await jsonFile(config.blueprintPath);
-      if(config.id==="cmc")state.banks.cmc=await config.loadQuestionBank();
+      if(config.id===state.examId&&config.loadQuestionBank)state.banks[config.id]=await config.loadQuestionBank();
     }));
     state.questions=state.banks[state.examId]||[];
     populateContentPlan();renderPresetTests();updateMetrics();renderProgress();
@@ -269,12 +269,18 @@ function renderProgress(){
   $("progressDetails").textContent=summary.attempts+" attempts · "+summary.correct+" correct · "+summary.incorrect+" incorrect · "+bookmarks.length+" bookmarked · "+history.length+" completed sessions"+(latest?" · Recent: "+latest:"")+".";
 
 }
-$("examSelect").addEventListener("change",()=>{
-  state.examId=examSelect.value;state.questions=state.banks[state.examId]||[];
-  populateContentPlan();renderPresetTests();updateMetrics();renderProgress();
-  const label=getCertification(state.examId).name;
-  notice("Certification changed to "+label+". Study sessions, bookmarks, attempts, and exam history are kept separate.",previewDrafts?"":"good");
-  restoreActiveSession();
+$("examSelect").addEventListener("change",async()=>{
+  state.examId=examSelect.value;
+  const config=getCertification(state.examId);
+  notice("Loading "+config.name+" question bank…");
+  try{
+    if(!state.blueprints[state.examId])state.blueprints[state.examId]=await jsonFile(config.blueprintPath);
+    if(!state.banks[state.examId]&&config.loadQuestionBank)state.banks[state.examId]=await config.loadQuestionBank();
+    state.questions=state.banks[state.examId]||[];
+    populateContentPlan();renderPresetTests();updateMetrics();renderProgress();
+    notice("Certification changed to "+config.name+". Study sessions, bookmarks, attempts, and exam history are kept separate.",previewDrafts?"":"good");
+    restoreActiveSession();
+  }catch(error){notice("The selected certification bank could not be loaded: "+error.message,"error");}
 });
 document.querySelectorAll("[data-mode]").forEach(button=>button.addEventListener("click",()=>startMode(button.dataset.mode)));
 $("buildCustom").addEventListener("click",()=>{
