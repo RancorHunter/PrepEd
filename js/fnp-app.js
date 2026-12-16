@@ -134,7 +134,12 @@ function restoreActiveSession(){
   if(!saved||!Array.isArray(saved.session)||!saved.session.length)return;
   const byId=new Map(state.questions.map(question=>[question.questionId,question]));
   const session=saved.session.map(item=>({question:byId.get(item.questionId),scoring:item.scoring}));
-  if(session.some(item=>!item.question)||!["aanpcb-fnp-c","ancc-fnp-bc"].includes(saved.examId))return;
+  if(session.some(item=>!item.question)||!["aanpcb-fnp-c","ancc-fnp-bc"].includes(saved.examId)){clearActiveSession();return;}
+  const mappingKey=saved.examId==="aanpcb-fnp-c"?"aanpcbFnpC":"anccFnpBc";
+  if(session.some(item=>!statuses.includes(item.question.reviewStatus)||!item.question.examMappings?.[mappingKey]?.eligible)){
+    clearActiveSession();
+    return;
+  }
   state.examId=saved.examId;examSelect.value=saved.examId;state.mode=saved.mode||"Study Session";
   state.session=session;state.index=Math.max(0,Math.min(session.length-1,Number(saved.index)||0));
   state.responses=saved.responses&&typeof saved.responses==="object"?saved.responses:{};
