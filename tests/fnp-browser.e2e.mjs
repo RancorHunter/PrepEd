@@ -262,10 +262,11 @@ try{
   // CMC: load the full bank in the same application, run a focused domain session,
   // and complete its 90-item mock with 75 scored and 15 simulated pretest items.
   const cmcPage=await context.newPage();
-  await cmcPage.goto(baseURL+"/fnp.html?preview=drafts&certification=cmc",{waitUntil:"networkidle"});
+  await cmcPage.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
   await cmcPage.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
+  await cmcPage.locator("#examSelect").selectOption("cmc");
+  await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1025");
   assert.equal(await cmcPage.locator("#examSelect").inputValue(),"cmc");
-  assert.equal(await cmcPage.locator("#bankCount").textContent(),"1025");
   assert.equal(await cmcPage.locator("[data-preset-id]").count(),4,"CMC exposes all four blueprint-domain practice tests");
   const cmcAnswerIndex=await cmcPage.evaluate(async()=>{
     const out={};
@@ -297,6 +298,12 @@ try{
   assert.equal(cmcStored.history.length,2,"CMC focused session and full mock exam are saved to CMC history");
   assert.equal(cmcStored.history[1].examTotalItems,90);
   assert.equal(cmcStored.history[1].simulatedPretestItems,15);
+  await cmcPage.locator("#examSelect").selectOption("aanpcb-fnp-c");
+  await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1084");
+  assert.equal(await cmcPage.locator("#attemptCount").textContent(),"0","switching to AANPCB does not expose Barkley Prep progress");
+  await cmcPage.locator("#examSelect").selectOption("cmc");
+  await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1025");
+  assert.equal(await cmcPage.locator("#attemptCount").textContent(),"85","switching back restores the separate Barkley Prep progress");
   await cmcPage.close();
 
   // Mobile layout remains usable without horizontal overflow.
