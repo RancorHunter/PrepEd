@@ -1,4 +1,4 @@
-import { filterQuestions, shuffle, scoreAttempt } from "./question-engine.js";
+import { filterQuestions, shuffle, scoreAttempt, mappingKeyForCertification, domainKeyForCertification } from "./question-engine.js";
 
 export function allocateDomainQuotas(domains, total) {
   if (!Array.isArray(domains) || !domains.length || !Number.isInteger(total) || total < 0) {
@@ -125,8 +125,8 @@ export function buildBlueprintPracticeSet(questions, blueprint, {
 } = {}) {
   const quotas = allocateDomainQuotas(blueprint.domains, scoredItemCount);
   const eligible = filterQuestions(questions, { examId, reviewStatuses });
-  const mappingKey = examId === "aanpcb-fnp-c" ? "aanpcbFnpC" : "anccFnpBc";
-  const domainKey = mappingKey === "aanpcbFnpC" ? "practiceDomain" : "contentDomain";
+  const mappingKey = mappingKeyForCertification(examId);
+  const domainKey = domainKeyForCertification(examId);
   let selected = [];
   if (mappingKey === "aanpcbFnpC" && Array.isArray(blueprint.ageDistribution) && blueprint.ageDistribution.length) {
     const ageQuotas = allocateDomainQuotas(blueprint.ageDistribution, scoredItemCount);

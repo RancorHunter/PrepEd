@@ -12,7 +12,7 @@ Deliver one app-driven PrepEd application that supports independent certificatio
 
 ## Integration branch
 
-`integration/unified-certifications` is based on the FNP branch and imports the complete `content/cmc/` subtree from the CMC branch. The existing FNP files and application are retained unchanged in this foundation commit. The CMC source branch remains untouched.
+`integration/unified-certifications` is based on the FNP branch and imports the complete `content/cmc/` subtree. The existing FNP application remains intact while CMC is added through a format adapter.
 
 ## Certification boundaries
 
@@ -22,53 +22,28 @@ Deliver one app-driven PrepEd application that supports independent certificatio
 | CMC Prep | `cmc` | CMC-only bank, AACN blueprint, exam format, scoring, progress, and history |
 | Barkley Prep | To be recovered | Separate question bank, settings, progress, and history; never alias FNP or CMC |
 
-## Required application contract
+## Current implementation checkpoint
 
-Every certification must expose a registry entry with:
-- stable certification ID and display metadata;
-- its own question loader and question normalization/validation;
-- versioned blueprint and exam configuration;
-- exam generation and scoring functions;
-- supported study modes and timed/mock-exam behavior;
-- certification-scoped persistence for attempts, bookmarks, active sessions, and completed exam history;
-- navigation metadata and a return path to the certification library.
-
-Shared UI components may be reused. Certification-specific rules and learner data must remain isolated.
-
-## Acceptance criteria
-
-For each certification, test through the application:
-1. Select certification and verify its displayed configuration.
-2. Load its bank and verify count, unique IDs, schema, and eligibility.
-3. Generate mixed and blueprint-weighted exams and verify allocation.
-4. Submit correct, incorrect, and unanswered items; verify score and feedback.
-5. Verify correct-answer rationale, every distractor explanation, clinical pearl, and references.
-6. Exercise every advertised study mode and custom/focused tests.
-7. Verify mock exam length, scored/pretest handling, timer, timeout, and completion.
-8. Reload or restart during an active session and verify recovery.
-9. Verify attempts, missed questions, bookmarks, progress, and completed exam history persist.
-10. Switch among certifications and prove there is no cross-certification leakage.
-11. Navigate into, within, and out of each certification without broken routes or stale UI state.
-
-## Current status at foundation creation
-
-- FNP: existing dedicated application and FNP-specific tests are retained. The FNP metadata currently reports 1,084 questions and zero `approved_for_release`; development-preview functionality must not be described as release-ready.
-- CMC: all source content and review records are preserved under `content/cmc/`. Its 1,025-question source bank is not yet connected to the application. The CMC batch format differs from the FNP runtime schema and requires an explicit adapter/normalizer.
-- Barkley Prep: not yet located. Continue searching repository branches, tags, PRs, history, conversation files, and Library artifacts before deciding whether recovery or reconstruction is required.
+- The registry now defines the two FNP certifications and CMC as independent configurations.
+- CMC has a versioned AACN blueprint configuration and an explicit source-format adapter.
+- CMC adapter preserves source IDs, correct answer, rationale, all three distractor explanations, clinical pearl, references, and evidence-review status.
+- CMC core blueprint counts remain 210 / 210 / 440 / 140. Its 25 supplemental items remain outside the 1,000-item core blueprint denominator.
+- The CMC source batch loader is designed to load 21 source batches (1,025 items) and rejects duplicate IDs or unexpected totals.
+- These are integration-layer foundations, not a completed CMC application route or learner-ready release.
 
 ## Implementation sequence
 
-1. Add a certification registry and shared application shell without removing the working FNP route.
-2. Extract reusable study-session, scoring, and persistence interfaces while preserving FNP behavior with regression tests.
-3. Add a CMC adapter, blueprint configuration, mock-exam generation, certification-scoped progress/history, and application route.
+1. Complete shared certification registry and preserve the existing FNP route.
+2. Connect the CMC loader, adapter, blueprint and exam engine to a dedicated application route.
+3. Add certification-scoped attempts, bookmarks, active sessions, and completed exam history.
 4. Recover and integrate Barkley Prep as an independent product.
-5. Run the full acceptance matrix and regression suite for all certification IDs.
+5. Run the full application acceptance matrix and regression suite for all certification IDs.
 
-## Safety and integrity rules
+## Integrity rules
 
 - Do not overwrite either source branch during integration.
-- Do not represent a question as release-approved based only on schema checks or automated tests.
+- Do not represent a question as release-approved based only on evidence-based verification, schema checks, or automated tests.
 - Do not change source question IDs or silently drop questions during normalization.
 - Do not treat CMC supplemental questions as part of its 1,000-question core blueprint denominator.
 - Do not share progress, bookmarks, sessions, or exam history across certification IDs.
-- Do not claim end-to-end completion until the application-level acceptance criteria have been executed and results recorded.
+- Do not claim end-to-end completion until application-level acceptance criteria have been executed and recorded.
