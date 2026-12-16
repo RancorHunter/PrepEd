@@ -173,6 +173,7 @@ export function buildMockExam(questions, blueprint, {
   return {
     certificationId: examId,
     totalItems: blueprint.exam.totalItems,
+    durationMinutes: blueprint.exam.durationMinutes,
     scoredItems: scored.length,
     simulatedPretestItems: simulatedPretest.length,
     items,
