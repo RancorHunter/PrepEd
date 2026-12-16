@@ -1,130 +1,148 @@
-# PrepEd Application Testing Report
+# PrepEd Application Testing Report — Expanded Verification
 
 **Execution date:** 2026-12-16  
 **Repository:** `RancorHunter/PrepEd`  
 **Branch:** `feat/fnp-question-bank-foundation`  
-**Tested code commit:** `890f050fa7cfa32025f4e74eecdc118a66a89bf2`  
-**Successful GitHub Actions run:** [49837319513](https://github.com/RancorHunter/PrepEd/actions/runs/49837319513) (push)  
-**Matching pull-request run:** [49837340639](https://github.com/RancorHunter/PrepEd/actions/runs/49837340639)
+**Final tested commit:** `d5aa6aa1a04e2b143fa1283299e1c25fe12349e6`  
+**Successful push run:** [49844633631](https://github.com/RancorHunter/PrepEd/actions/runs/49844633631)  
+**Successful pull-request run:** [49844643383](https://github.com/RancorHunter/PrepEd/actions/runs/49844643383)
 
 ## Executive result
 
-**PASS — automated application and browser testing completed successfully.**
+**PASS — expanded automated tests and Chromium browser tests completed successfully against the built static PrepEd application.**
 
-The application was served at `http://127.0.0.1:4173` inside an ephemeral GitHub Actions runner. Playwright launched Chromium and interacted with the running `fnp.html?preview=drafts` application. No public site was deployed and no public application URL was used.
+The workflow now runs `npm run check`, which validates the question bank, executes the Node test suite, audits question overlap, and builds the static application in `dist/`. It then serves that built artifact (not the source development directory) on loopback at port 4173 and launches Playwright Chromium against `/fnp.html?preview=drafts`.
 
-The successful run completed all validation and browser-test steps:
+No public site was deployed. The application was tested as a locally served static build inside an isolated GitHub Actions runner.
 
-- Question-bank validation: **1,084 questions** loaded and structurally validated.
-- Node test suite: **69 passed, 0 failed**.
-- Static checks, overlap audit, and static build: completed successfully as part of `npm run check`.
-- Playwright browser workflow: completed successfully.
-- Browser runtime errors: **0**.
+## Final execution results
 
-## Test environment
-
-- Node.js: 22.x (runner log reports 22.23.5).
-- Playwright: 1.66.0, the repository's locked dependency.
-- Browser: Playwright Chromium 160.0.8195.19.
-- App server: repository `npm run dev`, bound to loopback at port 4173.
-- Test page: `/fnp.html?preview=drafts`.
-- The app was not deployed to GitHub Pages or another public host.
-
-## Application behavior exercised
-
-### Study modes and test catalog
-
-The Playwright workflow exercised the following:
-
-- All **36** configured preset tests: each was opened, checked for a non-empty question set, and checked for a visible test title.
-- Question of the Day.
-- Quick 10.
-- Timed Quiz.
-- Missed Questions, including removal from the missed list after a correct retry.
-- Bookmarks.
-- Weakest Subject.
-- Level Up.
-- Build Your Own, with a selected subject and five-question count.
-- Concept Quiz, using a hypertension search term.
-
-The existing end-to-end flow answered questions through the interface, submitted responses, advanced through sessions, and reached session results.
-
-### Scoring
-
-- Quick 10 was deliberately completed with one incorrect answer: **9 correct, 1 incorrect, 90%**.
-- Each full mock exam was completed with one deliberately incorrect scored response and all other items answered correctly.
-- ANCC: **149/150 scored correct = 99.3%**.
-- AANPCB: **134/135 scored correct = 99.3%**.
-- The result denominator excluded simulated-pretest items, as required by the mock-exam scoring logic.
-- Each mock's persisted attempt count increased by the scored-item count only. Simulated-pretest responses were excluded from learner progress.
-
-### Full mock examinations
-
-| Certification | Total items | Scored items | Simulated pretest | Time limit | Result |
-|---|---:|---:|---:|---:|---|
-| ANCC FNP-BC | 175 | 150 | 25 | 210 minutes | PASS |
-| AANPCB FNP-C | 150 | 135 | 15 | 180 minutes | PASS |
-
-For both examinations, the browser test verified the full exam length, initial time limit, certification selector lock while an exam was active, completion, scored result, and progress persistence. The ANCC timer was also checked to confirm that it counts down while the exam is active.
-
-**Important terminology:** PrepEd randomly designates practice-bank questions as simulated-pretest items. These are not actual or known secured board-exam pretest questions.
-
-### Persistence
-
-The browser workflow verified that:
-
-- Each submitted answer is saved.
-- Attempt totals and accuracy are restored after a page reload.
-- Bookmarks survive a page reload.
-- Missed-question state updates after a later correct attempt.
-- Progress totals, accuracy, missed count, and progress details remain unchanged after closing the app page and reopening it in the same browser context.
-
-This verifies browser local-storage persistence in the tested browser profile. It does not establish cross-device or cloud-account synchronization.
-
-### Feedback and interface
-
-The workflow checked that submitted answers display:
-
-- Correct-answer feedback.
-- Explanations for all three distractors.
-- A clinical pearl.
-- References.
-
-It also checked that the mobile layout at a 390-pixel viewport does not overflow horizontally, and that standard release mode does not expose draft questions.
-
-## Failures observed and corrections made
-
-Two early Playwright executions failed at the same persistence assertion. The test expected the reopened app to show exactly 10 attempts, even though the same test had subsequently completed additional study modes before closing the page. The application correctly showed the accumulated total (58 at the point of failure); the assertion was wrong.
-
-**Correction:** The test now captures the complete progress state immediately before closing the page and compares that snapshot with the reopened app. It verifies that the actual accumulated attempt count, accuracy, missed count, and progress details survive reopening rather than assuming a fixed count.
-
-The full-mock persistence assertion was also hardened to compare the total stored-attempt count before and after each exam. This distinguishes the selected certification's displayed attempt count from the combined local history for both certifications and verifies that pretest items are not persisted as scored attempts.
-
-After these changes, the successful run passed every workflow step, including both full mock examinations. No application-code defect was exposed by the final run.
-
-## Final execution record
-
-Successful push run `49837319513` completed with:
-
-| Workflow step | Result |
+| Check | Result |
 |---|---|
-| Install locked dependencies | PASS |
-| `npm run check` | PASS |
-| Question-bank structure validation | PASS — 1,084 questions |
-| Node automated tests | PASS — 69 passed, 0 failed |
-| Install Chromium | PASS |
-| Start local PrepEd server | PASS |
-| Playwright browser tests | PASS |
-| Overall GitHub Actions job | **SUCCESS** |
+| Question-bank structural validation | PASS — 1,084 questions |
+| Node automated tests | PASS — 73 passed, 0 failed |
+| Syntax checks | PASS |
+| Question overlap audit | PASS |
+| Static production build | PASS |
+| Chromium installation | PASS |
+| Serve built static artifact | PASS |
+| Playwright end-to-end suite | PASS |
+| Overall push workflow | SUCCESS |
+| Matching pull-request workflow | SUCCESS |
 
-The matching pull-request run `49837340639` also completed successfully.
+The question-bank validator explicitly reports that structural validation does not assess clinical accuracy or clinical review.
 
-## Release-readiness limitation
+## Requested test coverage
 
-The tested question bank currently contains **1,084 authored questions**, but the repository metadata reports **0 questions approved for release**. The browser tests therefore used the internal `?preview=drafts` mode. The release-mode check correctly confirmed that draft questions are excluded and the release-mode bank currently displays zero eligible questions.
+### 1. Existing automated and browser tests
 
-The successful application test run demonstrates that the preview application, study flows, scoring, mock-exam mechanics, and browser persistence work under the tested conditions. It does **not** mean the question bank is approved for learner release, and automated software tests do not independently establish clinical accuracy.
+Executed through the repository's GitHub Actions workflow. The final successful run completed all workflow steps, including `npm run check` and `npm run test:browser`.
 
-## Scope limitation
+### 2. Exact scoring, including unanswered questions
 
-These browser tests ran against a loopback server on an ephemeral GitHub Actions runner, not on the user's physical computer. This kept the application local to the test runner and avoided public deployment. A separate run on the user's own computer and browser has not been performed.
+Added direct scoring tests for:
+
+- One correct, one incorrect, and one unanswered response: 1/3 correct, 2/3 incorrect, **33.3%**.
+- An entirely unanswered two-question session: 0 correct, 2 incorrect/unanswered, **0%**.
+- Unanswered outcomes have a null selected option and are counted as incorrect.
+
+The browser tests also verify exact Quick 10 results and full mock-exam results.
+
+### 3. Full-length mock exams
+
+Playwright completed both examinations by interacting with the app:
+
+| Certification | Total | Scored | Simulated pretest | Time allowed | Verified score |
+|---|---:|---:|---:|---:|---:|
+| ANCC FNP-BC | 175 | 150 | 25 | 210 minutes | 149/150 = 99.3% |
+| AANPCB FNP-C | 150 | 135 | 15 | 180 minutes | 134/135 = 99.3% |
+
+One scored answer was deliberately incorrect in each exam. Simulated-pretest items were excluded from the scored denominator and progress attempts. Timer countdown and certification-selector locking were verified.
+
+The simulated-pretest items are randomly designated PrepEd practice questions, not actual or known secured board-exam pretest questions.
+
+### 4. Domain and age-group distributions
+
+Added blueprint integration tests that construct full mocks from the actual authored question bank in development-preview status and count the resulting scored items.
+
+**AANPCB — exact published scored-item quotas:**
+
+- Assess: 43
+- Diagnose: 36
+- Plan: 36
+- Evaluate: 20
+- Age-group marginals: Newborn 3; Infant 4; Toddler 5; Child 6; Adolescent 12; Young Adult 30; Middle Adult 35; Older Adult 40.
+
+The test asserts that all 135 scored questions satisfy both the domain and age-group marginals simultaneously, with exactly one AANPCB blueprint age tag per selected scored item.
+
+**ANCC — exact published scored-item quotas:**
+
+- Assessment: 29
+- Diagnosis: 26
+- Planning: 29
+- Implementation: 43
+- Evaluation: 23
+
+The ANCC outline identifies age groups as secondary classifications but does not publish fixed scored-item quotas for those groups. The test therefore verifies that selected questions use recognized age taxonomy labels and that applicable ANCC-listed age classifications occur; it does not invent numeric age quotas that the ANCC blueprint does not publish.
+
+### 5. Interrupted-session recovery
+
+Implemented active-session persistence. PrepEd now saves the active exam, question sequence, current position, selected/submitted response state, option order, certification, mock scoring labels, and timer state to browser local storage.
+
+Playwright interrupts a partially completed Quick 10 by reloading the page and verifies that the same mode and question position are restored. The selected answer is saved as the user interacts with the question.
+
+A release-mode guard was added so a saved development-preview session cannot be restored when the app is opened in release mode; draft questions remain excluded.
+
+### 6. Completed progress across browser restarts
+
+Playwright now closes and relaunches a separate Chromium process using the same persistent browser profile. It verifies that saved progress and an active Quick 10 session survive the browser-process restart.
+
+The suite also checks answer history, accuracy, missed-question status, bookmarks, and progress details after reload/reopen.
+
+This verifies browser-profile local-storage persistence. It does not imply cross-device or cloud-account synchronization.
+
+### 7. Every study mode
+
+The end-to-end suite completes sessions through:
+
+- Question of the Day
+- Quick 10
+- Timed Quiz
+- Missed Questions
+- Bookmarks
+- Weakest Subject
+- Level Up
+- Mock Exam (both certifications)
+- Concept Quiz
+- Build Your Own
+
+It also opens and validates all 36 configured preset tests, including their question availability, title, and certification mapping.
+
+Feedback is checked for correct-answer rationale, all three distractor explanations, clinical pearl, and references. Mobile layout is checked at a 390-pixel viewport for horizontal overflow.
+
+### 8. Actual deployed URL
+
+**Not completed against the user's own installed/local app URL.**
+
+The final CI run was deliberately improved to test the static build in `dist/`, rather than the source development directory. However, the browser ran inside the GitHub Actions runner at its own loopback address (`127.0.0.1:4173`). It cannot reach the user's computer at `localhost:4173`, because localhost is machine-specific.
+
+No public URL was created or used. To complete this final environment-specific check while keeping PrepEd private, the Playwright command must run on the same computer/profile where the user's actual app is running, or be given a private network endpoint that the test runner can reach. The existing browser test supports this through the `PREPED_URL` environment variable.
+
+### 9. Corrections and reruns
+
+Failures were observed during intermediate runs and corrected before the final successful run:
+
+1. **Incorrect fixed persistence assertion:** The test expected exactly 10 attempts even after other modes had added attempts. Replaced it with before/after state snapshots.
+2. **Active-session lifecycle bug:** A completed session could be re-saved during page unload. Persistence now occurs only while the question area is active and results are not displayed.
+3. **Draft session release leakage:** A saved preview session could override the release-mode notice on reopening. Recovery now validates review status and certification eligibility before restoring a session; otherwise it clears the invalid saved session.
+4. **Age taxonomy test assumption:** ANCC does not publish fixed age quotas, and the shared taxonomy contains labels used by the AANPCB classification as well. The test was corrected to validate shared taxonomy labels against the published classification sets while asserting only ANCC's actual domain quotas.
+
+The final successful run on commit `d5aa6aa1a04e2b143fa1283299e1c25fe12349e6` passed all 73 Node tests and the full Playwright suite. The matching push and pull-request workflows both concluded successfully.
+
+## Remaining release-readiness limitation
+
+The metadata reports 1,084 authored questions and **0 questions approved for release**. Browser tests therefore use `?preview=drafts`. Release mode correctly excludes draft questions. Successful software testing does not constitute independent clinical validation or release approval.
+
+## Scope statement
+
+This report confirms successful automated and browser testing of the built static PrepEd artifact in an isolated CI runner. It does not claim that the user's own computer, local installation, or private deployed endpoint has been tested. That final endpoint-specific check remains open until the test is run on that same machine or a private reachable endpoint is supplied.
