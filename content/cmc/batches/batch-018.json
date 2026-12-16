@@ -93,23 +93,33 @@
     {
       "id": "CMC-0854",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Post-stroke dysphagia",
-      "stem": "A patient with acute stroke fails a bedside swallow screen. What is the safest immediate plan?",
+      "subcategory": "Carotid artery stenting and postprocedural monitoring",
+      "stem": "A patient undergoes carotid artery stenting for symptomatic high-grade carotid stenosis. In the recovery area, the patient develops a new severe ipsilateral headache and marked hypertension without an initial focal deficit. Which complication should be suspected and promptly evaluated?",
       "options": {
-        "A": "Keep NPO pending formal swallowing assessment",
-        "B": "Allow thin liquids with supervision",
-        "C": "Crush oral medications into water",
-        "D": "Wait for aspiration pneumonia before intervening"
+        "A": "Cerebral hyperperfusion syndrome",
+        "B": "Contrast-associated nephropathy",
+        "C": "Routine post-stent restenosis",
+        "D": "Carotid sinus hypersensitivity causing bradycardia"
       },
       "correctAnswer": "A",
-      "rationale": "A failed screen indicates aspiration risk; withhold oral intake and oral medications until swallowing safety is established.",
-      "distractorRationales": "B: Allow thin liquids with supervision is incorrect because Supervision does not eliminate aspiration. C: Crush oral medications into water is incorrect because  crushed medications may still be aspirated. D: Wait for aspiration pneumonia before intervening is incorrect because  waiting for pneumonia permits preventable harm..",
-      "clinicalPearl": "Screen before oral intake after stroke and reassess before resuming it.",
+      "rationale": "New headache, hypertension, seizure, or focal neurologic change after carotid revascularization raises concern for cerebral hyperperfusion syndrome and possible intracranial hemorrhage. Prompt neurologic assessment, blood-pressure management under the procedural protocol, and urgent imaging when indicated are important.",
+      "distractorRationales": {
+        "A": "Correct. Reperfusion of chronically hypoperfused tissue can produce hyperperfusion, edema, or hemorrhage.",
+        "B": "Kidney injury does not explain the acute neurologic warning pattern.",
+        "C": "Restenosis is not the likely immediate postprocedural complication.",
+        "D": "Carotid sinus stimulation more typically causes hypotension and bradycardia."
+      },
+      "clinicalPearl": "After carotid revascularization, closely monitor neurologic status and blood pressure; severe headache is not automatically benign.",
       "references": [
         {
-          "title": "Post-stroke dysphagia — clinical guidance",
-          "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000375",
+          "title": "2021 AHA/ASA Guideline for the Prevention of Stroke in Patients With Stroke and Transient Ischemic Attack",
+          "url": "https://doi.org/10.1161/STR.0000000000000375",
           "year": 2021
+        },
+        {
+          "title": "2024 ACC/AHA Guideline for the Management of Lower Extremity Peripheral Artery Disease",
+          "url": "https://doi.org/10.1161/CIR.0000000000001251",
+          "year": 2024
         }
       ],
       "clinicalReviewStatus": "draft_needs_independent_clinical_review",
@@ -268,23 +278,28 @@
     {
       "id": "CMC-0861",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "ARDS prone positioning",
-      "stem": "Severe ARDS remains hypoxemic despite lung-protective ventilation and appropriate PEEP. Which intervention improves outcomes in selected patients?",
+      "subcategory": "Thoracentesis in a patient with cardiac pleural effusion",
+      "stem": "A patient with decompensated heart failure has a large unilateral pleural effusion causing substantial dyspnea despite initial diuresis. The patient is stable, and diagnostic uncertainty remains because the effusion is markedly asymmetric. Which approach is most appropriate?",
       "options": {
-        "A": "Early prolonged prone positioning",
-        "B": "High tidal-volume ventilation",
-        "C": "Oxygen alone without reassessment",
-        "D": "Aggressive fluid loading"
+        "A": "Perform image-guided diagnostic thoracentesis when clinically indicated, with ultrasound localization and appropriate bleeding-risk assessment",
+        "B": "Perform blind thoracentesis at the bedside without imaging",
+        "C": "Avoid sampling because all pleural effusions in heart failure are necessarily transudates",
+        "D": "Insert a chest tube routinely before establishing the cause"
       },
       "correctAnswer": "A",
-      "rationale": "Prolonged prone positioning improves ventilation-perfusion matching and outcomes in selected patients with severe ARDS.",
-      "distractorRationales": "B: High tidal-volume ventilation is incorrect because High tidal volumes worsen lung injury. C: Oxygen alone without reassessment is incorrect because  oxygen alone does not correct intrapulmonary shunt. D: Aggressive fluid loading is incorrect because  fluid loading can worsen pulmonary edema..",
-      "clinicalPearl": "Consider early prolonged prone sessions while maintaining lung-protective ventilation.",
+      "rationale": "Atypical or unilateral effusions, diagnostic uncertainty, or significant symptoms may warrant thoracentesis. Ultrasound guidance improves procedural safety; evaluate anticoagulants, platelet count, and clinical urgency using current institutional protocols.",
+      "distractorRationales": {
+        "A": "Correct. Image-guided sampling is appropriate when the effusion is atypical or the diagnosis is uncertain.",
+        "B": "Blind thoracentesis increases procedural risk and is not preferred when ultrasound is available.",
+        "C": "Heart failure is common but does not exclude infection, malignancy, or another cause.",
+        "D": "A chest tube is not routine for an uncomplicated effusion and should not replace diagnostic assessment."
+      },
+      "clinicalPearl": "Do not attribute every pleural effusion in a patient with heart failure to congestion; investigate atypical features.",
       "references": [
         {
-          "title": "ARDS prone positioning — clinical guidance",
-          "url": "https://doi.org/10.1056/NEJMoa1214103",
-          "year": 2013
+          "title": "British Thoracic Society Guideline for Pleural Disease",
+          "url": "https://thorax.bmj.com/content/78/Suppl_3/s1",
+          "year": 2023
         }
       ],
       "clinicalReviewStatus": "draft_needs_independent_clinical_review",
@@ -753,27 +768,28 @@
     {
       "id": "CMC-0878",
       "domain": "II. Non-Cardiovascular Conditions",
-      "subcategory": "Hepatorenal syndrome-AKI",
-      "stem": "Cirrhosis patient develops AKI without shock or nephrotoxins and does not improve after appropriate volume assessment. Next step?",
+      "subcategory": "Metabolic syndrome and cardiovascular risk",
+      "stem": "A patient with central adiposity has triglycerides of 220 mg/dL, HDL cholesterol of 34 mg/dL, fasting glucose of 112 mg/dL, and blood pressure of 146/88 mm Hg. Which interpretation is most appropriate?",
       "options": {
-        "A": "Evaluate for HRS-AKI and consider vasoconstrictor plus albumin",
-        "B": "Aggressive diuresis regardless of volume",
-        "C": "NSAID therapy",
-        "D": "Assume irreversible tubular necrosis"
+        "A": "The findings meet multiple components of metabolic syndrome and signal increased cardiometabolic risk requiring comprehensive risk-factor management",
+        "B": "The findings establish familial hypercholesterolemia",
+        "C": "The patient has metabolic syndrome only if LDL cholesterol exceeds 190 mg/dL",
+        "D": "The abnormalities should be managed independently because they do not cluster cardiovascular risk"
       },
       "correctAnswer": "A",
-      "rationale": "After excluding alternatives, HRS-AKI is treated with vasoconstrictor therapy and albumin where appropriate.",
+      "rationale": "Central adiposity, elevated triglycerides, low HDL, elevated blood pressure, and impaired fasting glucose are characteristic metabolic-syndrome components. The cluster identifies elevated risk for atherosclerotic cardiovascular disease and diabetes and calls for coordinated lifestyle and risk-factor management.",
       "distractorRationales": {
-        "B": "Diuresis can worsen effective arterial underfilling.",
-        "C": "NSAIDs impair renal perfusion.",
-        "D": "AKI in cirrhosis requires evaluation for competing causes."
+        "A": "Correct. Multiple metabolic-syndrome criteria are present and should prompt integrated prevention.",
+        "B": "Familial hypercholesterolemia is not diagnosed from this pattern.",
+        "C": "LDL above 190 mg/dL is not a required metabolic-syndrome criterion.",
+        "D": "The clustering is clinically meaningful and should inform comprehensive prevention."
       },
-      "clinicalPearl": "Use current HRS-AKI criteria and assess eligibility for terlipressin or alternatives.",
+      "clinicalPearl": "Treat the combined cardiometabolic risk profile rather than focusing on one isolated laboratory value.",
       "references": [
         {
-          "title": "AASLD Practice Guidance on Ascites and HRS",
-          "url": "https://doi.org/10.1002/hep.31884",
-          "year": 2021
+          "title": "AHA/NHLBI Scientific Statement on Diagnosis and Management of the Metabolic Syndrome",
+          "url": "https://doi.org/10.1161/CIRCULATIONAHA.105.169404",
+          "year": 2005
         }
       ],
       "clinicalReviewStatus": "draft_needs_independent_clinical_review",
@@ -985,27 +1001,28 @@
     {
       "id": "CMC-0886",
       "domain": "II. Non-Cardiovascular Conditions",
-      "subcategory": "Seizure from severe hyponatremia",
-      "stem": "Patient with sodium 112 mmol/L has a generalized seizure. Immediate sodium-directed intervention?",
+      "subcategory": "Pneumothorax recognition in a mechanically ventilated patient",
+      "stem": "A mechanically ventilated patient suddenly develops hypotension, rising peak airway pressures, unilateral absence of breath sounds, and worsening oxygenation. The trachea appears shifted, but the patient is rapidly deteriorating. What is the priority?",
       "options": {
-        "A": "Carefully administered 3% hypertonic saline bolus",
-        "B": "Large volume hypotonic fluid",
-        "C": "Fluid restriction alone",
-        "D": "Rapid normalization to 140 within hours"
+        "A": "Treat suspected tension pneumothorax immediately with emergency decompression according to protocol, without waiting for imaging",
+        "B": "Obtain a routine chest radiograph before any intervention",
+        "C": "Increase PEEP to recruit the affected lung",
+        "D": "Administer a diuretic and reassess in one hour"
       },
       "correctAnswer": "A",
-      "rationale": "Severe symptomatic hyponatremia requires hypertonic saline to achieve an initial modest sodium rise and reduce cerebral edema.",
+      "rationale": "In an unstable patient with a clinical presentation strongly suggesting tension pneumothorax, immediate decompression is lifesaving and should not be delayed for imaging. Definitive pleural drainage follows according to the clinical setting and local protocol.",
       "distractorRationales": {
-        "B": "Hypotonic fluid worsens hyponatremia.",
-        "C": "Fluid restriction is too slow for seizure management.",
-        "D": "Overcorrection risks osmotic demyelination."
+        "A": "Correct. Tension physiology is a clinical emergency requiring immediate decompression.",
+        "B": "Imaging must not delay treatment in a rapidly deteriorating patient.",
+        "C": "Increasing airway pressure may worsen the pneumothorax and hemodynamic compromise.",
+        "D": "Diuresis does not treat pleural air under tension."
       },
-      "clinicalPearl": "Use monitored hypertonic saline boluses and frequent sodium checks.",
+      "clinicalPearl": "In ventilated patients, sudden obstructive shock plus unilateral loss of breath sounds should trigger immediate evaluation for tension pneumothorax.",
       "references": [
         {
-          "title": "European Clinical Practice Guideline on Hyponatraemia",
-          "url": "https://doi.org/10.1530/EJE-13-1020",
-          "year": 2014
+          "title": "British Thoracic Society Guideline for Pleural Disease",
+          "url": "https://thorax.bmj.com/content/78/Suppl_3/s1",
+          "year": 2023
         }
       ],
       "clinicalReviewStatus": "draft_needs_independent_clinical_review",
