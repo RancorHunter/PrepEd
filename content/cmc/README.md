@@ -4,13 +4,19 @@
 CMC Prep is a standalone certification-preparation product inside PrepEd. It is independent of the FNP question bank and uses its own blueprint, content IDs, question bank, progress namespace, and exam configuration. The existing shared application shell may be reused only through a deliberate integration that does not alter FNP behavior.
 
 ## Governing blueprint
-Use the AACN Cardiac Medicine Certification (CMC) Test Plan effective November 19, 2026:
-- I. Cardiovascular Conditions — 211 questions (20.59% of 1,025)
-- II. Non-Cardiovascular Conditions — 216 questions (21.07% of 1,025)
-- III. Therapeutic Interventions — 453 questions (44.20% of 1,025)
-- IV. Monitoring and Diagnostics — 145 questions (14.15% of 1,025)
+Use the AACN Cardiac Medicine Certification (CMC) Test Plan effective November 19, 2026. The official exam weights remain:
+- I. Cardiovascular Conditions — 21%
+- II. Non-Cardiovascular Conditions — 21%
+- III. Therapeutic Interventions — 44%
+- IV. Monitoring and Diagnostics — 14%
 
-The 25 questions formerly labeled supplemental (CMC-1001 through CMC-1025) are included in these counts and are core blueprint questions.
+All 1,025 questions, including the 25 formerly supplemental IDs CMC-1001 through CMC-1025, are now included in the core question bank. Actual bank counts are:
+- I. Cardiovascular Conditions — 211 (20.59% of bank)
+- II. Non-Cardiovascular Conditions — 216 (21.07% of bank)
+- III. Therapeutic Interventions — 453 (44.20% of bank)
+- IV. Monitoring and Diagnostics — 145 (14.15% of bank)
+
+The bank counts include every question; they do not replace AACN's published exam weighting. Mock exams continue to use the official 21% / 21% / 44% / 14% distribution.
 
 Official test plan: https://www.aacn.org/~/media/aacn-website/certification/get-certified/cmc-test-plan.pdf
 

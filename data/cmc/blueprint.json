@@ -16,26 +16,30 @@
     {
       "id": "cardiovascular-conditions",
       "label": "I. Cardiovascular Conditions",
-      "scoredItems": 211,
-      "publishedPercent": 20.5853658537
+      "scoredItems": 210,
+      "publishedPercent": 21,
+      "bankQuestions": 211
     },
     {
       "id": "non-cardiovascular-conditions",
       "label": "II. Non-Cardiovascular Conditions",
-      "scoredItems": 216,
-      "publishedPercent": 21.0731707317
+      "scoredItems": 210,
+      "publishedPercent": 21,
+      "bankQuestions": 216
     },
     {
       "id": "therapeutic-interventions",
       "label": "III. Therapeutic Interventions",
-      "scoredItems": 453,
-      "publishedPercent": 44.1951219512
+      "scoredItems": 440,
+      "publishedPercent": 44,
+      "bankQuestions": 453
     },
     {
       "id": "monitoring-and-diagnostics",
       "label": "IV. Monitoring and Diagnostics",
-      "scoredItems": 145,
-      "publishedPercent": 14.1463414634
+      "scoredItems": 140,
+      "publishedPercent": 14,
+      "bankQuestions": 145
     }
   ],
   "questionBank": {
@@ -44,7 +48,8 @@
     "totalSourceQuestions": 1025,
     "formerSupplementalIds": "CMC-1001 through CMC-1025",
     "supplementalExcludedFromBlueprint": false,
-    "allocationNote": "The 25 formerly supplemental questions are included in the core question bank and domain allocation. Domain counts reflect all 1,025 questions."
+    "allocationNote": "All 1,025 source questions, including CMC-1001 through CMC-1025, are included in the core bank. bankQuestions records the actual number of source questions per domain; scoredItems and publishedPercent retain AACN's official exam blueprint weights.",
+    "allQuestionsIncludedInCoreBlueprint": true
   },
   "releasePolicy": "Only questions marked release_approved may be used in learner sessions. evidence_based_verified is an editorial evidence-review status, not release approval.",
   "previewReviewStatuses": [
