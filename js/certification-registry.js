@@ -30,7 +30,7 @@ export const CERTIFICATIONS = Object.freeze({
     productId: "cmc-prep",
     name: "AACN Cardiac Medicine Certification (CMC)",
     shortName: "CMC",
-    route: "./cmc.html",
+    route: "./fnp.html?certification=cmc",
     blueprintPath: "./data/cmc/blueprint.json",
     bankPath: "./content/cmc/batches/",
     bankFormat: "cmc-source-batches",

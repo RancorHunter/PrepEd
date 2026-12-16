@@ -69,12 +69,12 @@ async function completeRemainingSession(targetPage,answerIndex){
   await targetPage.locator("#results.show").waitFor();
 }
 
-async function completeMockExam(targetPage,answerIndex,expectedScored){
+async function completeMockExam(targetPage,answerIndex,expectedScored,examId){
   const total=Number((await targetPage.locator("#position").textContent()).split("/")[1]?.trim());
   assert.ok(total>expectedScored,"mock exam includes scored and simulated-pretest items");
   let scored=0,pretest=0,wrongUsed=false;
   const startingAttempts=Number(await targetPage.locator("#attemptCount").textContent());
-  const startingStoredAttempts=await targetPage.evaluate(()=>JSON.parse(localStorage.getItem("preped:fnp:v1:progress")||'{"attempts":[]}').attempts.length);
+  const startingStoredAttempts=await targetPage.evaluate(id=>JSON.parse(localStorage.getItem("preped:fnp:v1:progress:"+id)||'{"attempts":[]}').attempts.length,examId);
   for(let index=0;index<total;index++){
     const isPretest=(await targetPage.locator("#modePill").textContent()).includes("SIMULATED PRETEST");
     if(isPretest)pretest++;else scored++;
@@ -239,7 +239,7 @@ try{
   await anccMock.waitForTimeout(1200);
   assert.match(await anccMock.locator("#timer").textContent(),/209:59|209:58/,"ANCC mock timer counts down while the exam is active");
   assert.equal(await anccMock.locator("#examSelect").isDisabled(),true,"ANCC certification is locked during an active mock exam");
-  const anccResult=await completeMockExam(anccMock,answerIndex,150);
+  const anccResult=await completeMockExam(anccMock,answerIndex,150,"ancc-fnp-bc");
   assert.equal(anccResult.total,175);
   assert.equal(anccResult.pretest,25);
   await anccMock.close();
@@ -254,10 +254,49 @@ try{
   await aanMock.waitForFunction(()=>document.querySelector("#position")?.textContent==="1 / 150");
   assert.match(await aanMock.locator("#timer").textContent(),/180:00/);
   assert.equal(await aanMock.locator("#examSelect").isDisabled(),true,"AANPCB certification is locked during an active mock exam");
-  const aanResult=await completeMockExam(aanMock,answerIndex,135);
+  const aanResult=await completeMockExam(aanMock,answerIndex,135,"aanpcb-fnp-c");
   assert.equal(aanResult.total,150);
   assert.equal(aanResult.pretest,15);
   await aanMock.close();
+
+  // CMC: load the full bank in the same application, run a focused domain session,
+  // and complete its 90-item mock with 75 scored and 15 simulated pretest items.
+  const cmcPage=await context.newPage();
+  await cmcPage.goto(baseURL+"/fnp.html?preview=drafts&certification=cmc",{waitUntil:"networkidle"});
+  await cmcPage.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
+  assert.equal(await cmcPage.locator("#examSelect").inputValue(),"cmc");
+  assert.equal(await cmcPage.locator("#bankCount").textContent(),"1025");
+  assert.equal(await cmcPage.locator("[data-preset-id]").count(),4,"CMC exposes all four blueprint-domain practice tests");
+  const cmcAnswerIndex=await cmcPage.evaluate(async()=>{
+    const out={};
+    for(let n=1;n<=21;n++){
+      const name="batch-"+String(n).padStart(3,"0")+".json";
+      const response=await fetch("./content/cmc/batches/"+name);
+      if(!response.ok)throw new Error("Missing CMC batch "+name);
+      const batch=await response.json();
+      for(const question of batch.questions)out[question.stem]=question.correctAnswer;
+    }
+    return out;
+  });
+  await cmcPage.locator('[data-preset-id="cmc-domain:cardiovascular-conditions"]').click();
+  assert.equal(await cmcPage.locator("#position").textContent(),"1 / 10");
+  await completeSession(cmcPage,cmcAnswerIndex);
+  await resetSession(cmcPage);
+  await cmcPage.locator('[data-mode="mock"]').click();
+  await cmcPage.waitForFunction(()=>document.querySelector("#position")?.textContent==="1 / 90");
+  assert.match(await cmcPage.locator("#timer").textContent(),/120:00/);
+  const cmcResult=await completeMockExam(cmcPage,cmcAnswerIndex,75,"cmc");
+  assert.equal(cmcResult.total,90);
+  assert.equal(cmcResult.pretest,15);
+  const cmcStored=await cmcPage.evaluate(()=>({
+    attempts:JSON.parse(localStorage.getItem("preped:fnp:v1:progress:cmc")||'{"attempts":[]}').attempts,
+    history:JSON.parse(localStorage.getItem("preped:fnp:v1:examHistory:cmc")||"[]")
+  }));
+  assert.equal(cmcStored.attempts.length,85,"CMC focused and scored mock attempts are saved only in the CMC namespace");
+  assert.equal(cmcStored.history.length,2,"CMC focused session and full mock exam are saved to CMC history");
+  assert.equal(cmcStored.history[1].examTotalItems,90);
+  assert.equal(cmcStored.history[1].simulatedPretestItems,15);
+  await cmcPage.close();
 
   // Mobile layout remains usable without horizontal overflow.
   const mobile=await context.newPage();

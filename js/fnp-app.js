@@ -102,7 +102,7 @@ function renderPresetTests(){
     const detail=document.createElement("span");detail.textContent=preset.description;
     button.append(title,detail);button.addEventListener("click",()=>startPreset(preset));container.append(button);
   });
-  if(presets.length!==36)notice("Focused test catalog configuration error: expected 36 options, found "+presets.length+".","error");
+  if(state.examId!=="cmc"&&presets.length!==36)notice("Focused test catalog configuration error: expected 36 options, found "+presets.length+".","error");
 }
 function startPreset(preset){
   const examId=preset.examId||state.examId;

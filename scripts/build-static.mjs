@@ -8,7 +8,7 @@ const output = path.join(root, "dist");
 await fs.rm(output, { recursive: true, force: true });
 await fs.mkdir(output, { recursive: true });
 
-for (const entry of ["index.html", "fnp.html", "js", "data/fnp"]) {
+for (const entry of ["index.html", "fnp.html", "js", "data/fnp", "data/cmc", "content/cmc"]) {
   const source = path.join(root, entry);
   const destination = path.join(output, entry);
   await fs.mkdir(path.dirname(destination), { recursive: true });
