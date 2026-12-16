@@ -99,8 +99,6 @@ The following topics are not named CMC test-plan topics, or appear to test a sep
 - **CMC-0668** Baclofen toxicity — toxicology.
 - **CMC-0670** Neuroleptic malignant syndrome — neurologic/toxicologic emergency.
 - **CMC-0672** Acute porphyria neuropathy — metabolic/neurologic.
-- **CMC-064?** No additional question ID is implied; the above list is limited to the identified topics in this batch.
-
 ### Batch 15 — CMC-0701–0750 (reconstructed)
 - **CMC-0713** Pheochromocytoma crisis — adrenal/endocrine crisis; could be retained if the question is explicitly about acute hypertensive cardiac decompensation, but the endocrine diagnosis itself is not a named 2026 CMC topic.
 - **CMC-0716** Acute hepatic porphyria — metabolic/hepatologic-neurologic.
