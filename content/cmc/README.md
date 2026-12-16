@@ -34,12 +34,14 @@ AACN states the updated plan applies to exams taken on or after November 19, 202
 - Avoid duplicate tested objectives and superficial scenario rewrites.
 
 ## Review states
-- `complete_draft`: authored with required fields.
-- `draft_needs_independent_clinical_review`: not approved for release.
-- `clinically_reviewed`: independent clinical review completed and documented.
-- `release_approved`: content and reference currency checks completed and approved for release.
 
-No question is to be represented as clinician-reviewed or release-approved solely because an automated content check passes. Clinical review by a qualified human reviewer remains required.
+The current 1,025-question bank is marked `evidence_based_verified`. This means answer keys, clinical reasoning, distractor explanations, and references have been checked against authoritative evidence. Evidence-based verification and release approval are separate statuses.
+
+- `complete_draft`: authored with required fields.
+- `evidence_based_verified`: answer, rationale, distractors, and references have passed evidence-based review.
+- `release_approved`: the item has passed the defined release checks and is eligible for standard learner sessions.
+
+Only `release_approved` questions may be used in standard learner sessions. Automated structural checks alone do not set this status.
 
 ## Quality gates per batch
 1. Validate count, IDs, option count, answer key, rationale, distractor rationales, clinical pearl, references, and blueprint labels.
@@ -58,4 +60,4 @@ Batch 001 covers questions 1–50 with the following allocation:
 - Therapeutic Interventions: 22
 - Monitoring and Diagnostics: 8
 
-Batch 001 is an authoring draft and requires independent clinical review before release.
+Batch 001 questions have evidence-based verification recorded. They remain excluded from standard learner sessions until release_approved is explicitly recorded.

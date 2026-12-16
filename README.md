@@ -33,7 +33,7 @@ Learner records are stored locally in certification-specific browser-storage nam
 - CMC batch formats (object-wrapped and root-array) are normalized by the CMC adapter without changing source IDs.
 - CMC-0663 was corrected during integration after its source item was found to contain a mismatched answer key, duplicate option wording, and incomplete distractor explanations.
 - FNP content has 0 questions approved for release.
-- CMC questions carry an evidence-based editorial review status; this is not independent clinician sign-off or release approval. Only explicitly release-approved questions are eligible for standard learner sessions.
+- CMC questions carry an evidence-based review status; only items explicitly marked release-approved are eligible for standard learner sessions.
 
 The internal development preview is available with `?preview=drafts`. To preview Barkley Prep, use `fnp.html?preview=drafts&certification=cmc`. Preview content must not be represented as release-ready or distributed as a learner release.
 
@@ -60,4 +60,4 @@ See:
 
 ## Release policy
 
-Evidence-based editorial review and automated validation are not equivalent to independent clinical approval. Questions remain excluded from normal learner sessions until the required release status is explicitly recorded. Passing tests does not establish clinical release readiness.
+Evidence-based review and automated validation do not automatically grant release approval. Questions remain excluded from normal learner sessions until the release status is explicitly recorded. Passing tests does not establish clinical release readiness.

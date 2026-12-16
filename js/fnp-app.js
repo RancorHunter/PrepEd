@@ -31,7 +31,7 @@ async function loadBank() {
     state.questions=state.banks[state.examId]||[];
     populateContentPlan();renderPresetTests();updateMetrics();renderProgress();
     const eligible=pool().length,label=getCertification(state.examId).name;
-    if(previewDrafts)notice("DEVELOPMENT PREVIEW · "+state.questions.length+" "+label+" questions loaded; "+eligible+" match this preview status. Evidence-based verification is not independent clinician sign-off or release approval.","");
+    if(previewDrafts)notice("DEVELOPMENT PREVIEW · "+state.questions.length+" "+label+" questions loaded; "+eligible+" match this preview status. Evidence-based review and release approval are separate statuses; preview content is not available in standard learner mode.","");
     else if(!eligible)notice(label+" bank loaded ("+state.questions.length+" authored questions), but none are approved for release yet; use ?preview=drafts for internal testing only.","");
     else notice(eligible+" approved "+label+" questions loaded.","good");
   }catch(error){loadError=error;notice("The selected certification bank could not be loaded: "+error.message,"error");}

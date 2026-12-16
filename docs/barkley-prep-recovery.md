@@ -26,4 +26,4 @@ The original CMC branch's root index.html was a generic prototype shell with har
 
 ## Remaining verification
 
-The integration is not release-ready until the full Node test suite and real-browser workflow pass on this branch. CMC evidence-based verification is an editorial status; it does not mean every item has independent clinician sign-off or release approval. The app's normal learner mode remains restricted to release-approved content.
+The integration is not release-ready until the full Node test suite and real-browser workflow pass on this branch. CMC evidence-based verification records the evidence review of each question; standard learner mode remains restricted to items explicitly marked release-approved.
