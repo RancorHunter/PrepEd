@@ -1,5 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
 import { CERTIFICATIONS, getCertification, listCertifications } from "../js/certification-registry.js";
 import { normalizeCmcQuestion, CMC_DOMAIN_IDS } from "../js/cmc-question-adapter.js";
 import { examMapping, filterQuestions } from "../js/question-engine.js";
@@ -13,7 +14,7 @@ const sourceQuestion = {
   options: { A: "Crackles", B: "Elevated JVP with clear lungs", C: "Bounding pulses", D: "Increased urine output" },
   correctAnswer: "B",
   rationale: "Right ventricular infarction can impair right-sided forward flow and cause hypotension with elevated JVP.",
-  distractorRationales: "A: Crackles suggest left-sided congestion. B: This is the correct answer. C: Bounding pulses are not characteristic. D: Reduced perfusion may lower urine output.",
+  distractorRationales: "A: Crackles suggest left-sided congestion. C: Bounding pulses are not characteristic. D: Reduced perfusion may lower urine output.",
   clinicalPearl: "Consider right ventricular involvement in inferior STEMI with hypotension.",
   references: [{ title: "ACS Guideline", url: "https://example.org/acs", year: 2025 }],
   clinicalReviewStatus: "evidence_based_verified",
@@ -49,8 +50,7 @@ test("CMC question filtering requires its own certification mapping and status",
 });
 
 test("CMC blueprint allocates 75 scored questions proportionally across its four domains", async () => {
-  const response = await fetch(new URL("../data/cmc/blueprint.json", import.meta.url));
-  const blueprint = await response.json();
+  const blueprint = JSON.parse(await readFile(new URL("../data/cmc/blueprint.json", import.meta.url), "utf8"));
   const quotas = allocateDomainQuotas(blueprint.domains, blueprint.exam.scoredItems);
   assert.deepEqual(quotas, {
     "cardiovascular-conditions": 16,
@@ -76,4 +76,25 @@ test("CMC mock exam excludes simulated pretest items from the scored denominator
   assert.equal(mock.items.length, 4);
   assert.equal(mock.items.filter(item => item.scoring === "scored").length, 3);
   assert.equal(mock.items.filter(item => item.scoring === "simulated-pretest").length, 1);
+});
+
+test("CMC batch loader normalizes all 1,025 source items without losing IDs", async () => {
+  const { loadCmcQuestionBank } = await import("../js/cmc-question-adapter.js");
+  const { readFile } = await import("node:fs/promises");
+  const path = new URL("../content/cmc/batches/", import.meta.url);
+  const questions = await loadCmcQuestionBank({
+    fetchImpl: async url => {
+      const file = new URL(url.split("/").pop(), path);
+      try {
+        const body = await readFile(file, "utf8");
+        return { ok: true, json: async () => JSON.parse(body) };
+      } catch {
+        return { ok: false, status: 404 };
+      }
+    }
+  });
+  assert.equal(questions.length, 1025);
+  assert.equal(new Set(questions.map(question => question.questionId)).size, 1025);
+  assert.equal(questions[0].questionId, "CMC-0001");
+  assert.ok(questions.some(question => question.questionId === "CMC-1025"));
 });
