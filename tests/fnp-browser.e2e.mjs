@@ -264,6 +264,7 @@ try{
   const cmcPage=await context.newPage();
   await cmcPage.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
   await cmcPage.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
+  const aanpcbAttemptsBeforeCmc=Number(await cmcPage.locator("#attemptCount").textContent());
   await cmcPage.locator("#examSelect").selectOption("cmc");
   await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1025");
   assert.equal(await cmcPage.locator("#examSelect").inputValue(),"cmc");
@@ -300,7 +301,7 @@ try{
   assert.equal(cmcStored.history[1].simulatedPretestItems,15);
   await cmcPage.locator("#examSelect").selectOption("aanpcb-fnp-c");
   await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1084");
-  assert.equal(await cmcPage.locator("#attemptCount").textContent(),"0","switching to AANPCB does not expose Barkley Prep progress");
+  assert.equal(Number(await cmcPage.locator("#attemptCount").textContent()),aanpcbAttemptsBeforeCmc,"switching to AANPCB preserves its own prior progress without importing Barkley Prep attempts");
   await cmcPage.locator("#examSelect").selectOption("cmc");
   await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1025");
   assert.equal(await cmcPage.locator("#attemptCount").textContent(),"85","switching back restores the separate Barkley Prep progress");
