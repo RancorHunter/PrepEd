@@ -7,9 +7,9 @@
 
 ## Review standard
 
-Each question was reviewed for the clinical premise, one defensible keyed answer, rationale, each distractor explanation, clinical pearl, and relevance/currency of its supporting references. The label `evidence_based_verified` means the question content was checked for evidence-based clinical accuracy. It does **not** mean independent clinician approval or sign-off.
+Each question was reviewed for the clinical premise, one defensible keyed answer, rationale, each distractor explanation, clinical pearl, and relevance/currency of its supporting references. The label `evidence_based_verified` means the question content was checked for evidence-based clinical accuracy. This status is distinct from `release_approved`.
 
-The original first 1,000 questions retain their IDs and batch positions. The supplemental questions CMC-1001–CMC-1025 remain an extension and do not change the 1,000-question core blueprint denominator.
+The original first 1,000 questions retain their IDs and batch positions. CMC-1001–CMC-1025 were originally authored as an extension; all 25 are now included in the integrated 1,025-question core bank.
 
 ## Batch disposition
 
@@ -35,22 +35,22 @@ The original first 1,000 questions retain their IDs and batch positions. The sup
 | 18 | CMC-0851–0900 | 50 | Complete — evidence-based verified |
 | 19 | CMC-0901–0950 | 50 | Complete — evidence-based verified |
 | 20 | CMC-0951–1000 | 50 | Complete — evidence-based verified |
-| 21 | CMC-1001–1025 | 25 | Complete — supplemental evidence-based verified |
+| 21 | CMC-1001–1025 | 25 | Complete — evidence-based verified (original extension) |
 | **Total** | **CMC-0001–1025** | **1,025** | **All verified** |
 
 ## Core blueprint integrity
 
-The original 1,000-question bank remains at the AACN CMC blueprint allocation:
+AACN's official exam blueprint weights remain 21% / 21% / 44% / 14%. The original 1,000-item allocation expresses those exam weights; the integrated 1,025-question source bank includes all 25 former extension questions.
 
-| Domain | Required | Verified |
+| Domain | Official exam allocation | Integrated bank questions |
 |---|---:|---:|
-| I. Cardiovascular Conditions | 210 | 210 |
-| II. Non-Cardiovascular Conditions | 210 | 210 |
-| III. Therapeutic Interventions | 440 | 440 |
-| IV. Monitoring and Diagnostics | 140 | 140 |
-| **Total** | **1,000** | **1,000** |
+| I. Cardiovascular Conditions | 21% (210 of 1,000) | 211 |
+| II. Non-Cardiovascular Conditions | 21% (210 of 1,000) | 216 |
+| III. Therapeutic Interventions | 44% (440 of 1,000) | 453 |
+| IV. Monitoring and Diagnostics | 14% (140 of 1,000) | 145 |
+| **Total** | **100% (1,000 exam allocation)** | **1,025** |
 
-Batch 21 is supplemental: Domain I = 1, Domain II = 6, Domain III = 13, Domain IV = 5. Do not add these 25 to the core blueprint denominator.
+The 25 former extension questions have domain counts of I = 1, II = 6, III = 13, and IV = 5. These are included in the integrated bank counts and do not change AACN's official examination weights.
 
 ## Final repository integrity audit
 

@@ -8,11 +8,11 @@ The 25 items in this report (CMC-1001 through CMC-1025) were originally authored
 **Repository:** `RancorHunter/PrepEd`  
 **Branch:** `feat/cmc-certification-foundation`  
 **File:** `content/cmc/batches/batch-021.json`  
-**Status:** Committed, fetched back, and evidence-based verified (25/25). This is not an independent clinician-signoff designation.
+**Status:** Committed, fetched back, and evidence-based verified (25/25). Release approval is tracked separately.
 
 ## Purpose
 
-This supplemental extension adds 25 original questions to deepen topics identified as underrepresented after the original 1,000-question bank was rebalanced. It does not modify, renumber, or replace CMC-0001–CMC-1000 and does not change the original 1,000-question blueprint denominator or domain allocation.
+These 25 original questions were added after the original 1,000-question bank was rebalanced. They retain IDs CMC-1001–CMC-1025. In the unified integration, they are included in the 1,025-question core bank; they do not change AACN's official 21% / 21% / 44% / 14% exam weights.
 
 ## Topic coverage
 
@@ -56,7 +56,7 @@ Implanted pulmonary artery pressure monitoring was not duplicated: CMC-0997 alre
 | IV. Monitoring and Diagnostics | 5 |
 | **Total** | **25** |
 
-These counts describe only this supplemental extension. They are not to be combined with the original blueprint denominator when reporting the 1,000-question core-bank allocation.
+These counts describe the 25 former extension questions. They are included in the integrated core-bank domain counts and are not added to AACN's exam-weight denominator.
 
 ## Integrity verification
 
