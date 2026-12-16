@@ -11,7 +11,7 @@ test("the shared certification application exposes CMC alongside both FNP certif
 });
 test("the shared runtime loads CMC, supports its blueprint, and scopes learner state",async()=>{
   const app=await readFile(new URL("../js/fnp-app.js",import.meta.url),"utf8");
-  assert.match(app,/config\\.id===state\\.examId&&config\\.loadQuestionBank/);
+  assert.ok(app.includes("if(config.id===state.examId&&config.loadQuestionBank)state.banks[config.id]=await config.loadQuestionBank();"));
   assert.match(app,/buildMockExam\(state\.questions,state\.blueprints\[state\.examId\]/);
   assert.match(app,/activeSessionKey\(state\.examId\)/);
   assert.match(app,/recordSessionResult\(state\.examId/);
