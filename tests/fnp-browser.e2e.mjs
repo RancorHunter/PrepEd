@@ -274,7 +274,8 @@ try{
       const response=await fetch("./content/cmc/batches/"+name);
       if(!response.ok)throw new Error("Missing CMC batch "+name);
       const batch=await response.json();
-      for(const question of batch.questions)out[question.stem]=question.correctAnswer;
+      const sourceQuestions=Array.isArray(batch)?batch:batch.questions;
+      for(const question of sourceQuestions)out[question.stem]=question.correctAnswer;
     }
     return out;
   });
