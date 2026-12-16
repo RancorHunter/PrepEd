@@ -9,7 +9,7 @@ const DOMAIN_IDS = Object.freeze({
 function parseDistractors(value) {
   const source = String(value || "");
   const result = [];
-  const pattern = /(?:^|\\s)([A-D](?:\\s*(?:and|&|,|\\/)\\s*[A-D])*)\\s*:\\s*/g;
+  const pattern = /(?:^|\s)([A-D](?:\s*(?:and|&|,|\/)\s*[A-D])*)\s*:\s*/g;
   const matches = [...source.matchAll(pattern)];
   for (let index = 0; index < matches.length; index++) {
     const start = matches[index].index + matches[index][0].length;
