@@ -1,0 +1,4345 @@
+[
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0001",
+    "stem": "A healthy 52-year-old asks about prevention of shingles and has never received recombinant zoster vaccine. Which recommendation is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No vaccination until age 70"
+      },
+      {
+        "id": "B",
+        "text": "Recommend the two-dose recombinant zoster vaccine series because routine vaccination is recommended for adults aged 50 years and older"
+      },
+      {
+        "id": "C",
+        "text": "Give the older live zoster vaccine as a single dose"
+      },
+      {
+        "id": "D",
+        "text": "Vaccinate only after an episode of shingles"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "CDC recommends a two-dose recombinant zoster vaccine series for immunocompetent adults aged 50 years and older, regardless of prior shingles history.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Routine vaccination begins at age 50 for immunocompetent adults, not 70."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Recombinant zoster vaccine is the current recommended product; the older live vaccine is not preferred."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Prior shingles is not required to qualify for vaccination."
+        }
+      ]
+    },
+    "clinicalPearl": "Recombinant zoster vaccine is a two-dose series for adults 50 years and older; prior shingles does not eliminate the recommendation.",
+    "references": [
+      {
+        "title": "Recommended Adult Immunization Schedule",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-age.html",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "recombinant zoster vaccination",
+      "bodySystems": [
+        "population-health-screening-prevention"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "immune"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "anti-infective"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0002",
+    "stem": "A 48-year-old adult with no immunocompromising condition asks about HPV vaccination and has never been vaccinated. Which response is most accurate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "HPV vaccine is routinely recommended for all adults through age 48"
+      },
+      {
+        "id": "B",
+        "text": "For adults aged 27 through 45, vaccination is based on shared clinical decision-making because benefit varies with prior exposure and future risk"
+      },
+      {
+        "id": "C",
+        "text": "HPV vaccine treats existing HPV infection"
+      },
+      {
+        "id": "D",
+        "text": "Vaccination is contraindicated in all adults older than 26"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Catch-up HPV vaccination is routinely recommended through age 26. For some adults aged 27 through 45, shared clinical decision-making is appropriate because population benefit is smaller and prior exposure varies. The vaccine prevents new infection but does not treat existing infection.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Routine vaccination is not universally recommended for all adults up to age 48."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "HPV vaccination is preventive and does not clear established infection."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Adults older than 26 are not categorically contraindicated; selected adults may benefit after shared decision-making."
+        }
+      ]
+    },
+    "clinicalPearl": "HPV vaccination prevents new infections; ages 27-45 require shared decision-making rather than universal catch-up vaccination.",
+    "references": [
+      {
+        "title": "HPV Vaccination Recommendations",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/vaccines/vpd/hpv/hcp/recommendations.html",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "HPV vaccination",
+      "bodySystems": [
+        "population-health-screening-prevention"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "immune",
+        "reproductive"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "anti-infective"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0003",
+    "stem": "A 38-year-old adult presents for preventive care. The patient has no symptoms or disclosed substance use. Which preventive screening approach is recommended by USPSTF?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Screen adults for unhealthy drug use by asking questions when accurate diagnosis, effective treatment, and referral services are available"
+      },
+      {
+        "id": "B",
+        "text": "Screen only when signs of intoxication are present"
+      },
+      {
+        "id": "C",
+        "text": "Use urine drug testing as the universal first-line screen for every adult without consent"
+      },
+      {
+        "id": "D",
+        "text": "Do not ask about nonmedical prescription or illicit drug use in primary care"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The USPSTF recommends screening adults aged 18 years or older for unhealthy drug use, including nonmedical use of prescription medications and use of illicit drugs, when accurate diagnosis, effective treatment, and appropriate referral can be provided or arranged. Screening should use questions, be conducted nonjudgmentally, and not be confused with routine biologic testing or punitive screening.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Screening is intended to identify unhealthy use before intoxication or complications occur."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The recommendation is for question-based screening, not universal urine drug testing without consent."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Nonjudgmental inquiry about nonmedical prescription and illicit drug use is part of preventive care when treatment systems are available."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen adults for unhealthy drug use with questions when diagnosis, treatment, and referral systems are available; do not substitute routine biologic testing for screening.",
+    "references": [
+      {
+        "title": "Unhealthy Drug Use: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "year": 2020,
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/drug-use-illicit-screening",
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "adult screening for unhealthy drug use",
+      "bodySystems": [
+        "population-health-screening-prevention"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "genitourinary-and-renal",
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0004",
+    "stem": "A 68-year-old with COPD and stage 3 CKD has never received an RSV vaccine. The patient has no prior RSV vaccination and is not acutely ill. Which recommendation is appropriate under current CDC guidance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Offer one dose of an RSV vaccine because adults aged 60–74 with increased risk of severe RSV disease are recommended to receive a dose"
+      },
+      {
+        "id": "B",
+        "text": "Give an RSV vaccine every year because immunity lasts only one season"
+      },
+      {
+        "id": "C",
+        "text": "Wait until age 75 because adults younger than 75 are never eligible"
+      },
+      {
+        "id": "D",
+        "text": "Give RSV vaccine only after a laboratory-confirmed RSV infection"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "CDC recommends a single dose of RSV vaccine for adults aged 60–74 years who are at increased risk of severe RSV disease, including those with chronic lung disease or chronic kidney disease. Adults aged 75 years and older are routinely recommended to receive one dose. RSV vaccination is not currently an annual vaccine, and prior infection does not remove eligibility.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Current adult RSV vaccination is a single dose; routine annual revaccination is not recommended."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Adults aged 60–74 with increased risk of severe RSV disease are eligible before age 75."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Vaccination is preventive and is not limited to people with a prior laboratory-confirmed RSV infection."
+        }
+      ]
+    },
+    "clinicalPearl": "Offer one RSV vaccine dose to adults aged 60–74 at increased risk of severe disease (including COPD or CKD); adults 75 and older are routinely recommended one dose.",
+    "references": [
+      {
+        "title": "RSV Vaccine Guidance for Adults",
+        "organization": "Centers for Disease Control and Prevention",
+        "year": 2025,
+        "url": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/adults.html",
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "RSV vaccination in adults aged 60–74 with increased risk",
+      "bodySystems": [
+        "population-health",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "genitourinary-and-renal",
+        "immune",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "anti-infective"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0005",
+    "stem": "A 66-year-old has never received a pneumococcal conjugate vaccine and has no contraindication. Which option completes the pneumococcal conjugate vaccination series with a single dose and no subsequent PPSV23 dose?",
+    "options": [
+      {
+        "id": "A",
+        "text": "PCV15 alone, with no further pneumococcal vaccine"
+      },
+      {
+        "id": "B",
+        "text": "One dose of PCV20 or PCV21"
+      },
+      {
+        "id": "C",
+        "text": "PPSV23 alone as the only recommended conjugate vaccine"
+      },
+      {
+        "id": "D",
+        "text": "PCV13 followed by annual PPSV23"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "CDC recommends PCV15, PCV20, or PCV21 for adults aged 50 years or older who have never received a pneumococcal conjugate vaccine. PCV20 or PCV21 completes the series without a subsequent PPSV23 dose; PCV15 should be followed by PPSV23.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "PCV15 should be followed by PPSV23, generally at least one year later."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "PPSV23 is not a pneumococcal conjugate vaccine and is not the sole recommended option for a vaccine-naive adult aged 50 or older."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "PCV13 is no longer the routine first-line conjugate option for vaccine-naive adults, and annual PPSV23 is not recommended."
+        }
+      ]
+    },
+    "clinicalPearl": "For vaccine-naive adults aged 50 years or older, one dose of PCV20 or PCV21 completes the series; PCV15 requires PPSV23 afterward.",
+    "references": [
+      {
+        "title": "Pneumococcal Vaccine Recommendations for Adults",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/pneumococcal/hcp/vaccine-recommendations/index.html",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "pneumococcal vaccination in adults aged 50 and older",
+      "bodySystems": [
+        "immune"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "immune"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "anti-infective"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0006",
+    "stem": "A 52-year-old asks whether an annual influenza vaccine is recommended even though the patient rarely becomes ill. What is the best response?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Annual influenza vaccination is recommended for nearly everyone aged 6 months and older without a contraindication"
+      },
+      {
+        "id": "B",
+        "text": "Vaccination is needed only after age 65"
+      },
+      {
+        "id": "C",
+        "text": "Vaccination is recommended only for people with chronic disease"
+      },
+      {
+        "id": "D",
+        "text": "One lifetime influenza vaccine provides ongoing protection"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "CDC recommends routine annual influenza vaccination for everyone aged 6 months and older without a contraindication, with product selection based on age and clinical circumstances.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Routine vaccination begins in infancy and continues through adulthood."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Healthy adults are included in universal seasonal recommendations."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Influenza viruses change and immunity wanes, so vaccination is repeated annually."
+        }
+      ]
+    },
+    "clinicalPearl": "Annual influenza vaccination is recommended for almost everyone six months and older.",
+    "references": [
+      {
+        "title": "Seasonal Influenza Vaccination Resources",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/flu/hcp/vax-summary/index.html",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "annual influenza vaccination",
+      "bodySystems": [
+        "population-health",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "immune",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "anti-infective"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0007",
+    "stem": "A 46-year-old asymptomatic adult has average colorectal cancer risk and no prior screening. Which recommendation is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Begin colorectal cancer screening now"
+      },
+      {
+        "id": "B",
+        "text": "Wait until age 60"
+      },
+      {
+        "id": "C",
+        "text": "Screen only if rectal bleeding develops"
+      },
+      {
+        "id": "D",
+        "text": "Use annual abdominal CT"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends colorectal cancer screening for average-risk adults beginning at age 45 and continuing through age 75, with modality selected through shared decision-making.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Screening should not be delayed until 60 for average-risk adults."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Screening is intended for asymptomatic individuals; symptoms require diagnostic evaluation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Routine abdominal CT is not a recommended colorectal cancer screening strategy."
+        }
+      ]
+    },
+    "clinicalPearl": "Average-risk colorectal cancer screening begins at age 45; choose an evidence-based test and interval.",
+    "references": [
+      {
+        "title": "Colorectal Cancer: Screening",
+        "organization": "USPSTF",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "colorectal cancer screening",
+      "bodySystems": [
+        "population-health",
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0008",
+    "stem": "A 68-year-old woman has never smoked and has no abdominal symptoms, but her brother underwent repair of an abdominal aortic aneurysm. She asks whether she should have a one-time abdominal ultrasound. What is the most accurate summary of USPSTF guidance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Evidence is insufficient to recommend for or against one-time AAA screening in women aged 65–75 who have a family history but have never smoked; individualize the decision"
+      },
+      {
+        "id": "B",
+        "text": "Screen all women annually with CT angiography"
+      },
+      {
+        "id": "C",
+        "text": "Screening is recommended only after a pulsatile abdominal mass is found"
+      },
+      {
+        "id": "D",
+        "text": "Family history has no relevance to AAA risk"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The USPSTF finds insufficient evidence to determine the balance of benefits and harms of one-time AAA screening in women aged 65–75 who have a family history of AAA but have never smoked. This is an I statement, not a recommendation against individualized evaluation. Discuss family history, overall vascular risk, patient preferences, and the limitations of available evidence.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Routine annual CT angiography is not recommended and would expose patients to unnecessary radiation and contrast."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A pulsatile mass requires diagnostic evaluation; screening decisions are made before symptoms or signs develop."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Family history is a recognized AAA risk factor and is relevant to individualized decision-making."
+        }
+      ]
+    },
+    "clinicalPearl": "USPSTF evidence is insufficient for one-time AAA screening in women aged 65–75 who have a family history but have never smoked; individualize discussion.",
+    "references": [
+      {
+        "title": "Abdominal Aortic Aneurysm: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "year": 2019,
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/abdominal-aortic-aneurysm-screening",
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "AAA screening in women with family history who have never smoked",
+      "bodySystems": [
+        "population-health",
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0009",
+    "stem": "A 67-year-old man has a 28-pack-year smoking history and quit 8 years ago. He has no abdominal symptoms and has never undergone screening for abdominal aortic aneurysm. Which preventive service is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "One-time abdominal ultrasonography to screen for AAA"
+      },
+      {
+        "id": "B",
+        "text": "Annual CT angiography of the abdomen"
+      },
+      {
+        "id": "C",
+        "text": "No screening because he quit smoking more than 5 years ago"
+      },
+      {
+        "id": "D",
+        "text": "Screen only if a pulsatile abdominal mass is detected"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The USPSTF recommends one-time ultrasonography screening for AAA in men aged 65–75 years who have ever smoked. A history of at least 100 cigarettes over a lifetime qualifies as ever smoking; the patient's 28-pack-year history clearly meets this criterion. Ultrasound is the preferred screening test.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "CT angiography is not the recommended screening modality and adds radiation and contrast exposure."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The recommendation applies to men aged 65–75 who have ever smoked, regardless of how long ago they quit."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A pulsatile mass requires diagnostic evaluation; screening is intended for asymptomatic patients."
+        }
+      ]
+    },
+    "clinicalPearl": "Offer one-time abdominal ultrasound for AAA to men aged 65–75 who have ever smoked, regardless of the number of years since quitting.",
+    "references": [
+      {
+        "title": "Abdominal Aortic Aneurysm: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "year": 2019,
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/abdominal-aortic-aneurysm-screening",
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "one-time AAA screening in men aged 65–75 who have ever smoked",
+      "bodySystems": [
+        "population-health",
+        "behavioral-health"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "psychiatric",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0010",
+    "stem": "A 42-year-old with no current depressive symptoms and no psychiatric history presents for routine primary care. Which preventive approach is recommended by USPSTF?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Screen adults for depression when systems are in place for accurate diagnosis, effective treatment, and appropriate follow-up"
+      },
+      {
+        "id": "B",
+        "text": "Screen only when the patient requests it"
+      },
+      {
+        "id": "C",
+        "text": "Do not screen asymptomatic adults"
+      },
+      {
+        "id": "D",
+        "text": "Screen only adults older than 65"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends screening adults, including pregnant and postpartum persons and older adults, for depression when adequate systems are available to ensure diagnosis, effective treatment, and follow-up.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Routine screening is recommended even when patients do not spontaneously request it, provided follow-up systems exist."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The recommendation includes adults without symptoms because screening identifies otherwise unrecognized depression."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The recommendation applies to adults broadly, not only those older than 65."
+        }
+      ]
+    },
+    "clinicalPearl": "Depression screening should be linked to systems that ensure diagnostic assessment, treatment, and follow-up.",
+    "references": [
+      {
+        "title": "Depression and Suicide Risk in Adults: Screening",
+        "organization": "USPSTF",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-depression-suicide-risk-adults",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "adult depression screening",
+      "bodySystems": [
+        "population-health",
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "psychiatric",
+        "reproductive"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0011",
+    "stem": "A 34-year-old asymptomatic adult has never been screened for hepatitis C and has no known risk factors. Which recommendation is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Screen once for hepatitis C in adults aged 18–79, with repeat testing for ongoing risk"
+      },
+      {
+        "id": "B",
+        "text": "Screen only if jaundice develops"
+      },
+      {
+        "id": "C",
+        "text": "Screen only adults older than 65"
+      },
+      {
+        "id": "D",
+        "text": "Do not screen without a history of injection drug use"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends screening adults aged 18–79 for hepatitis C infection, including those without recognized risk factors. Repeat screening is appropriate for ongoing risk.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Screening is recommended for asymptomatic adults; waiting for jaundice misses opportunities for early diagnosis and treatment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The recommendation includes adults from age 18 through 79."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Screening is not limited to people with known injection drug use."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen adults aged 18–79 for hepatitis C at least once; repeat when ongoing risk is present.",
+    "references": [
+      {
+        "title": "Hepatitis C Virus Infection in Adolescents and Adults: Screening",
+        "organization": "USPSTF",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hepatitis-c-screening",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "hepatitis C screening",
+      "bodySystems": [
+        "population-health",
+        "infectious"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "gastrointestinal",
+        "immune"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0012",
+    "stem": "A 42-year-old with no symptoms and no known HIV risk factors asks whether HIV screening is recommended. Which response is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Offer HIV screening at least once for adults aged 15–65, with repeat screening based on risk"
+      },
+      {
+        "id": "B",
+        "text": "Screen only if symptoms of AIDS develop"
+      },
+      {
+        "id": "C",
+        "text": "Screen only people who disclose injection drug use"
+      },
+      {
+        "id": "D",
+        "text": "No screening is recommended for asymptomatic adults"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends screening for HIV infection in adolescents and adults aged 15–65, with screening outside this age range for those at increased risk. Screening should not be limited to symptomatic individuals.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "HIV screening is recommended before symptoms develop to enable early diagnosis and treatment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Screening is not restricted to people who disclose injection drug use."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Routine screening is recommended for adults in the specified age range."
+        }
+      ]
+    },
+    "clinicalPearl": "Offer at least one HIV screening test to adults aged 15–65 and repeat when ongoing risk warrants it.",
+    "references": [
+      {
+        "title": "HIV Infection: Screening",
+        "organization": "USPSTF",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/human-immunodeficiency-virus-hiv-infection-screening",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "bodySystems": [
+        "population-health",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "easy",
+      "subtopic": "Offer at least one HIV screening test to adults aged 15–65 and repeat when ongoing risk warrants it"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "immune"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0013",
+    "stem": "A 64-year-old with COPD has never received a pneumococcal vaccine. The patient has no immunocompromising condition, cochlear implant, or cerebrospinal fluid leak. Which pneumococcal schedule is an accepted alternative to a single PCV20 or PCV21 dose?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Administer PCV15 now, followed by PPSV23 at least 1 year later"
+      },
+      {
+        "id": "B",
+        "text": "Administer PPSV23 alone now and repeat it every year"
+      },
+      {
+        "id": "C",
+        "text": "Administer PCV15 and PPSV23 on the same day"
+      },
+      {
+        "id": "D",
+        "text": "Defer vaccination until age 75"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For adults aged 50 years and older who have not previously received a pneumococcal conjugate vaccine, PCV15 followed by PPSV23 is an accepted schedule. In immunocompetent adults, PPSV23 is generally given at least 1 year after PCV15; a minimum 8-week interval may be used in selected higher-risk conditions. PCV20 or PCV21 are single-dose alternatives.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "PPSV23 alone is not the preferred complete approach when conjugate vaccine options are available, and annual revaccination is not recommended."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "PCV15 and PPSV23 are not routinely administered on the same day; an interval is required."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Adults with COPD and adults aged 50 years and older are eligible before age 75."
+        }
+      ]
+    },
+    "clinicalPearl": "PCV15 is followed by PPSV23 at least 1 year later in most immunocompetent adults; PCV20 or PCV21 are single-dose alternatives.",
+    "references": [
+      {
+        "title": "Pneumococcal Vaccine Recommendations",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/pneumococcal/hcp/vaccine-recommendations/index.html",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "bodySystems": [
+        "population-health",
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate",
+      "subtopic": "Use the current CDC adult immunization schedule and prior vaccine history to select the appropriate "
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "immune",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "anti-infective"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0014",
+    "stem": "A 46-year-old adult is due for one-time hepatitis B screening. Which three laboratory markers make up the CDC-recommended hepatitis B triple panel?",
+    "options": [
+      {
+        "id": "A",
+        "text": "HBsAg, anti-HBs, and total anti-HBc"
+      },
+      {
+        "id": "B",
+        "text": "HBeAg, anti-HBe, and HBV DNA only"
+      },
+      {
+        "id": "C",
+        "text": "ALT, AST, and alkaline phosphatase"
+      },
+      {
+        "id": "D",
+        "text": "Anti-HCV, HCV RNA, and HBsAg"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The CDC-recommended adult hepatitis B screening triple panel consists of hepatitis B surface antigen (HBsAg), antibody to hepatitis B surface antigen (anti-HBs), and total antibody to hepatitis B core antigen (total anti-HBc). This combination helps distinguish current infection, prior resolved infection, and susceptibility.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "HBeAg, anti-HBe, and HBV DNA may be used in further evaluation or monitoring but are not the initial screening triple panel."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Liver enzymes can identify hepatocellular injury but do not establish hepatitis B infection or immunity."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Anti-HCV and HCV RNA evaluate hepatitis C, not the hepatitis B triple panel."
+        }
+      ]
+    },
+    "clinicalPearl": "Use HBsAg, anti-HBs, and total anti-HBc for one-time adult hepatitis B screening.",
+    "references": [
+      {
+        "title": "Screening and Testing for Hepatitis B Virus Infection",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/hepatitis-b/hcp/diagnosis-testing/index.html",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "hepatitis B triple-panel screening markers",
+      "bodySystems": [
+        "infectious"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "gastrointestinal",
+        "immune"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0015",
+    "stem": "A 42-year-old average-risk woman has no breast symptoms and no prior breast cancer. Which screening schedule is recommended by USPSTF?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Biennial screening mammography from ages 40 through 74"
+      },
+      {
+        "id": "B",
+        "text": "Annual breast MRI for all average-risk women"
+      },
+      {
+        "id": "C",
+        "text": "Begin screening only at age 55"
+      },
+      {
+        "id": "D",
+        "text": "Screen only when a breast lump is detected"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends biennial screening mammography for women aged 40–74 at average risk. Individual risk factors and preferences may warrant additional assessment.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Routine annual MRI is not recommended for all average-risk women."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Screening begins at age 40 under the current USPSTF recommendation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Screening is intended for asymptomatic individuals; a palpable lump requires diagnostic evaluation."
+        }
+      ]
+    },
+    "clinicalPearl": "Average-risk women aged 40–74 should receive biennial screening mammography under current USPSTF guidance.",
+    "references": [
+      {
+        "title": "Breast Cancer: Screening",
+        "organization": "USPSTF",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breast-cancer-screening",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "bodySystems": [
+        "population-health",
+        "reproductive"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "easy",
+      "subtopic": "Average-risk women aged 40–74 should receive biennial screening mammography under current USPSTF gui"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "reproductive"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0016",
+    "stem": "A 39-year-old with no history of hypertension presents for an annual preventive visit. Which screening approach is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Screen adults for hypertension with office blood-pressure measurement and confirm elevated readings outside the clinical setting before treatment when appropriate"
+      },
+      {
+        "id": "B",
+        "text": "Screen only adults older than 65"
+      },
+      {
+        "id": "C",
+        "text": "Screen only when headache or dizziness occurs"
+      },
+      {
+        "id": "D",
+        "text": "Use an ECG as the primary screening test for hypertension"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends screening all adults for hypertension. Elevated office readings should be confirmed with validated out-of-office measurements before initiating treatment when clinically appropriate.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Screening applies to adults broadly, not only those older than 65."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Hypertension is often asymptomatic; waiting for symptoms misses cases."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "ECG does not diagnose hypertension and is not the primary screening test."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen all adults for hypertension and confirm elevated office readings with out-of-office measurement when appropriate.",
+    "references": [
+      {
+        "title": "Hypertension in Adults: Screening",
+        "organization": "USPSTF",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hypertension-in-adults-screening",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "adult hypertension screening",
+      "bodySystems": [
+        "population-health",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "neurological"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0017",
+    "stem": "A 47-year-old with no alcohol-related symptoms presents for routine primary care. Which preventive approach is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Screen adults for unhealthy alcohol use and provide brief behavioral counseling to those engaged in risky or hazardous drinking"
+      },
+      {
+        "id": "B",
+        "text": "Screen only when liver enzymes are elevated"
+      },
+      {
+        "id": "C",
+        "text": "Avoid asking about alcohol unless the patient volunteers the information"
+      },
+      {
+        "id": "D",
+        "text": "Recommend alcohol use to improve cardiovascular health"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends screening adults for unhealthy alcohol use and providing brief behavioral counseling to those engaged in risky or hazardous drinking.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Alcohol-related harm can occur with normal liver enzymes, so screening should not be limited to abnormal laboratory findings."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Routine screening is recommended and should be conducted in a nonjudgmental manner."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Alcohol should not be recommended as a preventive therapy."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen adults for unhealthy alcohol use and offer brief counseling when risky or hazardous use is identified.",
+    "references": [
+      {
+        "title": "Unhealthy Alcohol Use in Adolescents and Adults: Screening and Behavioral Counseling Interventions",
+        "organization": "USPSTF",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/unhealthy-alcohol-use-in-adolescents-and-adults-screening-and-behavioral-counseling-interventions",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "unhealthy alcohol use screening",
+      "bodySystems": [
+        "population-health",
+        "behavioral-health"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "gastrointestinal",
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0018",
+    "stem": "A 31-year-old woman presents for routine preventive care and has no visible injuries or disclosed safety concerns. Which preventive approach is recommended by USPSTF?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Screen women of reproductive age for intimate partner violence and provide or refer those who screen positive to ongoing support services"
+      },
+      {
+        "id": "B",
+        "text": "Screen only when bruising is visible"
+      },
+      {
+        "id": "C",
+        "text": "Do not ask about violence unless the patient volunteers it"
+      },
+      {
+        "id": "D",
+        "text": "Screen only after pregnancy"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends screening women of reproductive age, including pregnant and postpartum women, for intimate partner violence and providing or referring those who screen positive to ongoing support services.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Screening is recommended even when injuries are not visible or concerns are not volunteered."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Routine screening should not depend on spontaneous disclosure."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Screening applies to women of reproductive age broadly, not only during pregnancy."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen women of reproductive age for IPV and connect positive screens to ongoing support services.",
+    "references": [
+      {
+        "title": "Intimate Partner Violence and Caregiver Abuse of Older or Vulnerable Adults: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/intimate-partner-violence-and-abuse-of-elderly-and-vulnerable-adults-screening",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "intimate partner violence screening",
+      "bodySystems": [
+        "population-health",
+        "reproductive",
+        "professional-practice"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "reproductive"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0019",
+    "stem": "A 44-year-old has a BMI of 31 kg/m² and no symptoms of diabetes. Which preventive screening is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Screen for prediabetes and type 2 diabetes with HbA1c, fasting plasma glucose, or an oral glucose tolerance test"
+      },
+      {
+        "id": "B",
+        "text": "Screen only if classic symptoms of hyperglycemia develop"
+      },
+      {
+        "id": "C",
+        "text": "Use random insulin levels as the preferred screening test"
+      },
+      {
+        "id": "D",
+        "text": "Defer screening until age 75"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends screening adults aged 35 to 70 years who have overweight or obesity for prediabetes and type 2 diabetes. Acceptable tests include HbA1c, fasting plasma glucose, or an oral glucose tolerance test; patients with prediabetes should be offered or referred to effective preventive interventions.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The recommendation applies to asymptomatic adults in the specified age and BMI range; waiting for symptoms misses an opportunity for prevention."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Insulin levels are not recommended screening tests for prediabetes or type 2 diabetes."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Screening is recommended beginning at age 35 for adults with overweight or obesity, not deferred until age 75."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen adults aged 35–70 with overweight or obesity for prediabetes and type 2 diabetes using HbA1c, fasting glucose, or OGTT.",
+    "references": [
+      {
+        "title": "Prediabetes and Type 2 Diabetes: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-for-prediabetes-and-type-2-diabetes",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "prediabetes and type 2 diabetes screening in adults with overweight or obesity",
+      "bodySystems": [
+        "endocrine"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "head-eyes-ears-nose-throat"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "endocrine"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0020",
+    "stem": "A 34-year-old adult has no documented hepatitis B vaccination and no known prior infection. Which preventive recommendation applies?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vaccinate only if the patient reports injection-drug use"
+      },
+      {
+        "id": "B",
+        "text": "Offer hepatitis B vaccination because routine vaccination is recommended for all adults aged 19 through 59 years"
+      },
+      {
+        "id": "C",
+        "text": "Do not vaccinate unless hepatitis B surface antigen is positive"
+      },
+      {
+        "id": "D",
+        "text": "Vaccinate only after age 60"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "ACIP recommends hepatitis B vaccination for all adults aged 19 through 59 years, regardless of identified risk factors. Adults aged 60 years or older with risk factors should also be vaccinated; those without known risk factors may receive vaccine if they seek protection.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Universal adult vaccination for ages 19 through 59 is not limited to people who report injection-drug use or another specific risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A positive HBsAg indicates current infection, not a reason to vaccinate; vaccination is intended for susceptible people."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Routine adult vaccination begins at age 19, not age 60."
+        }
+      ]
+    },
+    "clinicalPearl": "Offer hepatitis B vaccination to all adults aged 19–59 years; adults 60 years and older with risk factors should also be vaccinated.",
+    "references": [
+      {
+        "title": "Hepatitis B Vaccine Recommendations for Adults",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/hepatitis-b/hcp/vaccine-administration/index.html",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "universal hepatitis B vaccination in adults aged 19 through 59 years",
+      "bodySystems": [
+        "immune"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "gastrointestinal",
+        "immune"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "anti-infective"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0021",
+    "stem": "A 27-year-old with a recent bacterial sexually transmitted infection reports inconsistent condom use and requests information about HIV prevention. A laboratory HIV antigen/antibody test is negative, and the patient weighs 60 kg. Which preventive service should be offered?",
+    "options": [
+      {
+        "id": "A",
+        "text": "HIV preexposure prophylaxis with an effective antiretroviral regimen after appropriate baseline assessment and counseling"
+      },
+      {
+        "id": "B",
+        "text": "Postexposure prophylaxis for an exposure that occurred 6 months ago"
+      },
+      {
+        "id": "C",
+        "text": "No prevention service because the current HIV test is negative"
+      },
+      {
+        "id": "D",
+        "text": "Daily antibiotics as a substitute for HIV prevention"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends prescribing HIV preexposure prophylaxis to adolescents and adults weighing at least 35 kg who are at increased risk of HIV acquisition. Before initiation, confirm HIV-negative status, select an appropriate regimen, assess relevant baseline tests and contraindications, and counsel about adherence and follow-up testing.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Postexposure prophylaxis is time-sensitive and is not appropriate for an exposure six months earlier; this patient has ongoing risk and is a candidate for PrEP."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A negative HIV test establishes that the patient does not currently have diagnosed HIV but does not remove the indication for prevention when risk is increased."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antibiotics do not prevent HIV acquisition and are not a substitute for antiretroviral PrEP."
+        }
+      ]
+    },
+    "clinicalPearl": "Offer HIV PrEP to eligible adolescents and adults at increased risk after confirming HIV-negative status and arranging appropriate baseline and follow-up testing.",
+    "references": [
+      {
+        "title": "Prevention of Acquisition of HIV: Preexposure Prophylaxis",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/prevention-of-human-immunodeficiency-virus-hiv-infection-pre-exposure-prophylaxis",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "HIV preexposure prophylaxis for persons at increased risk",
+      "bodySystems": [
+        "infectious"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "immune",
+        "reproductive"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0022",
+    "stem": "A 39-year-old who was born in a country with a high prevalence of tuberculosis now lives in the United States. The patient has no cough, fever, night sweats, or weight loss. Which preventive screening is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Annual chest CT for active tuberculosis"
+      },
+      {
+        "id": "B",
+        "text": "Screen for latent tuberculosis infection with an interferon-gamma release assay or tuberculin skin test"
+      },
+      {
+        "id": "C",
+        "text": "No screening because the patient is asymptomatic"
+      },
+      {
+        "id": "D",
+        "text": "Empiric multidrug treatment without testing"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends screening asymptomatic adults at increased risk for latent tuberculosis infection. Persons born in or formerly resident in countries with high TB prevalence are among the groups at increased risk. TST or IGRA can be used; IGRA is often preferred in BCG-vaccinated persons.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Routine chest CT is not recommended for screening asymptomatic adults for latent TB infection."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The recommendation specifically applies to asymptomatic adults at increased risk; absence of symptoms does not remove the indication."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Testing should establish infection before treatment; empiric multidrug therapy without diagnosis is inappropriate."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen asymptomatic adults at increased risk for latent TB infection; use TST or IGRA and evaluate positive results for active disease before treatment.",
+    "references": [
+      {
+        "title": "Latent Tuberculosis Infection in Adults: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/latent-tuberculosis-infection-screening",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "latent tuberculosis screening in adults at increased risk",
+      "bodySystems": [
+        "infectious"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "immune",
+        "integumentary",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0023",
+    "stem": "A 33-year-old man who has sex with men reports multiple partners and inconsistent condom use. He has no genital lesions or systemic symptoms. Which screening recommendation applies?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Do not screen unless a chancre or rash appears"
+      },
+      {
+        "id": "B",
+        "text": "Screen only with a urine culture"
+      },
+      {
+        "id": "C",
+        "text": "Screen for syphilis because the patient has risk factors, using serologic testing"
+      },
+      {
+        "id": "D",
+        "text": "Use a single nontreponemal test as definitive confirmation without further testing"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends screening asymptomatic, nonpregnant adolescents and adults at increased risk for syphilis. Risk factors include men who have sex with men, HIV infection, other STIs, and certain behavioral or community factors. Serologic testing uses a traditional or reverse-sequence algorithm with both nontreponemal and treponemal tests.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Screening is recommended for asymptomatic people at increased risk because early syphilis may be clinically silent."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Urine culture does not detect syphilis; diagnosis relies on serologic testing."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A reactive screening test generally requires confirmation using the complementary treponemal or nontreponemal test in the selected algorithm."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen asymptomatic nonpregnant adults at increased risk for syphilis using an appropriate two-test serologic algorithm.",
+    "references": [
+      {
+        "title": "Syphilis Infection in Nonpregnant Adolescents and Adults: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/syphilis-infection-nonpregnant-adults-adolescents-screening",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "syphilis screening in nonpregnant adults at increased risk",
+      "bodySystems": [
+        "infectious"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "genitourinary-and-renal",
+        "immune",
+        "integumentary"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0024",
+    "stem": "A 45-year-old has a BMI of 34 kg/m² and asks what treatment is recommended to reduce obesity-related health risks. Which intervention should the clinician offer or arrange?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A single brief instruction to lose weight without follow-up"
+      },
+      {
+        "id": "B",
+        "text": "Routine thyroid medication despite normal thyroid testing"
+      },
+      {
+        "id": "C",
+        "text": "Intensive, multicomponent behavioral intervention addressing nutrition, physical activity, and behavior change"
+      },
+      {
+        "id": "D",
+        "text": "No intervention until obesity-related complications develop"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends offering or referring adults with a BMI of 30 kg/m² or higher to intensive, multicomponent behavioral interventions. Effective programs combine dietary change, increased physical activity, self-monitoring, problem solving, and ongoing support.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A single brief instruction is not equivalent to the intensive, multicomponent intervention recommended for adults with obesity."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Thyroid hormone is not a treatment for obesity in a euthyroid patient and may cause harm."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Behavioral intervention is recommended to prevent obesity-related morbidity rather than waiting for complications to occur."
+        }
+      ]
+    },
+    "clinicalPearl": "Offer or refer adults with BMI at least 30 kg/m² to intensive, multicomponent behavioral weight-loss interventions.",
+    "references": [
+      {
+        "title": "Weight Loss to Prevent Obesity-Related Morbidity and Mortality in Adults: Behavioral Interventions",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/obesity-in-adults-interventions",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "intensive behavioral intervention for adults with obesity",
+      "bodySystems": [
+        "population-health"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0025",
+    "stem": "A 15-year-old presents for a routine health visit and has no diagnosed depressive disorder or recognized depressive symptoms. Which screening recommendation applies?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Screen adolescents aged 12 to 18 years for major depressive disorder when systems are in place for accurate diagnosis, treatment, and follow-up"
+      },
+      {
+        "id": "B",
+        "text": "Screen only adolescents with a prior suicide attempt"
+      },
+      {
+        "id": "C",
+        "text": "Do not screen until age 21"
+      },
+      {
+        "id": "D",
+        "text": "Screen all children younger than 8 years with an adult depression questionnaire"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends screening adolescents aged 12 to 18 years for major depressive disorder. Screening should be implemented with systems to ensure accurate diagnosis, effective treatment, and appropriate follow-up. Evidence is insufficient for routine screening in children 11 years or younger.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The recommendation applies to adolescents generally, not only those with a prior suicide attempt."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The recommended age range begins at 12 years and includes adolescents through age 18."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The recommendation does not support routine depression screening in children 11 years or younger, and adult instruments are not automatically appropriate for young children."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen adolescents aged 12–18 for major depressive disorder when diagnostic, treatment, and follow-up systems are available.",
+    "references": [
+      {
+        "title": "Depression and Suicide Risk in Children and Adolescents: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-depression-suicide-risk-children-adolescents",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "depression screening in adolescents aged 12 to 18 years",
+      "bodySystems": [
+        "population-health",
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "adolescent"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "adolescent"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0026",
+    "stem": "A 58-year-old with a 30-pack-year smoking history currently smokes but has no cough, sputum production, dyspnea, or exercise limitation. The patient asks for spirometry to screen for COPD. What is the most appropriate recommendation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Perform annual spirometry because smoking history alone establishes high COPD risk"
+      },
+      {
+        "id": "B",
+        "text": "Order chest CT as a screening test for COPD"
+      },
+      {
+        "id": "C",
+        "text": "Do not screen asymptomatic adults for COPD; evaluate promptly if respiratory symptoms develop"
+      },
+      {
+        "id": "D",
+        "text": "Start a long-acting bronchodilator without diagnostic testing"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The USPSTF recommends against screening for COPD in asymptomatic adults. In the absence of respiratory symptoms, spirometry screening has not been shown to improve health outcomes. Patients who develop chronic cough, sputum, dyspnea, or other symptoms should undergo diagnostic evaluation.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Smoking increases COPD risk but does not justify spirometry screening in an asymptomatic adult."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Chest CT is not recommended as a screening test for COPD; lung cancer screening is a separate preventive service for eligible patients."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Long-acting bronchodilator therapy should not be started without a diagnosis and appropriate clinical indication."
+        }
+      ]
+    },
+    "clinicalPearl": "Do not perform spirometry screening for COPD in asymptomatic adults; evaluate symptoms diagnostically and keep lung cancer screening eligibility separate.",
+    "references": [
+      {
+        "title": "Chronic Obstructive Pulmonary Disease: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/chronic-obstructive-pulmonary-disease-screening",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "COPD screening in asymptomatic adults",
+      "bodySystems": [
+        "respiratory",
+        "preventive"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "respiratory"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0027",
+    "stem": "A 34-year-old adult presents for a routine preventive visit without reported anxiety symptoms or a prior anxiety diagnosis. Which screening approach is recommended by USPSTF?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Screen adults aged 64 years or younger for anxiety disorders when systems are available for diagnostic assessment and treatment"
+      },
+      {
+        "id": "B",
+        "text": "Screen only when the patient reports panic attacks"
+      },
+      {
+        "id": "C",
+        "text": "Screen all adults aged 65 years or older because evidence is strongest in this group"
+      },
+      {
+        "id": "D",
+        "text": "Use a brain MRI as the routine anxiety screening test"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The USPSTF recommends screening for anxiety disorders in adults, including pregnant and postpartum persons, aged 64 years or younger. The recommendation includes asymptomatic adults and should be implemented with systems to ensure accurate diagnosis, effective treatment, and appropriate follow-up. Evidence is insufficient to determine the balance of benefits and harms of screening adults aged 65 years or older.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Screening is recommended for adults aged 64 years or younger even when they do not spontaneously report anxiety symptoms."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The USPSTF found insufficient evidence for routine anxiety screening in adults aged 65 years or older."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Anxiety screening uses validated questionnaires and clinical assessment, not brain imaging."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen adults aged 64 years or younger for anxiety when diagnostic, treatment, and follow-up systems are available; evidence is insufficient for adults 65 and older.",
+    "references": [
+      {
+        "title": "Anxiety Disorders in Adults: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "year": 2023,
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/anxiety-adults-screening",
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "adult anxiety screening",
+      "bodySystems": [
+        "musculoskeletal",
+        "neurological",
+        "preventive"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "musculoskeletal",
+        "neurological",
+        "psychiatric",
+        "reproductive"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0028",
+    "stem": "A 56-year-old has no history of cardiovascular disease, a calculated 10-year cardiovascular risk of 12%, and no increased bleeding risk. The patient asks whether to begin low-dose aspirin for primary prevention. What is the most appropriate recommendation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Start aspirin automatically because the 10-year risk exceeds 10%"
+      },
+      {
+        "id": "B",
+        "text": "Avoid aspirin in every adult younger than 60 years"
+      },
+      {
+        "id": "C",
+        "text": "Use high-dose aspirin to obtain greater cardiovascular protection"
+      },
+      {
+        "id": "D",
+        "text": "Use shared decision-making; the net benefit is small for adults ages 40 to 59 with at least 10% 10-year risk"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "The USPSTF recommends an individualized decision about initiating low-dose aspirin for primary prevention in adults ages 40 to 59 with a 10-year cardiovascular risk of at least 10%; the net benefit is small. Consider bleeding risk and patient values. The USPSTF recommends against initiating aspirin for primary prevention in adults ages 60 years or older.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A 10-year risk of at least 10% does not make aspirin automatic; the decision is individualized because the net benefit is small."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "The USPSTF supports individualized decision-making for selected adults ages 40 to 59 with elevated risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The recommendation concerns low-dose aspirin; higher doses increase bleeding risk without established additional primary-prevention benefit."
+        }
+      ]
+    },
+    "clinicalPearl": "For primary prevention, aspirin is not automatic: discuss the small potential net benefit and bleeding risk with adults ages 40 to 59 who have at least 10% 10-year CVD risk.",
+    "references": [
+      {
+        "title": "Aspirin Use to Prevent Cardiovascular Disease: Preventive Medication",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/aspirin-use-to-prevent-cardiovascular-disease-preventive-medication",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "aspirin for primary cardiovascular prevention",
+      "bodySystems": [
+        "cardiovascular",
+        "preventive"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0029",
+    "stem": "A 52-year-old asymptomatic woman with average ovarian cancer risk and no known high-risk hereditary cancer syndrome requests annual CA-125 testing and transvaginal ultrasonography. What is the most appropriate response?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Order both tests annually because ovarian cancer risk increases after age 50"
+      },
+      {
+        "id": "B",
+        "text": "Offer CA-125 testing alone because it is more specific than imaging"
+      },
+      {
+        "id": "C",
+        "text": "Do not screen asymptomatic average-risk women for ovarian cancer with CA-125 or transvaginal ultrasound"
+      },
+      {
+        "id": "D",
+        "text": "Perform annual pelvic ultrasonography and reserve CA-125 for abnormal findings"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The USPSTF recommends against screening asymptomatic women who are not known to have a high-risk hereditary cancer syndrome. CA-125 testing and transvaginal ultrasonography have not been shown to reduce ovarian cancer mortality and can lead to false-positive results and unnecessary surgery. Symptoms or a hereditary high-risk history require diagnostic or risk-based evaluation, not routine population screening.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Age over 50 alone does not make routine ovarian cancer screening beneficial in an asymptomatic average-risk patient."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "CA-125 alone has not demonstrated a mortality benefit and can produce false-positive results."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Routine pelvic ultrasonography is not recommended for ovarian cancer screening in asymptomatic average-risk women."
+        }
+      ]
+    },
+    "clinicalPearl": "Do not screen asymptomatic average-risk women for ovarian cancer with CA-125, transvaginal ultrasound, or routine pelvic examination; assess symptoms and hereditary risk separately.",
+    "references": [
+      {
+        "title": "Ovarian Cancer: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/ovarian-cancer-screening",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "ovarian cancer screening in average-risk women",
+      "bodySystems": [
+        "reproductive",
+        "infectious",
+        "preventive"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "immune",
+        "reproductive"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0030",
+    "stem": "A 20-year-old with fair skin and no history of skin cancer asks how to reduce future skin cancer risk. Which preventive intervention is supported by the USPSTF?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Annual total-body skin examinations for every asymptomatic adult"
+      },
+      {
+        "id": "B",
+        "text": "Avoid all outdoor activity"
+      },
+      {
+        "id": "C",
+        "text": "Provide behavioral counseling on reducing ultraviolet exposure, including shade, protective clothing, and sunscreen use"
+      },
+      {
+        "id": "D",
+        "text": "Use indoor tanning only during winter months"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The USPSTF recommends behavioral counseling to minimize ultraviolet exposure for people ages 6 months to 24 years with fair skin. Counseling includes seeking shade, wearing protective clothing and hats, using broad-spectrum sunscreen, and avoiding indoor tanning.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The USPSTF recommendation concerns behavioral counseling, not routine clinician-performed total-body screening in all asymptomatic adults."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Complete avoidance of outdoor activity is unnecessary; practical sun-protection behaviors reduce UV exposure."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Indoor tanning increases ultraviolet exposure and skin cancer risk."
+        }
+      ]
+    },
+    "clinicalPearl": "Counsel fair-skinned patients ages 6 months to 24 years on practical UV-protection behaviors and avoidance of indoor tanning.",
+    "references": [
+      {
+        "title": "Skin Cancer: Behavioral Counseling",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/skin-cancer-counseling",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "sun protection counseling in young adults",
+      "bodySystems": [
+        "dermatologic",
+        "preventive"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "integumentary"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0031",
+    "stem": "A 30-year-old at 12 weeks' gestation has chronic hypertension and a history of preeclampsia in a prior pregnancy. Which preventive intervention is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Begin low-dose aspirin only after 28 weeks of gestation"
+      },
+      {
+        "id": "B",
+        "text": "Start 81 mg of aspirin daily now, ideally before 16 weeks, and continue until delivery"
+      },
+      {
+        "id": "C",
+        "text": "Use 325 mg of aspirin only if blood pressure becomes severe"
+      },
+      {
+        "id": "D",
+        "text": "Avoid aspirin throughout pregnancy because it increases fetal bleeding risk"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Chronic hypertension and a history of preeclampsia are high-risk factors for preeclampsia. The USPSTF and ACOG recommend low-dose aspirin 81 mg daily after 12 weeks of gestation, optimally initiated before 16 weeks, and continued until delivery in pregnant patients at high risk.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Starting at 28 weeks is later than optimal; prophylaxis should begin after 12 weeks, ideally before 16 weeks."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The recommended prophylactic dose is 81 mg daily, and treatment is based on preeclampsia risk factors rather than waiting for severe hypertension."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Low-dose aspirin is recommended for pregnant patients at high risk for preeclampsia; it is not routinely contraindicated in this setting."
+        }
+      ]
+    },
+    "clinicalPearl": "For pregnant patients with one or more high-risk factors for preeclampsia, use 81 mg aspirin daily after 12 weeks, ideally before 16 weeks, through delivery.",
+    "references": [
+      {
+        "title": "Aspirin Use to Prevent Preeclampsia and Related Morbidity and Mortality: Preventive Medication",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/low-dose-aspirin-use-for-the-prevention-of-morbidity-and-mortality-from-preeclampsia-preventive-medication",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "ACOG Committee Opinion No. 743: Low-Dose Aspirin Use During Pregnancy",
+        "organization": "American College of Obstetricians and Gynecologists",
+        "url": "https://doi.org/10.1097/AOG.0000000000002708",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "low-dose aspirin prophylaxis for preeclampsia",
+      "bodySystems": [
+        "reproductive",
+        "renal",
+        "infectious",
+        "preventive"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "genitourinary-and-renal",
+        "immune",
+        "reproductive"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0032",
+    "stem": "A 61-year-old asymptomatic adult asks whether a serum 25-hydroxyvitamin D level should be checked every year. The patient has no malabsorption, osteoporosis, fragility fracture, or other specific indication for testing. What is the most accurate summary of USPSTF guidance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Evidence is insufficient to recommend for or against screening asymptomatic adults for vitamin D deficiency; individualize testing based on clinical indications"
+      },
+      {
+        "id": "B",
+        "text": "Screen every adult annually because vitamin D deficiency is common"
+      },
+      {
+        "id": "C",
+        "text": "Use serum calcium instead of 25-hydroxyvitamin D as a universal screening test"
+      },
+      {
+        "id": "D",
+        "text": "Screen only adults older than 80 years"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The USPSTF concludes that evidence is insufficient to assess the balance of benefits and harms of screening asymptomatic, community-dwelling, nonpregnant adults for vitamin D deficiency. This I statement does not preclude testing when symptoms, malabsorption, metabolic bone disease, or another specific clinical indication is present. Avoid routine annual testing without an indication.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The USPSTF does not recommend universal annual vitamin D screening in asymptomatic adults."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Serum calcium does not measure vitamin D status and is not a substitute screening test."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The I statement applies to asymptomatic adults broadly and is not limited to people older than 80."
+        }
+      ]
+    },
+    "clinicalPearl": "The USPSTF finds evidence insufficient for routine vitamin D screening in asymptomatic adults; test when symptoms or a specific clinical indication is present.",
+    "references": [
+      {
+        "title": "Vitamin D Deficiency in Adults: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "year": 2021,
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/vitamin-d-deficiency-screening",
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "vitamin D deficiency screening in asymptomatic adults",
+      "bodySystems": [
+        "reproductive",
+        "preventive"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "musculoskeletal",
+        "reproductive"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "endocrine"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0033",
+    "stem": "A 67-year-old with hypertension and dyslipidemia has no history of transient ischemic attack, stroke, or focal neurologic symptoms. The patient requests carotid ultrasonography after hearing about carotid artery disease. What is the most appropriate recommendation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Obtain annual carotid ultrasonography because cardiovascular risk factors are present"
+      },
+      {
+        "id": "B",
+        "text": "Order carotid CT angiography as a screening test"
+      },
+      {
+        "id": "C",
+        "text": "Screen only if a carotid bruit is heard on auscultation"
+      },
+      {
+        "id": "D",
+        "text": "Do not screen for asymptomatic carotid artery stenosis in the general adult population"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "The USPSTF recommends against screening the general adult population for asymptomatic carotid artery stenosis. Screening tests can produce false-positive results and lead to unnecessary invasive procedures or treatment. Patients with focal neurologic symptoms require diagnostic evaluation rather than screening.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Cardiovascular risk factors alone do not justify screening asymptomatic adults for carotid stenosis."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "CT angiography is not recommended as a screening test in asymptomatic adults."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A carotid bruit is not a sufficiently accurate screening test and does not change the recommendation for population screening."
+        }
+      ]
+    },
+    "clinicalPearl": "Do not screen asymptomatic adults for carotid artery stenosis; evaluate focal neurologic symptoms diagnostically.",
+    "references": [
+      {
+        "title": "Asymptomatic Carotid Artery Stenosis: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/carotid-artery-stenosis-screening",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "screening for asymptomatic carotid artery stenosis",
+      "bodySystems": [
+        "cardiovascular",
+        "neurological",
+        "preventive"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "head-eyes-ears-nose-throat",
+        "neurological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0034",
+    "stem": "A 62-year-old average-risk patient has no abdominal symptoms, no family history of pancreatic cancer, and no known hereditary cancer syndrome. The patient requests CA 19-9 testing and periodic pancreatic imaging. What is the most appropriate response?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Begin annual CA 19-9 testing"
+      },
+      {
+        "id": "B",
+        "text": "Order annual abdominal ultrasound"
+      },
+      {
+        "id": "C",
+        "text": "Do not screen asymptomatic average-risk adults for pancreatic cancer"
+      },
+      {
+        "id": "D",
+        "text": "Obtain yearly CT scans beginning at age 60"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The USPSTF recommends against screening asymptomatic adults for pancreatic cancer because the potential harms outweigh the benefits in the general population. CA 19-9 and imaging are not appropriate screening tests for average-risk asymptomatic patients. High-risk hereditary populations require specialist-directed surveillance.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "CA 19-9 is not recommended as a screening test in asymptomatic average-risk adults."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Routine ultrasound has not been shown to reduce pancreatic cancer mortality in this population."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Routine CT screening exposes patients to radiation and has no established net benefit for average-risk asymptomatic adults."
+        }
+      ]
+    },
+    "clinicalPearl": "Do not screen asymptomatic average-risk adults for pancreatic cancer with CA 19-9 or imaging; distinguish population screening from specialist surveillance of hereditary high-risk patients.",
+    "references": [
+      {
+        "title": "Pancreatic Cancer: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/pancreatic-cancer-screening",
+        "year": 2019,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "pancreatic cancer screening in average-risk adults",
+      "bodySystems": [
+        "gastrointestinal",
+        "oncologic",
+        "preventive"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0035",
+    "stem": "A 60-year-old average-risk man asks whether he should have a prostate-specific antigen (PSA) test. He has no urinary symptoms and no family history of prostate cancer. What is the most appropriate approach?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Order PSA testing annually for every man beginning at age 50"
+      },
+      {
+        "id": "B",
+        "text": "Use shared decision-making about the benefits and harms of PSA screening; if he chooses screening, PSA is the initial test"
+      },
+      {
+        "id": "C",
+        "text": "Screen with digital rectal examination alone"
+      },
+      {
+        "id": "D",
+        "text": "Do not discuss screening until urinary symptoms develop"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The AUA/SUO guideline recommends shared decision-making about prostate cancer early detection, incorporating age, risk factors, life expectancy, and patient preferences. For average-risk men ages 50 to 69 who choose screening, PSA is the first-line screening test; the interval should be individualized rather than automatically annual.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Annual PSA testing for every man is not recommended; screening should be individualized through shared decision-making."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Digital rectal examination alone is not the recommended initial screening test."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Screening decisions are preventive and should be discussed before symptoms develop."
+        }
+      ]
+    },
+    "clinicalPearl": "Discuss PSA screening through shared decision-making; consider patient risk, life expectancy, and preferences rather than ordering annual tests automatically.",
+    "references": [
+      {
+        "title": "Early Detection of Prostate Cancer: AUA/SUO Guideline (2023)",
+        "organization": "American Urological Association and Society of Urologic Oncology",
+        "url": "https://www.auanet.org/guidelines-and-quality/guidelines/early-detection-of-prostate-cancer-guidelines",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "prostate cancer early detection shared decision",
+      "bodySystems": [
+        "genitourinary",
+        "oncologic",
+        "preventive"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0036",
+    "stem": "A 72-year-old community-dwelling adult remains independent and reports no memory or functional concerns. A family member asks whether the patient should undergo routine cognitive screening at every annual visit. What is the most appropriate response?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Perform a cognitive screening test every 6 months for all adults older than 65 years"
+      },
+      {
+        "id": "B",
+        "text": "Order brain MRI as the routine first-line screening test"
+      },
+      {
+        "id": "C",
+        "text": "Explain that evidence is insufficient to recommend for or against universal screening; remain alert to concerns and evaluate symptoms when present"
+      },
+      {
+        "id": "D",
+        "text": "Do not assess cognition even if future symptoms or concerns develop"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "The USPSTF concludes that evidence is insufficient to assess the balance of benefits and harms of screening asymptomatic, community-dwelling adults 65 years or older for cognitive impairment. Clinicians should remain alert to early signs and evaluate patients when the patient, family, or clinician identifies concerns. This I statement does not apply to symptomatic patients or residents of nursing homes.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The USPSTF does not recommend a universal screening interval because evidence is insufficient."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Brain MRI is not a routine screening test for asymptomatic cognitive impairment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "An I statement does not mean ignoring symptoms; recognized concerns warrant clinical evaluation."
+        }
+      ]
+    },
+    "clinicalPearl": "Evidence is insufficient to recommend for or against universal cognitive screening in asymptomatic, community-dwelling adults 65 years or older; evaluate recognized concerns.",
+    "references": [
+      {
+        "title": "Cognitive Impairment in Older Adults: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/cognitive-impairment-in-older-adults-screening",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "cognitive impairment screening in asymptomatic older adults",
+      "bodySystems": [
+        "preventive"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "neurological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0037",
+    "stem": "A 48-year-old nonpregnant adult has no thyroid symptoms, goiter, thyroid history, or known risk factors and requests a TSH test during an annual preventive visit. What is the most accurate summary of the USPSTF recommendation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Screen every adult annually with TSH"
+      },
+      {
+        "id": "B",
+        "text": "The evidence is insufficient to recommend for or against screening asymptomatic, nonpregnant adults; discuss uncertainty and individualize care"
+      },
+      {
+        "id": "C",
+        "text": "Screen only with free T4 because TSH is not useful"
+      },
+      {
+        "id": "D",
+        "text": "Screening is recommended only after age 70"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The USPSTF finds insufficient evidence to assess the balance of benefits and harms of screening nonpregnant, asymptomatic adults for thyroid dysfunction. If testing is pursued, clinicians should discuss uncertainty; an isolated abnormal TSH should generally be confirmed with repeat testing over 3 to 6 months and interpreted with thyroid hormone levels before diagnosing or treating subclinical disease.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The USPSTF does not recommend annual universal TSH screening in asymptomatic adults."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "TSH is the primary screening test; free T4 helps characterize persistent abnormalities."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The recommendation is an I statement for nonpregnant, asymptomatic adults and is not limited to those older than 70."
+        }
+      ]
+    },
+    "clinicalPearl": "The USPSTF evidence is insufficient for routine thyroid screening in asymptomatic, nonpregnant adults; confirm persistent abnormal TSH results before labeling or treating disease.",
+    "references": [
+      {
+        "title": "Thyroid Dysfunction: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/thyroid-dysfunction-screening",
+        "year": 2015,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "thyroid dysfunction screening in asymptomatic adults",
+      "bodySystems": [
+        "preventive"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "endocrine"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0038",
+    "stem": "A 70-year-old man has no history of fragility fracture, chronic glucocorticoid use, or secondary osteoporosis. He asks whether all men his age should have a screening DXA scan. What is the most accurate response under the 2025 USPSTF recommendation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Evidence is insufficient to recommend for or against routine osteoporosis screening in men; use clinical judgment"
+      },
+      {
+        "id": "B",
+        "text": "All men should have annual DXA scans beginning at age 65"
+      },
+      {
+        "id": "C",
+        "text": "DXA screening is recommended only after a hip fracture"
+      },
+      {
+        "id": "D",
+        "text": "A serum calcium level is an adequate substitute for DXA screening"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2025 USPSTF recommendation finds insufficient evidence to determine the balance of benefits and harms of screening men for osteoporosis to prevent fractures. This is an I statement, not a recommendation for universal screening or a prohibition on individualized assessment. Men with fragility fractures, secondary causes, or medication-related bone loss require diagnostic evaluation outside the population-screening recommendation.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The USPSTF does not recommend routine annual DXA screening for all men."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A fragility fracture warrants diagnostic evaluation and management; it is not a prerequisite for considering risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Serum calcium does not measure bone mineral density and cannot replace DXA."
+        }
+      ]
+    },
+    "clinicalPearl": "The 2025 USPSTF finds evidence insufficient for routine osteoporosis screening in men; distinguish population screening from diagnostic evaluation of high-risk patients.",
+    "references": [
+      {
+        "title": "Osteoporosis to Prevent Fractures: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "osteoporosis screening in men",
+      "bodySystems": [
+        "preventive"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "endocrine"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0039",
+    "stem": "A 68-year-old has no palpitations, syncope, prior atrial fibrillation, transient ischemic attack, or stroke. The patient asks whether a smartwatch ECG should be used every day to screen for atrial fibrillation. What is the most accurate response?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Daily smartwatch ECG screening is recommended for all adults older than 50 years"
+      },
+      {
+        "id": "B",
+        "text": "Start anticoagulation if the smartwatch reports any irregular rhythm"
+      },
+      {
+        "id": "C",
+        "text": "Routine screening is contraindicated in all adults without symptoms"
+      },
+      {
+        "id": "D",
+        "text": "Evidence is insufficient to recommend for or against screening asymptomatic adults; use clinical judgment and evaluate symptoms or an irregular pulse"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "The USPSTF concludes that evidence is insufficient to assess the balance of benefits and harms of screening asymptomatic adults 50 years or older for atrial fibrillation, including screening with consumer devices. Routine pulse palpation is part of usual care. An irregular pulse, symptoms, or a history of stroke or TIA warrants diagnostic evaluation rather than population screening.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The USPSTF does not recommend universal smartwatch or ECG screening because evidence is insufficient."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Anticoagulation should not be initiated solely from an unconfirmed consumer-device alert; AF must be clinically evaluated and stroke and bleeding risks assessed."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "An I statement means evidence is insufficient, not that screening is contraindicated."
+        }
+      ]
+    },
+    "clinicalPearl": "The USPSTF finds evidence insufficient for or against AF screening in asymptomatic adults 50 years or older; confirm suspected AF clinically before treatment.",
+    "references": [
+      {
+        "title": "Atrial Fibrillation: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/atrial-fibrillation-screening",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "atrial fibrillation screening in asymptomatic adults",
+      "bodySystems": [
+        "preventive"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "neurological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PH-0040",
+    "stem": "A 66-year-old with diabetes and a long smoking history has no exertional leg pain, rest pain, nonhealing wounds, or abnormal lower-extremity findings. The patient requests an ankle-brachial index (ABI) to screen for peripheral artery disease. What is the most accurate summary of the USPSTF recommendation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Screen all adults with diabetes annually using ABI"
+      },
+      {
+        "id": "B",
+        "text": "Evidence is insufficient to recommend for or against ABI screening in asymptomatic adults; individualize care and continue cardiovascular risk reduction"
+      },
+      {
+        "id": "C",
+        "text": "ABI screening is recommended only after age 80"
+      },
+      {
+        "id": "D",
+        "text": "A normal ABI eliminates the need for cardiovascular risk-factor management"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The USPSTF concludes that evidence is insufficient to assess the balance of benefits and harms of screening asymptomatic adults for peripheral artery disease with the ankle-brachial index. This I statement does not apply to patients with leg symptoms or signs, who need diagnostic evaluation. Cardiovascular risk reduction, including smoking cessation, lipid management, and blood-pressure control, remains important.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The USPSTF does not recommend routine ABI screening for all asymptomatic adults with diabetes."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The I statement applies to asymptomatic adults generally and is not limited to those older than 80."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A normal ABI does not remove the need to manage established cardiovascular risk factors."
+        }
+      ]
+    },
+    "clinicalPearl": "The USPSTF finds evidence insufficient for routine ABI screening in asymptomatic adults; evaluate symptoms diagnostically and continue cardiovascular risk reduction.",
+    "references": [
+      {
+        "title": "Peripheral Artery Disease and Cardiovascular Disease: Screening and Risk Assessment With the Ankle-Brachial Index",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/peripheral-artery-disease-in-adults-screening-with-the-ankle-brachial-index",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "peripheral artery disease screening in asymptomatic adults",
+      "bodySystems": [
+        "preventive"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "musculoskeletal",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PHP-0903",
+    "stem": "A 59-year-old woman with type 2 diabetes presents for an annual examination. Her hemoglobin A1c is 7.1%. She reports no visual changes. Her last dilated retinal examination was four years ago. Which intervention is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Refer for a dilated comprehensive retinal examination"
+      },
+      {
+        "id": "B",
+        "text": "Repeat the A1c in three months before considering referral"
+      },
+      {
+        "id": "C",
+        "text": "Obtain an orbital CT scan"
+      },
+      {
+        "id": "D",
+        "text": "Refer for emergency retinal surgery evaluation"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Adults with type 2 diabetes should receive a comprehensive dilated eye examination at the time of diagnosis. Subsequent examinations are generally performed annually, although intervals may be extended to every one to two years when there is no evidence of retinopathy and glycemic indicators are well controlled. Diabetic retinopathy may progress without noticeable visual symptoms. This patient is overdue for screening.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Retinal screening should not be delayed until another A1c measurement."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "CT imaging does not screen for diabetic retinopathy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Emergency surgical evaluation is not indicated without evidence of an acute retinal complication."
+        }
+      ]
+    },
+    "clinicalPearl": "Adults with type 2 diabetes need a comprehensive dilated eye examination at diagnosis; repeat annually or every 1–2 years when there is no retinopathy and glycemic indicators are controlled.",
+    "references": [
+      {
+        "title": "Standards of Care in Diabetes—2026: Retinopathy, Neuropathy, and Foot Care",
+        "organization": "American Diabetes Association",
+        "url": "https://diabetesjournals.org/care/issue/49/Supplement_1",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "diabetic retinal screening",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "head-eyes-ears-nose-throat",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PHP-0923",
+    "stem": "A 13-year-old adolescent presents for a routine visit. BMI is at the 97th percentile for age and sex. The adolescent reports frequent consumption of sugar-sweetened beverages and little physical activity. Blood pressure is elevated on today's measurement. Which approach is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diagnose hypertension and begin medication based on this single reading"
+      },
+      {
+        "id": "B",
+        "text": "Assess for obesity-related comorbidities and initiate family-centered intensive lifestyle intervention"
+      },
+      {
+        "id": "C",
+        "text": "Recommend a restrictive adult weight-loss diet without parental involvement"
+      },
+      {
+        "id": "D",
+        "text": "Reassure the family that obesity during adolescence rarely has long-term consequences"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "A BMI at or above the 95th percentile indicates obesity in children and adolescents. Evaluation should include blood pressure, lipid abnormalities, abnormal glucose metabolism, and liver disease risk, according to age and clinical circumstances. Intensive, family-centered behavioral interventions are first-line management. For adolescents with obesity, pharmacotherapy may be considered as an adjunct when indicated, and referral for specialized treatment may be appropriate. Elevated blood pressure requires proper repeat measurement and confirmation.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Pediatric hypertension should not be diagnosed from a single elevated reading."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Restrictive unsupervised dieting can negatively affect growth, nutrition, and mental health."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Adolescent obesity is associated with significant cardiometabolic and psychosocial risks."
+        }
+      ]
+    },
+    "clinicalPearl": "A BMI at or above the 95th percentile indicates obesity in children and adolescents.",
+    "references": [
+      {
+        "title": "Clinical Practice Guideline for the Evaluation and Treatment of Children and Adolescents With Obesity",
+        "organization": "American Academy of Pediatrics",
+        "url": "https://publications.aap.org/pediatrics/article/151/2/e2022060640/190443/Clinical-Practice-Guideline-for-the-Evaluation-and",
+        "year": 2023,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "adolescent obesity prevention and counseling",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "adolescent"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine",
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "adolescent"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PHP-0948",
+    "stem": "A 59-year-old woman with a 25-pack-year smoking history quit 10 years ago and undergoes annual low-dose CT lung cancer screening. The current scan shows a new solid nodule categorized as Lung-RADS 4A. What follow-up is generally recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Repeat low-dose CT in 3 months; consider PET/CT if the solid nodule or component is at least 8 mm"
+      },
+      {
+        "id": "B",
+        "text": "Return to routine annual screening in 12 months without interim evaluation"
+      },
+      {
+        "id": "C",
+        "text": "Obtain a chest radiograph in 1 year"
+      },
+      {
+        "id": "D",
+        "text": "No further imaging because she quit smoking"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Under ACR Lung-RADS v2022, category 4A findings generally warrant 3-month LDCT. PET/CT may be considered when the solid nodule or solid component is at least 8 mm. Management should incorporate the full radiology report, prior imaging, and multidisciplinary judgment.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Annual screening alone is not appropriate for a category 4A finding that requires short-interval follow-up."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Chest radiography is not an adequate follow-up for a suspicious screening CT nodule."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Eligibility is based on age and smoking history; quitting 10 years ago does not remove her from the screening group."
+        }
+      ]
+    },
+    "clinicalPearl": "Lung-RADS 4A generally requires 3-month LDCT; consider PET/CT for a solid component ≥8 mm.",
+    "references": [
+      {
+        "title": "ACR Lung-RADS v2022 Assessment Categories and Management Recommendations",
+        "organization": "American College of Radiology",
+        "url": "https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/Lung-RADS",
+        "year": 2022,
+        "accessedOn": "2026-12-12"
+      },
+      {
+        "title": "ACR Lung-RADS v2022: Assessment Categories and Management Recommendations",
+        "organization": "CHEST",
+        "url": "https://journal.chestnet.org/article/S0012-3692%2823%2905673-8/fulltext",
+        "year": 2023,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "Lung-RADS 4A nodule management after screening LDCT",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PHP-0949",
+    "stem": "A 67-year-old postmenopausal woman has a DXA T-score of −2.7 at the femoral neck. She has no contraindication to oral bisphosphonate therapy and no prior fragility fracture. Which initial pharmacologic treatment is generally appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Start an oral bisphosphonate such as alendronate after assessing renal function, calcium, and vitamin D status"
+      },
+      {
+        "id": "B",
+        "text": "Use calcium supplements alone as definitive treatment"
+      },
+      {
+        "id": "C",
+        "text": "Start chronic systemic prednisone"
+      },
+      {
+        "id": "D",
+        "text": "Defer all treatment until a fragility fracture occurs"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "A T-score of −2.5 or lower at the femoral neck, total hip, or lumbar spine meets the densitometric definition of osteoporosis. In a postmenopausal woman without contraindications, an oral bisphosphonate such as alendronate is a common first-line pharmacologic option. Assess renal function, calcium and vitamin D status, dental considerations, and fracture risk; include resistance and weight-bearing exercise and fall prevention.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Calcium and vitamin D support bone health but are not adequate monotherapy for established osteoporosis at this T-score."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Systemic glucocorticoids increase bone loss and fracture risk and are not osteoporosis treatment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Waiting for a fracture misses the opportunity to reduce fracture risk in a patient who already meets diagnostic criteria for osteoporosis."
+        }
+      ]
+    },
+    "clinicalPearl": "A T-score ≤−2.5 establishes osteoporosis; oral bisphosphonate therapy is a common first-line option after checking renal function and calcium/vitamin D status.",
+    "references": [
+      {
+        "title": "Osteoporosis to Prevent Fractures: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening",
+        "year": 2025,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "osteoporosis screening",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "genitourinary-and-renal",
+        "head-eyes-ears-nose-throat",
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "endocrine",
+        "musculoskeletal"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PHP-0951",
+    "stem": "A 43-year-old woman reports that her mother developed breast cancer at age 42 and a maternal aunt developed ovarian cancer at age 49. The patient has no personal cancer history. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use a validated familial breast/ovarian cancer risk-assessment tool and refer for genetic counseling/testing if the result is positive"
+      },
+      {
+        "id": "B",
+        "text": "Treat her as average risk without further family-history assessment"
+      },
+      {
+        "id": "C",
+        "text": "Order CA-125 and transvaginal ultrasound as routine ovarian cancer screening"
+      },
+      {
+        "id": "D",
+        "text": "Begin annual whole-body CT screening"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "A first-degree relative with early-onset breast cancer plus a close relative with ovarian cancer raises concern for a hereditary breast and ovarian cancer syndrome. The USPSTF recommends using a brief familial risk-assessment tool in women with relevant personal or family history and referring those with a positive result for genetic counseling and, when indicated, testing. Routine ovarian cancer screening with CA-125 or transvaginal ultrasound is not recommended for average-risk asymptomatic women.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The family history includes early-onset breast cancer and ovarian cancer and warrants hereditary risk assessment rather than assuming average risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "CA-125 and transvaginal ultrasound have not demonstrated benefit as routine ovarian cancer screening and can cause false positives and unnecessary procedures."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Whole-body CT is not a recommended hereditary cancer screening strategy and exposes the patient to unnecessary radiation and false positives."
+        }
+      ]
+    },
+    "clinicalPearl": "Use a validated familial risk tool and refer for genetic counseling when early-onset breast cancer or ovarian cancer occurs in close relatives.",
+    "references": [
+      {
+        "title": "Breast Cancer: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breast-cancer-screening",
+        "year": 2024,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "breast cancer screening",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "reproductive"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PHP-0952",
+    "stem": "A 64-year-old with diabetes and chronic liver disease has no documentation of hepatitis B vaccination and is not known to have current or prior hepatitis B infection. Which preventive recommendation is appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Offer hepatitis B vaccination because adults aged 60 years or older with risk factors should be vaccinated"
+      },
+      {
+        "id": "B",
+        "text": "Do not vaccinate anyone older than 60 years"
+      },
+      {
+        "id": "C",
+        "text": "Vaccinate only after a positive hepatitis B surface antigen result"
+      },
+      {
+        "id": "D",
+        "text": "Give a single dose of hepatitis B vaccine only after an acute exposure"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "CDC recommends hepatitis B vaccination for adults aged 60 years or older who have risk factors for hepatitis B infection, including chronic liver disease. Adults aged 60 years or older without known risk factors may also receive vaccine if they seek protection. Review prior vaccine records and hepatitis B serology as appropriate; do not delay indicated vaccination solely because of age.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Adults aged 60 years or older with risk factors are recommended to receive hepatitis B vaccination."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A positive HBsAg indicates current infection and is not an indication for vaccination; vaccination is for susceptible individuals."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Hepatitis B vaccination is preventive and can be offered before exposure; postexposure prophylaxis is a separate pathway."
+        }
+      ]
+    },
+    "clinicalPearl": "Adults aged 60 years or older with risk factors such as chronic liver disease should receive hepatitis B vaccination if not adequately vaccinated.",
+    "references": [
+      {
+        "title": "Hepatitis B Vaccine Recommendations for Adults",
+        "organization": "Centers for Disease Control and Prevention",
+        "year": 2026,
+        "url": "https://www.cdc.gov/hepatitis-b/hcp/vaccine-administration/index.html",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Adult Immunization Schedule by Medical Condition",
+        "organization": "Centers for Disease Control and Prevention",
+        "year": 2026,
+        "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-medical-condition.html",
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "hepatitis B vaccination in adults aged 60 and older with risk factors",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "gastrointestinal",
+        "immune"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "anti-infective"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PHP-0953",
+    "stem": "A 72-year-old received PCV13 at age 65 and PPSV23 at age 66. The patient is immunocompetent and has had no pneumococcal vaccine since then. Which option may be considered under current CDC guidance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A dose of PCV20 or PCV21 at least 5 years after the last pneumococcal vaccine, using shared clinical decision-making"
+      },
+      {
+        "id": "B",
+        "text": "Repeat PPSV23 every year"
+      },
+      {
+        "id": "C",
+        "text": "No further pneumococcal vaccine can ever be considered after PCV13 and PPSV23"
+      },
+      {
+        "id": "D",
+        "text": "Restart the entire pneumococcal series with PCV15 and PPSV23 on the same day"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For adults aged 65 years or older who received PCV13 and PPSV23 at age 65 years or older, a dose of PCV20 or PCV21 may be considered through shared clinical decision-making at least 5 years after the last pneumococcal vaccine. Review the exact prior vaccine dates and current CDC schedule before administering an additional dose.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "PPSV23 is not given annually; routine annual revaccination is not recommended."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Current guidance allows consideration of PCV20 or PCV21 at least five years after the prior series in selected adults."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The patient does not need to restart the series, and PCV15 and PPSV23 are not administered on the same day."
+        }
+      ]
+    },
+    "clinicalPearl": "After PCV13 plus PPSV23 at age 65 or older, consider PCV20 or PCV21 through shared decision-making at least 5 years after the last pneumococcal vaccine.",
+    "references": [
+      {
+        "title": "Pneumococcal Vaccine Recommendations for Adults",
+        "organization": "Centers for Disease Control and Prevention",
+        "year": 2026,
+        "url": "https://www.cdc.gov/pneumococcal/hcp/vaccine-recommendations/index.html",
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "pneumococcal catch-up vaccination after PCV13 and PPSV23 in older adults",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "immune"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "anti-infective"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PHP-0954",
+    "stem": "A 38-year-old with anatomic asplenia has never received a meningococcal ACWY vaccine. Which primary vaccination schedule is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Two doses of MenACWY separated by at least 8 weeks, followed by a booster every 5 years while risk persists"
+      },
+      {
+        "id": "B",
+        "text": "One dose of MenACWY with no further doses or boosters"
+      },
+      {
+        "id": "C",
+        "text": "Annual MenACWY vaccination"
+      },
+      {
+        "id": "D",
+        "text": "MenACWY only after a documented meningococcal exposure"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Anatomic or functional asplenia is an indication for a two-dose MenACWY primary series, with doses separated by at least 8 weeks. A booster is recommended every 5 years while the increased-risk condition persists. MenB vaccination is also recommended for people with asplenia, using the product-specific primary series and booster schedule.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A single dose is not the complete primary MenACWY series for adults with asplenia."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "MenACWY boosters are given every 5 years while risk persists, not annually."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Asplenia is an ongoing risk condition and warrants preventive vaccination before exposure."
+        }
+      ]
+    },
+    "clinicalPearl": "Adults with anatomic or functional asplenia need a two-dose MenACWY primary series at least 8 weeks apart and boosters every 5 years while risk persists; also assess MenB vaccination.",
+    "references": [
+      {
+        "title": "Adult Immunization Schedule by Medical Condition",
+        "organization": "Centers for Disease Control and Prevention",
+        "year": 2026,
+        "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-medical-condition.html",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Meningococcal Vaccine Recommendations",
+        "organization": "Centers for Disease Control and Prevention",
+        "year": 2025,
+        "url": "https://www.cdc.gov/meningococcal/hcp/vaccine-recommendations/index.html",
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "MenACWY vaccination schedule for adults with anatomic or functional asplenia",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "immune",
+        "reproductive"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "anti-infective"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PHP-0955",
+    "stem": "A 56-year-old with chronic hepatitis C and compensated cirrhosis has no documented hepatitis A vaccination and is not immune to hepatitis A. Which preventive intervention is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Administer the hepatitis A vaccine series because chronic liver disease is an indication for vaccination"
+      },
+      {
+        "id": "B",
+        "text": "Avoid hepatitis A vaccination because chronic liver disease is a contraindication"
+      },
+      {
+        "id": "C",
+        "text": "Vaccinate only after acute hepatitis A develops"
+      },
+      {
+        "id": "D",
+        "text": "Use hepatitis B vaccine as a substitute for hepatitis A vaccination"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "People with chronic liver disease, including chronic hepatitis C and cirrhosis, are at increased risk of severe outcomes from hepatitis A and should receive hepatitis A vaccination if susceptible. Use an age-appropriate two-dose single-antigen series or an approved combined hepatitis A/B schedule when appropriate. Vaccination is preventive and should be offered before exposure.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Chronic liver disease is an indication for hepatitis A vaccination, not a contraindication."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Vaccination is intended to prevent infection and should not be delayed until disease develops."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Hepatitis B vaccine does not protect against hepatitis A; separate or combined hepatitis A/B vaccine may be used."
+        }
+      ]
+    },
+    "clinicalPearl": "Vaccinate susceptible patients with chronic liver disease against hepatitis A because infection can cause severe outcomes; use an approved hepatitis A or combined A/B series.",
+    "references": [
+      {
+        "title": "Hepatitis A Vaccine Recommendations",
+        "organization": "Centers for Disease Control and Prevention",
+        "year": 2025,
+        "url": "https://www.cdc.gov/hepatitis-a/hcp/vaccine-administration/index.html",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Adult Immunization Schedule by Medical Condition",
+        "organization": "Centers for Disease Control and Prevention",
+        "year": 2026,
+        "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-medical-condition.html",
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "hepatitis A vaccination in chronic liver disease",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "gastrointestinal",
+        "immune"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "anti-infective"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PHP-0960",
+    "stem": "A 30-year-old presents 36 hours after a condom broke during sex with a partner known to have HIV. The patient is not taking PrEP, has no symptoms of acute HIV infection, and the baseline HIV test is negative. What is the most appropriate intervention?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Start a 28-day three-drug HIV postexposure prophylaxis regimen immediately, without delaying for additional source testing"
+      },
+      {
+        "id": "B",
+        "text": "Begin PrEP only after waiting 3 months"
+      },
+      {
+        "id": "C",
+        "text": "No intervention is indicated because the baseline HIV test is negative"
+      },
+      {
+        "id": "D",
+        "text": "Start a single antiretroviral medication for 7 days"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "HIV PEP is time-sensitive and should be initiated as soon as possible, ideally within 24 hours and no later than 72 hours after a substantial exposure. A 28-day, three-drug regimen is recommended. Obtain baseline HIV and other indicated testing, assess hepatitis B and renal function as appropriate, counsel about adherence and adverse effects, and arrange follow-up testing. Do not delay the first dose while waiting for additional source information when the exposure warrants PEP.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Waiting three months misses the PEP window; PrEP is a prevention strategy for ongoing risk, whereas this patient needs immediate postexposure management."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A negative baseline test does not exclude acquisition from the recent exposure; PEP is indicated based on exposure risk and timing."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "PEP uses a recommended three-drug regimen for 28 days, not a single medication for seven days."
+        }
+      ]
+    },
+    "clinicalPearl": "Start HIV PEP as soon as possible and no later than 72 hours after a substantial exposure; use a 28-day three-drug regimen and arrange follow-up testing.",
+    "references": [
+      {
+        "title": "Antiretroviral Postexposure Prophylaxis After Sexual, Injection Drug Use, or Other Nonoccupational Exposure to HIV — CDC Recommendations, United States, 2025",
+        "organization": "Centers for Disease Control and Prevention",
+        "year": 2025,
+        "url": "https://www.cdc.gov/mmwr/volumes/74/rr/rr7401a1.htm",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Clinical Guidance for PEP",
+        "organization": "Centers for Disease Control and Prevention",
+        "year": 2025,
+        "url": "https://www.cdc.gov/hivnexus/hcp/pep/index.html",
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "time-sensitive HIV postexposure prophylaxis within 72 hours",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "gastrointestinal",
+        "genitourinary-and-renal",
+        "immune"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-PHP-0978",
+    "stem": "A 77-year-old has a 25-pack-year smoking history but quit 16 years ago. The patient has no respiratory symptoms and asks whether annual low-dose CT lung cancer screening should continue. What is the most appropriate recommendation under USPSTF guidance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stop routine annual screening because the patient quit more than 15 years ago; evaluate any new symptoms diagnostically"
+      },
+      {
+        "id": "B",
+        "text": "Continue annual low-dose CT indefinitely because any past smoking history qualifies"
+      },
+      {
+        "id": "C",
+        "text": "Switch to annual chest radiographs"
+      },
+      {
+        "id": "D",
+        "text": "Continue screening only if a sputum cytology test is positive"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "USPSTF recommends annual low-dose CT for eligible adults aged 50–80 with at least 20 pack-years who currently smoke or quit within the past 15 years. Screening should be discontinued once a person has not smoked for 15 years or develops a health problem that substantially limits life expectancy or the ability or willingness to undergo curative lung surgery. New symptoms require diagnostic evaluation rather than screening.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The USPSTF eligibility criteria include a 15-year quit limit; screening is not continued indefinitely for all former smokers."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Chest radiography is not an effective substitute for low-dose CT lung cancer screening."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Sputum cytology is not a recommended screening strategy."
+        }
+      ]
+    },
+    "clinicalPearl": "Stop annual LDCT when a former smoker has been abstinent for 15 years or when health status precludes curative treatment; evaluate symptoms diagnostically.",
+    "references": [
+      {
+        "title": "Lung Cancer: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "year": 2021,
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/lung-cancer-screening",
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "population-health-screening-prevention",
+      "subtopic": "discontinuation of lung cancer screening after 15 years since smoking cessation",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": []
+    }
+  }
+]

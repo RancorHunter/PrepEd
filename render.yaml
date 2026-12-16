@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: preped-fnp-preview
+    runtime: static
+    buildCommand: npm run check && npm run build:static
+    staticPublishPath: dist
+    pullRequestPreviewsEnabled: false
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff

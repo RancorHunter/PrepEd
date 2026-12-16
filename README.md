@@ -1,2 +1,43 @@
 # PrepEd
-36-exam Nursing library, study modes, a sample interactive quiz, progress analytics, study streaks, mock exams, and question formats
+
+PrepEd is a nursing exam-preparation application. The existing main-library experience is preserved, with a dedicated Family Nurse Practitioner (FNP) study experience.
+
+## Current FNP project status
+
+- **Question bank:** 1,084 original question records across 13 subject categories.
+- **Certification coverage:** separate AANPCB FNP-C and ANCC FNP-BC domain mappings and blueprint-driven mock-exam construction.
+- **Content status:** 1,084 items have undergone model-assisted editorial review; **0 are independently clinician-approved for release**. Do not interpret the editorial status as external clinical sign-off.
+- **Automated quality:** the latest verified feature-branch workflow is run #1170 (commit `38921b6be47bf40440b1cb4968e4f4638b3a01d8`), with 69 Node tests passing and Chromium browser smoke tests passing.
+- **Category allocation:** all 13 PrepEd planning targets are met or exceeded. Category targets are internal authoring goals, not official board-exam weights.
+
+See [current project status](docs/project-status.md), [question-bank architecture](docs/question-bank-architecture.md), and the [clinical review log](docs/clinical-review-log.md).
+
+## FNP study experience
+
+A dedicated FNP study experience is available at `fnp.html`, linked from the main library.
+
+- Nine core study modes plus 36 focused test options: 13 subject tests, 8 life-span age-group tests, 9 AANPCB/ANCC domain tests, and 6 major body-system tests.
+- Core modes include Question of the Day, Quick 10, Timed Quiz, Missed Questions, Weakest Subject, Build Your Own, Level Up, Concept Quiz, bookmarks, and blueprint-based mock exams.
+- Answer options are shuffled while answer and distractor mappings remain attached to their source option IDs.
+- Progress and bookmarks are stored in the current browser only; there is no account sync or cloud database.
+- Draft and editorial-review content is excluded from standard release sessions. The development preview query is for internal testing only.
+
+## Browser preview deployment
+
+- A Render static-site blueprint is included in `render.yaml`. It runs `npm run check` and `npm run build:static`, then publishes only app HTML, JavaScript, and FNP question-bank data.
+- To publish a preview, create a Render Blueprint from this repository and select branch `feat/fnp-question-bank-foundation`.
+- A GitHub Pages workflow is included at `.github/workflows/deploy-pages.yml` (manual trigger only). GitHub Pages must be enabled with GitHub Actions as the publishing source before it can deploy.
+- Do not distribute the development preview as a learner release. No question is currently approved for release.
+
+## Run locally
+
+- Install Node.js 20 or newer.
+- From the repository root, run `npm ci` to install the locked development dependencies.
+- Run `npm run dev` and open `http://localhost:4173/fnp.html?preview=drafts` for internal development testing.
+- Open `http://localhost:4173/fnp.html` to see standard release mode; it currently has no eligible questions because none have been approved.
+- Run `npm run check` for syntax checks, question-bank validation, automated tests, overlap screening, and static build.
+- Run `node node_modules/playwright/cli.js install chromium` once to install the local browser binary, then `npm run test:browser` to run the real-browser smoke test against a locally running PrepEd server.
+
+## Review and release policy
+
+Clinical-content review recorded in this repository is editorial/model-assisted review, not independent sign-off by a licensed clinician. Passing automated checks does not establish clinical accuracy or release readiness. All items remain excluded from standard learner sessions until qualified independent clinical review and explicit release approval are recorded.

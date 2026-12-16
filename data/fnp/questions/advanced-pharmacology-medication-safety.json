@@ -1,0 +1,5279 @@
+[
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0001",
+    "stem": "A 31-year-old taking lisinopril for hypertension discovers a pregnancy at approximately six weeks' gestation. What is the most appropriate medication action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue lisinopril because the dose is low"
+      },
+      {
+        "id": "B",
+        "text": "Discontinue the ACE inhibitor and promptly transition to a pregnancy-appropriate antihypertensive plan"
+      },
+      {
+        "id": "C",
+        "text": "Add an ARB to reduce fetal exposure"
+      },
+      {
+        "id": "D",
+        "text": "Stop all blood pressure monitoring until after delivery"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "ACE inhibitors are contraindicated in pregnancy because of fetal toxicity. Stop the ACE inhibitor and promptly arrange an appropriate alternative and maternal-fetal follow-up.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A low dose does not remove fetal risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "ARBs share fetal toxicity concerns and are also contraindicated in pregnancy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Hypertension still requires monitoring and treatment during pregnancy."
+        }
+      ]
+    },
+    "clinicalPearl": "ACE inhibitors and ARBs should not be used during pregnancy; promptly substitute a pregnancy-compatible regimen.",
+    "references": [
+      {
+        "title": "Hypertension in Pregnancy",
+        "organization": "ACOG",
+        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/06/gestational-hypertension-and-preeclampsia",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "ACE inhibitor safety in pregnancy",
+      "bodySystems": [
+        "cardiovascular",
+        "reproductive"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "reproductive"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0002",
+    "stem": "A 74-year-old taking warfarin for atrial fibrillation is prescribed trimethoprim-sulfamethoxazole. Which action is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No change is needed because antibiotics do not affect warfarin"
+      },
+      {
+        "id": "B",
+        "text": "Recognize the interaction, arrange closer INR monitoring, and consider an alternative antibiotic when appropriate"
+      },
+      {
+        "id": "C",
+        "text": "Double the warfarin dose during antibiotic therapy"
+      },
+      {
+        "id": "D",
+        "text": "Stop INR monitoring until the antibiotic is completed"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Trimethoprim-sulfamethoxazole can substantially increase warfarin effect and INR, increasing bleeding risk. Avoid the combination when a suitable alternative exists; if used, arrange close INR monitoring and dose management.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Several antibiotics interact with warfarin and can increase INR and bleeding risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Doubling warfarin can worsen over-anticoagulation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "INR monitoring is especially important during and after interacting antibiotic therapy."
+        }
+      ]
+    },
+    "clinicalPearl": "Check antibiotic-warfarin interactions and monitor INR closely when an interacting agent is unavoidable.",
+    "references": [
+      {
+        "title": "Warfarin Sodium Prescribing Information",
+        "organization": "U.S. National Library of Medicine, DailyMed",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=warfarin",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "warfarin drug interaction",
+      "bodySystems": [
+        "advanced-pharmacology-medication-safety"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "immune"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "anti-infective",
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0003",
+    "stem": "A 62-year-old with type 2 diabetes takes metformin and has an eGFR of 45 mL/min/1.73 m². The patient is scheduled for an iodinated-contrast CT. According to current FDA labeling, what is the safest medication plan?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increase metformin on the day of imaging"
+      },
+      {
+        "id": "B",
+        "text": "Continue metformin without reassessment because the eGFR is above 30"
+      },
+      {
+        "id": "C",
+        "text": "Hold metformin at or before contrast administration, recheck eGFR after 48 hours, and restart only if renal function is stable"
+      },
+      {
+        "id": "D",
+        "text": "Permanently discontinue metformin after any contrast exposure"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "FDA-approved metformin labeling advises discontinuing metformin at or before iodinated contrast imaging in patients with eGFR 30 to 60 mL/min/1.73 m², then reassessing renal function after 48 hours and restarting if renal function is stable.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Increasing metformin during contrast exposure would be unsafe and is not recommended."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "The eGFR of 45 falls within the FDA labeling range for temporary interruption with iodinated contrast."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Metformin does not need to be permanently discontinued if renal function is stable after the procedure."
+        }
+      ]
+    },
+    "clinicalPearl": "For patients with eGFR 30–60, FDA labeling advises holding metformin for iodinated contrast and reassessing renal function at 48 hours.",
+    "references": [
+      {
+        "title": "Metformin Hydrochloride Prescribing Information",
+        "organization": "U.S. National Library of Medicine, DailyMed",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ed6e6f87-ddd7-4c9d-a263-47154d3a9478",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "metformin interruption for iodinated contrast",
+      "bodySystems": [
+        "endocrine",
+        "renal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "endocrine"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0004",
+    "stem": "A 68-year-old with type 2 diabetes and CKD is prescribed an SGLT2 inhibitor. Which counseling point is most important?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stop only if glucose is below 200 mg/dL"
+      },
+      {
+        "id": "B",
+        "text": "Discuss genital infection symptoms, volume depletion, and temporary withholding during serious acute illness or prolonged fasting per clinician instructions"
+      },
+      {
+        "id": "C",
+        "text": "Take extra doses when ill"
+      },
+      {
+        "id": "D",
+        "text": "Ignore ketoacidosis symptoms if glucose is normal"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "SGLT2 inhibitors can cause genital mycotic infections and volume depletion and are associated with euglycemic ketoacidosis. Provide sick-day guidance and advise evaluation for nausea, vomiting, abdominal pain, or dyspnea even if glucose is not markedly elevated.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Glucose level alone does not determine whether the drug should be held."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Extra dosing increases adverse-effect risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Euglycemic ketoacidosis can occur with near-normal glucose."
+        }
+      ]
+    },
+    "clinicalPearl": "Counsel SGLT2 inhibitor users about sick-day holds and euglycemic ketoacidosis symptoms.",
+    "references": [
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "ADA",
+        "url": "https://diabetesjournals.org/care/issue/49/Supplement_1",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "SGLT2 inhibitor safety",
+      "bodySystems": [
+        "endocrine",
+        "renal",
+        "pharmacology"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "genitourinary-and-renal",
+        "immune",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "endocrine"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0005",
+    "stem": "A 73-year-old with atrial fibrillation takes apixaban and is scheduled for an elective procedure. What is the safest general approach?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue without informing the procedural team"
+      },
+      {
+        "id": "B",
+        "text": "Coordinate interruption based on bleeding risk, renal function, and procedure type; do not stop or bridge without a plan"
+      },
+      {
+        "id": "C",
+        "text": "Stop apixaban permanently"
+      },
+      {
+        "id": "D",
+        "text": "Take an extra dose on procedure morning"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Periprocedural DOAC management is individualized to procedural bleeding risk, renal function, and thromboembolic risk. The prescriber and procedural team should coordinate timing; routine heparin bridging is generally unnecessary for most DOAC-treated patients.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Uncoordinated continuation can cause procedural bleeding."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Permanent discontinuation exposes the patient to embolic risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "An extra dose increases bleeding risk."
+        }
+      ]
+    },
+    "clinicalPearl": "DOAC interruption should be planned with the procedural team and tailored to bleeding risk and renal function.",
+    "references": [
+      {
+        "title": "2023 Guideline for Atrial Fibrillation",
+        "organization": "ACC/AHA",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001193",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "DOAC peri-procedural management",
+      "bodySystems": [
+        "cardiovascular",
+        "pharmacology"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0006",
+    "stem": "A 42-year-old patient taking an SSRI is prescribed linezolid. Which risk should prompt careful medication review and coordination?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Serotonin syndrome from increased serotonergic activity"
+      },
+      {
+        "id": "B",
+        "text": "Severe hypoglycemia in every patient"
+      },
+      {
+        "id": "C",
+        "text": "Permanent renal failure after one dose"
+      },
+      {
+        "id": "D",
+        "text": "Loss of all SSRI efficacy"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Linezolid has monoamine oxidase inhibitor activity and can interact with serotonergic medications, increasing risk of serotonin syndrome. Review alternatives, urgency, washout feasibility, and monitoring with treating clinicians.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Severe hypoglycemia is not the principal concern with this combination; linezolid can interact with serotonergic medications and precipitate serotonin toxicity."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Permanent renal failure after one dose is not the characteristic interaction; the clinically important concern here is serotonin toxicity."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Linezolid does not cause loss of all SSRI efficacy; the concern is excessive serotonergic activity and serotonin syndrome."
+        }
+      ]
+    },
+    "clinicalPearl": "Review serotonergic medications when linezolid is considered because serotonin toxicity is possible.",
+    "references": [
+      {
+        "title": "Linezolid Prescribing Information",
+        "organization": "FDA",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/206473s003lbl.pdf",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "linezolid and serotonergic medication interaction",
+      "bodySystems": [
+        "pharmacology",
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "genitourinary-and-renal",
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "anti-infective",
+        "psychiatric"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0007",
+    "stem": "A 64-year-old with CKD starts lisinopril for hypertension and albuminuria. Which laboratory monitoring is most important after initiation or dose escalation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Serum potassium and creatinine/eGFR"
+      },
+      {
+        "id": "B",
+        "text": "Serum amylase and lipase"
+      },
+      {
+        "id": "C",
+        "text": "TSH only"
+      },
+      {
+        "id": "D",
+        "text": "Urine culture"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "ACE inhibitors can increase serum potassium and cause an expected modest creatinine rise; check renal function and potassium after initiation or dose escalation, particularly in CKD or patients taking other potassium-raising medications.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Pancreatic enzymes do not monitor the principal renal and electrolyte risks of ACE inhibitors."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "TSH is not the key safety monitoring for ACE inhibitor therapy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Urine culture does not assess hyperkalemia or renal hemodynamic changes."
+        }
+      ]
+    },
+    "clinicalPearl": "Monitor potassium and renal function after starting or titrating an ACE inhibitor or ARB.",
+    "references": [
+      {
+        "title": "KDIGO 2024 CKD Guideline",
+        "organization": "KDIGO",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "ACE inhibitor and hyperkalemia monitoring",
+      "bodySystems": [
+        "renal",
+        "cardiovascular",
+        "pharmacology"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0008",
+    "stem": "A 63-year-old taking high-intensity atorvastatin reports new bilateral proximal muscle aching without weakness or dark urine. What is the most appropriate initial approach?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assess symptom severity, medication interactions and secondary causes; obtain CK when clinically indicated and individualize statin interruption or rechallenge"
+      },
+      {
+        "id": "B",
+        "text": "Assume rhabdomyolysis and permanently avoid all statins without evaluation"
+      },
+      {
+        "id": "C",
+        "text": "Double the statin dose"
+      },
+      {
+        "id": "D",
+        "text": "Ignore symptoms and add a fibrate immediately"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Evaluate possible statin-associated muscle symptoms by assessing timing, severity, interacting medications, thyroid or other secondary causes, and CK when symptoms are significant or weakness is present. A temporary hold, lower dose, or alternate statin may be considered after assessment.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Rhabdomyolysis requires clinical and laboratory assessment; a permanent class-wide contraindication should not be assumed from myalgia alone."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Increasing the dose may worsen symptoms and is not an appropriate initial response."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Adding a fibrate can increase myopathy risk and does not evaluate the symptoms."
+        }
+      ]
+    },
+    "clinicalPearl": "Evaluate statin-associated muscle symptoms systematically; many patients can tolerate a different dose or statin after assessment.",
+    "references": [
+      {
+        "title": "Statin Safety and Adverse Events",
+        "organization": "ACC",
+        "url": "https://www.acc.org/Latest-in-Cardiology/Articles/2018/11/19/15/48/Statin-Intolerance",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "statin-associated muscle symptoms",
+      "bodySystems": [
+        "pharmacology",
+        "musculoskeletal",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine",
+        "genitourinary-and-renal",
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0009",
+    "stem": "A 59-year-old is prescribed long-term opioid therapy for chronic pain and also takes a benzodiazepine. Which risk-reduction step should be discussed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Offer naloxone and counsel the patient and household on overdose recognition and response"
+      },
+      {
+        "id": "B",
+        "text": "Increase the opioid dose to overcome tolerance"
+      },
+      {
+        "id": "C",
+        "text": "Add alcohol at bedtime to improve sleep"
+      },
+      {
+        "id": "D",
+        "text": "Avoid reviewing the prescription monitoring program"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Concurrent opioid and benzodiazepine use increases overdose risk. Offer naloxone when risk factors are present, educate the patient and household, review other sedatives, and reassess whether benefits of the combination outweigh harms.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Increasing opioid dosage increases respiratory depression risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Alcohol adds CNS and respiratory depression and should be avoided with opioids and benzodiazepines."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Prescription monitoring review is an important part of safe opioid prescribing."
+        }
+      ]
+    },
+    "clinicalPearl": "When opioid overdose risk is elevated, offer naloxone and educate household members on recognizing and responding to overdose.",
+    "references": [
+      {
+        "title": "CDC Clinical Practice Guideline for Prescribing Opioids for Pain",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/overdose-prevention/hcp/clinical-guidance/index.html",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "opioid overdose risk mitigation",
+      "bodySystems": [
+        "pharmacology",
+        "behavioral-health"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "analgesic",
+        "psychiatric"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0010",
+    "stem": "A 69-year-old with chronic pain takes an acetaminophen-containing prescription combination and also uses an over-the-counter cold product. Which counseling point is most important?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Review all products to avoid unintentional duplicate acetaminophen and excessive total daily dosing"
+      },
+      {
+        "id": "B",
+        "text": "Take both products together because acetaminophen from different brands does not add up"
+      },
+      {
+        "id": "C",
+        "text": "Increase doses when pain persists without checking the label"
+      },
+      {
+        "id": "D",
+        "text": "Avoid reporting alcohol use because it is unrelated"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Multiple prescription and OTC products may contain acetaminophen. Patients should review labels and total daily intake to avoid unintentional overdose and hepatotoxicity; individual maximum dosing may be lower with liver disease, alcohol use, or other risk factors.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Acetaminophen from all products contributes to the total daily dose regardless of brand."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Increasing doses without checking ingredients risks overdose and liver injury."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Alcohol use and liver disease are relevant to acetaminophen safety and should be discussed."
+        }
+      ]
+    },
+    "clinicalPearl": "Count acetaminophen from every prescription and OTC product to prevent accidental overdose and liver injury.",
+    "references": [
+      {
+        "title": "Acetaminophen: Drug Safety Communication",
+        "organization": "FDA",
+        "url": "https://www.fda.gov/drugs/information-drug-class/acetaminophen-information",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "acetaminophen toxicity prevention",
+      "bodySystems": [
+        "pharmacology",
+        "hepatic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "gastrointestinal",
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "analgesic"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0011",
+    "stem": "A 58-year-old taking lisinopril develops sudden swelling of the lips and tongue without urticaria. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Discontinue the ACE inhibitor and arrange emergency airway assessment and management"
+      },
+      {
+        "id": "B",
+        "text": "Continue lisinopril and add an oral antihistamine only"
+      },
+      {
+        "id": "C",
+        "text": "Switch immediately to another ACE inhibitor"
+      },
+      {
+        "id": "D",
+        "text": "Reassure because angioedema is a harmless side effect"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "ACE inhibitor-associated angioedema can threaten the airway and may occur even after prolonged therapy. Stop the ACE inhibitor and arrange urgent emergency evaluation; airway protection is the priority.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Antihistamines alone do not reliably treat bradykinin-mediated ACE inhibitor angioedema and airway compromise must be assessed."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Angioedema is a class effect; another ACE inhibitor should not be substituted."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Tongue and lip swelling can progress rapidly and is potentially life-threatening."
+        }
+      ]
+    },
+    "clinicalPearl": "ACE inhibitor-associated lip or tongue swelling requires immediate discontinuation and urgent airway evaluation.",
+    "references": [
+      {
+        "title": "ACE Inhibitor-Induced Angioedema",
+        "organization": "AAAAI",
+        "url": "https://www.aaaai.org/tools-for-the-public/conditions-library/allergies/ace-inhibitor-angioedema",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "bodySystems": [
+        "pharmacology",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard",
+      "subtopic": "ACE inhibitor-associated lip or tongue swelling requires immediate discontinuation and urgent airway"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "head-eyes-ears-nose-throat",
+        "integumentary"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0012",
+    "stem": "A 72-year-old taking apixaban for atrial fibrillation asks whether it is safe to use ibuprofen daily for arthritis. Which counseling is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Avoid routine NSAID use and discuss safer pain strategies because NSAIDs increase bleeding risk when combined with anticoagulants"
+      },
+      {
+        "id": "B",
+        "text": "Use ibuprofen freely because apixaban prevents all medication-related bleeding"
+      },
+      {
+        "id": "C",
+        "text": "Double apixaban when taking ibuprofen"
+      },
+      {
+        "id": "D",
+        "text": "Stop apixaban permanently before taking any pain medication"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "NSAIDs increase gastrointestinal and other bleeding risk and can compound bleeding risk when used with anticoagulants such as apixaban. Recommend avoiding routine use and selecting safer individualized alternatives.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Anticoagulation does not eliminate bleeding risk; combining NSAIDs with DOACs increases it."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Increasing apixaban would further increase bleeding risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Permanent anticoagulant discontinuation can expose the patient to stroke risk and is not an appropriate response to routine analgesic use."
+        }
+      ]
+    },
+    "clinicalPearl": "Avoid regular NSAID use with DOACs when possible because of additive bleeding risk.",
+    "references": [
+      {
+        "title": "2023 Guideline for the Diagnosis and Management of Atrial Fibrillation",
+        "organization": "ACC/AHA/ACCP/HRS",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001193",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "bodySystems": [
+        "pharmacology",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate",
+      "subtopic": "Avoid regular NSAID use with DOACs when possible because of additive bleeding risk"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "analgesic",
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0013",
+    "stem": "A 59-year-old with primary hypothyroidism takes levothyroxine with breakfast and a calcium supplement. TSH remains elevated. Which counseling is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Take levothyroxine consistently on an empty stomach and separate calcium by several hours"
+      },
+      {
+        "id": "B",
+        "text": "Take levothyroxine together with calcium to improve absorption"
+      },
+      {
+        "id": "C",
+        "text": "Double the dose without reviewing administration"
+      },
+      {
+        "id": "D",
+        "text": "Stop levothyroxine because calcium blocks all thyroid hormone activity"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Food and calcium can reduce levothyroxine absorption. Consistent administration on an empty stomach and separation from calcium or iron supplements helps optimize absorption before changing the dose.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Taking levothyroxine together with calcium can reduce rather than improve its absorption."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Increasing the dose without correcting administration or interaction issues may cause overtreatment once absorption improves."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Calcium does not permanently block thyroid hormone activity; the interaction can be managed by separating administration."
+        }
+      ]
+    },
+    "clinicalPearl": "Check levothyroxine timing and calcium/iron interactions before increasing the dose for an elevated TSH.",
+    "references": [
+      {
+        "title": "Guidelines for the Treatment of Hypothyroidism",
+        "organization": "American Thyroid Association",
+        "url": "https://www.thyroid.org/hypothyroidism/",
+        "year": 2014,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "bodySystems": [
+        "endocrine",
+        "pharmacology"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate",
+      "subtopic": "Check levothyroxine timing and calcium/iron interactions before increasing the dose for an elevated "
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "endocrine"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0014",
+    "stem": "A 58-year-old has taken prednisone 20 mg daily for eight months for an inflammatory condition. The underlying disease is now controlled. Which medication-safety principle is most important when discontinuing therapy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Do not stop abruptly; coordinate a gradual taper to reduce adrenal insufficiency risk and monitor disease recurrence"
+      },
+      {
+        "id": "B",
+        "text": "Stop immediately because the disease is controlled"
+      },
+      {
+        "id": "C",
+        "text": "Double the dose for one week and then stop"
+      },
+      {
+        "id": "D",
+        "text": "Replace prednisone with an NSAID without a taper"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Prolonged systemic glucocorticoid therapy can suppress the hypothalamic-pituitary-adrenal axis. When discontinuing after extended use, tapering is generally required, with the schedule individualized to dose, duration, and disease activity.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Abrupt cessation after prolonged therapy can precipitate adrenal insufficiency and disease flare."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Increasing the dose before stopping does not prevent adrenal suppression and is not a standard taper strategy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "NSAIDs do not replace glucocorticoids for adrenal support and may be inappropriate for the underlying condition."
+        }
+      ]
+    },
+    "clinicalPearl": "After prolonged systemic glucocorticoid use, taper rather than abruptly stopping and monitor for adrenal insufficiency and disease flare.",
+    "references": [
+      {
+        "title": "Glucocorticoid-Induced Adrenal Insufficiency",
+        "organization": "Endocrine Society",
+        "url": "https://www.endocrine.org/clinical-practice-guidelines/glucocorticoid-induced-adrenal-insufficiency",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "bodySystems": [
+        "pharmacology",
+        "endocrine"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard",
+      "subtopic": "After prolonged systemic glucocorticoid use, taper rather than abruptly stopping and monitor for adr"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "analgesic",
+        "endocrine"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0015",
+    "stem": "A 62-year-old with type 2 diabetes takes empagliflozin and is scheduled for elective surgery. Which instruction is generally recommended to reduce perioperative ketoacidosis risk?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Withhold empagliflozin for at least three days before scheduled surgery, following the treating team's instructions"
+      },
+      {
+        "id": "B",
+        "text": "Take an extra dose the morning of surgery"
+      },
+      {
+        "id": "C",
+        "text": "Continue without informing the anesthesia team"
+      },
+      {
+        "id": "D",
+        "text": "Stop all diabetes medications permanently"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "SGLT2 inhibitors are generally withheld for at least three days before scheduled surgery (four days for ertugliflozin) to reduce the risk of perioperative euglycemic ketoacidosis. Coordinate restart after clinical stability and oral intake return.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The medication should be withheld before surgery because fasting and physiologic stress increase ketoacidosis risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "An extra dose increases risk and is unsafe."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The anesthesia and surgical teams must know about SGLT2 inhibitor use to plan safe perioperative management."
+        }
+      ]
+    },
+    "clinicalPearl": "Hold most SGLT2 inhibitors at least three days before scheduled surgery to reduce perioperative euglycemic DKA risk.",
+    "references": [
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "ADA",
+        "url": "https://diabetesjournals.org/care/issue/49/Supplement_1",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "SGLT2 inhibitor perioperative safety",
+      "bodySystems": [
+        "endocrine",
+        "pharmacology"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "head-eyes-ears-nose-throat"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "endocrine"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0016",
+    "stem": "A 67-year-old taking metformin develops vomiting, dehydration, and acute kidney injury with a marked rise in creatinine. What is the safest medication action during the acute illness?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Temporarily withhold metformin and reassess renal function and clinical stability before restarting"
+      },
+      {
+        "id": "B",
+        "text": "Continue metformin at the same dose despite acute kidney injury"
+      },
+      {
+        "id": "C",
+        "text": "Double metformin to maintain glucose control"
+      },
+      {
+        "id": "D",
+        "text": "Add an NSAID to improve renal perfusion"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Acute kidney injury and significant dehydration increase the risk of metformin accumulation and lactic acidosis. Temporarily withhold metformin during the acute illness and reassess kidney function and clinical stability before restarting.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Continuing metformin during significant AKI and dehydration may increase risk of accumulation and lactic acidosis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Increasing the dose worsens risk during impaired renal clearance."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "NSAIDs can worsen renal perfusion and kidney injury."
+        }
+      ]
+    },
+    "clinicalPearl": "Temporarily hold metformin during significant acute illness with dehydration or AKI and reassess renal function before restarting.",
+    "references": [
+      {
+        "title": "Standards of Care in Diabetes—2026",
+        "organization": "ADA",
+        "url": "https://diabetesjournals.org/care/issue/49/Supplement_1",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "metformin and acute kidney injury",
+      "bodySystems": [
+        "endocrine",
+        "renal",
+        "pharmacology"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "analgesic",
+        "endocrine"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0017",
+    "stem": "A 72-year-old with atrial fibrillation takes apixaban. Carbamazepine is prescribed for trigeminal neuralgia. Which medication-safety concern is most important?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carbamazepine increases apixaban exposure and causes predictable severe bleeding"
+      },
+      {
+        "id": "B",
+        "text": "Carbamazepine can lower apixaban exposure through strong CYP3A4 and P-glycoprotein induction, increasing thromboembolic risk; avoid the combination"
+      },
+      {
+        "id": "C",
+        "text": "The combination is safe if apixaban is taken with food"
+      },
+      {
+        "id": "D",
+        "text": "Apixaban should be doubled to overcome the interaction"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Apixaban is a substrate of CYP3A4 and P-glycoprotein. Strong inducers such as carbamazepine reduce apixaban exposure and can increase stroke or thromboembolic risk; concomitant use should be avoided.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Carbamazepine is an inducer, not a strong inhibitor, and decreases rather than increases apixaban exposure."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Taking apixaban with food does not overcome the pharmacokinetic interaction."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Empirically doubling apixaban is unsafe and is not an evidence-based way to manage this interaction."
+        }
+      ]
+    },
+    "clinicalPearl": "Avoid apixaban with strong CYP3A4/P-glycoprotein inducers such as carbamazepine because anticoagulant exposure falls.",
+    "references": [
+      {
+        "title": "Apixaban Prescribing Information",
+        "organization": "U.S. National Library of Medicine, DailyMed",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19a60552-374d-4b8b-a8ce-ceae252ea5ba",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "apixaban interaction with carbamazepine",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "neurological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "cardiovascular",
+        "neurological"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0018",
+    "stem": "A 74-year-old taking warfarin presents with major gastrointestinal bleeding and hemodynamic instability. The INR is 5.8. Which reversal strategy is generally recommended while resuscitation and definitive bleeding management proceed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hold one dose of warfarin and repeat the INR in one week"
+      },
+      {
+        "id": "B",
+        "text": "Give oral vitamin K alone and discharge if the INR falls"
+      },
+      {
+        "id": "C",
+        "text": "Administer fresh frozen plasma only if the patient refuses other treatment"
+      },
+      {
+        "id": "D",
+        "text": "Give four-factor prothrombin complex concentrate with intravenous vitamin K and manage the bleeding emergently"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "Life-threatening or major warfarin-associated bleeding requires urgent reversal in addition to resuscitation and source control. Four-factor prothrombin complex concentrate is preferred for rapid reversal when available, with intravenous vitamin K to sustain reversal.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Simply holding warfarin is inadequate for active major bleeding and does not reverse anticoagulation rapidly."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Oral vitamin K alone is too slow and is not sufficient management for hemodynamically significant bleeding."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Four-factor PCC is generally preferred over plasma for rapid warfarin reversal when available; plasma is an alternative when PCC is unavailable."
+        }
+      ]
+    },
+    "clinicalPearl": "Major or life-threatening warfarin-associated bleeding requires urgent reversal, typically four-factor PCC plus intravenous vitamin K, alongside resuscitation and bleeding-source management.",
+    "references": [
+      {
+        "title": "2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants",
+        "organization": "American College of Cardiology",
+        "url": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2020/07/15/15/34/2020-acc-expert-consensus-decision-pathway",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "reversal of major warfarin-associated bleeding",
+      "bodySystems": [
+        "hematologic",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "head-eyes-ears-nose-throat",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0019",
+    "stem": "A 66-year-old taking haloperidol has a recent dose increase and now develops fever of 40°C, severe generalized rigidity, altered mental status, diaphoresis, labile blood pressure, and markedly elevated creatine kinase. Which adverse drug reaction is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Neuroleptic malignant syndrome"
+      },
+      {
+        "id": "B",
+        "text": "Serotonin syndrome"
+      },
+      {
+        "id": "C",
+        "text": "Anticholinergic toxicity"
+      },
+      {
+        "id": "D",
+        "text": "Acute dystonia without systemic illness"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The combination of recent dopamine-antagonist exposure or dose escalation, hyperthermia, severe generalized 'lead-pipe' rigidity, altered mental status, autonomic instability, and elevated creatine kinase is characteristic of neuroleptic malignant syndrome (NMS). Immediately stop the causative dopamine antagonist, arrange emergency hospital/ICU-level supportive care, manage hyperthermia and complications, and consider specialist-directed dantrolene or bromocriptine in severe cases.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Serotonin syndrome is associated with serotonergic drugs and typically features clonus, hyperreflexia, and neuromuscular hyperactivity rather than lead-pipe rigidity after dopamine blockade."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Anticholinergic toxicity usually causes dry skin and mucosa, mydriasis, urinary retention, and decreased bowel sounds; it does not typically cause severe lead-pipe rigidity."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Acute dystonia causes focal or sustained muscle contractions but does not explain hyperthermia, autonomic instability, altered mental status, and marked CK elevation."
+        }
+      ]
+    },
+    "clinicalPearl": "Suspect NMS after dopamine-antagonist exposure with hyperthermia, lead-pipe rigidity, altered mental status, autonomic instability, and elevated CK; stop the drug and arrange emergency supportive care.",
+    "references": [
+      {
+        "title": "Neuroleptic Malignant Syndrome: A Review for Neurohospitalists",
+        "organization": "The Neurohospitalist",
+        "year": 2013,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726098/",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Haloperidol Prescribing Information",
+        "organization": "U.S. National Library of Medicine, DailyMed",
+        "year": 2026,
+        "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=haloperidol",
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "recognition and emergency management of neuroleptic malignant syndrome",
+      "bodySystems": [
+        "neurologic",
+        "pharmacologic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "neurological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "neurological",
+        "psychiatric"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0020",
+    "stem": "A 58-year-old taking lithium for bipolar disorder is started on hydrochlorothiazide. Several days later, the patient reports nausea, a coarse tremor, and unsteady gait. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue both medications and recheck lithium in one year"
+      },
+      {
+        "id": "B",
+        "text": "Increase lithium because the symptoms suggest a low level"
+      },
+      {
+        "id": "C",
+        "text": "Hold lithium and arrange urgent assessment including serum lithium, renal function, and electrolytes"
+      },
+      {
+        "id": "D",
+        "text": "Add an NSAID to reduce the tremor"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Thiazide diuretics reduce sodium and lithium clearance and can increase serum lithium concentrations. New nausea, coarse tremor, and ataxia suggest possible lithium toxicity; hold lithium and arrange urgent clinical and laboratory assessment.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The interaction can rapidly increase lithium levels; delaying assessment risks progression to severe toxicity."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "The symptoms are concerning for toxicity rather than an inadequate lithium dose."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "NSAIDs can further reduce lithium clearance and increase serum lithium concentrations."
+        }
+      ]
+    },
+    "clinicalPearl": "Thiazides, NSAIDs, and renin-angiotensin system antagonists can raise lithium levels; assess for toxicity when symptoms develop.",
+    "references": [
+      {
+        "title": "Lithium Prescribing Information",
+        "organization": "U.S. National Library of Medicine, DailyMed",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=59d0e8e3-bc0b-0cc1-e063-6394a90a0a6d",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "lithium toxicity risk with thiazide and NSAID interactions",
+      "bodySystems": [
+        "pharmacology",
+        "renal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "genitourinary-and-renal",
+        "musculoskeletal",
+        "neurological",
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "analgesic",
+        "psychiatric"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0021",
+    "stem": "A 79-year-old taking digoxin and furosemide reports nausea, anorexia, and yellow-green visual halos. The pulse is 44/min, potassium is 2.8 mEq/L, and eGFR is 32 mL/min/1.73 m². Which factor most increases the risk of digoxin toxicity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hypokalemia combined with reduced renal clearance"
+      },
+      {
+        "id": "B",
+        "text": "Mild hypernatremia"
+      },
+      {
+        "id": "C",
+        "text": "A high dietary calcium intake alone"
+      },
+      {
+        "id": "D",
+        "text": "A normal serum magnesium level"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Hypokalemia sensitizes the myocardium to digoxin and can permit toxicity at serum concentrations within the usual therapeutic range. Digoxin is primarily renally cleared, so renal impairment also increases exposure and prolongs elimination.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Mild hypernatremia is not the key risk factor described for digoxin toxicity."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Hypercalcemia can increase digoxin toxicity risk, but dietary calcium alone is not the primary concern in this scenario."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A normal magnesium level does not explain the toxicity risk; hypokalemia and reduced renal clearance are important contributors."
+        }
+      ]
+    },
+    "clinicalPearl": "Monitor potassium, magnesium, renal function, and clinical symptoms in patients taking digoxin; hypokalemia and CKD increase toxicity risk.",
+    "references": [
+      {
+        "title": "Digoxin Tablets Prescribing Information",
+        "organization": "U.S. National Library of Medicine, DailyMed",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e104c3c5-e4b8-7dbd-e053-2995a90ae339",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "digoxin toxicity risk from hypokalemia and renal impairment",
+      "bodySystems": [
+        "cardiovascular",
+        "renal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine",
+        "genitourinary-and-renal",
+        "head-eyes-ears-nose-throat"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0022",
+    "stem": "A 56-year-old with rheumatoid arthritis is prescribed methotrexate. Which administration schedule should be clearly emphasized to prevent a potentially fatal medication error?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Take the prescribed dose once daily"
+      },
+      {
+        "id": "B",
+        "text": "Take the prescribed dose once weekly on the same day each week"
+      },
+      {
+        "id": "C",
+        "text": "Take the medication every 4 hours as needed for joint pain"
+      },
+      {
+        "id": "D",
+        "text": "Take the medication only when symptoms flare"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "For rheumatoid arthritis and other non-neoplastic conditions, oral methotrexate is administered once weekly, not daily. Accidental daily dosing has caused severe toxicity and death; the weekly schedule and exact day should be clearly documented and reinforced.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Daily dosing for inflammatory disease is a serious medication error and can cause fatal bone marrow, gastrointestinal, hepatic, and renal toxicity."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Methotrexate is not an as-needed analgesic and should never be taken every few hours."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Methotrexate is a scheduled disease-modifying therapy, not an as-needed medication for symptom flares."
+        }
+      ]
+    },
+    "clinicalPearl": "Prescribe methotrexate once weekly for inflammatory disease and explicitly verify the weekly day; daily administration errors can be fatal.",
+    "references": [
+      {
+        "title": "Methotrexate Sodium Tablets Prescribing Information",
+        "organization": "U.S. National Library of Medicine, DailyMed",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d71b1856-99d8-4a9e-9189-f87b6675f80a",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "once-weekly methotrexate dosing safety",
+      "bodySystems": [
+        "pharmacology"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "head-eyes-ears-nose-throat",
+        "immune",
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "musculoskeletal"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0023",
+    "stem": "A 28-year-old with migraine is considering valproate for prevention. The patient is of childbearing potential and is not using reliable contraception. Which counseling is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Valproate is safe in pregnancy if folic acid is taken"
+      },
+      {
+        "id": "B",
+        "text": "Valproate is preferred because it has no fetal effects"
+      },
+      {
+        "id": "C",
+        "text": "Valproate can be started without discussing pregnancy because migraine is not epilepsy"
+      },
+      {
+        "id": "D",
+        "text": "Avoid valproate for migraine prevention in this patient because of major fetal and neurodevelopmental risks; select an alternative"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "Valproate is contraindicated for migraine prophylaxis in pregnant women and in women of childbearing potential who are not using effective contraception. In utero exposure is associated with neural tube defects, other major malformations, and adverse neurodevelopmental outcomes.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Folic acid does not eliminate the fetal risks of valproate exposure."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Valproate carries significant fetal risks, including neural tube defects and adverse neurodevelopmental outcomes."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The fetal risks apply regardless of whether valproate is prescribed for epilepsy, bipolar disorder, or migraine; migraine prophylaxis has particularly strict restrictions."
+        }
+      ]
+    },
+    "clinicalPearl": "Avoid valproate for migraine prevention in pregnancy and in patients of childbearing potential who are not using effective contraception.",
+    "references": [
+      {
+        "title": "Valproic Acid Prescribing Information",
+        "organization": "U.S. National Library of Medicine, DailyMed",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4b619f73-44e5-4a99-b425-a96cb2228c87",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "valproate fetal risk and migraine prophylaxis restrictions",
+      "bodySystems": [
+        "pharmacology",
+        "reproductive"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "neurological",
+        "reproductive"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "neurological"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0024",
+    "stem": "A 67-year-old is beginning long-term oral amiodarone for a life-threatening ventricular arrhythmia. Which baseline evaluation and ongoing monitoring are important because of major drug toxicities?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Baseline and periodic pulmonary assessment/chest imaging, thyroid function, and liver transaminases"
+      },
+      {
+        "id": "B",
+        "text": "Annual serum amylase only"
+      },
+      {
+        "id": "C",
+        "text": "Routine colonoscopy every 6 months"
+      },
+      {
+        "id": "D",
+        "text": "No monitoring is needed once the arrhythmia is controlled"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Amiodarone can cause pulmonary, thyroid, hepatic, and cardiac toxicity. Prescribing information recommends baseline chest radiography and pulmonary-function testing, baseline thyroid and liver tests, and periodic clinical and laboratory monitoring during therapy.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Amylase does not monitor the principal pulmonary, thyroid, or hepatic toxicities of amiodarone."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Colonoscopy is unrelated to amiodarone toxicity monitoring."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Amiodarone requires ongoing monitoring because serious toxicities may develop during long-term therapy."
+        }
+      ]
+    },
+    "clinicalPearl": "Before and during amiodarone therapy, monitor pulmonary status, thyroid function, and liver enzymes because toxicity may be serious.",
+    "references": [
+      {
+        "title": "Amiodarone Hydrochloride Tablets Prescribing Information",
+        "organization": "U.S. National Library of Medicine, DailyMed",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=95cef33b-c0e6-b17c-7cbb-f5c066872705",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "baseline and ongoing toxicity monitoring for amiodarone",
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine",
+        "gastrointestinal",
+        "head-eyes-ears-nose-throat",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0025",
+    "stem": "A 58-year-old with type 2 diabetes takes empagliflozin. The patient develops vomiting and diarrhea and cannot maintain oral intake. What medication instruction is appropriate during the acute illness?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue empagliflozin at the usual dose regardless of intake"
+      },
+      {
+        "id": "B",
+        "text": "Temporarily hold empagliflozin, monitor glucose and ketones as appropriate, maintain hydration, and seek care if symptoms suggest ketoacidosis"
+      },
+      {
+        "id": "C",
+        "text": "Double the empagliflozin dose to prevent hyperglycemia"
+      },
+      {
+        "id": "D",
+        "text": "Stop all diabetes medications permanently"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "ADA 2026 Standards advise considering temporary withholding of SGLT2 inhibitors when oral intake cannot be maintained or when acute kidney injury is a concern. Patients should receive sick-day instructions, monitor glucose more frequently, and check ketones when at risk or symptomatic because euglycemic DKA can occur.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Continuing an SGLT2 inhibitor during significant illness, dehydration, or poor intake can increase the risk of ketoacidosis and volume depletion."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Increasing the dose does not prevent ketoacidosis and may increase adverse effects."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The medication is generally held temporarily and restarted when the patient has recovered and is eating and drinking normally, after clinician review."
+        }
+      ]
+    },
+    "clinicalPearl": "Provide SGLT2 sick-day instructions: hold during significant illness or inability to maintain intake, monitor glucose/ketones as indicated, and restart after recovery.",
+    "references": [
+      {
+        "title": "Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://doi.org/10.2337/dc26-S006",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "SGLT2 inhibitor sick-day management",
+      "bodySystems": [
+        "pharmacology",
+        "endocrine"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "gastrointestinal",
+        "genitourinary-and-renal",
+        "head-eyes-ears-nose-throat"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "endocrine"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0026",
+    "stem": "A 63-year-old with hypertension and CKD takes lisinopril and furosemide. The patient begins taking over-the-counter ibuprofen several times daily for back pain and develops an acute rise in creatinine. Which medication combination most likely contributed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ACE inhibitor plus diuretic plus NSAID"
+      },
+      {
+        "id": "B",
+        "text": "ACE inhibitor plus statin plus acetaminophen"
+      },
+      {
+        "id": "C",
+        "text": "Calcium-channel blocker plus vitamin D plus aspirin"
+      },
+      {
+        "id": "D",
+        "text": "Thiazide plus topical corticosteroid plus antihistamine"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Concurrent use of a renin-angiotensin system inhibitor, diuretic, and NSAID can reduce glomerular perfusion through complementary hemodynamic effects and increase the risk of acute kidney injury. Avoid or minimize NSAIDs in patients taking this combination, especially with CKD or volume depletion.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "This combination does not produce the classic hemodynamic 'triple whammy' associated with AKI."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "This combination is not the classic high-risk renal hemodynamic interaction described."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "This combination does not explain the characteristic interaction causing reduced renal perfusion."
+        }
+      ]
+    },
+    "clinicalPearl": "Avoid the ACE inhibitor/ARB–diuretic–NSAID combination when possible because it increases acute kidney injury risk.",
+    "references": [
+      {
+        "title": "Concurrent Use of Diuretics, ACE Inhibitors, and NSAIDs and Risk of Acute Kidney Injury",
+        "organization": "British Medical Journal",
+        "url": "https://doi.org/10.1136/bmj.f6780",
+        "year": 2013,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "triple-whammy acute kidney injury interaction",
+      "bodySystems": [
+        "pharmacology",
+        "renal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine",
+        "genitourinary-and-renal",
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "analgesic",
+        "cardiovascular",
+        "endocrine",
+        "eye-ear-nose-skin"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0027",
+    "stem": "An 82-year-old with type 2 diabetes and eGFR 32 mL/min/1.73 m² takes glyburide. The patient has had several episodes of prolonged hypoglycemia. Which medication change is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue glyburide because it is long acting"
+      },
+      {
+        "id": "B",
+        "text": "Avoid glyburide because of prolonged hypoglycemia risk in older adults and select a safer alternative"
+      },
+      {
+        "id": "C",
+        "text": "Increase glyburide to improve fasting glucose"
+      },
+      {
+        "id": "D",
+        "text": "Add a second sulfonylurea"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2023 AGS Beers Criteria advise avoiding sulfonylureas as first- or second-line therapy when safer alternatives are available; if a sulfonylurea is used, short-acting glipizide is preferred over long-acting agents such as glyburide because glyburide is associated with prolonged hypoglycemia. CKD further increases concern.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Long duration of action increases the risk of prolonged hypoglycemia, particularly in older adults and those with CKD."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Increasing the dose would likely worsen the recurrent hypoglycemia."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Combining sulfonylureas has no appropriate role and would increase hypoglycemia risk."
+        }
+      ]
+    },
+    "clinicalPearl": "Avoid glyburide in older adults because its long action can cause prolonged hypoglycemia; if a sulfonylurea is necessary, glipizide is preferred.",
+    "references": [
+      {
+        "title": "American Geriatrics Society 2023 Updated AGS Beers Criteria for Potentially Inappropriate Medication Use in Older Adults",
+        "organization": "American Geriatrics Society",
+        "url": "https://doi.org/10.1111/jgs.18372",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "glyburide avoidance in older adults",
+      "bodySystems": [
+        "pharmacology",
+        "geriatrics"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "endocrine"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0028",
+    "stem": "A 65-year-old taking scheduled oxycodone for chronic noncancer pain reports hard stools and no bowel movement for four days. The abdomen is soft without vomiting, distention, or signs of obstruction. Which initial management is most appropriate for opioid-induced constipation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Begin a scheduled stimulant laxative such as senna, often with an osmotic agent such as polyethylene glycol, and reassess response"
+      },
+      {
+        "id": "B",
+        "text": "Recommend fiber supplements alone as the only treatment"
+      },
+      {
+        "id": "C",
+        "text": "Stop the opioid abruptly without discussing pain control or withdrawal"
+      },
+      {
+        "id": "D",
+        "text": "Use loperamide to reduce bowel frequency"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Opioids activate peripheral mu receptors in the gastrointestinal tract, reducing motility and secretion and causing opioid-induced constipation. A scheduled bowel regimen with a stimulant laxative (such as senna or bisacodyl), often combined with an osmotic laxative such as polyethylene glycol, is an appropriate initial strategy. Fiber alone is often insufficient and may worsen bloating in some patients. If constipation remains refractory despite an adequate laxative trial, consider a peripherally acting mu-opioid receptor antagonist after assessing for obstruction and contraindications.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Fiber alone is often ineffective for opioid-induced constipation and may worsen bloating or discomfort; use an appropriate laxative regimen."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Abrupt opioid discontinuation can cause withdrawal and uncontrolled pain; address constipation while reassessing opioid necessity and dose."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Loperamide slows intestinal transit and would worsen constipation."
+        }
+      ]
+    },
+    "clinicalPearl": "Start a scheduled stimulant laxative, often with PEG, for opioid-induced constipation; consider a PAMORA if constipation is refractory to laxatives.",
+    "references": [
+      {
+        "title": "American Gastroenterological Association Institute Technical Review on the Medical Management of Opioid-Induced Constipation",
+        "organization": "American Gastroenterological Association",
+        "year": 2019,
+        "url": "https://doi.org/10.1053/j.gastro.2018.08.018",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "AGA Institute Guideline on the Medical Management of Opioid-Induced Constipation",
+        "organization": "American Gastroenterological Association",
+        "year": 2019,
+        "url": "https://doi.org/10.1053/j.gastro.2018.07.016",
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "initial laxative treatment of opioid-induced constipation",
+      "bodySystems": [
+        "pharmacology",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "gastrointestinal",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "analgesic",
+        "gastrointestinal"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0029",
+    "stem": "A 71-year-old takes simvastatin 40 mg nightly for secondary prevention. Clarithromycin is prescribed for a respiratory infection. Which action is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue simvastatin unchanged because the antibiotic is short term"
+      },
+      {
+        "id": "B",
+        "text": "Avoid concomitant clarithromycin and simvastatin; choose an alternative antibiotic or suspend simvastatin during clarithromycin therapy"
+      },
+      {
+        "id": "C",
+        "text": "Double simvastatin to offset the antibiotic interaction"
+      },
+      {
+        "id": "D",
+        "text": "Add grapefruit juice to reduce simvastatin concentrations"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Clarithromycin strongly inhibits CYP3A4 and increases simvastatin exposure, raising the risk of myopathy and rhabdomyolysis. DailyMed labeling states that concomitant use is contraindicated; if clarithromycin cannot be avoided, simvastatin should be suspended during the course.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Even short-term concomitant use is contraindicated because simvastatin concentrations can rise substantially."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Increasing simvastatin would increase toxicity risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Grapefruit juice can further increase simvastatin exposure and does not mitigate the interaction."
+        }
+      ]
+    },
+    "clinicalPearl": "Avoid clarithromycin with simvastatin or lovastatin; select an alternative antibiotic or suspend the statin for the antibiotic course when appropriate.",
+    "references": [
+      {
+        "title": "Clarithromycin Tablets: Prescribing Information",
+        "organization": "U.S. National Library of Medicine, DailyMed",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5047246b-310f-5ae0-e054-00144ff8d46c",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "clarithromycin and simvastatin interaction",
+      "bodySystems": [
+        "pharmacology",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "immune"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "anti-infective"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0030",
+    "stem": "A 74-year-old taking sotalol for atrial fibrillation is prescribed azithromycin for an infection. The baseline QTc is 510 ms. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Proceed with both medications because azithromycin has no cardiac effects"
+      },
+      {
+        "id": "B",
+        "text": "Avoid the combination and select an alternative antibiotic because additive QT prolongation increases torsades risk"
+      },
+      {
+        "id": "C",
+        "text": "Increase the sotalol dose to shorten the QT interval"
+      },
+      {
+        "id": "D",
+        "text": "Add another QT-prolonging medication to stabilize the rhythm"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Sotalol prolongs the QT interval, and azithromycin has been associated with potentially fatal arrhythmias in patients with known QT prolongation or other risk factors. Combining these agents increases the risk of torsades de pointes; an alternative antibiotic should be selected when possible.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Azithromycin can prolong the QT interval and carries a warning for potentially fatal rhythm disturbances in at-risk patients."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Increasing sotalol can further prolong the QT interval and increase proarrhythmic risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Adding another QT-prolonging medication compounds the risk of torsades de pointes."
+        }
+      ]
+    },
+    "clinicalPearl": "Review QT-prolonging drug combinations; avoid azithromycin in patients with marked QT prolongation who take sotalol when an alternative is available.",
+    "references": [
+      {
+        "title": "Azithromycin and the Risk of Potentially Fatal Heart Rhythms",
+        "organization": "U.S. Food and Drug Administration",
+        "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-azithromycin-zithromax-or-zmax-and-risk-potentially-fatal-heart",
+        "year": 2013,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "additive QT prolongation with sotalol and azithromycin",
+      "bodySystems": [
+        "pharmacology",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "immune"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "anti-infective"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0031",
+    "stem": "A 68-year-old taking apixaban presents with life-threatening gastrointestinal bleeding and hemodynamic instability. Resuscitation and local bleeding control are underway. Andexanet alfa is no longer commercially available in the United States. Which reversal strategy is most appropriate under current U.S. practice?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Give vitamin K alone"
+      },
+      {
+        "id": "B",
+        "text": "Use 4-factor prothrombin complex concentrate according to institutional protocol, alongside resuscitation and source control"
+      },
+      {
+        "id": "C",
+        "text": "Give protamine sulfate"
+      },
+      {
+        "id": "D",
+        "text": "Continue apixaban because the patient has atrial fibrillation"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Andexanet alfa was withdrawn from the U.S. market in December 2025 after the FDA determined that its serious thromboembolic risks outweighed its benefits. For life-threatening factor Xa inhibitor-associated bleeding in current U.S. practice, 4-factor prothrombin complex concentrate is a primary reversal strategy used according to institutional protocol, alongside drug cessation, resuscitation, and definitive source control.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Vitamin K reverses vitamin K antagonists such as warfarin, not apixaban."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Protamine reverses heparin, not direct factor Xa inhibitors."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Continuing apixaban during life-threatening bleeding would worsen hemorrhage."
+        }
+      ]
+    },
+    "clinicalPearl": "For life-threatening apixaban-associated bleeding in the United States, use 4-factor PCC under institutional protocol; andexanet alfa was withdrawn from the U.S. market in December 2025.",
+    "references": [
+      {
+        "title": "Direct Oral Anticoagulants in Primary and Secondary Prevention of Thrombotic Events: 2026 ACC Scientific Statement",
+        "organization": "American College of Cardiology",
+        "url": "https://www.jacc.org/doi/10.1016/j.jacc.2026.05.033",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Update on the Safety of Andexxa by AstraZeneca: FDA Safety Communication",
+        "organization": "U.S. Food and Drug Administration",
+        "url": "https://www.fda.gov/safety/medical-product-safety-information/update-safety-andexxa-astrazeneca-fda-safety-communication",
+        "year": 2025,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "reversal of apixaban-associated major bleeding",
+      "bodySystems": [
+        "pharmacology",
+        "hematology"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0032",
+    "stem": "A 58-year-old with rheumatoid arthritis is beginning low-dose methotrexate once weekly. Which safety-monitoring plan is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Obtain baseline and periodic CBC, liver enzymes, and serum creatinine; prescribe folic acid and assess for toxicity"
+      },
+      {
+        "id": "B",
+        "text": "Monitor only serum uric acid because methotrexate does not affect blood counts or liver function"
+      },
+      {
+        "id": "C",
+        "text": "Obtain a single CBC at baseline; no further monitoring is needed"
+      },
+      {
+        "id": "D",
+        "text": "Avoid folic acid because it reduces methotrexate efficacy"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Low-dose methotrexate requires baseline and ongoing monitoring of blood counts, hepatic enzymes, and renal function because it can cause myelosuppression, hepatotoxicity, and toxicity with impaired renal clearance. Folic acid supplementation is recommended to reduce common adverse effects while maintaining treatment efficacy.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Methotrexate can cause cytopenias and hepatotoxicity, and renal impairment can increase exposure; CBC, liver enzymes, and creatinine require monitoring."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A single baseline CBC is insufficient because toxicity can develop during treatment; laboratory monitoring must continue."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Folic acid is routinely used with low-dose methotrexate to reduce adverse effects and is not generally considered to negate therapeutic efficacy."
+        }
+      ]
+    },
+    "clinicalPearl": "For low-dose methotrexate, monitor CBC, liver enzymes, and renal function at baseline and periodically; prescribe folic acid and reinforce once-weekly dosing.",
+    "references": [
+      {
+        "title": "2021 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis",
+        "organization": "American College of Rheumatology",
+        "url": "https://rheumatology.org/clinical-practice-guidelines/rheumatoid-arthritis",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "laboratory monitoring during low-dose methotrexate therapy",
+      "bodySystems": [
+        "musculoskeletal",
+        "hematologic",
+        "hepatic",
+        "renal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "gastrointestinal",
+        "genitourinary-and-renal",
+        "hematopoietic",
+        "immune",
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "musculoskeletal"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0033",
+    "stem": "A 49-year-old with severe insulin resistance is prescribed Humulin R U-500. Which administration instruction is essential to prevent a potentially life-threatening dosing error?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use a U-500 pen or dedicated U-500 syringe and follow the prescribed units; do not convert doses using a U-100 syringe"
+      },
+      {
+        "id": "B",
+        "text": "Use a U-100 insulin syringe and multiply the markings by five"
+      },
+      {
+        "id": "C",
+        "text": "Draw the insulin into an oral medication syringe"
+      },
+      {
+        "id": "D",
+        "text": "Switch between U-100 and U-500 syringes without recalculating"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "U-500 regular insulin is five times as concentrated as U-100 insulin. It should be administered using the dedicated U-500 KwikPen or a U-500 syringe, with the dose prescribed in actual insulin units. Using a U-100 syringe or converting markings can cause major dosing errors and severe hypoglycemia.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Using a U-100 syringe for U-500 insulin creates a high risk of fivefold dosing errors and is not recommended."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Insulin must be administered with an appropriate insulin delivery device, not an oral syringe."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Switching devices without explicit dose conversion and verification can cause serious under- or overdosing."
+        }
+      ]
+    },
+    "clinicalPearl": "U-500 insulin is five times as concentrated as U-100; use the dedicated pen or U-500 syringe and prescribe in actual units.",
+    "references": [
+      {
+        "title": "Humulin R U-500: Prescribing Information and Medication Safety",
+        "organization": "U.S. Food and Drug Administration",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018780s165lbl.pdf",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "U-500 insulin concentration and device safety",
+      "bodySystems": [
+        "pharmacology",
+        "endocrine"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "head-eyes-ears-nose-throat"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "endocrine"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0034",
+    "stem": "A 70-year-old taking warfarin for atrial fibrillation has an INR of 6.4 on routine monitoring. The patient has no bleeding, is hemodynamically stable, and has no urgent procedure planned. What is the most appropriate initial management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hold warfarin temporarily, assess for contributing factors or interactions, and repeat the INR promptly before restarting at an adjusted dose"
+      },
+      {
+        "id": "B",
+        "text": "Administer four-factor PCC and intravenous vitamin K immediately to every patient with INR above 5"
+      },
+      {
+        "id": "C",
+        "text": "Double the warfarin dose to bring the INR down"
+      },
+      {
+        "id": "D",
+        "text": "Continue the same dose and repeat the INR in three months"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For a patient with INR 4.5–10 and no clinically significant bleeding, temporarily withhold warfarin and monitor the INR; routine vitamin K is not generally recommended for every patient in this range. Assess recent medication changes, diet, adherence, illness, and interacting drugs. Repeat the INR within an appropriate short interval and restart at an adjusted dose when safe. Oral vitamin K may be considered in selected patients at high bleeding risk or when more rapid correction is needed.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Four-factor PCC plus intravenous vitamin K is used for major or life-threatening bleeding, not routinely for an asymptomatic elevated INR of 6.4."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Increasing warfarin would worsen the supratherapeutic INR and increase bleeding risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "An INR of 6.4 requires prompt management and repeat testing; waiting three months is unsafe."
+        }
+      ]
+    },
+    "clinicalPearl": "For INR 4.5–10 without bleeding, usually hold warfarin temporarily and recheck promptly; reserve PCC/IV vitamin K for major bleeding and individualize oral vitamin K for selected high-risk patients.",
+    "references": [
+      {
+        "title": "Evidence-Based Management of Anticoagulant Therapy: CHEST Guideline",
+        "organization": "American College of Chest Physicians",
+        "year": 2012,
+        "url": "https://doi.org/10.1378/chest.11-2295",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants",
+        "organization": "American College of Cardiology",
+        "year": 2020,
+        "url": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2020/07/15/15/34/2020-acc-expert-consensus-decision-pathway",
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "management of supratherapeutic INR without bleeding",
+      "bodySystems": [
+        "cardiovascular",
+        "hematologic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "head-eyes-ears-nose-throat",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0035",
+    "stem": "A 56-year-old with type 2 diabetes has been taking a stable maintenance dose of weekly semaglutide for 8 months. The patient has no nausea, vomiting, bloating, or known gastroparesis and is scheduled for elective surgery under general anesthesia. According to current multisociety guidance, what is the most appropriate perioperative plan?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Withhold every weekly GLP-1 receptor agonist for at least 7 days before surgery, regardless of symptoms or treatment phase"
+      },
+      {
+        "id": "B",
+        "text": "Continue semaglutide after coordination with the procedural and anesthesia teams and follow standard fasting instructions because the patient is stable and asymptomatic"
+      },
+      {
+        "id": "C",
+        "text": "Discontinue semaglutide permanently and replace it with basal insulin"
+      },
+      {
+        "id": "D",
+        "text": "Give a prokinetic medication and proceed without assessing gastrointestinal symptoms or aspiration risk"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2024 multisociety guidance states that most patients can continue GLP-1 receptor agonists before elective procedures. This patient is on a stable maintenance dose and has no gastrointestinal symptoms or known gastroparesis, so continuation with routine preoperative assessment and coordination with the anesthesia team is appropriate. Patients at higher risk—such as those in dose escalation, taking higher doses, or experiencing significant gastrointestinal symptoms—may need a 24-hour liquid diet, additional aspiration-risk precautions, or deferral of an elective procedure.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A blanket 7-day hold for every weekly GLP-1 receptor agonist is not the current multisociety recommendation; most low-risk patients can continue therapy after individualized assessment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Permanent discontinuation and routine conversion to insulin are not recommended solely because a patient is undergoing surgery; the perioperative plan should be individualized."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A prokinetic does not replace assessment of dose escalation, gastrointestinal symptoms, and aspiration risk or coordination with the anesthesia team."
+        }
+      ]
+    },
+    "clinicalPearl": "Do not automatically stop GLP-1 receptor agonists before every procedure; assess dose escalation, dose level, gastrointestinal symptoms, and other factors that increase delayed gastric emptying and aspiration risk.",
+    "references": [
+      {
+        "title": "Multi-society Clinical Practice Guidance for the Safe Use of GLP-1 Receptor Agonists in the Perioperative Period",
+        "organization": "American Society of Anesthesiologists and collaborating societies",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11666732/",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "perioperative continuation of GLP-1 receptor agonists in low-risk patients",
+      "bodySystems": [
+        "metabolic",
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "endocrine"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0036",
+    "stem": "An 82-year-old with nonvalvular atrial fibrillation weighs 58 kg and has a serum creatinine of 1.3 mg/dL. There is no mechanical valve and the patient is not taking a strong combined P-glycoprotein/CYP3A4 inhibitor. What is the recommended apixaban dose for stroke prevention?",
+    "options": [
+      {
+        "id": "A",
+        "text": "5 mg orally twice daily"
+      },
+      {
+        "id": "B",
+        "text": "2.5 mg orally twice daily"
+      },
+      {
+        "id": "C",
+        "text": "10 mg orally twice daily"
+      },
+      {
+        "id": "D",
+        "text": "2.5 mg orally once daily"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "For stroke prevention in nonvalvular atrial fibrillation, the usual apixaban dose is 5 mg twice daily. Reduce to 2.5 mg twice daily when the patient meets at least two of these three criteria: age at least 80 years, body weight at most 60 kg, or serum creatinine at least 1.5 mg/dL. This patient meets the age and weight criteria, so the reduced dose is indicated.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The 5-mg twice-daily dose is standard when fewer than two dose-reduction criteria are present. This patient meets two criteria: age at least 80 years and weight at most 60 kg."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The 10-mg twice-daily dose is used for the initial 7-day treatment phase of acute DVT or PE, not for stroke prevention in nonvalvular atrial fibrillation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The reduced atrial-fibrillation dose is 2.5 mg twice daily, not once daily; once-daily dosing would provide inadequate anticoagulation."
+        }
+      ]
+    },
+    "clinicalPearl": "For apixaban in nonvalvular atrial fibrillation, use 2.5 mg twice daily when at least two are present: age ≥80 years, weight ≤60 kg, or serum creatinine ≥1.5 mg/dL.",
+    "references": [
+      {
+        "title": "ELIQUIS (apixaban) Prescribing Information",
+        "organization": "U.S. Food and Drug Administration",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/220073s000lbl.pdf",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "apixaban dose reduction for nonvalvular atrial fibrillation using the two-of-three criteria",
+      "bodySystems": [
+        "cardiovascular",
+        "hematologic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "hematopoietic",
+        "neurological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0037",
+    "stem": "A 46-year-old woman with recurrent gout and stage 3 chronic kidney disease is being considered for allopurinol. Pharmacogenetic testing shows that she carries HLA-B*58:01. Which action is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Avoid allopurinol because HLA-B*58:01 is associated with a markedly increased risk of allopurinol hypersensitivity syndrome"
+      },
+      {
+        "id": "B",
+        "text": "Start allopurinol at 300 mg daily because kidney disease reduces hypersensitivity risk"
+      },
+      {
+        "id": "C",
+        "text": "Start allopurinol and monitor only serum uric acid because genotype does not affect safety"
+      },
+      {
+        "id": "D",
+        "text": "Use allopurinol desensitization as the routine first-line approach in every HLA-B*58:01 carrier"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "HLA-B*58:01 is strongly associated with allopurinol hypersensitivity syndrome, which can include severe cutaneous adverse reactions and systemic organ injury. The 2020 ACR gout guideline conditionally recommends testing before allopurinol in higher-prevalence groups and supports avoiding allopurinol in patients who carry the allele. Select an alternative urate-lowering strategy with individualized assessment of risks and benefits.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "CKD increases concern for allopurinol toxicity; it does not protect against hypersensitivity, and high starting doses increase risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Serum urate monitoring does not mitigate a genotype-associated risk of severe hypersensitivity."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Desensitization is reserved for selected situations when alternatives are unsuitable; it is not routine first-line management for a known HLA-B*58:01 carrier."
+        }
+      ]
+    },
+    "clinicalPearl": "Avoid allopurinol in patients known to carry HLA-B*58:01 because of the increased risk of severe allopurinol hypersensitivity syndrome.",
+    "references": [
+      {
+        "title": "2020 American College of Rheumatology Guideline for the Management of Gout",
+        "organization": "American College of Rheumatology",
+        "url": "https://doi.org/10.1002/acr.24180",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "HLA-B*58:01 and allopurinol hypersensitivity risk",
+      "bodySystems": [
+        "pharmacological",
+        "immune",
+        "renal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "genitourinary-and-renal",
+        "immune",
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "musculoskeletal"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0038",
+    "stem": "A 39-year-old man with trigeminal neuralgia is being considered for carbamazepine. A pharmacogenetic test is positive for HLA-B*15:02. Which prescribing decision is safest?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Avoid carbamazepine and oxcarbazepine and select an appropriate alternative because of severe cutaneous adverse-reaction risk"
+      },
+      {
+        "id": "B",
+        "text": "Start carbamazepine at a low dose because the risk is eliminated by slow titration"
+      },
+      {
+        "id": "C",
+        "text": "Use carbamazepine with prophylactic antihistamines to prevent Stevens–Johnson syndrome"
+      },
+      {
+        "id": "D",
+        "text": "Ignore the genotype because HLA-B*15:02 is relevant only after a rash develops"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "HLA-B*15:02 is associated with a substantially increased risk of carbamazepine- and oxcarbazepine-associated Stevens–Johnson syndrome/toxic epidermal necrolysis. Current pharmacogenetic guidance recommends avoiding these agents in treatment-naïve HLA-B*15:02-positive patients and selecting an appropriate alternative. Slow titration or antihistamines do not eliminate the immune-mediated risk.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A lower starting dose does not remove the HLA-associated risk of severe cutaneous adverse reactions."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Antihistamines do not prevent Stevens–Johnson syndrome or toxic epidermal necrolysis."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The genotype is a pre-treatment safety marker and should inform drug selection before exposure."
+        }
+      ]
+    },
+    "clinicalPearl": "Check clinically relevant HLA risk before carbamazepine or oxcarbazepine in treatment-naïve patients; avoid these agents in HLA-B*15:02-positive patients.",
+    "references": [
+      {
+        "title": "HLA Genotype Testing for Carbamazepine, Oxcarbazepine and Eslicarbazepine: CERSI-PGx Guideline",
+        "organization": "UK Centre of Excellence in Regulatory Science and Innovation in Pharmacogenomics",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42002301/",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "Table of Pharmacogenetic Associations",
+        "organization": "U.S. Food and Drug Administration",
+        "url": "https://www.fda.gov/medical-devices/precision-medicine/table-pharmacogenetic-associations",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "HLA-B*15:02 avoidance of carbamazepine and oxcarbazepine",
+      "bodySystems": [
+        "pharmacological",
+        "neurological",
+        "immune"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "immune",
+        "integumentary",
+        "neurological"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "neurological"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0039",
+    "stem": "A 59-year-old man with acute coronary syndrome has undergone percutaneous coronary intervention and is prescribed clopidogrel. Pharmacogenetic testing shows that he is a CYP2C19 poor metabolizer. He has no history of stroke or other contraindication to alternative P2Y12 inhibitors. Which antiplatelet strategy is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue standard-dose clopidogrel because genotype does not affect its activation"
+      },
+      {
+        "id": "B",
+        "text": "Avoid clopidogrel and use an alternative P2Y12 inhibitor such as ticagrelor or prasugrel if clinically appropriate"
+      },
+      {
+        "id": "C",
+        "text": "Double the clopidogrel dose indefinitely to overcome poor metabolism"
+      },
+      {
+        "id": "D",
+        "text": "Stop all antiplatelet therapy because the genotype increases bleeding risk"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Clopidogrel is a prodrug that requires CYP2C19 activation. CYP2C19 poor metabolizers have reduced active-metabolite formation and diminished platelet inhibition, increasing the risk of adverse cardiovascular events after PCI. The 2022 CPIC guideline recommends avoiding clopidogrel in poor metabolizers with ACS/PCI and using an alternative P2Y12 inhibitor such as ticagrelor or prasugrel when not contraindicated.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Poor metabolizers generate less active clopidogrel metabolite, so standard dosing may provide inadequate platelet inhibition."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Dose escalation is not recommended as a reliable solution for CYP2C19 poor metabolizers; alternative P2Y12 therapy is preferred."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The genotype predicts reduced clopidogrel activation, not increased bleeding risk; stopping all antiplatelet therapy after PCI creates substantial stent-thrombosis risk."
+        }
+      ]
+    },
+    "clinicalPearl": "After ACS/PCI, avoid clopidogrel in CYP2C19 poor metabolizers when a suitable alternative P2Y12 inhibitor is available.",
+    "references": [
+      {
+        "title": "Clinical Pharmacogenetics Implementation Consortium Guideline for CYP2C19 Genotype and Clopidogrel Therapy: 2022 Update",
+        "organization": "Clinical Pharmacogenetics Implementation Consortium",
+        "url": "https://doi.org/10.1002/cpt.2526",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "CYP2C19 poor-metabolizer effect on clopidogrel after PCI",
+      "bodySystems": [
+        "pharmacological",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "hematopoietic",
+        "neurological"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0040",
+    "stem": "A 58-year-old with type 2 diabetes and albuminuric chronic kidney disease is being considered for finerenone. eGFR is 42 mL/min/1.73 m², but serum potassium is 5.3 mEq/L on repeat testing. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Defer initiation, address hyperkalemia, and reconsider finerenone when potassium is within the recommended initiation range"
+      },
+      {
+        "id": "B",
+        "text": "Start finerenone at the maximum dose because eGFR is above 25"
+      },
+      {
+        "id": "C",
+        "text": "Start finerenone and add a potassium supplement"
+      },
+      {
+        "id": "D",
+        "text": "Start finerenone and recheck potassium in one year"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Finerenone is indicated for selected patients with type 2 diabetes and CKD, but it should not be initiated when serum potassium is above 5.0 mEq/L. This patient has potassium 5.3 mEq/L, so address reversible contributors and reassess potassium before starting. If potassium is acceptable and eGFR is at least 25 mL/min/1.73 m², initiate at the appropriate dose and recheck potassium and eGFR about 4 weeks later.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "An eGFR above 25 does not override the potassium initiation threshold; starting with potassium 5.3 increases hyperkalemia risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Potassium supplementation would worsen hyperkalemia and is contraindicated in this scenario."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Potassium and renal function require early monitoring after initiation, not annual-only testing."
+        }
+      ]
+    },
+    "clinicalPearl": "Do not initiate finerenone when serum potassium is >5.0 mEq/L; correct hyperkalemia first and recheck potassium/eGFR after initiation.",
+    "references": [
+      {
+        "title": "Kerendia (finerenone) tablets: U.S. prescribing information",
+        "organization": "U.S. National Library of Medicine, DailyMed",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fc726765-5d5a-4d6e-b037-b847bda9fb7c",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "finerenone initiation threshold and potassium monitoring in diabetic CKD",
+      "bodySystems": [
+        "renal",
+        "endocrine"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "cardiovascular",
+        "endocrine"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0041",
+    "stem": "A 68-year-old with stage 3b chronic kidney disease and gout takes colchicine 0.6 mg daily for prophylaxis. A clinician prescribes clarithromycin for a respiratory infection. Which medication-safety action is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue both medications and monitor only for mild gastrointestinal symptoms"
+      },
+      {
+        "id": "B",
+        "text": "Avoid the combination and select an alternative antibiotic because clarithromycin inhibits CYP3A4 and P-glycoprotein, markedly increasing colchicine toxicity risk"
+      },
+      {
+        "id": "C",
+        "text": "Separate colchicine and clarithromycin administration by 12 hours to eliminate the interaction"
+      },
+      {
+        "id": "D",
+        "text": "Increase the colchicine dose because clarithromycin reduces its absorption"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Colchicine is a substrate of CYP3A4 and P-glycoprotein. Clarithromycin inhibits both pathways and can markedly increase colchicine exposure. Concomitant use with strong CYP3A4/P-glycoprotein inhibitors is contraindicated in patients with renal impairment because severe, potentially fatal colchicine toxicity has occurred.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The interaction can cause life-threatening toxicity, including neuromuscular and hematologic effects; monitoring only for gastrointestinal symptoms is not an adequate mitigation strategy in a patient with CKD."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The interaction is caused by enzyme and transporter inhibition and is not prevented by separating administration times."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Clarithromycin increases colchicine exposure rather than reducing absorption; increasing colchicine would worsen toxicity risk."
+        }
+      ]
+    },
+    "clinicalPearl": "Avoid colchicine with clarithromycin in patients with renal impairment; CYP3A4/P-glycoprotein inhibition can cause life-threatening colchicine toxicity.",
+    "references": [
+      {
+        "title": "Colchicine tablets: U.S. prescribing information",
+        "organization": "U.S. National Library of Medicine, DailyMed",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a4284783-fea6-4af2-9a8d-79c929176c05",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "avoidance of clarithromycin with colchicine in renal impairment",
+      "bodySystems": [
+        "renal",
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "genitourinary-and-renal",
+        "immune",
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "analgesic",
+        "anti-infective",
+        "musculoskeletal"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0042",
+    "stem": "A 59-year-old with established atherosclerotic cardiovascular disease has a BMI of 32 kg/m² despite structured lifestyle treatment. The patient asks about medication-assisted weight management. Which option is most consistent with the 2026 AHA/ACC/ADA/ASN CKM guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A GLP-1–based therapy with demonstrated cardiovascular benefit, alongside dietary and physical-activity counseling"
+      },
+      {
+        "id": "B",
+        "text": "A phentermine-containing medication as the preferred option because it reduces appetite rapidly"
+      },
+      {
+        "id": "C",
+        "text": "Naltrexone/bupropion as the preferred option because it has no cardiovascular effects"
+      },
+      {
+        "id": "D",
+        "text": "Avoid all weight-management pharmacotherapy in patients with established ASCVD"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For adults with CKM stage 4, overweight or obesity (BMI ≥27 kg/m²), and ASCVD, the guideline recommends a GLP-1–based therapy with proven cardiovascular benefit in addition to counseling on healthy dietary intake and regular physical activity to reduce cardiovascular events. It identifies phentermine-containing agents and naltrexone/bupropion as potentially harmful in this group because they can increase blood pressure and heart rate.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The guideline identifies phentermine-containing agents as potentially harmful in adults with ASCVD and overweight or obesity because they can increase blood pressure and heart rate."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The guideline identifies naltrexone/bupropion as potentially harmful in this group because it can increase blood pressure and heart rate."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The guideline recommends a GLP-1–based therapy with proven cardiovascular benefit for eligible adults with ASCVD and BMI ≥27 kg/m², alongside lifestyle counseling."
+        }
+      ]
+    },
+    "clinicalPearl": "In adults with established ASCVD and BMI ≥27 kg/m², select weight-management medication with demonstrated cardiovascular benefit; avoid sympathomimetic and naltrexone/bupropion options identified as potentially harmful in this setting.",
+    "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for the Prevention, Detection, Evaluation, and Management of Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "American Heart Association, American College of Cardiology, American Diabetes Association, and American Society of Nephrology",
+        "url": "https://doi.org/10.1161/CIR.0000000000001453",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "weight-management pharmacotherapy selection in obesity with established ASCVD",
+      "bodySystems": [
+        "cardiovascular",
+        "metabolic"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "endocrine",
+        "psychiatric"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0043",
+    "stem": "A 48-year-old who smokes one pack of cigarettes daily has chosen a quit date and requests nicotine replacement therapy. The patient has no contraindication to nicotine replacement and wants help controlling both baseline cravings and breakthrough urges. Which regimen is more effective for increasing abstinence than a single form of nicotine replacement, according to the 2026 VA/DoD guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nicotine patch plus a short-acting nicotine product such as gum or lozenge"
+      },
+      {
+        "id": "B",
+        "text": "Nicotine patch alone in every patient"
+      },
+      {
+        "id": "C",
+        "text": "Short-acting nicotine gum alone in every patient"
+      },
+      {
+        "id": "D",
+        "text": "Use of an electronic cigarette as the recommended FDA-approved cessation medication"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For patients using nicotine replacement therapy, the 2026 VA/DoD guideline recommends combination treatment with a nicotine patch plus short-acting NRT because it is more effective for increasing abstinence than a single NRT form. The regimen should be individualized and paired with behavioral support.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Patch monotherapy is an option but is less effective than combination NRT for many patients."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Short-acting gum alone is a single-form NRT approach and is generally less effective than combining a patch with short-acting NRT."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "ENDS are not the recommended FDA-approved cessation medication in this guideline; use evidence-based NRT or other approved pharmacotherapy."
+        }
+      ]
+    },
+    "clinicalPearl": "When using NRT for smoking cessation, combine a nicotine patch for baseline control with short-acting NRT for breakthrough cravings when clinically appropriate.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for Tobacco Use Treatment",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/tobacco/Tobacco-Cessation-CPG_2026-Guideline_final_20260109.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "combination nicotine replacement therapy for combustible tobacco cessation",
+      "bodySystems": [
+        "cardiovascular",
+        "behavioral"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0044",
+    "stem": "A 42-year-old who smokes cigarettes wants to quit and prefers a single medication rather than combination nicotine replacement. There are no contraindications to varenicline, bupropion, or nicotine replacement. Which single-agent pharmacotherapy is recommended over other monotherapies by the 2026 VA/DoD guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Varenicline"
+      },
+      {
+        "id": "B",
+        "text": "Bupropion sustained release"
+      },
+      {
+        "id": "C",
+        "text": "Nicotine patch alone"
+      },
+      {
+        "id": "D",
+        "text": "No pharmacotherapy because counseling alone is always more effective"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For patients receiving a single medication, the 2026 VA/DoD guideline recommends varenicline over other monotherapies, including bupropion sustained release or single-agent NRT, for increasing abstinence from combustible tobacco. Combination NRT is also an effective option when a patient chooses NRT.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Bupropion SR is FDA-approved and can help with cessation, but the guideline recommends varenicline over it when choosing a single medication."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Single-agent nicotine patch is an option, but varenicline is recommended over other single-agent pharmacotherapies."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Pharmacotherapy should be offered when appropriate; counseling alone is not always more effective than medication plus behavioral support."
+        }
+      ]
+    },
+    "clinicalPearl": "When selecting one cessation medication, the 2026 VA/DoD guideline recommends varenicline over bupropion SR or single-agent NRT; combination NRT remains an effective alternative.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for Tobacco Use Treatment",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/tobacco/Tobacco-Cessation-CPG_2026-Guideline_final_20260109.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "varenicline preference over other single-agent tobacco cessation medications",
+      "bodySystems": [
+        "behavioral",
+        "neurological"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "neurological",
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "psychiatric"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0045",
+    "stem": "A 57-year-old successfully stopped smoking for 3 weeks with counseling and nicotine replacement but has resumed smoking during a stressful period. The patient remains motivated to quit. What is the recommended next step under the 2026 VA/DoD tobacco treatment guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Discontinue all cessation support because the first attempt was unsuccessful"
+      },
+      {
+        "id": "B",
+        "text": "Offer immediate repeat treatment with pharmacotherapy and counseling"
+      },
+      {
+        "id": "C",
+        "text": "Wait at least 12 months before discussing another quit attempt"
+      },
+      {
+        "id": "D",
+        "text": "Recommend switching to electronic cigarettes as the preferred cessation treatment"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "For patients who return to tobacco use, the 2026 VA/DoD guideline suggests immediate repeat treatment with pharmacotherapy and counseling. Tobacco cessation often requires repeated attempts; relapse should prompt renewed support rather than abandonment of treatment.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A return to tobacco use is not a reason to discontinue care; immediate repeat treatment is suggested."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The guideline does not recommend waiting 12 months; prompt re-engagement with pharmacotherapy and counseling is appropriate."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "ENDS are not the preferred evidence-based treatment; re-offer counseling and approved pharmacotherapy."
+        }
+      ]
+    },
+    "clinicalPearl": "After a lapse or relapse, promptly re-offer pharmacotherapy and behavioral counseling; repeated quit attempts are part of evidence-based tobacco treatment.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for Tobacco Use Treatment",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/tobacco/Tobacco-Cessation-CPG_2026-Guideline_final_20260109.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "immediate repeat pharmacotherapy and counseling after return to tobacco use",
+      "bodySystems": [
+        "behavioral"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "psychiatric",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0046",
+    "stem": "A 46-year-old who smokes cigarettes is ready to quit and asks how many behavioral counseling sessions are useful. Which intervention is strongly recommended by the 2026 VA/DoD tobacco treatment guideline to increase abstinence?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Intensive behavioral counseling with four or more sessions"
+      },
+      {
+        "id": "B",
+        "text": "One brief counseling session only, with no follow-up"
+      },
+      {
+        "id": "C",
+        "text": "Counseling only after pharmacotherapy has failed"
+      },
+      {
+        "id": "D",
+        "text": "Avoid counseling because medication alone is more effective"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 VA/DoD guideline finds that intensive behavioral counseling consisting of four or more sessions increases abstinence and gives this intervention a strong-for recommendation. Counseling can be combined with FDA-approved pharmacotherapy to improve the likelihood of success.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "One brief session does not meet the recommended intensive behavioral counseling approach of four or more sessions."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Counseling should be offered as part of treatment, not delayed until pharmacotherapy fails."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Behavioral counseling improves abstinence and should be combined with pharmacotherapy when appropriate."
+        }
+      ]
+    },
+    "clinicalPearl": "Offer intensive behavioral counseling (at least four sessions) and combine it with appropriate pharmacotherapy for tobacco cessation.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for Tobacco Use Treatment",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/tobacco/Tobacco-Cessation-CPG_2026-Guideline_final_20260109.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "intensive behavioral counseling with four or more sessions for tobacco cessation",
+      "bodySystems": [
+        "behavioral"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0047",
+    "stem": "A 53-year-old smokes daily but says she is not ready to set a quit date within the next 30 days. She is willing to discuss ways to reduce cravings and increase the likelihood of a future quit attempt. According to the 2026 VA/DoD guideline, which approach may be offered?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Offer nicotine replacement therapy or varenicline to increase quit attempts and improve abstinence"
+      },
+      {
+        "id": "B",
+        "text": "Withhold all treatment until the patient independently chooses a quit date"
+      },
+      {
+        "id": "C",
+        "text": "Recommend an electronic cigarette as the only evidence-based option"
+      },
+      {
+        "id": "D",
+        "text": "Prescribe chronic oral corticosteroids to reduce nicotine cravings"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For patients not yet ready to quit, the 2026 VA/DoD guideline suggests offering nicotine replacement therapy or varenicline to increase quit attempts and improve abstinence. Treatment engagement can begin before the patient commits to a near-term quit date, using shared decision-making and counseling.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The guideline suggests offering NRT or varenicline even when the patient is not ready to quit within the next 30 days."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "ENDS are not recommended as the only evidence-based cessation option; offer approved pharmacotherapy and counseling."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Corticosteroids do not treat nicotine dependence and have no role in tobacco cessation."
+        }
+      ]
+    },
+    "clinicalPearl": "Treatment can begin before a patient is ready to quit within 30 days; NRT or varenicline may help increase quit attempts and eventual abstinence.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for Tobacco Use Treatment",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/tobacco/Tobacco-Cessation-CPG_2026-Guideline_final_20260109.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "pharmacotherapy options for patients not yet ready to quit tobacco",
+      "bodySystems": [
+        "behavioral"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "head-eyes-ears-nose-throat",
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "psychiatric"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0048",
+    "stem": "A 39-year-old who smokes combustible cigarettes asks whether switching to an electronic nicotine delivery system is the preferred evidence-based treatment for tobacco cessation. Which response reflects the 2026 VA/DoD guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Recommend ENDS as the preferred FDA-approved cessation medication"
+      },
+      {
+        "id": "B",
+        "text": "Suggest against using ENDS products to improve abstinence from tobacco and nicotine products; offer evidence-based counseling and FDA-approved pharmacotherapy instead"
+      },
+      {
+        "id": "C",
+        "text": "Recommend dual use of cigarettes and ENDS indefinitely"
+      },
+      {
+        "id": "D",
+        "text": "Explain that ENDS are required before varenicline or nicotine replacement can be prescribed"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2026 VA/DoD guideline suggests against electronic nicotine delivery systems (ENDS) for improving abstinence from tobacco and nicotine products; ENDS are not FDA-approved for treatment of tobacco dependence. Evidence-based treatment includes behavioral counseling and FDA-approved pharmacotherapies such as varenicline, bupropion SR, and NRT.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "ENDS are not FDA-approved cessation medications, and the guideline suggests against their use to improve abstinence."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Dual use does not represent abstinence and is not a recommended cessation strategy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "ENDS are not required before prescribing varenicline, bupropion, or nicotine replacement."
+        }
+      ]
+    },
+    "clinicalPearl": "Do not recommend ENDS as a tobacco cessation treatment; offer behavioral counseling and FDA-approved pharmacotherapy.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for Tobacco Use Treatment",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/tobacco/Tobacco-Cessation-CPG_2026-Guideline_final_20260109.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "avoidance of electronic nicotine delivery systems as tobacco cessation treatment",
+      "bodySystems": [
+        "behavioral",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "psychiatric",
+        "reproductive",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "psychiatric"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0049",
+    "stem": "A 44-year-old uses smokeless tobacco daily and wants to stop. The patient has no contraindication to varenicline and is willing to participate in counseling. Which medication is recommended by the 2026 VA/DoD guideline to increase abstinence from smokeless tobacco?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Varenicline"
+      },
+      {
+        "id": "B",
+        "text": "Chronic oral prednisone"
+      },
+      {
+        "id": "C",
+        "text": "An inhaled corticosteroid"
+      },
+      {
+        "id": "D",
+        "text": "A nicotine-containing electronic cigarette"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 VA/DoD tobacco guideline recommends varenicline for increasing abstinence from smokeless tobacco. It also suggests nicotine replacement therapy as an option, but varenicline carries the stronger recommendation in the guideline.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Systemic corticosteroids do not treat nicotine dependence."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Inhaled corticosteroids treat selected airway diseases and have no role in smokeless-tobacco cessation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "ENDS are not the recommended treatment for smokeless-tobacco cessation; varenicline and behavioral support are evidence-based options."
+        }
+      ]
+    },
+    "clinicalPearl": "Varenicline is recommended for cessation of smokeless tobacco; NRT is also a possible option with a weaker recommendation.",
+    "references": [
+      {
+        "title": "VA/DoD Clinical Practice Guideline for Tobacco Use Treatment",
+        "organization": "Department of Veterans Affairs and Department of Defense",
+        "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/tobacco/Tobacco-Cessation-CPG_2026-Guideline_final_20260109.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-10"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "varenicline for cessation of smokeless tobacco",
+      "bodySystems": [
+        "behavioral"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "head-eyes-ears-nose-throat",
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "endocrine",
+        "psychiatric",
+        "respiratory"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0843",
+    "stem": "A 68-year-old taking warfarin for atrial fibrillation has fluctuating INR values and reports that dietary intake of spinach and other leafy greens varies considerably from week to week. Which counseling is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Maintain a consistent intake of vitamin K-containing foods and notify the anticoagulation team about major dietary changes"
+      },
+      {
+        "id": "B",
+        "text": "Avoid all vegetables containing vitamin K permanently"
+      },
+      {
+        "id": "C",
+        "text": "Take extra warfarin on days when leafy greens are eaten"
+      },
+      {
+        "id": "D",
+        "text": "Begin a high-dose vitamin K supplement without INR monitoring"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Vitamin K intake can influence warfarin response. Patients do not need to avoid leafy green vegetables; instead, they should maintain a reasonably consistent intake and inform the anticoagulation team about substantial dietary changes. INR monitoring and warfarin dose adjustment should be based on measured response rather than self-adjustment.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Avoiding all vitamin K-containing foods is unnecessary and may create nutritional problems; consistency is more important than elimination."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Patients should not self-adjust warfarin doses based on individual meals; dosing should be guided by INR and the anticoagulation team."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "High-dose vitamin K supplementation can reduce anticoagulant effect and should not be started without a specific clinical indication and monitoring."
+        }
+      ]
+    },
+    "clinicalPearl": "Warfarin users should maintain a consistent vitamin K intake rather than avoid leafy greens; report major dietary changes and use INR-guided dosing.",
+    "references": [
+      {
+        "title": "Warfarin Therapy: Patient Education and Dietary Considerations",
+        "organization": "National Institutes of Health, MedlinePlus",
+        "year": 2025,
+        "url": "https://medlineplus.gov/druginfo/meds/a682277.html",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Warfarin Sodium Prescribing Information",
+        "organization": "U.S. National Library of Medicine, DailyMed",
+        "year": 2026,
+        "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=warfarin",
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "consistent dietary vitamin K intake during warfarin therapy",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0844",
+    "stem": "A 66-year-old patient taking spironolactone for heart failure is seen for routine follow-up. Which laboratory values require ongoing monitoring?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Serum potassium and renal function (creatinine/eGFR)"
+      },
+      {
+        "id": "B",
+        "text": "Serum glucose alone"
+      },
+      {
+        "id": "C",
+        "text": "Serum sodium alone"
+      },
+      {
+        "id": "D",
+        "text": "Hemoglobin alone"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Spironolactone can cause hyperkalemia and worsen renal function, especially in patients with CKD or concomitant renin-angiotensin system inhibitors. Check potassium and renal function before initiation, shortly after initiation or dose changes, and periodically thereafter.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Glucose monitoring may be appropriate for diabetes but is not the key spironolactone-specific safety monitoring."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Sodium may be monitored in selected patients, but potassium and renal function are the principal safety concerns."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Hemoglobin is not the primary laboratory safety measure for spironolactone."
+        }
+      ]
+    },
+    "clinicalPearl": "Monitor potassium and creatinine/eGFR after starting or titrating spironolactone, especially with CKD or concurrent ACEi/ARB/ARNI therapy.",
+    "references": [
+      {
+        "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+        "organization": "American Heart Association/American College of Cardiology/Heart Failure Society of America",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001063",
+        "year": 2022,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "spironolactone monitoring",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine",
+        "genitourinary-and-renal",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0845",
+    "stem": "A 57-year-old has taken a stable high-dose opioid regimen for chronic noncancer pain for several years. The clinician and patient agree that the current risks now outweigh the benefits, but there is no immediate life-threatening safety concern. What is the most appropriate approach to reducing the opioid dose?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Develop a collaborative, individualized gradual taper with the patient, optimize nonopioid pain care, and monitor withdrawal, function, and mental health"
+      },
+      {
+        "id": "B",
+        "text": "Abruptly discontinue the opioid today without discussion"
+      },
+      {
+        "id": "C",
+        "text": "Force a fixed 50% dose reduction every week regardless of symptoms"
+      },
+      {
+        "id": "D",
+        "text": "Continue the same dose indefinitely because long-term opioid therapy should never be reassessed"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For patients receiving long-term opioid therapy when risks outweigh benefits but there is no immediate life-threatening danger, CDC guidance recommends working collaboratively on an individualized gradual taper rather than abrupt discontinuation or rapid dose reduction. The taper rate should reflect duration of therapy, dose, patient goals, withdrawal symptoms, pain/function, and mental health. Optimize nonopioid and nonpharmacologic pain treatments and provide follow-up support.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Abrupt discontinuation can cause withdrawal, worsened pain, psychological distress, and other harms; it is generally avoided unless an immediate life-threatening concern requires urgent action."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A rigid rapid taper ignores patient response and may cause withdrawal and harm; taper pace should be individualized."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Long-term opioid therapy should be periodically reassessed for benefits and harms; continuing unchanged is not appropriate when risks exceed benefits."
+        }
+      ]
+    },
+    "clinicalPearl": "When tapering long-term opioids without an immediate life-threatening concern, use a collaborative, individualized gradual taper; avoid abrupt discontinuation and provide nonopioid pain support.",
+    "references": [
+      {
+        "title": "CDC Clinical Practice Guideline for Prescribing Opioids for Pain—United States, 2022",
+        "organization": "Centers for Disease Control and Prevention",
+        "year": 2022,
+        "url": "https://www.cdc.gov/mmwr/volumes/71/rr/rr7103a1.htm",
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "collaborative gradual tapering of long-term opioid therapy",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "analgesic"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0895",
+    "stem": "A 64-year-old patient taking levothyroxine reports palpitations and insomnia. TSH is suppressed and free T4 is elevated. Which action is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assess for excessive thyroid hormone replacement and adjust the dose as clinically indicated"
+      },
+      {
+        "id": "B",
+        "text": "Increase the levothyroxine dose"
+      },
+      {
+        "id": "C",
+        "text": "Add an iron supplement to increase thyroid hormone levels"
+      },
+      {
+        "id": "D",
+        "text": "Discontinue all monitoring"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Suppressed TSH and elevated free T4 in a patient taking levothyroxine suggest over-replacement. Dose adjustment and follow-up thyroid testing are appropriate, considering age, cardiac risk, and clinical status.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Could worsen iatrogenic thyrotoxicosis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Iron can impair levothyroxine absorption when taken together."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Monitoring is necessary to prevent complications."
+        }
+      ]
+    },
+    "clinicalPearl": "Suppressed TSH and elevated free T4 in a patient taking levothyroxine suggest over-replacement.",
+    "references": [
+      {
+        "title": "Guidelines for the Treatment of Hypothyroidism: Prepared by the American Thyroid Association Task Force on Thyroid Hormone Replacement",
+        "organization": "American Thyroid Association",
+        "url": "https://www.liebertpub.com/doi/10.1089/thy.2014.0028",
+        "year": 2014,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "levothyroxine over-replacement",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine",
+        "psychiatric"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "endocrine"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0896",
+    "stem": "A 39-year-old taking sertraline is prescribed tramadol for acute back pain. Within 24 hours, the patient develops agitation, diaphoresis, tremor, hyperreflexia, inducible ankle clonus, and a temperature of 38.3°C. Which adverse drug reaction is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Neuroleptic malignant syndrome"
+      },
+      {
+        "id": "B",
+        "text": "Serotonin syndrome"
+      },
+      {
+        "id": "C",
+        "text": "Anticholinergic toxicity"
+      },
+      {
+        "id": "D",
+        "text": "Opioid withdrawal"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The combination of serotonergic medication exposure (sertraline plus tramadol), agitation, diaphoresis, tremor, hyperreflexia, and clonus is characteristic of serotonin syndrome. Stop serotonergic agents, arrange urgent assessment, provide supportive care and benzodiazepines for agitation or neuromuscular activity, and consider cyproheptadine for moderate or severe cases with specialist input.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Neuroleptic malignant syndrome follows dopamine-antagonist exposure and typically features severe lead-pipe rigidity and elevated CK rather than clonus and hyperreflexia."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Anticholinergic toxicity more often causes dry skin and mucosa, urinary retention, mydriasis, and decreased bowel sounds rather than diaphoresis and clonus."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Opioid withdrawal can cause autonomic symptoms but does not explain the serotonergic drug combination and characteristic clonus/hyperreflexia."
+        }
+      ]
+    },
+    "clinicalPearl": "Sertraline plus tramadol can precipitate serotonin syndrome; clonus and hyperreflexia are key clues. Stop serotonergic drugs and provide urgent supportive treatment.",
+    "references": [
+      {
+        "title": "Serotonin Syndrome",
+        "organization": "U.S. National Library of Medicine, StatPearls",
+        "year": 2024,
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK482377/",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Tramadol Hydrochloride Prescribing Information",
+        "organization": "U.S. National Library of Medicine, DailyMed",
+        "year": 2026,
+        "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=tramadol",
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "recognition and emergency management of serotonin syndrome from serotonergic drug interaction",
+      "bodySystems": [
+        "neurological",
+        "multisystem"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "musculoskeletal",
+        "neurological"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "analgesic",
+        "psychiatric"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0897",
+    "stem": "A 47-year-old patient with type 2 diabetes taking an SGLT2 inhibitor presents with nausea, abdominal pain, ketonemia, and metabolic acidosis despite a glucose level of 184 mg/dL. Which diagnosis should be suspected?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Euglycemic diabetic ketoacidosis"
+      },
+      {
+        "id": "B",
+        "text": "Hyperosmolar hyperglycemic state"
+      },
+      {
+        "id": "C",
+        "text": "Simple medication-related hypoglycemia"
+      },
+      {
+        "id": "D",
+        "text": "Uncomplicated gastroesophageal reflux"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "SGLT2 inhibitors are associated with ketoacidosis that may occur without marked hyperglycemia. The combination of symptoms, ketones, and metabolic acidosis requires emergency evaluation and treatment.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Usually involves more profound hyperglycemia and hyperosmolality with limited ketosis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Glucose is not low, and the acidosis and ketones require a different explanation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Does not explain metabolic acidosis and ketonemia."
+        }
+      ]
+    },
+    "clinicalPearl": "SGLT2 inhibitors are associated with ketoacidosis that may occur without marked hyperglycemia.",
+    "references": [
+      {
+        "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report",
+        "organization": "American Diabetes Association/European Association for the Study of Diabetes and partner societies",
+        "url": "https://diabetesjournals.org/care/article/47/8/1257/156808/Hyperglycemic-Crises-in-Adults-With-Diabetes-A",
+        "year": 2024,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "SGLT2-associated euglycemic DKA",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "endocrine"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0940",
+    "stem": "A 58-year-old with albuminuric chronic kidney disease previously developed ACE inhibitor-associated angioedema involving the tongue. The patient has no current swelling and is not taking an ACE inhibitor. The clinician is considering renin-angiotensin system blockade for kidney protection. Which statement about an ARB is most accurate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An ARB may be considered only when there is a compelling indication after discussing the small but nonzero risk of recurrent angioedema and arranging close follow-up"
+      },
+      {
+        "id": "B",
+        "text": "All ARBs are absolutely contraindicated in every patient with prior ACE inhibitor angioedema"
+      },
+      {
+        "id": "C",
+        "text": "An ARB has no potential for recurrent angioedema and can be started without counseling"
+      },
+      {
+        "id": "D",
+        "text": "Restart the ACE inhibitor at half dose because the reaction was dose-related"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "ACE inhibitors should be permanently avoided after ACE inhibitor-associated angioedema. ARBs do not inhibit bradykinin breakdown to the same degree and have a lower, but not zero, risk of recurrent angioedema. When a compelling indication exists (such as albuminuric CKD or heart failure), an ARB may be considered after individualized risk-benefit discussion, informed consent, and a plan for urgent assessment if swelling recurs.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Prior ACE inhibitor angioedema does not make every ARB absolutely contraindicated; selected patients may receive an ARB cautiously when benefits justify the small recurrence risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "ARB-associated angioedema is uncommon but possible; patients should be counseled and monitored."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "ACE inhibitor angioedema is not dose-dependent in a way that makes rechallenge safe; ACE inhibitors should not be restarted."
+        }
+      ]
+    },
+    "clinicalPearl": "Never rechallenge with an ACE inhibitor after ACE inhibitor angioedema; an ARB may be considered cautiously only when a compelling indication outweighs the small recurrence risk.",
+    "references": [
+      {
+        "title": "Angiotensin-Converting Enzyme Inhibitor-Induced Angioedema: A Review of the Literature",
+        "organization": "Journal of Clinical Hypertension",
+        "year": 2017,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8031276/",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "organization": "Kidney Disease: Improving Global Outcomes",
+        "year": 2024,
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "cautious ARB consideration after ACE inhibitor-associated angioedema",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0942",
+    "stem": "A 67-year-old man with chronic kidney disease and hypertension is prescribed spironolactone for resistant hypertension. Ten days later, laboratory results show potassium of 6.2 mEq/L and creatinine has increased significantly from baseline. He feels weak. Which action is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue spironolactone and repeat laboratory testing in three months"
+      },
+      {
+        "id": "B",
+        "text": "Hold spironolactone and arrange urgent evaluation and management of hyperkalemia"
+      },
+      {
+        "id": "C",
+        "text": "Increase spironolactone to improve blood pressure control"
+      },
+      {
+        "id": "D",
+        "text": "Add potassium supplementation"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Spironolactone can cause clinically significant hyperkalemia, particularly in patients with impaired kidney function. A potassium level of 6.2 mEq/L with weakness and worsening renal function requires urgent assessment, including an ECG and evaluation for acute kidney injury. The medication should be held while hyperkalemia is addressed. Additional management depends on ECG findings, potassium level, and clinical stability. Why the other options are incorrect:",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Delaying evaluation risks potentially fatal cardiac arrhythmias."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Increasing spironolactone would worsen potassium retention."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Potassium supplementation is contraindicated in this setting."
+        }
+      ]
+    },
+    "clinicalPearl": "Spironolactone can cause clinically significant hyperkalemia, particularly in patients with impaired kidney function.",
+    "references": [
+      {
+        "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+        "organization": "American Heart Association/American College of Cardiology/Heart Failure Society of America",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001063",
+        "year": 2022,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "spironolactone-associated hyperkalemia",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "endocrine",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-0964",
+    "stem": "A 74-year-old taking dabigatran for atrial fibrillation presents with life-threatening gastrointestinal bleeding and hemodynamic instability. The last dose was taken 2 hours ago, and eGFR is 28 mL/min/1.73 m². Which specific reversal agent is indicated in addition to resuscitation and source control?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin K"
+      },
+      {
+        "id": "B",
+        "text": "Protamine sulfate"
+      },
+      {
+        "id": "C",
+        "text": "Idarucizumab 5 g intravenously"
+      },
+      {
+        "id": "D",
+        "text": "Four-factor prothrombin complex concentrate as the specific antidote"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Idarucizumab is a monoclonal antibody fragment that specifically binds and reverses dabigatran. For life-threatening or uncontrolled bleeding, the recommended dose is 5 g IV, administered as two 2.5-g vials. Renal impairment can prolong dabigatran exposure, so urgent reversal, resuscitation, and definitive bleeding-source management are essential.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Vitamin K reverses warfarin, not dabigatran."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Protamine reverses unfractionated heparin and partially reverses low-molecular-weight heparin; it does not reverse dabigatran."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Four-factor PCC may be considered in selected anticoagulant-associated bleeding situations when a specific reversal agent is unavailable, but idarucizumab is the specific antidote for dabigatran."
+        }
+      ]
+    },
+    "clinicalPearl": "For life-threatening dabigatran-associated bleeding, give idarucizumab 5 g IV (two 2.5-g vials) alongside resuscitation and source control.",
+    "references": [
+      {
+        "title": "Praxbind (idarucizumab) Prescribing Information",
+        "organization": "U.S. Food and Drug Administration",
+        "year": 2024,
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/761025s015lbl.pdf",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants",
+        "organization": "American College of Cardiology",
+        "year": 2020,
+        "url": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2020/07/15/15/34/2020-acc-expert-consensus-decision-pathway",
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "specific reversal of dabigatran with idarucizumab",
+      "bodySystems": [
+        "hematopoietic",
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "genitourinary-and-renal",
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-1020",
+    "stem": "A 78-year-old woman with uncomplicated lower urinary tract infection has an eGFR of 24 mL/min/1.73 m². Urine culture shows susceptible Escherichia coli. She has no fever, flank pain, or systemic symptoms. Which medication-safety consideration is most important when selecting therapy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Avoid nitrofurantoin at this renal function because eGFR is below 30; select a culture-directed alternative with appropriate renal dosing"
+      },
+      {
+        "id": "B",
+        "text": "Use nitrofurantoin at a higher dose because reduced renal clearance improves urinary concentrations"
+      },
+      {
+        "id": "C",
+        "text": "Use any antibiotic without renal dose adjustment because this is a lower UTI"
+      },
+      {
+        "id": "D",
+        "text": "Avoid all antibiotics because CKD prevents treatment of cystitis"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Nitrofurantoin is generally avoided when eGFR or creatinine clearance is below 30 mL/min because urinary concentrations may be inadequate and systemic toxicity risk may increase. In an uncomplicated lower UTI, select a culture-directed alternative such as fosfomycin or an appropriately renal-adjusted agent based on susceptibility, allergies, and local guidance. Reassess for upper-tract or systemic infection if symptoms change.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Increasing the nitrofurantoin dose does not overcome inadequate renal function and may increase toxicity."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Several antimicrobials require renal dose adjustment; CKD must be considered when prescribing."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "CKD does not preclude treatment of bacterial cystitis; choose an effective agent and adjust for renal function."
+        }
+      ]
+    },
+    "clinicalPearl": "Avoid nitrofurantoin when eGFR/CrCl is <30 mL/min; use a culture-directed alternative with appropriate renal dosing for lower UTI.",
+    "references": [
+      {
+        "title": "2023 American Geriatrics Society Beers Criteria for Potentially Inappropriate Medication Use in Older Adults",
+        "organization": "American Geriatrics Society",
+        "year": 2023,
+        "url": "https://doi.org/10.1111/jgs.18372",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Nitrofurantoin Prescribing Information",
+        "organization": "U.S. National Library of Medicine, DailyMed",
+        "year": 2026,
+        "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=nitrofurantoin",
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "nitrofurantoin renal function threshold and alternative UTI therapy",
+      "bodySystems": [
+        "hematopoietic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "genitourinary-and-renal",
+        "hematopoietic",
+        "immune"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "anti-infective"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-APM-1021",
+    "stem": "A 79-year-old with COPD and chronic kidney disease takes oxycodone for persistent pain. A new prescription for gabapentin is being considered for neuropathic symptoms. The patient is already mildly somnolent and has had a recent fall. Which medication-safety action is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Avoid or minimize concurrent opioid and gabapentinoid use when possible; if combination is necessary, use cautious dosing and closely monitor sedation and respiratory depression"
+      },
+      {
+        "id": "B",
+        "text": "Start gabapentin at a high dose because it has no additive CNS effects with opioids"
+      },
+      {
+        "id": "C",
+        "text": "Increase oxycodone to prevent gabapentin-related withdrawal"
+      },
+      {
+        "id": "D",
+        "text": "Add a benzodiazepine to reduce the risk of respiratory depression"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Concurrent opioids and gabapentin/pregabalin can cause severe sedation-related adverse events, including respiratory depression and death. Older age, COPD, CKD, baseline somnolence, and recent falls heighten concern. Avoid the combination when possible; if there is a compelling reason, use the lowest effective doses, adjust gabapentin for renal function, educate caregivers, and monitor closely.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Gabapentinoids can potentiate opioid-related CNS and respiratory depression; they are not free of additive effects."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Increasing opioid exposure worsens sedation and respiratory-depression risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Benzodiazepines further increase CNS and respiratory depression and should not be added."
+        }
+      ]
+    },
+    "clinicalPearl": "Older adults receiving opioids should generally avoid concurrent gabapentinoids when possible because of severe sedation and respiratory-depression risk; account for renal function.",
+    "references": [
+      {
+        "title": "American Geriatrics Society 2023 Updated AGS Beers Criteria for Potentially Inappropriate Medication Use in Older Adults",
+        "organization": "American Geriatrics Society",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/",
+        "year": 2023,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "FDA Drug Safety Communication: Serious Breathing Problems With Gabapentin and Pregabalin",
+        "organization": "U.S. Food and Drug Administration",
+        "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-about-serious-breathing-problems-seizure-and-nerve-pain-medicines-gabapentin",
+        "year": 2019,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "advanced-pharmacology-medication-safety",
+      "subtopic": "avoidance of opioid and gabapentinoid combination due to respiratory depression in older adults",
+      "bodySystems": [
+        "respiratory",
+        "neurologic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "respiratory",
+        "neurologic"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "analgesic",
+        "neurologic"
+      ]
+    }
+  }
+]
