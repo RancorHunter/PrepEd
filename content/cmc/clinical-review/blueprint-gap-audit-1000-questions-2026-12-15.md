@@ -126,7 +126,7 @@ The 18-item Monitoring and Diagnostics deficit is a structural blueprint gap, no
 | 12-lead ECG, rhythm interpretation and ischemia localization | **Covered** | CMC-0045, 0147, 0200, 0249–0250, 0399, 0403–0405. |
 | Hemodynamic monitoring (arterial line, CVP, PA catheter, SVR, cardiac output/index, SvO2/ScvO2) | **Covered** | CMC-0043–0044, 0048, 0099, 0145, 0195–0197, 0245–0248, 0297, 0445, 0750, 0795. |
 | Echocardiography and bedside ultrasound | **Covered** | CMC-0046, 0097, 0148, 0199, 0247, 0459, 0947, 0999. |
-| Cardiac stress testing / exercise testing | **Underrepresented** | CMC-0999, 1000 and related exercise-hemodynamic items. There is some exercise testing content, but not enough distinct decisions covering test selection, contraindications, termination criteria, interpretation and exercise-induced hemodynamic abnormalities. |
+| Cardiac stress testing / exercise testing | **Underrepresented** | CMC-0999. Other exercise-hemodynamic items are present, but the specific stress-echo decision is represented by this item. There is some exercise testing content, but not enough distinct decisions covering test selection, contraindications, termination criteria, interpretation and exercise-induced hemodynamic abnormalities. |
 | Cardiac CT and coronary CT angiography | **Covered** | CMC-0599, 0601, 0602, 0955 and related CT-derived physiology items. |
 | Cardiac MRI / tissue characterization | **Covered** | CMC-0584, 0905, 0910 and myocarditis/amyloid imaging items. |
 | Cardiac biomarkers and laboratory trends | **Covered** | CMC-0047, 0098, 0198, 0775. |
