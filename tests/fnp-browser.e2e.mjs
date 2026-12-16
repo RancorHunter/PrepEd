@@ -119,6 +119,8 @@ try{
   assert.equal(await page.locator("#position").textContent(),"1 / 10");
   await page.locator("#bookmark").click();
   await completeSession(page,answerIndex,{wrongAt:0});
+  assert.match(await page.locator("#resultSummary").textContent(),/^9 correct · 1 incorrect or unanswered · 90% across 10 questions/,
+    "Quick 10 reports the exact correct, incorrect, and percentage score");
   assert.equal(await page.locator("#attemptCount").textContent(),"10");
   assert.equal(await page.locator("#missedCount").textContent(),"1");
   const saved=await page.evaluate(()=>{
@@ -211,6 +213,8 @@ try{
   await anccMock.locator('[data-mode="mock"]').click();
   await anccMock.waitForFunction(()=>document.querySelector("#position")?.textContent==="1 / 175");
   assert.match(await anccMock.locator("#timer").textContent(),/210:00/);
+  await anccMock.waitForTimeout(1200);
+  assert.match(await anccMock.locator("#timer").textContent(),/209:59|209:58/,"ANCC mock timer counts down while the exam is active");
   assert.equal(await anccMock.locator("#examSelect").isDisabled(),true,"ANCC certification is locked during an active mock exam");
   const anccResult=await completeMockExam(anccMock,answerIndex,150);
   assert.equal(anccResult.total,175);
