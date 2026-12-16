@@ -402,27 +402,23 @@
     {
       "id": "CMC-0714",
       "domain": "II. Non-Cardiovascular Conditions",
-      "subcategory": "Acute chest syndrome with progressive hypoxemic respiratory failure",
-      "stem": "An adult with sickle cell disease develops a new pulmonary infiltrate, fever, worsening hypoxemia, and increasing work of breathing. Which finding should prompt escalation to critical-care respiratory support?",
+      "subcategory": "Ventilator-associated lung injury prevention",
+      "stem": "A patient with ARDS is mechanically ventilated. Plateau pressure is 34 cm H2O despite a tidal volume of 8 mL/kg predicted body weight. Which adjustment is most appropriate to reduce ventilator-induced lung injury?",
       "options": {
-        "A": "Progressive hypoxemia, respiratory fatigue, or impaired ventilation despite supplemental oxygen",
-        "B": "A stable oxygen requirement with improving symptoms",
-        "C": "An isolated reticulocyte count elevation",
-        "D": "Mild chronic anemia without respiratory symptoms"
+        "A": "Reduce tidal volume toward 6 mL/kg predicted body weight and reassess plateau pressure",
+        "B": "Increase tidal volume to improve oxygenation",
+        "C": "Use actual body weight to recalculate tidal volume",
+        "D": "Eliminate PEEP in all patients"
       },
       "correctAnswer": "A",
-      "rationale": "Progressive hypoxemia, respiratory fatigue, or impaired ventilation despite supplemental oxygen is the best answer because it addresses the immediate clinical problem in the stem. Stabilize airway, breathing, and circulation as indicated, correct reversible physiologic threats, and reassess response while coordinating definitive care.",
-      "distractorRationales": {
-        "B": "This choice is not preferred because it does not address the immediate threat as effectively as Progressive hypoxemia, respiratory fatigue, or impaired ventilation despite supplemental oxygen, or it introduces avoidable risk or delay.",
-        "C": "This choice is not preferred because it does not address the immediate threat as effectively as Progressive hypoxemia, respiratory fatigue, or impaired ventilation despite supplemental oxygen, or it introduces avoidable risk or delay.",
-        "D": "This choice is not preferred because it does not address the immediate threat as effectively as Progressive hypoxemia, respiratory fatigue, or impaired ventilation despite supplemental oxygen, or it introduces avoidable risk or delay."
-      },
-      "clinicalPearl": "Escalate respiratory support early and consider exchange transfusion in severe or rapidly progressive disease.",
+      "rationale": "Lung-protective ventilation uses low tidal volumes based on predicted body weight and limits plateau pressure; reducing tidal volume is appropriate when plateau pressure is elevated.",
+      "distractorRationales": "B: Higher tidal volume can worsen volutrauma. C: Tidal volume is based on predicted, not actual, body weight. D: PEEP is individualized and is not routinely eliminated.",
+      "clinicalPearl": "In ARDS, target low tidal volume based on predicted body weight and keep plateau pressure at or below 30 cm H2O when feasible.",
       "references": [
         {
-          "title": "ASH Guidelines for Sickle Cell Disease: Transfusion Support",
-          "url": "https://doi.org/10.1182/bloodadvances.2019001143",
-          "year": 2020
+          "title": "ATS Clinical Practice Guidelines",
+          "url": "https://www.thoracic.org/statements/",
+          "year": 2024
         }
       ],
       "authoringStatus": "complete_draft",
@@ -546,31 +542,28 @@
     },
     {
       "domain": "II. Non-Cardiovascular Conditions",
-      "subcategory": "Acute eosinophilic pneumonia",
-      "stem": "A previously healthy adult develops febrile hypoxemic respiratory failure after starting cigarette smoking. Imaging shows diffuse opacities and BAL has marked eosinophilia. Which diagnosis is likely?",
+      "subcategory": "Ventilator-associated pneumonia antimicrobial de-escalation",
+      "stem": "A ventilated patient is treated empirically for suspected VAP. Respiratory cultures identify a susceptible single pathogen, blood cultures are negative, and the patient is improving. What is the best antimicrobial stewardship step?",
       "options": {
-        "A": "Acute eosinophilic pneumonia",
-        "B": "Cardiogenic pulmonary edema",
-        "C": "Pulmonary embolism alone",
-        "D": "Lobar atelectasis"
+        "A": "Narrow therapy to an active targeted regimen based on culture and susceptibility results",
+        "B": "Continue all empiric broad-spectrum agents for the entire hospitalization",
+        "C": "Add antifungal therapy routinely",
+        "D": "Stop all antimicrobials immediately regardless of clinical course"
       },
       "correctAnswer": "A",
-      "rationale": "Acute eosinophilic pneumonia causes acute febrile hypoxemic failure, diffuse infiltrates, and BAL eosinophilia; new smoking is associated.",
-      "distractorRationales": {
-        "B": "Cardiogenic edema does not explain BAL eosinophilia.",
-        "C": "PE alone does not produce diffuse eosinophilic alveolitis.",
-        "D": "Atelectasis does not explain diffuse infiltrates and BAL findings."
-      },
-      "clinicalPearl": "Consider exposure history and BAL differential in unexplained acute diffuse lung injury.",
+      "rationale": "When microbiology identifies a susceptible pathogen and the patient is improving, de-escalate to targeted therapy while completing an appropriate course.",
+      "distractorRationales": "B: Continuing unnecessary broad coverage increases adverse effects and resistance. C: Antifungals are not routine without evidence of fungal infection. D: Culture-directed narrowing is different from stopping treatment prematurely.",
+      "clinicalPearl": "Reassess empiric VAP therapy when cultures return and de-escalate when clinically appropriate.",
       "references": [
         {
-          "title": "EXTRIP Workgroup Recommendations",
-          "url": "https://www.extrip-workgroup.org/",
-          "year": 2023
+          "title": "ATS/IDSA HAP/VAP Guideline",
+          "url": "https://www.idsociety.org/practice-guideline/hap_vap/",
+          "year": 2024
         }
       ],
       "clinicalReviewStatus": "draft_needs_independent_clinical_review",
-      "id": "CMC-0719"
+      "id": "CMC-0719",
+      "authoringStatus": "complete_draft"
     },
     {
       "domain": "II. Non-Cardiovascular Conditions",
@@ -771,59 +764,53 @@
     },
     {
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Post-cardiotomy low-output syndrome",
-      "stem": "After cardiac surgery, a patient has low cardiac output despite adequate preload, without tamponade or major bleeding. Which management principle is most appropriate?",
+      "subcategory": "Post-cardiotomy right ventricular failure recognition",
+      "stem": "After cardiac surgery, a patient develops hypotension, elevated central venous pressure, clear lung fields, and a dilated right ventricle with reduced systolic function on echocardiography. Which hemodynamic problem is most likely?",
       "options": {
-        "A": "Identify the hemodynamic phenotype and select inotropic or mechanical support while correcting reversible causes",
-        "B": "Give repeated fluid boluses regardless of filling pressures",
-        "C": "Treat every patient with high-dose beta blockade",
-        "D": "Remove invasive monitoring immediately"
+        "A": "Acute right ventricular failure",
+        "B": "Isolated left ventricular diastolic dysfunction",
+        "C": "Uncomplicated hypovolemia",
+        "D": "Severe isolated mitral stenosis"
       },
       "correctAnswer": "A",
-      "rationale": "Assess preload, ventricular function, afterload, rhythm, ischemia, and mechanical complications; tailor support to the mechanism.",
-      "distractorRationales": {
-        "B": "Excess fluid can worsen ventricular failure and pulmonary edema.",
-        "C": "Beta blockade may worsen low-output physiology.",
-        "D": "Monitoring may be needed to guide therapy in unstable patients."
-      },
-      "clinicalPearl": "Exclude tamponade, bleeding, ischemia, and mechanical complications before escalation.",
+      "rationale": "Systemic venous congestion with a dilated, poorly functioning RV and relatively clear lungs supports acute RV failure.",
+      "distractorRationales": "B: Isolated LV diastolic dysfunction more commonly raises left-sided filling pressures and causes pulmonary congestion. C: Hypovolemia does not explain a dilated failing RV with elevated venous pressure. D: Mitral stenosis causes left atrial and pulmonary venous hypertension.",
+      "clinicalPearl": "Use echocardiography and congestion pattern to distinguish RV from LV failure after cardiac surgery.",
       "references": [
         {
           "title": "2022 AHA/ACC/HFSA Heart Failure Guideline",
-          "url": "https://doi.org/10.1161/CIR.0000000000001063",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001063",
           "year": 2022
         }
       ],
       "clinicalReviewStatus": "draft_needs_independent_clinical_review",
-      "id": "CMC-0727"
+      "id": "CMC-0727",
+      "authoringStatus": "complete_draft"
     },
     {
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Acute aortic syndrome impulse control",
-      "stem": "A patient with suspected acute aortic syndrome is hypertensive and tachycardic while awaiting imaging. Which initial strategy is generally appropriate if not contraindicated?",
+      "subcategory": "Temporary mechanical circulatory support selection",
+      "stem": "A patient with refractory cardiogenic shock has severe isolated LV failure, preserved oxygenation, and no major RV dysfunction. Which temporary support strategy may provide direct LV unloading and systemic circulatory support in an appropriately selected patient?",
       "options": {
-        "A": "IV beta blockade to reduce heart rate and shear stress, then add vasodilator if needed",
-        "B": "Vasodilator alone before controlling heart rate",
-        "C": "Positive inotrope to increase dP/dt",
-        "D": "Allow severe pain and tachycardia to persist"
+        "A": "A percutaneous microaxial flow pump",
+        "B": "An inhaled bronchodilator",
+        "C": "A routine permanent pacemaker",
+        "D": "A pulmonary artery catheter alone"
       },
       "correctAnswer": "A",
-      "rationale": "Anti-impulse therapy prioritizes beta blockade; vasodilators may be added after rate control if BP remains elevated.",
-      "distractorRationales": {
-        "B": "Vasodilation before rate control may provoke reflex tachycardia.",
-        "C": "Inotropes increase aortic wall stress.",
-        "D": "Analgesia and hemodynamic control are important."
-      },
-      "clinicalPearl": "Control heart rate and BP while arranging urgent definitive evaluation.",
+      "rationale": "A percutaneous microaxial flow pump can unload the LV and provide temporary forward flow in selected patients with refractory LV-predominant shock; selection requires assessment of anatomy, RV function, access, and contraindications.",
+      "distractorRationales": "B: Bronchodilation does not provide circulatory support. C: Pacing treats selected bradyarrhythmias, not isolated pump failure. D: A catheter provides data but does not directly support circulation.",
+      "clinicalPearl": "Temporary MCS selection should match the shock phenotype and account for device-specific risks.",
       "references": [
         {
-          "title": "2022 ACC/AHA Aortic Disease Guideline",
-          "url": "https://doi.org/10.1161/CIR.0000000000001106",
-          "year": 2022
+          "title": "2025 ACC Expert Consensus on Cardiogenic Shock",
+          "url": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2025/",
+          "year": 2024
         }
       ],
       "clinicalReviewStatus": "draft_needs_independent_clinical_review",
-      "id": "CMC-0728"
+      "id": "CMC-0728",
+      "authoringStatus": "complete_draft"
     },
     {
       "domain": "III. Therapeutic Interventions",
@@ -1163,31 +1150,28 @@
     },
     {
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "MRI in patients with legacy CIED",
-      "stem": "A patient with a non-MRI-conditional pacemaker requires urgent MRI. Which principle is appropriate?",
+      "subcategory": "Cardiac MRI tissue characterization in myocarditis",
+      "stem": "A patient has chest pain, elevated troponin, and nonobstructive coronary arteries. Cardiac MRI is performed. Which tissue-characterization pattern most strongly supports acute myocarditis rather than a typical ischemic infarct?",
       "options": {
-        "A": "Use a formal device-MRI protocol with risk assessment, programming, monitoring, and post-scan interrogation",
-        "B": "Assume MRI is absolutely prohibited in every device patient",
-        "C": "Proceed without interrogation or monitoring",
-        "D": "Turn off the device permanently"
+        "A": "Nonischemic late gadolinium enhancement with edema, often subepicardial or mid-wall",
+        "B": "Subendocardial enhancement confined to a single coronary territory",
+        "C": "No edema and normal native T1 and T2 assessment",
+        "D": "A focal perfusion defect exactly following an epicardial coronary distribution"
       },
       "correctAnswer": "A",
-      "rationale": "Selected patients with legacy devices may undergo MRI under structured protocols at experienced centers with programming, monitoring, and interrogation.",
-      "distractorRationales": {
-        "B": "A nonconditional label is not an absolute prohibition in every circumstance.",
-        "C": "Unmonitored MRI can expose patients to device and rhythm risks.",
-        "D": "Permanent deactivation is not the protocol."
-      },
-      "clinicalPearl": "Coordinate radiology and electrophysiology; device type and lead configuration matter.",
+      "rationale": "Myocarditis commonly produces edema and nonischemic-pattern late gadolinium enhancement, often subepicardial or mid-wall. Ischemic injury more often begins subendocardially and follows a coronary territory.",
+      "distractorRationales": "B: Subendocardial enhancement in a coronary distribution is more characteristic of ischemic injury. C: Normal tissue characterization does not support active myocarditis. D: A territorial perfusion defect suggests epicardial coronary disease.",
+      "clinicalPearl": "Cardiac MRI distinguishes myocarditis from ischemic injury by combining edema assessment with the distribution of late gadolinium enhancement.",
       "references": [
         {
-          "title": "ASE Guidelines and Standards",
-          "url": "https://www.asecho.org/guidelines/",
+          "title": "2024 ACC Expert Consensus Decision Pathway on Myocarditis",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.10.080",
           "year": 2024
         }
       ],
       "clinicalReviewStatus": "draft_needs_independent_clinical_review",
-      "id": "CMC-0741"
+      "id": "CMC-0741",
+      "authoringStatus": "complete_draft"
     },
     {
       "domain": "III. Therapeutic Interventions",
