@@ -7,22 +7,21 @@ const DOMAIN_IDS = Object.freeze({
 });
 
 function parseDistractors(value) {
+  const source = String(value || "");
   const result = [];
-  const pattern = /(?:^|\\s)([A-D]):\\s*/g;
-  const matches = [...String(value || "").matchAll(pattern)];
+  const pattern = /(?:^|\s)([A-D]):\s*/g;
+  const matches = [...source.matchAll(pattern)];
   for (let index = 0; index < matches.length; index++) {
     const start = matches[index].index + matches[index][0].length;
-    const end = index + 1 < matches.length ? matches[index + 1].index : String(value).length;
-    const explanation = String(value).slice(start, end).trim();
-    if (matches[index][1] !== undefined && explanation) {
-      result.push({ optionId: matches[index][1], whyIncorrect: explanation });
-    }
+    const end = index + 1 < matches.length ? matches[index + 1].index : source.length;
+    const explanation = source.slice(start, end).trim();
+    if (explanation) result.push({ optionId: matches[index][1], whyIncorrect: explanation });
   }
   return result;
 }
 
 export function normalizeCmcQuestion(source) {
-  if (!source || !/^CMC-\\d{4}$/.test(source.id || "")) throw new Error("Invalid CMC question ID");
+  if (!source || !/^CMC-\d{4}$/.test(source.id || "")) throw new Error("Invalid CMC question ID");
   if (!Object.hasOwn(DOMAIN_IDS, source.domain)) throw new Error("Unknown CMC blueprint domain: " + source.domain);
   if (!source.options || !["A", "B", "C", "D"].every(key => typeof source.options[key] === "string" && source.options[key].trim())) {
     throw new Error("CMC question " + source.id + " must contain four non-empty options");
