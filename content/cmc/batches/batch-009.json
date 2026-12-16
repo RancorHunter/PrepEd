@@ -1,0 +1,1274 @@
+{
+  "batch": 9,
+  "range": {
+    "start": 401,
+    "end": 450
+  },
+  "total": 50,
+  "blueprintVersion": "AACN CMC Test Plan effective November 19, 2026",
+  "allocation": {
+    "I. Cardiovascular Conditions": 11,
+    "II. Non-Cardiovascular Conditions": 11,
+    "III. Therapeutic Interventions": 22,
+    "IV. Monitoring and Diagnostics": 6
+  },
+  "answerKeyDistribution": {
+    "A": 13,
+    "B": 12,
+    "C": 13,
+    "D": 12
+  },
+  "status": "evidence_based_verified",
+  "questions": [
+    {
+      "id": "CMC-0401",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Spontaneous coronary artery dissection",
+      "stem": "A 36-year-old woman 10 days postpartum develops chest pain and elevated troponin. Angiography shows long, smooth narrowing with an abrupt caliber change and no typical plaque. Which diagnosis is most likely?",
+      "options": {
+        "A": "Spontaneous coronary artery dissection",
+        "B": "Coronary embolism from atrial fibrillation",
+        "C": "Stable calcific coronary atherosclerosis",
+        "D": "Aortic stenosis"
+      },
+      "correctAnswer": "A",
+      "rationale": "SCAD is an important cause of ACS in younger and peripartum women. Intramural hematoma can produce long smooth narrowing. In stable patients with preserved flow, conservative management is often preferred because PCI may extend the dissection.",
+      "distractorRationales": "B: An embolus usually produces an abrupt intraluminal obstruction rather than the characteristic long intramural narrowing. C: Stable plaque is generally irregular or focal and does not fit the postpartum context and angiographic appearance. D: Aortic stenosis does not explain the coronary angiographic lesion.",
+      "clinicalPearl": "Consider SCAD in peripartum ACS; do not reflexively perform PCI when the patient is stable and coronary flow is preserved.",
+      "references": [
+        {
+          "title": "2023 ESC Guidelines for acute coronary syndromes",
+          "url": "https://academic.oup.com/eurheartj/article/44/38/3720/7243210",
+          "year": 2023
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0402",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Vasospastic angina",
+      "stem": "A patient has recurrent early-morning rest chest pain with transient ST elevation during symptoms. Angiography shows no fixed obstructive lesion. Which medication is preferred for prevention?",
+      "options": {
+        "A": "A calcium-channel blocker",
+        "B": "A nonselective beta blocker as sole therapy",
+        "C": "Long-term fibrinolytic therapy",
+        "D": "A loop diuretic"
+      },
+      "correctAnswer": "A",
+      "rationale": "The episodic rest pain and transient ischemic changes suggest coronary vasospasm. Calcium-channel blockers are first-line preventive therapy; short-acting nitrates may relieve episodes.",
+      "distractorRationales": "B: Nonselective beta blockade can aggravate vasospasm in some patients and is not first-line prevention. C: Fibrinolysis is not indicated without an acute thrombotic occlusion. D: Diuresis does not treat coronary smooth-muscle spasm.",
+      "clinicalPearl": "Rest angina with transient ST changes and no fixed lesion suggests vasospasm; calcium-channel blockade is foundational.",
+      "references": [
+        {
+          "title": "2023 AHA/ACC Guideline for Chronic Coronary Disease",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2023.04.003",
+          "year": 2023
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0403",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Congenital long-QT syndrome",
+      "stem": "A 20-year-old has exertional syncope, a family history of sudden unexplained death, and persistent QTc prolongation after medication and electrolyte causes are excluded. Which disorder is most concerning?",
+      "options": {
+        "A": "Congenital long-QT syndrome",
+        "B": "Short-QT syndrome",
+        "C": "Wolff-Parkinson-White syndrome",
+        "D": "Atrial septal defect"
+      },
+      "correctAnswer": "A",
+      "rationale": "Congenital long-QT syndrome is an inherited repolarization disorder associated with torsades and sudden death. Family history, symptoms, and ECG findings warrant inherited-arrhythmia assessment.",
+      "distractorRationales": "B: Short-QT syndrome produces abbreviated, not prolonged, repolarization. C: WPW is characterized by pre-excitation and a short PR/delta wave, not prolonged QT. D: An ASD does not explain persistent QT prolongation and exertional syncope.",
+      "clinicalPearl": "Unexplained syncope plus persistent QT prolongation and family history warrants specialist inherited-arrhythmia evaluation.",
+      "references": [
+        {
+          "title": "2022 ESC Guidelines for the Management of Patients With Ventricular Arrhythmias and Prevention of Sudden Cardiac Death — Long-QT Syndrome",
+          "url": "https://academic.oup.com/eurheartj/article/43/40/3997/6675633",
+          "year": 2022
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0404",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Obstructive hypertrophic cardiomyopathy",
+      "stem": "A patient with HCM has systolic anterior motion and a dynamic LV outflow gradient that increases with Valsalva. Which change can worsen obstruction?",
+      "options": {
+        "A": "Reduced preload from dehydration",
+        "B": "Increased preload from passive leg raise",
+        "C": "Increased systemic vascular resistance",
+        "D": "Slower heart rate with longer filling time"
+      },
+      "correctAnswer": "A",
+      "rationale": "Dynamic LVOT obstruction worsens when preload or afterload falls and contractility or heart rate rises. Dehydration reduces LV filling and can intensify systolic anterior motion.",
+      "distractorRationales": "B: Leg elevation generally increases venous return and may lessen dynamic obstruction. C: Increased afterload often reduces the gradient rather than worsening it. D: A slower rate may improve filling and is not the described aggravating factor.",
+      "clinicalPearl": "In obstructive HCM, avoid abrupt preload reduction and assess drugs or conditions that worsen dynamic obstruction.",
+      "references": [
+        {
+          "title": "2024 AHA/ACC Guideline for Hypertrophic Cardiomyopathy",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001250",
+          "year": 2024
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0405",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Pre-excitation with syncope",
+      "stem": "A patient with a known accessory pathway reports abrupt rapid palpitations followed by syncope. Which feature makes expedited electrophysiology risk assessment particularly important?",
+      "options": {
+        "A": "Syncope temporally associated with rapid palpitations",
+        "B": "Occasional asymptomatic isolated PACs",
+        "C": "Remote uncomplicated reflux",
+        "D": "Resting heart rate of 62/min"
+      },
+      "correctAnswer": "A",
+      "rationale": "Syncope during rapid palpitations raises concern for a hemodynamically significant accessory-pathway tachyarrhythmia, including pre-excited AF. Symptoms warrant expedited specialist evaluation.",
+      "distractorRationales": "B: Asymptomatic isolated PACs alone do not carry the same risk implication. C: Reflux does not suggest a malignant tachyarrhythmia. D: A normal resting rate does not explain or risk-stratify episodic syncope.",
+      "clinicalPearl": "Syncope associated with abrupt palpitations in a patient with pre-excitation is a high-risk symptom.",
+      "references": [
+        {
+          "title": "2023 ACC/AHA/ACCP/HRS Atrial Fibrillation Guideline",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001193",
+          "year": 2023
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0406",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Postpericardiotomy syndrome",
+      "stem": "Two weeks after cardiac surgery, a patient develops fever, pleuritic pain, elevated inflammatory markers, and new small pleural and pericardial effusions. Which diagnosis is most likely?",
+      "options": {
+        "A": "Postpericardiotomy syndrome",
+        "B": "Papillary muscle rupture",
+        "C": "Pulmonary vein stenosis",
+        "D": "Stable angina"
+      },
+      "correctAnswer": "A",
+      "rationale": "Postpericardiotomy syndrome is an inflammatory pleuropericardial process that may arise days to weeks after cardiac surgery. Infection and mechanical complications must also be excluded.",
+      "distractorRationales": "B: Papillary muscle rupture causes acute severe MR and pulmonary edema, not this inflammatory effusion syndrome. C: Pulmonary vein stenosis is not the typical explanation for fever and pleuropericardial inflammation. D: Stable angina does not explain fever, inflammatory markers, or new effusions.",
+      "clinicalPearl": "New pleuropericardial inflammation after cardiac surgery suggests postpericardiotomy syndrome after urgent alternatives are assessed.",
+      "references": [
+        {
+          "title": "2025 ESC Guidelines for the Management of Myocarditis and Pericarditis — Post-Cardiac Injury Syndromes",
+          "url": "https://academic.oup.com/eurheartj/article/46/40/3952/8234483",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0407",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Acute severe aortic regurgitation",
+      "stem": "A patient with acute aortic root pathology develops abrupt pulmonary edema and hypotension with a new early diastolic murmur. Which hemodynamic change occurs in acute severe AR?",
+      "options": {
+        "A": "Rapid elevation of LV end-diastolic pressure",
+        "B": "Years of gradual LV dilation before symptoms",
+        "C": "Isolated elevation of right atrial pressure",
+        "D": "Reduced LV filling pressure"
+      },
+      "correctAnswer": "A",
+      "rationale": "The noncompliant LV receives a sudden regurgitant volume, rapidly raising LV end-diastolic and left atrial pressures and causing pulmonary edema. Emergency valve/aortic assessment is required.",
+      "distractorRationales": "B: Chronic LV dilation is a compensatory feature of longstanding, not abrupt, AR. C: Isolated right atrial pressure elevation does not explain acute pulmonary edema from left-sided regurgitation. D: LV filling pressure rises rather than falls in acute severe AR.",
+      "clinicalPearl": "Acute severe AR is poorly tolerated because the LV has no time to adapt; pulmonary edema and shock are emergencies.",
+      "references": [
+        {
+          "title": "2025 ESC/EACTS Guidelines for the Management of Valvular Heart Disease — Acute Aortic Regurgitation",
+          "url": "https://academic.oup.com/eurheartj/article/46/44/4635/8234488",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0408",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Left atrial myxoma",
+      "stem": "A patient has positional dyspnea, constitutional symptoms, and intermittent syncope. Echo shows a mobile pedunculated mass attached near the fossa ovalis that intermittently prolapses through the mitral valve. What is the diagnosis?",
+      "options": {
+        "A": "Left atrial myxoma",
+        "B": "Left ventricular thrombus",
+        "C": "Aortic valve vegetation",
+        "D": "Pericardial cyst"
+      },
+      "correctAnswer": "A",
+      "rationale": "A left atrial myxoma often arises near the fossa ovalis and can intermittently obstruct mitral inflow, causing positional symptoms, syncope, emboli, or constitutional findings. Surgical assessment is indicated.",
+      "distractorRationales": "B: LV thrombus is usually associated with regional LV dysfunction or aneurysm and is not attached to the atrial septum. C: Aortic vegetation is attached to a valve and does not typically prolapse through the mitral valve. D: A pericardial cyst is extracardiac and does not have this intracavitary behavior.",
+      "clinicalPearl": "A mobile septal-attached left atrial mass with positional obstruction is characteristic of myxoma.",
+      "references": [
+        {
+          "title": "EACVI Recommendations on Imaging of Cardiac Masses",
+          "url": "https://academic.oup.com/ehjcimaging/article/23/2/e1/6445779",
+          "year": 2022
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0409",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Ebstein anomaly",
+      "stem": "A young adult with cyanosis and recurrent SVT has apical displacement of the septal tricuspid leaflet and an atrialized portion of the RV. Which congenital lesion is present?",
+      "options": {
+        "A": "Ebstein anomaly",
+        "B": "Tetralogy of Fallot",
+        "C": "Secundum atrial septal defect",
+        "D": "Coarctation of the aorta"
+      },
+      "correctAnswer": "A",
+      "rationale": "Ebstein anomaly features apical displacement of the tricuspid valve, atrialization of part of the RV, and variable TR. Accessory pathways and atrial arrhythmias are common.",
+      "distractorRationales": "B: Tetralogy has VSD, overriding aorta, RV outflow obstruction, and RV hypertrophy. C: A secundum ASD does not produce the characteristic displaced tricuspid valve and atrialized RV. D: Coarctation causes aortic obstruction and upper/lower extremity pressure differences.",
+      "clinicalPearl": "Apical displacement of the tricuspid valve with an atrialized RV suggests Ebstein anomaly; assess for accessory pathways.",
+      "references": [
+        {
+          "title": "2020 ESC Guidelines for the Management of Adult Congenital Heart Disease — Ebstein Anomaly",
+          "url": "https://academic.oup.com/eurheartj/article/42/6/563/5898606",
+          "year": 2020
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0410",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Cardiac device infection",
+      "stem": "A patient with a pacemaker has persistent Staphylococcus aureus bacteremia, no other source, and pocket tenderness. Which management principle is appropriate if systemic CIED infection is confirmed?",
+      "options": {
+        "A": "Complete device-system removal with pathogen-directed antimicrobial therapy",
+        "B": "A short oral antibiotic course while retaining all hardware",
+        "C": "Generator exchange alone without lead evaluation",
+        "D": "Observation until device malfunction occurs"
+      },
+      "correctAnswer": "A",
+      "rationale": "S. aureus bacteremia in a CIED patient raises concern for lead infection or endocarditis. Confirmed systemic infection generally requires complete system extraction plus targeted antibiotics.",
+      "distractorRationales": "B: Antibiotics alone with retained infected hardware have a high risk of treatment failure or relapse. C: Generator-only exchange leaves potentially infected intravascular leads in place. D: Device electrical function does not determine whether an infected system requires removal.",
+      "clinicalPearl": "Persistent bacteremia with a CIED requires evaluation for lead infection/endocarditis and early extraction-team involvement.",
+      "references": [
+        {
+          "title": "2023 AHA Scientific Statement: Update on Cardiovascular Implantable Electronic Device Infections",
+          "url": "https://doi.org/10.1161/CIR.0000000000001187",
+          "year": 2023
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0411",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Late Kawasaki coronary aneurysm",
+      "stem": "An adult with childhood Kawasaki disease has a large calcified proximal coronary aneurysm with mural thrombus. Which late complication is especially important to assess?",
+      "options": {
+        "A": "Coronary thrombosis or stenosis causing myocardial ischemia",
+        "B": "Pulmonary embolism arising directly from the coronary aneurysm",
+        "C": "Aortic dissection caused directly by the coronary aneurysm",
+        "D": "Isolated sinus-node dysfunction"
+      },
+      "correctAnswer": "A",
+      "rationale": "Persistent Kawasaki-related coronary aneurysms may develop thrombosis, progressive stenosis, calcification, and ischemia. Lifelong specialist follow-up and individualized antithrombotic management may be needed.",
+      "distractorRationales": "B: A coronary aneurysm is in the arterial coronary circulation and does not directly embolize to the pulmonary arteries. C: The coronary aneurysm does not itself cause aortic dissection. D: Sinus-node dysfunction is not the principal late complication of a coronary aneurysm.",
+      "clinicalPearl": "Childhood Kawasaki disease remains relevant in adulthood because coronary aneurysms can cause late thrombosis and ischemia.",
+      "references": [
+        {
+          "title": "AHA Scientific Statement: Diagnosis, Treatment, and Long-Term Management of Kawasaki Disease",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000484",
+          "year": 2017
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0412",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "ARDS prone positioning",
+      "stem": "A patient with severe ARDS remains hypoxemic with PaO2/FiO2 of 82 despite lung-protective ventilation and appropriate PEEP. Which adjunct has evidence for improving outcomes?",
+      "options": {
+        "A": "Prolonged prone positioning sessions",
+        "B": "Routine high tidal-volume ventilation",
+        "C": "Removing PEEP in all cases",
+        "D": "Keeping the patient supine throughout the day"
+      },
+      "correctAnswer": "A",
+      "rationale": "Prolonged prone positioning, commonly at least 12–16 hours daily, improves ventilation-perfusion matching and outcomes in selected severe ARDS patients when combined with lung-protective ventilation.",
+      "distractorRationales": "B: High tidal volumes increase ventilator-induced lung injury. C: Routine PEEP removal can worsen alveolar collapse and oxygenation. D: Remaining supine forfeits a proven adjunct in severe ARDS.",
+      "clinicalPearl": "For severe ARDS, use early prolonged prone positioning when no contraindication exists.",
+      "references": [
+        {
+          "title": "2024 ATS Clinical Practice Guideline: ARDS",
+          "url": "https://www.atsjournals.org/doi/10.1164/rccm.202311-2011ST",
+          "year": 2024
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0413",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "VAP prevention bundle",
+      "stem": "An intubated ICU patient is at risk for ventilator-associated pneumonia. Which routine practice is appropriate in a prevention bundle?",
+      "options": {
+        "A": "Elevate the head of bed when feasible and minimize unnecessary sedation",
+        "B": "Keep the patient fully supine at all times",
+        "C": "Change ventilator circuits every day regardless of condition",
+        "D": "Give systemic antibiotics prophylactically throughout ventilation"
+      },
+      "correctAnswer": "A",
+      "rationale": "VAP prevention includes head-of-bed elevation when feasible, minimizing sedation, daily assessment for ventilator liberation, oral care, and avoiding unnecessary circuit changes.",
+      "distractorRationales": "B: Supine positioning may increase aspiration risk when head elevation is possible. C: Routine daily circuit changes are not recommended and can add unnecessary manipulation. D: Routine systemic antibiotic prophylaxis is not recommended for all ventilated patients.",
+      "clinicalPearl": "Use a prevention bundle and reassess sedation and readiness to liberate from ventilation daily.",
+      "references": [
+        {
+          "title": "SHEA/IDSA/APIC Practice Recommendation: Strategies to Prevent Ventilator-Associated Pneumonia and Events — 2022 Update",
+          "url": "https://www.cambridge.org/core/journals/infection-control-and-hospital-epidemiology/article/strategies-to-prevent-ventilatorassociated-pneumonia-ventilatorassociated-events-and-nonventilator-hospitalacquired-pneumonia-in-acutecare-hospitals-2022-update/A2124BA9B088027AE30BE46C28887084",
+          "year": 2022
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0414",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Acute liver failure",
+      "stem": "A previously healthy patient develops jaundice, INR 2.4, and encephalopathy over several days, with no known cirrhosis. Which syndrome is present?",
+      "options": {
+        "A": "Decompensated chronic cirrhosis by definition",
+        "B": "Acute liver failure",
+        "C": "Isolated cholestasis without hepatic dysfunction",
+        "D": "Uncomplicated viral gastroenteritis"
+      },
+      "correctAnswer": "B",
+      "rationale": "Acute liver failure is acute hepatic injury with coagulopathy and encephalopathy in a patient without preexisting cirrhosis, generally within 26 weeks. Early transplant-center referral is essential.",
+      "distractorRationales": "A: The vignette specifically excludes established cirrhosis and describes acute onset. C: Cholestasis alone does not explain coagulopathy and encephalopathy. D: Gastroenteritis does not account for acute hepatic synthetic failure and encephalopathy.",
+      "clinicalPearl": "Encephalopathy plus coagulopathy without known cirrhosis warrants urgent ICU and transplant-center consultation.",
+      "references": [
+        {
+          "title": "AASLD Practice Guidance: Acute Liver Failure",
+          "url": "https://www.aasld.org/practice-guidelines/acute-liver-failure",
+          "year": 2024
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0415",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Acute variceal hemorrhage",
+      "stem": "A patient with cirrhosis presents with hematemesis and hypotension; variceal bleeding is suspected. Which medication should be started promptly alongside resuscitation and endoscopy planning?",
+      "options": {
+        "A": "A nonselective beta blocker as the only acute treatment",
+        "B": "A vasoactive agent such as octreotide",
+        "C": "A proton-pump inhibitor as the only therapy",
+        "D": "A loop diuretic"
+      },
+      "correctAnswer": "B",
+      "rationale": "Acute variceal hemorrhage management includes early vasoactive therapy, antibiotic prophylaxis, careful resuscitation, and urgent endoscopy. A beta blocker is not the acute hemostatic treatment.",
+      "distractorRationales": "A: Beta blockers are used for prevention, not as sole acute hemorrhage treatment. C: A PPI alone does not address portal-pressure-driven variceal bleeding. D: Diuresis can worsen hypotension and does not achieve hemostasis.",
+      "clinicalPearl": "Start vasoactive therapy and antibiotic prophylaxis early while arranging urgent endoscopic management.",
+      "references": [
+        {
+          "title": "Baveno VII Consensus: Renewing Consensus in Portal Hypertension — Acute Variceal Bleeding",
+          "url": "https://doi.org/10.1016/j.jhep.2021.12.022",
+          "year": 2022
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0416",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Severe acute pancreatitis",
+      "stem": "A patient with acute pancreatitis has persistent organ failure for more than 48 hours. How is the episode classified by the Revised Atlanta Classification?",
+      "options": {
+        "A": "Mild acute pancreatitis",
+        "B": "Severe acute pancreatitis",
+        "C": "Moderately severe acute pancreatitis",
+        "D": "Chronic pancreatitis"
+      },
+      "correctAnswer": "B",
+      "rationale": "Severe acute pancreatitis is defined by persistent organ failure lasting more than 48 hours. Transient organ failure or local/systemic complications without persistent organ failure is moderately severe.",
+      "distractorRationales": "A: Mild pancreatitis has no organ failure or local/systemic complications. C: Moderately severe disease has transient organ failure or complications but not persistent organ failure. D: Chronic pancreatitis is a different long-term disease process.",
+      "clinicalPearl": "Persistent organ failure beyond 48 hours defines severe pancreatitis; lipase magnitude does not define severity.",
+      "references": [
+        {
+          "title": "2024 ACG Guideline: Management of Acute Pancreatitis",
+          "url": "https://journals.lww.com/ajg/fulltext/2024/03000/american_college_of_gastroenterology_guidelines_.14.aspx",
+          "year": 2024
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0417",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Abdominal compartment syndrome",
+      "stem": "After massive resuscitation, a patient develops a tense abdomen, rising airway pressures, oliguria, and hypotension. Bladder pressure is persistently 24 mmHg with new organ dysfunction. What is most likely?",
+      "options": {
+        "A": "Uncomplicated ileus",
+        "B": "Abdominal compartment syndrome",
+        "C": "Stable chronic portal hypertension",
+        "D": "Isolated prerenal azotemia"
+      },
+      "correctAnswer": "B",
+      "rationale": "Abdominal compartment syndrome is sustained intra-abdominal pressure above 20 mmHg with new organ dysfunction. It can impair venous return, renal perfusion, and ventilation and requires urgent multidisciplinary management.",
+      "distractorRationales": "A: Ileus alone does not explain the measured pressure plus multisystem dysfunction. C: Stable portal hypertension does not explain this acute pressure-related organ failure. D: Prerenal azotemia alone cannot account for tense abdomen and increased airway pressures.",
+      "clinicalPearl": "Pressure above 20 mmHg plus new organ dysfunction supports abdominal compartment syndrome; do not dismiss worsening ventilation and oliguria.",
+      "references": [
+        {
+          "title": "World Society of the Abdominal Compartment Syndrome Consensus Guidelines — Intra-Abdominal Hypertension and Abdominal Compartment Syndrome",
+          "url": "https://doi.org/10.1007/s00134-013-2906-z",
+          "year": 2013
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0418",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Electrical injury rhabdomyolysis",
+      "stem": "A patient sustains a high-voltage electrical injury and develops deep muscle pain and dark urine. Which laboratory assessment is particularly important?",
+      "options": {
+        "A": "Isolated serum cholesterol",
+        "B": "Creatine kinase, renal function, and potassium",
+        "C": "Amylase as the only marker",
+        "D": "Bilirubin alone"
+      },
+      "correctAnswer": "B",
+      "rationale": "Electrical injury may cause deep tissue damage and rhabdomyolysis despite limited skin findings. Monitor CK, renal function, potassium, calcium, phosphate, and urine output.",
+      "distractorRationales": "A: Cholesterol does not assess acute muscle breakdown or renal complications. C: Amylase is not a marker of skeletal muscle injury. D: Bilirubin alone does not detect rhabdomyolysis or hyperkalemia.",
+      "clinicalPearl": "Surface burns may underestimate deep electrical injury; evaluate for rhabdomyolysis, dysrhythmias, and renal injury.",
+      "references": [
+        {
+          "title": "2025 AHA Guidelines for CPR and ECC — Adult and Pediatric Special Circumstances: Electrical Injury",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001380",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0419",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Acute compartment syndrome recognition",
+      "stem": "A patient with a tibial fracture has escalating pain despite analgesia, a tense compartment, and marked pain with passive stretch. Distal pulses remain palpable. Which interpretation is correct?",
+      "options": {
+        "A": "Compartment syndrome is excluded by intact pulses",
+        "B": "Acute compartment syndrome remains likely despite palpable pulses",
+        "C": "The findings establish uncomplicated muscle strain",
+        "D": "Chronic venous insufficiency is most likely"
+      },
+      "correctAnswer": "B",
+      "rationale": "Pain out of proportion and pain with passive stretch are early warning signs. Pulses may remain present until late; urgent surgical assessment must not wait for pulselessness.",
+      "distractorRationales": "A: Pulses can persist despite dangerous compartment pressure and do not exclude the diagnosis. C: A fracture with tense swelling and passive-stretch pain is not adequately explained by strain. D: Venous insufficiency causes chronic edema and skin changes, not acute post-fracture compartment findings.",
+      "clinicalPearl": "Preserved distal pulses do not rule out compartment syndrome; escalating pain and pain on passive stretch are red flags.",
+      "references": [
+        {
+          "title": "AAOS Clinical Practice Guideline: Management of Acute Compartment Syndrome",
+          "url": "https://www.aaos.org/quality/quality-programs/acute-compartment-syndrome/",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0420",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Autonomic dysreflexia trigger",
+      "stem": "A patient with chronic T4 spinal cord injury develops severe hypertension, pounding headache, flushing above the lesion, and diaphoresis. Which trigger should be assessed first?",
+      "options": {
+        "A": "Mild hypoglycemia",
+        "B": "Bladder distention or an obstructed urinary catheter",
+        "C": "Chronic stable anemia",
+        "D": "Seasonal allergic rhinitis"
+      },
+      "correctAnswer": "B",
+      "rationale": "Autonomic dysreflexia occurs with lesions at or above T6 and is commonly triggered by bladder distention, catheter obstruction, bowel impaction, or other noxious stimuli below the lesion.",
+      "distractorRationales": "A: Bladder distention is a common immediate trigger and should be checked first. C: Mild hypoglycemia does not produce the characteristic autonomic dysreflexia syndrome. D: Anemia and allergic rhinitis do not explain the abrupt severe hypertension and flushing.",
+      "clinicalPearl": "In autonomic dysreflexia, sit the patient upright and rapidly identify/remove the trigger—often urinary.",
+      "references": [
+        {
+          "title": "Consortium for Spinal Cord Medicine Clinical Practice Guidelines",
+          "url": "https://pva.org/research-resources/publications/clinical-practice-guidelines/",
+          "year": 2024
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0421",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Serotonin syndrome",
+      "stem": "A patient taking an SSRI is prescribed linezolid and develops agitation, diaphoresis, hyperthermia, inducible clonus, and hyperreflexia. Which diagnosis is most likely?",
+      "options": {
+        "A": "Neuroleptic malignant syndrome",
+        "B": "Serotonin syndrome",
+        "C": "Anticholinergic toxicity",
+        "D": "Opioid withdrawal"
+      },
+      "correctAnswer": "B",
+      "rationale": "Serotonin syndrome results from excess serotonergic activity and causes mental-status change, autonomic activation, and neuromuscular hyperactivity, especially clonus and hyperreflexia.",
+      "distractorRationales": "A: NMS more often features lead-pipe rigidity and hyporeflexia after dopamine blockade. C: Anticholinergic toxicity typically causes dry skin, mydriasis, and reduced bowel sounds rather than clonus. D: Opioid withdrawal produces a different autonomic syndrome and does not explain inducible clonus.",
+      "clinicalPearl": "Clonus and hyperreflexia favor serotonin syndrome; review recent serotonergic additions and interactions.",
+      "references": [
+        {
+          "title": "The Hunter Serotonin Toxicity Criteria: Simple and Accurate Diagnostic Decision Rules for Serotonin Toxicity",
+          "url": "https://doi.org/10.1093/qjmed/hcg109",
+          "year": 2003
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0422",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Malignant hyperthermia recognition",
+      "stem": "During general anesthesia, a patient develops rapidly rising end-tidal CO2, generalized rigidity, tachycardia, and hyperthermia. Which diagnosis should be treated immediately?",
+      "options": {
+        "A": "Serotonin syndrome",
+        "B": "Malignant hyperthermia",
+        "C": "Neuroleptic malignant syndrome",
+        "D": "Thyroid storm"
+      },
+      "correctAnswer": "B",
+      "rationale": "Malignant hyperthermia is a life-threatening anesthetic-triggered hypermetabolic crisis. Stop triggering agents, activate the crisis protocol, and administer IV dantrolene without waiting for confirmatory testing.",
+      "distractorRationales": "A: Serotonin syndrome is associated with serotonergic exposure and clonus, not a typical anesthetic-triggered crisis. C: NMS follows dopamine antagonists and generally evolves over a longer period. D: Thyroid storm does not explain the abrupt anesthetic-associated rigidity and hypercapnia.",
+      "clinicalPearl": "Rising ETCO2 with rigidity during anesthesia is an early warning; give dantrolene promptly.",
+      "references": [
+        {
+          "title": "MHAUS: Managing a Malignant Hyperthermia Crisis",
+          "url": "https://www.mhaus.org/healthcare-professionals/managing-a-crisis/",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0423",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Unstable atrial flutter",
+      "stem": "A patient with atrial flutter has a ventricular rate of 150/min, severe hypotension, altered mental status, and shock. What is the immediate rhythm intervention?",
+      "options": {
+        "A": "Adenosine as definitive therapy despite shock",
+        "B": "Immediate synchronized cardioversion",
+        "C": "Unmonitored oral beta blockade",
+        "D": "Unsynchronized defibrillation for every organized tachycardia"
+      },
+      "correctAnswer": "B",
+      "rationale": "Unstable tachyarrhythmia with a pulse requires prompt synchronized cardioversion when synchronization is possible. Sedation may be used if feasible but must not delay treatment.",
+      "distractorRationales": "A: Adenosine may clarify selected rhythms but is not definitive treatment for shock-producing flutter. C: Oral beta blockade is too slow and may worsen hypotension. D: Unsynchronized defibrillation is reserved for VF/pulseless VT or rhythms that cannot be synchronized.",
+      "clinicalPearl": "Instability drives urgent synchronized cardioversion for an organized tachyarrhythmia with a pulse.",
+      "references": [
+        {
+          "title": "2025 AHA Adult Tachycardia With a Pulse Algorithm",
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0424",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Stable regular narrow-complex SVT",
+      "stem": "A stable patient has regular narrow-complex tachycardia persisting after vagal maneuvers, with no pre-excitation or irregularity. Which acute medication is appropriate?",
+      "options": {
+        "A": "Empiric verapamil regardless of ventricular function",
+        "B": "Rapid IV adenosine with ECG monitoring",
+        "C": "Unsynchronized defibrillation",
+        "D": "IV digoxin as the fastest conversion strategy"
+      },
+      "correctAnswer": "B",
+      "rationale": "For stable regular narrow-complex SVT, vagal maneuvers are followed by rapid IV adenosine when appropriate. Continuous ECG monitoring and resuscitation capability are required.",
+      "distractorRationales": "A: Adenosine is the standard next step in this selected rhythm; empiric verapamil is not the preferred universal choice. C: Defibrillation is not indicated for a stable patient with a pulse and regular narrow SVT. D: Digoxin is not a rapid first-line conversion drug for this presentation.",
+      "clinicalPearl": "Confirm regularity and QRS width before adenosine; avoid it in irregular or pre-excited AF.",
+      "references": [
+        {
+          "title": "2025 AHA Adult Tachycardia With a Pulse Algorithm — Regular Narrow-Complex Tachycardia",
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0425",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Pulseless ventricular fibrillation",
+      "stem": "A patient becomes unresponsive and pulseless; the monitor shows ventricular fibrillation. Which rhythm intervention has highest priority?",
+      "options": {
+        "A": "Synchronized cardioversion",
+        "B": "Immediate unsynchronized defibrillation with high-quality CPR",
+        "C": "Atropine as first-line treatment",
+        "D": "Transcutaneous pacing"
+      },
+      "correctAnswer": "B",
+      "rationale": "VF is a shockable arrest rhythm. Immediate unsynchronized defibrillation and high-quality CPR are central; resume compressions promptly after shock.",
+      "distractorRationales": "A: Synchronization is not used for pulseless VF. C: Atropine is not a treatment for VF. D: Pacing does not terminate ventricular fibrillation.",
+      "clinicalPearl": "VF and pulseless VT require unsynchronized defibrillation; do not delay shock for medication or vascular access.",
+      "references": [
+        {
+          "title": "2025 AHA Adult Cardiac Arrest Algorithm — VF/pVT",
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0426",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Stable monomorphic ventricular tachycardia",
+      "stem": "A patient has regular monomorphic wide-complex tachycardia at 160/min, a pulse, preserved pressure, and no shock signs. Which approach is appropriate?",
+      "options": {
+        "A": "Treat as sinus tachycardia and discharge",
+        "B": "Give verapamil empirically before clarifying the rhythm",
+        "C": "Continuous monitoring, expert support, and a protocol-based antiarrhythmic strategy",
+        "D": "Immediate unsynchronized defibrillation in every stable patient"
+      },
+      "correctAnswer": "C",
+      "rationale": "Stable monomorphic VT requires monitored expert management and an appropriate antiarrhythmic such as procainamide or amiodarone according to context. If instability develops, synchronized cardioversion is indicated.",
+      "distractorRationales": "A: Discharge is unsafe because sustained VT can deteriorate rapidly. B: Verapamil can cause severe deterioration in undifferentiated wide-complex tachycardia. D: Unsynchronized defibrillation is not the default for a stable patient with a pulse.",
+      "clinicalPearl": "A stable pulse-bearing monomorphic VT is not managed like VF; monitor closely and prepare to cardiovert if unstable.",
+      "references": [
+        {
+          "title": "2025 AHA Adult Tachycardia With a Pulse Algorithm — Stable Wide-Complex Tachycardia",
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0427",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "IABP timing",
+      "stem": "An IABP arterial waveform shows balloon inflation beginning before aortic valve closure. Which timing adjustment is appropriate?",
+      "options": {
+        "A": "Inflate during peak systolic ejection",
+        "B": "Disable waveform monitoring",
+        "C": "Inflate at the dicrotic notch and deflate before the next systole",
+        "D": "Leave timing unchanged because it has no hemodynamic effect"
+      },
+      "correctAnswer": "C",
+      "rationale": "IABP inflation should occur at the dicrotic notch after aortic valve closure to augment diastolic coronary perfusion; deflation before systole reduces afterload.",
+      "distractorRationales": "A: This describes premature inflation, which can increase LV afterload. B: Inflation during systolic ejection impedes forward flow. D: Timing errors can reduce support or increase myocardial workload.",
+      "clinicalPearl": "IABP support depends on correct timing: inflate in diastole and deflate before systole.",
+      "references": [
+        {
+          "title": "SCAI Expert Consensus Statement on the Management of Patients With Cardiogenic Shock and Temporary Mechanical Circulatory Support — Intra-Aortic Balloon Pump Timing",
+          "url": "https://www.jscai.org/article/S2772-9303(22)00012-7/fulltext",
+          "year": 2022
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0428",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "LVAD low-flow alarm",
+      "stem": "A continuous-flow LVAD patient develops a low-flow alarm, dizziness, and hypotension. What is the best initial response?",
+      "options": {
+        "A": "Disconnect the controller immediately",
+        "B": "Give a large fluid bolus without assessing RV function",
+        "C": "Assess perfusion, volume status, rhythm, device parameters, and contact the LVAD team",
+        "D": "Silence the alarm and defer evaluation"
+      },
+      "correctAnswer": "C",
+      "rationale": "Low-flow alarms may reflect hypovolemia, RV failure, arrhythmia, tamponade, obstruction, or device malfunction. Assess the patient and device systematically with the LVAD team.",
+      "distractorRationales": "A: Controller disconnection can be catastrophic and is not a routine response. B: Blind fluid administration may worsen RV failure or congestion. D: Ignoring a symptomatic low-flow alarm risks deterioration.",
+      "clinicalPearl": "A low-flow alarm is a prompt to assess patient physiology and device function, not a diagnosis.",
+      "references": [
+        {
+          "title": "AHA Scientific Statement: Device Management and Complications in Patients With Durable Mechanical Circulatory Support",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001057",
+          "year": 2021
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0429",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Inhaled nitric oxide withdrawal",
+      "stem": "A patient with pulmonary hypertension and RV failure improves on inhaled nitric oxide. The team plans discontinuation. Which precaution is important?",
+      "options": {
+        "A": "Stop abruptly because rebound does not occur",
+        "B": "Automatically replace it with a systemic vasodilator",
+        "C": "Wean gradually while monitoring for rebound pulmonary hypertension",
+        "D": "Stop hemodynamic monitoring before withdrawal"
+      },
+      "correctAnswer": "C",
+      "rationale": "Abrupt nitric oxide withdrawal can cause rebound pulmonary vasoconstriction, pulmonary hypertension, and RV failure. Gradual weaning with close monitoring is appropriate.",
+      "distractorRationales": "A: Abrupt withdrawal can precipitate rebound pulmonary hypertension. B: Systemic vasodilators are not an automatic substitute and may worsen systemic pressure. D: Monitoring is particularly important during withdrawal.",
+      "clinicalPearl": "Taper inhaled nitric oxide and watch for rebound hypoxemia or RV compromise.",
+      "references": [
+        {
+          "title": "2022 ESC/ERS Guidelines for the Diagnosis and Treatment of Pulmonary Hypertension — Inhaled Vasodilator Withdrawal",
+          "url": "https://academic.oup.com/eurheartj/article/43/38/3618/6673929",
+          "year": 2022
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0430",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Citrate CRRT monitoring",
+      "stem": "A patient receives regional citrate anticoagulation during CRRT. Which measurement must be followed closely to guide calcium replacement and detect complications?",
+      "options": {
+        "A": "LDL cholesterol",
+        "B": "Hemoglobin A1c",
+        "C": "Systemic ionized calcium",
+        "D": "Serum amylase"
+      },
+      "correctAnswer": "C",
+      "rationale": "Citrate chelates calcium in the extracorporeal circuit. Systemic ionized calcium requires monitoring and replacement; total-to-ionized calcium ratio and acid-base trends can help identify citrate accumulation.",
+      "distractorRationales": "A: Cholesterol is unrelated to citrate anticoagulation safety. B: A1c does not guide acute calcium replacement. D: Amylase does not assess citrate accumulation or calcium status.",
+      "clinicalPearl": "With citrate CRRT, monitor systemic and postfilter ionized calcium and assess acid-base status.",
+      "references": [
+        {
+          "title": "KDIGO Clinical Practice Guideline for Acute Kidney Injury — Regional Citrate Anticoagulation During CRRT",
+          "url": "https://kdigo.org/guidelines/acute-kidney-injury/",
+          "year": 2012
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0431",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Acute hemolytic transfusion reaction",
+      "stem": "During red-cell transfusion, a patient develops fever, flank pain, hypotension, and dark urine. What is the first action?",
+      "options": {
+        "A": "Slow the transfusion and observe",
+        "B": "Administer another unit immediately",
+        "C": "Stop the transfusion and maintain IV access with normal saline using new tubing",
+        "D": "Discard the blood bag before notifying the blood bank"
+      },
+      "correctAnswer": "C",
+      "rationale": "Stop the product immediately, keep access open with saline using new tubing, verify identification, and notify the transfusion service. Send appropriate samples and manage shock, DIC, and renal injury.",
+      "distractorRationales": "A: Continuing at a slower rate exposes the patient to more incompatible product. B: Another unit must not be started before the reaction is investigated. D: The blood bag and tubing are needed for transfusion-service investigation.",
+      "clinicalPearl": "For a suspected serious transfusion reaction, stop the product first and notify the blood bank promptly.",
+      "references": [
+        {
+          "title": "AABB Standards and Guidance for Investigation of Suspected Acute Hemolytic Transfusion Reactions",
+          "url": "https://www.aabb.org/standards-accreditation/standards",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0432",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Life-threatening apixaban bleeding",
+      "stem": "A patient taking apixaban has life-threatening bleeding. A specific reversal agent is unavailable. Which nonspecific reversal strategy may be considered under institutional protocol?",
+      "options": {
+        "A": "Vitamin K alone",
+        "B": "Protamine as a specific apixaban antidote",
+        "C": "Four-factor prothrombin complex concentrate after individualized risk assessment",
+        "D": "Idarucizumab"
+      },
+      "correctAnswer": "C",
+      "rationale": "When a specific factor Xa reversal agent is unavailable or unsuitable, 4F-PCC may be considered for life-threatening bleeding under protocol after weighing thrombotic risk. Supportive care and source control remain essential.",
+      "distractorRationales": "A: Vitamin K reverses warfarin, not apixaban. B: Protamine reverses heparin, not factor Xa inhibitors. D: Idarucizumab specifically reverses dabigatran.",
+      "clinicalPearl": "Identify the anticoagulant and local availability; PCC is a nonspecific option in selected severe factor Xa inhibitor bleeding.",
+      "references": [
+        {
+          "title": "2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2020.04.053",
+          "year": 2020
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0433",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "IV-to-subcutaneous insulin transition",
+      "stem": "A patient with DKA has resolution of ketoacidosis and is ready for subcutaneous basal-bolus insulin. What is an important transition principle?",
+      "options": {
+        "A": "Stop IV insulin and wait several hours before basal insulin",
+        "B": "Use correction insulin alone indefinitely",
+        "C": "Give basal insulin with an appropriate overlap before stopping IV insulin",
+        "D": "Stop glucose monitoring when the anion gap closes"
+      },
+      "correctAnswer": "C",
+      "rationale": "When transitioning from IV to subcutaneous insulin after DKA resolution, administer basal insulin with an overlap of at least 1–2 hours before stopping the IV infusion to prevent rebound hyperglycemia or recurrent ketosis. Confirm resolution using clinical status, ketones, and acid-base criteria; tailor the subcutaneous dose to prior regimen, weight, nutrition, and hypoglycemia risk.",
+      "distractorRationales": "A: An insulin-free interval risks rebound ketosis and hyperglycemia. B: Correction-only insulin does not provide basal coverage after DKA resolution. D: Glucose and electrolytes still require monitoring during transition.",
+      "clinicalPearl": "Give basal insulin before stopping the IV infusion; maintain at least 1–2 hours of overlap.",
+      "references": [
+        {
+          "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report",
+          "url": "https://diabetesjournals.org/care/article/47/8/1257/156811/Hyperglycemic-Crises-in-Adults-With-Diabetes-A",
+          "year": 2024
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0434",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Refractory status epilepticus",
+      "stem": "A patient continues electroclinical seizures despite adequate benzodiazepine and an appropriately dosed second-line antiseizure medication. What is the next level of care?",
+      "options": {
+        "A": "Discharge once visible convulsions pause",
+        "B": "Oral medication only without monitoring",
+        "C": "ICU management with continuous EEG and consideration of anesthetic infusion",
+        "D": "Routine antipsychotic therapy"
+      },
+      "correctAnswer": "C",
+      "rationale": "Refractory status epilepticus requires ICU-level care, airway/hemodynamic support as needed, continuous EEG, and often anesthetic antiseizure infusion under specialist guidance.",
+      "distractorRationales": "A: Ongoing electroclinical seizures require escalation, not discharge. B: Oral-only therapy is inadequate for refractory status and cannot provide required monitoring. D: Antipsychotics do not terminate status epilepticus.",
+      "clinicalPearl": "Visible convulsions may stop while electrographic seizures persist; use continuous EEG in refractory status.",
+      "references": [
+        {
+          "title": "Neurocritical Care Society Status Epilepticus Guidelines",
+          "url": "https://neurocriticalcare.org/Portals/0/Docs/Resources/Status%20Epilepticus%20Guidelines.pdf",
+          "year": 2012
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0435",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "ARDS lung-protective ventilation",
+      "stem": "A patient with ARDS is mechanically ventilated. Which tidal-volume strategy is generally recommended to reduce ventilator-induced lung injury?",
+      "options": {
+        "A": "10–12 mL/kg actual body weight routinely",
+        "B": "Calculate tidal volume from actual body weight alone",
+        "C": "About 6 mL/kg predicted body weight with plateau-pressure limitation",
+        "D": "Maximize tidal volume to normalize PaCO2"
+      },
+      "correctAnswer": "C",
+      "rationale": "Lung-protective ventilation commonly starts near 6 mL/kg predicted body weight and limits plateau pressure, generally to 30 cm H2O or less, with individual adjustment.",
+      "distractorRationales": "A: High tidal volumes increase ventilator-induced lung injury. B: Actual body weight overestimates lung size, especially in obesity. D: Normalizing PaCO2 at the expense of lung protection is not the goal.",
+      "clinicalPearl": "Use predicted—not actual—body weight for tidal-volume calculation and monitor plateau pressure.",
+      "references": [
+        {
+          "title": "2024 ATS Clinical Practice Guideline: ARDS",
+          "url": "https://www.atsjournals.org/doi/10.1164/rccm.202311-2011ST",
+          "year": 2024
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0436",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Variceal bleed antibiotic prophylaxis",
+      "stem": "A patient with cirrhosis is admitted with acute suspected variceal hemorrhage. Which adjunct reduces infectious complications and improves outcomes?",
+      "options": {
+        "A": "Several weeks of broad-spectrum antibiotics for every patient",
+        "B": "No antibiotics unless blood cultures are positive",
+        "C": "Short-course prophylactic antibiotics such as ceftriaxone when indicated",
+        "D": "Universal antifungal prophylaxis"
+      },
+      "correctAnswer": "C",
+      "rationale": "Antibiotic prophylaxis is standard in acute variceal hemorrhage because infection is common and worsens outcomes. Select agent and duration according to guideline and local resistance patterns.",
+      "distractorRationales": "A: Prolonged broad-spectrum therapy is not routine and increases harms. B: Waiting for positive cultures misses the preventive indication. D: Routine antifungal prophylaxis is not recommended.",
+      "clinicalPearl": "Do not overlook early antibiotic prophylaxis in cirrhotic patients with acute GI bleeding.",
+      "references": [
+        {
+          "title": "Baveno VII Consensus: Renewing Consensus in Portal Hypertension — Antibiotic Prophylaxis in Acute Variceal Bleeding",
+          "url": "https://doi.org/10.1016/j.jhep.2021.12.022",
+          "year": 2022
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0437",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Acute pancreatitis fluid strategy",
+      "stem": "A patient with acute pancreatitis is receiving IV crystalloid. Which approach is most appropriate?",
+      "options": {
+        "A": "Large fixed-volume boluses regardless of cardiac or renal status",
+        "B": "Avoid all IV fluids for 48 hours",
+        "C": "Moderately aggressive, goal-directed fluids with frequent reassessment",
+        "D": "Use hydroxyethyl starch as preferred resuscitation fluid"
+      },
+      "correctAnswer": "C",
+      "rationale": "Early isotonic crystalloid is appropriate, but therapy must be individualized and reassessed using hemodynamics, BUN, hematocrit, urine output, and signs of overload. Excessive fluids can harm.",
+      "distractorRationales": "A: Fixed large boluses can cause fluid overload, especially with cardiac or renal disease. B: Withholding all fluid can worsen hypovolemia and organ perfusion. D: Hydroxyethyl starch is not preferred and carries safety concerns.",
+      "clinicalPearl": "Resuscitate with reassessment rather than unlimited fixed-volume fluids; watch for pulmonary and systemic overload.",
+      "references": [
+        {
+          "title": "2024 ACG Guideline: Management of Acute Pancreatitis",
+          "url": "https://journals.lww.com/ajg/fulltext/2024/03000/american_college_of_gastroenterology_guidelines_.14.aspx",
+          "year": 2024
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0438",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Malignant hyperthermia treatment",
+      "stem": "Malignant hyperthermia is suspected during anesthesia. After stopping triggering agents and giving dantrolene, which supportive measure is appropriate?",
+      "options": {
+        "A": "Give a calcium-channel blocker with dantrolene",
+        "B": "Continue volatile anesthetic at lower concentration",
+        "C": "Active cooling for significant hyperthermia and treatment of hyperkalemia/acidosis",
+        "D": "Wait for genetic confirmation before treatment"
+      },
+      "correctAnswer": "C",
+      "rationale": "Management includes dantrolene, trigger cessation, high-flow oxygen, cooling when indicated, and treatment of hyperkalemia, acidosis, dysrhythmias, and myoglobinuria. Calcium-channel blockers should be avoided with dantrolene.",
+      "distractorRationales": "A: Combining a calcium-channel blocker with dantrolene can cause severe hyperkalemia and cardiovascular collapse; avoid this combination. B: Continuing the volatile anesthetic maintains the trigger and allows the hypermetabolic crisis to progress. D: Malignant hyperthermia is a clinical emergency; treatment must not wait for genetic confirmation.",
+      "clinicalPearl": "Treat malignant hyperthermia clinically; do not await testing, and avoid calcium-channel blockers with dantrolene.",
+      "references": [
+        {
+          "title": "MHAUS: Managing a Malignant Hyperthermia Crisis",
+          "url": "https://www.mhaus.org/healthcare-professionals/managing-a-crisis/",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0439",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Autonomic dysreflexia acute response",
+      "stem": "A patient with T4 SCI has BP 218/112 mmHg and a kinked urinary catheter. After sitting upright and loosening clothing, what should be done next?",
+      "options": {
+        "A": "Place supine and elevate legs",
+        "B": "Give a large fluid bolus",
+        "C": "Ignore the catheter because hypertension is neurologic",
+        "D": "Relieve urinary obstruction and reassess BP frequently"
+      },
+      "correctAnswer": "D",
+      "rationale": "Bladder distention is a common trigger. Correct the obstruction promptly and monitor BP; if severe hypertension persists, use a rapid-onset short-duration agent per protocol while continuing trigger evaluation.",
+      "distractorRationales": "A: Placing the patient supine and elevating the legs can worsen autonomic dysreflexia; keep the patient upright while identifying and removing the trigger. B: A large fluid bolus does not relieve the autonomic trigger and may worsen hypertension or volume status. C: The kinked urinary catheter is a likely cause of bladder distention and must be corrected promptly.",
+      "clinicalPearl": "Remove the trigger—often urinary—while keeping the patient upright and monitoring BP.",
+      "references": [
+        {
+          "title": "Consortium for Spinal Cord Medicine Clinical Practice Guidelines",
+          "url": "https://pva.org/research-resources/publications/clinical-practice-guidelines/",
+          "year": 2024
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0440",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Acute compartment syndrome definitive care",
+      "stem": "A patient has progressive neurologic symptoms and tense compartments after fracture, with a clinical diagnosis of acute compartment syndrome. What definitive intervention is required?",
+      "options": {
+        "A": "Elevation well above heart level and observation alone",
+        "B": "Tight circumferential compression",
+        "C": "Wait until distal pulses disappear",
+        "D": "Urgent surgical fasciotomy"
+      },
+      "correctAnswer": "D",
+      "rationale": "Acute compartment syndrome with threatened tissue perfusion requires urgent surgical evaluation and fasciotomy. Remove constrictive dressings and keep the limb near heart level while arranging definitive care.",
+      "distractorRationales": "A: Elevating the limb well above heart level can reduce perfusion pressure; observation alone risks irreversible muscle and nerve injury. B: Tight circumferential compression increases compartment pressure and worsens ischemia. C: Waiting for distal pulses to disappear is dangerous because pulses may remain palpable until late.",
+      "clinicalPearl": "Do not wait for pulselessness; acute compartment syndrome is a time-critical surgical emergency.",
+      "references": [
+        {
+          "title": "AAOS Clinical Practice Guideline: Management of Acute Compartment Syndrome",
+          "url": "https://www.aaos.org/quality/quality-programs/acute-compartment-syndrome/",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0441",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Acute liver failure neuroprotection",
+      "stem": "A patient with acute liver failure develops worsening encephalopathy and concern for intracranial hypertension. Which management principle is appropriate?",
+      "options": {
+        "A": "Routine hypotonic fluids",
+        "B": "Induce hypercapnia to increase cerebral blood flow",
+        "C": "Delay transfer until INR normalizes",
+        "D": "Urgent ICU/transplant-center management and prevention of secondary brain injury"
+      },
+      "correctAnswer": "D",
+      "rationale": "Advanced encephalopathy in acute liver failure carries risk of cerebral edema. Early transplant-center care and avoidance of hypoxemia, hypotension, fever, and major sodium disturbances are essential; ICP therapies are specialist-directed.",
+      "distractorRationales": "A: Hypotonic fluids can worsen cerebral edema. B: Hypercapnia increases cerebral blood volume and may worsen intracranial pressure. C: Transfer should not be delayed for INR normalization.",
+      "clinicalPearl": "Early transplant-center referral is critical; avoid secondary brain injury from hypotension, hypoxemia, and fever.",
+      "references": [
+        {
+          "title": "AASLD Practice Guidance: Acute Liver Failure",
+          "url": "https://www.aasld.org/practice-guidelines/acute-liver-failure",
+          "year": 2024
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0442",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "PE-related cardiac arrest",
+      "stem": "A patient has cardiac arrest with strong clinical suspicion for massive PE and no identified major contraindication to fibrinolysis. Which treatment may be considered during resuscitation?",
+      "options": {
+        "A": "Routine adenosine",
+        "B": "Immediate beta blockade",
+        "C": "Withhold cause-directed therapy until after ROSC",
+        "D": "Systemic fibrinolysis as PE-directed treatment during CPR"
+      },
+      "correctAnswer": "D",
+      "rationale": "For cardiac arrest with suspected or confirmed PE, systemic fibrinolysis may be considered during resuscitation; prolonged CPR after administration may be appropriate according to protocol.",
+      "distractorRationales": "A: Adenosine does not treat PE-related obstructive arrest. B: Beta blockade can worsen hemodynamics in obstructive shock. C: Waiting until ROSC may forfeit the opportunity to treat the reversible cause.",
+      "clinicalPearl": "When PE is the likely reversible cause of arrest, consider cause-directed therapy during CPR.",
+      "references": [
+        {
+          "title": "2025 AHA Guidelines for CPR and ECC",
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0443",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Electrical injury ventricular fibrillation",
+      "stem": "A patient with high-voltage electrical injury develops ventricular fibrillation. Which intervention is indicated?",
+      "options": {
+        "A": "Synchronized cardioversion",
+        "B": "Observation because electrical dysrhythmias resolve spontaneously",
+        "C": "Prophylactic oral beta blocker",
+        "D": "Immediate unsynchronized defibrillation and standard cardiac-arrest care"
+      },
+      "correctAnswer": "D",
+      "rationale": "VF after electrical injury is treated with immediate unsynchronized defibrillation and standard ACLS. After stabilization, evaluate for burns, trauma, rhabdomyolysis, and electrolyte abnormalities.",
+      "distractorRationales": "A: Synchronization is not used for VF. B: VF is immediately life-threatening and cannot be observed. C: Oral beta blockade does not terminate VF.",
+      "clinicalPearl": "Treat the arrest rhythm according to ACLS while assessing for deep tissue injury and associated trauma.",
+      "references": [
+        {
+          "title": "2025 AHA Guidelines for CPR and ECC",
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0444",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Refractory severe ARDS rescue",
+      "stem": "A patient with severe ARDS remains profoundly hypoxemic despite lung-protective ventilation and prone positioning. Which rescue strategy may be considered at an experienced center?",
+      "options": {
+        "A": "Routine escalation to very high tidal volumes",
+        "B": "Discontinue PEEP in every case",
+        "C": "Prophylactic systemic thrombolysis",
+        "D": "Evaluation for venovenous ECMO in a carefully selected patient"
+      },
+      "correctAnswer": "D",
+      "rationale": "VV-ECMO may be considered for selected patients with severe, potentially reversible respiratory failure refractory to optimized conventional care, in an experienced center.",
+      "distractorRationales": "A: High tidal volumes increase lung injury and are not a rescue strategy. B: Routine PEEP withdrawal can worsen alveolar collapse. C: Thrombolysis is not a routine ARDS rescue treatment.",
+      "clinicalPearl": "Consider VV-ECMO only after optimized conventional management and multidisciplinary selection.",
+      "references": [
+        {
+          "title": "2024 ATS Clinical Practice Guideline: ARDS",
+          "url": "https://www.atsjournals.org/doi/10.1164/rccm.202311-2011ST",
+          "year": 2024
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0445",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "Arterial line overdamping",
+      "stem": "An arterial-line waveform has a blunted upstroke, narrow pulse pressure, and absent dicrotic notch; the square-wave test shows slow oscillation. What is the likely problem?",
+      "options": {
+        "A": "An underdamped monitoring system",
+        "B": "A normal waveform with increased stroke volume",
+        "C": "A transducer positioned correctly with no artifact",
+        "D": "An overdamped monitoring system"
+      },
+      "correctAnswer": "D",
+      "rationale": "Overdamping attenuates waveform amplitude and can underestimate systolic while overestimating diastolic pressure. Air, clot, compliant tubing, or catheter problems may be responsible.",
+      "distractorRationales": "A: Underdamping produces exaggerated oscillations and overshoot, not blunting. B: The waveform is abnormal and the fast-flush response supports damping. C: Correct transducer position does not explain a slow-oscillating overdamped system.",
+      "clinicalPearl": "A damped waveform distorts pressure values; troubleshoot the system before acting on the numbers.",
+      "references": [
+        {
+          "title": "Arterial Lines — StatPearls: Waveform Damping and Dynamic Response Assessment",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK499989/",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0446",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "ETCO2 rise during CPR",
+      "stem": "During CPR, ETCO2 suddenly rises and remains elevated without a ventilation change. What should the team assess?",
+      "options": {
+        "A": "Worsening pulmonary perfusion in every case",
+        "B": "Confirmed esophageal intubation",
+        "C": "Need to stop compressions without assessment",
+        "D": "Possible return of spontaneous circulation"
+      },
+      "correctAnswer": "D",
+      "rationale": "A sudden sustained ETCO2 rise during CPR may indicate improved pulmonary blood flow from ROSC. Confirm with rhythm and pulse assessment at an appropriate pause; ETCO2 alone is not definitive.",
+      "distractorRationales": "A: A sustained rise generally suggests improved, not worsening, pulmonary blood flow. B: Esophageal intubation usually produces persistently low ETCO2. C: Do not stop compressions solely on ETCO2; confirm ROSC appropriately.",
+      "clinicalPearl": "A sudden ETCO2 rise can be an early ROSC clue; confirm clinically without unnecessary compression interruption.",
+      "references": [
+        {
+          "title": "2025 AHA Guidelines for CPR and ECC",
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0447",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "Cerebral perfusion pressure calculation",
+      "stem": "A neurocritical-care patient has ICP 24 mmHg and MAP 82 mmHg. What is the cerebral perfusion pressure?",
+      "options": {
+        "A": "106 mmHg",
+        "B": "24 mmHg",
+        "C": "82 mmHg",
+        "D": "58 mmHg"
+      },
+      "correctAnswer": "D",
+      "rationale": "CPP equals MAP minus ICP: 82 − 24 = 58 mmHg. Treatment targets depend on the underlying neurologic injury and specialist protocol.",
+      "distractorRationales": "A: 106 is the sum of MAP and ICP, not the CPP formula. B: 24 is the ICP value, not cerebral perfusion pressure. C: 82 is the MAP; intracranial pressure must be subtracted.",
+      "clinicalPearl": "CPP is calculated as MAP minus ICP; interpret the result in clinical context.",
+      "references": [
+        {
+          "title": "Brain Trauma Foundation Guidelines for the Management of Severe Traumatic Brain Injury, Fourth Edition — Cerebral Perfusion Pressure",
+          "url": "https://braintrauma.org/coma/guidelines/severe-tbi-4th-edition",
+          "year": 2016
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0448",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "Nonconvulsive seizure detection",
+      "stem": "A comatose patient remains unresponsive after convulsive status epilepticus appears to stop. Which test best detects ongoing nonconvulsive seizures?",
+      "options": {
+        "A": "Routine chest radiography",
+        "B": "Daily troponin measurement",
+        "C": "A single bedside glucose measurement",
+        "D": "Continuous electroencephalography"
+      },
+      "correctAnswer": "D",
+      "rationale": "Persistent altered consciousness after convulsive status may reflect ongoing nonconvulsive seizures. Continuous EEG detects electrographic activity and guides treatment.",
+      "distractorRationales": "A: Chest radiography does not detect cerebral electrical seizures. B: Troponin does not assess ongoing seizure activity. C: A glucose check is important but cannot diagnose nonconvulsive status.",
+      "clinicalPearl": "Cessation of visible convulsions does not prove seizure termination; use EEG if consciousness fails to recover.",
+      "references": [
+        {
+          "title": "Neurocritical Care Society Status Epilepticus Guidelines",
+          "url": "https://neurocriticalcare.org/Portals/0/Docs/Resources/Status%20Epilepticus%20Guidelines.pdf",
+          "year": 2012
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0449",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "Lactate trend in septic shock",
+      "stem": "A patient with septic shock has lactate 5.2 mmol/L, falling to 2.8 after treatment, with improved capillary refill and blood pressure. How should this trend be interpreted?",
+      "options": {
+        "A": "Proof that all tissue hypoxia has resolved",
+        "B": "An indication to give fluids until lactate is zero regardless of congestion",
+        "C": "Evidence that sepsis has been excluded",
+        "D": "As supportive evidence of improving perfusion, interpreted with the full clinical picture"
+      },
+      "correctAnswer": "D",
+      "rationale": "A falling lactate may support improvement in perfusion and metabolic stress, but production and clearance are multifactorial. Interpret it with hemodynamics, perfusion, and fluid tolerance.",
+      "distractorRationales": "A: Lactate normalization does not prove all tissue hypoxia has resolved. B: Chasing zero with indiscriminate fluids can cause harm, particularly with congestion. C: The initial syndrome and response do not exclude sepsis.",
+      "clinicalPearl": "Trend lactate alongside perfusion and fluid tolerance; do not use it as a stand-alone target.",
+      "references": [
+        {
+          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+          "url": "https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
+          "year": 2026
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    },
+    {
+      "id": "CMC-0450",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "Low mixed venous oxygen saturation",
+      "stem": "A patient in cardiogenic shock has low SvO2 despite adequate arterial oxygenation and hemoglobin. Which problem should be considered?",
+      "options": {
+        "A": "Excessive cardiac output with reduced extraction",
+        "B": "Isolated hyperventilation without perfusion consequence",
+        "C": "Falsely elevated wedge pressure",
+        "D": "Reduced cardiac output causing inadequate systemic oxygen delivery"
+      },
+      "correctAnswer": "D",
+      "rationale": "SvO2 reflects the balance of oxygen delivery and consumption. With adequate oxygenation and hemoglobin, a low value may indicate reduced cardiac output or increased oxygen consumption and must be integrated with other hemodynamics.",
+      "distractorRationales": "A: High output would generally increase venous saturation if other factors are stable. B: Hyperventilation alone does not explain low systemic venous oxygen saturation in this context. C: Wedge pressure is a separate measurement and does not explain the low SvO2.",
+      "clinicalPearl": "Low SvO2 signals a supply-demand imbalance; integrate with cardiac index, filling pressures, and clinical findings.",
+      "references": [
+        {
+          "title": "2025 ACC Expert Consensus Statement on the Evaluation and Management of Cardiogenic Shock",
+          "url": "https://www.jacc.org/guidelines/doi/10.1016/j.jacc.2025.02.018",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "needs_revision"
+    }
+  ]
+}

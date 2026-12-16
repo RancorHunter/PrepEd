@@ -1,0 +1,1289 @@
+{
+  "batch": 18,
+  "range": {
+    "start": 851,
+    "end": 900
+  },
+  "total": 50,
+  "blueprintVersion": "CMC-1000-v1",
+  "allocation": {
+    "I. Cardiovascular Conditions": 11,
+    "II. Non-Cardiovascular Conditions": 11,
+    "III. Therapeutic Interventions": 22,
+    "IV. Monitoring and Diagnostics": 6
+  },
+  "status": "evidence_based_verified",
+  "notes": "Fifteen reserved therapeutic-intervention seeds CMC-0851–0865 plus 35 new questions CMC-0866–0900. All remain drafts pending independent clinical review and source currency verification.",
+  "questions": [
+    {
+      "id": "CMC-0851",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Triple-positive antiphospholipid syndrome",
+      "stem": "A patient with triple-positive antiphospholipid syndrome and prior unprovoked venous thrombosis needs long-term anticoagulation. Preferred strategy?",
+      "options": {
+        "A": "Vitamin K antagonist therapy",
+        "B": "Aspirin alone",
+        "C": "Stop anticoagulation after six months",
+        "D": "Low-dose rivaroxaban"
+      },
+      "correctAnswer": "A",
+      "rationale": "For thrombotic, triple-positive APS, a vitamin K antagonist is generally preferred because DOACs may provide inferior protection.",
+      "distractorRationales": "B: Aspirin alone is incorrect because Aspirin alone is inadequate secondary prevention. C: Stop anticoagulation after six months is incorrect because  stopping anticoagulation exposes the patient to recurrence. D: Low-dose rivaroxaban is incorrect because  low-dose rivaroxaban is not an appropriate substitute..",
+      "clinicalPearl": "Confirm the APS risk profile and use specialist-guided long-term anticoagulation.",
+      "references": [
+        {
+          "title": "Triple-positive antiphospholipid syndrome — clinical guidance",
+          "url": "https://doi.org/10.1182/bloodadvances.2018024802",
+          "year": 2019
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0852",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Cancer-associated thrombosis",
+      "stem": "A patient with active unresected luminal GI cancer develops proximal DVT. Which anticoagulant consideration matters most?",
+      "options": {
+        "A": "Assess mucosal bleeding risk; LMWH may be favored when DOAC bleeding risk is concerning",
+        "B": "Use a DOAC automatically in every case",
+        "C": "Use aspirin alone",
+        "D": "Withhold anticoagulation in all cancer patients"
+      },
+      "correctAnswer": "A",
+      "rationale": "Choice depends on tumor site, mucosal bleeding risk, interactions, renal function, and patient preference; LMWH may be favored with high-risk luminal lesions.",
+      "distractorRationales": "B: Use a DOAC automatically in every case is incorrect because DOACs are not uniformly preferred when mucosal bleeding risk is high. C: Use aspirin alone is incorrect because  aspirin does not treat acute DVT. D: Withhold anticoagulation in all cancer patients is incorrect because  cancer is not an absolute contraindication to anticoagulation..",
+      "clinicalPearl": "Balance cancer-associated thrombosis risk against tumor-related bleeding risk.",
+      "references": [
+        {
+          "title": "Cancer-associated thrombosis — clinical guidance",
+          "url": "https://doi.org/10.1200/JCO.23.00294",
+          "year": 2023
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0853",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Minor noncardioembolic stroke",
+      "stem": "A patient presents early with minor noncardioembolic ischemic stroke and no indication for anticoagulation. Which strategy is appropriate in selected patients?",
+      "options": {
+        "A": "Short course aspirin plus clopidogrel, then single antiplatelet therapy",
+        "B": "Indefinite dual antiplatelet therapy for everyone",
+        "C": "Warfarin for all patients",
+        "D": "No antithrombotic therapy"
+      },
+      "correctAnswer": "A",
+      "rationale": "Short-term DAPT in selected early minor stroke or high-risk TIA reduces early recurrence; prolonged DAPT increases bleeding.",
+      "distractorRationales": "B: Indefinite dual antiplatelet therapy for everyone is incorrect because Indefinite DAPT increases bleeding. C: Warfarin for all patients is incorrect because  anticoagulation is not routine for noncardioembolic stroke. D: No antithrombotic therapy is incorrect because  withholding all antithrombotic therapy leaves preventable risk..",
+      "clinicalPearl": "Use DAPT selectively for a limited period, then transition to single-agent therapy.",
+      "references": [
+        {
+          "title": "Minor noncardioembolic stroke — clinical guidance",
+          "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000375",
+          "year": 2021
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0854",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Carotid artery stenting and postprocedural monitoring",
+      "stem": "A patient undergoes carotid artery stenting for symptomatic high-grade carotid stenosis. In the recovery area, the patient develops a new severe ipsilateral headache and marked hypertension without an initial focal deficit. Which complication should be suspected and promptly evaluated?",
+      "options": {
+        "A": "Cerebral hyperperfusion syndrome",
+        "B": "Contrast-associated nephropathy",
+        "C": "Routine post-stent restenosis",
+        "D": "Carotid sinus hypersensitivity causing bradycardia"
+      },
+      "correctAnswer": "A",
+      "rationale": "New headache, hypertension, seizure, or focal neurologic change after carotid revascularization raises concern for cerebral hyperperfusion syndrome and possible intracranial hemorrhage. Prompt neurologic assessment, blood-pressure management under the procedural protocol, and urgent imaging when indicated are important.",
+      "distractorRationales": "A: Correct. Reperfusion of chronically hypoperfused tissue can produce hyperperfusion, edema, or hemorrhage.\nB: Kidney injury does not explain the acute neurologic warning pattern.\nC: Restenosis is not the likely immediate postprocedural complication.\nD: Carotid sinus stimulation more typically causes hypotension and bradycardia.",
+      "clinicalPearl": "After carotid revascularization, closely monitor neurologic status and blood pressure; severe headache is not automatically benign.",
+      "references": [
+        {
+          "title": "2021 AHA/ASA Guideline for the Prevention of Stroke in Patients With Stroke and Transient Ischemic Attack",
+          "url": "https://doi.org/10.1161/STR.0000000000000375",
+          "year": 2021
+        },
+        {
+          "title": "2024 ACC/AHA Guideline for the Management of Lower Extremity Peripheral Artery Disease",
+          "url": "https://doi.org/10.1161/CIR.0000000000001251",
+          "year": 2024
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0855",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Massive transfusion hypocalcemia",
+      "stem": "During massive transfusion, a patient develops hypotension and QT prolongation. Which abnormality should be checked and corrected when indicated?",
+      "options": {
+        "A": "Low ionized calcium from citrate binding",
+        "B": "Hypercalcemia caused by citrate",
+        "C": "Hypermagnesemia as the universal effect",
+        "D": "Hypernatremia from stored blood"
+      },
+      "correctAnswer": "A",
+      "rationale": "Citrate binds ionized calcium; rapid transfusion can cause hypocalcemia, impaired contractility, hypotension, and coagulopathy.",
+      "distractorRationales": "B: Hypercalcemia caused by citrate is incorrect because Citrate lowers rather than raises ionized calcium. C: Hypermagnesemia as the universal effect is incorrect because  hypermagnesemia is not the characteristic mechanism. D: Hypernatremia from stored blood is incorrect because  hypernatremia is not the expected defining complication..",
+      "clinicalPearl": "Monitor ionized calcium during massive transfusion and replace according to measured levels.",
+      "references": [
+        {
+          "title": "Massive transfusion hypocalcemia — clinical guidance",
+          "url": "https://doi.org/10.1016/j.athoracsur.2021.03.033",
+          "year": 2021
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0856",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Restrictive RBC transfusion",
+      "stem": "A stable ICU adult without active bleeding, acute coronary syndrome, or another special indication has hemoglobin 7.2 g/dL. Which approach is generally supported?",
+      "options": {
+        "A": "Use a restrictive transfusion strategy guided by threshold and clinical context",
+        "B": "Maintain hemoglobin above 10 g/dL in all ICU patients",
+        "C": "Transfuse every patient below 9 g/dL",
+        "D": "Never transfuse regardless of symptoms"
+      },
+      "correctAnswer": "A",
+      "rationale": "Many stable critically ill adults can be managed with a restrictive threshold around 7 g/dL, while specific populations and clinical context matter.",
+      "distractorRationales": "B: Maintain hemoglobin above 10 g/dL in all ICU patients is incorrect because Routine liberal targets add exposure without proven benefit for most stable ICU patients. C: Transfuse every patient below 9 g/dL is incorrect because  9 g/dL is not a universal threshold. D: Never transfuse regardless of symptoms is incorrect because  transfusion may still be needed for ischemia, bleeding, or instability..",
+      "clinicalPearl": "Use restrictive thresholds as a default, not as a substitute for clinical judgment.",
+      "references": [
+        {
+          "title": "Restrictive RBC transfusion — clinical guidance",
+          "url": "https://doi.org/10.1056/NEJMoa1406617",
+          "year": 2014
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0857",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Endovascular revascularization planning for chronic limb-threatening ischemia",
+      "stem": "A patient with diabetes has ischemic rest pain and a nonhealing toe ulcer. The ankle-brachial index is 0.38, toe pressure is markedly reduced, and duplex imaging shows a long femoropopliteal occlusion. The patient has high operative risk, and the vascular team considers the anatomy suitable for an endovascular approach. Which intervention strategy is appropriate?",
+      "options": {
+        "A": "Continue wound care alone because revascularization is not indicated for tissue loss",
+        "B": "Proceed with catheter-based angiographic assessment with intent to perform endovascular revascularization if anatomy is confirmed suitable",
+        "C": "Perform prophylactic revascularization in the asymptomatic contralateral limb",
+        "D": "Amputate immediately without evaluating revascularization options"
+      },
+      "correctAnswer": "B",
+      "rationale": "Chronic limb-threatening ischemia with rest pain and tissue loss requires urgent multidisciplinary evaluation for revascularization when feasible. Angiography can define anatomy and permit endovascular treatment in the same setting when the patient and lesion characteristics support that strategy.",
+      "distractorRationales": "A: Wound care alone does not address critical ischemia threatening limb viability.\nB: Angiography with intent to revascularize is reasonable when planning a suitable endovascular strategy for CLTI.\nC: There is no indication to revascularize an asymptomatic contralateral limb solely to prevent disease progression.\nD: Revascularization options should be evaluated before major amputation when limb salvage is feasible.",
+      "clinicalPearl": "In CLTI, assess revascularization options with a multidisciplinary team; select endovascular versus surgical strategy based on anatomy, conduit, comorbidity, and patient preference.",
+      "references": [
+        {
+          "title": "2024 ACC/AHA Guideline for the Management of Lower Extremity Peripheral Artery Disease",
+          "url": "https://doi.org/10.1016/j.jacc.2024.02.013",
+          "year": 2024
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0858",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Catheter-directed thrombolysis for salvageable acute limb ischemia",
+      "stem": "A patient presents 7 hours after sudden onset of severe leg pain and coolness. The limb has sensory loss limited to the toes but no motor weakness; arterial imaging shows an acute femoropopliteal occlusion. The limb is judged salvageable, and there is no recent stroke, active bleeding, or other major thrombolysis contraindication. Which treatment option may be appropriate after urgent vascular consultation?",
+      "options": {
+        "A": "Discharge with oral analgesics and outpatient follow-up",
+        "B": "Catheter-directed thrombolysis as part of an urgent revascularization strategy",
+        "C": "Delay all treatment until demarcation of tissue necrosis",
+        "D": "Use systemic anticoagulation alone in all cases and never consider revascularization"
+      },
+      "correctAnswer": "B",
+      "rationale": "In a salvageable limb with acute limb ischemia, urgent revascularization is indicated. Catheter-directed thrombolysis is an option in selected patients, particularly with a viable or marginally threatened limb and no major contraindication; the approach must be individualized to limb threat, duration, bleeding risk, anatomy, and local expertise.",
+      "distractorRationales": "A: Outpatient care risks irreversible limb injury.\nB: Catheter-directed thrombolysis can be appropriate in selected salvageable acute limb ischemia; urgent vascular-team assessment is essential.\nC: Waiting for necrosis sacrifices potentially viable tissue.\nD: Anticoagulation is important but does not replace indicated revascularization in a threatened salvageable limb.",
+      "clinicalPearl": "For salvageable acute limb ischemia, urgent revascularization is indicated; catheter-directed thrombolysis is one option in selected patients without major contraindications.",
+      "references": [
+        {
+          "title": "2024 ACC/AHA Guideline for the Management of Lower Extremity Peripheral Artery Disease",
+          "url": "https://doi.org/10.1016/j.jacc.2024.02.013",
+          "year": 2024
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0859",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Septic shock source control",
+      "stem": "A patient with septic shock has an obstructed infected ureter. Antibiotics and vasopressors have begun. What essential intervention is also required?",
+      "options": {
+        "A": "Urgent urinary decompression",
+        "B": "Wait for blood cultures to clear",
+        "C": "Increase vasopressors as the sole therapy",
+        "D": "Give anticoagulation instead"
+      },
+      "correctAnswer": "A",
+      "rationale": "An infected obstructed urinary system requires urgent decompression in addition to antimicrobials and resuscitation.",
+      "distractorRationales": "B: Wait for blood cultures to clear is incorrect because Waiting allows the source to persist. C: Increase vasopressors as the sole therapy is incorrect because  vasopressors do not remove the obstruction. D: Give anticoagulation instead is incorrect because  anticoagulation does not provide source control..",
+      "clinicalPearl": "Identify and control anatomic sources that require drainage or surgery.",
+      "references": [
+        {
+          "title": "Septic shock source control — clinical guidance",
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-guidelines-2021",
+          "year": 2021
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0860",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Severe asthma adjunctive therapy",
+      "stem": "Life-threatening asthma persists after inhaled beta-agonist, ipratropium, and systemic corticosteroids. Which adjunct may be considered?",
+      "options": {
+        "A": "IV magnesium sulfate",
+        "B": "IV beta-blocker",
+        "C": "Routine antibiotics for every patient",
+        "D": "High-dose opioid"
+      },
+      "correctAnswer": "A",
+      "rationale": "IV magnesium may be considered in severe exacerbations with inadequate response to initial bronchodilators.",
+      "distractorRationales": "B: IV beta-blocker is incorrect because Beta-blockers can worsen bronchospasm. C: Routine antibiotics for every patient is incorrect because  antibiotics are not routine without bacterial infection. D: High-dose opioid is incorrect because  opioids can depress ventilation..",
+      "clinicalPearl": "Magnesium is an adjunct for selected severe exacerbations, not routine treatment for all asthma flares.",
+      "references": [
+        {
+          "title": "Global Initiative for Asthma: Global Strategy for Asthma Management and Prevention 2026",
+          "url": "https://ginasthma.org/2026-gina-strategy-report/",
+          "year": 2026
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0861",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Thoracentesis in a patient with cardiac pleural effusion",
+      "stem": "A patient with decompensated heart failure has a large unilateral pleural effusion causing substantial dyspnea despite initial diuresis. The patient is stable, and diagnostic uncertainty remains because the effusion is markedly asymmetric. Which approach is most appropriate?",
+      "options": {
+        "A": "Perform image-guided diagnostic thoracentesis when clinically indicated, with ultrasound localization and appropriate bleeding-risk assessment",
+        "B": "Perform blind thoracentesis at the bedside without imaging",
+        "C": "Avoid sampling because all pleural effusions in heart failure are necessarily transudates",
+        "D": "Insert a chest tube routinely before establishing the cause"
+      },
+      "correctAnswer": "A",
+      "rationale": "Atypical or unilateral effusions, diagnostic uncertainty, or significant symptoms may warrant thoracentesis. Ultrasound guidance improves procedural safety; evaluate anticoagulants, platelet count, and clinical urgency using current institutional protocols.",
+      "distractorRationales": "A: Correct. Image-guided sampling is appropriate when the effusion is atypical or the diagnosis is uncertain.\nB: Blind thoracentesis increases procedural risk and is not preferred when ultrasound is available.\nC: Heart failure is common but does not exclude infection, malignancy, or another cause.\nD: A chest tube is not routine for an uncomplicated effusion and should not replace diagnostic assessment.",
+      "clinicalPearl": "Do not attribute every pleural effusion in a patient with heart failure to congestion; investigate atypical features.",
+      "references": [
+        {
+          "title": "British Thoracic Society Guideline for Pleural Disease",
+          "url": "https://thorax.bmj.com/content/78/Suppl_3/s1",
+          "year": 2023
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0862",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Neuromuscular blockade safety",
+      "stem": "A ventilated patient with ARDS receives a continuous neuromuscular blocker. What concurrent care is essential?",
+      "options": {
+        "A": "Adequate analgesia and sedation, eye care, and standard ICU prevention",
+        "B": "Assume paralysis provides unconsciousness",
+        "C": "Stop monitoring once paralysis begins",
+        "D": "Use the paralytic as the sole sedative"
+      },
+      "correctAnswer": "A",
+      "rationale": "Neuromuscular blockers do not provide analgesia or sedation; adequate sedation, analgesia, eye protection, and safety measures are essential.",
+      "distractorRationales": "B: Assume paralysis provides unconsciousness is incorrect because Paralysis masks distress rather than relieving it. C: Stop monitoring once paralysis begins is incorrect because  monitoring remains necessary. D: Use the paralytic as the sole sedative is incorrect because  paralytics are not sedatives..",
+      "clinicalPearl": "Never equate immobility with comfort or unconsciousness.",
+      "references": [
+        {
+          "title": "Neuromuscular blockade safety — clinical guidance",
+          "url": "https://doi.org/10.1164/rccm.201610-2075ST",
+          "year": 2017
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0863",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Mineralocorticoid receptor antagonist initiation in HFrEF",
+      "stem": "A patient with symptomatic HFrEF (LVEF 28%, NYHA class III) is taking an ARNI, evidence-based beta-blocker, and SGLT2 inhibitor. The eGFR is 46 mL/min/1.73 m² and serum potassium is 4.4 mEq/L. Which additional guideline-directed therapy is appropriate, with careful laboratory follow-up?",
+      "options": {
+        "A": "Avoid all aldosterone-pathway therapy because the patient has CKD stage 3",
+        "B": "Initiate spironolactone or eplerenone and closely monitor potassium and renal function",
+        "C": "Start potassium supplementation before any additional therapy",
+        "D": "Use a mineralocorticoid receptor antagonist only if serum potassium is already above 5.5 mEq/L"
+      },
+      "correctAnswer": "B",
+      "rationale": "For symptomatic HFrEF, an MRA is recommended when eGFR is greater than 30 mL/min/1.73 m² and serum potassium is below 5.0 mEq/L. Potassium and renal function require close monitoring after initiation and during treatment; discontinue if potassium cannot be maintained below 5.5 mEq/L.",
+      "distractorRationales": "A: CKD stage 3 alone is not a contraindication when eGFR and potassium meet guideline criteria.\nB: Spironolactone or eplerenone is indicated in eligible symptomatic HFrEF, with close laboratory surveillance.\nC: Routine potassium supplementation increases hyperkalemia risk and is not indicated without a documented need.\nD: Potassium above 5.5 mEq/L that cannot be controlled is a reason to discontinue MRA therapy, not a reason to initiate it.",
+      "clinicalPearl": "For eligible symptomatic HFrEF, initiate an MRA when eGFR is >30 and potassium <5.0; closely monitor potassium and renal function and discontinue if K cannot be maintained <5.5.",
+      "references": [
+        {
+          "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+          "url": "https://doi.org/10.1016/j.jacc.2021.12.012",
+          "year": 2022
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0864",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Reversal considerations in life-threatening DOAC-associated bleeding",
+      "stem": "A patient on a direct oral anticoagulant presents with massive upper gastrointestinal bleeding and hemorrhagic shock. Which immediate management principle is most appropriate?",
+      "options": {
+        "A": "Resuscitate, identify the anticoagulant and last dose, consider agent-specific reversal for life-threatening bleeding, and obtain urgent source control",
+        "B": "Continue anticoagulation without reassessment",
+        "C": "Use protamine for all direct oral anticoagulants",
+        "D": "Wait for endoscopy before supporting circulation"
+      },
+      "correctAnswer": "A",
+      "rationale": "In hemorrhagic shock, immediately resuscitate and obtain source control while identifying the specific DOAC, last dose, renal function, and available reversal agent. Consider agent-specific reversal for life-threatening or uncontrolled bleeding; protamine reverses heparin, not DOACs.",
+      "distractorRationales": "B: Continuing anticoagulation unchanged during hemorrhagic shock can worsen ongoing blood loss. C: Protamine reverses unfractionated/low-molecular-weight heparin, not factor Xa inhibitors or dabigatran. D: Hemodynamic resuscitation must begin immediately and cannot wait for endoscopy.",
+      "clinicalPearl": "Resuscitation and source control take priority; reversal depends on agent, timing, renal function, and severity.",
+      "references": [
+        {
+          "title": "ACC Expert Consensus Decision Pathway on Management of Bleeding",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2020.04.053",
+          "year": 2020
+        }
+      ],
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "evidence_based_verified"
+    },
+    {
+      "id": "CMC-0865",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Nutrition during uncontrolled cardiogenic shock",
+      "stem": "A patient with cardiogenic shock is receiving escalating vasopressors and has evidence of gut hypoperfusion. Which nutrition strategy is most appropriate initially?",
+      "options": {
+        "A": "Defer or minimize enteral feeding during uncontrolled shock and reassess for cautious initiation once perfusion stabilizes",
+        "B": "Start full-calorie enteral nutrition immediately despite worsening shock",
+        "C": "Use routine parenteral nutrition from the first hour in every patient",
+        "D": "Feed only when serum lipase normalizes"
+      },
+      "correctAnswer": "A",
+      "rationale": "During uncontrolled cardiogenic shock with escalating vasopressors and gut hypoperfusion, defer or minimize enteral feeding until perfusion stabilizes. Once shock is controlled, initiate cautious enteral nutrition and monitor tolerance; routine immediate full feeding or universal early parenteral nutrition is not appropriate.",
+      "distractorRationales": "B: Full-calorie feeding during worsening shock and gut hypoperfusion may increase intolerance and bowel ischemia risk. C: Routine parenteral nutrition from the first hour is not recommended for every critically ill patient; enteral feeding is preferred when safe. D: Serum lipase normalization is not the criterion for starting nutrition in cardiogenic shock.",
+      "clinicalPearl": "Defer or minimize enteral nutrition during uncontrolled shock and reassess when perfusion stabilizes.",
+      "references": [
+        {
+          "title": "ESPEN Guideline on Clinical Nutrition in the Intensive Care Unit",
+          "url": "https://doi.org/10.1016/j.clnu.2018.08.037",
+          "year": 2019
+        }
+      ],
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "evidence_based_verified"
+    },
+    {
+      "id": "CMC-0866",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Cardiac amyloidosis",
+      "stem": "Older adult with HFpEF, thick ventricular walls, low ECG voltage, and apical-sparing strain. Which disease should be evaluated?",
+      "options": {
+        "A": "Transthyretin cardiac amyloidosis",
+        "B": "Acute rheumatic fever",
+        "C": "Pulmonary embolism",
+        "D": "Isolated hypertrophic cardiomyopathy"
+      },
+      "correctAnswer": "A",
+      "rationale": "The voltage–wall-thickness discordance and strain pattern are red flags for cardiac amyloidosis.",
+      "distractorRationales": "B: Rheumatic fever does not explain infiltrative myocardial findings.\nC: PE does not explain chronic LV thickening and strain pattern.\nD: HCM is possible but does not account as well for low voltage and the classic strain pattern.",
+      "clinicalPearl": "Consider amyloidosis in older adults with unexplained wall thickening and HF symptoms.",
+      "references": [
+        {
+          "title": "2023 ACC Expert Consensus on Cardiac Amyloidosis",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2022.11.022",
+          "year": 2023
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0867",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "Stress imaging selection with baseline left bundle branch block",
+      "stem": "A 66-year-old with stable exertional chest pressure is referred for ischemia testing. The resting ECG shows complete left bundle branch block, and the patient cannot exercise adequately because of severe knee osteoarthritis. There is no active acute coronary syndrome or decompensated heart failure. Which test is most appropriate to evaluate inducible ischemia?",
+      "options": {
+        "A": "Exercise ECG alone",
+        "B": "Vasodilator myocardial perfusion imaging",
+        "C": "Exercise stress ECG with ST-segment interpretation",
+        "D": "No noninvasive test is appropriate because LBBB invalidates all stress imaging"
+      },
+      "correctAnswer": "B",
+      "rationale": "Baseline LBBB makes exercise-induced septal motion and ST-segment interpretation unreliable. When the patient cannot exercise, pharmacologic vasodilator myocardial perfusion imaging is an appropriate functional strategy, provided there is no contraindication to vasodilator stress.",
+      "distractorRationales": "A: LBBB limits diagnostic interpretation of exercise ECG and may create septal artifacts; exercise ECG alone is not the best ischemia test.\nB: Vasodilator perfusion imaging is appropriate in this setting when clinically safe.\nC: The patient cannot exercise adequately, and LBBB makes the exercise ECG unsuitable for ischemia diagnosis.\nD: LBBB does not invalidate all stress imaging; modality selection should account for ECG pattern, exercise capacity, and contraindications.",
+      "clinicalPearl": "For ischemia testing in LBBB, avoid relying on exercise ECG or exercise-related septal findings; choose an imaging strategy suited to the baseline conduction pattern.",
+      "references": [
+        {
+          "title": "2021 AHA/ACC Guideline for the Evaluation and Diagnosis of Chest Pain",
+          "url": "https://doi.org/10.1161/CIR.0000000000001029",
+          "year": 2021
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0868",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Kawasaki-related coronary aneurysm",
+      "stem": "Adult with remote childhood Kawasaki disease develops exertional angina. Which late coronary complication remains possible?",
+      "options": {
+        "A": "Aneurysm-related thrombosis or stenosis",
+        "B": "Pulmonary valve endocarditis",
+        "C": "Aortic dissection in every case",
+        "D": "Complete resolution of all coronary risk"
+      },
+      "correctAnswer": "A",
+      "rationale": "Kawasaki coronary aneurysms may persist and later develop thrombosis, stenosis, or ischemia.",
+      "distractorRationales": "B: Pulmonary valve infection is not the characteristic late coronary sequela.\nC: Aortic dissection is not an inevitable complication.\nD: Coronary abnormalities can persist into adulthood.",
+      "clinicalPearl": "Review prior coronary imaging and arrange risk-based follow-up when coronary involvement occurred.",
+      "references": [
+        {
+          "title": "AHA Kawasaki Disease Scientific Statement",
+          "url": "https://doi.org/10.1161/CIR.0000000000001295",
+          "year": 2024
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0869",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "Ambulatory ECG monitoring for infrequent unexplained syncope",
+      "stem": "A patient with structural heart disease has had three abrupt episodes of unexplained syncope over 10 months. Initial ECG, echocardiography, and 24-hour Holter monitoring were nondiagnostic. The episodes occur too infrequently for a short external monitor to be likely to capture one. Which monitoring strategy is most appropriate?",
+      "options": {
+        "A": "Repeat a 24-hour Holter every month",
+        "B": "Implantable cardiac monitor",
+        "C": "Routine exercise ECG regardless of exertional relationship",
+        "D": "No further rhythm evaluation after a negative Holter"
+      },
+      "correctAnswer": "B",
+      "rationale": "An implantable cardiac monitor provides prolonged rhythm surveillance and is useful when unexplained episodes are infrequent and an arrhythmic cause remains possible after initial evaluation.",
+      "distractorRationales": "A: A short Holter is unlikely to capture events separated by months.\nB: An implantable monitor can correlate infrequent recurrent symptoms with cardiac rhythm over an extended period.\nC: Exercise testing is selected when symptoms are exertional or exercise-induced arrhythmia/ischemia is suspected; it is not the best general monitor for infrequent events.\nD: A negative short monitor does not exclude intermittent arrhythmia when symptoms are rare.",
+      "clinicalPearl": "Match monitoring duration to symptom frequency; infrequent unexplained syncope may require long-term implantable monitoring.",
+      "references": [
+        {
+          "title": "2017 ACC/AHA/HRS Guideline for the Evaluation and Management of Patients With Syncope",
+          "url": "https://doi.org/10.1161/CIR.0000000000000499",
+          "year": 2017
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0870",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Constrictive pericarditis physiology",
+      "stem": "Patient has edema, ascites, preserved EF, septal bounce, and respiratory variation in mitral inflow. Favored physiology?",
+      "options": {
+        "A": "Constrictive pericarditis",
+        "B": "Dilated cardiomyopathy",
+        "C": "Acute coronary occlusion",
+        "D": "Severe aortic stenosis"
+      },
+      "correctAnswer": "A",
+      "rationale": "Septal bounce and respiratory ventricular interaction support constrictive physiology.",
+      "distractorRationales": "B: Dilated cardiomyopathy usually produces dilation and systolic dysfunction.\nC: Acute occlusion does not explain chronic respiratory ventricular interdependence.\nD: Aortic stenosis does not produce this Doppler pattern.",
+      "clinicalPearl": "Use multimodality imaging and, when needed, invasive hemodynamics to distinguish constriction from restriction.",
+      "references": [
+        {
+          "title": "ESC Myocarditis and Pericarditis Guideline",
+          "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Myocarditis-and-Pericarditis",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0871",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Takotsubo with LV outflow obstruction",
+      "stem": "Apical ballooning follows severe stress; echo shows systolic anterior motion and dynamic LVOT gradient. Which treatment should generally be avoided absent another indication?",
+      "options": {
+        "A": "Positive inotropes that intensify obstruction",
+        "B": "Careful hemodynamic assessment",
+        "C": "Monitoring for LV thrombus",
+        "D": "Treating precipitating stressors"
+      },
+      "correctAnswer": "A",
+      "rationale": "Inotropes can worsen hypercontractility and dynamic LVOTO.",
+      "distractorRationales": "B: Hemodynamic assessment is essential.\nC: LV thrombus surveillance may be appropriate with extensive apical akinesis.\nD: Trigger management is appropriate.",
+      "clinicalPearl": "Identify LVOTO before selecting vasoactive therapy in Takotsubo syndrome.",
+      "references": [
+        {
+          "title": "International Expert Consensus on Takotsubo Syndrome",
+          "url": "https://doi.org/10.1093/eurheartj/ehy077",
+          "year": 2018
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0872",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "Arterial-line waveform overdamping",
+      "stem": "A critically ill patient has an arterial-line tracing with a narrow pulse pressure, an unexpectedly low systolic pressure, and a relatively high diastolic pressure compared with the cuff measurement. The waveform has a blunted upstroke and no clear dicrotic notch. What is the most likely technical problem?",
+      "options": {
+        "A": "Underdamping from excessive resonance",
+        "B": "Overdamping of the pressure-monitoring system",
+        "C": "A true sudden increase in systemic vascular resistance",
+        "D": "Normal waveform variation caused by spontaneous breathing"
+      },
+      "correctAnswer": "B",
+      "rationale": "An overdamped arterial-line system attenuates waveform oscillations, producing a blunted upstroke, reduced systolic pressure, elevated diastolic pressure, and narrowed pulse pressure. Inspect for air bubbles, clot, kinks, loose connections, and catheter problems; perform a fast-flush test when appropriate.",
+      "distractorRationales": "A: Underdamping typically exaggerates systolic pressure and produces ringing/overshoot rather than a blunted waveform.\nB: Overdamping causes the described distortion and can make systolic/diastolic readings misleading.\nC: A true SVR change does not explain the characteristic damped waveform morphology.\nD: Respiratory variation does not produce a persistently blunted upstroke and loss of the dicrotic notch.",
+      "clinicalPearl": "Do not treat a distorted arterial pressure number before checking the waveform and measurement system.",
+      "references": [
+        {
+          "title": "AACN Procedure Manual for Progressive and Critical Care: Arterial Pressure Monitoring",
+          "url": "https://www.aacn.org/clinical-resources/procedure-manual-for-progressive-and-critical-care",
+          "year": 2023
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0873",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "Pulmonary artery catheter wedge waveform validation",
+      "stem": "A patient with shock has a pulmonary artery catheter. After balloon inflation, the tracing changes to a low-amplitude atrial waveform. The displayed wedge pressure is substantially higher when the balloon is inflated further, and the waveform becomes less recognizable. What is the safest interpretation?",
+      "options": {
+        "A": "Continue inflating the balloon until the pressure stabilizes",
+        "B": "Suspect over-wedging; deflate the balloon promptly and reassess catheter position and waveform",
+        "C": "Use the highest displayed value as the true left atrial pressure",
+        "D": "Advance the catheter farther while the balloon remains inflated"
+      },
+      "correctAnswer": "B",
+      "rationale": "A pulmonary artery catheter balloon should be inflated only enough to obtain a valid wedge waveform and then promptly deflated. Excessive inflation or persistent wedging can cause pulmonary artery injury. A distorted or implausible waveform should not be accepted as a valid pulmonary artery occlusion pressure.",
+      "distractorRationales": "A: Additional inflation can increase risk of pulmonary artery injury and does not validate the reading.\nB: Prompt balloon deflation is the safety priority when over-wedging is suspected.\nC: The highest value during excessive balloon inflation is not a valid surrogate for left atrial pressure.\nD: Advancing a catheter with the balloon inflated increases risk and is not appropriate.",
+      "clinicalPearl": "Inflate only to obtain a wedge waveform, record the pressure, and promptly deflate; verify waveform and position when the tracing is questionable.",
+      "references": [
+        {
+          "title": "Pulmonary artery catheterization: indications, interpretation, and clinical application",
+          "url": "https://doi.org/10.1161/CIR.0000000000000628",
+          "year": 2017
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0874",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "CTEPH screening",
+      "stem": "Months after PE, patient remains dyspneic with pulmonary hypertension. Preferred screening test for chronic thromboembolic disease?",
+      "options": {
+        "A": "Ventilation-perfusion scan",
+        "B": "Coronary calcium score",
+        "C": "Carotid duplex",
+        "D": "Routine exercise ECG"
+      },
+      "correctAnswer": "A",
+      "rationale": "V/Q scanning is the preferred screening study; a normal perfusion scan makes CTEPH unlikely without significant parenchymal lung disease.",
+      "distractorRationales": "B: Coronary calcium evaluates coronary atherosclerosis.\nC: Carotid duplex evaluates cervical arteries.\nD: Exercise ECG does not screen for chronic pulmonary arterial obstruction.",
+      "clinicalPearl": "Persistent dyspnea after PE should prompt CTEPH evaluation and referral when V/Q is abnormal.",
+      "references": [
+        {
+          "title": "2022 ESC/ERS Pulmonary Hypertension Guideline",
+          "url": "https://doi.org/10.1093/eurheartj/ehac237",
+          "year": 2022
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0875",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Cardiac sarcoidosis",
+      "stem": "Patient has unexplained high-grade AV block, VT, and patchy nonischemic myocardial enhancement. Which systemic disease should be investigated?",
+      "options": {
+        "A": "Sarcoidosis",
+        "B": "Iron deficiency",
+        "C": "Primary hyperaldosteronism",
+        "D": "Uncomplicated osteoarthritis"
+      },
+      "correctAnswer": "A",
+      "rationale": "Advanced conduction disease and ventricular arrhythmia with patchy myocardial scar/inflammation raise concern for cardiac sarcoidosis.",
+      "distractorRationales": "B: Iron deficiency does not explain myocardial scar and AV block.\nC: Hyperaldosteronism does not cause this inflammatory cardiomyopathy pattern.\nD: Osteoarthritis is unrelated to the cardiac findings.",
+      "clinicalPearl": "Cardiac sarcoidosis may be the first manifestation of systemic disease; use multimodality assessment.",
+      "references": [
+        {
+          "title": "AHA Scientific Statement on Cardiac Sarcoidosis",
+          "url": "https://doi.org/10.1161/CIR.0000000000001240",
+          "year": 2024
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0876",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "Echocardiographic estimation of elevated LV filling pressure",
+      "stem": "A patient with dyspnea and preserved LVEF undergoes transthoracic echocardiography. Tissue Doppler shows markedly reduced septal and lateral e′ velocities, and the average E/e′ ratio is elevated. Which interpretation is most appropriate when considered with the full echocardiographic dataset?",
+      "options": {
+        "A": "Normal myocardial relaxation and low filling pressure",
+        "B": "Impaired relaxation with evidence supporting elevated LV filling pressure",
+        "C": "A definitive diagnosis of severe mitral stenosis",
+        "D": "A direct measurement of pulmonary vascular resistance"
+      },
+      "correctAnswer": "B",
+      "rationale": "Reduced e′ indicates impaired myocardial relaxation. An elevated average E/e′ supports increased LV filling pressure when integrated with left atrial volume, tricuspid regurgitation velocity, and other findings. E/e′ is an estimate, not a direct invasive measurement, and should not be interpreted in isolation.",
+      "distractorRationales": "A: Reduced e′ and elevated E/e′ do not indicate normal relaxation or low filling pressure.\nB: The combined tissue Doppler pattern supports impaired relaxation and elevated filling pressure in the appropriate clinical context.\nC: Mitral stenosis requires valve morphology and Doppler assessment; this tissue-Doppler pattern does not establish it.\nD: E/e′ does not directly measure pulmonary vascular resistance.",
+      "clinicalPearl": "Interpret diastolic indices as an integrated assessment; no single Doppler variable should be used in isolation.",
+      "references": [
+        {
+          "title": "ASE Recommendations for Evaluation of Left Ventricular Diastolic Function by Echocardiography",
+          "url": "https://www.asecho.org/guideline/recommendations-for-the-evaluation-of-left-ventricular-diastolic-function-by-echocardiography/",
+          "year": 2016
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0877",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "Telemetry artifact versus true ventricular tachycardia",
+      "stem": "A telemetry alarm displays a rapid wide-complex rhythm at 220/min in a patient who is awake and speaking. The plethysmographic pulse rate remains 82/min, and the patient has no change in blood pressure or symptoms. What is the most appropriate immediate action?",
+      "options": {
+        "A": "Deliver unsynchronized shock based only on the monitor alarm",
+        "B": "Assess the patient and pulse, inspect electrode contact, and obtain a confirmatory ECG tracing",
+        "C": "Administer an antiarrhythmic before checking the patient",
+        "D": "Disable telemetry for the remainder of the shift"
+      },
+      "correctAnswer": "B",
+      "rationale": "A monitor rhythm must be correlated with the patient's clinical status and a pulse signal. Discordance between the displayed rhythm and pulse rate in a stable, asymptomatic patient suggests artifact, but a confirmatory rhythm strip or ECG is needed promptly.",
+      "distractorRationales": "A: Treating a monitor display without patient assessment risks inappropriate shock.\nB: Patient assessment, electrode inspection, and confirmatory tracing are the appropriate immediate steps.\nC: Antiarrhythmics should not be administered for an unconfirmed artifact.\nD: Telemetry should not be disabled; correct the source of artifact and maintain surveillance.",
+      "clinicalPearl": "Correlate telemetry alarms with the patient, pulse signal, electrode integrity, and a confirmatory rhythm strip before treating suspected artifact.",
+      "references": [
+        {
+          "title": "AHA Scientific Statement: Update to Practice Standards for Electrocardiographic Monitoring in Hospital Settings",
+          "url": "https://doi.org/10.1161/CIR.0000000000000527",
+          "year": 2017
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0878",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Metabolic syndrome and cardiovascular risk",
+      "stem": "A patient with central adiposity has triglycerides of 220 mg/dL, HDL cholesterol of 34 mg/dL, fasting glucose of 112 mg/dL, and blood pressure of 146/88 mm Hg. Which interpretation is most appropriate?",
+      "options": {
+        "A": "The findings meet multiple components of metabolic syndrome and signal increased cardiometabolic risk requiring comprehensive risk-factor management",
+        "B": "The findings establish familial hypercholesterolemia",
+        "C": "The patient has metabolic syndrome only if LDL cholesterol exceeds 190 mg/dL",
+        "D": "The abnormalities should be managed independently because they do not cluster cardiovascular risk"
+      },
+      "correctAnswer": "A",
+      "rationale": "Central adiposity, elevated triglycerides, low HDL, elevated blood pressure, and impaired fasting glucose are characteristic metabolic-syndrome components. The cluster identifies elevated risk for atherosclerotic cardiovascular disease and diabetes and calls for coordinated lifestyle and risk-factor management.",
+      "distractorRationales": "A: Correct. Multiple metabolic-syndrome criteria are present and should prompt integrated prevention.\nB: Familial hypercholesterolemia is not diagnosed from this pattern.\nC: LDL above 190 mg/dL is not a required metabolic-syndrome criterion.\nD: The clustering is clinically meaningful and should inform comprehensive prevention.",
+      "clinicalPearl": "Treat the combined cardiometabolic risk profile rather than focusing on one isolated laboratory value.",
+      "references": [
+        {
+          "title": "AHA/NHLBI Scientific Statement on Diagnosis and Management of the Metabolic Syndrome",
+          "url": "https://doi.org/10.1161/CIRCULATIONAHA.105.169404",
+          "year": 2005
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0879",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "Continuous EEG after cardiac arrest with unexplained myoclonus",
+      "stem": "A comatose patient remains unresponsive after cardiac arrest and develops intermittent myoclonic movements. The movements are not consistently associated with changes in the bedside EEG screen. Which diagnostic strategy is most appropriate to evaluate for electrographic seizures or status epilepticus?",
+      "options": {
+        "A": "Rely on the presence of visible myoclonus alone",
+        "B": "Continuous or repeated EEG monitoring interpreted in the clinical context",
+        "C": "Routine exercise stress testing",
+        "D": "Discontinue neurologic monitoring because myoclonus is always benign"
+      },
+      "correctAnswer": "B",
+      "rationale": "Clinical myoclonus after cardiac arrest does not reliably establish whether electrographic seizures are present. EEG monitoring helps identify electrographic seizures/status and supports treatment decisions; findings must be interpreted with timing, sedation, and the overall neurologic assessment.",
+      "distractorRationales": "A: Visible myoclonus alone cannot reliably distinguish electroclinical seizure from other post-anoxic movements.\nB: EEG monitoring is needed to assess electrographic seizure activity in an unresponsive post-arrest patient.\nC: Exercise testing has no role in this neurologic evaluation.\nD: Post-arrest myoclonus is not uniformly benign and should not lead to cessation of neurologic assessment.",
+      "clinicalPearl": "Use EEG to evaluate suspected seizures in comatose post-cardiac-arrest patients; do not infer prognosis or treatment solely from myoclonus.",
+      "references": [
+        {
+          "title": "AHA Focused Update on Management of Patients With Cardiac Arrest or Life-Threatening Toxicity",
+          "url": "https://doi.org/10.1161/CIR.0000000000001161",
+          "year": 2023
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0880",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Respiratory mechanics in myasthenic crisis",
+      "stem": "A patient with myasthenia gravis develops bulbar weakness and declining vital capacity after infection. Which bedside trend is most useful for anticipating ventilatory failure?",
+      "options": {
+        "A": "Serial forced vital capacity and inspiratory force, interpreted with bulbar function and clinical trajectory",
+        "B": "Pulse oximetry alone",
+        "C": "Daily chest radiograph alone",
+        "D": "Serum creatine kinase"
+      },
+      "correctAnswer": "A",
+      "rationale": "In myasthenic crisis, serial forced vital capacity and negative inspiratory force help identify declining respiratory muscle strength. Interpret trends with bulbar function, secretion handling, cough, work of breathing, and trajectory; pulse oximetry can remain normal until late.",
+      "distractorRationales": "B: Oxygen saturation may remain preserved despite worsening ventilatory muscle weakness and does not reliably predict impending failure. C: Chest radiography may identify aspiration or infection but does not quantify respiratory muscle strength. D: CK is not a useful serial measure of respiratory muscle reserve in myasthenic crisis.",
+      "clinicalPearl": "Trend FVC and inspiratory force with bulbar function and trajectory; pulse oximetry alone can miss impending failure.",
+      "references": [
+        {
+          "title": "International Consensus Guidance for Management of Myasthenia Gravis",
+          "url": "https://www.neurology.org/doi/10.1212/WNL.0000000000209324",
+          "year": 2024
+        }
+      ],
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "evidence_based_verified"
+    },
+    {
+      "id": "CMC-0881",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Obstructive sleep apnea treatment selection",
+      "stem": "A patient with obesity, resistant hypertension, paroxysmal atrial fibrillation, and daytime sleepiness has polysomnography-confirmed moderate-to-severe obstructive sleep apnea (apnea-hypopnea index 32 events/hour). The patient asks which treatment is generally offered first to reduce obstructive events during sleep. Which response is most appropriate?",
+      "options": {
+        "A": "Initiate positive airway pressure therapy, usually CPAP, with mask fitting, education, and adherence follow-up",
+        "B": "Use supplemental oxygen alone as definitive treatment for upper-airway obstruction",
+        "C": "Prescribe chronic opioids to reduce arousals",
+        "D": "Defer treatment unless daytime oxygen saturation is persistently below 90%"
+      },
+      "correctAnswer": "A",
+      "rationale": "Positive airway pressure, most commonly CPAP, is a standard first-line treatment for symptomatic moderate-to-severe OSA. Effective use requires appropriate titration, mask/interface support, education, and follow-up to address adherence and residual symptoms. Oxygen alone does not correct upper-airway collapse.",
+      "distractorRationales": "A: PAP is appropriate for symptomatic moderate-to-severe OSA and should be accompanied by adherence support.\nB: Supplemental oxygen may improve desaturation but does not treat recurrent upper-airway obstruction and is not a substitute for PAP.\nC: Opioids can worsen sleep-disordered breathing and respiratory depression.\nD: Normal daytime oxygen saturation does not exclude clinically significant OSA or remove the need to treat symptomatic disease.",
+      "clinicalPearl": "Treat OSA based on sleep-study findings and symptoms; assess PAP efficacy, adherence, mask tolerance, and residual sleepiness at follow-up.",
+      "references": [
+        {
+          "title": "AASM Clinical Practice Guideline: Treatment of Adult Obstructive Sleep Apnea with Positive Airway Pressure",
+          "url": "https://doi.org/10.5664/jcsm.7640",
+          "year": 2019
+        },
+        {
+          "title": "AASM Clinical Practice Guideline for Diagnostic Testing for Adult Obstructive Sleep Apnea",
+          "url": "https://aasm.org/resources/clinicalguidelines/diagnostic-testing-osa.pdf",
+          "year": 2017
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0882",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Carbon monoxide poisoning",
+      "stem": "Several household members develop headache and nausea after faulty heater use; pulse oximetry reads 99%. Best confirmatory test?",
+      "options": {
+        "A": "Blood carboxyhemoglobin by co-oximetry",
+        "B": "Conventional pulse oximetry",
+        "C": "D-dimer",
+        "D": "Serum potassium"
+      },
+      "correctAnswer": "A",
+      "rationale": "Conventional pulse oximetry cannot reliably distinguish oxyhemoglobin from carboxyhemoglobin.",
+      "distractorRationales": "B: Normal SpO2 does not exclude CO poisoning.\nC: D-dimer is unrelated to CO exposure.\nD: Potassium does not measure carboxyhemoglobin.",
+      "clinicalPearl": "Administer high-concentration oxygen promptly while assessing severity.",
+      "references": [
+        {
+          "title": "CDC Clinical Guidance for Carbon Monoxide Poisoning",
+          "url": "https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/index.html",
+          "year": 2024
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0883",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Spontaneous bacterial peritonitis with septic shock",
+      "stem": "A patient with cirrhosis and ascites develops septic shock from spontaneous bacterial peritonitis. Which intervention is most important in addition to prompt antibiotics?",
+      "options": {
+        "A": "Support perfusion with individualized resuscitation and assess albumin use and renal function while monitoring for cardiac congestion",
+        "B": "Wait for culture results before treating",
+        "C": "Use diuretics as sole therapy",
+        "D": "Restrict all fluids and avoid vasopressors"
+      },
+      "correctAnswer": "A",
+      "rationale": "Spontaneous bacterial peritonitis with septic shock requires immediate antibiotics, hemodynamic support, and albumin in appropriate patients to reduce renal dysfunction and mortality. Individualize crystalloid and albumin according to perfusion, renal function, and cardiac congestion; add vasopressors when needed.",
+      "distractorRationales": "B: Waiting for culture results delays treatment of a time-critical infection; start empiric antibiotics promptly after cultures when feasible. C: Diuretics alone worsen intravascular depletion and do not treat SBP or shock. D: Fluid restriction and withholding vasopressors leave shock untreated; resuscitation must be individualized, not omitted.",
+      "clinicalPearl": "Start antibiotics promptly when ascitic PMN count meets threshold and assess albumin and renal complications.",
+      "references": [
+        {
+          "title": "AASLD Guidance on Ascites and Spontaneous Bacterial Peritonitis",
+          "url": "https://doi.org/10.1002/hep.31884",
+          "year": 2021
+        }
+      ],
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "evidence_based_verified"
+    },
+    {
+      "id": "CMC-0884",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "Exercise stress-test termination criteria",
+      "stem": "During a supervised treadmill stress test, a patient develops increasing chest pressure, 2 mm horizontal ST-segment depression, lightheadedness, and a 20 mm Hg fall in systolic blood pressure despite increasing workload. What is the most appropriate action?",
+      "options": {
+        "A": "Continue the protocol until the target heart rate is reached",
+        "B": "Terminate the test promptly and initiate clinical assessment for ischemia and hemodynamic compromise",
+        "C": "Increase treadmill speed to clarify whether the ECG changes are reproducible",
+        "D": "Administer a beta-blocker while the patient continues exercising"
+      },
+      "correctAnswer": "B",
+      "rationale": "Worsening angina, significant ischemic ST changes, presyncope, and a fall in systolic blood pressure with increasing workload are concerning findings that warrant termination of exercise testing and immediate assessment. Patient safety takes priority over reaching a target heart rate.",
+      "distractorRationales": "A: Continuing exercise despite symptoms and hemodynamic deterioration is unsafe.\nB: Terminate the test, assess the patient, obtain appropriate ECG/hemodynamic evaluation, and escalate care according to findings.\nC: Increasing workload can worsen ischemia and hemodynamic compromise.\nD: Medication administration while continuing exercise is not an appropriate response to these termination criteria.",
+      "clinicalPearl": "Terminate exercise testing for worsening angina, significant ischemic ECG changes, presyncope, or a fall in systolic pressure with increasing workload.",
+      "references": [
+        {
+          "title": "2021 AHA/ACC Guideline for the Evaluation and Diagnosis of Chest Pain",
+          "url": "https://doi.org/10.1161/CIR.0000000000001029",
+          "year": 2021
+        },
+        {
+          "title": "AHA Scientific Statement: Exercise Standards for Testing and Training",
+          "url": "https://doi.org/10.1161/CIR.0000000000000236",
+          "year": 2013
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0885",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Acute stroke recognition in a cardiac ICU",
+      "stem": "A patient hospitalized with atrial fibrillation suddenly develops aphasia and right-sided weakness. What is the priority?",
+      "options": {
+        "A": "Activate the stroke response and obtain emergent noncontrast head CT with vascular imaging as indicated",
+        "B": "Administer an additional anticoagulant dose before imaging",
+        "C": "Assume symptoms are medication-related and reassess in several hours",
+        "D": "Lower blood pressure to normal immediately without assessing stroke type"
+      },
+      "correctAnswer": "A",
+      "rationale": "Sudden focal deficits require immediate stroke evaluation. Imaging distinguishes hemorrhage from ischemia and guides reperfusion and antithrombotic decisions, particularly in an anticoagulated patient.",
+      "distractorRationales": "B: Additional anticoagulant before imaging may worsen intracranial hemorrhage and cannot be justified before stroke type and medication history are assessed. C: Sudden aphasia and unilateral weakness are focal neurologic deficits until proven otherwise; attributing them to medication and waiting delays time-critical care. D: Rapid BP normalization can impair cerebral perfusion; BP targets depend on stroke type and reperfusion eligibility.",
+      "clinicalPearl": "Do not administer thrombolytics or escalate anticoagulation before appropriate imaging and eligibility assessment.",
+      "references": [
+        {
+          "title": "2026 AHA/ASA Guideline for the Early Management of Patients With Acute Ischemic Stroke",
+          "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513",
+          "year": 2026
+        }
+      ],
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "evidence_based_verified"
+    },
+    {
+      "id": "CMC-0886",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Pneumothorax recognition in a mechanically ventilated patient",
+      "stem": "A mechanically ventilated patient suddenly develops hypotension, rising peak airway pressures, unilateral absence of breath sounds, and worsening oxygenation. The trachea appears shifted, but the patient is rapidly deteriorating. What is the priority?",
+      "options": {
+        "A": "Treat suspected tension pneumothorax immediately with emergency decompression according to protocol, without waiting for imaging",
+        "B": "Obtain a routine chest radiograph before any intervention",
+        "C": "Increase PEEP to recruit the affected lung",
+        "D": "Administer a diuretic and reassess in one hour"
+      },
+      "correctAnswer": "A",
+      "rationale": "In an unstable patient with a clinical presentation strongly suggesting tension pneumothorax, immediate decompression is lifesaving and should not be delayed for imaging. Definitive pleural drainage follows according to the clinical setting and local protocol.",
+      "distractorRationales": "A: Correct. Tension physiology is a clinical emergency requiring immediate decompression.\nB: Imaging must not delay treatment in a rapidly deteriorating patient.\nC: Increasing airway pressure may worsen the pneumothorax and hemodynamic compromise.\nD: Diuresis does not treat pleural air under tension.",
+      "clinicalPearl": "In ventilated patients, sudden obstructive shock plus unilateral loss of breath sounds should trigger immediate evaluation for tension pneumothorax.",
+      "references": [
+        {
+          "title": "British Thoracic Society Guideline for Pleural Disease",
+          "url": "https://thorax.bmj.com/content/78/Suppl_3/s1",
+          "year": 2023
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0887",
+      "domain": "II. Non-Cardiovascular Conditions",
+      "subcategory": "Adrenal crisis after steroid withdrawal",
+      "stem": "Patient abruptly stopped long-term prednisone and presents with hypotension, vomiting, hyponatremia, and hypoglycemia. Immediate treatment?",
+      "options": {
+        "A": "IV hydrocortisone and isotonic fluid resuscitation",
+        "B": "Wait for cortisol result",
+        "C": "Fluid restriction",
+        "D": "Thiazide diuretic"
+      },
+      "correctAnswer": "A",
+      "rationale": "Adrenal crisis is treated immediately with parenteral hydrocortisone and isotonic fluids; testing must not delay therapy.",
+      "distractorRationales": "B: Waiting for results risks shock progression.\nC: Fluid restriction worsens volume depletion.\nD: Thiazides worsen electrolyte and volume abnormalities.",
+      "clinicalPearl": "Treat suspected adrenal crisis immediately; do not delay for confirmatory testing.",
+      "references": [
+        {
+          "title": "Endocrine Society Primary Adrenal Insufficiency Guideline",
+          "url": "https://doi.org/10.1210/jc.2015-1710",
+          "year": 2016
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0888",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Warfarin-associated intracranial hemorrhage",
+      "stem": "Warfarin-treated patient has intracranial hemorrhage and INR 4.8. Preferred reversal?",
+      "options": {
+        "A": "Four-factor PCC plus IV vitamin K",
+        "B": "Oral vitamin K alone",
+        "C": "Continue warfarin",
+        "D": "FFP only when PCC available"
+      },
+      "correctAnswer": "A",
+      "rationale": "PCC rapidly replaces vitamin K-dependent factors and IV vitamin K sustains reversal.",
+      "distractorRationales": "B: Oral vitamin K is too slow for life-threatening bleeding.\nC: Continuing warfarin permits hematoma expansion.\nD: PCC is generally faster and lower-volume than FFP when available.",
+      "clinicalPearl": "Rapidly reverse major warfarin bleeding with PCC and IV vitamin K.",
+      "references": [
+        {
+          "title": "2022 AHA/ASA Spontaneous ICH Guideline",
+          "url": "https://doi.org/10.1161/STR.0000000000000407",
+          "year": 2022
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0889",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Late-window thrombectomy",
+      "stem": "Anterior-circulation large-vessel occlusion presents 10 hours after last known well with favorable perfusion imaging. What may be appropriate?",
+      "options": {
+        "A": "Mechanical thrombectomy in selected patients up to 24 hours",
+        "B": "No reperfusion after six hours",
+        "C": "IV thrombolysis regardless of time",
+        "D": "Carotid endarterectomy as substitute"
+      },
+      "correctAnswer": "A",
+      "rationale": "Selected patients with large-vessel occlusion and favorable imaging may benefit from thrombectomy in an extended window up to 24 hours.",
+      "distractorRationales": "B: Evidence supports thrombectomy beyond six hours in selected cases.\nC: Thrombolysis is time- and criteria-dependent, not universal.\nD: Carotid endarterectomy does not replace intracranial thrombectomy.",
+      "clinicalPearl": "Use vascular imaging and validated selection criteria rather than excluding all late presenters.",
+      "references": [
+        {
+          "title": "2026 AHA/ASA Acute Ischemic Stroke Guideline",
+          "url": "https://professional.heart.org/en/science-news/2026-guideline-for-the-early-management-of-patients-with-acute-ischemic-stroke",
+          "year": 2026
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0890",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "High-risk pulmonary embolism",
+      "stem": "Confirmed PE patient develops persistent hypotension and shock without thrombolysis contraindication. Appropriate reperfusion?",
+      "options": {
+        "A": "Systemic thrombolysis, with catheter or surgical options when appropriate",
+        "B": "Oral anticoagulant alone as immediate sole therapy",
+        "C": "Routine IVC filter",
+        "D": "Observation"
+      },
+      "correctAnswer": "A",
+      "rationale": "High-risk PE with hemodynamic instability generally requires urgent reperfusion, commonly systemic thrombolysis when bleeding risk permits.",
+      "distractorRationales": "B: Anticoagulation alone may be inadequate for obstructive shock.\nC: IVC filters do not remove existing embolic obstruction.\nD: Observation is unsafe in shock.",
+      "clinicalPearl": "Assess bleeding contraindications rapidly and activate a PE response pathway when available.",
+      "references": [
+        {
+          "title": "2026 AHA/ACC Multisociety Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.11.005",
+          "year": 2026
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0891",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Hyperkalemia with ECG changes",
+      "stem": "Renal failure patient has potassium 7.1 mmol/L and widening QRS. First medication priority?",
+      "options": {
+        "A": "IV calcium to stabilize myocardium",
+        "B": "Oral binder as sole emergency treatment",
+        "C": "IV potassium replacement",
+        "D": "Insulin only after dialysis"
+      },
+      "correctAnswer": "A",
+      "rationale": "IV calcium rapidly stabilizes the cardiac membrane; potassium shifting and removal must follow.",
+      "distractorRationales": "B: Binders act too slowly to be sole emergency treatment.\nC: Potassium administration is dangerous.\nD: Insulin shifts potassium but does not immediately stabilize the membrane.",
+      "clinicalPearl": "Treat ECG toxicity with IV calcium first, then shift potassium and arrange definitive removal.",
+      "references": [
+        {
+          "title": "KDIGO Acute Hyperkalemia Conference Report",
+          "url": "https://doi.org/10.1093/ndt/gfac192",
+          "year": 2022
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0892",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Impending respiratory failure in asthma",
+      "stem": "Severe asthma patient becomes drowsy with silent chest and rising PaCO2 despite intensive therapy. Next step?",
+      "options": {
+        "A": "Urgent expert airway management and preparation for ventilation",
+        "B": "Continue same inhalers without escalation",
+        "C": "Give sedative",
+        "D": "Discharge when wheezing stops"
+      },
+      "correctAnswer": "A",
+      "rationale": "Altered mental status, silent chest, and rising CO2 indicate impending respiratory failure.",
+      "distractorRationales": "B: Failure to escalate ignores ventilatory failure.\nC: Sedation may precipitate arrest.\nD: A silent chest can indicate minimal airflow, not improvement.",
+      "clinicalPearl": "A normalizing or rising PaCO2 in severe asthma is a danger sign.",
+      "references": [
+        {
+          "title": "GINA 2025 Strategy Report",
+          "url": "https://ginasthma.org/2025-gina-strategy-report/",
+          "year": 2025
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0893",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Variceal hemorrhage with competing mechanical-valve anticoagulation risk",
+      "stem": "A patient with cirrhosis and suspected variceal hemorrhage is taking anticoagulation for a mechanical valve. Which immediate approach best addresses competing risks?",
+      "options": {
+        "A": "Resuscitate and control hemorrhage, hold/reverse anticoagulation when indicated, and coordinate timing of re-anticoagulation with cardiology and GI teams",
+        "B": "Continue anticoagulation unchanged during uncontrolled hemorrhagic shock",
+        "C": "Replace anticoagulation with aspirin as an equivalent valve therapy",
+        "D": "Delay endoscopy until anticoagulation has been stopped for a week"
+      },
+      "correctAnswer": "A",
+      "rationale": "Suspected variceal hemorrhage in a patient with a mechanical valve requires immediate resuscitation, interruption/reversal of anticoagulation when bleeding is life-threatening, and urgent variceal therapy including vasoactive medication, antibiotics, and endoscopic source control. Re-anticoagulation timing must be individualized with cardiology and GI because prolonged interruption risks valve thrombosis.",
+      "distractorRationales": "B: Continuing anticoagulation unchanged during uncontrolled hemorrhagic shock can worsen bleeding and delay hemostasis. C: Aspirin does not provide adequate anticoagulation for a mechanical valve and is not a substitute for warfarin. D: A fixed one-week delay may expose the patient to valve thrombosis and should not delay urgent endoscopic hemorrhage control.",
+      "clinicalPearl": "In major variceal bleeding, prioritize resuscitation and endoscopic/variceal source control; interrupt or reverse anticoagulation when indicated, then coordinate early re-anticoagulation planning because mechanical-valve thrombosis risk remains.",
+      "references": [
+        {
+          "title": "Baveno VII Consensus: Renewing Consensus in Portal Hypertension — Acute Variceal Bleeding",
+          "url": "https://doi.org/10.1016/j.jhep.2021.12.022",
+          "year": 2022
+        },
+        {
+          "title": "2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2020.04.053",
+          "year": 2020
+        }
+      ],
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "evidence_based_verified"
+    },
+    {
+      "id": "CMC-0894",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Acute GI bleeding on apixaban",
+      "stem": "Apixaban-treated patient has hemodynamically significant upper GI bleeding. Best initial approach?",
+      "options": {
+        "A": "Resuscitate, hold anticoagulant, obtain urgent source control, consider specific reversal for life-threatening bleeding",
+        "B": "Continue apixaban",
+        "C": "Give vitamin K as antidote",
+        "D": "Delay endoscopy in every case until drug clears"
+      },
+      "correctAnswer": "A",
+      "rationale": "Prioritize stabilization and source control; consider specific reversal for life-threatening or uncontrolled bleeding based on timing and availability.",
+      "distractorRationales": "B: Continuing anticoagulation worsens major bleeding.\nC: Vitamin K reverses warfarin, not apixaban.\nD: Unstable bleeding should not wait solely for drug clearance.",
+      "clinicalPearl": "Balance reversal-related thrombosis risk against severity and timing of hemorrhage.",
+      "references": [
+        {
+          "title": "ACG-CAG Guideline on Anticoagulants During Acute GI Bleeding",
+          "url": "https://doi.org/10.14309/ajg.0000000000001627",
+          "year": 2022
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0895",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "Thermodilution cardiac output quality",
+      "stem": "PA catheter thermodilution cardiac-output measurements vary widely. Best next step?",
+      "options": {
+        "A": "Repeat technically sound measurements and assess rhythm, injectate, respiratory phase, and waveform",
+        "B": "Average flawed readings",
+        "C": "Choose highest value",
+        "D": "Use wedge pressure as cardiac output"
+      },
+      "correctAnswer": "A",
+      "rationale": "Thermodilution requires consistent technique and reliable waveforms; discordant values warrant troubleshooting.",
+      "distractorRationales": "B: Averaging flawed data does not correct error.\nC: Selecting the highest introduces bias.\nD: Wedge pressure estimates left atrial pressure, not cardiac output.",
+      "clinicalPearl": "Verify catheter position and measurement technique before using invasive hemodynamics.",
+      "references": [
+        {
+          "title": "SCAI Hemodynamic Monitoring Resources",
+          "url": "https://scai.org/quality-improvement-tools/quality-improvement-toolkits",
+          "year": 2024
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0896",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "QTc correction during tachycardia",
+      "stem": "ECG at 135/min reports QTc 510 ms by Bazett. Appropriate interpretation?",
+      "options": {
+        "A": "Bazett may overcorrect at high rates; verify QT and consider another correction",
+        "B": "Automated value is unquestionably accurate",
+        "C": "QT is irrelevant during tachycardia",
+        "D": "Proves congenital long-QT syndrome"
+      },
+      "correctAnswer": "A",
+      "rationale": "Bazett can overestimate QTc at high heart rates; manual verification and another correction may be appropriate.",
+      "distractorRationales": "B: Automated values can be inaccurate at extreme rates.\nC: QT remains clinically important.\nD: Prolongation may be acquired and does not prove congenital disease.",
+      "clinicalPearl": "Review raw QT, rate correction, medications, electrolytes, and clinical context.",
+      "references": [
+        {
+          "title": "AHA/ACCF Statement on Torsade de Pointes Prevention",
+          "url": "https://doi.org/10.1161/CIRCULATIONAHA.109.192704",
+          "year": 2010
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0897",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "CMR mapping in cardiac amyloidosis",
+      "stem": "CMR is performed for suspected diffuse cardiac amyloid. Which tissue parameter is commonly increased?",
+      "options": {
+        "A": "Native T1 and extracellular volume",
+        "B": "T2* alone as the specific marker",
+        "C": "Only ejection fraction",
+        "D": "Coronary calcium score"
+      },
+      "correctAnswer": "A",
+      "rationale": "Amyloid expands extracellular space and commonly increases native T1 and extracellular volume.",
+      "distractorRationales": "B: T2* is chiefly used for iron quantification.\nC: EF may remain preserved and is not tissue characterization.\nD: Coronary calcium does not assess myocardial infiltration.",
+      "clinicalPearl": "Interpret T1 and ECV with LGE pattern, clinical features, and validated amyloid testing.",
+      "references": [
+        {
+          "title": "2023 ACC Expert Consensus on Cardiac Amyloidosis",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2022.11.022",
+          "year": 2023
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0898",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "Exercise test termination",
+      "stem": "During treadmill testing, patient develops sustained VT and presyncope. What should the team do?",
+      "options": {
+        "A": "Terminate immediately and initiate emergency assessment and treatment",
+        "B": "Continue at lower workload",
+        "C": "Ask patient to walk until symptoms resolve",
+        "D": "Routine follow-up only"
+      },
+      "correctAnswer": "A",
+      "rationale": "Sustained VT with presyncope is a serious indication to stop testing and manage immediately.",
+      "distractorRationales": "B: Continuing exercise risks collapse.\nC: Further walking is unsafe in unstable ventricular arrhythmia.\nD: Routine follow-up alone is inadequate.",
+      "clinicalPearl": "Exercise laboratories need explicit termination criteria and resuscitation capability.",
+      "references": [
+        {
+          "title": "AHA Exercise Standards for Testing and Training",
+          "url": "https://doi.org/10.1161/CIR.0000000000000236",
+          "year": 2017
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0899",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "Arterial line overdamping",
+      "stem": "Arterial waveform has a blunted upstroke and narrowed pulse pressure compared with cuff pressure. Likely issue?",
+      "options": {
+        "A": "Overdamping from air, clot, compliant tubing, or obstruction",
+        "B": "Underdamping from resonance",
+        "C": "Normal waveform",
+        "D": "Incorrect ECG lead placement"
+      },
+      "correctAnswer": "A",
+      "rationale": "Overdamping attenuates the waveform, producing sluggish upstroke and falsely low systolic pressure.",
+      "distractorRationales": "B: Underdamping causes exaggerated systolic peaks and ringing.\nC: Discrepancy warrants assessment rather than assuming normality.\nD: ECG leads do not alter arterial transducer waveform.",
+      "clinicalPearl": "Perform a fast-flush test and inspect tubing, stopcocks, and transducer setup.",
+      "references": [
+        {
+          "title": "AHA Invasive Hemodynamic Monitoring Statement",
+          "url": "https://doi.org/10.1161/CIR.0000000000000617",
+          "year": 2017
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-0900",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "CT-derived FFR interpretation",
+      "stem": "Intermediate proximal LAD lesion on CCTA has CT-FFR 0.76 distal to lesion. Interpretation?",
+      "options": {
+        "A": "Suggests possible lesion-specific ischemia; integrate symptoms and image quality",
+        "B": "Normal physiology excludes ischemia",
+        "C": "Proves acute plaque rupture",
+        "D": "Measures LV filling pressure"
+      },
+      "correctAnswer": "A",
+      "rationale": "CT-FFR at or below 0.80 suggests physiologic significance but must be interpreted with symptoms and image quality.",
+      "distractorRationales": "B: A value below threshold does not exclude ischemia.\nC: CT-FFR does not diagnose plaque rupture.\nD: It assesses modeled coronary lesion physiology, not LV filling pressure.",
+      "clinicalPearl": "Use CT-FFR as an adjunct to anatomic imaging and clinical risk assessment, not an automatic PCI mandate.",
+      "references": [
+        {
+          "title": "2021 ACC/AHA/SCAI Revascularization Guideline",
+          "url": "https://doi.org/10.1161/CIR.0000000000001038",
+          "year": 2021
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+# CMC Prep — Project Foundation
+
+## Scope
+CMC Prep is a standalone certification-preparation product inside PrepEd. It is independent of the FNP question bank and uses its own blueprint, content IDs, question bank, progress namespace, and exam configuration. The existing shared application shell may be reused only through a deliberate integration that does not alter FNP behavior.
+
+## Governing blueprint
+Use the AACN Cardiac Medicine Certification (CMC) Test Plan effective November 19, 2026:
+- I. Cardiovascular Conditions — 21% (210 of 1,000)
+- II. Non-Cardiovascular Conditions — 21% (210 of 1,000)
+- III. Therapeutic Interventions — 44% (440 of 1,000)
+- IV. Monitoring and Diagnostics — 14% (140 of 1,000)
+
+Official test plan: https://www.aacn.org/~/media/aacn-website/certification/get-certified/cmc-test-plan.pdf
+
+AACN states the updated plan applies to exams taken on or after November 19, 2026. Do not substitute older blueprint weights.
+
+## Bank production
+- Target: 1,000 original questions.
+- Production batch: 50 questions.
+- Batch allocation should rotate across all four domains while maintaining cumulative targets exactly by completion.
+- Every item: original scenario, four options, one best answer, rationale, rationale for each distractor, clinical pearl, references with publication year and URL, domain and subcategory.
+- Preserve stable sequential IDs CMC-0001 through CMC-1000.
+- Avoid duplicate tested objectives and superficial scenario rewrites.
+
+## Review states
+- `complete_draft`: authored with required fields.
+- `draft_needs_independent_clinical_review`: not approved for release.
+- `clinically_reviewed`: independent clinical review completed and documented.
+- `release_approved`: content and reference currency checks completed and approved for release.
+
+No question is to be represented as clinician-reviewed or release-approved solely because an automated content check passes. Clinical review by a qualified human reviewer remains required.
+
+## Quality gates per batch
+1. Validate count, IDs, option count, answer key, rationale, distractor rationales, clinical pearl, references, and blueprint labels.
+2. Check internal duplicate concepts and scenario overlap against all prior batches.
+3. Verify references and clinical claims against current primary guidelines or authoritative specialty sources.
+4. Record unresolved clinical questions; do not silently guess.
+5. Commit the batch and audit report separately from production app integration.
+
+## Examination configuration
+AACN's handbook describes a 90-question exam, of which 75 are scored and 15 are unscored pretest items, with a two-hour time limit. Use 90 questions / 120 minutes for mock-exam configuration, while explaining that practice allocation is approximate and not a promise of exact scored-item distribution.
+
+## First batch
+Batch 001 covers questions 1–50 with the following allocation:
+- Cardiovascular Conditions: 10
+- Non-Cardiovascular Conditions: 10
+- Therapeutic Interventions: 22
+- Monitoring and Diagnostics: 8
+
+Batch 001 is an authoring draft and requires independent clinical review before release.
