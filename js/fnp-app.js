@@ -38,7 +38,7 @@ async function loadBank() {
 }
 function populateContentPlan(){
   const container=$("categories");container.replaceChildren();
-  const subject=$("customSubject");while(subject.options.length>1)subject.remove(1);
+  const subject=$("customSubject");while(subject.options&&subject.options.length>1)subject.remove(1);
   const isCmc=state.examId==="cmc";
   const categories=isCmc?state.blueprints.cmc.domains.map(domain=>({id:domain.id,label:domain.label,authoredCount:state.questions.filter(q=>q.taxonomy.subjectId===domain.id).length,targetCount:domain.scoredItems})):state.metadata.categories;
   $("contentPlanTitle").textContent=isCmc?"CMC blueprint domains":"FNP content plan";

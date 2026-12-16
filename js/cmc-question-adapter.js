@@ -9,13 +9,15 @@ const DOMAIN_IDS = Object.freeze({
 function parseDistractors(value) {
   const source = String(value || "");
   const result = [];
-  const pattern = /(?:^|\s)([A-D]):\s*/g;
+  const pattern = /(?:^|\\s)([A-D](?:\\s*(?:and|&|,|\\/)\\s*[A-D])*)\\s*:\\s*/g;
   const matches = [...source.matchAll(pattern)];
   for (let index = 0; index < matches.length; index++) {
     const start = matches[index].index + matches[index][0].length;
     const end = index + 1 < matches.length ? matches[index + 1].index : source.length;
     const explanation = source.slice(start, end).trim();
-    if (explanation) result.push({ optionId: matches[index][1], whyIncorrect: explanation });
+    for (const optionId of matches[index][1].match(/[A-D]/g) || []) {
+      if (explanation) result.push({ optionId, whyIncorrect: explanation });
+    }
   }
   return result;
 }

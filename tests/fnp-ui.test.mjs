@@ -76,8 +76,8 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
   assert.match(env.get("resultSummary").textContent,/0 correct/);
   assert.equal(env.get("attemptCount").textContent,"10");
   assert.equal(env.get("missedCount").textContent,"10");
-  assert.ok(env.values.has("preped:fnp:v1:progress"));
-  assert.ok(env.values.has("preped:fnp:v1:bookmarks"));
+  assert.ok(env.values.has("preped:fnp:v1:progress:aanpcb-fnp-c"));
+  assert.ok(env.values.has("preped:fnp:v1:bookmarks:aanpcb-fnp-c"));
   assert.match(env.get("progressDetails").textContent,/1 bookmarked/);
 
   env.get("reviewMissed").click();
@@ -127,7 +127,7 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
   assert.ok(env.get("results").classList.contains("show"),"skipping through the exam reaches its results");
   assert.match(env.get("resultSummary").textContent,/135 scored questions/);
   assert.equal(env.get("attemptCount").textContent,"145","only the 135 scored unanswered items are added to the ten earlier attempts");
-  const aanpcbAttempts=JSON.parse(env.values.get("preped:fnp:v1:progress")).attempts.filter(attempt=>attempt.examId==="aanpcb-fnp-c");
+  const aanpcbAttempts=JSON.parse(env.values.get("preped:fnp:v1:progress:aanpcb-fnp-c")).attempts.filter(attempt=>attempt.examId==="aanpcb-fnp-c");
   const latestByQuestion=new Map();
   for(const attempt of aanpcbAttempts)latestByQuestion.set(attempt.questionId,attempt);
   const expectedMissed=[...latestByQuestion.values()].filter(attempt=>!attempt.correct).length;
