@@ -418,30 +418,25 @@
     },
     {
       "id": "CMC-0568",
-      "domain": "II. Non-Cardiovascular Conditions",
-      "subcategory": "Severe hyponatremia with seizure in a cardiac critical-care patient",
-      "stem": "A patient with acute decompensated heart failure develops a generalized seizure. Serum sodium is 112 mmol/L and the patient is clinically deteriorating. Which immediate therapy is indicated?",
+      "domain": "IV. Monitoring and Diagnostics",
+      "subcategory": "Cardiac-output measurement with severe tricuspid regurgitation",
+      "stem": "A patient with severe tricuspid regurgitation and low-output shock has a pulmonary artery catheter. Repeated thermodilution cardiac-output measurements vary substantially and appear inconsistent with the clinical examination and echocardiography. Which approach is most appropriate to obtain a more reliable estimate?",
       "options": {
-        "A": "Carefully administered 3% hypertonic saline bolus with frequent sodium and neurologic reassessment",
-        "B": "Fluid restriction alone while awaiting repeat sodium",
-        "C": "Rapid correction to a normal sodium concentration within two hours",
-        "D": "Demeclocycline as emergency seizure treatment"
+        "A": "Accept the lowest thermodilution value without reassessment",
+        "B": "Consider direct/indirect Fick cardiac-output measurement and reconcile with the full hemodynamic and imaging assessment",
+        "C": "Increase balloon inflation to improve thermodilution accuracy",
+        "D": "Use central venous pressure alone as a substitute for cardiac output"
       },
-      "correctAnswer": "A",
-      "rationale": "Severe symptomatic hyponatremia with seizure requires prompt hypertonic saline to reduce cerebral edema risk. Correction must be controlled with frequent monitoring to avoid osmotic demyelination; the underlying heart-failure-related water imbalance is addressed concurrently.",
+      "correctAnswer": "B",
+      "rationale": "Severe tricuspid regurgitation can reduce the reliability of thermodilution cardiac-output measurement because indicator recirculation and abnormal flow may distort results. When values are inconsistent, consider Fick measurement and integrate invasive waveforms, oxygen consumption assumptions, echo, and clinical perfusion.",
       "distractorRationales": {
-        "B": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario.",
-        "C": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario.",
-        "D": "This option is not appropriate because it does not address the immediate CMC-level clinical priority described in the scenario."
+        "A": "A",
+        "B": " ",
+        "C": "s",
+        "D": "i"
       },
-      "clinicalPearl": "Treat neurologic emergency first, but avoid overcorrection; monitor sodium closely.",
-      "references": [
-        {
-          "title": "European Clinical Practice Guideline on Diagnosis and Treatment of Hyponatraemia",
-          "url": "https://doi.org/10.1530/EJE-13-1020",
-          "year": 2014
-        }
-      ],
+      "clinicalPearl": "Fick measurement may provide a useful alternative when severe TR compromises thermodilution accuracy.",
+      "references": "Balloon inflation is unrelated to improving cardiac-output measurement and risks injury.",
       "clinicalReviewStatus": "draft_needs_independent_clinical_review",
       "authoringStatus": "complete_draft"
     },
