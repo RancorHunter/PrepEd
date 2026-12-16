@@ -1,7 +1,10 @@
-# CMC Prep — Project Foundation
+# Barkley Prep — Project Foundation
+
+## Product identity
+The official certification is AACN Cardiac Medicine Certification (CMC). Barkley Prep is the product name for this separate CMC preparation experience; it is not the FNP board-preparation product.
 
 ## Scope
-CMC Prep is a standalone certification-preparation product inside PrepEd. It is independent of the FNP question bank and uses its own blueprint, content IDs, question bank, progress namespace, and exam configuration. The existing shared application shell may be reused only through a deliberate integration that does not alter FNP behavior.
+Barkley Prep is a standalone AACN CMC certification-preparation product inside PrepEd. It remains separate from the AANPCB FNP-C and ANCC FNP-BC products. It is independent of the FNP question bank and uses its own blueprint, content IDs, question bank, progress namespace, and exam configuration. The existing shared application shell may be reused only through a deliberate integration that does not alter FNP behavior.
 
 ## Governing blueprint
 Use the AACN Cardiac Medicine Certification (CMC) Test Plan effective November 19, 2026. The official exam weights remain:

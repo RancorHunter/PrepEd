@@ -5,7 +5,7 @@ test("the shared certification application exposes CMC alongside both FNP certif
   const html=await readFile(new URL("../fnp.html",import.meta.url),"utf8");
   assert.match(html,/<option value="aanpcb-fnp-c">/);
   assert.match(html,/<option value="ancc-fnp-bc">/);
-  assert.match(html,/<option value="cmc">AACN Cardiac Medicine Certification \(CMC\)<\/option>/);
+  assert.match(html,/<option value="cmc">Barkley Prep · AACN CMC<\/option>/);
   assert.match(html,/id="presetHeading"/);
   assert.match(html,/id="contentPlanTitle"/);
 });
@@ -16,4 +16,9 @@ test("the shared runtime loads CMC, supports its blueprint, and scopes learner s
   assert.match(app,/activeSessionKey\(state\.examId\)/);
   assert.match(app,/recordSessionResult\(state\.examId/);
   assert.match(app,/getBookmarkedQuestionIds\(state\.examId\)/);
+});
+
+test("the application root opens the shared certification experience",async()=>{
+  const root=await readFile(new URL("../index.html",import.meta.url),"utf8");
+  assert.match(root,/location\.replace\("\.\/fnp\.html"\)/);
 });

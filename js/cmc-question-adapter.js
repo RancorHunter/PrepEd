@@ -6,8 +6,8 @@ const DOMAIN_IDS = Object.freeze({
   "IV. Monitoring and Diagnostics": "monitoring-and-diagnostics"
 });
 
-function parseDistractors(value) {
-  const source = String(value || "");
+function parseDistractors(value, correctOptionId) {
+  const source = String(value || "").replace(/\*\*/g, "").replace(/^[\s•\uF0B7*-]+/gm, "");
   const result = [];
   const pattern = /(?:^|\s)([A-D](?:\s*(?:and|&|,|\/)\s*[A-D])*)\s*:\s*/g;
   const matches = [...source.matchAll(pattern)];
@@ -16,7 +16,7 @@ function parseDistractors(value) {
     const end = index + 1 < matches.length ? matches[index + 1].index : source.length;
     const explanation = source.slice(start, end).trim();
     for (const optionId of matches[index][1].match(/[A-D]/g) || []) {
-      if (explanation) result.push({ optionId, whyIncorrect: explanation });
+      if (optionId !== correctOptionId && explanation) result.push({ optionId, whyIncorrect: explanation });
     }
   }
   return result;
@@ -30,7 +30,7 @@ export function normalizeCmcQuestion(source) {
   }
   if (!["A", "B", "C", "D"].includes(source.correctAnswer)) throw new Error("Invalid CMC answer key for " + source.id);
   if (!Array.isArray(source.references) || !source.references.length) throw new Error("CMC question " + source.id + " has no references");
-  const distractors = parseDistractors(source.distractorRationales);
+  const distractors = parseDistractors(source.distractorRationales, source.correctAnswer);
   if (distractors.length !== 3 || !["A", "B", "C", "D"].filter(id => id !== source.correctAnswer).every(id => distractors.some(item => item.optionId === id))) {
     throw new Error("CMC question " + source.id + " must explain all three distractors");
   }
@@ -67,8 +67,9 @@ export async function loadCmcQuestionBank({ fetchImpl = globalThis.fetch, basePa
     const response = await fetchImpl(basePath + "batch-" + batchNumber + ".json");
     if (!response.ok) throw new Error("Unable to load CMC batch " + batchNumber + " (" + response.status + ")");
     const batch = await response.json();
-    if (!Array.isArray(batch.questions)) throw new Error("CMC batch " + batchNumber + " has no question array");
-    return batch.questions.map(normalizeCmcQuestion);
+    const sourceQuestions = Array.isArray(batch) ? batch : batch.questions;
+    if (!Array.isArray(sourceQuestions)) throw new Error("CMC batch " + batchNumber + " has no question array");
+    return sourceQuestions.map(normalizeCmcQuestion);
   }));
   const questions = batches.flat();
   const ids = new Set();

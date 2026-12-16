@@ -24,6 +24,8 @@ const sourceQuestion = {
 test("registry preserves three independent certification configurations", () => {
   assert.deepEqual(Object.keys(CERTIFICATIONS), ["aanpcb-fnp-c", "ancc-fnp-bc", "cmc"]);
   assert.equal(getCertification("cmc").bankFormat, "cmc-source-batches");
+  assert.equal(getCertification("cmc").productId, "barkley-prep");
+  assert.match(getCertification("cmc").name, /^Barkley Prep/);
   assert.equal(getCertification("aanpcb-fnp-c").productId, "preped-fnp");
   assert.equal(getCertification("ancc-fnp-bc").blueprintPath, "./data/fnp/blueprints/ancc-fnp-bc.json");
   assert.equal(listCertifications().length, 3);
@@ -94,6 +96,9 @@ test("CMC batch loader normalizes all 1,025 source items without losing IDs", as
     }
   });
   assert.equal(questions.length, 1025);
+  const correctedRosc = questions.find(question => question.questionId === "CMC-0663");
+  assert.equal(correctedRosc.correctOptionId, "A");
+  assert.deepEqual(correctedRosc.rationale.distractors.map(item => item.optionId).sort(), ["B", "C", "D"]);
   assert.equal(new Set(questions.map(question => question.questionId)).size, 1025);
   assert.equal(questions[0].questionId, "CMC-0001");
   assert.ok(questions.some(question => question.questionId === "CMC-1025"));
