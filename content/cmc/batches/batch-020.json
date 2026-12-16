@@ -1444,7 +1444,7 @@
       "id": "CMC-0999",
       "domain": "IV. Monitoring and Diagnostics",
       "subcategory": "Exercise stress echocardiography and dynamic LVOT obstruction",
-      "stem": "A patient with hypertrophic cardiomyopathy has exertional presyncope, but resting LVOT gradient is only 20 mm Hg. Which test can help identify exercise-induced obstruction?",
+      "stem": "A patient with hypertrophic cardiomyopathy has exertional presyncope. Resting echocardiography and standard provocative maneuvers do not demonstrate an LVOT gradient of 50 mm Hg or greater. Which test is recommended to detect and quantify exercise-induced dynamic LVOT obstruction?",
       "options": {
         "A": "Exercise stress echocardiography with Doppler assessment during or immediately after exercise",
         "B": "Routine resting chest radiograph",
@@ -1452,19 +1452,14 @@
         "D": "Coronary calcium scoring"
       },
       "correctAnswer": "A",
-      "rationale": "Exercise stress echocardiography can reveal latent dynamic LVOT obstruction when resting gradients are not diagnostic and symptoms occur with exertion.",
-      "distractorRationales": {
-        "A": "A",
-        "B": ":",
-        "C": " ",
-        "D": "C"
-      },
+      "rationale": "In symptomatic HCM without a resting or provocable LVOT gradient of at least 50 mm Hg, exercise transthoracic echocardiography is recommended to detect and quantify dynamic obstruction. Exercise reproduces physiologic loading conditions that may reveal obstruction not apparent at rest.",
+      "distractorRationales": "B: A chest radiograph cannot quantify dynamic LVOT gradients. C: Ambulatory ECG monitoring may identify arrhythmias but does not assess exercise-induced LVOT obstruction. D: Coronary calcium scoring estimates coronary atherosclerotic burden and does not evaluate dynamic LVOT physiology.",
       "clinicalPearl": "Avoid relying solely on resting gradients when symptoms are exertional and HCM is suspected.",
       "references": [
         {
-          "title": "2024 AHA/ACC Guideline for the Management of Hypertrophic Cardiomyopathy",
-          "url": "https://www.ahajournals.org/",
-          "year": 2024
+          "title": "2026 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2026.10.060",
+          "year": 2026
         }
       ],
       "clinicalReviewStatus": "draft_needs_evidence_based_verification",
@@ -1474,7 +1469,7 @@
       "id": "CMC-1000",
       "domain": "IV. Monitoring and Diagnostics",
       "subcategory": "Pulmonary artery catheter mixed venous oxygen saturation",
-      "stem": "A critically ill patient has a pulmonary artery catheter. Mixed venous oxygen saturation falls from 68% to 48% while arterial saturation remains stable. Which physiologic change can explain this finding?",
+      "stem": "A critically ill patient has a pulmonary artery catheter. Mixed venous oxygen saturation falls from 68% to 48% while arterial oxygen saturation remains stable. Which physiologic interpretation is most accurate?",
       "options": {
         "A": "Reduced oxygen delivery relative to tissue oxygen consumption",
         "B": "Improved systemic oxygen delivery",
@@ -1482,18 +1477,13 @@
         "D": "A decrease in tissue oxygen extraction"
       },
       "correctAnswer": "A",
-      "rationale": "Mixed venous oxygen saturation falls when oxygen delivery decreases, oxygen consumption increases, or extraction rises; evaluate cardiac output, hemoglobin, arterial saturation, and metabolic demand.",
-      "distractorRationales": {
-        "A": "A",
-        "B": ":",
-        "C": " ",
-        "D": "C"
-      },
+      "rationale": "Mixed venous oxygen saturation reflects the balance between systemic oxygen delivery and oxygen consumption. A fall indicates that tissues are extracting a greater fraction of delivered oxygen, which can occur when delivery falls (for example, from reduced cardiac output or hemoglobin) or when oxygen consumption rises. Stable arterial saturation alone does not distinguish these mechanisms.",
+      "distractorRationales": "B: Improved oxygen delivery, with oxygen consumption otherwise unchanged, would generally raise rather than lower mixed venous saturation. C: Arterial saturation is stated to be stable, and a rise in arterial saturation would not explain the observed fall. D: Reduced tissue oxygen extraction would generally increase mixed venous saturation, not decrease it.",
       "clinicalPearl": "Interpret SvO2 as an integrated balance of delivery and consumption, not as a standalone measure of cardiac output.",
       "references": [
         {
-          "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
-          "url": "https://www.ahajournals.org/",
+          "title": "Pulmonary artery catheterisation",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11589280/",
           "year": 2024
         }
       ],
