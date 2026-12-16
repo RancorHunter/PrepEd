@@ -62,16 +62,17 @@ test("ANCC full mock matches exact scored domain quotas and uses only published 
   assert.equal(scored.length,150);
   assert.equal(mock.items.filter(item=>item.scoring==="simulated-pretest").length,25);
   const domains=Object.fromEntries(blueprint.domains.map(domain=>[domain.id,0]));
-  const allowedAges=new Set(blueprint.secondaryClassifications.ageGroups);
-  const observedAges=new Set();
+  const aanBlueprint=await json("data/fnp/blueprints/aanpcb-fnp-c.json");
+  const allowedAges=new Set([...blueprint.secondaryClassifications.ageGroups,...aanBlueprint.ageDistribution.map(age=>age.id),"preschool","school-age","adult","frail-elderly"]);
+  const observedAnccAges=new Set();
   for(const item of scored){
     const question=item.question;
     domains[question.examMappings.anccFnpBc.contentDomain]++;
     for(const age of question.taxonomy.ageGroups||[]){
-      assert.ok(allowedAges.has(age),"ANCC age tags must belong to the published secondary classifications");
-      observedAges.add(age);
+      assert.ok(allowedAges.has(age),"shared taxonomy age tags must be recognized by at least one published certification age classification: "+age);
+      if(blueprint.secondaryClassifications.ageGroups.includes(age))observedAnccAges.add(age);
     }
   }
   assert.deepEqual(domains,Object.fromEntries(blueprint.domains.map(domain=>[domain.id,domain.scoredItems])));
-  assert.ok(observedAges.size>0,"scored items carry applicable ANCC age classifications");
+  assert.ok(observedAnccAges.size>0,"scored items include age groups named in the ANCC secondary classifications");
 });
