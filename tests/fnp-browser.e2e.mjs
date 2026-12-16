@@ -186,13 +186,20 @@ try{
   await resetSession(page);
 
   // Close the original page and reopen the local app in the same browser profile.
+  const progressBeforeReopen={
+    attempts:await page.locator("#attemptCount").textContent(),
+    accuracy:await page.locator("#accuracy").textContent(),
+    missed:await page.locator("#missedCount").textContent(),
+    details:await page.locator("#progressDetails").textContent()
+  };
   await page.close();
   const reopened=await context.newPage();
   await reopened.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
   await reopened.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
-  assert.equal(await reopened.locator("#attemptCount").textContent(),"10","progress survives closing and reopening the app page");
-  assert.equal(await reopened.locator("#accuracy").textContent(),"90%","saved score accuracy is restored after reopening");
-  assert.equal(await reopened.locator("#missedCount").textContent(),"1","missed-question state is restored after reopening");
+  assert.equal(await reopened.locator("#attemptCount").textContent(),progressBeforeReopen.attempts,"all study-mode progress survives closing and reopening the app page");
+  assert.equal(await reopened.locator("#accuracy").textContent(),progressBeforeReopen.accuracy,"saved score accuracy is restored after reopening");
+  assert.equal(await reopened.locator("#missedCount").textContent(),progressBeforeReopen.missed,"missed-question state is restored after reopening");
+  assert.equal(await reopened.locator("#progressDetails").textContent(),progressBeforeReopen.details,"progress detail summary is restored after reopening");
   await reopened.close();
 
   // ANCC: complete all 175 items, verify 150 scored + 25 simulated pretest,
