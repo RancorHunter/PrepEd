@@ -63,6 +63,7 @@ async function completeMockExam(targetPage,answerIndex,expectedScored){
   assert.ok(total>expectedScored,"mock exam includes scored and simulated-pretest items");
   let scored=0,pretest=0,wrongUsed=false;
   const startingAttempts=Number(await targetPage.locator("#attemptCount").textContent());
+  const startingStoredAttempts=await targetPage.evaluate(()=>JSON.parse(localStorage.getItem("preped:fnp:v1:progress")||'{"attempts":[]}').attempts.length);
   for(let index=0;index<total;index++){
     const isPretest=(await targetPage.locator("#modePill").textContent()).includes("SIMULATED PRETEST");
     if(isPretest)pretest++;else scored++;
@@ -83,7 +84,7 @@ async function completeMockExam(targetPage,answerIndex,expectedScored){
     "only scored mock items are written to learner progress; simulated-pretest items are excluded");
   assert.equal(await targetPage.locator("#examSelect").isDisabled(),false,"certification unlocks after mock completion");
   const stored=await targetPage.evaluate(()=>JSON.parse(localStorage.getItem("preped:fnp:v1:progress")||'{"attempts":[]}'));
-  assert.equal(stored.attempts.length,startingAttempts+expectedScored,"every scored mock response is persisted");
+  assert.equal(stored.attempts.length,startingStoredAttempts+expectedScored,"every scored mock response is persisted and pretest items are excluded");
   return {total,scored,pretest,summary};
 }
 
