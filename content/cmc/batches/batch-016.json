@@ -648,13 +648,24 @@
       "correctAnswer": "B",
       "rationale": "A QTc above 500 ms, especially with hypokalemia and hypomagnesemia during sotalol therapy, signals increased torsades risk. Review/hold or adjust the causative medication according to protocol, correct electrolytes, and maintain ECG monitoring.",
       "distractorRationales": {
-        "A": "A",
-        "B": " ",
-        "C": "Q",
-        "D": "T"
+        "A": "A QTc above 500 ms is clinically important and cannot be considered automatically safe.",
+        "B": "Correcting potassium and magnesium and reassessing sotalol exposure are central risk-reduction steps.",
+        "C": "Stopping telemetry removes needed surveillance during a high-risk period.",
+        "D": "Class IA agents can prolong repolarization and worsen torsades risk."
       },
-      "clinicalPearl": "Correcting potassium and magnesium and reassessing sotalol exposure are central risk-reduction steps.",
-      "references": "Stopping telemetry removes needed surveillance during a high-risk period.",
+      "clinicalPearl": "Monitor QTc and electrolytes during QT-prolonging antiarrhythmic therapy; correct reversible risk factors and reassess the medication promptly.",
+      "references": [
+        {
+          "title": "AHA Scientific Statement: Prevention of Torsade de Pointes in Hospital Settings",
+          "url": "https://doi.org/10.1161/CIRCULATIONAHA.109.192704",
+          "year": 2010
+        },
+        {
+          "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
+          "url": "https://doi.org/10.1161/CIR.0000000000001193",
+          "year": 2023
+        }
+      ],
       "clinicalReviewStatus": "draft_needs_independent_clinical_review",
       "authoringStatus": "complete_draft"
     },
