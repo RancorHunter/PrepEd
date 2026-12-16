@@ -1,18 +1,19 @@
 # PrepEd — current project status
 
 **Status date:** 2026-12-16  
-**Active integration branch:** integration/unified-certifications
+**Active integration branch:** integration/unified-certifications  
+**Latest verified commit:** 315530ed942486668ca6fa7a5e69ac6005fbd4ee
 
 ## Executive status
 
-PrepEd is being consolidated into one app-driven certification experience. The application exposes:
+PrepEd is consolidated into one app-driven certification experience. The application exposes:
 - AANPCB FNP-C
 - ANCC FNP-BC
 - Barkley Prep (AACN Cardiac Medicine Certification / CMC)
 
 The FNP certifications share the 1,084-question FNP bank but use separate eligibility mappings, blueprints, and exam configurations. Barkley Prep is a separate CMC product with its own 1,025-question bank, question IDs, blueprint, mock-exam settings, and learner-data namespace.
 
-The root application entry point redirects to the shared certification interface. Certification selection switches the active bank, focused practice, mock exam, scoring, and progress view.
+The root application entry point opens the shared certification interface. The certification selector switches between all three products, and the CMC bank is loaded when Barkley Prep is selected.
 
 ## Examination configurations
 
@@ -62,7 +63,7 @@ Attempts, bookmarks, active sessions, and completed-session history are stored u
 
 ## Evidence and release status
 
-Evidence-based verification refers to checking the clinical claims, correct answer, rationale, distractor explanations, and references against authoritative evidence. It is distinct from the release status.
+Evidence-based verification refers to checking clinical claims, correct answers, rationales, distractor explanations, and references against authoritative evidence. It is distinct from release status.
 
 - FNP: 0 questions are currently marked approved for release.
 - CMC: the 1,025 source questions have evidence-based verification recorded; standard learner mode still requires explicit release approval.
@@ -71,28 +72,27 @@ The internal preview route uses ?preview=drafts. Standard learner mode remains r
 
 ## Automated validation
 
-The integration branch includes:
-- JavaScript syntax checks for the shared app, registry, progress module, and CMC adapter.
-- FNP question-bank validation and overlap audit.
-- Node tests for blueprint quotas, certification separation, CMC batch normalization, exam formats, scoring, progress, bookmarks, and completed-session history.
-- Static build checks that copy both FNP and CMC banks.
-- Chromium end-to-end tests for FNP and Barkley Prep app flows.
+CI run 1232 on commit 315530ed942486668ca6fa7a5e69ac6005fbd4ee completed successfully:
+- npm run check passed.
+- All 90 Node tests passed (0 failures).
+- FNP question-bank validation and overlap audit passed.
+- Static build copied both FNP and CMC data.
+- Chromium end-to-end regression passed.
 
-Latest recorded Node validation and static build passed on the integration branch. The real-browser run is being repeated after correcting the CMC batch normalizer and E2E answer-index loader; do not treat the browser regression as passed until the current run completes successfully.
+The browser regression covers FNP focused-study modes, both full-length FNP mock exams, a Barkley Prep focused-domain session, the full CMC mock exam, timers, feedback/rationales/references, scoring and pretest exclusion, certification switching, certification-specific progress/history, browser persistence, active-session recovery, mobile-width layout, and release-mode filtering.
 
 ## Repository structure
 
 - data/fnp/: FNP question bank, metadata, schema, and separate AANPCB/ANCC blueprints.
-- content/cmc/: Barkley Prep source batches, schema, and clinical-review/audit records.
+- content/cmc/: Barkley Prep source batches, schema, and evidence-review/audit records.
 - data/cmc/: CMC blueprint and exam configuration.
 - js/: shared app, certification registry, exam engine, question engine, progress, storage, and CMC adapter.
 - tests/: question-bank, exam, progress, UI, and browser regression tests.
-- docs/barkley-prep-recovery.md: source recovery findings and current integration status.
-- docs/unified-certification-integration-plan.md: integration contract and acceptance criteria.
+- docs/barkley-prep-recovery.md: source recovery findings and integration evidence.
+- docs/unified-certification-integration-plan.md: integration contract and acceptance results.
 
-## Outstanding work
+## Remaining work
 
-1. Complete and confirm the full Chromium regression for all three certification options.
-2. Verify certification switching, focused sessions, mock-exam scoring, timers, progress, bookmarks, active-session recovery, and completed history across all three products.
-3. Continue checking the Barkley Prep source history for any additional implementation assets not present in the recovered CMC foundation.
-4. Keep all non-release-approved questions out of standard learner sessions.
+- Continue monitoring source history for additional Barkley-specific assets if any new connected repository or artifact becomes available; no separate Barkley-named source was found in the current connected GitHub scope.
+- Preserve the release gate: only questions explicitly marked release-approved may appear in standard learner sessions.
+- Re-run the full suite after any future question-bank, blueprint, app, or learner-storage changes.
