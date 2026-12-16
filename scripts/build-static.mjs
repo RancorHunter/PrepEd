@@ -15,4 +15,4 @@ for (const entry of ["index.html", "fnp.html", "js", "data/fnp", "data/cmc", "co
   await fs.cp(source, destination, { recursive: true });
 }
 
-console.log("Built static PrepEd site in dist/ (HTML, app JavaScript, and FNP question-bank data only).");
+console.log("Built static PrepEd site in dist/ (HTML, app JavaScript, FNP and CMC blueprints, and both question banks).");

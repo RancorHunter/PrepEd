@@ -266,7 +266,7 @@ function updateMetrics(){
 function renderProgress(){
   const summary=getProgressSummary({examId:state.examId}),bookmarks=getBookmarkedQuestionIds(state.examId),history=getExamHistory(state.examId);
   const latest=history.slice(-3).reverse().map(item=>item.mode+" "+item.percent+"%").join(" · ");
-  $("progressDetails").textContent=summary.attempts+" attempts · "+summary.correct+" correct · "+summary.incorrect+" incorrect · "+bookmarks.length+" bookmarked · "+history.length+" completed sessions"+(latest?" · Recent: "+latest)+".";
+  $("progressDetails").textContent=summary.attempts+" attempts · "+summary.correct+" correct · "+summary.incorrect+" incorrect · "+bookmarks.length+" bookmarked · "+history.length+" completed sessions"+(latest?" · Recent: "+latest:"")+".";
 
 }
 $("examSelect").addEventListener("change",()=>{

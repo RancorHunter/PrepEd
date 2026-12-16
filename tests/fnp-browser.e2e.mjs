@@ -94,7 +94,7 @@ async function completeMockExam(targetPage,answerIndex,expectedScored,examId){
   assert.equal(Number(await targetPage.locator("#attemptCount").textContent()),startingAttempts+expectedScored,
     "only scored mock items are written to learner progress; simulated-pretest items are excluded");
   assert.equal(await targetPage.locator("#examSelect").isDisabled(),false,"certification unlocks after mock completion");
-  const stored=await targetPage.evaluate(()=>JSON.parse(localStorage.getItem("preped:fnp:v1:progress:"+examId)||'{"attempts":[]}'));
+  const stored=await targetPage.evaluate(id=>JSON.parse(localStorage.getItem("preped:fnp:v1:progress:"+id)||'{"attempts":[]}'),examId);
   assert.equal(stored.attempts.length,startingStoredAttempts+expectedScored,"every scored mock response is persisted and pretest items are excluded");
   return {total,scored,pretest,summary};
 }
