@@ -383,7 +383,7 @@ try{
       chosen.click();
       document.querySelector("#submit").click();
       const feedback=document.querySelector("#feedback");
-      if(!feedback.classList.contains("show")||!feedback.textContent.includes("Clinical pearl:")||feedback.querySelectorAll("ul li").length!==3){
+      if(!feedback.classList.contains("show")||!feedback.textContent.includes("Clinical pearl:")||!feedback.textContent.includes("References")||feedback.querySelectorAll("ul li").length!==3){
         throw new Error("Incomplete Barkley answer review at mock position "+(index+1));
       }
       document.querySelector("#next").click();
