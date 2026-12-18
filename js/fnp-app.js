@@ -249,7 +249,16 @@ function renderFeedback(question,selected){
   box.append(list);
   const pearl=document.createElement("p");pearl.textContent="Clinical pearl: "+question.clinicalPearl;box.append(pearl);
   const refs=document.createElement("div");refs.className="refs";const title=document.createElement("b");title.textContent="References";refs.append(title);
-  question.references.forEach(reference=>{const p=document.createElement("p"),a=document.createElement("a");a.href=reference.url;a.target="_blank";a.rel="noopener noreferrer";a.textContent=(reference.organization||"Source")+" — "+reference.title+(reference.year?" ("+reference.year+")":"");p.append(a);refs.append(p);});box.append(refs);
+  question.references.forEach(reference=>{
+    const p=document.createElement("p");
+    if(typeof reference==="string"){p.textContent=reference;}
+    else{
+      const label=(reference.organization||"Source")+" — "+(reference.title||reference.name||"Reference")+(reference.year?" ("+reference.year+")":"");
+      if(reference.url){const a=document.createElement("a");a.href=reference.url;a.target="_blank";a.rel="noopener noreferrer";a.textContent=label;p.append(a);}
+      else p.textContent=label;
+    }
+    refs.append(p);
+  });box.append(refs);
 }
 function submitAnswer(){
   if(state.submitted)return;
