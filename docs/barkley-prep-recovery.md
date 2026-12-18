@@ -1,4 +1,4 @@
-# Barkley Prep — 541-question bank and integration
+# Barkley Prep — 550-question bank and integration
 
 ## Product identity
 
@@ -9,11 +9,11 @@ AACN CMC is a separate product and remains in content/cmc/ with its own 1,025-qu
 ## Source and reconciliation
 
 - The original 1-541.docx is preserved unchanged.
-- The consolidated Barkley working copy contains 541 numbered questions with no missing question numbers.
+- The consolidated Barkley working copy contains the original 541 questions plus nine supplemental questions (542–550), with no missing question numbers.
 - The latest Q1–150 and Q150–541 working copies were reconciled into one sequential 541-question bank; the unchanged original remains preserved as the source artifact.
 - Questions 1–100 had answer explanations in separate answer-key sections. Those explanations were attached to their corresponding questions in the standardized learner copy.
-- The 541-question structured bank is stored in data/barkley/batches/ as 11 JSON batches.
-- IDs are stable and sequential: BARKLEY-0001 through BARKLEY-0541.
+- The 550-question structured bank is stored in data/barkley/batches/ as 12 JSON batches.
+- IDs are stable and sequential: BARKLEY-0001 through BARKLEY-0550.
 
 ## Standardized question format
 
@@ -27,7 +27,7 @@ Every question is presented in the same order:
 7. Clinical pearl.
 8. References.
 
-The learner-facing Word file uses a true Word Heading 2 style for each question. The Navigation Pane therefore lists all 541 questions by number and topic. Separate answer-key blocks and administrative audit notes are excluded from the learner copy.
+The learner-facing Word file uses a true Word Heading 2 style for each question. The Navigation Pane therefore lists the original 541 source questions by number and topic; the nine supplemental questions need to be incorporated in a refreshed learner-facing export. Separate answer-key blocks and administrative audit notes are excluded from the learner copy.
 
 ## Shared Study Modes
 

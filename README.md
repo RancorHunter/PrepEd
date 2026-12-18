@@ -6,7 +6,7 @@ PrepEd uses one shared application and one shared set of study modes. The **Cert
 |---|---:|---|
 | AANPCB FNP-C | 1,084 questions | AANPCB blueprint, mappings, and learner progress |
 | ANCC FNP-BC | 1,084 shared FNP questions | Separate ANCC blueprint, mappings, and learner progress |
-| Barkley Prep | 541 questions | Its own subject organization, question bank, and learner progress |
+| Barkley Prep | 550 questions | Its own subject organization, question bank, and learner progress |
 | AACN CMC | 1,025 questions | AACN CMC blueprint, exam configuration, and learner progress |
 
 Barkley Prep is its own prep option. It is not another name for AANPCB FNP-C, ANCC FNP-BC, or AACN CMC. AACN CMC is a separate cardiac-medicine product. The FNP options share their underlying bank but retain independent blueprint eligibility, exam weighting, and learner records.
@@ -29,11 +29,11 @@ The modes and interface are shared. The selected product supplies its own questi
 
 ## Barkley Prep bank
 
-- 541 numbered questions, BARKLEY-0001 through BARKLEY-0541.
-- Stored in data/barkley/batches/ in 11 batches.
+- 550 numbered questions, BARKLEY-0001 through BARKLEY-0550.
+- Stored in data/barkley/batches/ in 12 batches.
 - Each record includes four options, the correct answer, a rationale, explanations for the three distractors, a clinical pearl, references, and a subject classification.
-- The source Word file 1-541.docx remains an unchanged source artifact in the user's Library.
-- The standardized learner-facing Word copy uses a real Heading 2 for every question so Word's Navigation Pane lists all 541 question numbers and topics.
+- The original 1-541.docx remains an unchanged source artifact in the user's Library; nine supplemental questions (542–550) were added to the structured bank.
+- The standardized learner-facing Word copy uses a real Heading 2 for every question so Word's Navigation Pane lists all 541 original source questions and topics; the nine supplemental questions need to be incorporated in a refreshed learner-facing export.
 - Questions currently retain draft status. This is not a claim of independent clinician approval.
 
 ## AACN CMC bank

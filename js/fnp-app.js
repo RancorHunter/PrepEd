@@ -199,7 +199,7 @@ function startMode(mode) {
     start("Level Up · "+(found.length?target:"mixed practice"),q(shuffle(progressionPool).slice(0,10)));return;
   }
   if(mode==="mock"){
-    if(state.examId==="barkley-prep"){const items=q(shuffle(available));const mock={certificationId:state.examId,totalItems:items.length,durationMinutes:null,scoredItems:items.length,simulatedPretestItems:0,items,notice:"Full-bank practice exam; no official blueprint or time limit is assigned."};start("Mock Exam · Full 541-question bank",items,mock,false);return;}
+    if(state.examId==="barkley-prep"){const items=q(shuffle(available));const mock={certificationId:state.examId,totalItems:items.length,durationMinutes:null,scoredItems:items.length,simulatedPretestItems:0,items,notice:"Full-bank practice exam; no official blueprint or time limit is assigned."};start("Mock Exam · Full 550-question bank",items,mock,false);return;}
     try{const mock=buildMockExam(state.questions,state.blueprints[state.examId],{examId:state.examId,reviewStatuses:statusesFor(state.examId)});start("Mock Exam",mock.items,mock,true);}
     catch(error){notice(error.message+(error.shortages?" · "+JSON.stringify(error.shortages):error.shortage?" · "+JSON.stringify(error.shortage):""),"error");}
     return;
