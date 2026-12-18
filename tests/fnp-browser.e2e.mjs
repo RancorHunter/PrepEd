@@ -408,7 +408,19 @@ try{
   assert.equal(await barkleyReopened.locator("#accuracy").textContent(),barkleyBeforeReopen.accuracy);
   assert.equal(await barkleyReopened.locator("#missedCount").textContent(),barkleyBeforeReopen.missed);
   assert.equal(await barkleyReopened.locator("#progressDetails").textContent(),barkleyBeforeReopen.details);
+  // Starting a fresh Barkley mock after completion must create a new exam and persist it.
+  await barkleyReopened.locator("#newSession").click();
+  await barkleyReopened.locator('[data-mode="mock"]').click();
+  await barkleyReopened.waitForFunction(()=>document.querySelector("#position")?.textContent==="1 / 541");
+  const restartedAt=await barkleyReopened.evaluate(()=>JSON.parse(localStorage.getItem("preped:fnp:v1:activeSession:barkley-prep")).startedAt);
   await barkleyReopened.close();
+  const restartedBarkley=await context.newPage();
+  await restartedBarkley.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
+  await restartedBarkley.locator("#questionArea.active").waitFor();
+  assert.equal(await restartedBarkley.locator("#examSelect").inputValue(),"barkley-prep");
+  assert.equal(await restartedBarkley.locator("#position").textContent(),"1 / 541","a restarted Barkley mock remains recoverable after reopening");
+  assert.equal(await restartedBarkley.evaluate(()=>JSON.parse(localStorage.getItem("preped:fnp:v1:activeSession:barkley-prep")).startedAt),restartedAt);
+  await restartedBarkley.close();
 
   // Mobile layout remains usable without horizontal overflow.
   const mobile=await context.newPage();
