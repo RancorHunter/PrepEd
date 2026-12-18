@@ -3,6 +3,7 @@ import { getCertification, listCertifications } from "./certification-registry.j
 import { buildMockExam, scoreMockExam } from "./exam-engine.js";
 import { getBookmarkedQuestionIds, getProgressSummary, recordAttempt, setBookmarked, recordSessionResult, getExamHistory } from "./progress.js";
 import { readStored, writeStored } from "./storage.js";
+import { getBarkleySubjectCategories } from "./barkley-subjects.js";
 
 const $ = id => document.getElementById(id);
 const examSelect = $("examSelect");
@@ -58,9 +59,7 @@ function populateContentPlan(){
 }
 
 function barkleySubjectCategories(){
-  const counts=new Map();
-  for(const question of state.questions){const id=question.taxonomy?.subjectId||"general-primary-care";counts.set(id,(counts.get(id)||0)+1);}
-  return [...counts.entries()].sort((a,b)=>a[0].localeCompare(b[0])).map(([id,authoredCount])=>({id,label:id.split("-").map(word=>word.charAt(0).toUpperCase()+word.slice(1)).join(" "),authoredCount}));
+  return getBarkleySubjectCategories(state.questions);
 }
 
 function pool(filters={}){
