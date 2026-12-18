@@ -10,7 +10,7 @@ AACN CMC is a separate product and remains in content/cmc/ with its own 1,025-qu
 
 - The original 1-541.docx is preserved unchanged.
 - The consolidated Barkley working copy contains 541 numbered questions with no missing question numbers.
-- The working copy has 12 question-stem revisions relative to the unchanged original source; the standardized bank retains the working-copy wording for those revisions.
+- The latest Q1–150 and Q150–541 working copies were reconciled into one sequential 541-question bank; the unchanged original remains preserved as the source artifact.
 - Questions 1–100 had answer explanations in separate answer-key sections. Those explanations were attached to their corresponding questions in the standardized learner copy.
 - The 541-question structured bank is stored in data/barkley/batches/ as 11 JSON batches.
 - IDs are stable and sequential: BARKLEY-0001 through BARKLEY-0541.
