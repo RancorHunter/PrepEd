@@ -424,7 +424,7 @@ try{
   // Mobile layout remains usable without horizontal overflow.
   const mobile=await context.newPage();
   await mobile.setViewportSize({width:390,height:844});
-  await mobile.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
+  await mobile.goto(baseURL+"/fnp.html?preview=drafts&certification=aanpcb-fnp-c",{waitUntil:"networkidle"});
   await mobile.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
   await mobile.locator('[data-mode="quick"]').click();
   const dimensions=await mobile.evaluate(()=>({
@@ -454,7 +454,7 @@ try{
 
   // Release mode must never expose draft questions.
   const release=await context.newPage();
-  await release.goto(baseURL+"/fnp.html",{waitUntil:"networkidle"});
+  await release.goto(baseURL+"/fnp.html?certification=aanpcb-fnp-c",{waitUntil:"networkidle"});
   await release.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("none match the current availability status"));
   assert.equal(await release.locator("#bankCount").textContent(),"0","draft questions are excluded from release mode");
 
