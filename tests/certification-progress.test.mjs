@@ -78,7 +78,7 @@ test("Barkley attempts, missed questions, subject statistics, bookmarks, and exa
   assert.equal(getExamHistory("aanpcb-fnp-c", storage).length, 0);
   assert.equal(getExamHistory("ancc-fnp-bc", storage).length, 0);
   assert.equal(getExamHistory("cmc", storage).length, 0);
-  assert.equal(getProgressSummary({ examId: "aanpcb-fnp-c", storage }).attempts, 1);
-  assert.equal(getProgressSummary({ examId: "ancc-fnp-bc", storage }).attempts, 1);
-  assert.equal(getProgressSummary({ examId: "cmc", storage }).attempts, 1);
+  assert.equal(getProgressSummary({ examId: "aanpcb-fnp-c", storage }).attempts, 0);
+  assert.equal(getProgressSummary({ examId: "ancc-fnp-bc", storage }).attempts, 0);
+  assert.equal(getProgressSummary({ examId: "cmc", storage }).attempts, 0);
 });
