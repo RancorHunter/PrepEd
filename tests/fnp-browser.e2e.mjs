@@ -21,6 +21,20 @@ async function loadAnswerIndex(targetPage){
   });
 }
 
+async function loadBarkleyAnswerIndex(targetPage){
+  return targetPage.evaluate(async()=>{
+    const out={};
+    for(let n=1;n<=11;n++){
+      const name="batch-"+String(n).padStart(2,"0")+".json";
+      const response=await fetch("./data/barkley/batches/"+name);
+      if(!response.ok)throw new Error("Missing Barkley batch "+name);
+      const batch=await response.json();
+      for(const question of batch)out[question.stem]=question.correctOptionId;
+    }
+    return out;
+  });
+}
+
 async function answerCurrent(targetPage,answerIndex,{wrong=false}={}){
   const stem=await targetPage.locator("#stem").textContent();
   const correctId=answerIndex[stem];
@@ -166,7 +180,7 @@ try{
   await resetSession(page);
 
   // Bookmarks and Question of the Day.
-  await page.locator('[data-mode="bookmarks"]').click();
+  await page.locator("#reviewBookmarks").click();
   assert.equal(await page.locator("#position").textContent(),"1 / 1");
   await completeSession(page,answerIndex);
   await resetSession(page);
@@ -188,6 +202,8 @@ try{
   await resetSession(page);
 
   // Build Your Own respects the selected subject and question count.
+  await page.locator('[data-mode="custom"]').click();
+  assert.equal(await page.evaluate(()=>document.activeElement.id),"customCount","Build Your Own mode opens the quiz builder");
   await page.locator("#customCount").fill("5");
   await page.locator("#customSubject").selectOption("cardiovascular");
   await page.locator("#buildCustom").click();
@@ -259,8 +275,8 @@ try{
   assert.equal(aanResult.pretest,15);
   await aanMock.close();
 
-  // CMC: load the full bank in the same application, run a focused domain session,
-  // and complete its 90-item mock with 75 scored and 15 simulated pretest items.
+  // AACN CMC: load its separate 1,025-question bank, focused domain session,
+  // and 90-item mock with 75 scored and 15 simulated pretest items.
   const cmcPage=await context.newPage();
   await cmcPage.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
   await cmcPage.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
@@ -301,11 +317,38 @@ try{
   assert.equal(cmcStored.history[1].simulatedPretestItems,15);
   await cmcPage.locator("#examSelect").selectOption("aanpcb-fnp-c");
   await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1084");
-  assert.equal(Number(await cmcPage.locator("#attemptCount").textContent()),aanpcbAttemptsBeforeCmc,"switching to AANPCB preserves its own prior progress without importing Barkley Prep attempts");
+  assert.equal(Number(await cmcPage.locator("#attemptCount").textContent()),aanpcbAttemptsBeforeCmc,"switching to AANPCB preserves its own prior progress without importing AACN CMC attempts");
   await cmcPage.locator("#examSelect").selectOption("cmc");
   await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1025");
-  assert.equal(await cmcPage.locator("#attemptCount").textContent(),"85","switching back restores the separate Barkley Prep progress");
+  assert.equal(await cmcPage.locator("#attemptCount").textContent(),"85","switching back restores the separate AACN CMC progress");
   await cmcPage.close();
+
+  // Barkley Prep: load its independent 541-question bank and subject catalog.
+  const barkleyPage=await context.newPage();
+  await barkleyPage.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
+  await barkleyPage.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
+  const fnpAttemptsBeforeBarkley=Number(await barkleyPage.locator("#attemptCount").textContent());
+  await barkleyPage.locator("#examSelect").selectOption("barkley-prep");
+  await barkleyPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="541");
+  assert.equal(await barkleyPage.locator("#examSelect").inputValue(),"barkley-prep");
+  assert.ok(await barkleyPage.locator("[data-preset-id]").count()>=10,"Barkley exposes its own subject-based focused tests");
+  const barkleyAnswerIndex=await loadBarkleyAnswerIndex(barkleyPage);
+  await barkleyPage.locator('[data-preset-id="subject:cardiovascular"]').click();
+  assert.equal(await barkleyPage.locator("#position").textContent(),"1 / 10");
+  await completeSession(barkleyPage,barkleyAnswerIndex);
+  assert.equal(await barkleyPage.locator("#attemptCount").textContent(),"10","Barkley attempts are recorded in its own learner namespace");
+  const barkleyStored=await barkleyPage.evaluate(()=>({
+    attempts:JSON.parse(localStorage.getItem("preped:fnp:v1:progress:barkley-prep")||'{"attempts":[]}').attempts,
+    history:JSON.parse(localStorage.getItem("preped:fnp:v1:examHistory:barkley-prep")||"[]")
+  }));
+  assert.equal(barkleyStored.attempts.length,10);
+  assert.equal(barkleyStored.history.length,1);
+  await resetSession(barkleyPage);
+  await barkleyPage.locator('[data-mode="mock"]').click();
+  await barkleyPage.waitForFunction(()=>document.querySelector("#position")?.textContent==="1 / 541");
+  assert.equal(await barkleyPage.locator("#timer").textContent(),"","Barkley full-bank mock practice has no invented credential time limit");
+  assert.equal(await barkleyPage.locator("#examSelect").isDisabled(),true);
+  await barkleyPage.close();
 
   // Mobile layout remains usable without horizontal overflow.
   const mobile=await context.newPage();
@@ -341,7 +384,7 @@ try{
   // Release mode must never expose draft questions.
   const release=await context.newPage();
   await release.goto(baseURL+"/fnp.html",{waitUntil:"networkidle"});
-  await release.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("none are approved for release yet"));
+  await release.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("none match the current availability status"));
   assert.equal(await release.locator("#bankCount").textContent(),"0","draft questions are excluded from release mode");
 
   assert.deepEqual(pageErrors,[],"the application should not throw browser runtime errors");
