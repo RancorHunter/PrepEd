@@ -2,6 +2,7 @@ import { filterQuestions, shuffle, scoreAttempt, mappingKeyForCertification } fr
 import { getCertification, listCertifications } from "./certification-registry.js";
 import { buildMockExam, scoreMockExam } from "./exam-engine.js";
 import { getBookmarkedQuestionIds, getProgressSummary, recordAttempt, setBookmarked, recordSessionResult, getExamHistory } from "./progress.js";
+import { readStored, writeStored } from "./storage.js";
 
 const $ = id => document.getElementById(id);
 const examSelect = $("examSelect");
@@ -9,6 +10,10 @@ const params = new URLSearchParams(window.location.search);
 const previewDrafts = params.get("preview") === "drafts";
 const requestedCertification = params.get("certification");
 if (requestedCertification && listCertifications().some(item => item.id === requestedCertification)) examSelect.value = requestedCertification;
+else {
+  const savedCertification = readStored("selectedCertification", null);
+  if (listCertifications().some(item => item.id === savedCertification)) examSelect.value = savedCertification;
+}
 const statusesFor = examId => { const config=getCertification(examId); return previewDrafts ? config.previewStatuses : config.releaseStatuses; };
 const state = { metadata:null, blueprints:{}, banks:{}, questions:[], examId:examSelect.value, session:[], index:0, responses:{}, selected:null, submitted:false, timerSeconds:0, timerId:null, mode:"", mock:null, optionDisplay:new Map(), optionOrder:{}, startedAt:null };
 const letters = ["A","B","C","D"];
@@ -293,10 +298,11 @@ function renderProgress(){
 }
 $("examSelect").addEventListener("change",async()=>{
   state.examId=examSelect.value;
+  writeStored("selectedCertification", state.examId);
   const config=getCertification(state.examId);
   notice("Loading "+config.name+" question bank…");
   try{
-    if(!state.blueprints[state.examId])state.blueprints[state.examId]=await jsonFile(config.blueprintPath);
+    if(config.blueprintPath&&!state.blueprints[state.examId])state.blueprints[state.examId]=await jsonFile(config.blueprintPath);
     if(!state.banks[state.examId]&&config.loadQuestionBank)state.banks[state.examId]=await config.loadQuestionBank();
     state.questions=state.banks[state.examId]||[];
     populateContentPlan();renderPresetTests();updateMetrics();renderProgress();
