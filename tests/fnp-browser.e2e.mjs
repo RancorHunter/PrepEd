@@ -29,16 +29,16 @@ async function loadBarkleyAnswerIndex(targetPage){
       const response=await fetch("./data/barkley/batches/"+name);
       if(!response.ok)throw new Error("Missing Barkley batch "+name);
       const batch=await response.json();
-      for(const question of batch)out[question.stem]=question.correctOptionId;
+      for(const question of batch)out[question.questionId]=question.correctOptionId;
     }
     return out;
   });
 }
 
 async function answerCurrent(targetPage,answerIndex,{wrong=false}={}){
-  const stem=await targetPage.locator("#stem").textContent();
-  const correctId=answerIndex[stem];
-  assert.ok(correctId,"question stem must resolve to its source answer key");
+  const questionId=await targetPage.locator("#stem").getAttribute("data-question-id");
+  const correctId=answerIndex[questionId];
+  assert.ok(correctId,"question ID must resolve to its source answer key");
   const optionId=wrong
     ? await targetPage.locator(".option").evaluateAll((buttons,id)=>buttons.find(button=>button.dataset.optionId!==id)?.dataset.optionId,correctId)
     : correctId;
@@ -293,7 +293,7 @@ try{
       if(!response.ok)throw new Error("Missing CMC batch "+name);
       const batch=await response.json();
       const sourceQuestions=Array.isArray(batch)?batch:batch.questions;
-      for(const question of sourceQuestions)out[question.stem]=question.correctAnswer;
+      for(const question of sourceQuestions)out[question.id]=question.correctAnswer;
     }
     return out;
   });
@@ -374,9 +374,9 @@ try{
         document.querySelector("#next").click(); // leave question 2 unanswered and continue
         continue;
       }
-      const stem=document.querySelector("#stem").textContent;
-      const correctId=answerIndex[stem];
-      if(!correctId)throw new Error("Missing Barkley answer key for "+stem);
+      const questionId=document.querySelector("#stem").dataset.questionId;
+      const correctId=answerIndex[questionId];
+      if(!correctId)throw new Error("Missing Barkley answer key for "+questionId);
       const options=[...document.querySelectorAll(".option")];
       const chosen=index===2?options.find(button=>button.dataset.optionId!==correctId):options.find(button=>button.dataset.optionId===correctId);
       if(!chosen)throw new Error("Missing answer option at Barkley mock position "+(index+1));
