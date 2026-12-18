@@ -40,7 +40,7 @@ No question bank or learner progress is shared between Barkley Prep and AACN CMC
 
 - Original 1-541.docx preserved unchanged.
 - Consolidated working copy reconciled to a complete 541-question sequence.
-- Twelve stem revisions in the consolidated working copy retained relative to the original source.
+- Latest Q1–150 and Q150–541 working-copy content reconciled into one sequential bank; original source preserved unchanged.
 - Answer explanations for questions 1–100 moved from answer-key sections into their question-level records.
 - Standardized Word copy contains 541 actual Heading 2 question headings with number and topic.
 - Structured bank is split into 11 JSON batches; adapter validates sequential IDs, four options, correct answer, rationale, three distractor explanations, clinical pearl, references, and subject classification.
