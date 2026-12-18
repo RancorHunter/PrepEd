@@ -17,7 +17,7 @@ async function loadAnswerIndex(targetPage){
       if(!response.ok)throw new Error("Unable to load "+category.file);
       return response.json();
     })));
-    return Object.fromEntries(files.flat().map(question=>[question.stem,question.correctOptionId]));
+    return Object.fromEntries(files.flat().map(question=>[question.questionId,question.correctOptionId]));
   });
 }
 
