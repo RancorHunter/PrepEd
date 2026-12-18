@@ -368,15 +368,28 @@ try{
   assert.equal(await barkleyPage.locator("#position").textContent(),"2 / 541","interrupted Barkley mock exam restores its exact position");
   assert.match(await barkleyPage.locator("#modePill").textContent(),/Mock Exam/);
   assert.equal(await barkleyPage.locator("#timer").textContent(),"","restored Barkley exam remains untimed");
-  for(let index=1;index<541;index++){
-    if(index===1){
-      await barkleyPage.locator("#next").click(); // leave question 2 unanswered and continue
-      continue;
+  await barkleyPage.evaluate(answerIndex=>{
+    for(let index=1;index<541;index++){
+      if(index===1){
+        document.querySelector("#next").click(); // leave question 2 unanswered and continue
+        continue;
+      }
+      const stem=document.querySelector("#stem").textContent;
+      const correctId=answerIndex[stem];
+      if(!correctId)throw new Error("Missing Barkley answer key for "+stem);
+      const options=[...document.querySelectorAll(".option")];
+      const chosen=index===2?options.find(button=>button.dataset.optionId!==correctId):options.find(button=>button.dataset.optionId===correctId);
+      if(!chosen)throw new Error("Missing answer option at Barkley mock position "+(index+1));
+      chosen.click();
+      document.querySelector("#submit").click();
+      const feedback=document.querySelector("#feedback");
+      if(!feedback.classList.contains("show")||!feedback.textContent.includes("Clinical pearl:")||feedback.querySelectorAll("ul li").length!==3){
+        throw new Error("Incomplete Barkley answer review at mock position "+(index+1));
+      }
+      document.querySelector("#next").click();
     }
-    await answerCurrent(barkleyPage,barkleyAnswerIndex,{wrong:index===2});
-    await barkleyPage.locator("#next").click();
-    if(index===540)await barkleyPage.locator("#results.show").waitFor();
-  }
+  },barkleyAnswerIndex);
+  await barkleyPage.locator("#results.show").waitFor();
   assert.match(await barkleyPage.locator("#resultSummary").textContent(),/^539 correct · 2 incorrect or unanswered · 99\.6% across 541 scored questions/);
   const finalBarkley=await barkleyPage.evaluate(()=>({
     progress:JSON.parse(localStorage.getItem("preped:fnp:v1:progress:barkley-prep")||'{"attempts":[]}'),
