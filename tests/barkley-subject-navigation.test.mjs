@@ -7,7 +7,7 @@ import { filterQuestions } from "../js/question-engine.js";
 import { BARKLEY_SUBJECTS, getBarkleySubjectCategories, getBarkleySubjectQuestions } from "../js/barkley-subjects.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const questions = Array.from({ length: 11 }, (_, index) =>
+const questions = Array.from({ length: 12 }, (_, index) =>
   JSON.parse(fs.readFileSync(path.join(root, "data/barkley/batches", "batch-" + String(index + 1).padStart(2, "0") + ".json"), "utf8"))
 ).flat();
 
@@ -40,7 +40,7 @@ test("Barkley subject navigation rejects invalid or inconsistent subject mapping
 
 test("Barkley hematology/immunology includes reclassified questions and new coverage", () => {
   const hematology = getBarkleySubjectQuestions(questions, "hematology-immunology");
-  assert.equal(hematology.length, 22);
+  assert.equal(hematology.length, 23);
   for (const number of [265, 266, 267, 268, 278, 409, 410, 481, 482, 483, 484, 485, 486, 419]) {
     assert.ok(hematology.some(question => question.number === number), "expected hematology question " + number);
   }
