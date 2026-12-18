@@ -343,6 +343,12 @@ try{
   }));
   assert.equal(barkleyStored.attempts.length,10);
   assert.equal(barkleyStored.history.length,1);
+  await barkleyPage.locator("#examSelect").selectOption("aanpcb-fnp-c");
+  await barkleyPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1084");
+  assert.equal(Number(await barkleyPage.locator("#attemptCount").textContent()),fnpAttemptsBeforeBarkley,"Barkley attempts do not leak into AANPCB progress");
+  await barkleyPage.locator("#examSelect").selectOption("barkley-prep");
+  await barkleyPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="541");
+  assert.equal(await barkleyPage.locator("#attemptCount").textContent(),"10","Barkley progress is restored independently");
   await resetSession(barkleyPage);
   await barkleyPage.locator('[data-mode="mock"]').click();
   await barkleyPage.waitForFunction(()=>document.querySelector("#position")?.textContent==="1 / 541");
