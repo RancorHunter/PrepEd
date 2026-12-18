@@ -220,7 +220,7 @@ function renderQuestion(){
   $("modePill").textContent=state.mode+(item.scoring==="simulated-pretest"?" · SIMULATED PRETEST":"");
   $("qMeta").textContent=question.taxonomy.subjectId+" · "+question.taxonomy.subtopic+" · "+question.taxonomy.difficulty;
   $("position").textContent=(state.index+1)+" / "+state.session.length;
-  $("stem").textContent=question.stem; $("options").replaceChildren(); state.optionDisplay=new Map();
+  $("stem").textContent=question.stem; $("stem").dataset.questionId=question.questionId; $("options").replaceChildren(); state.optionDisplay=new Map();
   let order=state.optionOrder[question.questionId];
   if(!order){order=shuffle(question.options).map(option=>option.id);state.optionOrder[question.questionId]=order;}
   const displayed=order.map(id=>question.options.find(option=>option.id===id)).filter(Boolean);
