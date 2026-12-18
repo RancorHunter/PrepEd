@@ -401,9 +401,8 @@ try{
   await barkleyPage.close();
   const barkleyReopened=await context.newPage();
   await barkleyReopened.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
-  await barkleyReopened.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
-  await barkleyReopened.locator("#examSelect").selectOption("barkley-prep");
   await barkleyReopened.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="541");
+  assert.equal(await barkleyReopened.locator("#examSelect").inputValue(),"barkley-prep","the selected Barkley certification is restored on app reopen");
   assert.equal(await barkleyReopened.locator("#attemptCount").textContent(),barkleyBeforeReopen.attempts,"Barkley attempt history survives closing and reopening the app");
   assert.equal(await barkleyReopened.locator("#accuracy").textContent(),barkleyBeforeReopen.accuracy);
   assert.equal(await barkleyReopened.locator("#missedCount").textContent(),barkleyBeforeReopen.missed);
