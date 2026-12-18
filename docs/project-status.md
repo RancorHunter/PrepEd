@@ -36,7 +36,7 @@ The interface and mode behavior are shared. The selected product supplies its qu
 
 - Original 1-541.docx remains unchanged.
 - The consolidated working copy contains all 541 question numbers, with no gaps or duplicate IDs.
-- The working copy contains 12 question-stem revisions relative to the unchanged original source; those working-copy revisions were retained.
+- The latest Q1–150 and Q150–541 working copies were reconciled into one sequential 541-question bank; the unchanged original remains preserved.
 - Questions 1–100 had explanations in separate answer-key sections; those explanations were attached to the corresponding questions in the standardized learner copy.
 - The new learner-facing Word file has 541 real Heading 2 question headings, each showing its number and topic in Word's Navigation Pane.
 - The standardized bank contains four options, one correct answer, a rationale, three distractor explanations, a clinical pearl, references, and a subject classification for every question.
