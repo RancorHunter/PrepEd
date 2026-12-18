@@ -1,98 +1,63 @@
 # PrepEd — current project status
 
-**Status date:** 2026-12-16  
-**Active integration branch:** integration/unified-certifications  
-**Latest verified commit:** 315530ed942486668ca6fa7a5e69ac6005fbd4ee
+**Status date:** 2026-12-17  
+**Barkley separation branch:** feat/barkley-prep-foundation  
+**Base branch:** integration/unified-certifications
 
-## Executive status
+## Four separate dropdown entries
 
-PrepEd is consolidated into one app-driven certification experience. The application exposes:
-- AANPCB FNP-C
-- ANCC FNP-BC
-- Barkley Prep (AACN Cardiac Medicine Certification / CMC)
+The shared app's dropdown is titled **Certification** and exposes four distinct entries:
 
-The FNP certifications share the 1,084-question FNP bank but use separate eligibility mappings, blueprints, and exam configurations. Barkley Prep is a separate CMC product with its own 1,025-question bank, question IDs, blueprint, mock-exam settings, and learner-data namespace.
+| Dropdown option | Bank | Product-specific configuration |
+|---|---:|---|
+| AANPCB FNP-C | 1,084 shared FNP questions | AANPCB blueprint, mappings, mock settings, learner state |
+| ANCC FNP-BC | 1,084 shared FNP questions | ANCC blueprint, mappings, mock settings, learner state |
+| Barkley Prep | 541 questions | Barkley bank, subjects, full-bank mock practice, learner state |
+| AACN CMC | 1,025 questions | AACN CMC blueprint, exam settings, learner state |
 
-The root application entry point opens the shared certification interface. The certification selector switches between all three products, and the CMC bank is loaded when Barkley Prep is selected.
+Barkley Prep is a standalone prep option. It is not AANPCB FNP-C, ANCC FNP-BC, or AACN CMC. AACN CMC remains a separate cardiac-medicine product. The dropdown label is the app's product selector; it does not imply that each entry is a formal credential.
 
-## Examination configurations
+## Shared Study Modes
 
-| Certification | Total items | Scored | Simulated pretest | Time limit |
-|---|---:|---:|---:|---:|
-| AANPCB FNP-C | 150 | 135 | 15 | 180 minutes |
-| ANCC FNP-BC | 175 | 150 | 25 | 210 minutes |
-| Barkley Prep / AACN CMC | 90 | 75 | 15 | 120 minutes |
+The shared application has the same nine Study Modes for all four dropdown entries:
+1. Question of the Day
+2. Quick 10
+3. Timed Quiz
+4. Missed Questions
+5. Weakest Subject
+6. Build Your Own
+7. Level Up
+8. Mock Exam
+9. Concept Quiz
 
-Pretest items in PrepEd mock exams are randomly designated practice questions. They are not actual or known secured board-exam pretest items.
+The interface and mode behavior are shared. The selected product supplies its question content, answer keys, rationales, distractor explanations, clinical pearls, references, subject organization, exam settings where applicable, and learner progress. Bookmarks remain a separate review utility.
 
-## Question inventory
+## Barkley Prep reconciliation
 
-### FNP bank
+- Original 1-541.docx remains unchanged.
+- The consolidated working copy contains all 541 question numbers, with no gaps or duplicate IDs.
+- The working copy contains 12 question-stem revisions relative to the unchanged original source; those working-copy revisions were retained.
+- Questions 1–100 had explanations in separate answer-key sections; those explanations were attached to the corresponding questions in the standardized learner copy.
+- The new learner-facing Word file has 541 real Heading 2 question headings, each showing its number and topic in Word's Navigation Pane.
+- The standardized bank contains four options, one correct answer, a rationale, three distractor explanations, a clinical pearl, references, and a subject classification for every question.
+- The structured bank is stored in 11 JSON batches at data/barkley/batches/.
+- The Barkley adapter validates sequential IDs, 541 total questions, required answer/explanation fields, and subject classification.
+- Questions retain draft status. Draft status is not independent clinician approval.
 
-The FNP bank contains 1,084 original question records across 13 subject categories, with separate AANPCB FNP-C and ANCC FNP-BC mappings.
+## AACN CMC boundary
 
-| PrepEd subject category | Current | Planning target |
-|---|---:|---:|
-| Cardiovascular | 130 | 130 |
-| Respiratory and Infectious Disease | 90 | 90 |
-| Endocrine, Metabolic, and Hematology | 100 | 100 |
-| Gastrointestinal and Hepatobiliary | 103 | 80 |
-| Women's Health, Pregnancy, and Pediatrics | 114 | 110 |
-| Neurology and Psychiatry | 84 | 80 |
-| Musculoskeletal and Rheumatology | 75 | 65 |
-| Renal and Genitourinary | 84 | 65 |
-| Dermatology and HEENT | 73 | 60 |
-| Geriatrics, Prevention, Professional Practice, and Mixed Cases | 60 | 60 |
-| Advanced Pharmacology and Medication Safety | 60 | 60 |
-| Integrated Multisystem Cases | 60 | 60 |
-| Population Health, Screening, and Prevention | 51 | 40 |
-| **Total** | **1,084** | **1,000 initial milestone** |
+AACN CMC remains separate:
+- Source questions CMC-0001 through CMC-1025 in content/cmc/.
+- AACN blueprint and exam settings in data/cmc/.
+- Separate question adapter and learner-state namespace.
+- No CMC source question is loaded into Barkley Prep.
 
-### Barkley Prep / CMC bank
+## FNP boundary
 
-- 1,025 source questions, CMC-0001 through CMC-1025.
-- All 25 questions previously labeled supplemental are included in the core bank.
-- Actual source-bank domain counts: 211 / 216 / 453 / 145.
-- Official AACN mock-exam domain weights remain 21% / 21% / 44% / 14%; bank counts do not replace exam weights.
-- The adapter supports both object-wrapped and root-array source batch formats.
-- CMC-0663 was corrected after its source item was found to contain an inconsistent answer key, duplicate option wording, and incomplete distractor explanations.
+AANPCB FNP-C and ANCC FNP-BC continue to share the FNP bank while retaining separate blueprint mappings, exam settings, and learner progress. No FNP question-bank mapping or progress is shared with Barkley Prep or AACN CMC.
 
-## Learner-data separation
+## Implementation and verification
 
-Attempts, bookmarks, active sessions, and completed-session history are stored under certification-specific browser-storage keys. Existing legacy FNP attempt records are migrated by their recorded exam ID. CMC learner state is isolated from both FNP certifications. Data remains local to the browser and does not sync across devices.
+Barkley separation and the four-entry selector are being implemented on feat/barkley-prep-foundation. The branch adds Barkley as an independent bank and re-identifies the existing CMC entry as AACN CMC. It also makes the static build include Barkley data and updates tests for the four dropdown entries and nine shared Study Modes.
 
-## Evidence and release status
-
-Evidence-based verification refers to checking clinical claims, correct answers, rationales, distractor explanations, and references against authoritative evidence. It is distinct from release status.
-
-- FNP: 0 questions are currently marked approved for release.
-- CMC: the 1,025 source questions have evidence-based verification recorded; standard learner mode still requires explicit release approval.
-
-The internal preview route uses ?preview=drafts. Standard learner mode remains restricted to explicitly release-approved content.
-
-## Automated validation
-
-CI run 1232 on commit 315530ed942486668ca6fa7a5e69ac6005fbd4ee completed successfully:
-- npm run check passed.
-- All 90 Node tests passed (0 failures).
-- FNP question-bank validation and overlap audit passed.
-- Static build copied both FNP and CMC data.
-- Chromium end-to-end regression passed.
-
-The browser regression covers FNP focused-study modes, both full-length FNP mock exams, a Barkley Prep focused-domain session, the full CMC mock exam, timers, feedback/rationales/references, scoring and pretest exclusion, certification switching, certification-specific progress/history, browser persistence, active-session recovery, mobile-width layout, and release-mode filtering.
-
-## Repository structure
-
-- data/fnp/: FNP question bank, metadata, schema, and separate AANPCB/ANCC blueprints.
-- content/cmc/: Barkley Prep source batches, schema, and evidence-review/audit records.
-- data/cmc/: CMC blueprint and exam configuration.
-- js/: shared app, certification registry, exam engine, question engine, progress, storage, and CMC adapter.
-- tests/: question-bank, exam, progress, UI, and browser regression tests.
-- docs/barkley-prep-recovery.md: source recovery findings and integration evidence.
-- docs/unified-certification-integration-plan.md: integration contract and acceptance results.
-
-## Remaining work
-
-- Continue monitoring source history for additional Barkley-specific assets if any new connected repository or artifact becomes available; no separate Barkley-named source was found in the current connected GitHub scope.
-- Preserve the release gate: only questions explicitly marked release-approved may appear in standard learner sessions.
-- Re-run the full suite after any future question-bank, blueprint, app, or learner-storage changes.
+The full automated and browser suites still need to be run against this feature branch before it is considered complete. The branch has not been merged into main.
