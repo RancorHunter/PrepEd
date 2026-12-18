@@ -144,7 +144,7 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
   assert.equal(env.get("attemptCount").textContent,"150","ANCC progress excludes all 25 simulated pretest items");
   for(const handler of env.windowListeners.beforeunload||[])handler();
 
-  const release=installEnvironment({search:"",prompt:"hypertension",values:env.values});
+  const release=installEnvironment({search:"?certification=aanpcb-fnp-c",prompt:"hypertension",values:env.values});
   await import("../js/fnp-app.js?ui-test=release-gating");
   await waitFor(()=>release.get("bankCount").textContent==="0");
   assert.match(release.get("status").textContent,/none match the current availability status/);
