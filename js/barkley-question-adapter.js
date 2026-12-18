@@ -2,7 +2,7 @@ const BATCH_COUNT = 11;
 const EXPECTED_QUESTIONS = 541;
 
 export function normalizeBarkleyQuestion(source) {
-  if (!source || !/^BARKLEY-\\d{4}$/.test(source.questionId || "")) {
+  if (!source || !/^BARKLEY-\d{4}$/.test(source.questionId || "")) {
     throw new Error("Invalid Barkley Prep question ID");
   }
   const expectedNumber = Number(source.questionId.slice(-4));
