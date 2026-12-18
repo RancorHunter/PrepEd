@@ -29,7 +29,7 @@ class FakeElement{
 }
 function installEnvironment({search="",values=new Map()}={}){
   const elements=new Map(),get=id=>{if(!elements.has(id))elements.set(id,new FakeElement());return elements.get(id);};
-  const modes=["daily","quick","timed","missed","weakest","level","mock","bookmarks","concept"].map(mode=>{const el=new FakeElement("button");el.dataset.mode=mode;return el;});
+  const modes=["daily","quick","timed","missed","weakest","custom","level","mock","concept"].map(mode=>{const el=new FakeElement("button");el.dataset.mode=mode;return el;});
   const windowListeners={};
   globalThis.document={
     getElementById:get,
@@ -84,10 +84,11 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
   assert.equal(env.get("position").textContent,"1 / 10");
   env.modes.find(mode=>mode.dataset.mode==="missed").click();
   assert.equal(env.get("position").textContent,"1 / 10");
-  env.modes.find(mode=>mode.dataset.mode==="bookmarks").click();
+  env.get("reviewBookmarks").click();
   assert.equal(env.get("position").textContent,"1 / 1");
   env.modes.find(mode=>mode.dataset.mode==="weakest").click();
   assert.match(env.get("position").textContent,/1 \/ \d+/);
+  env.modes.find(mode=>mode.dataset.mode==="custom").click();
   env.modes.find(mode=>mode.dataset.mode==="level").click();
   assert.match(env.get("modePill").textContent,/Level Up/);
   env.modes.find(mode=>mode.dataset.mode==="concept").click();
@@ -143,10 +144,10 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
   assert.equal(env.get("attemptCount").textContent,"150","ANCC progress excludes all 25 simulated pretest items");
   for(const handler of env.windowListeners.beforeunload||[])handler();
 
-  const release=installEnvironment({search:"",prompt:"hypertension",values:env.values});
+  const release=installEnvironment({search:"?certification=aanpcb-fnp-c",prompt:"hypertension",values:env.values});
   await import("../js/fnp-app.js?ui-test=release-gating");
   await waitFor(()=>release.get("bankCount").textContent==="0");
-  assert.match(release.get("status").textContent,/none are approved for release yet/);
+  assert.match(release.get("status").textContent,/none match the current availability status/);
   assert.equal(release.get("attemptCount").textContent,"145","AANPCB attempt history, including unanswered scored mock items, survives app reload");
   assert.match(release.get("progressDetails").textContent,/1 bookmarked/,"bookmarks survive app reload");
   release.modes.find(mode=>mode.dataset.mode==="daily").click();

@@ -2,6 +2,8 @@ import { filterQuestions, shuffle, scoreAttempt, mappingKeyForCertification } fr
 import { getCertification, listCertifications } from "./certification-registry.js";
 import { buildMockExam, scoreMockExam } from "./exam-engine.js";
 import { getBookmarkedQuestionIds, getProgressSummary, recordAttempt, setBookmarked, recordSessionResult, getExamHistory } from "./progress.js";
+import { readStored, writeStored } from "./storage.js";
+import { getBarkleySubjectCategories } from "./barkley-subjects.js";
 
 const $ = id => document.getElementById(id);
 const examSelect = $("examSelect");
@@ -9,6 +11,10 @@ const params = new URLSearchParams(window.location.search);
 const previewDrafts = params.get("preview") === "drafts";
 const requestedCertification = params.get("certification");
 if (requestedCertification && listCertifications().some(item => item.id === requestedCertification)) examSelect.value = requestedCertification;
+else {
+  const savedCertification = readStored("selectedCertification", null);
+  if (savedCertification === "barkley-prep") examSelect.value = savedCertification;
+}
 const statusesFor = examId => { const config=getCertification(examId); return previewDrafts ? config.previewStatuses : config.releaseStatuses; };
 const state = { metadata:null, blueprints:{}, banks:{}, questions:[], examId:examSelect.value, session:[], index:0, responses:{}, selected:null, submitted:false, timerSeconds:0, timerId:null, mode:"", mock:null, optionDisplay:new Map(), optionOrder:{}, startedAt:null };
 const letters = ["A","B","C","D"];
@@ -25,33 +31,38 @@ async function loadBank() {
     state.banks["aanpcb-fnp-c"]=fnpGroups.flat();
     state.banks["ancc-fnp-bc"]=state.banks["aanpcb-fnp-c"];
     await Promise.all(listCertifications().map(async config=>{
-      state.blueprints[config.id]=await jsonFile(config.blueprintPath);
+      if(config.blueprintPath)state.blueprints[config.id]=await jsonFile(config.blueprintPath);
       if(config.id===state.examId&&config.loadQuestionBank)state.banks[config.id]=await config.loadQuestionBank();
     }));
     state.questions=state.banks[state.examId]||[];
     populateContentPlan();renderPresetTests();updateMetrics();renderProgress();
     const eligible=pool().length,label=getCertification(state.examId).name;
-    if(previewDrafts)notice("DEVELOPMENT PREVIEW · "+state.questions.length+" "+label+" questions loaded; "+eligible+" match this preview status. Evidence-based review and release approval are separate statuses; preview content is not available in standard learner mode.","");
-    else if(!eligible)notice(label+" bank loaded ("+state.questions.length+" authored questions), but none are approved for release yet; use ?preview=drafts for internal testing only.","");
-    else notice(eligible+" approved "+label+" questions loaded.","good");
+    if(state.examId==="barkley-prep")notice(eligible+" Barkley Prep draft questions loaded. Draft status is not independent clinician approval.","");
+    else if(previewDrafts)notice("DEVELOPMENT PREVIEW · "+state.questions.length+" "+label+" questions loaded; "+eligible+" match this preview status. Evidence-based review and release approval are separate statuses; preview content is not available in standard learner mode.","");
+    else if(!eligible)notice(label+" bank loaded ("+state.questions.length+" authored questions), but none match the current availability status; use ?preview=drafts for internal testing only.","");
+    else notice(eligible+" eligible "+label+" questions loaded.","good");
   }catch(error){loadError=error;notice("The selected certification bank could not be loaded: "+error.message,"error");}
 }
 function populateContentPlan(){
   const container=$("categories");container.replaceChildren();
   const subject=$("customSubject");while(subject.options&&subject.options.length>1)subject.remove(1);
-  const isCmc=state.examId==="cmc";
-  const categories=isCmc?state.blueprints.cmc.domains.map(domain=>({id:domain.id,label:domain.label,authoredCount:state.questions.filter(q=>q.taxonomy.subjectId===domain.id).length,targetCount:domain.scoredItems})):state.metadata.categories;
-  $("contentPlanTitle").textContent=isCmc?"CMC blueprint domains":"FNP content plan";
+  const isCmc=state.examId==="cmc",isBarkley=state.examId==="barkley-prep";
+  const categories=isCmc?state.blueprints.cmc.domains.map(domain=>({id:domain.id,label:domain.label,authoredCount:state.questions.filter(q=>q.taxonomy.subjectId===domain.id).length,targetCount:domain.scoredItems})):isBarkley?barkleySubjectCategories():state.metadata.categories;
+  $("contentPlanTitle").textContent=isCmc?"AACN CMC blueprint domains":isBarkley?"Barkley Prep subjects":"FNP content plan";
   categories.forEach(category=>{
     const row=document.createElement("div");row.className="cat";
     const name=document.createElement("span");name.textContent=category.label;
-    const count=document.createElement("b");count.textContent=category.authoredCount+(isCmc?" bank questions":" / "+category.targetCount);
+    const count=document.createElement("b");count.textContent=category.authoredCount+((isCmc||isBarkley)?" bank questions":" / "+category.targetCount);
     row.append(name,count);container.append(row);
     const option=document.createElement("option");option.value=category.id;option.textContent=category.label;subject.append(option);
   });
 }
 
-function pool(filters={}) {
+function barkleySubjectCategories(){
+  return getBarkleySubjectCategories(state.questions);
+}
+
+function pool(filters={}){
   const examId=filters.examId||state.examId;
   return filterQuestions(state.banks[examId]||[],{examId,reviewStatuses:statusesFor(examId),...filters});
 }
@@ -86,16 +97,19 @@ const PRESET_SYSTEMS=[
   ["neurological","Neurologic System","Neurology and neurologic disorders"]
 ];
 function renderPresetTests(){
-  const presets=state.examId==="cmc"
-    ? state.blueprints.cmc.domains.map(domain=>({id:"cmc-domain:"+domain.id,label:domain.label+" Test",description:"Focused CMC blueprint-domain practice",filters:{domain:domain.id}}))
-    : [
+  const isCmc=state.examId==="cmc",isBarkley=state.examId==="barkley-prep";
+  const presets=isCmc
+    ? state.blueprints.cmc.domains.map(domain=>({id:"cmc-domain:"+domain.id,label:domain.label+" Test",description:"Focused AACN CMC blueprint-domain practice",filters:{domain:domain.id}}))
+    : isBarkley
+      ? barkleySubjectCategories().map(category=>({id:"subject:"+category.id,label:category.label+" Test",description:"Focused Barkley Prep subject practice",filters:{subjectIds:[category.id]}}))
+      : [
       ...state.metadata.categories.map(category=>({id:"subject:"+category.id,label:category.label+" Test",description:"Focused subject test",filters:{subjectIds:[category.id]}})),
       ...PRESET_AGES.map(([age,label,description])=>({id:"age:"+age,label:label+" Test",description,filters:{ageGroups:[age]}})),
       ...PRESET_DOMAINS.map(([examId,domain,label,description])=>({id:"domain:"+examId+":"+domain,label,description,examId,filters:{domain}})),
       ...PRESET_SYSTEMS.map(([system,label,description])=>({id:"system:"+system,label:label+" Test",description,filters:{bodySystems:[system]}}))
     ];
-  $("presetHeading").textContent=state.examId==="cmc"?"CMC focused test options":"36 focused test options";
-  $("presetDescription").textContent=state.examId==="cmc"?"Choose one of the four AACN CMC blueprint domains. Each focused test draws up to 10 eligible questions.":"Choose a subject, life-span group, certification domain, or major body system. Each focused test draws up to 10 eligible questions.";
+  $("presetHeading").textContent=isCmc?"AACN CMC focused test options":isBarkley?"Barkley Prep subject tests":"36 focused test options";
+  $("presetDescription").textContent=isCmc?"Choose one of the four AACN CMC blueprint domains. Each focused test draws up to 10 eligible questions.":isBarkley?"Choose a Barkley Prep subject. Each focused test draws up to 10 eligible questions.":"Choose a subject, life-span group, certification domain, or major body system. Each focused test draws up to 10 eligible questions.";
   const container=$("presetTests");container.replaceChildren();
   presets.forEach(preset=>{
     const button=document.createElement("button");button.type="button";button.className="mode";button.dataset.presetId=preset.id;
@@ -103,7 +117,7 @@ function renderPresetTests(){
     const detail=document.createElement("span");detail.textContent=preset.description;
     button.append(title,detail);button.addEventListener("click",()=>startPreset(preset));container.append(button);
   });
-  if(state.examId!=="cmc"&&presets.length!==36)notice("Focused test catalog configuration error: expected 36 options, found "+presets.length+".","error");
+  if(!isCmc&&!isBarkley&&presets.length!==36)notice("Focused test catalog configuration error: expected 36 options, found "+presets.length+".","error");
 }
 function startPreset(preset){
   const examId=preset.examId||state.examId;
@@ -163,7 +177,7 @@ function start(mode, questions, mock=null, timed=false) {
   $("questionArea").scrollIntoView({behavior:"smooth",block:"start"});
 }
 function startMode(mode) {
-  if(loadError||!state.questions.length){notice("Wait for the FNP question bank to finish loading.","error");return;}
+  if(loadError||!state.questions.length){notice("Wait for the selected question bank to finish loading.","error");return;}
   const available=pool();
   const q=(items)=>items.map(question=>({question,scoring:"scored"}));
   if(mode==="daily"){if(!available.length){notice("No approved questions are available for the selected certification yet.","error");return;}const day=Math.floor(Date.now()/86400000);start("Question of the Day",[q([available[day%available.length]])[0]]);return;}
@@ -180,14 +194,17 @@ function startMode(mode) {
     const summary=getProgressSummary({examId:state.examId});
     const target=summary.attempts&&summary.accuracyPercent>=85?"hard":summary.attempts&&summary.accuracyPercent>=70?"moderate":"easy";
     const found=pool({difficulty:target});
-    if(!found.length){notice("No questions are currently available at the "+target+" level.");return;}
-    start("Level Up · "+target,q(shuffle(found).slice(0,10)));return;
+    const progressionPool=found.length?found:available;
+    if(!progressionPool.length){notice("No questions are currently available for Level Up.");return;}
+    start("Level Up · "+(found.length?target:"mixed practice"),q(shuffle(progressionPool).slice(0,10)));return;
   }
   if(mode==="mock"){
+    if(state.examId==="barkley-prep"){const items=q(shuffle(available));const mock={certificationId:state.examId,totalItems:items.length,durationMinutes:null,scoredItems:items.length,simulatedPretestItems:0,items,notice:"Full-bank practice exam; no official blueprint or time limit is assigned."};start("Mock Exam · Full 550-question bank",items,mock,false);return;}
     try{const mock=buildMockExam(state.questions,state.blueprints[state.examId],{examId:state.examId,reviewStatuses:statusesFor(state.examId)});start("Mock Exam",mock.items,mock,true);}
     catch(error){notice(error.message+(error.shortages?" · "+JSON.stringify(error.shortages):error.shortage?" · "+JSON.stringify(error.shortage):""),"error");}
     return;
   }
+  if(mode==="custom"){$("builderSection").scrollIntoView({behavior:"smooth",block:"center"});$("customCount").focus();return;}
   if(mode==="concept"){
     const term=$("conceptTerm").value.trim();
     if(!term){notice("Enter a clinical concept or subtopic in the quiz builder, then select Start concept quiz.");$("conceptTerm").scrollIntoView({behavior:"smooth",block:"center"});$("conceptTerm").focus();return;}
@@ -202,7 +219,7 @@ function renderQuestion(){
   $("modePill").textContent=state.mode+(item.scoring==="simulated-pretest"?" · SIMULATED PRETEST":"");
   $("qMeta").textContent=question.taxonomy.subjectId+" · "+question.taxonomy.subtopic+" · "+question.taxonomy.difficulty;
   $("position").textContent=(state.index+1)+" / "+state.session.length;
-  $("stem").textContent=question.stem; $("options").replaceChildren(); state.optionDisplay=new Map();
+  $("stem").textContent=question.stem;$("stem").dataset.questionId=question.questionId; $("stem").dataset.questionId=question.questionId; $("options").replaceChildren(); state.optionDisplay=new Map();
   let order=state.optionOrder[question.questionId];
   if(!order){order=shuffle(question.options).map(option=>option.id);state.optionOrder[question.questionId]=order;}
   const displayed=order.map(id=>question.options.find(option=>option.id===id)).filter(Boolean);
@@ -236,7 +253,16 @@ function renderFeedback(question,selected){
   box.append(list);
   const pearl=document.createElement("p");pearl.textContent="Clinical pearl: "+question.clinicalPearl;box.append(pearl);
   const refs=document.createElement("div");refs.className="refs";const title=document.createElement("b");title.textContent="References";refs.append(title);
-  question.references.forEach(reference=>{const p=document.createElement("p"),a=document.createElement("a");a.href=reference.url;a.target="_blank";a.rel="noopener noreferrer";a.textContent=(reference.organization||"Source")+" — "+reference.title+(reference.year?" ("+reference.year+")":"");p.append(a);refs.append(p);});box.append(refs);
+  question.references.forEach(reference=>{
+    const p=document.createElement("p");
+    if(typeof reference==="string"){p.textContent=reference;}
+    else{
+      const label=(reference.organization||"Source")+" — "+(reference.title||reference.name||"Reference")+(reference.year?" ("+reference.year+")":"");
+      if(reference.url){const a=document.createElement("a");a.href=reference.url;a.target="_blank";a.rel="noopener noreferrer";a.textContent=label;p.append(a);}
+      else p.textContent=label;
+    }
+    refs.append(p);
+  });box.append(refs);
 }
 function submitAnswer(){
   if(state.submitted)return;
@@ -271,10 +297,11 @@ function renderProgress(){
 }
 $("examSelect").addEventListener("change",async()=>{
   state.examId=examSelect.value;
+  writeStored("selectedCertification", state.examId === "barkley-prep" ? state.examId : null);
   const config=getCertification(state.examId);
   notice("Loading "+config.name+" question bank…");
   try{
-    if(!state.blueprints[state.examId])state.blueprints[state.examId]=await jsonFile(config.blueprintPath);
+    if(config.blueprintPath&&!state.blueprints[state.examId])state.blueprints[state.examId]=await jsonFile(config.blueprintPath);
     if(!state.banks[state.examId]&&config.loadQuestionBank)state.banks[state.examId]=await config.loadQuestionBank();
     state.questions=state.banks[state.examId]||[];
     populateContentPlan();renderPresetTests();updateMetrics();renderProgress();
@@ -292,6 +319,7 @@ $("submit").addEventListener("click",submitAnswer);$("next").addEventListener("c
 $("previous").addEventListener("click",()=>{if(state.index>0){state.index--;renderQuestion();}});
 $("bookmark").addEventListener("click",()=>{const question=state.session[state.index]?.question;if(!question)return;const on=!getBookmarkedQuestionIds(state.examId).includes(question.questionId);try{setBookmarked(question.questionId,on,{examId:state.examId});$("bookmark").textContent=on?"★ Bookmarked":"☆ Bookmark";renderProgress();}catch(error){notice(error.message,"error");}});
 $("reviewMissed").addEventListener("click",()=>{ $("results").classList.remove("show");startMode("missed");});
+$("reviewBookmarks").addEventListener("click",()=>startMode("bookmarks"));
 $("newSession").addEventListener("click",()=>{clearActiveSession();stopTimer();state.session=[];$("results").classList.remove("show");$("questionArea").classList.remove("active");examSelect.disabled=false;window.scrollTo({top:0,behavior:"smooth"});});
 window.addEventListener("beforeunload",()=>{saveActiveSession();if(state.timerId){clearInterval(state.timerId);state.timerId=null;}});
 async function initialize(){await loadBank();if(!loadError)restoreActiveSession();}

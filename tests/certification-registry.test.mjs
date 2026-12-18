@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { CERTIFICATIONS, getCertification, listCertifications } from "../js/certification-registry.js";
 import { normalizeCmcQuestion, CMC_DOMAIN_IDS } from "../js/cmc-question-adapter.js";
+import { loadBarkleyQuestionBank } from "../js/barkley-question-adapter.js";
 import { examMapping, filterQuestions } from "../js/question-engine.js";
 import { allocateDomainQuotas, buildMockExam } from "../js/exam-engine.js";
 
@@ -21,15 +22,17 @@ const sourceQuestion = {
   authoringStatus: "complete_draft"
 };
 
-test("registry preserves three independent certification configurations", () => {
-  assert.deepEqual(Object.keys(CERTIFICATIONS), ["aanpcb-fnp-c", "ancc-fnp-bc", "cmc"]);
+test("registry exposes four separate PrepEd dropdown options", () => {
+  assert.deepEqual(Object.keys(CERTIFICATIONS), ["aanpcb-fnp-c", "ancc-fnp-bc", "cmc", "barkley-prep"]);
   assert.equal(getCertification("cmc").bankFormat, "cmc-source-batches");
-  assert.equal(getCertification("cmc").productId, "barkley-prep");
-  assert.match(getCertification("cmc").name, /^Barkley Prep/);
+  assert.equal(getCertification("cmc").productId, "aacn-cmc");
+  assert.equal(getCertification("cmc").name, "AACN Cardiac Medicine Certification (CMC)");
+  assert.equal(getCertification("barkley-prep").bankFormat, "barkley-json-batches");
+  assert.equal(getCertification("barkley-prep").productId, "barkley-prep");
+  assert.equal(getCertification("barkley-prep").name, "Barkley Prep");
   assert.equal(getCertification("aanpcb-fnp-c").productId, "preped-fnp");
   assert.equal(getCertification("ancc-fnp-bc").blueprintPath, "./data/fnp/blueprints/ancc-fnp-bc.json");
-  assert.equal(listCertifications().length, 3);
-  assert.throws(() => getCertification("barkley-prep"), /Unknown certification/);
+  assert.equal(listCertifications().length, 4);
 });
 
 test("CMC adapter preserves IDs, correct answer, rationales, references, and source domain", () => {
@@ -102,4 +105,27 @@ test("CMC batch loader normalizes all 1,025 source items without losing IDs", as
   assert.equal(new Set(questions.map(question => question.questionId)).size, 1025);
   assert.equal(questions[0].questionId, "CMC-0001");
   assert.ok(questions.some(question => question.questionId === "CMC-1025"));
+});
+
+
+test("Barkley Prep loads 550 independent questions with complete answer and teaching fields", async () => {
+  const root = new URL("../data/barkley/batches/", import.meta.url);
+  const questions = await loadBarkleyQuestionBank({
+    fetchImpl: async url => {
+      try {
+        const file = new URL(url.split("/").pop(), root);
+        const body = await readFile(file, "utf8");
+        return { ok: true, json: async () => JSON.parse(body) };
+      } catch {
+        return { ok: false, status: 404 };
+      }
+    }
+  });
+  assert.equal(questions.length, 550);
+  assert.equal(questions[0].questionId, "BARKLEY-0001");
+  assert.equal(questions.at(-1).questionId, "BARKLEY-0550");
+  assert.equal(new Set(questions.map(question => question.questionId)).size, 550);
+  assert.ok(questions.every(question => question.options.length === 4 && question.rationale.distractors.length === 3));
+  assert.equal(filterQuestions(questions, { examId: "barkley-prep", reviewStatuses: ["draft"] }).length, 550);
+  assert.equal(filterQuestions(questions, { examId: "cmc", reviewStatuses: ["draft"] }).length, 0);
 });

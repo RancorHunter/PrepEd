@@ -4,9 +4,11 @@ on:
     branches:
       - "feat/fnp-question-bank-foundation"
       - "integration/unified-certifications"
+      - "feat/barkley-prep-foundation"
   pull_request:
     branches:
       - main
+      - "integration/unified-certifications"
 jobs:
   validate:
     runs-on: ubuntu-latest

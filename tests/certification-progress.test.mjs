@@ -47,3 +47,38 @@ test("a question cannot be recorded under a certification to which it is not map
   const storage=new MemoryStorage();
   assert.throws(()=>recordAttempt(cmcQuestion,"B",{examId:"aanpcb-fnp-c",storage}),/not mapped/);
 });
+
+const barkleyQuestion = {
+  questionId: "BARKLEY-0001",
+  correctOptionId: "C",
+  taxonomy: { subjectId: "cardiovascular" },
+  examMappings: { barkleyPrep: { eligible: true, contentDomain: "cardiovascular" } }
+};
+test("Barkley attempts, missed questions, subject statistics, bookmarks, and exam history are isolated", () => {
+  const storage = new MemoryStorage();
+  recordAttempt(barkleyQuestion, "C", { examId: "barkley-prep", storage });
+  recordAttempt({ ...barkleyQuestion, questionId: "BARKLEY-0002" }, null, { examId: "barkley-prep", storage });
+  const summary = getProgressSummary({ examId: "barkley-prep", storage });
+  assert.equal(summary.attempts, 2);
+  assert.equal(summary.correct, 1);
+  assert.deepEqual(summary.missedQuestionIds, ["BARKLEY-0002"]);
+  assert.deepEqual(summary.bySubject.cardiovascular, { attempts: 2, correct: 1 });
+  setBookmarked("BARKLEY-0001", true, { examId: "barkley-prep", storage });
+  assert.deepEqual(getBookmarkedQuestionIds("barkley-prep", storage), ["BARKLEY-0001"]);
+  assert.deepEqual(getBookmarkedQuestionIds("aanpcb-fnp-c", storage), []);
+  assert.deepEqual(getBookmarkedQuestionIds("ancc-fnp-bc", storage), []);
+  assert.deepEqual(getBookmarkedQuestionIds("cmc", storage), []);
+  recordSessionResult("barkley-prep", {
+    mode: "Mock Exam · Full 541-question bank", total: 541, correct: 539, incorrect: 2,
+    percent: 99.6, isMockExam: true, examTotalItems: 541, scoredItems: 541,
+    simulatedPretestItems: 0, durationMinutes: null
+  }, storage);
+  assert.equal(getExamHistory("barkley-prep", storage)[0].total, 541);
+  assert.equal(getExamHistory("barkley-prep", storage)[0].isMockExam, true);
+  assert.equal(getExamHistory("aanpcb-fnp-c", storage).length, 0);
+  assert.equal(getExamHistory("ancc-fnp-bc", storage).length, 0);
+  assert.equal(getExamHistory("cmc", storage).length, 0);
+  assert.equal(getProgressSummary({ examId: "aanpcb-fnp-c", storage }).attempts, 0);
+  assert.equal(getProgressSummary({ examId: "ancc-fnp-bc", storage }).attempts, 0);
+  assert.equal(getProgressSummary({ examId: "cmc", storage }).attempts, 0);
+});

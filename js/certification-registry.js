@@ -1,4 +1,5 @@
 import { loadCmcQuestionBank } from "./cmc-question-adapter.js";
+import { loadBarkleyQuestionBank } from "./barkley-question-adapter.js";
 
 export const CERTIFICATIONS = Object.freeze({
   "aanpcb-fnp-c": Object.freeze({
@@ -27,9 +28,9 @@ export const CERTIFICATIONS = Object.freeze({
   }),
   "cmc": Object.freeze({
     id: "cmc",
-    productId: "barkley-prep",
-    name: "Barkley Prep · AACN Cardiac Medicine Certification (CMC)",
-    shortName: "Barkley Prep",
+    productId: "aacn-cmc",
+    name: "AACN Cardiac Medicine Certification (CMC)",
+    shortName: "AACN CMC",
     route: "./fnp.html?certification=cmc",
     blueprintPath: "./data/cmc/blueprint.json",
     bankPath: "./content/cmc/batches/",
@@ -37,6 +38,18 @@ export const CERTIFICATIONS = Object.freeze({
     releaseStatuses: ["release_approved"],
     previewStatuses: ["evidence_based_verified", "release_approved"],
     loadQuestionBank: loadCmcQuestionBank
+  }),
+  "barkley-prep": Object.freeze({
+    id: "barkley-prep",
+    productId: "barkley-prep",
+    name: "Barkley Prep",
+    shortName: "Barkley Prep",
+    route: "./fnp.html?certification=barkley-prep",
+    bankPath: "./data/barkley/batches/",
+    bankFormat: "barkley-json-batches",
+    releaseStatuses: ["draft"],
+    previewStatuses: ["draft"],
+    loadQuestionBank: loadBarkleyQuestionBank
   })
 });
 
