@@ -349,12 +349,66 @@ try{
   await barkleyPage.locator("#examSelect").selectOption("barkley-prep");
   await barkleyPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="541");
   assert.equal(await barkleyPage.locator("#attemptCount").textContent(),"10","Barkley progress is restored independently");
-  await resetSession(barkleyPage);
+  // Bookmarking and a full 541-question mock exam: preserve the first answer,
+  // interrupt/reload, resume at item 2, skip one item, and submit an exact score.
+  await barkleyPage.locator("#bookmark").click().catch(()=>{});
+  await barkleyPage.reload({waitUntil:"networkidle"});
+  await barkleyPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="541");
+  assert.match(await barkleyPage.locator("#progressDetails").textContent(),/1 bookmarked/);
   await barkleyPage.locator('[data-mode="mock"]').click();
   await barkleyPage.waitForFunction(()=>document.querySelector("#position")?.textContent==="1 / 541");
   assert.equal(await barkleyPage.locator("#timer").textContent(),"","Barkley full-bank mock practice has no invented credential time limit");
   assert.equal(await barkleyPage.locator("#examSelect").isDisabled(),true);
+  assert.match(await barkleyPage.locator("#modePill").textContent(),/Mock Exam/);
+  await answerCurrent(barkleyPage,barkleyAnswerIndex);
+  await barkleyPage.locator("#next").click();
+  assert.equal(await barkleyPage.locator("#position").textContent(),"2 / 541");
+  await barkleyPage.reload({waitUntil:"networkidle"});
+  await barkleyPage.locator("#questionArea.active").waitFor();
+  assert.equal(await barkleyPage.locator("#position").textContent(),"2 / 541","interrupted Barkley mock exam restores its exact position");
+  assert.match(await barkleyPage.locator("#modePill").textContent(),/Mock Exam/);
+  assert.equal(await barkleyPage.locator("#timer").textContent(),"","restored Barkley exam remains untimed");
+  for(let index=1;index<541;index++){
+    if(index===1){
+      await barkleyPage.locator("#next").click(); // leave question 2 unanswered and continue
+      continue;
+    }
+    await answerCurrent(barkleyPage,barkleyAnswerIndex,{wrong:index===2});
+    await barkleyPage.locator("#next").click();
+    if(index===540)await barkleyPage.locator("#results.show").waitFor();
+  }
+  assert.match(await barkleyPage.locator("#resultSummary").textContent(),/^539 correct · 2 incorrect or unanswered · 99\.6% across 541 scored questions/);
+  const finalBarkley=await barkleyPage.evaluate(()=>({
+    progress:JSON.parse(localStorage.getItem("preped:fnp:v1:progress:barkley-prep")||'{"attempts":[]}'),
+    history:JSON.parse(localStorage.getItem("preped:fnp:v1:examHistory:barkley-prep")||"[]"),
+    bookmarks:JSON.parse(localStorage.getItem("preped:fnp:v1:bookmarks:barkley-prep")||"[]")
+  }));
+  assert.equal(finalBarkley.progress.attempts.length,551,"all 541 mock items, including the unanswered item, and the 10-item focused test are persisted");
+  assert.equal(finalBarkley.history.length,2,"focused practice and completed Barkley mock exam are both in Barkley history");
+  assert.equal(finalBarkley.history[1].isMockExam,true);
+  assert.equal(finalBarkley.history[1].examTotalItems,541);
+  assert.equal(finalBarkley.history[1].scoredItems,541);
+  assert.equal(finalBarkley.history[1].simulatedPretestItems,0);
+  assert.equal(finalBarkley.history[1].durationMinutes,null);
+  assert.equal(finalBarkley.bookmarks.length,1);
+  assert.equal(await barkleyPage.locator("#missedCount").textContent(),"2","wrong and unanswered Barkley items are available for review");
+  const barkleyBeforeReopen={
+    attempts:await barkleyPage.locator("#attemptCount").textContent(),
+    accuracy:await barkleyPage.locator("#accuracy").textContent(),
+    missed:await barkleyPage.locator("#missedCount").textContent(),
+    details:await barkleyPage.locator("#progressDetails").textContent()
+  };
   await barkleyPage.close();
+  const barkleyReopened=await context.newPage();
+  await barkleyReopened.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
+  await barkleyReopened.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
+  await barkleyReopened.locator("#examSelect").selectOption("barkley-prep");
+  await barkleyReopened.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="541");
+  assert.equal(await barkleyReopened.locator("#attemptCount").textContent(),barkleyBeforeReopen.attempts,"Barkley attempt history survives closing and reopening the app");
+  assert.equal(await barkleyReopened.locator("#accuracy").textContent(),barkleyBeforeReopen.accuracy);
+  assert.equal(await barkleyReopened.locator("#missedCount").textContent(),barkleyBeforeReopen.missed);
+  assert.equal(await barkleyReopened.locator("#progressDetails").textContent(),barkleyBeforeReopen.details);
+  await barkleyReopened.close();
 
   // Mobile layout remains usable without horizontal overflow.
   const mobile=await context.newPage();
