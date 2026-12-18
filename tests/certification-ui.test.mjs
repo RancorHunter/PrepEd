@@ -1,18 +1,26 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
-test("the shared certification application exposes CMC alongside both FNP certifications",async()=>{
+
+test("the shared certification selector exposes all four separate PrepEd options",async()=>{
   const html=await readFile(new URL("../fnp.html",import.meta.url),"utf8");
-  assert.match(html,/<option value="aanpcb-fnp-c">/);
-  assert.match(html,/<option value="ancc-fnp-bc">/);
-  assert.match(html,/<option value="cmc">Barkley Prep · AACN CMC<\/option>/);
+  assert.match(html,/<option value="aanpcb-fnp-c">AANPCB FNP-C<\/option>/);
+  assert.match(html,/<option value="ancc-fnp-bc">ANCC FNP-BC<\/option>/);
+  assert.match(html,/<option value="barkley-prep">Barkley Prep<\/option>/);
+  assert.match(html,/<option value="cmc">AACN CMC<\/option>/);
+  const modes=[...html.matchAll(/data-mode="([^"]+)"/g)].map(match=>match[1]);
+  assert.deepEqual(modes,["daily","quick","timed","missed","weakest","level","mock","custom","concept"]);
+  assert.match(html,/id="reviewBookmarks"/);
   assert.match(html,/id="presetHeading"/);
   assert.match(html,/id="contentPlanTitle"/);
 });
-test("the shared runtime loads CMC, supports its blueprint, and scopes learner state",async()=>{
+
+test("the shared runtime loads Barkley separately and scopes learner state",async()=>{
   const app=await readFile(new URL("../js/fnp-app.js",import.meta.url),"utf8");
+  assert.ok(app.includes("if(config.blueprintPath)state.blueprints[config.id]=await jsonFile(config.blueprintPath);"));
   assert.ok(app.includes("if(config.id===state.examId&&config.loadQuestionBank)state.banks[config.id]=await config.loadQuestionBank();"));
-  assert.match(app,/buildMockExam\(state\.questions,state\.blueprints\[state\.examId\]/);
+  assert.match(app,/barkleySubjectCategories/);
+  assert.match(app,/Full 541-question bank/);
   assert.match(app,/activeSessionKey\(state\.examId\)/);
   assert.match(app,/recordSessionResult\(state\.examId/);
   assert.match(app,/getBookmarkedQuestionIds\(state\.examId\)/);
