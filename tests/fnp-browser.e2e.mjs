@@ -421,7 +421,6 @@ try{
   assert.equal(await barkleyReopened.locator("#missedCount").textContent(),barkleyBeforeReopen.missed);
   assert.equal(await barkleyReopened.locator("#progressDetails").textContent(),barkleyBeforeReopen.details);
   // Starting a fresh Barkley mock after completion must create a new exam and persist it.
-  await barkleyReopened.locator("#newSession").click();
   await barkleyReopened.locator('[data-mode="mock"]').click();
   await barkleyReopened.waitForFunction(()=>document.querySelector("#position")?.textContent==="1 / 541");
   const restartedAt=await barkleyReopened.evaluate(()=>JSON.parse(localStorage.getItem("preped:fnp:v1:activeSession:barkley-prep")).startedAt);
