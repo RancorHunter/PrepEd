@@ -9,7 +9,7 @@ test("the shared certification selector exposes all four separate PrepEd options
   assert.match(html,/<option value="barkley-prep">Barkley Prep<\/option>/);
   assert.match(html,/<option value="cmc">AACN CMC<\/option>/);
   const modes=[...html.matchAll(/data-mode="([^"]+)"/g)].map(match=>match[1]);
-  assert.deepEqual(modes,["daily","quick","timed","missed","weakest","level","mock","custom","concept"]);
+  assert.deepEqual(modes,["daily","quick","timed","missed","weakest","custom","level","mock","concept"]);
   assert.match(html,/id="reviewBookmarks"/);
   assert.match(html,/id="presetHeading"/);
   assert.match(html,/id="contentPlanTitle"/);
