@@ -335,6 +335,7 @@ try{
   const barkleyAnswerIndex=await loadBarkleyAnswerIndex(barkleyPage);
   await barkleyPage.locator('[data-preset-id="subject:cardiovascular"]').click();
   assert.equal(await barkleyPage.locator("#position").textContent(),"1 / 10");
+  await barkleyPage.locator("#bookmark").click();
   await completeSession(barkleyPage,barkleyAnswerIndex);
   assert.equal(await barkleyPage.locator("#attemptCount").textContent(),"10","Barkley attempts are recorded in its own learner namespace");
   const barkleyStored=await barkleyPage.evaluate(()=>({
@@ -351,7 +352,6 @@ try{
   assert.equal(await barkleyPage.locator("#attemptCount").textContent(),"10","Barkley progress is restored independently");
   // Bookmarking and a full 541-question mock exam: preserve the first answer,
   // interrupt/reload, resume at item 2, skip one item, and submit an exact score.
-  await barkleyPage.locator("#bookmark").click().catch(()=>{});
   await barkleyPage.reload({waitUntil:"networkidle"});
   await barkleyPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="541");
   assert.match(await barkleyPage.locator("#progressDetails").textContent(),/1 bookmarked/);
