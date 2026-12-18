@@ -20,7 +20,7 @@ test("the shared runtime loads Barkley separately and scopes learner state",asyn
   assert.ok(app.includes("if(config.blueprintPath)state.blueprints[config.id]=await jsonFile(config.blueprintPath);"));
   assert.ok(app.includes("if(config.id===state.examId&&config.loadQuestionBank)state.banks[config.id]=await config.loadQuestionBank();"));
   assert.match(app,/barkleySubjectCategories/);
-  assert.match(app,/Full 541-question bank/);
+  assert.match(app,/Full 550-question bank/);
   assert.match(app,/activeSessionKey\(state\.examId\)/);
   assert.match(app,/recordSessionResult\(state\.examId/);
   assert.match(app,/getBookmarkedQuestionIds\(state\.examId\)/);
