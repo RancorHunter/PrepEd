@@ -12,7 +12,7 @@ const requestedCertification = params.get("certification");
 if (requestedCertification && listCertifications().some(item => item.id === requestedCertification)) examSelect.value = requestedCertification;
 else {
   const savedCertification = readStored("selectedCertification", null);
-  if (listCertifications().some(item => item.id === savedCertification)) examSelect.value = savedCertification;
+  if (savedCertification === "barkley-prep") examSelect.value = savedCertification;
 }
 const statusesFor = examId => { const config=getCertification(examId); return previewDrafts ? config.previewStatuses : config.releaseStatuses; };
 const state = { metadata:null, blueprints:{}, banks:{}, questions:[], examId:examSelect.value, session:[], index:0, responses:{}, selected:null, submitted:false, timerSeconds:0, timerId:null, mode:"", mock:null, optionDisplay:new Map(), optionOrder:{}, startedAt:null };
@@ -298,7 +298,7 @@ function renderProgress(){
 }
 $("examSelect").addEventListener("change",async()=>{
   state.examId=examSelect.value;
-  writeStored("selectedCertification", state.examId);
+  writeStored("selectedCertification", state.examId === "barkley-prep" ? state.examId : null);
   const config=getCertification(state.examId);
   notice("Loading "+config.name+" question bank…");
   try{
