@@ -1,5 +1,5 @@
-const BATCH_COUNT = 11;
-const EXPECTED_QUESTIONS = 541;
+const BATCH_COUNT = 12;
+const EXPECTED_QUESTIONS = 550;
 
 export function normalizeBarkleyQuestion(source) {
   if (!source || !/^BARKLEY-\d{4}$/.test(source.questionId || "")) {

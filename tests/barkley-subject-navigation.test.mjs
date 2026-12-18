@@ -15,7 +15,7 @@ test("Barkley subject navigation always exposes all 15 named subjects, including
   const categories = getBarkleySubjectCategories(questions);
   assert.equal(BARKLEY_SUBJECTS.length, 15);
   assert.deepEqual(categories.map(({ id }) => id), BARKLEY_SUBJECTS.map(({ id }) => id));
-  assert.equal(categories.reduce((sum, category) => sum + category.authoredCount, 0), 541);
+  assert.equal(categories.reduce((sum, category) => sum + category.authoredCount, 0), 550);
 });
 
 test("Barkley subject counts and selected-subject results match the actual bank", () => {
@@ -35,4 +35,16 @@ test("Barkley subject navigation rejects invalid or inconsistent subject mapping
   assert.throws(() => getBarkleySubjectCategories(invalid), /invalid subject/);
   const mismatch = [{ questionId: "BARKLEY-TEST", taxonomy: { subjectId: "cardiovascular" }, examMappings: { barkleyPrep: { eligible: true, contentDomain: "respiratory-infectious" } } }];
   assert.throws(() => getBarkleySubjectCategories(mismatch), /mapping mismatch/);
+});
+
+
+test("Barkley hematology/immunology includes reclassified questions and new coverage", () => {
+  const hematology = getBarkleySubjectQuestions(questions, "hematology-immunology");
+  assert.equal(hematology.length, 22);
+  for (const number of [265, 266, 267, 268, 278, 409, 410, 481, 482, 483, 484, 485, 486, 419]) {
+    assert.ok(hematology.some(question => question.number === number), "expected hematology question " + number);
+  }
+  for (const topic of ["Hemophilia A: initial evaluation", "Thrombotic thrombocytopenic purpura", "Disseminated intravascular coagulation", "Heparin-induced thrombocytopenia", "Febrile neutropenia", "Aplastic anemia and bone-marrow failure", "Hereditary spherocytosis", "Sickle cell disease: acute chest syndrome", "Integrated interpretation of CBC, reticulocytes, iron studies, and smear"]) {
+    assert.ok(hematology.some(question => question.topic === topic), "missing added topic: " + topic);
+  }
 });
