@@ -31,8 +31,8 @@ async function loadBank() {
     state.questions=state.banks[state.examId]||[];
     populateContentPlan();renderPresetTests();updateMetrics();renderProgress();
     const eligible=pool().length,label=getCertification(state.examId).name;
-    if(previewDrafts)notice("DEVELOPMENT PREVIEW · "+state.questions.length+" "+label+" questions loaded; "+eligible+" match this preview status. Evidence-based review and release approval are separate statuses; preview content is not available in standard learner mode.","");
-    else if(state.examId==="barkley-prep")notice(eligible+" Barkley Prep draft questions loaded. Draft status is not independent clinician approval.","");
+    if(state.examId==="barkley-prep")notice(eligible+" Barkley Prep draft questions loaded. Draft status is not independent clinician approval.","");
+    else if(previewDrafts)notice("DEVELOPMENT PREVIEW · "+state.questions.length+" "+label+" questions loaded; "+eligible+" match this preview status. Evidence-based review and release approval are separate statuses; preview content is not available in standard learner mode.","");
     else if(!eligible)notice(label+" bank loaded ("+state.questions.length+" authored questions), but none match the current availability status; use ?preview=drafts for internal testing only.","");
     else notice(eligible+" eligible "+label+" questions loaded.","good");
   }catch(error){loadError=error;notice("The selected certification bank could not be loaded: "+error.message,"error");}
@@ -305,6 +305,7 @@ $("submit").addEventListener("click",submitAnswer);$("next").addEventListener("c
 $("previous").addEventListener("click",()=>{if(state.index>0){state.index--;renderQuestion();}});
 $("bookmark").addEventListener("click",()=>{const question=state.session[state.index]?.question;if(!question)return;const on=!getBookmarkedQuestionIds(state.examId).includes(question.questionId);try{setBookmarked(question.questionId,on,{examId:state.examId});$("bookmark").textContent=on?"★ Bookmarked":"☆ Bookmark";renderProgress();}catch(error){notice(error.message,"error");}});
 $("reviewMissed").addEventListener("click",()=>{ $("results").classList.remove("show");startMode("missed");});
+$("reviewBookmarks").addEventListener("click",()=>startMode("bookmarks"));
 $("newSession").addEventListener("click",()=>{clearActiveSession();stopTimer();state.session=[];$("results").classList.remove("show");$("questionArea").classList.remove("active");examSelect.disabled=false;window.scrollTo({top:0,behavior:"smooth"});});
 window.addEventListener("beforeunload",()=>{saveActiveSession();if(state.timerId){clearInterval(state.timerId);state.timerId=null;}});
 async function initialize(){await loadBank();if(!loadError)restoreActiveSession();}
