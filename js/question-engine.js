@@ -1,4 +1,4 @@
-const MAPS={"aanpcb-fnp-c":"aanpcbFnpC","ancc-fnp-bc":"anccFnpBc","cmc":"cmc"};
+const MAPS={"aanpcb-fnp-c":"aanpcbFnpC","ancc-fnp-bc":"anccFnpBc","cmc":"cmc","barkley-prep":"barkleyPrep"};
 export function mappingKeyForCertification(examId){const key=MAPS[examId];if(!key)throw new Error("Unsupported certification");return key;}
 export function domainKeyForCertification(examId){return examId==="aanpcb-fnp-c"?"practiceDomain":"contentDomain";}
 export function examMapping(q,examId){const key=mappingKeyForCertification(examId);return q?.examMappings?.[key]??null;}
