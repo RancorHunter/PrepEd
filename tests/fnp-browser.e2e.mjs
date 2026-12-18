@@ -24,7 +24,7 @@ async function loadAnswerIndex(targetPage){
 async function loadBarkleyAnswerIndex(targetPage){
   return targetPage.evaluate(async()=>{
     const out={};
-    for(let n=1;n<=11;n++){
+    for(let n=1;n<=12;n++){
       const name="batch-"+String(n).padStart(2,"0")+".json";
       const response=await fetch("./data/barkley/batches/"+name);
       if(!response.ok)throw new Error("Missing Barkley batch "+name);
