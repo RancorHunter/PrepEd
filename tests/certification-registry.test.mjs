@@ -108,7 +108,7 @@ test("CMC batch loader normalizes all 1,025 source items without losing IDs", as
 });
 
 
-test("Barkley Prep loads 541 independent questions with complete answer and teaching fields", async () => {
+test("Barkley Prep loads 550 independent questions with complete answer and teaching fields", async () => {
   const root = new URL("../data/barkley/batches/", import.meta.url);
   const questions = await loadBarkleyQuestionBank({
     fetchImpl: async url => {
@@ -121,11 +121,11 @@ test("Barkley Prep loads 541 independent questions with complete answer and teac
       }
     }
   });
-  assert.equal(questions.length, 541);
+  assert.equal(questions.length, 550);
   assert.equal(questions[0].questionId, "BARKLEY-0001");
-  assert.equal(questions.at(-1).questionId, "BARKLEY-0541");
-  assert.equal(new Set(questions.map(question => question.questionId)).size, 541);
+  assert.equal(questions.at(-1).questionId, "BARKLEY-0550");
+  assert.equal(new Set(questions.map(question => question.questionId)).size, 550);
   assert.ok(questions.every(question => question.options.length === 4 && question.rationale.distractors.length === 3));
-  assert.equal(filterQuestions(questions, { examId: "barkley-prep", reviewStatuses: ["draft"] }).length, 541);
+  assert.equal(filterQuestions(questions, { examId: "barkley-prep", reviewStatuses: ["draft"] }).length, 550);
   assert.equal(filterQuestions(questions, { examId: "cmc", reviewStatuses: ["draft"] }).length, 0);
 });
