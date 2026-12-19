@@ -73,6 +73,43 @@ body{background:var(--paper);color:var(--ink)}
 [data-theme="dark"] .table small,[data-theme="dark"] .notice{color:#a9bdce}
 .theme-toggle{min-width:42px;display:inline-flex;align-items:center;justify-content:center;gap:7px}
 .theme-toggle .theme-icon{font-size:16px;line-height:1}
+
+/* Complete Option 10 theme coverage across every screen and component */
+:root{--ink:#202832;--muted:#526170;--line:#d5e1ea;--paper:#eaf2f8;--teal:#526170;--soft:#dce8f1;--navy:#202832;--surface:#fff;--surface-soft:#f2f7fb;--accent:#526170}
+html,body{min-height:100%;background:var(--paper)!important;color:var(--ink)}
+body,.app,.main,.page{background:var(--paper);color:var(--ink)}
+.sidebar,.card,.mode,.exam,.quiz{background:var(--surface);color:var(--ink)}
+.topbar{background:rgba(255,255,255,.94)}
+.streak,.recommend,.rationale{background:var(--surface-soft)}
+.nav button.active,.nav button:hover,.mode i{background:var(--soft);color:var(--accent)}
+.brand i,.filter.active,.bar i,.progress i,.submit{background:var(--accent)}
+.focus{background:linear-gradient(125deg,#202832,#526170)}
+.eyebrow,.link,.qtopic,.positive,.mobile button.active{color:var(--accent)}
+.option.selected{background:var(--soft);border-color:var(--accent)}
+.page [style*="background:#f1f7f5"],.page [style*="background: #f1f7f5"]{background:var(--surface-soft)!important}
+html[data-theme="dark"]{color-scheme:dark;--ink:#eaf2f8;--muted:#a9bdce;--line:#394958;--paper:#141c25;--teal:#a9cde5;--soft:#293b4b;--navy:#202832;--surface:#202832;--surface-soft:#293744;--accent:#a9cde5;--shadow:0 12px 32px #0005}
+html[data-theme="dark"],html[data-theme="dark"] body,html[data-theme="dark"] .app,html[data-theme="dark"] .main,html[data-theme="dark"] .page{background:#141c25!important;color:#eaf2f8}
+html[data-theme="dark"] .sidebar,html[data-theme="dark"] .card,html[data-theme="dark"] .mode,html[data-theme="dark"] .exam,html[data-theme="dark"] .quiz{background:#202832!important;color:#eaf2f8;border-color:#394958}
+html[data-theme="dark"] .topbar{background:rgba(32,40,50,.96)!important;border-color:#394958}
+html[data-theme="dark"] .topbar select,html[data-theme="dark"] .top-actions button,html[data-theme="dark"] .search,html[data-theme="dark"] .secondary,html[data-theme="dark"] .option,html[data-theme="dark"] .filter{background:#293744!important;color:#eaf2f8!important;border-color:#46596a!important}
+html[data-theme="dark"] .top-actions .premium{background:#a9cde5!important;color:#202832!important}
+html[data-theme="dark"] .streak,html[data-theme="dark"] .recommend,html[data-theme="dark"] .rationale,html[data-theme="dark"] .mode i,html[data-theme="dark"] .nav button.active,html[data-theme="dark"] .nav button:hover,html[data-theme="dark"] .page [style*="background:#f1f7f5"]{background:#293744!important;color:#eaf2f8!important}
+html[data-theme="dark"] .focus{background:linear-gradient(125deg,#202832,#394958)!important}
+html[data-theme="dark"] .eyebrow,html[data-theme="dark"] .link,html[data-theme="dark"] .qtopic,html[data-theme="dark"] .positive,html[data-theme="dark"] .mobile button.active{color:#a9cde5}
+html[data-theme="dark"] .bar,html[data-theme="dark"] .progress{background:#394958}
+html[data-theme="dark"] .bar i,html[data-theme="dark"] .progress i,html[data-theme="dark"] .submit,html[data-theme="dark"] .filter.active{background:#a9cde5!important;color:#202832!important}
+html[data-theme="dark"] .chart{border-color:#394958}
+html[data-theme="dark"] .chart i{background:#526170}
+html[data-theme="dark"] .chart i:nth-child(3n){background:#a9cde5}
+html[data-theme="dark"] .option.selected{background:#293f50!important;border-color:#a9cde5!important}
+html[data-theme="dark"] .option.correct{background:#234235!important;border-color:#62b18a!important}
+html[data-theme="dark"] .option.wrong{background:#492e2a!important;border-color:#cf8d7b!important}
+html[data-theme="dark"] .primary{background:#eaf2f8!important;color:#202832!important}
+html[data-theme="dark"] .close{background:#394958!important;color:#eaf2f8!important}
+html[data-theme="dark"] .mobile{background:#202832!important;border-color:#394958}
+html[data-theme="dark"] .mobile button{color:#a9bdce}
+html[data-theme="dark"] .table{border-color:#394958}
+html[data-theme="dark"] .table small,html[data-theme="dark"] .notice,html[data-theme="dark"] .sub,html[data-theme="dark"] .metric,html[data-theme="dark"] .mode small,html[data-theme="dark"] .exam small{color:#a9bdce}
 </style></head>
 <body><div class="app"><aside class="sidebar"><div class="brand"><i>＋</i><div>prepwise<small>nursing exam prep</small></div></div><div class="label">YOUR STUDY SPACE</div><nav class="nav"><button class="active" data-page="home"><em>⌂</em>Overview</button><button data-page="study"><em>▣</em>Study modes</button><button data-page="progress"><em>◔</em>My progress</button><button data-page="library"><em>▤</em>Exam library</button></nav><div class="streak"><small>Study streak</small><strong>🔥 6 days</strong><div class="days"><i class="done">✓</i><i class="done">✓</i><i class="done">✓</i><i class="done">✓</i><i class="done">✓</i><i class="done">✓</i><i>·</i></div></div><div class="user"><div class="avatar">JD</div><div><b>Jordan Davis</b><small>Premium member</small></div></div></aside>
 <main class="main"><header class="topbar"><select id="examSelect" aria-label="Choose exam"><option>NBCRNA CRNA</option><option>AACN CCRN® (Adult)</option><option>BCEN CEN®</option></select><div class="top-actions"><button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="theme-icon" aria-hidden="true">☾</span></button><button title="Notifications">♧</button><button class="premium" data-premium>✦ Premium</button></div></header>
