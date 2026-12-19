@@ -305,7 +305,7 @@ $("examSelect").addEventListener("change",async()=>{
     if(!state.banks[state.examId]&&config.loadQuestionBank)state.banks[state.examId]=await config.loadQuestionBank();
     state.questions=state.banks[state.examId]||[];
     populateContentPlan();renderPresetTests();updateMetrics();renderProgress();
-    notice("Certification changed to "+config.name+". Study sessions, bookmarks, attempts, and exam history are kept separate.",previewDrafts?"":"good");
+    // Certification selection updates silently; avoid a redundant status banner.
     restoreActiveSession();
   }catch(error){notice("The selected certification bank could not be loaded: "+error.message,"error");}
 });
