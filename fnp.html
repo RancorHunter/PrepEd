@@ -4,11 +4,47 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#f5f8f7"><title>PrepEd · Certification Exam Prep</title>
 <style>
-:root{--ink:#18272d;--muted:#708087;--line:#e4eaeb;--paper:#f5f8f7;--teal:#0d776e;--soft:#e5f3f0;--navy:#173e4c;--red:#a63e2b;--green:#24734f}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}button,input,select{font:inherit}button{cursor:pointer}.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px clamp(16px,4vw,48px);background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:3}.brand{font-weight:850;font-size:20px;color:var(--navy)}.brand small{display:block;font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}.top-controls{display:flex;align-items:center;gap:10px;min-width:0;max-width:100%}.top select,.top a{border:1px solid var(--line);background:#fff;border-radius:9px;padding:9px 12px;color:var(--ink);text-decoration:none;font-weight:700;min-width:0;max-width:100%}.wrap{max-width:1180px;margin:auto;padding:28px clamp(14px,3vw,36px) 60px;min-width:0}.hero{display:flex;justify-content:space-between;gap:20px;align-items:flex-start;margin-bottom:18px}.eyebrow{font-size:10px;font-weight:850;letter-spacing:.15em;color:var(--teal);text-transform:uppercase}h1{font-size:clamp(25px,4vw,36px);line-height:1.15;margin:7px 0}.muted{color:var(--muted)}.banner{padding:13px 15px;border-radius:12px;margin:15px 0;background:#fff5df;border:1px solid #e7ce91;color:#684e16}.banner.good{background:#eaf5ef;border-color:#c5e2d0;color:#205e3f}.banner.error{background:#fff0ed;border-color:#e8c2b8;color:#8e382a}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}.metric,.panel,.mode{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;min-width:0}.metric strong{display:block;font-size:26px}.metric span{font-size:12px;color:var(--muted)}h2{font-size:20px;margin:0 0 12px}.section{margin:24px 0 12px}.modes{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.mode{text-align:left;min-height:112px;transition:.15s}.mode:hover{border-color:#78b6ab;transform:translateY(-1px)}.mode b{display:block;margin:6px 0}.mode span{font-size:12px;color:var(--muted)}.builder{display:flex;align-items:end;gap:12px;flex-wrap:wrap}.field{display:grid;gap:5px;font-size:12px;font-weight:700;color:var(--muted)}input,select{border:1px solid var(--line);border-radius:8px;padding:9px;background:white;color:var(--ink);min-width:0;max-width:100%}.primary,.secondary{border:0;border-radius:9px;padding:10px 15px;font-weight:800}.primary{background:var(--teal);color:#fff}.secondary{background:#eef4f2;color:var(--teal);border:1px solid #d8e8e3}.question{display:none;margin-top:22px}.question.active{display:block}.qhead{display:flex;justify-content:space-between;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:15px}.pill{display:inline-block;border-radius:99px;background:var(--soft);color:var(--teal);font-size:11px;font-weight:800;padding:5px 9px}.qmeta{font-size:12px;color:var(--muted);margin:12px 0}.stem{font-size:20px;font-weight:750;line-height:1.4;margin:10px 0 18px;overflow-wrap:anywhere}.options{display:grid;gap:9px}.option{width:100%;min-width:0;text-align:left;background:#fff;border:1px solid var(--line);border-radius:10px;padding:13px;overflow-wrap:anywhere}.option:hover{border-color:#83bdb4}.option.selected{border:2px solid var(--teal);background:#eef8f5}.option.correct{border-color:#5aa77b;background:#edf8f0}.option.wrong{border-color:#d77d68;background:#fff0ed}.qactions{display:flex;gap:9px;justify-content:space-between;flex-wrap:wrap;margin-top:16px}.feedback{display:none;margin-top:16px;background:#f0f7f4;border-radius:12px;padding:15px}.feedback.show{display:block}.feedback h3{margin:0 0 7px}.feedback ul{padding-left:20px}.feedback li{margin:7px 0}.refs a{color:var(--teal);overflow-wrap:anywhere}.timer{font-variant-numeric:tabular-nums;font-weight:850;color:var(--red)}.results{display:none;margin-top:18px}.results.show{display:block}.categories{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.cat{display:flex;justify-content:space-between;gap:10px;padding:9px 11px;border:1px solid var(--line);border-radius:9px;background:#fff;font-size:12px;min-width:0;overflow-wrap:anywhere}.cat b{font-variant-numeric:tabular-nums}.footnote{font-size:11px;color:var(--muted);margin-top:20px}@media(max-width:850px){.modes{grid-template-columns:repeat(3,1fr)}.metrics{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.top{align-items:flex-start;flex-direction:column}.top-controls{width:100%;flex-wrap:wrap}.top select{flex:1}.hero{display:block}.modes{grid-template-columns:repeat(2,1fr)}.categories{grid-template-columns:1fr}.stem{font-size:18px}}
+:root{color-scheme:light;--ink:#202832;--muted:#526170;--line:#cbd8e2;--paper:#eaf2f8;--teal:#526170;--soft:#dce9f2;--navy:#202832;--ice:#a9cde5;--red:#a63e2b;--green:#24734f}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}button,input,select{font:inherit}button{cursor:pointer}.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px clamp(16px,4vw,48px);background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:3}.brand{font-weight:850;font-size:20px;color:var(--navy)}.brand small{display:block;font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}.top-controls{display:flex;align-items:center;gap:10px;min-width:0;max-width:100%}.top select,.top a{border:1px solid var(--line);background:#fff;border-radius:9px;padding:9px 12px;color:var(--ink);text-decoration:none;font-weight:700;min-width:0;max-width:100%}.wrap{max-width:1180px;margin:auto;padding:28px clamp(14px,3vw,36px) 60px;min-width:0}.hero{display:flex;justify-content:space-between;gap:20px;align-items:flex-start;margin-bottom:18px}.eyebrow{font-size:10px;font-weight:850;letter-spacing:.15em;color:var(--teal);text-transform:uppercase}h1{font-size:clamp(25px,4vw,36px);line-height:1.15;margin:7px 0}.muted{color:var(--muted)}.banner{padding:13px 15px;border-radius:12px;margin:15px 0;background:#fff5df;border:1px solid #e7ce91;color:#684e16}.banner.good{background:#eaf5ef;border-color:#c5e2d0;color:#205e3f}.banner.error{background:#fff0ed;border-color:#e8c2b8;color:#8e382a}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}.metric,.panel,.mode{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;min-width:0}.metric strong{display:block;font-size:26px}.metric span{font-size:12px;color:var(--muted)}h2{font-size:20px;margin:0 0 12px}.section{margin:24px 0 12px}.modes{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.mode{text-align:left;min-height:112px;transition:.15s}.mode:hover{border-color:#78b6ab;transform:translateY(-1px)}.mode b{display:block;margin:6px 0}.mode span{font-size:12px;color:var(--muted)}.builder{display:flex;align-items:end;gap:12px;flex-wrap:wrap}.field{display:grid;gap:5px;font-size:12px;font-weight:700;color:var(--muted)}input,select{border:1px solid var(--line);border-radius:8px;padding:9px;background:white;color:var(--ink);min-width:0;max-width:100%}.primary,.secondary{border:0;border-radius:9px;padding:10px 15px;font-weight:800}.primary{background:var(--teal);color:#fff}.secondary{background:#eef4f2;color:var(--teal);border:1px solid #d8e8e3}.question{display:none;margin-top:22px}.question.active{display:block}.qhead{display:flex;justify-content:space-between;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:15px}.pill{display:inline-block;border-radius:99px;background:var(--soft);color:var(--teal);font-size:11px;font-weight:800;padding:5px 9px}.qmeta{font-size:12px;color:var(--muted);margin:12px 0}.stem{font-size:20px;font-weight:750;line-height:1.4;margin:10px 0 18px;overflow-wrap:anywhere}.options{display:grid;gap:9px}.option{width:100%;min-width:0;text-align:left;background:#fff;border:1px solid var(--line);border-radius:10px;padding:13px;overflow-wrap:anywhere}.option:hover{border-color:#83bdb4}.option.selected{border:2px solid var(--teal);background:#eef8f5}.option.correct{border-color:#5aa77b;background:#edf8f0}.option.wrong{border-color:#d77d68;background:#fff0ed}.qactions{display:flex;gap:9px;justify-content:space-between;flex-wrap:wrap;margin-top:16px}.feedback{display:none;margin-top:16px;background:#f0f7f4;border-radius:12px;padding:15px}.feedback.show{display:block}.feedback h3{margin:0 0 7px}.feedback ul{padding-left:20px}.feedback li{margin:7px 0}.refs a{color:var(--teal);overflow-wrap:anywhere}.timer{font-variant-numeric:tabular-nums;font-weight:850;color:var(--red)}.results{display:none;margin-top:18px}.results.show{display:block}.categories{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.cat{display:flex;justify-content:space-between;gap:10px;padding:9px 11px;border:1px solid var(--line);border-radius:9px;background:#fff;font-size:12px;min-width:0;overflow-wrap:anywhere}.cat b{font-variant-numeric:tabular-nums}.footnote{font-size:11px;color:var(--muted);margin-top:20px}@media(max-width:850px){.modes{grid-template-columns:repeat(3,1fr)}.metrics{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.top{align-items:flex-start;flex-direction:column}.top-controls{width:100%;flex-wrap:wrap}.top select{flex:1}.hero{display:block}.modes{grid-template-columns:repeat(2,1fr)}.categories{grid-template-columns:1fr}.stem{font-size:18px}}
+
+/* Graphite & Ice Blue theme: recolors existing components without changing layout. */
+body{background:var(--paper);color:var(--ink)}
+.top{background:#fff;border-color:var(--line)}
+.brand{color:var(--navy)}
+.top select,.top a{background:#fff;color:var(--ink);border-color:var(--line)}
+.metric,.panel,.mode,.option,.cat{background:#fff;color:var(--ink);border-color:var(--line)}
+.mode:hover,.option:hover{border-color:var(--ice)}
+.primary{background:var(--navy);color:#fff}
+.secondary{background:var(--soft);color:var(--navy);border-color:var(--line)}
+.pill{background:var(--soft);color:var(--navy)}
+.option.selected{border-color:var(--navy);background:var(--soft)}
+.feedback{background:var(--soft);color:var(--ink)}
+.refs a{color:var(--navy)}
+.theme-toggle{border:1px solid var(--ice);background:var(--soft);color:var(--navy);border-radius:9px;padding:9px 12px;font-weight:800;line-height:1;min-width:42px}
+html[data-theme="dark"]{color-scheme:dark;--ink:#eaf2f8;--muted:#b8c6d2;--line:#526170;--paper:#202832;--teal:#a9cde5;--soft:#354452;--navy:#a9cde5}
+html[data-theme="dark"] body{background:#202832;color:#eaf2f8}
+html[data-theme="dark"] .top{background:#151c24;border-color:#526170}
+html[data-theme="dark"] .brand{color:#a9cde5}
+html[data-theme="dark"] .brand small,html[data-theme="dark"] .muted,html[data-theme="dark"] .metric span,html[data-theme="dark"] .mode span,html[data-theme="dark"] .qmeta,html[data-theme="dark"] .footnote{color:#b8c6d2}
+html[data-theme="dark"] .top select,html[data-theme="dark"] .top a,html[data-theme="dark"] input,html[data-theme="dark"] select{background:#303b47;color:#eaf2f8;border-color:#526170}
+html[data-theme="dark"] .metric,html[data-theme="dark"] .panel,html[data-theme="dark"] .mode,html[data-theme="dark"] .option,html[data-theme="dark"] .cat{background:#303b47;color:#eaf2f8;border-color:#526170}
+html[data-theme="dark"] .mode:hover,html[data-theme="dark"] .option:hover{border-color:#a9cde5}
+html[data-theme="dark"] .primary{background:#a9cde5;color:#202832}
+html[data-theme="dark"] .secondary{background:#354452;color:#eaf2f8;border:1px solid #526170}
+html[data-theme="dark"] .pill{background:#354452;color:#a9cde5}
+html[data-theme="dark"] .option.selected{background:#354452;border-color:#a9cde5}
+html[data-theme="dark"] .option.correct{background:#29483d;border-color:#6caa8b}
+html[data-theme="dark"] .option.wrong{background:#4a302e;border-color:#dc917b}
+html[data-theme="dark"] .feedback{background:#354452;color:#eaf2f8}
+html[data-theme="dark"] .banner{background:#4a4029;border-color:#8b7440;color:#f4dfaa}
+html[data-theme="dark"] .banner.good{background:#29483d;border-color:#477d63;color:#c5ead5}
+html[data-theme="dark"] .banner.error{background:#4a302e;border-color:#986157;color:#ffd0c6}
+html[data-theme="dark"] .eyebrow,html[data-theme="dark"] .refs a{color:#a9cde5}
+html[data-theme="dark"] .theme-toggle{background:#354452;color:#a9cde5;border-color:#526170}
+
 </style>
 </head>
 <body>
-<header class="top"><div class="brand">PrepEd <small>Certification Exam Prep</small></div><div class="top-controls"><label for="examSelect" class="muted">Certification</label><select id="examSelect"><option value="aanpcb-fnp-c">AANPCB FNP-C</option><option value="ancc-fnp-bc">ANCC FNP-BC</option><option value="barkley-prep">Barkley Prep</option><option value="cmc">AACN CMC</option></select></div></header>
+<header class="top"><div class="brand">PrepEd <small>Certification Exam Prep</small></div><div class="top-controls"><label for="examSelect" class="muted">Certification</label><select id="examSelect"><option value="aanpcb-fnp-c">AANPCB FNP-C</option><option value="ancc-fnp-bc">ANCC FNP-BC</option><option value="barkley-prep">Barkley Prep</option><option value="cmc">AACN CMC</option></select><button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">☾</button></div></header>
 <main class="wrap">
 <section class="hero"><div><div class="eyebrow">Original certification question bank</div><h1>Build clinical judgment, one question at a time.</h1><div class="muted">Choose a study mode, review every option, and track your progress locally on this device.</div></div></section>
 <div id="status" class="banner">Loading the FNP question bank…</div>
@@ -37,5 +73,30 @@
 <section class="section panel"><h2 id="contentPlanTitle">FNP content plan</h2><div id="categories" class="categories"></div></section>
 <p class="footnote">PrepEd original practice content. Some question banks may contain draft content that has not been independently approved by a licensed clinician. They are not a substitute for current clinical guidance or qualified review. Simulated pretest questions are randomly designated practice items, not actual board pretest questions, and are excluded from mock-exam scoring.</p>
 </main>
+
+<script>
+(()=> {
+  const key='preped-theme';
+  const button=document.getElementById('themeToggle');
+  const apply=(theme)=>{
+    document.documentElement.dataset.theme=theme;
+    if(button){
+      const dark=theme==='dark';
+      button.textContent=dark?'☀':'☾';
+      button.setAttribute('aria-label',dark?'Switch to light mode':'Switch to dark mode');
+      button.title=dark?'Switch to light mode':'Switch to dark mode';
+    }
+  };
+  let saved='light';
+  try{saved=localStorage.getItem(key)==='dark'?'dark':'light';}catch(e){}
+  apply(saved);
+  button?.addEventListener('click',()=>{
+    const next=document.documentElement.dataset.theme==='dark'?'light':'dark';
+    apply(next);
+    try{localStorage.setItem(key,next);}catch(e){}
+  });
+})();
+</script>
+
 <script type="module" src="./js/fnp-app.js"></script>
 </body></html>
