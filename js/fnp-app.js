@@ -305,7 +305,11 @@ $("examSelect").addEventListener("change",async()=>{
     if(!state.banks[state.examId]&&config.loadQuestionBank)state.banks[state.examId]=await config.loadQuestionBank();
     state.questions=state.banks[state.examId]||[];
     populateContentPlan();renderPresetTests();updateMetrics();renderProgress();
-    // Certification selection updates silently; avoid a redundant status banner.
+    const eligible=pool().length,label=getCertification(state.examId).name;
+    if(state.examId==="barkley-prep")notice(eligible+" Barkley Prep draft questions loaded. Draft status is not independent clinician approval.","");
+    else if(previewDrafts)notice("DEVELOPMENT PREVIEW · "+state.questions.length+" "+label+" questions loaded; "+eligible+" match this preview status. Evidence-based review and release approval are separate statuses; preview content is not available in standard learner mode.","");
+    else if(!eligible)notice(label+" bank loaded ("+state.questions.length+" authored questions), but none match the current availability status; use ?preview=drafts for internal testing only.","");
+    else notice(eligible+" eligible "+label+" questions loaded.","good");
     restoreActiveSession();
   }catch(error){notice("The selected certification bank could not be loaded: "+error.message,"error");}
 });
