@@ -8,11 +8,21 @@ const output = path.join(root, "dist");
 await fs.rm(output, { recursive: true, force: true });
 await fs.mkdir(output, { recursive: true });
 
-for (const entry of ["index.html", "fnp.html", "js", "data/fnp"]) {
-  const source = path.join(root, entry);
-  const destination = path.join(output, entry);
+async function copyEntry(relativePath) {
+  const source = path.join(root, relativePath);
+  const destination = path.join(output, relativePath);
   await fs.mkdir(path.dirname(destination), { recursive: true });
   await fs.cp(source, destination, { recursive: true });
 }
 
-console.log("Built static PrepEd site in dist/ (HTML, app JavaScript, and FNP question-bank data only).");
+for (const entry of ["index.html", "fnp.html", "js"]) {
+  await copyEntry(entry);
+}
+
+// Publish only files required by the running app. Keep audit snapshots and
+// source archives in the repository, but out of the public static-site build.
+for (const entry of ["metadata.json", "blueprints", "questions"]) {
+  await copyEntry(path.join("data", "fnp", entry));
+}
+
+console.log("Built static PrepEd site in dist/ (app files, FNP metadata, blueprints, and active question-bank data).");
