@@ -7,7 +7,7 @@ PrepEd is a nursing exam-preparation application. The existing main-library expe
 - **Question bank:** 1,084 original question records across 13 subject categories.
 - **Certification coverage:** separate AANPCB FNP-C and ANCC FNP-BC domain mappings and blueprint-driven mock-exam construction.
 - **Content status:** 1,084 items have undergone model-assisted editorial review; **0 are independently clinician-approved for release**. Do not interpret the editorial status as external clinical sign-off.
-- **Automated quality:** the latest verified feature-branch workflow is run #1170 (commit `38921b6be47bf40440b1cb4968e4f4638b3a01d8`), with 69 Node tests passing and Chromium browser smoke tests passing.
+- **Automated quality:** the expanded testing report dated 2026-12-16 records 73 passing Node tests and successful Chromium browser tests against commit `d5aa6aa1a04e2b143fa1283299e1c25fe12349e6`. This is a dated test result, not a claim that later commits have been re-tested; validate the current branch before release.
 - **Category allocation:** all 13 PrepEd planning targets are met or exceeded. Category targets are internal authoring goals, not official board-exam weights.
 
 See [current project status](docs/project-status.md), [question-bank architecture](docs/question-bank-architecture.md), and the [clinical review log](docs/clinical-review-log.md).
@@ -24,7 +24,7 @@ A dedicated FNP study experience is available at `fnp.html`, linked from the mai
 
 ## Browser preview deployment
 
-- A Render static-site blueprint is included in `render.yaml`. It runs `npm run check` and `npm run build:static`, then publishes only app HTML, JavaScript, and FNP question-bank data.
+- A Render static-site blueprint is included in `render.yaml`. It runs `npm run check` (which includes the static build), then publishes only app HTML, JavaScript, and FNP question-bank data.
 - To publish a preview, create a Render Blueprint from this repository and select branch `feat/fnp-question-bank-foundation`.
 - A GitHub Pages workflow is included at `.github/workflows/deploy-pages.yml` (manual trigger only). GitHub Pages must be enabled with GitHub Actions as the publishing source before it can deploy.
 - Do not distribute the development preview as a learner release. No question is currently approved for release.
