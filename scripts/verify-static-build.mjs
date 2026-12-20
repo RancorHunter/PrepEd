@@ -18,6 +18,7 @@ const requiredFiles = [
   "index.html",
   "fnp.html",
   "js/fnp-app.js",
+  "css/fnp.css",
   "data/fnp/metadata.json",
   "data/fnp/blueprints/aanpcb-fnp-c.json",
   "data/fnp/blueprints/ancc-fnp-bc.json"
