@@ -6,6 +6,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const npm = process.platform === "win32" ? "npm.cmd" : "npm";
 const syntaxFiles = [
   "js/fnp-app.js",
+  "js/library-app.js",
   "js/exam-engine.js",
   "js/question-engine.js",
   "js/progress.js",
