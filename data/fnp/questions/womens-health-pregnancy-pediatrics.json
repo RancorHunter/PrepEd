@@ -6438,56 +6438,61 @@
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-WHP-0075",
-    "stem": "A 50-year-old experiencing menopause reports bothersome hot flashes and night sweats. She prefers to avoid medication and asks whether a structured behavioral intervention can help. Which nonpharmacologic treatment is strongly recommended by the 2026 VA/DoD menopause guideline for vasomotor symptoms?",
+    "stem": "A 53-year-old woman with a history of estrogen-receptor-positive breast cancer is taking tamoxifen and reports frequent menopausal hot flashes that disrupt her sleep. Her oncology team recommends avoiding systemic menopausal hormone therapy. Which medication is an appropriate nonhormonal option that can be particularly helpful for nighttime symptoms?",
     "options": [
       {
         "id": "A",
-        "text": "Cognitive behavioral therapy"
+        "text": "Gabapentin, started at a low dose at bedtime and titrated according to response and tolerability"
       },
       {
         "id": "B",
-        "text": "Routine long-term benzodiazepine therapy"
+        "text": "Oral estradiol"
       },
       {
         "id": "C",
-        "text": "Progesterone monotherapy"
+        "text": "Paroxetine, without considering its interaction with tamoxifen"
       },
       {
         "id": "D",
-        "text": "Thyroid hormone supplementation despite normal thyroid testing"
+        "text": "Testosterone replacement therapy"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "The 2026 VA/DoD menopause guideline recommends cognitive behavioral therapy to manage vasomotor symptoms related to menopause. CBT is an evidence-supported nonpharmacologic option that can help reduce symptom burden and improve coping and functioning.",
+      "correctAnswer": "Gabapentin is an evidence-supported nonhormonal option for menopausal vasomotor symptoms and may be especially useful when nighttime hot flashes and sleep disruption are prominent. It should be started at a low dose and titrated based on response, sedation, dizziness, renal function, and fall risk. Treatment should be individualized in coordination with the patient's oncology team.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Benzodiazepines are not recommended as routine therapy for menopausal vasomotor symptoms and carry risks of dependence, sedation, and falls."
+          "whyIncorrect": "Systemic estrogen is generally avoided in patients with a history of estrogen-receptor-positive breast cancer unless an exceptional individualized decision is made with oncology involvement."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Progesterone monotherapy is not the recommended nonpharmacologic intervention for vasomotor symptoms."
+          "whyIncorrect": "Paroxetine is a strong CYP2D6 inhibitor and can reduce conversion of tamoxifen to its active metabolite, endoxifen. It is generally avoided with tamoxifen when suitable alternatives are available."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Thyroid hormone should not be prescribed when thyroid testing is normal; it does not treat menopausal vasomotor symptoms."
+          "whyIncorrect": "Testosterone is not an established treatment for menopausal vasomotor symptoms and is not an appropriate substitute for evidence-based nonhormonal options."
         }
       ]
     },
-    "clinicalPearl": "Cognitive behavioral therapy is a strongly recommended nonpharmacologic treatment option for menopausal vasomotor symptoms.",
+    "clinicalPearl": "For vasomotor symptoms in a patient taking tamoxifen, consider nonhormonal options such as gabapentin. Avoid strong CYP2D6 inhibitors, including paroxetine and fluoxetine, when possible because they can reduce tamoxifen activation.",
     "references": [
       {
-        "title": "VA/DoD Clinical Practice Guideline for Menopause",
-        "organization": "Department of Veterans Affairs and Department of Defense",
-        "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/WH/menopause/Menopause-CPG_2026-Guideline_v1_20260930.pdf",
-        "year": 2026,
-        "accessedOn": "2026-12-10"
+        "title": "Management of Menopausal Symptoms in Women With a History of Breast Cancer",
+        "organization": "The North American Menopause Society",
+        "year": 2023,
+        "url": "https://www.menopause.org/"
+      },
+      {
+        "title": "Tamoxifen Citrate Prescribing Information",
+        "organization": "U.S. Food and Drug Administration",
+        "year": 2024,
+        "url": "https://www.accessdata.fda.gov/scripts/cder/daf/"
       }
     ],
     "taxonomy": {
       "subjectId": "womens-health-pregnancy-pediatrics",
-      "subtopic": "cognitive behavioral therapy for menopausal vasomotor symptoms",
+      "subtopic": "nonhormonal treatment of menopausal vasomotor symptoms in breast cancer survivor taking tamoxifen",
       "bodySystems": [
         "reproductive",
         "psychological"
@@ -6507,7 +6512,7 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "clinically_reviewed",
+    "reviewStatus": "draft",
     "anccClassifications": {
       "bodySystems": [
         "endocrine",
