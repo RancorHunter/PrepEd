@@ -13,7 +13,8 @@ const syntaxFiles = [
   "scripts/serve.mjs",
   "scripts/build-static.mjs",
   "scripts/audit-question-overlap.mjs",
-  "scripts/validate-question-bank.mjs"
+  "scripts/validate-question-bank.mjs",
+  "scripts/verify-static-build.mjs"
 ];
 
 const checks = [
@@ -25,7 +26,8 @@ const checks = [
   { label: "Question-bank validation", command: npm, args: ["run", "validate:questions"] },
   { label: "Node test suite", command: npm, args: ["test"] },
   { label: "Question-overlap audit", command: npm, args: ["run", "audit:overlap"] },
-  { label: "Static production build", command: npm, args: ["run", "build:static"] }
+  { label: "Static production build", command: npm, args: ["run", "build:static"] },
+  { label: "Static build content verification", command: process.execPath, args: ["scripts/verify-static-build.mjs"] }
 ];
 
 const failures = [];
