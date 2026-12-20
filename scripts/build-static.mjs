@@ -15,7 +15,7 @@ async function copyEntry(relativePath) {
   await fs.cp(source, destination, { recursive: true });
 }
 
-for (const entry of ["index.html", "fnp.html", "js"]) {
+for (const entry of ["index.html", "fnp.html", "js", "css"]) {
   await copyEntry(entry);
 }
 
