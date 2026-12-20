@@ -296,6 +296,19 @@ try{
   await release.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("none are approved for release yet"));
   assert.equal(await release.locator("#bankCount").textContent(),"0","draft questions are excluded from release mode");
 
+  // The main certification-library shell still initializes after its CSS and
+  // application logic are loaded from their extracted asset files.
+  const library=await context.newPage();
+  await library.goto(baseURL+"/index.html",{waitUntil:"networkidle"});
+  assert.ok(await library.locator("#homeModes .mode").count()>0,"main library home modes render");
+  assert.ok(await library.locator("#allModes .mode").count()>0,"full study-mode catalog renders");
+  await library.locator('[data-page="library"]').first().click();
+  assert.ok(await library.locator("#library").evaluate(node=>node.classList.contains("active")),
+    "main library navigation remains functional");
+  await library.locator("#examSearch").fill("FNP");
+  assert.ok(await library.locator("#examList .exam").count()>0,"main library exam search renders results");
+  await library.close();
+
   assert.deepEqual(pageErrors,[],"the application should not throw browser runtime errors");
 } finally {
   await browser.close();
