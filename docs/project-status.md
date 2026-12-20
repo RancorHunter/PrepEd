@@ -35,7 +35,9 @@ Targets are PrepEd content-planning allocations, not official AANPCB or ANCC exa
 
 ## Quality and test status
 
-The latest verified CI run is workflow **#1182** on commit `21677654e63311dc99800909dc7f5f0dd340c7ee`. It passed `npm ci`, question-bank validation, all **69 Node tests**, overlap screening (0 pairs flagged), static build, Chromium installation, web-server startup, and real-browser smoke tests.
+The earlier verified CI run was workflow **#1182** on commit `21677654e63311dc99800909dc7f5f0dd340c7ee`; it passed the 69-test suite and the then-current validation workflow.
+
+The expanded testing report dated 2026-12-16 records **73 passing Node tests** and successful Chromium browser tests against commit `d5aa6aa1a04e2b143fa1283299e1c25fe12349e6` (see `docs/application-testing-report-2026-12-16.md`). The development branch subsequently advanced to `d5b675eb03bcd7055d75c1bcbd9782b3960b1397`; that later head is not the commit identified by the report and must be re-tested before treating the result as current.
 
 The browser suite covers question-bank loading, focused test presets, mock-exam launch, answer feedback/rationales, progress/bookmark persistence, release-mode filtering, runtime errors, and a narrow mobile viewport. This is automated Chromium coverage, not physical-device testing or cross-browser certification.
 
