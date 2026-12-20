@@ -25,10 +25,10 @@ async function loadBank() {
     const actual=state.questions.length;
     $("bankCount").textContent=String(previewDrafts ? state.questions.filter(q=>statuses.includes(q.reviewStatus)).length : filterQuestions(state.questions,{examId:state.examId,reviewStatuses:statuses}).length);
     $("categories").replaceChildren();
-    state.metadata.categories.forEach(category=>{
+    state.metadata.categories.forEach((category,index)=>{
       const row=document.createElement("div"); row.className="cat";
       const name=document.createElement("span"); name.textContent=category.label;
-      const count=document.createElement("b"); count.textContent=category.authoredCount+" / "+category.targetCount;
+      const count=document.createElement("b"); count.textContent=groups[index].length+" questions";
       row.append(name,count); $("categories").append(row);
       const option=document.createElement("option"); option.value=category.id; option.textContent=category.label; $("customSubject").append(option);
     });
