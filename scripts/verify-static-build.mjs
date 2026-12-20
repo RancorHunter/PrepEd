@@ -18,6 +18,7 @@ const requiredFiles = [
   "index.html",
   "fnp.html",
   "js/fnp-app.js",
+  "js/library-app.js",
   "css/fnp.css",
   "css/library.css",
   "data/fnp/metadata.json",
