@@ -1,0 +1,60 @@
+import fs from "node:fs/promises";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const output = path.join(root, "dist");
+
+async function exists(relativePath) {
+  try {
+    await fs.access(path.join(output, relativePath));
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+const requiredFiles = [
+  "index.html",
+  "fnp.html",
+  "js/fnp-app.js",
+  "data/fnp/metadata.json",
+  "data/fnp/blueprints/aanpcb-fnp-c.json",
+  "data/fnp/blueprints/ancc-fnp-bc.json"
+];
+
+for (const file of requiredFiles) {
+  if (!(await exists(file))) throw new Error(`Static build is missing required file: ${file}`);
+}
+
+const metadata = JSON.parse(
+  await fs.readFile(path.join(output, "data/fnp/metadata.json"), "utf8")
+);
+if (!Array.isArray(metadata.categories) || metadata.categories.length !== 13) {
+  throw new Error("Static build must include all 13 FNP question categories.");
+}
+
+let totalQuestions = 0;
+for (const category of metadata.categories) {
+  const file = path.join(output, category.file);
+  const questions = JSON.parse(await fs.readFile(file, "utf8"));
+  if (!Array.isArray(questions) || questions.length !== category.authoredCount) {
+    throw new Error(`Static build question count does not match metadata for ${category.id}.`);
+  }
+  totalQuestions += questions.length;
+}
+
+const excludedPaths = [
+  "data/fnp/source-archive",
+  "data/fnp/coverage-inventory.json",
+  "data/fnp/reference-audit.json"
+];
+for (const excluded of excludedPaths) {
+  if (await exists(excluded)) {
+    throw new Error(`Internal audit/archive material must not be published: ${excluded}`);
+  }
+}
+
+console.log(
+  `Static build verified: ${totalQuestions} questions across 13 categories; internal archives and audit snapshots excluded.`
+);
