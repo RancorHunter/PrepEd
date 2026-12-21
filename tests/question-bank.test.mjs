@@ -1416,3 +1416,27 @@ test("FNP reference audit reconciles to every reference in the current 1,084-que
   assert.equal(audit.missingYearReferenceInstances, references.filter(reference => !Number.isInteger(reference.year)).length);
   assert.equal(audit.missingUrlReferenceInstances, references.filter(reference => !String(reference.url || "").trim()).length);
 });
+
+test("2025-2026 FNP guideline refreshes preserve certification-specific clinical objectives", () => {
+  const cv = read("data/fnp/questions/cardiovascular.json");
+  const ri = read("data/fnp/questions/respiratory-infectious.json");
+  const emh = read("data/fnp/questions/endocrine-metabolic-hematology.json");
+  const whp = read("data/fnp/questions/womens-health-pregnancy-pediatrics.json");
+  const byId = (items, id) => items.find(question => question.questionId === id);
+  const valvular = "https://doi.org/10.1093/eurheartj/ehaf194";
+  const thyroid = "https://doi.org/10.1530/ETJ-23-0067";
+  const cap = "https://doi.org/10.1164/rccm.202507-1692ST";
+  const pericarditis = "https://doi.org/10.1093/eurheartj/ehaf192";
+  const acog = "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/06/gestational-hypertension-and-preeclampsia";
+  const surveillance = byId(cv, "FNP-CV-1023");
+  assert.match(surveillance.stem, /asymptomatic severe aortic stenosis/i);
+  assert.match(surveillance.rationale.correctAnswer, /6-month/);
+  assert.ok(surveillance.references.some(reference => reference.url === valvular && reference.year === 2025));
+  assert.ok(byId(cv, "FNP-CV-1024").references.some(reference => reference.url === pericarditis && reference.year === 2025));
+  assert.ok(byId(ri, "FNP-RI-0810").references.some(reference => reference.url === cap && reference.year === 2026));
+  assert.ok(byId(emh, "FNP-EMH-0030").references.some(reference => reference.url === thyroid && reference.year === 2023));
+  assert.ok(byId(emh, "FNP-EMH-0037").clinicalPearl.includes("EU-TIRADS-specific thresholds"));
+  for (const id of ["FNP-WHP-0003", "FNP-WHP-0005", "FNP-WHP-0826"]) {
+    assert.ok(byId(whp, id).references.some(reference => reference.url === acog && reference.year === 2025));
+  }
+});
