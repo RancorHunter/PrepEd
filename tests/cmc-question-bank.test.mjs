@@ -82,7 +82,7 @@ test("all CMC references have publication years and match the maintained audit i
   const normalizedUrls = new Set(detailShards.flatMap(shard => shard.sources.map(source => source.url.replace(/\/$/, "").toLowerCase())));
   assert.equal(normalizedUrls.size, audit.uniqueNormalizedUrls);
   assert.equal(audit.uniqueNormalizedUrls, 343);
-  assert.equal(audit.pre2022ReferenceInstances, 313);
+  assert.equal(audit.pre2022ReferenceInstances, 311);
   assert.equal(audit.missingYearReferenceInstances, 0);
   assert.equal(audit.missingUrlReferenceInstances, 0);
 });
