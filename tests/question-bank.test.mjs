@@ -1193,10 +1193,9 @@ test("new cardiovascular questions reflect 2025 ACS and hypertension recommendat
 
 
 test("new geriatric prevention questions follow current RSV, influenza, and osteoporosis guidance", () => {
-  const geri = read("data/fnp/questions/geriatrics-prevention-professional-mixed.json");
-  const byId = id => geri.find(question => question.questionId === id);
   const populationHealth = read("data/fnp/questions/population-health-screening-prevention.json");
-  const rsv = populationHealth.find(question => question.questionId === "FNP-RI-0030");
+  const byId = id => populationHealth.find(question => question.questionId === id);
+  const rsv = byId("FNP-RI-0030");
   assert.equal(rsv.correctOptionId, "A");
   assert.match(rsv.rationale.correctAnswer, /50–74 years/);
   const flu = byId("FNP-GPP-0038");
