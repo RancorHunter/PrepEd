@@ -100,21 +100,21 @@
     {
       "id": "CMC-0804",
       "domain": "I. Cardiovascular Conditions",
-      "subcategory": "Carcinoid heart disease",
-      "stem": "A patient with metastatic neuroendocrine tumor has thickened, retracted tricuspid leaflets and severe regurgitation. What mechanism is most likely?",
+      "subcategory": "Carcinoid heart disease screening and surveillance",
+      "stem": "A patient with metastatic serotonin-secreting neuroendocrine tumor has persistently elevated urinary 5-HIAA but no cardiac symptoms. Which screening approach is most appropriate to detect carcinoid heart disease?",
       "options": {
-        "A": "Serotonin-mediated fibrotic plaque deposition on right-sided valves",
-        "B": "Immune-complex destruction of left-sided valves",
-        "C": "Acute papillary muscle rupture",
-        "D": "Calcific degeneration from kidney disease"
+        "A": "Measure NT-proBNP and obtain transthoracic echocardiography, with repeat surveillance based on biomarker level and clinical course",
+        "B": "Wait for right-sided heart failure before performing any cardiac assessment",
+        "C": "Use exercise ECG as the sole screening test",
+        "D": "Obtain coronary angiography every year"
       },
       "correctAnswer": "A",
-      "rationale": "Vasoactive substances, especially serotonin, promote endocardial fibrotic plaques. Right-sided valves are usually affected because pulmonary metabolism limits exposure of left-sided valves.",
-      "distractorRationales": "A: This is the characteristic pathophysiology.\nB: Immune-complex valvulitis is not typical.\nC: Papillary muscle rupture causes acute mitral regurgitation, not chronic right-sided leaflet retraction.\nD: Calcification does not produce the characteristic plaque-like retraction.",
-      "clinicalPearl": "Assess tumor/hormone control alongside valve severity.",
+      "rationale": "Carcinoid heart disease may be clinically silent until significant right-sided valve disease develops. NT-proBNP and echocardiography help identify cardiac involvement and guide surveillance.",
+      "distractorRationales": "B: Waiting for symptoms can miss progressive valve disease. C: Exercise ECG does not adequately assess characteristic valvular fibrosis and regurgitation. D: Routine coronary angiography does not screen for carcinoid valvulopathy.",
+      "clinicalPearl": "In patients with elevated 5-HIAA or suspected carcinoid syndrome, use biomarkers and echocardiography rather than waiting for overt right-heart failure.",
       "references": [
         {
-          "title": "2025 ESC/EACTS Guidelines for the Management of Valvular Heart Disease — Carcinoid Heart Disease",
+          "title": "2025 ESC/EACTS Guidelines for the Management of Valvular Heart Disease",
           "url": "https://academic.oup.com/eurheartj/article/46/44/4635/8234488",
           "year": 2025
         }
@@ -575,23 +575,23 @@
     {
       "id": "CMC-0823",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Temporary pacemaker failure to capture",
-      "stem": "A patient with a temporary transvenous pacemaker becomes hypotensive. Pacing spikes are not followed by QRS complexes. What is the immediate response?",
+      "subcategory": "Temporary pacemaker undersensing",
+      "stem": "A patient with a temporary transvenous pacemaker has intact capture, but pacing spikes appear despite clearly visible intrinsic QRS complexes. Which adjustment is most appropriate after checking lead connections and position?",
       "options": {
-        "A": "Assess patient, verify connections and lead position, increase output as needed, and provide backup support",
-        "B": "Turn output off",
-        "C": "Assume artifact without assessing the patient",
-        "D": "Increase sensitivity without checking capture threshold"
+        "A": "Increase sensing sensitivity by lowering the mV sensing threshold",
+        "B": "Decrease sensitivity by raising the mV threshold",
+        "C": "Increase pacing output voltage",
+        "D": "Turn off demand pacing and leave the patient unmonitored"
       },
       "correctAnswer": "A",
-      "rationale": "Pacing spikes without depolarization indicate failure to capture. Assess and stabilize the patient, then check connections, lead position, output, and capture threshold; provide alternative pacing if needed.",
-      "distractorRationales": "A: This treats instability and addresses capture failure.\nB: Turning off output removes support.\nC: Treat the finding as clinically significant until proven otherwise.\nD: Sensitivity affects sensing, not capture.",
-      "clinicalPearl": "Differentiate capture from sensing failure; verify mechanical as well as electrical capture.",
+      "rationale": "Pacing spikes occurring despite intrinsic QRS complexes indicate undersensing. Lowering the programmed mV threshold makes the device more sensitive to intrinsic cardiac signals and helps prevent inappropriate pacing.",
+      "distractorRationales": "B: Raising the mV threshold makes the pacemaker less sensitive and worsens undersensing. C: Output amplitude changes capture strength, not sensing. D: Disabling demand pacing without a safe alternative risks asynchronous pacing and is not the corrective step.",
+      "clinicalPearl": "Undersensing produces inappropriate pacing spikes; oversensing inhibits needed pacing. Confirm electrical and mechanical capture after adjustments.",
       "references": [
         {
-          "title": "2025 AHA Adult Bradycardia With a Pulse Algorithm",
-          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
-          "year": 2025
+          "title": "2021 ESC Guidelines on Cardiac Pacing and Cardiac Resynchronization Therapy",
+          "url": "https://academic.oup.com/eurheartj/article/42/35/3427/6358547",
+          "year": 2021
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
