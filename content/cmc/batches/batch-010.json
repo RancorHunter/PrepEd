@@ -423,22 +423,22 @@
     {
       "id": "CMC-0467",
       "domain": "II. Non-Cardiovascular Conditions",
-      "subcategory": "Acute chest syndrome",
-      "stem": "A patient with sickle cell disease develops fever, chest pain, hypoxemia, and a new pulmonary infiltrate. Diagnosis?",
+      "subcategory": "Red-cell exchange transfusion for severe acute chest syndrome",
+      "stem": "A patient with sickle cell disease develops acute chest syndrome with worsening hypoxemia, progressive multilobar infiltrates, and respiratory failure despite initial treatment and simple transfusion. Which intervention should be considered?",
       "options": {
-        "A": "Uncomplicated pain crisis",
-        "B": "Acute chest syndrome",
-        "C": "Chronic pulmonary hypertension",
-        "D": "Simple atelectasis"
+        "A": "Urgent red-cell exchange transfusion",
+        "B": "No transfusion because all transfusions worsen sickling",
+        "C": "Oral iron supplementation as definitive treatment",
+        "D": "Routine platelet transfusion"
       },
-      "correctAnswer": "B",
-      "rationale": "Acute chest syndrome is a new infiltrate with respiratory symptoms or fever in sickle cell disease and can progress rapidly.",
-      "distractorRationales": "A: Pain crisis alone does not explain new infiltrate and respiratory findings. C: Chronic PH does not explain acute infiltrate and fever. D: Atelectasis may contribute but does not explain the full syndrome.",
-      "clinicalPearl": "New infiltrate plus fever or respiratory symptoms in sickle cell disease is acute chest syndrome.",
+      "correctAnswer": "A",
+      "rationale": "Severe or rapidly progressive acute chest syndrome, especially with worsening hypoxemia or respiratory failure, is an indication to consider red-cell exchange to rapidly reduce the proportion of HbS while limiting viscosity increase.",
+      "distractorRationales": "B: Transfusion can be lifesaving in severe acute chest syndrome when appropriately selected and performed. C: Iron does not treat acute sickling-related pulmonary injury. D: Platelets do not reduce HbS or treat the underlying acute chest syndrome.",
+      "clinicalPearl": "Use simple transfusion in selected less severe cases; consider exchange transfusion for severe or rapidly progressive acute chest syndrome.",
       "references": [
         {
-          "title": "ASH 2020 Guidelines for Sickle Cell Disease: Management of Acute and Chronic Complications — Acute Chest Syndrome",
-          "url": "https://ashpublications.org/bloodadvances/article/4/12/2656/460974",
+          "title": "American Society of Hematology 2020 Guidelines for Sickle Cell Disease: Transfusion Support",
+          "url": "https://doi.org/10.1182/bloodadvances.2019001143",
           "year": 2020
         }
       ],
@@ -773,23 +773,28 @@
     {
       "id": "CMC-0481",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Hyponatremia with seizure",
-      "stem": "A patient with sodium 112 mmol/L has a generalized seizure. Immediate sodium-directed treatment?",
+      "subcategory": "Safe correction limits in chronic severe hyponatremia",
+      "stem": "A patient with chronic severe hyponatremia, alcohol use disorder, and malnutrition has sodium 108 mmol/L. Symptoms are being treated, and the patient is at high risk for osmotic demyelination. What correction limit is safest?",
       "options": {
-        "A": "Hypotonic fluid",
-        "B": "Fluid restriction alone",
-        "C": "Prompt 3% hypertonic saline bolus with close monitoring",
-        "D": "Rapid normalization within one hour"
+        "A": "Aim for an initial rise of about 4–6 mmol/L and avoid increasing sodium by more than 8 mmol/L in any 24-hour period",
+        "B": "Increase sodium by 18–20 mmol/L in the first 24 hours",
+        "C": "Normalize sodium completely within 6 hours",
+        "D": "Allow unrestricted correction once neurologic symptoms improve"
       },
-      "correctAnswer": "C",
-      "rationale": "Seizure from severe symptomatic hyponatremia is an emergency: give protocolized 3% saline boluses and reassess sodium and neurologic status frequently. Aim for an initial modest rise (about 4–6 mmol/L) to reduce cerebral edema, then prevent overcorrection with conservative limits tailored to risk.",
-      "distractorRationales": "A: Hypotonic fluid worsens hyponatremia. B: Fluid restriction is too slow for active neurologic symptoms. D: Overly rapid correction risks osmotic demyelination.",
-      "clinicalPearl": "Treat hyponatremic seizure with 3% saline boluses and close monitoring; do not normalize sodium rapidly.",
+      "correctAnswer": "A",
+      "rationale": "Patients at high risk for osmotic demyelination, including those with alcoholism or malnutrition, require conservative correction. A modest initial rise may relieve severe symptoms, but the total correction should generally not exceed 8 mmol/L in any 24-hour period.",
+      "distractorRationales": "B: Rapid correction markedly increases osmotic demyelination risk. C: Complete normalization within hours is unsafe in chronic hyponatremia. D: Improvement in symptoms does not remove the risk of osmotic demyelination from overly rapid correction.",
+      "clinicalPearl": "In chronic hyponatremia with alcoholism, malnutrition, or very low sodium, use conservative correction limits and monitor sodium frequently.",
       "references": [
         {
-          "title": "European Clinical Practice Guideline on Diagnosis and Treatment of Hyponatraemia",
-          "url": "https://academic.oup.com/ejendo/article/170/3/G1/6668028",
+          "title": "Clinical Practice Guideline on Diagnosis and Treatment of Hyponatraemia",
+          "url": "https://doi.org/10.1093/ndt/gfu040",
           "year": 2014
+        },
+        {
+          "title": "Diagnosis, Evaluation, and Treatment of Hyponatremia: Expert Panel Recommendations",
+          "url": "https://doi.org/10.1016/j.amjmed.2013.07.006",
+          "year": 2013
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -923,22 +928,22 @@
     {
       "id": "CMC-0487",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Hydrocortisone in vasopressor-dependent septic shock",
-      "stem": "A patient remains dependent on norepinephrine despite appropriate septic shock resuscitation. Which adjunct may be considered?",
+      "subcategory": "Passive leg raise to assess fluid responsiveness in septic shock",
+      "stem": "A patient with septic shock remains hypotensive after initial fluid resuscitation. Further fluid may cause pulmonary edema. Which bedside maneuver can help determine whether an additional fluid bolus is likely to increase cardiac output?",
       "options": {
-        "A": "High-dose dexamethasone for every infection",
-        "B": "Fludrocortisone alone",
-        "C": "IV hydrocortisone",
-        "D": "Withhold steroids in every case"
+        "A": "Perform a passive leg raise while measuring a real-time change in stroke volume or cardiac output",
+        "B": "Use a single central venous pressure value as the sole predictor of fluid responsiveness",
+        "C": "Give repeated large fluid boluses without reassessment",
+        "D": "Use urine color alone to determine fluid responsiveness"
       },
-      "correctAnswer": "C",
-      "rationale": "The 2026 Surviving Sepsis Campaign suggests IV hydrocortisone for adults with septic shock who have an ongoing vasopressor requirement, according to the guideline and local protocol. It is an adjunct to appropriate antimicrobials, source control, hemodynamic resuscitation, and vasopressor therapy—not a substitute for them.",
-      "distractorRationales": "A: Dexamethasone is not universal septic shock therapy. B: Fludrocortisone alone is not usual standalone treatment. D: Steroids are not universally withheld in persistent shock.",
-      "clinicalPearl": "Consider hydrocortisone in ongoing vasopressor-dependent septic shock, not uncomplicated infection.",
+      "correctAnswer": "A",
+      "rationale": "Passive leg raising transiently transfers venous blood toward the central circulation and acts as a reversible fluid challenge. A measurable increase in stroke volume or cardiac output supports fluid responsiveness and can guide individualized fluid administration.",
+      "distractorRationales": "B: A static CVP value is a poor standalone predictor of fluid responsiveness. C: Repeated boluses without reassessment can cause fluid overload. D: Urine color does not quantify a dynamic change in cardiac output.",
+      "clinicalPearl": "Use dynamic assessment such as passive leg raise with stroke-volume measurement when deciding whether additional fluid is likely to help.",
       "references": [
         {
           "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
-          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
+          "url": "https://doi.org/10.1097/CCM.0000000000007075",
           "year": 2026
         }
       ],
@@ -1173,22 +1178,22 @@
     {
       "id": "CMC-0497",
       "domain": "IV. Monitoring and Diagnostics",
-      "subcategory": "VQ scan screening for CTEPH",
-      "stem": "A patient has persistent dyspnea after PE and suspected CTEPH. Preferred screening test?",
+      "subcategory": "Confirmatory hemodynamic evaluation of CTEPH",
+      "stem": "A patient with persistent dyspnea after pulmonary embolism has mismatched perfusion defects on V/Q scanning. Which evaluation is required to confirm chronic thromboembolic pulmonary hypertension and assess treatment options?",
       "options": {
-        "A": "Exercise ECG",
-        "B": "Noncontrast head CT",
-        "C": "Serum D-dimer months later",
-        "D": "Ventilation-perfusion lung scan"
+        "A": "Right-heart catheterization with detailed pulmonary vascular imaging at an experienced CTEPH center",
+        "B": "Repeat D-dimer testing every month",
+        "C": "Coronary angiography as the confirmatory test",
+        "D": "No further evaluation because anticoagulation has been completed"
       },
-      "correctAnswer": "D",
-      "rationale": "Ventilation-perfusion scanning is the preferred screening test for chronic thromboembolic pulmonary hypertension in a patient with persistent dyspnea after PE. Mismatched perfusion defects warrant referral for expert evaluation, including right-heart catheterization and anatomic imaging to define disease and operability.",
-      "distractorRationales": "A: Exercise ECG does not exclude vascular obstruction. B: Head CT is unrelated. C: D-dimer is not validated to exclude CTEPH months later.",
-      "clinicalPearl": "A normal V/Q scan makes CTEPH unlikely; mismatched perfusion defects require expert-center evaluation.",
+      "correctAnswer": "A",
+      "rationale": "A mismatched V/Q scan is an important screening result, but CTEPH requires hemodynamic confirmation and detailed pulmonary vascular imaging. Referral to an experienced center allows assessment for pulmonary endarterectomy, balloon pulmonary angioplasty, or medical therapy.",
+      "distractorRationales": "B: D-dimer does not confirm chronic pulmonary vascular obstruction or pulmonary hypertension. C: Coronary angiography evaluates coronary arteries, not pulmonary vascular obstruction. D: Completion of anticoagulation does not exclude organized chronic thromboembolic disease.",
+      "clinicalPearl": "An abnormal V/Q scan after PE should lead to CTEPH-center assessment with right-heart catheterization and pulmonary vascular imaging.",
       "references": [
         {
-          "title": "2022 ESC/ERS Guidelines for the Diagnosis and Treatment of Pulmonary Hypertension — V/Q Scan for CTEPH Screening",
-          "url": "https://academic.oup.com/eurheartj/article/43/38/3618/6673929",
+          "title": "2022 ESC/ERS Guidelines for the Diagnosis and Treatment of Pulmonary Hypertension",
+          "url": "https://doi.org/10.1093/eurheartj/ehac237",
           "year": 2022
         }
       ],
