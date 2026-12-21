@@ -47,3 +47,15 @@ AACN CMC remains separate in content/cmc/ with question IDs CMC-0001 through CMC
 - Learner records are stored locally in certification-specific browser-storage namespaces.
 
 The current Barkley separation work is on feat/barkley-prep-foundation. It has not been merged into main.
+
+## Quality assurance and maintenance
+
+Run the complete local validation suite before merging or deploying:
+
+- `npm run check` — validates FNP and CMC question banks, certification/domain mappings, reference inventories, the structured clinical-review inventory, duplicate/near-duplicate screens, unit tests, and the static build.
+- `npm run test:browser` — runs the full Playwright learner-workflow regression suite across FNP, CMC, and Barkley Prep.
+- `npm run test:preview-smoke` — checks the hosted integration preview, certification selectors, content-plan totals, question loading, answer feedback, and mobile layout.
+- `npm run build:clinical-review-inventory` — regenerates `data/clinical-review-inventory.json` after review-status changes.
+- `npm run audit:cmc-overlap` — generates the CMC objective-overlap report.
+
+The GitHub Actions validation workflow runs on relevant pushes and pull requests, supports manual dispatch, and includes a weekly scheduled run once the workflow is present on the repository's default branch. The hosted integration preview receives a lightweight smoke test on pushes and daily. Audit reports are retained as workflow artifacts.
