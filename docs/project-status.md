@@ -2,7 +2,7 @@
 
 **Status date:** 2026-12-21  
 **Active reconciliation branch:** `chore/preped-code-cleanup`  
-**Question-bank and regression-test commit:** `1664ab87e5e6a0ecacb0160d30cbca980ddc1331`
+**Question-bank and reconciliation commit:** `c45642e8ea3feca661156272c1907b2f33444f75`
 
 ## Executive status
 
@@ -37,7 +37,7 @@ Actual inventory is shown separately from the historical planning target. Target
 
 The uploaded WHP source inventory contains 134 entries but only 95 unique stems because 39 stems are repeated. Content-level comparison found 93 unique source questions already represented in the repository and two missing unique questions. Both have been added as `FNP-WHP-0137` (menopause-focused CBT) and `FNP-WHP-0138` (fezolinetant). The 39 repeated entries were not imported as duplicates. The 23 pre-existing WHP records not in this source inventory were retained as additional learning objectives. See `docs/fnp-source-reconciliation-2026-12-21.md`.
 
-The refreshed reference audit covers 1,229 reference instances across 746 normalized URLs. **317 instances across 231 normalized URLs are dated before 2022** and remain subject to individual currency/supersession review. Publication age alone does not establish obsolescence.
+The refreshed reference audit covers 1,229 reference instances across 742 normalized URLs. **317 instances across 231 normalized URLs are dated before 2022** and remain subject to individual currency/supersession review. Publication age alone does not establish obsolescence.
 
 ## Structural validation
 
@@ -52,7 +52,7 @@ Structural validation does not establish that each citation supports each clinic
 
 ## Test status
 
-The latest GitHub Actions workflow covering the reconciled question-bank changes is run **#1352** (run ID `50741888489`) on commit `1664ab87e5e6a0ecacb0160d30cbca980ddc1331`. It was pending at the time of this status update; do not treat it as passed until the workflow completes successfully. Earlier intermediate runs were cancelled or remained in progress when later commits superseded them.
+The latest GitHub Actions workflow covering the reconciled question-bank changes is run **#1358** (run ID `50742059161`) on question-bank commit `c45642e8ea3feca661156272c1907b2f33444f75`. It was queued at the time of this status update; do not treat it as passed until the workflow completes successfully. Earlier intermediate runs were cancelled or remained in progress when later commits superseded them.
 
 ## Repository and branch policy
 
