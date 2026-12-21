@@ -6,7 +6,7 @@ Counts are calculated at runtime from the category files listed in data/fnp/meta
 
 ## Current category inventory
 
-Verified on 2026-12-21 from branch chore/preped-code-cleanup after primary-objective category reclassification of 23 non-WHP questions.
+Verified on 2026-12-21 from branch chore/preped-code-cleanup after primary-objective category reclassification of 23 questions and transfer of two additional questions into WHP.
 
 | Category | Actual questions |
 | --- | ---: |
@@ -34,7 +34,7 @@ These totals describe the current contents of the category files, not certificat
 - No exact duplicate stems were found.
 - The overlap-screening script flagged no pairs under its current same-subtopic / stem-similarity rules. This is an automated screening result, not proof that there are no clinically redundant learning objectives.
 - Both AANPCB and ANCC mapping objects were present on all 1,084 records.
-- The latest uploaded WHP source lists 134 questions (overall questions 951–1084), while the repository now contains 116 WHP records, including FNP-WHP-0135 and FNP-WHP-0136 reassigned from non-WHP categories. Eighteen source questions have not yet been confidently matched to repository records, so no WHP IDs or question content were changed in this pass. This discrepancy requires separate content-level reconciliation before claiming all 134 are represented.
+- The latest uploaded WHP source lists 134 questions (overall questions 951–1084), while the repository now contains 116 WHP records, including FNP-WHP-0135 and FNP-WHP-0136 reassigned from non-WHP categories. Eighteen source questions have not yet been confidently matched to repository records. This discrepancy requires separate content-level reconciliation before claiming all 134 are represented.
 
 
 ## Category reclassification (2026-12-21)
