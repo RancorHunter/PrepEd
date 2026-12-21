@@ -1386,3 +1386,28 @@ test("focused question filters respect certification domains and body systems", 
     q.taxonomy.ageGroups.includes("infant")
   ));
 });
+
+
+test("reconciled WHP menopause questions preserve distinct objectives and current evidence", () => {
+  const items = read("data/fnp/questions/womens-health-pregnancy-pediatrics.json");
+  const cbt = items.find(item => item.questionId === "FNP-WHP-0137");
+  assert.ok(cbt);
+  assert.equal(cbt.correctOptionId, "A");
+  assert.match(cbt.options[0].text, /cognitive behavioral therapy/i);
+  assert.match(cbt.rationale.correctAnswer, /2026 VA\/DoD Clinical Practice Guideline/i);
+  assert.equal(cbt.taxonomy.subjectId, "womens-health-pregnancy-pediatrics");
+  assert.equal(cbt.examMappings.aanpcbFnpC.practiceDomain, "plan");
+  assert.equal(cbt.examMappings.anccFnpBc.contentDomain, "planning");
+  assert.ok(cbt.references.some(r => r.year === 2026 && r.url.includes("healthquality.va.gov")));
+
+  const fezolinetant = items.find(item => item.questionId === "FNP-WHP-0138");
+  assert.ok(fezolinetant);
+  assert.equal(fezolinetant.correctOptionId, "A");
+  assert.match(fezolinetant.rationale.correctAnswer, /boxed warning for hepatotoxicity/i);
+  assert.match(fezolinetant.rationale.correctAnswer, /monthly for the first 3 months/i);
+  assert.equal(fezolinetant.examMappings.aanpcbFnpC.practiceDomain, "plan");
+  assert.equal(fezolinetant.examMappings.anccFnpBc.contentDomain, "planning");
+  assert.ok(fezolinetant.references.some(r => r.year === 2026 && r.url.includes("dailymed.nlm.nih.gov")));
+  assert.equal(fezolinetant.options.length, 4);
+  assert.equal(fezolinetant.rationale.distractors.length, 3);
+});
