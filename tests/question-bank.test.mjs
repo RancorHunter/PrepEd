@@ -44,7 +44,7 @@ test("single master JSON accounts for every unique question and all 13 category 
 test("master FNP bank contains no duplicate normalized stems or exact-content records", () => {
   const normalize = value => String(value ?? "").normalize("NFKC").toLowerCase()
     .replace(/[’‘]/g, "'")
-    .replace(/[^\\p{L}\\p{N}]+/gu, " ").trim().replace(/\\s+/g, " ");
+    .replace(/[^\p{L}\p{N}]+/gu, " ").trim().replace(/\s+/g, " ");
   const stems = masterQuestions.map(question => normalize(question.stem));
   assert.equal(new Set(stems).size, masterQuestions.length, "normalized question stems must be unique");
   const fingerprints = masterQuestions.map(question => JSON.stringify({
