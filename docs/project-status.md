@@ -131,3 +131,5 @@ CMC reference currency checks: the 2021 ESC heart-failure guideline remains the 
 - FNP-EMH-0025 no longer cites the retired 2014 Endocrine Society PPGL guideline; its reference and audit entry now point to the 2025 Japan Endocrine Society PPGL guideline.
 
 - FNP-APM-0030 now cites the 2026 FDA azithromycin label; FNP-EMH-0040 uses the 2024 AAP sickle-cell fever guidance for the tested pediatric triage decision.
+
+- CMC-0567 now includes 2023 EULAR/ACR early-recognition points to consider and the 2024 adult HiHASC consensus guideline alongside the historical HLH-2004 criteria.
