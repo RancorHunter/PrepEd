@@ -11,7 +11,7 @@ export const CERTIFICATIONS = Object.freeze({
     blueprintPath: "./data/fnp/blueprints/aanpcb-fnp-c.json",
     bankPath: "./data/fnp/metadata.json",
     bankFormat: "fnp-native",
-    releaseStatuses: ["approved_for_release"],
+    releaseStatuses: ["clinically_reviewed", "approved_for_release"],
     previewStatuses: ["draft", "pending_clinical_review", "needs_revision", "clinically_reviewed", "approved_for_release"]
   }),
   "ancc-fnp-bc": Object.freeze({
@@ -23,7 +23,7 @@ export const CERTIFICATIONS = Object.freeze({
     blueprintPath: "./data/fnp/blueprints/ancc-fnp-bc.json",
     bankPath: "./data/fnp/metadata.json",
     bankFormat: "fnp-native",
-    releaseStatuses: ["approved_for_release"],
+    releaseStatuses: ["clinically_reviewed", "approved_for_release"],
     previewStatuses: ["draft", "pending_clinical_review", "needs_revision", "clinically_reviewed", "approved_for_release"]
   }),
   "cmc": Object.freeze({
@@ -35,7 +35,7 @@ export const CERTIFICATIONS = Object.freeze({
     blueprintPath: "./data/cmc/blueprint.json",
     bankPath: "./content/cmc/batches/",
     bankFormat: "cmc-source-batches",
-    releaseStatuses: ["release_approved"],
+    releaseStatuses: ["evidence_based_verified", "release_approved"],
     previewStatuses: ["evidence_based_verified", "release_approved"],
     loadQuestionBank: loadCmcQuestionBank
   }),
