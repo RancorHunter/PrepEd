@@ -115,3 +115,10 @@ Counts in this report are repository inventory counts, not blueprint authoring t
 
 
 CMC reference currency checks: the 2021 ESC heart-failure guideline remains the base source with selected recommendations updated by the 2023 focused update; 2015 ESC pericardial guidance was replaced by the 2025 ESC myopericardial guideline; the 2019 ESPEN ICU nutrition source was replaced by the 2023 partial revision; and the 2017 ARDS/NMBA material was updated with 2024 ATS and 2026 SCCM guidance where applicable.
+
+
+## Reference currency checks completed — 2026-12-21
+
+- CMC: reviewed KDIGO AKI (2012; 2026 update remains a public-review draft), ISTH TTP (2025 focused update), AASLD ascites/SBP (2024 ADQI/ICA HRS-AKI consensus), UKKA hyperkalemia (2023), ACC/AHA valvular disease (2020), AHA/ACC chest pain (2021), ESC pacing (2021), Endocrine Society primary adrenal insufficiency (2016), and ACC anticoagulant-bleeding guidance (2020). Source-specific status and related-update metadata are recorded in the audit shards.
+- FNP: reviewed ACOG gestational hypertension/preeclampsia (2020 with 2024 focused update), BSG iron-deficiency anemia (2021 page reviewed 2026), ACR gout (2020), ACC/AHA valvular disease (2020), Endocrine Society primary adrenal insufficiency (2016), AHA/ACC chest pain (2021), USPSTF AAA screening (2019), ACG colorectal screening (2021), ACG upper-GI bleeding (2021 page reviewed 2026), and ATA thyroid-nodule guidance (2015). The 2017 ATA pregnancy guideline was superseded for the linked question by the 2026 ATA pregnancy guideline.
+- Remaining older references stay flagged for individual currency review; publication age alone is not treated as proof of supersession.
