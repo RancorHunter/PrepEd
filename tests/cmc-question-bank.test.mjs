@@ -74,6 +74,13 @@ test("all CMC references have publication years and match the maintained audit i
   const audit = read("data/cmc/reference-audit.json");
   assert.equal(audit.questionCount, 1025);
   assert.equal(audit.referenceInstances, allReferences.length);
+  const detailShards = [
+    read("data/cmc/reference-audit-batches-001-010.json"),
+    read("data/cmc/reference-audit-batches-011-021.json")
+  ];
+  assert.equal(detailShards.reduce((sum, shard) => sum + shard.referenceInstances, 0), audit.referenceInstances);
+  const normalizedUrls = new Set(detailShards.flatMap(shard => shard.sources.map(source => source.url.replace(/\\/$/, "").toLowerCase())));
+  assert.equal(normalizedUrls.size, audit.uniqueNormalizedUrls);
   assert.equal(audit.uniqueNormalizedUrls, 342);
   assert.equal(audit.pre2022ReferenceInstances, 313);
   assert.equal(audit.missingYearReferenceInstances, 0);
