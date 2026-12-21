@@ -21,7 +21,7 @@ async function verifyQuickQuestion(certification, expectedCount) {
   await waitForBankCount(expectedCount);
   await page.locator('[data-mode="quick"]').click();
   await page.locator("#questionArea.active").waitFor({ timeout: 30000 });
-  await page.locator("#options .option").first().click();
+  await page.locator(".option").first().click();
   await page.locator("#submit").click();
   await page.waitForFunction(() => {
     const feedback = document.querySelector("#feedback");
