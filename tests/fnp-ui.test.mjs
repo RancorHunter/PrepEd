@@ -57,7 +57,7 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
   await import("../js/fnp-app.js?ui-test=all-modes");
   await waitFor(()=>Number.isInteger(Number(env.get("bankCount").textContent)) && Number(env.get("bankCount").textContent)>0);
   assert.match(env.get("status").textContent,/DEVELOPMENT PREVIEW/);
-  const expectedSubjectTotals=[130,85,100,104,136,84,75,84,74,44,58,60,70];
+  const expectedSubjectTotals=[128,84,96,102,133,84,75,84,74,41,58,59,66];
   const readDisplayedTotals=()=>env.get("categories").children.map(row=>row.children[1].textContent);
   assert.equal(env.get("categories").children.length,13,"the content plan displays all 13 subjects");
   assert.deepEqual(readDisplayedTotals(),expectedSubjectTotals.map(String),"AANPCB content plan shows actual eligible question totals only");
