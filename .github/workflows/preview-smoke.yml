@@ -8,6 +8,10 @@ on:
   schedule:
     - cron: "17 */6 * * *"
 
+concurrency:
+  group: preped-hosted-preview-${{ github.ref }}
+  cancel-in-progress: true
+
 permissions:
   contents: read
 
