@@ -47,7 +47,7 @@ test("all CMC source questions normalize through the learner adapter", () => {
   }
 });
 
-test("CMC exact-stem overlaps are limited to documented legacy pairs", () => {
+test("CMC normalized question stems contain no exact duplicates", () => {
   const stems = new Map();
   const duplicates = [];
   for (const question of questions) {
@@ -55,7 +55,7 @@ test("CMC exact-stem overlaps are limited to documented legacy pairs", () => {
     if (stems.has(normalized)) duplicates.push([stems.get(normalized), question.id].sort().join("|"));
     else stems.set(normalized, question.id);
   }
-  assert.deepEqual(duplicates.sort(), ["CMC-0275|CMC-0344", "CMC-0288|CMC-0343"]);
+  assert.deepEqual(duplicates, []);
 });
 
 
