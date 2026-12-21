@@ -8,7 +8,7 @@ const pageErrors = [];
 page.on("pageerror", error => pageErrors.push(error.message));
 
 const expectedFnp = ["128","84","96","102","133","84","75","84","74","41","58","59","66"];
-const expectedCmc = ["207","210","458","151"];
+const expectedCmc = ["207","209","459","151"];
 
 async function waitForBankCountOn(target, expected) {
   await target.waitForFunction(value => document.querySelector("#bankCount")?.textContent?.trim() === String(value), expected, { timeout: 120000 });

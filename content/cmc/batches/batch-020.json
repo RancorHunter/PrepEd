@@ -4,8 +4,8 @@
   "questionRange": "CMC-0951–CMC-1000",
   "blueprintAllocation": {
     "I. Cardiovascular Conditions": 11,
-    "II. Non-Cardiovascular Conditions": 11,
-    "III. Therapeutic Interventions": 22,
+    "II. Non-Cardiovascular Conditions": 10,
+    "III. Therapeutic Interventions": 23,
     "IV. Monitoring and Diagnostics": 6
   },
   "questions": [
@@ -361,24 +361,25 @@
     },
     {
       "id": "CMC-0965",
-      "domain": "II. Non-Cardiovascular Conditions",
-      "subcategory": "Oxygen delivery device selection",
-      "stem": "A patient with COPD and acute hypercapnic respiratory failure is drowsy but arousable. The patient needs controlled supplemental oxygen while urgent assessment for ventilatory support proceeds. Which oxygen-delivery approach allows the most controlled FiO2?",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Oxygen therapy delivery devices — high-flow nasal cannula for acute hypoxemic respiratory failure",
+      "stem": "A patient with severe pneumonia has acute hypoxemic respiratory failure despite conventional nasal cannula at 6 L/min. The patient is awake, protecting the airway, and hemodynamically stable but needs escalating oxygen support. Which device can deliver heated, humidified gas at high flow with adjustable FiO2 while allowing spontaneous breathing?",
       "options": {
-        "A": "Venturi mask set to the prescribed oxygen concentration",
-        "B": "Simple face mask with flow adjusted by comfort alone",
-        "C": "Nonrebreather mask at an arbitrary low flow rate",
-        "D": "Nasal cannula at a fixed flow assumed to provide an exact FiO2"
+        "A": "High-flow nasal cannula (HFNC)",
+        "B": "Venturi mask set to a fixed oxygen concentration",
+        "C": "Simple face mask at conventional low flow",
+        "D": "Standard nasal cannula at 2 L/min"
       },
       "correctAnswer": "A",
-      "rationale": "A Venturi device entrains a controlled proportion of room air and can deliver a more predictable FiO2 than conventional low-flow devices. Oxygen should be titrated to the prescribed target, with blood-gas assessment and timely ventilatory support when indicated.",
-      "distractorRationales": "A: Correct. A Venturi mask provides controlled oxygen concentration.\nB: A simple mask does not provide the same precise FiO2 control.\nC: A nonrebreather is intended for high-concentration oxygen and must be operated with adequate flow.\nD: Nasal-cannula FiO2 varies with inspiratory flow, respiratory pattern, and fit.",
-      "clinicalPearl": "In patients at risk for hypercapnic respiratory failure, use controlled oxygen and reassess gas exchange; oxygen alone does not treat ventilatory failure.",
+      "rationale": "HFNC delivers heated, humidified gas at high flow with an adjustable FiO2 and can provide a small amount of positive airway pressure while the patient breathes spontaneously. The 2022 ERS guideline suggests HFNC over conventional oxygen therapy in hypoxemic acute respiratory failure. Monitor work of breathing, oxygenation, mental status, and trajectory closely; do not delay intubation when respiratory failure worsens.",
+      "distractorRationales": "B: A Venturi mask is useful when a precise fixed FiO2 is needed, such as controlled oxygen in COPD, but it does not provide heated, humidified high-flow support. C: A simple face mask provides conventional low-flow oxygen with less predictable FiO2 and is not the best escalation for persistent severe hypoxemia. D: A standard low-flow nasal cannula cannot provide the high flow or adjustable FiO2 required in this scenario.",
+      "clinicalPearl": "Use HFNC for selected patients with acute hypoxemic respiratory failure who need escalation beyond conventional oxygen; reassess frequently for failure and timely intubation.",
       "references": [
         {
-          "title": "British Thoracic Society Guideline for Oxygen Use in Adults in Healthcare and Emergency Settings",
-          "url": "https://thorax.bmj.com/content/72/Suppl_1/ii1",
-          "year": 2017
+          "title": "ERS Clinical Practice Guidelines: High-Flow Nasal Cannula in Acute Respiratory Failure",
+          "organization": "European Respiratory Society",
+          "url": "https://doi.org/10.1183/13993003.01574-2021",
+          "year": 2022
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",

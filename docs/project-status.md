@@ -51,8 +51,8 @@ FNP reference inventory: 1,240 instances, 755 normalized URL groups, 319 pre-202
 | AACN CMC domain | Questions | Official exam weight |
 |---|---:|---:|
 | I. Cardiovascular Conditions | 207 | 21% |
-| II. Non-Cardiovascular Conditions | 210 | 21% |
-| III. Therapeutic Interventions | 458 | 44% |
+| II. Non-Cardiovascular Conditions | 209 | 21% |
+| III. Therapeutic Interventions | 459 | 44% |
 | IV. Monitoring and Diagnostics | 151 | 14% |
 | **Total** | **1,025** | **100%** |
 
@@ -64,7 +64,7 @@ Repository integrity:
 - Four answer choices, correct key, rationale, three distractor explanations, clinical pearl, and references are validated through the learner adapter.
 
 CMC reference inventory:
-- 1,107 reference instances across 347 normalized URL groups.
+- 1,107 reference instances across 347 normalized URL groups and 311 pre-2022 references.
 - 312 references dated before 2022.
 - 0 references missing a publication year.
 - 0 references missing a URL.
@@ -105,7 +105,7 @@ The app exposes nine study modes: Question of the Day, Quick 10, Timed Quiz, Mis
 ## Priority queue
 
 1. Maintain CMC duplicate surveillance; the latest full-bank screen has 0 exact duplicates and 19 similarity candidates, all reviewed and retained as distinct objectives.
-2. Complete the remaining currency checks for 161 older CMC source groups (312 reference instances) and 210 older FNP source groups (319 reference instances); prioritize high-impact guidelines and update only sources confirmed superseded or outdated.
+2. Complete the remaining currency checks for 160 older CMC source groups (311 reference instances) and 210 older FNP source groups (319 reference instances); prioritize high-impact guidelines and update only sources confirmed superseded or outdated.
 3. Maintain the FNP duplicate/near-duplicate screen; the latest full-bank screen found 0 exact duplicates and 0 similarity candidates.
 4. Verify current integration CI and hosted-preview browser run; confirm all four certification selectors, bank counts, question loading, scoring, and persistence.
 5. Prepare and review the integration PR against `feat/barkley-prep-foundation`.

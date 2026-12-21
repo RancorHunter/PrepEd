@@ -171,7 +171,7 @@ test("CMC content plan displays actual loaded AACN domain inventory",async t=>{
   await import("../js/fnp-app.js?ui-test=cmc-content-plan");
   await waitFor(()=>env.get("bankCount").textContent==="1026");
   assert.equal(env.get("categories").children.length,4);
-  assert.deepEqual(env.get("categories").children.map(row=>row.children[1].textContent),["207","210","458","151"]);
+  assert.deepEqual(env.get("categories").children.map(row=>row.children[1].textContent),["207","209","459","151"]);
   assert.equal(env.get("categories").textContent.includes("/"),false,"CMC content plan displays actual counts rather than target ratios");
   assert.match(env.get("contentPlanNote").textContent,/complete question-bank inventory/i);
 });

@@ -5,10 +5,10 @@
 - Questions: **1,026**
 - Reference instances: **1,107**
 - Normalized URL groups: **347**
-- References dated before 2022: **312**
+- References dated before 2022: **311**
 - Missing publication years: **0**
 - Missing URLs: **0**
-- Remaining older-source currency queue: **161 source groups / 312 reference instances**
+- Remaining older-source currency queue: **160 source groups / 311 reference instances**
 
 The inventory is maintained in data/cmc/reference-audit.json and the two detailed audit shards. The CMC test suite verifies every reference URL against its source group, question-ID mapping, and reference-instance count.
 

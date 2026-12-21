@@ -65,3 +65,5 @@ CMC-0069, CMC-0090, CMC-0104, CMC-0108, CMC-0111, CMC-0129, CMC-0130, CMC-0134, 
 - Revised CMC-0489 to test Venturi-mask selection for controlled oxygen delivery in COPD.
 - Added CMC-1026 for pleural chest-tube air-leak troubleshooting, addressing a specific 2026 blueprint topic that previously lacked a dedicated question.
 - CMC bank now contains 1,026 sequential questions. Actual domain counts: Cardiovascular 207; Non-Cardiovascular 210; Therapeutic Interventions 458; Monitoring and Diagnostics 151.
+
+- CMC-0965 was differentiated from CMC-0489: it now tests HFNC for acute hypoxemic respiratory failure and cites the 2022 ERS HFNC guideline; CMC-0489 remains the Venturi-mask controlled-oxygen question for COPD. CMC-0965 moved to Therapeutic Interventions.
