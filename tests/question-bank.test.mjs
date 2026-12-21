@@ -30,7 +30,7 @@ test("single master JSON accounts for every unique question and all 13 category 
   const questions = read("data/fnp/questions.json");
   assert.equal(metadata.masterQuestionFile, "data/fnp/questions.json");
   assert.equal(metadata.categories.length, 13);
-  assert.equal(questions.length, 1104);
+  assert.equal(questions.length, 1084);
   assert.equal(new Set(questions.map(question => question.questionId)).size, questions.length);
   let categorized = 0;
   for (const category of metadata.categories) {
@@ -39,6 +39,21 @@ test("single master JSON accounts for every unique question and all 13 category 
     categorized += actual;
   }
   assert.equal(categorized, questions.length);
+});
+
+test("master FNP bank contains no duplicate normalized stems or exact-content records", () => {
+  const normalize = value => String(value ?? "").normalize("NFKC").toLowerCase()
+    .replace(/[’‘]/g, "'")
+    .replace(/[^\\p{L}\\p{N}]+/gu, " ").trim().replace(/\\s+/g, " ");
+  const stems = masterQuestions.map(question => normalize(question.stem));
+  assert.equal(new Set(stems).size, masterQuestions.length, "normalized question stems must be unique");
+  const fingerprints = masterQuestions.map(question => JSON.stringify({
+    stem: normalize(question.stem),
+    options: question.options.map(option => normalize(option.text)).sort(),
+    correctOptionId: question.correctOptionId,
+    rationale: normalize(JSON.stringify(question.rationale ?? {}))
+  }));
+  assert.equal(new Set(fingerprints).size, masterQuestions.length, "full question content fingerprints must be unique");
 });
 
 test("AANPCB blueprint totals 135 scored and 150 total items", () => {
@@ -784,11 +799,11 @@ test("new PBC and perioperative SGLT2 questions reflect 2026 guidance", () => {
   const pbc = gi.find(question => question.questionId === "FNP-GI-0053");
   assert.equal(pbc.correctOptionId, "A");
   assert.match(pbc.rationale.correctAnswer, /ursodeoxycholic acid/i);
-  const emh = read("data/fnp/questions/endocrine-metabolic-hematology.json");
-  const perioperative = emh.find(question => question.questionId === "FNP-EMH-0051");
+  const apm = read("data/fnp/questions/advanced-pharmacology-medication-safety.json");
+  const perioperative = apm.find(question => question.questionId === "FNP-APM-0015");
   assert.equal(perioperative.correctOptionId, "A");
-  assert.match(perioperative.rationale.correctAnswer, /stopped at least 3 days before surgery/i);
-  assert.match(perioperative.rationale.correctAnswer, /eating and drinking normally/i);
+  assert.match(perioperative.rationale.correctAnswer, /withheld for at least three days before scheduled surgery/i);
+  assert.match(perioperative.rationale.correctAnswer, /clinical stability and oral intake return/i);
   for (const q of [pbc,perioperative]) {
     assert.equal(q.reviewStatus, "clinically_reviewed");
     assert.equal(q.rationale.distractors.length, 3);
@@ -1097,9 +1112,10 @@ test("integrated emergencies use pregnancy DKA, tumor-lysis, and febrile-neutrop
   const tls = byId("FNP-IMS-0030");
   assert.equal(tls.correctOptionId, "B");
   assert.match(tls.rationale.correctAnswer, /hyperkalemia, hyperphosphatemia, hyperuricemia/);
-  const neutropenia = byId("FNP-IMS-0031");
+  const endocrine = read("data/fnp/questions/endocrine-metabolic-hematology.json");
+  const neutropenia = endocrine.find(question => question.questionId === "FNP-EMH-0050");
   assert.equal(neutropenia.correctOptionId, "B");
-  assert.match(neutropenia.rationale.correctAnswer, /within 1 hour of triage/);
+  assert.match(neutropenia.rationale.correctAnswer, /within 1 hour of presentation/);
   for (const question of [pregnancyDka, tls, neutropenia]) assert.equal(question.reviewStatus, "clinically_reviewed");
 });
 
@@ -1216,7 +1232,7 @@ test("new cardiovascular questions reflect 2025 ACS and hypertension recommendat
 test("new population-health prevention questions follow current RSV, influenza, and osteoporosis guidance", () => {
   const populationHealth = read("data/fnp/questions/population-health-screening-prevention.json");
   const byId = id => populationHealth.find(question => question.questionId === id);
-  const rsv = byId("FNP-GPP-0037");
+  const rsv = byId("FNP-RI-0030");
   assert.equal(rsv.correctOptionId, "A");
   assert.match(rsv.rationale.correctAnswer, /50–74 years/);
   const flu = byId("FNP-GPP-0038");
@@ -1439,11 +1455,11 @@ test("reconciled WHP menopause questions preserve distinct objectives and curren
 test("WHP inventory and full FNP bank match the reconciled actual counts", () => {
   const metadata = read("data/fnp/metadata.json");
   const whp = metadata.categories.find(category => category.id === "womens-health-pregnancy-pediatrics");
-  assert.equal(readCategory(whp.id).length, 136);
-  assert.equal(whp.actualCount, 136);
+  assert.equal(readCategory(whp.id).length, 133);
+  assert.equal(whp.actualCount, 133);
   const total = metadata.categories.reduce((sum, category) => sum + readCategory(category.id).length, 0);
-  assert.equal(total, 1104);
-  assert.equal(metadata.reviewSummary.totalQuestions, 1104);
+  assert.equal(total, 1084);
+  assert.equal(metadata.reviewSummary.totalQuestions, 1084);
   assert.equal(metadata.reviewSummary.pendingClinicalReview, 18);
   assert.equal(metadata.reviewSummary.approvedForRelease, 0);
 });
