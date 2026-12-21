@@ -11,18 +11,18 @@ Verified on 2026-12-21 from branch chore/preped-code-cleanup after primary-objec
 | Category | Actual questions |
 | --- | ---: |
 | Cardiovascular | 130 |
-| Respiratory and Infectious Disease | 86 |
-| Endocrine, Metabolic, and Hematology | undefined |
+| Respiratory and Infectious Disease | 85 |
+| Endocrine, Metabolic, and Hematology | 100 |
 | Gastrointestinal and Hepatobiliary | 104 |
-| Women's Health, Pregnancy, and Pediatrics | 114 |
-| Neurology and Psychiatry | undefined |
-| Musculoskeletal and Rheumatology | undefined |
-| Renal and Genitourinary | undefined |
+| Women's Health, Pregnancy, and Pediatrics | 116 |
+| Neurology and Psychiatry | 84 |
+| Musculoskeletal and Rheumatology | 75 |
+| Renal and Genitourinary | 84 |
 | Dermatology and HEENT | 74 |
 | Geriatrics, Prevention, Professional Practice, and Mixed Cases | 44 |
 | Advanced Pharmacology and Medication Safety | 58 |
-| Integrated Multisystem Cases | undefined |
-| Population Health, Screening, and Prevention | 71 |
+| Integrated Multisystem Cases | 60 |
+| Population Health, Screening, and Prevention | 70 |
 | **Total** | **1,084** |
 
 These totals describe the current contents of the category files, not certification blueprint weights or completion targets. Original allocation targets remain in metadata for historical planning and validation and are not presented as learner-facing section progress.
@@ -34,7 +34,7 @@ These totals describe the current contents of the category files, not certificat
 - No exact duplicate stems were found.
 - The overlap-screening script flagged no pairs under its current same-subtopic / stem-similarity rules. This is an automated screening result, not proof that there are no clinically redundant learning objectives.
 - Both AANPCB and ANCC mapping objects were present on all 1,084 records.
-- The latest uploaded WHP source lists 134 questions (overall questions 951–1084), while the repository currently contains 114 WHP records. The additional 20 source questions have not been confidently matched to repository records, so no WHP IDs or question content were changed in this pass. This discrepancy requires separate content-level reconciliation before claiming all 134 are represented.
+- The latest uploaded WHP source lists 134 questions (overall questions 951–1084), while the repository now contains 116 WHP records, including FNP-WHP-0135 and FNP-WHP-0136 reassigned from non-WHP categories. Eighteen source questions have not yet been confidently matched to repository records, so no WHP IDs or question content were changed in this pass. This discrepancy requires separate content-level reconciliation before claiming all 134 are represented.
 
 
 ## Category reclassification (2026-12-21)
@@ -47,5 +47,14 @@ These totals describe the current contents of the category files, not certificat
 - Moved from Geriatrics/Prevention to Dermatology/HEENT: FNP-GPP-0042.
 - Moved from Geriatrics/Prevention to Gastrointestinal/Hepatobiliary: FNP-GPM-0842.
 - Moved from Respiratory/Infectious to Population Health: FNP-RI-0022, FNP-RI-0030, FNP-RI-0051, FNP-RI-1020.
-- Kept FNP-RI-1019 flagged for separate WHP inventory reconciliation; no WHP ID assigned. Kept FNP-PH-0031 in Population Health pending resolution of its cross-domain pregnancy/prevention ambiguity.
+- Reclassified FNP-RI-1019 (infant first-season RSV immunoprophylaxis) as FNP-WHP-0135 and moved it to Women's Health, Pregnancy, and Pediatrics.
+- Reclassified FNP-PH-0031 (low-dose aspirin prophylaxis for preeclampsia in a high-risk pregnancy) as FNP-WHP-0136 and moved it to Women's Health, Pregnancy, and Pediatrics.
 - The WHP inventory remains at 114 repository records; the separate source-to-repository discrepancy (134 source questions) is not resolved by this reclassification.
+
+
+## WHP classification update (2026-12-21)
+
+- FNP-RI-1019 was reassigned to internal ID FNP-WHP-0135 and moved from Respiratory/Infectious to Women's Health/Pregnancy/Pediatrics.
+- FNP-PH-0031 was reassigned to internal ID FNP-WHP-0136 and moved from Population Health to Women's Health/Pregnancy/Pediatrics.
+- Both questions retain their clinical content, answer choices, rationales, pearls, references, review status, and AANPCB/ANCC mappings. Only their internal IDs and primary category subjectId/file location were changed.
+- The WHP repository inventory is now 116 questions. The 134-question uploaded source inventory still requires reconciliation of the remaining 18 records.
