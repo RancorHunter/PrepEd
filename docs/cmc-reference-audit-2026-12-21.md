@@ -38,7 +38,7 @@ CMC-0145 was revised to test interpretation of a high ScvO₂ despite persistent
 
 ## Remaining work
 
-The 160 pending source groups (236 reference instances) remain in the currency-review queue. Continue source-by-source review, prioritizing treatment-changing recommendations and high-risk topics. Do not replace a source solely because it is old; confirm that a newer guideline actually supersedes it and update affected question content when needed.
+The 138 unique normalized pending source groups (233 reference instances) remain in the currency-review queue. The two detailed shards can repeat a source URL when it is cited by questions in both ID ranges; the summary counts unique normalized URLs. Continue source-by-source review, prioritizing treatment-changing recommendations and high-risk topics. Do not replace a source solely because it is old; confirm that a newer guideline actually supersedes it and update affected question content when needed.
 
 
 ## Current guideline updates recorded
