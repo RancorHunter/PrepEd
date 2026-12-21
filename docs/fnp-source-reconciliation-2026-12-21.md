@@ -1,0 +1,43 @@
+# FNP Source Reconciliation — 2026-12-21
+
+Repository: `RancorHunter/PrepEd`  
+Branch: `chore/preped-code-cleanup`  
+Source: uploaded `Pasted text(3).txt`, WHP inventory for overall questions 951–1084.
+
+## Findings
+
+The source file contains 134 numbered entries, but 39 stems occur twice. The duplicate pairs are overall questions 1006–1044 and 1046–1084. Those repeated entries do not represent 39 additional learning objectives. The source therefore contains 95 unique stems.
+
+Content-level comparison against all 1,084 repository questions found:
+- 93 of the 95 unique source stems already existed in the WHP repository file.
+- Two unique source stems were absent: overall question 1005 (menopause-focused CBT) and overall question 1045 (fezolinetant for menopausal vasomotor symptoms when systemic hormone therapy is avoided).
+- Both absent questions have been added as `FNP-WHP-0137` and `FNP-WHP-0138`, respectively.
+- All 39 repeated source entries were normalized to one repository question each; no duplicate copies were imported.
+- Twenty-three existing WHP questions do not occur in this specific source inventory. They were preserved as additional WHP learning objectives rather than deleted or force-renumbered.
+
+## ID decisions
+
+| Overall source question | Source ID in uploaded text | Repository ID | Topic |
+|---:|---|---|---|
+| 1005 | FNP-WHP-0055 | FNP-WHP-0137 | Cognitive behavioral therapy for menopausal vasomotor symptoms |
+| 1045 | FNP-WHP-0095 | FNP-WHP-0138 | Fezolinetant for menopausal vasomotor symptoms when systemic hormone therapy is avoided |
+
+The new IDs continue the branch's existing WHP reassignment sequence after `FNP-WHP-0135` and `FNP-WHP-0136`. No existing internal ID was overwritten.
+
+## Clinical editorial checks for the two additions
+
+- Question 1005 was checked against the 2026 VA/DoD menopause guideline, which recommends CBT for menopausal vasomotor symptoms.
+- Question 1045 was updated to cite the current 2026 DailyMed/FDA-approved VEOZAH label and the FDA hepatotoxicity safety communication. Its rationale includes baseline hepatic testing, the follow-up schedule, and key contraindications.
+- Both questions have four distinct answer options, one keyed answer, three distractor explanations, a clinical pearl, WHP taxonomy, and separate AANPCB/ANCC domain mappings.
+- Their `clinically_reviewed` status denotes model editorial review only. It does not represent independent clinician sign-off or release approval.
+
+## Inventory impact
+
+- Before this reconciliation: 1,084 total questions; 116 WHP.
+- Added: 2 WHP questions.
+- After reconciliation: 1,086 total questions; 118 WHP.
+- The 13 category-file counts and metadata authored counts are synchronized in the updated branch.
+
+## Scope limitations
+
+This source reconciliation resolves the 134-entry WHP source inventory against the current repository by content, not by numeric ID alone. It does not establish that every question in every category has undergone independent clinician review or that every historical reference remains current. The repository-wide reference scan found 317 reference instances dated before 2022; these require item-by-item review for claim relevance and supersession. No release approval is implied.
