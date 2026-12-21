@@ -464,11 +464,24 @@ try{
   await persistentContext.close();
   await rm(profilePath,{recursive:true,force:true});
 
-  // Release mode must never expose draft questions.
+  // Standard FNP mode exposes reviewed questions and excludes pending/draft items.
   const release=await context.newPage();
   await release.goto(baseURL+"/fnp.html?certification=aanpcb-fnp-c",{waitUntil:"networkidle"});
-  await release.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("none match the current availability status"));
-  assert.equal(await release.locator("#bankCount").textContent(),"0","draft questions are excluded from release mode");
+  await release.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1065");
+  assert.doesNotMatch(await release.locator("#status").textContent(),/none match the current availability status/);
+  assert.equal(await release.locator("#bankCount").textContent(),"1065","standard FNP mode loads the 1,065 reviewed questions");
+  await release.locator('[data-mode="quick"]').click();
+  await release.locator("#position").waitFor();
+  await completeSession(release,answerIndex,{wrongAt:0});
+
+  // Standard CMC mode exposes the 1,025 evidence-based questions.
+  const cmcRelease=await context.newPage();
+  await cmcRelease.goto(baseURL+"/fnp.html?certification=cmc",{waitUntil:"networkidle"});
+  await cmcRelease.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1025");
+  assert.equal(await cmcRelease.locator("#examSelect").inputValue(),"cmc");
+  await cmcRelease.locator('[data-mode="quick"]').click();
+  await cmcRelease.locator("#position").waitFor();
+  await completeSession(cmcRelease,cmcAnswerIndex,{wrongAt:0});
 
   assert.deepEqual(pageErrors,[],"the application should not throw browser runtime errors");
 } finally {
