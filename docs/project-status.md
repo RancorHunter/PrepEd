@@ -44,7 +44,7 @@ Repository integrity checks on 2026-12-21:
 
 FNP review-status counts: 1,065 `clinically_reviewed`, 18 `pending_clinical_review`, and 1 `draft`.
 
-FNP reference inventory: 1,226 instances, 752 normalized URL groups, 321 pre-2022 reference instances, 0 missing years, and 0 missing URLs. Current full-bank inventory: `data/fnp/reference-audit-current.json`. The prior `data/fnp/reference-audit.json` is retained as a historical 800-question snapshot. Older sources remain queued for individual currency checks.
+FNP reference inventory: 1,238 instances, 753 normalized URL groups, 320 pre-2022 reference instances, 0 missing years, and 0 missing URLs. Current full-bank inventory: `data/fnp/reference-audit-current.json`. The prior `data/fnp/reference-audit.json` is retained as a historical 800-question snapshot. Older sources remain queued for individual currency checks.
 
 ## AACN CMC bank
 
@@ -108,7 +108,7 @@ The app exposes nine study modes: Question of the Day, Quick 10, Timed Quiz, Mis
 ## Priority queue
 
 1. Complete the full CMC post-remediation near-duplicate/objective audit for all 1,025 questions; preserve unique content and stable IDs.
-2. Individually check currency of 306 pre-2022 CMC references and 321 pre-2022 FNP references, updating only sources confirmed superseded or outdated.
+2. Individually check currency of 306 pre-2022 CMC references and 320 pre-2022 FNP references, updating only sources confirmed superseded or outdated.
 3. Expand FNP duplicate/near-duplicate audit after the category and availability reconciliation.
 4. Verify current integration CI and hosted-preview browser run; confirm all four certification selectors, available counts, question loading, scoring, and persistence.
 5. Prepare and review the integration PR against `feat/barkley-prep-foundation`.
