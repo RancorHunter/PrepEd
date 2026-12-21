@@ -7,6 +7,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = relative => JSON.parse(fs.readFileSync(path.join(root, relative), "utf8"));
 const blueprint = read("data/cmc/blueprint.json");
 const domainCounts = new Map(blueprint.domains.map(domain => [domain.id, 0]));
+const domainIdByLabel = new Map(blueprint.domains.map(domain => [domain.label, domain.id]));
 const ids = new Set();
 const stems = new Map();
 const errors = [];
@@ -32,8 +33,11 @@ for (let batchNumber = 1; batchNumber <= 21; batchNumber++) {
     else if (Number(match[1]) !== total) errors.push(id + ": expected sequential ID CMC-" + String(total).padStart(4, "0"));
     ids.add(id);
 
-    if (!domainCounts.has(question.domain)) errors.push(id + ": unknown blueprint domain " + question.domain);
-    else domainCounts.set(question.domain, domainCounts.get(question.domain) + 1);
+    if (!domainIdByLabel.has(question.domain)) errors.push(id + ": unknown blueprint domain " + question.domain);
+    else {
+      const domainId = domainIdByLabel.get(question.domain);
+      domainCounts.set(domainId, domainCounts.get(domainId) + 1);
+    }
 
     const normalizedStem = String(question.stem || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
     if (normalizedStem.length < 20) errors.push(id + ": missing or unusually short stem");
