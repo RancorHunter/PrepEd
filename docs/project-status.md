@@ -2,7 +2,7 @@
 
 **Status date:** 2026-12-21  
 **Active reconciliation branch:** `chore/preped-code-cleanup`  
-**Latest verified branch commit at this status update:** `872364726b7b3957483370222eb86fb38ae5fb08`
+**Question-bank and regression-test commit:** `1664ab87e5e6a0ecacb0160d30cbca980ddc1331`
 
 ## Executive status
 
@@ -52,7 +52,7 @@ Structural validation does not establish that each citation supports each clinic
 
 ## Test status
 
-The latest GitHub Actions workflow for the current branch head is run **#1348** (run ID `50741746641`) and was pending at the time of this status update. Do not treat it as passed until the workflow completes successfully. Earlier runs on intermediate commits were cancelled when subsequent commits superseded them.
+The latest GitHub Actions workflow covering the reconciled question-bank changes is run **#1350** (run ID `50741888489`) on commit `1664ab87e5e6a0ecacb0160d30cbca980ddc1331`. It was pending at the time of this status update; do not treat it as passed until the workflow completes successfully. Earlier intermediate runs were cancelled or remained in progress when later commits superseded them.
 
 ## Repository and branch policy
 
