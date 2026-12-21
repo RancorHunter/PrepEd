@@ -578,18 +578,18 @@
     {
       "id": "CMC-0323",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Temporary pacemaker failure to capture",
-      "stem": "Temporary pacemaker patient becomes hypotensive; pacing spikes are not followed by QRS complexes. First response?",
+      "subcategory": "Temporary pacemaker oversensing",
+      "stem": "A patient with a temporary transvenous pacemaker develops pauses because the device intermittently inhibits pacing when it senses T waves and electrical artifact as intrinsic cardiac activity. Which adjustment may correct the problem after checking lead connections?",
       "options": {
-        "A": "Adjust sensitivity only",
-        "B": "Assess patient and connections/lead position; restore effective pacing",
-        "C": "Turn off pacing",
-        "D": "Assume artifact"
+        "A": "Decrease sensing sensitivity by increasing the programmed mV threshold",
+        "B": "Increase sensing sensitivity by lowering the mV threshold",
+        "C": "Increase pacing output voltage only",
+        "D": "Turn off monitoring and leave the patient on demand pacing"
       },
-      "correctAnswer": "B",
-      "rationale": "Failure to capture can cause profound bradycardia; assess perfusion, verify connections and lead position, and restore effective pacing.",
-      "distractorRationales": "A: Sensitivity adjustment addresses sensing, not absent depolarization after a pacing stimulus; first assess patient, output, connections, and lead position. C: Turning pacing off removes support in a patient with pacing failure and may cause severe bradycardia/asystole. D: Absent QRS after pacing spikes suggests failure to capture until proven otherwise, not harmless artifact.",
-      "clinicalPearl": "Pacing spikes without QRS complexes mean failure to capture.",
+      "correctAnswer": "A",
+      "rationale": "Oversensing occurs when the pacemaker interprets non-QRS signals such as T waves or artifact as intrinsic activity, inhibiting needed pacing. Raising the mV sensing threshold makes the device less sensitive and may reduce inappropriate inhibition.",
+      "distractorRationales": "B: Lowering the mV threshold increases sensitivity and may worsen oversensing. C: Output amplitude affects capture, not sensing. D: Disabling monitoring is unsafe and does not correct the sensing problem.",
+      "clinicalPearl": "Oversensing inhibits pacing; undersensing causes inappropriate spikes despite intrinsic beats. Adjust sensitivity in the correct direction and verify capture and sensing.",
       "references": [
         {
           "title": "2021 ESC Guidelines on Cardiac Pacing and Cardiac Resynchronization Therapy",
