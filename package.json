@@ -6,7 +6,7 @@
   "scripts": {
     "validate:questions": "node scripts/validate-question-bank.mjs",
     "test": "node --test tests/*.test.mjs",
-    "check": "node --check js/fnp-app.js && node --check js/progress.js && node --check js/certification-registry.js && node --check js/cmc-question-adapter.js && node --check js/barkley-question-adapter.js && node --check scripts/serve.mjs && node --check scripts/build-static.mjs && node --check scripts/audit-question-overlap.mjs && node --check scripts/audit-cmc-question-overlap.mjs && node --check scripts/build-clinical-review-inventory.mjs && npm run validate:questions && npm run validate:cmc && npm run audit:clinical-review && npm test && npm run audit:overlap && npm run build:static",
+    "check": "node --check js/fnp-app.js && node --check js/progress.js && node --check js/certification-registry.js && node --check js/cmc-question-adapter.js && node --check js/barkley-question-adapter.js && node --check scripts/serve.mjs && node --check scripts/build-static.mjs && node --check scripts/audit-question-overlap.mjs && node --check scripts/audit-cmc-question-overlap.mjs && node --check scripts/build-clinical-review-inventory.mjs && node --check tests/preview-smoke.e2e.mjs && npm run validate:questions && npm run validate:cmc && npm run audit:clinical-review && npm test && npm run audit:overlap && npm run build:static",
     "dev": "node scripts/serve.mjs",
     "build:static": "node scripts/build-static.mjs",
     "audit:overlap": "node scripts/audit-question-overlap.mjs",
@@ -14,7 +14,8 @@
     "validate:cmc": "node scripts/validate-cmc-question-bank.mjs",
     "audit:cmc-overlap": "node scripts/audit-cmc-question-overlap.mjs --write",
     "build:clinical-review-inventory": "node scripts/build-clinical-review-inventory.mjs --write",
-    "audit:clinical-review": "node scripts/build-clinical-review-inventory.mjs"
+    "audit:clinical-review": "node scripts/build-clinical-review-inventory.mjs",
+    "test:preview-smoke": "node tests/preview-smoke.e2e.mjs"
   },
   "devDependencies": {
     "playwright": "1.66.0"
