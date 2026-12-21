@@ -64,6 +64,7 @@ for (let batchNumber = 1; batchNumber <= 21; batchNumber++) {
     else for (const reference of question.references) {
       if (!reference.title || !/^https?:\/\//.test(reference.url || "")) errors.push(id + ": invalid reference metadata (title or URL missing)");
       else if (reference.year === undefined || reference.year === null) warnings.push(id + ": reference publication year missing — currency review required: " + reference.title);
+      else if (reference.year < 2022) warnings.push(id + ": pre-2022 reference requires individual currency review: " + reference.title);
       else if (!Number.isInteger(reference.year)) errors.push(id + ": invalid reference publication year");
     }
     if (!question.subcategory || !question.clinicalReviewStatus || !question.authoringStatus) errors.push(id + ": missing subcategory or review/authoring status");
