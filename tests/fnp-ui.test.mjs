@@ -52,6 +52,11 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
   await import("../js/fnp-app.js?ui-test=all-modes");
   await waitFor(()=>Number.isInteger(Number(env.get("bankCount").textContent)) && Number(env.get("bankCount").textContent)>0);
   assert.match(env.get("status").textContent,/DEVELOPMENT PREVIEW/);
+  const expectedCategoryTotals=[128,84,96,102,133,84,75,84,74,41,58,59,66].map(String);
+  const displayedCategoryTotals=()=>env.get("categories").children.map(row=>row.children[1].textContent);
+  assert.equal(env.get("categories").children.length,13,"FNP content plan displays all 13 categories");
+  assert.deepEqual(displayedCategoryTotals(),expectedCategoryTotals,"AANPCB content plan displays actual eligible question totals");
+  assert.ok(!env.get("categories").textContent.includes("/"),"FNP content plan does not display target ratios");
 
   env.modes.find(mode=>mode.dataset.mode==="quick").click();
   assert.equal(env.get("position").textContent,"1 / 10");
@@ -135,6 +140,8 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
   assert.equal(env.get("missedCount").textContent,String(expectedMissed),"missed-question review counts unique questions, not repeated attempts");
   assert.equal(env.get("examSelect").disabled,false,"certification unlocks after the session");
   env.get("examSelect").value="ancc-fnp-bc";env.get("examSelect").dispatch("change");
+  await new Promise(resolve=>setTimeout(resolve,0));
+  assert.deepEqual(displayedCategoryTotals(),expectedCategoryTotals,"ANCC content plan independently displays actual eligible question totals");
   env.modes.find(mode=>mode.dataset.mode==="mock").click();
   assert.equal(env.get("position").textContent,"1 / 175");
   assert.match(env.get("timer").textContent,/210:00/);
