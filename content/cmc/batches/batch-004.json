@@ -406,26 +406,26 @@
   },
   {
     "id": "CMC-0167",
-    "stem": "A patient with longstanding untreated hypothyroidism presents with hypothermia, bradycardia, hypotension, hypoventilation, and altered mental status. Which intervention is most appropriate?",
+    "stem": "A patient with suspected myxedema coma has hypothermia, bradycardia, hypotension, and hypoventilation. IV thyroid hormone is being prepared. Which medication should be administered empirically before or with thyroid hormone?",
     "options": {
-      "A": "Oral levothyroxine alone",
-      "C": "Administer stress-dose IV glucocorticoids first when adrenal insufficiency is not excluded, then IV thyroid hormone and supportive care",
-      "B": "High-dose beta-blocker therapy",
-      "D": "Immediate aggressive active rewarming as the only intervention"
+      "A": "IV stress-dose hydrocortisone",
+      "B": "A beta-blocker",
+      "C": "Oral levothyroxine only after discharge",
+      "D": "A thiazide diuretic"
     },
-    "correctAnswer": "C",
-    "rationale": "Myxedema coma is life-threatening decompensated hypothyroidism. If adrenal insufficiency has not been excluded, administer empiric stress-dose IV glucocorticoids first (or before/with the initial thyroid hormone dose), then give IV thyroid hormone. Provide respiratory and cardiovascular support and carefully manage hypothermia; do not delay empiric treatment while awaiting confirmatory testing.",
-    "distractorRationales": "- **A:** Oral replacement may be unreliable in a critically ill patient with impaired gastrointestinal absorption.\n- **B:** Beta-blockade may worsen severe bradycardia and hypotension.\n- **D:** Aggressive rewarming can cause peripheral vasodilation and hemodynamic deterioration.",
-    "clinicalPearl": "When adrenal insufficiency has not been excluded in suspected myxedema coma, give stress-dose glucocorticoids before thyroid hormone to avoid precipitating adrenal crisis.",
+    "correctAnswer": "A",
+    "rationale": "Myxedema coma is a life-threatening endocrine emergency. Give empiric IV stress-dose glucocorticoid coverage before or with IV thyroid hormone because concomitant adrenal insufficiency may be present and thyroid replacement can increase cortisol requirements.",
+    "distractorRationales": "B: Beta-blockade can worsen bradycardia and hemodynamic compromise. C: Oral outpatient therapy is inadequate for myxedema coma. D: A thiazide does not treat the endocrine emergency and may worsen electrolyte abnormalities.",
+    "clinicalPearl": "In myxedema coma, provide empiric IV hydrocortisone before or with IV thyroid hormone while supporting ventilation, circulation, and temperature.",
     "domain": "II. Non-Cardiovascular Conditions",
-    "subcategory": "Myxedema Coma",
+    "subcategory": "Empiric glucocorticoid coverage before thyroid hormone in myxedema coma",
     "clinicalReviewStatus": "evidence_based_verified",
     "authoringStatus": "complete_draft",
     "references": [
       {
-        "title": "Endotext: Myxedema and Coma (Severe Hypothyroidism)",
-        "url": "https://www.ncbi.nlm.nih.gov/books/NBK279007/",
-        "year": 2019
+        "title": "Guidelines for the Treatment of Hypothyroidism: Prepared by the American Thyroid Association Task Force on Thyroid Hormone Replacement",
+        "url": "https://doi.org/10.1089/thy.2014.0028",
+        "year": 2014
       }
     ]
   },
@@ -1201,25 +1201,25 @@
   },
   {
     "id": "CMC-0198",
-    "stem": "A patient with septic shock has an initial lactate of 5.2 mmol/L. After resuscitation, lactate decreases to 2.8 mmol/L. Which interpretation is most appropriate?",
+    "stem": "A patient with a severe asthma exacerbation receives continuous high-dose albuterol. Wheezing and oxygenation improve, but tachypnea persists and lactate rises from 1.8 to 5.1 mmol/L. What is a likely explanation?",
     "options": {
-      "B": "The patient is definitively free of tissue hypoperfusion",
-      "C": "The decreasing lactate suggests improvement but must be interpreted with other clinical findings",
-      "A": "Lactate is no longer useful once the initial value is obtained",
-      "D": "The lactate decrease proves that all organ dysfunction has resolved"
+      "A": "Beta-2 agonist-associated type B lactic acidosis despite improving bronchospasm",
+      "B": "Worsening airway obstruction is proven by the lactate rise alone",
+      "C": "Acute myocardial infarction is the only possible cause",
+      "D": "The lactate result excludes a medication effect"
     },
-    "correctAnswer": "C",
-    "rationale": "A declining lactate may indicate improving perfusion or metabolic stress. However, lactate is affected by multiple processes, including impaired clearance, adrenergic stimulation, and metabolic abnormalities.",
-    "distractorRationales": "- **B:** A decreasing lactate does not prove adequate perfusion.\n- **A:** Serial measurements can provide useful information when interpreted appropriately.\n- **D:** Lactate improvement does not establish resolution of organ dysfunction.",
-    "clinicalPearl": "Follow lactate trends, but never use lactate alone to determine whether resuscitation is complete.",
+    "correctAnswer": "A",
+    "rationale": "High-dose beta-2 agonists can increase glycolysis and lactate production, causing type B lactic acidosis even as bronchospasm improves. Persistent tachypnea may reflect metabolic compensation rather than worsening airflow obstruction; reassess clinically before escalating bronchodilators.",
+    "distractorRationales": "B: Lactate elevation alone does not prove worsening obstruction; assess airflow, work of breathing, oxygenation, and clinical trajectory. C: Myocardial ischemia is not the only cause of hyperlactatemia and is not established by this presentation. D: Beta-2 agonists are a recognized cause of medication-associated lactate elevation.",
+    "clinicalPearl": "A rising lactate during high-dose albuterol can reflect beta-agonist-induced type B lactic acidosis; do not mistake compensatory tachypnea for persistent bronchospasm without reassessment.",
     "domain": "IV. Monitoring and Diagnostics",
-    "subcategory": "Lactate Clearance",
+    "subcategory": "Beta-agonist-associated lactic acidosis in severe asthma",
     "clinicalReviewStatus": "evidence_based_verified",
     "authoringStatus": "complete_draft",
     "references": [
       {
-        "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
-        "url": "https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
+        "title": "Global Initiative for Asthma: Global Strategy for Asthma Management and Prevention 2026",
+        "url": "https://ginasthma.org/gina-reports/",
         "year": 2026
       }
     ]
