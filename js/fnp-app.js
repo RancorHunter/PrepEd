@@ -47,12 +47,18 @@ function populateContentPlan(){
   const container=$("categories");container.replaceChildren();
   const subject=$("customSubject");while(subject.options&&subject.options.length>1)subject.remove(1);
   const isCmc=state.examId==="cmc",isBarkley=state.examId==="barkley-prep";
-  const categories=isCmc?state.blueprints.cmc.domains.map(domain=>({id:domain.id,label:domain.label,authoredCount:state.questions.filter(q=>q.taxonomy.subjectId===domain.id).length,targetCount:domain.scoredItems})):isBarkley?barkleySubjectCategories():state.metadata.categories;
+  const isFnp=!isCmc&&!isBarkley;
+  const mappingKey=state.examId==="aanpcb-fnp-c"?"aanpcbFnpC":"anccFnpBc";
+  const categories=isCmc?state.blueprints.cmc.domains.map(domain=>({id:domain.id,label:domain.label,authoredCount:state.questions.filter(q=>q.taxonomy.subjectId===domain.id).length})):isBarkley?barkleySubjectCategories():state.metadata.categories;
   $("contentPlanTitle").textContent=isCmc?"AACN CMC blueprint domains":isBarkley?"Barkley Prep subjects":"FNP content plan";
   categories.forEach(category=>{
     const row=document.createElement("div");row.className="cat";
     const name=document.createElement("span");name.textContent=category.label;
-    const count=document.createElement("b");count.textContent=category.authoredCount+((isCmc||isBarkley)?" bank questions":" / "+category.targetCount);
+    const total=isFnp?state.questions.filter(question=>
+      question.taxonomy?.subjectId===category.id &&
+      question.examMappings?.[mappingKey]?.eligible===true
+    ).length:category.authoredCount;
+    const count=document.createElement("b");count.textContent=String(total);
     row.append(name,count);container.append(row);
     const option=document.createElement("option");option.value=category.id;option.textContent=category.label;subject.append(option);
   });
