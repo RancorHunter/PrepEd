@@ -72,9 +72,9 @@ CMC reference inventory:
 - Inventory manifest: `data/cmc/reference-audit.json`; detailed shards: `data/cmc/reference-audit-batches-001-010.json` and `data/cmc/reference-audit-batches-011-021.json`.
 - Publication years were checked against publisher/PubMed records where missing. Older references remain individually queued for currency review.
 
-CMC duplicate/near-duplicate screen (full 1,025-question bank): the latest completed automated screen found 0 exact normalized-stem pairs and 23 similarity candidates for manual objective-level adjudication. These are candidates, not 23 confirmed duplicates. High textual similarity can reflect complementary recognition, diagnosis, treatment, or monitoring questions; preserve distinct objectives. The previous exact-stem pairs CMC-0275/CMC-0344 and CMC-0288/CMC-0343 were revised, and no longer appear as exact stems in that screen. The screen uses normalized-stem token Jaccard similarity and is not a substitute for comparing clinical objectives, answer keys, and rationales.
+CMC duplicate/near-duplicate screen (full 1,025-question bank): the latest completed automated screen found 0 exact normalized-stem pairs and 19 similarity candidates; all 19 were reviewed and retained as distinct objectives. These are candidates, not 23 confirmed duplicates. High textual similarity can reflect complementary recognition, diagnosis, treatment, or monitoring questions; preserve distinct objectives. The previous exact-stem pairs CMC-0275/CMC-0344 and CMC-0288/CMC-0343 were revised, and no longer appear as exact stems in that screen. The screen uses normalized-stem token Jaccard similarity and is not a substitute for comparing clinical objectives, answer keys, and rationales.
 
-The 2026-12-15 cross-batch duplicate audit is a **pre-remediation baseline** for the 1,000-question bank. The 2026-12-16 rebalancing report rewrote selected later questions while preserving IDs and blueprint allocation. The current 23-candidate screen is the post-remediation baseline; its remaining candidates still need objective-level adjudication.
+The 2026-12-15 cross-batch duplicate audit is a **pre-remediation baseline** for the 1,000-question bank. The 2026-12-16 rebalancing report rewrote selected later questions while preserving IDs and blueprint allocation. The current 19-candidate screen is the post-remediation baseline; all candidates were adjudicated and retained as distinct objectives. See `docs/cmc-duplicate-audit-2026-12-21.md`.
 
 ## Application availability and certification selector
 
@@ -104,12 +104,12 @@ The app exposes nine study modes: Question of the Day, Quick 10, Timed Quiz, Mis
 
 ## Priority queue
 
-1. Adjudicate the 23 CMC similarity candidates from the latest complete full-bank screen; preserve distinct clinical objectives and stable IDs, and re-run the screen after any revisions.
-2. Individually check currency of 312 pre-2022 CMC references and 319 pre-2022 FNP references, updating only sources confirmed superseded or outdated.
-3. Expand FNP duplicate/near-duplicate audit after the category and availability reconciliation.
+1. Maintain CMC duplicate surveillance; the latest full-bank screen has 0 exact duplicates and 19 similarity candidates, all reviewed and retained as distinct objectives.
+2. Complete the remaining currency checks for 161 older CMC source groups (312 reference instances) and 210 older FNP source groups (319 reference instances); prioritize high-impact guidelines and update only sources confirmed superseded or outdated.
+3. Maintain the FNP duplicate/near-duplicate screen; the latest full-bank screen found 0 exact duplicates and 0 similarity candidates.
 4. Verify current integration CI and hosted-preview browser run; confirm all four certification selectors, bank counts, question loading, scoring, and persistence.
 5. Prepare and review the integration PR against `feat/barkley-prep-foundation`.
-6. Expand mobile viewport, keyboard accessibility, and storage-failure/recovery regression coverage.
+6. Continue mobile viewport, keyboard accessibility, and storage-failure/recovery regression coverage as new defects or gaps are identified.
 
 Counts in this report are repository inventory counts, not blueprint authoring targets. Unique questions and stable IDs are preserved.
 

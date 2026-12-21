@@ -43,3 +43,10 @@ CMC-0069, CMC-0090, CMC-0104, CMC-0108, CMC-0111, CMC-0129, CMC-0130, CMC-0134, 
 - `CMC-0116` now tests reversal of premature warfarin initiation during acute HIT, distinct from immediate non-heparin anticoagulation in `CMC-0130`.
 - `CMC-0412` now tests selected use of short-course neuromuscular blockade in early severe ARDS, distinct from VV-ECMO referral in `CMC-0281`.
 - `CMC-0908` now tests FDG-PET/CT as adjunct imaging for suspected CIED infection after nondiagnostic echocardiography, distinct from TEE for prosthetic-valve endocarditis in `CMC-0907`.
+
+
+## Latest full-bank duplicate screen — 2026-12-21
+
+- Latest CMC overlap screen: 1,025 questions, 0 exact normalized-stem pairs, 19 similarity candidates.
+- All 19 candidates were adjudicated and retained as distinct clinical objectives. No questions were deleted.
+- Full dispositions: `docs/cmc-duplicate-audit-2026-12-21.md`.
