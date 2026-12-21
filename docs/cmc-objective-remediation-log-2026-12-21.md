@@ -39,3 +39,7 @@ CMC-0069, CMC-0090, CMC-0104, CMC-0108, CMC-0111, CMC-0129, CMC-0130, CMC-0134, 
 - `CMC-0116` now tests immediate non-heparin anticoagulation for suspected HIT (Therapeutic Interventions), distinct from recognition in `CMC-0026`.
 - `CMC-0412` now tests VV-ECMO evaluation for refractory ARDS (Therapeutic Interventions), distinct from prone positioning in `CMC-0177`.
 - Actual domain inventory after these corrections: Cardiovascular 207; Non-Cardiovascular 214; Therapeutic Interventions 455; Monitoring and Diagnostics 149; total 1,025.
+
+- `CMC-0116` now tests reversal of premature warfarin initiation during acute HIT, distinct from immediate non-heparin anticoagulation in `CMC-0130`.
+- `CMC-0412` now tests selected use of short-course neuromuscular blockade in early severe ARDS, distinct from VV-ECMO referral in `CMC-0281`.
+- `CMC-0908` now tests FDG-PET/CT as adjunct imaging for suspected CIED infection after nondiagnostic echocardiography, distinct from TEE for prosthetic-valve endocarditis in `CMC-0907`.
