@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { normalizeCmcQuestion } from "../js/cmc-question-adapter.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = relative => JSON.parse(fs.readFileSync(path.join(root, relative), "utf8"));
@@ -43,13 +44,10 @@ for (let batchNumber = 1; batchNumber <= 21; batchNumber++) {
     if (!question.options || optionIds.some(option => typeof question.options[option] !== "string" || !question.options[option].trim())) errors.push(id + ": requires four non-empty A-D options");
     if (!optionIds.includes(question.correctAnswer)) errors.push(id + ": invalid correctAnswer");
     if (typeof question.rationale !== "string" || question.rationale.trim().length < 20) errors.push(id + ": missing or incomplete correct-answer rationale");
-    if (typeof question.distractorRationales !== "string" || question.distractorRationales.trim().length < 20) errors.push(id + ": missing distractor explanations");
-    else {
-      const explained = new Set();
-      for (const match of question.distractorRationales.matchAll(/(?:^|\s)([A-D])\s*:/g)) explained.add(match[1]);
-      for (const option of optionIds.filter(option => option !== question.correctAnswer)) {
-        if (!explained.has(option)) errors.push(id + ": missing distractor explanation for option " + option);
-      }
+    try {
+      normalizeCmcQuestion(question);
+    } catch (error) {
+      errors.push(id + ": learner adapter validation failed: " + error.message);
     }
     if (typeof question.clinicalPearl !== "string" || question.clinicalPearl.trim().length < 10) errors.push(id + ": missing clinical pearl");
     if (!Array.isArray(question.references) || !question.references.length) errors.push(id + ": missing references");
