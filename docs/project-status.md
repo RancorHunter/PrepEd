@@ -11,7 +11,7 @@
 | AANPCB FNP-C | 1,084 | 1,065 | Shared FNP bank; AANPCB-specific mapping |
 | ANCC FNP-BC | 1,084 | 1,065 | Same FNP questions; independent ANCC mapping |
 | AACN CMC | 1,025 | 1,025 | Separate CMC bank |
-| Barkley Prep | 541 | 541 | Separate Barkley bank and progress namespace |
+| Barkley Prep | 550 | 550 | Separate Barkley bank and progress namespace |
 
 FNP-C and FNP-BC are separate certification choices over one shared FNP bank; do not double-count them as unique questions. The 19 FNP items not currently available to standard sessions are 18 pending-review questions and 1 draft in Women's Health, Pregnancy, and Pediatrics.
 
@@ -40,7 +40,7 @@ Repository integrity checks on 2026-12-21:
 - Every question's taxonomy category matches its containing file.
 - No exact normalized-stem duplicates.
 - AANPCB and ANCC eligibility mappings are preserved independently.
-- Content Plan now calculates category counts from the certification's actual standard-session availability statuses. Preview mode can show the full authored bank.
+- Content Plan category counts show the complete authored inventory by category. The bank-availability metric separately reports the questions eligible for standard learner sessions.
 
 FNP review-status counts: 1,065 `clinically_reviewed`, 18 `pending_clinical_review`, and 1 `draft`.
 
@@ -72,12 +72,9 @@ CMC reference inventory:
 - Inventory manifest: `data/cmc/reference-audit.json`; detailed shards: `data/cmc/reference-audit-batches-001-010.json` and `data/cmc/reference-audit-batches-011-021.json`.
 - Publication years were checked against publisher/PubMed records where missing. Older references remain individually queued for currency review.
 
-CMC exact normalized-stem duplicates: two documented pairs remain in the bank and are explicitly reported by validation:
-- CMC-0275 / CMC-0344 — post-ROSC temperature control.
-- CMC-0288 / CMC-0343 — DKA bicarbonate use.
-These IDs occur in the preserved first 500-question foundation; do not silently delete them. Their duplicate-objective status remains visible for future adjudication.
+CMC duplicate/near-duplicate screen (full 1,025-question bank): the latest completed automated screen found 0 exact normalized-stem pairs and 23 similarity candidates for manual objective-level adjudication. These are candidates, not 23 confirmed duplicates. High textual similarity can reflect complementary recognition, diagnosis, treatment, or monitoring questions; preserve distinct objectives. The previous exact-stem pairs CMC-0275/CMC-0344 and CMC-0288/CMC-0343 were revised, and no longer appear as exact stems in that screen. The screen uses normalized-stem token Jaccard similarity and is not a substitute for comparing clinical objectives, answer keys, and rationales.
 
-The 2026-12-15 cross-batch duplicate audit is a **pre-remediation baseline** for the 1,000-question bank. The 2026-12-16 rebalancing report rewrote selected later questions while preserving IDs and blueprint allocation. A complete post-remediation objective-level audit across all 1,025 current questions remains open; the old candidate list must not be treated as a current duplicate count.
+The 2026-12-15 cross-batch duplicate audit is a **pre-remediation baseline** for the 1,000-question bank. The 2026-12-16 rebalancing report rewrote selected later questions while preserving IDs and blueprint allocation. The current 23-candidate screen is the post-remediation baseline; its remaining candidates still need objective-level adjudication.
 
 ## Application availability and certification selector
 
@@ -85,7 +82,7 @@ The integration branch's certification selector contains:
 1. AANPCB FNP-C — 1,065 standard-session questions.
 2. ANCC FNP-BC — 1,065 standard-session questions.
 3. AACN CMC — 1,025 standard-session questions.
-4. Barkley Prep — 541 standard-session questions.
+4. Barkley Prep — 550 standard-session questions.
 
 The app exposes nine study modes: Question of the Day, Quick 10, Timed Quiz, Missed Questions, Weakest Subject, Build Your Own, Level Up, Mock Exam, and Concept Quiz. Content Plan category counts now use the same review-status eligibility as standard question selection, so displayed counts no longer include questions unavailable in standard sessions.
 
@@ -94,7 +91,7 @@ The app exposes nine study modes: Question of the Day, Quick 10, Timed Quiz, Mis
 - Main checks include FNP question validation, CMC validation, unit tests, static build, and browser smoke tests.
 - CMC validation reports pre-2022 references as currency-review warnings and missing publication years as warnings.
 - Dedicated hosted-preview browser workflow: `.github/workflows/preview-smoke.yml`, triggered on pushes, manually, and on a six-hour schedule. It runs the full browser suite against the Render preview after waiting for availability.
-- Latest previously verified integration run before the most recent availability/reference changes: [50808710714](https://github.com/RancorHunter/PrepEd/actions/runs/50808710714), successful. CI is rerunning for the current changes; do not treat the older run as verification of these latest commits.
+- Latest previously verified integration run before the current hosted-preview and QA workflow revisions: [50808710714](https://github.com/RancorHunter/PrepEd/actions/runs/50808710714), successful. Later runs were repeatedly cancelled by rapid branch updates; the latest branch SHA must receive a clean, completed run before the PR is marked ready.
 
 ## Branches and deployment
 
@@ -103,14 +100,14 @@ The app exposes nine study modes: Question of the Day, Quick 10, Timed Quiz, Mis
 - Separate Render preview: [preped-integration-preview.onrender.com](https://preped-integration-preview.onrender.com).
 - Preview service builds the integration branch using `npm run check && npm run build:static`.
 - Production was not changed by this integration work.
-- Current hosted-preview deployment and browser verification are pending after the most recent application/content commits.
+- The separate preview is auto-deployed from the integration branch. The latest deployment is being refreshed for the newest commit; hosted browser verification is pending a stable commit and a non-cancelled workflow run.
 
 ## Priority queue
 
-1. Complete the full CMC post-remediation near-duplicate/objective audit for all 1,025 questions; preserve unique content and stable IDs.
+1. Adjudicate the 23 CMC similarity candidates from the latest complete full-bank screen; preserve distinct clinical objectives and stable IDs, and re-run the screen after any revisions.
 2. Individually check currency of 314 pre-2022 CMC references and 320 pre-2022 FNP references, updating only sources confirmed superseded or outdated.
 3. Expand FNP duplicate/near-duplicate audit after the category and availability reconciliation.
-4. Verify current integration CI and hosted-preview browser run; confirm all four certification selectors, available counts, question loading, scoring, and persistence.
+4. Verify current integration CI and hosted-preview browser run; confirm all four certification selectors, bank counts, question loading, scoring, and persistence.
 5. Prepare and review the integration PR against `feat/barkley-prep-foundation`.
 6. Expand mobile viewport, keyboard accessibility, and storage-failure/recovery regression coverage.
 
