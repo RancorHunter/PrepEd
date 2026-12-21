@@ -7,7 +7,7 @@ PrepEd uses one shared application and one shared set of study modes. The **Cert
 | AANPCB FNP-C | 1,084 questions | AANPCB blueprint, mappings, and learner progress |
 | ANCC FNP-BC | 1,084 shared FNP questions | Separate ANCC blueprint, mappings, and learner progress |
 | Barkley Prep | 550 questions | Its own subject organization, question bank, and learner progress |
-| AACN CMC | 1,025 questions | AACN CMC blueprint, exam configuration, and learner progress |
+| AACN CMC | 1,026 questions | AACN CMC blueprint, exam configuration, and learner progress |
 
 Barkley Prep is its own prep option. It is not another name for AANPCB FNP-C, ANCC FNP-BC, or AACN CMC. AACN CMC is a separate cardiac-medicine product. The FNP options share their underlying bank but retain independent blueprint eligibility, exam weighting, and learner records.
 
@@ -38,7 +38,7 @@ The modes and interface are shared. The selected product supplies its own questi
 
 ## AACN CMC bank
 
-AACN CMC remains separate in content/cmc/ with question IDs CMC-0001 through CMC-1025, its own AACN blueprint, exam settings, and progress namespace. The CMC branch and question bank are not Barkley Prep.
+AACN CMC remains separate in content/cmc/ with question IDs CMC-0001 through CMC-1026, its own AACN blueprint (effective November 19, 2026), exam settings, and progress namespace. The CMC branch and question bank are not Barkley Prep.
 
 ## Validation and development
 

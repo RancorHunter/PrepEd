@@ -43,11 +43,10 @@ for (let batchNumber = 1; batchNumber <= 21; batchNumber++) {
     const normalizedStem = String(question.stem || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
     if (normalizedStem.length < 20) errors.push(id + ": missing or unusually short stem");
     if (stems.has(normalizedStem)) {
-      const pair = [stems.get(normalizedStem), id].sort().join("|");
-      if (knownDuplicateStemPairs.has(pair)) warnings.push("Documented exact-stem duplicate retained for manual adjudication: " + pair);
-      else errors.push(id + ": unregistered exact normalized stem duplicate " + stems.get(normalizedStem));
+      errors.push(id + ": exact normalized stem duplicate " + stems.get(normalizedStem));
+    } else {
+      stems.set(normalizedStem, id);
     }
-    stems.set(normalizedStem, id);
 
     const optionIds = ["A", "B", "C", "D"];
     if (!question.options || optionIds.some(option => typeof question.options[option] !== "string" || !question.options[option].trim())) errors.push(id + ": requires four non-empty A-D options");
