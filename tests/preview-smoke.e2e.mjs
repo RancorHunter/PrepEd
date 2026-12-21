@@ -10,8 +10,11 @@ page.on("pageerror", error => pageErrors.push(error.message));
 const expectedFnp = ["128","84","96","102","133","84","75","84","74","41","58","59","66"];
 const expectedCmc = ["211","216","453","145"];
 
+async function waitForBankCountOn(target, expected) {
+  await target.waitForFunction(value => document.querySelector("#bankCount")?.textContent?.trim() === String(value), expected, { timeout: 120000 });
+}
 async function waitForBankCount(expected) {
-  await page.waitForFunction(value => document.querySelector("#bankCount")?.textContent?.trim() === String(value), expected, { timeout: 120000 });
+  await waitForBankCountOn(page, expected);
 }
 async function categoryCounts() {
   return page.locator("#categories .cat b").allTextContents();
@@ -55,6 +58,71 @@ try {
   await verifyQuickQuestion("ancc-fnp-bc", 1065);
   await verifyQuickQuestion("cmc", 1025);
   await verifyQuickQuestion("barkley-prep", 550);
+
+
+  // Verify that the primary study flow is fully keyboard-operable.
+  await page.goto(baseUrl + "/fnp.html?certification=aanpcb-fnp-c", { waitUntil: "domcontentloaded" });
+  await waitForBankCount(1065);
+  const quickMode = page.locator('[data-mode="quick"]');
+  await quickMode.focus();
+  assert.equal(await quickMode.evaluate(element => element.tagName), "BUTTON");
+  await page.keyboard.press("Enter");
+  await page.locator("#questionArea.active").waitFor({ timeout: 30000 });
+  const keyboardOption = page.locator(".option").first();
+  await keyboardOption.focus();
+  assert.equal(await keyboardOption.evaluate(element => element.tagName), "BUTTON");
+  await page.keyboard.press("Enter");
+  assert.match(await keyboardOption.getAttribute("class"), /selected/, "Enter selects the focused answer");
+  await page.locator("#submit").focus();
+  await page.keyboard.press("Enter");
+  await page.locator("#feedback.show").waitFor({ timeout: 30000 });
+  await page.locator("#next").focus();
+  await page.keyboard.press("Enter");
+  await page.waitForFunction(() => document.querySelector("#position")?.textContent?.trim().startsWith("2 /"));
+
+  // Simulate blocked progress storage, verify the learner is informed, then
+  // restore storage and verify the next answer persists and survives reload.
+  const storagePage = await browser.newPage({ viewport: { width: 1280, height: 800 } });
+  const storagePageErrors = [];
+  storagePage.on("pageerror", error => storagePageErrors.push(error.message));
+  await storagePage.addInitScript(() => {
+    const originalSetItem = Storage.prototype.setItem;
+    let failProgressWrites = true;
+    window.setPrepedProgressWriteFailure = value => { failProgressWrites = Boolean(value); };
+    Storage.prototype.setItem = function(key, value) {
+      if (failProgressWrites && key.startsWith("preped:fnp:v1:progress:")) {
+        throw new Error("simulated storage quota failure");
+      }
+      return originalSetItem.call(this, key, value);
+    };
+  });
+  try {
+    await storagePage.goto(baseUrl + "/fnp.html?certification=aanpcb-fnp-c", { waitUntil: "domcontentloaded" });
+    await waitForBankCountOn(storagePage, 1065);
+    await storagePage.locator('[data-mode="quick"]').click();
+    await storagePage.locator("#questionArea.active").waitFor({ timeout: 30000 });
+    await storagePage.locator(".option").first().click();
+    await storagePage.locator("#submit").click();
+    await storagePage.locator("#status.error").waitFor({ timeout: 30000 });
+    assert.match(await storagePage.locator("#status").textContent(), /could not be saved/i);
+    await storagePage.evaluate(() => window.setPrepedProgressWriteFailure(false));
+    await storagePage.locator("#next").click();
+    await storagePage.locator(".option").first().click();
+    await storagePage.locator("#submit").click();
+    await storagePage.waitForFunction(() => {
+      const saved = JSON.parse(localStorage.getItem("preped:fnp:v1:progress:aanpcb-fnp-c") || "null");
+      return saved?.attempts?.length === 1;
+    });
+    await storagePage.reload({ waitUntil: "domcontentloaded" });
+    await waitForBankCountOn(storagePage, 1065);
+    assert.equal(await storagePage.evaluate(() => {
+      const saved = JSON.parse(localStorage.getItem("preped:fnp:v1:progress:aanpcb-fnp-c") || "null");
+      return saved?.attempts?.length || 0;
+    }), 1, "saved progress survives reload after storage recovers");
+    assert.deepEqual(storagePageErrors, [], "storage failures are handled without uncaught browser errors");
+  } finally {
+    await storagePage.close();
+  }
 
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto(baseUrl + "/fnp.html?certification=cmc", { waitUntil: "domcontentloaded" });
