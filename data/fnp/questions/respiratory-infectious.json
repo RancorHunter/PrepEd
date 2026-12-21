@@ -262,94 +262,6 @@
   },
   {
     "schemaVersion": "1.1.0",
-    "questionId": "FNP-RI-0007",
-    "stem": "A 29-year-old has seasonal sneezing, nasal itching, clear rhinorrhea, and watery eyes without fever or facial pain. Symptoms persist most days. Which treatment is an appropriate first-line option?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Oral antibiotics"
-      },
-      {
-        "id": "B",
-        "text": "Regular intranasal corticosteroid with correct spray technique"
-      },
-      {
-        "id": "C",
-        "text": "Long-term oral prednisone"
-      },
-      {
-        "id": "D",
-        "text": "Topical nasal decongestant continuously for months"
-      }
-    ],
-    "correctOptionId": "B",
-    "rationale": {
-      "correctAnswer": "Intranasal corticosteroids are effective first-line therapy for persistent or moderate-to-severe allergic rhinitis and should be used consistently with proper technique.",
-      "distractors": [
-        {
-          "optionId": "A",
-          "whyIncorrect": "Antibiotics do not treat allergic inflammation."
-        },
-        {
-          "optionId": "C",
-          "whyIncorrect": "Systemic corticosteroids are not routine because safer effective options exist."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "Prolonged topical decongestant use can cause rhinitis medicamentosa."
-        }
-      ]
-    },
-    "clinicalPearl": "Persistent allergic rhinitis responds well to regular intranasal corticosteroid use.",
-    "references": [
-      {
-        "title": "Rhinitis 2020: A Practice Parameter Update",
-        "organization": "AAAAI/ACAAI",
-        "url": "https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/Rhinitis-2020.pdf",
-        "year": 2020,
-        "accessedOn": "2026-12-09"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "respiratory-infectious",
-      "subtopic": "allergic rhinitis",
-      "bodySystems": [
-        "respiratory",
-        "allergy"
-      ],
-      "ageGroups": [
-        "young-adult"
-      ],
-      "difficulty": "easy"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "plan"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "implementation"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "head-eyes-ears-nose-throat",
-        "immune",
-        "respiratory"
-      ],
-      "ageGroups": [
-        "adult"
-      ],
-      "drugAgents": [
-        "endocrine",
-        "eye-ear-nose-skin"
-      ]
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
     "questionId": "FNP-RI-0005",
     "stem": "A 68-year-old with COPD presents with worsening dyspnea and accessory muscle use. After initial bronchodilators and controlled oxygen, arterial blood gas shows pH 7.28 and PaCO₂ 65 mm Hg. The patient is alert, cooperative, and able to protect the airway. What is the most appropriate next intervention?",
     "options": [
@@ -517,6 +429,94 @@
       "drugAgents": [
         "endocrine",
         "respiratory"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-RI-0007",
+    "stem": "A 29-year-old has seasonal sneezing, nasal itching, clear rhinorrhea, and watery eyes without fever or facial pain. Symptoms persist most days. Which treatment is an appropriate first-line option?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oral antibiotics"
+      },
+      {
+        "id": "B",
+        "text": "Regular intranasal corticosteroid with correct spray technique"
+      },
+      {
+        "id": "C",
+        "text": "Long-term oral prednisone"
+      },
+      {
+        "id": "D",
+        "text": "Topical nasal decongestant continuously for months"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Intranasal corticosteroids are effective first-line therapy for persistent or moderate-to-severe allergic rhinitis and should be used consistently with proper technique.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Antibiotics do not treat allergic inflammation."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Systemic corticosteroids are not routine because safer effective options exist."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Prolonged topical decongestant use can cause rhinitis medicamentosa."
+        }
+      ]
+    },
+    "clinicalPearl": "Persistent allergic rhinitis responds well to regular intranasal corticosteroid use.",
+    "references": [
+      {
+        "title": "Rhinitis 2020: A Practice Parameter Update",
+        "organization": "AAAAI/ACAAI",
+        "url": "https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/Rhinitis-2020.pdf",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "allergic rhinitis",
+      "bodySystems": [
+        "respiratory",
+        "allergy"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "head-eyes-ears-nose-throat",
+        "immune",
+        "respiratory"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "endocrine",
+        "eye-ear-nose-skin"
       ]
     }
   },
@@ -1729,93 +1729,6 @@
   },
   {
     "schemaVersion": "1.1.0",
-    "questionId": "FNP-RI-0022",
-    "stem": "A 68-year-old asks whether an influenza vaccine is still worthwhile late in the season because influenza is already circulating. What is the best response?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Vaccination is still recommended while influenza viruses are circulating and vaccine is available"
-      },
-      {
-        "id": "B",
-        "text": "Vaccination is useful only before October"
-      },
-      {
-        "id": "C",
-        "text": "Vaccination is contraindicated after age 65"
-      },
-      {
-        "id": "D",
-        "text": "Vaccination is unnecessary if the patient had influenza last year"
-      }
-    ],
-    "correctOptionId": "A",
-    "rationale": {
-      "correctAnswer": "Influenza vaccination is recommended annually and can still provide benefit while influenza viruses are circulating. Older adults are at increased risk for complications and should receive an age-appropriate vaccine.",
-      "distractors": [
-        {
-          "optionId": "B",
-          "whyIncorrect": "Vaccination can be given later in the season while influenza is circulating and vaccine is available."
-        },
-        {
-          "optionId": "C",
-          "whyIncorrect": "Adults 65 and older are a priority group for influenza vaccination, not a contraindicated group."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "Prior influenza infection in a previous season does not provide reliable protection against current circulating strains."
-        }
-      ]
-    },
-    "clinicalPearl": "Offer annual influenza vaccination even later in the season while influenza is circulating and vaccine remains available.",
-    "references": [
-      {
-        "title": "Seasonal Influenza Vaccination Resources",
-        "organization": "CDC",
-        "url": "https://www.cdc.gov/flu/hcp/vax-summary/index.html",
-        "year": 2026,
-        "accessedOn": "2026-12-09"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "respiratory-infectious",
-      "subtopic": "influenza vaccination in older adults",
-      "bodySystems": [
-        "respiratory",
-        "infectious",
-        "population-health"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "difficulty": "easy"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "plan"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "implementation"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "immune",
-        "respiratory"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "drugAgents": [
-        "anti-infective"
-      ]
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
     "questionId": "FNP-RI-0023",
     "stem": "A 56-year-old with community-acquired pneumonia is being treated as an outpatient. The patient has no major comorbidities, no risk factors for MRSA or Pseudomonas, and no drug allergies. Which empiric regimen is an accepted option?",
     "options": [
@@ -2405,93 +2318,6 @@
       ],
       "ageGroups": [
         "adult"
-      ],
-      "drugAgents": [
-        "anti-infective"
-      ]
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
-    "questionId": "FNP-RI-0030",
-    "stem": "A 68-year-old with COPD and chronic heart failure has never received an RSV vaccine. The patient is clinically stable and has no vaccine contraindication. What is the current CDC recommendation?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Offer one dose of an FDA-licensed RSV vaccine because chronic lung and cardiovascular disease increase risk in adults aged 50–74 years"
-      },
-      {
-        "id": "B",
-        "text": "Wait until age 75 because adults younger than 75 are not eligible"
-      },
-      {
-        "id": "C",
-        "text": "Give an RSV vaccine every year before winter"
-      },
-      {
-        "id": "D",
-        "text": "Vaccinate only if the patient develops an acute RSV infection"
-      }
-    ],
-    "correctOptionId": "A",
-    "rationale": {
-      "correctAnswer": "CDC recommends a single dose of RSV vaccine for adults aged 50–74 years who are at increased risk of severe RSV illness. Chronic lung disease, including COPD, and chronic cardiovascular disease, including heart failure, are listed risk conditions. The vaccine is not currently an annual vaccine.",
-      "distractors": [
-        {
-          "optionId": "B",
-          "whyIncorrect": "All adults aged 75 years and older are eligible, but adults aged 50–74 years are also eligible when they have qualifying risk conditions."
-        },
-        {
-          "optionId": "C",
-          "whyIncorrect": "CDC currently recommends a single dose; routine annual revaccination is not recommended."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "RSV vaccination is preventive and should be offered to eligible adults before infection rather than used to treat acute RSV."
-        }
-      ]
-    },
-    "clinicalPearl": "Adults aged 50–74 years with qualifying chronic lung or cardiovascular disease should receive one RSV vaccine dose if not previously vaccinated; it is not an annual vaccine.",
-    "references": [
-      {
-        "title": "RSV Vaccine Guidance for Adults",
-        "organization": "Centers for Disease Control and Prevention",
-        "url": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/adults.html",
-        "year": 2026,
-        "accessedOn": "2026-12-09"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "respiratory-infectious",
-      "subtopic": "RSV vaccination in adults aged 50-74 at increased risk",
-      "bodySystems": [
-        "respiratory",
-        "preventive"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "difficulty": "moderate"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "assess"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "assessment"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "cardiovascular",
-        "immune",
-        "respiratory"
-      ],
-      "ageGroups": [
-        "older-adult"
       ],
       "drugAgents": [
         "anti-infective"
@@ -4204,89 +4030,6 @@
         "anti-infective",
         "respiratory"
       ]
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
-    "questionId": "FNP-RI-0051",
-    "stem": "A 58-year-old current smoker has a 22 pack-year smoking history and no respiratory symptoms. The patient is otherwise healthy and would be eligible for curative lung cancer treatment if cancer were detected. Which screening strategy is recommended?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Annual chest radiography"
-      },
-      {
-        "id": "B",
-        "text": "One-time chest CT with intravenous contrast"
-      },
-      {
-        "id": "C",
-        "text": "Annual low-dose CT of the chest"
-      },
-      {
-        "id": "D",
-        "text": "No screening until symptoms develop"
-      }
-    ],
-    "correctOptionId": "C",
-    "rationale": {
-      "correctAnswer": "The USPSTF recommends annual low-dose CT screening for adults aged 50–80 years who have at least a 20 pack-year smoking history and currently smoke or quit within the past 15 years. This patient meets the age and smoking criteria and is healthy enough to undergo potentially curative treatment if cancer is found.",
-      "distractors": [
-        {
-          "optionId": "A",
-          "whyIncorrect": "Chest radiography has not demonstrated the mortality benefit of low-dose CT for lung cancer screening and is not the recommended screening test."
-        },
-        {
-          "optionId": "B",
-          "whyIncorrect": "A one-time diagnostic CT with contrast is not the recommended screening strategy; screening is performed annually with low-dose noncontrast CT."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "Screening is intended for eligible asymptomatic adults; waiting for symptoms misses the opportunity for earlier detection."
-        }
-      ]
-    },
-    "clinicalPearl": "Offer annual low-dose CT to adults aged 50–80 with at least 20 pack-years who currently smoke or quit within the past 15 years; pair screening with smoking-cessation support.",
-    "references": [
-      {
-        "title": "Lung Cancer: Screening — US Preventive Services Task Force Recommendation Statement",
-        "organization": "US Preventive Services Task Force",
-        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/lung-cancer-screening",
-        "year": 2021,
-        "accessedOn": "2026-12-09"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "respiratory-infectious",
-      "subtopic": "USPSTF eligibility for annual low-dose CT lung cancer screening",
-      "bodySystems": [
-        "respiratory",
-        "oncologic"
-      ],
-      "ageGroups": [
-        "middle-adult"
-      ],
-      "difficulty": "moderate"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "assess"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "assessment"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "respiratory"
-      ],
-      "ageGroups": [
-        "adult"
-      ],
-      "drugAgents": []
     }
   },
   {
@@ -7477,92 +7220,6 @@
       ],
       "ageGroups": [
         "infant"
-      ],
-      "drugAgents": [
-        "immunizing"
-      ]
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
-    "questionId": "FNP-RI-1020",
-    "stem": "A 62-year-old with COPD has never received a pneumococcal conjugate vaccine. The patient has no immunocompromising condition and asks for a single-visit option. Which regimen is appropriate under current CDC adult recommendations?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Give PCV20 or PCV21; no subsequent PPSV23 dose is routinely needed"
-      },
-      {
-        "id": "B",
-        "text": "Give PPSV23 alone and repeat it every year"
-      },
-      {
-        "id": "C",
-        "text": "Give PCV15 today and PPSV23 in 8 weeks for every adult, regardless of risk"
-      },
-      {
-        "id": "D",
-        "text": "Defer vaccination until age 75"
-      }
-    ],
-    "correctOptionId": "A",
-    "rationale": {
-      "correctAnswer": "For adults aged 50 years or older who have not received a pneumococcal conjugate vaccine or whose history is unknown, CDC recommends PCV15, PCV20, or PCV21. If PCV20 or PCV21 is selected, the series is complete without PPSV23. PCV15 is followed by PPSV23, usually after one year; an 8-week minimum interval may be considered for certain higher-risk conditions.",
-      "distractors": [
-        {
-          "optionId": "B",
-          "whyIncorrect": "PPSV23 alone is not the current preferred conjugate-vaccine strategy for an unvaccinated adult aged 50 years or older."
-        },
-        {
-          "optionId": "C",
-          "whyIncorrect": "PCV15 is followed by PPSV23, but the routine interval is one year; shorter minimum intervals are reserved for specified higher-risk conditions."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "Age 50 years or older is sufficient for routine adult pneumococcal vaccination; COPD is also a risk condition."
-        }
-      ]
-    },
-    "clinicalPearl": "For an adult ≥50 years with no prior PCV, PCV20 or PCV21 completes the pneumococcal series without PPSV23; PCV15 requires a later PPSV23 dose.",
-    "references": [
-      {
-        "title": "Pneumococcal Vaccine Recommendations",
-        "organization": "Centers for Disease Control and Prevention",
-        "url": "https://www.cdc.gov/pneumococcal/hcp/vaccine-recommendations/",
-        "year": 2026,
-        "accessedOn": "2026-12-13"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "respiratory-infectious",
-      "subtopic": "single-dose PCV20 or PCV21 completion in pneumococcal-vaccine-naive adults",
-      "bodySystems": [
-        "respiratory",
-        "immune"
-      ],
-      "ageGroups": [
-        "middle-adult"
-      ],
-      "difficulty": "moderate"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "plan"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "implementation"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "respiratory",
-        "immune"
-      ],
-      "ageGroups": [
-        "adult"
       ],
       "drugAgents": [
         "immunizing"
