@@ -1114,7 +1114,7 @@ test("integrated emergencies use pregnancy DKA, tumor-lysis, and febrile-neutrop
   assert.match(tls.rationale.correctAnswer, /hyperkalemia, hyperphosphatemia, hyperuricemia/);
   const endocrine = read("data/fnp/questions/endocrine-metabolic-hematology.json");
   const neutropenia = endocrine.find(question => question.questionId === "FNP-EMH-0050");
-  assert.equal(neutropenia.correctOptionId, "B");
+  assert.equal(neutropenia.correctOptionId, "A");
   assert.match(neutropenia.rationale.correctAnswer, /within 1 hour of presentation/);
   for (const question of [pregnancyDka, tls, neutropenia]) assert.equal(question.reviewStatus, "clinically_reviewed");
 });
