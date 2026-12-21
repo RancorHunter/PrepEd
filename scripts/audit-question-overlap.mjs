@@ -13,7 +13,7 @@ const questions = metadata.categories.flatMap(category =>
     category: category.label
   }))
 );
-const normalize = value => String(value || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim().replace(/\\s+/g, " ");
+const normalize = value => String(value || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim().replace(/\s+/g, " ");
 const words = stem => new Set(normalize(stem).split(" ").filter(word => word.length > 3 && !stop.has(word)));
 const tokenSets = questions.map(question => words(question.stem));
 const exactMap = new Map();
