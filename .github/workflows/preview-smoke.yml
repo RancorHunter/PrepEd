@@ -1,24 +1,20 @@
 name: PrepEd hosted preview smoke tests
-
 on:
   push:
     branches:
-      - chore/fnp-content-plan-integration
-  workflow_dispatch:
+      - "chore/fnp-content-plan-integration"
   schedule:
-    - cron: "17 */6 * * *"
-
+    - cron: "17 14 * * *"
+  workflow_dispatch:
 concurrency:
   group: preped-hosted-preview-${{ github.ref }}
   cancel-in-progress: true
-
-permissions:
-  contents: read
-
 jobs:
-  hosted-preview:
+  preview-smoke:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 15
+    env:
+      PREPED_URL: https://preped-integration-preview.onrender.com
     steps:
       - uses: actions/checkout@v4
         with:
@@ -30,22 +26,14 @@ jobs:
       - name: Install locked dependencies
         run: npm ci
       - name: Install Chromium
-        run: npx playwright install --with-deps chromium
+        run: node node_modules/playwright/cli.js install --with-deps chromium
       - name: Wait for the integration preview
-        env:
-          PREPED_URL: https://preped-integration-preview.onrender.com
         run: |
-          for i in $(seq 1 24); do
-            if curl --fail --silent --show-error "$PREPED_URL/fnp.html?preview=drafts" -o /dev/null; then
-              echo "Integration preview is responding."
-              exit 0
-            fi
-            echo "Preview is not ready yet (attempt $i/24)."
-            sleep 15
+          for i in $(seq 1 36); do
+            if curl -fsS "$PREPED_URL/fnp.html" >/dev/null; then exit 0; fi
+            sleep 10
           done
-          echo "Integration preview did not become available."
+          echo "Integration preview did not become available: $PREPED_URL"
           exit 1
-      - name: Run full browser suite against hosted preview
-        env:
-          PREPED_URL: https://preped-integration-preview.onrender.com
-        run: npm run test:browser
+      - name: Verify certification selectors, bank counts, question loading, and mobile layout
+        run: npm run test:preview-smoke
