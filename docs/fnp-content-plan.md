@@ -31,7 +31,7 @@ These are actual master-file inventory counts, not blueprint weights or completi
 
 - All 1,104 records in `data/fnp/questions.json` have unique internal IDs.
 - All records have four distinct A–D options, one correct-option ID, three distractor explanations, a clinical pearl, at least one reference, and both AANPCB and ANCC mapping objects.
-- Every question's `taxonomy.subjectId` matches its category file.
+- Every question's `taxonomy.subjectId` matches its category grouping in the master JSON.
 - Metadata actual counts match all 13 master-file category groupings.
 - The repository contains no exact duplicate stems.
 - The automated overlap screen is a screening aid, not proof that no two questions test overlapping clinical objectives.
@@ -53,7 +53,7 @@ See `docs/fnp-source-reconciliation-2026-12-21.md` for the reconciliation method
 
 ## Category reclassification history (2026-12-21)
 
-Twenty-three questions were reclassified by primary clinical subject or learning objective. Each retained its stem, options, correct answer, rationale, clinical pearl, references, review status, and exam mappings; only category file and `taxonomy.subjectId` changed.
+Twenty-three questions were reclassified by primary clinical subject or learning objective. Each retained its stem, options, correct answer, rationale, clinical pearl, references, review status, and exam mappings; only the category assignment and `taxonomy.subjectId` changed.
 
 - Advanced Pharmacology → Population Health: `FNP-APM-0046`, `FNP-APM-0048`.
 - Cardiovascular → Population Health: `FNP-CV-0029`.
