@@ -69,7 +69,7 @@ test("standard CMC availability includes the evidence-based verified bank", () =
 
 test("all CMC references have publication years and match the maintained audit inventory", () => {
   const allReferences = questions.flatMap(question => question.references || []);
-  assert.equal(allReferences.length, 1109);
+  assert.equal(allReferences.length, 1110);
   assert.ok(allReferences.every(reference => Number.isInteger(reference.year)));
   const audit = read("data/cmc/reference-audit.json");
   assert.equal(audit.questionCount, 1026);
@@ -81,8 +81,8 @@ test("all CMC references have publication years and match the maintained audit i
   assert.equal(detailShards.reduce((sum, shard) => sum + shard.referenceInstances, 0), audit.referenceInstances);
   const normalizedUrls = new Set(detailShards.flatMap(shard => shard.sources.map(source => source.url.replace(/\/$/, "").toLowerCase())));
   assert.equal(normalizedUrls.size, audit.uniqueNormalizedUrls);
-  assert.equal(audit.uniqueNormalizedUrls, 349);
-  assert.equal(audit.pre2022ReferenceInstances, 311);
+  assert.equal(audit.uniqueNormalizedUrls, 350);
+  assert.equal(audit.pre2022ReferenceInstances, 308);
   assert.equal(audit.missingYearReferenceInstances, 0);
   assert.equal(audit.missingUrlReferenceInstances, 0);
   const pendingSources = detailShards.flatMap(shard => shard.sources).filter(source => source.currencyStatus === "pending_individual_review");
@@ -135,4 +135,17 @@ test("CMC HLH recognition question includes current early-recognition guidance",
   assert.match(question.rationale, /no single criteria set is sufficient/i);
   assert.ok(question.references.some(reference => reference.url === "https://pmc.ncbi.nlm.nih.gov/articles/PMC11017727/" && reference.year === 2023));
   assert.ok(question.references.some(reference => reference.url === "https://doi.org/10.1016/S2665-9913(23)00273-4" && reference.year === 2024));
+});
+
+
+test("CMC catheter-infection and acute-liver-failure questions use current guidance", () => {
+  const catheter = questions.find(question => question.id === "CMC-0117");
+  assert.ok(catheter.references.some(reference => reference.url === "https://doi.org/10.1093/cid/ciae104" && reference.year === 2024));
+  for (const id of ["CMC-0165", "CMC-0813", "CMC-0822"]) {
+    const question = questions.find(item => item.id === id);
+    assert.ok(question.references.some(reference => reference.url === "https://www.aasld.org/practice-guidelines/acute-liver-failure" && reference.year === 2024), id);
+    assert.ok(!question.references.some(reference => reference.url === "https://www.aasld.org/practice-guidelines/management-acute-liver-failure"), id);
+  }
+  const hypoxicHepatitis = questions.find(question => question.id === "CMC-0966");
+  assert.ok(hypoxicHepatitis.references.some(reference => reference.url === "https://www.aasld.org/practice-guidelines/management-acute-liver-failure" && reference.year === 2011));
 });

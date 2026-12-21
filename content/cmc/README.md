@@ -57,6 +57,6 @@ AACN's exam has 90 items: 75 scored and 15 unscored pretest items, with a two-ho
 
 ## Reference currency inventory
 
-The current CMC bank contains 1,109 reference instances across 349 normalized URL groups. There are 311 reference instances dated before 2022, with zero missing publication years and zero missing URLs. Of those older-source groups, 160 groups / 236 reference instances remain in the individual currency-review queue; other older sources have already been checked and tagged with their applicable status. Publication age alone does not establish that a source is obsolete.
+The current CMC bank contains 1,110 reference instances across 350 normalized URL groups. There are 308 reference instances dated before 2022, with zero missing publication years and zero missing URLs. Of those older-source groups, 160 groups / 233 reference instances remain in the individual currency-review queue; other older sources have already been checked and tagged with their applicable status. Publication age alone does not establish that a source is obsolete.
 
 The maintained inventory is `data/cmc/reference-audit.json`; detailed question-level source records are in `data/cmc/reference-audit-batches-001-010.json` and `data/cmc/reference-audit-batches-011-021.json`.

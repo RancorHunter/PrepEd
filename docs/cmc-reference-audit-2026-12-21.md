@@ -3,12 +3,12 @@
 ## Current inventory
 
 - Questions: **1,026**
-- Reference instances: **1,109**
-- Normalized URL groups: **349**
-- References dated before 2022: **311**
+- Reference instances: **1,110**
+- Normalized URL groups: **350**
+- References dated before 2022: **308**
 - Missing publication years: **0**
 - Missing URLs: **0**
-- Remaining older-source currency queue: **160 source groups / 236 reference instances**
+- Remaining older-source currency queue: **160 source groups / 233 reference instances**
 
 The inventory is maintained in data/cmc/reference-audit.json and the two detailed audit shards. The CMC test suite verifies every reference URL against its source group, question-ID mapping, and reference-instance count.
 
@@ -39,3 +39,9 @@ CMC-0145 was revised to test interpretation of a high ScvO₂ despite persistent
 ## Remaining work
 
 The 160 pending source groups (236 reference instances) remain in the currency-review queue. Continue source-by-source review, prioritizing treatment-changing recommendations and high-risk topics. Do not replace a source solely because it is old; confirm that a newer guideline actually supersedes it and update affected question content when needed.
+
+
+## Current guideline updates recorded
+
+- CMC-0117 adds the 2024 IDSA/ASM microbiology-laboratory diagnostic guide for paired catheter/peripheral blood cultures. The IDSA 2009 catheter-related infection guideline remains in the pending queue because the IDSA page states it is currently being updated.
+- CMC-0165, CMC-0813, and CMC-0822 now cite the 2024 AASLD acute-liver-failure practice guidance rather than the 2011 position paper. CMC-0966 retains the 2011 source for its specific hypoxic-hepatitis differential objective.
