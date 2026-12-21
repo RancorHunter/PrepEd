@@ -648,23 +648,23 @@
     {
       "id": "CMC-0476",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Pacemaker undersensing",
-      "stem": "A paced patient has pacing spikes despite intrinsic QRS complexes. Which device problem is likely?",
+      "subcategory": "Pacemaker-mediated tachycardia",
+      "stem": "A patient with a dual-chamber pacemaker develops a regular tachycardia near the device's upper tracking rate. Ventricular pacing follows sensed atrial events, and retrograde atrial activation is visible. Which device-related rhythm is most likely?",
       "options": {
-        "A": "Failure to capture",
-        "B": "Oversensing",
-        "C": "Undersensing",
-        "D": "Normal demand pacing"
+        "A": "Pacemaker-mediated tachycardia caused by a reentrant loop involving retrograde conduction",
+        "B": "Pacemaker undersensing",
+        "C": "Ventricular fibrillation",
+        "D": "Failure to capture"
       },
-      "correctAnswer": "C",
-      "rationale": "Undersensing means the device fails to detect intrinsic depolarization and does not inhibit pacing. Evaluate sensing threshold, lead integrity, and programming.",
-      "distractorRationales": "A: Failure to capture means no QRS follows a pacing spike. B: Oversensing inhibits pacing due to false sensed signals. D: Normal demand pacing inhibits output when intrinsic beats are sensed.",
-      "clinicalPearl": "Spikes despite intrinsic beats suggest undersensing; spikes without QRS suggest failure to capture.",
+      "correctAnswer": "A",
+      "rationale": "Pacemaker-mediated tachycardia can occur when retrograde ventriculoatrial conduction is sensed by the atrial lead and tracked by the device, sustaining a reentrant loop near the upper tracking rate. Termination and prevention may involve magnet application or programming changes such as extending the post-ventricular atrial refractory period.",
+      "distractorRationales": "B: Undersensing means intrinsic activity is not detected appropriately and does not explain a tracked reentrant tachycardia. C: Ventricular fibrillation is chaotic and does not produce a regular paced rhythm. D: Failure to capture occurs when pacing spikes are not followed by depolarization.",
+      "clinicalPearl": "A regular paced tachycardia near the upper tracking rate with retrograde atrial sensing suggests pacemaker-mediated tachycardia; consider magnet or PVARP adjustment.",
       "references": [
         {
-          "title": "2025 AHA CPR and ECC Guidelines",
-          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines",
-          "year": 2025
+          "title": "2021 ESC Guidelines on Cardiac Pacing and Cardiac Resynchronization Therapy",
+          "url": "https://academic.oup.com/eurheartj/article/42/35/3427/6358547",
+          "year": 2021
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -953,22 +953,22 @@
     {
       "id": "CMC-0488",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "IV magnesium in severe asthma",
-      "stem": "A patient with severe asthma remains obstructed after repeated inhaled bronchodilators and systemic steroids. Which adjunct may be considered?",
+      "subcategory": "Early airway management in life-threatening asthma",
+      "stem": "A patient with a severe asthma exacerbation develops exhaustion, altered mental status, a nearly silent chest, and rising PaCO₂ despite continuous bronchodilators and systemic corticosteroids. What is the most appropriate next step?",
       "options": {
-        "A": "IV beta blocker",
-        "B": "Routine opioid sedation",
-        "C": "IV magnesium sulfate",
-        "D": "Loop diuretic"
+        "A": "Prepare for controlled endotracheal intubation and invasive ventilation before respiratory arrest occurs",
+        "B": "Continue repeated nebulizers indefinitely without preparing for airway support",
+        "C": "Give a sedative to reduce respiratory effort and observe",
+        "D": "Discharge once wheezing becomes quieter"
       },
-      "correctAnswer": "C",
-      "rationale": "IV magnesium may be considered in severe exacerbation with inadequate response to initial therapy.",
-      "distractorRationales": "A: Beta blockade can worsen bronchospasm. B: Opioids may depress respiration. D: Diuretics do not reverse bronchospasm.",
-      "clinicalPearl": "IV magnesium is an adjunct for selected severe exacerbations refractory to initial bronchodilator therapy.",
+      "correctAnswer": "A",
+      "rationale": "Exhaustion, altered mental status, a silent chest, and rising PaCO₂ indicate impending ventilatory failure. Intubation should be planned by an experienced team before arrest, using strategies that allow prolonged expiratory time and reduce dynamic hyperinflation.",
+      "distractorRationales": "B: Continued bronchodilators are important but should not delay airway control when ventilatory failure is developing. C: Sedation without airway protection can precipitate respiratory arrest. D: A quieter chest in a deteriorating patient may indicate critically reduced airflow rather than improvement.",
+      "clinicalPearl": "A silent chest with fatigue and rising CO₂ is a pre-arrest warning in severe asthma; plan controlled intubation early.",
       "references": [
         {
           "title": "Global Initiative for Asthma: Global Strategy for Asthma Management and Prevention 2026",
-          "url": "https://ginasthma.org/2026-gina-strategy-report/",
+          "url": "https://ginasthma.org/gina-reports/",
           "year": 2026
         }
       ],
