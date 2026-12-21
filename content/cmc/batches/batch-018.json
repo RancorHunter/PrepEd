@@ -43,23 +43,23 @@
     {
       "id": "CMC-0852",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Cancer-associated thrombosis",
-      "stem": "A patient with active unresected luminal GI cancer develops proximal DVT. Which anticoagulant consideration matters most?",
+      "subcategory": "Cancer-associated thrombosis with thrombocytopenia",
+      "stem": "A patient with active cancer develops an acute proximal DVT. The platelet count is 38,000/µL, there is no active bleeding, and the thrombotic event is high risk. Which anticoagulation principle is most appropriate?",
       "options": {
-        "A": "Assess mucosal bleeding risk; LMWH may be favored when DOAC bleeding risk is concerning",
-        "B": "Use a DOAC automatically in every case",
-        "C": "Use aspirin alone",
-        "D": "Withhold anticoagulation in all cancer patients"
+        "A": "Use an individualized platelet-guided anticoagulation plan; consider full-dose therapy with platelet support for high-risk acute thrombosis",
+        "B": "Automatically stop all anticoagulation until the platelet count exceeds 150,000/µL",
+        "C": "Use aspirin alone as treatment for the proximal DVT",
+        "D": "Give an unrestricted full-dose DOAC without assessing bleeding risk or platelet trend"
       },
       "correctAnswer": "A",
-      "rationale": "Choice depends on tumor site, mucosal bleeding risk, interactions, renal function, and patient preference; LMWH may be favored with high-risk luminal lesions.",
-      "distractorRationales": "B: Use a DOAC automatically in every case is incorrect because DOACs are not uniformly preferred when mucosal bleeding risk is high. C: Use aspirin alone is incorrect because  aspirin does not treat acute DVT. D: Withhold anticoagulation in all cancer patients is incorrect because  cancer is not an absolute contraindication to anticoagulation..",
-      "clinicalPearl": "Balance cancer-associated thrombosis risk against tumor-related bleeding risk.",
+      "rationale": "Cancer-associated thrombosis with thrombocytopenia requires balancing clot progression against bleeding. For high-risk acute VTE, guidelines support therapeutic anticoagulation with platelet transfusion support in selected patients; dose modification or holding therapy depends on platelet count, event risk, and bleeding.",
+      "distractorRationales": "B: A platelet count below 150,000/µL is not an automatic reason to withhold all anticoagulation; decisions use lower thresholds and thrombotic risk. C: Aspirin is not adequate treatment for acute proximal DVT. D: Unmodified full-dose anticoagulation without considering thrombocytopenia and bleeding risk is unsafe.",
+      "clinicalPearl": "Use platelet thresholds and thrombotic risk together; involve hematology when acute high-risk VTE coexists with severe thrombocytopenia.",
       "references": [
         {
-          "title": "Cancer-associated thrombosis — clinical guidance",
-          "url": "https://doi.org/10.1200/JCO.23.00294",
-          "year": 2023
+          "title": "ISTH Guidance on Management of Cancer-Associated Thrombosis in Patients With Thrombocytopenia",
+          "url": "https://doi.org/10.1111/jth.14015",
+          "year": 2018
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -403,21 +403,21 @@
     {
       "id": "CMC-0866",
       "domain": "I. Cardiovascular Conditions",
-      "subcategory": "Cardiac amyloidosis",
-      "stem": "Older adult with HFpEF, thick ventricular walls, low ECG voltage, and apical-sparing strain. Which disease should be evaluated?",
+      "subcategory": "Excluding AL amyloidosis before nonbiopsy ATTR diagnosis",
+      "stem": "An older adult with HFpEF and increased LV wall thickness is being evaluated for transthyretin cardiac amyloidosis. Which laboratory assessment must be completed before interpreting a positive bone-avid tracer scan as ATTR without biopsy?",
       "options": {
-        "A": "Transthyretin cardiac amyloidosis",
-        "B": "Acute rheumatic fever",
-        "C": "Pulmonary embolism",
-        "D": "Isolated hypertrophic cardiomyopathy"
+        "A": "Serum free light chains plus serum and urine immunofixation to evaluate for a monoclonal protein",
+        "B": "Serum troponin alone",
+        "C": "A fasting lipid panel",
+        "D": "A 24-hour urine potassium level"
       },
       "correctAnswer": "A",
-      "rationale": "The voltage–wall-thickness discordance and strain pattern are red flags for cardiac amyloidosis.",
-      "distractorRationales": "B: Rheumatic fever does not explain infiltrative myocardial findings.\nC: PE does not explain chronic LV thickening and strain pattern.\nD: HCM is possible but does not account as well for low voltage and the classic strain pattern.",
-      "clinicalPearl": "Consider amyloidosis in older adults with unexplained wall thickening and HF symptoms.",
+      "rationale": "A nonbiopsy ATTR diagnosis using bone-avid tracer imaging requires exclusion of a monoclonal gammopathy. Serum free light chains and serum/urine immunofixation are used to assess for AL amyloidosis; if a monoclonal protein is present, tissue confirmation and typing are generally needed.",
+      "distractorRationales": "B: Troponin may provide prognostic information but does not exclude a plasma-cell dyscrasia. C: Lipid testing does not distinguish AL from ATTR amyloidosis. D: Urinary potassium has no role in amyloid subtype assessment.",
+      "clinicalPearl": "Do not diagnose ATTR from a positive PYP scan alone when monoclonal protein testing is abnormal; exclude AL first.",
       "references": [
         {
-          "title": "2023 ACC Expert Consensus on Cardiac Amyloidosis",
+          "title": "2023 ACC Expert Consensus Decision Pathway on Comprehensive Multidisciplinary Care for the Patient With Cardiac Amyloidosis",
           "url": "https://www.jacc.org/doi/10.1016/j.jacc.2022.11.022",
           "year": 2023
         }
@@ -963,22 +963,22 @@
     {
       "id": "CMC-0888",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Warfarin-associated intracranial hemorrhage",
-      "stem": "Warfarin-treated patient has intracranial hemorrhage and INR 4.8. Preferred reversal?",
+      "subcategory": "Apixaban-associated intracerebral hemorrhage reversal",
+      "stem": "A patient taking apixaban develops spontaneous intracerebral hemorrhage with hematoma expansion. Which reversal approach is appropriate when available and indicated?",
       "options": {
-        "A": "Four-factor PCC plus IV vitamin K",
-        "B": "Oral vitamin K alone",
-        "C": "Continue warfarin",
-        "D": "FFP only when PCC available"
+        "A": "Andexanet alfa, or four-factor PCC when andexanet is unavailable or unsuitable",
+        "B": "Vitamin K alone",
+        "C": "Protamine sulfate",
+        "D": "Idarucizumab"
       },
       "correctAnswer": "A",
-      "rationale": "PCC rapidly replaces vitamin K-dependent factors and IV vitamin K sustains reversal.",
-      "distractorRationales": "B: Oral vitamin K is too slow for life-threatening bleeding.\nC: Continuing warfarin permits hematoma expansion.\nD: PCC is generally faster and lower-volume than FFP when available.",
-      "clinicalPearl": "Rapidly reverse major warfarin bleeding with PCC and IV vitamin K.",
+      "rationale": "Andexanet alfa is a specific reversal agent for factor Xa inhibitors such as apixaban. Four-factor PCC may be used when andexanet is unavailable or unsuitable, alongside standard intracerebral hemorrhage care.",
+      "distractorRationales": "B: Vitamin K reverses warfarin, not apixaban. C: Protamine reverses heparin, not factor Xa inhibitors. D: Idarucizumab specifically reverses dabigatran, not apixaban.",
+      "clinicalPearl": "Identify the exact anticoagulant and last dose; use the appropriate reversal agent while coordinating neurocritical care.",
       "references": [
         {
-          "title": "2022 AHA/ASA Spontaneous ICH Guideline",
-          "url": "https://doi.org/10.1161/STR.0000000000000407",
+          "title": "2022 AHA/ASA Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage",
+          "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000407",
           "year": 2022
         }
       ],
