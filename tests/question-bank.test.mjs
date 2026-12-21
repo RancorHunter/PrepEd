@@ -1431,6 +1431,8 @@ test("2025-2026 FNP guideline refreshes preserve certification-specific clinical
   const surveillance = byId(cv, "FNP-CV-1023");
   assert.match(surveillance.stem, /asymptomatic severe aortic stenosis/i);
   assert.match(surveillance.rationale.correctAnswer, /6-month/);
+  assert.equal(surveillance.examMappings.aanpcbFnpC.practiceDomain, "evaluate");
+  assert.equal(surveillance.examMappings.anccFnpBc.contentDomain, "evaluation");
   assert.ok(surveillance.references.some(reference => reference.url === valvular && reference.year === 2025));
   assert.ok(byId(cv, "FNP-CV-1024").references.some(reference => reference.url === pericarditis && reference.year === 2025));
   assert.ok(byId(ri, "FNP-RI-0810").references.some(reference => reference.url === cap && reference.year === 2026));
