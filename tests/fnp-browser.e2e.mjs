@@ -470,6 +470,7 @@ try{
   await release.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1065");
   assert.doesNotMatch(await release.locator("#status").textContent(),/none match the current availability status/);
   assert.equal(await release.locator("#bankCount").textContent(),"1065","standard FNP mode loads the 1,065 reviewed questions");
+  assert.deepEqual(await release.locator("#categories .cat b").allTextContents(),["128","84","96","102","133","84","75","84","74","41","58","59","66"],"FNP content plan shows all bank questions, not only practice-eligible items");
   await release.locator('[data-mode="quick"]').click();
   await release.locator("#position").waitFor();
   await completeSession(release,answerIndex,{wrongAt:0});
