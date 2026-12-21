@@ -38,6 +38,11 @@ const fnpQueue = fnpQuestions
   }))
   .sort((a, b) => a.questionId.localeCompare(b.questionId));
 
+const missingFnpReviewMetadata = fnpQueue.filter(question => question.reviewStatus === "(missing)" || question.authoringStatus === "(missing)");
+if (missingFnpReviewMetadata.length) {
+  throw new Error("FNP review queue has missing review/authoring metadata: " + missingFnpReviewMetadata.map(question => question.questionId).join(", "));
+}
+
 const cmcQuestions = [];
 for (let batchNumber = 1; batchNumber <= 21; batchNumber++) {
   const batchPath = "content/cmc/batches/batch-" + String(batchNumber).padStart(3, "0") + ".json";
