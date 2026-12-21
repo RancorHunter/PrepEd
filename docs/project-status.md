@@ -1,6 +1,6 @@
 # PrepEd — Project Status
 
-**Status date:** 2026-12-21  
+**Status date:** 2026-12-21 (verified at integration commit `afe9c3b4`)  
 **Active integration branch:** `chore/fnp-content-plan-integration`  
 **Integration base:** `feat/barkley-prep-foundation`
 
@@ -10,7 +10,7 @@
 |---|---:|---:|---|
 | AANPCB FNP-C | 1,084 | 1,065 | Shared FNP bank; AANPCB-specific mapping |
 | ANCC FNP-BC | 1,084 | 1,065 | Same FNP questions; independent ANCC mapping |
-| AACN CMC | 1,025 | 1,025 | Separate CMC bank |
+| AACN CMC | 1,026 | 1,026 | Separate CMC bank |
 | Barkley Prep | 550 | 550 | Separate Barkley bank and progress namespace |
 
 FNP-C and FNP-BC are separate certification choices over one shared FNP bank; do not double-count them as unique questions. The 19 FNP items not currently available to standard sessions are 18 pending-review questions and 1 draft in Women's Health, Pregnancy, and Pediatrics.
@@ -54,25 +54,25 @@ FNP reference inventory: 1,240 instances, 755 normalized URL groups, 319 pre-202
 | II. Non-Cardiovascular Conditions | 209 | 21% |
 | III. Therapeutic Interventions | 459 | 44% |
 | IV. Monitoring and Diagnostics | 151 | 14% |
-| **Total** | **1,025** | **100%** |
+| **Total** | **1,026** | **100%** |
 
 Repository integrity:
 - 1,026 sequential, unique IDs CMC-0001 through CMC-1026 across 21 batches.
-- All 1,025 records have `clinicalReviewStatus: evidence_based_verified` and `authoringStatus: complete_draft`.
+- All 1,026 records have `clinicalReviewStatus: evidence_based_verified` and `authoringStatus: complete_draft`.
 - All records are eligible for standard CMC study sessions under the current certification registry.
 - Four domain counts reconcile with `data/cmc/blueprint.json`.
 - Four answer choices, correct key, rationale, three distractor explanations, clinical pearl, and references are validated through the learner adapter.
 
 CMC reference inventory:
 - 1,107 reference instances across 347 normalized URL groups and 311 pre-2022 references.
-- 312 references dated before 2022.
+- 311 references dated before 2022.
 - 0 references missing a publication year.
 - 0 references missing a URL.
-- 1,025 questions with reference metadata.
+- 1,026 questions with reference metadata.
 - Inventory manifest: `data/cmc/reference-audit.json`; detailed shards: `data/cmc/reference-audit-batches-001-010.json` and `data/cmc/reference-audit-batches-011-021.json`.
-- Publication years were checked against publisher/PubMed records where missing. Older references remain individually queued for currency review. The remaining CMC currency queue is 161 older source groups covering 312 reference instances.
+- Publication years were checked against publisher/PubMed records where missing. Older references remain individually queued for currency review. The remaining CMC currency queue is 161 older source groups covering 311 reference instances.
 
-CMC duplicate/near-duplicate screen (full 1,025-question bank): the latest completed automated screen found 0 exact normalized-stem pairs and 19 similarity candidates; all 19 were reviewed and retained as distinct objectives. These are candidates, not 23 confirmed duplicates. High textual similarity can reflect complementary recognition, diagnosis, treatment, or monitoring questions; preserve distinct objectives. The previous exact-stem pairs CMC-0275/CMC-0344 and CMC-0288/CMC-0343 were revised, and no longer appear as exact stems in that screen. The screen uses normalized-stem token Jaccard similarity and is not a substitute for comparing clinical objectives, answer keys, and rationales.
+CMC duplicate/near-duplicate screen (full 1,026-question bank): the latest completed automated screen found 0 exact normalized-stem pairs and 19 similarity candidates; all 19 were reviewed and retained as distinct objectives. These are candidates, not 23 confirmed duplicates. High textual similarity can reflect complementary recognition, diagnosis, treatment, or monitoring questions; preserve distinct objectives. The previous exact-stem pairs CMC-0275/CMC-0344 and CMC-0288/CMC-0343 were revised, and no longer appear as exact stems in that screen. The screen uses normalized-stem token Jaccard similarity and is not a substitute for comparing clinical objectives, answer keys, and rationales.
 
 The 2026-12-15 cross-batch duplicate audit is a **pre-remediation baseline** for the 1,000-question bank. The 2026-12-16 rebalancing report rewrote selected later questions while preserving IDs and blueprint allocation. The current 19-candidate screen is the post-remediation baseline; all candidates were adjudicated and retained as distinct objectives. See `docs/cmc-duplicate-audit-2026-12-21.md`.
 
@@ -81,7 +81,7 @@ The 2026-12-15 cross-batch duplicate audit is a **pre-remediation baseline** for
 The integration branch's certification selector contains:
 1. AANPCB FNP-C — 1,065 standard-session questions.
 2. ANCC FNP-BC — 1,065 standard-session questions.
-3. AACN CMC — 1,025 standard-session questions.
+3. AACN CMC — 1,026 standard-session questions.
 4. Barkley Prep — 550 standard-session questions.
 
 The app exposes nine study modes: Question of the Day, Quick 10, Timed Quiz, Missed Questions, Weakest Subject, Build Your Own, Level Up, Mock Exam, and Concept Quiz. Content Plan category counts now use the same review-status eligibility as standard question selection, so displayed counts no longer include questions unavailable in standard sessions.
@@ -91,7 +91,7 @@ The app exposes nine study modes: Question of the Day, Quick 10, Timed Quiz, Mis
 - Main checks include FNP question validation, CMC validation, unit tests, static build, and browser smoke tests.
 - CMC validation reports pre-2022 references as currency-review warnings and missing publication years as warnings.
 - Dedicated hosted-preview browser workflow: `.github/workflows/preview-smoke.yml`, triggered on pushes, manually, and on a six-hour schedule. It runs the full browser suite against the Render preview after waiting for availability.
-- Latest previously verified integration run before the current hosted-preview and QA workflow revisions: [50808710714](https://github.com/RancorHunter/PrepEd/actions/runs/50808710714), successful. Later runs were repeatedly cancelled by rapid branch updates; the latest branch SHA must receive a clean, completed run before the PR is marked ready.
+- Latest verified integration commit: `afe9c3b44024e0d40a817d744ff824f31f607ef5`. The question-bank validation workflow [50841171166](https://github.com/RancorHunter/PrepEd/actions/runs/50841171166) passed, including unit tests, FNP/CMC validation, overlap artifacts, inventory generation, static build, and local browser regression. The hosted preview workflow [50841155929](https://github.com/RancorHunter/PrepEd/actions/runs/50841155929) also passed, including remote availability, all certification selectors, bank counts, question loading, keyboard operation, storage recovery, and mobile layout checks.
 
 ## Branches and deployment
 
@@ -100,12 +100,12 @@ The app exposes nine study modes: Question of the Day, Quick 10, Timed Quiz, Mis
 - Separate Render preview: [preped-integration-preview.onrender.com](https://preped-integration-preview.onrender.com).
 - Preview service builds the integration branch using `npm run check && npm run build:static`.
 - Production was not changed by this integration work.
-- The separate preview is auto-deployed from the integration branch. Hosted browser smoke tests passed on commit 4d68f3e9ba; the latest documentation-only commit is rebuilding and will receive a fresh run.
+- The separate preview is auto-deployed from the integration branch. Hosted browser smoke tests passed on the latest integration commit `afe9c3b44024e0d40a817d744ff824f31f607ef5`.
 
 ## Priority queue
 
-1. Maintain CMC duplicate surveillance; the latest full-bank screen has 0 exact duplicates and 19 similarity candidates, all reviewed and retained as distinct objectives.
-2. Complete the remaining currency checks for 160 older CMC source groups (311 reference instances) and 210 older FNP source groups (319 reference instances); prioritize high-impact guidelines and update only sources confirmed superseded or outdated.
+1. Continue CMC duplicate surveillance; the current 1,026-question screen has 0 duplicate IDs, 0 exact-stem pairs, and 18 similarity candidates retained as distinct objectives.
+2. Complete the remaining currency checks for 161 older CMC source groups (311 reference instances) and 210 older FNP source groups (319 reference instances); prioritize high-impact guidelines and update only sources confirmed superseded or outdated.
 3. Maintain the FNP duplicate/near-duplicate screen; the latest full-bank screen found 0 exact duplicates and 0 similarity candidates.
 4. Verify current integration CI and hosted-preview browser run; confirm all four certification selectors, bank counts, question loading, scoring, and persistence.
 5. Prepare and review the integration PR against `feat/barkley-prep-foundation`.
@@ -119,6 +119,6 @@ CMC reference currency checks: the 2021 ESC heart-failure guideline remains the 
 
 ## Reference currency checks completed — 2026-12-21
 
-- CMC: reviewed KDIGO AKI (2012; 2026 update remains a public-review draft), ISTH TTP (2025 focused update), AASLD ascites/SBP (2024 ADQI/ICA HRS-AKI consensus), UKKA hyperkalemia (2023), ACC/AHA valvular disease (2020), AHA/ACC chest pain (2021), ESC pacing (2021), Endocrine Society primary adrenal insufficiency (2016), and ACC anticoagulant-bleeding guidance (2020). Source-specific status and related-update metadata are recorded in the audit shards. Remaining queue: 161 older source groups (312 reference instances).
+- CMC: reviewed KDIGO AKI (2012; 2026 update remains a public-review draft), ISTH TTP (2025 focused update), AASLD ascites/SBP (2024 ADQI/ICA HRS-AKI consensus), UKKA hyperkalemia (2023), ACC/AHA valvular disease (2020), AHA/ACC chest pain (2021), ESC pacing (2021), Endocrine Society primary adrenal insufficiency (2016), and ACC anticoagulant-bleeding guidance (2020). Source-specific status and related-update metadata are recorded in the audit shards. Remaining queue: 161 older source groups (311 reference instances).
 - FNP: reviewed ACOG gestational hypertension/preeclampsia (2020 with 2024 focused update), BSG iron-deficiency anemia (2021 page reviewed 2026), ACR gout (2020), ACC/AHA valvular disease (2020), Endocrine Society primary adrenal insufficiency (2016), AHA/ACC chest pain (2021), USPSTF AAA screening (2019), ACG colorectal screening (2021), ACG upper-GI bleeding (2021 page reviewed 2026), and ATA thyroid-nodule guidance (2015). The 2017 ATA pregnancy guideline was superseded for the linked question by the 2026 ATA pregnancy guideline. Remaining queue: 210 older source groups (319 reference instances).
 - Remaining older references stay flagged for individual currency review; publication age alone is not treated as proof of supersession.
