@@ -64,8 +64,8 @@ Repository integrity:
 - Four answer choices, correct key, rationale, three distractor explanations, clinical pearl, and references are validated through the learner adapter.
 
 CMC reference inventory:
-- 1,095 reference instances.
-- 309 references dated before 2022.
+- 1,097 reference instances.
+- 306 references dated before 2022.
 - 0 references missing a publication year.
 - 0 references missing a URL.
 - 1,025 questions with reference metadata.
@@ -108,7 +108,7 @@ The app exposes nine study modes: Question of the Day, Quick 10, Timed Quiz, Mis
 ## Priority queue
 
 1. Complete the full CMC post-remediation near-duplicate/objective audit for all 1,025 questions; preserve unique content and stable IDs.
-2. Individually check currency of 309 pre-2022 CMC references and 321 pre-2022 FNP references, updating only sources confirmed superseded or outdated.
+2. Individually check currency of 306 pre-2022 CMC references and 321 pre-2022 FNP references, updating only sources confirmed superseded or outdated.
 3. Expand FNP duplicate/near-duplicate audit after the category and availability reconciliation.
 4. Verify current integration CI and hosted-preview browser run; confirm all four certification selectors, available counts, question loading, scoring, and persistence.
 5. Prepare and review the integration PR against `feat/barkley-prep-foundation`.
