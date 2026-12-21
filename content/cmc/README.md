@@ -65,6 +65,6 @@ Batch 001 questions have evidence-based verification recorded and are eligible f
 
 ## Reference currency inventory
 
-The current CMC bank has 1,099 reference instances across 1,025 questions. All references now have a recorded publication year and URL. The maintained inventory is in `data/cmc/reference-audit.json`, with question-level source records split into `reference-audit-batches-001-010.json` and `reference-audit-batches-011-021.json`.
+The current CMC bank has 1,099 reference instances across 342 unique URLs across 1,025 questions. All references now have a recorded publication year and URL. The maintained inventory is in `data/cmc/reference-audit.json`, with question-level source records split into `reference-audit-batches-001-010.json` and `reference-audit-batches-011-021.json`.
 
 There are 313 reference instances dated before 2022. They are individually listed in the audit files and remain queued for source-currentness checks; publication age by itself does not mean a source is obsolete.
