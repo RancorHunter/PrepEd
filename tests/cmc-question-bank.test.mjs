@@ -89,6 +89,9 @@ test("all CMC references have publication years and match the maintained audit i
   assert.equal(pendingSources.length, audit.pendingCurrencyReviewSourceGroups);
   assert.equal(pendingSources.reduce((sum, source) => sum + source.referenceInstances, 0), audit.pendingCurrencyReviewReferenceInstances);
   const normalizeUrl = url => String(url || "").replace(/\/$/, "").toLowerCase();
+  for (const shard of detailShards) {
+    assert.equal(shard.uniqueNormalizedUrls, new Set(shard.sources.map(source => normalizeUrl(source.url))).size);
+  }
   const referenceShards = detailShards;
   const rawByShard = [new Map(), new Map()];
   questions.forEach(question => {
