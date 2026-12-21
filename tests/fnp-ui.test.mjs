@@ -57,6 +57,16 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
   await import("../js/fnp-app.js?ui-test=all-modes");
   await waitFor(()=>Number.isInteger(Number(env.get("bankCount").textContent)) && Number(env.get("bankCount").textContent)>0);
   assert.match(env.get("status").textContent,/DEVELOPMENT PREVIEW/);
+  const expectedSubjectTotals=[130,85,100,104,136,84,75,84,74,44,58,60,70];
+  const readDisplayedTotals=()=>env.get("categories").children.map(row=>row.children[1].textContent);
+  assert.equal(env.get("categories").children.length,13,"the content plan displays all 13 subjects");
+  assert.deepEqual(readDisplayedTotals(),expectedSubjectTotals.map(String),"AANPCB content plan shows actual eligible question totals only");
+  assert.ok(env.get("categories").textContent.includes("Cardiovascular130"));
+  assert.ok(!env.get("categories").textContent.includes("/"),"the content plan does not display target/completion ratios");
+  env.get("examSelect").value="ancc-fnp-bc";env.get("examSelect").dispatch("change");
+  assert.deepEqual(readDisplayedTotals(),expectedSubjectTotals.map(String),"ANCC content plan independently shows actual eligible question totals");
+  assert.equal(env.get("examSelect").disabled,false,"switching certification leaves the selector enabled outside an active session");
+  env.get("examSelect").value="aanpcb-fnp-c";env.get("examSelect").dispatch("change");
 
   env.modes.find(mode=>mode.dataset.mode==="quick").click();
   assert.equal(env.get("position").textContent,"1 / 10");

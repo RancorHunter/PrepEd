@@ -14,6 +14,20 @@ let loadError = null;
 
 function notice(message, kind="") { const el=$("status"); el.textContent=message; el.className="banner"+(kind?" "+kind:""); }
 function escapeText(value) { return String(value ?? ""); }
+function renderCategories() {
+  const mappingKey=state.examId==="aanpcb-fnp-c"?"aanpcbFnpC":"anccFnpBc";
+  $("categories").replaceChildren();
+  state.metadata.categories.forEach(category=>{
+    const row=document.createElement("div"); row.className="cat";
+    const name=document.createElement("span"); name.textContent=category.label;
+    const total=state.questions.filter(question=>
+      question.taxonomy?.subjectId===category.id &&
+      question.examMappings?.[mappingKey]?.eligible===true
+    ).length;
+    const count=document.createElement("b"); count.textContent=String(total);
+    row.append(name,count); $("categories").append(row);
+  });
+}
 async function jsonFile(path) { const response=await fetch(path); if(!response.ok) throw new Error("Unable to load "+path+" ("+response.status+")"); return response.json(); }
 async function loadBank() {
   try {
@@ -24,13 +38,8 @@ async function loadBank() {
     if(!Array.isArray(state.questions)) throw new Error("Master question bank must be a JSON array.");
     const actual=state.questions.length;
     $("bankCount").textContent=String(previewDrafts ? state.questions.filter(q=>statuses.includes(q.reviewStatus)).length : filterQuestions(state.questions,{examId:state.examId,reviewStatuses:statuses}).length);
-    $("categories").replaceChildren();
+    renderCategories();
     state.metadata.categories.forEach(category=>{
-      const row=document.createElement("div"); row.className="cat";
-      const name=document.createElement("span"); name.textContent=category.label;
-      const categoryCount=state.questions.filter(q=>q.taxonomy?.subjectId===category.id).length;
-      const count=document.createElement("b"); count.textContent=categoryCount+" questions";
-      row.append(name,count); $("categories").append(row);
       const option=document.createElement("option"); option.value=category.id; option.textContent=category.label; $("customSubject").append(option);
     });
     renderPresetTests();
@@ -266,7 +275,7 @@ function renderProgress(){
   const summary=getProgressSummary({examId:state.examId}),bookmarks=getBookmarkedQuestionIds();
   $("progressDetails").textContent=summary.attempts+" attempts · "+summary.correct+" correct · "+summary.incorrect+" incorrect · "+bookmarks.length+" bookmarked.";
 }
-$("examSelect").addEventListener("change",()=>{state.examId=examSelect.value;updateMetrics();renderProgress();notice("Certification changed. Study sessions now use the "+(state.examId==="aanpcb-fnp-c"?"AANPCB FNP-C":"ANCC FNP-BC")+" blueprint.",previewDrafts?"":"good");});
+$("examSelect").addEventListener("change",()=>{state.examId=examSelect.value;renderCategories();updateMetrics();renderProgress();notice("Certification changed. Study sessions now use the "+(state.examId==="aanpcb-fnp-c"?"AANPCB FNP-C":"ANCC FNP-BC")+" blueprint.",previewDrafts?"":"good");});
 document.querySelectorAll("[data-mode]").forEach(button=>button.addEventListener("click",()=>startMode(button.dataset.mode)));
 $("buildCustom").addEventListener("click",()=>{
   const count=Math.max(1,Math.min(50,Number($("customCount").value)||10));const subject=$("customSubject").value;
