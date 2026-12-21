@@ -8,7 +8,7 @@
 - References dated before 2022: **311**
 - Missing publication years: **0**
 - Missing URLs: **0**
-- Remaining older-source currency queue: **160 source groups / 311 reference instances**
+- Remaining older-source currency queue: **160 source groups / 236 reference instances**
 
 The inventory is maintained in data/cmc/reference-audit.json and the two detailed audit shards. The CMC test suite verifies every reference URL against its source group, question-ID mapping, and reference-instance count.
 
@@ -24,7 +24,9 @@ Five questions had an invasive-hemodynamic reference incorrectly mapped to the D
 
 The 2018 Fourth Universal Definition of MI remains correctly mapped to CMC-0250 and CMC-0775.
 
-CMC-0969 was updated to the 2024 ADQI/International Club of Ascites consensus for HRS-AKI. The rationale now states that adequate volume resuscitation is performed when clinically indicated and that a fixed 48-hour albumin challenge is not mandatory.
+CMC-0969 was updated to the 2024 ADQI/International Club of Ascites consensus for HRS-AKI.
+
+CMC-0145 was revised to test interpretation of a high ScvO₂ despite persistent hyperlactatemia in septic shock; its reference now points to the 2026 Surviving Sepsis Campaign guideline. This separates its tested objective from CMC-0048. The rationale now states that adequate volume resuscitation is performed when clinically indicated and that a fixed 48-hour albumin challenge is not mandatory.
 
 ## Currency checks recorded
 
@@ -36,4 +38,4 @@ CMC-0969 was updated to the 2024 ADQI/International Club of Ascites consensus fo
 
 ## Remaining work
 
-The 161 older source groups remain in the currency-review queue. Continue source-by-source review, prioritizing treatment-changing recommendations and high-risk topics. Do not replace a source solely because it is old; confirm that a newer guideline actually supersedes it and update affected question content when needed.
+The 160 pending source groups (236 reference instances) remain in the currency-review queue. Continue source-by-source review, prioritizing treatment-changing recommendations and high-risk topics. Do not replace a source solely because it is old; confirm that a newer guideline actually supersedes it and update affected question content when needed.

@@ -11,8 +11,8 @@
 - Questions screened: **1,026**
 - Duplicate IDs: **0**
 - Exact normalized-stem pairs: **0**
-- Similarity candidates: **18**
-- Candidate pairs reviewed and retained as distinct: **18**
+- Similarity candidates: **17**
+- Candidate pairs reviewed and retained as distinct: **17**
 - Confirmed duplicate objectives remaining: **0**
 - Questions deleted: **0**
 
@@ -20,7 +20,6 @@
 
 | Pair | Similarity | Distinct objective retained |
 |---|---:|---|
-| CMC-0048 / CMC-0145 | 0.24 | Mixed venous oxygen saturation (pulmonary artery sample) versus central venous oxygen saturation (central venous sample); different sampling sites and interpretation. |
 | CMC-0542 / CMC-0673 | 0.50 | Transcatheter edge-to-edge repair for secondary mitral regurgitation versus transcatheter intervention for tricuspid regurgitation; different valve pathology and selection criteria. |
 | CMC-0164 / CMC-0416 | 0.48 | Atlanta classification of moderately severe versus severe acute pancreatitis; different duration and severity criteria. |
 | CMC-0103 / CMC-0527 | 0.48 | ECG recognition of right-ventricular infarction versus hemodynamic/preload management after RV infarction. |
@@ -42,6 +41,8 @@
 
 ## Objective differentiation completed
 
+- CMC-0048 / CMC-0145: low mixed venous oxygen saturation in cardiogenic shock (inadequate oxygen delivery relative to consumption) versus high central venous oxygen saturation in septic shock despite hyperlactatemia (possible impaired extraction or microcirculatory shunting); distinct physiological patterns and clinical interpretations.
+
 The following previously flagged overlaps were revised by changing the tested objective while preserving question IDs and unique educational content:
 
 - CMC-0005 / CMC-0227: unstable tachycardia management versus vagal maneuvers for stable regular narrow-complex SVT.
@@ -59,6 +60,6 @@ The following previously flagged overlaps were revised by changing the tested ob
 
 ## Conclusion
 
-The current full-bank screen (run 50841171166 on 2026-12-21) has no exact duplicates and no unresolved duplicate objectives. The 18 remaining similarity candidates are retained because they test distinct clinical decisions, diagnostic tasks, monitoring interpretations, or treatment actions. All question IDs and all 1,026 question records are preserved.
+The current full-bank screen (run 50914619677 on 2026-12-21) has no exact duplicates and no unresolved duplicate objectives. The 17 remaining similarity candidates are retained because they test distinct clinical decisions, diagnostic tasks, monitoring interpretations, or treatment actions. All question IDs and all 1,026 question records are preserved.
 
 Re-run the full-bank overlap screen after any future CMC content changes. Review new candidates at the objective, answer, rationale, and reference level rather than deleting questions based on text similarity alone.

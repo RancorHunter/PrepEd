@@ -1,6 +1,6 @@
 # PrepEd — Project Status
 
-**Status date:** 2026-12-21 (verified at integration commit `afe9c3b4`)  
+**Status date:** 2026-12-21 (content validation at `adf3f0a1`)  
 **Active integration branch:** `chore/fnp-content-plan-integration`  
 **Integration base:** `feat/barkley-prep-foundation`
 
@@ -44,7 +44,7 @@ Repository integrity checks on 2026-12-21:
 
 FNP review-status counts: 1,065 `clinically_reviewed`, 18 `pending_clinical_review`, and 1 `draft`.
 
-FNP reference inventory: 1,240 instances, 755 normalized URL groups, 319 pre-2022 reference instances, 0 missing years, and 0 missing URLs. Current full-bank inventory: `data/fnp/reference-audit-current.json`. The prior `data/fnp/reference-audit.json` is retained as a historical 800-question snapshot. Older sources remain queued for individual currency checks. The remaining FNP currency queue is 210 older source groups covering 319 reference instances.
+FNP reference inventory: 1,240 instances, 755 normalized URL groups, 318 pre-2022 reference instances, 0 missing years, and 0 missing URLs; 209 source groups / 266 reference instances remain in the individual currency-review queue. Current full-bank inventory: `data/fnp/reference-audit-current.json`. The prior `data/fnp/reference-audit.json` is retained as a historical 800-question snapshot. Older sources remain queued for individual currency checks. The remaining FNP currency queue is 209 pending source groups covering 266 reference instances.
 
 ## AACN CMC bank
 
@@ -70,11 +70,11 @@ CMC reference inventory:
 - 0 references missing a URL.
 - 1,026 questions with reference metadata.
 - Inventory manifest: `data/cmc/reference-audit.json`; detailed shards: `data/cmc/reference-audit-batches-001-010.json` and `data/cmc/reference-audit-batches-011-021.json`.
-- Publication years were checked against publisher/PubMed records where missing. Older references remain individually queued for currency review. The remaining CMC currency queue is 161 older source groups covering 311 reference instances.
+- Publication years were checked against publisher/PubMed records where missing. Older references remain individually queued for currency review. The remaining CMC currency queue is 160 pending source groups covering 236 reference instances.
 
-CMC duplicate/near-duplicate screen (full 1,026-question bank): the latest completed automated screen (run 50841171166) found 0 exact normalized-stem pairs and 18 similarity candidates; the current 18 candidates were retained as distinct objectives. High textual similarity can reflect complementary recognition, diagnosis, treatment, or monitoring questions; preserve distinct objectives. The previous exact-stem pairs CMC-0275/CMC-0344 and CMC-0288/CMC-0343 were revised, and no longer appear as exact stems in that screen. The screen uses normalized-stem token Jaccard similarity and is not a substitute for comparing clinical objectives, answer keys, and rationales.
+CMC duplicate/near-duplicate screen (full 1,026-question bank): the latest full-bank screen (run 50914619677) found 0 exact normalized-stem pairs and 17 similarity candidates. CMC-0145 was revised to distinguish high ScvO₂ with persistent hyperlactatemia in septic shock from the low SvO₂ interpretation in CMC-0048; that pair no longer appears as a similarity candidate. The 17 remaining candidates were retained as distinct objectives. High textual similarity can reflect complementary recognition, diagnosis, treatment, or monitoring questions; preserve distinct objectives. The previous exact-stem pairs CMC-0275/CMC-0344 and CMC-0288/CMC-0343 were revised, and no longer appear as exact stems in that screen. The screen uses normalized-stem token Jaccard similarity and is not a substitute for comparing clinical objectives, answer keys, and rationales.
 
-The 2026-12-15 cross-batch duplicate audit is a **pre-remediation baseline** for the 1,000-question bank. The 2026-12-16 rebalancing report rewrote selected later questions while preserving IDs and blueprint allocation. The current 19-candidate screen is the post-remediation baseline; all candidates were adjudicated and retained as distinct objectives. See `docs/cmc-duplicate-audit-2026-12-21.md`.
+The 2026-12-15 cross-batch duplicate audit is a **pre-remediation baseline** for the 1,000-question bank. The 2026-12-16 rebalancing report rewrote selected later questions while preserving IDs and blueprint allocation. The current 17-candidate screen is the post-remediation baseline; all 17 candidates were adjudicated and retained as distinct objectives. See `docs/cmc-duplicate-audit-2026-12-21.md`.
 
 ## Application availability and certification selector
 
@@ -100,7 +100,7 @@ The app exposes nine study modes: Question of the Day, Quick 10, Timed Quiz, Mis
 - Separate Render preview: [preped-integration-preview.onrender.com](https://preped-integration-preview.onrender.com).
 - Preview service builds the integration branch using `npm run check && npm run build:static`.
 - Production was not changed by this integration work.
-- The separate preview is auto-deployed from the integration branch. Hosted browser smoke tests passed on the latest integration commit `afe9c3b44024e0d40a817d744ff824f31f607ef5`.
+- The separate preview is auto-deployed from the integration branch. Hosted browser smoke tests passed on content commit `adf3f0a19f353790784762bc3e98e08f7a0c2709`.
 
 ## Priority queue
 
@@ -122,3 +122,10 @@ CMC reference currency checks: the 2021 ESC heart-failure guideline remains the 
 - CMC: reviewed KDIGO AKI (2012; 2026 update remains a public-review draft), ISTH TTP (2025 focused update), AASLD ascites/SBP (2024 ADQI/ICA HRS-AKI consensus), UKKA hyperkalemia (2023), ACC/AHA valvular disease (2020), AHA/ACC chest pain (2021), ESC pacing (2021), Endocrine Society primary adrenal insufficiency (2016), and ACC anticoagulant-bleeding guidance (2020). Source-specific status and related-update metadata are recorded in the audit shards. Remaining queue: 161 older source groups (311 reference instances).
 - FNP: reviewed ACOG gestational hypertension/preeclampsia (2020 with 2024 focused update), BSG iron-deficiency anemia (2021 page reviewed 2026), ACR gout (2020), ACC/AHA valvular disease (2020), Endocrine Society primary adrenal insufficiency (2016), AHA/ACC chest pain (2021), USPSTF AAA screening (2019), ACG colorectal screening (2021), ACG upper-GI bleeding (2021 page reviewed 2026), and ATA thyroid-nodule guidance (2015). The 2017 ATA pregnancy guideline was superseded for the linked question by the 2026 ATA pregnancy guideline. Remaining queue: 210 older source groups (319 reference instances).
 - Remaining older references stay flagged for individual currency review; publication age alone is not treated as proof of supersession.
+
+
+## Additional reconciliation notes
+
+- CMC now contains 1,026 questions rather than 1,025 because CMC-1026 was added to cover the explicit 2026 blueprint topic of pleural chest-tube air-leak troubleshooting. It is a distinct objective, mapped to Therapeutic Interventions, and passes the CMC adapter and blueprint-coverage checks.
+- The original `RancorHunter/CMC-Question-Transfer` repository was not visible in the connected GitHub installation during this audit. The current CMC inventory figures are verified against the 21 batch files in PrepEd; a source-to-source reconciliation remains blocked until that repository is accessible.
+- FNP-EMH-0025 no longer cites the retired 2014 Endocrine Society PPGL guideline; its reference and audit entry now point to the 2025 Japan Endocrine Society PPGL guideline.
