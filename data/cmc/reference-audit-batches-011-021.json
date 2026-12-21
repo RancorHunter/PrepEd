@@ -1,12 +1,12 @@
 {
-  "auditVersion": "1.4.0",
+  "auditVersion": "1.5.0",
   "generatedOn": "2026-12-21",
   "branch": "chore/fnp-content-plan-integration",
   "scope": "CMC-0501 through CMC-1025",
   "questionCount": 525,
-  "referenceInstances": 551,
-  "uniqueNormalizedUrls": 233,
-  "pre2022ReferenceInstances": 166,
+  "referenceInstances": 553,
+  "uniqueNormalizedUrls": 236,
+  "pre2022ReferenceInstances": 163,
   "missingYearReferenceInstances": 0,
   "missingUrlReferenceInstances": 0,
   "sources": [
@@ -20,7 +20,7 @@
         "2024 ESC Guidelines for the Management of Chronic Coronary Syndromes — Coronary Microvascular Dysfunction and Slow Flow",
         "2024 ESC Guidelines for the Management of Chronic Coronary Syndromes — Myocardial Bridging",
         "2024 ESC Guidelines for the Management of Chronic Coronary Syndromes — Vasospastic Angina",
-        "2024 ESC Guidelines for the Management of Chronic Coronary Syndromes — Coronary Microvascular Dysfunction",
+        "2024 ESC Guidelines for the Management of Chronic Coronary Syndromes",
         "2024 ESC Guidelines for the Management of Chronic Coronary Syndromes — High-Risk Coronary Plaque Features on CCTA",
         "2024 ESC Guidelines for the Management of Chronic Coronary Syndromes — Coronary Artery Ectasia and Slow Flow"
       ],
@@ -40,15 +40,19 @@
       "currencyStatus": "not_age_flagged"
     },
     {
-      "url": "https://academic.oup.com/eurheartj/article/44/38/3720/7243210",
+      "url": "https://doi.org/10.1093/eurheartj/ehad191",
       "publicationYear": 2023,
       "titles": [
-        "2023 ESC Guidelines for Acute Coronary Syndromes"
+        "2023 ESC Guidelines for the Management of Acute Coronary Syndromes",
+        "2023 ESC ACS Guideline"
       ],
       "organizations": [],
-      "referenceInstances": 1,
+      "referenceInstances": 4,
       "questionIds": [
-        "CMC-0502"
+        "CMC-0502",
+        "CMC-0763",
+        "CMC-0767",
+        "CMC-0783"
       ],
       "currencyStatus": "not_age_flagged"
     },
@@ -418,7 +422,7 @@
         "2025 ESC Guidelines for the Management of Myocarditis and Pericarditis — Myopericarditis"
       ],
       "organizations": [],
-      "referenceInstances": 16,
+      "referenceInstances": 15,
       "questionIds": [
         "CMC-0525",
         "CMC-0596",
@@ -434,8 +438,7 @@
         "CMC-0828",
         "CMC-0912",
         "CMC-0929",
-        "CMC-0954",
-        "CMC-0995"
+        "CMC-0954"
       ],
       "currencyStatus": "not_age_flagged"
     },
@@ -462,7 +465,7 @@
         "2025 ESC/EACTS Guidelines for the Management of Valvular Heart Disease — Low-Flow, Low-Gradient Aortic Stenosis"
       ],
       "organizations": [],
-      "referenceInstances": 20,
+      "referenceInstances": 21,
       "questionIds": [
         "CMC-0526",
         "CMC-0542",
@@ -483,7 +486,22 @@
         "CMC-0958",
         "CMC-0975",
         "CMC-0992",
-        "CMC-0996"
+        "CMC-0996",
+        "CMC-1024"
+      ],
+      "currencyStatus": "not_age_flagged"
+    },
+    {
+      "url": "https://doi.org/10.1161/CIR.0000000000001309",
+      "publicationYear": 2025,
+      "titles": [
+        "2025 ACC/AHA Guideline for the Management of Patients With Acute Coronary Syndromes"
+      ],
+      "organizations": [],
+      "referenceInstances": 2,
+      "questionIds": [
+        "CMC-0527",
+        "CMC-0856"
       ],
       "currencyStatus": "not_age_flagged"
     },
@@ -491,7 +509,6 @@
       "url": "https://academic.oup.com/eurheartj/article/43/38/3618/6673929",
       "publicationYear": 2022,
       "titles": [
-        "2022 ESC/ERS Guidelines for the Diagnosis and Treatment of Pulmonary Hypertension — Acute RV Failure",
         "2022 ESC/ERS Guidelines for the Diagnosis and Treatment of Pulmonary Hypertension — Inhaled Pulmonary Vasodilators",
         "2022 ESC/ERS Guidelines for the Diagnosis and Treatment of Pulmonary Hypertension — PDE5 Inhibitors and Nitrates",
         "2022 ESC/ERS Guidelines for the Diagnosis and Treatment of Pulmonary Hypertension — Pulmonary Artery Aneurysm",
@@ -506,9 +523,8 @@
         "2022 ESC/ERS Guidelines for the Diagnosis and Treatment of Pulmonary Hypertension — Hemodynamic Definition"
       ],
       "organizations": [],
-      "referenceInstances": 14,
+      "referenceInstances": 13,
       "questionIds": [
-        "CMC-0527",
         "CMC-0528",
         "CMC-0541",
         "CMC-0657",
@@ -579,15 +595,14 @@
         "ACC Expert Consensus Decision Pathway on Management of Bleeding"
       ],
       "organizations": [],
-      "referenceInstances": 7,
+      "referenceInstances": 6,
       "questionIds": [
         "CMC-0533",
         "CMC-0628",
         "CMC-0644",
         "CMC-0837",
         "CMC-0864",
-        "CMC-0893",
-        "CMC-0987"
+        "CMC-0893"
       ],
       "currencyStatus": "pending_individual_review"
     },
@@ -1476,7 +1491,7 @@
         "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation"
       ],
       "organizations": [],
-      "referenceInstances": 11,
+      "referenceInstances": 12,
       "questionIds": [
         "CMC-0635",
         "CMC-0756",
@@ -1488,6 +1503,7 @@
         "CMC-0853",
         "CMC-0924",
         "CMC-0928",
+        "CMC-0987",
         "CMC-1001"
       ],
       "currencyStatus": "not_age_flagged"
@@ -1671,17 +1687,15 @@
         "2025 AHA Guidelines for CPR and ECC — Adult Advanced Life Support: ETCO2 and ROSC Recognition",
         "2025 AHA Adult Bradycardia With a Pulse Algorithm — Temporary Pacing and Pacing Failure",
         "2025 AHA Adult Bradycardia With a Pulse Algorithm — Electrical and Mechanical Capture",
-        "2025 AHA Guidelines for CPR and ECC — Extracorporeal CPR",
-        "2025 AHA Guidelines for CPR and ECC — Adult Advanced Life Support"
+        "2025 AHA Guidelines for CPR and ECC — Extracorporeal CPR"
       ],
       "organizations": [],
-      "referenceInstances": 5,
+      "referenceInstances": 4,
       "questionIds": [
         "CMC-0663",
         "CMC-0824",
         "CMC-0825",
-        "CMC-0835",
-        "CMC-0973"
+        "CMC-0835"
       ],
       "currencyStatus": "not_age_flagged"
     },
@@ -2245,21 +2259,6 @@
       "currencyStatus": "pending_individual_review"
     },
     {
-      "url": "https://doi.org/10.1093/eurheartj/ehad191",
-      "publicationYear": 2023,
-      "titles": [
-        "2023 ESC ACS Guideline"
-      ],
-      "organizations": [],
-      "referenceInstances": 3,
-      "questionIds": [
-        "CMC-0763",
-        "CMC-0767",
-        "CMC-0783"
-      ],
-      "currencyStatus": "not_age_flagged"
-    },
-    {
       "url": "https://doi.org/10.1016/j.jacc.2022.11.022",
       "publicationYear": 2023,
       "titles": [
@@ -2348,7 +2347,7 @@
       "publicationYear": 2018,
       "titles": [
         "Fourth Universal Definition of MI",
-        "AHA Invasive Hemodynamic Monitoring Statement"
+        "AHA Scientific Statement on Invasive Hemodynamic Monitoring"
       ],
       "organizations": [],
       "referenceInstances": 2,
@@ -2711,17 +2710,17 @@
       "currencyStatus": "not_age_flagged"
     },
     {
-      "url": "https://doi.org/10.1056/NEJMoa1406617",
-      "publicationYear": 2014,
+      "url": "https://doi.org/10.7326/ANNALS-25-00706",
+      "publicationYear": 2025,
       "titles": [
-        "Restrictive RBC transfusion — clinical guidance"
+        "Red Cell Transfusion in Acute Myocardial Infarction: AABB International Clinical Practice Guidelines"
       ],
       "organizations": [],
       "referenceInstances": 1,
       "questionIds": [
         "CMC-0856"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "not_age_flagged"
     },
     {
       "url": "https://doi.org/10.1016/j.jacc.2024.02.013",
@@ -2798,14 +2797,13 @@
         "2021 AHA/ACC Guideline for the Evaluation and Diagnosis of Chest Pain"
       ],
       "organizations": [],
-      "referenceInstances": 6,
+      "referenceInstances": 5,
       "questionIds": [
         "CMC-0867",
         "CMC-0884",
         "CMC-0909",
         "CMC-0956",
-        "CMC-1023",
-        "CMC-1024"
+        "CMC-1023"
       ],
       "currencyStatus": "pending_individual_review"
     },
@@ -3326,6 +3324,19 @@
       "currencyStatus": "pending_individual_review"
     },
     {
+      "url": "https://doi.org/10.1093/eurheartj/ehac262",
+      "publicationYear": 2022,
+      "titles": [
+        "2022 ESC Guidelines for the Management of Patients With Ventricular Arrhythmias and the Prevention of Sudden Cardiac Death"
+      ],
+      "organizations": [],
+      "referenceInstances": 1,
+      "questionIds": [
+        "CMC-0973"
+      ],
+      "currencyStatus": "not_age_flagged"
+    },
+    {
       "url": "https://www.ishlt.org/education-and-publications/standards-guidelines-detail/the-ishlt-hfsa-guideline-on-acute-mechanical-circulatory-support",
       "publicationYear": 2023,
       "titles": [
@@ -3378,6 +3389,19 @@
       "currencyStatus": "not_age_flagged"
     },
     {
+      "url": "https://doi.org/10.1161/CIR.0000000000001285",
+      "publicationYear": 2024,
+      "titles": [
+        "2024 AHA/ACC Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery"
+      ],
+      "organizations": [],
+      "referenceInstances": 1,
+      "questionIds": [
+        "CMC-0987"
+      ],
+      "currencyStatus": "not_age_flagged"
+    },
+    {
       "url": "https://ashpublications.org/bloodadvances/article/2/22/3360/16129/American-Society-of-Hematology-2018-guidelines-for",
       "publicationYear": 2018,
       "titles": [
@@ -3413,6 +3437,19 @@
       "referenceInstances": 1,
       "questionIds": [
         "CMC-0994"
+      ],
+      "currencyStatus": "not_age_flagged"
+    },
+    {
+      "url": "https://doi.org/10.1093/eurheartj/ehaf192",
+      "publicationYear": 2025,
+      "titles": [
+        "2025 ESC Guidelines for the Management of Myocarditis and Pericarditis"
+      ],
+      "organizations": [],
+      "referenceInstances": 1,
+      "questionIds": [
+        "CMC-0995"
       ],
       "currencyStatus": "not_age_flagged"
     },
