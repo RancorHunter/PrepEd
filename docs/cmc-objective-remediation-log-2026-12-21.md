@@ -50,3 +50,10 @@ CMC-0069, CMC-0090, CMC-0104, CMC-0108, CMC-0111, CMC-0129, CMC-0130, CMC-0134, 
 - Latest CMC overlap screen: 1,025 questions, 0 exact normalized-stem pairs, 19 similarity candidates.
 - All 19 candidates were adjudicated and retained as distinct clinical objectives. No questions were deleted.
 - Full dispositions: `docs/cmc-duplicate-audit-2026-12-21.md`.
+
+
+## Reference source corrections — 2026-12-21
+
+- CMC-0195, CMC-0568, CMC-0767, CMC-0873, and CMC-0899 had an invasive-hemodynamic reference incorrectly mapped to the DOI for the 2018 Fourth Universal Definition of MI. Their source was corrected to the 2026 AHA scientific statement on standardized invasive hemodynamic protocols. The 2018 MI definition remains mapped to CMC-0250 and CMC-0775.
+- CMC-0969 was updated to the 2024 ADQI/International Club of Ascites HRS-AKI criteria; a fixed 48-hour albumin challenge is no longer presented as mandatory.
+- 2025 ISTH focused TTP update and 2026 KDIGO AKI public-review draft are tracked in the source-currency audit metadata.

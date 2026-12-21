@@ -1,0 +1,39 @@
+# AACN CMC Reference Audit — 2026-12-21
+
+## Current inventory
+
+- Questions: **1,025**
+- Reference instances: **1,106**
+- Normalized URL groups: **346**
+- References dated before 2022: **312**
+- Missing publication years: **0**
+- Missing URLs: **0**
+- Remaining older-source currency queue: **161 source groups / 312 reference instances**
+
+The inventory is maintained in data/cmc/reference-audit.json and the two detailed audit shards. The CMC test suite verifies every reference URL against its source group, question-ID mapping, and reference-instance count.
+
+## Question-level reference corrections
+
+Five questions had an invasive-hemodynamic reference incorrectly mapped to the DOI for the 2018 Fourth Universal Definition of MI. They now cite the 2026 AHA scientific statement on standardized invasive hemodynamic protocols:
+
+- CMC-0195 — ScvO2/SvO2 interpretation
+- CMC-0568 — pulmonary capillary wedge waveform interpretation
+- CMC-0767 — giant wedge V waves in acute severe mitral regurgitation
+- CMC-0873 — thermodilution cardiac-output measurement
+- CMC-0899 — arterial pressure monitoring and site-related pressure differences
+
+The 2018 Fourth Universal Definition of MI remains correctly mapped to CMC-0250 and CMC-0775.
+
+CMC-0969 was updated to the 2024 ADQI/International Club of Ascites consensus for HRS-AKI. The rationale now states that adequate volume resuscitation is performed when clinically indicated and that a fixed 48-hour albumin challenge is not mandatory.
+
+## Currency checks recorded
+
+- KDIGO AKI (2012): remains the latest final guideline identified; the 2026 update is a public-review draft, not a final replacement.
+- ISTH TTP (2020): tracked with the 2025 focused update. The update adds congenital-TTP prophylaxis recommendations and does not change the acute immune-TTP recommendations used by the linked questions.
+- AASLD ascites/SBP guidance (2021): remains relevant for ascites and SBP; the 2024 ADQI/ICA consensus updates HRS-AKI criteria and volume assessment.
+- UK Kidney Association hyperkalemia guideline (2023): tracked as newer operational guidance alongside the 2020 KDIGO conference report.
+- ACC/AHA valvular disease guideline (2020), AHA/ACC chest pain guideline (2021), ESC pacing guideline (2021), Endocrine Society primary adrenal insufficiency guideline (2016), ACC anticoagulant-bleeding pathway (2020), and the 2018 Fourth Universal Definition of MI were checked against current professional guideline pages.
+
+## Remaining work
+
+The 161 older source groups remain in the currency-review queue. Continue source-by-source review, prioritizing treatment-changing recommendations and high-risk topics. Do not replace a source solely because it is old; confirm that a newer guideline actually supersedes it and update affected question content when needed.

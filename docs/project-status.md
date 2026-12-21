@@ -44,7 +44,7 @@ Repository integrity checks on 2026-12-21:
 
 FNP review-status counts: 1,065 `clinically_reviewed`, 18 `pending_clinical_review`, and 1 `draft`.
 
-FNP reference inventory: 1,240 instances, 755 normalized URL groups, 319 pre-2022 reference instances, 0 missing years, and 0 missing URLs. Current full-bank inventory: `data/fnp/reference-audit-current.json`. The prior `data/fnp/reference-audit.json` is retained as a historical 800-question snapshot. Older sources remain queued for individual currency checks.
+FNP reference inventory: 1,240 instances, 755 normalized URL groups, 319 pre-2022 reference instances, 0 missing years, and 0 missing URLs. Current full-bank inventory: `data/fnp/reference-audit-current.json`. The prior `data/fnp/reference-audit.json` is retained as a historical 800-question snapshot. Older sources remain queued for individual currency checks. The remaining FNP currency queue is 210 older source groups covering 319 reference instances.
 
 ## AACN CMC bank
 
@@ -70,7 +70,7 @@ CMC reference inventory:
 - 0 references missing a URL.
 - 1,025 questions with reference metadata.
 - Inventory manifest: `data/cmc/reference-audit.json`; detailed shards: `data/cmc/reference-audit-batches-001-010.json` and `data/cmc/reference-audit-batches-011-021.json`.
-- Publication years were checked against publisher/PubMed records where missing. Older references remain individually queued for currency review.
+- Publication years were checked against publisher/PubMed records where missing. Older references remain individually queued for currency review. The remaining CMC currency queue is 161 older source groups covering 312 reference instances.
 
 CMC duplicate/near-duplicate screen (full 1,025-question bank): the latest completed automated screen found 0 exact normalized-stem pairs and 19 similarity candidates; all 19 were reviewed and retained as distinct objectives. These are candidates, not 23 confirmed duplicates. High textual similarity can reflect complementary recognition, diagnosis, treatment, or monitoring questions; preserve distinct objectives. The previous exact-stem pairs CMC-0275/CMC-0344 and CMC-0288/CMC-0343 were revised, and no longer appear as exact stems in that screen. The screen uses normalized-stem token Jaccard similarity and is not a substitute for comparing clinical objectives, answer keys, and rationales.
 
@@ -100,7 +100,7 @@ The app exposes nine study modes: Question of the Day, Quick 10, Timed Quiz, Mis
 - Separate Render preview: [preped-integration-preview.onrender.com](https://preped-integration-preview.onrender.com).
 - Preview service builds the integration branch using `npm run check && npm run build:static`.
 - Production was not changed by this integration work.
-- The separate preview is auto-deployed from the integration branch. The latest deployment is being refreshed for the newest commit; hosted browser verification is pending a stable commit and a non-cancelled workflow run.
+- The separate preview is auto-deployed from the integration branch. Hosted browser smoke tests passed on commit 4d68f3e9ba; the latest documentation-only commit is rebuilding and will receive a fresh run.
 
 ## Priority queue
 
@@ -119,6 +119,6 @@ CMC reference currency checks: the 2021 ESC heart-failure guideline remains the 
 
 ## Reference currency checks completed — 2026-12-21
 
-- CMC: reviewed KDIGO AKI (2012; 2026 update remains a public-review draft), ISTH TTP (2025 focused update), AASLD ascites/SBP (2024 ADQI/ICA HRS-AKI consensus), UKKA hyperkalemia (2023), ACC/AHA valvular disease (2020), AHA/ACC chest pain (2021), ESC pacing (2021), Endocrine Society primary adrenal insufficiency (2016), and ACC anticoagulant-bleeding guidance (2020). Source-specific status and related-update metadata are recorded in the audit shards.
-- FNP: reviewed ACOG gestational hypertension/preeclampsia (2020 with 2024 focused update), BSG iron-deficiency anemia (2021 page reviewed 2026), ACR gout (2020), ACC/AHA valvular disease (2020), Endocrine Society primary adrenal insufficiency (2016), AHA/ACC chest pain (2021), USPSTF AAA screening (2019), ACG colorectal screening (2021), ACG upper-GI bleeding (2021 page reviewed 2026), and ATA thyroid-nodule guidance (2015). The 2017 ATA pregnancy guideline was superseded for the linked question by the 2026 ATA pregnancy guideline.
+- CMC: reviewed KDIGO AKI (2012; 2026 update remains a public-review draft), ISTH TTP (2025 focused update), AASLD ascites/SBP (2024 ADQI/ICA HRS-AKI consensus), UKKA hyperkalemia (2023), ACC/AHA valvular disease (2020), AHA/ACC chest pain (2021), ESC pacing (2021), Endocrine Society primary adrenal insufficiency (2016), and ACC anticoagulant-bleeding guidance (2020). Source-specific status and related-update metadata are recorded in the audit shards. Remaining queue: 161 older source groups (312 reference instances).
+- FNP: reviewed ACOG gestational hypertension/preeclampsia (2020 with 2024 focused update), BSG iron-deficiency anemia (2021 page reviewed 2026), ACR gout (2020), ACC/AHA valvular disease (2020), Endocrine Society primary adrenal insufficiency (2016), AHA/ACC chest pain (2021), USPSTF AAA screening (2019), ACG colorectal screening (2021), ACG upper-GI bleeding (2021 page reviewed 2026), and ATA thyroid-nodule guidance (2015). The 2017 ATA pregnancy guideline was superseded for the linked question by the 2026 ATA pregnancy guideline. Remaining queue: 210 older source groups (319 reference instances).
 - Remaining older references stay flagged for individual currency review; publication age alone is not treated as proof of supersession.
