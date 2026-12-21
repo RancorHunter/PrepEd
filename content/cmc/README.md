@@ -61,3 +61,10 @@ Batch 001 covers questions 1–50 with the following allocation:
 - Monitoring and Diagnostics: 8
 
 Batch 001 questions have evidence-based verification recorded and are eligible for standard CMC learner sessions under the current availability policy.
+
+
+## Reference currency inventory
+
+The current CMC bank has 1,092 reference instances across 1,025 questions. All references now have a recorded publication year and URL. The maintained inventory is in `data/cmc/reference-audit.json`, with question-level source records split into `reference-audit-batches-001-010.json` and `reference-audit-batches-011-021.json`.
+
+There are 314 reference instances dated before 2022. They are individually listed in the audit files and remain queued for source-currentness checks; publication age by itself does not mean a source is obsolete.
