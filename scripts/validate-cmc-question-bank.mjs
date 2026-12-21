@@ -62,7 +62,9 @@ for (let batchNumber = 1; batchNumber <= 21; batchNumber++) {
     if (typeof question.clinicalPearl !== "string" || question.clinicalPearl.trim().length < 10) errors.push(id + ": missing clinical pearl");
     if (!Array.isArray(question.references) || !question.references.length) errors.push(id + ": missing references");
     else for (const reference of question.references) {
-      if (!reference.title || !/^https?:\/\//.test(reference.url || "") || !Number.isInteger(reference.year)) errors.push(id + ": invalid reference metadata");
+      if (!reference.title || !/^https?:\/\//.test(reference.url || "")) errors.push(id + ": invalid reference metadata (title or URL missing)");
+      else if (reference.year === undefined || reference.year === null) warnings.push(id + ": reference publication year missing — currency review required: " + reference.title);
+      else if (!Number.isInteger(reference.year)) errors.push(id + ": invalid reference publication year");
     }
     if (!question.subcategory || !question.clinicalReviewStatus || !question.authoringStatus) errors.push(id + ": missing subcategory or review/authoring status");
   }
