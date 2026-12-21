@@ -573,23 +573,23 @@
     {
       "id": "CMC-0423",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Unstable atrial flutter",
-      "stem": "A patient with atrial flutter has a ventricular rate of 150/min, severe hypotension, altered mental status, and shock. What is the immediate rhythm intervention?",
+      "subcategory": "Rate control for hemodynamically stable atrial flutter",
+      "stem": "A patient with atrial flutter and a ventricular rate of 145/min is alert, normotensive, and without ischemic chest pain or pulmonary edema. What is a reasonable initial management approach?",
       "options": {
-        "A": "Adenosine as definitive therapy despite shock",
-        "B": "Immediate synchronized cardioversion",
-        "C": "Unmonitored oral beta blockade",
-        "D": "Unsynchronized defibrillation for every organized tachycardia"
+        "A": "Use an IV beta-blocker or nondihydropyridine calcium-channel blocker for rate control when not contraindicated, and assess anticoagulation and rhythm-control strategy",
+        "B": "Perform immediate unsynchronized defibrillation",
+        "C": "Give adenosine as definitive therapy for atrial flutter",
+        "D": "Withhold all treatment because the patient is hemodynamically stable"
       },
-      "correctAnswer": "B",
-      "rationale": "Unstable tachyarrhythmia with a pulse requires prompt synchronized cardioversion when synchronization is possible. Sedation may be used if feasible but must not delay treatment.",
-      "distractorRationales": "A: Adenosine may clarify selected rhythms but is not definitive treatment for shock-producing flutter. C: Oral beta blockade is too slow and may worsen hypotension. D: Unsynchronized defibrillation is reserved for VF/pulseless VT or rhythms that cannot be synchronized.",
-      "clinicalPearl": "Instability drives urgent synchronized cardioversion for an organized tachyarrhythmia with a pulse.",
+      "correctAnswer": "A",
+      "rationale": "In a hemodynamically stable patient with atrial flutter and rapid ventricular response, rate control with a beta-blocker or diltiazem/verapamil may be appropriate when ventricular function and other factors permit. Assess thromboembolic risk and consider cardioversion or ablation as indicated.",
+      "distractorRationales": "B: Unsynchronized defibrillation is used for pulseless rhythms, not stable atrial flutter. C: Adenosine may transiently reveal flutter waves but usually does not terminate atrial flutter. D: Stability does not remove the need for rate control and stroke-risk assessment.",
+      "clinicalPearl": "Treat stable atrial flutter with appropriate rate control and anticoagulation assessment; use synchronized cardioversion for instability.",
       "references": [
         {
-          "title": "2025 AHA Adult Tachycardia With a Pulse Algorithm",
-          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
-          "year": 2025
+          "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
+          "url": "https://doi.org/10.1161/CIR.0000000000001193",
+          "year": 2023
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -698,23 +698,23 @@
     {
       "id": "CMC-0428",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "LVAD low-flow alarm",
-      "stem": "A continuous-flow LVAD patient develops a low-flow alarm, dizziness, and hypotension. What is the best initial response?",
+      "subcategory": "Recognition of LVAD pump thrombosis",
+      "stem": "A patient with a continuous-flow LVAD reports fatigue and dark urine. Device interrogation shows a low-flow alarm with increased pump power, and laboratory testing reveals elevated LDH and plasma-free hemoglobin. What complication should be suspected?",
       "options": {
-        "A": "Disconnect the controller immediately",
-        "B": "Give a large fluid bolus without assessing RV function",
-        "C": "Assess perfusion, volume status, rhythm, device parameters, and contact the LVAD team",
-        "D": "Silence the alarm and defer evaluation"
+        "A": "LVAD pump thrombosis with hemolysis",
+        "B": "Isolated dehydration without device complication",
+        "C": "Routine battery depletion",
+        "D": "A benign alarm that requires no evaluation"
       },
-      "correctAnswer": "C",
-      "rationale": "Low-flow alarms may reflect hypovolemia, RV failure, arrhythmia, tamponade, obstruction, or device malfunction. Assess the patient and device systematically with the LVAD team.",
-      "distractorRationales": "A: Controller disconnection can be catastrophic and is not a routine response. B: Blind fluid administration may worsen RV failure or congestion. D: Ignoring a symptomatic low-flow alarm risks deterioration.",
-      "clinicalPearl": "A low-flow alarm is a prompt to assess patient physiology and device function, not a diagnosis.",
+      "correctAnswer": "A",
+      "rationale": "Increased pump power, hemolysis markers, dark urine, and low-flow alarms raise concern for pump thrombosis. This requires urgent evaluation by the LVAD team, assessment of anticoagulation, device interrogation, and imaging as appropriate.",
+      "distractorRationales": "B: Dehydration can cause low flow but does not explain increased power and biochemical hemolysis. C: Battery depletion does not cause elevated LDH or plasma-free hemoglobin. D: Low-flow alarms accompanied by hemolysis are potentially life-threatening and require urgent evaluation.",
+      "clinicalPearl": "Low-flow alarm plus increased power and hemolysis suggests pump thrombosis; contact the LVAD center urgently.",
       "references": [
         {
-          "title": "AHA Scientific Statement: Device Management and Complications in Patients With Durable Mechanical Circulatory Support",
-          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001057",
-          "year": 2021
+          "title": "ISHLT Guidelines for Mechanical Circulatory Support",
+          "url": "https://www.jhltonline.org/article/S1053-2498(23)01842-9/fulltext",
+          "year": 2023
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -1153,21 +1153,21 @@
     {
       "id": "CMC-0446",
       "domain": "IV. Monitoring and Diagnostics",
-      "subcategory": "ETCO2 rise during CPR",
-      "stem": "During CPR, ETCO2 suddenly rises and remains elevated without a ventilation change. What should the team assess?",
+      "subcategory": "Using end-tidal CO₂ to assess CPR quality",
+      "stem": "During CPR with an advanced airway, end-tidal CO₂ remains between 6 and 8 mm Hg despite repeated rhythm checks. What should the team do first?",
       "options": {
-        "A": "Worsening pulmonary perfusion in every case",
-        "B": "Confirmed esophageal intubation",
-        "C": "Need to stop compressions without assessment",
-        "D": "Possible return of spontaneous circulation"
+        "A": "Reassess and improve chest-compression quality, minimize interruptions, and verify ventilation and airway equipment",
+        "B": "Increase ventilation rate substantially to raise end-tidal CO₂",
+        "C": "Stop CPR because a low ETCO₂ value alone proves futility",
+        "D": "Give sodium bicarbonate solely to increase ETCO₂"
       },
-      "correctAnswer": "D",
-      "rationale": "A sudden sustained ETCO2 rise during CPR may indicate improved pulmonary blood flow from ROSC. Confirm with rhythm and pulse assessment at an appropriate pause; ETCO2 alone is not definitive.",
-      "distractorRationales": "A: A sustained rise generally suggests improved, not worsening, pulmonary blood flow. B: Esophageal intubation usually produces persistently low ETCO2. C: Do not stop compressions solely on ETCO2; confirm ROSC appropriately.",
-      "clinicalPearl": "A sudden ETCO2 rise can be an early ROSC clue; confirm clinically without unnecessary compression interruption.",
+      "correctAnswer": "A",
+      "rationale": "Persistently low ETCO₂ during CPR may indicate inadequate pulmonary blood flow and poor compression-generated cardiac output. Reassess compression depth and rate, recoil, interruptions, ventilation, and airway equipment; interpret ETCO₂ trends in context.",
+      "distractorRationales": "B: Excessive ventilation can reduce venous return and worsen cardiac output. C: ETCO₂ is useful for CPR quality and prognostication but should not be used alone to declare futility. D: Sodium bicarbonate does not correct poor perfusion and is not given solely to raise ETCO₂.",
+      "clinicalPearl": "Use ETCO₂ trends as a CPR quality signal; persistently low values should prompt reassessment of compressions and ventilation.",
       "references": [
         {
-          "title": "2025 AHA Guidelines for CPR and ECC",
+          "title": "2025 AHA Guidelines for CPR and Emergency Cardiovascular Care",
           "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines",
           "year": 2025
         }
