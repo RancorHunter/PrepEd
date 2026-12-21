@@ -16,6 +16,8 @@ const normalize = value => String(value || "").toLowerCase().replace(/[^a-z0-9]+
 const tokens = value => new Set(normalize(value).split(/\s+/).filter(word => word.length > 2 && !stop.has(word)));
 const subtopic = value => normalize(value);
 const tokenSets = questions.map(question => tokens(question.stem));
+const answerText = question => question.options?.[question.correctAnswer] || "";
+const answerSets = questions.map(question => tokens(answerText(question)));
 const exact = new Map();
 const candidates = [];
 for (let i = 0; i < questions.length; i++) {
@@ -30,9 +32,16 @@ for (let i = 0; i < questions.length; i++) {
     let intersection = 0;
     for (const token of A) if (B.has(token)) intersection++;
     const similarity = intersection / Math.max(1, A.size + B.size - intersection);
+    const answerA = answerText(a);
+    const answerB = answerText(b);
+    const answerTokensA = answerSets[i], answerTokensB = answerSets[j];
+    let answerIntersection = 0;
+    for (const token of answerTokensA) if (answerTokensB.has(token)) answerIntersection++;
+    const answerSimilarity = answerIntersection / Math.max(1, answerTokensA.size + answerTokensB.size - answerIntersection);
+    const sameCorrectAnswer = normalize(answerA) === normalize(answerB);
     const sameSubcategory = subtopic(a.subcategory) === subtopic(b.subcategory);
-    if (similarity >= 0.42 || (sameSubcategory && similarity >= 0.3)) {
-      candidates.push({ questionA: a, questionB: b, similarity: Number(similarity.toFixed(4)), exactStem: normalizedA === normalize(b.stem), sameSubcategory });
+    if (similarity >= 0.42 || (sameSubcategory && similarity >= 0.3) || (sameCorrectAnswer && similarity >= 0.25) || (answerSimilarity >= 0.75 && similarity >= 0.2)) {
+      candidates.push({ questionA: a, questionB: b, similarity: Number(similarity.toFixed(4)), answerSimilarity: Number(answerSimilarity.toFixed(4)), sameCorrectAnswer, correctAnswerA: answerA, correctAnswerB: answerB, exactStem: normalizedA === normalize(b.stem), sameSubcategory });
     }
   }
 }
@@ -41,16 +50,20 @@ for (const item of candidates) {
   const key = [item.questionA.id, item.questionB.id].sort().join("|");
   if (!deduped.has(key) || item.similarity > deduped.get(key).similarity) deduped.set(key, item);
 }
-const sorted = [...deduped.values()].sort((a, b) => Number(b.exactStem) - Number(a.exactStem) || b.similarity - a.similarity);
+const sorted = [...deduped.values()].sort((a, b) => Number(b.exactStem) - Number(a.exactStem) || Number(b.sameCorrectAnswer) - Number(a.sameCorrectAnswer) || b.similarity - a.similarity);
 const report = {
   generatedAt: new Date().toISOString(),
   scope: { questions: questions.length, firstId: questions[0]?.id, lastId: questions.at(-1)?.id, batches: 21 },
-  method: { metric: "Jaccard similarity over normalized clinical-stem tokens", tokenSimilarityThreshold: 0.42, sameSubcategoryThreshold: 0.3, stopwordCount: stop.size },
+  method: { metric: "Jaccard similarity over normalized clinical-stem and correct-answer tokens", tokenSimilarityThreshold: 0.42, sameSubcategoryThreshold: 0.3, sameCorrectAnswerStemThreshold: 0.25, answerSimilarityThreshold: 0.75, combinedAnswerStemThreshold: 0.2, stopwordCount: stop.size },
   exactStemPairs: sorted.filter(item => item.exactStem).map(item => ({ ids: [item.questionA.id, item.questionB.id], similarity: item.similarity })),
   candidatePairCount: sorted.length,
   candidates: sorted.map(item => ({
     ids: [item.questionA.id, item.questionB.id],
     similarity: item.similarity,
+    answerSimilarity: item.answerSimilarity || 0,
+    sameCorrectAnswer: Boolean(item.sameCorrectAnswer),
+    correctAnswerA: item.correctAnswerA || answerText(item.questionA),
+    correctAnswerB: item.correctAnswerB || answerText(item.questionB),
     exactStem: item.exactStem,
     sameDomain: item.questionA.domain === item.questionB.domain,
     sameSubcategory: item.sameSubcategory,
