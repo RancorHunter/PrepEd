@@ -1408,7 +1408,7 @@ test("FNP reference audit reconciles to every reference in the current 1,084-que
   const questions = metadata.categories.flatMap(category => read(category.file));
   const references = questions.flatMap(question => question.references || []);
   const audit = read("data/fnp/reference-audit-current.json");
-  const normalizedUrls = new Set(references.map(reference => String(reference.url || "").trim().replace(/\\/+$/, "").toLowerCase()).filter(Boolean));
+  const normalizedUrls = new Set(references.map(reference => String(reference.url || "").trim().replace(/\/+$/, "").toLowerCase()).filter(Boolean));
   assert.equal(audit.questionCount, questions.length);
   assert.equal(audit.referenceInstances, references.length);
   assert.equal(audit.uniqueNormalizedUrls, normalizedUrls.size);
