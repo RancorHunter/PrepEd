@@ -18,22 +18,22 @@
     {
       "id": "CMC-0851",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Triple-positive antiphospholipid syndrome",
-      "stem": "A patient with triple-positive antiphospholipid syndrome and prior unprovoked venous thrombosis needs long-term anticoagulation. Preferred strategy?",
+      "subcategory": "Catastrophic antiphospholipid syndrome treatment",
+      "stem": "A patient with known antiphospholipid syndrome develops rapidly progressive thromboses involving the kidneys, lungs, and skin over several days, with thrombocytopenia and multiorgan dysfunction. Which treatment strategy is most appropriate alongside treatment of the precipitating trigger?",
       "options": {
-        "A": "Vitamin K antagonist therapy",
-        "B": "Aspirin alone",
-        "C": "Stop anticoagulation after six months",
-        "D": "Low-dose rivaroxaban"
+        "A": "Therapeutic anticoagulation, high-dose glucocorticoids, and plasma exchange or IVIG in a multidisciplinary setting",
+        "B": "Aspirin monotherapy",
+        "C": "Stop all anticoagulation because thrombocytopenia is present",
+        "D": "Low-dose direct oral anticoagulant monotherapy"
       },
       "correctAnswer": "A",
-      "rationale": "For thrombotic, triple-positive APS, a vitamin K antagonist is generally preferred because DOACs may provide inferior protection.",
-      "distractorRationales": "B: Aspirin alone is incorrect because Aspirin alone is inadequate secondary prevention. C: Stop anticoagulation after six months is incorrect because  stopping anticoagulation exposes the patient to recurrence. D: Low-dose rivaroxaban is incorrect because  low-dose rivaroxaban is not an appropriate substitute..",
-      "clinicalPearl": "Confirm the APS risk profile and use specialist-guided long-term anticoagulation.",
+      "rationale": "Catastrophic APS is a life-threatening multiorgan thrombotic emergency. Treatment generally combines therapeutic anticoagulation, high-dose glucocorticoids, and plasma exchange and/or IVIG, while addressing infection or another precipitating factor.",
+      "distractorRationales": "B: Aspirin alone is inadequate for rapidly progressive multiorgan thrombosis. C: Thrombocytopenia does not automatically justify stopping anticoagulation in catastrophic APS; bleeding and thrombosis risks require specialist management. D: Low-dose DOAC monotherapy is inadequate for catastrophic APS.",
+      "clinicalPearl": "Suspect catastrophic APS when thrombosis develops rapidly in multiple organs; involve hematology, rheumatology, critical care, and the relevant organ teams.",
       "references": [
         {
-          "title": "Triple-positive antiphospholipid syndrome — clinical guidance",
-          "url": "https://doi.org/10.1182/bloodadvances.2018024802",
+          "title": "EULAR Recommendations for the Management of Antiphospholipid Syndrome in Adults",
+          "url": "https://ard.bmj.com/content/78/10/1296",
           "year": 2019
         }
       ],
@@ -68,23 +68,28 @@
     {
       "id": "CMC-0853",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Minor noncardioembolic stroke",
-      "stem": "A patient presents early with minor noncardioembolic ischemic stroke and no indication for anticoagulation. Which strategy is appropriate in selected patients?",
+      "subcategory": "Anticoagulation after atrial-fibrillation-related ischemic stroke",
+      "stem": "A patient with atrial fibrillation has an acute ischemic stroke. Brain imaging shows no hemorrhage, and the infarct is moderate in size. Which principle should guide initiation of oral anticoagulation?",
       "options": {
-        "A": "Short course aspirin plus clopidogrel, then single antiplatelet therapy",
-        "B": "Indefinite dual antiplatelet therapy for everyone",
-        "C": "Warfarin for all patients",
-        "D": "No antithrombotic therapy"
+        "A": "Individualize timing according to infarct size, hemorrhagic transformation risk, and repeat imaging; avoid routine immediate full-dose heparin bridging",
+        "B": "Start full-dose IV heparin immediately in every patient",
+        "C": "Use indefinite dual antiplatelet therapy instead of anticoagulation for all patients with atrial fibrillation",
+        "D": "Never resume anticoagulation after an ischemic stroke"
       },
       "correctAnswer": "A",
-      "rationale": "Short-term DAPT in selected early minor stroke or high-risk TIA reduces early recurrence; prolonged DAPT increases bleeding.",
-      "distractorRationales": "B: Indefinite dual antiplatelet therapy for everyone is incorrect because Indefinite DAPT increases bleeding. C: Warfarin for all patients is incorrect because  anticoagulation is not routine for noncardioembolic stroke. D: No antithrombotic therapy is incorrect because  withholding all antithrombotic therapy leaves preventable risk..",
-      "clinicalPearl": "Use DAPT selectively for a limited period, then transition to single-agent therapy.",
+      "rationale": "For atrial-fibrillation-related ischemic stroke, anticoagulation timing is individualized to stroke severity, imaging, and bleeding risk. Routine immediate therapeutic heparin bridging is not recommended for every patient.",
+      "distractorRationales": "B: Immediate full-dose heparin can increase hemorrhagic transformation risk and is not routine. C: DAPT is not an equivalent long-term substitute for anticoagulation in atrial fibrillation. D: Many patients benefit from restarting oral anticoagulation after an individualized assessment.",
+      "clinicalPearl": "Use infarct size and follow-up neuroimaging to guide timing; assess renal function, drug interactions, and hemorrhagic risk.",
       "references": [
         {
-          "title": "Minor noncardioembolic stroke — clinical guidance",
-          "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000375",
-          "year": 2021
+          "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
+          "url": "https://doi.org/10.1161/CIR.0000000000001193",
+          "year": 2023
+        },
+        {
+          "title": "2026 AHA/ASA Guideline for the Early Management of Patients With Acute Ischemic Stroke",
+          "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513",
+          "year": 2026
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -223,18 +228,18 @@
     {
       "id": "CMC-0859",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Septic shock source control",
-      "stem": "A patient with septic shock has an obstructed infected ureter. Antibiotics and vasopressors have begun. What essential intervention is also required?",
+      "subcategory": "Timing of source control in septic shock",
+      "stem": "A patient with septic shock has a drainable intra-abdominal abscess identified on CT. Antimicrobials and vasopressors have been started. Which source-control principle is most appropriate?",
       "options": {
-        "A": "Urgent urinary decompression",
-        "B": "Wait for blood cultures to clear",
-        "C": "Increase vasopressors as the sole therapy",
-        "D": "Give anticoagulation instead"
+        "A": "Arrange drainage as soon as medically and logistically practical, generally aiming for early source control rather than waiting for cultures to clear",
+        "B": "Wait until the patient is completely off vasopressors before arranging drainage",
+        "C": "Continue antibiotics alone for several days despite a drainable focus",
+        "D": "Delay drainage until all blood cultures are negative"
       },
       "correctAnswer": "A",
-      "rationale": "An infected obstructed urinary system requires urgent decompression in addition to antimicrobials and resuscitation.",
-      "distractorRationales": "B: Waiting for blood cultures to clear delays source control and allows the infected obstruction to persist. C: Vasopressors support perfusion but do not relieve the obstruction. D: Anticoagulation does not drain or decompress the infected urinary system.",
-      "clinicalPearl": "Identify and control anatomic sources that require drainage or surgery.",
+      "rationale": "Sepsis with a drainable anatomic focus requires prompt source control. Resuscitation and procedural planning occur in parallel; waiting for cultures to clear or for complete hemodynamic normalization can prolong the source of infection.",
+      "distractorRationales": "B: Waiting until all vasopressors are stopped can create an unsafe delay when source control is needed to reverse shock. C: Antibiotics alone may not control a drainable abscess. D: Negative blood cultures are not a prerequisite for source control.",
+      "clinicalPearl": "Resuscitation, antimicrobials, and source-control planning should proceed concurrently; select the safest feasible procedure without avoidable delay.",
       "references": [
         {
           "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
@@ -248,18 +253,18 @@
     {
       "id": "CMC-0860",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Severe asthma adjunctive therapy",
-      "stem": "Life-threatening asthma persists after inhaled beta-agonist, ipratropium, and systemic corticosteroids. Which adjunct may be considered?",
+      "subcategory": "Intubation in life-threatening asthma",
+      "stem": "A patient with severe asthma becomes exhausted, confused, and unable to speak; air movement is minimal and PaCO₂ is rising despite intensive bronchodilator and corticosteroid therapy. What is the priority escalation?",
       "options": {
-        "A": "IV magnesium sulfate",
-        "B": "IV beta-blocker",
-        "C": "Routine antibiotics for every patient",
-        "D": "High-dose opioid"
+        "A": "Prepare for controlled endotracheal intubation by an experienced clinician and lung-protective ventilatory management",
+        "B": "Continue repeated nebulizers indefinitely without reassessing ventilation",
+        "C": "Give a sedative and discharge when wheezing decreases",
+        "D": "Use a beta-blocker to reduce tachycardia"
       },
       "correctAnswer": "A",
-      "rationale": "IV magnesium may be considered in severe exacerbations with inadequate response to initial bronchodilators.",
-      "distractorRationales": "B: IV beta-blocker is incorrect because Beta-blockers can worsen bronchospasm. C: Routine antibiotics for every patient is incorrect because  antibiotics are not routine without bacterial infection. D: High-dose opioid is incorrect because  opioids can depress ventilation..",
-      "clinicalPearl": "Magnesium is an adjunct for selected severe exacerbations, not routine treatment for all asthma flares.",
+      "rationale": "Exhaustion, altered mental status, minimal air movement, and rising carbon dioxide indicate impending respiratory failure. Controlled intubation and careful ventilator settings are required when noninvasive treatment is failing.",
+      "distractorRationales": "B: Continuing the same treatment without escalation risks respiratory arrest. C: Sedation and discharge are unsafe in a patient with impending ventilatory failure. D: Beta-blockade can worsen bronchospasm and does not treat respiratory failure.",
+      "clinicalPearl": "A quiet chest with fatigue and rising PaCO₂ can signal impending arrest rather than improvement.",
       "references": [
         {
           "title": "Global Initiative for Asthma: Global Strategy for Asthma Management and Prevention 2026",
@@ -933,23 +938,23 @@
     {
       "id": "CMC-0887",
       "domain": "II. Non-Cardiovascular Conditions",
-      "subcategory": "Adrenal crisis after steroid withdrawal",
-      "stem": "Patient abruptly stopped long-term prednisone and presents with hypotension, vomiting, hyponatremia, and hypoglycemia. Immediate treatment?",
+      "subcategory": "Perioperative glucocorticoid coverage after chronic steroid use",
+      "stem": "A patient taking long-term prednisone is scheduled for major surgery and may have hypothalamic-pituitary-adrenal suppression. Which perioperative plan is most appropriate?",
       "options": {
-        "A": "IV hydrocortisone and isotonic fluid resuscitation",
-        "B": "Wait for cortisol result",
-        "C": "Fluid restriction",
-        "D": "Thiazide diuretic"
+        "A": "Continue baseline glucocorticoid and provide stress-dose coverage appropriate to surgical stress and clinical status",
+        "B": "Abruptly stop prednisone the day before surgery",
+        "C": "Avoid all glucocorticoids unless hypotension develops",
+        "D": "Give fludrocortisone alone as a substitute for glucocorticoid coverage"
       },
       "correctAnswer": "A",
-      "rationale": "Adrenal crisis is treated immediately with parenteral hydrocortisone and isotonic fluids; testing must not delay therapy.",
-      "distractorRationales": "B: Waiting for results risks shock progression.\nC: Fluid restriction worsens volume depletion.\nD: Thiazides worsen electrolyte and volume abnormalities.",
-      "clinicalPearl": "Treat suspected adrenal crisis immediately; do not delay for confirmatory testing.",
+      "rationale": "Patients with possible glucocorticoid-induced adrenal suppression should not abruptly stop chronic therapy. Provide perioperative glucocorticoid coverage tailored to surgical stress, current dose, and clinical status.",
+      "distractorRationales": "B: Abrupt withdrawal can precipitate adrenal insufficiency. C: Waiting for refractory hypotension risks preventable perioperative adrenal crisis. D: Fludrocortisone alone does not replace the glucocorticoid stress response.",
+      "clinicalPearl": "Assess dose, duration, route, and recency of glucocorticoid exposure when planning perioperative coverage.",
       "references": [
         {
-          "title": "Endocrine Society Primary Adrenal Insufficiency Guideline",
-          "url": "https://doi.org/10.1210/jc.2015-1710",
-          "year": 2016
+          "title": "European Society of Endocrinology and Endocrine Society Joint Clinical Guideline: Diagnosis and Therapy of Glucocorticoid-Induced Adrenal Insufficiency",
+          "url": "https://doi.org/10.1210/clinem/dgae250",
+          "year": 2024
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
