@@ -41,7 +41,7 @@ The current 1,025-question bank is marked `evidence_based_verified`. This means 
 - `evidence_based_verified`: answer, rationale, distractors, and references have passed evidence-based review.
 - `release_approved`: the item has passed the defined release checks and is eligible for standard learner sessions.
 
-Only `release_approved` questions may be used in standard learner sessions. Automated structural checks alone do not set this status.
+Standard learner sessions include questions marked `evidence_based_verified` or `release_approved`. Questions that remain drafts or are pending revision are excluded from standard sessions. The app's availability configuration determines which reviewed status values are eligible for each certification.
 
 ## Quality gates per batch
 1. Validate count, IDs, option count, answer key, rationale, distractor rationales, clinical pearl, references, and blueprint labels.
@@ -60,4 +60,4 @@ Batch 001 covers questions 1–50 with the following allocation:
 - Therapeutic Interventions: 22
 - Monitoring and Diagnostics: 8
 
-Batch 001 questions have evidence-based verification recorded. They remain excluded from standard learner sessions until release_approved is explicitly recorded.
+Batch 001 questions have evidence-based verification recorded and are eligible for standard CMC learner sessions under the current availability policy.
