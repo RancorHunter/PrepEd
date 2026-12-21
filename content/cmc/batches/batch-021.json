@@ -1,13 +1,13 @@
 {
   "certification": "CMC",
   "batch": 21,
-  "questionRange": "CMC-1001–CMC-1025",
-  "supplemental": true,
-  "note": "Supplemental extension addressing identified blueprint gaps and underrepresented topics. All 25 questions have undergone evidence-based clinical review; this status does not imply independent clinician sign-off.",
+  "questionRange": "CMC-1001–CMC-1026",
+  "supplemental": false,
+  "note": "All 26 questions in this batch are integrated into the core bank under the AACN CMC Test Plan effective 11/19/2026. Question IDs remain sequential.",
   "blueprintAllocation": {
     "IV. Monitoring and Diagnostics": 5,
     "I. Cardiovascular Conditions": 1,
-    "III. Therapeutic Interventions": 13,
+    "III. Therapeutic Interventions": 14,
     "II. Non-Cardiovascular Conditions": 6
   },
   "questions": [
@@ -636,6 +636,33 @@
           "title": "KDIGO 2024 Clinical Practice Guideline for CKD",
           "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline-Executive-Summary.pdf",
           "year": 2024
+        }
+      ],
+      "clinicalReviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "id": "CMC-1026",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Pleural chest tubes and drains — troubleshooting a persistent air leak",
+      "stem": "A patient with a chest tube for spontaneous pneumothorax is hemodynamically stable. The water-seal chamber shows continuous bubbling, and the lung remains partially expanded. What is the most appropriate initial action?",
+      "options": {
+        "A": "Assess the patient and inspect the drainage system, tubing connections, and insertion site for an external air leak; promptly notify the treating team",
+        "B": "Clamp the chest tube close to the chest wall to stop the bubbling",
+        "C": "Disconnect the drainage system and leave the tube open to room air",
+        "D": "Remove the chest tube because bubbling confirms that the pneumothorax has resolved"
+      },
+      "correctAnswer": "A",
+      "rationale": "Continuous bubbling in the water-seal chamber may indicate an ongoing air leak from the patient or the drainage system. First assess the patient and inspect the tubing, connections, drainage unit, and insertion site for a loose connection or other external source. Maintain the prescribed drainage setup and promptly notify the treating team if bubbling persists or the patient deteriorates. Do not routinely clamp a chest tube because this can trap air and precipitate tension pneumothorax.",
+      "distractorRationales": "B: Routine clamping can trap pleural air and cause tension pneumothorax; clamping is reserved for specific supervised indications. C: Disconnecting the system breaks the closed drainage circuit and can introduce air or contamination. D: Continuous bubbling indicates an air leak, not resolution of the pneumothorax; removal requires clinical and radiographic assessment and cessation of the leak.",
+      "clinicalPearl": "With continuous bubbling in a pleural water-seal chamber, assess the patient and check the closed drainage system for an air leak; do not routinely clamp the tube.",
+      "references": [
+        {
+          "title": "British Thoracic Society Clinical Statement on Pleural Procedures",
+          "organization": "British Thoracic Society",
+          "url": "https://doi.org/10.1136/thorax-2022-219371",
+          "year": 2023,
+          "accessedOn": "2026-12-21"
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
