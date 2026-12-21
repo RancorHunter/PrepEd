@@ -33,6 +33,7 @@ jobs:
       - name: Run question-bank, reference, review-inventory, and unit checks
         run: npm run check
       - name: Upload FNP objective-overlap audit
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: fnp-objective-overlap-screen-${{ github.run_id }}
@@ -40,8 +41,10 @@ jobs:
           if-no-files-found: error
           retention-days: 90
       - name: Generate CMC objective-overlap audit artifact
+        if: always()
         run: npm run audit:cmc-overlap
       - name: Upload CMC objective-overlap audit
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: cmc-objective-overlap-screen-${{ github.run_id }}
@@ -49,6 +52,7 @@ jobs:
           if-no-files-found: error
           retention-days: 90
       - name: Upload clinical-review inventory
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: clinical-review-inventory-${{ github.run_id }}
