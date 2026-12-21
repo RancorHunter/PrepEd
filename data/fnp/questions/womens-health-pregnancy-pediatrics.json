@@ -10130,44 +10130,44 @@
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-WHP-0138",
-    "stem": "A 53-year-old woman with a history of estrogen-receptor-positive breast cancer reports frequent menopausal hot flashes that interfere with sleep. Her oncologist recommends avoiding systemic menopausal hormone therapy. She asks about nonhormonal treatment options. Which medication is an appropriate option?",
+    "stem": "A 53-year-old woman with a history of estrogen-receptor-positive breast cancer reports frequent menopausal hot flashes and is avoiding systemic menopausal hormone therapy. After shared decision-making, she starts fezolinetant. Which safety-monitoring plan is required by the current FDA-approved prescribing information?",
     "options": [
       {
         "id": "A",
-        "text": "Fezolinetant"
+        "text": "Obtain baseline hepatic laboratory tests, repeat them monthly for the first 3 months, and again at months 6 and 9"
       },
       {
         "id": "B",
-        "text": "Oral estradiol"
+        "text": "No liver testing is needed if the patient has no history of liver disease"
       },
       {
         "id": "C",
-        "text": "Combined estrogen-progestin therapy"
+        "text": "Check hepatic laboratory tests only if symptoms of liver injury develop"
       },
       {
         "id": "D",
-        "text": "Testosterone replacement therapy"
+        "text": "Obtain baseline hepatic laboratory tests and repeat them annually"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Fezolinetant is a nonhormonal neurokinin-3 (NK3) receptor antagonist approved for moderate-to-severe menopausal vasomotor symptoms. It may be considered when systemic menopausal hormone therapy is inappropriate or not desired. The current FDA-approved labeling includes a boxed warning for hepatotoxicity: obtain baseline hepatic laboratory tests (ALT, AST, alkaline phosphatase, and total/direct bilirubin), do not initiate treatment when ALT or AST is at least 2 times the upper limit of normal or total bilirubin is at least 2 times the upper limit of normal, and repeat hepatic testing monthly for the first 3 months and at months 6 and 9. Review contraindications, including cirrhosis, severe renal impairment or end-stage renal disease, and concomitant CYP1A2 inhibitor use.",
+      "correctAnswer": "Fezolinetant carries an FDA boxed warning for hepatotoxicity. Before initiation, obtain hepatic laboratory tests including ALT, AST, alkaline phosphatase, and total/direct bilirubin. Do not initiate treatment if ALT or AST is at least 2 times the upper limit of normal or total bilirubin is at least 2 times the upper limit of normal. Repeat hepatic laboratory tests monthly for the first 3 months and at months 6 and 9. Counsel the patient to stop the medication and seek prompt assessment if symptoms suggest liver injury.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Systemic estradiol is a hormonal treatment and conflicts with the stated oncology recommendation to avoid systemic menopausal hormone therapy in this patient with estrogen-receptor-positive breast cancer."
+          "whyIncorrect": "Absence of known liver disease does not remove the boxed-warning monitoring requirement; baseline testing is required before starting fezolinetant."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Combined systemic estrogen-progestin therapy is also systemic menopausal hormone therapy and is inconsistent with the clinical constraint in this scenario."
+          "whyIncorrect": "Waiting for symptoms is inadequate because liver injury may be detected through scheduled laboratory monitoring; baseline and scheduled follow-up tests are required."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Testosterone replacement is not an established or FDA-approved treatment for menopausal vasomotor symptoms and is not an appropriate substitute for evidence-based nonhormonal therapy."
+          "whyIncorrect": "Annual testing is less frequent than the FDA-approved schedule, which requires monthly tests for the first 3 months and additional tests at months 6 and 9."
         }
       ]
     },
-    "clinicalPearl": "Fezolinetant is a nonhormonal option for moderate-to-severe menopausal hot flashes, but it carries a boxed hepatotoxicity warning and requires baseline and scheduled follow-up liver testing.",
+    "clinicalPearl": "Fezolinetant requires baseline hepatic testing and scheduled follow-up testing monthly for 3 months, then at months 6 and 9 because of its boxed hepatotoxicity warning.",
     "references": [
       {
         "title": "VEOZAH (fezolinetant) Prescribing Information",
@@ -10186,7 +10186,7 @@
     ],
     "taxonomy": {
       "subjectId": "womens-health-pregnancy-pediatrics",
-      "subtopic": "fezolinetant for menopausal vasomotor symptoms when systemic hormone therapy is avoided",
+      "subtopic": "hepatic safety monitoring for fezolinetant used for menopausal vasomotor symptoms",
       "bodySystems": [
         "reproductive"
       ],
