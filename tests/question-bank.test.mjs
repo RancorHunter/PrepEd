@@ -1402,6 +1402,7 @@ test("reconciled WHP menopause questions preserve distinct objectives and curren
 
   const fezolinetant = items.find(item => item.questionId === "FNP-WHP-0138");
   assert.ok(fezolinetant);
+  assert.match(fezolinetant.stem, /safety-monitoring plan/i);
   assert.equal(fezolinetant.correctOptionId, "A");
   assert.match(fezolinetant.rationale.correctAnswer, /boxed warning for hepatotoxicity/i);
   assert.match(fezolinetant.rationale.correctAnswer, /monthly for the first 3 months/i);
