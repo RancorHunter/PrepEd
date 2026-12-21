@@ -727,23 +727,23 @@
     {
       "id": "CMC-0129",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Anticoagulant reversal",
-      "stem": "A patient taking warfarin presents with life-threatening bleeding and a markedly elevated INR. Which strategy provides rapid reversal and sustained correction?",
+      "subcategory": "Supratherapeutic warfarin INR without bleeding",
+      "stem": "A patient taking warfarin for atrial fibrillation has an INR of 6.8 on routine testing but no bleeding, no planned procedure, and no major additional bleeding risk. Which management is generally appropriate?",
       "options": {
-        "A": "Oral vitamin K alone",
-        "B": "Four-factor prothrombin complex concentrate plus intravenous vitamin K",
-        "C": "Protamine sulfate alone",
-        "D": "Idarucizumab"
+        "A": "Temporarily hold warfarin, assess for interacting drugs or illness, and arrange timely repeat INR; routine vitamin K is not required for every INR between 4.5 and 10 without bleeding",
+        "B": "Give four-factor PCC and IV vitamin K immediately",
+        "C": "Continue the same warfarin dose without reassessment",
+        "D": "Administer protamine sulfate"
       },
-      "correctAnswer": "B",
-      "rationale": "Life-threatening warfarin-associated bleeding is generally reversed with four-factor PCC plus IV vitamin K. PCC dosing is INR- and weight-based according to product labeling and local protocol; vitamin K supports sustained endogenous factor production.",
-      "distractorRationales": "A: Oral vitamin K alone does not provide sufficiently rapid correction in life-threatening bleeding. C: Protamine reverses heparin rather than warfarin. D: Idarucizumab reverses dabigatran.",
-      "clinicalPearl": "Use four-factor PCC plus IV vitamin K for life-threatening warfarin bleeding, with protocol-based dosing.",
+      "correctAnswer": "A",
+      "rationale": "For an INR between 4.5 and 10 without clinically relevant bleeding, holding warfarin and monitoring the INR is generally appropriate. Vitamin K may be considered when bleeding risk is unusually high or other clinical factors warrant it; PCC is reserved for urgent reversal of major bleeding or procedures.",
+      "distractorRationales": "B: PCC and IV vitamin K are used for urgent reversal, especially major bleeding, not routine asymptomatic INR elevation. C: Continuing the same dose risks further INR elevation. D: Protamine reverses heparin, not warfarin.",
+      "clinicalPearl": "Separate asymptomatic supratherapeutic INR management from life-threatening warfarin bleeding; the latter requires rapid factor replacement and vitamin K.",
       "references": [
         {
-          "title": "2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants",
-          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2020.04.053",
-          "year": 2020
+          "title": "American Society of Hematology 2018 Guidelines for Management of Venous Thromboembolism: Optimal Management of Anticoagulation Therapy",
+          "url": "https://doi.org/10.1182/bloodadvances.2018024893",
+          "year": 2018
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -752,23 +752,23 @@
     {
       "id": "CMC-0130",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Anticoagulant reversal",
-      "stem": "A patient receiving an unfractionated heparin infusion develops major bleeding. Which medication reverses the anticoagulant effect of unfractionated heparin?",
+      "subcategory": "Management of heparin-induced thrombocytopenia",
+      "stem": "A hospitalized patient receiving unfractionated heparin develops a 55% platelet-count decline on day 6 and a new proximal DVT. The 4Ts score is high. What is the immediate management?",
       "options": {
-        "A": "Vitamin K",
-        "B": "Protamine sulfate",
-        "C": "Idarucizumab",
-        "D": "Desmopressin"
+        "A": "Stop all heparin, including flushes, and begin a therapeutic non-heparin anticoagulant while confirmatory testing proceeds",
+        "B": "Continue heparin and add aspirin",
+        "C": "Stop heparin but withhold all anticoagulation until the platelet count normalizes",
+        "D": "Start warfarin alone immediately while continuing heparin"
       },
-      "correctAnswer": "B",
-      "rationale": "Protamine neutralizes UFH; calculate the dose from the amount and timing of recent heparin exposure. Administer cautiously and monitor for hypotension, hypersensitivity, and other adverse effects. Protamine only partially reverses LMWH.",
-      "distractorRationales": "A: Vitamin K reverses warfarin. C: Idarucizumab reverses dabigatran. D: Desmopressin is used in selected bleeding disorders and does not specifically reverse UFH.",
-      "clinicalPearl": "Protamine dosing depends on recent UFH exposure and elapsed time.",
+      "correctAnswer": "A",
+      "rationale": "A high-probability presentation of HIT with thrombosis requires immediate discontinuation of all heparin exposure and initiation of a non-heparin anticoagulant such as argatroban, bivalirudin, or fondaparinux, while testing is completed.",
+      "distractorRationales": "B: Continuing heparin in suspected HIT can worsen thrombosis. C: Acute HIT is highly prothrombotic; withholding all anticoagulation is unsafe when there is no contraindication. D: Warfarin should not be initiated alone during acute HIT because of risk of venous limb gangrene and skin necrosis.",
+      "clinicalPearl": "Use the 4Ts score to estimate HIT probability; with high probability, stop all heparin and start a non-heparin anticoagulant without waiting for confirmatory results.",
       "references": [
         {
-          "title": "Protamine Sulfate Injection — FDA Prescribing Information",
-          "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=protamine%20sulfate",
-          "year": 2026
+          "title": "American Society of Hematology 2018 Guidelines for Management of Venous Thromboembolism: Heparin-Induced Thrombocytopenia",
+          "url": "https://doi.org/10.1182/bloodadvances.2018024489",
+          "year": 2018
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -852,22 +852,22 @@
     {
       "id": "CMC-0134",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Post-cardiac arrest care",
-      "stem": "A patient remains comatose after return of spontaneous circulation following cardiac arrest. Which temperature-management principle is appropriate?",
+      "subcategory": "Oxygenation and ventilation targets after return of spontaneous circulation",
+      "stem": "After return of spontaneous circulation, a comatose patient is receiving 100% oxygen. Pulse oximetry is 100% and arterial PaO₂ is 250 mm Hg. Which adjustment is appropriate once reliable oxygenation monitoring is available?",
       "options": {
-        "A": "Allow uncontrolled fever",
-        "B": "Apply ice directly without temperature monitoring",
-        "C": "Use protocolized temperature control and prevent fever",
-        "D": "Use the same fixed temperature target for every patient regardless of circumstances"
+        "A": "Titrate FiO₂ to avoid both hypoxemia and hyperoxia, generally targeting SpO₂ about 90–98%, and maintain normocapnia",
+        "B": "Maintain 100% oxygen indefinitely regardless of measured PaO₂",
+        "C": "Target severe hypercapnia to reduce cerebral metabolism",
+        "D": "Reduce oxygen until SpO₂ is below 85%"
       },
-      "correctAnswer": "C",
-      "rationale": "Post-arrest care includes controlled temperature management and fever prevention in patients who do not follow commands. Specific targets and duration should follow current resuscitation guidance and institutional protocols.",
-      "distractorRationales": "A: Fever may contribute to secondary neurologic injury. B: Direct ice application without monitoring is uncontrolled and potentially harmful. D: Temperature management should follow current evidence and individualized protocols rather than assuming one mandatory target for every patient.",
-      "clinicalPearl": "Prevent fever and use controlled temperature management after cardiac arrest in patients who remain unresponsive.",
+      "correctAnswer": "A",
+      "rationale": "After ROSC, avoid both hypoxemia and unnecessary hyperoxia. Once reliable measurements are available, titrate oxygen to an appropriate saturation range and maintain PaCO₂ in the normal range unless a specific indication requires otherwise.",
+      "distractorRationales": "B: Prolonged hyperoxia may contribute to oxidative injury and is not necessary when oxygenation is adequate. C: Deliberate severe hypercapnia can worsen cerebral acidosis and is not a routine target. D: Hypoxemia threatens injured myocardium and brain.",
+      "clinicalPearl": "After ROSC, titrate oxygen to avoid hypoxemia and hyperoxia and maintain normocapnia while managing the cause of arrest.",
       "references": [
         {
-          "title": "2025 AHA Guidelines for CPR and ECC — Post-Cardiac Arrest Care",
-          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care",
+          "title": "2025 AHA Post-Cardiac Arrest Care Guideline",
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care/",
           "year": 2025
         }
       ],
@@ -1027,21 +1027,21 @@
     {
       "id": "CMC-0141",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Renal replacement therapy",
-      "stem": "A patient with acute kidney injury develops refractory hyperkalemia, severe metabolic acidosis, pulmonary edema despite medical treatment, and uremic encephalopathy. Which intervention should be considered?",
+      "subcategory": "Choosing CRRT for hemodynamically unstable acute kidney injury",
+      "stem": "A patient with septic shock has severe acute kidney injury and requires renal replacement therapy for refractory fluid overload and metabolic complications. The patient remains hemodynamically unstable on vasopressors. Which modality is generally preferred?",
       "options": {
-        "A": "Wait for a predetermined creatinine threshold",
-        "B": "Urgent renal replacement therapy",
-        "C": "Oral hydration alone",
-        "D": "Routine contrast-enhanced imaging"
+        "A": "Continuous renal replacement therapy (CRRT) because it permits gradual solute and fluid removal with better hemodynamic tolerance",
+        "B": "Intermittent hemodialysis at a rapid ultrafiltration rate in every unstable patient",
+        "C": "Peritoneal dialysis is mandatory for all ICU patients",
+        "D": "Delay renal replacement therapy until vasopressors are discontinued"
       },
-      "correctAnswer": "B",
-      "rationale": "Life-threatening electrolyte abnormalities, refractory acid-base disturbances, uncontrolled volume overload, and uremic complications are important clinical indications to consider renal replacement therapy.",
-      "distractorRationales": "A: Decisions should be based on clinical complications rather than a single creatinine threshold. C: Hydration may worsen pulmonary edema. D: Contrast imaging does not address the immediate life-threatening complications.",
-      "clinicalPearl": "Initiate RRT based on clinical indications and refractory complications, not an isolated creatinine value.",
+      "correctAnswer": "A",
+      "rationale": "CRRT is often preferred in hemodynamically unstable critically ill patients because fluid and solute removal can be delivered gradually. Modality selection should still account for local expertise, urgency, and patient-specific factors.",
+      "distractorRationales": "B: Rapid intermittent fluid removal may worsen hypotension in an unstable patient. C: Peritoneal dialysis is not mandatory and may be unsuitable in some critically ill patients. D: Refractory complications requiring renal replacement should not be left untreated solely because vasopressors are needed.",
+      "clinicalPearl": "CRRT is often favored when hemodynamic instability makes rapid intermittent fluid and solute shifts poorly tolerated.",
       "references": [
         {
-          "title": "KDIGO Clinical Practice Guideline for Acute Kidney Injury — Initiation of Renal Replacement Therapy",
+          "title": "KDIGO Clinical Practice Guideline for Acute Kidney Injury",
           "url": "https://kdigo.org/guidelines/acute-kidney-injury/",
           "year": 2012
         }
