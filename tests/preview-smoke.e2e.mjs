@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { chromium } from "playwright";
 
-const baseUrl = (process.env.PREPED_URL || "https://preped-integration-preview.onrender.com").replace(/\\/$/, "");
+const baseUrl = (process.env.PREPED_URL || "https://preped-integration-preview.onrender.com").replace(/\/$/, "");
 const browser = await chromium.launch({ headless: true });
 const page = await browser.newPage({ viewport: { width: 1365, height: 900 } });
 const pageErrors = [];
