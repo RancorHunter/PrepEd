@@ -1,0 +1,56 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { normalizeCmcQuestion } from "../js/cmc-question-adapter.js";
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const read = relative => JSON.parse(fs.readFileSync(path.join(root, relative), "utf8"));
+const batches = Array.from({ length: 21 }, (_, index) => {
+  const number = String(index + 1).padStart(3, "0");
+  const batch = read("content/cmc/batches/batch-" + number + ".json");
+  return Array.isArray(batch) ? batch : batch.questions;
+});
+const questions = batches.flat();
+
+test("CMC bank contains 1,025 sequential, unique question IDs", () => {
+  assert.equal(questions.length, 1025);
+  const ids = questions.map(question => question.id);
+  assert.equal(new Set(ids).size, 1025);
+  assert.equal(ids[0], "CMC-0001");
+  assert.equal(ids.at(-1), "CMC-1025");
+  ids.forEach((id, index) => assert.equal(id, "CMC-" + String(index + 1).padStart(4, "0")));
+});
+
+test("CMC domain counts reconcile to the current AACN blueprint inventory", () => {
+  const blueprint = read("data/cmc/blueprint.json");
+  const counts = Object.fromEntries(blueprint.domains.map(domain => [domain.id, 0]));
+  for (const question of questions) {
+    const domain = blueprint.domains.find(item => item.label === question.domain);
+    assert.ok(domain, "known domain for " + question.id);
+    counts[domain.id]++;
+  }
+  for (const domain of blueprint.domains) assert.equal(counts[domain.id], domain.bankQuestions, domain.label);
+  assert.equal(Object.values(counts).reduce((sum, count) => sum + count, 0), 1025);
+});
+
+test("all CMC source questions normalize through the learner adapter", () => {
+  for (const source of questions) {
+    const normalized = normalizeCmcQuestion(source);
+    assert.equal(normalized.questionId, source.id);
+    assert.equal(normalized.options.length, 4);
+    assert.equal(normalized.correctOptionId, source.correctAnswer);
+    assert.equal(normalized.rationale.distractors.length, 3);
+    assert.equal(normalized.references.length, source.references.length);
+  }
+});
+
+test("CMC exact normalized stems are unique", () => {
+  const stems = new Map();
+  for (const question of questions) {
+    const normalized = question.stem.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+    assert.ok(!stems.has(normalized), question.id + " duplicates " + stems.get(normalized));
+    stems.set(normalized, question.id);
+  }
+});
