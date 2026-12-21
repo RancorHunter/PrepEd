@@ -2,31 +2,31 @@
   "inventoryVersion": "1.0.0",
   "branch": "chore/preped-code-cleanup",
   "asOf": "2026-12-21",
-  "totalQuestions": 1104,
+  "totalQuestions": 1084,
   "categories": [
     {
       "label": "Cardiovascular",
-      "count": 130,
+      "count": 128,
       "source": "data/fnp/questions.json via taxonomy.subjectId"
     },
     {
       "label": "Respiratory and Infectious Disease",
-      "count": 85,
+      "count": 84,
       "source": "data/fnp/questions.json via taxonomy.subjectId"
     },
     {
       "label": "Endocrine, Metabolic, and Hematology",
-      "count": 100,
+      "count": 96,
       "source": "data/fnp/questions.json via taxonomy.subjectId"
     },
     {
       "label": "Gastrointestinal and Hepatobiliary",
-      "count": 104,
+      "count": 102,
       "source": "data/fnp/questions.json via taxonomy.subjectId"
     },
     {
       "label": "Women's Health, Pregnancy, and Pediatrics",
-      "count": 136,
+      "count": 133,
       "source": "data/fnp/questions.json via taxonomy.subjectId"
     },
     {
@@ -51,7 +51,7 @@
     },
     {
       "label": "Geriatrics, Prevention, Professional Practice, and Mixed Cases",
-      "count": 44,
+      "count": 41,
       "source": "data/fnp/questions.json via taxonomy.subjectId"
     },
     {
@@ -61,12 +61,12 @@
     },
     {
       "label": "Integrated Multisystem Cases",
-      "count": 60,
+      "count": 59,
       "source": "data/fnp/questions.json via taxonomy.subjectId"
     },
     {
       "label": "Population Health, Screening, and Prevention",
-      "count": 70,
+      "count": 66,
       "source": "data/fnp/questions.json via taxonomy.subjectId"
     }
   ],
@@ -110,13 +110,11 @@
     "FNP-WHP-0037",
     "FNP-WHP-0038",
     "FNP-WHP-0039",
-    "FNP-WHP-0040",
     "FNP-WHP-0041",
     "FNP-WHP-0042",
     "FNP-WHP-0043",
     "FNP-WHP-0044",
     "FNP-WHP-0045",
-    "FNP-WHP-0046",
     "FNP-WHP-0047",
     "FNP-WHP-0048",
     "FNP-WHP-0049",
@@ -150,7 +148,6 @@
     "FNP-WHP-0077",
     "FNP-WHP-0078",
     "FNP-WHP-0079",
-    "FNP-WHP-0135",
     "FNP-WHP-0136",
     "FNP-WHP-0823",
     "FNP-WHP-0824",
@@ -208,7 +205,7 @@
     "FNP-WHP-0155",
     "FNP-WHP-0156"
   ],
-  "note": "Actual category totals. WHP questions FNP-WHP-0139–0156 are pending independent clinical review.",
+  "note": "Actual category totals after full-bank duplicate reconciliation. WHP questions FNP-WHP-0139–0156 are pending independent clinical review.",
   "masterQuestionFile": "data/fnp/questions.json",
   "sourceOfTruth": "The masterQuestionFile is the sole authoritative FNP question bank. Category counts and IDs below are derived inventory metadata; they are not independent question sources."
 }
