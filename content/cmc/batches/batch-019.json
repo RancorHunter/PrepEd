@@ -112,22 +112,22 @@
     {
       "id": "CMC-0905",
       "domain": "I. Cardiovascular Conditions",
-      "subcategory": "Fabry cardiomyopathy",
-      "stem": "A 48-year-old man has unexplained concentric LV hypertrophy, neuropathic burning pain in his hands and feet, and a maternal family history of renal failure. Which test is most appropriate to evaluate suspected Fabry disease in this male patient?",
+      "subcategory": "Cardiac magnetic resonance findings in Fabry disease",
+      "stem": "A patient with suspected Fabry cardiomyopathy undergoes cardiac MRI. Which tissue-characterization finding is most characteristic of Fabry disease compared with many other causes of LV hypertrophy?",
       "options": {
-        "A": "Alpha-galactosidase A enzyme activity with confirmatory GLA genetic testing",
-        "B": "Serum troponin alone",
-        "C": "Exercise treadmill testing",
-        "D": "Serum aldosterone concentration"
+        "A": "Reduced native myocardial T1, often with basal inferolateral late gadolinium enhancement in advanced disease",
+        "B": "Markedly increased native T1 throughout the myocardium as the defining early finding",
+        "C": "Diffuse myocardial edema with no LV hypertrophy",
+        "D": "A normal CMR tissue profile in all affected patients"
       },
       "correctAnswer": "A",
-      "rationale": "In males, reduced alpha-galactosidase A activity supports Fabry disease; GLA sequencing confirms the diagnosis and supports family evaluation.",
-      "distractorRationales": "B: Troponin may identify myocardial injury but cannot establish Fabry disease or explain the multisystem phenotype of LV hypertrophy, neuropathic pain, and familial renal disease.\nC: Exercise testing evaluates functional ischemia or exercise capacity; it does not diagnose an inherited lysosomal storage disorder.\nD: Aldosterone testing evaluates selected causes of hypertension and does not assess alpha-galactosidase A deficiency; enzyme activity and GLA testing are appropriate in a male with suspected Fabry disease.",
-      "clinicalPearl": "Consider Fabry disease in unexplained LVH accompanied by neuropathic, renal, dermatologic, or familial clues.",
+      "rationale": "Myocardial sphingolipid accumulation in Fabry disease typically lowers native T1. Basal inferolateral late gadolinium enhancement may appear with myocardial fibrosis as disease advances.",
+      "distractorRationales": "B: Increased native T1 is more typical of several infiltrative or edematous processes and is not the characteristic early Fabry pattern. C: Diffuse edema without hypertrophy is not the usual tissue phenotype. D: CMR may identify characteristic tissue changes and is not uniformly normal in cardiac Fabry disease.",
+      "clinicalPearl": "Low native T1 is a useful clue to Fabry cardiomyopathy; integrate CMR with enzyme activity and GLA genetic testing.",
       "references": [
         {
-          "title": "2023 ACC Expert Consensus Decision Pathway on Comprehensive Multidisciplinary Care for the Patient With Cardiac Amyloidosis — Fabry Disease Differential",
-          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2022.11.022",
+          "title": "2023 ESC Guidelines for the Management of Cardiomyopathies",
+          "url": "https://doi.org/10.1093/eurheartj/ehad194",
           "year": 2023
         }
       ],
@@ -697,19 +697,24 @@
     {
       "id": "CMC-0928",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Percutaneous balloon mitral commissurotomy selection",
-      "stem": "A patient has symptomatic severe rheumatic mitral stenosis, favorable valve morphology, no left atrial thrombus, and no more than mild mitral regurgitation. Which intervention is generally preferred when anatomy and expertise are suitable?",
+      "subcategory": "Anticoagulation for atrial fibrillation with rheumatic mitral stenosis",
+      "stem": "A patient with moderate-to-severe rheumatic mitral stenosis develops persistent atrial fibrillation. Which long-term anticoagulation strategy is preferred, regardless of the usual CHA₂DS₂-VASc threshold?",
       "options": {
-        "A": "Percutaneous balloon mitral commissurotomy",
-        "B": "Routine isolated aortic valve replacement",
-        "C": "Long-term diuretics as the only definitive treatment",
-        "D": "Immediate surgical valve replacement in every patient regardless of anatomy"
+        "A": "Warfarin with INR-guided dosing",
+        "B": "Apixaban as the preferred first-line agent",
+        "C": "Aspirin alone",
+        "D": "No anticoagulation unless a stroke has already occurred"
       },
       "correctAnswer": "A",
-      "rationale": "Percutaneous balloon mitral commissurotomy is an effective intervention for symptomatic severe rheumatic mitral stenosis when valve anatomy is favorable, significant mitral regurgitation is absent, and there is no left atrial thrombus.",
-      "distractorRationales": "B: Aortic valve replacement does not treat the mitral obstruction. C: Diuretics relieve congestion but do not correct the stenotic valve. D: Surgery is considered when anatomy is unsuitable or contraindications exist; it is not mandatory for every suitable candidate.",
-      "clinicalPearl": "Assess valve morphology, mitral regurgitation, and left atrial thrombus before selecting balloon commissurotomy.",
+      "rationale": "A vitamin K antagonist is recommended for atrial fibrillation with moderate-to-severe rheumatic mitral stenosis because thromboembolic risk is high and DOAC trial evidence does not support substituting a DOAC in this population.",
+      "distractorRationales": "B: DOACs are not preferred for atrial fibrillation with moderate-to-severe rheumatic mitral stenosis. C: Aspirin alone does not provide adequate cardioembolic stroke prevention. D: Anticoagulation is indicated based on the rheumatic mitral stenosis and atrial fibrillation, not only after a prior stroke.",
+      "clinicalPearl": "Rheumatic mitral stenosis with atrial fibrillation is a warfarin indication; do not apply routine nonvalvular-AF anticoagulant selection.",
       "references": [
+        {
+          "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
+          "url": "https://doi.org/10.1161/CIR.0000000000001193",
+          "year": 2023
+        },
         {
           "title": "2025 ESC/EACTS Guidelines for the Management of Valvular Heart Disease",
           "url": "https://academic.oup.com/eurheartj/article/46/44/4635/8234488",
@@ -947,18 +952,18 @@
     {
       "id": "CMC-0938",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Initial membrane stabilization in severe hyperkalemia",
-      "stem": "A patient with renal failure has potassium 7.1 mmol/L, peaked T waves, and QRS widening. Which medication should be given first to reduce the immediate risk of a fatal arrhythmia?",
+      "subcategory": "Pseudohyperkalemia confirmation",
+      "stem": "A patient with marked thrombocytosis has a serum potassium of 6.4 mmol/L, no symptoms, and a normal ECG. The sample was not hemolyzed. What is the best next step before initiating potassium-lowering treatment?",
       "options": {
-        "A": "IV calcium gluconate or calcium chloride according to access and protocol",
-        "B": "Oral sodium polystyrene sulfonate as the only immediate therapy",
-        "C": "IV insulin without dextrose and no ECG reassessment",
-        "D": "Potassium supplementation"
+        "A": "Obtain a promptly processed plasma or whole-blood potassium to assess for pseudohyperkalemia",
+        "B": "Immediately administer IV calcium and insulin to every patient with this laboratory result",
+        "C": "Give oral potassium supplementation",
+        "D": "Assume the result is accurate because the specimen was not visibly hemolyzed"
       },
       "correctAnswer": "A",
-      "rationale": "IV calcium stabilizes the cardiac membrane rapidly in hyperkalemia with ECG changes. It does not lower serum potassium, so intracellular-shift and potassium-removal therapies must follow promptly.",
-      "distractorRationales": "B: Potassium binders do not act quickly enough to stabilize the myocardium in an ECG emergency. C: Insulin shifts potassium but does not provide immediate membrane stabilization and must be paired with glucose when indicated. D: Potassium supplementation would worsen the life-threatening abnormality.",
-      "clinicalPearl": "Treat ECG toxicity with IV calcium first, then shift potassium intracellularly and remove potassium from the body.",
+      "rationale": "Marked thrombocytosis can release potassium during clotting and produce pseudohyperkalemia in serum. Confirm with plasma or rapidly analyzed whole-blood potassium while reassessing clinical status and ECG.",
+      "distractorRationales": "B: Immediate treatment without confirmation may cause iatrogenic hypokalemia when the patient is clinically stable and the ECG is normal; treat immediately if ECG toxicity or instability is present. C: Potassium supplementation would be unsafe before confirming the true potassium. D: Pseudohyperkalemia can occur without visible sample hemolysis, particularly with extreme thrombocytosis or leukocytosis.",
+      "clinicalPearl": "Compare serum with plasma or whole-blood potassium when the result is discordant with the clinical picture; never delay treatment when ECG toxicity is present.",
       "references": [
         {
           "title": "Acute Hyperkalemia in the Emergency Department: A Summary From a KDIGO Conference",
@@ -1047,18 +1052,18 @@
     {
       "id": "CMC-0942",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Severe alcohol withdrawal with delirium",
-      "stem": "A hospitalized patient with alcohol use disorder develops tremor, diaphoresis, hypertension, agitation, and fluctuating attention 48 hours after the last drink. Which treatment is first-line for severe withdrawal?",
+      "subcategory": "Wernicke encephalopathy treatment in alcohol use disorder",
+      "stem": "A malnourished patient with chronic alcohol use presents with confusion, gait ataxia, and horizontal nystagmus. Wernicke encephalopathy is suspected. Which immediate treatment is most appropriate?",
       "options": {
-        "A": "Benzodiazepine-based treatment with close monitoring and supportive care",
-        "B": "Haloperidol monotherapy",
-        "C": "Flumazenil",
-        "D": "Immediate discharge with no medication"
+        "A": "Give parenteral thiamine promptly, before or with carbohydrate administration",
+        "B": "Wait for a serum thiamine result before treatment",
+        "C": "Give glucose alone and defer thiamine until symptoms resolve",
+        "D": "Use haloperidol as the primary treatment"
       },
       "correctAnswer": "A",
-      "rationale": "Benzodiazepines are first-line for severe alcohol withdrawal and delirium tremens because they reduce withdrawal severity and seizure risk; monitoring and thiamine are important.",
-      "distractorRationales": "B: Haloperidol may be used only as an adjunct for severe agitation or hallucinations; it does not prevent withdrawal seizures or treat the underlying GABAergic hyperexcitability and should not be monotherapy.\nC: Flumazenil reverses benzodiazepines and can precipitate seizures in dependent patients; it is not a treatment for alcohol withdrawal.\nD: Severe alcohol withdrawal can progress to seizures and delirium tremens; discharge without monitored treatment is unsafe.",
-      "clinicalPearl": "Give thiamine to patients at risk of deficiency and assess for concurrent infection, metabolic derangement, and trauma.",
+      "rationale": "Suspected Wernicke encephalopathy is a neurologic emergency. Administer parenteral thiamine promptly; do not delay treatment for laboratory confirmation. If hypoglycemia is present, do not delay life-saving glucose, but give thiamine before or concurrently when feasible.",
+      "distractorRationales": "B: Serum thiamine testing is not sufficiently timely or sensitive to delay treatment when clinical suspicion is high. C: Carbohydrate administration without timely thiamine can worsen thiamine-deficient metabolism; treat promptly. D: Haloperidol does not correct thiamine deficiency or prevent progression of neurologic injury.",
+      "clinicalPearl": "Give parenteral thiamine early in at-risk patients; assess for malnutrition and other electrolyte deficiencies, including magnesium.",
       "references": [
         {
           "title": "ASAM Clinical Practice Guideline on Alcohol Withdrawal Management",
