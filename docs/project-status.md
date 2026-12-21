@@ -44,7 +44,7 @@ Repository integrity checks on 2026-12-21:
 
 FNP review-status counts: 1,065 `clinically_reviewed`, 18 `pending_clinical_review`, and 1 `draft`.
 
-FNP reference inventory: 1,240 instances, 756 normalized URL groups, 320 pre-2022 reference instances, 0 missing years, and 0 missing URLs. Current full-bank inventory: `data/fnp/reference-audit-current.json`. The prior `data/fnp/reference-audit.json` is retained as a historical 800-question snapshot. Older sources remain queued for individual currency checks.
+FNP reference inventory: 1,240 instances, 755 normalized URL groups, 319 pre-2022 reference instances, 0 missing years, and 0 missing URLs. Current full-bank inventory: `data/fnp/reference-audit-current.json`. The prior `data/fnp/reference-audit.json` is retained as a historical 800-question snapshot. Older sources remain queued for individual currency checks.
 
 ## AACN CMC bank
 
@@ -64,8 +64,8 @@ Repository integrity:
 - Four answer choices, correct key, rationale, three distractor explanations, clinical pearl, and references are validated through the learner adapter.
 
 CMC reference inventory:
-- 1,105 reference instances across 345 normalized URL groups.
-- 317 references dated before 2022.
+- 1,105 reference instances across 346 normalized URL groups.
+- 312 references dated before 2022.
 - 0 references missing a publication year.
 - 0 references missing a URL.
 - 1,025 questions with reference metadata.
@@ -105,7 +105,7 @@ The app exposes nine study modes: Question of the Day, Quick 10, Timed Quiz, Mis
 ## Priority queue
 
 1. Adjudicate the 23 CMC similarity candidates from the latest complete full-bank screen; preserve distinct clinical objectives and stable IDs, and re-run the screen after any revisions.
-2. Individually check currency of 317 pre-2022 CMC references and 320 pre-2022 FNP references, updating only sources confirmed superseded or outdated.
+2. Individually check currency of 312 pre-2022 CMC references and 319 pre-2022 FNP references, updating only sources confirmed superseded or outdated.
 3. Expand FNP duplicate/near-duplicate audit after the category and availability reconciliation.
 4. Verify current integration CI and hosted-preview browser run; confirm all four certification selectors, bank counts, question loading, scoring, and persistence.
 5. Prepare and review the integration PR against `feat/barkley-prep-foundation`.
