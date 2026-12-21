@@ -6,11 +6,12 @@
   "scripts": {
     "validate:questions": "node scripts/validate-question-bank.mjs",
     "test": "node --test tests/*.test.mjs",
-    "check": "node --check js/fnp-app.js && node --check js/progress.js && node --check js/certification-registry.js && node --check js/cmc-question-adapter.js && node --check js/barkley-question-adapter.js && node --check scripts/serve.mjs && node --check scripts/build-static.mjs && node --check scripts/audit-question-overlap.mjs && npm run validate:questions && npm test && npm run audit:overlap && npm run build:static",
+    "check": "node --check js/fnp-app.js && node --check js/progress.js && node --check js/certification-registry.js && node --check js/cmc-question-adapter.js && node --check js/barkley-question-adapter.js && node --check scripts/serve.mjs && node --check scripts/build-static.mjs && node --check scripts/audit-question-overlap.mjs && npm run validate:questions && npm run validate:cmc && npm test && npm run audit:overlap && npm run build:static",
     "dev": "node scripts/serve.mjs",
     "build:static": "node scripts/build-static.mjs",
     "audit:overlap": "node scripts/audit-question-overlap.mjs",
-    "test:browser": "node tests/fnp-browser.e2e.mjs"
+    "test:browser": "node tests/fnp-browser.e2e.mjs",
+    "validate:cmc": "node scripts/validate-cmc-question-bank.mjs"
   },
   "devDependencies": {
     "playwright": "1.66.0"
