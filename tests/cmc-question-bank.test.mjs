@@ -86,9 +86,10 @@ test("all CMC references have publication years and match the maintained audit i
   assert.equal(audit.missingYearReferenceInstances, 0);
   assert.equal(audit.missingUrlReferenceInstances, 0);
   const pendingSources = detailShards.flatMap(shard => shard.sources).filter(source => source.currencyStatus === "pending_individual_review");
-  assert.equal(pendingSources.length, audit.pendingCurrencyReviewSourceGroups);
-  assert.equal(pendingSources.reduce((sum, source) => sum + source.referenceInstances, 0), audit.pendingCurrencyReviewReferenceInstances);
   const normalizeUrl = url => String(url || "").replace(/\/$/, "").toLowerCase();
+  const pendingUniqueUrls = new Set(pendingSources.map(source => normalizeUrl(source.url)));
+  assert.equal(pendingUniqueUrls.size, audit.pendingCurrencyReviewSourceGroups);
+  assert.equal(pendingSources.reduce((sum, source) => sum + source.referenceInstances, 0), audit.pendingCurrencyReviewReferenceInstances);
   for (const shard of detailShards) {
     assert.equal(shard.uniqueNormalizedUrls, new Set(shard.sources.map(source => normalizeUrl(source.url))).size);
   }
