@@ -65,7 +65,7 @@ Repository integrity:
 
 CMC reference inventory:
 - 1,099 reference instances.
-- 314 references dated before 2022.
+- 313 references dated before 2022.
 - 0 references missing a publication year.
 - 0 references missing a URL.
 - 1,025 questions with reference metadata.
@@ -105,7 +105,7 @@ The app exposes nine study modes: Question of the Day, Quick 10, Timed Quiz, Mis
 ## Priority queue
 
 1. Adjudicate the 23 CMC similarity candidates from the latest complete full-bank screen; preserve distinct clinical objectives and stable IDs, and re-run the screen after any revisions.
-2. Individually check currency of 314 pre-2022 CMC references and 320 pre-2022 FNP references, updating only sources confirmed superseded or outdated.
+2. Individually check currency of 313 pre-2022 CMC references and 320 pre-2022 FNP references, updating only sources confirmed superseded or outdated.
 3. Expand FNP duplicate/near-duplicate audit after the category and availability reconciliation.
 4. Verify current integration CI and hosted-preview browser run; confirm all four certification selectors, bank counts, question loading, scoring, and persistence.
 5. Prepare and review the integration PR against `feat/barkley-prep-foundation`.

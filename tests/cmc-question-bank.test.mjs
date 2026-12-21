@@ -74,7 +74,7 @@ test("all CMC references have publication years and match the maintained audit i
   const audit = read("data/cmc/reference-audit.json");
   assert.equal(audit.questionCount, 1025);
   assert.equal(audit.referenceInstances, allReferences.length);
-  assert.equal(audit.pre2022ReferenceInstances, 314);
+  assert.equal(audit.pre2022ReferenceInstances, 313);
   assert.equal(audit.missingYearReferenceInstances, 0);
   assert.equal(audit.missingUrlReferenceInstances, 0);
 });
