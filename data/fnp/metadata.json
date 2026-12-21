@@ -1,7 +1,7 @@
 {
   "questionBankVersion": "1.0.0",
   "schema": "data/fnp/schema/question.schema.json",
-  "allocationStatus": "clinical_review_complete_pending_release_approval",
+  "allocationStatus": "model_editorial_review_complete_pending_independent_clinical_review",
   "certifications": {
     "aanpcbFnpC": "data/fnp/blueprints/aanpcb-fnp-c.json",
     "anccFnpBc": "data/fnp/blueprints/ancc-fnp-bc.json"
@@ -40,7 +40,7 @@
       "label": "Women's Health, Pregnancy, and Pediatrics",
       "targetCount": 110,
       "file": "data/fnp/questions/womens-health-pregnancy-pediatrics.json",
-      "authoredCount": 118
+      "authoredCount": 136
     },
     {
       "id": "neurology-psychiatry",
@@ -112,10 +112,12 @@
   "maximumQuestionCount": null,
   "expansionPolicy": "No fixed maximum. Expand beyond the 1,000-item milestone when needed to close meaningful AANPCB/ANCC blueprint or life-span coverage gaps; do not add low-value or duplicate questions merely to increase count.",
   "reviewSummary": {
-    "totalQuestions": 1086,
-    "clinicallyReviewed": 1086,
+    "totalQuestions": 1104,
+    "clinicallyReviewed": 1085,
     "approvedForRelease": 0,
     "reviewedOn": "2026-12-21",
-    "note": "All authored questions have undergone model editorial content review for clinical alignment, answer logic, rationale quality, and exam mapping. This is not independent clinician sign-off. Clinical review does not equal release approval; items remain ineligible for standard learner sessions until approved_for_release."
+    "note": "The 1,085 questions marked clinically_reviewed have undergone model editorial review only; this is not independent clinician sign-off. Eighteen newly authored WHP questions are pending clinical review and one existing question remains draft. No question is approved for release; software validation is not clinical review.",
+    "pendingClinicalReview": 18,
+    "draft": 1
   }
 }

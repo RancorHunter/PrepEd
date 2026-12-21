@@ -1412,3 +1412,16 @@ test("reconciled WHP menopause questions preserve distinct objectives and curren
   assert.equal(fezolinetant.options.length, 4);
   assert.equal(fezolinetant.rationale.distractors.length, 3);
 });
+
+
+test("WHP inventory and full FNP bank match the reconciled actual counts", () => {
+  const metadata = read("data/fnp/metadata.json");
+  const whp = metadata.categories.find(category => category.id === "womens-health-pregnancy-pediatrics");
+  assert.equal(read(whp.file).length, 136);
+  assert.equal(whp.authoredCount, 136);
+  const total = metadata.categories.reduce((sum, category) => sum + read(category.file).length, 0);
+  assert.equal(total, 1104);
+  assert.equal(metadata.reviewSummary.totalQuestions, 1104);
+  assert.equal(metadata.reviewSummary.pendingClinicalReview, 18);
+  assert.equal(metadata.reviewSummary.approvedForRelease, 0);
+});

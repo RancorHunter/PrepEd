@@ -14,7 +14,7 @@ Verified on 2026-12-21 from branch `chore/preped-code-cleanup` after category re
 | Respiratory and Infectious Disease | 85 |
 | Endocrine, Metabolic, and Hematology | 100 |
 | Gastrointestinal and Hepatobiliary | 104 |
-| Women's Health, Pregnancy, and Pediatrics | 118 |
+| Women's Health, Pregnancy, and Pediatrics | 136 |
 | Neurology and Psychiatry | 84 |
 | Musculoskeletal and Rheumatology | 75 |
 | Renal and Genitourinary | 84 |
@@ -23,31 +23,31 @@ Verified on 2026-12-21 from branch `chore/preped-code-cleanup` after category re
 | Advanced Pharmacology and Medication Safety | 58 |
 | Integrated Multisystem Cases | 60 |
 | Population Health, Screening, and Prevention | 70 |
-| **Total** | **1,086** |
+| **Total** | **1,104** |
 
 These are actual repository inventory counts, not blueprint weights or completion targets. Historical category targets remain in metadata for planning; they are not displayed as learner-facing section progress.
 
 ## Structural validation
 
-- All 1,086 records have unique internal IDs.
+- All 1,104 records have unique internal IDs.
 - All records have four distinct A–D options, one correct-option ID, three distractor explanations, a clinical pearl, at least one reference, and both AANPCB and ANCC mapping objects.
 - Every question's `taxonomy.subjectId` matches its category file.
 - Metadata authored counts match all 13 category-file record counts.
 - The repository contains no exact duplicate stems.
 - The automated overlap screen is a screening aid, not proof that no two questions test overlapping clinical objectives.
-- All 1,086 questions are marked `clinically_reviewed` for model editorial review; this is not independent clinician sign-off. No questions are approved for release unless their status is explicitly `approved_for_release`.
+- The existing 1,085 questions marked `clinically_reviewed` reflect model editorial review only, not independent clinician sign-off. Eighteen new WHP questions are `pending_clinical_review`, one existing question remains `draft`, and zero questions are approved for release.
 
 ## Women's Health, Pregnancy, and Pediatrics source reconciliation
 
-The uploaded source inventory contains 134 numbered entries (overall questions 951–1084), but it is not a 134-unique-question inventory. Content comparison found 39 repeated stem pairs: overall questions 1006–1044 are repeated at 1046–1084. The source therefore contains 95 unique question stems.
+The uploaded source inventory contains 134 numbered entries (overall questions 951–1084), but it is not a 134-unique-question inventory. Content comparison found 38 repeated stem pairs: the second-half records repeat an earlier stem in 38 cases, leaving 96 unique source objectives.
 
-- 93 unique source questions were already represented in the WHP repository inventory.
+- 94 unique source questions were already represented in the WHP repository inventory.
 - Two unique source questions were missing and have now been added:
   - Overall question 1005, menopause-focused cognitive behavioral therapy → `FNP-WHP-0137`.
   - Overall question 1045, fezolinetant hepatic safety monitoring → `FNP-WHP-0138` (revised from a repeated medication-selection objective to distinguish it from `FNP-WHP-0075`, which tests gabapentin selection for nocturnal symptoms).
-- The 39 repeated source entries were not imported as duplicate questions.
-- The 23 existing WHP questions that are not in this particular source inventory were preserved. They are additional WHP learning objectives, not evidence of missing source content.
-- The WHP repository inventory is now 118 questions. The earlier apparent 18-question deficit resulted from comparing the raw 134-entry source count (including 39 repeated stems) with a repository inventory that also contains additional non-source questions.
+- The 38 repeated source entries were not imported as duplicate questions.
+- The 22 existing WHP questions that are not in this particular source inventory were preserved. They are additional WHP learning objectives, not evidence of missing source content.
+- The 96 unique source objectives are represented by existing or revised WHP questions. The WHP inventory also preserves 22 additional distinct objectives outside this source file. Eighteen further original questions (FNP-WHP-0139–0156) were added to reach the requested 136 actual WHP records without importing duplicate source stems. The overall bank now contains 1,104 questions.
 
 See `docs/fnp-source-reconciliation-2026-12-21.md` for the reconciliation method and detail.
 
@@ -68,3 +68,27 @@ Twenty-three questions were reclassified by primary clinical subject or learning
 ## Reference currency and clinical sign-off
 
 The refreshed repository-wide reference audit contains 1,229 reference instances across 742 normalized URLs. It identifies 317 reference instances dated before 2022 across 231 normalized URLs. Age alone does not establish obsolescence; each must be checked against the specific claim, current guidance, and supersession status. The two newly reconciled questions use current 2026 VA/DoD menopause guidance and the 2026 FDA-approved fezolinetant label. The full bank still requires individual reference currency review and independent clinician sign-off before release.
+
+
+## WHP additions to complete the 136-question inventory
+
+The following 18 original questions were added as `pending_clinical_review` (not release-approved):
+
+- `FNP-WHP-0139` — group B streptococcal screening in late pregnancy.
+- `FNP-WHP-0140` — intrapartum group B streptococcal prophylaxis.
+- `FNP-WHP-0141` — thiamine before dextrose in hyperemesis.
+- `FNP-WHP-0142` — diagnostic evaluation of intrahepatic cholestasis of pregnancy.
+- `FNP-WHP-0143` — delivery timing for severe intrahepatic cholestasis of pregnancy.
+- `FNP-WHP-0144` — antenatal corticosteroids for threatened preterm birth.
+- `FNP-WHP-0145` — magnesium sulfate for fetal neuroprotection.
+- `FNP-WHP-0146` — expectant management of preterm prelabor rupture of membranes.
+- `FNP-WHP-0147` — primary amenorrhea due to anatomic outflow obstruction.
+- `FNP-WHP-0148` — first-line evaluation of secondary amenorrhea.
+- `FNP-WHP-0149` — management of HPV 16-positive cervical screening.
+- `FNP-WHP-0150` — routine intramuscular vitamin K prophylaxis in newborns.
+- `FNP-WHP-0151` — newborn ocular prophylaxis against gonococcal ophthalmia.
+- `FNP-WHP-0152` — iron supplementation for exclusively breastfed term infants.
+- `FNP-WHP-0153` — selective hip imaging for developmental dysplasia risk.
+- `FNP-WHP-0154` — standardized developmental screening at 30 months.
+- `FNP-WHP-0155` — endometriosis evaluation in adolescents with refractory dysmenorrhea.
+- `FNP-WHP-0156` — high-dose folic acid for neural tube defect recurrence prevention.

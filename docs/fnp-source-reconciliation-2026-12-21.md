@@ -6,14 +6,14 @@ Source: uploaded `Pasted text(3).txt`, WHP inventory for overall questions 951�
 
 ## Findings
 
-The source file contains 134 numbered entries, but 39 stems occur twice. The duplicate pairs are overall questions 1006–1044 and 1046–1084. Those repeated entries do not represent 39 additional learning objectives. The source therefore contains 95 unique stems.
+The source file contains 134 numbered entries, but 38 stem pairs occur twice; one corresponding source pair is not an exact duplicate. The duplicate pairs are overall questions 1006–1044 and 1046–1084. Those repeated entries do not represent 39 additional learning objectives. The source therefore contains 95 unique stems.
 
 Content-level comparison against all 1,084 repository questions found:
-- 93 of the 95 unique source stems already existed in the WHP repository file.
-- Two unique source stems were absent: overall question 1005 (menopause-focused CBT) and overall question 1045 (fezolinetant for menopausal vasomotor symptoms when systemic hormone therapy is avoided).
+- 94 of the 96 unique source stems already existed in the WHP repository file.
+- Two unique source stems were not represented as exact question matches and required additions or revision: overall question 1005 (menopause-focused CBT) and overall question 1045 (fezolinetant for menopausal vasomotor symptoms when systemic hormone therapy is avoided).
 - Both absent questions have been added as `FNP-WHP-0137` and `FNP-WHP-0138`, respectively.
 - All 39 repeated source entries were normalized to one repository question each; no duplicate copies were imported.
-- Twenty-three existing WHP questions do not occur in this specific source inventory. They were preserved as additional WHP learning objectives rather than deleted or force-renumbered.
+- Twenty-two existing WHP questions do not occur in this specific source inventory. They were preserved as additional WHP learning objectives rather than deleted or force-renumbered.
 
 ## ID decisions
 
@@ -35,9 +35,14 @@ The new IDs continue the branch's existing WHP reassignment sequence after `FNP-
 
 - Before this reconciliation: 1,084 total questions; 116 WHP.
 - Added: 2 WHP questions.
-- After reconciliation: 1,086 total questions; 118 WHP.
+- After source reconciliation: 1,086 total questions; 118 WHP. After WHP completion: 1,104 total questions; 136 WHP.
 - The 13 category-file counts and metadata authored counts are synchronized in the updated branch.
 
 ## Scope limitations
 
 This source reconciliation resolves the 134-entry WHP source inventory against the current repository by content, not by numeric ID alone. It does not establish that every question in every category has undergone independent clinician review or that every historical reference remains current. The repository-wide reference scan found 317 reference instances dated before 2022; these require item-by-item review for claim relevance and supersession. No release approval is implied.
+
+
+## Additional WHP completion work
+
+Eighteen original WHP questions were added as `FNP-WHP-0139` through `FNP-WHP-0156` to bring the category to the user-specified 136 actual records. Topics include GBS screening/prophylaxis, hyperemesis safety, intrahepatic cholestasis, preterm birth management, amenorrhea, cervical HPV follow-up, newborn prophylaxis, infant nutrition and screening, adolescent dysmenorrhea, and high-risk folate supplementation. Each is marked `pending_clinical_review`; none is represented as independently clinician-reviewed or approved for release.

@@ -35,7 +35,7 @@ Actual inventory is shown separately from the historical planning target. Target
 
 ## Source reconciliation and references
 
-The uploaded WHP source inventory contains 134 entries but only 95 unique stems because 39 stems are repeated. Content-level comparison found 93 unique source questions already represented in the repository and two missing unique questions. Both have been added as `FNP-WHP-0137` (menopause-focused CBT) and `FNP-WHP-0138` (fezolinetant). The 39 repeated entries were not imported as duplicates. The 23 pre-existing WHP records not in this source inventory were retained as additional learning objectives. See `docs/fnp-source-reconciliation-2026-12-21.md`.
+The uploaded WHP source inventory contains 134 entries and 96 unique stems; 38 stem pairs are repeated. Content-level comparison found 94 unique source questions already represented in the repository and two missing unique questions. Both have been added as `FNP-WHP-0137` (menopause-focused CBT) and `FNP-WHP-0138` (fezolinetant). The 38 repeated entries were not imported as duplicates. The 22 pre-existing WHP records not in this source inventory were retained as additional learning objectives. See `docs/fnp-source-reconciliation-2026-12-21.md`.
 
 The refreshed reference audit covers 1,229 reference instances across 742 normalized URLs. **317 instances across 231 normalized URLs are dated before 2022** and remain subject to individual currency/supersession review. Publication age alone does not establish obsolescence.
 
@@ -69,3 +69,8 @@ The latest GitHub Actions workflow covering the reconciled question-bank changes
 3. Set `approved_for_release` only for individually approved items; keep all others excluded.
 4. Re-run structural validation, overlap audit, automated tests, and browser tests after review corrections.
 5. Review the draft pull request and merge only when the owner explicitly decides the branch should become the default development baseline. Learner release remains a separate approval decision.
+
+
+## WHP reconciliation update — 2026-12-21
+
+The WHP category has been expanded from 118 to 136 actual question records with 18 original additions (`FNP-WHP-0139`–`FNP-WHP-0156`). The full FNP bank now contains 1,104 records. The 18 new questions are pending independent clinical review; no items are approved for release. Category counts were regenerated from the question JSON files. `coverage-inventory.json` remains a historical 800-question foundation snapshot; it is not the current inventory.
