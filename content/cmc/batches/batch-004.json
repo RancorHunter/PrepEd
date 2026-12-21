@@ -581,26 +581,26 @@
   },
   {
     "id": "CMC-0174",
-    "stem": "A patient with cardiogenic shock has persistent low cardiac output despite adequate blood pressure support. Echocardiography demonstrates severe LV systolic dysfunction. Which medication may improve cardiac output through increased contractility?",
+    "stem": "A patient with advanced low-output heart failure is taking a chronic beta-blocker and has pulmonary hypertension with right-ventricular dysfunction. Blood pressure is adequate. Which inotrope may be useful because its mechanism does not depend on beta-receptor stimulation?",
     "options": {
-      "C": "Dobutamine",
-      "B": "Phenylephrine",
-      "D": "Esmolol",
-      "A": "Nitroglycerin as the sole intervention"
+      "A": "Milrinone, with close monitoring for hypotension and arrhythmias",
+      "B": "A higher dose of a beta-blocker",
+      "C": "A pure alpha-1 agonist as the only inotrope",
+      "D": "Verapamil"
     },
-    "correctAnswer": "C",
-    "rationale": "Dobutamine is an inotropic agent that stimulates beta-1 receptors and increases myocardial contractility. It may improve cardiac output in selected patients with low-output states, although it can cause tachyarrhythmias and hypotension.",
-    "distractorRationales": "- **B:** Phenylephrine increases afterload and may further reduce forward output.\n- **D:** Esmolol decreases heart rate and contractility.\n- **A:** Nitroglycerin reduces preload and afterload but does not provide inotropic support.",
-    "clinicalPearl": "Inotropes may improve cardiac output but require careful monitoring for arrhythmias and increased myocardial oxygen demand.",
+    "correctAnswer": "A",
+    "rationale": "Milrinone is a phosphodiesterase-3 inhibitor that increases intracellular cAMP, improving contractility while reducing systemic and pulmonary vascular resistance. Its effects do not depend on beta-receptor stimulation, which can be useful in patients receiving beta-blockers, but hypotension and arrhythmias are important risks.",
+    "distractorRationales": "B: Increasing beta-blockade can further reduce contractility in an unstable low-output state. C: Alpha-1 agonism increases afterload and does not provide inotropic support. D: Verapamil is a negative inotrope and may worsen systolic dysfunction.",
+    "clinicalPearl": "Milrinone can provide inotropy and pulmonary vasodilation independent of beta receptors, but monitor blood pressure and rhythm closely.",
     "domain": "III. Therapeutic Interventions",
-    "subcategory": "Dobutamine in Low-Output Heart Failure",
+    "subcategory": "Milrinone selection in beta-blocked low-output heart failure",
     "clinicalReviewStatus": "evidence_based_verified",
     "authoringStatus": "complete_draft",
     "references": [
       {
-        "title": "2025 ACC Expert Consensus Statement on the Evaluation and Management of Cardiogenic Shock",
-        "url": "https://www.jacc.org/guidelines/doi/10.1016/j.jacc.2025.02.018",
-        "year": 2025
+        "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+        "url": "https://doi.org/10.1161/CIR.0000000000001063",
+        "year": 2022
       }
     ]
   },
@@ -1126,26 +1126,26 @@
   },
   {
     "id": "CMC-0195",
-    "stem": "A patient in cardiogenic shock has a pulmonary artery catheter placed. Mixed venous oxygen saturation is 48%. Which interpretation is most appropriate?",
+    "stem": "A patient with shock has a central venous oxygen saturation (ScvO₂) of 76% from a superior vena cava catheter and a mixed venous oxygen saturation (SvO₂) of 59% from a pulmonary artery catheter. Which interpretation is most accurate?",
     "options": {
-      "A": "Oxygen delivery exceeds tissue oxygen consumption",
-      "D": "Oxygen extraction is increased or oxygen delivery is inadequate",
-      "B": "The patient has normal global oxygen balance",
-      "C": "The finding confirms adequate cardiac output"
+      "A": "ScvO₂ and SvO₂ are sampled from different locations and are not interchangeable; interpret each in its hemodynamic context",
+      "B": "The values must be identical, so one monitor is necessarily malfunctioning",
+      "C": "ScvO₂ always measures coronary sinus blood and should be lower than SvO₂",
+      "D": "Neither value provides information about the balance between oxygen delivery and consumption"
     },
-    "correctAnswer": "D",
-    "rationale": "Low mixed venous oxygen saturation may reflect reduced cardiac output, low arterial oxygen content, anemia, or increased oxygen consumption. It indicates an imbalance between oxygen delivery and consumption.",
-    "distractorRationales": "- **A:** Excess oxygen delivery relative to consumption would generally increase venous oxygen saturation.\n- **B:** A value of 48% is concerning in the context of shock.\n- **C:** Low SvO₂ does not confirm adequate cardiac output.",
-    "clinicalPearl": "Interpret SvO₂ alongside hemoglobin, arterial saturation, cardiac output, and the patient's clinical condition.",
+    "correctAnswer": "A",
+    "rationale": "ScvO₂ samples venous blood from the superior vena cava, whereas SvO₂ samples mixed venous blood in the pulmonary artery after superior vena cava, inferior vena cava, and coronary sinus blood have mixed. The values may differ and should not be substituted directly for one another.",
+    "distractorRationales": "B: The sampling sites differ, so the values are not expected to be identical. C: ScvO₂ does not include coronary sinus blood; mixed SvO₂ does. D: Both measurements can inform the balance between oxygen delivery and consumption when interpreted with the full clinical picture.",
+    "clinicalPearl": "ScvO₂ and SvO₂ are related but not interchangeable; know the sampling site before interpreting a saturation trend.",
     "domain": "IV. Monitoring and Diagnostics",
-    "subcategory": "Mixed Venous Oxygen Saturation",
+    "subcategory": "Difference between central and mixed venous oxygen saturation",
     "clinicalReviewStatus": "evidence_based_verified",
     "authoringStatus": "complete_draft",
     "references": [
       {
-        "title": "2025 ACC Expert Consensus Statement on the Evaluation and Management of Cardiogenic Shock",
-        "url": "https://www.jacc.org/guidelines/doi/10.1016/j.jacc.2025.02.018",
-        "year": 2025
+        "title": "AHA Scientific Statement on Invasive Hemodynamic Monitoring",
+        "url": "https://doi.org/10.1161/CIR.0000000000000617",
+        "year": 2017
       }
     ]
   },
