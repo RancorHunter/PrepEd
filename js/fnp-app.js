@@ -51,13 +51,15 @@ function populateContentPlan(){
   const mappingKey=state.examId==="aanpcb-fnp-c"?"aanpcbFnpC":"anccFnpBc";
   const categories=isCmc?state.blueprints.cmc.domains.map(domain=>({id:domain.id,label:domain.label,authoredCount:state.questions.filter(q=>q.taxonomy.subjectId===domain.id).length})):isBarkley?barkleySubjectCategories():state.metadata.categories;
   $("contentPlanTitle").textContent=isCmc?"AACN CMC blueprint domains":isBarkley?"Barkley Prep subjects":"FNP content plan";
+  $("contentPlanNote").textContent="Category totals show the complete question-bank inventory; the Questions available in this view metric reflects items currently eligible for practice.";
   categories.forEach(category=>{
     const row=document.createElement("div");row.className="cat";
     const name=document.createElement("span");name.textContent=category.label;
-    const total=isFnp?state.questions.filter(question=>
+    const bank=state.banks[state.examId]||state.questions;
+    const total=bank.filter(question=>
       question.taxonomy?.subjectId===category.id &&
-      question.examMappings?.[mappingKey]?.eligible===true && statusesFor(state.examId).includes(question.reviewStatus)
-    ).length:category.authoredCount;
+      (isFnp?question.examMappings?.[mappingKey]?.eligible===true:isCmc?question.examMappings?.cmc?.eligible===true:true)
+    ).length;
     const count=document.createElement("b");count.textContent=String(total);
     row.append(name,count);container.append(row);
     const option=document.createElement("option");option.value=category.id;option.textContent=category.label;subject.append(option);
