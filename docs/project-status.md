@@ -50,10 +50,10 @@ FNP reference inventory: 1,240 instances, 756 normalized URL groups, 320 pre-202
 
 | AACN CMC domain | Questions | Official exam weight |
 |---|---:|---:|
-| I. Cardiovascular Conditions | 210 | 21% |
-| II. Non-Cardiovascular Conditions | 216 | 21% |
-| III. Therapeutic Interventions | 453 | 44% |
-| IV. Monitoring and Diagnostics | 146 | 14% |
+| I. Cardiovascular Conditions | 207 | 21% |
+| II. Non-Cardiovascular Conditions | 214 | 21% |
+| III. Therapeutic Interventions | 455 | 44% |
+| IV. Monitoring and Diagnostics | 149 | 14% |
 | **Total** | **1,025** | **100%** |
 
 Repository integrity:

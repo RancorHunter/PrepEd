@@ -27,3 +27,15 @@ CMC-0069, CMC-0090, CMC-0104, CMC-0108, CMC-0111, CMC-0129, CMC-0130, CMC-0134, 
 - `CMC-0640` now tests apixaban-associated intracerebral hemorrhage reversal, distinct from warfarin reversal in `CMC-0082`.
 - `CMC-0954` now tests anti-inflammatory treatment of transient inflammatory constriction, distinct from chronic constriction/pericardiectomy in `CMC-0204`.
 - `CMC-0767` now tests pulmonary capillary wedge V-wave interpretation in acute severe MR, distinct from papillary-muscle-rupture recognition (`CMC-0101`) and treatment principles (`CMC-0230`). It is classified under Monitoring and Diagnostics.
+
+
+## Additional CMC domain and objective reconciliation — 2026-12-21
+
+- `CMC-0155` now tests first-line anti-inflammatory treatment for acute pericarditis (Therapeutic Interventions), distinct from diagnostic recognition in `CMC-0009`.
+- `CMC-0337` now tests intubation for impending respiratory failure in status asthmaticus, distinct from IV magnesium adjunct therapy in `CMC-0190`.
+- `CMC-0762` now tests interpretation of invasive coronary function testing for microvascular angina (Monitoring and Diagnostics).
+- `CMC-0537` now tests initial assessment of an abruptly non-draining mediastinal chest tube (Monitoring and Diagnostics), distinct from tamponade recognition in `CMC-0111`.
+- `CMC-0908` now tests TEE evaluation for suspected CIED lead infection (Monitoring and Diagnostics), distinct from extraction/management in `CMC-0410`.
+- `CMC-0116` now tests immediate non-heparin anticoagulation for suspected HIT (Therapeutic Interventions), distinct from recognition in `CMC-0026`.
+- `CMC-0412` now tests VV-ECMO evaluation for refractory ARDS (Therapeutic Interventions), distinct from prone positioning in `CMC-0177`.
+- Actual domain inventory after these corrections: Cardiovascular 207; Non-Cardiovascular 214; Therapeutic Interventions 455; Monitoring and Diagnostics 149; total 1,025.
