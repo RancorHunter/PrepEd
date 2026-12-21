@@ -112,3 +112,6 @@ The app exposes nine study modes: Question of the Day, Quick 10, Timed Quiz, Mis
 6. Expand mobile viewport, keyboard accessibility, and storage-failure/recovery regression coverage.
 
 Counts in this report are repository inventory counts, not blueprint authoring targets. Unique questions and stable IDs are preserved.
+
+
+CMC reference currency checks: the 2021 ESC heart-failure guideline remains the base source with selected recommendations updated by the 2023 focused update; 2015 ESC pericardial guidance was replaced by the 2025 ESC myopericardial guideline; the 2019 ESPEN ICU nutrition source was replaced by the 2023 partial revision; and the 2017 ARDS/NMBA material was updated with 2024 ATS and 2026 SCCM guidance where applicable.
