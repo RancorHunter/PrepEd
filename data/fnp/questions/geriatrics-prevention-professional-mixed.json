@@ -1,6 +1,792 @@
 [
   {
     "schemaVersion": "1.1.0",
+    "questionId": "FNP-GPM-0840",
+    "stem": "An 82-year-old reports two falls in the previous six months. The patient takes several antihypertensive medications and a sedative. Which brief performance test can help assess functional mobility during a fall-risk evaluation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Timed Up and Go test"
+      },
+      {
+        "id": "B",
+        "text": "Serum troponin"
+      },
+      {
+        "id": "C",
+        "text": "Fecal occult blood test"
+      },
+      {
+        "id": "D",
+        "text": "Routine brain MRI"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The Timed Up and Go test assesses functional mobility and can help identify gait and balance impairment as part of a multifactorial fall-risk assessment. Also review medications, orthostatic blood pressure, vision, footwear, strength, and environmental hazards.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Troponin assesses myocardial injury and does not measure gait or functional mobility."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Fecal occult blood testing is unrelated to fall-risk mobility assessment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Routine brain MRI is not indicated for every patient with falls; imaging should be guided by clinical findings."
+        }
+      ]
+    },
+    "clinicalPearl": "The Timed Up and Go test is a practical functional mobility measure within a broader falls assessment.",
+    "references": [
+      {
+        "title": "STEADI: Stopping Elderly Accidents, Deaths & Injuries",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/steadi/",
+        "year": 2024,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "falls risk assessment",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "head-eyes-ears-nose-throat",
+        "musculoskeletal",
+        "neurological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-GPM-0841",
+    "stem": "A 76-year-old patient has progressive memory difficulty affecting medication management and finances. Which next step is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Evaluate cognition, functional status, medications, mood, and potentially reversible contributors"
+      },
+      {
+        "id": "B",
+        "text": "Diagnose dementia without further assessment"
+      },
+      {
+        "id": "C",
+        "text": "Assume the changes are normal aging"
+      },
+      {
+        "id": "D",
+        "text": "Immediately prescribe an antipsychotic"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Cognitive impairment affecting instrumental activities of daily living warrants a structured evaluation. Consider medication effects, depression, metabolic abnormalities, sensory impairment, and neurodegenerative disease.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Requires a more complete assessment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Functional decline is not an inevitable part of normal aging."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antipsychotics are not routine treatment for memory impairment and carry important risks."
+        }
+      ]
+    },
+    "clinicalPearl": "Cognitive impairment affecting instrumental activities of daily living warrants a structured evaluation.",
+    "references": [
+      {
+        "title": "Alzheimer's Association Clinical Practice Guideline for the Diagnostic Evaluation, Testing, Counseling, and Disclosure of Suspected Alzheimer's Disease and Related Disorders",
+        "organization": "Alzheimer's Association",
+        "url": "https://www.alz.org/professionals/professional-providers/dementia-care-practice-recommendations",
+        "year": 2024,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "cognitive decline assessment",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "neurological"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "psychiatric"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-GPM-0891",
+    "stem": "A 79-year-old taking several antihypertensive medications reports dizziness when standing. Blood pressure falls from 138/78 mmHg supine to 112/64 mmHg after three minutes standing. Which initial management approach is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Review medications and volume status, address reversible causes, and use individualized hydration and nonpharmacologic measures"
+      },
+      {
+        "id": "B",
+        "text": "Increase all antihypertensive doses"
+      },
+      {
+        "id": "C",
+        "text": "Prescribe a sedative to reduce awareness of dizziness"
+      },
+      {
+        "id": "D",
+        "text": "Recommend strict bed rest"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The symptomatic blood-pressure drop meets criteria for orthostatic hypotension. Initial management includes reviewing medications that may contribute, assessing volume depletion and other causes, encouraging appropriate hydration when not contraindicated, and considering slow position changes, compression garments, and physical counter-maneuvers. Adjust antihypertensive therapy based on individualized cardiovascular risk and symptoms.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Increasing antihypertensive doses may worsen symptomatic orthostatic hypotension."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Sedatives can worsen balance, cognition, and fall risk and do not treat the underlying blood-pressure drop."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Bed rest promotes deconditioning and may worsen orthostatic intolerance."
+        }
+      ]
+    },
+    "clinicalPearl": "Treat symptomatic orthostatic hypotension by reviewing medications and volume status, addressing reversible causes, and individualizing hydration and nonpharmacologic measures.",
+    "references": [
+      {
+        "title": "Orthostatic Hypotension in Adults With Hypertension: A Scientific Statement From the American Heart Association",
+        "organization": "American Heart Association",
+        "url": "https://www.ahajournals.org/doi/10.1161/HYP.0000000000000236",
+        "year": 2024,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "orthostatic hypotension and falls",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-GPM-0892",
+    "stem": "A 75-year-old patient with osteoporosis asks about reducing fracture risk. Which intervention is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Weight-bearing and resistance exercise, adequate calcium and vitamin D intake, fall prevention, and appropriate pharmacologic treatment based on fracture risk"
+      },
+      {
+        "id": "B",
+        "text": "Avoid all physical activity"
+      },
+      {
+        "id": "C",
+        "text": "Stop all calcium-containing foods"
+      },
+      {
+        "id": "D",
+        "text": "Use prolonged bed rest to protect the bones"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Osteoporosis management combines lifestyle measures, adequate nutritional intake, fall prevention, and pharmacotherapy when fracture risk or diagnostic criteria indicate treatment.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Promotes muscle and bone loss."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Inadequate calcium intake may worsen bone health."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Increases deconditioning and fall risk."
+        }
+      ]
+    },
+    "clinicalPearl": "Osteoporosis management combines lifestyle measures, adequate nutritional intake, fall prevention, and pharmacotherapy when fracture risk or diagnostic criteria indicate treatment.",
+    "references": [
+      {
+        "title": "The Clinician's Guide to Prevention and Treatment of Osteoporosis",
+        "organization": "Bone Health and Osteoporosis Foundation",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9546973/",
+        "year": 2022,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "osteoporosis fracture prevention",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "endocrine"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-GPM-0894",
+    "stem": "An 81-year-old takes 12 medications, including several with anticholinergic or sedative effects. The patient has falls, constipation, and confusion. Which deprescribing approach is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use shared decision-making to prioritize medications with no current indication or high harm potential, taper when needed, and monitor outcomes"
+      },
+      {
+        "id": "B",
+        "text": "Stop every medication at once without reviewing indications"
+      },
+      {
+        "id": "C",
+        "text": "Add another anticholinergic to counteract adverse effects"
+      },
+      {
+        "id": "D",
+        "text": "Continue all medications indefinitely because they were previously prescribed"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Deprescribing should be a structured, patient-centered process. Reconcile all medications, identify drugs without a current indication or with high risk in the patient's context, prioritize changes with the greatest expected benefit, taper medications that can cause withdrawal, and monitor symptoms and disease control after each change.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Abruptly stopping all medications can cause withdrawal, rebound symptoms, or destabilization of chronic conditions."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Adding another anticholinergic increases the medication burden and may worsen confusion, constipation, urinary retention, and falls."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Prior prescribing does not guarantee ongoing benefit; medication indications and risks should be reassessed as health status changes."
+        }
+      ]
+    },
+    "clinicalPearl": "Use shared, prioritized deprescribing: reconcile medications, identify high-risk or unnecessary drugs, taper when needed, and monitor after each change.",
+    "references": [
+      {
+        "title": "2023 American Geriatrics Society Beers Criteria for Potentially Inappropriate Medication Use in Older Adults",
+        "organization": "American Geriatrics Society",
+        "year": 2023,
+        "url": "https://doi.org/10.1111/jgs.18372",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Deprescribing: A Practical Approach to Reducing Polypharmacy",
+        "organization": "American Family Physician",
+        "year": 2019,
+        "url": "https://www.aafp.org/pubs/afp/issues/2019/0101/p7.html",
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "anticholinergic burden and deprescribing",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-GPM-0981",
+    "stem": "A 74-year-old patient with intact decision-making capacity is accompanied by an adult daughter who asks the clinician to provide the visit summary and medication list. The patient has not authorized disclosure and privately asks that the information remain confidential. What is the most appropriate response?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Respect the patient's preference and do not disclose protected health information to the daughter without the patient's authorization or another valid legal basis"
+      },
+      {
+        "id": "B",
+        "text": "Provide the records because adult children automatically have access to a parent's medical information"
+      },
+      {
+        "id": "C",
+        "text": "Provide the records whenever a family member asks, even if the patient objects"
+      },
+      {
+        "id": "D",
+        "text": "Refuse to discuss the issue with the patient because HIPAA prohibits explaining privacy rights"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "An adult patient with decision-making capacity controls disclosure of their protected health information. A family relationship alone does not grant automatic access to records. The clinician should respect the patient's stated preference, explain how the patient may authorize disclosure if desired, and document the request and response. HIPAA permits limited disclosure to family involved in care when the patient agrees or does not object, but it does not override a capable patient's explicit refusal.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Adult children are not automatically personal representatives or authorized recipients of a capable adult's health information."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A patient's explicit objection to disclosure must be respected unless a specific legal exception applies."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "HIPAA does not prohibit discussing privacy rights; clinicians should explain the patient's options and confidentiality protections."
+        }
+      ]
+    },
+    "clinicalPearl": "A capable adult controls disclosure of their health information; family members do not have automatic access, and an explicit refusal should be respected unless a legal exception applies.",
+    "references": [
+      {
+        "title": "HIPAA Privacy Rule: Disclosures to Family and Friends",
+        "organization": "U.S. Department of Health and Human Services, Office for Civil Rights",
+        "year": 2024,
+        "url": "https://www.hhs.gov/hipaa/for-professionals/faq/511/does-hipaa-permit-health-care-providers-to-share-information-with-patients-family-and-friends/index.html",
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "HIPAA confidentiality and patient control of disclosure to family members",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-GPM-1019",
+    "stem": "A 74-year-old woman has osteopenia with a femoral-neck T-score of −2.3 and no prior fragility fracture. Her FRAX 10-year probability is 4.2% for hip fracture and 18% for major osteoporotic fracture. What is the most appropriate recommendation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Offer pharmacologic osteoporosis treatment because the 10-year hip-fracture probability exceeds the 3% treatment threshold used in U.S. guidance"
+      },
+      {
+        "id": "B",
+        "text": "Do not treat because pharmacotherapy is indicated only when the T-score is −2.5 or lower"
+      },
+      {
+        "id": "C",
+        "text": "Wait until a fragility fracture occurs before discussing medication"
+      },
+      {
+        "id": "D",
+        "text": "Use calcium supplements alone because FRAX is not used in patients with osteopenia"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "In the United States, pharmacologic treatment may be considered in postmenopausal women and men aged 50 years or older with osteopenia (T-score between −1.0 and −2.5) when FRAX 10-year risk is at least 3% for hip fracture or at least 20% for major osteoporotic fracture. This patient's hip-fracture probability is 4.2%, exceeding the 3% threshold. Discuss benefits, risks, patient preferences, secondary causes, adequate calcium/vitamin D, and fall prevention.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A T-score ≤−2.5 is one treatment indication, but patients with osteopenia may also qualify based on elevated FRAX fracture probability."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Waiting for a fracture is inappropriate when calculated fracture risk already meets a treatment threshold."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "FRAX is specifically used to estimate fracture probability in people with osteopenia and helps identify those who may benefit from medication."
+        }
+      ]
+    },
+    "clinicalPearl": "In U.S. guidance, consider pharmacotherapy for osteopenia when FRAX 10-year hip-fracture risk is ≥3% or major osteoporotic fracture risk is ≥20%.",
+    "references": [
+      {
+        "title": "The Clinician's Guide to Prevention and Treatment of Osteoporosis",
+        "organization": "Bone Health and Osteoporosis Foundation",
+        "year": 2022,
+        "url": "https://doi.org/10.1007/s00198-021-05900-y",
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "AACE/ACE Clinical Practice Guidelines for the Diagnosis and Treatment of Postmenopausal Osteoporosis—2020 Update",
+        "organization": "American Association of Clinical Endocrinology",
+        "year": 2020,
+        "url": "https://doi.org/10.4158/GL-2020-0524SUPPL",
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "FRAX-based pharmacotherapy threshold for osteopenia",
+      "bodySystems": [
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "musculoskeletal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "endocrine"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-GPM-1020",
+    "stem": "An 84-year-old with type 2 diabetes, moderate dementia, and inconsistent food intake has recurrent fasting glucose readings of 45–60 mg/dL while taking glipizide and basal insulin. A1C is 6.2%. What is the most appropriate plan?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deintensify hypoglycemia-causing therapy, beginning with reassessment and reduction or discontinuation of glipizide and simplification of the insulin plan"
+      },
+      {
+        "id": "B",
+        "text": "Maintain the regimen because an A1C below 6.5% is always the goal in older adults"
+      },
+      {
+        "id": "C",
+        "text": "Add mealtime insulin to prevent postprandial hyperglycemia"
+      },
+      {
+        "id": "D",
+        "text": "Continue both agents and recommend skipping meals when glucose is high"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Recurrent clinically significant hypoglycemia in an older adult with cognitive impairment and inconsistent intake indicates that treatment burden and harm exceed benefit. ADA 2026 recommends deintensifying insulin, sulfonylureas, or meglitinides in people at high hypoglycemia risk and simplifying regimens to match health status, goals, and self-management capacity. Avoid relying on a stringent A1C target in very complex health.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A low A1C does not justify recurrent hypoglycemia; individualized goals prioritize safety and function."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Adding prandial insulin increases complexity and hypoglycemia risk."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Skipping meals is unsafe and does not correct overtreatment; medication therapy should be adjusted to reliable intake and individualized goals."
+        }
+      ]
+    },
+    "clinicalPearl": "In older adults with recurrent hypoglycemia, deintensify insulin/sulfonylureas and simplify the regimen regardless of A1C.",
+    "references": [
+      {
+        "title": "13. Older Adults: Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S277/163928/13-Older-Adults-Standards-of-Care-in-Diabetes-2026",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2026",
+        "organization": "American Diabetes Association",
+        "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S246/163927/11-Chronic-Kidney-Disease-and-Risk-Management",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "deintensification of insulin and sulfonylurea in older adult with recurrent hypoglycemia",
+      "bodySystems": [
+        "endocrine",
+        "geriatric"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "geriatric"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": [
+        "endocrine"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-GPM-1021",
+    "stem": "An 82-year-old patient with mild cognitive impairment refuses a recommended colonoscopy. The patient's daughter asks the clinician to declare that the patient lacks capacity because of the diagnosis. What is the most appropriate response?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assess decision-making capacity for this specific decision by evaluating the patient's ability to understand, appreciate, reason about options, and communicate a choice"
+      },
+      {
+        "id": "B",
+        "text": "Assume incapacity because any cognitive impairment eliminates decision-making capacity"
+      },
+      {
+        "id": "C",
+        "text": "Ask the daughter to make the decision without speaking with the patient"
+      },
+      {
+        "id": "D",
+        "text": "Use age alone to determine whether the patient can consent"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Decision-making capacity is clinical, decision-specific, and may fluctuate. Assess whether the patient can understand relevant information, appreciate how it applies personally, reason about options and consequences, and communicate a choice. Mild cognitive impairment or advanced age alone does not establish incapacity. If reversible barriers exist, address them and reassess; legal competency is a separate judicial determination.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Cognitive impairment does not automatically eliminate capacity; abilities must be assessed for the particular decision."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A surrogate is involved only when the patient lacks capacity for that decision or applicable legal authority otherwise applies; the patient should be included to the greatest extent possible."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Age is not a capacity test; use a structured, decision-specific clinical assessment."
+        }
+      ]
+    },
+    "clinicalPearl": "Capacity is decision-specific: assess understanding, appreciation, reasoning, and ability to communicate a choice; do not infer incapacity from age or diagnosis alone.",
+    "references": [
+      {
+        "title": "Enhancing Decision-Making Capacity Assessments in Primary Care: A Practical Guide for Family Physicians",
+        "organization": "Canadian Family Physician",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12237828/",
+        "year": 2025,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "AMA Code of Medical Ethics: Decisions for Adult Patients Who Lack Capacity",
+        "organization": "American Medical Association",
+        "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/decisions-adult-patients-who-lack-capacity",
+        "year": 2024,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "decision-specific assessment of medical decision-making capacity in mild cognitive impairment",
+      "bodySystems": [
+        "geriatric",
+        "professional-practice"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "evaluate"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "evaluation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "geriatric",
+        "professional-practice"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-GPP-0001",
     "stem": "An 83-year-old nursing-home resident who was previously conversational becomes inattentive and disoriented over one day. Which initial priority is most appropriate?",
     "options": [
@@ -1776,512 +2562,6 @@
   },
   {
     "schemaVersion": "1.1.0",
-    "questionId": "FNP-GPP-0022",
-    "stem": "A 76-year-old has no subjective hearing difficulty, does not report communication problems, and has no known hearing-related symptoms. What is the USPSTF recommendation for routine screening for age-related hearing loss in this asymptomatic population?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Recommend annual audiometry for every adult older than 65 years"
-      },
-      {
-        "id": "B",
-        "text": "Do not evaluate hearing even if the patient later reports difficulty"
-      },
-      {
-        "id": "C",
-        "text": "The USPSTF finds insufficient evidence to recommend for or against routine screening; use clinical judgment and evaluate if concerns arise"
-      },
-      {
-        "id": "D",
-        "text": "Screen only after a fall or cognitive diagnosis"
-      }
-    ],
-    "correctOptionId": "C",
-    "rationale": {
-      "correctAnswer": "The USPSTF concludes that evidence is insufficient to assess the balance of benefits and harms of screening asymptomatic adults aged 50 years or older for hearing loss. This is an I statement, not a recommendation against evaluating patients who report hearing difficulty.",
-      "distractors": [
-        {
-          "optionId": "A",
-          "whyIncorrect": "The USPSTF has not established that routine screening of all asymptomatic older adults improves health outcomes."
-        },
-        {
-          "optionId": "B",
-          "whyIncorrect": "The I statement applies to asymptomatic adults; patients who report hearing difficulty should be evaluated based on clinical judgment."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "Hearing evaluation should be guided by symptoms and clinical concerns, not delayed until a fall or cognitive diagnosis."
-        }
-      ]
-    },
-    "clinicalPearl": "For asymptomatic adults aged 50 years or older, USPSTF finds insufficient evidence for routine hearing-loss screening; evaluate reported hearing concerns.",
-    "references": [
-      {
-        "title": "Hearing Loss in Older Adults: Screening",
-        "organization": "U.S. Preventive Services Task Force",
-        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hearing-loss-in-older-adults-screening",
-        "year": 2021,
-        "accessedOn": "2026-12-09"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "geriatrics-prevention-professional-mixed",
-      "subtopic": "USPSTF evidence statement for asymptomatic hearing loss screening",
-      "bodySystems": [
-        "auditory"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "difficulty": "moderate"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "assess"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "assessment"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "head-eyes-ears-nose-throat"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "drugAgents": []
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
-    "questionId": "FNP-GPP-0023",
-    "stem": "A 78-year-old who is independent in daily activities asks whether colorectal cancer screening should continue. The patient has had regular negative screening through age 75 and has no family history or symptoms. What is the most appropriate recommendation?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Continue annual colonoscopy indefinitely"
-      },
-      {
-        "id": "B",
-        "text": "Use shared decision-making because the net benefit of screening from ages 76–85 is small after prior screening"
-      },
-      {
-        "id": "C",
-        "text": "Stop all colorectal screening at age 76 in every patient"
-      },
-      {
-        "id": "D",
-        "text": "Screen with serum CEA every year"
-      }
-    ],
-    "correctOptionId": "B",
-    "rationale": {
-      "correctAnswer": "USPSTF recommends selectively offering colorectal cancer screening to adults aged 76–85 based on overall health, prior screening history, and preferences. The net benefit is small for previously screened adults; those never screened are more likely to benefit. Screening should stop after age 85.",
-      "distractors": [
-        {
-          "optionId": "A",
-          "whyIncorrect": "Colonoscopy is not recommended annually for average-risk adults, and screening decisions after age 75 should be individualized."
-        },
-        {
-          "optionId": "C",
-          "whyIncorrect": "The recommendation is selective rather than an automatic stop at age 76; health status and prior screening matter."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "Serum CEA is not an accepted screening test for colorectal cancer in asymptomatic adults."
-        }
-      ]
-    },
-    "clinicalPearl": "For adults aged 76–85, individualize colorectal cancer screening based on health, prior screening, and preferences; stop after age 85.",
-    "references": [
-      {
-        "title": "Colorectal Cancer: Screening — Final Recommendation Statement",
-        "organization": "U.S. Preventive Services Task Force",
-        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening",
-        "year": 2021,
-        "accessedOn": "2026-12-09"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "geriatrics-prevention-professional-mixed",
-      "subtopic": "colorectal cancer screening in adults older than 75",
-      "bodySystems": [
-        "geriatrics",
-        "population-health"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "difficulty": "moderate"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "evaluate"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "evaluation"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "gastrointestinal"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "drugAgents": []
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
-    "questionId": "FNP-GPP-0024",
-    "stem": "A 69-year-old man is found to have an asymptomatic infrarenal abdominal aortic aneurysm measuring 4.2 cm on ultrasound. What surveillance interval is recommended?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Repeat abdominal ultrasound in approximately 12 months"
-      },
-      {
-        "id": "B",
-        "text": "Repeat imaging every 5 years"
-      },
-      {
-        "id": "C",
-        "text": "Schedule immediate repair because every aneurysm larger than 4 cm requires surgery"
-      },
-      {
-        "id": "D",
-        "text": "No further imaging is needed until symptoms develop"
-      }
-    ],
-    "correctOptionId": "A",
-    "rationale": {
-      "correctAnswer": "For an asymptomatic abdominal aortic aneurysm measuring 4.0–4.9 cm in a man, the 2022 ACC/AHA aortic disease guideline recommends surveillance ultrasound at 12-month intervals. More frequent surveillance is used as aneurysm diameter approaches the repair threshold, and repair is generally recommended at 5.5 cm in men or for symptoms/rapid expansion.",
-      "distractors": [
-        {
-          "optionId": "B",
-          "whyIncorrect": "A 5-year interval is too long for a 4.2-cm aneurysm; surveillance is recommended annually."
-        },
-        {
-          "optionId": "C",
-          "whyIncorrect": "A 4.2-cm asymptomatic aneurysm does not meet the usual size threshold for elective repair in a man."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "Aneurysms require scheduled surveillance because expansion can occur before symptoms develop."
-        }
-      ]
-    },
-    "clinicalPearl": "For men with an asymptomatic 4.0–4.9-cm AAA, repeat ultrasound annually; repair is generally considered at 5.5 cm or earlier for symptoms or rapid growth.",
-    "references": [
-      {
-        "title": "2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease",
-        "organization": "American College of Cardiology and American Heart Association",
-        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001106",
-        "year": 2022,
-        "accessedOn": "2026-12-09"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "geriatrics-prevention-professional-mixed",
-      "subtopic": "surveillance interval for a 4.0–4.9-cm abdominal aortic aneurysm",
-      "bodySystems": [
-        "cardiovascular",
-        "vascular"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "difficulty": "moderate"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "assess"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "assessment"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "cardiovascular"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "drugAgents": []
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
-    "questionId": "FNP-GPP-0025",
-    "stem": "A 77-year-old living independently has not previously received an RSV vaccine. There is no contraindication. What is the current CDC recommendation?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Give one dose of RSV vaccine; it is not currently an annual vaccine"
-      },
-      {
-        "id": "B",
-        "text": "Give RSV vaccine every year before influenza season"
-      },
-      {
-        "id": "C",
-        "text": "Wait until age 85"
-      },
-      {
-        "id": "D",
-        "text": "Give two RSV vaccine doses six months apart"
-      }
-    ],
-    "correctOptionId": "A",
-    "rationale": {
-      "correctAnswer": "CDC recommends a single dose of an FDA-licensed RSV vaccine for all adults aged 75 years and older. RSV vaccine is not currently an annual vaccine; adults who have already received one dose do not need another dose at this time.",
-      "distractors": [
-        {
-          "optionId": "B",
-          "whyIncorrect": "CDC does not currently recommend annual RSV vaccination."
-        },
-        {
-          "optionId": "C",
-          "whyIncorrect": "The age threshold is 75 years, so the patient is already eligible."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "The current adult recommendation is one dose, not a two-dose series."
-        }
-      ]
-    },
-    "clinicalPearl": "Adults aged 75 years and older should receive one RSV vaccine dose if not previously vaccinated; additional annual doses are not currently recommended.",
-    "references": [
-      {
-        "title": "RSV Vaccine Guidance for Adults",
-        "organization": "Centers for Disease Control and Prevention",
-        "url": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/older-adults.html",
-        "year": 2026,
-        "accessedOn": "2026-12-09"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "geriatrics-prevention-professional-mixed",
-      "subtopic": "RSV vaccination in older adults",
-      "bodySystems": [
-        "geriatrics",
-        "infectious"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "difficulty": "easy"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "plan"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "implementation"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "immune",
-        "respiratory"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "drugAgents": [
-        "anti-infective"
-      ]
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
-    "questionId": "FNP-GPP-0026",
-    "stem": "A 34-year-old with rheumatoid arthritis is scheduled to begin rituximab therapy in 10 weeks. The patient has never received recombinant zoster vaccine. What is the most appropriate vaccination plan?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Do not vaccinate because recombinant zoster vaccine is recommended only beginning at age 50"
-      },
-      {
-        "id": "B",
-        "text": "Start the two-dose recombinant zoster vaccine series now and, when needed to complete it before immunosuppression, use the shortened 1–2-month interval"
-      },
-      {
-        "id": "C",
-        "text": "Give the live zoster vaccine at least 4 weeks before rituximab"
-      },
-      {
-        "id": "D",
-        "text": "Wait until after the first rituximab infusion to begin a single-dose shingles vaccine"
-      }
-    ],
-    "correctOptionId": "B",
-    "rationale": {
-      "correctAnswer": "ACIP recommends two doses of recombinant zoster vaccine for adults aged 19 years and older who are or will be immunodeficient or immunosuppressed because of disease or therapy. When possible, vaccination should occur before immunosuppression. The second dose is usually given 2–6 months after the first, but may be given after 1–2 months when a shorter schedule is beneficial.",
-      "distractors": [
-        {
-          "optionId": "A",
-          "whyIncorrect": "The age-50 threshold applies to routine vaccination of immunocompetent adults; immunocompromised adults aged 19 years and older are also recommended to receive the two-dose series."
-        },
-        {
-          "optionId": "C",
-          "whyIncorrect": "The live zoster vaccine is no longer available in the United States. Recombinant zoster vaccine is non-live and is the recommended product."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "A single dose is not the recommended series, and vaccination before immunosuppressive therapy is preferred when feasible because immune response may be reduced during treatment."
-        }
-      ]
-    },
-    "clinicalPearl": "Give two doses of recombinant zoster vaccine to immunocompromised adults aged 19 years and older; vaccinate before immunosuppressive therapy when possible.",
-    "references": [
-      {
-        "title": "Clinical Considerations for Shingrix Use in Immunocompromised Adults Aged 19 Years and Older",
-        "organization": "Centers for Disease Control and Prevention",
-        "url": "https://www.cdc.gov/shingles/hcp/vaccine-considerations/immunocompromised-adults.html",
-        "year": 2024,
-        "accessedOn": "2026-12-09"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "geriatrics-prevention-professional-mixed",
-      "subtopic": "recombinant zoster vaccination before immunosuppression",
-      "bodySystems": [
-        "immune",
-        "musculoskeletal",
-        "infectious"
-      ],
-      "ageGroups": [
-        "young-adult"
-      ],
-      "difficulty": "hard"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "plan"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "implementation"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "immune",
-        "musculoskeletal"
-      ],
-      "ageGroups": [
-        "adult"
-      ],
-      "drugAgents": [
-        "anti-infective"
-      ]
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
-    "questionId": "FNP-GPP-0027",
-    "stem": "A 42-year-old with HIV has never received a pneumococcal vaccine. PCV15 is administered today. If using the shortest CDC-permitted interval for this immunocompromised patient, when may PPSV23 be given?",
-    "options": [
-      {
-        "id": "A",
-        "text": "At least 8 weeks after PCV15"
-      },
-      {
-        "id": "B",
-        "text": "One week after PCV15"
-      },
-      {
-        "id": "C",
-        "text": "During the same visit as PCV15"
-      },
-      {
-        "id": "D",
-        "text": "Only after 5 years"
-      }
-    ],
-    "correctOptionId": "A",
-    "rationale": {
-      "correctAnswer": "When PCV15 is used, CDC generally recommends PPSV23 at least 1 year later. For adults with an immunocompromising condition such as HIV, an 8-week minimum interval may be considered to reduce the time at risk for pneumococcal disease. The vaccines should not be administered during the same visit.",
-      "distractors": [
-        {
-          "optionId": "B",
-          "whyIncorrect": "A one-week interval is shorter than the minimum interval recommended by CDC."
-        },
-        {
-          "optionId": "C",
-          "whyIncorrect": "PCV15 and PPSV23 should not be administered during the same visit."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "A five-year interval is not the routine interval for completing a PCV15-based series; it is used in selected revaccination scenarios."
-        }
-      ]
-    },
-    "clinicalPearl": "After PCV15, PPSV23 is usually given at least 1 year later; an 8-week minimum interval may be used for immunocompromised adults, cochlear implant, or CSF leak.",
-    "references": [
-      {
-        "title": "Adult Immunization Schedule Notes: Pneumococcal Vaccination",
-        "organization": "Centers for Disease Control and Prevention",
-        "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html",
-        "year": 2026,
-        "accessedOn": "2026-12-09"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "geriatrics-prevention-professional-mixed",
-      "subtopic": "PPSV23 interval after PCV15 in immunocompromised adults",
-      "bodySystems": [
-        "immune",
-        "infectious"
-      ],
-      "ageGroups": [
-        "middle-adult"
-      ],
-      "difficulty": "moderate"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "plan"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "implementation"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "immune"
-      ],
-      "ageGroups": [
-        "adult"
-      ],
-      "drugAgents": [
-        "anti-infective"
-      ]
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
     "questionId": "FNP-GPP-0028",
     "stem": "A 79-year-old with multiple chronic conditions and declining mobility says, 'I want to stay independent and keep living at home.' Which approach best applies the Age-Friendly Health Systems 4Ms framework during the visit?",
     "options": [
@@ -2525,88 +2805,6 @@
     "reviewStatus": "clinically_reviewed",
     "anccClassifications": {
       "bodySystems": [],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "drugAgents": []
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
-    "questionId": "FNP-GPP-0031",
-    "stem": "A 78-year-old living with an adult child has no injuries, disclosures, or other signs raising concern for mistreatment. The clinician asks whether all asymptomatic older adults should be routinely screened for caregiver abuse. Which statement best reflects the 2025 USPSTF recommendation?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Universal screening is proven to reduce abuse and is recommended for every older adult"
-      },
-      {
-        "id": "B",
-        "text": "Evidence is insufficient to determine the balance of benefits and harms of screening asymptomatic older or vulnerable adults; clinicians should still evaluate concerning signs or disclosures"
-      },
-      {
-        "id": "C",
-        "text": "Clinicians should never ask about safety because evidence for screening is insufficient"
-      },
-      {
-        "id": "D",
-        "text": "Screening is recommended only when the caregiver requests it"
-      }
-    ],
-    "correctOptionId": "B",
-    "rationale": {
-      "correctAnswer": "The 2025 USPSTF issued an I statement because evidence is insufficient to assess the balance of benefits and harms of screening for caregiver abuse and neglect in older or vulnerable adults. An I statement is not a recommendation against evaluating suspected abuse. Clinicians should respond to injuries, disclosures, concerning behavior, or other clinical indicators with an appropriate private, trauma-informed assessment and safety planning.",
-      "distractors": [
-        {
-          "optionId": "A",
-          "whyIncorrect": "The USPSTF found insufficient evidence to determine whether routine screening of asymptomatic older or vulnerable adults improves outcomes."
-        },
-        {
-          "optionId": "C",
-          "whyIncorrect": "An evidence-insufficient statement about universal screening does not prohibit clinical assessment when signs, symptoms, or concerns are present."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "Clinical concern may arise from injuries, behavior, neglect, or other findings even when a caregiver does not request screening."
-        }
-      ]
-    },
-    "clinicalPearl": "The USPSTF 2025 I statement concerns routine screening of asymptomatic older or vulnerable adults; it does not remove the duty to assess and respond to suspected mistreatment.",
-    "references": [
-      {
-        "title": "Intimate Partner Violence and Caregiver Abuse of Older or Vulnerable Adults: Screening",
-        "organization": "U.S. Preventive Services Task Force",
-        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/intimate-partner-violence-and-abuse-of-elderly-and-vulnerable-adults-screening",
-        "year": 2025,
-        "accessedOn": "2026-12-09"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "geriatrics-prevention-professional-mixed",
-      "subtopic": "USPSTF evidence on universal screening for caregiver abuse in older adults",
-      "bodySystems": [
-        "psychosocial"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "difficulty": "moderate"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "assess"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "assessment"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "psychiatric"
-      ],
       "ageGroups": [
         "older-adult"
       ],
@@ -3061,266 +3259,6 @@
   },
   {
     "schemaVersion": "1.1.0",
-    "questionId": "FNP-GPP-0037",
-    "stem": "A 62-year-old man with chronic obstructive pulmonary disease and heart failure has never received an RSV vaccine. According to CDC guidance issued in 2026, which recommendation is appropriate?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Offer a single dose of RSV vaccine because adults aged 50–74 with increased risk of severe RSV illness are eligible"
-      },
-      {
-        "id": "B",
-        "text": "Wait until age 75 because RSV vaccination is not recommended before then"
-      },
-      {
-        "id": "C",
-        "text": "Give an RSV vaccine every year before each RSV season"
-      },
-      {
-        "id": "D",
-        "text": "Give two doses 4 weeks apart because he has chronic disease"
-      }
-    ],
-    "correctOptionId": "A",
-    "rationale": {
-      "correctAnswer": "CDC recommends one dose of RSV vaccine for all adults aged 75 years and older and for adults aged 50–74 years who are at increased risk of severe RSV illness. Chronic heart and lung disease are risk factors. RSV vaccine is not currently an annual vaccine; patients who have already received one dose do not need another dose at this time.",
-      "distractors": [
-        {
-          "optionId": "B",
-          "whyIncorrect": "The 2026 CDC recommendation includes adults aged 50–74 with increased risk, not only adults aged 75 and older."
-        },
-        {
-          "optionId": "C",
-          "whyIncorrect": "RSV vaccine is currently a single dose, not an annual vaccine."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "The adult RSV schedule is one dose; chronic disease does not create a two-dose series."
-        }
-      ]
-    },
-    "clinicalPearl": "CDC recommends one RSV vaccine dose for adults 75+ and adults 50–74 at increased risk, including chronic heart or lung disease; it is not currently an annual vaccine.",
-    "references": [
-      {
-        "title": "RSV Vaccine Guidance for Adults",
-        "organization": "Centers for Disease Control and Prevention",
-        "url": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/adults.html",
-        "year": 2026,
-        "accessedOn": "2026-12-09"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "geriatrics-prevention-professional-mixed",
-      "subtopic": "RSV vaccination for adults aged 50–74 with chronic cardiopulmonary disease",
-      "bodySystems": [
-        "respiratory",
-        "cardiovascular",
-        "preventive-care"
-      ],
-      "ageGroups": [
-        "middle-adult"
-      ],
-      "difficulty": "moderate"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "plan"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "implementation"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "cardiovascular",
-        "immune",
-        "respiratory"
-      ],
-      "ageGroups": [
-        "adult"
-      ],
-      "drugAgents": [
-        "anti-infective"
-      ]
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
-    "questionId": "FNP-GPP-0038",
-    "stem": "A 69-year-old woman presents in September for her annual influenza vaccine. Which vaccine selection is preferred by CDC for adults aged 65 years and older?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Prefer high-dose inactivated, recombinant, or adjuvanted inactivated influenza vaccine; if none is available, use any age-appropriate influenza vaccine"
-      },
-      {
-        "id": "B",
-        "text": "Use live attenuated intranasal influenza vaccine because it produces the strongest response in older adults"
-      },
-      {
-        "id": "C",
-        "text": "Defer vaccination until December to maximize protection"
-      },
-      {
-        "id": "D",
-        "text": "Give two standard-dose influenza vaccines at the same visit"
-      }
-    ],
-    "correctOptionId": "A",
-    "rationale": {
-      "correctAnswer": "CDC and ACIP preferentially recommend high-dose inactivated, recombinant, or adjuvanted inactivated influenza vaccine for adults aged 65 years and older because these products may provide greater protection in this age group. If none of the preferred products is available at the vaccination opportunity, administer another age-appropriate influenza vaccine rather than missing the opportunity. Live attenuated intranasal vaccine is not approved for adults older than 49 years.",
-      "distractors": [
-        {
-          "optionId": "B",
-          "whyIncorrect": "Live attenuated intranasal vaccine is not approved for adults older than 49 years and is not the preferred vaccine for older adults."
-        },
-        {
-          "optionId": "C",
-          "whyIncorrect": "Vaccination should occur before influenza activity increases; delaying until December may miss an opportunity for timely protection."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "Two standard-dose vaccines are not recommended as a substitute for a preferred higher-dose or adjuvanted product."
-        }
-      ]
-    },
-    "clinicalPearl": "For adults ≥65 years, prefer high-dose inactivated, recombinant, or adjuvanted inactivated influenza vaccine; use another age-appropriate vaccine if none is available.",
-    "references": [
-      {
-        "title": "Interim Clinical Considerations for the Use of Seasonal Influenza Vaccines in the United States",
-        "organization": "Centers for Disease Control and Prevention",
-        "url": "https://www.cdc.gov/flu/hcp/acip/",
-        "year": 2026,
-        "accessedOn": "2026-12-09"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "geriatrics-prevention-professional-mixed",
-      "subtopic": "preferential influenza vaccine selection for adults aged 65 and older",
-      "bodySystems": [
-        "immune",
-        "preventive-care"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "difficulty": "moderate"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "plan"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "implementation"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "immune",
-        "respiratory"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "drugAgents": [
-        "anti-infective"
-      ]
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
-    "questionId": "FNP-GPP-0039",
-    "stem": "A 62-year-old postmenopausal woman has no prior fragility fracture. She has a low body mass index, currently smokes, and has a parental history of hip fracture. Under the 2025 USPSTF recommendation, what is the most appropriate next step for osteoporosis screening?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Use a clinical risk-assessment tool to determine whether her fracture risk is increased; if increased, obtain DXA bone mineral density testing"
-      },
-      {
-        "id": "B",
-        "text": "Screen every postmenopausal woman younger than 65 with DXA regardless of risk factors"
-      },
-      {
-        "id": "C",
-        "text": "Wait until age 75 before considering screening"
-      },
-      {
-        "id": "D",
-        "text": "Use serum calcium as the primary osteoporosis screening test"
-      }
-    ],
-    "correctOptionId": "A",
-    "rationale": {
-      "correctAnswer": "For postmenopausal women younger than 65 years who have at least one risk factor, the USPSTF recommends a two-step approach: assess fracture risk using a clinical risk-assessment tool and perform DXA screening if risk is increased. Risk factors include low body weight, parental history of hip fracture, smoking, and excess alcohol use. Women aged 65 years or older should be screened directly with DXA.",
-      "distractors": [
-        {
-          "optionId": "B",
-          "whyIncorrect": "The USPSTF recommends risk assessment before DXA in postmenopausal women younger than 65; universal screening begins at age 65."
-        },
-        {
-          "optionId": "C",
-          "whyIncorrect": "The patient is younger than 65 but has risk factors that warrant assessment now rather than waiting until age 75."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "Serum calcium does not measure bone mineral density and is not an osteoporosis screening test."
-        }
-      ]
-    },
-    "clinicalPearl": "For postmenopausal women younger than 65 with risk factors, assess fracture risk first and obtain DXA if risk is increased; screen all women starting at age 65.",
-    "references": [
-      {
-        "title": "Osteoporosis to Prevent Fractures: Screening — Final Recommendation Statement",
-        "organization": "U.S. Preventive Services Task Force",
-        "year": 2025,
-        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening",
-        "accessedOn": "2026-12-13"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "geriatrics-prevention-professional-mixed",
-      "subtopic": "risk-based osteoporosis screening in postmenopausal women younger than 65",
-      "bodySystems": [
-        "musculoskeletal",
-        "preventive-care"
-      ],
-      "ageGroups": [
-        "middle-adult"
-      ],
-      "difficulty": "moderate"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "assess"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "assessment"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "endocrine",
-        "musculoskeletal",
-        "psychiatric",
-        "respiratory"
-      ],
-      "ageGroups": [
-        "adult"
-      ],
-      "drugAgents": []
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
     "questionId": "FNP-GPP-0040",
     "stem": "A 76-year-old community-dwelling adult has had two falls in the past year and reports unsteady gait. The patient does not have Parkinson disease or dementia. Which preventive intervention is specifically recommended by the USPSTF for older adults at increased risk for falls?",
     "options": [
@@ -3490,266 +3428,6 @@
       ],
       "drugAgents": [
         "genitourinary"
-      ]
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
-    "questionId": "FNP-GPP-0042",
-    "stem": "A 78-year-old with a stage 3 sacral pressure injury has poor oral intake and unintentional weight loss. A nutrition assessment identifies inadequate calorie and protein intake. Which nutritional intervention is suggested by the 2026 VA/DoD pressure injury guideline to support wound improvement?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Oral nutritional supplements that combine calories, protein, and micronutrients"
-      },
-      {
-        "id": "B",
-        "text": "A high-protein diet alone without assessing calorie or micronutrient intake"
-      },
-      {
-        "id": "C",
-        "text": "Routine fluid restriction to dry the wound"
-      },
-      {
-        "id": "D",
-        "text": "Avoid all oral supplements because they delay healing"
-      }
-    ],
-    "correctOptionId": "A",
-    "rationale": {
-      "correctAnswer": "The 2026 VA/DoD pressure injury guideline suggests oral nutritional supplements that combine energy (calories), protein, and micronutrients to improve pressure injury healing. Nutrition support should be individualized to the patient's intake, nutritional status, comorbidities, and preferences.",
-      "distractors": [
-        {
-          "optionId": "B",
-          "whyIncorrect": "Protein alone does not address the patient's combined energy, protein, and micronutrient deficits; the guideline suggests a balanced oral supplement when intake is inadequate."
-        },
-        {
-          "optionId": "C",
-          "whyIncorrect": "Fluid restriction can worsen dehydration and does not promote pressure injury healing unless another medical indication exists."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "When oral intake is inadequate, combined calorie, protein, and micronutrient supplementation may support healing; it should not be avoided categorically."
-        }
-      ]
-    },
-    "clinicalPearl": "For pressure injury healing when dietary intake is inadequate, consider oral supplements combining calories, protein, and micronutrients after nutritional assessment.",
-    "references": [
-      {
-        "title": "VA/DoD Clinical Practice Guideline for the Prevention and Management of Pressure Injuries",
-        "organization": "Department of Veterans Affairs and Department of Defense",
-        "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/WRC/PIP/PIP-CPG_2026-Guideline_Final_20261020.pdf",
-        "year": 2026,
-        "accessedOn": "2026-12-10"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "geriatrics-prevention-professional-mixed",
-      "subtopic": "oral nutritional supplements combining energy protein and micronutrients for pressure injury healing",
-      "bodySystems": [
-        "integumentary",
-        "nutrition"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "difficulty": "moderate"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "plan"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "planning"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "head-eyes-ears-nose-throat",
-        "integumentary"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "drugAgents": []
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
-    "questionId": "FNP-GPP-0043",
-    "stem": "A 55-year-old with cirrhosis from metabolic dysfunction-associated steatotic liver disease has no history of hepatitis A infection or vaccination. Which preventive-care action is recommended by the 2026 ACG guideline?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Test for hepatitis A immunity and vaccinate if the patient is not immune"
-      },
-      {
-        "id": "B",
-        "text": "Avoid hepatitis A vaccination because chronic liver disease increases vaccine toxicity"
-      },
-      {
-        "id": "C",
-        "text": "Wait for a hepatitis A exposure before discussing vaccination"
-      },
-      {
-        "id": "D",
-        "text": "Use antiviral medication instead of vaccination"
-      }
-    ],
-    "correctOptionId": "A",
-    "rationale": {
-      "correctAnswer": "The 2026 ACG guideline recommends testing patients with cirrhosis for hepatitis A immunity and vaccinating those who are not immune to prevent acute hepatitis A, which can cause severe illness in chronic liver disease.",
-      "distractors": [
-        {
-          "optionId": "B",
-          "whyIncorrect": "Cirrhosis is an indication to assess HAV immunity and vaccinate nonimmune patients; it is not a contraindication."
-        },
-        {
-          "optionId": "C",
-          "whyIncorrect": "Waiting for exposure misses the preventive opportunity; vaccination should occur before exposure."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "Antiviral medication is not a substitute for preventive hepatitis A vaccination."
-        }
-      ]
-    },
-    "clinicalPearl": "Assess hepatitis A immunity in cirrhosis and vaccinate nonimmune patients to prevent acute hepatitis.",
-    "references": [
-      {
-        "title": "ACG Clinical Guideline: Preventive Care in Cirrhosis",
-        "organization": "American College of Gastroenterology",
-        "url": "https://doi.org/10.14309/ajg.0000000000004186",
-        "year": 2026,
-        "accessedOn": "2026-12-10"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "geriatrics-prevention-professional-mixed",
-      "subtopic": "hepatitis A immunity testing and vaccination in cirrhosis",
-      "bodySystems": [
-        "hepatic",
-        "infectious"
-      ],
-      "ageGroups": [
-        "middle-adult"
-      ],
-      "difficulty": "moderate"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "assess"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "assessment"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "endocrine",
-        "gastrointestinal",
-        "immune"
-      ],
-      "ageGroups": [
-        "adult"
-      ],
-      "drugAgents": [
-        "anti-infective"
-      ]
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
-    "questionId": "FNP-GPP-0044",
-    "stem": "A 52-year-old with cirrhosis has never received an RSV vaccine. The patient has no chronic lung or heart disease and asks whether cirrhosis changes vaccine recommendations. Which approach is recommended by the 2026 ACG preventive-care guideline?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Offer a single dose of RSV vaccine because adults with cirrhosis aged 50 years and older are eligible"
-      },
-      {
-        "id": "B",
-        "text": "Wait until age 75 because cirrhosis does not affect RSV risk"
-      },
-      {
-        "id": "C",
-        "text": "Give RSV vaccine every year"
-      },
-      {
-        "id": "D",
-        "text": "Give two doses four weeks apart"
-      }
-    ],
-    "correctOptionId": "A",
-    "rationale": {
-      "correctAnswer": "The 2026 ACG guideline recommends RSV immunization for patients with cirrhosis aged 50 years and older. The CDC adult RSV recommendation includes adults aged 50 to 74 at increased risk of severe RSV illness; chronic liver disease is a risk factor. RSV vaccine is currently a single dose, not an annual vaccine.",
-      "distractors": [
-        {
-          "optionId": "B",
-          "whyIncorrect": "The 2026 ACG guideline includes patients with cirrhosis aged 50 years and older; this patient does not need to wait until age 75."
-        },
-        {
-          "optionId": "C",
-          "whyIncorrect": "RSV vaccine is currently a single dose, not an annual vaccine."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "A two-dose series is not recommended for adult RSV vaccination."
-        }
-      ]
-    },
-    "clinicalPearl": "Cirrhosis is a risk factor for severe RSV illness; offer a single RSV vaccine dose to eligible adults aged 50 years and older.",
-    "references": [
-      {
-        "title": "ACG Clinical Guideline: Preventive Care in Cirrhosis",
-        "organization": "American College of Gastroenterology",
-        "url": "https://doi.org/10.14309/ajg.0000000000004186",
-        "year": 2026,
-        "accessedOn": "2026-12-10"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "geriatrics-prevention-professional-mixed",
-      "subtopic": "RSV immunization in adults aged 50 years and older with cirrhosis",
-      "bodySystems": [
-        "hepatic",
-        "respiratory",
-        "infectious"
-      ],
-      "ageGroups": [
-        "middle-adult"
-      ],
-      "difficulty": "moderate"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "plan"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "planning"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "cardiovascular",
-        "gastrointestinal",
-        "immune",
-        "respiratory"
-      ],
-      "ageGroups": [
-        "adult"
-      ],
-      "drugAgents": [
-        "anti-infective"
       ]
     }
   },
@@ -4089,1041 +3767,6 @@
       ],
       "ageGroups": [
         "adult"
-      ],
-      "drugAgents": []
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
-    "questionId": "FNP-GPM-0840",
-    "stem": "An 82-year-old reports two falls in the previous six months. The patient takes several antihypertensive medications and a sedative. Which brief performance test can help assess functional mobility during a fall-risk evaluation?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Timed Up and Go test"
-      },
-      {
-        "id": "B",
-        "text": "Serum troponin"
-      },
-      {
-        "id": "C",
-        "text": "Fecal occult blood test"
-      },
-      {
-        "id": "D",
-        "text": "Routine brain MRI"
-      }
-    ],
-    "correctOptionId": "A",
-    "rationale": {
-      "correctAnswer": "The Timed Up and Go test assesses functional mobility and can help identify gait and balance impairment as part of a multifactorial fall-risk assessment. Also review medications, orthostatic blood pressure, vision, footwear, strength, and environmental hazards.",
-      "distractors": [
-        {
-          "optionId": "B",
-          "whyIncorrect": "Troponin assesses myocardial injury and does not measure gait or functional mobility."
-        },
-        {
-          "optionId": "C",
-          "whyIncorrect": "Fecal occult blood testing is unrelated to fall-risk mobility assessment."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "Routine brain MRI is not indicated for every patient with falls; imaging should be guided by clinical findings."
-        }
-      ]
-    },
-    "clinicalPearl": "The Timed Up and Go test is a practical functional mobility measure within a broader falls assessment.",
-    "references": [
-      {
-        "title": "STEADI: Stopping Elderly Accidents, Deaths & Injuries",
-        "organization": "Centers for Disease Control and Prevention",
-        "url": "https://www.cdc.gov/steadi/",
-        "year": 2024,
-        "accessedOn": "2026-12-12"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "geriatrics-prevention-professional-mixed",
-      "subtopic": "falls risk assessment",
-      "bodySystems": [
-        "multisystem"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "difficulty": "moderate"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "assess"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "assessment"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "cardiovascular",
-        "head-eyes-ears-nose-throat",
-        "musculoskeletal",
-        "neurological"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "drugAgents": [
-        "cardiovascular"
-      ]
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
-    "questionId": "FNP-GPM-0841",
-    "stem": "A 76-year-old patient has progressive memory difficulty affecting medication management and finances. Which next step is most appropriate?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Evaluate cognition, functional status, medications, mood, and potentially reversible contributors"
-      },
-      {
-        "id": "B",
-        "text": "Diagnose dementia without further assessment"
-      },
-      {
-        "id": "C",
-        "text": "Assume the changes are normal aging"
-      },
-      {
-        "id": "D",
-        "text": "Immediately prescribe an antipsychotic"
-      }
-    ],
-    "correctOptionId": "A",
-    "rationale": {
-      "correctAnswer": "Cognitive impairment affecting instrumental activities of daily living warrants a structured evaluation. Consider medication effects, depression, metabolic abnormalities, sensory impairment, and neurodegenerative disease.",
-      "distractors": [
-        {
-          "optionId": "B",
-          "whyIncorrect": "Requires a more complete assessment."
-        },
-        {
-          "optionId": "C",
-          "whyIncorrect": "Functional decline is not an inevitable part of normal aging."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "Antipsychotics are not routine treatment for memory impairment and carry important risks."
-        }
-      ]
-    },
-    "clinicalPearl": "Cognitive impairment affecting instrumental activities of daily living warrants a structured evaluation.",
-    "references": [
-      {
-        "title": "Alzheimer's Association Clinical Practice Guideline for the Diagnostic Evaluation, Testing, Counseling, and Disclosure of Suspected Alzheimer's Disease and Related Disorders",
-        "organization": "Alzheimer's Association",
-        "url": "https://www.alz.org/professionals/professional-providers/dementia-care-practice-recommendations",
-        "year": 2024,
-        "accessedOn": "2026-12-12"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "geriatrics-prevention-professional-mixed",
-      "subtopic": "cognitive decline assessment",
-      "bodySystems": [
-        "multisystem"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "difficulty": "moderate"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "assess"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "assessment"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "endocrine",
-        "neurological"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "drugAgents": [
-        "psychiatric"
-      ]
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
-    "questionId": "FNP-GPM-0842",
-    "stem": "A 67-year-old patient completes a fecal immunochemical test (FIT) as part of colorectal cancer screening. The result is positive. The patient feels well and asks whether repeating the FIT in a few months is sufficient. What is the most appropriate next step?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Arrange diagnostic colonoscopy to evaluate the positive FIT"
-      },
-      {
-        "id": "B",
-        "text": "Repeat FIT annually and proceed only if it remains positive"
-      },
-      {
-        "id": "C",
-        "text": "Reassure the patient because absence of symptoms excludes colorectal cancer"
-      },
-      {
-        "id": "D",
-        "text": "Order a screening abdominal ultrasound instead"
-      }
-    ],
-    "correctOptionId": "A",
-    "rationale": {
-      "correctAnswer": "A positive stool-based colorectal screening test requires diagnostic colonoscopy to complete the screening process. Repeating FIT instead of evaluating a positive result can delay diagnosis of advanced adenomas or colorectal cancer.",
-      "distractors": [
-        {
-          "optionId": "B",
-          "whyIncorrect": "A positive FIT is not resolved by repeating the stool test; colonoscopy is the required diagnostic follow-up."
-        },
-        {
-          "optionId": "C",
-          "whyIncorrect": "Screening is intended for asymptomatic people; lack of symptoms does not negate a positive result."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "Ultrasound is not an appropriate diagnostic follow-up test for a positive FIT."
-        }
-      ]
-    },
-    "clinicalPearl": "A positive FIT requires colonoscopy; repeating stool testing is not an adequate substitute.",
-    "references": [
-      {
-        "title": "Colorectal Cancer: Screening",
-        "organization": "U.S. Preventive Services Task Force",
-        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening",
-        "year": 2021,
-        "accessedOn": "2026-12-12"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "geriatrics-prevention-professional-mixed",
-      "subtopic": "diagnostic colonoscopy after positive FIT",
-      "bodySystems": [
-        "multisystem"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "difficulty": "moderate"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "assess"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "assessment"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "gastrointestinal"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "drugAgents": []
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
-    "questionId": "FNP-GPM-0891",
-    "stem": "A 79-year-old taking several antihypertensive medications reports dizziness when standing. Blood pressure falls from 138/78 mmHg supine to 112/64 mmHg after three minutes standing. Which initial management approach is most appropriate?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Review medications and volume status, address reversible causes, and use individualized hydration and nonpharmacologic measures"
-      },
-      {
-        "id": "B",
-        "text": "Increase all antihypertensive doses"
-      },
-      {
-        "id": "C",
-        "text": "Prescribe a sedative to reduce awareness of dizziness"
-      },
-      {
-        "id": "D",
-        "text": "Recommend strict bed rest"
-      }
-    ],
-    "correctOptionId": "A",
-    "rationale": {
-      "correctAnswer": "The symptomatic blood-pressure drop meets criteria for orthostatic hypotension. Initial management includes reviewing medications that may contribute, assessing volume depletion and other causes, encouraging appropriate hydration when not contraindicated, and considering slow position changes, compression garments, and physical counter-maneuvers. Adjust antihypertensive therapy based on individualized cardiovascular risk and symptoms.",
-      "distractors": [
-        {
-          "optionId": "B",
-          "whyIncorrect": "Increasing antihypertensive doses may worsen symptomatic orthostatic hypotension."
-        },
-        {
-          "optionId": "C",
-          "whyIncorrect": "Sedatives can worsen balance, cognition, and fall risk and do not treat the underlying blood-pressure drop."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "Bed rest promotes deconditioning and may worsen orthostatic intolerance."
-        }
-      ]
-    },
-    "clinicalPearl": "Treat symptomatic orthostatic hypotension by reviewing medications and volume status, addressing reversible causes, and individualizing hydration and nonpharmacologic measures.",
-    "references": [
-      {
-        "title": "Orthostatic Hypotension in Adults With Hypertension: A Scientific Statement From the American Heart Association",
-        "organization": "American Heart Association",
-        "url": "https://www.ahajournals.org/doi/10.1161/HYP.0000000000000236",
-        "year": 2024,
-        "accessedOn": "2026-12-12"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "geriatrics-prevention-professional-mixed",
-      "subtopic": "orthostatic hypotension and falls",
-      "bodySystems": [
-        "multisystem"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "difficulty": "moderate"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "assess"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "assessment"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "cardiovascular"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "drugAgents": [
-        "cardiovascular"
-      ]
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
-    "questionId": "FNP-GPM-0892",
-    "stem": "A 75-year-old patient with osteoporosis asks about reducing fracture risk. Which intervention is most appropriate?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Weight-bearing and resistance exercise, adequate calcium and vitamin D intake, fall prevention, and appropriate pharmacologic treatment based on fracture risk"
-      },
-      {
-        "id": "B",
-        "text": "Avoid all physical activity"
-      },
-      {
-        "id": "C",
-        "text": "Stop all calcium-containing foods"
-      },
-      {
-        "id": "D",
-        "text": "Use prolonged bed rest to protect the bones"
-      }
-    ],
-    "correctOptionId": "A",
-    "rationale": {
-      "correctAnswer": "Osteoporosis management combines lifestyle measures, adequate nutritional intake, fall prevention, and pharmacotherapy when fracture risk or diagnostic criteria indicate treatment.",
-      "distractors": [
-        {
-          "optionId": "B",
-          "whyIncorrect": "Promotes muscle and bone loss."
-        },
-        {
-          "optionId": "C",
-          "whyIncorrect": "Inadequate calcium intake may worsen bone health."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "Increases deconditioning and fall risk."
-        }
-      ]
-    },
-    "clinicalPearl": "Osteoporosis management combines lifestyle measures, adequate nutritional intake, fall prevention, and pharmacotherapy when fracture risk or diagnostic criteria indicate treatment.",
-    "references": [
-      {
-        "title": "The Clinician's Guide to Prevention and Treatment of Osteoporosis",
-        "organization": "Bone Health and Osteoporosis Foundation",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9546973/",
-        "year": 2022,
-        "accessedOn": "2026-12-12"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "geriatrics-prevention-professional-mixed",
-      "subtopic": "osteoporosis fracture prevention",
-      "bodySystems": [
-        "multisystem"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "difficulty": "moderate"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "plan"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "planning"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "endocrine",
-        "musculoskeletal"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "drugAgents": [
-        "endocrine"
-      ]
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
-    "questionId": "FNP-GPM-0893",
-    "stem": "A 66-year-old patient who has never smoked asks whether abdominal aortic aneurysm screening is necessary. The patient has no family history of AAA. Which recommendation is most consistent with USPSTF guidance?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Routine one-time screening is not recommended for never-smoking men without other risk factors"
-      },
-      {
-        "id": "B",
-        "text": "Annual abdominal ultrasound is required for all adults older than 60"
-      },
-      {
-        "id": "C",
-        "text": "CT screening is recommended every year for all women"
-      },
-      {
-        "id": "D",
-        "text": "Screening is required every six months regardless of risk"
-      }
-    ],
-    "correctOptionId": "A",
-    "rationale": {
-      "correctAnswer": "USPSTF recommends one-time ultrasound screening for AAA in men aged 65–75 who have ever smoked, selective screening for men in that age group who have never smoked, and recommends against routine screening in women who have never smoked and have no family history. Individual risk factors and other guideline recommendations may alter the clinical discussion.",
-      "distractors": [
-        {
-          "optionId": "B",
-          "whyIncorrect": "Overstates screening recommendations."
-        },
-        {
-          "optionId": "C",
-          "whyIncorrect": "Routine annual CT screening is not recommended."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "Does not reflect evidence-based screening intervals."
-        }
-      ]
-    },
-    "clinicalPearl": "USPSTF recommends one-time ultrasound screening for AAA in men aged 65–75 who have ever smoked, selective screening for men in that age group who have never smoked, and recommends against routine screening in women who have never smoked and have no family history.",
-    "references": [
-      {
-        "title": "Abdominal Aortic Aneurysm: Screening",
-        "organization": "U.S. Preventive Services Task Force",
-        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/abdominal-aortic-aneurysm-screening",
-        "year": 2019,
-        "accessedOn": "2026-12-12"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "geriatrics-prevention-professional-mixed",
-      "subtopic": "abdominal aortic aneurysm screening",
-      "bodySystems": [
-        "multisystem"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "difficulty": "moderate"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "plan"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "planning"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "cardiovascular",
-        "respiratory"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "drugAgents": []
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
-    "questionId": "FNP-GPM-0894",
-    "stem": "An 81-year-old takes 12 medications, including several with anticholinergic or sedative effects. The patient has falls, constipation, and confusion. Which deprescribing approach is most appropriate?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Use shared decision-making to prioritize medications with no current indication or high harm potential, taper when needed, and monitor outcomes"
-      },
-      {
-        "id": "B",
-        "text": "Stop every medication at once without reviewing indications"
-      },
-      {
-        "id": "C",
-        "text": "Add another anticholinergic to counteract adverse effects"
-      },
-      {
-        "id": "D",
-        "text": "Continue all medications indefinitely because they were previously prescribed"
-      }
-    ],
-    "correctOptionId": "A",
-    "rationale": {
-      "correctAnswer": "Deprescribing should be a structured, patient-centered process. Reconcile all medications, identify drugs without a current indication or with high risk in the patient's context, prioritize changes with the greatest expected benefit, taper medications that can cause withdrawal, and monitor symptoms and disease control after each change.",
-      "distractors": [
-        {
-          "optionId": "B",
-          "whyIncorrect": "Abruptly stopping all medications can cause withdrawal, rebound symptoms, or destabilization of chronic conditions."
-        },
-        {
-          "optionId": "C",
-          "whyIncorrect": "Adding another anticholinergic increases the medication burden and may worsen confusion, constipation, urinary retention, and falls."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "Prior prescribing does not guarantee ongoing benefit; medication indications and risks should be reassessed as health status changes."
-        }
-      ]
-    },
-    "clinicalPearl": "Use shared, prioritized deprescribing: reconcile medications, identify high-risk or unnecessary drugs, taper when needed, and monitor after each change.",
-    "references": [
-      {
-        "title": "2023 American Geriatrics Society Beers Criteria for Potentially Inappropriate Medication Use in Older Adults",
-        "organization": "American Geriatrics Society",
-        "year": 2023,
-        "url": "https://doi.org/10.1111/jgs.18372",
-        "accessedOn": "2026-12-13"
-      },
-      {
-        "title": "Deprescribing: A Practical Approach to Reducing Polypharmacy",
-        "organization": "American Family Physician",
-        "year": 2019,
-        "url": "https://www.aafp.org/pubs/afp/issues/2019/0101/p7.html",
-        "accessedOn": "2026-12-13"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "geriatrics-prevention-professional-mixed",
-      "subtopic": "anticholinergic burden and deprescribing",
-      "bodySystems": [
-        "multisystem"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "difficulty": "moderate"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "evaluate"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "evaluation"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "gastrointestinal"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "drugAgents": []
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
-    "questionId": "FNP-GPM-0981",
-    "stem": "A 74-year-old patient with intact decision-making capacity is accompanied by an adult daughter who asks the clinician to provide the visit summary and medication list. The patient has not authorized disclosure and privately asks that the information remain confidential. What is the most appropriate response?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Respect the patient's preference and do not disclose protected health information to the daughter without the patient's authorization or another valid legal basis"
-      },
-      {
-        "id": "B",
-        "text": "Provide the records because adult children automatically have access to a parent's medical information"
-      },
-      {
-        "id": "C",
-        "text": "Provide the records whenever a family member asks, even if the patient objects"
-      },
-      {
-        "id": "D",
-        "text": "Refuse to discuss the issue with the patient because HIPAA prohibits explaining privacy rights"
-      }
-    ],
-    "correctOptionId": "A",
-    "rationale": {
-      "correctAnswer": "An adult patient with decision-making capacity controls disclosure of their protected health information. A family relationship alone does not grant automatic access to records. The clinician should respect the patient's stated preference, explain how the patient may authorize disclosure if desired, and document the request and response. HIPAA permits limited disclosure to family involved in care when the patient agrees or does not object, but it does not override a capable patient's explicit refusal.",
-      "distractors": [
-        {
-          "optionId": "B",
-          "whyIncorrect": "Adult children are not automatically personal representatives or authorized recipients of a capable adult's health information."
-        },
-        {
-          "optionId": "C",
-          "whyIncorrect": "A patient's explicit objection to disclosure must be respected unless a specific legal exception applies."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "HIPAA does not prohibit discussing privacy rights; clinicians should explain the patient's options and confidentiality protections."
-        }
-      ]
-    },
-    "clinicalPearl": "A capable adult controls disclosure of their health information; family members do not have automatic access, and an explicit refusal should be respected unless a legal exception applies.",
-    "references": [
-      {
-        "title": "HIPAA Privacy Rule: Disclosures to Family and Friends",
-        "organization": "U.S. Department of Health and Human Services, Office for Civil Rights",
-        "year": 2024,
-        "url": "https://www.hhs.gov/hipaa/for-professionals/faq/511/does-hipaa-permit-health-care-providers-to-share-information-with-patients-family-and-friends/index.html",
-        "accessedOn": "2026-12-13"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "geriatrics-prevention-professional-mixed",
-      "subtopic": "HIPAA confidentiality and patient control of disclosure to family members",
-      "bodySystems": [
-        "multisystem"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "difficulty": "moderate"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "assess"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "assessment"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "drugAgents": []
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
-    "questionId": "FNP-GPM-1019",
-    "stem": "A 74-year-old woman has osteopenia with a femoral-neck T-score of −2.3 and no prior fragility fracture. Her FRAX 10-year probability is 4.2% for hip fracture and 18% for major osteoporotic fracture. What is the most appropriate recommendation?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Offer pharmacologic osteoporosis treatment because the 10-year hip-fracture probability exceeds the 3% treatment threshold used in U.S. guidance"
-      },
-      {
-        "id": "B",
-        "text": "Do not treat because pharmacotherapy is indicated only when the T-score is −2.5 or lower"
-      },
-      {
-        "id": "C",
-        "text": "Wait until a fragility fracture occurs before discussing medication"
-      },
-      {
-        "id": "D",
-        "text": "Use calcium supplements alone because FRAX is not used in patients with osteopenia"
-      }
-    ],
-    "correctOptionId": "A",
-    "rationale": {
-      "correctAnswer": "In the United States, pharmacologic treatment may be considered in postmenopausal women and men aged 50 years or older with osteopenia (T-score between −1.0 and −2.5) when FRAX 10-year risk is at least 3% for hip fracture or at least 20% for major osteoporotic fracture. This patient's hip-fracture probability is 4.2%, exceeding the 3% threshold. Discuss benefits, risks, patient preferences, secondary causes, adequate calcium/vitamin D, and fall prevention.",
-      "distractors": [
-        {
-          "optionId": "B",
-          "whyIncorrect": "A T-score ≤−2.5 is one treatment indication, but patients with osteopenia may also qualify based on elevated FRAX fracture probability."
-        },
-        {
-          "optionId": "C",
-          "whyIncorrect": "Waiting for a fracture is inappropriate when calculated fracture risk already meets a treatment threshold."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "FRAX is specifically used to estimate fracture probability in people with osteopenia and helps identify those who may benefit from medication."
-        }
-      ]
-    },
-    "clinicalPearl": "In U.S. guidance, consider pharmacotherapy for osteopenia when FRAX 10-year hip-fracture risk is ≥3% or major osteoporotic fracture risk is ≥20%.",
-    "references": [
-      {
-        "title": "The Clinician's Guide to Prevention and Treatment of Osteoporosis",
-        "organization": "Bone Health and Osteoporosis Foundation",
-        "year": 2022,
-        "url": "https://doi.org/10.1007/s00198-021-05900-y",
-        "accessedOn": "2026-12-13"
-      },
-      {
-        "title": "AACE/ACE Clinical Practice Guidelines for the Diagnosis and Treatment of Postmenopausal Osteoporosis—2020 Update",
-        "organization": "American Association of Clinical Endocrinology",
-        "year": 2020,
-        "url": "https://doi.org/10.4158/GL-2020-0524SUPPL",
-        "accessedOn": "2026-12-13"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "geriatrics-prevention-professional-mixed",
-      "subtopic": "FRAX-based pharmacotherapy threshold for osteopenia",
-      "bodySystems": [
-        "musculoskeletal"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "difficulty": "moderate"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "evaluate"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "evaluation"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "endocrine",
-        "musculoskeletal"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "drugAgents": [
-        "endocrine"
-      ]
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
-    "questionId": "FNP-GPM-1020",
-    "stem": "An 84-year-old with type 2 diabetes, moderate dementia, and inconsistent food intake has recurrent fasting glucose readings of 45–60 mg/dL while taking glipizide and basal insulin. A1C is 6.2%. What is the most appropriate plan?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Deintensify hypoglycemia-causing therapy, beginning with reassessment and reduction or discontinuation of glipizide and simplification of the insulin plan"
-      },
-      {
-        "id": "B",
-        "text": "Maintain the regimen because an A1C below 6.5% is always the goal in older adults"
-      },
-      {
-        "id": "C",
-        "text": "Add mealtime insulin to prevent postprandial hyperglycemia"
-      },
-      {
-        "id": "D",
-        "text": "Continue both agents and recommend skipping meals when glucose is high"
-      }
-    ],
-    "correctOptionId": "A",
-    "rationale": {
-      "correctAnswer": "Recurrent clinically significant hypoglycemia in an older adult with cognitive impairment and inconsistent intake indicates that treatment burden and harm exceed benefit. ADA 2026 recommends deintensifying insulin, sulfonylureas, or meglitinides in people at high hypoglycemia risk and simplifying regimens to match health status, goals, and self-management capacity. Avoid relying on a stringent A1C target in very complex health.",
-      "distractors": [
-        {
-          "optionId": "B",
-          "whyIncorrect": "A low A1C does not justify recurrent hypoglycemia; individualized goals prioritize safety and function."
-        },
-        {
-          "optionId": "C",
-          "whyIncorrect": "Adding prandial insulin increases complexity and hypoglycemia risk."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "Skipping meals is unsafe and does not correct overtreatment; medication therapy should be adjusted to reliable intake and individualized goals."
-        }
-      ]
-    },
-    "clinicalPearl": "In older adults with recurrent hypoglycemia, deintensify insulin/sulfonylureas and simplify the regimen regardless of A1C.",
-    "references": [
-      {
-        "title": "13. Older Adults: Standards of Care in Diabetes—2026",
-        "organization": "American Diabetes Association",
-        "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S277/163928/13-Older-Adults-Standards-of-Care-in-Diabetes-2026",
-        "year": 2026,
-        "accessedOn": "2026-12-13"
-      },
-      {
-        "title": "6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2026",
-        "organization": "American Diabetes Association",
-        "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S246/163927/11-Chronic-Kidney-Disease-and-Risk-Management",
-        "year": 2026,
-        "accessedOn": "2026-12-13"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "geriatrics-prevention-professional-mixed",
-      "subtopic": "deintensification of insulin and sulfonylurea in older adult with recurrent hypoglycemia",
-      "bodySystems": [
-        "endocrine",
-        "geriatric"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "difficulty": "moderate"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "plan"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "implementation"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "endocrine",
-        "geriatric"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "drugAgents": [
-        "endocrine"
-      ]
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
-    "questionId": "FNP-GPM-1021",
-    "stem": "An 82-year-old patient with mild cognitive impairment refuses a recommended colonoscopy. The patient's daughter asks the clinician to declare that the patient lacks capacity because of the diagnosis. What is the most appropriate response?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Assess decision-making capacity for this specific decision by evaluating the patient's ability to understand, appreciate, reason about options, and communicate a choice"
-      },
-      {
-        "id": "B",
-        "text": "Assume incapacity because any cognitive impairment eliminates decision-making capacity"
-      },
-      {
-        "id": "C",
-        "text": "Ask the daughter to make the decision without speaking with the patient"
-      },
-      {
-        "id": "D",
-        "text": "Use age alone to determine whether the patient can consent"
-      }
-    ],
-    "correctOptionId": "A",
-    "rationale": {
-      "correctAnswer": "Decision-making capacity is clinical, decision-specific, and may fluctuate. Assess whether the patient can understand relevant information, appreciate how it applies personally, reason about options and consequences, and communicate a choice. Mild cognitive impairment or advanced age alone does not establish incapacity. If reversible barriers exist, address them and reassess; legal competency is a separate judicial determination.",
-      "distractors": [
-        {
-          "optionId": "B",
-          "whyIncorrect": "Cognitive impairment does not automatically eliminate capacity; abilities must be assessed for the particular decision."
-        },
-        {
-          "optionId": "C",
-          "whyIncorrect": "A surrogate is involved only when the patient lacks capacity for that decision or applicable legal authority otherwise applies; the patient should be included to the greatest extent possible."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "Age is not a capacity test; use a structured, decision-specific clinical assessment."
-        }
-      ]
-    },
-    "clinicalPearl": "Capacity is decision-specific: assess understanding, appreciation, reasoning, and ability to communicate a choice; do not infer incapacity from age or diagnosis alone.",
-    "references": [
-      {
-        "title": "Enhancing Decision-Making Capacity Assessments in Primary Care: A Practical Guide for Family Physicians",
-        "organization": "Canadian Family Physician",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12237828/",
-        "year": 2025,
-        "accessedOn": "2026-12-13"
-      },
-      {
-        "title": "AMA Code of Medical Ethics: Decisions for Adult Patients Who Lack Capacity",
-        "organization": "American Medical Association",
-        "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/decisions-adult-patients-who-lack-capacity",
-        "year": 2024,
-        "accessedOn": "2026-12-13"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "geriatrics-prevention-professional-mixed",
-      "subtopic": "decision-specific assessment of medical decision-making capacity in mild cognitive impairment",
-      "bodySystems": [
-        "geriatric",
-        "professional-practice"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "difficulty": "moderate"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "evaluate"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "evaluation"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "geriatric",
-        "professional-practice"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "drugAgents": []
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
-    "questionId": "FNP-GPM-1022",
-    "stem": "A 72-year-old man who has never smoked asks whether he should undergo screening for abdominal aortic aneurysm. He has no first-degree relative with AAA and no known vascular disease. Which recommendation is most consistent with the USPSTF?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Do not routinely screen because evidence indicates no net benefit for men who have never smoked and have no family history"
-      },
-      {
-        "id": "B",
-        "text": "Recommend one-time abdominal ultrasound for every adult older than 65 years"
-      },
-      {
-        "id": "C",
-        "text": "Recommend annual CT angiography beginning at age 70"
-      },
-      {
-        "id": "D",
-        "text": "Screen only with an abdominal radiograph"
-      }
-    ],
-    "correctOptionId": "A",
-    "rationale": {
-      "correctAnswer": "The USPSTF recommends against routine screening for AAA in men who have never smoked (Grade D). This differs from the one-time ultrasound recommendation for men aged 65–75 years who have ever smoked and the selective recommendation for never-smokers with a family history. Ultrasound is the preferred screening test when screening is indicated.",
-      "distractors": [
-        {
-          "optionId": "B",
-          "whyIncorrect": "Universal screening of all adults older than 65 is not recommended; risk factors and sex-specific evidence determine eligibility."
-        },
-        {
-          "optionId": "C",
-          "whyIncorrect": "Annual CT angiography is not an appropriate screening strategy and creates unnecessary radiation/contrast exposure."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "Plain abdominal radiography is not a screening test for AAA."
-        }
-      ]
-    },
-    "clinicalPearl": "USPSTF recommends against routine AAA screening in men aged 65–75 who have never smoked and have no family history; use ultrasound when screening is indicated.",
-    "references": [
-      {
-        "title": "Abdominal Aortic Aneurysm: Screening",
-        "organization": "U.S. Preventive Services Task Force",
-        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/abdominal-aortic-aneurysm-screening",
-        "year": 2019,
-        "accessedOn": "2026-12-13"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "geriatrics-prevention-professional-mixed",
-      "subtopic": "USPSTF recommendation against routine AAA screening in never-smoking men aged 65 to 75 without family history",
-      "bodySystems": [
-        "cardiovascular",
-        "geriatric"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "difficulty": "moderate"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "plan"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "planning"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "cardiovascular",
-        "geriatric"
-      ],
-      "ageGroups": [
-        "older-adult"
       ],
       "drugAgents": []
     }
