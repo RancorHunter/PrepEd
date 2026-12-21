@@ -7,6 +7,7 @@ import { allocateDomainQuotas } from "../js/exam-engine.js";
 import { examMapping, filterQuestions, scoreAttempt } from "../js/question-engine.js";
 import { buildBlueprintPracticeSet, buildMockExam, scoreMockExam } from "../js/exam-engine.js";
 import { getBookmarkedQuestionIds, getProgressSummary, recordAttempt, setBookmarked } from "../js/progress.js";
+import { getCertification } from "../js/certification-registry.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = p => JSON.parse(fs.readFileSync(path.join(root, p), "utf8"));
@@ -1386,4 +1387,18 @@ test("focused question filters respect certification domains and body systems", 
     q.examMappings.anccFnpBc.contentDomain === "implementation" &&
     q.taxonomy.ageGroups.includes("infant")
   ));
+});
+
+
+test("standard FNP availability includes reviewed content and excludes pending or draft items", () => {
+  const metadata = read("data/fnp/metadata.json");
+  const questions = metadata.categories.flatMap(category => read(category.file));
+  const releaseStatuses = getCertification("aanpcb-fnp-c").releaseStatuses;
+  assert.deepEqual(releaseStatuses, ["clinically_reviewed", "approved_for_release"]);
+  assert.deepEqual(getCertification("ancc-fnp-bc").releaseStatuses, releaseStatuses);
+  const available = questions.filter(question => releaseStatuses.includes(question.reviewStatus));
+  assert.equal(available.length, 1065);
+  assert.equal(questions.length, 1084);
+  assert.equal(questions.length - available.length, 19);
+  assert.ok(available.every(question => question.examMappings.aanpcbFnpC.eligible && question.examMappings.anccFnpBc.eligible));
 });
