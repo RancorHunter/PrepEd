@@ -2359,90 +2359,6 @@
   },
   {
     "schemaVersion": "1.1.0",
-    "questionId": "FNP-CV-0029",
-    "stem": "A 68-year-old man who smoked one pack daily for 30 years quit 8 years ago. He has no abdominal or back pain and no known aneurysm. Which preventive screening is recommended?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Annual CT angiography of the abdominal aorta"
-      },
-      {
-        "id": "B",
-        "text": "One-time abdominal ultrasonography to screen for an abdominal aortic aneurysm"
-      },
-      {
-        "id": "C",
-        "text": "Routine abdominal radiography every five years"
-      },
-      {
-        "id": "D",
-        "text": "No screening because he stopped smoking"
-      }
-    ],
-    "correctOptionId": "B",
-    "rationale": {
-      "correctAnswer": "The USPSTF recommends one-time ultrasonographic screening for abdominal aortic aneurysm in men aged 65 to 75 years who have ever smoked. The recommendation applies to asymptomatic adults.",
-      "distractors": [
-        {
-          "optionId": "A",
-          "whyIncorrect": "CT angiography is not the recommended population screening test; ultrasound avoids radiation and is the standard screening modality."
-        },
-        {
-          "optionId": "C",
-          "whyIncorrect": "Plain abdominal radiography is not an appropriate screening test for abdominal aortic aneurysm."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "The recommendation applies to men in this age group with a history of smoking, including former smokers."
-        }
-      ]
-    },
-    "clinicalPearl": "Offer one-time abdominal ultrasound to asymptomatic men aged 65–75 years who have ever smoked.",
-    "references": [
-      {
-        "title": "Abdominal Aortic Aneurysm: Screening — Clinical Summary",
-        "organization": "U.S. Preventive Services Task Force",
-        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/document/ClinicalSummaryFinal/abdominal-aortic-aneurysm-screening",
-        "year": 2019,
-        "accessedOn": "2026-12-09"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "cardiovascular",
-      "subtopic": "abdominal aortic aneurysm preventive screening",
-      "bodySystems": [
-        "cardiovascular"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "difficulty": "moderate"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "assess"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "assessment"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "cardiovascular",
-        "musculoskeletal",
-        "respiratory"
-      ],
-      "ageGroups": [
-        "older-adult"
-      ],
-      "drugAgents": []
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
     "questionId": "FNP-CV-0030",
     "stem": "A 71-year-old with diabetes reports forefoot pain at rest for three weeks that improves when the leg is placed in a dependent position. A toe ulcer has failed to heal for six weeks, and pedal pulses are diminished. What is the most appropriate action?",
     "options": [
@@ -11037,6 +10953,89 @@
       "drugAgents": [
         "cardiovascular"
       ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-GPP-0024",
+    "stem": "A 69-year-old man is found to have an asymptomatic infrarenal abdominal aortic aneurysm measuring 4.2 cm on ultrasound. What surveillance interval is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Repeat abdominal ultrasound in approximately 12 months"
+      },
+      {
+        "id": "B",
+        "text": "Repeat imaging every 5 years"
+      },
+      {
+        "id": "C",
+        "text": "Schedule immediate repair because every aneurysm larger than 4 cm requires surgery"
+      },
+      {
+        "id": "D",
+        "text": "No further imaging is needed until symptoms develop"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For an asymptomatic abdominal aortic aneurysm measuring 4.0–4.9 cm in a man, the 2022 ACC/AHA aortic disease guideline recommends surveillance ultrasound at 12-month intervals. More frequent surveillance is used as aneurysm diameter approaches the repair threshold, and repair is generally recommended at 5.5 cm in men or for symptoms/rapid expansion.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A 5-year interval is too long for a 4.2-cm aneurysm; surveillance is recommended annually."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A 4.2-cm asymptomatic aneurysm does not meet the usual size threshold for elective repair in a man."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Aneurysms require scheduled surveillance because expansion can occur before symptoms develop."
+        }
+      ]
+    },
+    "clinicalPearl": "For men with an asymptomatic 4.0–4.9-cm AAA, repeat ultrasound annually; repair is generally considered at 5.5 cm or earlier for symptoms or rapid growth.",
+    "references": [
+      {
+        "title": "2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease",
+        "organization": "American College of Cardiology and American Heart Association",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001106",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "surveillance interval for a 4.0–4.9-cm abdominal aortic aneurysm",
+      "bodySystems": [
+        "cardiovascular",
+        "vascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": []
     }
   }
 ]
