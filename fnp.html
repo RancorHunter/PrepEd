@@ -118,7 +118,7 @@ html[data-theme="dark"] .option.wrong{background:#4a302e;color:#ffd0c6;border-co
 
 
 /* Remove the certification bank status banner from the interface. */
-#status{display:none!important;}
+#status:not(.error){display:none!important;}#status.error{display:block!important;}
 </style>
 </head>
 <body>
