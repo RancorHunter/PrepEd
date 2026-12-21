@@ -9,14 +9,20 @@ import { buildBlueprintPracticeSet, buildMockExam, scoreMockExam } from "../js/e
 import { getBookmarkedQuestionIds, getProgressSummary, recordAttempt, setBookmarked } from "../js/progress.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const read = p => JSON.parse(fs.readFileSync(path.join(root, p), "utf8"));
+const masterQuestions = JSON.parse(fs.readFileSync(path.join(root, "data/fnp/questions.json"), "utf8"));
+const read = p => {
+  if (p === "data/fnp/questions.json") return masterQuestions;
+  if (typeof p === "string" && p.startsWith("data/fnp/questions/")) return masterQuestions.filter(question => question.taxonomy?.subjectId === path.basename(p, ".json"));
+  return JSON.parse(fs.readFileSync(path.join(root, p), "utf8"));
+};
+const readCategory = id => masterQuestions.filter(question => question.taxonomy?.subjectId === id);
 const sum = items => items.reduce((n, item) => n + item.scoredItems, 0);
 
 test("planned category allocation totals 1,000 across 13 categories", () => {
   const metadata = read("data/fnp/metadata.json");
   assert.equal(metadata.categories.length, 13);
   assert.equal(metadata.categories.reduce((n, c) => n + c.targetCount, 0), 1000);
-  for (const category of metadata.categories) assert.ok(fs.existsSync(path.join(root, category.file)));
+  assert.ok(fs.existsSync(path.join(root, "data/fnp/questions.json")));
 });
 
 test("AANPCB blueprint totals 135 scored and 150 total items", () => {
@@ -44,7 +50,7 @@ test("current ANCC blueprint totals 150 scored and 175 total items", () => {
 
 test("ANCC mock exam follows the October 30, 2026 scored domain distribution", () => {
   const metadata = read("data/fnp/metadata.json");
-  const questions = metadata.categories.flatMap(category => read(category.file));
+  const questions = read("data/fnp/questions.json");
   const blueprint = read("data/fnp/blueprints/ancc-fnp-bc.json");
   const scored = buildBlueprintPracticeSet(questions, blueprint, { reviewStatuses: ["clinically_reviewed"] });
   assert.equal(scored.length, 150);
@@ -68,7 +74,7 @@ test("largest-remainder domain allocation preserves requested count", () => {
 test("all authored questions have unique IDs and file-matching subject taxonomy", () => {
   const metadata = read("data/fnp/metadata.json"), ids = new Set();
   for (const category of metadata.categories) {
-    const questions = read(category.file);
+    const questions = readCategory(category.id);
     assert.ok(Array.isArray(questions));
     for (const question of questions) {
       assert.match(question.questionId, /^FNP-[A-Z0-9-]+-[0-9]{4}$/);
@@ -197,11 +203,11 @@ test("metadata authored counts match all stored questions", () => {
   const metadata = read("data/fnp/metadata.json");
   let total = 0;
   for (const category of metadata.categories) {
-    const questions = read(category.file);
-    assert.equal(category.authoredCount, questions.length, category.id + " authoredCount mismatch");
+    const questions = readCategory(category.id);
+    assert.equal(category.actualCount, questions.length, category.id + " authoredCount mismatch");
     total += questions.length;
   }
-  assert.equal(total, metadata.categories.reduce((sum, category) => sum + category.authoredCount, 0));
+  assert.equal(total, metadata.categories.reduce((sum, category) => sum + category.actualCount, 0));
   assert.equal(metadata.initialMilestoneCount, 1000);
   assert.equal(metadata.maximumQuestionCount, null);
   assert.match(metadata.expansionPolicy, /No fixed maximum/);
@@ -210,7 +216,7 @@ test("metadata authored counts match all stored questions", () => {
 test("every question explains exactly the three incorrect options once", () => {
   const metadata = read("data/fnp/metadata.json");
   for (const category of metadata.categories) {
-    for (const question of read(category.file)) {
+    for (const question of readCategory(category.id)) {
       const expected = ["A", "B", "C", "D"].filter(id => id !== question.correctOptionId).sort();
       const actual = question.rationale.distractors.map(item => item.optionId).sort();
       assert.deepEqual(actual, expected, question.questionId + " distractor mapping mismatch");
@@ -261,7 +267,7 @@ test("progress and bookmark readers tolerate malformed stored values", () => {
 
 test("the clinically reviewed bank can fill both certification blueprint simulations", () => {
   const metadata = read("data/fnp/metadata.json");
-  const questions = metadata.categories.flatMap(category => read(category.file));
+  const questions = read("data/fnp/questions.json");
   for (const [examId, blueprintPath] of [
     ["aanpcb-fnp-c", "data/fnp/blueprints/aanpcb-fnp-c.json"],
     ["ancc-fnp-bc", "data/fnp/blueprints/ancc-fnp-bc.json"]
@@ -299,7 +305,7 @@ test("the clinically reviewed bank can fill both certification blueprint simulat
 
 test("all current FNP questions remain non-release until clinical approval", () => {
   const metadata = read("data/fnp/metadata.json");
-  const questions = metadata.categories.flatMap(category => read(category.file));
+  const questions = read("data/fnp/questions.json");
   assert.ok(questions.length > 0);
   assert.ok(questions.every(question => question.reviewStatus !== "approved_for_release"));
   const eligibleAANPCB = questions.filter(question => question.examMappings.aanpcbFnpC.eligible && question.reviewStatus === "clinically_reviewed").length;
@@ -533,7 +539,7 @@ test("new cardiovascular and endocrine questions retain their source-specific an
 
 test("AANPCB-eligible questions have one age tag and mock exams match published age marginals", () => {
   const metadata = read("data/fnp/metadata.json");
-  const questions = metadata.categories.flatMap(category => read(category.file));
+  const questions = read("data/fnp/questions.json");
   const allowed = new Set(["newborn", "infant", "toddler", "child", "adolescent", "young-adult", "middle-adult", "older-adult"]);
   for (const question of questions.filter(q => q.examMappings.aanpcbFnpC.eligible)) {
     const ageTags = question.taxonomy.ageGroups.filter(age => allowed.has(age));
@@ -551,7 +557,7 @@ test("AANPCB-eligible questions have one age tag and mock exams match published 
 test("all stored taxonomy body-system and age-group tags are non-empty strings", () => {
   const metadata = read("data/fnp/metadata.json");
   for (const category of metadata.categories) {
-    for (const question of read(category.file)) {
+    for (const question of readCategory(category.id)) {
       assert.ok(Array.isArray(question.taxonomy.bodySystems) && question.taxonomy.bodySystems.length > 0,
         question.questionId + " must have body-system tags");
       assert.ok(question.taxonomy.bodySystems.every(value => typeof value === "string" && value.trim()),
@@ -896,7 +902,7 @@ test("clinical subtopics are unique across all 13 categories", () => {
   const metadata = read("data/fnp/metadata.json");
   const subtopics = new Map();
   for (const category of metadata.categories) {
-    for (const question of read(category.file)) {
+    for (const question of readCategory(category.id)) {
       const key = question.taxonomy.subtopic.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
       const previous = subtopics.get(key);
       assert.equal(previous, undefined,
@@ -1339,7 +1345,7 @@ test("newborn, infant, and adolescent additions close joint AANPCB/ANCC age-doma
 
 test("every AANPCB and ANCC practice-domain by life-span age pool has at least one item", () => {
   const metadata = read("data/fnp/metadata.json");
-  const questions = metadata.categories.flatMap(category => read(category.file));
+  const questions = read("data/fnp/questions.json");
   const ages = ["newborn","infant","toddler","child","adolescent","young-adult","middle-adult","older-adult"];
   const mappings = [
     ["aanpcbFnpC","practiceDomain",["assess","diagnose","plan","evaluate"]],
@@ -1362,7 +1368,7 @@ test("every AANPCB and ANCC practice-domain by life-span age pool has at least o
 
 test("focused question filters respect certification domains and body systems", () => {
   const metadata = read("data/fnp/metadata.json");
-  const questions = metadata.categories.flatMap(category => read(category.file));
+  const questions = read("data/fnp/questions.json");
   const aanAssess = filterQuestions(questions, {
     examId: "aanpcb-fnp-c",
     reviewStatuses: ["clinically_reviewed"],
@@ -1418,8 +1424,8 @@ test("WHP inventory and full FNP bank match the reconciled actual counts", () =>
   const metadata = read("data/fnp/metadata.json");
   const whp = metadata.categories.find(category => category.id === "womens-health-pregnancy-pediatrics");
   assert.equal(read(whp.file).length, 136);
-  assert.equal(whp.authoredCount, 136);
-  const total = metadata.categories.reduce((sum, category) => sum + read(category.file).length, 0);
+  assert.equal(whp.actualCount, 136);
+  const total = metadata.categories.reduce((sum, category) => sum + readCategory(category.id).length, 0);
   assert.equal(total, 1104);
   assert.equal(metadata.reviewSummary.totalQuestions, 1104);
   assert.equal(metadata.reviewSummary.pendingClinicalReview, 18);

@@ -1,6 +1,6 @@
 # PrepEd FNP question bank architecture
 
-A shared original-question bank serves both certifications. Every question maps independently to AANPCB FNP-C and ANCC FNP-BC. Subject allocation is a PrepEd authoring target, not an official exam blueprint.
+A shared original-question bank serves both certifications. The sole source of truth is `data/fnp/questions.json`; records are grouped by `taxonomy.subjectId` for category filtering, counts, and presets. Every question maps independently to AANPCB FNP-C and ANCC FNP-BC. Subject allocation is a PrepEd authoring target, not an official exam blueprint.
 
 ## Certification configurations
 
@@ -18,7 +18,7 @@ Each question includes a clinical vignette, four A-D options, one best answer, a
 
 ## Planned 1,000-item subject allocation
 
-See `data/fnp/metadata.json` for all 13 categories and their targets. The current bank contains 1,026 authored questions. All 1,026 are marked `clinically_reviewed` after documented editorial item-level clinical-content review; zero are `approved_for_release`. This review status is not an independent sign-off by a licensed clinician and does not authorize learner release.
+See `data/fnp/metadata.json` for all 13 categories and their actual counts and planning targets. The current bank contains 1,104 authored questions. All 1,026 are marked `clinically_reviewed` after documented editorial item-level clinical-content review; zero are `approved_for_release`. This review status is not an independent sign-off by a licensed clinician and does not authorize learner release.
 
 ## Exam simulation
 
@@ -34,3 +34,8 @@ The dedicated FNP experience is `fnp.html`, linked from the main `index.html` li
 ## Validation
 
 Run `npm run check`. The workflow performs JavaScript syntax checks, structural validation, automated tests, a cross-category question-overlap screening pass, and a Playwright Chromium smoke test covering real page loading, answer/rationale display, persistence, mock-exam launch, release filtering, all 36 focused test options, and mobile viewport overflow. Automated validation does not establish clinical accuracy, guideline currency, originality, or independent clinical sign-off. All authored questions have been marked clinically_reviewed, but release approval remains zero.
+
+
+## Master bank storage
+
+The FNP app loads one array from `data/fnp/questions.json`. Category filtering and counts use `taxonomy.subjectId`; no category-specific question JSON is loaded at runtime. Blueprints remain separate configuration files because they describe certification-specific exam structures rather than question content.

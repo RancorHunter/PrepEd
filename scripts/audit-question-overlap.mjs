@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),"..");
 const metadata=JSON.parse(fs.readFileSync(path.join(root,"data/fnp/metadata.json"),"utf8"));
 const stop=new Set(["which","what","most","appropriate","patient","patients","with","that","this","have","does","after","before","there","their","from","when","while","should","would","about","following","best","years","year","reports","presents","history","examination","reveals","shows","management","assessment"]);
-const questions=metadata.categories.flatMap(category=>JSON.parse(fs.readFileSync(path.join(root,category.file),"utf8")).map(question=>({...question,category:category.id})));
+const questions=JSON.parse(fs.readFileSync(path.join(root,metadata.masterQuestionFile),"utf8")).map(question=>({...question,category:question.taxonomy.subjectId}));
 const words=stem=>new Set(stem.toLowerCase().replace(/[^a-z0-9 ]/g," ").split(/\s+/).filter(word=>word.length>3&&!stop.has(word)));
 const tokenSets=questions.map(question=>words(question.stem));
 const candidates=[];

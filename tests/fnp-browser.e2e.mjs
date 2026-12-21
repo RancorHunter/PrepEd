@@ -13,11 +13,8 @@ context.on("page",openedPage=>{if(openedPage!==page)openedPage.on("pageerror",er
 async function loadAnswerIndex(targetPage){
   return targetPage.evaluate(async()=>{
     const metadata=await(await fetch("./data/fnp/metadata.json")).json();
-    const files=await Promise.all(metadata.categories.map(category=>fetch("./"+category.file).then(response=>{
-      if(!response.ok)throw new Error("Unable to load "+category.file);
-      return response.json();
-    })));
-    return Object.fromEntries(files.flat().map(question=>[question.stem,question.correctOptionId]));
+    const questions=await(await fetch("./data/fnp/questions.json")).json();
+    return Object.fromEntries(questions.map(question=>[question.stem,question.correctOptionId]));
   });
 }
 
@@ -105,7 +102,7 @@ try{
   const actual=Number(await page.locator("#bankCount").textContent());
   const expected=await page.evaluate(async()=>{
     const metadata=await(await fetch("./data/fnp/metadata.json")).json();
-    return metadata.categories.reduce((sum,category)=>sum+category.authoredCount,0);
+    return metadata.categories.reduce((sum,category)=>sum+category.actualCount,0);
   });
   assert.equal(actual,expected,"all authored FNP questions load in the development preview");
   assert.ok(actual>=1);

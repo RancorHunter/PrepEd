@@ -6,7 +6,7 @@
 
 ## Executive status
 
-The FNP bank contains **1,104 question records** across 13 subject categories. The Women's Health / Pregnancy / Pediatrics category now contains **136 actual records**. The 1,000-question figure remains an initial authoring milestone, not a maximum.
+The FNP bank contains **1,104 question records** in `data/fnp/questions.json`, grouped into 13 subject categories. The Women's Health / Pregnancy / Pediatrics category now contains **136 actual records**. The 1,000-question figure remains an initial authoring milestone, not a maximum.
 
 AANPCB FNP-C and ANCC FNP-BC mappings remain separate on every record.
 
@@ -31,7 +31,7 @@ AANPCB FNP-C and ANCC FNP-BC mappings remain separate on every record.
 | Population Health, Screening, and Prevention | 70 |
 | **Total** | **1,104** |
 
-These are actual records read from the category JSON files, not planning targets or certification blueprint weights.
+These are actual records read from the master JSON file, not planning targets or certification blueprint weights.
 
 ## WHP source reconciliation
 
@@ -64,3 +64,8 @@ GitHub Actions run #1361 (run ID 50753883266) on commit 92c5e98ad7fb3caf0453cc82
 2. Independently verify all clinical answers and references with a qualified clinician; the 18 new questions are pending this review.
 3. Review the 328 pre-2022 reference instances for claim relevance and supersession.
 4. Keep all questions out of release until individually approved.
+
+
+## Consolidation
+
+The complete FNP bank is stored in the single authoritative file `data/fnp/questions.json`. The 13 category totals are derived from each record's `taxonomy.subjectId`; legacy category-specific JSON files are scheduled for removal only after the application and browser tests verify the master-file migration. The previous 1,084 count predates the 18 additional WHP records; the reconciled current total is 1,104.

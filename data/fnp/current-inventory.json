@@ -6,55 +6,68 @@
   "categories": [
     {
       "label": "Cardiovascular",
-      "count": 130
+      "count": 130,
+      "source": "data/fnp/questions.json via taxonomy.subjectId"
     },
     {
       "label": "Respiratory and Infectious Disease",
-      "count": 85
+      "count": 85,
+      "source": "data/fnp/questions.json via taxonomy.subjectId"
     },
     {
       "label": "Endocrine, Metabolic, and Hematology",
-      "count": 100
+      "count": 100,
+      "source": "data/fnp/questions.json via taxonomy.subjectId"
     },
     {
       "label": "Gastrointestinal and Hepatobiliary",
-      "count": 104
+      "count": 104,
+      "source": "data/fnp/questions.json via taxonomy.subjectId"
     },
     {
       "label": "Women's Health, Pregnancy, and Pediatrics",
-      "count": 136
+      "count": 136,
+      "source": "data/fnp/questions.json via taxonomy.subjectId"
     },
     {
       "label": "Neurology and Psychiatry",
-      "count": 84
+      "count": 84,
+      "source": "data/fnp/questions.json via taxonomy.subjectId"
     },
     {
       "label": "Musculoskeletal and Rheumatology",
-      "count": 75
+      "count": 75,
+      "source": "data/fnp/questions.json via taxonomy.subjectId"
     },
     {
       "label": "Renal and Genitourinary",
-      "count": 84
+      "count": 84,
+      "source": "data/fnp/questions.json via taxonomy.subjectId"
     },
     {
       "label": "Dermatology and HEENT",
-      "count": 74
+      "count": 74,
+      "source": "data/fnp/questions.json via taxonomy.subjectId"
     },
     {
       "label": "Geriatrics, Prevention, Professional Practice, and Mixed Cases",
-      "count": 44
+      "count": 44,
+      "source": "data/fnp/questions.json via taxonomy.subjectId"
     },
     {
       "label": "Advanced Pharmacology and Medication Safety",
-      "count": 58
+      "count": 58,
+      "source": "data/fnp/questions.json via taxonomy.subjectId"
     },
     {
       "label": "Integrated Multisystem Cases",
-      "count": 60
+      "count": 60,
+      "source": "data/fnp/questions.json via taxonomy.subjectId"
     },
     {
       "label": "Population Health, Screening, and Prevention",
-      "count": 70
+      "count": 70,
+      "source": "data/fnp/questions.json via taxonomy.subjectId"
     }
   ],
   "whpQuestionIds": [
@@ -195,5 +208,7 @@
     "FNP-WHP-0155",
     "FNP-WHP-0156"
   ],
-  "note": "Actual category totals. WHP questions FNP-WHP-0139–0156 are pending independent clinical review."
+  "note": "Actual category totals. WHP questions FNP-WHP-0139–0156 are pending independent clinical review.",
+  "masterQuestionFile": "data/fnp/questions.json",
+  "sourceOfTruth": "The masterQuestionFile is the sole authoritative FNP question bank. Category counts and IDs below are derived inventory metadata; they are not independent question sources."
 }

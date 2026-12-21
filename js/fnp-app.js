@@ -20,15 +20,16 @@ async function loadBank() {
     state.metadata=await jsonFile("./data/fnp/metadata.json");
     const [aan,ancc]=await Promise.all([jsonFile("./data/fnp/blueprints/aanpcb-fnp-c.json"),jsonFile("./data/fnp/blueprints/ancc-fnp-bc.json")]);
     state.blueprints={"aanpcb-fnp-c":aan,"ancc-fnp-bc":ancc};
-    const groups=await Promise.all(state.metadata.categories.map(category=>jsonFile("./"+category.file)));
-    state.questions=groups.flat();
+    state.questions=await jsonFile("./data/fnp/questions.json");
+    if(!Array.isArray(state.questions)) throw new Error("Master question bank must be a JSON array.");
     const actual=state.questions.length;
     $("bankCount").textContent=String(previewDrafts ? state.questions.filter(q=>statuses.includes(q.reviewStatus)).length : filterQuestions(state.questions,{examId:state.examId,reviewStatuses:statuses}).length);
     $("categories").replaceChildren();
-    state.metadata.categories.forEach((category,index)=>{
+    state.metadata.categories.forEach(category=>{
       const row=document.createElement("div"); row.className="cat";
       const name=document.createElement("span"); name.textContent=category.label;
-      const count=document.createElement("b"); count.textContent=groups[index].length+" questions";
+      const categoryCount=state.questions.filter(q=>q.taxonomy?.subjectId===category.id).length;
+      const count=document.createElement("b"); count.textContent=categoryCount+" questions";
       row.append(name,count); $("categories").append(row);
       const option=document.createElement("option"); option.value=category.id; option.textContent=category.label; $("customSubject").append(option);
     });

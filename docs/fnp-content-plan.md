@@ -1,8 +1,8 @@
 # FNP Content Plan
 
-The FNP Content Plan reports the actual number of question records loaded from each category JSON file. It does not display an authoring target, completion fraction, or progress percentage.
+The FNP Content Plan reports actual counts derived from the single authoritative master file, `data/fnp/questions.json`. It does not display an authoring target, completion fraction, or progress percentage.
 
-Counts are calculated from the category files listed in `data/fnp/metadata.json`. The historical 1,000-question allocation remains an authoring milestone, not a hard maximum or an official certification blueprint.
+Counts are calculated by grouping master records on `taxonomy.subjectId`; category JSON files are no longer application data sources. The historical 1,000-question allocation remains an authoring milestone, not a hard maximum or an official certification blueprint.
 
 ## Current category inventory
 
@@ -25,14 +25,14 @@ Verified on 2026-12-21 from branch `chore/preped-code-cleanup` after category re
 | Population Health, Screening, and Prevention | 70 |
 | **Total** | **1,104** |
 
-These are actual repository inventory counts, not blueprint weights or completion targets. Historical category targets remain in metadata for planning; they are not displayed as learner-facing section progress.
+These are actual master-file inventory counts, not blueprint weights or completion targets. Historical category targets remain in metadata for planning; they are not displayed as learner-facing section progress.
 
 ## Structural validation
 
-- All 1,104 records have unique internal IDs.
+- All 1,104 records in `data/fnp/questions.json` have unique internal IDs.
 - All records have four distinct A–D options, one correct-option ID, three distractor explanations, a clinical pearl, at least one reference, and both AANPCB and ANCC mapping objects.
 - Every question's `taxonomy.subjectId` matches its category file.
-- Metadata authored counts match all 13 category-file record counts.
+- Metadata actual counts match all 13 master-file category groupings.
 - The repository contains no exact duplicate stems.
 - The automated overlap screen is a screening aid, not proof that no two questions test overlapping clinical objectives.
 - The existing 1,085 questions marked `clinically_reviewed` reflect model editorial review only, not independent clinician sign-off. Eighteen new WHP questions are `pending_clinical_review`, one existing question remains `draft`, and zero questions are approved for release.
@@ -92,3 +92,8 @@ The following 18 original questions were added as `pending_clinical_review` (not
 - `FNP-WHP-0154` — standardized developmental screening at 30 months.
 - `FNP-WHP-0155` — endometriosis evaluation in adolescents with refractory dysmenorrhea.
 - `FNP-WHP-0156` — high-dose folic acid for neural tube defect recurrence prevention.
+
+
+## Authoritative question-bank storage
+
+The only runtime source of FNP question records is `data/fnp/questions.json` (1,104 records). Each record retains its original `questionId`, overall question number when present, full content, references, review status, taxonomy, and independent AANPCB/ANCC mappings. The 13 category totals in `data/fnp/metadata.json` are derived counts keyed by `taxonomy.subjectId`; they are not separate data files. Historical source archives and the 800-question coverage snapshot are retained for provenance and are not loaded by the application.
