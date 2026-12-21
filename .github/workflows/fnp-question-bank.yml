@@ -10,6 +10,9 @@ on:
     branches:
       - main
       - "integration/unified-certifications"
+concurrency:
+  group: preped-validation-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   validate:
     runs-on: ubuntu-latest
@@ -22,6 +25,14 @@ jobs:
       - name: Install locked dependencies
         run: npm ci
       - run: npm run check
+      - name: Generate CMC objective-overlap audit artifact
+        run: npm run audit:cmc-overlap
+      - name: Upload CMC objective-overlap audit
+        uses: actions/upload-artifact@v4
+        with:
+          name: cmc-objective-overlap-screen-${{ github.run_id }}
+          path: data/cmc/duplicate-screen-latest.json
+          if-no-files-found: error
       - name: Install Chromium
         run: node node_modules/playwright/cli.js install --with-deps chromium
       - name: Start PrepEd web server
