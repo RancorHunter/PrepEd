@@ -64,7 +64,7 @@ Repository integrity:
 - Four answer choices, correct key, rationale, three distractor explanations, clinical pearl, and references are validated through the learner adapter.
 
 CMC reference inventory:
-- 1,099 reference instances.
+- 1,100 reference instances across 343 normalized URL groups.
 - 313 references dated before 2022.
 - 0 references missing a publication year.
 - 0 references missing a URL.
