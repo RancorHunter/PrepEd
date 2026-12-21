@@ -27,7 +27,7 @@ The new IDs continue the branch's existing WHP reassignment sequence after `FNP-
 ## Clinical editorial checks for the two additions
 
 - Question 1005 was checked against the 2026 VA/DoD menopause guideline, which recommends CBT for menopausal vasomotor symptoms.
-- Question 1045 was updated to cite the current 2026 DailyMed/FDA-approved VEOZAH label and the FDA hepatotoxicity safety communication. Its rationale includes baseline hepatic testing, the follow-up schedule, and key contraindications.
+- Question 1045 was revised from a second nonhormonal medication-selection question into a distinct fezolinetant safety-monitoring question, preserving the original medication and clinical context while testing baseline hepatic testing and the FDA-required follow-up schedule. It cites the current 2026 DailyMed/FDA-approved VEOZAH label and the FDA hepatotoxicity safety communication.
 - Both questions have four distinct answer options, one keyed answer, three distractor explanations, a clinical pearl, WHP taxonomy, and separate AANPCB/ANCC domain mappings.
 - Their `clinically_reviewed` status denotes model editorial review only. It does not represent independent clinician sign-off or release approval.
 
