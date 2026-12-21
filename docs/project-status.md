@@ -1,6 +1,6 @@
 # PrepEd — Project Status
 
-**Status date:** 2026-12-21 (full QA pass `50916335189`; hosted preview pass `50916335220`)  
+**Status date:** 2026-12-21 (full QA pass `50918608827`; hosted preview pass `50918600441`)  
 **Active integration branch:** `chore/fnp-content-plan-integration`  
 **Integration base:** `feat/barkley-prep-foundation`
 
@@ -64,7 +64,7 @@ Repository integrity:
 - Four answer choices, correct key, rationale, three distractor explanations, clinical pearl, and references are validated through the learner adapter.
 
 CMC reference inventory:
-- 1,107 reference instances across 347 normalized URL groups and 311 pre-2022 references.
+- 1,110 reference instances across 350 normalized URL groups and 308 pre-2022 references.
 - 311 references dated before 2022.
 - 0 references missing a publication year.
 - 0 references missing a URL.
@@ -91,7 +91,7 @@ The app exposes nine study modes: Question of the Day, Quick 10, Timed Quiz, Mis
 - Main checks include FNP question validation, CMC validation, unit tests, static build, and browser smoke tests.
 - CMC validation reports pre-2022 references as currency-review warnings and missing publication years as warnings.
 - Dedicated hosted-preview browser workflow: `.github/workflows/preview-smoke.yml`, triggered on pushes, manually, and on a six-hour schedule. It runs the full browser suite against the Render preview after waiting for availability.
-- Latest full question-bank validation: [50916335189](https://github.com/RancorHunter/PrepEd/actions/runs/50916335189) passed, including FNP/CMC validation, unit tests, overlap artifacts, clinical-review inventory generation, static build, and real-browser regression. Hosted preview verification: [50916335220](https://github.com/RancorHunter/PrepEd/actions/runs/50916335220) passed certification selectors, category/domain counts, question loading and feedback, keyboard operation, storage recovery, and mobile layout checks.
+- Latest full question-bank validation: [50918608827](https://github.com/RancorHunter/PrepEd/actions/runs/50918608827) passed, including FNP/CMC validation, unit tests, overlap artifacts, clinical-review inventory generation, static build, and real-browser regression. Hosted preview verification: [50918600441](https://github.com/RancorHunter/PrepEd/actions/runs/50918600441) passed certification selectors, category/domain counts, question loading and feedback, keyboard operation, storage recovery, and mobile layout checks.
 
 ## Branches and deployment
 
@@ -100,7 +100,7 @@ The app exposes nine study modes: Question of the Day, Quick 10, Timed Quiz, Mis
 - Separate Render preview: [preped-integration-preview.onrender.com](https://preped-integration-preview.onrender.com).
 - Preview service builds the integration branch using `npm run check && npm run build:static`.
 - Production was not changed by this integration work.
-- The separate preview is auto-deployed from the integration branch. Hosted browser smoke tests passed on content commit `c9b77b3cfbd92afd1ae03e5d977591a53e0a36d8`.
+- The separate preview is auto-deployed from the integration branch. Hosted browser smoke tests passed on content commit `2a26e81eb1520c6c9f41fe7a295a11bec9e85555`.
 
 ## Priority queue
 
@@ -133,3 +133,5 @@ CMC reference currency checks: the 2021 ESC heart-failure guideline remains the 
 - FNP-APM-0030 now cites the 2026 FDA azithromycin label; FNP-EMH-0040 uses the 2024 AAP sickle-cell fever guidance for the tested pediatric triage decision.
 
 - CMC-0567 now includes 2023 EULAR/ACR early-recognition points to consider and the 2024 adult HiHASC consensus guideline alongside the historical HLH-2004 criteria.
+
+- CMC reference currency reconciliation now counts 138 unique pending normalized source groups (233 reference instances); repeated source URLs across the two question-ID shards are counted once in the project-level queue.
