@@ -1402,3 +1402,17 @@ test("standard FNP availability includes reviewed content and excludes pending o
   assert.equal(questions.length - available.length, 19);
   assert.ok(available.every(question => question.examMappings.aanpcbFnpC.eligible && question.examMappings.anccFnpBc.eligible));
 });
+
+test("FNP reference audit reconciles to every reference in the current 1,084-question bank", () => {
+  const metadata = read("data/fnp/metadata.json");
+  const questions = metadata.categories.flatMap(category => read(category.file));
+  const references = questions.flatMap(question => question.references || []);
+  const audit = read("data/fnp/reference-audit-current.json");
+  const normalizedUrls = new Set(references.map(reference => String(reference.url || "").trim().replace(/\\/+$/, "").toLowerCase()).filter(Boolean));
+  assert.equal(audit.questionCount, questions.length);
+  assert.equal(audit.referenceInstances, references.length);
+  assert.equal(audit.uniqueNormalizedUrls, normalizedUrls.size);
+  assert.equal(audit.pre2022ReferenceInstances, references.filter(reference => Number.isInteger(reference.year) && reference.year < 2022).length);
+  assert.equal(audit.missingYearReferenceInstances, references.filter(reference => !Number.isInteger(reference.year)).length);
+  assert.equal(audit.missingUrlReferenceInstances, references.filter(reference => !String(reference.url || "").trim()).length);
+});
