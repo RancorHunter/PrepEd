@@ -6,13 +6,13 @@ Source: uploaded `Pasted text(3).txt`, WHP inventory for overall questions 951�
 
 ## Findings
 
-The source file contains 134 numbered entries, but 38 stem pairs occur twice; one corresponding source pair is not an exact duplicate. The duplicate pairs are overall questions 1006–1044 and 1046–1084. Those repeated entries do not represent 39 additional learning objectives. The source therefore contains 95 unique stems.
+The source file contains 134 numbered entries. Content comparison found 38 repeated stem pairs; the aligned source pair FNP-WHP-0076 / FNP-WHP-0116 tests distinct objectives and is not a duplicate. The other 38 aligned pairs repeat a stem. The source therefore contains 96 unique stems.
 
 Content-level comparison against all 1,084 repository questions found:
 - 94 of the 96 unique source stems already existed in the WHP repository file.
 - Two unique source stems were not represented as exact question matches and required additions or revision: overall question 1005 (menopause-focused CBT) and overall question 1045 (fezolinetant for menopausal vasomotor symptoms when systemic hormone therapy is avoided).
 - Both absent questions have been added as `FNP-WHP-0137` and `FNP-WHP-0138`, respectively.
-- All 39 repeated source entries were normalized to one repository question each; no duplicate copies were imported.
+- Each of the 38 duplicate pairs is represented once; the 38 redundant copies were not imported. The distinct FNP-WHP-0076 / FNP-WHP-0116 pair is retained as two separate objectives.
 - Twenty-two existing WHP questions do not occur in this specific source inventory. They were preserved as additional WHP learning objectives rather than deleted or force-renumbered.
 
 ## ID decisions
@@ -40,7 +40,7 @@ The new IDs continue the branch's existing WHP reassignment sequence after `FNP-
 
 ## Scope limitations
 
-This source reconciliation resolves the 134-entry WHP source inventory against the current repository by content, not by numeric ID alone. It does not establish that every question in every category has undergone independent clinician review or that every historical reference remains current. The repository-wide reference scan found 317 reference instances dated before 2022; these require item-by-item review for claim relevance and supersession. No release approval is implied.
+This source reconciliation resolves the 134-entry WHP source inventory against the current repository by content, not by numeric ID alone. It does not establish that every question in every category has undergone independent clinician review or that every historical reference remains current. The refreshed repository-wide reference scan contains 1,247 reference instances, including 328 dated before 2022; these require item-by-item review for claim relevance and supersession. No release approval is implied.
 
 
 ## Additional WHP completion work

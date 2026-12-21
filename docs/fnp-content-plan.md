@@ -39,13 +39,13 @@ These are actual repository inventory counts, not blueprint weights or completio
 
 ## Women's Health, Pregnancy, and Pediatrics source reconciliation
 
-The uploaded source inventory contains 134 numbered entries (overall questions 951–1084), but it is not a 134-unique-question inventory. Content comparison found 38 repeated stem pairs: the second-half records repeat an earlier stem in 38 cases, leaving 96 unique source objectives.
+The uploaded source inventory contains 134 numbered entries (overall questions 951–1084), but it is not a 134-unique-question inventory. Content comparison found 38 repeated stem pairs. One aligned source pair (FNP-WHP-0076 / FNP-WHP-0116) tests distinct objectives; the other 38 pairs are repeated stems. The 134 source rows therefore represent 96 unique source objectives.
 
 - 94 unique source questions were already represented in the WHP repository inventory.
 - Two unique source questions were missing and have now been added:
   - Overall question 1005, menopause-focused cognitive behavioral therapy → `FNP-WHP-0137`.
   - Overall question 1045, fezolinetant hepatic safety monitoring → `FNP-WHP-0138` (revised from a repeated medication-selection objective to distinguish it from `FNP-WHP-0075`, which tests gabapentin selection for nocturnal symptoms).
-- The 38 repeated source entries were not imported as duplicate questions.
+- Each of the 38 repeated pairs is represented once; the 38 redundant copies were not imported. The distinct FNP-WHP-0076 / FNP-WHP-0116 pair remains represented as two separate objectives.
 - The 22 existing WHP questions that are not in this particular source inventory were preserved. They are additional WHP learning objectives, not evidence of missing source content.
 - The 96 unique source objectives are represented by existing or revised WHP questions. The WHP inventory also preserves 22 additional distinct objectives outside this source file. Eighteen further original questions (FNP-WHP-0139–0156) were added to reach the requested 136 actual WHP records without importing duplicate source stems. The overall bank now contains 1,104 questions.
 
@@ -67,7 +67,7 @@ Twenty-three questions were reclassified by primary clinical subject or learning
 
 ## Reference currency and clinical sign-off
 
-The refreshed repository-wide reference audit contains 1,229 reference instances across 742 normalized URLs. It identifies 317 reference instances dated before 2022 across 231 normalized URLs. Age alone does not establish obsolescence; each must be checked against the specific claim, current guidance, and supersession status. The two newly reconciled questions use current 2026 VA/DoD menopause guidance and the 2026 FDA-approved fezolinetant label. The full bank still requires individual reference currency review and independent clinician sign-off before release.
+The refreshed repository-wide reference audit contains 1,247 reference instances. 328 reference instances are dated before 2022 and require individual currency/supersession review; publication age alone does not establish obsolescence. Age alone does not establish obsolescence; each must be checked against the specific claim, current guidance, and supersession status. The two newly reconciled questions use current 2026 VA/DoD menopause guidance and the 2026 FDA-approved fezolinetant label. The full bank still requires individual reference currency review and independent clinician sign-off before release.
 
 
 ## WHP additions to complete the 136-question inventory

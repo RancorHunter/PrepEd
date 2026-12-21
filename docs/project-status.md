@@ -1,76 +1,66 @@
 # PrepEd — current project status
 
 **Status date:** 2026-12-21  
-**Active reconciliation branch:** `chore/preped-code-cleanup`  
-**Question-bank and reconciliation commit:** `c45642e8ea3feca661156272c1907b2f33444f75`
+**Active branch:** chore/preped-code-cleanup  
+**Latest question-bank commit:** 92c5e98ad7fb3caf0453cc82c2f017fa8fd8756b
 
 ## Executive status
 
-The FNP question bank contains **1,086 original question records** across 13 subject files. The initial 1,000-question milestone has been exceeded to preserve useful content and support blueprint and life-span coverage. The 13 category files, metadata authored counts, and current content plan are synchronized.
+The FNP bank contains **1,104 question records** across 13 subject categories. The Women's Health / Pregnancy / Pediatrics category now contains **136 actual records**. The 1,000-question figure remains an initial authoring milestone, not a maximum.
 
-The bank maintains separate AANPCB FNP-C and ANCC FNP-BC mappings. The application includes 36 focused test presets, core study modes, blueprint-based mock exams, browser-local progress/bookmark persistence, rationale display, and missed-question review.
+AANPCB FNP-C and ANCC FNP-BC mappings remain separate on every record.
 
-**Release gate: NOT APPROVED.** All 1,086 records are marked `clinically_reviewed` for model-assisted editorial review. This is not independent sign-off by a licensed clinician. Metadata records **0 approved for release**. Standard learner mode intentionally excludes all unapproved questions. Do not change this gate without documented qualified clinical review and explicit release approval.
+**Release gate: NOT APPROVED.** Current statuses are 1,085 clinically_reviewed records (model-assisted editorial review only), 18 pending_clinical_review new WHP records, one draft record, and **0 approved for release**. Model editorial review is not independent clinician sign-off. Do not enable release without qualified clinical review and explicit approval.
 
-## Question inventory
+## Actual category inventory
 
-| PrepEd subject category | Actual questions | Historical planning target |
-|---|---:|---:|
-| Cardiovascular | 130 | 130 |
-| Respiratory and Infectious Disease | 85 | 90 |
-| Endocrine, Metabolic, and Hematology | 100 | 100 |
-| Gastrointestinal and Hepatobiliary | 104 | 80 |
-| Women's Health, Pregnancy, and Pediatrics | 118 | 110 |
-| Neurology and Psychiatry | 84 | 80 |
-| Musculoskeletal and Rheumatology | 75 | 65 |
-| Renal and Genitourinary | 84 | 65 |
-| Dermatology and HEENT | 74 | 60 |
-| Geriatrics, Prevention, Professional Practice, and Mixed Cases | 44 | 60 |
-| Advanced Pharmacology and Medication Safety | 58 | 60 |
-| Integrated Multisystem Cases | 60 | 60 |
-| Population Health, Screening, and Prevention | 70 | 40 |
-| **Total** | **1,086** | **1,000 initial milestone** |
+| Category | Actual questions |
+|---|---:|
+| Cardiovascular | 130 |
+| Respiratory and Infectious Disease | 85 |
+| Endocrine, Metabolic, and Hematology | 100 |
+| Gastrointestinal and Hepatobiliary | 104 |
+| Women's Health, Pregnancy, and Pediatrics | 136 |
+| Neurology and Psychiatry | 84 |
+| Musculoskeletal and Rheumatology | 75 |
+| Renal and Genitourinary | 84 |
+| Dermatology and HEENT | 74 |
+| Geriatrics, Prevention, Professional Practice, and Mixed Cases | 44 |
+| Advanced Pharmacology and Medication Safety | 58 |
+| Integrated Multisystem Cases | 60 |
+| Population Health, Screening, and Prevention | 70 |
+| **Total** | **1,104** |
 
-Actual inventory is shown separately from the historical planning target. Targets are PrepEd authoring allocations, not official AANPCB or ANCC exam weights. The 1,000-item figure is a milestone, not a hard maximum.
+These are actual records read from the category JSON files, not planning targets or certification blueprint weights.
 
-## Source reconciliation and references
+## WHP source reconciliation
 
-The uploaded WHP source inventory contains 134 entries and 96 unique stems; 38 stem pairs are repeated. Content-level comparison found 94 unique source questions already represented in the repository and two missing unique questions. Both have been added as `FNP-WHP-0137` (menopause-focused CBT) and `FNP-WHP-0138` (fezolinetant). The 38 repeated entries were not imported as duplicates. The 22 pre-existing WHP records not in this source inventory were retained as additional learning objectives. See `docs/fnp-source-reconciliation-2026-12-21.md`.
+The uploaded source contains 134 numbered entries and 96 unique stems. Thirty-eight aligned pairs repeat the same stem; the FNP-WHP-0076 / FNP-WHP-0116 pair contains distinct objectives and was retained separately. Ninety-four unique source objectives were already represented; the two remaining source objectives were added or revised as FNP-WHP-0137 (CBT for menopausal vasomotor symptoms) and FNP-WHP-0138 (fezolinetant hepatic safety monitoring). Twenty-two additional WHP objectives outside the source were retained.
 
-The refreshed reference audit covers 1,229 reference instances across 742 normalized URLs. **317 instances across 231 normalized URLs are dated before 2022** and remain subject to individual currency/supersession review. Publication age alone does not establish obsolescence.
+Eighteen original WHP questions (FNP-WHP-0139–FNP-WHP-0156) were added to bring the category to 136 actual records. They cover GBS screening/prophylaxis, hyperemesis safety, intrahepatic cholestasis, preterm birth management, amenorrhea, HPV follow-up, newborn prophylaxis, infant nutrition/screening, adolescent dysmenorrhea, and high-risk folate supplementation. All 18 are pending_clinical_review.
 
-## Structural validation
+## Structural validation and references
 
-The current branch audit found:
-- 1,086 questions and 1,086 unique internal IDs.
-- No duplicate IDs or exact duplicate stems.
-- Four distinct A–D options, a correct-option ID, three distractor explanations, clinical pearl, and at least one reference on every question.
-- Both AANPCB and ANCC mapping objects on all questions.
-- Category taxonomy and metadata counts synchronized.
+The pre-addition audit found 1,086 unique IDs, no exact duplicate stems, correct category taxonomy, four options, a correct-option key, three distractor explanations, clinical pearls, references, and separate AANPCB/ANCC mapping objects. The 18 additions have unique IDs, four distinct options, one answer key, three distractor explanations, a clinical pearl, references, taxonomy, and both exam mappings. The WHP file contains 136 unique IDs and no exact duplicate stems.
 
-Structural validation does not establish that each citation supports each clinical claim or that every answer is clinically correct.
+The bank now contains **1,247 reference instances**; **328** are dated before 2022 and require item-by-item currency and supersession review. Older publication dates do not automatically mean a source is obsolete.
 
-## Test status
+data/fnp/current-inventory.json and docs/fnp-content-plan.md contain the current category totals. data/fnp/coverage-inventory.json is explicitly retained as a historical 800-question foundation snapshot, not the current inventory.
 
-The latest GitHub Actions workflow covering the reconciled question-bank changes is run **#1358** (run ID `50742059161`) on question-bank commit `c45642e8ea3feca661156272c1907b2f33444f75`. It was queued at the time of this status update; do not treat it as passed until the workflow completes successfully. Earlier intermediate runs were cancelled or remained in progress when later commits superseded them.
+## Automated test status
 
-## Repository and branch policy
+GitHub Actions run #1361 (run ID 50753883266) on commit 92c5e98ad7fb3caf0453cc82c2f017fa8fd8756b reported a failure in the repository-check step; the browser smoke-test step was still running at the last check. This failure is being triaged. Do not treat the suite as passed until a later run completes successfully.
 
-- All changes described here are on `chore/preped-code-cleanup`.
-- `main` and `feat/fnp-question-bank-foundation` have not been modified by this reconciliation.
-- The separate `RancorHunter/xtool` repository has not been accessed or modified.
-- No merge or deployment has been performed.
-- Historical audit snapshots remain in the repository and are explicitly labeled as historical where applicable.
+## Branch policy
 
-## Remaining release work
+- All changes remain on chore/preped-code-cleanup.
+- No changes were made to main or feat/fnp-question-bank-foundation.
+- xtool was not accessed or modified.
+- No merge or deployment was performed.
 
-1. Obtain qualified independent clinical review of every item, recording reviewer identity/credentials, date, findings, and disposition in an auditable manner.
-2. Resolve clinical corrections and source-currency concerns raised by reviewers, including the 317 pre-2022 reference instances.
-3. Set `approved_for_release` only for individually approved items; keep all others excluded.
-4. Re-run structural validation, overlap audit, automated tests, and browser tests after review corrections.
-5. Review the draft pull request and merge only when the owner explicitly decides the branch should become the default development baseline. Learner release remains a separate approval decision.
+## Remaining work
 
-
-## WHP reconciliation update — 2026-12-21
-
-The WHP category has been expanded from 118 to 136 actual question records with 18 original additions (`FNP-WHP-0139`–`FNP-WHP-0156`). The full FNP bank now contains 1,104 records. The 18 new questions are pending independent clinical review; no items are approved for release. Category counts were regenerated from the question JSON files. `coverage-inventory.json` remains a historical 800-question foundation snapshot; it is not the current inventory.
+1. Triage and resolve automated repository-check failures and rerun browser tests.
+2. Independently verify all clinical answers and references with a qualified clinician; the 18 new questions are pending this review.
+3. Review the 328 pre-2022 reference instances for claim relevance and supersession.
+4. Keep all questions out of release until individually approved.
