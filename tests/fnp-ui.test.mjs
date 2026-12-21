@@ -155,11 +155,23 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
   await import("../js/fnp-app.js?ui-test=release-gating");
   await waitFor(()=>release.get("bankCount").textContent==="1065");
   assert.doesNotMatch(release.get("status").textContent,/none match the current availability status/);
-  const productionCategoryTotals=[128,84,96,102,114,84,75,84,74,41,58,59,66].map(String);
+  const productionCategoryTotals=[128,84,96,102,133,84,75,84,74,41,58,59,66].map(String);
   assert.deepEqual(release.get("categories").children.map(row=>row.children[1].textContent),productionCategoryTotals,
-    "standard FNP content plan counts only clinically reviewed, learner-available questions");
+    "standard FNP content plan counts the complete certification-mapped bank, including pending and draft inventory");
   assert.equal(release.get("attemptCount").textContent,"145","AANPCB attempt history, including unanswered scored mock items, survives app reload");
   assert.match(release.get("progressDetails").textContent,/1 bookmarked/,"bookmarks survive app reload");
   release.modes.find(mode=>mode.dataset.mode==="daily").click();
   assert.equal(release.get("position").textContent,"1 / 1","standard learner sessions can load the reviewed FNP bank");
+});
+
+test("CMC content plan displays actual loaded AACN domain inventory",async t=>{
+  const previous={document:globalThis.document,window:globalThis.window,fetch:globalThis.fetch,localStorage:globalThis.localStorage,setInterval:globalThis.setInterval,clearInterval:globalThis.clearInterval};
+  t.after(()=>{for(const [key,value] of Object.entries(previous)){if(value===undefined)delete globalThis[key];else globalThis[key]=value;}});
+  const env=installEnvironment({search:"?certification=cmc"});
+  await import("../js/fnp-app.js?ui-test=cmc-content-plan");
+  await waitFor(()=>env.get("bankCount").textContent==="1025");
+  assert.equal(env.get("categories").children.length,4);
+  assert.deepEqual(env.get("categories").children.map(row=>row.children[1].textContent),["211","216","453","145"]);
+  assert.equal(env.get("categories").textContent.includes("/"),false,"CMC content plan displays actual counts rather than target ratios");
+  assert.match(env.get("contentPlanNote").textContent,/complete question-bank inventory/i);
 });
