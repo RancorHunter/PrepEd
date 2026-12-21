@@ -1,0 +1,71 @@
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const questions = [];
+for (let batchNumber = 1; batchNumber <= 21; batchNumber++) {
+  const file = path.join(root, "content/cmc/batches/batch-" + String(batchNumber).padStart(3, "0") + ".json");
+  const batch = JSON.parse(fs.readFileSync(file, "utf8"));
+  questions.push(...(Array.isArray(batch) ? batch : batch.questions));
+}
+const stop = new Set([
+  "which","what","when","where","most","appropriate","patient","patients","adult","adults","with","that","this","have","does","after","before","there","their","from","while","should","would","about","following","best","years","year","reports","presents","history","examination","reveals","shows","management","assessment","current","initial","next","likely","because","given","setting","clinical","care","use","using","without","normal","acute","chronic","severe"
+]);
+const normalize = value => String(value || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+const tokens = value => new Set(normalize(value).split(/\s+/).filter(word => word.length > 2 && !stop.has(word)));
+const subtopic = value => normalize(value);
+const tokenSets = questions.map(question => tokens(question.stem));
+const exact = new Map();
+const candidates = [];
+for (let i = 0; i < questions.length; i++) {
+  const a = questions[i];
+  const normalizedA = normalize(a.stem);
+  if (exact.has(normalizedA)) {
+    candidates.push({ questionA: exact.get(normalizedA), questionB: a, similarity: 1, exactStem: true, sameSubcategory: subtopic(exact.get(normalizedA).subcategory) === subtopic(a.subcategory) });
+  } else exact.set(normalizedA, a);
+  for (let j = i + 1; j < questions.length; j++) {
+    const b = questions[j];
+    const A = tokenSets[i], B = tokenSets[j];
+    let intersection = 0;
+    for (const token of A) if (B.has(token)) intersection++;
+    const similarity = intersection / Math.max(1, A.size + B.size - intersection);
+    const sameSubcategory = subtopic(a.subcategory) === subtopic(b.subcategory);
+    if (similarity >= 0.42 || (sameSubcategory && similarity >= 0.3)) {
+      candidates.push({ questionA: a, questionB: b, similarity: Number(similarity.toFixed(4)), exactStem: normalizedA === normalize(b.stem), sameSubcategory });
+    }
+  }
+}
+const deduped = new Map();
+for (const item of candidates) {
+  const key = [item.questionA.id, item.questionB.id].sort().join("|");
+  if (!deduped.has(key) || item.similarity > deduped.get(key).similarity) deduped.set(key, item);
+}
+const sorted = [...deduped.values()].sort((a, b) => Number(b.exactStem) - Number(a.exactStem) || b.similarity - a.similarity);
+const report = {
+  generatedAt: new Date().toISOString(),
+  scope: { questions: questions.length, firstId: questions[0]?.id, lastId: questions.at(-1)?.id, batches: 21 },
+  method: { metric: "Jaccard similarity over normalized clinical-stem tokens", tokenSimilarityThreshold: 0.42, sameSubcategoryThreshold: 0.3, stopwordCount: stop.size },
+  exactStemPairs: sorted.filter(item => item.exactStem).map(item => ({ ids: [item.questionA.id, item.questionB.id], similarity: item.similarity })),
+  candidatePairCount: sorted.length,
+  candidates: sorted.map(item => ({
+    ids: [item.questionA.id, item.questionB.id],
+    similarity: item.similarity,
+    exactStem: item.exactStem,
+    sameDomain: item.questionA.domain === item.questionB.domain,
+    sameSubcategory: item.sameSubcategory,
+    domainA: item.questionA.domain,
+    domainB: item.questionB.domain,
+    subcategoryA: item.questionA.subcategory,
+    subcategoryB: item.questionB.subcategory,
+    stemA: item.questionA.stem,
+    stemB: item.questionB.stem
+  }))
+};
+const output = path.join(root, "data/cmc/duplicate-screen-latest.json");
+if (process.argv.includes("--write")) fs.writeFileSync(output, JSON.stringify(report, null, 2) + "\n");
+console.log("CMC objective-overlap screen: " + questions.length + " questions; " + report.exactStemPairs.length + " exact-stem pair(s); " + report.candidatePairCount + " similarity candidate pair(s).");
+for (const item of report.candidates.slice(0, 250)) {
+  console.log(item.ids.join(" ↔ ") + " | Jaccard " + item.similarity.toFixed(2) + " | " + item.subcategoryA + " / " + item.subcategoryB + " | " + item.stemA + " || " + item.stemB);
+}
+if (report.candidatePairCount > 250) console.log("Full candidate list written to data/cmc/duplicate-screen-latest.json.");
