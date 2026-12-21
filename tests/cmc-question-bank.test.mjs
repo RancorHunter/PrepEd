@@ -85,6 +85,9 @@ test("all CMC references have publication years and match the maintained audit i
   assert.equal(audit.pre2022ReferenceInstances, 311);
   assert.equal(audit.missingYearReferenceInstances, 0);
   assert.equal(audit.missingUrlReferenceInstances, 0);
+  const pendingSources = detailShards.flatMap(shard => shard.sources).filter(source => source.currencyStatus === "pending_individual_review");
+  assert.equal(pendingSources.length, audit.pendingCurrencyReviewSourceGroups);
+  assert.equal(pendingSources.reduce((sum, source) => sum + source.referenceInstances, 0), audit.pendingCurrencyReviewReferenceInstances);
   const normalizeUrl = url => String(url || "").replace(/\/$/, "").toLowerCase();
   const referenceShards = detailShards;
   const rawByShard = [new Map(), new Map()];
@@ -112,4 +115,15 @@ test("all CMC references have publication years and match the maintained audit i
   });
   assert.equal(audit.pre2022ReferenceInstances, allReferences.filter(reference => Number.isInteger(reference.year) && reference.year < 2022).length);
 
+});
+
+
+test("CMC-0048 and CMC-0145 test distinct low- and high-venous-saturation interpretations", () => {
+  const low = questions.find(question => question.id === "CMC-0048");
+  const high = questions.find(question => question.id === "CMC-0145");
+  assert.match(low.stem, /mixed venous oxygen saturation/i);
+  assert.match(high.stem, /ScvO₂ is 86%/);
+  assert.equal(high.correctAnswer, "B");
+  assert.match(high.rationale, /impaired cellular oxygen extraction|microcirculatory shunting/i);
+  assert.ok(high.references.some(reference => reference.url === "https://doi.org/10.1097/CCM.0000000000007075" && reference.year === 2026));
 });

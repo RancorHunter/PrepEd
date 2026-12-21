@@ -44,7 +44,7 @@ Repository integrity checks on 2026-12-21:
 
 FNP review-status counts: 1,065 `clinically_reviewed`, 18 `pending_clinical_review`, and 1 `draft`.
 
-FNP reference inventory: 1,240 instances, 755 normalized URL groups, 318 pre-2022 reference instances, 0 missing years, and 0 missing URLs; 209 source groups / 266 reference instances remain in the individual currency-review queue. Current full-bank inventory: `data/fnp/reference-audit-current.json`. The prior `data/fnp/reference-audit.json` is retained as a historical 800-question snapshot. Older sources remain queued for individual currency checks. The remaining FNP currency queue is 209 pending source groups covering 266 reference instances.
+FNP reference inventory: 1,239 instances, 754 normalized URL groups, 316 pre-2022 reference instances, 0 missing years, and 0 missing URLs; 207 source groups / 264 reference instances remain in the individual currency-review queue. Current full-bank inventory: `data/fnp/reference-audit-current.json`. The prior `data/fnp/reference-audit.json` is retained as a historical 800-question snapshot. Older sources remain queued for individual currency checks. The remaining FNP currency queue is 207 pending source groups covering 264 reference instances.
 
 ## AACN CMC bank
 
@@ -120,7 +120,7 @@ CMC reference currency checks: the 2021 ESC heart-failure guideline remains the 
 ## Reference currency checks completed — 2026-12-21
 
 - CMC: reviewed KDIGO AKI (2012; 2026 update remains a public-review draft), ISTH TTP (2025 focused update), AASLD ascites/SBP (2024 ADQI/ICA HRS-AKI consensus), UKKA hyperkalemia (2023), ACC/AHA valvular disease (2020), AHA/ACC chest pain (2021), ESC pacing (2021), Endocrine Society primary adrenal insufficiency (2016), and ACC anticoagulant-bleeding guidance (2020). Source-specific status and related-update metadata are recorded in the audit shards. Remaining queue: 160 pending source groups (236 reference instances).
-- FNP: reviewed ACOG gestational hypertension/preeclampsia (2020 with 2024 focused update), BSG iron-deficiency anemia (2021 page reviewed 2026), ACR gout (2020), ACC/AHA valvular disease (2020), Endocrine Society primary adrenal insufficiency (2016), AHA/ACC chest pain (2021), USPSTF AAA screening (2019), ACG colorectal screening (2021), ACG upper-GI bleeding (2021 page reviewed 2026), and ATA thyroid-nodule guidance (2015). The 2017 ATA pregnancy guideline was superseded for the linked question by the 2026 ATA pregnancy guideline. Remaining queue: 209 pending source groups (266 reference instances).
+- FNP: reviewed ACOG gestational hypertension/preeclampsia (2020 with 2024 focused update), BSG iron-deficiency anemia (2021 page reviewed 2026), ACR gout (2020), ACC/AHA valvular disease (2020), Endocrine Society primary adrenal insufficiency (2016), AHA/ACC chest pain (2021), USPSTF AAA screening (2019), ACG colorectal screening (2021), ACG upper-GI bleeding (2021 page reviewed 2026), and ATA thyroid-nodule guidance (2015). The 2017 ATA pregnancy guideline was superseded for the linked question by the 2026 ATA pregnancy guideline. Remaining queue: 207 pending source groups (264 reference instances).
 - Remaining older references stay flagged for individual currency review; publication age alone is not treated as proof of supersession.
 
 
@@ -129,3 +129,5 @@ CMC reference currency checks: the 2021 ESC heart-failure guideline remains the 
 - CMC now contains 1,026 questions rather than 1,025 because CMC-1026 was added to cover the explicit 2026 blueprint topic of pleural chest-tube air-leak troubleshooting. It is a distinct objective, mapped to Therapeutic Interventions, and passes the CMC adapter and blueprint-coverage checks.
 - The original `RancorHunter/CMC-Question-Transfer` repository was not visible in the connected GitHub installation during this audit. The current CMC inventory figures are verified against the 21 batch files in PrepEd; a source-to-source reconciliation remains blocked until that repository is accessible.
 - FNP-EMH-0025 no longer cites the retired 2014 Endocrine Society PPGL guideline; its reference and audit entry now point to the 2025 Japan Endocrine Society PPGL guideline.
+
+- FNP-APM-0030 now cites the 2026 FDA azithromycin label; FNP-EMH-0040 uses the 2024 AAP sickle-cell fever guidance for the tested pediatric triage decision.

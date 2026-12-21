@@ -3,10 +3,10 @@
   "generatedOn": "2026-12-21",
   "branch": "chore/fnp-content-plan-integration",
   "questionCount": 1084,
-  "referenceInstances": 1240,
-  "uniqueNormalizedUrls": 755,
-  "pre2022ReferenceInstances": 318,
-  "pre2022UniqueNormalizedUrls": 236,
+  "referenceInstances": 1239,
+  "uniqueNormalizedUrls": 754,
+  "pre2022ReferenceInstances": 316,
+  "pre2022UniqueNormalizedUrls": 234,
   "missingYearReferenceInstances": 0,
   "missingUrlReferenceInstances": 0,
   "statusDefinition": "Currency statuses and notes from the prior 800-question audit are retained where URLs match. Newly observed older sources are queued for individual review; publication age alone does not establish obsolescence.",
@@ -10811,24 +10811,6 @@
       "priority": "routine"
     },
     {
-      "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-azithromycin-zithromax-or-zmax-and-risk-potentially-fatal-heart",
-      "publicationYear": 2013,
-      "organizations": [
-        "U.S. Food and Drug Administration"
-      ],
-      "titles": [
-        "Azithromycin and the Risk of Potentially Fatal Heart Rhythms"
-      ],
-      "referenceInstances": 1,
-      "questionIds": [
-        "FNP-APM-0030"
-      ],
-      "categories": [],
-      "currencyStatus": "pending_individual_review",
-      "priority": "high",
-      "reviewNotes": "Older source requires individual currency review; publication age alone does not establish supersession."
-    },
-    {
       "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-about-serious-breathing-problems-seizure-and-nerve-pain-medicines-gabapentin",
       "publicationYear": 2019,
       "organizations": [
@@ -12352,24 +12334,6 @@
       "priority": "routine"
     },
     {
-      "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/56-364N.pdf",
-      "publicationYear": 2014,
-      "organizations": [
-        "National Heart, Lung, and Blood Institute"
-      ],
-      "titles": [
-        "Evidence-Based Management of Sickle Cell Disease: Expert Panel Report, 2014"
-      ],
-      "referenceInstances": 1,
-      "questionIds": [
-        "FNP-EMH-0040"
-      ],
-      "categories": [],
-      "currencyStatus": "pending_individual_review",
-      "priority": "high",
-      "reviewNotes": "Older source requires individual currency review; publication age alone does not establish supersession."
-    },
-    {
       "url": "https://www.nia.nih.gov/health/advance-care-planning",
       "publicationYear": 2024,
       "organizations": [
@@ -13762,10 +13726,30 @@
       "currencyStatus": "not_age_flagged",
       "priority": "routine",
       "reviewNotes": "Updated guideline published online in 2025; replaces the retired 2014 Endocrine Society guideline citation for the biochemical screening objective."
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/050733s052lbl.pdf",
+      "publicationYear": 2026,
+      "organizations": [
+        "U.S. Food and Drug Administration"
+      ],
+      "titles": [
+        "ZITHROMAX (azithromycin) Prescribing Information, Section 5.4: QT Prolongation"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "FNP-APM-0030"
+      ],
+      "categories": [
+        "Advanced Pharmacology and Medication Safety"
+      ],
+      "currencyStatus": "not_age_flagged",
+      "priority": "routine",
+      "reviewNotes": "The 2026 FDA prescribing information retains the QT-prolongation warning and explicitly identifies class III antiarrhythmics, including sotalol, as a risk group."
     }
   ],
-  "pendingCurrencyReviewSourceGroups": 209,
-  "pendingCurrencyReviewReferenceInstances": 266,
+  "pendingCurrencyReviewSourceGroups": 207,
+  "pendingCurrencyReviewReferenceInstances": 264,
   "supersededSources": [
     {
       "url": "https://doi.org/10.1210/jc.2014-1498",
@@ -13779,6 +13763,32 @@
         "title": "Japan Endocrine Society Clinical Practice Guideline for the Diagnosis and Management of Pheochromocytoma and Paraganglioma 2025",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12819074/",
         "year": 2025
+      }
+    },
+    {
+      "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-azithromycin-zithromax-or-zmax-and-risk-potentially-fatal-heart",
+      "publicationYear": 2013,
+      "status": "superseded_for_question_by_2026_FDA_prescribing_information",
+      "questionIds": [
+        "FNP-APM-0030"
+      ],
+      "replacement": {
+        "title": "ZITHROMAX (azithromycin) Prescribing Information, Section 5.4: QT Prolongation",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/050733s052lbl.pdf",
+        "year": 2026
+      }
+    },
+    {
+      "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/56-364N.pdf",
+      "publicationYear": 2014,
+      "status": "replaced_for_pediatric_fever_triage_objective_by_2024_AAP_clinical_report",
+      "questionIds": [
+        "FNP-EMH-0040"
+      ],
+      "replacement": {
+        "title": "Health Supervision for Children and Adolescents With Sickle Cell Disease: Clinical Report",
+        "url": "https://doi.org/10.1542/peds.2024-066842",
+        "year": 2024
       }
     }
   ]

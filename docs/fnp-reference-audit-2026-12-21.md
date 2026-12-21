@@ -3,12 +3,12 @@
 ## Current inventory
 
 - Questions: **1,084**
-- Reference instances: **1,240**
-- Normalized URL groups: **755**
-- References dated before 2022: **318**
+- Reference instances: **1,239**
+- Normalized URL groups: **754**
+- References dated before 2022: **316**
 - Missing publication years: **0**
 - Missing URLs: **0**
-- Remaining older-source currency queue: **209 source groups / 266 reference instances**
+- Remaining older-source currency queue: **207 source groups / 264 reference instances**
 
 The full source inventory is maintained in data/fnp/reference-audit-current.json. The FNP test suite verifies both directions of the mapping: every question reference must map to a source group containing that question ID, and every source group must reconcile to the actual question references and instance count.
 
@@ -31,6 +31,8 @@ FNP-EMH-1021 was updated from the superseded 2017 ATA pregnancy guideline to the
 ## Question-level reference correction
 
 - FNP-EMH-0025: removed the retired 2014 Endocrine Society PPGL guideline citation and replaced it with the 2025 Japan Endocrine Society PPGL guideline. The rationale now describes fractionated catecholamines and their metabolites as the biochemical screening approach.
+- FNP-APM-0030: replaced the 2013 FDA safety communication with the 2026 FDA azithromycin prescribing information, which explicitly retains the QT-prolongation warning and lists sotalol among relevant class III antiarrhythmics.
+- FNP-EMH-0040: removed the older NHLBI report citation for this pediatric fever objective and retained the 2024 AAP clinical report, which directly specifies urgent fever triage, CBC/reticulocyte count, blood culture, and prompt parenteral antibiotics.
 
 ## Currency checks recorded
 
@@ -47,4 +49,4 @@ FNP-EMH-1021 was updated from the superseded 2017 ATA pregnancy guideline to the
 
 ## Remaining work
 
-The 209 pending source groups (266 reference instances) remain in the currency-review queue. They should be checked individually for a superseding guideline or focused update. Publication age alone is not treated as proof that a source is obsolete. Where a new guideline is confirmed, update the affected question references and rationales as well as the audit metadata.
+The 207 pending source groups (264 reference instances) remain in the currency-review queue. They should be checked individually for a superseding guideline or focused update. Publication age alone is not treated as proof that a source is obsolete. Where a new guideline is confirmed, update the affected question references and rationales as well as the audit metadata.

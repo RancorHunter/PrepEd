@@ -733,6 +733,7 @@ test("new dementia, perioperative GLP-1, hepatorenal syndrome-AKI, and febrile n
 
 test("new ovarian torsion, postpartum infection, lung screening, osteoporosis, and diverticular abscess items are mapped and draft", () => {
   const whp = read("data/fnp/questions/womens-health-pregnancy-pediatrics.json");
+  const apm = read("data/fnp/questions/advanced-pharmacology-medication-safety.json");
   const torsion = whp.find(question => question.questionId === "FNP-WHP-0062");
   assert.equal(torsion.correctOptionId, "B");
   assert.match(torsion.rationale.correctAnswer, /Doppler flow alone should not guide/i);
@@ -1430,6 +1431,12 @@ test("FNP reference audit reconciles to every reference in the current 1,084-que
       assert.ok(source.questionIds.includes(question.questionId), question.questionId + " is mapped to " + key);
     }
   }
+  const pendingSources = audit.sources.filter(source => source.currencyStatus === "pending_individual_review");
+  assert.equal(pendingSources.length, audit.pendingCurrencyReviewSourceGroups);
+  assert.equal(pendingSources.reduce((sum, source) => sum + source.referenceInstances, 0), audit.pendingCurrencyReviewReferenceInstances);
+  assert.ok(audit.supersededSources.some(source => source.questionIds.includes("FNP-EMH-0025")));
+  assert.ok(audit.supersededSources.some(source => source.questionIds.includes("FNP-APM-0030")));
+  assert.ok(audit.supersededSources.some(source => source.questionIds.includes("FNP-EMH-0040")));
   for (const source of audit.sources) {
     const group = referencesByUrl.get(normalizeUrl(source.url));
     assert.ok(group, "FNP audit has no unused source group for " + source.url);
@@ -1460,6 +1467,14 @@ test("2025-2026 FNP guideline refreshes preserve certification-specific clinical
   assert.ok(byId(ri, "FNP-RI-0810").references.some(reference => reference.url === cap && reference.year === 2026));
   assert.ok(byId(emh, "FNP-EMH-0030").references.some(reference => reference.url === thyroid && reference.year === 2023));
   assert.ok(byId(emh, "FNP-EMH-0037").clinicalPearl.includes("EU-TIRADS-specific thresholds"));
+  const ppgl = byId(emh, "FNP-EMH-0025");
+  assert.ok(ppgl.references.some(reference => reference.url === "https://pmc.ncbi.nlm.nih.gov/articles/PMC12819074/" && reference.year === 2025));
+  assert.ok(!ppgl.references.some(reference => reference.url === "https://doi.org/10.1210/jc.2014-1498"));
+  const azithromycin = byId(apm, "FNP-APM-0030");
+  assert.ok(azithromycin.references.some(reference => reference.url === "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/050733s052lbl.pdf" && reference.year === 2026));
+  const sickleFever = byId(emh, "FNP-EMH-0040");
+  assert.ok(sickleFever.references.some(reference => reference.url === "https://doi.org/10.1542/peds.2024-066842" && reference.year === 2024));
+  assert.ok(!sickleFever.references.some(reference => reference.url === "https://www.nhlbi.nih.gov/sites/default/files/publications/56-364N.pdf"));
   for (const id of ["FNP-WHP-0003", "FNP-WHP-0005", "FNP-WHP-0826"]) {
     assert.ok(byId(whp, id).references.some(reference => reference.url === acog && reference.year === 2025));
   }
