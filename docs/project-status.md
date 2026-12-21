@@ -44,7 +44,7 @@ Repository integrity checks on 2026-12-21:
 
 FNP review-status counts: 1,065 `clinically_reviewed`, 18 `pending_clinical_review`, and 1 `draft`.
 
-FNP reference inventory: 1,240 instances, 753 normalized URL groups, 318 pre-2022 reference instances, 0 missing years, and 0 missing URLs. Current full-bank inventory: `data/fnp/reference-audit-current.json`. The prior `data/fnp/reference-audit.json` is retained as a historical 800-question snapshot. Older sources remain queued for individual currency checks.
+FNP reference inventory: 1,240 instances, 753 normalized URL groups, 316 pre-2022 reference instances, 0 missing years, and 0 missing URLs. Current full-bank inventory: `data/fnp/reference-audit-current.json`. The prior `data/fnp/reference-audit.json` is retained as a historical 800-question snapshot. Older sources remain queued for individual currency checks.
 
 ## AACN CMC bank
 
@@ -64,7 +64,7 @@ Repository integrity:
 - Four answer choices, correct key, rationale, three distractor explanations, clinical pearl, and references are validated through the learner adapter.
 
 CMC reference inventory:
-- 1,100 reference instances across 342 normalized URL groups.
+- 1,104 reference instances across 345 normalized URL groups.
 - 310 references dated before 2022.
 - 0 references missing a publication year.
 - 0 references missing a URL.

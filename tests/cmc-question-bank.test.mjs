@@ -69,7 +69,7 @@ test("standard CMC availability includes the evidence-based verified bank", () =
 
 test("all CMC references have publication years and match the maintained audit inventory", () => {
   const allReferences = questions.flatMap(question => question.references || []);
-  assert.equal(allReferences.length, 1100);
+  assert.equal(allReferences.length, 1104);
   assert.ok(allReferences.every(reference => Number.isInteger(reference.year)));
   const audit = read("data/cmc/reference-audit.json");
   assert.equal(audit.questionCount, 1025);
@@ -81,8 +81,35 @@ test("all CMC references have publication years and match the maintained audit i
   assert.equal(detailShards.reduce((sum, shard) => sum + shard.referenceInstances, 0), audit.referenceInstances);
   const normalizedUrls = new Set(detailShards.flatMap(shard => shard.sources.map(source => source.url.replace(/\/$/, "").toLowerCase())));
   assert.equal(normalizedUrls.size, audit.uniqueNormalizedUrls);
-  assert.equal(audit.uniqueNormalizedUrls, 342);
-  assert.equal(audit.pre2022ReferenceInstances, 310);
+  assert.equal(audit.uniqueNormalizedUrls, 345);
+  assert.equal(audit.pre2022ReferenceInstances, 316);
   assert.equal(audit.missingYearReferenceInstances, 0);
   assert.equal(audit.missingUrlReferenceInstances, 0);
+  const normalizeUrl = url => String(url || "").replace(/\/$/, "").toLowerCase();
+  const referenceShards = detailShards;
+  const rawByShard = [new Map(), new Map()];
+  questions.forEach(question => {
+    const questionNumber = Number(question.id.split("-")[1]);
+    const shardIndex = questionNumber <= 500 ? 0 : 1;
+    for (const reference of question.references || []) {
+      const key = normalizeUrl(reference.url);
+      if (!rawByShard[shardIndex].has(key)) rawByShard[shardIndex].set(key, []);
+      rawByShard[shardIndex].get(key).push(question.id);
+    }
+  });
+  referenceShards.forEach((shard, shardIndex) => {
+    for (const source of shard.sources) {
+      const key = normalizeUrl(source.url);
+      const questionIds = rawByShard[shardIndex].get(key) || [];
+      assert.equal(source.referenceInstances, questionIds.length, "reference instance count for " + source.url);
+      assert.deepEqual([...source.questionIds].sort(), [...new Set(questionIds)].sort(), "question mapping for " + source.url);
+    }
+    for (const [key, questionIds] of rawByShard[shardIndex]) {
+      const source = shard.sources.find(item => normalizeUrl(item.url) === key);
+      assert.ok(source, "source inventory includes " + key);
+      assert.deepEqual([...source.questionIds].sort(), [...new Set(questionIds)].sort(), "all questions mapped for " + key);
+    }
+  });
+  assert.equal(audit.pre2022ReferenceInstances, allReferences.filter(reference => Number.isInteger(reference.year) && reference.year < 2022).length);
+
 });
