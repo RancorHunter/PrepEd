@@ -19,15 +19,15 @@ async function categoryCounts() {
 async function verifyQuickQuestion(certification, expectedCount) {
   await page.goto(baseUrl + "/fnp.html?certification=" + certification, { waitUntil: "domcontentloaded" });
   await waitForBankCount(expectedCount);
-  await page.locator("#quickTen").click();
-  await page.locator("#questionCard").waitFor({ timeout: 30000 });
+  await page.locator('[data-mode="quick"]').click();
+  await page.locator("#questionArea.active").waitFor({ timeout: 30000 });
   await page.locator("#options .option").first().click();
-  await page.locator("#submitAnswer").click();
+  await page.locator("#submit").click();
   await page.waitForFunction(() => {
     const feedback = document.querySelector("#feedback");
     return feedback && feedback.textContent.trim().length > 30;
   }, null, { timeout: 30000 });
-  assert.ok(await page.locator("#nextQuestion").isVisible(), certification + " feedback and next-question controls render");
+  assert.ok(await page.locator("#next").isVisible(), certification + " feedback and next-question controls render");
   console.log(certification + ": question load and answer feedback passed");
 }
 
