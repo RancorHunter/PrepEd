@@ -738,8 +738,8 @@ test("new ovarian torsion, postpartum infection, lung screening, osteoporosis, a
   const endometritis = whp.find(question => question.questionId === "FNP-WHP-0063");
   assert.equal(endometritis.correctOptionId, "B");
   assert.match(endometritis.rationale.correctAnswer, /clindamycin plus gentamicin/i);
-  const respiratory = read("data/fnp/questions/respiratory-infectious.json");
-  const lungScreen = respiratory.find(question => question.questionId === "FNP-RI-0051");
+  const populationHealth = read("data/fnp/questions/population-health-screening-prevention.json");
+  const lungScreen = populationHealth.find(question => question.questionId === "FNP-RI-0051");
   assert.equal(lungScreen.correctOptionId, "C");
   assert.match(lungScreen.rationale.correctAnswer, /at least a 20 pack-year/i);
   const msk = read("data/fnp/questions/musculoskeletal-rheumatology.json");
@@ -1191,9 +1191,9 @@ test("new cardiovascular questions reflect 2025 ACS and hypertension recommendat
 });
 
 
-test("new geriatric prevention questions follow current RSV, influenza, and osteoporosis guidance", () => {
-  const geri = read("data/fnp/questions/geriatrics-prevention-professional-mixed.json");
-  const byId = id => geri.find(question => question.questionId === id);
+test("new population-health prevention questions follow current RSV, influenza, and osteoporosis guidance", () => {
+  const populationHealth = read("data/fnp/questions/population-health-screening-prevention.json");
+  const byId = id => populationHealth.find(question => question.questionId === id);
   const rsv = byId("FNP-GPP-0037");
   assert.equal(rsv.correctOptionId, "A");
   assert.match(rsv.rationale.correctAnswer, /50–74 years/);
