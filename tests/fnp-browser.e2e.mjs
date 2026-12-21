@@ -282,7 +282,7 @@ try{
   await cmcPage.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
   const aanpcbAttemptsBeforeCmc=Number(await cmcPage.locator("#attemptCount").textContent());
   await cmcPage.locator("#examSelect").selectOption("cmc");
-  await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1025");
+  await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1026");
   assert.equal(await cmcPage.locator("#examSelect").inputValue(),"cmc");
   assert.equal(await cmcPage.locator("[data-preset-id]").count(),4,"CMC exposes all four blueprint-domain practice tests");
   const cmcAnswerIndex=await cmcPage.evaluate(async()=>{
@@ -319,7 +319,7 @@ try{
   await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1084");
   assert.equal(Number(await cmcPage.locator("#attemptCount").textContent()),aanpcbAttemptsBeforeCmc,"switching to AANPCB preserves its own prior progress without importing AACN CMC attempts");
   await cmcPage.locator("#examSelect").selectOption("cmc");
-  await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1025");
+  await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1026");
   assert.equal(await cmcPage.locator("#attemptCount").textContent(),"85","switching back restores the separate AACN CMC progress");
   await cmcPage.close();
 
@@ -478,7 +478,7 @@ try{
   // Standard CMC mode exposes the 1,025 evidence-based questions.
   const cmcRelease=await context.newPage();
   await cmcRelease.goto(baseURL+"/fnp.html?certification=cmc",{waitUntil:"networkidle"});
-  await cmcRelease.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1025");
+  await cmcRelease.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1026");
   assert.equal(await cmcRelease.locator("#examSelect").inputValue(),"cmc");
   await cmcRelease.locator('[data-mode="quick"]').click();
   await cmcRelease.locator("#position").waitFor();

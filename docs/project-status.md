@@ -51,20 +51,20 @@ FNP reference inventory: 1,240 instances, 755 normalized URL groups, 319 pre-202
 | AACN CMC domain | Questions | Official exam weight |
 |---|---:|---:|
 | I. Cardiovascular Conditions | 207 | 21% |
-| II. Non-Cardiovascular Conditions | 214 | 21% |
-| III. Therapeutic Interventions | 455 | 44% |
-| IV. Monitoring and Diagnostics | 149 | 14% |
+| II. Non-Cardiovascular Conditions | 210 | 21% |
+| III. Therapeutic Interventions | 458 | 44% |
+| IV. Monitoring and Diagnostics | 151 | 14% |
 | **Total** | **1,025** | **100%** |
 
 Repository integrity:
-- 1,025 sequential, unique IDs CMC-0001 through CMC-1025 across 21 batches.
+- 1,026 sequential, unique IDs CMC-0001 through CMC-1026 across 21 batches.
 - All 1,025 records have `clinicalReviewStatus: evidence_based_verified` and `authoringStatus: complete_draft`.
 - All records are eligible for standard CMC study sessions under the current certification registry.
 - Four domain counts reconcile with `data/cmc/blueprint.json`.
 - Four answer choices, correct key, rationale, three distractor explanations, clinical pearl, and references are validated through the learner adapter.
 
 CMC reference inventory:
-- 1,106 reference instances across 346 normalized URL groups.
+- 1,107 reference instances across 347 normalized URL groups.
 - 312 references dated before 2022.
 - 0 references missing a publication year.
 - 0 references missing a URL.

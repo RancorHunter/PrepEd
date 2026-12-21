@@ -2,13 +2,13 @@
 
 ## Scope and method
 
-- Full bank: 1,025 questions across 21 batches, IDs CMC-0001 through CMC-1025.
+- Full bank: 1,025 questions across 21 batches, IDs CMC-0001 through CMC-1026.
 - Exact duplicate check: normalized question stems.
 - Near-duplicate screen: normalized token Jaccard similarity; pairs at or above the configured candidate threshold are sent for objective-level review. A similarity score is a screening signal, not a probability that two questions are duplicates.
 
 ## Results
 
-- Questions screened: **1,025**
+- Questions screened: **1,026**
 - Duplicate IDs: **0**
 - Exact normalized-stem pairs: **0**
 - Similarity candidates: **19**

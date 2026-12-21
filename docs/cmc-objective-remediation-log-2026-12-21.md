@@ -57,3 +57,11 @@ CMC-0069, CMC-0090, CMC-0104, CMC-0108, CMC-0111, CMC-0129, CMC-0130, CMC-0134, 
 - CMC-0195, CMC-0568, CMC-0767, CMC-0873, and CMC-0899 had an invasive-hemodynamic reference incorrectly mapped to the DOI for the 2018 Fourth Universal Definition of MI. Their source was corrected to the 2026 AHA scientific statement on standardized invasive hemodynamic protocols. The 2018 MI definition remains mapped to CMC-0250 and CMC-0775.
 - CMC-0969 was updated to the 2024 ADQI/International Club of Ascites HRS-AKI criteria; a fixed 48-hour albumin challenge is no longer presented as mandatory.
 - 2025 ISTH focused TTP update and 2026 KDIGO AKI public-review draft are tracked in the source-currency audit metadata.
+
+
+## Alignment with the AACN CMC Test Plan effective 2026-11-19
+
+- Reclassified CMC-0069 and CMC-0369 under Monitoring and Diagnostics (laboratory testing); CMC-0171 and CMC-0312 under Therapeutic Interventions (adrenal-crisis pharmacology); and mapped CMC-0114 and CMC-0243 to the official Shock States topic. CMC-0385 remains under Thyroid Disorders.
+- Revised CMC-0489 to test Venturi-mask selection for controlled oxygen delivery in COPD.
+- Added CMC-1026 for pleural chest-tube air-leak troubleshooting, addressing a specific 2026 blueprint topic that previously lacked a dedicated question.
+- CMC bank now contains 1,026 sequential questions. Actual domain counts: Cardiovascular 207; Non-Cardiovascular 210; Therapeutic Interventions 458; Monitoring and Diagnostics 151.

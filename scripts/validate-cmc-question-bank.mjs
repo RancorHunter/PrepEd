@@ -12,7 +12,6 @@ const ids = new Set();
 const stems = new Map();
 const errors = [];
 const warnings = [];
-const knownDuplicateStemPairs = new Set(["CMC-0275|CMC-0344", "CMC-0288|CMC-0343"]);
 let total = 0;
 
 for (let batchNumber = 1; batchNumber <= 21; batchNumber++) {
@@ -23,7 +22,7 @@ for (let batchNumber = 1; batchNumber <= 21; batchNumber++) {
     errors.push(name + ": missing questions array");
     continue;
   }
-  const expectedBatchCount = batchNumber === 21 ? 25 : 50;
+  const expectedBatchCount = batchNumber === 21 ? 26 : 50;
   if (questions.length !== expectedBatchCount) errors.push(name + ": expected " + expectedBatchCount + " questions, found " + questions.length);
   if (batch.batch !== undefined && batch.batch !== batchNumber) errors.push(name + ": batch number metadata mismatch");
 
@@ -71,7 +70,12 @@ for (let batchNumber = 1; batchNumber <= 21; batchNumber++) {
   }
 }
 
-if (total !== 1025) errors.push("Expected 1,025 CMC questions, found " + total);
+if (total !== 1026) errors.push("Expected 1,026 CMC questions, found " + total);
+if (blueprint.questionBank?.coreQuestions !== total || blueprint.questionBank?.totalSourceQuestions !== total) errors.push("CMC blueprint questionBank totals do not reconcile to the source bank");
+if (!blueprint.source?.url || blueprint.source?.effectiveDate !== "2026-11-19") errors.push("CMC blueprint source/effective date is missing or outdated");
+const topicDomainIds = new Set((blueprint.topicAreas || []).map(topic => topic.domainId));
+for (const domain of blueprint.domains) if (!topicDomainIds.has(domain.id)) errors.push(domain.id + ": missing topic-area mapping in current CMC blueprint");
+if (!blueprint.testableNursingActions || !Array.isArray(blueprint.testableNursingActions.recognizeAndManage)) errors.push("CMC blueprint testable nursing actions are missing");
 for (const domain of blueprint.domains) {
   const actual = domainCounts.get(domain.id) || 0;
   if (actual !== domain.bankQuestions) errors.push(domain.id + ": blueprint records " + domain.bankQuestions + " bank questions, found " + actual);

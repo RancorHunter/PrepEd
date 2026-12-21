@@ -8,7 +8,7 @@ const pageErrors = [];
 page.on("pageerror", error => pageErrors.push(error.message));
 
 const expectedFnp = ["128","84","96","102","133","84","75","84","74","41","58","59","66"];
-const expectedCmc = ["207","214","455","149"];
+const expectedCmc = ["207","210","458","151"];
 
 async function waitForBankCountOn(target, expected) {
   await target.waitForFunction(value => document.querySelector("#bankCount")?.textContent?.trim() === String(value), expected, { timeout: 120000 });
@@ -45,7 +45,7 @@ try {
   assert.deepEqual(await categoryCounts(), expectedFnp, "ANCC selector updates while preserving complete FNP inventory totals");
 
   await page.locator("#examSelect").selectOption("cmc");
-  await waitForBankCount(1025);
+  await waitForBankCount(1026);
   assert.deepEqual(await categoryCounts(), expectedCmc, "CMC selector updates to actual AACN domain counts");
 
   await page.locator("#examSelect").selectOption("barkley-prep");
@@ -56,7 +56,7 @@ try {
 
   await verifyQuickQuestion("aanpcb-fnp-c", 1065);
   await verifyQuickQuestion("ancc-fnp-bc", 1065);
-  await verifyQuickQuestion("cmc", 1025);
+  await verifyQuickQuestion("cmc", 1026);
   await verifyQuickQuestion("barkley-prep", 550);
 
 
@@ -126,7 +126,7 @@ try {
 
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto(baseUrl + "/fnp.html?certification=cmc", { waitUntil: "domcontentloaded" });
-  await waitForBankCount(1025);
+  await waitForBankCount(1026);
   const mobileLayoutFits = await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth);
   assert.equal(mobileLayoutFits, true, "mobile layout has no horizontal page overflow");
   assert.deepEqual(pageErrors, [], "no uncaught browser page errors");

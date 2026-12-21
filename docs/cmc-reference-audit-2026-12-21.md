@@ -2,9 +2,9 @@
 
 ## Current inventory
 
-- Questions: **1,025**
-- Reference instances: **1,106**
-- Normalized URL groups: **346**
+- Questions: **1,026**
+- Reference instances: **1,107**
+- Normalized URL groups: **347**
 - References dated before 2022: **312**
 - Missing publication years: **0**
 - Missing URLs: **0**

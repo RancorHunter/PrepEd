@@ -15,12 +15,12 @@ const batches = Array.from({ length: 21 }, (_, index) => {
 });
 const questions = batches.flat();
 
-test("CMC bank contains 1,025 sequential, unique question IDs", () => {
-  assert.equal(questions.length, 1025);
+test("CMC bank contains 1,026 sequential, unique question IDs", () => {
+  assert.equal(questions.length, 1026);
   const ids = questions.map(question => question.id);
-  assert.equal(new Set(ids).size, 1025);
+  assert.equal(new Set(ids).size, 1026);
   assert.equal(ids[0], "CMC-0001");
-  assert.equal(ids.at(-1), "CMC-1025");
+  assert.equal(ids.at(-1), "CMC-1026");
   ids.forEach((id, index) => assert.equal(id, "CMC-" + String(index + 1).padStart(4, "0")));
 });
 
@@ -33,7 +33,7 @@ test("CMC domain counts reconcile to the current AACN blueprint inventory", () =
     counts[domain.id]++;
   }
   for (const domain of blueprint.domains) assert.equal(counts[domain.id], domain.bankQuestions, domain.label);
-  assert.equal(Object.values(counts).reduce((sum, count) => sum + count, 0), 1025);
+  assert.equal(Object.values(counts).reduce((sum, count) => sum + count, 0), 1026);
 });
 
 test("all CMC source questions normalize through the learner adapter", () => {
@@ -62,17 +62,17 @@ test("CMC normalized question stems contain no exact duplicates", () => {
 test("standard CMC availability includes the evidence-based verified bank", () => {
   const statuses = getCertification("cmc").releaseStatuses;
   assert.deepEqual(statuses, ["evidence_based_verified", "release_approved"]);
-  assert.equal(questions.filter(question => statuses.includes(question.clinicalReviewStatus)).length, 1025);
+  assert.equal(questions.filter(question => statuses.includes(question.clinicalReviewStatus)).length, 1026);
   assert.ok(questions.every(question => question.authoringStatus === "complete_draft"));
 });
 
 
 test("all CMC references have publication years and match the maintained audit inventory", () => {
   const allReferences = questions.flatMap(question => question.references || []);
-  assert.equal(allReferences.length, 1106);
+  assert.equal(allReferences.length, 1107);
   assert.ok(allReferences.every(reference => Number.isInteger(reference.year)));
   const audit = read("data/cmc/reference-audit.json");
-  assert.equal(audit.questionCount, 1025);
+  assert.equal(audit.questionCount, 1026);
   assert.equal(audit.referenceInstances, allReferences.length);
   const detailShards = [
     read("data/cmc/reference-audit-batches-001-010.json"),
@@ -81,7 +81,7 @@ test("all CMC references have publication years and match the maintained audit i
   assert.equal(detailShards.reduce((sum, shard) => sum + shard.referenceInstances, 0), audit.referenceInstances);
   const normalizedUrls = new Set(detailShards.flatMap(shard => shard.sources.map(source => source.url.replace(/\/$/, "").toLowerCase())));
   assert.equal(normalizedUrls.size, audit.uniqueNormalizedUrls);
-  assert.equal(audit.uniqueNormalizedUrls, 346);
+  assert.equal(audit.uniqueNormalizedUrls, 347);
   assert.equal(audit.pre2022ReferenceInstances, 312);
   assert.equal(audit.missingYearReferenceInstances, 0);
   assert.equal(audit.missingUrlReferenceInstances, 0);
