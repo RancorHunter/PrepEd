@@ -8,8 +8,7 @@ const root=new URL("../",import.meta.url);
 async function json(path){return JSON.parse(await readFile(new URL(path,root),"utf8"));}
 async function bank(){
   const metadata=await json("data/fnp/metadata.json");
-  const groups=await Promise.all(metadata.categories.map(category=>json(category.file)));
-  return groups.flat();
+  return json(metadata.masterQuestionFile);
 }
 const previewStatuses=["draft","pending_clinical_review","needs_revision","clinically_reviewed","approved_for_release"];
 

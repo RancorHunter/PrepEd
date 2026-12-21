@@ -22,6 +22,7 @@ const requiredFiles = [
   "css/fnp.css",
   "css/library.css",
   "data/fnp/metadata.json",
+  "data/fnp/questions.json",
   "data/fnp/blueprints/aanpcb-fnp-c.json",
   "data/fnp/blueprints/ancc-fnp-bc.json"
 ];
@@ -37,15 +38,19 @@ if (!Array.isArray(metadata.categories) || metadata.categories.length !== 13) {
   throw new Error("Static build must include all 13 FNP question categories.");
 }
 
+const questions = JSON.parse(
+  await fs.readFile(path.join(output, "data/fnp/questions.json"), "utf8")
+);
+if (!Array.isArray(questions)) throw new Error("Master question bank must be an array.");
+const ids = new Set(questions.map(question => question.questionId));
+if (ids.size !== questions.length) throw new Error("Master question bank contains duplicate or missing IDs.");
 let totalQuestions = 0;
 for (const category of metadata.categories) {
-  const file = path.join(output, category.file);
-  const questions = JSON.parse(await fs.readFile(file, "utf8"));
-  if (!Array.isArray(questions) || questions.length !== category.authoredCount) {
-    throw new Error(`Static build question count does not match metadata for ${category.id}.`);
-  }
-  totalQuestions += questions.length;
+  const count = questions.filter(question => question.taxonomy?.subjectId === category.id).length;
+  if (count !== category.actualCount) throw new Error(`Static build category count mismatch for ${category.id}.`);
+  totalQuestions += count;
 }
+if (totalQuestions !== questions.length) throw new Error("Static build category totals do not equal the master record count.");
 
 const excludedPaths = [
   "data/fnp/source-archive",
@@ -59,5 +64,5 @@ for (const excluded of excludedPaths) {
 }
 
 console.log(
-  `Static build verified: ${totalQuestions} questions across 13 categories; internal archives and audit snapshots excluded.`
+  `Static build verified: ${totalQuestions} questions in one master JSON across 13 categories; internal archives and audit snapshots excluded.`
 );

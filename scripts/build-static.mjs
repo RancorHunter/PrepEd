@@ -21,7 +21,7 @@ for (const entry of ["index.html", "fnp.html", "js", "css"]) {
 
 // Publish only files required by the running app. Keep audit snapshots and
 // source archives in the repository, but out of the public static-site build.
-for (const entry of ["metadata.json", "blueprints", "questions"]) {
+for (const entry of ["metadata.json", "blueprints", "questions.json"]) {
   await copyEntry(path.join("data", "fnp", entry));
 }
 

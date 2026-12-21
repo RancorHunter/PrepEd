@@ -5,7 +5,12 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),"..");
-const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),"utf8"));
+const masterQuestions=JSON.parse(fs.readFileSync(path.join(root,"data/fnp/questions.json"),"utf8"));
+const read=p=>{
+  if(p==="data/fnp/questions.json")return masterQuestions;
+  if(typeof p==="string"&&p.startsWith("data/fnp/questions/"))return masterQuestions.filter(question=>question.taxonomy?.subjectId===path.basename(p,".json"));
+  return JSON.parse(fs.readFileSync(path.join(root,p),"utf8"));
+};
 class FakeClassList{
   constructor(){this.values=new Set();}
   add(name){this.values.add(name);}
@@ -48,7 +53,7 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
   const previous={document:globalThis.document,window:globalThis.window,fetch:globalThis.fetch,localStorage:globalThis.localStorage,setInterval:globalThis.setInterval,clearInterval:globalThis.clearInterval};
   t.after(()=>{for(const [key,value] of Object.entries(previous)){if(value===undefined)delete globalThis[key];else globalThis[key]=value;}});
   const env=installEnvironment({search:"?preview=drafts",prompt:"hypertension"});
-  const allQuestions=read("data/fnp/metadata.json").categories.flatMap(category=>read(category.file));
+  const allQuestions=read("data/fnp/questions.json");
   await import("../js/fnp-app.js?ui-test=all-modes");
   await waitFor(()=>Number.isInteger(Number(env.get("bankCount").textContent)) && Number(env.get("bankCount").textContent)>0);
   assert.match(env.get("status").textContent,/DEVELOPMENT PREVIEW/);

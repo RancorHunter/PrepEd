@@ -25,6 +25,22 @@ test("planned category allocation totals 1,000 across 13 categories", () => {
   assert.ok(fs.existsSync(path.join(root, "data/fnp/questions.json")));
 });
 
+test("single master JSON accounts for every unique question and all 13 category totals", () => {
+  const metadata = read("data/fnp/metadata.json");
+  const questions = read("data/fnp/questions.json");
+  assert.equal(metadata.masterQuestionFile, "data/fnp/questions.json");
+  assert.equal(metadata.categories.length, 13);
+  assert.equal(questions.length, 1104);
+  assert.equal(new Set(questions.map(question => question.questionId)).size, questions.length);
+  let categorized = 0;
+  for (const category of metadata.categories) {
+    const actual = questions.filter(question => question.taxonomy?.subjectId === category.id).length;
+    assert.equal(actual, category.actualCount, category.id + " category count mismatch");
+    categorized += actual;
+  }
+  assert.equal(categorized, questions.length);
+});
+
 test("AANPCB blueprint totals 135 scored and 150 total items", () => {
   const blueprint = read("data/fnp/blueprints/aanpcb-fnp-c.json");
   assert.equal(sum(blueprint.domains), 135);
@@ -1423,7 +1439,7 @@ test("reconciled WHP menopause questions preserve distinct objectives and curren
 test("WHP inventory and full FNP bank match the reconciled actual counts", () => {
   const metadata = read("data/fnp/metadata.json");
   const whp = metadata.categories.find(category => category.id === "womens-health-pregnancy-pediatrics");
-  assert.equal(read(whp.file).length, 136);
+  assert.equal(readCategory(whp.id).length, 136);
   assert.equal(whp.actualCount, 136);
   const total = metadata.categories.reduce((sum, category) => sum + readCategory(category.id).length, 0);
   assert.equal(total, 1104);
