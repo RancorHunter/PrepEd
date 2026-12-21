@@ -567,23 +567,23 @@
     {
       "id": "CMC-0973",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Refractory ventricular fibrillation",
-      "stem": "A patient remains in ventricular fibrillation after multiple defibrillation attempts, high-quality CPR, epinephrine, and an antiarrhythmic. What should the team do next?",
+      "subcategory": "Electrical storm management after recurrent ventricular tachycardia",
+      "stem": "A patient with structural heart disease has four episodes of sustained monomorphic ventricular tachycardia requiring intervention within 24 hours. The patient is now stabilized after cardioversion. Which management strategy is most appropriate?",
       "options": {
-        "A": "Continue high-quality CPR, verify reversible causes and defibrillation technique, and consider advanced resuscitation options per system protocol",
-        "B": "Stop resuscitation because the first antiarrhythmic failed",
-        "C": "Give synchronized cardioversion",
-        "D": "Administer a calcium-channel blocker routinely"
+        "A": "Treat triggers, provide sedation and sympathetic suppression with beta-blockade plus antiarrhythmic therapy, and obtain urgent electrophysiology input",
+        "B": "Discharge because the patient is currently in sinus rhythm",
+        "C": "Give adenosine as long-term prophylaxis",
+        "D": "Avoid all beta-blockers because they increase ventricular arrhythmias"
       },
       "correctAnswer": "A",
-      "rationale": "Refractory VF requires uninterrupted high-quality CPR, optimized defibrillation, correction of reversible causes, and consideration of advanced strategies such as vector change, double sequential defibrillation, or ECPR only within appropriate protocols and expertise.",
-      "distractorRationales": "B: Failure of an initial antiarrhythmic does not establish futility; continue resuscitation and reassess reversible causes, CPR quality, and defibrillation delivery.\nC: Synchronized cardioversion is not used for pulseless ventricular fibrillation; VF requires unsynchronized defibrillation with CPR.\nD: Routine calcium-channel blocker administration does not treat refractory VF and is not part of standard cardiac-arrest management.",
-      "clinicalPearl": "Minimize pauses and verify pad contact, placement, and shock delivery during refractory arrest.",
+      "rationale": "Electrical storm requires urgent correction of ischemia, electrolyte abnormalities, and other triggers; sympathetic suppression, antiarrhythmic therapy, sedation when appropriate, and early electrophysiology evaluation are central to management. Catheter ablation may be needed for recurrent episodes.",
+      "distractorRationales": "B: Recurrent sustained VT is a high-risk emergency even when sinus rhythm is restored temporarily. C: Adenosine is not prophylaxis for recurrent scar-related VT. D: Beta-blockade often reduces adrenergic drive and is an important component of electrical-storm management when tolerated.",
+      "clinicalPearl": "Electrical storm requires trigger correction, sympathetic suppression, antiarrhythmics, and early EP involvement; consider ablation for recurrent VT.",
       "references": [
         {
-          "title": "2025 AHA Guidelines for CPR and ECC — Adult Advanced Life Support",
-          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
-          "year": 2025
+          "title": "2022 ESC Guidelines for the Management of Patients With Ventricular Arrhythmias and the Prevention of Sudden Cardiac Death",
+          "url": "https://doi.org/10.1093/eurheartj/ehac262",
+          "year": 2022
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -922,23 +922,28 @@
     {
       "id": "CMC-0987",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Acute dabigatran-associated major bleeding",
-      "stem": "A patient taking dabigatran develops life-threatening gastrointestinal hemorrhage with hemodynamic instability. Which specific reversal agent is indicated when available?",
+      "subcategory": "Periprocedural dabigatran interruption in renal impairment",
+      "stem": "A patient taking dabigatran for atrial fibrillation has an estimated creatinine clearance of 32 mL/min and is scheduled for a high-bleeding-risk procedure. Which perioperative principle is most appropriate?",
       "options": {
-        "A": "Idarucizumab",
-        "B": "Andexanet alfa",
-        "C": "Vitamin K",
-        "D": "Protamine sulfate"
+        "A": "Use a longer interruption interval based on renal function and procedural bleeding risk; routine heparin bridging is generally unnecessary",
+        "B": "Continue dabigatran through the procedure regardless of bleeding risk",
+        "C": "Stop dabigatran for the same short interval used in normal renal function",
+        "D": "Bridge every patient with therapeutic-dose heparin"
       },
       "correctAnswer": "A",
-      "rationale": "Idarucizumab is a specific monoclonal antibody fragment that binds dabigatran and is indicated for life-threatening or uncontrolled bleeding or urgent procedures.",
-      "distractorRationales": "B: Andexanet alfa is used for reversal of factor Xa inhibitors, not dabigatran, which is a direct thrombin inhibitor.\nC: Vitamin K reverses vitamin K antagonists such as warfarin and has no rapid specific reversal effect on dabigatran.\nD: Protamine reverses heparin products and does not neutralize dabigatran.",
-      "clinicalPearl": "Identify the exact anticoagulant before selecting a reversal agent; provide supportive hemostatic care and source control.",
+      "rationale": "Dabigatran is substantially renally cleared, so reduced renal function prolongs its anticoagulant effect. Interruption timing should account for creatinine clearance and procedural bleeding risk; routine heparin bridging is generally not needed for most DOAC-treated patients.",
+      "distractorRationales": "B: Continuing anticoagulation through a high-bleeding-risk procedure can cause serious bleeding. C: A normal-renal-function hold interval may leave clinically significant dabigatran effect in CKD. D: Routine therapeutic heparin bridging increases bleeding and is not recommended for most DOAC-treated patients.",
+      "clinicalPearl": "Dabigatran interruption is especially sensitive to renal function; calculate creatinine clearance and coordinate the hold/restart plan with the procedural team.",
       "references": [
         {
-          "title": "2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants",
-          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2020.04.053",
-          "year": 2020
+          "title": "2024 AHA/ACC Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery",
+          "url": "https://doi.org/10.1161/CIR.0000000000001285",
+          "year": 2024
+        },
+        {
+          "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
+          "url": "https://doi.org/10.1161/CIR.0000000000001193",
+          "year": 2023
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -1122,22 +1127,22 @@
     {
       "id": "CMC-0995",
       "domain": "IV. Monitoring and Diagnostics",
-      "subcategory": "Echocardiographic assessment of tamponade",
-      "stem": "A patient with a large pericardial effusion has hypotension and elevated JVP. Which echocardiographic finding most strongly supports cardiac tamponade physiology?",
+      "subcategory": "Post-cardiotomy loculated cardiac tamponade",
+      "stem": "A patient becomes hypotensive several days after cardiac surgery. Echocardiography shows a loculated posterior pericardial collection with chamber compression, and the patient is deteriorating. Which intervention is most appropriate?",
       "options": {
-        "A": "Right atrial systolic collapse and right ventricular early-diastolic collapse with respiratory Doppler variation",
-        "B": "Isolated LV hypertrophy",
-        "C": "A fixed aortic valve gradient",
-        "D": "Increased LV ejection fraction alone"
+        "A": "Urgent surgical re-exploration and drainage because a loculated post-operative collection may not be safely managed by routine percutaneous drainage",
+        "B": "Observe until the collection resolves spontaneously",
+        "C": "Give high-dose diuretics as definitive treatment",
+        "D": "Perform exercise stress echocardiography"
       },
       "correctAnswer": "A",
-      "rationale": "Right-sided chamber collapse during the relevant phases of the cardiac cycle and exaggerated respiratory variation in transvalvular flows support tamponade physiology, interpreted with clinical findings.",
-      "distractorRationales": "B: LV hypertrophy does not demonstrate pericardial pressure or impaired chamber filling and is not a characteristic tamponade sign.\nC: A fixed aortic valve gradient identifies valvular obstruction and does not support pericardial tamponade physiology.\nD: Ejection fraction alone cannot diagnose tamponade; chamber collapse and respiratory variation in filling are more directly supportive findings.",
-      "clinicalPearl": "Tamponade is a clinical-hemodynamic diagnosis; echo findings must be integrated with perfusion and examination.",
+      "rationale": "Post-cardiotomy tamponade may be loculated and can compress selected chambers without classic circumferential effusion findings. Hemodynamic deterioration requires urgent surgical assessment and drainage tailored to the collection's location.",
+      "distractorRationales": "B: Observation is unsafe in a deteriorating patient with chamber compression. C: Diuresis can worsen preload and does not relieve mechanical compression. D: Stress testing is contraindicated in acute hemodynamic compromise.",
+      "clinicalPearl": "Post-cardiotomy tamponade may be loculated and atypical; use urgent imaging and surgical assessment when the patient is unstable.",
       "references": [
         {
-          "title": "2025 ESC Guidelines for the Management of Myocarditis and Pericarditis — Cardiac Tamponade",
-          "url": "https://academic.oup.com/eurheartj/article/46/40/3952/8234483",
+          "title": "2025 ESC Guidelines for the Management of Myocarditis and Pericarditis",
+          "url": "https://doi.org/10.1093/eurheartj/ehaf192",
           "year": 2025
         }
       ],
