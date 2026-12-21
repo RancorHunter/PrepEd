@@ -153,10 +153,13 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
 
   const release=installEnvironment({search:"?certification=aanpcb-fnp-c",prompt:"hypertension",values:env.values});
   await import("../js/fnp-app.js?ui-test=release-gating");
-  await waitFor(()=>release.get("bankCount").textContent==="0");
-  assert.match(release.get("status").textContent,/none match the current availability status/);
+  await waitFor(()=>release.get("bankCount").textContent==="1065");
+  assert.doesNotMatch(release.get("status").textContent,/none match the current availability status/);
+  const productionCategoryTotals=[128,84,96,102,114,84,75,84,74,41,58,59,66].map(String);
+  assert.deepEqual(release.get("categories").children.map(row=>row.children[1].textContent),productionCategoryTotals,
+    "standard FNP content plan counts only clinically reviewed, learner-available questions");
   assert.equal(release.get("attemptCount").textContent,"145","AANPCB attempt history, including unanswered scored mock items, survives app reload");
   assert.match(release.get("progressDetails").textContent,/1 bookmarked/,"bookmarks survive app reload");
   release.modes.find(mode=>mode.dataset.mode==="daily").click();
-  assert.match(release.get("status").textContent,/No approved questions are available/);
+  assert.equal(release.get("position").textContent,"1 / 1","standard learner sessions can load the reviewed FNP bank");
 });
