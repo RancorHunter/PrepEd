@@ -12,7 +12,7 @@ test("CMC blueprint reflects the current AACN test plan and topic hierarchy", ()
   const blueprint = read("data/cmc/blueprint.json");
   assert.equal(blueprint.source.effectiveDate, "2026-11-19");
   assert.equal(blueprint.source.url, "https://www.aacn.org/~/media/aacn-website/certification/get-certified/cmc-test-plan.pdf");
-  assert.equal(blueprint.topicAreas.length, 16);
+  assert.equal(blueprint.topicAreas.length, 17);
   assert.ok(blueprint.testableNursingActions.recognizeAndManage.includes("Oxygen therapy delivery devices"));
   assert.ok(blueprint.testableNursingActions.recognizeAndManage.includes("Thoracentesis"));
 });
