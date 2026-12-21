@@ -1,6 +1,6 @@
 # PrepEd — Project Status
 
-**Status date:** 2026-12-21 (content validation at `adf3f0a1`)  
+**Status date:** 2026-12-21 (full QA pass `50914773534`; hosted preview pass `50914773551`)  
 **Active integration branch:** `chore/fnp-content-plan-integration`  
 **Integration base:** `feat/barkley-prep-foundation`
 
@@ -91,7 +91,7 @@ The app exposes nine study modes: Question of the Day, Quick 10, Timed Quiz, Mis
 - Main checks include FNP question validation, CMC validation, unit tests, static build, and browser smoke tests.
 - CMC validation reports pre-2022 references as currency-review warnings and missing publication years as warnings.
 - Dedicated hosted-preview browser workflow: `.github/workflows/preview-smoke.yml`, triggered on pushes, manually, and on a six-hour schedule. It runs the full browser suite against the Render preview after waiting for availability.
-- Latest verified integration commit: `afe9c3b44024e0d40a817d744ff824f31f607ef5`. The question-bank validation workflow [50841171166](https://github.com/RancorHunter/PrepEd/actions/runs/50841171166) passed, including unit tests, FNP/CMC validation, overlap artifacts, inventory generation, static build, and local browser regression. The hosted preview workflow [50841155929](https://github.com/RancorHunter/PrepEd/actions/runs/50841155929) also passed, including remote availability, all certification selectors, bank counts, question loading, keyboard operation, storage recovery, and mobile layout checks.
+- Latest full question-bank validation: [50914773534](https://github.com/RancorHunter/PrepEd/actions/runs/50914773534) passed, including FNP/CMC validation, unit tests, overlap artifacts, clinical-review inventory generation, static build, and real-browser regression. Hosted preview verification: [50914773551](https://github.com/RancorHunter/PrepEd/actions/runs/50914773551) passed certification selectors, category/domain counts, question loading and feedback, keyboard operation, storage recovery, and mobile layout checks.
 
 ## Branches and deployment
 
@@ -104,8 +104,8 @@ The app exposes nine study modes: Question of the Day, Quick 10, Timed Quiz, Mis
 
 ## Priority queue
 
-1. Continue CMC duplicate surveillance; the current 1,026-question screen has 0 duplicate IDs, 0 exact-stem pairs, and 18 similarity candidates retained as distinct objectives.
-2. Complete the remaining currency checks for 161 older CMC source groups (311 reference instances) and 210 older FNP source groups (319 reference instances); prioritize high-impact guidelines and update only sources confirmed superseded or outdated.
+1. Continue CMC duplicate surveillance; the current 1,026-question screen has 0 duplicate IDs, 0 exact-stem pairs, and 17 similarity candidates retained as distinct objectives.
+2. Complete the remaining currency checks for 160 CMC source groups (236 pending reference instances) and 209 FNP source groups (266 pending reference instances); prioritize high-impact guidelines and update only sources confirmed superseded or outdated.
 3. Maintain the FNP duplicate/near-duplicate screen; the latest full-bank screen found 0 exact duplicates and 0 similarity candidates.
 4. Verify current integration CI and hosted-preview browser run; confirm all four certification selectors, bank counts, question loading, scoring, and persistence.
 5. Prepare and review the integration PR against `feat/barkley-prep-foundation`.
@@ -119,8 +119,8 @@ CMC reference currency checks: the 2021 ESC heart-failure guideline remains the 
 
 ## Reference currency checks completed — 2026-12-21
 
-- CMC: reviewed KDIGO AKI (2012; 2026 update remains a public-review draft), ISTH TTP (2025 focused update), AASLD ascites/SBP (2024 ADQI/ICA HRS-AKI consensus), UKKA hyperkalemia (2023), ACC/AHA valvular disease (2020), AHA/ACC chest pain (2021), ESC pacing (2021), Endocrine Society primary adrenal insufficiency (2016), and ACC anticoagulant-bleeding guidance (2020). Source-specific status and related-update metadata are recorded in the audit shards. Remaining queue: 161 older source groups (311 reference instances).
-- FNP: reviewed ACOG gestational hypertension/preeclampsia (2020 with 2024 focused update), BSG iron-deficiency anemia (2021 page reviewed 2026), ACR gout (2020), ACC/AHA valvular disease (2020), Endocrine Society primary adrenal insufficiency (2016), AHA/ACC chest pain (2021), USPSTF AAA screening (2019), ACG colorectal screening (2021), ACG upper-GI bleeding (2021 page reviewed 2026), and ATA thyroid-nodule guidance (2015). The 2017 ATA pregnancy guideline was superseded for the linked question by the 2026 ATA pregnancy guideline. Remaining queue: 210 older source groups (319 reference instances).
+- CMC: reviewed KDIGO AKI (2012; 2026 update remains a public-review draft), ISTH TTP (2025 focused update), AASLD ascites/SBP (2024 ADQI/ICA HRS-AKI consensus), UKKA hyperkalemia (2023), ACC/AHA valvular disease (2020), AHA/ACC chest pain (2021), ESC pacing (2021), Endocrine Society primary adrenal insufficiency (2016), and ACC anticoagulant-bleeding guidance (2020). Source-specific status and related-update metadata are recorded in the audit shards. Remaining queue: 160 pending source groups (236 reference instances).
+- FNP: reviewed ACOG gestational hypertension/preeclampsia (2020 with 2024 focused update), BSG iron-deficiency anemia (2021 page reviewed 2026), ACR gout (2020), ACC/AHA valvular disease (2020), Endocrine Society primary adrenal insufficiency (2016), AHA/ACC chest pain (2021), USPSTF AAA screening (2019), ACG colorectal screening (2021), ACG upper-GI bleeding (2021 page reviewed 2026), and ATA thyroid-nodule guidance (2015). The 2017 ATA pregnancy guideline was superseded for the linked question by the 2026 ATA pregnancy guideline. Remaining queue: 209 pending source groups (266 reference instances).
 - Remaining older references stay flagged for individual currency review; publication age alone is not treated as proof of supersession.
 
 
