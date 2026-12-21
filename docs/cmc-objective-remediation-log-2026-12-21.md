@@ -19,3 +19,11 @@ CMC-0069, CMC-0090, CMC-0104, CMC-0108, CMC-0111, CMC-0129, CMC-0130, CMC-0134, 
 - CMC objective-overlap screen: `data/cmc/duplicate-screen-latest.json` (also uploaded by the `PrepEd question-bank validation` workflow).
 - CMC reference inventory: `data/cmc/reference-audit.json`, with detailed shards for questions 0001–0500 and 0501–1025.
 - Structural and content checks: `npm run validate:cmc`.
+
+
+## Additional objective differentiation — 2026-12-21
+
+- `CMC-0227` now tests first-line vagal maneuvers for stable regular narrow-complex SVT, distinct from unstable tachycardia management.
+- `CMC-0640` now tests apixaban-associated intracerebral hemorrhage reversal, distinct from warfarin reversal in `CMC-0082`.
+- `CMC-0954` now tests anti-inflammatory treatment of transient inflammatory constriction, distinct from chronic constriction/pericardiectomy in `CMC-0204`.
+- `CMC-0767` now tests pulmonary capillary wedge V-wave interpretation in acute severe MR, distinct from papillary-muscle-rupture recognition (`CMC-0101`) and treatment principles (`CMC-0230`). It is classified under Monitoring and Diagnostics.
