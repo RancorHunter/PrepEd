@@ -44,7 +44,7 @@ The uploaded source inventory contains 134 numbered entries (overall questions 9
 - 93 unique source questions were already represented in the WHP repository inventory.
 - Two unique source questions were missing and have now been added:
   - Overall question 1005, menopause-focused cognitive behavioral therapy → `FNP-WHP-0137`.
-  - Overall question 1045, fezolinetant for menopausal vasomotor symptoms when systemic hormone therapy is avoided → `FNP-WHP-0138`.
+  - Overall question 1045, fezolinetant hepatic safety monitoring → `FNP-WHP-0138` (revised from a repeated medication-selection objective to distinguish it from `FNP-WHP-0075`, which tests gabapentin selection for nocturnal symptoms).
 - The 39 repeated source entries were not imported as duplicate questions.
 - The 23 existing WHP questions that are not in this particular source inventory were preserved. They are additional WHP learning objectives, not evidence of missing source content.
 - The WHP repository inventory is now 118 questions. The earlier apparent 18-question deficit resulted from comparing the raw 134-entry source count (including 39 repeated stems) with a repository inventory that also contains additional non-source questions.
