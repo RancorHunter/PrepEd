@@ -1,6 +1,6 @@
 # PrepEd — Project Status
 
-**Status date:** 2026-12-21 (full QA pass `50914773534`; hosted preview pass `50914773551`)  
+**Status date:** 2026-12-21 (full QA pass `50916335189`; hosted preview pass `50916335220`)  
 **Active integration branch:** `chore/fnp-content-plan-integration`  
 **Integration base:** `feat/barkley-prep-foundation`
 
@@ -91,7 +91,7 @@ The app exposes nine study modes: Question of the Day, Quick 10, Timed Quiz, Mis
 - Main checks include FNP question validation, CMC validation, unit tests, static build, and browser smoke tests.
 - CMC validation reports pre-2022 references as currency-review warnings and missing publication years as warnings.
 - Dedicated hosted-preview browser workflow: `.github/workflows/preview-smoke.yml`, triggered on pushes, manually, and on a six-hour schedule. It runs the full browser suite against the Render preview after waiting for availability.
-- Latest full question-bank validation: [50914773534](https://github.com/RancorHunter/PrepEd/actions/runs/50914773534) passed, including FNP/CMC validation, unit tests, overlap artifacts, clinical-review inventory generation, static build, and real-browser regression. Hosted preview verification: [50914773551](https://github.com/RancorHunter/PrepEd/actions/runs/50914773551) passed certification selectors, category/domain counts, question loading and feedback, keyboard operation, storage recovery, and mobile layout checks.
+- Latest full question-bank validation: [50916335189](https://github.com/RancorHunter/PrepEd/actions/runs/50916335189) passed, including FNP/CMC validation, unit tests, overlap artifacts, clinical-review inventory generation, static build, and real-browser regression. Hosted preview verification: [50916335220](https://github.com/RancorHunter/PrepEd/actions/runs/50916335220) passed certification selectors, category/domain counts, question loading and feedback, keyboard operation, storage recovery, and mobile layout checks.
 
 ## Branches and deployment
 
@@ -100,7 +100,7 @@ The app exposes nine study modes: Question of the Day, Quick 10, Timed Quiz, Mis
 - Separate Render preview: [preped-integration-preview.onrender.com](https://preped-integration-preview.onrender.com).
 - Preview service builds the integration branch using `npm run check && npm run build:static`.
 - Production was not changed by this integration work.
-- The separate preview is auto-deployed from the integration branch. Hosted browser smoke tests passed on content commit `adf3f0a19f353790784762bc3e98e08f7a0c2709`.
+- The separate preview is auto-deployed from the integration branch. Hosted browser smoke tests passed on content commit `c9b77b3cfbd92afd1ae03e5d977591a53e0a36d8`.
 
 ## Priority queue
 
