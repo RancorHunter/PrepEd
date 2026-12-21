@@ -56,7 +56,7 @@ function populateContentPlan(){
     const name=document.createElement("span");name.textContent=category.label;
     const total=isFnp?state.questions.filter(question=>
       question.taxonomy?.subjectId===category.id &&
-      question.examMappings?.[mappingKey]?.eligible===true
+      question.examMappings?.[mappingKey]?.eligible===true && statusesFor(state.examId).includes(question.reviewStatus)
     ).length:category.authoredCount;
     const count=document.createElement("b");count.textContent=String(total);
     row.append(name,count);container.append(row);
