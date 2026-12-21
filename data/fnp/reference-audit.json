@@ -1,13 +1,13 @@
 {
-  "auditVersion": "2.0.0",
+  "auditVersion": "2.1.0",
   "generatedOn": "2026-12-21",
   "branch": "chore/preped-code-cleanup",
   "questionCount": 1086,
   "referenceInstances": 1229,
-  "uniqueNormalizedUrls": 746,
+  "uniqueNormalizedUrls": 742,
   "pre2022ReferenceInstances": 317,
   "pre2022UniqueNormalizedUrls": 231,
-  "statusDefinition": "Every pre-2022 URL is inventoried for item-by-item currency and supersession review. Prior targeted review notes are retained where the normalized URL matched. Publication age alone does not establish obsolescence; each question claim must be checked against current authoritative guidance.",
+  "statusDefinition": "All current pre-2022 reference URLs are inventoried for item-by-item currency and supersession review. Prior targeted review annotations are retained where URL host and path matched. Publication age alone does not establish obsolescence; each question claim must be checked against current authoritative guidance.",
   "sources": [
     {
       "url": "https://www.endocrine.org/clinical-practice-guidelines/diagnosis-of-cushing-syndrome",
@@ -46,7 +46,10 @@
       "subtopics": [
         "acute uncomplicated cystitis"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "scope_limited_2025_cUTI_update",
+      "priority": "high",
+      "reviewedOn": "2026-12-10",
+      "reviewNotes": "IDSA's 2025 cUTI guideline updates the complicated UTI scope; the existing question is acute uncomplicated cystitis in a nonpregnant woman, so verify the exact uncomplicated-cystitis claim separately and account for resistance/local guidance."
     },
     {
       "url": "https://doi.org/10.1136/ard.2010.139105",
@@ -137,7 +140,8 @@
       "subtopics": [
         "lumbar spinal stenosis with neurogenic claudication"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "high"
     },
     {
       "url": "https://doi.org/10.1378/chest.11-2295",
@@ -174,7 +178,10 @@
       "subtopics": [
         "initial management of prerenal acute kidney injury"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "current_final_2012_guideline_2026_update_is_public_review_draft",
+      "priority": "high",
+      "reviewedOn": "2026-12-10",
+      "reviewNotes": "KDIGO page lists the 2012 finalized AKI guideline and identifies the 2026 AKI/AKD guideline as a public-review draft; do not use the draft as finalized guidance."
     },
     {
       "url": "https://doi.org/10.1136/bmj.f6780",
@@ -236,7 +243,10 @@
         "acute otitis media",
         "first-line antibiotic for pediatric acute otitis media"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "listed_in_AAP_guideline_collection_no_replacement_found_spot_check",
+      "priority": "high",
+      "reviewedOn": "2026-12-10",
+      "reviewNotes": "AAP's guideline collection still lists the 2013 AOM guideline; no replacement AOM guideline was identified in this spot check."
     },
     {
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2013/017377s068lbl.pdf",
@@ -373,7 +383,8 @@
         "hypovolemic thiazide-associated hyponatremia management",
         "initial management of SIADH-related hyponatremia"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "high"
     },
     {
       "url": "https://doi.org/10.1542/peds.2014-2742",
@@ -410,7 +421,10 @@
       "subtopics": [
         "acute otitis externa"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "active_2014_update_page_spot_checked",
+      "priority": "high",
+      "reviewedOn": "2026-12-10",
+      "reviewNotes": "AAO-HNS lists the 2014 acute otitis externa guideline as an updated guideline on its current guideline page."
     },
     {
       "url": "https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/",
@@ -436,7 +450,10 @@
         "necrotizing soft-tissue infection",
         "nonpurulent cellulitis"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "active_guideline_page_spot_checked_2014_with_2015_correction",
+      "priority": "high",
+      "reviewedOn": "2026-12-10",
+      "reviewNotes": "IDSA continues to list its 2014 SSTI guideline page; a 2015 correction is noted. Check each specific recommendation before relying on it."
     },
     {
       "url": "https://www.liebertpub.com/doi/10.1089/thy.2014.0028",
@@ -475,7 +492,8 @@
       "subtopics": [
         "fever evaluation in sickle cell disease"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "high"
     },
     {
       "url": "https://www.thyroid.org/hypothyroidism/",
@@ -497,7 +515,10 @@
         "TSH monitoring after levothyroxine dose adjustment",
         "overt primary hypothyroidism"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "listed_on_ATA_guideline_page_spot_checked",
+      "priority": "high",
+      "reviewedOn": "2026-12-10",
+      "reviewNotes": "ATA's professional guideline page still lists the 2014 hypothyroidism treatment guideline."
     },
     {
       "url": "https://academic.oup.com/eurheartj/article/36/42/2921/2293375",
@@ -591,7 +612,10 @@
       "subtopics": [
         "individualized antiseizure medication decision after a first unprovoked seizure"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "AAN_guideline_source_active_spot_checked_currentness_unconfirmed",
+      "priority": "standard",
+      "reviewedOn": "2026-12-10",
+      "reviewNotes": "The AAN/AES first-seizure guideline source remains accessible; no replacement was established in this spot check."
     },
     {
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4481062/",
@@ -650,7 +674,8 @@
       "subtopics": [
         "When TSH is low in a patient with a thyroid nodule, perform radionuclide scanning to assess for a hy"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/thyroid-dysfunction-screening",
@@ -744,7 +769,8 @@
       "subtopics": [
         "initial benzodiazepine treatment for convulsive status epilepticus"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4854958/",
@@ -857,7 +883,8 @@
       "subtopics": [
         "methimazole treatment for Graves hyperthyroidism"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://ard.bmj.com/content/76/2/318",
@@ -893,7 +920,8 @@
       "subtopics": [
         "Rh(D) immune globulin after a sensitizing event in pregnancy"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://doi.org/10.1097/AOG.0000000000002351",
@@ -913,7 +941,8 @@
         "initial management of uterine atony",
         "traumatic postpartum hemorrhage and genital tract laceration assessment"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://doi.org/10.1136/annrheumdis-2016-209724",
@@ -972,7 +1001,8 @@
       "subtopics": [
         "neuroleptic sensitivity in dementia with Lewy bodies"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://doi.org/10.1542/peds.2017-1904",
@@ -1105,7 +1135,8 @@
       "subtopics": [
         "COPD exacerbation oxygen therapy"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://www.aafp.org/pubs/afp/issues/2017/0215/p224.html",
@@ -1224,7 +1255,8 @@
         "Classic positional vertigo with a positive Dix-Hallpike test suggests posterior canal BPPV",
         "horizontal-canal BPPV diagnosis and canal-specific repositioning maneuver"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://www.idsociety.org/practice-guideline/infectious-diarrhea/",
@@ -1242,7 +1274,8 @@
       "subtopics": [
         "oral rehydration for mild pediatric dehydration"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://www.jacc.org/doi/10.1016/j.jacc.2017.03.003",
@@ -1374,7 +1407,8 @@
         "deep vein thrombosis clinical features",
         "suspected deep vein thrombosis"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://doi.org/10.1097/AOG.0000000000002702",
@@ -1410,7 +1444,8 @@
       "subtopics": [
         "low-dose aspirin prophylaxis for preeclampsia"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://doi.org/10.1097/AOG.0000000000002978",
@@ -1428,7 +1463,8 @@
       "subtopics": [
         "initial treatment of primary dysmenorrhea"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://doi.org/10.1182/bloodadvances.2018024828",
@@ -1465,7 +1501,8 @@
       "subtopics": [
         "clinical features of typical visual migraine aura"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://ichd-3.org/8-headache-attributed-to-a-substance-or-its-withdrawal/8-2-medication-overuse-headache-moh/",
@@ -1483,7 +1520,8 @@
       "subtopics": [
         "medication-overuse headache"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://jnnp.bmj.com/content/89/10/1088",
@@ -1612,7 +1650,8 @@
       "subtopics": [
         "statin-associated muscle symptoms"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2018/03/tubal-ectopic-pregnancy",
@@ -1658,7 +1697,8 @@
       "subtopics": [
         "symptomatic bradycardia medication review"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://www.cfp.ca/content/64/5/339",
@@ -1697,7 +1737,8 @@
         "emergency empiric antibiotics for chemotherapy-associated febrile neutropenia",
         "recognition and immediate management of febrile neutropenia"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://www.nice.org.uk/guidance/ng100",
@@ -1962,7 +2003,8 @@
       "subtopics": [
         "adolescent heavy menstrual bleeding evaluation"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://doi.org/10.1111/ene.13950",
@@ -2020,7 +2062,8 @@
         "antibiotic management of aspiration pneumonia",
         "follow-up imaging after community-acquired pneumonia"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://doi.org/10.1177/0194599819859885",
@@ -2142,7 +2185,8 @@
         "PAP adherence and mask-leak troubleshooting using objective device data",
         "positive airway pressure treatment for symptomatic moderate obstructive sleep apnea"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://publications.aap.org/pediatrics/article/144/4/e20192528/81590/Clinical-Practice-Guideline-for-the-Diagnosis",
@@ -2160,7 +2204,8 @@
       "subtopics": [
         "first-line ADHD treatment in preschool-aged children"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://pubmed.ncbi.nlm.nih.gov/30575639/",
@@ -2178,7 +2223,8 @@
       "subtopics": [
         "immediate-release oral nifedipine for postpartum severe hypertension without IV access"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://www.aad.org/member/clinical-quality/guidelines/melanoma",
@@ -2190,15 +2236,13 @@
         "Guidelines of Care for the Management of Primary Cutaneous Melanoma",
         "Guidelines of care for the management of primary cutaneous melanoma"
       ],
-      "referenceInstances": 3,
+      "referenceInstances": 2,
       "questionIds": [
         "FNP-DH-0001",
-        "FNP-DH-0017",
-        "FNP-DH-0966"
+        "FNP-DH-0017"
       ],
       "subtopics": [
         "suspected melanoma",
-        "suspicious pigmented lesion and melanoma",
         "wide local excision margin for thin invasive cutaneous melanoma"
       ],
       "currencyStatus": "pending_individual_review",
@@ -2380,7 +2424,8 @@
         "empiric outpatient community-acquired pneumonia therapy",
         "older adult pneumonia with atypical presentation"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://www.auanet.org/guidelines-and-quality/guidelines/testicular-cancer-guideline",
@@ -2391,14 +2436,12 @@
       "titles": [
         "Diagnosis and Treatment of Early-Stage Testicular Cancer: AUA Guideline"
       ],
-      "referenceInstances": 2,
+      "referenceInstances": 1,
       "questionIds": [
-        "FNP-RGU-0032",
-        "FNP-RGU-0985"
+        "FNP-RGU-0032"
       ],
       "subtopics": [
-        "evaluation of a suspicious testicular mass",
-        "testicular mass"
+        "evaluation of a suspicious testicular mass"
       ],
       "currencyStatus": "pending_individual_review",
       "priority": "standard"
@@ -2475,7 +2518,8 @@
         "asymptomatic bacteriuria in older adults",
         "asymptomatic bacteriuria in older long-term-care residents"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://www.jcih.org/JCIH_2019_Executive_Summary.pdf",
@@ -2493,7 +2537,8 @@
       "subtopics": [
         "newborn hearing screen follow-up"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://www.jcih.org/posstatemts.htm",
@@ -2529,7 +2574,8 @@
       "subtopics": [
         "nephrology referral for unexplained AKI with hematuria and proteinuria"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://www.uspreventiveservicestaskforce.org/uspstf/document/ClinicalSummaryFinal/abdominal-aortic-aneurysm-screening",
@@ -2547,7 +2593,8 @@
       "subtopics": [
         "abdominal aortic aneurysm preventive screening"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/abdominal-aortic-aneurysm-screening",
@@ -2745,7 +2792,8 @@
       "subtopics": [
         "follow-up of positive cell-free DNA screening"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://doi.org/10.1161/CIR.0000000000000923",
@@ -2763,7 +2811,8 @@
       "subtopics": [
         "management of symptomatic severe aortic stenosis"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://doi.org/10.1164/rccm.202009-3608ST",
@@ -2783,7 +2832,8 @@
         "home oxygen fire and equipment safety counseling",
         "reassessment of home oxygen after COPD exacerbation"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://doi.org/10.1177/0194599819890327",
@@ -2936,7 +2986,8 @@
       "subtopics": [
         "MRI after nondiagnostic ultrasound for suspected appendicitis during pregnancy"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7607509/",
@@ -2972,7 +3023,8 @@
       "subtopics": [
         "emergency recognition and referral for suspected thrombotic thrombocytopenic purpura"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9468980/",
@@ -3008,7 +3060,8 @@
       "subtopics": [
         "step-up intranasal therapy for persistent allergic rhinitis"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://rheumatology.org/clinical-practice-guidelines/gout",
@@ -3065,7 +3118,8 @@
       "subtopics": [
         "allergic rhinitis"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://www.aafp.org/pubs/afp/issues/2020/0801/p173.html",
@@ -3204,7 +3258,8 @@
         "mitral regurgitation murmur recognition",
         "target INR for warfarin therapy in a mechanical mitral valve"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://www.asam.org/quality-care/clinical-guidelines/alcohol-withdrawal-management-guideline",
@@ -3352,7 +3407,8 @@
       "subtopics": [
         "SSRI or SNRI treatment for generalized anxiety disorder"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/cognitive-impairment-in-older-adults-screening",
@@ -3567,7 +3623,8 @@
       "subtopics": [
         "evaluation of decreased fetal movement"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://doi.org/10.1161/CIR.0000000000000969",
@@ -3585,7 +3642,8 @@
       "subtopics": [
         "antibiotic prophylaxis for dental procedures in patients with prior infective endocarditis"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://doi.org/10.1161/CIR.0000000000001029",
@@ -3603,7 +3661,8 @@
       "subtopics": [
         "noninvasive testing for stable chest pain"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://doi.org/10.1177/2050640620951905",
@@ -3640,7 +3699,8 @@
       "subtopics": [
         "initial evaluation of suspected myasthenia gravis"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://doi.org/10.14309/ajg.0000000000001036",
@@ -3716,26 +3776,17 @@
         "ACG Clinical Guideline: Upper Gastrointestinal and Ulcer Bleeding",
         "Colorectal Cancer Screening and Family History"
       ],
-      "referenceInstances": 7,
+      "referenceInstances": 2,
       "questionIds": [
-        "FNP-GI-0006",
-        "FNP-GI-0007",
-        "FNP-GI-0009",
-        "FNP-GI-0011",
-        "FNP-GI-0012",
         "FNP-GI-0014",
         "FNP-GI-0017"
       ],
       "subtopics": [
-        "Do not start a gluten-free diet before celiac testing",
         "Family history of early colorectal cancer in a first-degree relative warrants earlier colonoscopy th",
-        "GERD alarm symptom evaluation",
-        "acute upper gastrointestinal bleeding",
-        "celiac disease initial testing",
-        "gallstone pancreatitis and biliary evaluation",
-        "uncomplicated gastroesophageal reflux"
+        "acute upper gastrointestinal bleeding"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://gut.bmj.com/content/70/11/2030",
@@ -3837,7 +3888,8 @@
       "subtopics": [
         "full sepsis evaluation and hospital management of a febrile infant aged 8 to 21 days"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://pubmed.ncbi.nlm.nih.gov/33315591/",
@@ -3855,7 +3907,8 @@
       "subtopics": [
         "initial evaluation of diarrhea-predominant irritable bowel syndrome"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://rheumatology.org/clinical-practice-guidelines/rheumatoid-arthritis",
@@ -3903,13 +3956,11 @@
       "titles": [
         "Guidelines of Care for the Management of Actinic Keratosis"
       ],
-      "referenceInstances": 2,
+      "referenceInstances": 1,
       "questionIds": [
-        "FNP-DH-0025",
-        "FNP-DH-0967"
+        "FNP-DH-0025"
       ],
       "subtopics": [
-        "actinic keratosis",
         "field treatment of actinic keratoses"
       ],
       "currencyStatus": "pending_individual_review",
@@ -4060,7 +4111,8 @@
       "subtopics": [
         "infective endocarditis dental prophylaxis eligibility"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001029",
@@ -4119,7 +4171,8 @@
         "carotid endarterectomy after recent TIA with severe symptomatic stenosis",
         "stroke secondary prevention"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://www.auanet.org/documents/education/Acute-Scrotum.pdf",
@@ -4137,7 +4190,8 @@
       "subtopics": [
         "urgent management of suspected testicular torsion"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://www.cdc.gov/std/treatment-guidelines/bv.htm",
@@ -4276,7 +4330,8 @@
       "subtopics": [
         "Clostridioides difficile infection testing"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://www.neurology.org/doi/10.1212/WNL.0000000000012868",
@@ -4294,7 +4349,8 @@
       "subtopics": [
         "initial levodopa therapy for functionally significant early Parkinson disease"
       ],
-      "currencyStatus": "pending_individual_review"
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
     },
     {
       "url": "https://www.nice.org.uk/guidance/ng9",
@@ -4499,6 +4555,948 @@
         "vitamin D deficiency screening in asymptomatic adults"
       ],
       "currencyStatus": "pending_individual_review"
+    }
+  ],
+  "legacySourcesNotMatchedToCurrentUrls": [
+    {
+      "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-serious-cns-reactions-possible-when-linezolid-zyvox-given-patients-taking",
+      "publicationYear": 2011,
+      "organizations": [
+        "U.S. Food and Drug Administration"
+      ],
+      "titles": [
+        "FDA Drug Safety Communication: Serious CNS Reactions Possible When Linezolid Is Given to Patients Taking Certain Psychiatric Medications"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "FNP-APM-0019"
+      ],
+      "subtopics": [
+        "serotonin syndrome from a medication interaction"
+      ],
+      "currencyStatus": "historical_safety_communication_use_current_FDA_label",
+      "priority": "high",
+      "reviewedOn": "2026-12-10",
+      "reviewNotes": "Use current FDA-approved linezolid prescribing information for current interaction warnings; the 2011 safety communication is historical context, not the sole source."
+    },
+    {
+      "url": "https://www.aafp.org/pubs/afp/issues/2014/1115/p702.html",
+      "publicationYear": 2014,
+      "organizations": [
+        "AAFP"
+      ],
+      "titles": [
+        "Diagnosis and Management of Tinea Infections"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "FNP-DH-0016"
+      ],
+      "subtopics": [
+        "tinea corporis diagnosis and treatment"
+      ],
+      "currencyStatus": "pending_individual_review",
+      "priority": "high"
+    },
+    {
+      "url": "https://doi.org/10.15326/jcopdf.3.3.2015.0182",
+      "publicationYear": 2016,
+      "organizations": [
+        "Alpha-1 Foundation Medical and Scientific Advisory Committee"
+      ],
+      "titles": [
+        "The Diagnosis and Management of Alpha-1 Antitrypsin Deficiency in the Adult"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "FNP-RI-0040"
+      ],
+      "subtopics": [
+        "alpha-1 antitrypsin deficiency"
+      ],
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
+    },
+    {
+      "url": "https://doi.org/10.5664/jcsm.6506",
+      "publicationYear": 2017,
+      "organizations": [
+        "American Academy of Sleep Medicine"
+      ],
+      "titles": [
+        "Clinical Practice Guideline for Diagnostic Testing for Adult Obstructive Sleep Apnea"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "FNP-RI-0059"
+      ],
+      "subtopics": [
+        "in-laboratory polysomnography after a negative home sleep apnea test with persistent clinical suspicion"
+      ],
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
+    },
+    {
+      "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/acute-pulmonary-embolism-diagnosis-and-management-of",
+      "publicationYear": 2019,
+      "organizations": [
+        "ESC"
+      ],
+      "titles": [
+        "Diagnosis, Treatment and Follow Up of Acute Pulmonary Embolism"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "FNP-IMS-0014"
+      ],
+      "subtopics": [
+        "Acute dyspnea and pleuritic pain with recent surgery and hypoxemia require urgent evaluation for pul"
+      ],
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.jacc.2020.04.053",
+      "publicationYear": 2020,
+      "organizations": [
+        "American College of Cardiology"
+      ],
+      "titles": [
+        "2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "FNP-APM-0031"
+      ],
+      "subtopics": [
+        "reversal of apixaban-associated major bleeding"
+      ],
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
+    },
+    {
+      "url": "https://doi.org/10.1542/peds.2019-3447",
+      "publicationYear": 2020,
+      "organizations": [
+        "American Academy of Pediatrics"
+      ],
+      "titles": [
+        "Promoting Optimal Development: Identifying Infants and Young Children With Developmental Disorders Through Developmental Surveillance and Screening"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "FNP-NP-0044"
+      ],
+      "subtopics": [
+        "follow-up of a positive autism screen"
+      ],
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
+    },
+    {
+      "url": "https://gastro.org/clinical-guidance/gastrointestinal-evaluation-of-iron-deficiency-anemia",
+      "publicationYear": 2020,
+      "organizations": [
+        "American Gastroenterological Association"
+      ],
+      "titles": [
+        "AGA Clinical Practice Guidelines on the Gastrointestinal Evaluation of Iron Deficiency Anemia"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "FNP-IMS-0004"
+      ],
+      "subtopics": [
+        "iron deficiency anemia evaluation"
+      ],
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
+    },
+    {
+      "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines",
+      "publicationYear": 2021,
+      "organizations": [
+        "Society of Critical Care Medicine and European Society of Intensive Care Medicine"
+      ],
+      "titles": [
+        "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "FNP-IMS-0021"
+      ],
+      "subtopics": [
+        "norepinephrine as first-line vasopressor in septic shock"
+      ],
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
+    },
+    {
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/tobacco-smoking-cessation-in-adults-including-pregnant-persons-interventions",
+      "publicationYear": 2021,
+      "organizations": [
+        "USPSTF"
+      ],
+      "titles": [
+        "Tobacco Use: Primary Care Interventions"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "FNP-PH-0009"
+      ],
+      "subtopics": [
+        "motivational interviewing for tobacco cessation"
+      ],
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
+    },
+    {
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/tobacco-use-in-adults-and-pregnant-women-counseling-and-interventions",
+      "publicationYear": 2021,
+      "organizations": [
+        "U.S. Preventive Services Task Force"
+      ],
+      "titles": [
+        "Tobacco Smoking Cessation in Adults, Including Pregnant Persons: Interventions"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "FNP-PH-0003"
+      ],
+      "subtopics": [
+        "five As tobacco cessation framework"
+      ],
+      "currencyStatus": "pending_individual_review",
+      "priority": "standard"
+    },
+    {
+      "url": "https://www.idsociety.org/practice-guideline/complicated-urinary-tract-infections",
+      "publicationYear": 2025,
+      "organizations": [
+        "Infectious Diseases Society of America"
+      ],
+      "titles": [
+        "IDSA 2025 Guideline Update on Complicated Urinary Tract Infections"
+      ],
+      "referenceInstances": 2,
+      "questionIds": [
+        "FNP-RGU-0049",
+        "FNP-RGU-0050"
+      ],
+      "subtopics": [
+        "intravenous-to-oral antibiotic transition for improving bacteremic complicated urinary tract infection",
+        "empiric complicated UTI antibiotic selection using prior culture resistance and recent fluoroquinolone exposure"
+      ],
+      "currencyStatus": "current_published_guideline_spot_checked",
+      "priority": "standard"
+    },
+    {
+      "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.0-15Nov2026_WMV.pdf",
+      "publicationYear": 2027,
+      "organizations": [
+        "Global Initiative for Chronic Obstructive Lung Disease"
+      ],
+      "titles": [
+        "Global Strategy for the Diagnosis, Management, and Prevention of Chronic Obstructive Pulmonary Disease: 2027 Report"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "FNP-RI-0060"
+      ],
+      "subtopics": [
+        "inhaled corticosteroid de-escalation after recurrent pneumonia in COPD"
+      ],
+      "currencyStatus": "current_2027_report",
+      "priority": "standard",
+      "reviewedOn": "2026-12-10",
+      "reviewNotes": "The 2027 GOLD report explicitly identifies severe or recurrent pneumonia as a reason to consider ICS withdrawal from triple therapy; it also cautions that eosinophils ≥300 cells/µL increase exacerbation risk after de-escalation."
+    },
+    {
+      "url": "https://doi.org/10.14309/ajg.0000000000004186",
+      "publicationYear": 2026,
+      "organizations": [
+        "American College of Gastroenterology"
+      ],
+      "titles": [
+        "ACG Clinical Guideline: Preventive Care for Patients With Cirrhosis"
+      ],
+      "referenceInstances": 11,
+      "questionIds": [
+        "FNP-GI-0063",
+        "FNP-GI-0082",
+        "FNP-GI-0083",
+        "FNP-GI-0084",
+        "FNP-GPP-0043",
+        "FNP-GPP-0044",
+        "FNP-GPP-0045",
+        "FNP-GPP-0046",
+        "FNP-GPP-0047",
+        "FNP-GI-0025",
+        "FNP-GPP-0048"
+      ],
+      "subtopics": [
+        "follow-up assessment of lactulose response in minimal hepatic encephalopathy",
+        "short-course antibiotic prophylaxis for gastrointestinal bleeding in cirrhosis",
+        "early outpatient follow-up within 14 days after hospitalization for cirrhosis",
+        "avoidance of aspirin solely for hepatocellular carcinoma prevention in cirrhosis",
+        "hepatitis A immunity testing and vaccination in cirrhosis",
+        "RSV immunization in adults aged 50 years and older with cirrhosis",
+        "dietitian-guided nutrition with adequate protein and calories in cirrhosis",
+        "structured aerobic and resistance exercise to improve muscle health in cirrhosis",
+        "bisphosphonate treatment of osteoporosis in patients with cirrhosis",
+        "HCC surveillance in cirrhosis",
+        "post-discharge behavioral therapy for alcohol use disorder in cirrhosis"
+      ],
+      "currencyStatus": "current_2026_guideline",
+      "priority": "standard",
+      "reviewedOn": "2026-12-10",
+      "reviewNotes": "The 2026 ACG guideline suggests lactulose for minimal hepatic encephalopathy, recommends reassessing adherence and response, and does not suggest rifaximin for primary prevention of overt hepatic encephalopathy. The 2026 ACG preventive-care guideline supports short-course 2-3 day antibiotic prophylaxis for cirrhosis with GI bleeding, outpatient follow-up within 14 days after hospitalization, against aspirin solely for HCC prevention, HAV immunity testing and vaccination, RSV vaccination for cirrhosis age 50+, dietitian-guided adequate protein/calorie targets, structured aerobic/resistance exercise, bisphosphonate treatment for osteoporosis, and post-discharge behavioral therapy for AUD."
+    },
+    {
+      "url": "https://webfiles.gi.org/GuidelineHighlights/PreventiveCareCirrhosisGH.pdf",
+      "publicationYear": 2026,
+      "organizations": [
+        "American College of Gastroenterology"
+      ],
+      "titles": [
+        "ACG Guideline Highlights: Preventive Care for Patients with Cirrhosis"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "FNP-GI-0063"
+      ],
+      "subtopics": [
+        "follow-up assessment of lactulose response in minimal hepatic encephalopathy"
+      ],
+      "currencyStatus": "current_2026_guideline_highlights",
+      "priority": "standard",
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "url": "https://doi.org/10.5194/jbji-8-29-2023",
+      "publicationYear": 2023,
+      "organizations": [
+        "European Bone and Joint Infection Society"
+      ],
+      "titles": [
+        "Guideline for management of septic arthritis in native joints (SANJO)"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "FNP-MSK-0055"
+      ],
+      "subtopics": [
+        "crystal arthritis does not exclude concomitant septic arthritis"
+      ],
+      "currencyStatus": "current_2023_guideline",
+      "priority": "standard",
+      "reviewedOn": "2026-12-10",
+      "reviewNotes": "The 2023 SANJO guideline states that crystals do not rule out native-joint septic arthritis and that synovial fluid culture remains central to diagnosis; Gram stain has limited sensitivity and lower synovial WBC counts do not exclude infection."
+    },
+    {
+      "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/asthma/Asthma-CPG_2025-Guideline_final_20250528.pdf",
+      "publicationYear": 2025,
+      "organizations": [
+        "Department of Veterans Affairs and Department of Defense"
+      ],
+      "titles": [
+        "VA/DoD Clinical Practice Guideline for the Primary Care Management of Asthma"
+      ],
+      "referenceInstances": 4,
+      "questionIds": [
+        "FNP-RI-0061",
+        "FNP-RI-0062",
+        "FNP-RI-0063",
+        "FNP-RI-0064"
+      ],
+      "subtopics": [
+        "controller-and-reliever strategy for uncontrolled asthma on ICS-LABA",
+        "LAMA add-on for asthma uncontrolled on medium-to-high dose ICS-LABA",
+        "avoidance of asthma controller step-down during pregnancy and high exacerbation risk",
+        "avoidance of routine spirometry for monitoring stable asthma"
+      ],
+      "currencyStatus": "current_2025_guideline",
+      "priority": "standard",
+      "reviewedOn": "2026-12-10",
+      "reviewNotes": "The 2025 VA/DoD asthma guideline supports ICS/rapid-onset LABA controller-reliever treatment in uncontrolled asthma, LAMA add-on for ages 12+ uncontrolled on medium/high-dose ICS-LABA, avoidance of step-down in pregnancy/high exacerbation risk, and against routine spirometry in stable asthma."
+    },
+    {
+      "url": "https://doi.org/10.1161/CIR.0000000000001453",
+      "publicationYear": 2026,
+      "organizations": [
+        "American Heart Association, American College of Cardiology, American Diabetes Association, and American Society of Nephrology"
+      ],
+      "titles": [
+        "2026 AHA/ACC/ADA/ASN Guideline for the Prevention, Detection, Evaluation, and Management of Cardiovascular-Kidney-Metabolic Syndrome"
+      ],
+      "referenceInstances": 3,
+      "questionIds": [
+        "FNP-IMS-0037",
+        "FNP-IMS-0038",
+        "FNP-APM-0042"
+      ],
+      "subtopics": [
+        "first-line lifestyle and weight-loss target for early CKM risk reduction",
+        "CKM stage 3 classification using PREVENT-CVD risk threshold",
+        "weight-management pharmacotherapy selection in obesity with established ASCVD"
+      ],
+      "currencyStatus": "current_2026_guideline",
+      "priority": "standard",
+      "reviewedOn": "2026-12-10",
+      "reviewNotes": "The 2026 multisociety CKM guideline supports lifestyle-first weight management with 5%-10% target, stage 3 classification at PREVENT-CVD ≥20%, and GLP-1 therapy with proven CV benefit for adults with ASCVD and BMI ≥27; phentermine-containing and naltrexone/bupropion therapies may be harmful in this setting."
+    },
+    {
+      "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/copd/COPD-CPG_2026-CPG_final_20261007.pdf",
+      "publicationYear": 2026,
+      "organizations": [
+        "Department of Veterans Affairs and Department of Defense"
+      ],
+      "titles": [
+        "VA/DoD Clinical Practice Guideline for the Management of Chronic Obstructive Pulmonary Disease"
+      ],
+      "referenceInstances": 3,
+      "questionIds": [
+        "FNP-RI-0065",
+        "FNP-RI-0066",
+        "FNP-RI-0067"
+      ],
+      "subtopics": [
+        "initiation of COPD treatment while awaiting post-bronchodilator spirometry",
+        "pulmonary rehabilitation for stable symptomatic COPD",
+        "long-term oxygen therapy decision in isolated exercise hypoxemia"
+      ],
+      "currencyStatus": "current_2026_guideline",
+      "priority": "standard",
+      "reviewedOn": "2026-12-10",
+      "reviewNotes": "The September 2026 VA/DoD COPD guideline and pocket algorithm support treatment while obtaining post-bronchodilator spirometry when unavailable, pulmonary rehabilitation for stable symptomatic or post-hospitalization patients, and against long-term oxygen therapy for isolated exercise hypoxemia."
+    },
+    {
+      "url": "https://healthquality.va.gov/HEALTHQUALITY/guidelines/CD/htn/HTN-CPG_2026-Guideline_final_20261027.pdf",
+      "publicationYear": 2026,
+      "organizations": [
+        "Department of Veterans Affairs and Department of Defense"
+      ],
+      "titles": [
+        "VA/DoD Clinical Practice Guideline for Diagnosis and Management of Hypertension in Primary Care"
+      ],
+      "referenceInstances": 4,
+      "questionIds": [
+        "FNP-CV-0087",
+        "FNP-CV-0088",
+        "FNP-CV-0089",
+        "FNP-CV-0090"
+      ],
+      "subtopics": [
+        "standardized automated office blood pressure measurement protocol",
+        "fourth-line medication after maximally tolerated triple therapy for resistant hypertension",
+        "pharmacotherapy rather than renal artery intervention for hypertension with renal artery stenosis",
+        "combined sodium restriction and physical activity recommendation for hypertension"
+      ],
+      "currencyStatus": "current_2026_guideline",
+      "priority": "standard",
+      "reviewedOn": "2026-12-10",
+      "reviewNotes": "The August 2026 VA/DoD hypertension guideline supports standardized automated office BP measurement, adding spironolactone or amiloride after maximally tolerated triple therapy, pharmacotherapy over renal artery intervention in hypertension with renal artery stenosis, and sodium intake <2,300 mg/day plus >120 minutes/week physical activity."
+    },
+    {
+      "url": "https://healthquality.va.gov/HEALTHQUALITY/guidelines/CD/OA/Osteoarthritis-CPG_2026-Guideline_final_20260618.pdf",
+      "publicationYear": 2026,
+      "organizations": [
+        "Department of Veterans Affairs and Department of Defense"
+      ],
+      "titles": [
+        "VA/DoD Clinical Practice Guideline for the Non-Surgical Management of Hip and Knee Osteoarthritis"
+      ],
+      "referenceInstances": 6,
+      "questionIds": [
+        "FNP-MSK-0056",
+        "FNP-MSK-0057",
+        "FNP-MSK-0058",
+        "FNP-MSK-0059",
+        "FNP-MSK-0060",
+        "FNP-MSK-0061"
+      ],
+      "subtopics": [
+        "avoidance of advanced imaging for typical hip and knee osteoarthritis diagnosis",
+        "topical NSAID treatment for symptomatic knee osteoarthritis",
+        "avoidance of initiating opioids for hip and knee osteoarthritis",
+        "image-guided intra-articular corticosteroid injection for persistent hip osteoarthritis",
+        "duloxetine as an option for persistent knee osteoarthritis symptoms",
+        "avoidance of intra-articular viscosupplementation for hip osteoarthritis"
+      ],
+      "currencyStatus": "current_2026_guideline",
+      "priority": "standard",
+      "reviewedOn": "2026-12-10",
+      "reviewNotes": "The June 2026 VA/DoD hip and knee OA guideline supports avoiding routine MRI/CT/ultrasound for diagnosis, topical NSAIDs for knee OA, against initiating opioids including tramadol for hip/knee OA, and image-guided intra-articular corticosteroid injection for persistent hip OA pain inadequately relieved by other interventions. The 2026 VA/DoD hip and knee OA guideline suggests duloxetine for knee OA depending on patient factors and suggests against viscosupplementation for hip OA."
+    },
+    {
+      "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/WH/menopause/Menopause-CPG_2026-Guideline_v1_20260930.pdf",
+      "publicationYear": 2026,
+      "organizations": [
+        "Department of Veterans Affairs and Department of Defense"
+      ],
+      "titles": [
+        "VA/DoD Clinical Practice Guideline for Menopause"
+      ],
+      "referenceInstances": 6,
+      "questionIds": [
+        "FNP-WHP-0074",
+        "FNP-WHP-0075",
+        "FNP-WHP-0076",
+        "FNP-WHP-0077",
+        "FNP-WHP-0078",
+        "FNP-WHP-0079"
+      ],
+      "subtopics": [
+        "systemic estradiol plus progesterone for vasomotor symptoms in women with a uterus",
+        "cognitive behavioral therapy for menopausal vasomotor symptoms",
+        "systemic estradiol monotherapy for vasomotor symptoms after hysterectomy",
+        "clinical diagnosis of perimenopause without routine hormone laboratory testing",
+        "local vaginal estrogen or DHEA for dyspareunia due to genitourinary syndrome of menopause",
+        "vaginal moisturizer as an option for genitourinary syndrome of menopause dryness"
+      ],
+      "currencyStatus": "current_2026_guideline",
+      "priority": "standard",
+      "reviewedOn": "2026-12-10",
+      "reviewNotes": "The August 2026 VA/DoD menopause guideline recommends systemic estradiol plus progesterone for vasomotor symptoms in women with a uterus, suggests systemic estradiol monotherapy in women without a uterus, and strongly recommends CBT for vasomotor symptoms. The 2026 VA/DoD menopause guideline suggests against routine FSH/AMH testing for diagnosis of menopause/perimenopause, suggests local vaginal estrogen or vaginal DHEA for dyspareunia, and suggests vaginal moisturizers among options for vaginal dryness."
+    },
+    {
+      "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/tobacco/Tobacco-Cessation-CPG_2026-Guideline_final_20260109.pdf",
+      "publicationYear": 2026,
+      "organizations": [
+        "Department of Veterans Affairs and Department of Defense"
+      ],
+      "titles": [
+        "VA/DoD Clinical Practice Guideline for Tobacco Use Treatment"
+      ],
+      "referenceInstances": 7,
+      "questionIds": [
+        "FNP-APM-0043",
+        "FNP-APM-0044",
+        "FNP-APM-0045",
+        "FNP-APM-0046",
+        "FNP-APM-0047",
+        "FNP-APM-0048",
+        "FNP-APM-0049"
+      ],
+      "subtopics": [
+        "combination nicotine replacement therapy for combustible tobacco cessation",
+        "varenicline preference over other single-agent tobacco cessation medications",
+        "immediate repeat pharmacotherapy and counseling after return to tobacco use",
+        "intensive behavioral counseling with four or more sessions for tobacco cessation",
+        "pharmacotherapy options for patients not yet ready to quit tobacco",
+        "avoidance of electronic nicotine delivery systems as tobacco cessation treatment",
+        "varenicline for cessation of smokeless tobacco"
+      ],
+      "currencyStatus": "current_2026_guideline",
+      "priority": "standard",
+      "reviewedOn": "2026-12-10",
+      "reviewNotes": "The January 2026 VA/DoD tobacco guideline recommends combination NRT (patch plus short-acting NRT) over single-form NRT, varenicline over other single-agent pharmacotherapies, and immediate repeat pharmacotherapy plus counseling after return to tobacco use. The 2026 VA/DoD tobacco guideline strongly recommends intensive behavioral counseling with four or more sessions, suggests NRT or varenicline for patients not ready to quit, suggests against ENDS for cessation, and recommends varenicline for smokeless tobacco abstinence."
+    },
+    {
+      "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/WRC/PIP/PIP-CPG_2026-Guideline_Final_20261020.pdf",
+      "publicationYear": 2026,
+      "organizations": [
+        "Department of Veterans Affairs and Department of Defense"
+      ],
+      "titles": [
+        "VA/DoD Clinical Practice Guideline for the Prevention and Management of Pressure Injuries"
+      ],
+      "referenceInstances": 6,
+      "questionIds": [
+        "FNP-DH-0042",
+        "FNP-DH-0043",
+        "FNP-DH-0044",
+        "FNP-DH-0045",
+        "FNP-DH-0046",
+        "FNP-GPP-0042"
+      ],
+      "subtopics": [
+        "validated risk assessment tool for pressure injury risk prediction",
+        "prophylactic foam dressing for sacral pressure injury prevention",
+        "heel offloading devices for prevention of heel pressure injuries",
+        "early mobilization to reduce pressure injury incidence in the ICU",
+        "avoidance of routine prone positioning for pressure injury prevention",
+        "oral nutritional supplements combining energy protein and micronutrients for pressure injury healing"
+      ],
+      "currencyStatus": "current_2026_guideline",
+      "priority": "standard",
+      "reviewedOn": "2026-12-10",
+      "reviewNotes": "The August 2026 VA/DoD pressure injury guideline supports validated risk assessment tools, sacral foam dressings in selected at-risk patients, heel offloading devices, early mobilization in the ICU, avoiding routine prone positioning solely for prevention, and oral nutritional supplements combining calories, protein, and micronutrients for wound improvement."
+    },
+    {
+      "url": "https://www.aad.org/member/clinical-quality/guidelines/atopic-dermatitis",
+      "publicationYear": 2025,
+      "organizations": [
+        "American Academy of Dermatology"
+      ],
+      "titles": [
+        "Atopic Dermatitis Clinical Guideline: 2025 Focused Update and Adult Treatment Recommendations"
+      ],
+      "referenceInstances": 4,
+      "questionIds": [
+        "FNP-DH-0047",
+        "FNP-DH-0048",
+        "FNP-DH-0049",
+        "FNP-DH-0050"
+      ],
+      "subtopics": [
+        "diagnostic reassessment and targeted testing in treatment-resistant adult atopic dermatitis",
+        "avoidance of systemic corticosteroids for adult atopic dermatitis",
+        "newly recommended adult atopic dermatitis therapies in the 2025 AAD focused update",
+        "avoidance of topical antimicrobials antiseptics and antihistamines in adult atopic dermatitis"
+      ],
+      "currencyStatus": "current_2025_guideline",
+      "priority": "standard",
+      "reviewedOn": "2026-12-10",
+      "reviewNotes": "The AAD adult atopic dermatitis guidance supports diagnostic reassessment with targeted patch testing, biopsy, or scraping in treatment-resistant disease; recommends against systemic corticosteroids and routine topical antimicrobials/antiseptics/antihistamines; and the 2025 focused update strongly recommends tapinarof, roflumilast, lebrikizumab, and nemolizumab with topical therapy."
+    },
+    {
+      "url": "https://www.healthquality.va.gov/guidelines/CD/ckd/CKD-CPG_2025-Guideline_final_20250509.pdf",
+      "publicationYear": 2025,
+      "organizations": [
+        "Department of Veterans Affairs and Department of Defense"
+      ],
+      "titles": [
+        "VA/DoD Clinical Practice Guideline for the Primary Care Management of Chronic Kidney Disease"
+      ],
+      "referenceInstances": 5,
+      "questionIds": [
+        "FNP-RGU-0051",
+        "FNP-RGU-0052",
+        "FNP-RGU-0053",
+        "FNP-RGU-0054",
+        "FNP-RGU-0055"
+      ],
+      "subtopics": [
+        "CKD screening with both eGFR and UACR in adults with age, hypertension, or cardiovascular risk",
+        "continuation of tolerated ACE inhibitor or ARB in advanced chronic kidney disease",
+        "statin therapy for cardiovascular risk reduction in nondialysis chronic kidney disease",
+        "potassium binders for persistent non-life-threatening hyperkalemia in chronic kidney disease",
+        "cystatin C use when creatinine-based eGFR may be inaccurate due to high muscle mass"
+      ],
+      "currencyStatus": "current_2025_guideline",
+      "priority": "standard",
+      "reviewedOn": "2026-12-10",
+      "reviewNotes": "The 2025 VA/DoD CKD guideline supports screening at-risk adults using eGFR and UACR, continuing tolerated ACEi/ARB in advanced CKD unless intolerance/adverse event, statin initiation in nondialysis CKD, potassium binders for persistent non-life-threatening hyperkalemia, and cystatin C use when creatinine-based eGFR may be inaccurate."
+    },
+    {
+      "url": "https://doi.org/10.1097/JU.0000000000005097",
+      "publicationYear": 2026,
+      "organizations": [
+        "American Urological Association"
+      ],
+      "titles": [
+        "Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA Guideline (2026), Part I: Presentation and Evaluation"
+      ],
+      "referenceInstances": 3,
+      "questionIds": [
+        "FNP-RGU-0056",
+        "FNP-RGU-0057",
+        "FNP-RGU-0060"
+      ],
+      "subtopics": [
+        [
+          "genitourinary"
+        ],
+        [
+          "genitourinary"
+        ],
+        [
+          "genitourinary"
+        ]
+      ],
+      "currencyStatus": "current_2026_guideline",
+      "priority": "standard",
+      "reviewedOn": "2026-12-10",
+      "reviewNotes": "The 2026 AUA BPH guideline Part I and official AUA road map highlight PVR and/or uroflowmetry in initial evaluation, behavioral/lifestyle interventions before or alongside medications, and structured follow-up within six months using symptom scores and adverse-effect assessment."
+    },
+    {
+      "url": "https://doi.org/10.1097/JU.0000000000005098",
+      "publicationYear": 2026,
+      "organizations": [
+        "American Urological Association"
+      ],
+      "titles": [
+        "Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA Guideline (2026), Part II: Medical Management"
+      ],
+      "referenceInstances": 7,
+      "questionIds": [
+        "FNP-RGU-0058",
+        "FNP-RGU-0059",
+        "FNP-RGU-0060",
+        "FNP-RGU-0061",
+        "FNP-RGU-0062",
+        "FNP-RGU-0064",
+        "FNP-RGU-0065"
+      ],
+      "subtopics": [
+        [
+          "genitourinary",
+          "ophthalmic"
+        ],
+        [
+          "genitourinary"
+        ],
+        [
+          "genitourinary"
+        ],
+        "daily tadalafil 5 mg for LUTS/BPH with or without erectile dysfunction",
+        "combination alpha blocker and 5-alpha reductase inhibitor therapy for enlarged prostate",
+        "counseling about sexual adverse effects and PSA interpretation with 5-alpha reductase inhibitors",
+        "5-alpha reductase inhibitor counseling for men on active surveillance for prostate cancer"
+      ],
+      "currencyStatus": "current_2026_guideline",
+      "priority": "standard",
+      "reviewedOn": "2026-12-10",
+      "reviewNotes": "The 2026 AUA BPH guideline Part II supports counseling about intraoperative floppy iris syndrome with alpha blockers in patients planning cataract surgery, and offering 5-alpha reductase inhibitors when prostate volume exceeds 30 cc and/or PSA exceeds 1.5 ng/mL to reduce progression. The 2026 AUA BPH guideline Part II supports daily tadalafil 5 mg for LUTS/BPH with or without ED, combination alpha-blocker plus 5-ARI when prostate enlargement thresholds are met, and counseling about sexual adverse effects, PSA effects, and 5-ARI use during active surveillance."
+    },
+    {
+      "url": "https://www.auanews.net/issues/articles/2026/october-2026/road-map-to-the-aua-2026-benign-prostatic-hyperplasia-management-guideline",
+      "publicationYear": 2026,
+      "organizations": [
+        "American Urological Association"
+      ],
+      "titles": [
+        "Road Map to the AUA 2026 Benign Prostatic Hyperplasia Management Guideline"
+      ],
+      "referenceInstances": 3,
+      "questionIds": [
+        "FNP-RGU-0057",
+        "FNP-RGU-0058",
+        "FNP-RGU-0060"
+      ],
+      "subtopics": [
+        [
+          "genitourinary"
+        ],
+        [
+          "genitourinary",
+          "ophthalmic"
+        ],
+        [
+          "genitourinary"
+        ]
+      ],
+      "currencyStatus": "current_2026_guideline",
+      "priority": "standard",
+      "reviewedOn": "2026-12-10",
+      "reviewNotes": "The AUA's October 2026 official guideline road map summarizes the 2026 BPH guideline's use of PVR/uroflowmetry, behavioral/lifestyle modification before or alongside medication, and six-month symptom-score/adverse-effect follow-up."
+    },
+    {
+      "url": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/OAB%202024%20Unabridgedv2.pdf",
+      "publicationYear": 2024,
+      "organizations": [
+        "American Urological Association and Society of Urodynamics, Female Pelvic Medicine & Urogenital Reconstruction"
+      ],
+      "titles": [
+        "The AUA/SUFU Guideline on the Diagnosis and Treatment of Idiopathic Overactive Bladder (2024)"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "FNP-RGU-0063"
+      ],
+      "subtopics": [
+        "beta-3 agonist or antimuscarinic add-on for persistent storage symptoms with BPH"
+      ],
+      "currencyStatus": "current_2024_guideline",
+      "priority": "standard",
+      "reviewedOn": "2026-12-10",
+      "reviewNotes": "The 2024 AUA/SUFU OAB guideline permits antimuscarinic or beta-3 agonist monotherapy or combination with an alpha blocker for patients with BPH and bothersome OAB symptoms."
+    },
+    {
+      "url": "https://doi.org/10.2337/dc26-S012",
+      "publicationYear": 2026,
+      "organizations": [
+        "American Diabetes Association"
+      ],
+      "titles": [
+        "Retinopathy, Neuropathy, and Foot Care: Standards of Care in Diabetes—2026"
+      ],
+      "referenceInstances": 5,
+      "questionIds": [
+        "FNP-EMH-0059",
+        "FNP-EMH-0060",
+        "FNP-EMH-0061",
+        "FNP-EMH-0062",
+        "FNP-EMH-0063"
+      ],
+      "subtopics": [
+        "retinal screening interval after repeated normal examinations in type 2 diabetes",
+        "timing of diabetic peripheral neuropathy screening in type 2 diabetes",
+        "screening for diabetic autonomic neuropathy symptoms",
+        "retinal photography and FDA-approved AI for diabetic retinopathy screening access",
+        "foot inspection at every visit for diabetes with loss of protective sensation or prior ulcer"
+      ],
+      "currencyStatus": "current_2026_guideline",
+      "priority": "standard",
+      "reviewedOn": "2026-12-10",
+      "reviewNotes": "The 2026 ADA Standards Section 12 support 1-2 year retinal screening after one or more normal exams when glycemic indicators are at goal; DPN screening at T2D diagnosis and annually; autonomic neuropathy symptom screening at T2D diagnosis and annually; validated retinal photography with remote reading or FDA-approved AI; and foot inspection at every visit for loss of protective sensation or prior ulcer/amputation."
+    },
+    {
+      "url": "https://doi.org/10.1212/WNL.0000000000214881",
+      "publicationYear": 2026,
+      "organizations": [
+        "American Academy of Neurology and American Headache Society"
+      ],
+      "titles": [
+        "Pharmacologic Treatment for Migraine Prevention in Adults: Practice Guideline Recommendations"
+      ],
+      "referenceInstances": 5,
+      "questionIds": [
+        "FNP-NP-0063",
+        "FNP-NP-0064",
+        "FNP-NP-0065",
+        "FNP-NP-0066",
+        "FNP-NP-0067"
+      ],
+      "subtopics": [
+        "preventive migraine therapy in medication-overuse headache",
+        "timing of efficacy assessment after starting oral migraine preventive medication",
+        "24-week efficacy assessment for onabotulinumtoxinA migraine prevention",
+        "dose optimization after suboptimal response to migraine preventive therapy",
+        "shared decision-making for migraine preventive medication selection"
+      ],
+      "currencyStatus": "current_2026_guideline",
+      "priority": "standard",
+      "reviewedOn": "2026-12-10",
+      "reviewNotes": "The 2026 AAN/AHS migraine prevention guideline recommends prevention in medication-overuse headache, assessment of most oral preventive efficacy after 8-12 weeks, onabotulinumtoxinA efficacy assessment after 24 weeks, dose optimization for suboptimal response at 8 weeks, and shared decision-making based on comorbidities, adverse-effect preferences, route, evidence, and cost."
+    },
+    {
+      "url": "https://doi.org/10.14309/ajg.0000000000003194",
+      "publicationYear": 2025,
+      "organizations": [
+        "American College of Gastroenterology"
+      ],
+      "titles": [
+        "ACG Clinical Guideline: Diagnosis and Management of Eosinophilic Esophagitis"
+      ],
+      "referenceInstances": 5,
+      "questionIds": [
+        "FNP-GI-0064",
+        "FNP-GI-0065",
+        "FNP-GI-0066",
+        "FNP-GI-0067",
+        "FNP-GI-0068"
+      ],
+      "subtopics": [
+        "biopsy sampling and EREFS documentation in suspected eosinophilic esophagitis",
+        "endoscopic dilation combined with anti-inflammatory therapy for EoE stricture",
+        "maintenance therapy to prevent recurrence in eosinophilic esophagitis",
+        "esophagram consideration for pediatric eosinophilic esophagitis with dysphagia",
+        "feeding therapist and dietitian support for pediatric eosinophilic esophagitis feeding dysfunction"
+      ],
+      "currencyStatus": "current_2026_guideline",
+      "priority": "standard",
+      "reviewedOn": "2026-12-10",
+      "reviewNotes": "The 2025 ACG EoE guideline highlights at least six targeted biopsies from two esophageal levels with eosinophil quantification and EREFS scoring, dilation with anti-inflammatory therapy rather than monotherapy, maintenance therapy, pediatric esophagram consideration for dysphagia, and feeding therapist/dietitian support for feeding dysfunction."
+    },
+    {
+      "url": "https://doi.org/10.3322/caac.70083",
+      "publicationYear": 2026,
+      "organizations": [
+        "American Cancer Society"
+      ],
+      "titles": [
+        "Colorectal cancer screening: An update to the American Cancer Society guideline, 2026"
+      ],
+      "referenceInstances": 5,
+      "questionIds": [
+        "FNP-GI-0069",
+        "FNP-GI-0070",
+        "FNP-GI-0071",
+        "FNP-GI-0072",
+        "FNP-GI-0073"
+      ],
+      "subtopics": [
+        "colonoscopy follow-up after positive non-colonoscopy colorectal cancer screening test",
+        "counseling about nonpreferred blood-based colorectal cancer screening tests",
+        "individualized colorectal cancer screening decisions for adults aged 76 through 85",
+        "discontinuation of routine colorectal cancer screening after age 85",
+        "multitarget stool RNA testing interval in the 2026 colorectal cancer screening update"
+      ],
+      "currencyStatus": "current_2026_guideline",
+      "priority": "standard",
+      "reviewedOn": "2026-12-10",
+      "reviewNotes": "The 2026 ACS colorectal cancer screening update reaffirms average-risk screening from age 45, requires timely colonoscopy after positive non-colonoscopy tests (preferably within six months), reserves blood-based screening for those declining preferred tests, individualizes ages 76-85, discourages screening after 85, and adds multitarget stool RNA every three years as a preferred option."
+    },
+    {
+      "url": "https://doi.org/10.14309/ajg.0000000000003899",
+      "publicationYear": 2026,
+      "organizations": [
+        "American College of Gastroenterology"
+      ],
+      "titles": [
+        "ACG Clinical Guideline: Hepatic Encephalopathy"
+      ],
+      "referenceInstances": 7,
+      "questionIds": [
+        "FNP-GI-0026",
+        "FNP-GI-0048",
+        "FNP-GI-0074",
+        "FNP-GI-0075",
+        "FNP-GI-0076",
+        "FNP-GI-0077",
+        "FNP-GI-0078"
+      ],
+      "subtopics": [
+        "avoidance of routine brain imaging in cirrhosis-associated confusion without focal neurologic deficits",
+        "adjunctive rifaximin with lactulose for acute overt hepatic encephalopathy",
+        "high-volume polyethylene glycol as an alternative cathartic strategy for acute overt hepatic encephalopathy",
+        "Bristol Stool Scale use with bowel movement frequency for outpatient lactulose titration",
+        "reassessment for alternative causes and portosystemic shunts after inadequate response to acute HE treatment"
+      ],
+      "currencyStatus": "current_2026_guideline",
+      "priority": "standard",
+      "reviewedOn": "2026-12-10",
+      "reviewNotes": "The 2026 ACG hepatic encephalopathy guideline supports avoiding routine brain imaging in cirrhosis-associated confusion without focal deficits, lactulose with early adjunctive rifaximin for acute OHE, high-volume PEG as an alternative cathartic strategy, Bristol Stool Scale plus frequency for outpatient lactulose titration, and reassessment for alternative diagnoses or portosystemic shunts after 48-72 hours without improvement."
+    },
+    {
+      "url": "https://doi.org/10.14309/ajg.0000000000004047",
+      "publicationYear": 2026,
+      "organizations": [
+        "American College of Gastroenterology"
+      ],
+      "titles": [
+        "ACG Clinical Guideline: Colonic Diverticulitis"
+      ],
+      "referenceInstances": 3,
+      "questionIds": [
+        "FNP-GI-0079",
+        "FNP-GI-0080",
+        "FNP-GI-0081"
+      ],
+      "subtopics": [
+        "colonoscopy after recovery from complicated diverticulitis",
+        "healthy diet and no routine avoidance of nuts seeds corn or popcorn after diverticulitis",
+        "elective surgical consultation for recurrent uncomplicated diverticulitis with quality-of-life impairment"
+      ],
+      "currencyStatus": "current_2026_guideline",
+      "priority": "standard",
+      "reviewedOn": "2026-12-10",
+      "reviewNotes": "The 2026 ACG diverticulitis guideline recommends colonoscopy after complicated diverticulitis, suggests colonoscopy after uncomplicated disease only with alarm symptoms or overdue screening, supports a healthy diet without avoiding nuts/seeds/corn/popcorn, and recommends surgical consultation for recurrent uncomplicated disease that significantly affects quality of life."
+    },
+    {
+      "url": "https://doi.org/10.1161/CIR.0000000000001423",
+      "publicationYear": 2026,
+      "organizations": [
+        "American College of Cardiology and American Heart Association"
+      ],
+      "titles": [
+        "2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Dyslipidemia"
+      ],
+      "referenceInstances": 2,
+      "questionIds": [
+        "FNP-CV-0091",
+        "FNP-CV-0092"
+      ],
+      "subtopics": [
+        "one-time lipoprotein(a) measurement for ASCVD risk assessment in adults",
+        "apoB measurement to guide lipid-lowering intensification after LDL-C and non-HDL-C goals"
+      ],
+      "currencyStatus": "current_2026_guideline",
+      "priority": "standard",
+      "reviewedOn": "2026-12-10",
+      "reviewNotes": "The 2026 ACC/AHA dyslipidemia guideline recommends measuring Lp(a) at least once in all adults and considers apoB measurement reasonable in patients on lipid-lowering therapy with ASCVD, CKM syndrome, type 2 diabetes, or elevated triglycerides after LDL-C/non-HDL-C goals are achieved."
     }
   ]
 }
