@@ -738,8 +738,8 @@ test("new ovarian torsion, postpartum infection, lung screening, osteoporosis, a
   const endometritis = whp.find(question => question.questionId === "FNP-WHP-0063");
   assert.equal(endometritis.correctOptionId, "B");
   assert.match(endometritis.rationale.correctAnswer, /clindamycin plus gentamicin/i);
-  const respiratory = read("data/fnp/questions/respiratory-infectious.json");
-  const lungScreen = respiratory.find(question => question.questionId === "FNP-RI-0051");
+  const populationHealth = read("data/fnp/questions/population-health-screening-prevention.json");
+  const lungScreen = populationHealth.find(question => question.questionId === "FNP-RI-0051");
   assert.equal(lungScreen.correctOptionId, "C");
   assert.match(lungScreen.rationale.correctAnswer, /at least a 20 pack-year/i);
   const msk = read("data/fnp/questions/musculoskeletal-rheumatology.json");
@@ -762,11 +762,11 @@ test("new PBC and perioperative SGLT2 questions reflect 2026 guidance", () => {
   const pbc = gi.find(question => question.questionId === "FNP-GI-0053");
   assert.equal(pbc.correctOptionId, "A");
   assert.match(pbc.rationale.correctAnswer, /ursodeoxycholic acid/i);
-  const emh = read("data/fnp/questions/endocrine-metabolic-hematology.json");
-  const perioperative = emh.find(question => question.questionId === "FNP-EMH-0051");
+  const apm = read("data/fnp/questions/advanced-pharmacology-medication-safety.json");
+  const perioperative = apm.find(question => question.questionId === "FNP-APM-0015");
   assert.equal(perioperative.correctOptionId, "A");
-  assert.match(perioperative.rationale.correctAnswer, /stopped at least 3 days before surgery/i);
-  assert.match(perioperative.rationale.correctAnswer, /eating and drinking normally/i);
+  assert.match(perioperative.rationale.correctAnswer, /withheld for at least three days/i);
+  assert.match(perioperative.rationale.correctAnswer, /oral intake return/i);
   for (const q of [pbc,perioperative]) {
     assert.equal(q.reviewStatus, "clinically_reviewed");
     assert.equal(q.rationale.distractors.length, 3);
@@ -1075,9 +1075,10 @@ test("integrated emergencies use pregnancy DKA, tumor-lysis, and febrile-neutrop
   const tls = byId("FNP-IMS-0030");
   assert.equal(tls.correctOptionId, "B");
   assert.match(tls.rationale.correctAnswer, /hyperkalemia, hyperphosphatemia, hyperuricemia/);
-  const neutropenia = byId("FNP-IMS-0031");
-  assert.equal(neutropenia.correctOptionId, "B");
-  assert.match(neutropenia.rationale.correctAnswer, /within 1 hour of triage/);
+  const hematology = read("data/fnp/questions/endocrine-metabolic-hematology.json");
+  const neutropenia = hematology.find(question => question.questionId === "FNP-EMH-0050");
+  assert.equal(neutropenia.correctOptionId, "A");
+  assert.match(neutropenia.rationale.correctAnswer, /within 1 hour of presentation/);
   for (const question of [pregnancyDka, tls, neutropenia]) assert.equal(question.reviewStatus, "clinically_reviewed");
 });
 
@@ -1194,7 +1195,8 @@ test("new cardiovascular questions reflect 2025 ACS and hypertension recommendat
 test("new geriatric prevention questions follow current RSV, influenza, and osteoporosis guidance", () => {
   const geri = read("data/fnp/questions/geriatrics-prevention-professional-mixed.json");
   const byId = id => geri.find(question => question.questionId === id);
-  const rsv = byId("FNP-GPP-0037");
+  const populationHealth = read("data/fnp/questions/population-health-screening-prevention.json");
+  const rsv = populationHealth.find(question => question.questionId === "FNP-RI-0030");
   assert.equal(rsv.correctOptionId, "A");
   assert.match(rsv.rationale.correctAnswer, /50–74 years/);
   const flu = byId("FNP-GPP-0038");
