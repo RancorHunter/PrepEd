@@ -6,34 +6,34 @@ Counts are calculated by grouping master records on `taxonomy.subjectId`; catego
 
 ## Current category inventory
 
-Verified on 2026-12-21 from branch `chore/preped-code-cleanup` after category reclassification and source reconciliation.
+Verified on 2026-12-21 from branch `chore/preped-code-cleanup` after category reclassification, source reconciliation, and full-bank duplicate cleanup.
 
 | Category | Actual questions |
 | --- | ---: |
-| Cardiovascular | 130 |
-| Respiratory and Infectious Disease | 85 |
-| Endocrine, Metabolic, and Hematology | 100 |
-| Gastrointestinal and Hepatobiliary | 104 |
-| Women's Health, Pregnancy, and Pediatrics | 136 |
+| Cardiovascular | 128 |
+| Respiratory and Infectious Disease | 84 |
+| Endocrine, Metabolic, and Hematology | 96 |
+| Gastrointestinal and Hepatobiliary | 102 |
+| Women's Health, Pregnancy, and Pediatrics | 133 |
 | Neurology and Psychiatry | 84 |
 | Musculoskeletal and Rheumatology | 75 |
 | Renal and Genitourinary | 84 |
 | Dermatology and HEENT | 74 |
-| Geriatrics, Prevention, Professional Practice, and Mixed Cases | 44 |
+| Geriatrics, Prevention, Professional Practice, and Mixed Cases | 41 |
 | Advanced Pharmacology and Medication Safety | 58 |
-| Integrated Multisystem Cases | 60 |
-| Population Health, Screening, and Prevention | 70 |
-| **Total** | **1,104** |
+| Integrated Multisystem Cases | 59 |
+| Population Health, Screening, and Prevention | 66 |
+| **Total** | **1,084** |
 
 These are actual master-file inventory counts, not blueprint weights or completion targets. Historical category targets remain in metadata for planning; they are not displayed as learner-facing section progress.
 
 ## Structural validation
 
-- All 1,104 records in `data/fnp/questions.json` have unique internal IDs.
+- All 1,084 records in `data/fnp/questions.json` have unique internal IDs.
 - All records have four distinct A–D options, one correct-option ID, three distractor explanations, a clinical pearl, at least one reference, and both AANPCB and ANCC mapping objects.
 - Every question's `taxonomy.subjectId` matches its category grouping in the master JSON.
 - Metadata actual counts match all 13 master-file category groupings.
-- The repository contains no exact duplicate stems.
+- No exact duplicate IDs, normalized stems, or full-content fingerprints remain. A semantic screen reviewed 95 candidate pair comparisons; 20 confirmed duplicate records in 17 clusters were removed, while 71 similar-but-distinct comparisons were retained.
 - The automated overlap screen is a screening aid, not proof that no two questions test overlapping clinical objectives.
 - The existing 1,085 questions marked `clinically_reviewed` reflect model editorial review only, not independent clinician sign-off. Eighteen new WHP questions are `pending_clinical_review`, one existing question remains `draft`, and zero questions are approved for release.
 
@@ -49,7 +49,7 @@ The uploaded source inventory contains 134 numbered entries (overall questions 9
 - The 22 existing WHP questions that are not in this particular source inventory were preserved. They are additional WHP learning objectives, not evidence of missing source content.
 - The 96 unique source objectives are represented by existing or revised WHP questions. The WHP inventory also preserves 22 additional distinct objectives outside this source file. Eighteen further original questions (FNP-WHP-0139–0156) were added to reach the requested 136 actual WHP records without importing duplicate source stems. The overall bank now contains 1,104 questions.
 
-See `docs/fnp-source-reconciliation-2026-12-21.md` for the reconciliation method and detail.
+See `docs/fnp-source-reconciliation-2026-12-21.md` for the source reconciliation and `docs/fnp-duplicate-audit-2026-12-21.md` for the full-bank duplicate audit.
 
 ## Category reclassification history (2026-12-21)
 
@@ -67,10 +67,10 @@ Twenty-three questions were reclassified by primary clinical subject or learning
 
 ## Reference currency and clinical sign-off
 
-The refreshed repository-wide reference audit contains 1,247 reference instances. 328 reference instances are dated before 2022 and require individual currency/supersession review; publication age alone does not establish obsolescence. Age alone does not establish obsolescence; each must be checked against the specific claim, current guidance, and supersession status. The two newly reconciled questions use current 2026 VA/DoD menopause guidance and the 2026 FDA-approved fezolinetant label. The full bank still requires individual reference currency review and independent clinician sign-off before release.
+The refreshed repository-wide reference audit contains 1,226 reference instances. 321 reference instances are dated before 2022 and require individual currency/supersession review; publication age alone does not establish obsolescence. Each must be checked against the specific claim, current guidance, and supersession status. The two newly reconciled questions use current 2026 VA/DoD menopause guidance and the 2026 FDA-approved fezolinetant label. The full bank still requires individual reference currency review and independent clinician sign-off before release.
 
 
-## WHP additions to complete the 136-question inventory
+## WHP additions retained after duplicate reconciliation
 
 The following 18 original questions were added as `pending_clinical_review` (not release-approved):
 
@@ -96,4 +96,4 @@ The following 18 original questions were added as `pending_clinical_review` (not
 
 ## Authoritative question-bank storage
 
-The only runtime source of FNP question records is `data/fnp/questions.json` (1,104 records). Each record retains its original `questionId`, overall question number when present, full content, references, review status, taxonomy, and independent AANPCB/ANCC mappings. The 13 category totals in `data/fnp/metadata.json` are derived counts keyed by `taxonomy.subjectId`; they are not separate data files. Historical source archives and the 800-question coverage snapshot are retained for provenance and are not loaded by the application.
+The only runtime source of FNP question records is `data/fnp/questions.json` (1,084 records). Each record retains its original `questionId`, overall question number when present, full content, references, review status, taxonomy, and independent AANPCB/ANCC mappings. The 13 category totals in `data/fnp/metadata.json` are derived counts keyed by `taxonomy.subjectId`; they are not separate data files. Historical source archives and the 800-question coverage snapshot are retained for provenance and are not loaded by the application.
