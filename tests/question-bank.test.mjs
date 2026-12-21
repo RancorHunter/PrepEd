@@ -1451,6 +1451,7 @@ test("2025-2026 FNP guideline refreshes preserve certification-specific clinical
   const ri = read("data/fnp/questions/respiratory-infectious.json");
   const emh = read("data/fnp/questions/endocrine-metabolic-hematology.json");
   const whp = read("data/fnp/questions/womens-health-pregnancy-pediatrics.json");
+  const apm = read("data/fnp/questions/advanced-pharmacology-medication-safety.json");
   const byId = (items, id) => items.find(question => question.questionId === id);
   const valvular = "https://doi.org/10.1093/eurheartj/ehaf194";
   const thyroid = "https://doi.org/10.1530/ETJ-23-0067";
