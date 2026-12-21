@@ -4,6 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { normalizeCmcQuestion } from "../js/cmc-question-adapter.js";
+import { getCertification } from "../js/certification-registry.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = relative => JSON.parse(fs.readFileSync(path.join(root, relative), "utf8"));
@@ -55,4 +56,12 @@ test("CMC exact-stem overlaps are limited to documented legacy pairs", () => {
     else stems.set(normalized, question.id);
   }
   assert.deepEqual(duplicates.sort(), ["CMC-0275|CMC-0344", "CMC-0288|CMC-0343"]);
+});
+
+
+test("standard CMC availability includes the evidence-based verified bank", () => {
+  const statuses = getCertification("cmc").releaseStatuses;
+  assert.deepEqual(statuses, ["evidence_based_verified", "release_approved"]);
+  assert.equal(questions.filter(question => statuses.includes(question.clinicalReviewStatus)).length, 1025);
+  assert.ok(questions.every(question => question.authoringStatus === "complete_draft"));
 });
