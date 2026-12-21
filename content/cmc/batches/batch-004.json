@@ -816,31 +816,31 @@
   },
   {
     "id": "CMC-0183",
-    "stem": "A patient with severe symptomatic hyponatremia develops a generalized seizure. Which intervention is most appropriate?",
+    "stem": "A patient with chronic severe hyponatremia begins brisk water diuresis after volume repletion. Sodium rises 7 mmol/L in 6 hours, and the patient has alcoholism and malnutrition. Which intervention can help prevent dangerous overcorrection?",
     "options": {
-      "A": "Rapid infusion of hypotonic saline",
-      "B": "Controlled administration of 3% hypertonic saline with close sodium monitoring",
-      "C": "Fluid restriction alone",
-      "D": "Immediate normalization of serum sodium"
+      "A": "Administer desmopressin and replace free water with D5W as clinically indicated to halt or reverse the rapid rise",
+      "B": "Continue the same treatment without repeat sodium measurements",
+      "C": "Give additional hypertonic saline to accelerate normalization",
+      "D": "Restrict all monitoring because the patient is neurologically improved"
     },
-    "correctAnswer": "B",
-    "rationale": "A generalized seizure from severe symptomatic hyponatremia requires prompt 3% hypertonic saline. A commonly used U.S. bolus approach is 100 mL over 10 minutes, repeated up to two additional times if severe symptoms persist, guided by clinical response and sodium measurements; some guidelines use 150 mL over 20 minutes. The immediate goal is a modest rise of approximately 4–6 mmol/L to reduce cerebral edema, not normalization. Check sodium frequently and limit total correction (often no more than 8 mmol/L in 24 hours for patients at high risk of osmotic demyelination; follow local protocol and individual risk).",
-    "distractorRationales": "- **A:** Hypotonic fluid would worsen hyponatremia.\n- **C:** Fluid restriction alone is insufficient for seizure-associated severe symptomatic hyponatremia.\n- **D:** Rapid normalization can cause serious neurologic injury.",
-    "clinicalPearl": "Treat severe neurologic symptoms with 3% saline boluses to achieve an initial 4–6 mmol/L rise, then prevent overcorrection with frequent sodium checks.",
+    "correctAnswer": "A",
+    "rationale": "A sudden aquaresis can cause sodium to rise rapidly after the underlying stimulus for ADH resolves. In a high-risk patient approaching or exceeding correction limits, desmopressin can stop water diuresis and D5W can replace free water to slow or relower sodium under close monitoring.",
+    "distractorRationales": "B: Unmonitored rapid correction risks osmotic demyelination. C: Additional hypertonic saline would accelerate overcorrection. D: Frequent sodium and urine-output monitoring is essential during active correction.",
+    "clinicalPearl": "Watch for sudden aquaresis after volume repletion; a desmopressin clamp with carefully titrated D5W can prevent or reverse excessive sodium correction.",
     "domain": "III. Therapeutic Interventions",
-    "subcategory": "Hyponatremia With Seizures",
+    "subcategory": "Desmopressin and free-water rescue for impending hyponatremia overcorrection",
     "clinicalReviewStatus": "evidence_based_verified",
     "authoringStatus": "complete_draft",
     "references": [
       {
-        "title": "European Clinical Practice Guideline on Diagnosis and Treatment of Hyponatraemia",
-        "url": "https://academic.oup.com/ejendo/article/170/3/G1/6668028",
+        "title": "Clinical Practice Guideline on Diagnosis and Treatment of Hyponatraemia",
+        "url": "https://doi.org/10.1093/ndt/gfu040",
         "year": 2014
       },
       {
-        "title": "Approach to the Patient: Hyponatremia and the Syndrome of Inappropriate Antidiuresis — US and European bolus protocols",
-        "url": "https://academic.oup.com/jcem/article/107/8/2362/6578514",
-        "year": 2022
+        "title": "Diagnosis, Evaluation, and Treatment of Hyponatremia: Expert Panel Recommendations",
+        "url": "https://doi.org/10.1016/j.amjmed.2013.07.006",
+        "year": 2013
       }
     ]
   },
@@ -976,30 +976,25 @@
   },
   {
     "id": "CMC-0189",
-    "stem": "A patient with acute cardiogenic pulmonary edema is severely dyspneic, hypertensive, and hypoxemic but remains awake and able to protect the airway. Which intervention may rapidly improve respiratory distress?",
+    "stem": "A patient with acute cardiogenic pulmonary edema is severely dyspneic but is vomiting, increasingly obtunded, and unable to protect the airway. Which respiratory support is most appropriate?",
     "options": {
-      "B": "Noninvasive positive-pressure ventilation",
-      "A": "Routine immediate endotracheal intubation in every case",
-      "D": "Large-volume crystalloid infusion",
-      "C": "Withholding oxygen therapy"
+      "A": "Proceed with endotracheal intubation and invasive ventilation",
+      "B": "Initiate noninvasive positive-pressure ventilation despite inability to protect the airway",
+      "C": "Give oral diuretics and discharge",
+      "D": "Use a paper bag to control respiratory rate"
     },
-    "correctAnswer": "B",
-    "rationale": "Noninvasive ventilation can improve oxygenation, reduce work of breathing, and reduce preload and afterload in selected patients with acute cardiogenic pulmonary edema. The patient must be monitored closely for treatment failure.",
-    "distractorRationales": "- **A:** Intubation may be necessary when noninvasive support fails or airway protection is inadequate, but it is not mandatory in every patient.\n- **D:** Large fluid boluses may worsen pulmonary congestion.\n- **C:** Hypoxemia requires appropriate oxygenation support.",
-    "clinicalPearl": "Noninvasive ventilation is useful in selected acute cardiogenic pulmonary edema patients who can protect their airway and cooperate.",
+    "correctAnswer": "A",
+    "rationale": "Noninvasive ventilation requires an awake, cooperative patient who can protect the airway and manage secretions. Altered mental status, active vomiting, or inability to protect the airway are contraindications; secure the airway when respiratory failure is impending.",
+    "distractorRationales": "B: NIV in a patient who is vomiting or unable to protect the airway increases aspiration risk and may delay necessary intubation. C: Oral therapy and discharge are unsafe in impending respiratory failure. D: Paper-bag rebreathing is unsafe and has no role in cardiogenic pulmonary edema.",
+    "clinicalPearl": "NIV can rapidly improve cardiogenic pulmonary edema when the patient is cooperative and protects the airway; intubate when those conditions are absent.",
     "domain": "III. Therapeutic Interventions",
-    "subcategory": "Acute Cardiogenic Pulmonary Edema",
+    "subcategory": "When noninvasive ventilation is unsafe in cardiogenic pulmonary edema",
     "clinicalReviewStatus": "evidence_based_verified",
     "authoringStatus": "complete_draft",
     "references": [
       {
-        "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
-        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001063",
-        "year": 2022
-      },
-      {
         "title": "2021 ESC Guidelines for the Diagnosis and Treatment of Acute and Chronic Heart Failure",
-        "url": "https://academic.oup.com/eurheartj/article/42/36/3599/6358045",
+        "url": "https://doi.org/10.1093/eurheartj/ehab368",
         "year": 2021
       }
     ]
