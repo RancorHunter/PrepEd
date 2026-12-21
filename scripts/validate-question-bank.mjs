@@ -5,7 +5,7 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),"..");
 const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),"utf8"));
 const errors=[],metadata=read("data/fnp/metadata.json"),questions=read("data/fnp/questions.json");
 const categories=new Map(metadata.categories.map(c=>[c.id,c])),counts=new Map(metadata.categories.map(c=>[c.id,0]));
-const ids=new Set(),stems=new Map(),statuses=new Set(metadata.reviewStatuses);
+const ids=new Set(),stems=new Map(),contentFingerprints=new Map(),statuses=new Set(metadata.reviewStatuses);
 const aanpcbDomains=["assess","diagnose","plan","evaluate"],anccDomains=["assessment","diagnosis","planning","implementation","evaluation"];
 if(!Array.isArray(questions))errors.push("Master question bank must be an array.");
 if(metadata.masterQuestionFile!=="data/fnp/questions.json")errors.push("Metadata must point to the authoritative master JSON.");
@@ -20,6 +20,9 @@ for(const q of questions){
  if(stem.length<20)errors.push(id+": missing/short stem.");if(stems.has(stem))errors.push("Duplicate stem: "+id+" / "+stems.get(stem));stems.set(stem,id);
  const opts=q.options??[];
  if(opts.length!==4||new Set(opts.map(o=>o.id)).size!==4||!["A","B","C","D"].every(x=>opts.some(o=>o.id===x&&o.text?.trim())))errors.push(id+": requires four distinct A-D options.");
+ const contentFingerprint=JSON.stringify({stem,options:opts.map(o=>String(o.text??"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim()).sort(),correctOptionId:q.correctOptionId,rationale:JSON.stringify(q.rationale??{}).toLowerCase().replace(/\\s+/g," ").trim()});
+ if(contentFingerprints.has(contentFingerprint))errors.push("Duplicate full question content: "+id+" / "+contentFingerprints.get(contentFingerprint));
+ contentFingerprints.set(contentFingerprint,id);
  if(!["A","B","C","D"].includes(q.correctOptionId))errors.push(id+": invalid answer key.");
  const wrong=["A","B","C","D"].filter(x=>x!==q.correctOptionId),ds=q.rationale?.distractors??[];
  if(!q.rationale?.correctAnswer||ds.length!==3||new Set(ds.map(d=>d.optionId)).size!==3||wrong.some(x=>!ds.some(d=>d.optionId===x&&d.whyIncorrect)))errors.push(id+": incomplete correct/distractor rationale.");
