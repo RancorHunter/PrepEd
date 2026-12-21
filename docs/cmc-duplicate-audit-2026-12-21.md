@@ -2,7 +2,7 @@
 
 ## Scope and method
 
-- Full bank: 1,025 questions across 21 batches, IDs CMC-0001 through CMC-1026.
+- Full bank: 1,026 questions across 21 batches, IDs CMC-0001 through CMC-1026.
 - Exact duplicate check: normalized question stems.
 - Near-duplicate screen: normalized token Jaccard similarity; pairs at or above the configured candidate threshold are sent for objective-level review. A similarity score is a screening signal, not a probability that two questions are duplicates.
 
@@ -11,8 +11,8 @@
 - Questions screened: **1,026**
 - Duplicate IDs: **0**
 - Exact normalized-stem pairs: **0**
-- Similarity candidates: **19**
-- Candidate pairs reviewed and retained as distinct: **19**
+- Similarity candidates: **18**
+- Candidate pairs reviewed and retained as distinct: **18**
 - Confirmed duplicate objectives remaining: **0**
 - Questions deleted: **0**
 
@@ -34,7 +34,7 @@
 | CMC-0207 / CMC-0952 | 0.41 | Clinical suspicion/recognition of cardiac sarcoidosis versus cardiac MRI findings used in diagnostic evaluation. |
 | CMC-0207 / CMC-0692 | 0.39 | Recognition of cardiac sarcoidosis versus treatment strategy for clinically significant cardiac involvement. |
 | CMC-0452 / CMC-0701 | 0.32 | Hemodynamic consequences of a coronary artery fistula versus criteria for considering closure. |
-| CMC-0114 / CMC-0312 | 0.31 | Recognition of adrenal crisis versus immediate glucocorticoid and fluid treatment. |
+
 | CMC-0356 / CMC-0627 | 0.31 | Recognition/diagnostic assessment of transplant rejection versus treatment/management. |
 | CMC-0110 / CMC-0304 | 0.30 | Diagnosis and limb-threat assessment in acute limb ischemia versus immediate anticoagulation/revascularization priorities. |
 | CMC-0043 / CMC-0548 | 0.29 | Cardiac index calculation versus Fick cardiac-output calculation; related hemodynamics but different calculations and interpretation. |
@@ -59,6 +59,6 @@ The following previously flagged overlaps were revised by changing the tested ob
 
 ## Conclusion
 
-The current full-bank screen has no exact duplicates and no unresolved duplicate objectives. The 19 remaining similarity candidates are retained because they test distinct clinical decisions, diagnostic tasks, monitoring interpretations, or treatment actions. All question IDs and all 1,025 question records are preserved.
+The current full-bank screen (run 50841171166 on 2026-12-21) has no exact duplicates and no unresolved duplicate objectives. The 18 remaining similarity candidates are retained because they test distinct clinical decisions, diagnostic tasks, monitoring interpretations, or treatment actions. All question IDs and all 1,026 question records are preserved.
 
 Re-run the full-bank overlap screen after any future CMC content changes. Review new candidates at the objective, answer, rationale, and reference level rather than deleting questions based on text similarity alone.
