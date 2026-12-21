@@ -6878,6 +6878,189 @@
   },
   {
     "schemaVersion": "1.1.0",
+    "questionId": "FNP-WHP-0135",
+    "stem": "A healthy 2-month-old infant is seen in October before the first RSV season. The mother did not receive maternal RSV vaccine during pregnancy. Which intervention is recommended to protect the infant from severe RSV disease?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Administer an age-appropriate long-acting RSV monoclonal antibody, such as nirsevimab or clesrovimab"
+      },
+      {
+        "id": "B",
+        "text": "Give the infant an adult RSV vaccine"
+      },
+      {
+        "id": "C",
+        "text": "Wait until the infant develops bronchiolitis before considering prevention"
+      },
+      {
+        "id": "D",
+        "text": "Give both maternal RSV vaccine and infant antibody because both are routinely required"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Infants younger than 8 months entering their first RSV season should receive an infant RSV antibody if maternal vaccination was not given, status is unknown, or birth occurred within 14 days of maternal vaccination. Most infants need either maternal vaccination or an infant antibody, not both. These products are monoclonal antibodies, not vaccines.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Adult RSV vaccines are not licensed or recommended for infants."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Passive immunization is preventive and should be given before exposure/season rather than waiting for illness."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Most infants do not need both maternal RSV vaccination and infant monoclonal antibody; eligibility depends on maternal vaccination timing and infant risk."
+        }
+      ]
+    },
+    "clinicalPearl": "For infants entering their first RSV season, use maternal RSV vaccination or infant nirsevimab/clesrovimab according to maternal vaccination timing; most infants do not need both.",
+    "references": [
+      {
+        "title": "RSV Immunization Guidance for Infants and Young Children",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/infants-young-children.html",
+        "year": 2025,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "first-season RSV immunoprophylaxis when maternal RSV vaccination was not given",
+      "bodySystems": [
+        "respiratory",
+        "immune"
+      ],
+      "ageGroups": [
+        "infant"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "respiratory",
+        "immune"
+      ],
+      "ageGroups": [
+        "infant"
+      ],
+      "drugAgents": [
+        "immunizing"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-WHP-0136",
+    "stem": "A 30-year-old at 12 weeks' gestation has chronic hypertension and a history of preeclampsia in a prior pregnancy. Which preventive intervention is recommended?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Begin low-dose aspirin only after 28 weeks of gestation"
+      },
+      {
+        "id": "B",
+        "text": "Start 81 mg of aspirin daily now, ideally before 16 weeks, and continue until delivery"
+      },
+      {
+        "id": "C",
+        "text": "Use 325 mg of aspirin only if blood pressure becomes severe"
+      },
+      {
+        "id": "D",
+        "text": "Avoid aspirin throughout pregnancy because it increases fetal bleeding risk"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Chronic hypertension and a history of preeclampsia are high-risk factors for preeclampsia. The USPSTF and ACOG recommend low-dose aspirin 81 mg daily after 12 weeks of gestation, optimally initiated before 16 weeks, and continued until delivery in pregnant patients at high risk.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Starting at 28 weeks is later than optimal; prophylaxis should begin after 12 weeks, ideally before 16 weeks."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The recommended prophylactic dose is 81 mg daily, and treatment is based on preeclampsia risk factors rather than waiting for severe hypertension."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Low-dose aspirin is recommended for pregnant patients at high risk for preeclampsia; it is not routinely contraindicated in this setting."
+        }
+      ]
+    },
+    "clinicalPearl": "For pregnant patients with one or more high-risk factors for preeclampsia, use 81 mg aspirin daily after 12 weeks, ideally before 16 weeks, through delivery.",
+    "references": [
+      {
+        "title": "Aspirin Use to Prevent Preeclampsia and Related Morbidity and Mortality: Preventive Medication",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/low-dose-aspirin-use-for-the-prevention-of-morbidity-and-mortality-from-preeclampsia-preventive-medication",
+        "year": 2021,
+        "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "ACOG Committee Opinion No. 743: Low-Dose Aspirin Use During Pregnancy",
+        "organization": "American College of Obstetricians and Gynecologists",
+        "url": "https://doi.org/10.1097/AOG.0000000000002708",
+        "year": 2018,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "low-dose aspirin prophylaxis for preeclampsia",
+      "bodySystems": [
+        "reproductive",
+        "renal",
+        "infectious",
+        "preventive"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular",
+        "genitourinary-and-renal",
+        "immune",
+        "reproductive"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "cardiovascular"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-WHP-0823",
     "stem": "A 27-year-old with pelvic pain and cervical motion tenderness is diagnosed with mild-to-moderate pelvic inflammatory disease. Pregnancy testing is negative, there is no tubo-ovarian abscess or severe illness, and outpatient treatment is appropriate. Which regimen is recommended?",
     "options": [
