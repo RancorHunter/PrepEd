@@ -8809,5 +8809,87 @@
       ],
       "drugAgents": []
     }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-GPM-0842",
+    "stem": "A 67-year-old patient completes a fecal immunochemical test (FIT) as part of colorectal cancer screening. The result is positive. The patient feels well and asks whether repeating the FIT in a few months is sufficient. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arrange diagnostic colonoscopy to evaluate the positive FIT"
+      },
+      {
+        "id": "B",
+        "text": "Repeat FIT annually and proceed only if it remains positive"
+      },
+      {
+        "id": "C",
+        "text": "Reassure the patient because absence of symptoms excludes colorectal cancer"
+      },
+      {
+        "id": "D",
+        "text": "Order a screening abdominal ultrasound instead"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "A positive stool-based colorectal screening test requires diagnostic colonoscopy to complete the screening process. Repeating FIT instead of evaluating a positive result can delay diagnosis of advanced adenomas or colorectal cancer.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A positive FIT is not resolved by repeating the stool test; colonoscopy is the required diagnostic follow-up."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Screening is intended for asymptomatic people; lack of symptoms does not negate a positive result."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Ultrasound is not an appropriate diagnostic follow-up test for a positive FIT."
+        }
+      ]
+    },
+    "clinicalPearl": "A positive FIT requires colonoscopy; repeating stool testing is not an adequate substitute.",
+    "references": [
+      {
+        "title": "Colorectal Cancer: Screening",
+        "organization": "U.S. Preventive Services Task Force",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening",
+        "year": 2021,
+        "accessedOn": "2026-12-12"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-hepatobiliary",
+      "subtopic": "diagnostic colonoscopy after positive FIT",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "gastrointestinal"
+      ],
+      "ageGroups": [
+        "older-adult"
+      ],
+      "drugAgents": []
+    }
   }
 ]
