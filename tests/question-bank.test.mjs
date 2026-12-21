@@ -1415,7 +1415,7 @@ test("FNP reference audit reconciles to every reference in the current 1,084-que
   assert.equal(audit.pre2022ReferenceInstances, references.filter(reference => Number.isInteger(reference.year) && reference.year < 2022).length);
   assert.equal(audit.missingYearReferenceInstances, references.filter(reference => !Number.isInteger(reference.year)).length);
   assert.equal(audit.missingUrlReferenceInstances, references.filter(reference => !String(reference.url || "").trim()).length);
-  const normalizeUrl = url => String(url || "").trim().replace(/\\/+$/, "").toLowerCase();
+  const normalizeUrl = url => String(url || "").trim().replace(/\/+$/, "").toLowerCase();
   const sourceByUrl = new Map(audit.sources.map(source => [normalizeUrl(source.url), source]));
   const referencesByUrl = new Map();
   for (const question of questions) {
