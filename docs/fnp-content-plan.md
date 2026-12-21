@@ -35,7 +35,7 @@ These are actual master-file inventory counts, not blueprint weights or completi
 - Metadata actual counts match all 13 master-file category groupings.
 - No exact duplicate IDs, normalized stems, or full-content fingerprints remain. A semantic screen reviewed 95 candidate pair comparisons; 20 confirmed duplicate records in 17 clusters were removed, while 71 similar-but-distinct comparisons were retained.
 - The automated overlap screen is a screening aid, not proof that no two questions test overlapping clinical objectives.
-- The existing 1,085 questions marked `clinically_reviewed` reflect model editorial review only, not independent clinician sign-off. Eighteen new WHP questions are `pending_clinical_review`, one existing question remains `draft`, and zero questions are approved for release.
+- The existing 1,065 questions marked `clinically_reviewed` reflect model editorial review only, not independent clinician sign-off. Eighteen new WHP questions are `pending_clinical_review`, one existing question remains `draft`, and zero questions are approved for release.
 
 ## Women's Health, Pregnancy, and Pediatrics source reconciliation
 
@@ -47,7 +47,7 @@ The uploaded source inventory contains 134 numbered entries (overall questions 9
   - Overall question 1045, fezolinetant hepatic safety monitoring → `FNP-WHP-0138` (revised from a repeated medication-selection objective to distinguish it from `FNP-WHP-0075`, which tests gabapentin selection for nocturnal symptoms).
 - Each of the 38 repeated pairs is represented once; the 38 redundant copies were not imported. The distinct FNP-WHP-0076 / FNP-WHP-0116 pair remains represented as two separate objectives.
 - The 22 existing WHP questions that are not in this particular source inventory were preserved. They are additional WHP learning objectives, not evidence of missing source content.
-- The 96 unique source objectives are represented by existing or revised WHP questions. The WHP inventory also preserves 22 additional distinct objectives outside this source file. Eighteen further original questions (FNP-WHP-0139–0156) were added to reach the requested 136 actual WHP records without importing duplicate source stems. The overall bank now contains 1,104 questions.
+- The 96 unique source objectives are represented by existing or revised WHP questions. The WHP inventory also preserves 22 additional distinct objectives outside this source file. Eighteen further original questions (FNP-WHP-0139–0156) were added to reach 136 actual WHP records at that checkpoint. The subsequent full-bank duplicate audit removed three redundant WHP records (FNP-WHP-0135, FNP-WHP-0040, and FNP-WHP-0046) and 17 redundant records from other subjects. The final WHP inventory is 133 and the final bank contains 1,084 questions.
 
 See `docs/fnp-source-reconciliation-2026-12-21.md` for the source reconciliation and `docs/fnp-duplicate-audit-2026-12-21.md` for the full-bank duplicate audit.
 
