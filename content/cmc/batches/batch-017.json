@@ -600,18 +600,18 @@
     {
       "id": "CMC-0824",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Temporary pacemaker undersensing",
-      "stem": "A temporary pacemaker emits spikes despite intrinsic QRS complexes, sometimes on the T wave. Which adjustment addresses undersensing?",
+      "subcategory": "Temporary pacemaker oversensing",
+      "stem": "A patient with a temporary transvenous pacemaker has intermittent pacing inhibition during skeletal-muscle artifact. The device is sensing noncardiac signals as intrinsic activity. Which adjustment can reduce oversensing?",
       "options": {
-        "A": "Increase sensitivity by lowering the millivolt sensing threshold",
-        "B": "Raise the millivolt threshold",
-        "C": "Lower pacing output",
-        "D": "Switch routinely to asynchronous pacing"
+        "A": "Lower the millivolt sensing threshold to make the device more sensitive",
+        "B": "Raise the millivolt sensing threshold to make the device less sensitive while confirming reliable intrinsic sensing",
+        "C": "Increase pacing output amplitude",
+        "D": "Increase the lower pacing rate without changing sensing"
       },
-      "correctAnswer": "A",
-      "rationale": "Undersensing means intrinsic depolarizations are missed. Lowering the millivolt threshold makes the device more sensitive.",
-      "distractorRationales": "A: Lower mV generally means greater sensitivity.\nB: Raising threshold worsens undersensing.\nC: Output affects capture, not sensing.\nD: Asynchronous pacing can create competitive pacing and R-on-T risk.",
-      "clinicalPearl": "Confirm sensing and capture at bedside; remember lower mV means greater sensitivity.",
+      "correctAnswer": "B",
+      "rationale": "Oversensing occurs when the pacemaker detects noncardiac signals and inhibits output. Raising the millivolt sensing threshold makes the device less sensitive and can reduce inappropriate inhibition; verify that true intrinsic cardiac signals remain reliably sensed.",
+      "distractorRationales": "A: Lowering the threshold increases sensitivity and can worsen oversensing. C: Output amplitude affects capture, not sensing. D: Increasing the lower rate does not correct inappropriate sensing of artifact.",
+      "clinicalPearl": "For oversensing, make the device less sensitive by increasing the mV threshold; confirm adequate sensing of true cardiac signals.",
       "references": [
         {
           "title": "2025 AHA Adult Bradycardia With a Pulse Algorithm — Temporary Pacing and Pacing Failure",
