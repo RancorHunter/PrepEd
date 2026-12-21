@@ -1,4 +1,4 @@
-name: FNP question bank validation
+name: PrepEd question-bank validation
 on:
   push:
     branches:
@@ -10,12 +10,18 @@ on:
     branches:
       - main
       - "integration/unified-certifications"
+      - "feat/barkley-prep-foundation"
+      - "chore/fnp-content-plan-integration"
+  schedule:
+    - cron: "0 14 * * 1"
+  workflow_dispatch:
 concurrency:
   group: preped-validation-${{ github.ref }}
   cancel-in-progress: true
 jobs:
   validate:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -24,7 +30,15 @@ jobs:
           cache: npm
       - name: Install locked dependencies
         run: npm ci
-      - run: npm run check
+      - name: Run question-bank, reference, review-inventory, and unit checks
+        run: npm run check
+      - name: Upload FNP objective-overlap audit
+        uses: actions/upload-artifact@v4
+        with:
+          name: fnp-objective-overlap-screen-${{ github.run_id }}
+          path: artifacts/fnp-objective-overlap-screen.json
+          if-no-files-found: error
+          retention-days: 90
       - name: Generate CMC objective-overlap audit artifact
         run: npm run audit:cmc-overlap
       - name: Upload CMC objective-overlap audit
@@ -33,6 +47,14 @@ jobs:
           name: cmc-objective-overlap-screen-${{ github.run_id }}
           path: data/cmc/duplicate-screen-latest.json
           if-no-files-found: error
+          retention-days: 90
+      - name: Upload clinical-review inventory
+        uses: actions/upload-artifact@v4
+        with:
+          name: clinical-review-inventory-${{ github.run_id }}
+          path: data/clinical-review-inventory.json
+          if-no-files-found: error
+          retention-days: 90
       - name: Install Chromium
         run: node node_modules/playwright/cli.js install --with-deps chromium
       - name: Start PrepEd web server
@@ -45,5 +67,5 @@ jobs:
           done
           cat /tmp/preped-server.log
           exit 1
-      - name: Run real-browser smoke tests
+      - name: Run real-browser regression tests
         run: npm run test:browser
