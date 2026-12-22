@@ -1,6 +1,6 @@
 # PrepEd — Project Status
 
-**Status date:** 2026-12-22 (last successful full QA `50918608827`; latest recorded follow-up run `50939993656` exposed stale reference-audit assertions on its earlier head; those metrics/tests have since been corrected, but a fresh run has not yet been recorded)  
+**Status date:** 2026-12-22 (last successful full QA `50918608827`; follow-up runs `50939993656` and `50940822635` exposed stale reference-audit assertions; run `50941112388` exposed the pre-2022 CMC count mismatch. All identified assertions and audit metrics have since been corrected; current-head validation is pending.)  
 **Active integration branch:** `chore/fnp-content-plan-integration`  
 **Integration base:** `feat/barkley-prep-foundation`
 
@@ -149,7 +149,7 @@ CMC reference currency checks: the 2021 ESC heart-failure guideline remains the 
 - Additional checks: EULAR CPPD diagnosis/management sources remain current for their tested objectives; CMC's 2011 IDSA neutropenia and 2018 ASCO/IDSA outpatient neutropenia pages remain the currently listed joint/IDSA guidance. Updated queues: FNP 198 / 254 and CMC 130 / 222.
 
 
-- Validation follow-up: workflow run 50939993656 on earlier commit `f75ab86d` failed two audit assertions (CMC expected 350 URLs instead of the reconciled 349; FNP expected 1,238 references instead of the reconciled 1,239). The CMC test constants and FNP audit total were corrected afterward. No workflow run has yet been recorded for the current head; rerun the full validation and hosted browser suite before merging.
+- Validation follow-up: workflow run 50939993656 on earlier commit `f75ab86d` failed two audit assertions (CMC expected 350 URLs instead of the reconciled 349; FNP expected 1,238 references instead of the reconciled 1,239). The CMC test constants and FNP audit total were corrected afterward. A second run, 50941112388, then exposed an outdated CMC pre-2022 count (308 in the audit versus 305 in raw questions); the audit shards and summary were reconciled to the raw bank, and CMC-0409's superseded 2020 reference was replaced with 2025 guidance. A fresh full validation and hosted browser run is still required before merging.
 
 
 - CMC-0117 source correction: removed the archived 2009 IDSA catheter-infection guideline; the 2024 IDSA/ASM microbiology-laboratory guide directly supports paired catheter/peripheral blood cultures and differential time-to-positivity. Current CMC reference inventory is 1,109 instances / 347 normalized URL groups / 305 pre-2022 instances; pending queue 131 groups / 223 instances.
