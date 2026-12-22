@@ -64,13 +64,13 @@ Repository integrity:
 - Four answer choices, correct key, rationale, three distractor explanations, clinical pearl, and references are validated through the learner adapter.
 
 CMC reference inventory:
-- 1,110 reference instances across 349 normalized URL groups and 309 pre-2022 references.
+- 1,109 reference instances across 348 normalized URL groups and 308 pre-2022 references.
 - 311 references dated before 2022.
 - 0 references missing a publication year.
 - 0 references missing a URL.
 - 1,026 questions with reference metadata.
 - Inventory manifest: `data/cmc/reference-audit.json`; detailed shards: `data/cmc/reference-audit-batches-001-010.json` and `data/cmc/reference-audit-batches-011-021.json`.
-- Publication years were checked against publisher/PubMed records where missing. Older references remain individually queued for currency review. The remaining CMC currency queue is 132 pending normalized source groups covering 224 reference instances.
+- Publication years were checked against publisher/PubMed records where missing. Older references remain individually queued for currency review. The remaining CMC currency queue is 131 pending normalized source groups covering 223 reference instances.
 
 CMC duplicate/near-duplicate screen (full 1,026-question bank): the latest full-bank screen (run 50914619677) found 0 exact normalized-stem pairs and 17 similarity candidates. CMC-0145 was revised to distinguish high ScvO₂ with persistent hyperlactatemia in septic shock from the low SvO₂ interpretation in CMC-0048; that pair no longer appears as a similarity candidate. The 17 remaining candidates were retained as distinct objectives. High textual similarity can reflect complementary recognition, diagnosis, treatment, or monitoring questions; preserve distinct objectives. The previous exact-stem pairs CMC-0275/CMC-0344 and CMC-0288/CMC-0343 were revised, and no longer appear as exact stems in that screen. The screen uses normalized-stem token Jaccard similarity and is not a substitute for comparing clinical objectives, answer keys, and rationales.
 
@@ -119,7 +119,7 @@ CMC reference currency checks: the 2021 ESC heart-failure guideline remains the 
 
 ## Reference currency checks completed — 2026-12-21
 
-- CMC: reviewed KDIGO AKI (2012; 2026 update remains a public-review draft), ISTH TTP (2025 focused update), AASLD ascites/SBP (2024 ADQI/ICA HRS-AKI consensus), UKKA hyperkalemia (2023), ACC/AHA valvular disease (2020), AHA/ACC chest pain (2021), ESC pacing (2021), Endocrine Society primary adrenal insufficiency (2016), and ACC anticoagulant-bleeding guidance (2020). Source-specific status and related-update metadata are recorded in the audit shards. Remaining queue: 132 pending normalized source groups (224 reference instances).
+- CMC: reviewed KDIGO AKI (2012; 2026 update remains a public-review draft), ISTH TTP (2025 focused update), AASLD ascites/SBP (2024 ADQI/ICA HRS-AKI consensus), UKKA hyperkalemia (2023), ACC/AHA valvular disease (2020), AHA/ACC chest pain (2021), ESC pacing (2021), Endocrine Society primary adrenal insufficiency (2016), and ACC anticoagulant-bleeding guidance (2020). Source-specific status and related-update metadata are recorded in the audit shards. Remaining queue: 131 pending normalized source groups (223 reference instances).
 - FNP: reviewed ACOG gestational hypertension/preeclampsia (2020 with 2024 focused update), BSG iron-deficiency anemia (2021 page reviewed 2026), ACR gout (2020), ACC/AHA valvular disease (2020), Endocrine Society primary adrenal insufficiency (2016), AHA/ACC chest pain (2021), USPSTF AAA screening (2019), ACG colorectal screening (2021), ACG upper-GI bleeding (2021 page reviewed 2026), and ATA thyroid-nodule guidance (2015). The 2017 ATA pregnancy guideline was superseded for the linked question by the 2026 ATA pregnancy guideline. Remaining queue: 200 pending source groups (256 reference instances).
 - Remaining older references stay flagged for individual currency review; publication age alone is not treated as proof of supersession.
 
@@ -134,19 +134,22 @@ CMC reference currency checks: the 2021 ESC heart-failure guideline remains the 
 
 - CMC-0567 now includes 2023 EULAR/ACR early-recognition points to consider and the 2024 adult HiHASC consensus guideline alongside the historical HLH-2004 criteria.
 
-- CMC reference currency reconciliation now counts 132 unique pending normalized source groups (224 reference instances); repeated source URLs across the two question-ID shards are counted once in the project-level queue.
+- CMC reference currency reconciliation now counts 131 unique pending normalized source groups (223 reference instances); repeated source URLs across the two question-ID shards are counted once in the project-level queue.
 
 
-- PPGL currency reconciliation: removed the formally retired 2014 Endocrine Society guideline from FNP-EMH-0819, CMC-0544, and CMC-0713; affected questions now cite the 2025 Japan Endocrine Society PPGL guideline (published online October 2025; 2026 issue). Updated queues: FNP 200 source groups / 256 instances; CMC 132 source groups / 224 instances. The CMC reference inventory now contains 349 unique normalized URLs and 309 pre-2022 instances; FNP has 315 pre-2022 instances.
+- PPGL currency reconciliation: removed the formally retired 2014 Endocrine Society guideline from FNP-EMH-0819, CMC-0544, and CMC-0713; affected questions now cite the 2025 Japan Endocrine Society PPGL guideline (published online October 2025; 2026 issue). Updated queues: FNP 200 source groups / 256 instances; CMC 131 source groups / 223 instances. The CMC reference inventory now contains 349 unique normalized URLs and 309 pre-2022 instances; FNP has 315 pre-2022 instances.
 
 
-- Additional reference checks: IDSA's 2019 asymptomatic-bacteriuria guideline and Endocrine Society's 2018 testosterone guideline remain listed on their professional pages; the latter was supplemented in FNP-EMH-0987 with the Society's 2026 statement. The 2014 ESE hyponatraemia guideline remains listed on the ESE professional page; no formal replacement was identified. Updated queues: FNP 200 / 256; CMC 132 / 224 source groups / reference instances.
+- Additional reference checks: IDSA's 2019 asymptomatic-bacteriuria guideline and Endocrine Society's 2018 testosterone guideline remain listed on their professional pages; the latter was supplemented in FNP-EMH-0987 with the Society's 2026 statement. The 2014 ESE hyponatraemia guideline remains listed on the ESE professional page; no formal replacement was identified. Updated queues: FNP 200 / 256; CMC 131 / 223 source groups / reference instances.
 
 
 - ATA hyperthyroidism source check: the ATA professional index still lists the 2016 adult hyperthyroidism guideline; FNP-EMH-0026 additionally cites the 2026 multi-society thyroid-storm consensus. The FNP pending queue is now 201 groups / 256 instances. The 2026 ESE/ERA hyponatraemia guideline located in public search is a draft for professional review, not a final replacement; CMC's 2014 source remains in place pending publication of the final update.
 
 
-- Additional checks: EULAR CPPD diagnosis/management sources remain current for their tested objectives; CMC's 2011 IDSA neutropenia and 2018 ASCO/IDSA outpatient neutropenia pages remain the currently listed joint/IDSA guidance. Updated queues: FNP 200 / 256 and CMC 132 / 224.
+- Additional checks: EULAR CPPD diagnosis/management sources remain current for their tested objectives; CMC's 2011 IDSA neutropenia and 2018 ASCO/IDSA outpatient neutropenia pages remain the currently listed joint/IDSA guidance. Updated queues: FNP 200 / 256 and CMC 131 / 223.
 
 
 - Validation follow-up: workflow run 50939993656 on earlier commit `f75ab86d` failed two audit assertions (CMC expected 350 URLs instead of the reconciled 349; FNP expected 1,238 references instead of the reconciled 1,239). The CMC test constants and FNP audit total were corrected afterward. No workflow run has yet been recorded for the current head; rerun the full validation and hosted browser suite before merging.
+
+
+- CMC-0117 source correction: removed the archived 2009 IDSA catheter-infection guideline; the 2024 IDSA/ASM microbiology-laboratory guide directly supports paired catheter/peripheral blood cultures and differential time-to-positivity. Current CMC reference inventory is 1,109 instances / 348 normalized URL groups / 308 pre-2022 instances; pending queue 131 groups / 223 instances.
