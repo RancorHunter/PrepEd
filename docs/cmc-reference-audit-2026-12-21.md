@@ -241,3 +241,10 @@ Updated CMC reference inventory: **1,121 instances / 350 normalized URLs / 299 p
 - **HLH-2004 criteria:** retained as a recognized diagnostic/classification framework, but clarified its scope. The 2022 EULAR/ACR points to consider and 2023 HiHASC adult consensus emphasize that no single criteria set is sufficient across all populations and that HLH-2004 was developed for pediatric genetic-HLH treatment trials. CMC-0567 already cites both newer sources; its rationale appropriately emphasizes clinical context and the full inflammatory pattern.
 
 Current CMC pending currency queue: **104 source groups / 156 reference instances**.
+
+
+## Additional focused source check — 2026-12-22
+
+- **Adult hypothyroidism treatment:** the American Thyroid Association's official guideline index continues to list the 2014 Guidelines for the Treatment of Hypothyroidism as its current comprehensive adult hypothyroidism treatment guideline. Newer ATA guidelines address pregnancy, thyroid cancer, and hyperthyroidism rather than replacing this adult hypothyroidism guideline. CMC-0167 remains aligned with levothyroxine as standard therapy and the 2014 recommendations.
+
+Current CMC pending currency queue: **103 source groups / 155 reference instances**.
