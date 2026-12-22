@@ -142,7 +142,7 @@ function restoreActiveSession(scope="default"){
 }
 function restoreMostRecentActiveSession(){
   let scope="default";
-  try{scope=JSON.parse(localStorage.getItem(lastActiveSessionScopeKey(state.examId))||"\"default\"");}catch{}
+  try{const rawScope=localStorage.getItem(lastActiveSessionScopeKey(state.examId));if(rawScope){try{scope=JSON.parse(rawScope);}catch{scope=rawScope;}}}catch{}
   if(restoreActiveSession(scope))return true;
   return scope==="default"?false:restoreActiveSession("default");
 }
