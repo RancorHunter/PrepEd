@@ -6,7 +6,7 @@
   "questionCount": 500,
   "referenceInstances": 550,
   "uniqueNormalizedUrls": 198,
-  "pre2022ReferenceInstances": 150,
+  "pre2022ReferenceInstances": 147,
   "missingYearReferenceInstances": 0,
   "missingUrlReferenceInstances": 0,
   "sources": [
@@ -792,7 +792,8 @@
       ],
       "currencyStatus": "current_guideline_page_checked",
       "priority": "medium",
-      "reviewNotes": "The ATA's current professional guideline index continues to list the 2016 adult hyperthyroidism/thyrotoxicosis guideline; no replacement adult ATA guideline was identified. The 2026 multi-society thyroid-storm consensus is supplementary for acute thyroid-storm care and does not replace the general hyperthyroidism CPG."
+      "reviewNotes": "The American Thyroid Association's current professional guideline index continues to list the 2016 hyperthyroidism/thyrotoxicosis guideline; no newer ATA replacement was identified. Retain for the mapped thyrotoxicosis objective.",
+      "reviewedOn": "2026-12-22"
     },
     {
       "url": "https://doi.org/10.1093/ehjci/jead169",
@@ -2621,14 +2622,15 @@
         "CMC-0465",
         "CMC-0498"
       ],
-      "currencyStatus": "current_with_2025_focused_update",
+      "currencyStatus": "current_with_2024_focused_update",
       "priority": "medium",
-      "reviewNotes": "The 2025 ISTH focused update adds recommendations for congenital TTP prophylaxis with recombinant ADAMTS13; it reports no change to acute immune-TTP recommendations used by the linked questions.",
+      "reviewNotes": "The 2022 ISTH COVID-19 antithrombotic guideline was updated in 2024 after additional randomized trials; the update modifies most prior recommendations and adds two. The 2022 source is retained as historical foundation, but questions applying COVID-specific antithrombotic recommendations must use the 2024 update as the governing source.",
       "relatedUpdate": {
-        "title": "2025 ISTH Focused Update of the Guidelines for the Diagnosis and Treatment of Thrombotic Thrombocytopenic Purpura",
-        "url": "https://doi.org/10.1016/j.jtha.2025.06.002",
-        "year": 2025
-      }
+        "title": "2023 ISTH update of the 2022 ISTH guidelines for antithrombotic treatment in COVID-19",
+        "url": "https://www.jthjournal.org/article/S1538-7836%2824%2900113-2/fulltext",
+        "year": 2024
+      },
+      "reviewedOn": "2026-12-22"
     },
     {
       "url": "https://www.jacc.org/doi/10.1016/j.jacc.2015.03.036",
@@ -3280,5 +3282,6 @@
     }
   ],
   "pendingCurrencyReviewSourceGroups": 56,
-  "pendingCurrencyReviewReferenceInstances": 78
+  "pendingCurrencyReviewReferenceInstances": 78,
+  "pendingCurrencyReviewSourceRecords": 56
 }
