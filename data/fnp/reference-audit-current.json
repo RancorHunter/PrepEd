@@ -1922,24 +1922,6 @@
       "reviewNotes": "Older source requires individual currency review; publication age alone does not establish supersession."
     },
     {
-      "url": "https://doi.org/10.1097/AOG.0000000000004084",
-      "publicationYear": 2020,
-      "organizations": [
-        "American College of Obstetricians and Gynecologists"
-      ],
-      "titles": [
-        "Screening for Fetal Chromosomal Abnormalities: ACOG Practice Bulletin No. 226"
-      ],
-      "referenceInstances": 1,
-      "questionIds": [
-        "FNP-WHP-0054"
-      ],
-      "categories": [],
-      "currencyStatus": "pending_individual_review",
-      "priority": "standard",
-      "reviewNotes": "Older source requires individual currency review; publication age alone does not establish supersession."
-    },
-    {
       "url": "https://doi.org/10.1097/AOG.0000000000004407",
       "publicationYear": 2021,
       "organizations": [
@@ -13688,10 +13670,29 @@
       "currencyStatus": "current_guideline_page_checked",
       "priority": "medium",
       "reviewNotes": "The 2026 International Pressure Injury Guideline is the current fourth-edition guideline published September 5, 2026, replacing the 2019 NPIAP/EPUAP/PPPIA guideline. It is the current source for pressure injury prevention, treatment, and classification. Checked 2026-12-22."
+    },
+    {
+      "url": "https://www.acog.org/clinical/clinical-guidance/practice-advisory/articles/2026/01/screening-for-fetal-chromosomal-abnormalities",
+      "publicationYear": 2026,
+      "organizations": [
+        "Society for Maternal-Fetal Medicine",
+        "American College of Obstetricians and Gynecologists"
+      ],
+      "titles": [
+        "SMFM Consult Series #74: Cell-Free DNA Screening for Aneuploidies: Updated Guidance; ACOG Practice Advisory"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "FNP-WHP-0054"
+      ],
+      "categories": [],
+      "currencyStatus": "current_2026_guidance",
+      "priority": "routine",
+      "reviewNotes": "ACOG's January 2026 Practice Advisory endorses SMFM Consult Series #74 (November 2025), which replaces ACOG Practice Bulletin No. 226. The mapped question tests the unchanged principle that cfDNA is screening, not diagnostic, and that a high-risk result requires counseling and an offer of diagnostic testing."
     }
   ],
-  "pendingCurrencyReviewSourceGroups": 147,
-  "pendingCurrencyReviewReferenceInstances": 174,
+  "pendingCurrencyReviewSourceGroups": 146,
+  "pendingCurrencyReviewReferenceInstances": 173,
   "supersededSources": [
     {
       "url": "https://doi.org/10.1210/jc.2014-1498",
@@ -13794,7 +13795,21 @@
         "url": "https://www.internationalguideline.com/the-international-guideline",
         "year": 2026
       }
+    },
+    {
+      "url": "https://doi.org/10.1097/AOG.0000000000004084",
+      "publicationYear": 2020,
+      "status": "superseded_by_2025_SMFM_Consult_Series_74_endorsed_by_ACOG_2026",
+      "questionIds": [
+        "FNP-WHP-0054"
+      ],
+      "replacement": {
+        "title": "SMFM Consult Series #74: Cell-Free DNA Screening for Aneuploidies: Updated Guidance",
+        "url": "https://www.acog.org/clinical/clinical-guidance/practice-advisory/articles/2026/01/screening-for-fetal-chromosomal-abnormalities",
+        "year": 2025,
+        "ACOGEndorsementYear": 2026
+      }
     }
   ],
-  "notes": "undefined On 2026-12-22, FNP-WHP-0136's 2018 ACOG low-dose aspirin citation was replaced with the 2021 ACOG/SMFM practice advisory (the USPSTF 2021 recommendation remains cited). FNP-DH-0970's 2019 NPIAP pressure-injury guideline was replaced with the 2026 International Pressure Injury Guideline. FNP reference totals remain 1,240 instances / 755 normalized URLs; pre-2022 instances are 312 and the pending currency queue is 170 source groups / 202 reference instances. On 2026-12-22, current official pages were checked for the 2020 ASMBS perioperative nutrition guideline, 2020 AGA GI-evaluation guideline and technical review, ACOG Rh D alloimmunization PB181, EXTRIP metformin recommendations, 2019 EULAR APS management recommendations, 2020 ATS home-oxygen guideline, and 2019 AAO-HNS sudden-hearing-loss guideline. Duplicate URL variants for the AGA guideline, ACOG PB181, and AAO-HNS guideline were canonicalized to one official DOI/page URL each. The 2024 AGA iron-deficiency management update and 2023 ACR/EULAR APS classification criteria are complementary, not replacements for the mapped diagnostic/management guidelines. On 2026-12-22, the ACG chronic-pancreatitis, achalasia, IBS and dyspepsia guidelines, Tokyo Guidelines 2018, ASH 2019 ITP observation threshold, 2021 MG consensus guidance, EAN trigeminal-neuralgia guideline, AACE 2020 osteoporosis guideline, and KDIGO 2017 CKD-MBD guideline were checked against official society pages. No replacement was identified for the mapped objectives; ASH 2026 explicitly retains the 2019 ITP observation threshold, and AACE/KDIGO updates remain in development. Duplicate URL variants for the ACG 2021 IBS guideline were consolidated to the DOI."
+  "notes": "undefined On 2026-12-22, FNP-WHP-0136's 2018 ACOG low-dose aspirin citation was replaced with the 2021 ACOG/SMFM practice advisory (the USPSTF 2021 recommendation remains cited). FNP-DH-0970's 2019 NPIAP pressure-injury guideline was replaced with the 2026 International Pressure Injury Guideline. FNP reference totals remain 1,240 instances / 755 normalized URLs; pre-2022 instances are 312 and the pending currency queue is 170 source groups / 202 reference instances. On 2026-12-22, current official pages were checked for the 2020 ASMBS perioperative nutrition guideline, 2020 AGA GI-evaluation guideline and technical review, ACOG Rh D alloimmunization PB181, EXTRIP metformin recommendations, 2019 EULAR APS management recommendations, 2020 ATS home-oxygen guideline, and 2019 AAO-HNS sudden-hearing-loss guideline. Duplicate URL variants for the AGA guideline, ACOG PB181, and AAO-HNS guideline were canonicalized to one official DOI/page URL each. The 2024 AGA iron-deficiency management update and 2023 ACR/EULAR APS classification criteria are complementary, not replacements for the mapped diagnostic/management guidelines. On 2026-12-22, the ACG chronic-pancreatitis, achalasia, IBS and dyspepsia guidelines, Tokyo Guidelines 2018, ASH 2019 ITP observation threshold, 2021 MG consensus guidance, EAN trigeminal-neuralgia guideline, AACE 2020 osteoporosis guideline, and KDIGO 2017 CKD-MBD guideline were checked against official society pages. No replacement was identified for the mapped objectives; ASH 2026 explicitly retains the 2019 ITP observation threshold, and AACE/KDIGO updates remain in development. Duplicate URL variants for the ACG 2021 IBS guideline were consolidated to the DOI. On 2026-12-22, FNP-WHP-0054's ACOG Practice Bulletin No. 226 (2020) citation was replaced with the current ACOG-endorsed SMFM Consult Series #74 (2025), reflected in ACOG's January 2026 Practice Advisory. The question's screening-not-diagnostic teaching point remains unchanged. Pending currency queue reduced by one source group and one reference instance."
 }
