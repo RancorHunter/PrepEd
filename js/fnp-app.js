@@ -16,7 +16,7 @@ else {
   if (savedCertification === "barkley-prep") examSelect.value = savedCertification;
 }
 const statusesFor = examId => { const config=getCertification(examId); return previewDrafts ? config.previewStatuses : config.releaseStatuses; };
-const state = { metadata:null, blueprints:{}, banks:{}, questions:[], examId:examSelect.value, session:[], index:0, responses:{}, selected:null, submitted:false, timerSeconds:0, timerId:null, mode:"", mock:null, optionDisplay:new Map(), optionOrder:{}, startedAt:null };
+const state = { metadata:null, blueprints:{}, banks:{}, questions:[], examId:examSelect.value, session:[], index:0, responses:{}, selected:null, submitted:false, timerSeconds:0, timerId:null, mode:"", mock:null, optionDisplay:new Map(), optionOrder:{}, startedAt:null, selectedSubject:null };
 const letters = ["A","B","C","D"];
 const activeSessionKey = (examId,scope="default") => "preped:fnp:v1:activeSession:" + examId + (scope==="default"?"":":"+scope);
 const lastActiveSessionScopeKey = examId => "preped:fnp:v1:lastActiveSessionScope:" + examId;
@@ -44,34 +44,43 @@ async function loadBank() {
     else notice(eligible+" eligible "+label+" questions loaded.","good");
   }catch(error){loadError=error;notice("The selected certification bank could not be loaded: "+error.message,"error");}
 }
+function homeElements(){return ["homeHero","status","homeMetrics","homeModes","builderSection","progressPanel","subjectBrowser"];}
+function showHome(){
+  homeElements().forEach(id=>$(id)?.classList.remove("view-hidden"));
+  $("subjectDetail").hidden=true;
+  $("questionArea").classList.remove("active");
+  $("results").classList.remove("show");
+  examSelect.disabled=false;
+}
+function showSubjectDetail(subject){
+  state.selectedSubject=subject;
+  const available=pool({subjectIds:[subject.id]});
+  $("subjectTitle").textContent=subject.label;
+  $("subjectDescription").textContent="Practice questions assigned to this certification subject. Your place in this subject is saved independently.";
+  $("subjectQuestionCount").textContent=available.length+" questions currently available";
+  homeElements().forEach(id=>$(id)?.classList.add("view-hidden"));
+  $("subjectDetail").hidden=false;
+  $("questionArea").classList.remove("active");
+  $("results").classList.remove("show");
+  examSelect.disabled=false;
+  $("subjectDetail").scrollIntoView({behavior:"smooth",block:"start"});
+}
 function populateContentPlan(){
   const container=$("categories");container.replaceChildren();
   const subject=$("customSubject");while(subject.options&&subject.options.length>1)subject.remove(1);
   const isCmc=state.examId==="cmc",isBarkley=state.examId==="barkley-prep";
-  const categories=isCmc?state.blueprints.cmc.domains.map(domain=>({id:domain.id,label:domain.label,authoredCount:state.questions.filter(q=>q.taxonomy.subjectId===domain.id).length})):isBarkley?barkleySubjectCategories():state.metadata.categories;
-  $("contentPlanTitle").textContent=isCmc?"AACN CMC blueprint domains":isBarkley?"Barkley Prep subjects":"FNP content plan";
-  $("contentPlanNote").textContent="Counts show the total questions assigned to each section. Select any section to study its eligible questions.";
+  const categories=isCmc?state.blueprints.cmc.domains.map(domain=>({id:domain.id,label:domain.label})):isBarkley?barkleySubjectCategories():state.metadata.categories;
   categories.forEach(category=>{
-    const bank=state.banks[state.examId]||state.questions;
-    const total=bank.filter(question=>question.taxonomy?.subjectId===category.id).length;
     const row=document.createElement("button");row.type="button";row.className="cat";row.dataset.subjectId=category.id;
-    row.setAttribute("aria-label",category.label+", "+total+" questions. Start section practice.");
-    row.title="Start a study session with all eligible questions in "+category.label;
+    row.setAttribute("aria-label","Open "+category.label+" subject");
+    row.title="View study options for "+category.label;
     const name=document.createElement("span");name.textContent=category.label;
-    const count=document.createElement("b");count.textContent=String(total);
-    row.append(name,count);
-    row.addEventListener("click",()=>{
-      const questions=pool({subjectIds:[category.id]});
-      if(!questions.length){notice("No questions are currently available for "+category.label+".","error");return;}
-      const scope="section:"+category.id;
-      if(restoreActiveSession(scope))return;
-      start(category.label+" · Section Review",shuffle(questions).map(question=>({question,scoring:"scored"})),null,false,scope);
-    });
+    row.append(name);
+    row.addEventListener("click",()=>showSubjectDetail(category));
     container.append(row);
     const option=document.createElement("option");option.value=category.id;option.textContent=category.label;subject.append(option);
   });
 }
-
 function barkleySubjectCategories(){
   return getBarkleySubjectCategories(state.questions);
 }
@@ -139,7 +148,7 @@ function stopTimer(){ if(state.timerId){clearInterval(state.timerId);state.timer
 function startTimer(seconds){ stopTimer(); state.timerSeconds=seconds; const tick=()=>{const m=String(Math.floor(state.timerSeconds/60)).padStart(2,"0"),s=String(state.timerSeconds%60).padStart(2,"0");$("timer").textContent="Time "+m+":"+s;if(state.timerSeconds<=0){stopTimer();finishSession(true);}else state.timerSeconds--;saveActiveSession();};tick();state.timerId=setInterval(tick,1000);saveActiveSession(); }
 function start(mode, questions, mock=null, timed=false, sessionScope="default") {
   if(!questions.length){notice("No eligible questions were found for this mode. Try another mode or check the selected certification and review status.","error");return;}
-  stopTimer(); examSelect.disabled=true; state.mode=mode; state.sessionScope=sessionScope; state.session=questions; state.mock=mock; state.index=0; state.startedAt=new Date().toISOString(); state.responses={}; state.selected=null; state.submitted=false; state.optionOrder={};
+  stopTimer(); homeElements().forEach(id=>$(id)?.classList.add("view-hidden")); $("subjectDetail").hidden=true; examSelect.disabled=true; state.mode=mode; state.sessionScope=sessionScope; state.session=questions; state.mock=mock; state.index=0; state.startedAt=new Date().toISOString(); state.responses={}; state.selected=null; state.submitted=false; state.optionOrder={};
   $("results").classList.remove("show"); $("questionArea").classList.add("active"); renderQuestion();
   if(timed) startTimer(mock?state.blueprints[state.examId].exam.durationMinutes*60:15*60);
   saveActiveSession();
@@ -288,12 +297,14 @@ $("buildCustom").addEventListener("click",()=>{
   start("Build Your Own",shuffle(pool(subject?{subjectIds:[subject]}:{})).slice(0,count).map(question=>({question,scoring:"scored"})));
 });
 $("buildConcept").addEventListener("click",()=>startMode("concept"));
+$("backToSubjects").addEventListener("click",()=>{state.selectedSubject=null;showHome();});
+$("startSubject").addEventListener("click",()=>{const subject=state.selectedSubject;if(!subject)return;const questions=pool({subjectIds:[subject.id]});if(!questions.length){notice("No questions are currently available for "+subject.label+".","error");return;}const scope="section:"+subject.id;if(restoreActiveSession(scope))return;start(subject.label+" · Section Review",shuffle(questions).map(question=>({question,scoring:"scored"})),null,false,scope);});
 $("submit").addEventListener("click",submitAnswer);$("next").addEventListener("click",nextQuestion);
 $("previous").addEventListener("click",()=>{if(state.index>0){state.index--;renderQuestion();}});
 $("bookmark").addEventListener("click",()=>{const question=state.session[state.index]?.question;if(!question)return;const on=!getBookmarkedQuestionIds(state.examId).includes(question.questionId);try{setBookmarked(question.questionId,on,{examId:state.examId});$("bookmark").textContent=on?"★ Bookmarked":"☆ Bookmark";renderProgress();}catch(error){notice(error.message,"error");}});
 $("reviewMissed").addEventListener("click",()=>{ $("results").classList.remove("show");startMode("missed");});
 $("reviewBookmarks").addEventListener("click",()=>startMode("bookmarks"));
-$("newSession").addEventListener("click",()=>{clearActiveSession();stopTimer();state.session=[];$("results").classList.remove("show");$("questionArea").classList.remove("active");examSelect.disabled=false;window.scrollTo({top:0,behavior:"smooth"});});
+$("newSession").addEventListener("click",()=>{clearActiveSession();stopTimer();state.session=[];$("results").classList.remove("show");$("questionArea").classList.remove("active");if(state.sessionScope?.startsWith("section:")&&state.selectedSubject)showSubjectDetail(state.selectedSubject);else showHome();window.scrollTo({top:0,behavior:"smooth"});});
 window.addEventListener("beforeunload",()=>{saveActiveSession();if(state.timerId){clearInterval(state.timerId);state.timerId=null;}});
 async function initialize(){await loadBank();if(!loadError)restoreMostRecentActiveSession();}
 initialize();
