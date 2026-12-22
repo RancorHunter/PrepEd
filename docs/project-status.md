@@ -1,6 +1,6 @@
 # PrepEd — Project Status
 
-**Status date:** 2026-12-21 (full QA pass `50918608827`; hosted preview pass `50918600441`)  
+**Status date:** 2026-12-22 (last successful full QA `50918608827`; latest recorded follow-up run `50939993656` exposed stale reference-audit assertions on its earlier head; those metrics/tests have since been corrected, but a fresh run has not yet been recorded)  
 **Active integration branch:** `chore/fnp-content-plan-integration`  
 **Integration base:** `feat/barkley-prep-foundation`
 
@@ -137,7 +137,7 @@ CMC reference currency checks: the 2021 ESC heart-failure guideline remains the 
 - CMC reference currency reconciliation now counts 132 unique pending normalized source groups (224 reference instances); repeated source URLs across the two question-ID shards are counted once in the project-level queue.
 
 
-- PPGL currency reconciliation: removed the formally retired 2014 Endocrine Society guideline from FNP-EMH-0819, CMC-0544, and CMC-0713; affected questions now cite the 2025 Japan Endocrine Society PPGL guideline (published online October 2025; 2026 issue). Updated queues: FNP 206 source groups / 263 instances; CMC 132 source groups / 224 instances. The CMC reference inventory now contains 349 unique normalized URLs and 309 pre-2022 instances; FNP has 315 pre-2022 instances.
+- PPGL currency reconciliation: removed the formally retired 2014 Endocrine Society guideline from FNP-EMH-0819, CMC-0544, and CMC-0713; affected questions now cite the 2025 Japan Endocrine Society PPGL guideline (published online October 2025; 2026 issue). Updated queues: FNP 200 source groups / 256 instances; CMC 132 source groups / 224 instances. The CMC reference inventory now contains 349 unique normalized URLs and 309 pre-2022 instances; FNP has 315 pre-2022 instances.
 
 
 - Additional reference checks: IDSA's 2019 asymptomatic-bacteriuria guideline and Endocrine Society's 2018 testosterone guideline remain listed on their professional pages; the latter was supplemented in FNP-EMH-0987 with the Society's 2026 statement. The 2014 ESE hyponatraemia guideline remains listed on the ESE professional page; no formal replacement was identified. Updated queues: FNP 200 / 256; CMC 132 / 224 source groups / reference instances.
@@ -147,3 +147,6 @@ CMC reference currency checks: the 2021 ESC heart-failure guideline remains the 
 
 
 - Additional checks: EULAR CPPD diagnosis/management sources remain current for their tested objectives; CMC's 2011 IDSA neutropenia and 2018 ASCO/IDSA outpatient neutropenia pages remain the currently listed joint/IDSA guidance. Updated queues: FNP 200 / 256 and CMC 132 / 224.
+
+
+- Validation follow-up: workflow run 50939993656 on earlier commit `f75ab86d` failed two audit assertions (CMC expected 350 URLs instead of the reconciled 349; FNP expected 1,238 references instead of the reconciled 1,239). The CMC test constants and FNP audit total were corrected afterward. No workflow run has yet been recorded for the current head; rerun the full validation and hosted browser suite before merging.
