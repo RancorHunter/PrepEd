@@ -166,7 +166,7 @@ try{
     scope:localStorage.getItem("preped:fnp:v1:lastActiveSessionScope:aanpcb-fnp-c"),
     session:localStorage.getItem("preped:fnp:v1:activeSession:aanpcb-fnp-c:section:cardiovascular")
   }));
-  assert.equal(savedSection.scope,"section:cardiovascular","the active subject pointer is saved");
+  assert.equal(JSON.parse(savedSection.scope),"section:cardiovascular","the active subject pointer is saved");
   assert.ok(savedSection.session,"the unfinished subject session is saved before reload");
   await page.reload({waitUntil:"networkidle"});
   await page.locator("#questionArea.active").waitFor({timeout:30000});
