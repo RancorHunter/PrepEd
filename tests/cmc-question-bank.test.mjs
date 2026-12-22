@@ -70,7 +70,7 @@ test("standard CMC availability includes the evidence-based verified bank", () =
 // Keep these inventory assertions synchronized with data/cmc/reference-audit.json and both detail shards.
 test("all CMC references have publication years and match the maintained audit inventory", () => {
   const allReferences = questions.flatMap(question => question.references || []);
-  assert.equal(allReferences.length, 1126);
+  assert.equal(allReferences.length, 1127);
   assert.ok(allReferences.every(reference => Number.isInteger(reference.year)));
   const audit = read("data/cmc/reference-audit.json");
   assert.equal(audit.questionCount, 1026);
@@ -82,8 +82,8 @@ test("all CMC references have publication years and match the maintained audit i
   assert.equal(detailShards.reduce((sum, shard) => sum + shard.referenceInstances, 0), audit.referenceInstances);
   const normalizedUrls = new Set(detailShards.flatMap(shard => shard.sources.map(source => source.url.replace(/\/$/, "").toLowerCase())));
   assert.equal(normalizedUrls.size, audit.uniqueNormalizedUrls);
-  assert.equal(audit.uniqueNormalizedUrls, 349);
-  assert.equal(audit.pre2022ReferenceInstances, 290);
+  assert.equal(audit.uniqueNormalizedUrls, 350);
+  assert.equal(audit.pre2022ReferenceInstances, 286);
   assert.equal(audit.missingYearReferenceInstances, 0);
   assert.equal(audit.missingUrlReferenceInstances, 0);
   const pendingSources = detailShards.flatMap(shard => shard.sources).filter(source => source.currencyStatus === "pending_individual_review");
