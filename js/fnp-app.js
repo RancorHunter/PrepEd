@@ -103,15 +103,13 @@ function saveActiveSession(){
         totalItems:state.mock.totalItems,scoredItems:state.mock.scoredItems,
         simulatedPretestItems:state.mock.simulatedPretestItems,durationMinutes:state.mock.durationMinutes
       }:null
-    }));
-    localStorage.setItem(lastActiveSessionScopeKey(state.examId),scope);
+    });
+    writeStored(lastActiveSessionScopeKey(state.examId).replace("preped:fnp:v1:",""),scope);
   }catch(error){notice("The active session could not be saved for recovery: "+error.message,"error");}
 }
 function clearActiveSession(examId=state.examId,scope=state.sessionScope||"default"){
-  try{
-    localStorage.removeItem(activeSessionKey(examId,scope));
-    if(localStorage.getItem(lastActiveSessionScopeKey(examId))===scope)localStorage.removeItem(lastActiveSessionScopeKey(examId));
-  }catch{}
+  removeStored(activeSessionKey(examId,scope).replace("preped:fnp:v1:",""));
+  if(readStored(lastActiveSessionScopeKey(examId).replace("preped:fnp:v1:",""),null)===scope)removeStored(lastActiveSessionScopeKey(examId).replace("preped:fnp:v1:",""));
 }
 function restoreActiveSession(scope="default"){
   let saved;
@@ -132,6 +130,9 @@ function restoreActiveSession(scope="default"){
   state.selected=saved.selected||null;state.submitted=Boolean(saved.submitted);
   state.optionOrder=saved.optionOrder&&typeof saved.optionOrder==="object"?saved.optionOrder:{};
   state.mock=saved.mock?{certificationId:saved.examId,totalItems:saved.mock.totalItems,scoredItems:saved.mock.scoredItems,simulatedPretestItems:saved.mock.simulatedPretestItems,durationMinutes:saved.mock.durationMinutes,items:session}:null;
+  if(state.sessionScope?.startsWith("section:"))state.selectedSubject={id:state.sessionScope.slice(8),label:String(state.mode||"").replace(/ · Section Review$/,"")};
+  homeElements().forEach(id=>$(id)?.classList.add("view-hidden"));
+  $("subjectDetail").hidden=true;
   $("questionArea").classList.add("active");$("results").classList.remove("show");examSelect.disabled=true;
   renderQuestion();
   if(saved.timed&&Number(saved.timerSeconds)>0)startTimer(Number(saved.timerSeconds));
@@ -270,11 +271,12 @@ function updateMetrics(){
 function renderProgress(){
   const summary=getProgressSummary({examId:state.examId}),bookmarks=getBookmarkedQuestionIds(state.examId),history=getExamHistory(state.examId);
   const latest=history.slice(-3).reverse().map(item=>item.mode+" "+item.percent+"%").join(" · ");
+  $("progressSyncNote").textContent="Progress is saved on this device. Sign in with email to sync it across devices.";
   $("progressDetails").textContent=summary.attempts+" attempts · "+summary.correct+" correct · "+summary.incorrect+" incorrect · "+bookmarks.length+" bookmarked · "+history.length+" completed sessions"+(latest?" · Recent: "+latest:"")+".";
 
 }
 $("examSelect").addEventListener("change",async()=>{
-  state.examId=examSelect.value;
+  state.examId=examSelect.value;state.selectedSubject=null;showHome();
   writeStored("selectedCertification", state.examId === "barkley-prep" ? state.examId : null);
   const config=getCertification(state.examId);
   notice("Loading "+config.name+" question bank…");
