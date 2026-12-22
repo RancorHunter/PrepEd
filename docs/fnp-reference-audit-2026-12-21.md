@@ -207,4 +207,14 @@ Current FNP inventory: 1,240 reference instances / 750 normalized URL groups / 3
 
 ## Reconciled currency queue — 2026-12-22 (latest)
 
-After the ACOG Practice Bulletin No. 226 replacement for FNP-WHP-0054, the FNP reference inventory remains **1,240 instances / 750 normalized URLs / 311 pre-2022 instances**. The current pending queue is **146 source groups / 173 reference instances**. This count supersedes earlier dated checkpoints in this log.
+After the ACOG Practice Bulletin No. 226 replacement for FNP-WHP-0054, the FNP reference inventory remains **1,240 instances / 750 normalized URLs / 311 pre-2022 instances**. The current pending queue is **145 source groups / 171 reference instances**. This count supersedes earlier dated checkpoints in this log.
+
+
+## Pediatric hypertension guideline currency check — 2026-12-22
+
+- **FNP-WHP-0045:** The official AAP Pediatrics publication page continues to present the 2017 pediatric hypertension clinical practice guideline. No newer AAP replacement guideline was identified in this check; the source remains applicable to the question's pediatric BP screening and office-management objective.
+- Marked the source as current-guideline-page checked and removed one source group/reference instance from the pending currency queue.
+
+## Latest reconciled FNP currency queue — 2026-12-22
+
+The FNP inventory remains **1,240 reference instances / 750 normalized URLs / 311 pre-2022 instances**. The current pending queue is **145 source groups / 171 reference instances**.
