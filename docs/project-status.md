@@ -54,7 +54,7 @@ The authoritative totals below come from the current audit manifests, not older 
 
 Both current manifests report zero missing publication years and zero missing URLs. Publication age alone does not establish that a source is obsolete; remaining source groups require question-objective-specific currency checks.
 
-Recent CMC corrections and checks are recorded in `docs/cmc-reference-currency-review-2026-12-22.md` and the CMC audit manifests. They include updated guidance for methemoglobinemia, resistant hypertension, coronary CTA, TTP, heat illness, and anaphylaxis; CMC-0038's implantation consensus was also checked against the ESC CIED reference library. Question IDs and answer keys were preserved.
+Recent CMC corrections and checks are recorded in `docs/cmc-reference-currency-review-2026-12-22.md` and the CMC audit manifests. The latest full-bank objective-overlap screen found 0 exact-stem duplicates and 15 similarity candidates; all 15 were reviewed as distinct objectives after differentiating two near-duplicate pairs. They include updated guidance for methemoglobinemia, resistant hypertension, coronary CTA, TTP, heat illness, and anaphylaxis; CMC-0038's implantation consensus was also checked against the ESC CIED reference library. Question IDs and answer keys were preserved.
 
 The FNP audit records the replacement of superseded citations, including FNP-WHP-0054's ACOG-endorsed SMFM Consult Series #74 source. Detailed source history is in `docs/fnp-reference-audit-2026-12-21.md` and `data/fnp/reference-audit-current.json`.
 
@@ -87,7 +87,7 @@ The integration branch includes certification-specific section navigation and sa
 
 ## QA and integration state
 
-At latest integration head `eaec2612179c1475596ffaefbb7a5672d1217b25`, both push and pull-request validation workflows and the hosted integration-preview smoke workflow completed successfully:
+At the latest validated code-bearing integration revision `5c39d1b3c227e76dadd213f261c22811ce127c70`, both push and pull-request validation workflows and the hosted integration-preview smoke workflow completed successfully:
 - Question-bank, reference, clinical-review-inventory, blueprint, structural, and unit checks passed.
 - **123 Node tests passed; 0 failed, 0 cancelled, 0 skipped.**
 - The full Chromium/Playwright learner-workflow regression suite passed in both push and pull-request workflows, including subject-detail navigation, explicit Start actions, section-specific session recovery, certification switching, and study workflows. The randomized missed-question regression was made deterministic so repeat runs cannot accidentally clear the seeded missed item. Passwordless account progress merging is covered for attempt history, bookmarks, exam history, active subject sessions, cloud-only state, deletion tombstones, and account-switch isolation.
