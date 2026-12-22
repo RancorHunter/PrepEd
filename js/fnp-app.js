@@ -35,7 +35,7 @@ async function loadBank() {
       if(config.id===state.examId&&config.loadQuestionBank)state.banks[config.id]=await config.loadQuestionBank();
     }));
     state.questions=state.banks[state.examId]||[];
-    populateContentPlan();renderPresetTests();updateMetrics();renderProgress();
+    populateContentPlan();updateMetrics();renderProgress();
     const eligible=pool().length,label=getCertification(state.examId).name;
     if(state.examId==="barkley-prep")notice(eligible+" Barkley Prep draft questions loaded. Draft status is not independent clinician approval.","");
     else if(previewDrafts)notice("DEVELOPMENT PREVIEW · "+state.questions.length+" "+label+" questions loaded; "+eligible+" match this preview status. Evidence-based review and release approval are separate statuses; preview content is not available in standard learner mode.","");
@@ -48,16 +48,12 @@ function populateContentPlan(){
   const subject=$("customSubject");while(subject.options&&subject.options.length>1)subject.remove(1);
   const isCmc=state.examId==="cmc",isBarkley=state.examId==="barkley-prep";
   const isFnp=!isCmc&&!isBarkley;
-  const mappingKey=state.examId==="aanpcb-fnp-c"?"aanpcbFnpC":"anccFnpBc";
   const categories=isCmc?state.blueprints.cmc.domains.map(domain=>({id:domain.id,label:domain.label,authoredCount:state.questions.filter(q=>q.taxonomy.subjectId===domain.id).length})):isBarkley?barkleySubjectCategories():state.metadata.categories;
   $("contentPlanTitle").textContent=isCmc?"AACN CMC blueprint domains":isBarkley?"Barkley Prep subjects":"FNP content plan";
   $("contentPlanNote").textContent="Counts show the total questions assigned to each section. Select any section to study its eligible questions.";
   categories.forEach(category=>{
     const bank=state.banks[state.examId]||state.questions;
-    const total=bank.filter(question=>
-      question.taxonomy?.subjectId===category.id &&
-      (isFnp?question.examMappings?.[mappingKey]?.eligible===true:isCmc?question.examMappings?.cmc?.eligible===true:true)
-    ).length;
+    const total=bank.filter(question=>question.taxonomy?.subjectId===category.id).length;
     const row=document.createElement("button");row.type="button";row.className="cat";row.dataset.subjectId=category.id;
     row.setAttribute("aria-label",category.label+", "+total+" questions. Start section practice.");
     row.title="Start a study session with all eligible questions in "+category.label;
@@ -81,66 +77,6 @@ function barkleySubjectCategories(){
 function pool(filters={}){
   const examId=filters.examId||state.examId;
   return filterQuestions(state.banks[examId]||[],{examId,reviewStatuses:statusesFor(examId),...filters});
-}
-
-const PRESET_AGES=[
-  ["newborn","Newborns","Newborn assessment, diagnosis, planning, and evaluation"],
-  ["infant","Infants","Infant health and developmental care"],
-  ["toddler","Toddlers","Toddler-focused clinical practice"],
-  ["child","Children","School-age pediatric practice"],
-  ["adolescent","Adolescents","Adolescent health and prevention"],
-  ["young-adult","Young Adults","Young-adult primary care"],
-  ["middle-adult","Middle Adults","Adult primary care and chronic disease"],
-  ["older-adult","Older Adults","Geriatric assessment and management"]
-];
-const PRESET_DOMAINS=[
-  ["aanpcb-fnp-c","assess","AANPCB · Assess","Clinical data gathering and assessment"],
-  ["aanpcb-fnp-c","diagnose","AANPCB · Diagnose","Clinical reasoning and diagnosis"],
-  ["aanpcb-fnp-c","plan","AANPCB · Plan","Management planning and interventions"],
-  ["aanpcb-fnp-c","evaluate","AANPCB · Evaluate","Follow-up and outcome evaluation"],
-  ["ancc-fnp-bc","assessment","ANCC · Assessment","Assessment domain practice"],
-  ["ancc-fnp-bc","diagnosis","ANCC · Diagnosis","Diagnosis domain practice"],
-  ["ancc-fnp-bc","planning","ANCC · Planning","Planning domain practice"],
-  ["ancc-fnp-bc","implementation","ANCC · Implementation","Implementation domain practice"],
-  ["ancc-fnp-bc","evaluation","ANCC · Evaluation","Evaluation domain practice"]
-];
-const PRESET_SYSTEMS=[
-  ["cardiovascular","Cardiovascular System","Heart, vascular disease, and circulation"],
-  ["respiratory","Respiratory System","Pulmonary and respiratory conditions"],
-  ["endocrine","Endocrine System","Diabetes, thyroid, and endocrine disorders"],
-  ["gastrointestinal","Gastrointestinal System","GI and hepatobiliary conditions"],
-  ["renal","Renal System","Kidney and renal conditions"],
-  ["neurological","Neurologic System","Neurology and neurologic disorders"]
-];
-function renderPresetTests(){
-  const isCmc=state.examId==="cmc",isBarkley=state.examId==="barkley-prep";
-  const presets=isCmc
-    ? state.blueprints.cmc.domains.map(domain=>({id:"cmc-domain:"+domain.id,label:domain.label+" Test",description:"Focused AACN CMC blueprint-domain practice",filters:{domain:domain.id}}))
-    : isBarkley
-      ? barkleySubjectCategories().map(category=>({id:"subject:"+category.id,label:category.label+" Test",description:"Focused Barkley Prep subject practice",filters:{subjectIds:[category.id]}}))
-      : [
-      ...state.metadata.categories.map(category=>({id:"subject:"+category.id,label:category.label+" Test",description:"Focused subject test",filters:{subjectIds:[category.id]}})),
-      ...PRESET_AGES.map(([age,label,description])=>({id:"age:"+age,label:label+" Test",description,filters:{ageGroups:[age]}})),
-      ...PRESET_DOMAINS.map(([examId,domain,label,description])=>({id:"domain:"+examId+":"+domain,label,description,examId,filters:{domain}})),
-      ...PRESET_SYSTEMS.map(([system,label,description])=>({id:"system:"+system,label:label+" Test",description,filters:{bodySystems:[system]}}))
-    ];
-  $("presetHeading").textContent=isCmc?"AACN CMC focused test options":isBarkley?"Barkley Prep subject tests":"36 focused test options";
-  $("presetDescription").textContent=isCmc?"Choose one of the four AACN CMC blueprint domains. Each focused test draws up to 10 eligible questions.":isBarkley?"Choose a Barkley Prep subject. Each focused test draws up to 10 eligible questions.":"Choose a subject, life-span group, certification domain, or major body system. Each focused test draws up to 10 eligible questions.";
-  const container=$("presetTests");container.replaceChildren();
-  presets.forEach(preset=>{
-    const button=document.createElement("button");button.type="button";button.className="mode";button.dataset.presetId=preset.id;
-    const title=document.createElement("b");title.textContent=preset.label;
-    const detail=document.createElement("span");detail.textContent=preset.description;
-    button.append(title,detail);button.addEventListener("click",()=>startPreset(preset));container.append(button);
-  });
-  if(!isCmc&&!isBarkley&&presets.length!==36)notice("Focused test catalog configuration error: expected 36 options, found "+presets.length+".","error");
-}
-function startPreset(preset){
-  const examId=preset.examId||state.examId;
-  if(state.examId!==examId){state.examId=examId;examSelect.value=examId;state.questions=state.banks[examId]||[];populateContentPlan();renderPresetTests();updateMetrics();renderProgress();}
-  const questions=shuffle(pool({...preset.filters,examId})).slice(0,10);
-  if(!questions.length){notice("No eligible questions are currently available for "+preset.label+".","error");return;}
-  start(preset.label,questions.map(question=>({question,scoring:"scored"})));
 }
 
 function saveActiveSession(){
@@ -320,7 +256,7 @@ $("examSelect").addEventListener("change",async()=>{
     if(config.blueprintPath&&!state.blueprints[state.examId])state.blueprints[state.examId]=await jsonFile(config.blueprintPath);
     if(!state.banks[state.examId]&&config.loadQuestionBank)state.banks[state.examId]=await config.loadQuestionBank();
     state.questions=state.banks[state.examId]||[];
-    populateContentPlan();renderPresetTests();updateMetrics();renderProgress();
+    populateContentPlan();updateMetrics();renderProgress();
     const eligible=pool().length,label=getCertification(state.examId).name;
     if(state.examId==="barkley-prep")notice(eligible+" Barkley Prep draft questions loaded. Draft status is not independent clinician approval.","");
     else if(previewDrafts)notice("DEVELOPMENT PREVIEW · "+state.questions.length+" "+label+" questions loaded; "+eligible+" match this preview status. Evidence-based review and release approval are separate statuses; preview content is not available in standard learner mode.","");
