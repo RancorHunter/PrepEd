@@ -70,7 +70,7 @@ test("standard CMC availability includes the evidence-based verified bank", () =
 // Keep these inventory assertions synchronized with data/cmc/reference-audit.json and both detail shards.
 test("all CMC references have publication years and match the maintained audit inventory", () => {
   const allReferences = questions.flatMap(question => question.references || []);
-  assert.equal(allReferences.length, 1128);
+  assert.equal(allReferences.length, 1145);
   assert.ok(allReferences.every(reference => Number.isInteger(reference.year)));
   const audit = read("data/cmc/reference-audit.json");
   assert.equal(audit.questionCount, 1026);
@@ -196,8 +196,8 @@ test("current CMC guideline companions cover hemodynamic monitoring, sarcoidosis
   const byId=new Map(questions.map(question=>[question.id,question]));
   const has=(id,url)=>assert.ok(byId.get(id).references.some(reference=>reference.url===url),id+" includes its current guideline companion");
   const esicm="https://pure.eur.nl/ws/portalfiles/portal/215348682/ESICM_guidelines_on_circulatory_shock_and_hemodynamic_monitoring_2025.pdf";
-  has("CMC-0196",esicm);has("CMC-0345",esicm);has("CMC-0495",esicm);
-  has("CMC-0359","https://doi.org/10.1161/CIR.0000000000001240");
-  has("CMC-0274","https://www.jhltonline.org/article/S1053-2498(23)01842-9/fulltext");
-  has("CMC-0252","https://doi.org/10.1161/CIR.0000000000001038");
+  for(const id of ["CMC-0196","CMC-0345","CMC-0495","CMC-0548","CMC-0549","CMC-0697","CMC-0797","CMC-0845","CMC-0846","CMC-0948"])has(id,esicm);
+  for(const id of ["CMC-0359","CMC-0746"])has(id,"https://doi.org/10.1161/CIR.0000000000001240");
+  for(const id of ["CMC-0274","CMC-0684","CMC-0744"])has(id,"https://www.jhltonline.org/article/S1053-2498(23)01842-9/fulltext");
+  for(const id of ["CMC-0252","CMC-0707"])has(id,"https://doi.org/10.1161/CIR.0000000000001038");
 });

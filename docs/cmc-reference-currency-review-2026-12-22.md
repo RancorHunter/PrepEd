@@ -36,7 +36,7 @@ All four changes preserve question IDs and correct-answer keys. The 2025/2026 ci
 - Pre-2022 reference instances: 285
 - Missing publication years: 0
 - Missing URLs: 0
-- Pending individual currency review: 47 deduplicated source groups / 69 reference instances
+- Pending individual currency review: 47 deduplicated source groups / 58 reference instances
 
 The two detail shards contain 559 and 569 reference instances, with 136 and 149 pre-2022 instances respectively. The summary, detail shards, README, and CMC regression-test assertions have been reconciled to these current totals.
 
@@ -58,7 +58,7 @@ The remaining 52 deduplicated source groups / 78 reference instances still requi
 - The **2021 ACG upper-GI/ulcer bleeding guideline** remains the current ACG guideline for CMC-0065 and CMC-0163; the current guideline summary was updated September 2026.
 - The **2018 ASA moderate procedural sedation guideline** remains listed in the official ASA practice-parameter index.
 - The **2016 ATA hyperthyroidism/thyrotoxicosis guideline** remains listed in the official ATA professional-guidelines index; newer ATA thyroid guidelines address other domains.
-- After these checks and the DOI correction, the CMC inventory remains **1,134 reference instances**, with **349 normalized URLs**, **285 pre-2022 instances**, and **52 pending source groups / 78 pending reference instances**.
+- After these checks and the DOI correction, the CMC inventory remains **1,145 reference instances**, with **349 normalized URLs**, **285 pre-2022 instances**, and **52 pending source groups / 78 pending reference instances**.
 
 
 ## Current guideline companions added — 2026-12-22
@@ -68,3 +68,15 @@ The remaining 52 deduplicated source groups / 78 reference instances still requi
 - **Durable mechanical circulatory support:** added the 2023 ISHLT 10-year guideline update to CMC-0274, complementing the 2021 AHA device-management statement.
 - **SCAD:** added the 2021 ACC/AHA/SCAI Revascularization Guideline to CMC-0252, complementing the foundational 2018 AHA SCAD statement.
 - These additions retain all prior question IDs and answer keys. The CMC inventory is now **1,134 reference instances**, **349 normalized URLs**, **285 pre-2022 instances**, and **47 pending source groups / 69 pending reference instances**.
+
+
+## Cross-shard guideline mapping completed — 2026-12-22
+
+The current companions were applied to every question that uses the retained foundational source, not just the first question-range shard:
+
+- **2025 ESICM hemodynamic monitoring:** CMC-0196, CMC-0345, CMC-0495, CMC-0548, CMC-0549, CMC-0697, CMC-0797, CMC-0845, CMC-0846, and CMC-0948.
+- **2024 AHA cardiac sarcoidosis:** CMC-0359 and CMC-0746.
+- **2023 ISHLT mechanical circulatory support:** CMC-0274, CMC-0684, and CMC-0744.
+- **2021 ACC/AHA/SCAI revascularization:** CMC-0252 and CMC-0707.
+
+The source records in both reference-audit shards now map to the exact question IDs and instance counts. The reconciled CMC inventory is **1,145 references**, **349 normalized URLs**, **285 pre-2022 instances**, and **47 pending groups / 58 pending instances**.
