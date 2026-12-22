@@ -71,7 +71,7 @@ The canonical manifests are `data/fnp/reference-audit-current.json`, `data/cmc/r
 | Bank | Reference instances | Normalized URL groups | Pre-2022 instances | Pending source groups | Pending reference instances |
 |---|---:|---:|---:|---:|---:|
 | FNP | 1,240 | 755 | 313 | 172 | 204 |
-| CMC | 1,127 | 351 | 296 | 85 | 128 |
+| CMC | 1,126 | 349 | 290 | 78 | 116 |
 
 Older publication dates are not, by themselves, proof that a source is obsolete. The remaining source groups require question-objective-specific currency checks. Missing publication years and URLs are zero in both current manifests.
 
@@ -119,9 +119,12 @@ The hosted preview smoke workflow also passed on this same head. The latest bran
 1. **CMC source-to-source reconciliation:** GitHub returns HTTP 404 for `RancorHunter/CMC-Question-Transfer` through the connected installation. The internal 1,026-question CMC bank is validated, but comparison with that separate source repository requires repository read access or a source export.
 2. **Cross-device accounts:** no Supabase project is available. Provisioning and authorized project configuration are required before secure login and shared progress can be implemented.
 3. **FNP clinical review:** 18 questions remain pending clinical review and 1 remains a draft. Automated structural, reference, and browser tests do not change those statuses.
-4. **Reference currency:** 172 FNP and 85 CMC normalized source groups remain in the individual currency-review queues.
+4. **Reference currency:** 172 FNP and 78 CMC normalized source groups remain in the individual currency-review queues.
 
 PR #5 remains draft and unmerged. Production remains unchanged. No valid question IDs or certification mappings have been removed to force counts to match targets.
 
 
 Additional 2026-12-22 CMC reference corrections: the 2020 BSH TLS guideline was replaced with the 2025 BSH update for CMC-0219/0317; CMC-0239's superseded ACOG 2018 screening/diabetes bulletin citation was removed because the 2024 hyperglycemic-crises consensus is the acute DKA source; and CMC-0496's 2016 ASE diastolic-function reference was replaced with the 2025 ASE update. The ASH 2018 anticoagulation, AHA 2017 ventricular-arrhythmia, and 2018 ACC/AHA/HRS bradycardia sources were checked against official society pages and remain listed/current with relevant focused updates.
+
+
+The 2016 ASE/EACVI diastolic-function guideline was replaced across CMC-0496, CMC-0696, and CMC-0876 with the 2025 ASE update. The current CMC reference inventory is 1,126 instances / 349 normalized URL groups / 290 pre-2022 instances / 78 pending source groups / 116 pending reference instances.
