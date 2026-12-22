@@ -367,4 +367,4 @@ Updated CMC inventory: **1,128 instances / 354 normalized URLs / 296 pre-2022 in
 
 - **CMC-0264 salicylate toxicity:** corrected the ACMT source's title and publication date to its actual March 13, 2013 approval date (the official PDF remains posted; no newer ACMT salicylate-specific replacement was identified) and added the 2025 Austin Clinical Toxicology Service guideline. Both support IV bicarbonate, volume/potassium correction, serial salicylate and blood-gas monitoring, preservation of compensatory ventilation, and dialysis assessment.
 
-Updated CMC inventory: **1,129 instances / 355 normalized URLs / 296 pre-2022 instances**. Pending currency review: **87 source groups / 129 reference instances**.
+Updated CMC inventory: **1,129 instances / 355 normalized URLs / 296 pre-2022 instances**. Pending currency review: **87 source groups / 130 reference instances**.
