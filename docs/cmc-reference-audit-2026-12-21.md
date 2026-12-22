@@ -107,3 +107,12 @@ CMC reference inventory: 1,109 reference instances / 347 normalized URLs / 304 p
 The 2026 ATS guideline (https://pubmed.ncbi.nlm.nih.gov/42371750/) was reviewed against the five questions citing the 2017 ERS/ATS NIV guideline. CMC-0213 and CMC-0334 address COPD-related acute hypercapnic respiratory acidosis: NIV remains the preferred answer, while HFNC is only a conditional alternative for mild acidemia (for example, pH >7.25) when close monitoring and prompt escalation to NIV are available. Both questions now cite the 2026 ATS guideline and clarify this limitation. CMC-0014 and CMC-0140 address acute cardiogenic pulmonary edema; the 2026 ATS guideline does not replace the specific 2017 recommendation for CPAP or bilevel NIV in that population, so the 2017 source remains retained for those questions.
 
 Updated reconciled inventory after the two new 2026 references: **1,111 reference instances / 348 normalized URL groups / 304 pre-2022 references**. Pending queue: **125 unique source groups / 198 reference instances**.
+
+
+## Focused currency review — 2026-12-22
+
+Three pending source groups (five reference instances) were checked against ASH's official guideline pages:
+- ASH 2018 HIT guideline, represented by two publisher URL records: official ASH page records February 2022 review and continued monitoring without revision or retirement. Both URL records retained.
+- ASH 2020 DVT/PE treatment guideline: official ASH page records August 2022 review and continued monitoring without revision or retirement. Retained.
+
+Queue reconciled after this review: 122 source groups / 193 reference instances. This is a focused source-page check, not a claim that all remaining groups have been reviewed.
