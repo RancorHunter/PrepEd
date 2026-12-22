@@ -86,3 +86,14 @@ FNP reference inventory: 1,239 reference instances / 754 normalized URLs / 315 p
 
 
 - Lumbar spinal stenosis: NASS's official completed-guidelines index continues to list the 2011 stenosis-specific guideline; its 2021 low-back-pain guideline has a different scope and is not a replacement. The source used by FNP-MSK-0037 is marked current-guideline-page checked.
+
+
+## Source-currency follow-up — December 21–22, 2026
+
+Official professional-society pages and current source records were checked for three pending source groups:
+
+- **Hyponatraemia (2014 joint ESE/ESICM/ERA guideline):** ESE still lists the 2014 guideline. The ESE/ERA successor page invites professional review of a near-final draft but does not publish a final replacement. Retain the 2014 source for now; it is not considered superseded.
+- **Tubal ectopic pregnancy (ACOG Practice Bulletin 193, 2018):** ACOG PB 193 remains the identified bulletin and was reaffirmed in 2025. No replacement bulletin was identified.
+- **Rheumatoid arthritis (ACR 2021 treatment guideline):** the ACR's official RA guideline page continues to list the 2021 guideline as its current final treatment guideline.
+
+These checks move three source groups and ten reference instances out of the pending queue. Current FNP queue: **192 source groups / 240 reference instances**. Current inventory remains **1,239 reference instances / 754 normalized URL groups / 315 pre-2022 instances**.
