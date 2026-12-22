@@ -8,7 +8,7 @@
 - References dated before 2022: **293**
 - Missing publication years: **0**
 - Missing URLs: **0**
-- Remaining older-source currency queue (latest reconciled inventory): **86 normalized source groups / 129 reference instances**
+- Remaining older-source currency queue (latest reconciled inventory): **85 normalized source groups / 128 reference instances**
 
 The inventory is maintained in data/cmc/reference-audit.json and the two detailed audit shards. The CMC test suite verifies every reference URL against its source group, question-ID mapping, and reference-instance count.
 
@@ -372,9 +372,14 @@ Updated CMC inventory: **1,129 instances / 355 normalized URLs / 296 pre-2022 in
 
 ## Inventory reconciliation — 2026-12-22
 
-The question-linked CMC reference inventory and its two ID-range shards were reconciled after source updates. The current bank contains 1,026 questions, 1,129 reference instances, 353 normalized URL groups, 296 pre-2022 reference instances, and 86 pending normalized source groups covering 129 reference instances. The second shard contains 249 source records/unique URLs; the summary count of 353 deduplicates URLs shared across both shards. Automated assertions now compare these maintained totals and verify question-level source mappings.
+The question-linked CMC reference inventory and its two ID-range shards were reconciled after source updates. The current bank contains 1,026 questions, 1,129 reference instances, 353 normalized URL groups, 296 pre-2022 reference instances, and 85 pending normalized source groups covering 128 reference instances. The second shard contains 249 source records/unique URLs; the summary count of 353 deduplicates URLs shared across both shards. Automated assertions now compare these maintained totals and verify question-level source mappings.
 
 
 ## ESC heart-failure guideline retirement — 2026-12-22
 
 The 2026 ESC heart-failure guideline supersedes the 2021 ESC heart-failure guideline. The older ESC citations were removed from CMC-0189, CMC-0234, and CMC-0500: CMC-0189 now cites the 2022 AHA/ACC/HFSA heart-failure guideline; CMC-0234 retains the AHA guideline; CMC-0500 retains the 2023 EACVI lung-ultrasound consensus. The 2026 ESC guideline's official terms require a formal license for use in software, so it was not added to the question bank. The reconciled bank now has 1,127 reference instances, 351 normalized URL groups, and 293 pre-2022 reference instances.
+
+
+## ELSO VV-ECMO currency review — 2026-12-22
+
+The official ELSO guideline index continues to list the Adult Respiratory Failure Managed With Venovenous ECMO guideline (last updated June 2021); no newer ELSO replacement was identified. CMC-0281's DOI source is marked current after checking the official index. The index's adult/pediatric anticoagulation guidance is listed as last updated January 2022; the 2022 ISTH ECMO anticoagulation guideline is complementary, not a replacement. The pending currency queue is now 85 normalized source groups / 128 reference instances.
