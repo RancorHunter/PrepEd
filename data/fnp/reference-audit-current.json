@@ -3,10 +3,10 @@
   "generatedOn": "2026-12-22",
   "branch": "chore/fnp-content-plan-integration",
   "questionCount": 1084,
-  "referenceInstances": 1241,
-  "uniqueNormalizedUrls": 756,
-  "pre2022ReferenceInstances": 314,
-  "pre2022UniqueNormalizedUrls": 232,
+  "referenceInstances": 1240,
+  "uniqueNormalizedUrls": 755,
+  "pre2022ReferenceInstances": 313,
+  "pre2022UniqueNormalizedUrls": 231,
   "missingYearReferenceInstances": 0,
   "missingUrlReferenceInstances": 0,
   "statusDefinition": "Currency statuses and notes from the prior 800-question audit are retained where URLs match. Newly observed older sources are queued for individual review; publication age alone does not establish obsolescence.",
@@ -1900,24 +1900,6 @@
       "currencyStatus": "current_guideline_page_checked",
       "priority": "review",
       "reviewNotes": "ACOG Practice Bulletin 183 remains the base postpartum hemorrhage guidance. The 2025 ACOG Clinical Practice Update is a focused update on nonsurgical hemorrhage-control devices, not a full replacement of the bulletin's initial uterine-atony or traumatic-laceration management recommendations. Both questions retain appropriate 2025 WHO/ACOG supplemental references. Checked 2026-12-21."
-    },
-    {
-      "url": "https://doi.org/10.1097/AOG.0000000000002702",
-      "publicationYear": 2018,
-      "organizations": [
-        "American College of Obstetricians and Gynecologists"
-      ],
-      "titles": [
-        "Diabetes Mellitus in Pregnancy: ACOG Practice Bulletin"
-      ],
-      "referenceInstances": 1,
-      "questionIds": [
-        "FNP-IMS-0029"
-      ],
-      "categories": [],
-      "currencyStatus": "pending_individual_review",
-      "priority": "review",
-      "reviewNotes": "Older source requires individual currency review; publication age alone does not establish supersession."
     },
     {
       "url": "https://doi.org/10.1097/AOG.0000000000002708",
@@ -13795,8 +13777,8 @@
       "reviewNotes": "2026 ACOG Clinical Practice Guideline No. 11 replaces Committee Opinion No. 760 and provides current clinical, imaging, and surgical evaluation/diagnosis recommendations for reproductive-aged adults and adolescents with suspected endometriosis."
     }
   ],
-  "pendingCurrencyReviewSourceGroups": 173,
-  "pendingCurrencyReviewReferenceInstances": 205,
+  "pendingCurrencyReviewSourceGroups": 172,
+  "pendingCurrencyReviewReferenceInstances": 204,
   "supersededSources": [
     {
       "url": "https://doi.org/10.1210/jc.2014-1498",
@@ -13854,6 +13836,24 @@
         "title": "Guideline No. 345: Primary Dysmenorrhea",
         "url": "https://doi.org/10.1016/j.jogc.2025.102840",
         "year": 2025
+      }
+    },
+    {
+      "url": "https://doi.org/10.1097/AOG.0000000000002702",
+      "publicationYear": 2018,
+      "status": "removed_from_question_reference_set_as_out_of_scope_for_pregnancy_DKA_objective",
+      "questionIds": [
+        "FNP-IMS-0029"
+      ],
+      "replacement": {
+        "title": "Management of Diabetes in Pregnancy: Standards of Care in Diabetes—2026",
+        "url": "https://doi.org/10.2337/dc26-S015",
+        "year": 2026
+      },
+      "additionalSource": {
+        "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report",
+        "url": "https://doi.org/10.2337/dci24-0032",
+        "year": 2024
       }
     }
   ]
