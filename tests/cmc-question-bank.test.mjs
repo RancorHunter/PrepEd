@@ -199,5 +199,5 @@ test("current CMC guideline companions cover hemodynamic monitoring, sarcoidosis
   for(const id of ["CMC-0196","CMC-0345","CMC-0495","CMC-0548","CMC-0549","CMC-0697","CMC-0797","CMC-0845","CMC-0846","CMC-0948"])has(id,esicm);
   for(const id of ["CMC-0359","CMC-0746"])has(id,"https://doi.org/10.1161/CIR.0000000000001240");
   for(const id of ["CMC-0274","CMC-0684","CMC-0744"])has(id,"https://www.jhltonline.org/article/S1053-2498(23)01842-9/fulltext");
-  for(const id of ["CMC-0252","CMC-0707"])has(id,"https://doi.org/10.1161/CIR.0000000000001038");
+  for(const id of ["CMC-0252","CMC-0707"])has(id,"https://doi.org/10.1161/cir.0000000000001038");
 });
