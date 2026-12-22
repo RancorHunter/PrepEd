@@ -255,3 +255,10 @@ Current CMC pending currency queue: **103 source groups / 155 reference instance
 - **Revised Atlanta Classification:** the 2012 classification remains the standard acute-pancreatitis diagnostic/severity terminology. The 2025 iLATAM-AP guideline explicitly reaffirms its diagnostic criteria and severity categories, and 2025 radiology literature continues to identify it as the most widely used clinical classification. It is a classification document, not a management guideline. CMC-0164, CMC-0416, and CMC-0967 remain aligned.
 
 Current CMC pending currency queue: **102 source groups / 152 reference instances**.
+
+
+## Additional focused source check — 2026-12-22
+
+- **AHA exercise testing standards:** the AHA's official Professional Heart Daily page continues to list the 2013 Exercise Standards for Testing and Training statement (updated July 22, 2013), with no newer replacement AHA exercise-testing standards statement identified. Newer prevention/exercise-prescription statements do not replace its testing-safety and methodology guidance. CMC-0884 and CMC-0898 remain aligned for exercise-test contraindications and protocol context.
+
+Current CMC pending currency queue: **101 source groups / 150 reference instances**.
