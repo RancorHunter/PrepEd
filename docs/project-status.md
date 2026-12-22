@@ -65,12 +65,18 @@ The selector includes AANPCB FNP-C, ANCC FNP-BC, AACN CMC, and Barkley Prep. Nin
 
 Validation covers FNP and CMC banks, reference/audit reconciliation, unit tests, overlap screens, static build, and real-browser regression. The hosted preview has a separate browser-smoke workflow. Preview: [preped-integration-preview.onrender.com](https://preped-integration-preview.onrender.com).
 
-**Current QA status:** full validation run [50956679356](https://github.com/RancorHunter/PrepEd/actions/runs/50956679356) and duplicate pull-request validation run [50956687366](https://github.com/RancorHunter/PrepEd/actions/runs/50956687366) both completed successfully, including question-bank/reference/review-inventory checks, unit tests, overlap artifacts, Chromium installation, and real-browser regression. Hosted preview smoke run [50956679462](https://github.com/RancorHunter/PrepEd/actions/runs/50956679462) also passed. These runs validate commit `2612cf667404f077f0ec2a7344740dc3f5bb046d`; new audit updates on this commit require another full run.
+**Current-head QA:** all three GitHub Actions runs for head commit `4d4f2ffaf068688f09ddd3fbc9b3fad8ae5cf19a` completed successfully on 2026-12-22:
+- [Question-bank validation (push)](https://github.com/RancorHunter/PrepEd/actions/runs/50959390563) — success.
+- [Hosted preview smoke tests](https://github.com/RancorHunter/PrepEd/actions/runs/50959390635) — success.
+- [Question-bank validation (pull request)](https://github.com/RancorHunter/PrepEd/actions/runs/50959397743) — success, including structural/reference/review-inventory checks, unit tests, overlap artifacts, Chromium installation, and real-browser regression.
+
+The preview smoke test checks the hosted integration URL. The separate expanded local-application report remains explicit that a test against the user's own local/private endpoint has not been performed; CI localhost is not the user's computer. No production deployment was performed.
 
 ## Outstanding reconciliation
 
-- Continue the individual FNP and CMC source-currency queue; do not replace sources solely because of age. On 2026-12-22, three FNP groups / five instances and three CMC groups / five instances were checked against current official society pages; all six source groups remain applicable to their mapped clinical objectives.
-- The original `RancorHunter/CMC-Question-Transfer` repository was not accessible through the connected GitHub integration during the audit. The 1,026-question CMC bank is verified internally in PrepEd, but a source-to-source reconciliation against that separate repository remains blocked until it is accessible.
-- Review PR #5 after current-head QA; it remains draft and unmerged. Production has not been modified.
+- Continue the individual FNP and CMC source-currency queues: **FNP 181 source groups / 214 instances; CMC 120 source groups / 190 instances**. Do not replace sources solely because of age; confirm supersession and question-objective relevance.
+- The original `RancorHunter/CMC-Question-Transfer` repository returned GitHub API 404 through the connected installation. The 1,026-question CMC bank is verified internally in PrepEd, but source-to-source reconciliation against that separate repository remains blocked until the repository is visible or its source export is supplied.
+- FNP clinical-review inventory remains **1,065 clinically reviewed, 18 pending clinical review, 1 draft**. CMC clinical-review inventory remains 1,026 evidence-based-verified. These statuses must not be silently promoted by automated structural or browser tests.
+- PR #5 remains draft and unmerged. Production remains unchanged; do not merge or deploy without explicit instruction.
 
 Counts above are repository inventory counts, not blueprint authoring targets. Unique question IDs and certification-specific mappings are preserved.
