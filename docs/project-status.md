@@ -137,7 +137,7 @@ CMC reference currency checks: the 2021 ESC heart-failure guideline remains the 
 - CMC reference currency reconciliation now counts 127 unique pending normalized source groups (218 reference instances); repeated source URLs across the two question-ID shards are counted once in the project-level queue.
 
 
-- PPGL currency reconciliation: removed the formally retired 2014 Endocrine Society guideline from FNP-EMH-0819, CMC-0544, and CMC-0713; affected questions now cite the 2025 Japan Endocrine Society PPGL guideline (published online October 2025; 2026 issue). Updated queues: FNP 198 source groups / 254 instances; CMC 130 source groups / 222 instances. The CMC reference inventory now contains 347 unique normalized URLs and 304 pre-2022 instances; FNP has 315 pre-2022 instances.
+- PPGL currency reconciliation: removed the formally retired 2014 Endocrine Society guideline from FNP-EMH-0819, CMC-0544, and CMC-0713; affected questions now cite the 2025 Japan Endocrine Society PPGL guideline (published online October 2025; 2026 issue). Updated queues: FNP 195 source groups / 250 instances; CMC 128 source groups / 216 instances. The CMC reference inventory now contains 347 unique normalized URLs and 304 pre-2022 instances; FNP has 315 pre-2022 instances.
 
 
 - Additional reference checks: IDSA's 2019 asymptomatic-bacteriuria guideline and Endocrine Society's 2018 testosterone guideline remain listed on their professional pages; the latter was supplemented in FNP-EMH-0987 with the Society's 2026 statement. The 2014 ESE hyponatraemia guideline remains listed on the ESE professional page; no formal replacement was identified. Updated queues: FNP 195 / 250; CMC 127 / 218 source groups / reference instances.
@@ -168,3 +168,6 @@ CMC reference currency checks: the 2021 ESC heart-failure guideline remains the 
 
 
 - CMC ATA hyperthyroidism guideline check: the ATA professional index still lists the 2016 adult hyperthyroidism guideline; the 2026 thyroid-storm consensus is supplementary rather than a replacement. CMC queue: 128 groups / 216 reference instances.
+
+
+- Current reconciled queues as of the latest integration head: FNP 195 source groups / 250 reference instances; CMC 128 source groups / 216 reference instances. The current-head `npm run check` stage passed in workflow 50942533928; the real-browser regression stage is still running.
