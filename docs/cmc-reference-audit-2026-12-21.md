@@ -319,3 +319,10 @@ Updated CMC inventory: **1,126 reference instances / 352 normalized URLs / 300 p
 - **FDA oral sodium-phosphate safety communication:** FDA's official safety page remains posted and warns against OTC oral sodium-phosphate products in children under 5 and cautions about older adults and patients with kidney disease, dehydration, bowel obstruction, or renal-risk medications. It remains current for CMC-0918's high-risk safety context.
 
 Current CMC pending currency queue: **94 source groups / 140 reference instances**.
+
+
+## Additional focused source check — 2026-12-22
+
+- **AHA ECG standardization:** the 2009 AHA/ACCF/HRS recommendations remain foundational for ECG measurement and interpretation; the 2017 AHA hospital ECG-monitoring practice standards provide newer QT-monitoring and rate-correction context. CMC-0595 cites both, and its tachycardia-specific Bazett caveat is supported by the 2017 statement.
+
+Current CMC pending currency queue: **93 source groups / 139 reference instances**.
