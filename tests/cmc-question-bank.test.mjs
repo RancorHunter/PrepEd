@@ -153,3 +153,12 @@ test("CMC catheter-infection and acute-liver-failure questions use current guida
   const hypoxicHepatitis = questions.find(question => question.id === "CMC-0966");
   assert.ok(hypoxicHepatitis.references.some(reference => reference.url === "https://www.aasld.org/practice-guidelines/management-acute-liver-failure" && reference.year === 2011));
 });
+
+
+test("CMC pheochromocytoma questions no longer cite the retired 2014 Endocrine Society guideline", () => {
+  for (const id of ["CMC-0544", "CMC-0713"]) {
+    const question = questions.find(item => item.id === id);
+    assert.ok(question.references.some(reference => reference.url === "https://www.jstage.jst.go.jp/article/endocrj/73/1/73_EJ25-0165/_html/-char/en" && reference.year === 2026), id);
+    assert.ok(!question.references.some(reference => reference.url.includes("jc.2014-1498") || reference.url.includes("/99/6/1915/2537399")), id);
+  }
+});
