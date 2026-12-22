@@ -36,7 +36,7 @@ All four changes preserve question IDs and correct-answer keys. The 2025/2026 ci
 - Pre-2022 reference instances: 285
 - Missing publication years: 0
 - Missing URLs: 0
-- Pending individual currency review: 57 deduplicated source groups / 83 reference instances
+- Pending individual currency review: 57 deduplicated source groups / 84 reference instances
 
 The two detail shards contain 559 and 569 reference instances, with 136 and 149 pre-2022 instances respectively. The summary, detail shards, README, and CMC regression-test assertions have been reconciled to these current totals.
 
