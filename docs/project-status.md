@@ -37,7 +37,7 @@ AANPCB and ANCC are separate certification mappings over the shared FNP bank. Th
 
 FNP review-status inventory: 1,065 clinically reviewed, 18 pending clinical review, and 1 draft. The Content Plan reports authored category totals; standard-session availability is reported separately.
 
-FNP reference inventory: **1,240 instances / 755 normalized URLs / 315 pre-2022 instances**. Remaining individual currency queue: **184 unique source groups / 219 reference instances**. See `data/fnp/reference-audit-current.json` and `docs/fnp-reference-audit-2026-12-21.md`. The legacy `data/fnp/reference-audit.json` is a historical 800-question snapshot, not the current manifest.
+FNP reference inventory: **1,240 instances / 755 normalized URLs / 315 pre-2022 instances**. Remaining individual currency queue: **181 unique source groups / 214 reference instances**. See `data/fnp/reference-audit-current.json` and `docs/fnp-reference-audit-2026-12-21.md`. The legacy `data/fnp/reference-audit.json` is a historical 800-question snapshot, not the current manifest.
 
 ## AACN CMC bank
 
@@ -51,7 +51,7 @@ FNP reference inventory: **1,240 instances / 755 normalized URLs / 315 pre-2022 
 
 CMC IDs are sequential and unique from CMC-0001 through CMC-1026 across 21 batches. All 1,026 questions are eligible for standard sessions. The learner adapter validates four answer choices, key, rationale, distractor explanations, clinical pearl, and references.
 
-CMC reference inventory: **1,111 instances / 348 normalized URLs / 304 pre-2022 instances**, with no missing publication years or URLs. Remaining currency queue: **125 unique source groups / 198 reference instances**. Current manifest and detailed shards are under `data/cmc/`.
+CMC reference inventory: **1,111 instances / 348 normalized URLs / 304 pre-2022 instances**, with no missing publication years or URLs. Remaining currency queue: **122 unique source groups / 193 reference instances**. Current manifest and detailed shards are under `data/cmc/`.
 
 The 2026 ATS acute respiratory-support guideline has been mapped to CMC-0213 and CMC-0334. NIV remains preferred for COPD-related acute hypercapnic respiratory acidosis; HFNC is only a conditional alternative in selected mild-acidemia cases with close monitoring and prompt escalation. The 2017 ERS/ATS guideline remains cited for cardiogenic-pulmonary-edema questions CMC-0014 and CMC-0140, which are not displaced by that COPD-specific update. Details: `docs/cmc-reference-audit-2026-12-21.md`.
 
@@ -65,11 +65,11 @@ The selector includes AANPCB FNP-C, ANCC FNP-BC, AACN CMC, and Barkley Prep. Nin
 
 Validation covers FNP and CMC banks, reference/audit reconciliation, unit tests, overlap screens, static build, and real-browser regression. The hosted preview has a separate browser-smoke workflow. Preview: [preped-integration-preview.onrender.com](https://preped-integration-preview.onrender.com).
 
-**Current QA status:** the latest completed full workflow on the prior audit head failed because the CMC reference test expected 1,109 references while the updated question files contained 1,111. The audit manifest, URL count, shard totals, and test assertions have now been reconciled to 1,111 references and 348 URLs. A fresh full validation and hosted-preview browser run on the latest commit is required; do not treat earlier green runs as validation of the current head.
+**Current QA status:** full validation run [50956679356](https://github.com/RancorHunter/PrepEd/actions/runs/50956679356) and duplicate pull-request validation run [50956687366](https://github.com/RancorHunter/PrepEd/actions/runs/50956687366) both completed successfully, including question-bank/reference/review-inventory checks, unit tests, overlap artifacts, Chromium installation, and real-browser regression. Hosted preview smoke run [50956679462](https://github.com/RancorHunter/PrepEd/actions/runs/50956679462) also passed. These runs validate commit `2612cf667404f077f0ec2a7344740dc3f5bb046d`; new audit updates on this commit require another full run.
 
 ## Outstanding reconciliation
 
-- Continue the individual FNP and CMC source-currency queue; do not replace sources solely because of age.
+- Continue the individual FNP and CMC source-currency queue; do not replace sources solely because of age. On 2026-12-22, three FNP groups / five instances and three CMC groups / five instances were checked against current official society pages; all six source groups remain applicable to their mapped clinical objectives.
 - The original `RancorHunter/CMC-Question-Transfer` repository was not accessible through the connected GitHub integration during the audit. The 1,026-question CMC bank is verified internally in PrepEd, but a source-to-source reconciliation against that separate repository remains blocked until it is accessible.
 - Review PR #5 after current-head QA; it remains draft and unmerged. Production has not been modified.
 
