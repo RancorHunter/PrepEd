@@ -79,22 +79,25 @@ The integration branch includes certification-specific section navigation and sa
 
 - Anonymous progress continues to use local browser storage until a learner signs in.
 - Passwordless email authentication and cloud-progress sync are implemented in the client integration using Supabase Auth magic links and the hosted static-client implicit flow; no password is requested or stored. Background sync merges remote and local progress before saving and also reacts to cross-tab storage changes.
-- The repository now includes a per-user `user_progress` table schema with row-level security, progress merge/sync logic, and a public-only Supabase configuration placeholder. No service-role or secret key is exposed in browser code.
-- **Account activation is pending:** the connected Supabase account currently has no projects. The project must be provisioned, the schema applied, email redirect URLs/SMTP configured, and its URL/publishable key added before sign-in can be used. Until then, the UI clearly reports that email sign-in is not connected and local progress remains functional.
+- Supabase project `PrepEd` is provisioned under THE BUCKY on the free tier at **$0/month**, project reference `ljawmtymhkdqgbkudzmi`, region `us-east-1`. The `public.user_progress` table, ownership-scoped RLS policies, grants, and update trigger are applied and verified. Anonymous access is revoked; authenticated users can only SELECT/INSERT/UPDATE their own row.
+- `js/supabase-config.js` contains only the project URL and publishable key. No service-role/secret key is exposed.
+- Passwordless email magic-link sign-in is implemented for the static client. The client uses the browser-only implicit session flow and default confirmation URL; no password is requested or stored.
+- Cloud progress merging is conflict-aware: attempts and exam history merge, active sessions prefer the newest save, bookmarks use per-question change records, and per-key tombstones propagate deletions. A per-browser account marker prevents one learner's local progress from being uploaded to another learner's account; switching accounts restores only the new account's cloud snapshot.
+- **Remaining activation:** set the Supabase Site URL to `https://preped.onrender.com`, allow `https://preped.onrender.com/fnp.html` as a redirect, and configure production SMTP. Until those dashboard settings are completed, production email delivery and real sign-in remain unverified. Local progress continues to work. No production deployment has been performed.
 
 ## QA and integration state
 
 At latest integration head `eaec2612179c1475596ffaefbb7a5672d1217b25`, both push and pull-request validation workflows and the hosted integration-preview smoke workflow completed successfully:
 - Question-bank, reference, clinical-review-inventory, blueprint, structural, and unit checks passed.
-- **117 Node tests passed; 0 failed, 0 cancelled, 0 skipped.**
-- The full Chromium/Playwright learner-workflow regression suite passed in both push and pull-request workflows, including subject-detail navigation, explicit Start actions, section-specific session recovery, certification switching, and study workflows. The randomized missed-question regression was made deterministic so repeat runs cannot accidentally clear the seeded missed item. Passwordless account progress merging is covered for attempt history, bookmarks, exam history, active subject sessions, and cloud-only state.
+- **123 Node tests passed; 0 failed, 0 cancelled, 0 skipped.**
+- The full Chromium/Playwright learner-workflow regression suite passed in both push and pull-request workflows, including subject-detail navigation, explicit Start actions, section-specific session recovery, certification switching, and study workflows. The randomized missed-question regression was made deterministic so repeat runs cannot accidentally clear the seeded missed item. Passwordless account progress merging is covered for attempt history, bookmarks, exam history, active subject sessions, cloud-only state, deletion tombstones, and account-switch isolation.
 - Hosted preview smoke tests passed for all four certifications, question loading, answer feedback, and responsive layout.
 
 PR #5 remains draft and unmerged; production remains unchanged.
 ## Outstanding integration prerequisites
 
 1. **CMC source-to-source reconciliation:** GitHub returns HTTP 404 for `RancorHunter/CMC-Question-Transfer` through the connected installation. The internal 1,026-question CMC bank is validated, but comparison with that separate source repository requires repository read access or an authoritative source export.
-2. **Passwordless email accounts and cross-device sync:** the Supabase client, magic-link UI, sync logic, and RLS schema are in the integration branch. An authorized Supabase project, email delivery/redirect configuration, and public project settings are still required to activate the account flow.
+2. **Passwordless email activation:** the Supabase project, client config, schema, RLS, magic-link UI, and cloud sync are provisioned/implemented. Only the Supabase dashboard Site URL/redirect allow-list and production SMTP settings remain before real email sign-in can be verified.
 3. **FNP clinical review:** 18 questions remain pending clinical review and 1 remains a draft. Automated checks do not change those statuses.
 4. **Reference currency:** 145 FNP source groups / 172 instances and 57 CMC source groups / 84 instances remain in the individual currency-review queues.
 

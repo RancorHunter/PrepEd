@@ -11,8 +11,8 @@
 - Questions screened: **1,026**
 - Duplicate IDs: **0**
 - Exact normalized-stem pairs: **0**
-- Similarity candidates: **17**
-- Candidate pairs reviewed and retained as distinct: **17**
+- Similarity candidates: **15**
+- Candidate pairs reviewed and retained as distinct: **15**
 - Confirmed duplicate objectives remaining: **0**
 - Questions deleted: **0**
 
@@ -21,11 +21,9 @@
 | Pair | Similarity | Distinct objective retained |
 |---|---:|---|
 | CMC-0542 / CMC-0673 | 0.50 | Transcatheter edge-to-edge repair for secondary mitral regurgitation versus transcatheter intervention for tricuspid regurgitation; different valve pathology and selection criteria. |
-| CMC-0164 / CMC-0416 | 0.48 | Atlanta classification of moderately severe versus severe acute pancreatitis; different duration and severity criteria. |
 | CMC-0103 / CMC-0527 | 0.48 | ECG recognition of right-ventricular infarction versus hemodynamic/preload management after RV infarction. |
 | CMC-0089 / CMC-0325 | 0.47 | Ventricular fibrillation versus pulseless ventricular tachycardia; distinct rhythm identification, despite shared shockable-rhythm treatment. |
 | CMC-0648 / CMC-0748 | 0.47 | Coronary flow reserve as a measure of microvascular vasodilatory capacity versus acetylcholine provocation for vasomotor dysfunction. |
-| CMC-0037 / CMC-0475 | 0.47 | Recognition of pacemaker failure to capture versus troubleshooting/initial response to pacing failure. |
 | CMC-0370 / CMC-0390 | 0.46 | HUS pathophysiology/recognition versus supportive management and complication prevention. |
 | CMC-0066 / CMC-0342 | 0.44 | Recognition of euglycemic DKA versus its acute treatment priorities. |
 | CMC-0269 / CMC-0421 | 0.44 | Serotonin-syndrome diagnostic features versus treatment and medication withdrawal/supportive care. |
@@ -42,6 +40,8 @@
 ## Objective differentiation completed
 
 - CMC-0048 / CMC-0145: low mixed venous oxygen saturation in cardiogenic shock (inadequate oxygen delivery relative to consumption) versus high central venous oxygen saturation in septic shock despite hyperlactatemia (possible impaired extraction or microcirculatory shunting); distinct physiological patterns and clinical interpretations.
+- CMC-0416: revised to test moderately severe acute pancreatitis caused by a local peripancreatic fluid collection without organ failure, distinct from CMC-0164's persistent-organ-failure severe classification.
+- CMC-0475: revised to test temporary pacemaker failure to pace (absent output despite absent intrinsic activity), distinct from CMC-0037's failure-to-capture pattern (pacing spikes without QRS complexes).
 
 The following previously flagged overlaps were revised by changing the tested objective while preserving question IDs and unique educational content:
 
@@ -60,6 +60,6 @@ The following previously flagged overlaps were revised by changing the tested ob
 
 ## Conclusion
 
-The current full-bank screen (run 50914619677 on 2026-12-21) has no exact duplicates and no unresolved duplicate objectives. The 17 remaining similarity candidates are retained because they test distinct clinical decisions, diagnostic tasks, monitoring interpretations, or treatment actions. All question IDs and all 1,026 question records are preserved.
+The latest full-bank screen (run 51194426663 on 2026-12-22) contains 1,026 questions, 0 exact normalized-stem pairs, and 15 similarity candidates. All 15 remaining candidates were adjudicated as distinct clinical decisions, diagnostic tasks, monitoring interpretations, or treatment actions. The two former near-duplicate pairs (CMC-0164/CMC-0416 and CMC-0037/CMC-0475) were differentiated by revising the latter question in each pair. No duplicate objectives remain unresolved; all question IDs and all 1,026 records are preserved.
 
 Re-run the full-bank overlap screen after any future CMC content changes. Review new candidates at the objective, answer, rationale, and reference level rather than deleting questions based on text similarity alone.

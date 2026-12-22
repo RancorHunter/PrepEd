@@ -56,7 +56,7 @@ export function mergeProgress(localState, cloudState) {
 }
 
 export function mergeProgressForUser(localState,cloudState,{previousUserId=null,userId=null}={}){
-  if(previousUserId&&userId&&previousUserId!==userId)return {...(cloudState||{})};
+  if(previousUserId&&userId&&previousUserId!==userId)return mergeProgress({},cloudState||{});
   return mergeProgress(localState,cloudState);
 }
 

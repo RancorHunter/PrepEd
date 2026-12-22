@@ -42,7 +42,7 @@ The two detail shards contain 559 and 569 reference instances, with 136 and 149 
 
 ## Remaining queue and limitations
 
-The remaining 59 source groups / 87 instances still require objective-specific checks. They include older foundational textbooks, landmark trials, classification frameworks, and older society guidance. They should not be mass-replaced solely due to publication age. Priority should go to treatment recommendations, device/procedure guidance, and sources where a current society guideline may have superseded a prior statement. After each batch of decisions, rerun `npm run validate:cmc` and `npm test` so question records and source manifests remain synchronized.
+The remaining 57 deduplicated source groups / 84 reference instances still require objective-specific checks. They include older foundational textbooks, landmark trials, classification frameworks, and older society guidance. They should not be mass-replaced solely due to publication age. Priority should go to treatment recommendations, device/procedure guidance, and sources where a current society guideline may have superseded a prior statement. After each batch of decisions, rerun `npm run validate:cmc` and `npm test` so question records and source manifests remain synchronized.
 
 ## Web-verified source checks
 

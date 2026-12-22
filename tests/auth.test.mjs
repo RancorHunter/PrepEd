@@ -61,6 +61,10 @@ test("switching email accounts never merges the previous account's local progres
   assert.deepEqual(switched,cloud,"a different account receives only its own cloud snapshot");
   const same=mergeProgressForUser(local,cloud,{previousUserId:"user-a",userId:"user-a"});
   assert.equal(same["preped:fnp:v1:progress:aanpcb-fnp-c"].attempts.length,2,"the same account still merges local and cloud attempts");
+  const staleSessionKey="preped:fnp:v1:activeSession:aanpcb-fnp-c:section:cardiovascular";
+  const cloudWithTombstone={...cloud,[SYNC_META_KEY]:{[staleSessionKey]:{deleted:true,updatedAt:300}},[staleSessionKey]:{savedAt:100,index:2}};
+  const isolated=mergeProgressForUser({},cloudWithTombstone,{previousUserId:"user-a",userId:"user-b"});
+  assert.equal(Object.hasOwn(isolated,staleSessionKey),false,"the new account snapshot also applies its own deletion tombstones");
 });
 
 test("clearing account-scoped progress preserves non-progress settings and the account marker",()=>{

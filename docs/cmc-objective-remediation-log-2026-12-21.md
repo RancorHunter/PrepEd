@@ -72,7 +72,14 @@ CMC-0069, CMC-0090, CMC-0104, CMC-0108, CMC-0111, CMC-0129, CMC-0130, CMC-0134, 
 ## Current integration-head status — 2026-12-22
 
 - Current bank: 1,026 questions, `CMC-0001` through `CMC-1026`; actual domain counts: 207 / 209 / 459 / 151.
-- Duplicate audit: 0 exact normalized-stem pairs; 17 near-duplicate candidates reviewed and retained as distinct objectives; no questions deleted.
+- Duplicate audit: 0 exact normalized-stem pairs; 15 near-duplicate candidates reviewed and retained as distinct objectives; no questions deleted.
 - Reference currency work: replaced the 2018 methemoglobinemia reference in CMC-0268 and CMC-0516 with the 2025 AHA special-circumstances resuscitation guideline; replaced the 2018 resistant-hypertension statement in CMC-0780 with the 2025 multisociety adult hypertension guideline; replaced the 2021 SCCT coronary CTA consensus in CMC-0761 with the 2026 SCCT update; added the 2025 ISTH focused TTP update to CMC-0964 while retaining the 2020 guideline for its unchanged immune-TTP recommendations; replaced the 2019 WMS heat-illness guideline in CMC-0319 with the 2024 WMS update; and added the 2023 AAAAI/ACAAI anaphylaxis practice parameter as a companion source to the WAO 2020 guidance in CMC-0224, CMC-0565, and CMC-0944.
 - Current reference inventory: 1,128 instances / 350 normalized URLs / 285 pre-2022 instances; 0 missing years or URLs; 57 pending source groups / 84 pending reference instances.
 - Question IDs and answer keys were preserved in the reference updates.
+
+
+## Additional CMC objective differentiation — 2026-12-22
+
+- `CMC-0416` was rewritten to test Revised Atlanta classification when a patient has a local peripancreatic fluid collection without organ failure (moderately severe disease). This distinguishes it from `CMC-0164`, which tests severe disease with persistent organ failure. The 2024 ACG acute pancreatitis guideline and Revised Atlanta classification references remain attached; ID and answer key are preserved.
+- `CMC-0475` was rewritten to test temporary pacemaker failure to pace (no pacing spikes despite absent intrinsic ventricular activity), distinct from `CMC-0037` failure to capture (visible spikes without subsequent QRS complexes). The current 2025 AHA bradycardia guidance is retained as the supporting reference; ID and answer key are preserved.
+- The 2026-12-22 full-bank overlap screen reports 1,026 questions, 0 exact-stem pairs, and 15 similarity candidates; all 15 were reviewed and retained as distinct objectives. No questions were deleted.
