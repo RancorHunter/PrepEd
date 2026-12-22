@@ -61,7 +61,7 @@ FNP reference inventory: **1,240 instances / 755 normalized URLs / 313 pre-2022 
 
 CMC IDs are sequential and unique from CMC-0001 through CMC-1026 across 21 batches. All 1,026 questions are eligible for standard sessions. The learner adapter validates four answer choices, key, rationale, distractor explanations, clinical pearl, and references.
 
-CMC reference inventory: **1,123 instances / 351 normalized URLs / 301 pre-2022 instances**, with no missing publication years or URLs. Remaining currency queue: **99 unique source groups / 146 reference instances**. Current manifest and detailed shards are under `data/cmc/`.
+CMC reference inventory: **1,125 instances / 352 normalized URLs / 301 pre-2022 instances**, with no missing publication years or URLs. Remaining currency queue: **99 unique source groups / 146 reference instances**. Current manifest and detailed shards are under `data/cmc/`.
 
 The 2026 ATS acute respiratory-support guideline has been mapped to CMC-0213 and CMC-0334. NIV remains preferred for COPD-related acute hypercapnic respiratory acidosis; HFNC is only a conditional alternative in selected mild-acidemia cases with close monitoring and prompt escalation. The 2017 ERS/ATS guideline remains cited for cardiogenic-pulmonary-edema questions CMC-0014 and CMC-0140, which are not displaced by that COPD-specific update. Details: `docs/cmc-reference-audit-2026-12-21.md`.
 
