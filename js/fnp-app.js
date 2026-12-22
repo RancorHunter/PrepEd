@@ -37,7 +37,7 @@ async function loadBank() {
       if(config.id===state.examId&&config.loadQuestionBank)state.banks[config.id]=await config.loadQuestionBank();
     }));
     state.questions=state.banks[state.examId]||[];
-    populateContentPlan();updateMetrics();renderProgress();
+    populateSubjectBrowser();updateMetrics();renderProgress();
     const eligible=pool().length,label=getCertification(state.examId).name;
     if(state.examId==="barkley-prep")notice(eligible+" Barkley Prep draft questions loaded. Draft status is not independent clinician approval.","");
     else if(previewDrafts)notice("DEVELOPMENT PREVIEW · "+state.questions.length+" "+label+" questions loaded; "+eligible+" match this preview status. Evidence-based review and release approval are separate statuses; preview content is not available in standard learner mode.","");
@@ -66,7 +66,7 @@ function showSubjectDetail(subject){
   examSelect.disabled=false;
   $("subjectDetail").scrollIntoView({behavior:"smooth",block:"start"});
 }
-function populateContentPlan(){
+function populateSubjectBrowser(){
   const container=$("categories");container.replaceChildren();
   const subject=$("customSubject");while(subject.options&&subject.options.length>1)subject.remove(1);
   const isCmc=state.examId==="cmc",isBarkley=state.examId==="barkley-prep";
@@ -285,7 +285,7 @@ $("examSelect").addEventListener("change",async()=>{
     if(config.blueprintPath&&!state.blueprints[state.examId])state.blueprints[state.examId]=await jsonFile(config.blueprintPath);
     if(!state.banks[state.examId]&&config.loadQuestionBank)state.banks[state.examId]=await config.loadQuestionBank();
     state.questions=state.banks[state.examId]||[];
-    populateContentPlan();updateMetrics();renderProgress();
+    populateSubjectBrowser();updateMetrics();renderProgress();
     const eligible=pool().length,label=getCertification(state.examId).name;
     if(state.examId==="barkley-prep")notice(eligible+" Barkley Prep draft questions loaded. Draft status is not independent clinician approval.","");
     else if(previewDrafts)notice("DEVELOPMENT PREVIEW · "+state.questions.length+" "+label+" questions loaded; "+eligible+" match this preview status. Evidence-based review and release approval are separate statuses; preview content is not available in standard learner mode.","");
