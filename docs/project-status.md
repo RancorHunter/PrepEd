@@ -171,3 +171,12 @@ CMC reference currency checks: the 2021 ESC heart-failure guideline remains the 
 
 
 - Current reconciled queues as of the latest integration head: FNP 195 source groups / 250 reference instances; CMC 128 source groups / 216 reference instances. The current-head `npm run check` stage passed in workflow 50942533928; the real-browser regression stage is still running.
+
+
+## December 21–22, 2026 follow-up
+
+- Full current-head validation workflow `50942655419` completed successfully, including question-bank/reference/unit checks, FNP and CMC overlap artifact generation, review-inventory upload, and real-browser regression.
+- Hosted preview smoke workflow `50942655367` also passed certification-selector, question-count, question-loading, and mobile-layout checks.
+- FNP older-source currency queue after this audit pass: **192 unique source groups / 240 reference instances**. Three groups were reviewed and moved out of the pending queue: 2014 joint hyponatraemia guideline (the successor remains an unpublished draft), ACOG Practice Bulletin 193 for tubal ectopic pregnancy (reaffirmed 2025), and ACR 2021 rheumatoid arthritis guideline (still the latest ACR RA treatment guideline listed).
+- CMC older-source currency queue remains **128 unique source groups / 216 reference instances**; the 1,109 reference instances, 347 normalized URL groups, and 304 pre-2022 instances remain reconciled.
+- Integration PR #5 remains draft and unmerged pending completion of the remaining source-by-source currency queue and final integration review.
