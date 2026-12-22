@@ -97,3 +97,11 @@ Official professional-society pages and current source records were checked for 
 - **Rheumatoid arthritis (ACR 2021 treatment guideline):** the ACR's official RA guideline page continues to list the 2021 guideline as its current final treatment guideline.
 
 These checks move three source groups and ten reference instances out of the pending queue. Current FNP queue: **192 source groups / 240 reference instances**. Current inventory remains **1,239 reference instances / 754 normalized URL groups / 315 pre-2022 instances**.
+
+
+## Additional source checks — December 21–22, 2026
+
+- AASM adult OSA diagnostic-testing guideline (2017): current dedicated AASM diagnostic guideline identified; recommendations on PSG versus HSAT remain applicable. No superseding AASM diagnostic-testing guideline identified.
+- AAD cutaneous melanoma guideline: official AAD melanoma page continues to direct clinicians to its current melanoma guideline; no newer AAD replacement identified.
+- USPSTF colorectal cancer screening: official final recommendation remains the May 18, 2021 statement.
+- The three source groups above were checked and moved out of the pending queue. Current FNP inventory: 1,239 reference instances / 754 normalized URLs / 315 pre-2022 instances. Pending queue: **189 source groups / 231 reference instances**.
