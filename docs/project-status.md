@@ -44,7 +44,7 @@ Repository integrity checks on 2026-12-21:
 
 FNP review-status counts: 1,065 `clinically_reviewed`, 18 `pending_clinical_review`, and 1 `draft`.
 
-FNP reference inventory: 1,239 instances, 754 normalized URL groups, 315 pre-2022 reference instances, 0 missing years, and 0 missing URLs; 200 source groups / 256 reference instances remain in the individual currency-review queue. Current full-bank inventory: `data/fnp/reference-audit-current.json`. The prior `data/fnp/reference-audit.json` is retained as a historical 800-question snapshot. Older sources remain queued for individual currency checks. The remaining FNP currency queue is 200 pending source groups covering 256 reference instances.
+FNP reference inventory: 1,239 instances, 754 normalized URL groups, 315 pre-2022 reference instances, 0 missing years, and 0 missing URLs; 199 source groups / 255 reference instances remain in the individual currency-review queue. Current full-bank inventory: `data/fnp/reference-audit-current.json`. The prior `data/fnp/reference-audit.json` is retained as a historical 800-question snapshot. Older sources remain queued for individual currency checks. The remaining FNP currency queue is 199 pending source groups covering 255 reference instances.
 
 ## AACN CMC bank
 
@@ -120,7 +120,7 @@ CMC reference currency checks: the 2021 ESC heart-failure guideline remains the 
 ## Reference currency checks completed — 2026-12-21
 
 - CMC: reviewed KDIGO AKI (2012; 2026 update remains a public-review draft), ISTH TTP (2025 focused update), AASLD ascites/SBP (2024 ADQI/ICA HRS-AKI consensus), UKKA hyperkalemia (2023), ACC/AHA valvular disease (2020), AHA/ACC chest pain (2021), ESC pacing (2021), Endocrine Society primary adrenal insufficiency (2016), and ACC anticoagulant-bleeding guidance (2020). Source-specific status and related-update metadata are recorded in the audit shards. Remaining queue: 131 pending normalized source groups (223 reference instances).
-- FNP: reviewed ACOG gestational hypertension/preeclampsia (2020 with 2024 focused update), BSG iron-deficiency anemia (2021 page reviewed 2026), ACR gout (2020), ACC/AHA valvular disease (2020), Endocrine Society primary adrenal insufficiency (2016), AHA/ACC chest pain (2021), USPSTF AAA screening (2019), ACG colorectal screening (2021), ACG upper-GI bleeding (2021 page reviewed 2026), and ATA thyroid-nodule guidance (2015). The 2017 ATA pregnancy guideline was superseded for the linked question by the 2026 ATA pregnancy guideline. Remaining queue: 200 pending source groups (256 reference instances).
+- FNP: reviewed ACOG gestational hypertension/preeclampsia (2020 with 2024 focused update), BSG iron-deficiency anemia (2021 page reviewed 2026), ACR gout (2020), ACC/AHA valvular disease (2020), Endocrine Society primary adrenal insufficiency (2016), AHA/ACC chest pain (2021), USPSTF AAA screening (2019), ACG colorectal screening (2021), ACG upper-GI bleeding (2021 page reviewed 2026), and ATA thyroid-nodule guidance (2015). The 2017 ATA pregnancy guideline was superseded for the linked question by the 2026 ATA pregnancy guideline. Remaining queue: 199 pending source groups (255 reference instances).
 - Remaining older references stay flagged for individual currency review; publication age alone is not treated as proof of supersession.
 
 
@@ -140,13 +140,13 @@ CMC reference currency checks: the 2021 ESC heart-failure guideline remains the 
 - PPGL currency reconciliation: removed the formally retired 2014 Endocrine Society guideline from FNP-EMH-0819, CMC-0544, and CMC-0713; affected questions now cite the 2025 Japan Endocrine Society PPGL guideline (published online October 2025; 2026 issue). Updated queues: FNP 200 source groups / 256 instances; CMC 131 source groups / 223 instances. The CMC reference inventory now contains 349 unique normalized URLs and 309 pre-2022 instances; FNP has 315 pre-2022 instances.
 
 
-- Additional reference checks: IDSA's 2019 asymptomatic-bacteriuria guideline and Endocrine Society's 2018 testosterone guideline remain listed on their professional pages; the latter was supplemented in FNP-EMH-0987 with the Society's 2026 statement. The 2014 ESE hyponatraemia guideline remains listed on the ESE professional page; no formal replacement was identified. Updated queues: FNP 200 / 256; CMC 131 / 223 source groups / reference instances.
+- Additional reference checks: IDSA's 2019 asymptomatic-bacteriuria guideline and Endocrine Society's 2018 testosterone guideline remain listed on their professional pages; the latter was supplemented in FNP-EMH-0987 with the Society's 2026 statement. The 2014 ESE hyponatraemia guideline remains listed on the ESE professional page; no formal replacement was identified. Updated queues: FNP 199 / 255; CMC 131 / 223 source groups / reference instances.
 
 
 - ATA hyperthyroidism source check: the ATA professional index still lists the 2016 adult hyperthyroidism guideline; FNP-EMH-0026 additionally cites the 2026 multi-society thyroid-storm consensus. The FNP pending queue is now 201 groups / 256 instances. The 2026 ESE/ERA hyponatraemia guideline located in public search is a draft for professional review, not a final replacement; CMC's 2014 source remains in place pending publication of the final update.
 
 
-- Additional checks: EULAR CPPD diagnosis/management sources remain current for their tested objectives; CMC's 2011 IDSA neutropenia and 2018 ASCO/IDSA outpatient neutropenia pages remain the currently listed joint/IDSA guidance. Updated queues: FNP 200 / 256 and CMC 131 / 223.
+- Additional checks: EULAR CPPD diagnosis/management sources remain current for their tested objectives; CMC's 2011 IDSA neutropenia and 2018 ASCO/IDSA outpatient neutropenia pages remain the currently listed joint/IDSA guidance. Updated queues: FNP 199 / 255 and CMC 131 / 223.
 
 
 - Validation follow-up: workflow run 50939993656 on earlier commit `f75ab86d` failed two audit assertions (CMC expected 350 URLs instead of the reconciled 349; FNP expected 1,238 references instead of the reconciled 1,239). The CMC test constants and FNP audit total were corrected afterward. No workflow run has yet been recorded for the current head; rerun the full validation and hosted browser suite before merging.
