@@ -7,6 +7,7 @@ create table if not exists public.user_progress (
 );
 
 alter table public.user_progress enable row level security;
+grant usage on schema public to authenticated;
 
 revoke all on table public.user_progress from anon;
 grant select, insert, update on table public.user_progress to authenticated;
