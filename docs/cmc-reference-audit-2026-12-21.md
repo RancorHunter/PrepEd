@@ -150,3 +150,10 @@ One checked source group (one reference instance) was removed from the pending c
 - **Refeeding syndrome:** ASPEN's current guidelines-and-standards resources and its 2025 Adult/Pediatric Core Curriculum continue to include the 2020 ASPEN Consensus Recommendations for Refeeding Syndrome. No newer ASPEN refeeding-specific consensus guideline was identified. The consensus remains applicable to the mapped CMC risk-identification, electrolyte-monitoring, and thiamine objectives; the 2025 curriculum is corroborating educational context, not a replacement CPG. The same normalized source URL appears in both question-range shards and was reconciled as one source group covering six reference instances.
 
 One checked source group (six reference instances) was removed from the pending currency queue. Current CMC queue: **116 source groups / 179 reference instances**.
+
+
+## Additional focused source check — 2026-12-22
+
+- **CHEST VTE disease guideline:** CHEST's official pulmonary-vascular guideline index continues to list the August 2021 Antithrombotic Therapy for VTE Disease second update. The 2024 compendium consolidates 2012–2021 recommendations; CHEST's 2026 VTE update is listed as in development, not as a published replacement. CMC-0730's selected intervention for severe or limb-threatening iliofemoral DVT remains mapped to the 2021 source.
+
+One checked source group (one reference instance) was removed from the pending currency queue. Current CMC queue: **115 source groups / 178 reference instances**.
