@@ -3,12 +3,12 @@
 ## Current inventory
 
 - Questions: **1,084**
-- Reference instances: **1,239**
-- Normalized URL groups: **754**
+- Reference instances: **1,240**
+- Normalized URL groups: **755**
 - References dated before 2022: **316**
 - Missing publication years: **0**
 - Missing URLs: **0**
-- Remaining older-source currency queue: **207 source groups / 264 reference instances**
+- Remaining older-source currency queue (latest reconciled inventory): **181 source groups / 214 reference instances**
 
 The full source inventory is maintained in data/fnp/reference-audit-current.json. The FNP test suite verifies both directions of the mapping: every question reference must map to a source group containing that question ID, and every source group must reconcile to the actual question references and instance count.
 
@@ -49,7 +49,7 @@ FNP-EMH-1021 was updated from the superseded 2017 ATA pregnancy guideline to the
 
 ## Remaining work
 
-The 206 pending source groups (263 reference instances) remain in the currency-review queue. They should be checked individually for a superseding guideline or focused update. Publication age alone is not treated as proof that a source is obsolete. Where a new guideline is confirmed, update the affected question references and rationales as well as the audit metadata.
+Historical audit checkpoint: 206 pending source groups (263 reference instances) remained in the currency-review queue at that point. They should be checked individually for a superseding guideline or focused update. Publication age alone is not treated as proof that a source is obsolete. Where a new guideline is confirmed, update the affected question references and rationales as well as the audit metadata.
 
 
 ## PPGL source retirement reconciliation — 2026-12-21
@@ -124,3 +124,8 @@ Three pending source groups (five reference instances) were reviewed individuall
 - KDIGO Glomerular Diseases guideline (FNP-RGU-0028): KDIGO updates disease-specific chapters sequentially; 2024 lupus/ANCA and 2025 IgAN updates do not replace the adult nephrotic-syndrome recognition/referral content in this question. Retained.
 
 Queue reconciled after this review: 181 source groups / 214 reference instances.
+
+
+## Latest reconciled inventory — 2026-12-22
+
+The machine-readable `data/fnp/reference-audit-current.json` is the canonical current inventory: 1,240 reference instances, 755 normalized URL groups, 315 pre-2022 instances, and 181 pending source groups / 214 pending reference instances. Earlier queue figures in this historical log are dated checkpoints, not current totals.
