@@ -311,3 +311,11 @@ Current CMC pending currency queue: **97 source groups / 144 reference instances
 - Updated the remaining DIC question **CMC-0218** to the same 2025/2026 ISTH SSC definition/scoring and diagnosis/management communications used by CMC-0121, CMC-0322, and CMC-0963. The final 2015 ISTH DIC citation was removed from the active question set; the question ID and answer key were preserved.
 
 Updated CMC inventory: **1,126 reference instances / 352 normalized URLs / 300 pre-2022 instances**. Pending currency review: **96 source groups / 143 reference instances**.
+
+
+## Additional focused source checks — 2026-12-22
+
+- **Acute phosphate nephropathy:** retained the 2009 NEJM review as foundational clinicopathologic evidence, now alongside the 2025 review for CMC-0470 and the FDA safety communication for CMC-0918. The original pathophysiologic findings remain valid.
+- **FDA oral sodium-phosphate safety communication:** FDA's official safety page remains posted and warns against OTC oral sodium-phosphate products in children under 5 and cautions about older adults and patients with kidney disease, dehydration, bowel obstruction, or renal-risk medications. It remains current for CMC-0918's high-risk safety context.
+
+Current CMC pending currency queue: **94 source groups / 140 reference instances**.
