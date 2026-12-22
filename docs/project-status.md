@@ -47,7 +47,7 @@ AANPCB and ANCC are separate certification mappings over the shared FNP bank. Th
 
 FNP review-status inventory: 1,065 clinically reviewed, 18 pending clinical review, and 1 draft. The Content Plan reports authored category totals; standard-session availability is reported separately.
 
-FNP reference inventory: **1,241 instances / 756 normalized URLs / 314 pre-2022 instances**. Remaining individual currency queue: **173 unique source groups / 205 reference instances**. See `data/fnp/reference-audit-current.json` and `docs/fnp-reference-audit-2026-12-21.md`. The legacy `data/fnp/reference-audit.json` is a historical 800-question snapshot, not the current manifest.
+FNP reference inventory: **1,240 instances / 755 normalized URLs / 313 pre-2022 instances**. Remaining individual currency queue: **172 unique source groups / 204 reference instances**. See `data/fnp/reference-audit-current.json` and `docs/fnp-reference-audit-2026-12-21.md`. The legacy `data/fnp/reference-audit.json` is a historical 800-question snapshot, not the current manifest.
 
 ## AACN CMC bank
 
@@ -84,7 +84,7 @@ The preview smoke test checks the hosted integration URL. The separate expanded 
 
 ## Outstanding reconciliation
 
-- Continue the individual FNP and CMC source-currency queues: **FNP 173 source groups / 205 instances; CMC 117 source groups / 185 instances**. Do not replace sources solely because of age; confirm supersession and question-objective relevance.
+- Continue the individual FNP and CMC source-currency queues: **FNP 172 source groups / 204 instances; CMC 117 source groups / 185 instances**. Do not replace sources solely because of age; confirm supersession and question-objective relevance.
 - The original `RancorHunter/CMC-Question-Transfer` repository returned GitHub API 404 through the connected installation. The 1,026-question CMC bank is verified internally in PrepEd, but source-to-source reconciliation against that separate repository remains blocked until the repository is visible or its source export is supplied.
 - FNP clinical-review inventory remains **1,065 clinically reviewed, 18 pending clinical review, 1 draft**. CMC clinical-review inventory remains 1,026 evidence-based-verified. These statuses must not be silently promoted by automated structural or browser tests.
 - PR #5 remains draft and unmerged. Production remains unchanged; do not merge or deploy without explicit instruction.
@@ -102,7 +102,7 @@ Counts above are repository inventory counts, not blueprint authoring targets. U
 ## External source access blockers
 
 - The connected GitHub installation returns HTTP 404 for `RancorHunter/CMC-Question-Transfer`. The in-repository CMC bank remains internally validated, but source-to-source reconciliation cannot be completed without read access to that repository or a source export.
-- The current FNP and CMC reference queues remain open and explicitly itemized in the canonical machine-readable audit manifests. Additional focused source checks on 2026-12-22 reconciled six FNP source groups (seven references) and three CMC source groups (five references); the corresponding manifests and audit logs were updated. No source has been marked current solely because a check was attempted.
+- The current FNP and CMC reference queues remain open and explicitly itemized in the canonical machine-readable audit manifests. Additional focused source checks on 2026-12-22 reconciled six FNP source groups (seven references), plus one out-of-scope ACOG citation removed from FNP-IMS-0029 and three CMC source groups (five references); the corresponding manifests and audit logs were updated. No source has been marked current solely because a check was attempted.
 
 ## Latest integration-head verification
 
@@ -116,7 +116,7 @@ Counts above are repository inventory counts, not blueprint authoring targets. U
 ## Current reconciliation checkpoint — 2026-12-22
 
 - FNP bank: **1,084 questions**; 1,065 clinically reviewed, 18 pending clinical review, 1 draft; 0 release-approved. Standard sessions expose the 1,065 clinically reviewed questions.
-- FNP reference inventory: **1,241 instances / 756 normalized URLs / 314 pre-2022 instances**; pending currency review **173 source groups / 205 instances**.
+- FNP reference inventory: **1,241 instances / 756 normalized URLs / 314 pre-2022 instances**; pending currency review **172 source groups / 204 instances**.
 - CMC bank: **1,026 questions**; 1,026 evidence-based-verified; 0 queued for clinical review. CMC reference inventory: **1,111 instances / 348 normalized URLs / 304 pre-2022 instances**; pending currency review **117 source groups / 185 instances**.
 - FNP-GI-0044's answer option now specifies oral and IV contrast, consistent with its rationale and the ACG colon-ischemia guideline.
 - The last full successful CI head remains `180fc2cf43deb4d2168c8517a8bca4e7fb19eb68`; follow-up commits are awaiting CI revalidation.
