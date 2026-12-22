@@ -199,3 +199,10 @@ Updated CMC inventory: **1,114 reference instances / 347 normalized URLs / 302 p
 - **Serotonin toxicity criteria:** the 2024 *British Journal of Clinical Pharmacology* review confirms Hunter criteria remain the most commonly used diagnostic criteria but emphasizes that they were validated in serotonergic overdose and should not be indiscriminately extrapolated to stable-dose, low-risk patients. CMC-0269 and CMC-0421 involve a high-risk new SSRI–linezolid interaction with characteristic clonus/hyperreflexia, so the Hunter criteria remain appropriate as a clinical aid in these scenarios. Added the 2024 review and clarified the scope limitation in both rationales.
 
 Updated CMC inventory: **1,116 reference instances / 348 normalized URLs / 302 pre-2022 instances**. Pending currency review: **109 source groups / 165 reference instances**.
+
+
+## Additional focused source check — 2026-12-22
+
+- **Status epilepticus:** the Neurocritical Care Society's official guideline summary continues to list its 2012 status epilepticus guideline and was updated September 1, 2026; no replacement NCS status-epilepticus CPG was identified. The 2025 UK adult acute-status guideline is complementary, not an NCS replacement. CMC-0294, CMC-0434, and CMC-0448 retain the NCS source for urgent treatment escalation, refractory-status level-of-care, and cEEG monitoring. Their two PDF URL variants were canonicalized to the DOI and merged as one source group.
+
+CMC inventory remains **1,116 reference instances / 347 normalized URLs / 302 pre-2022 instances**. Pending currency review: **107 source groups / 162 reference instances**.
