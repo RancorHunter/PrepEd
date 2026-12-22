@@ -102,7 +102,7 @@ Counts above are repository inventory counts, not blueprint authoring targets. U
 ## External source access blockers
 
 - The connected GitHub installation returns HTTP 404 for `RancorHunter/CMC-Question-Transfer`. The in-repository CMC bank remains internally validated, but source-to-source reconciliation cannot be completed without read access to that repository or a source export.
-- The current FNP and CMC reference queues remain open and explicitly itemized in the canonical machine-readable audit manifests. Additional focused source checks on 2026-12-22 reconciled six FNP source groups (seven references), plus one out-of-scope ACOG citation removed from FNP-IMS-0029 and twenty-one CMC source groups (forty-five references) and replaced CMC-0878's 2005 metabolic-syndrome citation with the 2009 harmonized criteria statement; the corresponding manifests and audit logs were updated. No source has been marked current solely because a check was attempted.
+- The current FNP and CMC reference queues remain open and explicitly itemized in the canonical machine-readable audit manifests. Additional focused source checks on 2026-12-22 reconciled six FNP source groups (seven references), plus one out-of-scope ACOG citation removed from FNP-IMS-0029 and twenty-two CMC source groups (forty-six references) and replaced CMC-0878's 2005 metabolic-syndrome citation with the 2009 harmonized criteria statement; the corresponding manifests and audit logs were updated. No source has been marked current solely because a check was attempted.
 
 ## Latest integration-head verification
 
