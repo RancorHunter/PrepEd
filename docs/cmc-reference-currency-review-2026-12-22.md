@@ -36,13 +36,13 @@ All four changes preserve question IDs and correct-answer keys. The 2025/2026 ci
 - Pre-2022 reference instances: 285
 - Missing publication years: 0
 - Missing URLs: 0
-- Pending individual currency review: 57 deduplicated source groups / 84 reference instances
+- Pending individual currency review: 52 deduplicated source groups / 78 reference instances
 
 The two detail shards contain 559 and 569 reference instances, with 136 and 149 pre-2022 instances respectively. The summary, detail shards, README, and CMC regression-test assertions have been reconciled to these current totals.
 
 ## Remaining queue and limitations
 
-The remaining 57 deduplicated source groups / 84 reference instances still require objective-specific checks. They include older foundational textbooks, landmark trials, classification frameworks, and older society guidance. They should not be mass-replaced solely due to publication age. Priority should go to treatment recommendations, device/procedure guidance, and sources where a current society guideline may have superseded a prior statement. After each batch of decisions, rerun `npm run validate:cmc` and `npm test` so question records and source manifests remain synchronized.
+The remaining 52 deduplicated source groups / 78 reference instances still require objective-specific checks. They include older foundational textbooks, landmark trials, classification frameworks, and older society guidance. They should not be mass-replaced solely due to publication age. Priority should go to treatment recommendations, device/procedure guidance, and sources where a current society guideline may have superseded a prior statement. After each batch of decisions, rerun `npm run validate:cmc` and `npm test` so question records and source manifests remain synchronized.
 
 ## Web-verified source checks
 
@@ -50,3 +50,12 @@ The remaining 57 deduplicated source groups / 84 reference instances still requi
 - 2025 resistant-hypertension guidance: 2025 AHA/ACC multisociety adult hypertension guideline.
 - 2026 coronary CTA guidance: 2026 SCCT expert consensus update.
 - 2025 TTP guidance: ISTH's official update page and the 2025 focused-update publication.
+
+
+## Completed currency checks and reference correction — 2026-12-22
+
+- **CMC-0220 reference correction:** DOI `10.1161/CIRCULATIONAHA.119.040631` resolves to a Type 2 myocardial-infarction paper, not a TRALI paper. CMC-0220 now cites the correct 2019 TRALI consensus redefinition, DOI `10.1111/trf.15311`, shared with CMC-0431. The Canadian Blood Services Professional Education resource continues to apply the 2019 TRALI Type I/II framework; the source group is marked current.
+- The **2021 ACG upper-GI/ulcer bleeding guideline** remains the current ACG guideline for CMC-0065 and CMC-0163; the current guideline summary was updated September 2026.
+- The **2018 ASA moderate procedural sedation guideline** remains listed in the official ASA practice-parameter index.
+- The **2016 ATA hyperthyroidism/thyrotoxicosis guideline** remains listed in the official ATA professional-guidelines index; newer ATA thyroid guidelines address other domains.
+- After these checks and the DOI correction, the CMC inventory remains **1,128 reference instances**, with **349 normalized URLs**, **285 pre-2022 instances**, and **52 pending source groups / 78 pending reference instances**.

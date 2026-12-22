@@ -184,3 +184,10 @@ test("CMC near-duplicate remediation distinguishes pancreatitis severity from lo
   assert.equal(pacing.correctAnswer,"A");
   assert.notEqual(pacing.subcategory,byId.get("CMC-0037").subcategory);
 });
+
+test("CMC-0220 TRALI question cites the correct 2019 consensus DOI",()=>{
+  const question=questions.find(item=>item.id==="CMC-0220");
+  assert.equal(question.references[0].url,"https://doi.org/10.1111/trf.15311");
+  assert.match(question.references[0].title,/transfusion-related acute lung injury/i);
+  assert.ok(!question.references.some(reference=>reference.url==="https://doi.org/10.1161/CIRCULATIONAHA.119.040631"));
+});

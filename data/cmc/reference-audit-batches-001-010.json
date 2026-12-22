@@ -1,11 +1,11 @@
 {
   "auditVersion": "2.2.0",
-  "generatedOn": "2026-12-21",
+  "generatedOn": "2026-12-22",
   "branch": "chore/fnp-content-plan-integration",
   "scope": "CMC-0001 through CMC-0500",
   "questionCount": 500,
   "referenceInstances": 559,
-  "uniqueNormalizedUrls": 200,
+  "uniqueNormalizedUrls": 199,
   "pre2022ReferenceInstances": 136,
   "missingYearReferenceInstances": 0,
   "missingUrlReferenceInstances": 0,
@@ -972,13 +972,14 @@
         "A Consensus Redefinition of Transfusion-Related Acute Lung Injury"
       ],
       "organizations": [],
-      "referenceInstances": 1,
+      "referenceInstances": 2,
       "questionIds": [
+        "CMC-0220",
         "CMC-0431"
       ],
-      "currencyStatus": "pending_individual_review",
+      "currencyStatus": "current_guideline_checked",
       "priority": "medium",
-      "reviewNotes": "Older source requires individual currency review; age alone does not establish supersession."
+      "reviewNotes": "Checked 2026-12-22 against Canadian Blood Services Professional Education TRALI resource, which explicitly applies the 2019 updated consensus redefinition and TRALI Type I/II framework. No superseding consensus redefinition was identified. CMC-0220 and CMC-0431 now map to this single correct source group."
     },
     {
       "url": "https://doi.org/10.1161/CIR.0000000000000617",
@@ -1074,21 +1075,6 @@
         "CMC-0055"
       ],
       "currencyStatus": "not_age_flagged"
-    },
-    {
-      "url": "https://doi.org/10.1161/CIRCULATIONAHA.119.040631",
-      "publicationYear": 2019,
-      "titles": [
-        "Transfusion-Related Acute Lung Injury: Consensus Re-Definition and Clinical Approach"
-      ],
-      "organizations": [],
-      "referenceInstances": 1,
-      "questionIds": [
-        "CMC-0220"
-      ],
-      "currencyStatus": "pending_individual_review",
-      "priority": "medium",
-      "reviewNotes": "Older source requires individual currency review; age alone does not establish supersession."
     },
     {
       "url": "https://doi.org/10.1161/HHF.0000000000000088",
@@ -1395,9 +1381,9 @@
         "CMC-0065",
         "CMC-0163"
       ],
-      "currencyStatus": "pending_individual_review",
+      "currencyStatus": "current_guideline_checked",
       "priority": "medium",
-      "reviewNotes": "Older source requires individual currency review; age alone does not establish supersession."
+      "reviewNotes": "Checked 2026-12-22: the 2021 ACG upper-GI/ulcer bleeding guideline remains the current ACG guideline; the current guideline summary was updated September 1, 2026, and no superseding ACG guideline was identified. Applies to CMC-0065 and CMC-0163."
     },
     {
       "url": "https://journals.lww.com/ajg/fulltext/2024/03000/american_college_of_gastroenterology_guidelines_.14.aspx",
@@ -1635,9 +1621,9 @@
       "questionIds": [
         "CMC-0049"
       ],
-      "currencyStatus": "pending_individual_review",
+      "currencyStatus": "current_guideline_checked",
       "priority": "medium",
-      "reviewNotes": "Older source requires individual currency review; age alone does not establish supersession."
+      "reviewNotes": "Checked 2026-12-22 against the official ASA practice-parameter index, which continues to list the March 2018 Moderate Procedural Sedation and Analgesia guideline; no newer replacement was listed."
     },
     {
       "url": "https://pure.eur.nl/ws/portalfiles/portal/215348682/ESICM_guidelines_on_circulatory_shock_and_hemodynamic_monitoring_2025.pdf",
@@ -2771,9 +2757,9 @@
       "questionIds": [
         "CMC-0463"
       ],
-      "currencyStatus": "pending_individual_review",
+      "currencyStatus": "current_guideline_checked",
       "priority": "medium",
-      "reviewNotes": "Older source requires individual currency review; age alone does not establish supersession."
+      "reviewNotes": "Checked 2026-12-22 against the official ATA professional-guidelines index, which continues to list the 2016 hyperthyroidism/thyrotoxicosis guideline. Newer ATA guidelines in other thyroid domains do not replace this hyperthyroidism guideline."
     },
     {
       "url": "https://www.merckmanuals.com/professional/critical-care-medicine/approach-to-the-critically-ill-patient/monitoring-and-testing-the-critical-care-patient",
@@ -3332,7 +3318,7 @@
       "reviewNotes": "2025 version 4 clinical toxicology guideline supports initial volume replacement, urinary alkalinization for symptomatic toxicity, serial blood gas/salicylate monitoring, potassium correction, and dialysis criteria."
     }
   ],
-  "pendingCurrencyReviewSourceGroups": 34,
-  "pendingCurrencyReviewReferenceInstances": 17,
-  "pendingCurrencyReviewSourceRecords": 14
+  "pendingCurrencyReviewSourceGroups": 29,
+  "pendingCurrencyReviewReferenceInstances": 11,
+  "pendingCurrencyReviewSourceRecords": 9
 }

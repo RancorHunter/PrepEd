@@ -50,7 +50,7 @@ The authoritative totals below come from the current audit manifests, not older 
 | Bank | Reference instances | Normalized URL groups | Pre-2022 instances | Pending source groups | Pending reference instances |
 |---|---:|---:|---:|---:|---:|
 | FNP | 1,240 | 750 | 311 | 145 | 172 |
-| CMC | 1,128 | 350 | 285 | 57 | 84 |
+| CMC | 1,128 | 349 | 285 | 52 | 78 |
 
 Both current manifests report zero missing publication years and zero missing URLs. Publication age alone does not establish that a source is obsolete; remaining source groups require question-objective-specific currency checks.
 
