@@ -269,3 +269,10 @@ Current CMC pending currency queue: **101 source groups / 150 reference instance
 - **AARC blood gas analysis and hemoximetry:** AARC's current guideline resources continue to host the 2013 BGA/hemoximetry CPG; the 2026 updated guideline summary still presents its recommendations, and no replacement AARC BGA guideline was identified. CMC-0050 and CMC-0347 remain aligned with arterial versus venous gas interpretation and hemoximetry use.
 
 Current CMC pending currency queue: **100 source groups / 148 reference instances**.
+
+
+## Additional source update — 2026-12-22
+
+- **CMC-0550 and CMC-0950 CPET:** added the 2021 ARTP Statement on Cardiopulmonary Exercise Testing as current practical guidance for indications, conduct, risk stratification, and interpretation. Retained the 2003 ATS/ACCP joint statement as the foundational joint methodology/interpretation source; no newer ATS/ACCP replacement was identified. CMC-0950's rationale now explicitly describes CPET patterns as mechanism clues rather than disease-specific diagnoses.
+
+Updated CMC reference inventory: **1,123 instances / 351 normalized URLs / 301 pre-2022 instances**. Pending currency review: **99 source groups / 146 reference instances**.
