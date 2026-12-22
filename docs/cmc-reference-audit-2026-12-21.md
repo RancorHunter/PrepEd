@@ -8,7 +8,7 @@
 - References dated before 2022: **290**
 - Missing publication years: **0**
 - Missing URLs: **0**
-- Remaining older-source currency queue (latest reconciled inventory): **78 normalized source groups / 116 reference instances**
+- Remaining older-source currency queue (latest reconciled inventory): **67 normalized source groups / 98 reference instances**
 
 The inventory is maintained in data/cmc/reference-audit.json and the two detailed audit shards. The CMC test suite verifies every reference URL against its source group, question-ID mapping, and reference-instance count.
 
@@ -372,7 +372,7 @@ Updated CMC inventory: **1,129 instances / 355 normalized URLs / 296 pre-2022 in
 
 ## Inventory reconciliation — 2026-12-22
 
-The question-linked CMC reference inventory and its two ID-range shards were reconciled after source updates. The current bank contains 1,026 questions, 1,129 reference instances, 353 normalized URL groups, 296 pre-2022 reference instances, and 78 pending normalized source groups covering 116 reference instances. The second shard contains 249 source records/unique URLs; the summary count of 353 deduplicates URLs shared across both shards. Automated assertions now compare these maintained totals and verify question-level source mappings.
+The question-linked CMC reference inventory and its two ID-range shards were reconciled after source updates. The current bank contains 1,026 questions, 1,129 reference instances, 353 normalized URL groups, 296 pre-2022 reference instances, and 67 pending normalized source groups covering 98 reference instances. The second shard contains 249 source records/unique URLs; the summary count of 353 deduplicates URLs shared across both shards. Automated assertions now compare these maintained totals and verify question-level source mappings.
 
 
 ## ESC heart-failure guideline retirement — 2026-12-22
@@ -396,3 +396,8 @@ The reconciled CMC inventory is now 1,126 reference instances, 349 normalized UR
 
 
 The 2016 ASE/EACVI diastolic-function guideline has now been removed from all three mapped questions (CMC-0496, CMC-0696, CMC-0876) and replaced with the 2025 ASE update. The later CMC shard combines the two legacy URL variants into one 2025 source group. The updated CMC inventory is 1,126 reference instances, 349 normalized URL groups, 290 pre-2022 instances, and 78 pending source groups / 116 pending reference instances.
+
+
+## Additional official-source currency checks — 2026-12-22
+
+The official ASH, AES, AASLD, ASAM, ASE, and FDA pages were checked for the mapped sickle-cell transfusion/acute-chest, convulsive-status, vascular-liver, alcohol-withdrawal, cardiac-chamber, native-valve-regurgitation, echocardiography-monitoring, and pulse-oximetry sources. These remain listed/current for the specific objectives mapped in the question bank. The FDA's 2025 pulse-oximeter document is draft manufacturer guidance and does not replace the 2021 clinical safety communication. The remaining CMC currency queue is 67 normalized source groups / 98 reference instances.

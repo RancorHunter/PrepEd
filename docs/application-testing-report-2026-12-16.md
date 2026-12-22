@@ -9,7 +9,7 @@ On integration head `58a852d581c07116a90dc21300cd54af261164c8` (push and pull-re
 - Hosted preview smoke tests: passed for certification selectors, question-bank counts, question loading, and mobile layout.
 - The browser suite covers the 13 FNP category buttons, four CMC domain buttons, 15 Barkley subject buttons, section-specific question loading, and restoration of FNP section position after a browser-process restart.
 - The current project inventory is documented in `docs/project-status.md`. FNP: 1,084 questions; 1,065 clinically reviewed, 18 pending clinical review, 1 draft. CMC: 1,026 evidence-based-verified questions.
-- The latest reference reconciliation records FNP 1,240 reference instances / 755 normalized URL groups / 313 pre-2022 instances / 172 pending source groups and CMC 1,126 reference instances / 349 normalized URL groups / 290 pre-2022 instances / 78 pending source groups.
+- The latest reference reconciliation records FNP 1,240 reference instances / 755 normalized URL groups / 313 pre-2022 instances / 172 pending source groups and CMC 1,126 reference instances / 349 normalized URL groups / 290 pre-2022 instances / 67 pending source groups.
 
 ## Changes after that passing code commit
 
@@ -172,7 +172,10 @@ This report confirms successful automated and browser testing of the built stati
 
 ### CMC reference-audit extension — 2026-12-22
 
-The CMC source queue was further reduced by replacing the superseded 2020 BSH TLS guideline with the 2025 BSH update, removing an out-of-scope superseded ACOG citation from the acute pregnancy-DKA item, replacing the 2016 ASE diastolic-function guideline with the 2025 ASE update, and checking the mapped ASH anticoagulation, AHA ventricular-arrhythmia, and ACC/AHA/HRS bradycardia guidance against official society pages. Current CMC reference inventory: 1,126 instances / 349 normalized URL groups / 290 pre-2022 instances / 78 pending source groups / 116 pending reference instances.
+The CMC source queue was further reduced by replacing the superseded 2020 BSH TLS guideline with the 2025 BSH update, removing an out-of-scope superseded ACOG citation from the acute pregnancy-DKA item, replacing the 2016 ASE diastolic-function guideline with the 2025 ASE update, and checking the mapped ASH anticoagulation, AHA ventricular-arrhythmia, and ACC/AHA/HRS bradycardia guidance against official society pages. Current CMC reference inventory: 1,126 instances / 349 normalized URL groups / 290 pre-2022 instances / 67 pending source groups / 98 pending reference instances.
 
 
 The 2025 ASE diastolic-function update replaced the legacy 2016 source for CMC-0496, CMC-0696, and CMC-0876. Updated CMC inventory: 1,126 references / 349 normalized URLs / 290 pre-2022 references / 78 pending source groups / 116 pending references.
+
+
+Additional CMC currency checks completed on 2026-12-22 against official ASH, AES, AASLD, ASAM, ASE, and FDA guideline pages. Current CMC pending queue: 67 normalized source groups / 98 reference instances.
