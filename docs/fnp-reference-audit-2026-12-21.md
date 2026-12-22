@@ -154,3 +154,10 @@ The four checked source groups (five reference instances) were removed from the 
 - The primary-treatment objective now cites the 2025 SOGC Guideline No. 345 on primary dysmenorrhea; the 2026 ACOG guideline is included for current evaluation/diagnosis of suspected endometriosis if symptoms persist.
 - The question remains an empiric first-line NSAID decision for typical primary dysmenorrhea when hormonal contraception is not desired. The new 2025 SOGC guideline supports treatment without delaying for pelvic examination or definitive diagnosis.
 - Updated FNP inventory: **1,241 reference instances / 756 normalized URLs / 314 pre-2022 instances**. Currency queue: **175 source groups / 207 reference instances**.
+
+
+## Additional focused source check — 2026-12-22
+
+- **Opioid-induced constipation:** AGA's current Opioid-Induced Constipation guideline pocket guide (page updated July 20, 2026) continues to present the 2019 AGA guideline recommendations: traditional laxatives as first-line treatment, with escalation to PAMORAs for laxative-refractory symptoms. No newer AGA replacement guideline was identified. FNP-APM-0028's initial scheduled laxative regimen remains aligned; both the guideline and technical-review source records are marked current-page checked.
+
+The two checked source groups (two reference instances) were removed from the pending currency queue. Current FNP queue: **173 source groups / 205 reference instances**.
