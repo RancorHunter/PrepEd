@@ -63,3 +63,6 @@ The 206 pending source groups (263 reference instances) remain in the currency-r
 - IDSA asymptomatic bacteriuria: the official IDSA guideline page continues to list the 2019 update, with no newer IDSA replacement identified. FNP-RGU-0010 and related FNP ASB references retain the 2019 guideline and are marked current-page checked.
 - Male hypogonadism: the Endocrine Society continues to list its 2018 testosterone guideline. Its July 16, 2026 statement reiterates the core diagnostic approach and summarizes updated safety/monitoring considerations. FNP-EMH-0987 now includes that 2026 statement as a supplementary source; it is not described as a replacement CPG.
 - Updated FNP currency queue: 203 source groups / 259 reference instances. Current reference inventory: 1,239 instances across 754 normalized URL groups; 315 pre-2022 instances.
+
+
+- ATA hyperthyroidism: the ATA professional guideline index continues to list the 2016 adult hyperthyroidism/thyrotoxicosis guideline, with no replacement ATA CPG identified. FNP-EMH-0026 also cites the 2026 multi-society thyroid-storm consensus for its acute treatment sequence. The 2016 ATA source is marked current-page checked.
