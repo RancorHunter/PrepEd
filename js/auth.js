@@ -89,21 +89,17 @@ export async function initializeEmailAuth({
     if(!user)return;
     syncPending=true;
     clearTimeout(syncTimer);
-    syncTimer=setTimeout(async()=>{
+    syncTimer=windowRef.setTimeout(()=>{
       if(!user)return;
       if(syncInFlight)return;
       syncPending=false;
-      syncInFlight=true;
-      try{
-        const payload=exportStoredState();
-        const {error}=await client.from("user_progress").upsert({user_id:user.id,payload},{onConflict:"user_id"});
-        if(error)throw error;
-        documentRef.getElementById("progressSyncNote").textContent="Signed in · progress is syncing across devices.";
-      }catch(error){documentRef.getElementById("progressSyncNote").textContent="Progress sync error: "+error.message;}
-      finally{syncInFlight=false;if(syncPending){syncPending=false;scheduleSync();}}
+      void syncProgress();
     },700);
   }
   windowRef.addEventListener("preped:storage-change",scheduleSync);
+  windowRef.addEventListener("storage",event=>{
+    if(event.key?.startsWith("preped:fnp:v1:"))scheduleSync();
+  });
   form.addEventListener("submit",async event=>{
     event.preventDefault();
     const email=emailInput.value.trim();
