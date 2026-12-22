@@ -47,7 +47,7 @@ AANPCB and ANCC are separate certification mappings over the shared FNP bank. Th
 
 FNP review-status inventory: 1,065 clinically reviewed, 18 pending clinical review, and 1 draft. The Content Plan reports authored category totals; standard-session availability is reported separately.
 
-FNP reference inventory: **1,240 instances / 755 normalized URLs / 315 pre-2022 instances**. Remaining individual currency queue: **180 unique source groups / 213 reference instances**. See `data/fnp/reference-audit-current.json` and `docs/fnp-reference-audit-2026-12-21.md`. The legacy `data/fnp/reference-audit.json` is a historical 800-question snapshot, not the current manifest.
+FNP reference inventory: **1,240 instances / 755 normalized URLs / 315 pre-2022 instances**. Remaining individual currency queue: **176 unique source groups / 208 reference instances**. See `data/fnp/reference-audit-current.json` and `docs/fnp-reference-audit-2026-12-21.md`. The legacy `data/fnp/reference-audit.json` is a historical 800-question snapshot, not the current manifest.
 
 ## AACN CMC bank
 
@@ -61,7 +61,7 @@ FNP reference inventory: **1,240 instances / 755 normalized URLs / 315 pre-2022 
 
 CMC IDs are sequential and unique from CMC-0001 through CMC-1026 across 21 batches. All 1,026 questions are eligible for standard sessions. The learner adapter validates four answer choices, key, rationale, distractor explanations, clinical pearl, and references.
 
-CMC reference inventory: **1,111 instances / 348 normalized URLs / 304 pre-2022 instances**, with no missing publication years or URLs. Remaining currency queue: **120 unique source groups / 190 reference instances**. Current manifest and detailed shards are under `data/cmc/`.
+CMC reference inventory: **1,111 instances / 348 normalized URLs / 304 pre-2022 instances**, with no missing publication years or URLs. Remaining currency queue: **118 unique source groups / 186 reference instances**. Current manifest and detailed shards are under `data/cmc/`.
 
 The 2026 ATS acute respiratory-support guideline has been mapped to CMC-0213 and CMC-0334. NIV remains preferred for COPD-related acute hypercapnic respiratory acidosis; HFNC is only a conditional alternative in selected mild-acidemia cases with close monitoring and prompt escalation. The 2017 ERS/ATS guideline remains cited for cardiogenic-pulmonary-edema questions CMC-0014 and CMC-0140, which are not displaced by that COPD-specific update. Details: `docs/cmc-reference-audit-2026-12-21.md`.
 
@@ -84,7 +84,7 @@ The preview smoke test checks the hosted integration URL. The separate expanded 
 
 ## Outstanding reconciliation
 
-- Continue the individual FNP and CMC source-currency queues: **FNP 180 source groups / 213 instances; CMC 120 source groups / 190 instances**. Do not replace sources solely because of age; confirm supersession and question-objective relevance.
+- Continue the individual FNP and CMC source-currency queues: **FNP 176 source groups / 208 instances; CMC 118 source groups / 186 instances**. Do not replace sources solely because of age; confirm supersession and question-objective relevance.
 - The original `RancorHunter/CMC-Question-Transfer` repository returned GitHub API 404 through the connected installation. The 1,026-question CMC bank is verified internally in PrepEd, but source-to-source reconciliation against that separate repository remains blocked until the repository is visible or its source export is supplied.
 - FNP clinical-review inventory remains **1,065 clinically reviewed, 18 pending clinical review, 1 draft**. CMC clinical-review inventory remains 1,026 evidence-based-verified. These statuses must not be silently promoted by automated structural or browser tests.
 - PR #5 remains draft and unmerged. Production remains unchanged; do not merge or deploy without explicit instruction.
@@ -102,13 +102,21 @@ Counts above are repository inventory counts, not blueprint authoring targets. U
 ## External source access blockers
 
 - The connected GitHub installation returns HTTP 404 for `RancorHunter/CMC-Question-Transfer`. The in-repository CMC bank remains internally validated, but source-to-source reconciliation cannot be completed without read access to that repository or a source export.
-- The current FNP and CMC reference queues remain open and explicitly itemized in the canonical machine-readable audit manifests. No source has been marked current solely because a check was attempted.
+- The current FNP and CMC reference queues remain open and explicitly itemized in the canonical machine-readable audit manifests. Additional focused source checks on 2026-12-22 reconciled four FNP source groups (five references) and two CMC source groups (four references); the corresponding manifests and audit logs were updated. No source has been marked current solely because a check was attempted.
 
 ## Latest integration-head verification
 
-- Current PR head: `e8b668fc22ef746cf6ec9c970fd8ee0f07ca8b67`.
-- Hosted preview smoke and full question-bank validation workflows have been triggered for the recent commits. The newest runs are queued/pending at the time of this status update; do not treat them as passed until completed.
-- The last completed full validation at commit `2bfb37dba8059f023439ea54935e147e4c645b7b` failed during the combined validation/unit-test step. Subsequent test updates removed stale assertions for the deleted 36-card panel and updated the section-plan copy assertion. The newest run must confirm these corrections.
-
-
+- Last fully successful integration head: `180fc2cf43deb4d2168c8517a8bca4e7fb19eb68`.
+- The push validation workflow passed all **116 Node tests** and the complete Playwright browser regression suite; the matching hosted-preview smoke workflow passed for all four certifications and mobile layout.
+- The 2026-12-22 follow-up commits add four FNP reference-manifest currency checks, two CMC source-currency checks, correct the FNP-GI-0044 contrast-option wording to match its rationale and ACG guidance, refresh this status report, and correct a stale browser-test comment. These commits require a fresh successful workflow run before they are considered verified.
+- The latest test report is `docs/application-testing-report-2026-12-16.md`; it distinguishes the last fully passing commit from subsequent edits awaiting revalidation.
 - 2026-12-22 source correction: FNP-APM-0026's 2013 BMJ triple-whammy study DOI was corrected from an unrelated article (`10.1136/bmj.f6780`) to the verified Lapi et al. study (`10.1136/bmj.e8525`). The 2025 nationwide cohort remains supplementary. This clears one FNP source group from the pending queue; current queue is 180 groups / 213 reference instances.
+
+
+## Current reconciliation checkpoint — 2026-12-22
+
+- FNP bank: **1,084 questions**; 1,065 clinically reviewed, 18 pending clinical review, 1 draft; 0 release-approved. Standard sessions expose the 1,065 clinically reviewed questions.
+- FNP reference inventory: **1,240 instances / 755 normalized URLs / 315 pre-2022 instances**; pending currency review **176 source groups / 208 instances**.
+- CMC bank: **1,026 questions**; 1,026 evidence-based-verified; 0 queued for clinical review. CMC reference inventory: **1,111 instances / 348 normalized URLs / 304 pre-2022 instances**; pending currency review **118 source groups / 186 instances**.
+- FNP-GI-0044's answer option now specifies oral and IV contrast, consistent with its rationale and the ACG colon-ischemia guideline.
+- The last full successful CI head remains `180fc2cf43deb4d2168c8517a8bca4e7fb19eb68`; follow-up commits are awaiting CI revalidation.
