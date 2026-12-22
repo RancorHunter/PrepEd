@@ -262,3 +262,10 @@ Current CMC pending currency queue: **102 source groups / 152 reference instance
 - **AHA exercise testing standards:** the AHA's official Professional Heart Daily page continues to list the 2013 Exercise Standards for Testing and Training statement (updated July 22, 2013), with no newer replacement AHA exercise-testing standards statement identified. Newer prevention/exercise-prescription statements do not replace its testing-safety and methodology guidance. CMC-0884 and CMC-0898 remain aligned for exercise-test contraindications and protocol context.
 
 Current CMC pending currency queue: **101 source groups / 150 reference instances**.
+
+
+## Additional focused source check — 2026-12-22
+
+- **AARC blood gas analysis and hemoximetry:** AARC's current guideline resources continue to host the 2013 BGA/hemoximetry CPG; the 2026 updated guideline summary still presents its recommendations, and no replacement AARC BGA guideline was identified. CMC-0050 and CMC-0347 remain aligned with arterial versus venous gas interpretation and hemoximetry use.
+
+Current CMC pending currency queue: **100 source groups / 148 reference instances**.
