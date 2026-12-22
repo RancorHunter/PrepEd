@@ -180,3 +180,9 @@ CMC reference currency checks: the 2021 ESC heart-failure guideline remains the 
 - FNP older-source currency queue after this audit pass: **192 unique source groups / 240 reference instances**. Three groups were reviewed and moved out of the pending queue: 2014 joint hyponatraemia guideline (the successor remains an unpublished draft), ACOG Practice Bulletin 193 for tubal ectopic pregnancy (reaffirmed 2025), and ACR 2021 rheumatoid arthritis guideline (still the latest ACR RA treatment guideline listed).
 - CMC older-source currency queue remains **128 unique source groups / 216 reference instances**; the 1,109 reference instances, 347 normalized URL groups, and 304 pre-2022 instances remain reconciled.
 - Integration PR #5 remains draft and unmerged pending completion of the remaining source-by-source currency queue and final integration review.
+
+
+### Latest source-currency queue — December 22, 2026
+- FNP: **189 pending source groups / 231 reference instances** (1,239 total reference instances; 754 normalized URLs; 315 pre-2022 instances).
+- CMC: **127 pending source groups / 203 reference instances** (1,109 total reference instances; 347 normalized URLs; 304 pre-2022 instances).
+- Additional FNP checks completed for ESE hyponatraemia, ACOG ectopic pregnancy, ACR rheumatoid arthritis, AASM OSA diagnostic testing, AAD melanoma, and USPSTF colorectal screening. CMC ELSO anticoagulation guideline listing checked.
