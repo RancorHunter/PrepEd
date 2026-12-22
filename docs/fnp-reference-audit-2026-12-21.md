@@ -69,3 +69,6 @@ The 206 pending source groups (263 reference instances) remain in the currency-r
 
 
 - CPPD: EULAR's 2011 Part I (terminology/diagnosis) and Part II (management) remain the foundational recommendation sets identified. The 2023 EULAR update addresses imaging and does not replace the diagnostic synovial-fluid finding or acute management recommendations tested in FNP-MSK-0023 and FNP-MSK-0926. Both older source groups are marked current-guideline-page checked.
+
+
+- ATA hypothyroidism: the ATA's current professional guideline index continues to list the 2014 thyroid hormone replacement guideline; no replacement adult hypothyroidism treatment CPG was identified. The source for FNP-EMH-0041 is marked current-guideline-page checked.
