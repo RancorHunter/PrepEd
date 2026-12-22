@@ -124,20 +124,21 @@ try{
   assert.equal(actual,expected,"all authored FNP questions load in the development preview");
   assert.ok(actual>=1);
   const answerIndex=await loadAnswerIndex(page);
-  const presetIds=await page.locator("[data-preset-id]").evaluateAll(nodes=>nodes.map(node=>node.dataset.presetId));
-  assert.equal(presetIds.length,36,"the focused test catalog exposes 36 distinct options");
-  for(const presetId of presetIds){
-    await page.locator('[data-preset-id="'+presetId+'"]').click();
-    await page.locator("#questionArea.active").waitFor();
-    const total=Number((await page.locator("#position").textContent()).split("/")[1]?.trim());
-    assert.ok(total>0,presetId+" must start a non-empty test");
-    assert.ok((await page.locator("#modePill").textContent()).trim(),presetId+" must set a visible test title");
-  }
-  await page.locator('[data-preset-id="domain:aanpcb-fnp-c:assess"]').click();
-  assert.equal(await page.locator("#examSelect").inputValue(),"aanpcb-fnp-c","AANPCB domain presets select the AANPCB certification");
-  await page.locator('[data-preset-id="domain:ancc-fnp-bc:implementation"]').click();
-  assert.equal(await page.locator("#examSelect").inputValue(),"ancc-fnp-bc","ANCC domain presets select the ANCC certification");
-  await page.locator('[data-preset-id="domain:aanpcb-fnp-c:assess"]').click();
+  assert.equal(await page.locator("[data-preset-id]").count(),0,"the inherited 36-option placeholder catalog is removed");
+  const sections=page.locator("#categories .cat");
+  assert.equal(await sections.count(),13,"all 13 FNP content sections are displayed");
+  assert.equal(await sections.first().evaluate(node=>node.tagName),"BUTTON","section rows are real accessible buttons");
+  await sections.nth(0).click();
+  assert.equal(await page.locator("#position").textContent(),"1 / 128","Cardiovascular section opens its assigned questions");
+  await page.locator("#next").click();
+  assert.equal(await page.locator("#position").textContent(),"2 / 128","section progress advances to question two");
+  await sections.nth(1).click();
+  assert.equal(await page.locator("#position").textContent(),"1 / 84","Respiratory section opens independently");
+  await sections.nth(0).click();
+  assert.equal(await page.locator("#position").textContent(),"2 / 128","returning to Cardiovascular restores its own saved position");
+  await page.reload({waitUntil:"networkidle"});
+  await page.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("Interrupted session restored"));
+  assert.equal(await page.locator("#position").textContent(),"2 / 128","a real browser reload restores the active section and exact question position");
 
   // Quick 10: intentionally miss one item, bookmark it, and verify complete feedback.
   await page.locator('[data-mode="quick"]').click();
