@@ -78,16 +78,16 @@ The integration branch includes certification-specific section navigation and sa
 ## Persistence and account decision
 
 - Anonymous progress continues to use local browser storage until a learner signs in.
-- Passwordless email authentication and cloud-progress sync are implemented in the client integration using Supabase Auth magic links; no password is requested or stored.
+- Passwordless email authentication and cloud-progress sync are implemented in the client integration using Supabase Auth magic links and the hosted static-client implicit flow; no password is requested or stored. Background sync merges remote and local progress before saving and also reacts to cross-tab storage changes.
 - The repository now includes a per-user `user_progress` table schema with row-level security, progress merge/sync logic, and a public-only Supabase configuration placeholder. No service-role or secret key is exposed in browser code.
 - **Account activation is pending:** the connected Supabase account currently has no projects. The project must be provisioned, the schema applied, email redirect URLs/SMTP configured, and its URL/publishable key added before sign-in can be used. Until then, the UI clearly reports that email sign-in is not connected and local progress remains functional.
 
 ## QA and integration state
 
-At latest integration head `e1377790cc0da55ccf0eb90fbcffa5e33b6f890d`, both push and pull-request validation workflows and the hosted integration-preview smoke workflow completed successfully:
+At latest integration head `8d2d6d7dedc03be4be0ca348fd9ef78134fc34e0`, both push and pull-request validation workflows and the hosted integration-preview smoke workflow completed successfully:
 - Question-bank, reference, clinical-review-inventory, blueprint, structural, and unit checks passed.
-- **116 Node tests passed; 0 failed, 0 cancelled, 0 skipped.**
-- The full Chromium/Playwright learner-workflow regression suite passed, including subject-detail navigation, explicit Start actions, section-specific session recovery, certification switching, and study workflows.
+- **117 Node tests passed; 0 failed, 0 cancelled, 0 skipped.**
+- The full Chromium/Playwright learner-workflow regression suite passed, including subject-detail navigation, explicit Start actions, section-specific session recovery, certification switching, and study workflows. Passwordless account progress merging is covered for attempt history, bookmarks, exam history, active subject sessions, and cloud-only state.
 - Hosted preview smoke tests passed for all four certifications, question loading, answer feedback, and responsive layout.
 
 PR #5 remains draft and unmerged; production remains unchanged.
