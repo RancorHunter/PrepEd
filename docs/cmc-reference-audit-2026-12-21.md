@@ -83,3 +83,6 @@ CMC reference inventory: 1,109 reference instances / 347 normalized URLs / 304 p
 ## ASH HIT guideline currency check — 2026-12-22
 
 - ASH's official HIT guideline page states that an expert work group reviewed the 2018 guideline in February 2022 and elected to continue monitoring the evidence rather than revise or retire it. The 2023 British Society for Haematology HIT guideline is separate and does not replace ASH's current guidance. Three CMC audit URL groups covering four references are marked current-guideline-page checked.
+
+
+- ESC supraventricular tachycardia: the ESC's official guideline page continues to list the 2019 SVT guideline, and the current ESC publication schedule does not identify a newer SVT replacement. The CMC-0161 source is marked current-guideline-page checked. Updated CMC pending queue: 128 unique source groups / 219 reference instances.
