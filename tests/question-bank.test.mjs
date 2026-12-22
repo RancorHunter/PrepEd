@@ -1468,6 +1468,14 @@ test("2025-2026 FNP guideline refreshes preserve certification-specific clinical
   assert.ok(byId(ri, "FNP-RI-0810").references.some(reference => reference.url === cap && reference.year === 2026));
   assert.ok(byId(emh, "FNP-EMH-0030").references.some(reference => reference.url === thyroid && reference.year === 2023));
   assert.ok(byId(emh, "FNP-EMH-0037").clinicalPearl.includes("EU-TIRADS-specific thresholds"));
+  const cfDNA = byId(whp, "FNP-WHP-0054");
+  assert.ok(cfDNA.references.some(reference => reference.url === "https://www.acog.org/clinical/clinical-guidance/practice-advisory/articles/2026/01/screening-for-fetal-chromosomal-abnormalities" && reference.year === 2026));
+  assert.ok(!cfDNA.references.some(reference => reference.url === "https://doi.org/10.1097/AOG.0000000000004084"),
+    "the superseded ACOG Practice Bulletin No. 226 must not remain in the active question references");
+  const cfDNAAudit = read("data/fnp/reference-audit-current.json");
+  assert.ok(cfDNAAudit.supersededSources.some(source =>
+    source.url === "https://doi.org/10.1097/AOG.0000000000004084" && source.questionIds.includes("FNP-WHP-0054")
+  ));
   const ppgl = byId(emh, "FNP-EMH-0025");
   assert.ok(ppgl.references.some(reference => reference.url === "https://pmc.ncbi.nlm.nih.gov/articles/PMC12819074/" && reference.year === 2025));
   assert.ok(!ppgl.references.some(reference => reference.url === "https://doi.org/10.1210/jc.2014-1498"));
