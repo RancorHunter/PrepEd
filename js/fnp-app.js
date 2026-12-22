@@ -117,6 +117,7 @@ function restoreActiveSession(scope="default"){
     return false;
   }
   state.examId=saved.examId;examSelect.value=saved.examId;state.questions=state.banks[state.examId];state.mode=saved.mode||"Study Session";state.sessionScope=saved.sessionScope||scope;state.startedAt=saved.startedAt||null;
+  try{localStorage.setItem(lastActiveSessionScopeKey(state.examId),state.sessionScope);}catch{}
   state.session=session;state.index=Math.max(0,Math.min(session.length-1,Number(saved.index)||0));
   state.responses=saved.responses&&typeof saved.responses==="object"?saved.responses:{};
   state.selected=saved.selected||null;state.submitted=Boolean(saved.submitted);
