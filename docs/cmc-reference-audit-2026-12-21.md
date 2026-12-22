@@ -89,3 +89,8 @@ CMC reference inventory: 1,109 reference instances / 347 normalized URLs / 304 p
 
 
 - ATA hyperthyroidism: the ATA's current professional guideline index continues to list the 2016 adult hyperthyroidism/thyrotoxicosis guideline. The 2026 multi-society thyroid-storm consensus is supplementary for acute storm care, not a replacement. The CMC source group is marked current-guideline-page checked. Pending CMC queue: 128 unique source groups / 216 reference instances.
+
+
+## Final current CMC inventory — December 22, 2026
+
+1,109 reference instances / 347 normalized URL groups / 304 pre-2022 instances. Pending currency queue: 128 unique source groups / 216 reference instances.
