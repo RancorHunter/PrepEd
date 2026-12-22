@@ -50,3 +50,9 @@ FNP-EMH-1021 was updated from the superseded 2017 ATA pregnancy guideline to the
 ## Remaining work
 
 The 207 pending source groups (264 reference instances) remain in the currency-review queue. They should be checked individually for a superseding guideline or focused update. Publication age alone is not treated as proof that a source is obsolete. Where a new guideline is confirmed, update the affected question references and rationales as well as the audit metadata.
+
+
+## PPGL source retirement reconciliation — 2026-12-21
+
+- The Endocrine Society's 2014 pheochromocytoma/paraganglioma guideline was formally retired on December 2, 2022 (published correction notice, DOI 10.1210/clinem/dgad064). FNP-EMH-0819 now retains the 2025 Japan Endocrine Society PPGL guideline (published online October 2025; 2026 journal issue) and no longer cites the retired Endocrine Society guideline.
+- The retired source was removed from the current reference inventory. The Japan guideline source group already existed in the inventory and already mapped FNP-EMH-0819, so the unique-source count remains 754. The FNP currency queue is now 206 source groups / 263 reference instances; pre-2022 references are 315.
