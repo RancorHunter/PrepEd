@@ -412,3 +412,13 @@ The official ASH, AES, AASLD, ASAM, ASE, and FDA pages were checked for the mapp
 ## Reconciled currency queue — 2026-12-22 (latest)
 
 After the ESC reference-library check for the EHRA implantation consensus mapped to CMC-0038, the CMC reference inventory remains **1,126 instances / 349 normalized URLs / 290 pre-2022 instances**. The current pending queue is **66 normalized source groups / 97 reference instances**. This count supersedes earlier dated checkpoints in this log.
+
+
+## EULAR antiphospholipid-syndrome management guideline check — 2026-12-22
+
+- **CMC-0638 and CMC-0851:** EULAR's current Recommendations Management index continues to list the 2019 adult APS management recommendations. The 2023 ACR/EULAR document is a classification-criteria update, not a replacement management guideline. The 2019 EULAR recommendations remain applicable to the mapped management objectives.
+- Marked the source as current-guideline-page checked and removed one source group/two reference instances from the pending currency queue.
+
+## Latest reconciled CMC currency queue — 2026-12-22
+
+The CMC inventory remains **1,126 reference instances / 349 normalized URLs / 290 pre-2022 instances**. The current pending queue is **65 normalized source groups / 95 reference instances**.
