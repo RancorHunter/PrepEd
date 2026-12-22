@@ -59,3 +59,5 @@ Run the complete local validation suite before merging or deploying:
 - `npm run audit:cmc-overlap` — generates the CMC objective-overlap report.
 
 The GitHub Actions validation workflow runs on relevant pushes and pull requests, supports manual dispatch, and includes a weekly scheduled run once the workflow is present on the repository's default branch. The hosted integration preview receives a lightweight smoke test on pushes and daily. Audit reports are retained as workflow artifacts.
+
+<!-- QA trigger refreshed to latest queue totals. -->
