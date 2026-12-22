@@ -126,3 +126,13 @@ A cross-shard normalized-URL reconciliation found two source groups split across
 ## Latest reconciled inventory — 2026-12-22
 
 The machine-readable `data/cmc/reference-audit.json` is the canonical current inventory: 1,111 reference instances, 348 normalized URL groups, 304 pre-2022 instances, and 120 pending source groups / 190 pending reference instances. Earlier queue figures in this historical log are dated checkpoints, not current totals.
+
+
+## Focused source-currency review — 2026-12-22 (additional)
+
+Two pending source groups covering four reference instances were checked against the relevant society/foundation pages and mapped objectives:
+
+- **ACR/Vasculitis Foundation 2021 Polyarteritis Nodosa guideline:** the ACR's official vasculitis guideline index continues to list the 2021 PAN guideline as the current PAN-specific ACR/VF guideline. No replacement PAN guideline was identified. CMC-0651 and CMC-0806 retain this source for their mapped PAN objectives.
+- **Brain Trauma Foundation severe TBI Fourth Edition:** the official BTF page labels the Fourth Edition current and describes a living-guidelines model with ongoing evidence monitoring and revisions rather than a planned Fifth Edition. CMC-0216 and CMC-0447 retain this source; topic-specific updates should continue to be checked when applying recommendations.
+
+The two checked source groups (four reference instances) were removed from the pending currency queue. Current CMC queue: **118 source groups / 186 reference instances**. Canonical inventory remains **1,111 reference instances / 348 normalized URLs / 304 pre-2022 instances**. These are source-page currency checks, not independent clinical sign-off.
