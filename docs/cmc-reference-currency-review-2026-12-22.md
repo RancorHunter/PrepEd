@@ -15,7 +15,7 @@ The current bank remains 1,026 questions across 21 batches. The reference review
 | CMC-0761 | 2021 SCCT coronary CTA consensus | Replaced by the 2026 SCCT interpretation/reporting update. The question remains about stable post-CABG graft-patency assessment using CCTA. | 2026 SCCT CCTA update, DOI 10.1016/j.jcct.2026.08.014 |
 | CMC-0964 | 2020 ISTH TTP guideline | Retained as foundational for acute immune-TTP treatment; added the 2025 focused update. The update reports no change to 2020 recommendations for immune TTP while revising congenital TTP recommendations. | 2025 ISTH focused update, DOI 10.1016/j.jtha.2025.06.002 |
 | CMC-0319 | 2019 WMS heat-illness guideline | Replaced with the 2024 WMS update, explicitly published as an update to the 2019 guideline. | 2024 WMS heat-illness update, DOI 10.1177/10806032241227924 |
-| CMC-0224, CMC-0565, CMC-0944 | 2020 WAO anaphylaxis guidance | Retained as current international guidance; added the 2023 AAAAI/ACAAI practice parameter as a companion because its authors explicitly state that it complements rather than replaces the 2020 GRADE guideline. | 2023 practice parameter, DOI 10.1016/j.anai.2023.09.015 |
+| CMC-0224, CMC-0565, CMC-0944 | 2020 WAO anaphylaxis guidance | Retained as current international guidance; added the 2023 AAAAI/ACAAI practice parameter (published in 2024) as a companion because its authors explicitly state that it complements rather than replaces the 2020 GRADE guideline. | 2023 practice parameter, published 2024, DOI 10.1016/j.anai.2023.09.015 |
 
 All four changes preserve question IDs and correct-answer keys. The 2025/2026 citations were added to the relevant question-level records and both audit shards were updated to reflect the active reference set.
 
@@ -31,14 +31,14 @@ All four changes preserve question IDs and correct-answer keys. The 2025/2026 ci
 ## Current reference inventory
 
 - Questions: 1,026
-- Active reference instances: 1,128
+- Active reference instances: 1,129
 - Unique normalized URLs: 350
 - Pre-2022 reference instances: 285
 - Missing publication years: 0
 - Missing URLs: 0
 - Pending individual currency review: 57 deduplicated source groups / 84 reference instances
 
-The two detail shards contain 559 and 569 reference instances, with 136 and 149 pre-2022 instances respectively. The summary, detail shards, README, and CMC regression-test assertions have been reconciled to these current totals.
+The two detail shards contain 559 and 570 reference instances, with 136 and 149 pre-2022 instances respectively. The summary, detail shards, README, and CMC regression-test assertions have been reconciled to these current totals.
 
 ## Remaining queue and limitations
 
