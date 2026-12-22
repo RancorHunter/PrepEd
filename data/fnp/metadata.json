@@ -119,7 +119,7 @@
     "approved_for_release",
     "needs_revision"
   ],
-  "releasePolicy": "Only approved_for_release questions are eligible for standard learner sessions. Software validation is not clinical review.",
+  "releasePolicy": "Standard learner sessions include questions with reviewStatus clinically_reviewed or approved_for_release. Questions marked pending_clinical_review, draft, or needs_revision are excluded. The clinically_reviewed status reflects the editorial review state described in reviewSummary.note; it is distinct from approved_for_release.",
   "note": "The original 1,000-item subject allocation is PrepEd's initial authoring baseline, not an official certification blueprint or a hard maximum. Every item has independent AANPCB and ANCC mapping.",
   "initialMilestoneCount": 1000,
   "maximumQuestionCount": null,
