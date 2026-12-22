@@ -1,15 +1,16 @@
 # PrepEd Application Testing Report — Expanded Verification
 
-**Execution date:** 2026-12-16  
+**Original expanded execution:** 2026-12-16  
+**Latest integration verification:** 2026-12-22  
 **Repository:** `RancorHunter/PrepEd`  
-**Branch:** `feat/fnp-question-bank-foundation`  
-**Final tested commit:** `d5aa6aa1a04e2b143fa1283299e1c25fe12349e6`  
+**Branch:** `chore/fnp-content-plan-integration`  
+**Latest fully passing integration commit:** `180fc2cf43deb4d2168c8517a8bca4e7fb19eb68`  
 **Successful push run:** [49844633631](https://github.com/RancorHunter/PrepEd/actions/runs/49844633631)  
 **Successful pull-request run:** [49844643383](https://github.com/RancorHunter/PrepEd/actions/runs/49844643383)
 
 ## Executive result
 
-**PASS — expanded automated tests and Chromium browser tests completed successfully against the built static PrepEd application.**
+**PASS on integration commit `180fc2c` — 116 Node tests and Chromium browser regression completed successfully against the built static PrepEd application.** Subsequent source-manifest and question-wording corrections are being revalidated on the newer branch head; see the current workflow runs before treating those later edits as verified.
 
 The workflow now runs `npm run check`, which validates the question bank, executes the Node test suite, audits question overlap, and builds the static application in `dist/`. It then serves that built artifact (not the source development directory) on loopback at port 4173 and launches Playwright Chromium against `/fnp.html?preview=drafts`.
 
@@ -20,7 +21,7 @@ No public site was deployed. The application was tested as a locally served stat
 | Check | Result |
 |---|---|
 | Question-bank structural validation | PASS — 1,084 questions |
-| Node automated tests | PASS — 73 passed, 0 failed |
+| Node automated tests | PASS — 116 passed, 0 failed (integration head `180fc2c`) |
 | Syntax checks | PASS |
 | Question overlap audit | PASS |
 | Static production build | PASS |
@@ -116,7 +117,7 @@ The end-to-end suite completes sessions through:
 - Concept Quiz
 - Build Your Own
 
-It also opens and validates all 36 configured preset tests, including their question availability, title, and certification mapping.
+The obsolete inherited 36-card preset catalog has since been removed. Current browser coverage instead verifies all 13 FNP category buttons, all four CMC domain buttons, all 15 Barkley subject buttons, section-specific question loading, and saved FNP section-position restoration. The 36-card catalog was reverse-engineered placeholder UI, not 36 supported certifications.
 
 Feedback is checked for correct-answer rationale, all three distractor explanations, clinical pearl, and references. Mobile layout is checked at a 390-pixel viewport for horizontal overflow.
 
@@ -137,7 +138,7 @@ Failures were observed during intermediate runs and corrected before the final s
 3. **Draft session release leakage:** A saved preview session could override the release-mode notice on reopening. Recovery now validates review status and certification eligibility before restoring a session; otherwise it clears the invalid saved session.
 4. **Age taxonomy test assumption:** ANCC does not publish fixed age quotas, and the shared taxonomy contains labels used by the AANPCB classification as well. The test was corrected to validate shared taxonomy labels against the published classification sets while asserting only ANCC's actual domain quotas.
 
-The final successful run on commit `d5aa6aa1a04e2b143fa1283299e1c25fe12349e6` passed all 73 Node tests and the full Playwright suite. The matching push and pull-request workflows both concluded successfully.
+The latest successful integration run on commit `180fc2cf43deb4d2168c8517a8bca4e7fb19eb68` passed all 116 Node tests and the full Playwright suite. The hosted preview smoke checks also passed for AANPCB FNP-C, ANCC FNP-BC, AACN CMC, and Barkley Prep. Subsequent reference-manifest and question-wording corrections were committed after that run and require a fresh successful run.
 
 ## Remaining release-readiness limitation
 
