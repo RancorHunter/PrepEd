@@ -40,7 +40,7 @@ export async function loadBarkleyQuestionBank({ fetchImpl = globalThis.fetch, ba
     return batch.map(normalizeBarkleyQuestion);
   }));
   const questions = batches.flat().sort((a, b) => a.number - b.number);
-  if (questions.length !== EXPECTED_QUESTIONS) throw new Error("Expected 541 Barkley Prep questions, loaded " + questions.length);
+  if (questions.length !== EXPECTED_QUESTIONS) throw new Error("Expected " + EXPECTED_QUESTIONS + " Barkley Prep questions, loaded " + questions.length);
   for (let index = 0; index < questions.length; index++) {
     const expected = index + 1;
     if (questions[index].number !== expected || questions[index].questionId !== "BARKLEY-" + String(expected).padStart(4, "0")) {
