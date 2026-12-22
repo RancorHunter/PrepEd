@@ -51,7 +51,7 @@ function populateContentPlan(){
   const mappingKey=state.examId==="aanpcb-fnp-c"?"aanpcbFnpC":"anccFnpBc";
   const categories=isCmc?state.blueprints.cmc.domains.map(domain=>({id:domain.id,label:domain.label,authoredCount:state.questions.filter(q=>q.taxonomy.subjectId===domain.id).length})):isBarkley?barkleySubjectCategories():state.metadata.categories;
   $("contentPlanTitle").textContent=isCmc?"AACN CMC blueprint domains":isBarkley?"Barkley Prep subjects":"FNP content plan";
-  $("contentPlanNote").textContent="Category totals show the complete question-bank inventory; the Questions available in this view metric reflects items currently eligible for practice.";
+  $("contentPlanNote").textContent="Counts show the total questions assigned to each section. Select any section to study its eligible questions.";
   categories.forEach(category=>{
     const bank=state.banks[state.examId]||state.questions;
     const total=bank.filter(question=>
