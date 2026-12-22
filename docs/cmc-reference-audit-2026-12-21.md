@@ -56,7 +56,7 @@ The 138 unique normalized pending source groups (233 reference instances) remain
 ## Hyponatraemia guideline currency check — 2026-12-21
 
 - The official European Society of Endocrinology guideline page continues to list the 2014 joint ESE/ESICM/ERA-EDTA hyponatraemia guideline. A revised ESE/ERA joint guideline draft was publicly circulated for professional review in 2026 but is not a final published replacement; the 2024 treatment-standard review offers interim context. The 2014 guideline references remain in affected CMC questions and are marked current-guideline-page checked rather than presumed obsolete.
-- The remaining CMC currency queue is 134 normalized source groups / 226 reference instances; the bank remains at 1,109 reference instances, 348 normalized URL groups, and 305 pre-2022 instances.
+- The remaining CMC currency queue is 134 normalized source groups / 226 reference instances; the bank remains at 1,108 reference instances, 347 normalized URL groups, and 305 pre-2022 instances.
 
 
 ## Febrile-neutropenia guideline checks — 2026-12-21
@@ -66,4 +66,10 @@ The 138 unique normalized pending source groups (233 reference instances) remain
 - CMC currency queue after these checks: 133 unique source groups / 224 reference instances.
 
 
-- CMC-0117 no longer cites the archived 2009 IDSA catheter-related infection guideline, whose official IDSA page says it is being updated. The 2024 IDSA/ASM microbiology-laboratory guide directly supports paired catheter/peripheral blood cultures and differential time to positivity for catheter-associated bloodstream infection. The question retains that 2024 source. CMC now has 1,109 reference instances, 348 normalized URL groups, 305 pre-2022 instances, and 131 pending source groups / 223 pending reference instances.
+- CMC-0117 no longer cites the archived 2009 IDSA catheter-related infection guideline, whose official IDSA page says it is being updated. The 2024 IDSA/ASM microbiology-laboratory guide directly supports paired catheter/peripheral blood cultures and differential time to positivity for catheter-associated bloodstream infection. The question retains that 2024 source. CMC now has 1,108 reference instances, 347 normalized URL groups, 305 pre-2022 instances, and 131 pending source groups / 223 pending reference instances.
+
+
+## Adult congenital heart disease source update — 2026-12-22
+
+- CMC-0409 now cites the 2025 ACC/AHA/HRS/ISACHD/SCAI adult congenital heart disease guideline. The 2025 multisociety guideline is a full revision of the 2018 AHA/ACC ACHD guideline and includes updated Ebstein anomaly recommendations; the 2020 ESC ACHD source was removed from this lesion-identification question.
+- Updated CMC reference inventory: 1,108 instances, 347 normalized URL groups, 304 pre-2022 instances, and 130 pending source groups / 222 pending reference instances.
