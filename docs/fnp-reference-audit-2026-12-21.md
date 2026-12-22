@@ -79,7 +79,7 @@ The 206 pending source groups (263 reference instances) remain in the currency-r
 
 ## Current reconciled inventory — December 22, 2026
 
-FNP reference inventory: 1,239 reference instances / 754 normalized URLs / 315 pre-2022 instances. Remaining currency queue: 198 unique source groups / 254 reference instances.
+FNP reference inventory: 1,239 reference instances / 754 normalized URLs / 315 pre-2022 instances. Remaining currency queue: 196 unique source groups / 251 reference instances.
 
 
 - Fibromyalgia: EULAR's 2017 revised management recommendations remain the latest EULAR fibromyalgia management guidance identified; no newer EULAR fibromyalgia CPG was found. Both affected FNP source groups are marked current-guideline-page checked.
