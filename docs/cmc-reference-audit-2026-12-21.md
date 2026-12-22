@@ -94,3 +94,9 @@ CMC reference inventory: 1,109 reference instances / 347 normalized URLs / 304 p
 ## Final current CMC inventory — December 22, 2026
 
 1,109 reference instances / 347 normalized URL groups / 304 pre-2022 instances. Pending currency queue: 128 unique source groups / 216 reference instances.
+
+
+## Additional source check — December 21–22, 2026
+
+- ELSO's official guideline index lists the Adult and Pediatric Anticoagulation Guidelines as last updated January 2022; no newer ELSO replacement anticoagulation guideline is listed. The 2022 ISTH adult-ECMO anticoagulation guideline is complementary guidance from a separate society, not an ELSO replacement. The ELSO source is marked current-guideline-page checked in both question-range audit shards.
+- Current CMC inventory remains 1,109 reference instances / 347 normalized URLs / 304 pre-2022 instances. Pending queue: **127 unique source groups / 203 reference instances**.
