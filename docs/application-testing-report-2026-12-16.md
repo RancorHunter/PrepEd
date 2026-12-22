@@ -168,3 +168,8 @@ The metadata reports 1,084 authored questions and **0 questions approved for rel
 ## Scope statement
 
 This report confirms successful automated and browser testing of the built static PrepEd artifact in an isolated CI runner. It does not claim that the user's own computer, local installation, or private deployed endpoint has been tested. That final endpoint-specific check remains open until the test is run on that same machine or a private reachable endpoint is supplied.
+
+
+### CMC reference-audit extension — 2026-12-22
+
+The CMC source queue was further reduced by replacing the superseded 2020 BSH TLS guideline with the 2025 BSH update, removing an out-of-scope superseded ACOG citation from the acute pregnancy-DKA item, replacing the 2016 ASE diastolic-function guideline with the 2025 ASE update, and checking the mapped ASH anticoagulation, AHA ventricular-arrhythmia, and ACC/AHA/HRS bradycardia guidance against official society pages. Current CMC reference inventory: 1,126 instances / 350 normalized URL groups / 292 pre-2022 instances / 79 pending source groups / 118 pending reference instances.

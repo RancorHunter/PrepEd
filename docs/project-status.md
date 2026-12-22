@@ -122,3 +122,6 @@ The hosted preview smoke workflow also passed on this same head. The latest bran
 4. **Reference currency:** 172 FNP and 85 CMC normalized source groups remain in the individual currency-review queues.
 
 PR #5 remains draft and unmerged. Production remains unchanged. No valid question IDs or certification mappings have been removed to force counts to match targets.
+
+
+Additional 2026-12-22 CMC reference corrections: the 2020 BSH TLS guideline was replaced with the 2025 BSH update for CMC-0219/0317; CMC-0239's superseded ACOG 2018 screening/diabetes bulletin citation was removed because the 2024 hyperglycemic-crises consensus is the acute DKA source; and CMC-0496's 2016 ASE diastolic-function reference was replaced with the 2025 ASE update. The ASH 2018 anticoagulation, AHA 2017 ventricular-arrhythmia, and 2018 ACC/AHA/HRS bradycardia sources were checked against official society pages and remain listed/current with relevant focused updates.

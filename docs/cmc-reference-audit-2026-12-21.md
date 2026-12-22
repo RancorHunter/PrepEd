@@ -3,12 +3,12 @@
 ## Current inventory
 
 - Questions: **1,026**
-- Reference instances: **1,127**
-- Normalized URL groups: **351**
-- References dated before 2022: **296**
+- Reference instances: **1,126**
+- Normalized URL groups: **350**
+- References dated before 2022: **292**
 - Missing publication years: **0**
 - Missing URLs: **0**
-- Remaining older-source currency queue (latest reconciled inventory): **85 normalized source groups / 128 reference instances**
+- Remaining older-source currency queue (latest reconciled inventory): **79 normalized source groups / 118 reference instances**
 
 The inventory is maintained in data/cmc/reference-audit.json and the two detailed audit shards. The CMC test suite verifies every reference URL against its source group, question-ID mapping, and reference-instance count.
 
@@ -372,7 +372,7 @@ Updated CMC inventory: **1,129 instances / 355 normalized URLs / 296 pre-2022 in
 
 ## Inventory reconciliation — 2026-12-22
 
-The question-linked CMC reference inventory and its two ID-range shards were reconciled after source updates. The current bank contains 1,026 questions, 1,129 reference instances, 353 normalized URL groups, 296 pre-2022 reference instances, and 85 pending normalized source groups covering 128 reference instances. The second shard contains 249 source records/unique URLs; the summary count of 353 deduplicates URLs shared across both shards. Automated assertions now compare these maintained totals and verify question-level source mappings.
+The question-linked CMC reference inventory and its two ID-range shards were reconciled after source updates. The current bank contains 1,026 questions, 1,129 reference instances, 353 normalized URL groups, 296 pre-2022 reference instances, and 79 pending normalized source groups covering 118 reference instances. The second shard contains 249 source records/unique URLs; the summary count of 353 deduplicates URLs shared across both shards. Automated assertions now compare these maintained totals and verify question-level source mappings.
 
 
 ## ESC heart-failure guideline retirement — 2026-12-22
@@ -383,3 +383,13 @@ The 2026 ESC heart-failure guideline supersedes the 2021 ESC heart-failure guide
 ## ELSO VV-ECMO currency review — 2026-12-22
 
 The official ELSO guideline index continues to list the Adult Respiratory Failure Managed With Venovenous ECMO guideline (last updated June 2021); no newer ELSO replacement was identified. CMC-0281's DOI source is marked current after checking the official index. The index's adult/pediatric anticoagulation guidance is listed as last updated January 2022; the 2022 ISTH ECMO anticoagulation guideline is complementary, not a replacement. The pending currency queue is now 85 normalized source groups / 128 reference instances.
+
+
+## Additional source corrections — 2026-12-22
+
+- Replaced the superseded 2020 BSH tumour-lysis-syndrome guideline with the 2025 BSH update for CMC-0219 and CMC-0317. The updated BSH guideline was published September 2025 and last reviewed December 2025.
+- Removed the superseded ACOG 2018 pregestational-diabetes bulletin citation from CMC-0239 because the acute pregnancy-DKA objective is already supported by the 2024 international hyperglycemic-crises consensus report; the 2024 ACOG update concerns screening and diagnostic criteria rather than acute DKA treatment.
+- Replaced the superseded 2016 ASE/EACVI diastolic-function guideline with the 2025 ASE update for CMC-0496.
+- Checked the official ASH anticoagulation guideline page (2018 guideline reviewed in 2022, with annual monitoring and no revision/retirement), the AHA 2017 ventricular-arrhythmia guideline page, and the 2018 ACC/AHA/HRS bradycardia guideline hub. These sources remain listed/current for their mapped objectives, with 2025 focused updates noted where applicable.
+
+The reconciled CMC inventory is now 1,126 reference instances, 350 normalized URL groups, 292 pre-2022 instances, and 79 pending source groups / 118 pending reference instances.
