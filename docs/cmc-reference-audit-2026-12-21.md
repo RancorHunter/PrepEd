@@ -78,3 +78,8 @@ The 138 unique normalized pending source groups (233 reference instances) remain
 ## Current reconciled inventory — December 22, 2026
 
 CMC reference inventory: 1,109 reference instances / 348 normalized URLs / 304 pre-2022 instances. Remaining currency queue: 130 unique source groups / 222 reference instances.
+
+
+## ASH HIT guideline currency check — 2026-12-22
+
+- ASH's official HIT guideline page states that an expert work group reviewed the 2018 guideline in February 2022 and elected to continue monitoring the evidence rather than revise or retire it. The 2023 British Society for Haematology HIT guideline is separate and does not replace ASH's current guidance. Three CMC audit URL groups covering four references are marked current-guideline-page checked.
