@@ -296,7 +296,7 @@ try{
     localStorage.removeItem("preped:fnp:v1:activeSession:cmc:section:cardiovascular");
     localStorage.removeItem("preped:fnp:v1:lastActiveSessionScope:cmc");
   });
-  await cmcPage.reload({waitUntil:"networkidle"});
+  await cmcPage.goto(baseURL+"/fnp.html?preview=drafts&certification=cmc",{waitUntil:"networkidle"});
   await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1026");
   const cmcAnswerIndex=await cmcPage.evaluate(async()=>{
     const out={};
@@ -353,7 +353,7 @@ try{
     localStorage.removeItem("preped:fnp:v1:activeSession:barkley-prep:section:cardiovascular");
     localStorage.removeItem("preped:fnp:v1:lastActiveSessionScope:barkley-prep");
   });
-  await barkleyPage.reload({waitUntil:"networkidle"});
+  await barkleyPage.goto(baseURL+"/fnp.html?preview=drafts&certification=barkley-prep",{waitUntil:"networkidle"});
   await barkleyPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="550");
   await barkleyPage.locator("#customCount").fill("10");
   await barkleyPage.locator("#customSubject").selectOption("cardiovascular");
