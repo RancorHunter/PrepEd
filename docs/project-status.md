@@ -98,13 +98,13 @@ The integration branch includes certification-specific section navigation and sa
 
 ## QA and integration state
 
-At source-content commit `734a9da4a7297c00f75f95b4de63104b66e69822`, the push and pull-request validation workflows completed successfully:
+At latest integration head `1f7f2ea0836a5015c1c47ea943998af8f1b0531d`, both push and pull-request validation workflows completed successfully:
 - Question-bank, reference, clinical-review-inventory, blueprint, and structural checks passed.
 - **116 Node tests passed; 0 failed.**
 - The full Chromium/Playwright learner-workflow regression suite passed.
 - The hosted integration-preview smoke workflow passed its certification-selector, bank-count, question-loading, and mobile-layout checks.
 
-The PR description and this status file are being reconciled to the manifest values and current head. Any documentation-only follow-up commit is subject to the same CI checks. PR #5 remains draft and unmerged; production remains unchanged.
+The PR description and this status file are reconciled to the current manifests and integration head. PR #5 remains draft and unmerged; production remains unchanged.
 
 ## Outstanding integration prerequisites
 
