@@ -1,57 +1,60 @@
-## FNP Content Plan UI reconciliation (2026-12-22)
-
-- All 13 category JSON files were independently counted and checked against each question's `taxonomy.subjectId`.
-- Verified **1,084 unique FNP question IDs**, with no duplicate IDs or missing/mismatched category assignments. Both AANPCB and ANCC mappings mark all 1,084 as mapped/eligible in the bank.
-- Displayed authored totals: Cardiovascular 128; Respiratory and Infectious Disease 84; Endocrine, Metabolic, and Hematology 96; Gastrointestinal and Hepatobiliary 102; Women's Health, Pregnancy, and Pediatrics 133; Neurology and Psychiatry 84; Musculoskeletal and Rheumatology 75; Renal and Genitourinary 84; Dermatology and HEENT 74; Geriatrics, Prevention, Professional Practice, and Mixed Cases 41; Advanced Pharmacology and Medication Safety 58; Integrated Multisystem Cases 59; Population Health, Screening, and Prevention 66.
-- FNP Content Plan shows one total per section, not a target/actual ratio. Each section is a keyboard-accessible button that starts a section-specific study session using the selected certification's learner-availability rules.
-- The legacy 36-option focused-test catalog has been removed from the UI. It was inherited reverse-engineered placeholder content, not a list of 36 supported certifications. Four certification choices remain supported in the current app.
-- Each FNP section stores its own interrupted session and question position in local storage. Switching between sections and returning restores that section's saved position; the most recently active section is restored after a reload. Cross-device synchronization is not present; that would require user authentication and a shared persistence backend.
-- Regression tests now assert category counts, clickable section navigation, removal of the legacy catalog, and interrupted section-session restoration.
-
-# PrepEd — Project Status
+# PrepEd — Current Project Status
 
 **Status date:** 2026-12-22  
-**Active integration branch:** `chore/fnp-content-plan-integration`  
-**Integration base:** `feat/barkley-prep-foundation`  
-**Integration PR:** [#5](https://github.com/RancorHunter/PrepEd/pull/5) — draft, open, unmerged. Production remains unchanged.
+**Integration branch:** `chore/fnp-content-plan-integration`  
+**Integration PR:** [#5](https://github.com/RancorHunter/PrepEd/pull/5) — open, draft, unmerged  
+**Production:** unchanged; no deployment performed.
 
-## Certification inventory and learner availability
+## Supported certification products
 
-| Certification | Authored bank | Standard-session available |
-|---|---:|---:|
-| AANPCB FNP-C | 1,084 | 1,065 |
-| ANCC FNP-BC | 1,084 | 1,065 |
-| AACN CMC | 1,026 | 1,026 |
-| Barkley Prep | 550 | 550 |
+PrepEd currently supports four real products. The imported 36-card focused-test catalog was placeholder UI from the reverse-engineered application and has been removed. It was not a set of 36 built or supported certification exams.
 
-AANPCB and ANCC are separate certification mappings over the shared FNP bank. The 19 FNP items excluded from standard sessions are 18 pending-review questions and 1 draft.
+| Product | Authored question bank | Current standard/release status |
+|---|---:|---|
+| AANPCB FNP-C | 1,084 shared FNP questions | 1,065 clinically reviewed questions available to standard sessions |
+| ANCC FNP-BC | 1,084 shared FNP questions | Separate ANCC mapping; 1,065 clinically reviewed questions available to standard sessions |
+| AACN CMC | 1,026 | 1,026 evidence-based-verified records |
+| Barkley Prep | 550 | Separate question bank; content retains draft status |
 
-## FNP bank
+AANPCB and ANCC share the same FNP source bank but use independent blueprint/domain mappings, eligibility rules, exam configurations, and progress namespaces. CMC and Barkley use their own banks and mappings.
 
-| Category | Authored | Standard available |
-|---|---:|---:|
-| Cardiovascular | 128 | 128 |
-| Respiratory and Infectious Disease | 84 | 84 |
-| Endocrine, Metabolic, and Hematology | 96 | 96 |
-| Gastrointestinal and Hepatobiliary | 102 | 102 |
-| Women's Health, Pregnancy, and Pediatrics | 133 | 114 |
-| Neurology and Psychiatry | 84 | 84 |
-| Musculoskeletal and Rheumatology | 75 | 75 |
-| Renal and Genitourinary | 84 | 84 |
-| Dermatology and HEENT | 74 | 74 |
-| Geriatrics, Prevention, Professional Practice, and Mixed Cases | 41 | 41 |
-| Advanced Pharmacology and Medication Safety | 58 | 58 |
-| Integrated Multisystem Cases | 59 | 59 |
-| Population Health, Screening, and Prevention | 66 | 66 |
-| **Total** | **1,084** | **1,065** |
+## FNP Content Plan and section navigation
 
-FNP review-status inventory: 1,065 clinically reviewed, 18 pending clinical review, and 1 draft. The Content Plan reports authored category totals; standard-session availability is reported separately.
+All 13 FNP category files were counted against actual question records and their taxonomy assignments. The Content Plan displays one authored total per category (not a target/actual ratio). Each category is a keyboard-accessible clickable control that opens a section-specific study session.
 
-FNP reference inventory: **1,240 instances / 755 normalized URLs / 313 pre-2022 instances**. Remaining individual currency queue: **172 unique source groups / 204 reference instances**. See `data/fnp/reference-audit-current.json` and `docs/fnp-reference-audit-2026-12-21.md`. The legacy `data/fnp/reference-audit.json` is a historical 800-question snapshot, not the current manifest.
+| FNP category | Authored questions |
+|---|---:|
+| Cardiovascular | 128 |
+| Respiratory and Infectious Disease | 84 |
+| Endocrine, Metabolic, and Hematology | 96 |
+| Gastrointestinal and Hepatobiliary | 102 |
+| Women's Health, Pregnancy, and Pediatrics | 133 |
+| Neurology and Psychiatry | 84 |
+| Musculoskeletal and Rheumatology | 75 |
+| Renal and Genitourinary | 84 |
+| Dermatology and HEENT | 74 |
+| Geriatrics, Prevention, Professional Practice, and Mixed Cases | 41 |
+| Advanced Pharmacology and Medication Safety | 58 |
+| Integrated Multisystem Cases | 59 |
+| Population Health, Screening, and Prevention | 66 |
+| **Total** | **1,084** |
 
-## AACN CMC bank
+FNP review/availability status is separate from authored totals:
 
-| Domain | Questions | Exam weight |
+- Clinically reviewed: **1,065**
+- Pending clinical review: **18**
+- Draft: **1**
+- Release-approved: **0**
+
+The 19 pending/draft questions are excluded from standard FNP sessions. The category's displayed count remains the actual authored question count.
+
+Each FNP section has an independent saved session and question position. Switching sections preserves the other section's position; reload restores the last active section. CMC domains and Barkley subjects also have clickable section navigation. Progress is stored in browser local storage, scoped by certification and section.
+
+## CMC inventory
+
+CMC contains 1,026 unique sequential IDs (CMC-0001 through CMC-1026) across 21 batches.
+
+| AACN CMC domain | Questions | Blueprint weight |
 |---|---:|---:|
 | I. Cardiovascular Conditions | 207 | 21% |
 | II. Non-Cardiovascular Conditions | 209 | 21% |
@@ -59,64 +62,63 @@ FNP reference inventory: **1,240 instances / 755 normalized URLs / 313 pre-2022 
 | IV. Monitoring and Diagnostics | 151 | 14% |
 | **Total** | **1,026** | **100%** |
 
-CMC IDs are sequential and unique from CMC-0001 through CMC-1026 across 21 batches. All 1,026 questions are eligible for standard sessions. The learner adapter validates four answer choices, key, rationale, distractor explanations, clinical pearl, and references.
+All 1,026 records are marked `evidence_based_verified` in the current inventory. This is not a release-approval status.
 
-CMC reference inventory: **1,129 instances / 355 normalized URLs / 296 pre-2022 instances**, with no missing publication years or URLs. Remaining currency queue: **87 unique source groups / 130 reference instances**. Current manifest and detailed shards are under `data/cmc/`.
+## Reference inventory and currency queue
 
-The 2026 ATS acute respiratory-support guideline has been mapped to CMC-0213 and CMC-0334. NIV remains preferred for COPD-related acute hypercapnic respiratory acidosis; HFNC is only a conditional alternative in selected mild-acidemia cases with close monitoring and prompt escalation. The 2017 ERS/ATS guideline remains cited for cardiogenic-pulmonary-edema questions CMC-0014 and CMC-0140, which are not displaced by that COPD-specific update. Details: `docs/cmc-reference-audit-2026-12-21.md`.
+The canonical manifests are `data/fnp/reference-audit-current.json`, `data/cmc/reference-audit.json`, and their CMC detail shards.
 
-CMC duplicate screen: latest adjudicated baseline found no exact normalized-stem duplicates and 17 similarity candidates retained as distinct learning objectives. See `docs/cmc-duplicate-audit-2026-12-21.md`.
+| Bank | Reference instances | Normalized URL groups | Pre-2022 instances | Pending source groups | Pending reference instances |
+|---|---:|---:|---:|---:|---:|
+| FNP | 1,240 | 755 | 313 | 172 | 204 |
+| CMC | 1,127 | 351 | 296 | 85 | 128 |
 
-## Application
+Older publication dates are not, by themselves, proof that a source is obsolete. The remaining source groups require question-objective-specific currency checks. Missing publication years and URLs are zero in both current manifests.
 
-The selector includes AANPCB FNP-C, ANCC FNP-BC, AACN CMC, and Barkley Prep. Nine study modes are available: Question of the Day, Quick 10, Timed Quiz, Missed Questions, Weakest Subject, Build Your Own, Level Up, Mock Exam, and Concept Quiz.
+Recent CMC corrections include:
+- Replacing the 2021 ESC heart-failure guideline references in CMC-0189, CMC-0234, and CMC-0500 after the 2026 ESC heart-failure guideline was published. CMC-0189 now uses the 2022 AHA/ACC/HFSA guideline; CMC-0234 retains its AHA guideline; CMC-0500 retains the 2023 EACVI lung-ultrasound consensus. The 2026 ESC guideline was not embedded in the app because its official terms require a formal license for use in software.
+- Merging duplicate normalized AHA 2017 hospital ECG-monitoring source records while preserving the separate 2009 AHA/ACCF/HRS ECG-standardization source.
+- Confirming that ELSO continues to list the 2021 adult VV-ECMO respiratory-failure guideline; no newer ELSO replacement was identified.
+- Retaining the 2017 ERS/ATS NIV guideline for cardiogenic pulmonary-edema questions CMC-0014 and CMC-0140. The 2026 ATS update was mapped to COPD-related hypercapnic respiratory-failure questions CMC-0213 and CMC-0334, where it is directly relevant.
 
-## QA and deployment
+## Application architecture and study modes
 
-Validation covers FNP and CMC banks, reference/audit reconciliation, unit tests, overlap screens, static build, and real-browser regression. The hosted preview has a separate browser-smoke workflow. Preview: [preped-integration-preview.onrender.com](https://preped-integration-preview.onrender.com).
+The application is a static HTML/CSS/JavaScript application. The selected certification supplies its own content, blueprint mappings, eligibility, exam settings, and progress namespace.
 
-**Previously verified baseline (not the current head):** all three GitHub Actions runs for commit `4d4f2ffaf068688f09ddd3fbc9b3fad8ae5cf19a` completed successfully on 2026-12-22:
-- [Question-bank validation (push)](https://github.com/RancorHunter/PrepEd/actions/runs/50959390563) — success.
-- [Hosted preview smoke tests](https://github.com/RancorHunter/PrepEd/actions/runs/50959390635) — success.
-- [Question-bank validation (pull request)](https://github.com/RancorHunter/PrepEd/actions/runs/50959397743) — success, including structural/reference/review-inventory checks, unit tests, overlap artifacts, Chromium installation, and real-browser regression.
+The nine shared study modes are:
+1. Question of the Day
+2. Quick 10
+3. Timed Quiz
+4. Missed Questions
+5. Weakest Subject
+6. Build Your Own
+7. Level Up
+8. Mock Exam
+9. Concept Quiz
 
-The preview smoke test checks the hosted integration URL. The separate expanded local-application report remains explicit that a test against the user's own local/private endpoint has not been performed; CI localhost is not the user's computer. No production deployment was performed.
+The integration branch includes certification-specific section navigation and saved progress, question loading, answer selection and rationales, scoring, missed-question handling, bookmarks, mock exams, timers, and certification switching.
 
-## Outstanding reconciliation
+## Persistence and account decision
 
-- Continue the individual FNP and CMC source-currency queues: **FNP 172 source groups / 204 instances; CMC 87 source groups / 130 instances**. Do not replace sources solely because of age; confirm supersession and question-objective relevance.
-- The original `RancorHunter/CMC-Question-Transfer` repository returned GitHub API 404 through the connected installation. The 1,026-question CMC bank is verified internally in PrepEd, but source-to-source reconciliation against that separate repository remains blocked until the repository is visible or its source export is supplied.
-- FNP clinical-review inventory remains **1,065 clinically reviewed, 18 pending clinical review, 1 draft**. CMC clinical-review inventory remains 1,026 evidence-based-verified. These statuses must not be silently promoted by automated structural or browser tests.
-- PR #5 remains draft and unmerged. Production remains unchanged; do not merge or deploy without explicit instruction.
+- Current persistence is local browser storage. It supports anonymous, single-browser/single-device continuity, including separate certification and section sessions.
+- It does not synchronize across browsers or devices and can be lost if browser storage is cleared.
+- The connected Supabase account exposes no projects. The repository has no Supabase project configuration, migrations, Auth client, or server-side user/session layer.
+- A secure cross-device account system cannot be completed until an authorized Supabase project (or another approved backend) and its configuration are available. No cosmetic login form or incomplete authentication flow has been added. No service-role key or other secret belongs in browser code.
 
-Counts above are repository inventory counts, not blueprint authoring targets. Unique question IDs and certification-specific mappings are preserved.
+## QA and integration state
 
+The latest completed checks on the integration code before the final documentation-only correction passed:
+- Question-bank, reference, clinical-review-inventory, and unit checks: **116 Node tests, 0 failures**.
+- Full Chromium/Playwright real-browser regression suite: **passed**.
+- Hosted preview smoke tests for certification selectors, bank counts, question loading, and mobile layout: **passed**.
 
-## Authentication and cross-device progress assessment
+The final audit-note correction changes no application or question-bank code; its new GitHub Actions validation and preview workflows are being rerun. Do not treat the final branch head as fully verified until those current-head workflows complete successfully.
 
-- The current app is a static HTML/CSS/JavaScript application served by the repository's Node static server; the repository contains no Supabase configuration, migrations, authentication client, or server-side user/session layer.
-- The connected Supabase account currently exposes **no projects** (`list_projects` returned an empty project list). There is therefore no provisioned Supabase project, URL, publishable key, schema, or Auth configuration to integrate or verify.
-- Local browser storage is appropriate for anonymous, single-device continuity and currently supports certification-scoped progress plus per-section active sessions. It does not synchronize progress across browsers or devices and can be lost when browser storage is cleared.
-- Cross-device continuity requires a real user identity and shared persistence. Do not add a cosmetic login form or ship client-only identity claims. Implementation is blocked pending a Supabase project (or another approved backend) and its authorized configuration. No secrets or service-role keys belong in browser code.
+## Outstanding external blockers
 
-## External source access blockers
+1. **CMC source-to-source reconciliation:** GitHub returns HTTP 404 for `RancorHunter/CMC-Question-Transfer` through the connected installation. The internal 1,026-question CMC bank is validated, but comparison with that separate source repository requires repository read access or a source export.
+2. **Cross-device accounts:** no Supabase project is available. Provisioning and authorized project configuration are required before secure login and shared progress can be implemented.
+3. **FNP clinical review:** 18 questions remain pending clinical review and 1 remains a draft. Automated structural, reference, and browser tests do not change those statuses.
+4. **Reference currency:** 172 FNP and 85 CMC normalized source groups remain in the individual currency-review queues.
 
-- The connected GitHub installation returns HTTP 404 for `RancorHunter/CMC-Question-Transfer`. The in-repository CMC bank remains internally validated, but source-to-source reconciliation cannot be completed without read access to that repository or a source export.
-- The current FNP and CMC reference queues remain open and explicitly itemized in the canonical machine-readable audit manifests. Additional focused source checks on 2026-12-22 reconciled six FNP source groups (seven references), plus one out-of-scope ACOG citation removed from FNP-IMS-0029 and thirty-two CMC source groups (sixty-one references) and replaced CMC-0878's 2005 metabolic-syndrome citation with the 2009 harmonized criteria statement; the corresponding manifests and audit logs were updated. No source has been marked current solely because a check was attempted.
-
-## Latest integration-head verification
-
-- Last fully successful integration head: `180fc2cf43deb4d2168c8517a8bca4e7fb19eb68`. Current branch head: `882d3bcf525265344b4c6f7079dd1b87e99af8fc`.
-- The push validation workflow passed all **116 Node tests** and the complete Playwright browser regression suite; the matching hosted-preview smoke workflow passed for all four certifications and mobile layout.
-- The 2026-12-22 follow-up commits add FNP and CMC reference-manifest currency checks, replace withdrawn dysmenorrhea guidance, remove an out-of-scope pregnancy-DKA citation, correct the FNP-GI-0044 contrast-option wording, and extend browser tests to click every FNP/CMC/Barkley section and restore an FNP section across a browser-process restart. The current head's fresh validation and hosted-preview workflows are queued; a full successful browser regression result is still required.
-- The latest test report is `docs/application-testing-report-2026-12-16.md`; it distinguishes the last fully passing commit from subsequent edits awaiting revalidation.
-- 2026-12-22 source correction: FNP-APM-0026's 2013 BMJ triple-whammy study DOI was corrected from an unrelated article (`10.1136/bmj.f6780`) to the verified Lapi et al. study (`10.1136/bmj.e8525`). The 2025 nationwide cohort remains supplementary. This clears one FNP source group from the pending queue; current queue is 175 groups / 207 reference instances after the subsequent focused review and withdrawn-source replacement.
-
-
-## Current reconciliation checkpoint — 2026-12-22
-
-- FNP bank: **1,084 questions**; 1,065 clinically reviewed, 18 pending clinical review, 1 draft; 0 release-approved. Standard sessions expose the 1,065 clinically reviewed questions.
-- FNP reference inventory: **1,241 instances / 756 normalized URLs / 314 pre-2022 instances**; pending currency review **172 source groups / 204 instances**.
-- CMC bank: **1,026 questions**; 1,026 evidence-based-verified; 0 queued for clinical review. CMC reference inventory: **1,111 instances / 348 normalized URLs / 304 pre-2022 instances**; pending currency review **87 source groups / 130 instances**.
-- FNP-GI-0044's answer option now specifies oral and IV contrast, consistent with its rationale and the ACG colon-ischemia guideline.
-- The last full successful CI head remains `180fc2cf43deb4d2168c8517a8bca4e7fb19eb68`; follow-up commits are awaiting CI revalidation.
+PR #5 remains draft and unmerged. Production remains unchanged. No valid question IDs or certification mappings have been removed to force counts to match targets.
