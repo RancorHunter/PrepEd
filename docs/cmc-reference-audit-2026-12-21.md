@@ -326,3 +326,10 @@ Current CMC pending currency queue: **94 source groups / 140 reference instances
 - **AHA ECG standardization:** the 2009 AHA/ACCF/HRS recommendations remain foundational for ECG measurement and interpretation; the 2017 AHA hospital ECG-monitoring practice standards provide newer QT-monitoring and rate-correction context. CMC-0595 cites both, and its tachycardia-specific Bazett caveat is supported by the 2017 statement.
 
 Current CMC pending currency queue: **93 source groups / 139 reference instances**.
+
+
+## Additional focused source check — 2026-12-22
+
+- **US hyponatremia expert-panel recommendations:** the 2013 US recommendations remain one of the principal US/European guideline frameworks referenced in the 2024 hyponatremia treatment-standard review. CMC-0183 and CMC-0481 also cite the 2024 treatment standard, including current discussion of desmopressin/free-water rescue and conservative correction limits. No replacement US expert-panel guideline was identified.
+
+Current CMC pending currency queue: **92 source groups / 137 reference instances**.
