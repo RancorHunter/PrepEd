@@ -196,7 +196,7 @@ test("interrupted FNP section review resumes at the saved question",async t=>{
     session:questions.map(question=>({questionId:question.questionId,scoring:"scored"})),
     responses:{},selected:null,submitted:false,optionOrder:{},timerSeconds:0,timed:false,mock:null
   }));
-  values.set("preped:fnp:v1:lastActiveSessionScope:aanpcb-fnp-c","section:cardiovascular");
+  values.set("preped:fnp:v1:lastActiveSessionScope:aanpcb-fnp-c",JSON.stringify("section:cardiovascular"));
   const env=installEnvironment({search:"?preview=drafts",values});
   await import("../js/fnp-app.js?ui-test=resume-section");
   await waitFor(()=>env.get("position").textContent==="4 / 128");
