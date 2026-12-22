@@ -207,4 +207,4 @@ Current FNP inventory: 1,240 reference instances / 750 normalized URL groups / 3
 
 ## Reconciled currency queue — 2026-12-22 (latest)
 
-After the ACOG Practice Bulletin No. 226 replacement for FNP-WHP-0054, the FNP reference inventory remains **1,240 instances / 750 normalized URLs / 312 pre-2022 instances**. The current pending queue is **146 source groups / 173 reference instances**. This count supersedes earlier dated checkpoints in this log.
+After the ACOG Practice Bulletin No. 226 replacement for FNP-WHP-0054, the FNP reference inventory remains **1,240 instances / 750 normalized URLs / 311 pre-2022 instances**. The current pending queue is **146 source groups / 173 reference instances**. This count supersedes earlier dated checkpoints in this log.
