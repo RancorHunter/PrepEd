@@ -162,6 +162,12 @@ try{
   await sections.nth(0).click();
   await page.locator("#startSubject").click();
   assert.equal(await page.locator("#position").textContent(),"2 / 128","returning to Cardiovascular restores its own saved position");
+  const savedSection=await page.evaluate(()=>({
+    scope:localStorage.getItem("preped:fnp:v1:lastActiveSessionScope:aanpcb-fnp-c"),
+    session:localStorage.getItem("preped:fnp:v1:activeSession:aanpcb-fnp-c:section:cardiovascular")
+  }));
+  assert.equal(savedSection.scope,"section:cardiovascular","the active subject pointer is saved");
+  assert.ok(savedSection.session,"the unfinished subject session is saved before reload");
   await page.reload({waitUntil:"networkidle"});
   await page.locator("#questionArea.active").waitFor({timeout:30000});
   assert.equal(await page.locator("#position").textContent(),"2 / 128","a real browser reload restores the active section and exact question position");
