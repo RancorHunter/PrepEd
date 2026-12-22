@@ -401,3 +401,9 @@ The 2016 ASE/EACVI diastolic-function guideline has now been removed from all th
 ## Additional official-source currency checks — 2026-12-22
 
 The official ASH, AES, AASLD, ASAM, ASE, and FDA pages were checked for the mapped sickle-cell transfusion/acute-chest, convulsive-status, vascular-liver, alcohol-withdrawal, cardiac-chamber, native-valve-regurgitation, echocardiography-monitoring, and pulse-oximetry sources. These remain listed/current for the specific objectives mapped in the question bank. The FDA's 2025 pulse-oximeter document is draft manufacturer guidance and does not replace the 2021 clinical safety communication. The remaining CMC currency queue is 67 normalized source groups / 98 reference instances.
+
+
+## EHRA implantation-consensus currency check — 2026-12-22
+
+- **CMC-0038:** Checked the 2021 EHRA conventional pacemaker/ICD implantation consensus against the ESC CIED specialist key-reference library. The ESC library continues to list it in the section addressing acute implantation complications. No superseding general implantation-technique consensus was identified; newer EHRA documents address specific pacing modalities rather than replacing this source for the mapped lead-displacement/diaphragmatic-stimulation complication.
+- Marked the source as current-reference-list checked and removed one source group/reference instance from the pending currency queue.
