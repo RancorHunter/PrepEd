@@ -64,7 +64,7 @@ Repository integrity:
 - Four answer choices, correct key, rationale, three distractor explanations, clinical pearl, and references are validated through the learner adapter.
 
 CMC reference inventory:
-- 1,109 reference instances across 348 normalized URL groups and 308 pre-2022 references.
+- 1,109 reference instances across 348 normalized URL groups and 305 pre-2022 references.
 - 311 references dated before 2022.
 - 0 references missing a publication year.
 - 0 references missing a URL.
@@ -152,4 +152,4 @@ CMC reference currency checks: the 2021 ESC heart-failure guideline remains the 
 - Validation follow-up: workflow run 50939993656 on earlier commit `f75ab86d` failed two audit assertions (CMC expected 350 URLs instead of the reconciled 349; FNP expected 1,238 references instead of the reconciled 1,239). The CMC test constants and FNP audit total were corrected afterward. No workflow run has yet been recorded for the current head; rerun the full validation and hosted browser suite before merging.
 
 
-- CMC-0117 source correction: removed the archived 2009 IDSA catheter-infection guideline; the 2024 IDSA/ASM microbiology-laboratory guide directly supports paired catheter/peripheral blood cultures and differential time-to-positivity. Current CMC reference inventory is 1,109 instances / 348 normalized URL groups / 308 pre-2022 instances; pending queue 131 groups / 223 instances.
+- CMC-0117 source correction: removed the archived 2009 IDSA catheter-infection guideline; the 2024 IDSA/ASM microbiology-laboratory guide directly supports paired catheter/peripheral blood cultures and differential time-to-positivity. Current CMC reference inventory is 1,109 instances / 348 normalized URL groups / 305 pre-2022 instances; pending queue 131 groups / 223 instances.
