@@ -167,4 +167,4 @@ CMC reference currency checks: the 2021 ESC heart-failure guideline remains the 
 - ESC SVT guideline check: the official ESC page still lists the 2019 SVT guideline and no newer SVT replacement is identified in its current publication schedule. CMC queue: 128 source groups / 219 instances.
 
 
-- CMC ATA hyperthyroidism guideline check: the ATA professional index still lists the 2016 adult hyperthyroidism guideline; the 2026 thyroid-storm consensus is supplementary rather than a replacement. CMC queue: 127 groups / 216 reference instances.
+- CMC ATA hyperthyroidism guideline check: the ATA professional index still lists the 2016 adult hyperthyroidism guideline; the 2026 thyroid-storm consensus is supplementary rather than a replacement. CMC queue: 128 groups / 216 reference instances.
