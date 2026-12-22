@@ -94,8 +94,8 @@ function saveActiveSession(){
   if(!state.session.length||!$("questionArea").classList.contains("active")||$("results").classList.contains("show"))return;
   try{
     const scope=state.sessionScope||"default";
-    localStorage.setItem(activeSessionKey(state.examId,scope),JSON.stringify({
-      examId:state.examId,sessionScope:scope,mode:state.mode,index:state.index,startedAt:state.startedAt,
+    writeStored(activeSessionKey(state.examId,scope).replace("preped:fnp:v1:",""),{
+      examId:state.examId,sessionScope:scope,mode:state.mode,index:state.index,startedAt:state.startedAt,savedAt:Date.now(),
       session:state.session.map(item=>({questionId:item.question.questionId,scoring:item.scoring})),
       responses:state.responses,selected:state.selected,submitted:state.submitted,
       optionOrder:state.optionOrder,timerSeconds:state.timerSeconds,
