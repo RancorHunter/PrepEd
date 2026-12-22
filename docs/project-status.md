@@ -44,7 +44,7 @@ Repository integrity checks on 2026-12-21:
 
 FNP review-status counts: 1,065 `clinically_reviewed`, 18 `pending_clinical_review`, and 1 `draft`.
 
-FNP reference inventory: 1,239 instances, 754 normalized URL groups, 315 pre-2022 reference instances, 0 missing years, and 0 missing URLs; 196 source groups / 251 reference instances remain in the individual currency-review queue. Current full-bank inventory: `data/fnp/reference-audit-current.json`. The prior `data/fnp/reference-audit.json` is retained as a historical 800-question snapshot. Older sources remain queued for individual currency checks. The remaining FNP currency queue is 196 pending source groups covering 251 reference instances.
+FNP reference inventory: 1,239 instances, 754 normalized URL groups, 315 pre-2022 reference instances, 0 missing years, and 0 missing URLs; 195 source groups / 250 reference instances remain in the individual currency-review queue. Current full-bank inventory: `data/fnp/reference-audit-current.json`. The prior `data/fnp/reference-audit.json` is retained as a historical 800-question snapshot. Older sources remain queued for individual currency checks. The remaining FNP currency queue is 195 pending source groups covering 250 reference instances.
 
 ## AACN CMC bank
 
@@ -120,7 +120,7 @@ CMC reference currency checks: the 2021 ESC heart-failure guideline remains the 
 ## Reference currency checks completed — 2026-12-21
 
 - CMC: reviewed KDIGO AKI (2012; 2026 update remains a public-review draft), ISTH TTP (2025 focused update), AASLD ascites/SBP (2024 ADQI/ICA HRS-AKI consensus), UKKA hyperkalemia (2023), ACC/AHA valvular disease (2020), AHA/ACC chest pain (2021), ESC pacing (2021), Endocrine Society primary adrenal insufficiency (2016), and ACC anticoagulant-bleeding guidance (2020). Source-specific status and related-update metadata are recorded in the audit shards. Remaining queue: 127 pending normalized source groups (218 reference instances).
-- FNP: reviewed ACOG gestational hypertension/preeclampsia (2020 with 2024 focused update), BSG iron-deficiency anemia (2021 page reviewed 2026), ACR gout (2020), ACC/AHA valvular disease (2020), Endocrine Society primary adrenal insufficiency (2016), AHA/ACC chest pain (2021), USPSTF AAA screening (2019), ACG colorectal screening (2021), ACG upper-GI bleeding (2021 page reviewed 2026), and ATA thyroid-nodule guidance (2015). The 2017 ATA pregnancy guideline was superseded for the linked question by the 2026 ATA pregnancy guideline. Remaining queue: 196 pending source groups (251 reference instances).
+- FNP: reviewed ACOG gestational hypertension/preeclampsia (2020 with 2024 focused update), BSG iron-deficiency anemia (2021 page reviewed 2026), ACR gout (2020), ACC/AHA valvular disease (2020), Endocrine Society primary adrenal insufficiency (2016), AHA/ACC chest pain (2021), USPSTF AAA screening (2019), ACG colorectal screening (2021), ACG upper-GI bleeding (2021 page reviewed 2026), and ATA thyroid-nodule guidance (2015). The 2017 ATA pregnancy guideline was superseded for the linked question by the 2026 ATA pregnancy guideline. Remaining queue: 195 pending source groups (250 reference instances).
 - Remaining older references stay flagged for individual currency review; publication age alone is not treated as proof of supersession.
 
 
@@ -140,13 +140,13 @@ CMC reference currency checks: the 2021 ESC heart-failure guideline remains the 
 - PPGL currency reconciliation: removed the formally retired 2014 Endocrine Society guideline from FNP-EMH-0819, CMC-0544, and CMC-0713; affected questions now cite the 2025 Japan Endocrine Society PPGL guideline (published online October 2025; 2026 issue). Updated queues: FNP 198 source groups / 254 instances; CMC 130 source groups / 222 instances. The CMC reference inventory now contains 347 unique normalized URLs and 304 pre-2022 instances; FNP has 315 pre-2022 instances.
 
 
-- Additional reference checks: IDSA's 2019 asymptomatic-bacteriuria guideline and Endocrine Society's 2018 testosterone guideline remain listed on their professional pages; the latter was supplemented in FNP-EMH-0987 with the Society's 2026 statement. The 2014 ESE hyponatraemia guideline remains listed on the ESE professional page; no formal replacement was identified. Updated queues: FNP 196 / 251; CMC 127 / 218 source groups / reference instances.
+- Additional reference checks: IDSA's 2019 asymptomatic-bacteriuria guideline and Endocrine Society's 2018 testosterone guideline remain listed on their professional pages; the latter was supplemented in FNP-EMH-0987 with the Society's 2026 statement. The 2014 ESE hyponatraemia guideline remains listed on the ESE professional page; no formal replacement was identified. Updated queues: FNP 195 / 250; CMC 127 / 218 source groups / reference instances.
 
 
 - ATA hyperthyroidism source check: the ATA professional index still lists the 2016 adult hyperthyroidism guideline; FNP-EMH-0026 additionally cites the 2026 multi-society thyroid-storm consensus. The FNP pending queue is now 201 groups / 256 instances. The 2026 ESE/ERA hyponatraemia guideline located in public search is a draft for professional review, not a final replacement; CMC's 2014 source remains in place pending publication of the final update.
 
 
-- Additional checks: EULAR CPPD diagnosis/management sources remain current for their tested objectives; CMC's 2011 IDSA neutropenia and 2018 ASCO/IDSA outpatient neutropenia pages remain the currently listed joint/IDSA guidance. Updated queues: FNP 196 / 251 and CMC 127 / 218.
+- Additional checks: EULAR CPPD diagnosis/management sources remain current for their tested objectives; CMC's 2011 IDSA neutropenia and 2018 ASCO/IDSA outpatient neutropenia pages remain the currently listed joint/IDSA guidance. Updated queues: FNP 195 / 250 and CMC 127 / 218.
 
 
 - Validation follow-up: workflow run 50939993656 on earlier commit `f75ab86d` failed two audit assertions (CMC expected 350 URLs instead of the reconciled 349; FNP expected 1,238 references instead of the reconciled 1,239). The CMC test constants and FNP audit total were corrected afterward. A second run, 50941112388, then exposed an outdated CMC pre-2022 count (308 in the audit versus 305 in raw questions); the audit shards and summary were reconciled to the raw bank, and CMC-0409's superseded 2020 reference was replaced with 2025 guidance. A fresh full validation and hosted browser run is still required before merging.
@@ -155,7 +155,10 @@ CMC reference currency checks: the 2021 ESC heart-failure guideline remains the 
 - CMC-0117 source correction: removed the archived 2009 IDSA catheter-infection guideline; the 2024 IDSA/ASM microbiology-laboratory guide directly supports paired catheter/peripheral blood cultures and differential time-to-positivity. Current CMC reference inventory is 1,109 instances / 347 normalized URL groups / 304 pre-2022 instances; pending queue 130 groups / 222 instances.
 
 
-- CMC-0409 now cites the 2025 multisociety adult congenital heart disease guideline for Ebstein anomaly; the 2020 ESC ACHD reference was removed. FNP-APM-0034's CHEST 2012 INR-management source was checked against the later CHEST compendium and remains applicable; the 2022 CHEST update is perioperative only. Updated queues: FNP 196 / 251; CMC 127 / 218.
+- CMC-0409 now cites the 2025 multisociety adult congenital heart disease guideline for Ebstein anomaly; the 2020 ESC ACHD reference was removed. FNP-APM-0034's CHEST 2012 INR-management source was checked against the later CHEST compendium and remains applicable; the 2022 CHEST update is perioperative only. Updated queues: FNP 195 / 250; CMC 127 / 218.
 
 
-- Additional currency checks: EULAR's 2017 fibromyalgia management recommendations remain the latest EULAR management guidance identified; ASH's official HIT guideline page records a 2022 review and a decision to continue monitoring rather than revise or retire the 2018 guideline. Updated queues: FNP 196 / 251; CMC 127 / 218.
+- Additional currency checks: EULAR's 2017 fibromyalgia management recommendations remain the latest EULAR management guidance identified; ASH's official HIT guideline page records a 2022 review and a decision to continue monitoring rather than revise or retire the 2018 guideline. Updated queues: FNP 195 / 250; CMC 127 / 218.
+
+
+- NASS lumbar spinal stenosis source check: the official NASS index still lists the 2011 stenosis-specific guideline; the 2021 low-back-pain guideline is separate and does not replace it. FNP currency queue: 195 groups / 250 instances.
