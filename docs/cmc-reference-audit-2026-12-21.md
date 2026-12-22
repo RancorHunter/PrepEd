@@ -297,3 +297,10 @@ Current CMC pending currency queue: **98 source groups / 145 reference instances
 - **PROSEVA trial:** the 2013 PROSEVA randomized trial remains the pivotal evidence establishing mortality benefit from prolonged prone positioning in appropriately selected severe ARDS. The 2024 ATS ARDS clinical practice guideline continues to recommend prone positioning for severe ARDS, corroborating the trial's ongoing relevance. CMC-0177 also cites the 2024 ATS guideline.
 
 Current CMC pending currency queue: **97 source groups / 144 reference instances**.
+
+
+## Additional focused source check — 2026-12-22
+
+- **BRUISE CONTROL trial:** remains the pivotal randomized trial showing fewer clinically significant pocket hematomas with continued warfarin than interruption plus heparin bridging for CIED surgery in patients at high thromboembolic risk. The 2022 CHEST perioperative antithrombotic guideline explicitly recommends continuing VKA rather than interrupting and bridging for pacemaker/ICD implantation; the 2023 ACC/AHA/ACCP/HRS AF guideline also discusses the trial. CMC-0629 cites the current CHEST guideline alongside the trial.
+
+Current CMC pending currency queue: **97 source groups / 144 reference instances**.
