@@ -5,10 +5,10 @@
 - Questions: **1,084**
 - Reference instances: **1,240**
 - Normalized URL groups: **755**
-- References dated before 2022: **313**
+- References dated before 2022: **312**
 - Missing publication years: **0**
 - Missing URLs: **0**
-- Remaining older-source currency queue (latest reconciled inventory): **172 source groups / 204 reference instances**
+- Remaining older-source currency queue (latest reconciled inventory): **170 source groups / 202 reference instances**
 
 The full source inventory is maintained in data/fnp/reference-audit-current.json. The FNP test suite verifies both directions of the mapping: every question reference must map to a source group containing that question ID, and every source group must reconcile to the actual question references and instance count.
 
@@ -174,3 +174,11 @@ Updated FNP inventory: **1,240 reference instances / 755 normalized URLs / 313 p
 ## Inventory reconciliation — 2026-12-22
 
 The current question-linked inventory records 1,084 questions, 1,240 reference instances, 755 normalized URL groups, and 313 pre-2022 reference instances. The outstanding source-by-source currency queue is 172 normalized source groups covering 204 reference instances. Sources remain pending until their exact question-level objective has been checked against current authoritative guidance; age alone is not a reason to replace a reference.
+
+
+## Source replacements — 2026-12-22
+
+- FNP-WHP-0136 now cites the 2021 ACOG/SMFM low-dose aspirin practice advisory rather than the 2018 ACOG Committee Opinion; the USPSTF 2021 recommendation remains in place.
+- FNP-DH-0970 now cites the 2026 International Pressure Injury Guideline, replacing the 2019 NPIAP/EPUAP/PPPIA guideline.
+
+The FNP bank remains at 1,084 questions and 1,240 reference instances / 755 normalized URLs. Pre-2022 references: 312. Pending currency queue: 170 source groups / 202 reference instances.

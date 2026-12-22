@@ -9,7 +9,7 @@ On integration head `58a852d581c07116a90dc21300cd54af261164c8` (push and pull-re
 - Hosted preview smoke tests: passed for certification selectors, question-bank counts, question loading, and mobile layout.
 - The browser suite covers the 13 FNP category buttons, four CMC domain buttons, 15 Barkley subject buttons, section-specific question loading, and restoration of FNP section position after a browser-process restart.
 - The current project inventory is documented in `docs/project-status.md`. FNP: 1,084 questions; 1,065 clinically reviewed, 18 pending clinical review, 1 draft. CMC: 1,026 evidence-based-verified questions.
-- The latest reference reconciliation records FNP 1,240 reference instances / 755 normalized URL groups / 313 pre-2022 instances / 172 pending source groups and CMC 1,126 reference instances / 349 normalized URL groups / 290 pre-2022 instances / 67 pending source groups.
+- The latest reference reconciliation records FNP 1,240 reference instances / 755 normalized URL groups / 312 pre-2022 instances / 170 pending source groups and CMC 1,126 reference instances / 349 normalized URL groups / 290 pre-2022 instances / 67 pending source groups.
 
 ## Changes after that passing code commit
 
@@ -179,3 +179,8 @@ The 2025 ASE diastolic-function update replaced the legacy 2016 source for CMC-0
 
 
 Additional CMC currency checks completed on 2026-12-22 against official ASH, AES, AASLD, ASAM, ASE, and FDA guideline pages. Current CMC pending queue: 67 normalized source groups / 98 reference instances.
+
+
+### FNP reference-audit extension — 2026-12-22
+
+Updated FNP-WHP-0136 to the 2021 ACOG/SMFM low-dose aspirin practice advisory and FNP-DH-0970 to the 2026 International Pressure Injury Guideline. Current FNP inventory: 1,240 reference instances / 755 normalized URLs / 312 pre-2022 instances / 170 pending source groups / 202 pending reference instances.
