@@ -67,6 +67,7 @@ test("standard CMC availability includes the evidence-based verified bank", () =
 });
 
 
+// Keep these inventory assertions synchronized with data/cmc/reference-audit.json and both detail shards.
 test("all CMC references have publication years and match the maintained audit inventory", () => {
   const allReferences = questions.flatMap(question => question.references || []);
   assert.equal(allReferences.length, 1111);
