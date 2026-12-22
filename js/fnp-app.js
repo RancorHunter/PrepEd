@@ -4,6 +4,7 @@ import { buildMockExam, scoreMockExam } from "./exam-engine.js";
 import { getBookmarkedQuestionIds, getProgressSummary, recordAttempt, setBookmarked, recordSessionResult, getExamHistory } from "./progress.js";
 import { readStored, writeStored } from "./storage.js";
 import { getBarkleySubjectCategories } from "./barkley-subjects.js";
+import { initializeEmailAuth } from "./auth.js";
 
 const $ = id => document.getElementById(id);
 const examSelect = $("examSelect");
@@ -310,3 +311,4 @@ $("newSession").addEventListener("click",()=>{clearActiveSession();stopTimer();s
 window.addEventListener("beforeunload",()=>{saveActiveSession();if(state.timerId){clearInterval(state.timerId);state.timerId=null;}});
 async function initialize(){await loadBank();if(!loadError)restoreMostRecentActiveSession();}
 initialize();
+initializeEmailAuth().catch(error=>{const message=$("authMessage");if(message)message.textContent="Email sign-in could not initialize: "+error.message;});
