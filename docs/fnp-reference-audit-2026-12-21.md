@@ -114,3 +114,13 @@ These checks move three source groups and ten reference instances out of the pen
 - **Adult community-acquired pneumonia:** ATS issued a 2025/2026 focused guideline update covering lung ultrasound, antibacterial treatment when respiratory viral testing is positive, antibiotic duration, and systemic corticosteroids. It does not replace the full 2019 ATS/IDSA guideline. The existing 2019 source is retained for outpatient empiric regimen, follow-up imaging, and aspiration anaerobic-coverage topics; the updated-scope questions retain the 2025/2026 ATS source as well.
 - **Postpartum hemorrhage:** ACOG's 2025 Clinical Practice Update is a focused update to nonsurgical hemorrhage-control devices, not a wholesale replacement of Practice Bulletin 183. The two existing questions address initial uterine-atony response and traumatic laceration assessment, so the 2017 bulletin remains relevant alongside the 2025 WHO/ACOG sources.
 - The two CAP URL variants and ACOG PPH source group were individually checked and removed from the pending queue. FNP pending queue is now **184 source groups / 219 reference instances**. Inventory: **1,240 reference instances / 755 normalized URL groups / 315 pre-2022 instances**.
+
+
+## Focused currency review — 2026-12-22
+
+Three pending source groups (five reference instances) were reviewed individually against current official source pages and mapped question objectives:
+- ACR Low Back Pain Appropriateness Criteria (FNP-MSK-0881): official topic page remains current; question tests radiculopathy recognition, not imaging selection. Retained.
+- ASH VTE diagnosis guideline (FNP-CV-0032, FNP-IMS-0019): ASH's official page records February 2022 review and continued annual monitoring without revision or retirement. Retained.
+- KDIGO Glomerular Diseases guideline (FNP-RGU-0028): KDIGO updates disease-specific chapters sequentially; 2024 lupus/ANCA and 2025 IgAN updates do not replace the adult nephrotic-syndrome recognition/referral content in this question. Retained.
+
+Queue reconciled after this review: 181 source groups / 214 reference instances.
