@@ -1,3 +1,24 @@
+# Verification addendum — 2026-12-22
+
+## Latest passing integration-code verification
+
+On integration commit `2b7603525d5dcd89a7af0daf2997d62ce0c334bc`:
+
+- `npm run check`: passed, including **116 Node tests, 0 failures**, FNP/CMC bank validation, reference-inventory reconciliation, review-inventory checks, overlap artifacts, and static build.
+- `npm run test:browser`: passed in Chromium/Playwright against the built static application.
+- Hosted preview smoke tests: passed for certification selectors, question-bank counts, question loading, and mobile layout.
+- The browser suite covers the 13 FNP category buttons, four CMC domain buttons, 15 Barkley subject buttons, section-specific question loading, and restoration of FNP section position after a browser-process restart.
+- The current project inventory is documented in `docs/project-status.md`. FNP: 1,084 questions; 1,065 clinically reviewed, 18 pending clinical review, 1 draft. CMC: 1,026 evidence-based-verified questions.
+- The latest reference reconciliation records FNP 1,240 reference instances / 755 normalized URL groups / 313 pre-2022 instances / 172 pending source groups and CMC 1,127 reference instances / 351 normalized URL groups / 296 pre-2022 instances / 85 pending source groups.
+
+## Changes after that passing code commit
+
+Subsequent commits corrected the CMC audit note's pending-reference count and refreshed the project-status and README documentation. These commits do not change application code or question-bank content. GitHub Actions are rerunning on the new documentation head; the latest head must pass those workflows before the PR is considered fully verified.
+
+The connected GitHub installation still cannot read `RancorHunter/CMC-Question-Transfer` (HTTP 404), and the connected Supabase account has no available projects. These remain external prerequisites for CMC source-to-source reconciliation and cross-device accounts, respectively. No production deployment has occurred.
+
+---
+
 # PrepEd Application Testing Report — Expanded Verification
 
 **Original expanded execution:** 2026-12-16  
