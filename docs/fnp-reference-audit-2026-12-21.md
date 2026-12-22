@@ -107,3 +107,10 @@ These checks move three source groups and ten reference instances out of the pen
 - The three source groups above were checked and moved out of the pending queue. Current FNP inventory: 1,239 reference instances / 754 normalized URLs / 315 pre-2022 instances. Pending queue: **189 source groups / 231 reference instances**.
 
 - FNP-APM-0026 now includes the 2025 nationwide cohort study of AKI risk after NSAID addition to renin-angiotensin system inhibitor plus diuretic therapy. The 2013 BMJ study is retained as foundational evidence; the 2025 observational study is supplementary and does not alter the question's tested triple-whammy objective. FNP inventory increases to **1,240 reference instances / 755 normalized URLs**; pre-2022 count remains 315 and pending queue remains 189 groups / 231 instances.
+
+
+## Additional focused-scope review — December 22, 2026
+
+- **Adult community-acquired pneumonia:** ATS issued a 2025/2026 focused guideline update covering lung ultrasound, antibacterial treatment when respiratory viral testing is positive, antibiotic duration, and systemic corticosteroids. It does not replace the full 2019 ATS/IDSA guideline. The existing 2019 source is retained for outpatient empiric regimen, follow-up imaging, and aspiration anaerobic-coverage topics; the updated-scope questions retain the 2025/2026 ATS source as well.
+- **Postpartum hemorrhage:** ACOG's 2025 Clinical Practice Update is a focused update to nonsurgical hemorrhage-control devices, not a wholesale replacement of Practice Bulletin 183. The two existing questions address initial uterine-atony response and traumatic laceration assessment, so the 2017 bulletin remains relevant alongside the 2025 WHO/ACOG sources.
+- The two CAP URL variants and ACOG PPH source group were individually checked and removed from the pending queue. FNP pending queue is now **184 source groups / 219 reference instances**. Inventory: **1,240 reference instances / 755 normalized URL groups / 315 pre-2022 instances**.
