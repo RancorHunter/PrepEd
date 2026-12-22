@@ -144,6 +144,22 @@ function restoreMostRecentActiveSession(){
   let scope="default";
   try{scope=localStorage.getItem(lastActiveSessionScopeKey(state.examId))||"default";}catch{}
   if(restoreActiveSession(scope))return true;
+  const prefix="preped:fnp:v1:activeSession:"+state.examId+":";
+  const candidates=[];
+  try{
+    for(let index=0;index<localStorage.length;index++){
+      const key=localStorage.key(index);
+      if(!key?.startsWith(prefix))continue;
+      try{
+        const saved=JSON.parse(localStorage.getItem(key)||"null");
+        if(saved?.examId===state.examId&&Array.isArray(saved.session)&&saved.session.length)candidates.push(saved);
+      }catch{}
+    }
+  }catch{}
+  candidates.sort((a,b)=>(Number(b.savedAt)||0)-(Number(a.savedAt)||0));
+  for(const saved of candidates){
+    if(restoreActiveSession(saved.sessionScope||"default"))return true;
+  }
   return scope==="default"?false:restoreActiveSession("default");
 }
 function stopTimer(){ if(state.timerId){clearInterval(state.timerId);state.timerId=null;} state.timerSeconds=0; $("timer").textContent=""; }
