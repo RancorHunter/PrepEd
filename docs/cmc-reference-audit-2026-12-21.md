@@ -136,3 +136,10 @@ Two pending source groups covering four reference instances were checked against
 - **Brain Trauma Foundation severe TBI Fourth Edition:** the official BTF page labels the Fourth Edition current and describes a living-guidelines model with ongoing evidence monitoring and revisions rather than a planned Fifth Edition. CMC-0216 and CMC-0447 retain this source; topic-specific updates should continue to be checked when applying recommendations.
 
 The two checked source groups (four reference instances) were removed from the pending currency queue. Current CMC queue: **118 source groups / 186 reference instances**. Canonical inventory remains **1,111 reference instances / 348 normalized URLs / 304 pre-2022 instances**. These are source-page currency checks, not independent clinical sign-off.
+
+
+## Additional focused source check — 2026-12-22
+
+- **Adult obstructive sleep apnea diagnostic testing:** the AASM 2017 diagnostic-testing guideline remains listed in the current guideline summary, updated October 19, 2026. The recommendations continue to support PSG or technically adequate HSAT for uncomplicated adults at increased risk, and PSG for specified comorbidities or after a negative/inconclusive HSAT when clinical suspicion persists. No superseding AASM diagnostic-testing CPG was identified. CMC-0881 remains aligned with this diagnostic objective.
+
+One checked source group (one reference instance) was removed from the pending currency queue. Current CMC queue: **117 source groups / 185 reference instances**.
