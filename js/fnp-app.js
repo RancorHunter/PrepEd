@@ -134,7 +134,7 @@ function restoreActiveSession(scope="default"){
   if(state.sessionScope?.startsWith("section:"))state.selectedSubject={id:state.sessionScope.slice(8),label:String(state.mode||"").replace(/ · Section Review$/,"")};
   homeElements().forEach(id=>$(id)?.classList.add("view-hidden"));
   $("subjectDetail").hidden=true;
-  $("questionArea").classList.add("active");$("results").classList.remove("show");examSelect.disabled=true;
+  $("questionArea").classList.add("active");$("results").classList.remove("show");$("exitSession").hidden=!state.sessionScope?.startsWith("section:");examSelect.disabled=true;
   renderQuestion();
   if(saved.timed&&Number(saved.timerSeconds)>0)startTimer(Number(saved.timerSeconds));
   notice("Interrupted session restored. You can continue where you left off.","good");
@@ -151,7 +151,7 @@ function startTimer(seconds){ stopTimer(); state.timerSeconds=seconds; const tic
 function start(mode, questions, mock=null, timed=false, sessionScope="default") {
   if(!questions.length){notice("No eligible questions were found for this mode. Try another mode or check the selected certification and review status.","error");return;}
   stopTimer(); homeElements().forEach(id=>$(id)?.classList.add("view-hidden")); $("subjectDetail").hidden=true; examSelect.disabled=true; state.mode=mode; state.sessionScope=sessionScope; state.session=questions; state.mock=mock; state.index=0; state.startedAt=new Date().toISOString(); state.responses={}; state.selected=null; state.submitted=false; state.optionOrder={};
-  $("results").classList.remove("show"); $("questionArea").classList.add("active"); renderQuestion();
+  $("results").classList.remove("show"); $("questionArea").classList.add("active"); $("exitSession").hidden=!sessionScope.startsWith("section:"); renderQuestion();
   if(timed) startTimer(mock?state.blueprints[state.examId].exam.durationMinutes*60:15*60);
   saveActiveSession();
   $("questionArea").scrollIntoView({behavior:"smooth",block:"start"});
@@ -301,6 +301,7 @@ $("buildCustom").addEventListener("click",()=>{
 });
 $("buildConcept").addEventListener("click",()=>startMode("concept"));
 $("backToSubjects").addEventListener("click",()=>{state.selectedSubject=null;showHome();});
+$("exitSession").addEventListener("click",()=>{saveActiveSession();if(state.timerId){clearInterval(state.timerId);state.timerId=null;}if(state.sessionScope?.startsWith("section:")&&state.selectedSubject)showSubjectDetail(state.selectedSubject);else showHome();});
 $("startSubject").addEventListener("click",()=>{const subject=state.selectedSubject;if(!subject)return;const questions=pool({subjectIds:[subject.id]});if(!questions.length){notice("No questions are currently available for "+subject.label+".","error");return;}const scope="section:"+subject.id;if(restoreActiveSession(scope))return;start(subject.label+" · Section Review",shuffle(questions).map(question=>({question,scoring:"scored"})),null,false,scope);});
 $("submit").addEventListener("click",submitAnswer);$("next").addEventListener("click",nextQuestion);
 $("previous").addEventListener("click",()=>{if(state.index>0){state.index--;renderQuestion();}});
