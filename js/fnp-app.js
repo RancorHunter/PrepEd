@@ -53,15 +53,23 @@ function populateContentPlan(){
   $("contentPlanTitle").textContent=isCmc?"AACN CMC blueprint domains":isBarkley?"Barkley Prep subjects":"FNP content plan";
   $("contentPlanNote").textContent="Category totals show the complete question-bank inventory; the Questions available in this view metric reflects items currently eligible for practice.";
   categories.forEach(category=>{
-    const row=document.createElement("div");row.className="cat";
-    const name=document.createElement("span");name.textContent=category.label;
     const bank=state.banks[state.examId]||state.questions;
     const total=bank.filter(question=>
       question.taxonomy?.subjectId===category.id &&
       (isFnp?question.examMappings?.[mappingKey]?.eligible===true:isCmc?question.examMappings?.cmc?.eligible===true:true)
     ).length;
+    const row=document.createElement("button");row.type="button";row.className="cat";row.dataset.subjectId=category.id;
+    row.setAttribute("aria-label",category.label+", "+total+" questions. Start section practice.");
+    row.title="Start a study session with all eligible questions in "+category.label;
+    const name=document.createElement("span");name.textContent=category.label;
     const count=document.createElement("b");count.textContent=String(total);
-    row.append(name,count);container.append(row);
+    row.append(name,count);
+    row.addEventListener("click",()=>{
+      const questions=pool({subjectIds:[category.id]});
+      if(!questions.length){notice("No questions are currently available for "+category.label+".","error");return;}
+      start(category.label+" · Section Review",shuffle(questions).map(question=>({question,scoring:"scored"})));
+    });
+    container.append(row);
     const option=document.createElement("option");option.value=category.id;option.textContent=category.label;subject.append(option);
   });
 }
