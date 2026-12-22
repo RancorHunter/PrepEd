@@ -8,7 +8,7 @@
 - References dated before 2022: **316**
 - Missing publication years: **0**
 - Missing URLs: **0**
-- Remaining older-source currency queue (latest reconciled inventory): **181 source groups / 214 reference instances**
+- Remaining older-source currency queue (latest reconciled inventory): **180 source groups / 213 reference instances**
 
 The full source inventory is maintained in data/fnp/reference-audit-current.json. The FNP test suite verifies both directions of the mapping: every question reference must map to a source group containing that question ID, and every source group must reconcile to the actual question references and instance count.
 
@@ -129,3 +129,9 @@ Queue reconciled after this review: 181 source groups / 214 reference instances.
 ## Latest reconciled inventory — 2026-12-22
 
 The machine-readable `data/fnp/reference-audit-current.json` is the canonical current inventory: 1,240 reference instances, 755 normalized URL groups, 315 pre-2022 instances, and 181 pending source groups / 214 pending reference instances. Earlier queue figures in this historical log are dated checkpoints, not current totals.
+
+
+## BMJ DOI correction — 2026-12-22
+
+- FNP-APM-0026's 2013 triple-whammy AKI study had an incorrect DOI: `10.1136/bmj.f6780` resolves to an unrelated orbital-ultrasound anatomy quiz. Corrected to `10.1136/bmj.e8525`, the BMJ nested case-control study by Lapi et al. The 2025 nationwide cohort (DOI `10.1186/s40780-025-00485-8`) remains as supplementary evidence. The 2013 study is retained as foundational rather than described as superseded.
+- The question-level reference and canonical audit manifest now agree. FNP totals remain 1,240 instances / 755 normalized URLs / 315 pre-2022 instances; pending queue is now 180 groups / 213 instances.
