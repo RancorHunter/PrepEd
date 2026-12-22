@@ -9,7 +9,7 @@ PrepEd uses one shared application and one shared set of study modes. The **Cert
 | Barkley Prep | 550 questions | Its own subject organization, question bank, and learner progress |
 | AACN CMC | 1,026 questions | AACN CMC blueprint, exam configuration, and learner progress |
 
-Barkley Prep is its own prep option. It is not another name for AANPCB FNP-C, ANCC FNP-BC, or AACN CMC. AACN CMC is a separate cardiac-medicine product. The FNP options share their underlying bank but retain independent blueprint eligibility, exam weighting, and learner records.
+Barkley Prep is its own prep option. It is not another name for AANPCB FNP-C, ANCC FNP-BC, or AACN CMC. AACN CMC is a separate cardiac-medicine product. The FNP options share their underlying bank but retain independent blueprint eligibility, exam weighting, and learner records. The inherited 36-card focused-test catalog from the reverse-engineered shell has been removed because it was placeholder content, not 36 supported certification exams. The long-term goal of expanding to 36 certifications is a future product roadmap, not a claim about current support.
 
 ## Shared Study Modes
 
