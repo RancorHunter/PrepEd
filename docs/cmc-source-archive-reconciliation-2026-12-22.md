@@ -57,7 +57,7 @@ The branch's full-bank duplicate audit reports zero exact normalized-stem pairs 
 
 ## Reconciliation against PrepEd integration PR #5
 
-The current integration head at the time of this audit is:
+The integration head at the time of the initial archive comparison was:
 
 - Repository: `RancorHunter/PrepEd`
 - Branch: `chore/fnp-content-plan-integration`
@@ -78,17 +78,17 @@ The branch's reconciled domain inventory is:
 
 The archive's domain totals therefore must not be copied over the integration branch's current counts. The later branch contains documented objective and domain reconciliation. Official examination weights remain 21% / 21% / 44% / 14%; bank inventory counts are not examination weights.
 
-The integration branch's maintained reference inventory reports 1,126 reference instances, 349 normalized URL groups, 290 pre-2022 instances, and zero missing publication years or URLs. This is a later, more complete reference inventory than the archive snapshot's 1,092 instances and 77 missing years. Keep the detailed question-level reference shards and summary manifest synchronized.
+The integration branch's maintained reference inventory reports 1,130 reference instances, 351 normalized URL groups, 285 pre-2022 instances, and zero missing publication years or URLs. This is a later, more complete reference inventory than the archive snapshot's 1,092 instances and 77 missing years. Keep the detailed question-level reference shards and summary manifest synchronized.
 
 ## Verification on the current integration head
 
-The current head's GitHub Actions checks completed successfully on 2026-12-22:
+The initial archive-comparison head's GitHub Actions checks completed successfully on 2026-12-22:
 
 - CMC/FNP question-bank validation: success.
 - Preview smoke: success.
 - Additional validation check: success.
 
-The CMC test suite on this head asserts 1,026 sequential unique IDs, blueprint domain-count reconciliation, adapter normalization for every question, zero exact normalized-stem duplicates, reference-manifest consistency, and `complete_draft` authoring status for all 1,026 questions.
+The CMC test suite at that historical head asserted 1,026 sequential unique IDs, blueprint domain-count reconciliation, adapter normalization for every question, zero exact normalized-stem duplicates, reference-manifest consistency, and `complete_draft` authoring status for all 1,026 questions.
 
 ## Disposition
 
