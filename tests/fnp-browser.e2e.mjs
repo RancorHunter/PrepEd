@@ -320,7 +320,7 @@ try{
     const position=await cmcPage.locator("#position").textContent();
     assert.match(position,/^1 \/ \d+$/,"CMC domain starts only after Start is selected");
     assert.ok(Number(position.split("/")[1])>0,"CMC domain loads assigned questions");
-    await cmcPage.locator("#newSession").click();
+    await cmcPage.locator("#exitSession").click();
     await cmcPage.locator("#backToSubjects").click();
   }
   await cmcSections.first().click();
@@ -387,7 +387,7 @@ try{
     const position=await barkleyPage.locator("#position").textContent();
     assert.match(position,/^1 \/ \d+$/,"Barkley subject starts only after Start is selected");
     assert.ok(Number(position.split("/")[1])>0,"Barkley subject loads assigned questions");
-    await barkleyPage.locator("#newSession").click();
+    await barkleyPage.locator("#exitSession").click();
     await barkleyPage.locator("#backToSubjects").click();
   }
   const barkleyCardio=barkleyPage.locator('#categories .cat[data-subject-id="cardiovascular"]');
