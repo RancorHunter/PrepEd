@@ -7,8 +7,8 @@ const page = await browser.newPage({ viewport: { width: 1365, height: 900 } });
 const pageErrors = [];
 page.on("pageerror", error => pageErrors.push(error.message));
 
-const expectedFnp = ["128","84","96","102","133","84","75","84","74","41","58","59","66"];
-const expectedCmc = ["207","209","459","151"];
+const expectedFnp = ["Cardiovascular","Respiratory and Infectious Disease","Endocrine, Metabolic, and Hematology","Gastrointestinal and Hepatobiliary","Women's Health, Pregnancy, and Pediatrics","Neurology and Psychiatry","Musculoskeletal and Rheumatology","Renal and Genitourinary","Dermatology and HEENT","Geriatrics, Prevention, Professional Practice, and Mixed Cases","Advanced Pharmacology and Medication Safety","Integrated Multisystem Cases","Population Health, Screening, and Prevention"];
+const expectedCmc = ["I. Cardiovascular Conditions","II. Non-Cardiovascular Conditions","III. Therapeutic Interventions","IV. Monitoring and Diagnostics"];
 
 async function waitForBankCountOn(target, expected) {
   await target.waitForFunction(value => document.querySelector("#bankCount")?.textContent?.trim() === String(value), expected, { timeout: 120000 });
@@ -16,8 +16,8 @@ async function waitForBankCountOn(target, expected) {
 async function waitForBankCount(expected) {
   await waitForBankCountOn(page, expected);
 }
-async function categoryCounts() {
-  return page.locator("#categories .cat b").allTextContents();
+async function subjectNames() {
+  return page.locator("#categories .cat span").allTextContents();
 }
 async function verifyQuickQuestion(certification, expectedCount) {
   await page.goto(baseUrl + "/fnp.html?certification=" + certification, { waitUntil: "domcontentloaded" });
@@ -37,22 +37,21 @@ async function verifyQuickQuestion(certification, expectedCount) {
 try {
   await page.goto(baseUrl + "/fnp.html?certification=aanpcb-fnp-c", { waitUntil: "domcontentloaded" });
   await waitForBankCount(1065);
-  assert.deepEqual(await categoryCounts(), expectedFnp, "AANPCB content plan displays complete FNP inventory totals");
-  assert.equal(await page.locator("#contentPlanNote").isVisible(), true);
+  assert.deepEqual(await subjectNames(), expectedFnp, "AANPCB displays its complete subject list without the content-plan panel");
+  assert.equal(await page.locator("h2").filter({hasText:/content plan/i}).count(), 0);
 
   await page.locator("#examSelect").selectOption("ancc-fnp-bc");
   await waitForBankCount(1065);
-  assert.deepEqual(await categoryCounts(), expectedFnp, "ANCC selector updates while preserving complete FNP inventory totals");
+  assert.deepEqual(await subjectNames(), expectedFnp, "ANCC selector updates to the shared FNP subject list");
 
   await page.locator("#examSelect").selectOption("cmc");
   await waitForBankCount(1026);
-  assert.deepEqual(await categoryCounts(), expectedCmc, "CMC selector updates to actual AACN domain counts");
+  assert.deepEqual(await subjectNames(), expectedCmc, "CMC selector updates to its four study domains");
 
   await page.locator("#examSelect").selectOption("barkley-prep");
   await waitForBankCount(550);
-  const barkleyCounts = (await categoryCounts()).map(value => Number(value));
-  assert.ok(barkleyCounts.length > 0 && barkleyCounts.every(Number.isFinite));
-  assert.equal(barkleyCounts.reduce((sum, value) => sum + value, 0), 550, "Barkley subject totals reconcile to the loaded bank");
+  const barkleySubjects = await subjectNames();
+  assert.equal(barkleySubjects.length, 15, "Barkley exposes all 15 subjects without count ratios");
 
   await verifyQuickQuestion("aanpcb-fnp-c", 1065);
   await verifyQuickQuestion("ancc-fnp-bc", 1065);
