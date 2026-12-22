@@ -212,5 +212,5 @@ test("CMC content plan displays actual loaded AACN domain inventory",async t=>{
   env.get("categories").children[0].click();
   assert.equal(env.get("position").textContent,"1 / 207","clicking a CMC domain starts all eligible questions in that domain");
   assert.match(env.get("modePill").textContent,/Section Review/);
-  assert.match(env.get("contentPlanNote").textContent,/complete question-bank inventory/i);
+  assert.match(env.get("contentPlanNote").textContent,/total questions assigned to each section/i);
 });
