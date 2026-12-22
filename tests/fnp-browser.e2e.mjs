@@ -292,6 +292,7 @@ try{
   assert.equal(await cmcPage.locator("#position").textContent(),"1 / 207","CMC cardiovascular domain opens all assigned questions");
   assert.match(await cmcPage.locator("#modePill").textContent(),/Section Review/);
   await cmcPage.evaluate(()=>{
+    document.querySelector("#questionArea")?.classList.remove("active");
     localStorage.removeItem("preped:fnp:v1:activeSession:cmc:section:cardiovascular");
     localStorage.removeItem("preped:fnp:v1:lastActiveSessionScope:cmc");
   });
@@ -348,6 +349,7 @@ try{
   assert.equal(await barkleyPage.locator("#position").textContent(),"1 / 46","Barkley cardiovascular subject opens all 46 assigned questions");
   assert.match(await barkleyPage.locator("#modePill").textContent(),/Section Review/);
   await barkleyPage.evaluate(()=>{
+    document.querySelector("#questionArea")?.classList.remove("active");
     localStorage.removeItem("preped:fnp:v1:activeSession:barkley-prep:section:cardiovascular");
     localStorage.removeItem("preped:fnp:v1:lastActiveSessionScope:barkley-prep");
   });
