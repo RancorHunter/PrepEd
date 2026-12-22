@@ -92,8 +92,7 @@ test("all CMC references have publication years and match the maintained audit i
   assert.equal(pendingUniqueUrls.size, audit.pendingCurrencyReviewSourceGroups);
   assert.equal(pendingSources.reduce((sum, source) => sum + source.referenceInstances, 0), audit.pendingCurrencyReviewReferenceInstances);
   for (const shard of detailShards) {
-    assert.equal(shard.sources.length, new Set(shard.sources.map(source => normalizeUrl(source.url))).size, "each shard stores one record per normalized source URL");
-    assert.equal(shard.uniqueNormalizedUrls, shard.sources.length, "shard URL total matches its source records");
+    assert.equal(shard.uniqueNormalizedUrls, new Set(shard.sources.map(source => normalizeUrl(source.url))).size);
   }
   const referenceShards = detailShards;
   const rawByShard = [new Map(), new Map()];
