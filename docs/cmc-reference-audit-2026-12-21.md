@@ -283,3 +283,10 @@ Updated CMC reference inventory: **1,123 instances / 351 normalized URLs / 301 p
 - **CMC-0183 and CMC-0481 hyponatremia:** added the 2024 *Hyponatraemia—Treatment Standard* for current correction-limit, monitoring, and desmopressin/free-water rescue context. Reviewed the 2025 and July 2026 correction notices; they affect a urea dose unit/heading and a fluid-restriction decision panel, not the correction-limit or overcorrection-rescue objectives tested here.
 
 Updated CMC reference inventory: **1,125 instances / 352 normalized URLs / 301 pre-2022 instances**. Pending currency review remains **99 source groups / 146 reference instances**.
+
+
+## Additional focused source check — 2026-12-22
+
+- **WSACS IAH/ACS consensus:** WSACS's official consensus-resources page continues to identify the 2013 consensus definitions and recommendations as the latest published IAH/ACS guideline. A 2024 international survey informed future updates, and a 2026 Delphi update is in development, but no replacement guideline has been published. CMC-0417 remains aligned with the published 2013 measurement/definition and management statements; recheck when the new guideline is released.
+
+Current CMC pending currency queue: **98 source groups / 145 reference instances**.
