@@ -78,7 +78,7 @@ The branch's reconciled domain inventory is:
 
 The archive's domain totals therefore must not be copied over the integration branch's current counts. The later branch contains documented objective and domain reconciliation. Official examination weights remain 21% / 21% / 44% / 14%; bank inventory counts are not examination weights.
 
-The integration branch's maintained reference inventory reports 1,129 reference instances, 350 normalized URL groups, 285 pre-2022 instances, and zero missing publication years or URLs. The current currency queue is 57 deduplicated source groups / 84 reference instances; see `docs/cmc-reference-currency-review-2026-12-22.md`. This is a later, more complete reference inventory than the archive snapshot's 1,092 instances and 77 missing years. Keep the detailed question-level reference shards and summary manifest synchronized.
+The integration branch's maintained reference inventory reports 1,128 reference instances, 350 normalized URL groups, 285 pre-2022 instances, and zero missing publication years or URLs. The current currency queue is 57 deduplicated source groups / 84 reference instances; see `docs/cmc-reference-currency-review-2026-12-22.md`. This is a later, more complete reference inventory than the archive snapshot's 1,092 instances and 77 missing years. Keep the detailed question-level reference shards and summary manifest synchronized.
 
 ## Verification on the current integration head
 
