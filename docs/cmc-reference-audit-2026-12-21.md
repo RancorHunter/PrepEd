@@ -192,3 +192,10 @@ Current CMC pending currency queue: **111 source groups / 169 reference instance
 - **CMC-0260 and CMC-0991 cocaine-associated chest pain:** removed the 2008 AHA cocaine-associated chest-pain statement as the active management source and replaced it with the 2024 ASAM/AAAP stimulant-intoxication guideline plus the 2021 AHA/ACC chest-pain guideline. CMC-0260 retains its existing 2025 ACC/AHA ACS guideline reference; CMC-0991 now also cites that current ACS guideline. Updated rationales clarify benzodiazepines/vasodilators as initial management and the alpha-1 antagonism nuance if beta blockers are used. Question IDs and answer keys were preserved.
 
 Updated CMC inventory: **1,114 reference instances / 347 normalized URLs / 302 pre-2022 instances**. Pending currency review: **110 source groups / 167 reference instances**.
+
+
+## Additional focused source check — 2026-12-22
+
+- **Serotonin toxicity criteria:** the 2024 *British Journal of Clinical Pharmacology* review confirms Hunter criteria remain the most commonly used diagnostic criteria but emphasizes that they were validated in serotonergic overdose and should not be indiscriminately extrapolated to stable-dose, low-risk patients. CMC-0269 and CMC-0421 involve a high-risk new SSRI–linezolid interaction with characteristic clonus/hyperreflexia, so the Hunter criteria remain appropriate as a clinical aid in these scenarios. Added the 2024 review and clarified the scope limitation in both rationales.
+
+Updated CMC inventory: **1,116 reference instances / 348 normalized URLs / 302 pre-2022 instances**. Pending currency review: **109 source groups / 165 reference instances**.
