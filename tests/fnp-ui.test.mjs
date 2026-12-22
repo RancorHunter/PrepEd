@@ -22,6 +22,7 @@ class FakeElement{
   append(...items){for(const item of items){if(item&&typeof item==="object")this.children.push(item);}}
   replaceChildren(...items){this.children=[];this.text="";this.append(...items);}
   addEventListener(type,handler){(this.listeners[type]??=[]).push(handler);}
+  setAttribute(name,value){(this.attributes??={})[name]=String(value);}
   dispatch(type){for(const handler of this.listeners[type]||[])handler({target:this,currentTarget:this});}
   click(){if(!this.disabled&&!this.hidden)this.dispatch("click");}
   scrollIntoView(){}
@@ -57,6 +58,12 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
   assert.equal(env.get("categories").children.length,13,"FNP content plan displays all 13 categories");
   assert.deepEqual(displayedCategoryTotals(),expectedCategoryTotals,"AANPCB content plan displays actual eligible question totals");
   assert.ok(!env.get("categories").textContent.includes("/"),"FNP content plan does not display target ratios");
+  assert.ok(env.get("categories").children.every(row=>row.tagName==="button"),"each FNP content-plan section is a real button");
+  assert.match(env.get("categories").children[0].attributes["aria-label"],/128 questions/);
+  env.get("categories").children[0].click();
+  assert.equal(env.get("position").textContent,"1 / 128","clicking a category starts a session with every eligible question in that section");
+  assert.match(env.get("modePill").textContent,/Cardiovascular · Section Review/);
+  env.get("newSession").click();
 
   env.modes.find(mode=>mode.dataset.mode==="quick").click();
   assert.equal(env.get("position").textContent,"1 / 10");
@@ -173,5 +180,9 @@ test("CMC content plan displays actual loaded AACN domain inventory",async t=>{
   assert.equal(env.get("categories").children.length,4);
   assert.deepEqual(env.get("categories").children.map(row=>row.children[1].textContent),["207","209","459","151"]);
   assert.equal(env.get("categories").textContent.includes("/"),false,"CMC content plan displays actual counts rather than target ratios");
+  assert.ok(env.get("categories").children.every(row=>row.tagName==="button"),"each CMC domain is a clickable button");
+  env.get("categories").children[0].click();
+  assert.equal(env.get("position").textContent,"1 / 207","clicking a CMC domain starts all eligible questions in that domain");
+  assert.match(env.get("modePill").textContent,/Section Review/);
   assert.match(env.get("contentPlanNote").textContent,/complete question-bank inventory/i);
 });
