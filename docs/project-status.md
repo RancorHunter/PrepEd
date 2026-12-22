@@ -44,7 +44,7 @@ Repository integrity checks on 2026-12-21:
 
 FNP review-status counts: 1,065 `clinically_reviewed`, 18 `pending_clinical_review`, and 1 `draft`.
 
-FNP reference inventory: 1,240 instances, 754 normalized URL groups, 315 pre-2022 reference instances, 0 missing years, and 0 missing URLs; 203 source groups / 259 reference instances remain in the individual currency-review queue. Current full-bank inventory: `data/fnp/reference-audit-current.json`. The prior `data/fnp/reference-audit.json` is retained as a historical 800-question snapshot. Older sources remain queued for individual currency checks. The remaining FNP currency queue is 203 pending source groups covering 259 reference instances.
+FNP reference inventory: 1,239 instances, 754 normalized URL groups, 315 pre-2022 reference instances, 0 missing years, and 0 missing URLs; 203 source groups / 259 reference instances remain in the individual currency-review queue. Current full-bank inventory: `data/fnp/reference-audit-current.json`. The prior `data/fnp/reference-audit.json` is retained as a historical 800-question snapshot. Older sources remain queued for individual currency checks. The remaining FNP currency queue is 203 pending source groups covering 259 reference instances.
 
 ## AACN CMC bank
 
