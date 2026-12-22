@@ -47,7 +47,7 @@ AANPCB and ANCC are separate certification mappings over the shared FNP bank. Th
 
 FNP review-status inventory: 1,065 clinically reviewed, 18 pending clinical review, and 1 draft. The Content Plan reports authored category totals; standard-session availability is reported separately.
 
-FNP reference inventory: **1,240 instances / 755 normalized URLs / 315 pre-2022 instances**. Remaining individual currency queue: **176 unique source groups / 208 reference instances**. See `data/fnp/reference-audit-current.json` and `docs/fnp-reference-audit-2026-12-21.md`. The legacy `data/fnp/reference-audit.json` is a historical 800-question snapshot, not the current manifest.
+FNP reference inventory: **1,241 instances / 756 normalized URLs / 314 pre-2022 instances**. Remaining individual currency queue: **176 unique source groups / 208 reference instances**. See `data/fnp/reference-audit-current.json` and `docs/fnp-reference-audit-2026-12-21.md`. The legacy `data/fnp/reference-audit.json` is a historical 800-question snapshot, not the current manifest.
 
 ## AACN CMC bank
 
@@ -116,7 +116,7 @@ Counts above are repository inventory counts, not blueprint authoring targets. U
 ## Current reconciliation checkpoint — 2026-12-22
 
 - FNP bank: **1,084 questions**; 1,065 clinically reviewed, 18 pending clinical review, 1 draft; 0 release-approved. Standard sessions expose the 1,065 clinically reviewed questions.
-- FNP reference inventory: **1,240 instances / 755 normalized URLs / 315 pre-2022 instances**; pending currency review **176 source groups / 208 instances**.
+- FNP reference inventory: **1,241 instances / 756 normalized URLs / 314 pre-2022 instances**; pending currency review **176 source groups / 208 instances**.
 - CMC bank: **1,026 questions**; 1,026 evidence-based-verified; 0 queued for clinical review. CMC reference inventory: **1,111 instances / 348 normalized URLs / 304 pre-2022 instances**; pending currency review **118 source groups / 186 instances**.
 - FNP-GI-0044's answer option now specifies oral and IV contrast, consistent with its rationale and the ACG colon-ischemia guideline.
 - The last full successful CI head remains `180fc2cf43deb4d2168c8517a8bca4e7fb19eb68`; follow-up commits are awaiting CI revalidation.
