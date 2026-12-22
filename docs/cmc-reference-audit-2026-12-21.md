@@ -171,3 +171,10 @@ One checked source group (one reference instance) was removed from the pending c
 - **CMC-0878 metabolic syndrome:** replaced the 2005 AHA/NHLBI scientific statement with the 2009 multi-society *Harmonizing the Metabolic Syndrome* joint interim statement. The harmonized criteria state that three abnormal findings among five components qualify; waist measurement remains useful but is not an obligatory component. This more directly supports the question's multiple-component interpretation. The question ID and answer key were preserved.
 
 CMC reference inventory remains **1,111 instances / 348 normalized URLs / 304 pre-2022 instances**. Pending currency review decreases to **113 source groups / 176 reference instances**.
+
+
+## Additional focused source check — 2026-12-22
+
+- **Hospital torsade de pointes prevention:** the AHA's 2020 Drug-Induced Arrhythmias scientific statement explicitly lists the 2010 hospital TdP-prevention statement among recommended reading; the 2017 AHA hospital ECG-monitoring practice-standards statement supplies more recent monitoring guidance. The 2010 statement remains the topic-specific hospital TdP reference. The two publisher/DOI URL variants across six questions were canonicalized to the DOI and reconciled as one current source group.
+
+CMC reference inventory: **1,111 instances / 347 normalized URLs / 304 pre-2022 instances**. Pending currency review: **112 source groups / 170 reference instances**.
