@@ -2,7 +2,7 @@ import { filterQuestions, shuffle, scoreAttempt, mappingKeyForCertification } fr
 import { getCertification, listCertifications } from "./certification-registry.js";
 import { buildMockExam, scoreMockExam } from "./exam-engine.js";
 import { getBookmarkedQuestionIds, getProgressSummary, recordAttempt, setBookmarked, recordSessionResult, getExamHistory } from "./progress.js";
-import { readStored, writeStored } from "./storage.js";
+import { readStored, writeStored, removeStored } from "./storage.js";
 import { getBarkleySubjectCategories } from "./barkley-subjects.js";
 import { initializeEmailAuth } from "./auth.js";
 
