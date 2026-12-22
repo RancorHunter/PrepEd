@@ -113,7 +113,7 @@ These checks move three source groups and ten reference instances out of the pen
 
 - **Adult community-acquired pneumonia:** ATS issued a 2025/2026 focused guideline update covering lung ultrasound, antibacterial treatment when respiratory viral testing is positive, antibiotic duration, and systemic corticosteroids. It does not replace the full 2019 ATS/IDSA guideline. The existing 2019 source is retained for outpatient empiric regimen, follow-up imaging, and aspiration anaerobic-coverage topics; the updated-scope questions retain the 2025/2026 ATS source as well.
 - **Postpartum hemorrhage:** ACOG's 2025 Clinical Practice Update is a focused update to nonsurgical hemorrhage-control devices, not a wholesale replacement of Practice Bulletin 183. The two existing questions address initial uterine-atony response and traumatic laceration assessment, so the 2017 bulletin remains relevant alongside the 2025 WHO/ACOG sources.
-- The two CAP URL variants and ACOG PPH source group were individually checked and removed from the pending queue. FNP pending queue is now **184 source groups / 219 reference instances**. Inventory: **1,240 reference instances / 755 normalized URL groups / 315 pre-2022 instances**.
+- The two CAP URL variants and ACOG PPH source group were individually checked and removed from the pending queue. FNP pending queue is now **184 source groups / 219 reference instances**. Inventory: **1,241 reference instances / 756 normalized URL groups / 314 pre-2022 instances**.
 
 
 ## Focused currency review — 2026-12-22
@@ -145,4 +145,12 @@ Four source groups covering five reference instances were checked against offici
 - **ACG colon ischemia guideline (2015):** ACG's official guideline index continues to list the colon ischemia guideline, with no replacement CPG identified. FNP-GI-0044 remains mapped to its initial-imaging objective. Its keyed option was clarified to include oral and IV contrast, matching the guideline recommendation and the existing rationale.
 - **SHEA/IDSA adult CDI focused update (2021):** IDSA continues to list the 2021 focused update as current. It directly supports fidaxomicin preference for initial nonfulminant adult CDI, with oral vancomycin an acceptable alternative. FNP-GI-0035 remains aligned.
 
-The four checked source groups (five reference instances) were removed from the pending currency queue. Current FNP queue: **176 source groups / 208 reference instances**. Canonical inventory remains **1,240 reference instances / 755 normalized URLs / 315 pre-2022 instances**. These are source-page currency checks, not independent clinical sign-off.
+The four checked source groups (five reference instances) were removed from the pending currency queue. Current FNP queue: **176 source groups / 208 reference instances**. Canonical inventory remains **1,241 reference instances / 756 normalized URLs / 314 pre-2022 instances**. These are source-page currency checks, not independent clinical sign-off.
+
+
+## Withdrawn adolescent dysmenorrhea source replacement — 2026-12-22
+
+- FNP-WHP-0038 no longer cites ACOG Committee Opinion No. 760 (2018), which was withdrawn and replaced by ACOG Clinical Practice Guideline No. 11 (2026) for endometriosis diagnosis.
+- The primary-treatment objective now cites the 2025 SOGC Guideline No. 345 on primary dysmenorrhea; the 2026 ACOG guideline is included for current evaluation/diagnosis of suspected endometriosis if symptoms persist.
+- The question remains an empiric first-line NSAID decision for typical primary dysmenorrhea when hormonal contraception is not desired. The new 2025 SOGC guideline supports treatment without delaying for pelvic examination or definitive diagnosis.
+- Updated FNP inventory: **1,241 reference instances / 756 normalized URLs / 314 pre-2022 instances**. Currency queue: **175 source groups / 207 reference instances**.
