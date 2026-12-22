@@ -304,3 +304,10 @@ Current CMC pending currency queue: **97 source groups / 144 reference instances
 - **BRUISE CONTROL trial:** remains the pivotal randomized trial showing fewer clinically significant pocket hematomas with continued warfarin than interruption plus heparin bridging for CIED surgery in patients at high thromboembolic risk. The 2022 CHEST perioperative antithrombotic guideline explicitly recommends continuing VKA rather than interrupting and bridging for pacemaker/ICD implantation; the 2023 ACC/AHA/ACCP/HRS AF guideline also discusses the trial. CMC-0629 cites the current CHEST guideline alongside the trial.
 
 Current CMC pending currency queue: **97 source groups / 144 reference instances**.
+
+
+## Final DIC reference reconciliation — 2026-12-22
+
+- Updated the remaining DIC question **CMC-0218** to the same 2025/2026 ISTH SSC definition/scoring and diagnosis/management communications used by CMC-0121, CMC-0322, and CMC-0963. The final 2015 ISTH DIC citation was removed from the active question set; the question ID and answer key were preserved.
+
+Updated CMC inventory: **1,126 reference instances / 352 normalized URLs / 300 pre-2022 instances**. Pending currency review: **96 source groups / 143 reference instances**.
