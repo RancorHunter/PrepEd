@@ -162,3 +162,6 @@ CMC reference currency checks: the 2021 ESC heart-failure guideline remains the 
 
 
 - NASS lumbar spinal stenosis source check: the official NASS index still lists the 2011 stenosis-specific guideline; the 2021 low-back-pain guideline is separate and does not replace it. FNP currency queue: 195 groups / 250 instances.
+
+
+- ESC SVT guideline check: the official ESC page still lists the 2019 SVT guideline and no newer SVT replacement is identified in its current publication schedule. CMC queue: 128 source groups / 219 instances.
