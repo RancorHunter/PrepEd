@@ -47,7 +47,7 @@ AANPCB and ANCC are separate certification mappings over the shared FNP bank. Th
 
 FNP review-status inventory: 1,065 clinically reviewed, 18 pending clinical review, and 1 draft. The Content Plan reports authored category totals; standard-session availability is reported separately.
 
-FNP reference inventory: **1,240 instances / 755 normalized URLs / 315 pre-2022 instances**. Remaining individual currency queue: **181 unique source groups / 214 reference instances**. See `data/fnp/reference-audit-current.json` and `docs/fnp-reference-audit-2026-12-21.md`. The legacy `data/fnp/reference-audit.json` is a historical 800-question snapshot, not the current manifest.
+FNP reference inventory: **1,240 instances / 755 normalized URLs / 315 pre-2022 instances**. Remaining individual currency queue: **180 unique source groups / 213 reference instances**. See `data/fnp/reference-audit-current.json` and `docs/fnp-reference-audit-2026-12-21.md`. The legacy `data/fnp/reference-audit.json` is a historical 800-question snapshot, not the current manifest.
 
 ## AACN CMC bank
 
@@ -84,7 +84,7 @@ The preview smoke test checks the hosted integration URL. The separate expanded 
 
 ## Outstanding reconciliation
 
-- Continue the individual FNP and CMC source-currency queues: **FNP 181 source groups / 214 instances; CMC 120 source groups / 190 instances**. Do not replace sources solely because of age; confirm supersession and question-objective relevance.
+- Continue the individual FNP and CMC source-currency queues: **FNP 180 source groups / 213 instances; CMC 120 source groups / 190 instances**. Do not replace sources solely because of age; confirm supersession and question-objective relevance.
 - The original `RancorHunter/CMC-Question-Transfer` repository returned GitHub API 404 through the connected installation. The 1,026-question CMC bank is verified internally in PrepEd, but source-to-source reconciliation against that separate repository remains blocked until the repository is visible or its source export is supplied.
 - FNP clinical-review inventory remains **1,065 clinically reviewed, 18 pending clinical review, 1 draft**. CMC clinical-review inventory remains 1,026 evidence-based-verified. These statuses must not be silently promoted by automated structural or browser tests.
 - PR #5 remains draft and unmerged. Production remains unchanged; do not merge or deploy without explicit instruction.
@@ -109,3 +109,6 @@ Counts above are repository inventory counts, not blueprint authoring targets. U
 - Current PR head: `e8b668fc22ef746cf6ec9c970fd8ee0f07ca8b67`.
 - Hosted preview smoke and full question-bank validation workflows have been triggered for the recent commits. The newest runs are queued/pending at the time of this status update; do not treat them as passed until completed.
 - The last completed full validation at commit `2bfb37dba8059f023439ea54935e147e4c645b7b` failed during the combined validation/unit-test step. Subsequent test updates removed stale assertions for the deleted 36-card panel and updated the section-plan copy assertion. The newest run must confirm these corrections.
+
+
+- 2026-12-22 source correction: FNP-APM-0026's 2013 BMJ triple-whammy study DOI was corrected from an unrelated article (`10.1136/bmj.f6780`) to the verified Lapi et al. study (`10.1136/bmj.e8525`). The 2025 nationwide cohort remains supplementary. This clears one FNP source group from the pending queue; current queue is 180 groups / 213 reference instances.
