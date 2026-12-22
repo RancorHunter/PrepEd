@@ -1513,11 +1513,11 @@ test("FNP male hypogonadism question includes the 2026 Endocrine Society safety 
 
 test("FNP reference-audit current guideline checks are reconciled",()=>{
   const audit=read("data/fnp/reference-audit-current.json");
-  assert.equal(audit.referenceInstances,1240);
-  assert.equal(audit.uniqueNormalizedUrls,750);
+  assert.equal(audit.referenceInstances,1241);
+  assert.equal(audit.uniqueNormalizedUrls,751);
   assert.equal(audit.pre2022ReferenceInstances,311);
-  assert.equal(audit.pendingCurrencyReviewSourceGroups,141);
-  assert.equal(audit.pendingCurrencyReviewReferenceInstances,166);
+  assert.equal(audit.pendingCurrencyReviewSourceGroups,140);
+  assert.equal(audit.pendingCurrencyReviewReferenceInstances,165);
   for(const url of [
     "https://doi.org/10.1097/AOG.0000000000004407",
     "https://doi.org/10.1177/0194599819890327",
@@ -1528,3 +1528,5 @@ test("FNP reference-audit current guideline checks are reconciled",()=>{
     assert.equal(source.currencyStatus,"current_guideline_page_checked",url);
   }
 });
+
+test("FNP appendicitis question cites the current 2025 WSES guideline",()=>{const q=read("data/fnp/questions/gastrointestinal-hepatobiliary.json").find(item=>item.questionId==="FNP-GI-0051");assert.ok(q.references.some(r=>r.url==="https://doi.org/10.1001/jamasurg.2025.6218"));const audit=read("data/fnp/reference-audit-current.json");assert.equal(audit.sources.find(s=>s.url==="https://pmc.ncbi.nlm.nih.gov/articles/PMC7386163/").currencyStatus,"superseded_guideline");});
