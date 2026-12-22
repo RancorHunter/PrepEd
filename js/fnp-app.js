@@ -18,7 +18,8 @@ else {
 const statusesFor = examId => { const config=getCertification(examId); return previewDrafts ? config.previewStatuses : config.releaseStatuses; };
 const state = { metadata:null, blueprints:{}, banks:{}, questions:[], examId:examSelect.value, session:[], index:0, responses:{}, selected:null, submitted:false, timerSeconds:0, timerId:null, mode:"", mock:null, optionDisplay:new Map(), optionOrder:{}, startedAt:null };
 const letters = ["A","B","C","D"];
-const activeSessionKey = examId => "preped:fnp:v1:activeSession:" + examId;
+const activeSessionKey = (examId,scope="default") => "preped:fnp:v1:activeSession:" + examId + (scope==="default"?"":":"+scope);
+const lastActiveSessionScopeKey = examId => "preped:fnp:v1:lastActiveSessionScope:" + examId;
 let loadError = null;
 
 function notice(message, kind="") { const el=$("status"); el.textContent=message; el.className="banner"+(kind?" "+kind:""); }
@@ -62,7 +63,9 @@ function populateContentPlan(){
     row.addEventListener("click",()=>{
       const questions=pool({subjectIds:[category.id]});
       if(!questions.length){notice("No questions are currently available for "+category.label+".","error");return;}
-      start(category.label+" · Section Review",shuffle(questions).map(question=>({question,scoring:"scored"})));
+      const scope="section:"+category.id;
+      if(restoreActiveSession(scope))return;
+      start(category.label+" · Section Review",shuffle(questions).map(question=>({question,scoring:"scored"})),null,false,scope);
     });
     container.append(row);
     const option=document.createElement("option");option.value=category.id;option.textContent=category.label;subject.append(option);
@@ -81,8 +84,9 @@ function pool(filters={}){
 function saveActiveSession(){
   if(!state.session.length||!$("questionArea").classList.contains("active")||$("results").classList.contains("show"))return;
   try{
-    localStorage.setItem(activeSessionKey(state.examId),JSON.stringify({
-      examId:state.examId,mode:state.mode,index:state.index,startedAt:state.startedAt,
+    const scope=state.sessionScope||"default";
+    localStorage.setItem(activeSessionKey(state.examId,scope),JSON.stringify({
+      examId:state.examId,sessionScope:scope,mode:state.mode,index:state.index,startedAt:state.startedAt,
       session:state.session.map(item=>({questionId:item.question.questionId,scoring:item.scoring})),
       responses:state.responses,selected:state.selected,submitted:state.submitted,
       optionOrder:state.optionOrder,timerSeconds:state.timerSeconds,
@@ -91,22 +95,28 @@ function saveActiveSession(){
         simulatedPretestItems:state.mock.simulatedPretestItems,durationMinutes:state.mock.durationMinutes
       }:null
     }));
+    localStorage.setItem(lastActiveSessionScopeKey(state.examId),scope);
   }catch(error){notice("The active session could not be saved for recovery: "+error.message,"error");}
 }
-function clearActiveSession(examId=state.examId){try{localStorage.removeItem(activeSessionKey(examId));}catch{}}
-function restoreActiveSession(){
+function clearActiveSession(examId=state.examId,scope=state.sessionScope||"default"){
+  try{
+    localStorage.removeItem(activeSessionKey(examId,scope));
+    if(localStorage.getItem(lastActiveSessionScopeKey(examId))===scope)localStorage.removeItem(lastActiveSessionScopeKey(examId));
+  }catch{}
+}
+function restoreActiveSession(scope="default"){
   let saved;
-  try{saved=JSON.parse(localStorage.getItem(activeSessionKey(state.examId))||"null");}catch{return;}
-  if(!saved||!Array.isArray(saved.session)||!saved.session.length)return;
+  try{saved=JSON.parse(localStorage.getItem(activeSessionKey(state.examId,scope))||"null");}catch{return false;}
+  if(!saved||!Array.isArray(saved.session)||!saved.session.length)return false;
   const byId=new Map(state.questions.map(question=>[question.questionId,question]));
   const session=saved.session.map(item=>({question:byId.get(item.questionId),scoring:item.scoring}));
-  if(session.some(item=>!item.question)||saved.examId!==state.examId){clearActiveSession(state.examId);return;}
+  if(session.some(item=>!item.question)||saved.examId!==state.examId){clearActiveSession(state.examId,scope);return false;}
   const mappingKey=mappingKeyForCertification(saved.examId);
   if(session.some(item=>!statusesFor(saved.examId).includes(item.question.reviewStatus)||!item.question.examMappings?.[mappingKey]?.eligible)){
-    clearActiveSession();
-    return;
+    clearActiveSession(state.examId,scope);
+    return false;
   }
-  state.examId=saved.examId;examSelect.value=saved.examId;state.questions=state.banks[state.examId];state.mode=saved.mode||"Study Session";state.startedAt=saved.startedAt||null;
+  state.examId=saved.examId;examSelect.value=saved.examId;state.questions=state.banks[state.examId];state.mode=saved.mode||"Study Session";state.sessionScope=saved.sessionScope||scope;state.startedAt=saved.startedAt||null;
   state.session=session;state.index=Math.max(0,Math.min(session.length-1,Number(saved.index)||0));
   state.responses=saved.responses&&typeof saved.responses==="object"?saved.responses:{};
   state.selected=saved.selected||null;state.submitted=Boolean(saved.submitted);
@@ -116,12 +126,19 @@ function restoreActiveSession(){
   renderQuestion();
   if(saved.timed&&Number(saved.timerSeconds)>0)startTimer(Number(saved.timerSeconds));
   notice("Interrupted session restored. You can continue where you left off.","good");
+  return true;
+}
+function restoreMostRecentActiveSession(){
+  let scope="default";
+  try{scope=localStorage.getItem(lastActiveSessionScopeKey(state.examId))||"default";}catch{}
+  if(restoreActiveSession(scope))return true;
+  return scope==="default"?false:restoreActiveSession("default");
 }
 function stopTimer(){ if(state.timerId){clearInterval(state.timerId);state.timerId=null;} state.timerSeconds=0; $("timer").textContent=""; }
 function startTimer(seconds){ stopTimer(); state.timerSeconds=seconds; const tick=()=>{const m=String(Math.floor(state.timerSeconds/60)).padStart(2,"0"),s=String(state.timerSeconds%60).padStart(2,"0");$("timer").textContent="Time "+m+":"+s;if(state.timerSeconds<=0){stopTimer();finishSession(true);}else state.timerSeconds--;saveActiveSession();};tick();state.timerId=setInterval(tick,1000);saveActiveSession(); }
-function start(mode, questions, mock=null, timed=false) {
+function start(mode, questions, mock=null, timed=false, sessionScope="default") {
   if(!questions.length){notice("No eligible questions were found for this mode. Try another mode or check the selected certification and review status.","error");return;}
-  stopTimer(); examSelect.disabled=true; state.mode=mode; state.session=questions; state.mock=mock; state.index=0; state.startedAt=new Date().toISOString(); state.responses={}; state.selected=null; state.submitted=false; state.optionOrder={};
+  stopTimer(); examSelect.disabled=true; state.mode=mode; state.sessionScope=sessionScope; state.session=questions; state.mock=mock; state.index=0; state.startedAt=new Date().toISOString(); state.responses={}; state.selected=null; state.submitted=false; state.optionOrder={};
   $("results").classList.remove("show"); $("questionArea").classList.add("active"); renderQuestion();
   if(timed) startTimer(mock?state.blueprints[state.examId].exam.durationMinutes*60:15*60);
   saveActiveSession();
@@ -277,5 +294,5 @@ $("reviewMissed").addEventListener("click",()=>{ $("results").classList.remove("
 $("reviewBookmarks").addEventListener("click",()=>startMode("bookmarks"));
 $("newSession").addEventListener("click",()=>{clearActiveSession();stopTimer();state.session=[];$("results").classList.remove("show");$("questionArea").classList.remove("active");examSelect.disabled=false;window.scrollTo({top:0,behavior:"smooth"});});
 window.addEventListener("beforeunload",()=>{saveActiveSession();if(state.timerId){clearInterval(state.timerId);state.timerId=null;}});
-async function initialize(){await loadBank();if(!loadError)restoreActiveSession();}
+async function initialize(){await loadBank();if(!loadError)restoreMostRecentActiveSession();}
 initialize();
