@@ -407,3 +407,8 @@ The official ASH, AES, AASLD, ASAM, ASE, and FDA pages were checked for the mapp
 
 - **CMC-0038:** Checked the 2021 EHRA conventional pacemaker/ICD implantation consensus against the ESC CIED specialist key-reference library. The ESC library continues to list it in the section addressing acute implantation complications. No superseding general implantation-technique consensus was identified; newer EHRA documents address specific pacing modalities rather than replacing this source for the mapped lead-displacement/diaphragmatic-stimulation complication.
 - Marked the source as current-reference-list checked and removed one source group/reference instance from the pending currency queue.
+
+
+## Reconciled currency queue — 2026-12-22 (latest)
+
+After the ESC reference-library check for the EHRA implantation consensus mapped to CMC-0038, the CMC reference inventory remains **1,126 instances / 349 normalized URLs / 290 pre-2022 instances**. The current pending queue is **66 normalized source groups / 97 reference instances**. This count supersedes earlier dated checkpoints in this log.
