@@ -126,28 +126,40 @@ try{
   const answerIndex=await loadAnswerIndex(page);
   assert.equal(await page.locator("[data-preset-id]").count(),0,"the inherited 36-option placeholder catalog is removed");
   const sections=page.locator("#categories .cat");
-  assert.equal(await sections.count(),13,"all 13 FNP content sections are displayed");
-  assert.equal(await sections.first().evaluate(node=>node.tagName),"BUTTON","section rows are real accessible buttons");
+  assert.equal(await sections.count(),13,"all 13 FNP subjects are available in the subject browser");
+  assert.equal(await page.locator("h2").filter({hasText:/content plan/i}).count(),0,"the content plan section is removed");
+  assert.equal(await sections.first().evaluate(node=>node.tagName),"BUTTON","subject rows are accessible buttons");
   for(let index=0;index<await sections.count();index++){
     const section=sections.nth(index);
-    assert.equal(await section.evaluate(node=>node.tagName),"BUTTON","every FNP category is a clickable button");
     await section.click();
+    assert.equal(await page.locator("#subjectDetail").isVisible(),true,"selecting a subject opens its own detail screen");
+    assert.equal(await page.locator("#questionArea").isVisible(),false,"subject detail is shown before questions start");
+    await page.locator("#startSubject").click();
     const position=await page.locator("#position").textContent();
-    assert.match(position,/^1 \/ \d+$/,"each FNP category starts its own section session");
-    assert.ok(Number(position.split("/")[1])>0,"each FNP category loads assigned questions");
+    assert.match(position,/^1 \/ \d+$/,"each FNP subject starts only after the learner presses Start");
+    assert.ok(Number(position.split("/")[1])>0,"each FNP subject loads assigned questions");
+    await page.locator("#newSession").click();
+    await page.locator("#backToSubjects").click();
   }
   await sections.nth(0).click();
-  assert.equal(await page.locator("#position").textContent(),"1 / 128","Cardiovascular section opens its assigned questions");
+  assert.equal(await page.locator("#subjectTitle").textContent(),"Cardiovascular","subject detail names the selected subject");
+  await page.locator("#startSubject").click();
+  assert.equal(await page.locator("#position").textContent(),"1 / 128","Cardiovascular subject opens its assigned questions");
   await page.locator("#next").click();
   assert.equal(await page.locator("#position").textContent(),"2 / 128","section progress advances to question two");
+  await page.locator("#newSession").click();
+  await page.locator("#backToSubjects").click();
   await sections.nth(1).click();
+  await page.locator("#startSubject").click();
   assert.equal(await page.locator("#position").textContent(),"1 / 84","Respiratory section opens independently");
+  await page.locator("#newSession").click();
+  await page.locator("#backToSubjects").click();
   await sections.nth(0).click();
+  await page.locator("#startSubject").click();
   assert.equal(await page.locator("#position").textContent(),"2 / 128","returning to Cardiovascular restores its own saved position");
   await page.reload({waitUntil:"networkidle"});
   await page.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("Interrupted session restored"));
   assert.equal(await page.locator("#position").textContent(),"2 / 128","a real browser reload restores the active section and exact question position");
-
   // Quick 10: intentionally miss one item, bookmark it, and verify complete feedback.
   await page.locator('[data-mode="quick"]').click();
   assert.equal(await page.locator("#position").textContent(),"1 / 10");
@@ -294,16 +306,20 @@ try{
   await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1026");
   assert.equal(await cmcPage.locator("#examSelect").inputValue(),"cmc");
   const cmcSections=cmcPage.locator("#categories .cat");
-  assert.equal(await cmcSections.count(),4,"CMC Content Plan displays all four blueprint domains");
+  assert.equal(await cmcSections.count(),4,"CMC subject browser displays all four blueprint domains");
+  assert.equal(await cmcPage.locator("h2").filter({hasText:/content plan/i}).count(),0,"CMC content plan is removed");
   for(let index=0;index<await cmcSections.count();index++){
-    const section=cmcSections.nth(index);
-    assert.equal(await section.evaluate(node=>node.tagName),"BUTTON","every CMC domain is a clickable button");
-    await section.click();
+    await cmcSections.nth(index).click();
+    assert.equal(await cmcPage.locator("#subjectDetail").isVisible(),true,"CMC domain opens a separate detail screen");
+    await cmcPage.locator("#startSubject").click();
     const position=await cmcPage.locator("#position").textContent();
-    assert.match(position,/^1 \/ \d+$/,"each CMC domain starts its own section session");
-    assert.ok(Number(position.split("/")[1])>0,"each CMC domain loads assigned questions");
+    assert.match(position,/^1 \/ \d+$/,"CMC domain starts only after Start is selected");
+    assert.ok(Number(position.split("/")[1])>0,"CMC domain loads assigned questions");
+    await cmcPage.locator("#newSession").click();
+    await cmcPage.locator("#backToSubjects").click();
   }
   await cmcSections.first().click();
+  await cmcPage.locator("#startSubject").click();
   assert.equal(await cmcPage.locator("#position").textContent(),"1 / 207","CMC cardiovascular domain opens all assigned questions");
   assert.match(await cmcPage.locator("#modePill").textContent(),/Section Review/);
   await cmcPage.evaluate(()=>{
@@ -357,18 +373,22 @@ try{
   await barkleyPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="550");
   assert.equal(await barkleyPage.locator("#examSelect").inputValue(),"barkley-prep");
   const barkleySections=barkleyPage.locator("#categories .cat");
-  assert.equal(await barkleySections.count(),15,"Barkley Content Plan displays all 15 subjects");
+  assert.equal(await barkleySections.count(),15,"Barkley subject browser displays all 15 subjects");
+  assert.equal(await barkleyPage.locator("h2").filter({hasText:/content plan/i}).count(),0,"Barkley content plan is removed");
   for(let index=0;index<await barkleySections.count();index++){
-    const section=barkleySections.nth(index);
-    assert.equal(await section.evaluate(node=>node.tagName),"BUTTON","every Barkley subject is a clickable button");
-    await section.click();
+    await barkleySections.nth(index).click();
+    assert.equal(await barkleyPage.locator("#subjectDetail").isVisible(),true,"Barkley subject opens a separate detail screen");
+    await barkleyPage.locator("#startSubject").click();
     const position=await barkleyPage.locator("#position").textContent();
-    assert.match(position,/^1 \/ \d+$/,"each Barkley subject starts its own section session");
-    assert.ok(Number(position.split("/")[1])>0,"each Barkley subject loads assigned questions");
+    assert.match(position,/^1 \/ \d+$/,"Barkley subject starts only after Start is selected");
+    assert.ok(Number(position.split("/")[1])>0,"Barkley subject loads assigned questions");
+    await barkleyPage.locator("#newSession").click();
+    await barkleyPage.locator("#backToSubjects").click();
   }
   const barkleyCardio=barkleyPage.locator('#categories .cat[data-subject-id="cardiovascular"]');
   assert.equal(await barkleyCardio.count(),1);
   await barkleyCardio.click();
+  await barkleyPage.locator("#startSubject").click();
   assert.equal(await barkleyPage.locator("#position").textContent(),"1 / 46","Barkley cardiovascular subject opens all 46 assigned questions");
   assert.match(await barkleyPage.locator("#modePill").textContent(),/Section Review/);
   await barkleyPage.evaluate(()=>{
@@ -511,6 +531,7 @@ try{
   assert.ok(Number(await persistentPage.locator("#attemptCount").textContent())>0,"completed-answer progress survives a full Chromium process restart");
   const persistentSections=persistentPage.locator("#categories .cat");
   await persistentSections.first().click();
+  await persistentPage.locator("#startSubject").click();
   await persistentPage.locator("#next").click();
   assert.equal(await persistentPage.locator("#position").textContent(),"2 / 128","section session reaches the saved second cardiovascular item");
   await persistentContext.close();
@@ -529,7 +550,8 @@ try{
   await release.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1065");
   assert.doesNotMatch(await release.locator("#status").textContent(),/none match the current availability status/);
   assert.equal(await release.locator("#bankCount").textContent(),"1065","standard FNP mode loads the 1,065 reviewed questions");
-  assert.deepEqual(await release.locator("#categories .cat b").allTextContents(),["128","84","96","102","133","84","75","84","74","41","58","59","66"],"FNP content plan shows all bank questions, not only practice-eligible items");
+  assert.equal(await release.locator("#categories .cat b").count(),0,"subject browser does not show content-plan target/actual counts");
+  assert.equal(await release.locator("h2").filter({hasText:/content plan/i}).count(),0,"FNP content plan is removed in standard learner mode");
   await release.locator('[data-mode="quick"]').click();
   await release.locator("#position").waitFor();
   await completeSession(release,answerIndex,{wrongAt:0});
