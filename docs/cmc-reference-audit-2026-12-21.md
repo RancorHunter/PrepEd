@@ -185,3 +185,10 @@ CMC reference inventory: **1,111 instances / 347 normalized URLs / 304 pre-2022 
 - **Acute liver failure reference scope:** AASLD's official Management of Acute Liver Failure practice-guideline page continues to host the 2011 revised position paper and supplements; no newer AASLD ALF replacement paper was identified. The 2023 ACG ALF guideline and 2025 AASLD educational update provide newer complementary context. CMC-0966 tests hypoxic hepatitis after low-flow shock, not ALF treatment; the AASLD source is retained only as differential/context, not represented as a primary hypoxic-hepatitis guideline.
 
 Current CMC pending currency queue: **111 source groups / 169 reference instances**.
+
+
+## Clinical-source replacement — 2026-12-22
+
+- **CMC-0260 and CMC-0991 cocaine-associated chest pain:** removed the 2008 AHA cocaine-associated chest-pain statement as the active management source and replaced it with the 2024 ASAM/AAAP stimulant-intoxication guideline plus the 2021 AHA/ACC chest-pain guideline. CMC-0260 retains its existing 2025 ACC/AHA ACS guideline reference; CMC-0991 now also cites that current ACS guideline. Updated rationales clarify benzodiazepines/vasodilators as initial management and the alpha-1 antagonism nuance if beta blockers are used. Question IDs and answer keys were preserved.
+
+Updated CMC inventory: **1,114 reference instances / 347 normalized URLs / 302 pre-2022 instances**. Pending currency review: **110 source groups / 167 reference instances**.
