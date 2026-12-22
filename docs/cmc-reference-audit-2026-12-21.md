@@ -422,3 +422,13 @@ After the ESC reference-library check for the EHRA implantation consensus mapped
 ## Latest reconciled CMC currency queue — 2026-12-22
 
 The CMC inventory remains **1,126 reference instances / 349 normalized URLs / 290 pre-2022 instances**. The current pending queue is **65 normalized source groups / 95 reference instances**.
+
+
+## Syncope guideline currency check — 2026-12-22
+
+- **CMC-1002, CMC-0869, and CMC-0951:** The current ACC Syncope Guideline Hub and HRS clinical-guideline resource continue to list the 2017 ACC/AHA/HRS syncope guideline. No replacement syncope guideline was identified. The JACC and Circulation publications are parallel versions of the same guideline and remain mapped to their respective questions.
+- Marked both source records as current-guideline-page checked and removed two source groups/three reference instances from the pending currency queue.
+
+## Latest reconciled CMC currency queue — 2026-12-22
+
+The CMC inventory remains **1,126 reference instances / 349 normalized URLs / 290 pre-2022 instances**. The current pending queue is **63 normalized source groups / 92 reference instances**.
