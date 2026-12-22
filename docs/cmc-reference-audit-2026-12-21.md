@@ -213,3 +213,10 @@ CMC inventory remains **1,116 reference instances / 347 normalized URLs / 302 pr
 - **Blunt cardiac injury screening:** EAST's official current PMG index continues to list the 2012 Blunt Cardiac Injury Screening guideline, and its guideline page remains active; the 1998 predecessor is archived. No replacement BCI screening PMG or update-in-process notice was identified. CMC-0558 and CMC-0559 remain aligned with the 2012 ECG/troponin screening recommendations.
 
 Current CMC pending currency queue: **106 source groups / 160 reference instances**.
+
+
+## Additional source update — 2026-12-22
+
+- **CMC-0595 QT correction at tachycardia:** added the 2017 AHA hospital ECG-monitoring practice-standards statement because it directly addresses Bazett overcorrection at faster heart rates and discusses alternative correction formulas. The question now emphasizes documenting the correction method and interpreting QTc in context, without claiming one formula is universally preferred.
+
+Updated CMC reference inventory: **1,117 instances / 348 normalized URLs / 302 pre-2022 instances**. Pending currency review remains **107 source groups / 162 reference instances**.
