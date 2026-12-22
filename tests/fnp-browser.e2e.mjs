@@ -128,6 +128,14 @@ try{
   const sections=page.locator("#categories .cat");
   assert.equal(await sections.count(),13,"all 13 FNP content sections are displayed");
   assert.equal(await sections.first().evaluate(node=>node.tagName),"BUTTON","section rows are real accessible buttons");
+  for(let index=0;index<await sections.count();index++){
+    const section=sections.nth(index);
+    assert.equal(await section.evaluate(node=>node.tagName),"BUTTON","every FNP category is a clickable button");
+    await section.click();
+    const position=await page.locator("#position").textContent();
+    assert.match(position,/^1 \/ \d+$/,"each FNP category starts its own section session");
+    assert.ok(Number(position.split("/")[1])>0,"each FNP category loads assigned questions");
+  }
   await sections.nth(0).click();
   assert.equal(await page.locator("#position").textContent(),"1 / 128","Cardiovascular section opens its assigned questions");
   await page.locator("#next").click();
@@ -287,7 +295,14 @@ try{
   assert.equal(await cmcPage.locator("#examSelect").inputValue(),"cmc");
   const cmcSections=cmcPage.locator("#categories .cat");
   assert.equal(await cmcSections.count(),4,"CMC Content Plan displays all four blueprint domains");
-  assert.equal(await cmcSections.first().evaluate(node=>node.tagName),"BUTTON","CMC domain rows are clickable buttons");
+  for(let index=0;index<await cmcSections.count();index++){
+    const section=cmcSections.nth(index);
+    assert.equal(await section.evaluate(node=>node.tagName),"BUTTON","every CMC domain is a clickable button");
+    await section.click();
+    const position=await cmcPage.locator("#position").textContent();
+    assert.match(position,/^1 \/ \d+$/,"each CMC domain starts its own section session");
+    assert.ok(Number(position.split("/")[1])>0,"each CMC domain loads assigned questions");
+  }
   await cmcSections.first().click();
   assert.equal(await cmcPage.locator("#position").textContent(),"1 / 207","CMC cardiovascular domain opens all assigned questions");
   assert.match(await cmcPage.locator("#modePill").textContent(),/Section Review/);
@@ -343,6 +358,14 @@ try{
   assert.equal(await barkleyPage.locator("#examSelect").inputValue(),"barkley-prep");
   const barkleySections=barkleyPage.locator("#categories .cat");
   assert.equal(await barkleySections.count(),15,"Barkley Content Plan displays all 15 subjects");
+  for(let index=0;index<await barkleySections.count();index++){
+    const section=barkleySections.nth(index);
+    assert.equal(await section.evaluate(node=>node.tagName),"BUTTON","every Barkley subject is a clickable button");
+    await section.click();
+    const position=await barkleyPage.locator("#position").textContent();
+    assert.match(position,/^1 \/ \d+$/,"each Barkley subject starts its own section session");
+    assert.ok(Number(position.split("/")[1])>0,"each Barkley subject loads assigned questions");
+  }
   const barkleyCardio=barkleyPage.locator('#categories .cat[data-subject-id="cardiovascular"]');
   assert.equal(await barkleyCardio.count(),1);
   await barkleyCardio.click();
@@ -486,6 +509,17 @@ try{
   assert.equal(await persistentPage.locator("#position").textContent(),"1 / 10","active session survives a full Chromium process restart");
   assert.match(await persistentPage.locator("#modePill").textContent(),/Quick 10/,"study mode survives a full Chromium process restart");
   assert.ok(Number(await persistentPage.locator("#attemptCount").textContent())>0,"completed-answer progress survives a full Chromium process restart");
+  const persistentSections=persistentPage.locator("#categories .cat");
+  await persistentSections.first().click();
+  await persistentPage.locator("#next").click();
+  assert.equal(await persistentPage.locator("#position").textContent(),"2 / 128","section session reaches the saved second cardiovascular item");
+  await persistentContext.close();
+  persistentContext=await chromium.launchPersistentContext(profilePath,{headless:true,viewport:{width:1365,height:900}});
+  persistentPage=persistentContext.pages()[0]||await persistentContext.newPage();
+  await persistentPage.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
+  await persistentPage.locator("#questionArea.active").waitFor();
+  assert.equal(await persistentPage.locator("#position").textContent(),"2 / 128","FNP section session survives closing and reopening the browser");
+  assert.match(await persistentPage.locator("#modePill").textContent(),/Section Review/,"the restored session remains in the selected FNP section");
   await persistentContext.close();
   await rm(profilePath,{recursive:true,force:true});
 
