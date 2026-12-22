@@ -69,7 +69,7 @@ test("standard CMC availability includes the evidence-based verified bank", () =
 
 test("all CMC references have publication years and match the maintained audit inventory", () => {
   const allReferences = questions.flatMap(question => question.references || []);
-  assert.equal(allReferences.length, 1109);
+  assert.equal(allReferences.length, 1108);
   assert.ok(allReferences.every(reference => Number.isInteger(reference.year)));
   const audit = read("data/cmc/reference-audit.json");
   assert.equal(audit.questionCount, 1026);
@@ -81,8 +81,8 @@ test("all CMC references have publication years and match the maintained audit i
   assert.equal(detailShards.reduce((sum, shard) => sum + shard.referenceInstances, 0), audit.referenceInstances);
   const normalizedUrls = new Set(detailShards.flatMap(shard => shard.sources.map(source => source.url.replace(/\/$/, "").toLowerCase())));
   assert.equal(normalizedUrls.size, audit.uniqueNormalizedUrls);
-  assert.equal(audit.uniqueNormalizedUrls, 348);
-  assert.equal(audit.pre2022ReferenceInstances, 305);
+  assert.equal(audit.uniqueNormalizedUrls, 347);
+  assert.equal(audit.pre2022ReferenceInstances, 304);
   assert.equal(audit.missingYearReferenceInstances, 0);
   assert.equal(audit.missingUrlReferenceInstances, 0);
   const pendingSources = detailShards.flatMap(shard => shard.sources).filter(source => source.currencyStatus === "pending_individual_review");
@@ -162,4 +162,11 @@ test("CMC pheochromocytoma questions no longer cite the retired 2014 Endocrine S
     assert.ok(question.references.some(reference => reference.url === "https://www.jstage.jst.go.jp/article/endocrj/73/1/73_EJ25-0165/_html/-char/en" && reference.year === 2026), id);
     assert.ok(!question.references.some(reference => reference.url.includes("jc.2014-1498") || reference.url.includes("/99/6/1915/2537399")), id);
   }
+});
+
+
+test("CMC Ebstein anomaly question uses the 2025 adult congenital heart disease guideline", () => {
+  const question = questions.find(item => item.id === "CMC-0409");
+  assert.ok(question.references.some(reference => reference.url === "https://www.jacc.org/doi/full/10.1016/j.jacc.2025.09.006" && reference.year === 2025));
+  assert.ok(!question.references.some(reference => reference.url.includes("5898606")));
 });
