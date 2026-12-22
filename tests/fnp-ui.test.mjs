@@ -41,7 +41,7 @@ function installEnvironment({search="",values=new Map()}={}){
   globalThis.localStorage={getItem:key=>values.has(key)?values.get(key):null,setItem:(key,value)=>values.set(key,value),removeItem:key=>values.delete(key)};
   globalThis.fetch=async url=>{const file=path.join(root,String(url).replace(/^\.\//,""));return{ok:true,json:async()=>JSON.parse(fs.readFileSync(file,"utf8"))};};
   let timerId=0;globalThis.setInterval=()=>++timerId;globalThis.clearInterval=()=>{};
-  get("examSelect").value="aanpcb-fnp-c";get("customCount").value="10";get("customSubject").value="";
+  get("examSelect").value="aanpcb-fnp-c";get("customCount").value="10";get("customSubject").value="";get("subjectDetail").hidden=true;get("exitSession").hidden=true;
   return{get,modes,windowListeners,values};
 }
 async function waitFor(predicate){for(let i=0;i<50&&!predicate();i++)await new Promise(resolve=>setTimeout(resolve,0));assert.ok(predicate(),"timed out waiting for app initialization");}
@@ -55,21 +55,28 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
   await import("../js/fnp-app.js?ui-test=all-modes");
   await waitFor(()=>Number.isInteger(Number(env.get("bankCount").textContent)) && Number(env.get("bankCount").textContent)>0);
   assert.match(env.get("status").textContent,/DEVELOPMENT PREVIEW/);
-  const expectedCategoryTotals=[128,84,96,102,133,84,75,84,74,41,58,59,66].map(String);
-  const displayedCategoryTotals=()=>env.get("categories").children.map(row=>row.children[1].textContent);
-  assert.equal(env.get("categories").children.length,13,"FNP content plan displays all 13 categories");
-  assert.deepEqual(displayedCategoryTotals(),expectedCategoryTotals,"AANPCB content plan displays actual eligible question totals");
-  assert.ok(!env.get("categories").textContent.includes("/"),"FNP content plan does not display target ratios");
-  assert.ok(env.get("categories").children.every(row=>row.tagName==="button"),"each FNP content-plan section is a real button");
-  assert.match(env.get("categories").children[0].attributes["aria-label"],/128 questions/);
+  assert.equal(env.get("categories").children.length,13,"the subject browser lists all FNP subjects");
+  assert.ok(env.get("categories").children.every(row=>row.tagName==="button"),"each subject is an accessible button");
+  assert.match(env.get("categories").children[0].attributes["aria-label"],/Open Cardiovascular subject/);
+  assert.doesNotMatch(learnerHtml,/id="contentPlanTitle"|FNP content plan/,"the old content-plan panel is removed");
   env.get("categories").children[0].click();
-  assert.equal(env.get("position").textContent,"1 / 128","clicking a category starts a session with every eligible question in that section");
+  assert.equal(env.get("subjectDetail").hidden,false,"clicking a subject opens a separate detail screen");
+  assert.equal(env.get("position").textContent,"","questions do not start until the learner chooses Start");
+  env.get("startSubject").click();
+  assert.equal(env.get("position").textContent,"1 / 128","Start opens all eligible questions assigned to the subject");
   assert.match(env.get("modePill").textContent,/Cardiovascular · Section Review/);
   env.get("next").click();
   assert.equal(env.get("position").textContent,"2 / 128");
+  env.get("exitSession").click();
+  assert.equal(env.get("subjectDetail").hidden,false,"leaving a section returns to its detail screen without discarding progress");
+  env.get("backToSubjects").click();
   env.get("categories").children[1].click();
+  env.get("startSubject").click();
   assert.equal(env.get("position").textContent,"1 / 84","a different section starts its own independent session");
+  env.get("exitSession").click();
+  env.get("backToSubjects").click();
   env.get("categories").children[0].click();
+  env.get("startSubject").click();
   assert.equal(env.get("position").textContent,"2 / 128","returning to a section restores its saved position instead of restarting");
   env.get("newSession").click();
 
@@ -156,7 +163,7 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
   assert.equal(env.get("examSelect").disabled,false,"certification unlocks after the session");
   env.get("examSelect").value="ancc-fnp-bc";env.get("examSelect").dispatch("change");
   await new Promise(resolve=>setTimeout(resolve,0));
-  assert.deepEqual(displayedCategoryTotals(),expectedCategoryTotals,"ANCC content plan independently displays actual eligible question totals");
+  assert.equal(env.get("categories").children.length,13,"ANCC uses the same subject browser across certifications");
   env.modes.find(mode=>mode.dataset.mode==="mock").click();
   assert.equal(env.get("position").textContent,"1 / 175");
   assert.match(env.get("timer").textContent,/210:00/);
@@ -170,9 +177,7 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
   await import("../js/fnp-app.js?ui-test=release-gating");
   await waitFor(()=>release.get("bankCount").textContent==="1065");
   assert.doesNotMatch(release.get("status").textContent,/none match the current availability status/);
-  const productionCategoryTotals=[128,84,96,102,133,84,75,84,74,41,58,59,66].map(String);
-  assert.deepEqual(release.get("categories").children.map(row=>row.children[1].textContent),productionCategoryTotals,
-    "standard FNP content plan counts the complete certification-mapped bank, including pending and draft inventory");
+  assert.equal(release.get("categories").children.length,13,"standard FNP view exposes all subjects without the content-plan panel");
   assert.equal(release.get("attemptCount").textContent,"145","AANPCB attempt history, including unanswered scored mock items, survives app reload");
   assert.match(release.get("progressDetails").textContent,/1 bookmarked/,"bookmarks survive app reload");
   release.modes.find(mode=>mode.dataset.mode==="daily").click();
@@ -199,18 +204,18 @@ test("interrupted FNP section review resumes at the saved question",async t=>{
   assert.match(env.get("status").textContent,/Interrupted session restored/);
 });
 
-test("CMC content plan displays actual loaded AACN domain inventory",async t=>{
+test("CMC subject selection opens a separate detail screen before section practice",async t=>{
   const previous={document:globalThis.document,window:globalThis.window,fetch:globalThis.fetch,localStorage:globalThis.localStorage,setInterval:globalThis.setInterval,clearInterval:globalThis.clearInterval};
   t.after(()=>{for(const [key,value] of Object.entries(previous)){if(value===undefined)delete globalThis[key];else globalThis[key]=value;}});
   const env=installEnvironment({search:"?certification=cmc"});
-  await import("../js/fnp-app.js?ui-test=cmc-content-plan");
+  await import("../js/fnp-app.js?ui-test=cmc-subject-browser");
   await waitFor(()=>env.get("bankCount").textContent==="1026");
   assert.equal(env.get("categories").children.length,4);
-  assert.deepEqual(env.get("categories").children.map(row=>row.children[1].textContent),["207","209","459","151"]);
-  assert.equal(env.get("categories").textContent.includes("/"),false,"CMC content plan displays actual counts rather than target ratios");
-  assert.ok(env.get("categories").children.every(row=>row.tagName==="button"),"each CMC domain is a clickable button");
+  assert.ok(env.get("categories").children.every(row=>row.tagName==="button"));
   env.get("categories").children[0].click();
-  assert.equal(env.get("position").textContent,"1 / 207","clicking a CMC domain starts all eligible questions in that domain");
+  assert.equal(env.get("subjectDetail").hidden,false);
+  assert.equal(env.get("position").textContent,"");
+  env.get("startSubject").click();
+  assert.equal(env.get("position").textContent,"1 / 207","Start opens all eligible questions in the selected CMC domain");
   assert.match(env.get("modePill").textContent,/Section Review/);
-  assert.match(env.get("contentPlanNote").textContent,/total questions assigned to each section/i);
 });
