@@ -178,3 +178,10 @@ CMC reference inventory remains **1,111 instances / 348 normalized URLs / 304 pr
 - **Hospital torsade de pointes prevention:** the AHA's 2020 Drug-Induced Arrhythmias scientific statement explicitly lists the 2010 hospital TdP-prevention statement among recommended reading; the 2017 AHA hospital ECG-monitoring practice-standards statement supplies more recent monitoring guidance. The 2010 statement remains the topic-specific hospital TdP reference. The two publisher/DOI URL variants across six questions were canonicalized to the DOI and reconciled as one current source group.
 
 CMC reference inventory: **1,111 instances / 347 normalized URLs / 304 pre-2022 instances**. Pending currency review: **112 source groups / 170 reference instances**.
+
+
+## Additional focused source check — 2026-12-22
+
+- **Acute liver failure reference scope:** AASLD's official Management of Acute Liver Failure practice-guideline page continues to host the 2011 revised position paper and supplements; no newer AASLD ALF replacement paper was identified. The 2023 ACG ALF guideline and 2025 AASLD educational update provide newer complementary context. CMC-0966 tests hypoxic hepatitis after low-flow shock, not ALF treatment; the AASLD source is retained only as differential/context, not represented as a primary hypoxic-hepatitis guideline.
+
+Current CMC pending currency queue: **111 source groups / 169 reference instances**.
