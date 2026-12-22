@@ -57,3 +57,10 @@ The 138 unique normalized pending source groups (233 reference instances) remain
 
 - The official European Society of Endocrinology guideline page continues to list the 2014 joint ESE/ESICM/ERA-EDTA hyponatraemia guideline. A revised ESE/ERA joint guideline draft was publicly circulated for professional review in 2026 but is not a final published replacement; the 2024 treatment-standard review offers interim context. The 2014 guideline references remain in affected CMC questions and are marked current-guideline-page checked rather than presumed obsolete.
 - The remaining CMC currency queue is 134 normalized source groups / 226 reference instances; the bank remains at 1,110 reference instances, 349 normalized URL groups, and 309 pre-2022 instances.
+
+
+## Febrile-neutropenia guideline checks — 2026-12-21
+
+- IDSA's official professional page continues to list the 2011 neutropenic-patient antimicrobial guideline; no newer IDSA replacement was identified. The 2024 AGIHO guideline is a separate German society update, not a formal replacement for IDSA.
+- The official IDSA page continues to list the 2018 joint ASCO/IDSA outpatient fever-and-neutropenia guideline; no newer joint replacement was identified. Both affected source records are marked current-guideline-page checked.
+- CMC currency queue after these checks: 133 unique source groups / 224 reference instances.
