@@ -61,7 +61,7 @@ FNP reference inventory: **1,240 instances / 755 normalized URLs / 313 pre-2022 
 
 CMC IDs are sequential and unique from CMC-0001 through CMC-1026 across 21 batches. All 1,026 questions are eligible for standard sessions. The learner adapter validates four answer choices, key, rationale, distractor explanations, clinical pearl, and references.
 
-CMC reference inventory: **1,129 instances / 355 normalized URLs / 296 pre-2022 instances**, with no missing publication years or URLs. Remaining currency queue: **87 unique source groups / 129 reference instances**. Current manifest and detailed shards are under `data/cmc/`.
+CMC reference inventory: **1,129 instances / 355 normalized URLs / 296 pre-2022 instances**, with no missing publication years or URLs. Remaining currency queue: **87 unique source groups / 130 reference instances**. Current manifest and detailed shards are under `data/cmc/`.
 
 The 2026 ATS acute respiratory-support guideline has been mapped to CMC-0213 and CMC-0334. NIV remains preferred for COPD-related acute hypercapnic respiratory acidosis; HFNC is only a conditional alternative in selected mild-acidemia cases with close monitoring and prompt escalation. The 2017 ERS/ATS guideline remains cited for cardiogenic-pulmonary-edema questions CMC-0014 and CMC-0140, which are not displaced by that COPD-specific update. Details: `docs/cmc-reference-audit-2026-12-21.md`.
 
@@ -84,7 +84,7 @@ The preview smoke test checks the hosted integration URL. The separate expanded 
 
 ## Outstanding reconciliation
 
-- Continue the individual FNP and CMC source-currency queues: **FNP 172 source groups / 204 instances; CMC 87 source groups / 129 instances**. Do not replace sources solely because of age; confirm supersession and question-objective relevance.
+- Continue the individual FNP and CMC source-currency queues: **FNP 172 source groups / 204 instances; CMC 87 source groups / 130 instances**. Do not replace sources solely because of age; confirm supersession and question-objective relevance.
 - The original `RancorHunter/CMC-Question-Transfer` repository returned GitHub API 404 through the connected installation. The 1,026-question CMC bank is verified internally in PrepEd, but source-to-source reconciliation against that separate repository remains blocked until the repository is visible or its source export is supplied.
 - FNP clinical-review inventory remains **1,065 clinically reviewed, 18 pending clinical review, 1 draft**. CMC clinical-review inventory remains 1,026 evidence-based-verified. These statuses must not be silently promoted by automated structural or browser tests.
 - PR #5 remains draft and unmerged. Production remains unchanged; do not merge or deploy without explicit instruction.
@@ -117,6 +117,6 @@ Counts above are repository inventory counts, not blueprint authoring targets. U
 
 - FNP bank: **1,084 questions**; 1,065 clinically reviewed, 18 pending clinical review, 1 draft; 0 release-approved. Standard sessions expose the 1,065 clinically reviewed questions.
 - FNP reference inventory: **1,241 instances / 756 normalized URLs / 314 pre-2022 instances**; pending currency review **172 source groups / 204 instances**.
-- CMC bank: **1,026 questions**; 1,026 evidence-based-verified; 0 queued for clinical review. CMC reference inventory: **1,111 instances / 348 normalized URLs / 304 pre-2022 instances**; pending currency review **87 source groups / 129 instances**.
+- CMC bank: **1,026 questions**; 1,026 evidence-based-verified; 0 queued for clinical review. CMC reference inventory: **1,111 instances / 348 normalized URLs / 304 pre-2022 instances**; pending currency review **87 source groups / 130 instances**.
 - FNP-GI-0044's answer option now specifies oral and IV contrast, consistent with its rationale and the ACG colon-ischemia guideline.
 - The last full successful CI head remains `180fc2cf43deb4d2168c8517a8bca4e7fb19eb68`; follow-up commits are awaiting CI revalidation.
