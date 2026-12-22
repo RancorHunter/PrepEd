@@ -3,9 +3,9 @@
 ## Current inventory
 
 - Questions: **1,026**
-- Reference instances: **1,129**
-- Normalized URL groups: **353**
-- References dated before 2022: **296**
+- Reference instances: **1,127**
+- Normalized URL groups: **351**
+- References dated before 2022: **293**
 - Missing publication years: **0**
 - Missing URLs: **0**
 - Remaining older-source currency queue (latest reconciled inventory): **86 normalized source groups / 129 reference instances**
@@ -373,3 +373,8 @@ Updated CMC inventory: **1,129 instances / 355 normalized URLs / 296 pre-2022 in
 ## Inventory reconciliation — 2026-12-22
 
 The question-linked CMC reference inventory and its two ID-range shards were reconciled after source updates. The current bank contains 1,026 questions, 1,129 reference instances, 353 normalized URL groups, 296 pre-2022 reference instances, and 86 pending normalized source groups covering 129 reference instances. The second shard contains 249 source records/unique URLs; the summary count of 353 deduplicates URLs shared across both shards. Automated assertions now compare these maintained totals and verify question-level source mappings.
+
+
+## ESC heart-failure guideline retirement — 2026-12-22
+
+The 2026 ESC heart-failure guideline supersedes the 2021 ESC heart-failure guideline. The older ESC citations were removed from CMC-0189, CMC-0234, and CMC-0500: CMC-0189 now cites the 2022 AHA/ACC/HFSA heart-failure guideline; CMC-0234 retains the AHA guideline; CMC-0500 retains the 2023 EACVI lung-ultrasound consensus. The 2026 ESC guideline's official terms require a formal license for use in software, so it was not added to the question bank. The reconciled bank now has 1,127 reference instances, 351 normalized URL groups, and 293 pre-2022 reference instances.
