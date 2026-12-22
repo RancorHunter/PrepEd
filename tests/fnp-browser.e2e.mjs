@@ -291,7 +291,12 @@ try{
   await cmcSections.first().click();
   assert.equal(await cmcPage.locator("#position").textContent(),"1 / 207","CMC cardiovascular domain opens all assigned questions");
   assert.match(await cmcPage.locator("#modePill").textContent(),/Section Review/);
-  await resetSession(cmcPage);
+  await cmcPage.evaluate(()=>{
+    localStorage.removeItem("preped:fnp:v1:activeSession:cmc:section:cardiovascular");
+    localStorage.removeItem("preped:fnp:v1:lastActiveSessionScope:cmc");
+  });
+  await cmcPage.reload({waitUntil:"networkidle"});
+  await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1026");
   const cmcAnswerIndex=await cmcPage.evaluate(async()=>{
     const out={};
     for(let n=1;n<=21;n++){
@@ -342,7 +347,12 @@ try{
   await barkleyCardio.click();
   assert.equal(await barkleyPage.locator("#position").textContent(),"1 / 46","Barkley cardiovascular subject opens all 46 assigned questions");
   assert.match(await barkleyPage.locator("#modePill").textContent(),/Section Review/);
-  await barkleyPage.locator("#newSession").click();
+  await barkleyPage.evaluate(()=>{
+    localStorage.removeItem("preped:fnp:v1:activeSession:barkley-prep:section:cardiovascular");
+    localStorage.removeItem("preped:fnp:v1:lastActiveSessionScope:barkley-prep");
+  });
+  await barkleyPage.reload({waitUntil:"networkidle"});
+  await barkleyPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="550");
   await barkleyPage.locator("#customCount").fill("10");
   await barkleyPage.locator("#customSubject").selectOption("cardiovascular");
   await barkleyPage.locator("#buildCustom").click();
