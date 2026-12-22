@@ -2,7 +2,7 @@
 
 ## Latest passing integration-code verification
 
-On integration commit `2b7603525d5dcd89a7af0daf2997d62ce0c334bc`:
+On integration head `58a852d581c07116a90dc21300cd54af261164c8` (push and pull-request workflows):
 
 - `npm run check`: passed, including **116 Node tests, 0 failures**, FNP/CMC bank validation, reference-inventory reconciliation, review-inventory checks, overlap artifacts, and static build.
 - `npm run test:browser`: passed in Chromium/Playwright against the built static application.
