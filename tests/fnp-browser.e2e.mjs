@@ -116,6 +116,11 @@ async function completeMockExam(targetPage,answerIndex,expectedScored,examId){
 try{
   await page.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
   await page.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
+  await page.locator("#accountOpen").click();
+  assert.equal(await page.locator("#authDialog").isVisible(),true,"email sign-in opens the account dialog");
+  assert.equal(await page.locator("#sendMagicLink").isDisabled(),true,"sign-in is safely gated until the Supabase project is configured");
+  assert.match(await page.locator("#authMessage").textContent(),/backend must be configured/i,"unconfigured email login explains the remaining setup requirement");
+  await page.locator("#authClose").click();
   const actual=Number(await page.locator("#bankCount").textContent());
   const expected=await page.evaluate(async()=>{
     const metadata=await(await fetch("./data/fnp/metadata.json")).json();
