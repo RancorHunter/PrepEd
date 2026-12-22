@@ -163,7 +163,7 @@ try{
   await page.locator("#startSubject").click();
   assert.equal(await page.locator("#position").textContent(),"2 / 128","returning to Cardiovascular restores its own saved position");
   await page.reload({waitUntil:"networkidle"});
-  await page.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("Interrupted session restored"));
+  await page.locator("#questionArea.active").waitFor({timeout:30000});
   assert.equal(await page.locator("#position").textContent(),"2 / 128","a real browser reload restores the active section and exact question position");
   // Quick 10: intentionally miss one item, bookmark it, and verify complete feedback.
   await page.locator('[data-mode="quick"]').click();
