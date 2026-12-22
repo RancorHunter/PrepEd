@@ -12,7 +12,12 @@ test("the shared certification selector exposes all four separate PrepEd options
   assert.deepEqual(modes,["daily","quick","timed","missed","weakest","custom","level","mock","concept"]);
   assert.match(html,/id="reviewBookmarks"/);
   assert.doesNotMatch(html,/presetHeading|presetTests|36 focused test options/);
-  assert.match(html,/id="contentPlanTitle"/);
+  assert.doesNotMatch(html,/id="contentPlanTitle"|id="contentPlanNote"/,"the old content-plan panel is removed");
+  assert.match(html,/id="subjectBrowser"/);
+  assert.match(html,/id="subjectDetail"/);
+  assert.match(html,/id="startSubject"/);
+  assert.match(html,/id="authDialog"/);
+  assert.match(html,/Sign in with email/);
 });
 
 test("the shared runtime loads Barkley separately and scopes learner state",async()=>{
