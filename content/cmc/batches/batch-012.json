@@ -1137,14 +1137,19 @@
         "D": "All correction formulas give identical values"
       },
       "correctAnswer": "A",
-      "rationale": "QT shortens with faster heart rate; Bazett may overcorrect during tachycardia and undercorrect during bradycardia.",
+      "rationale": "QT shortens as heart rate rises, so rate correction is necessary. Bazett correction can overestimate QTc at faster heart rates and underestimate it at slower rates; alternative formulas may be more accurate in some settings, but no single correction formula is universally preferred. Document the method and interpret QTc with the clinical context.",
       "distractorRationales": "B: QT must be interpreted with heart rate correction; ignoring rate can misclassify repolarization. C: QT includes ventricular depolarization and repolarization, not atrial depolarization alone. D: Correction formulas differ and can diverge substantially at high or low heart rates.",
-      "clinicalPearl": "Document the correction method and interpret QTc in clinical context.",
+      "clinicalPearl": "At tachycardia, recognize Bazett overcorrection; document the QT correction method and interpret the result in context.",
       "references": [
         {
           "title": "AHA/ACCF/HRS ECG Standardization Recommendations",
           "url": "https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.108.191096",
           "year": 2009
+        },
+        {
+          "title": "Update to Practice Standards for Electrocardiographic Monitoring in Hospital Settings: AHA Scientific Statement",
+          "url": "https://doi.org/10.1161/CIR.0000000000000527",
+          "year": 2017
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
