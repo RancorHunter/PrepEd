@@ -276,7 +276,7 @@ try{
   assert.equal(aanResult.pretest,15);
   await aanMock.close();
 
-  // AACN CMC: load its separate 1,025-question bank, focused domain session,
+  // AACN CMC: load its separate 1,026-question bank, clickable domain sections,
   // and 90-item mock with 75 scored and 15 simulated pretest items.
   const cmcPage=await context.newPage();
   await cmcPage.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
@@ -285,7 +285,13 @@ try{
   await cmcPage.locator("#examSelect").selectOption("cmc");
   await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1026");
   assert.equal(await cmcPage.locator("#examSelect").inputValue(),"cmc");
-  assert.equal(await cmcPage.locator("[data-preset-id]").count(),4,"CMC exposes all four blueprint-domain practice tests");
+  const cmcSections=cmcPage.locator("#categories .cat");
+  assert.equal(await cmcSections.count(),4,"CMC Content Plan displays all four blueprint domains");
+  assert.equal(await cmcSections.first().evaluate(node=>node.tagName),"BUTTON","CMC domain rows are clickable buttons");
+  await cmcSections.first().click();
+  assert.equal(await cmcPage.locator("#position").textContent(),"1 / 207","CMC cardiovascular domain opens all assigned questions");
+  assert.match(await cmcPage.locator("#modePill").textContent(),/Section Review/);
+  await resetSession(cmcPage);
   const cmcAnswerIndex=await cmcPage.evaluate(async()=>{
     const out={};
     for(let n=1;n<=21;n++){
@@ -298,10 +304,6 @@ try{
     }
     return out;
   });
-  await cmcPage.locator('[data-preset-id="cmc-domain:cardiovascular-conditions"]').click();
-  assert.equal(await cmcPage.locator("#position").textContent(),"1 / 10");
-  await completeSession(cmcPage,cmcAnswerIndex);
-  await resetSession(cmcPage);
   await cmcPage.locator('[data-mode="mock"]').click();
   await cmcPage.waitForFunction(()=>document.querySelector("#position")?.textContent==="1 / 90");
   assert.match(await cmcPage.locator("#timer").textContent(),/120:00/);
