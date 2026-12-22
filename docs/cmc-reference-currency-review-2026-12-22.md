@@ -90,3 +90,13 @@ The two newly mapped 2021 revascularization references (CMC-0252 and CMC-0707) i
 ## Acute interstitial nephritis reference update — 2026-12-22
 
 CMC-0469 now includes the 2025 review **Management of Acute Tubulointerstitial Nephritis** (DOI `10.1053/j.akdh.2025.03.002`) alongside the retained 2019 NEJM review. The 2019 source remains foundational; the newer review provides a current companion. The CMC inventory is now **1,146 references**, **350 normalized URLs**, **287 pre-2022 instances**, and **46 pending source groups / 57 pending reference instances**.
+
+
+## Four current-source companion checks — 2026-12-22
+
+- CMC-0119: added 2025 AHA special-circumstances resuscitation guideline for life-threatening beta-blocker/calcium-channel-blocker toxicity.
+- CMC-0294: added NICE NG217 status-epilepticus recommendations (updated January 30, 2025).
+- CMC-0396: added the 2026 cardiovascular point-of-care ultrasound position statement.
+- CMC-0466: added the June 2025 MSD Manual Professional review of acute eosinophilic pneumonia.
+
+Historical references remain attached. Four pending source groups were cleared; pending queue is now 42 source groups / 53 reference instances.
