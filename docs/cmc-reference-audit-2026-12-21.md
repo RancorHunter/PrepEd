@@ -248,3 +248,10 @@ Current CMC pending currency queue: **104 source groups / 156 reference instance
 - **Adult hypothyroidism treatment:** the American Thyroid Association's official guideline index continues to list the 2014 Guidelines for the Treatment of Hypothyroidism as its current comprehensive adult hypothyroidism treatment guideline. Newer ATA guidelines address pregnancy, thyroid cancer, and hyperthyroidism rather than replacing this adult hypothyroidism guideline. CMC-0167 remains aligned with levothyroxine as standard therapy and the 2014 recommendations.
 
 Current CMC pending currency queue: **103 source groups / 155 reference instances**.
+
+
+## Additional focused source check — 2026-12-22
+
+- **Revised Atlanta Classification:** the 2012 classification remains the standard acute-pancreatitis diagnostic/severity terminology. The 2025 iLATAM-AP guideline explicitly reaffirms its diagnostic criteria and severity categories, and 2025 radiology literature continues to identify it as the most widely used clinical classification. It is a classification document, not a management guideline. CMC-0164, CMC-0416, and CMC-0967 remain aligned.
+
+Current CMC pending currency queue: **102 source groups / 152 reference instances**.
