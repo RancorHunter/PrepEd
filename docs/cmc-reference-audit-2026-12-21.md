@@ -56,4 +56,4 @@ The 138 unique normalized pending source groups (233 reference instances) remain
 ## Hyponatraemia guideline currency check — 2026-12-21
 
 - The official European Society of Endocrinology guideline page continues to list the 2014 joint ESE/ESICM/ERA-EDTA hyponatraemia guideline. A 2024 treatment-standard review offers newer context, but no formal replacement guideline was identified. The 2014 guideline references remain in affected CMC questions and are marked current-guideline-page checked rather than presumed obsolete.
-- The remaining CMC currency queue is 133 normalized source groups / 226 reference instances; the bank remains at 1,110 reference instances, 349 normalized URL groups, and 306 pre-2022 instances.
+- The remaining CMC currency queue is 134 normalized source groups / 226 reference instances; the bank remains at 1,110 reference instances, 349 normalized URL groups, and 309 pre-2022 instances.
