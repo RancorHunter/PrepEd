@@ -1480,3 +1480,12 @@ test("2025-2026 FNP guideline refreshes preserve certification-specific clinical
     assert.ok(byId(whp, id).references.some(reference => reference.url === acog && reference.year === 2025));
   }
 });
+
+
+test("FNP pheochromocytoma question excludes the retired Endocrine Society PPGL guideline", () => {
+  const metadata = read("data/fnp/metadata.json");
+  const questions = metadata.categories.flatMap(category => read(category.file));
+  const question = questions.find(item => item.questionId === "FNP-EMH-0819");
+  assert.ok(question.references.some(reference => reference.url.includes("EJ25-0165") && reference.year === 2026));
+  assert.ok(!question.references.some(reference => reference.url.includes("jc.2014-1498") || reference.url.includes("/99/6/1915/2537399")));
+});
