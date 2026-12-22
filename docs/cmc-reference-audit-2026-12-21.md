@@ -143,3 +143,10 @@ The two checked source groups (four reference instances) were removed from the p
 - **Adult obstructive sleep apnea diagnostic testing:** the AASM 2017 diagnostic-testing guideline remains listed in the current guideline summary, updated October 19, 2026. The recommendations continue to support PSG or technically adequate HSAT for uncomplicated adults at increased risk, and PSG for specified comorbidities or after a negative/inconclusive HSAT when clinical suspicion persists. No superseding AASM diagnostic-testing CPG was identified. CMC-0881 remains aligned with this diagnostic objective.
 
 One checked source group (one reference instance) was removed from the pending currency queue. Current CMC queue: **117 source groups / 185 reference instances**.
+
+
+## Additional focused source check — 2026-12-22
+
+- **Refeeding syndrome:** ASPEN's current guidelines-and-standards resources and its 2025 Adult/Pediatric Core Curriculum continue to include the 2020 ASPEN Consensus Recommendations for Refeeding Syndrome. No newer ASPEN refeeding-specific consensus guideline was identified. The consensus remains applicable to the mapped CMC risk-identification, electrolyte-monitoring, and thiamine objectives; the 2025 curriculum is corroborating educational context, not a replacement CPG. The same normalized source URL appears in both question-range shards and was reconciled as one source group covering six reference instances.
+
+One checked source group (six reference instances) was removed from the pending currency queue. Current CMC queue: **116 source groups / 179 reference instances**.
