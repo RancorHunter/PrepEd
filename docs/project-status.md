@@ -106,9 +106,9 @@ Counts above are repository inventory counts, not blueprint authoring targets. U
 
 ## Latest integration-head verification
 
-- Last fully successful integration head: `180fc2cf43deb4d2168c8517a8bca4e7fb19eb68`.
+- Last fully successful integration head: `180fc2cf43deb4d2168c8517a8bca4e7fb19eb68`. Current branch head: `882d3bcf525265344b4c6f7079dd1b87e99af8fc`.
 - The push validation workflow passed all **116 Node tests** and the complete Playwright browser regression suite; the matching hosted-preview smoke workflow passed for all four certifications and mobile layout.
-- The 2026-12-22 follow-up commits add four FNP reference-manifest currency checks, two CMC source-currency checks, correct the FNP-GI-0044 contrast-option wording to match its rationale and ACG guidance, refresh this status report, and correct a stale browser-test comment. These commits require a fresh successful workflow run before they are considered verified.
+- The 2026-12-22 follow-up commits add FNP and CMC reference-manifest currency checks, replace withdrawn dysmenorrhea guidance, remove an out-of-scope pregnancy-DKA citation, correct the FNP-GI-0044 contrast-option wording, and extend browser tests to click every FNP/CMC/Barkley section and restore an FNP section across a browser-process restart. The current head's fresh validation and hosted-preview workflows are queued; a full successful browser regression result is still required.
 - The latest test report is `docs/application-testing-report-2026-12-16.md`; it distinguishes the last fully passing commit from subsequent edits awaiting revalidation.
 - 2026-12-22 source correction: FNP-APM-0026's 2013 BMJ triple-whammy study DOI was corrected from an unrelated article (`10.1136/bmj.f6780`) to the verified Lapi et al. study (`10.1136/bmj.e8525`). The 2025 nationwide cohort remains supplementary. This clears one FNP source group from the pending queue; current queue is 175 groups / 207 reference instances after the subsequent focused review and withdrawn-source replacement.
 
