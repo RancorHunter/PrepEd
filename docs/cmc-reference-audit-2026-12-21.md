@@ -220,3 +220,10 @@ Current CMC pending currency queue: **106 source groups / 160 reference instance
 - **CMC-0595 QT correction at tachycardia:** added the 2017 AHA hospital ECG-monitoring practice-standards statement because it directly addresses Bazett overcorrection at faster heart rates and discusses alternative correction formulas. The question now emphasizes documenting the correction method and interpreting QTc in context, without claiming one formula is universally preferred.
 
 Updated CMC reference inventory: **1,117 instances / 348 normalized URLs / 302 pre-2022 instances**. Pending currency review remains **107 source groups / 162 reference instances**.
+
+
+## Additional source update — 2026-12-22
+
+- **CMC-0470 acute phosphate nephropathy:** added the 2025 clinicopathological analysis and literature review, which confirms calcium-phosphate tubular deposition after oral sodium-phosphate bowel preparations, associated risk factors, and potential persistent renal impairment. Retained the 2009 foundational review as supporting background.
+
+Updated CMC reference inventory: **1,118 instances / 349 normalized URLs / 302 pre-2022 instances**. Pending currency review remains **106 source groups / 160 reference instances**.
