@@ -56,7 +56,7 @@ The 138 unique normalized pending source groups (233 reference instances) remain
 ## Hyponatraemia guideline currency check — 2026-12-21
 
 - The official European Society of Endocrinology guideline page continues to list the 2014 joint ESE/ESICM/ERA-EDTA hyponatraemia guideline. A revised ESE/ERA joint guideline draft was publicly circulated for professional review in 2026 but is not a final published replacement; the 2024 treatment-standard review offers interim context. The 2014 guideline references remain in affected CMC questions and are marked current-guideline-page checked rather than presumed obsolete.
-- The remaining CMC currency queue is 134 normalized source groups / 226 reference instances; the bank remains at 1,110 reference instances, 349 normalized URL groups, and 309 pre-2022 instances.
+- The remaining CMC currency queue is 134 normalized source groups / 226 reference instances; the bank remains at 1,109 reference instances, 348 normalized URL groups, and 308 pre-2022 instances.
 
 
 ## Febrile-neutropenia guideline checks — 2026-12-21
@@ -64,3 +64,6 @@ The 138 unique normalized pending source groups (233 reference instances) remain
 - IDSA's official professional page continues to list the 2011 neutropenic-patient antimicrobial guideline; no newer IDSA replacement was identified. The 2024 AGIHO guideline is a separate German society update, not a formal replacement for IDSA.
 - The official IDSA page continues to list the 2018 joint ASCO/IDSA outpatient fever-and-neutropenia guideline; no newer joint replacement was identified. Both affected source records are marked current-guideline-page checked.
 - CMC currency queue after these checks: 133 unique source groups / 224 reference instances.
+
+
+- CMC-0117 no longer cites the archived 2009 IDSA catheter-related infection guideline, whose official IDSA page says it is being updated. The 2024 IDSA/ASM microbiology-laboratory guide directly supports paired catheter/peripheral blood cultures and differential time to positivity for catheter-associated bloodstream infection. The question retains that 2024 source. CMC now has 1,109 reference instances, 348 normalized URL groups, 308 pre-2022 instances, and 131 pending source groups / 223 pending reference instances.
