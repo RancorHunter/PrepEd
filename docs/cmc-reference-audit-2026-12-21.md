@@ -347,3 +347,10 @@ Current CMC pending currency queue: **91 source groups / 135 reference instances
 - Replaced the 2015 percutaneous MCS consensus source for **CMC-0022 and CMC-0023** with the 2025 ACC/AHA ACS guideline. The current guideline explains IABP counterpulsation physiology (diastolic coronary augmentation and systolic afterload reduction) and clarifies that routine IABP use does not improve survival in all AMI-cardiogenic-shock patients. The revised rationales distinguish device mechanism from device indication.
 
 Updated CMC inventory: **1,126 instances / 351 normalized URLs / 298 pre-2022 instances**. Pending currency review: **90 source groups / 133 reference instances**.
+
+
+## Current SGLT2 guidance replacement — 2026-12-22
+
+- Replaced the 2015 FDA SGLT2 safety communication in **CMC-0594** and **CMC-0790** with the 2027 ADA Standards: Section 6 for sick-day interruption when oral intake cannot be maintained or AKI is a concern, and Section 16 for the perioperative hold (3–4 days; at least 3 days for empagliflozin) and postoperative euglycemic-DKA monitoring. The question IDs were preserved and the perioperative answer was made drug-specific.
+
+Updated CMC inventory: **1,126 instances / 352 normalized URLs / 296 pre-2022 instances**. Pending currency review: **89 source groups / 131 reference instances**.
