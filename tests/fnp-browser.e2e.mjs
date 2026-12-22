@@ -562,6 +562,7 @@ try{
   const release=await context.newPage();
   await release.goto(baseURL+"/fnp.html?certification=aanpcb-fnp-c",{waitUntil:"networkidle"});
   await release.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1065");
+  if(await release.locator("#questionArea.active").count()){await release.locator("#exitSession").click();if(await release.locator("#subjectDetail").isVisible())await release.locator("#backToSubjects").click();}
   assert.doesNotMatch(await release.locator("#status").textContent(),/none match the current availability status/);
   assert.equal(await release.locator("#bankCount").textContent(),"1065","standard FNP mode loads the 1,065 reviewed questions");
   assert.equal(await release.locator("#categories .cat b").count(),0,"subject browser does not show content-plan target/actual counts");
@@ -574,6 +575,7 @@ try{
   const cmcRelease=await context.newPage();
   await cmcRelease.goto(baseURL+"/fnp.html?certification=cmc",{waitUntil:"networkidle"});
   await cmcRelease.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1026");
+  if(await cmcRelease.locator("#questionArea.active").count()){await cmcRelease.locator("#exitSession").click();if(await cmcRelease.locator("#subjectDetail").isVisible())await cmcRelease.locator("#backToSubjects").click();}
   assert.equal(await cmcRelease.locator("#examSelect").inputValue(),"cmc");
   await cmcRelease.locator('[data-mode="quick"]').click();
   await cmcRelease.locator("#position").waitFor();
