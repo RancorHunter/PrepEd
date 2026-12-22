@@ -203,3 +203,8 @@ Current FNP inventory: 1,240 reference instances / 750 normalized URL groups / 3
 
 - **FNP-WHP-0054:** ACOG Practice Bulletin No. 226 (2020) is superseded by SMFM Consult Series #74 (published 2025 and endorsed by ACOG in its January 2026 Practice Advisory). Replaced the question's citation with the ACOG advisory/endorsed updated guidance. The tested principle remains that cfDNA is screening rather than diagnostic and a high-risk result warrants counseling and an offer of diagnostic testing.
 - Removed one source group and one reference instance from the pending currency queue. The question ID, answer key, and eligibility mappings were preserved.
+
+
+## Reconciled currency queue — 2026-12-22 (latest)
+
+After the ACOG Practice Bulletin No. 226 replacement for FNP-WHP-0054, the FNP reference inventory remains **1,240 instances / 750 normalized URLs / 312 pre-2022 instances**. The current pending queue is **146 source groups / 173 reference instances**. This count supersedes earlier dated checkpoints in this log.
