@@ -4,11 +4,11 @@
 
 - Questions: **1,084**
 - Reference instances: **1,240**
-- Normalized URL groups: **755**
+- Normalized URL groups: **752**
 - References dated before 2022: **312**
 - Missing publication years: **0**
 - Missing URLs: **0**
-- Remaining older-source currency queue (latest reconciled inventory): **170 source groups / 202 reference instances**
+- Remaining older-source currency queue (latest reconciled inventory): **159 source groups / 188 reference instances**
 
 The full source inventory is maintained in data/fnp/reference-audit-current.json. The FNP test suite verifies both directions of the mapping: every question reference must map to a source group containing that question ID, and every source group must reconcile to the actual question references and instance count.
 
@@ -182,3 +182,11 @@ The current question-linked inventory records 1,084 questions, 1,240 reference i
 - FNP-DH-0970 now cites the 2026 International Pressure Injury Guideline, replacing the 2019 NPIAP/EPUAP/PPPIA guideline.
 
 The FNP bank remains at 1,084 questions and 1,240 reference instances / 755 normalized URLs. Pre-2022 references: 312. Pending currency queue: 170 source groups / 202 reference instances.
+
+
+## Official-source checks and URL canonicalization — 2026-12-22
+
+- Checked the official ASMBS 2020 perioperative nutrition guideline, AGA 2020 GI-evaluation guideline and technical review, ACOG Rh D alloimmunization PB181, EXTRIP metformin recommendations, EULAR APS management recommendations, ATS home-oxygen guideline, and AAO-HNS sudden-hearing-loss guideline. No superseding guideline was identified for the mapped objectives.
+- Canonicalized duplicate URL variants for the AGA 2020 guideline, ACOG PB181, and AAO-HNS sudden-hearing-loss guideline, preserving every question-level reference and question ID.
+
+FNP reference inventory remains 1,240 instances; normalized URL groups are now 752, pre-2022 instances 312 (227 pre-2022 URL groups), and the pending currency queue is 159 source groups / 188 reference instances.
