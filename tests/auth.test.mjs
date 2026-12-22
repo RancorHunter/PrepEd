@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { mergeProgress, mergeProgressForUser } from "../js/auth.js";
-import { clearStoredState } from "../js/storage.js";
+import { clearStoredState, SYNC_META_KEY } from "../js/storage.js";
 
 test("cloud progress merges attempts, bookmarks, history, and newest active section without dropping remote-only state",()=>{
   const local={
@@ -82,4 +82,27 @@ test("clearing account-scoped progress preserves non-progress settings and the a
   assert.equal(storage.getItem("preped:fnp:v1:bookmarks:aanpcb-fnp-c"),null);
   assert.equal(storage.getItem("preped:cloud-user-id"),"user-a");
   assert.equal(storage.getItem("preped-theme"),"dark");
+});
+
+test("cloud sync propagates deleted sessions and per-question bookmark removals",()=>{
+  const sessionKey="preped:fnp:v1:activeSession:aanpcb-fnp-c:section:cardiovascular";
+  const bookmarkKey="preped:fnp:v1:bookmarks:aanpcb-fnp-c";
+  const changesKey="preped:fnp:v1:bookmarkChanges:aanpcb-fnp-c";
+  const local={
+    [SYNC_META_KEY]:{[sessionKey]:{deleted:true,updatedAt:200}},
+    [bookmarkKey]:["FNP-CV-0002"],
+    [changesKey]:{"FNP-CV-0001":{bookmarked:false,updatedAt:200}}
+  };
+  const cloud={
+    [SYNC_META_KEY]:{[sessionKey]:{deleted:false,updatedAt:100}},
+    [sessionKey]:{savedAt:100,index:4},
+    [bookmarkKey]:["FNP-CV-0001","FNP-CV-0002"],
+    [changesKey]:{
+      "FNP-CV-0001":{bookmarked:true,updatedAt:100},
+      "FNP-CV-0002":{bookmarked:true,updatedAt:100}
+    }
+  };
+  const merged=mergeProgress(local,cloud);
+  assert.equal(Object.hasOwn(merged,sessionKey),false,"a newer local deletion prevents a cleared session from reappearing");
+  assert.deepEqual(merged[bookmarkKey],["FNP-CV-0002"],"a newer unbookmark action overrides the stale cloud bookmark");
 });

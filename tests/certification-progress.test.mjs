@@ -82,3 +82,13 @@ test("Barkley attempts, missed questions, subject statistics, bookmarks, and exa
   assert.equal(getProgressSummary({ examId: "ancc-fnp-bc", storage }).attempts, 0);
   assert.equal(getProgressSummary({ examId: "cmc", storage }).attempts, 0);
 });
+
+test("unbookmarking records a sync tombstone while preserving the certification-scoped bookmark list",()=>{
+  const storage=new MemoryStorage();
+  setBookmarked("FNP-TEST-1",true,{examId:"aanpcb-fnp-c",storage});
+  setBookmarked("FNP-TEST-1",false,{examId:"aanpcb-fnp-c",storage});
+  assert.deepEqual(getBookmarkedQuestionIds("aanpcb-fnp-c",storage),[]);
+  const changes=JSON.parse(storage.getItem(STORAGE_NAMESPACE+"bookmarkChanges:aanpcb-fnp-c"));
+  assert.equal(changes["FNP-TEST-1"].bookmarked,false);
+  assert.ok(Number.isFinite(changes["FNP-TEST-1"].updatedAt));
+});

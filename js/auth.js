@@ -1,5 +1,5 @@
 import { SUPABASE_CONFIG } from "./supabase-config.js";
-import { clearStoredState, exportStoredState, importStoredState } from "./storage.js";
+import { clearStoredState, exportStoredState, importStoredState, SYNC_META_KEY } from "./storage.js";
 
 const CLOUD_USER_MARKER="preped:cloud-user-id";
 
@@ -8,10 +8,24 @@ export function mergeProgress(localState, cloudState) {
   const keys=new Set([...Object.keys(localState||{}),...Object.keys(cloudState||{})]);
   for(const key of keys){
     const local=localState?.[key],cloud=cloudState?.[key];
-    if(key.includes(":progress:")&&local&&cloud){
+    if(key===SYNC_META_KEY&&local&&cloud){
+      const metadata={...(cloud||{})};
+      for(const [changedKey,entry] of Object.entries(local||{})){
+        const previous=metadata[changedKey];
+        if(!previous||Number(entry.updatedAt)>=Number(previous.updatedAt))metadata[changedKey]=entry;
+      }
+      merged[key]=metadata;
+    }else if(key.includes(":progress:")&&local&&cloud){
       const attempts=new Map();
       for(const item of [...(cloud.attempts||[]),...(local.attempts||[])])attempts.set([item.questionId,item.attemptedAt,item.selectedOptionId].join("|"),item);
       merged[key]={attempts:[...attempts.values()].sort((a,b)=>String(a.attemptedAt).localeCompare(String(b.attemptedAt)))};
+    }else if(key.includes(":bookmarkChanges:")&&local&&cloud){
+      const changes={...(cloud||{})};
+      for(const [questionId,entry] of Object.entries(local||{})){
+        const previous=changes[questionId];
+        if(!previous||Number(entry.updatedAt)>=Number(previous.updatedAt))changes[questionId]=entry;
+      }
+      merged[key]=changes;
     }else if(key.includes(":bookmarks:")&&local&&cloud){
       merged[key]=[...new Set([...(cloud||[]),...(local||[])])];
     }else if(key.includes(":examHistory:")&&local&&cloud){
@@ -21,7 +35,23 @@ export function mergeProgress(localState, cloudState) {
     }else if(key.includes(":activeSession:")&&local&&cloud){
       merged[key]=(Number(local.savedAt)||0)>=(Number(cloud.savedAt)||0)?local:cloud;
     }else if(local===undefined)merged[key]=cloud;
+    else if(cloud!==undefined){
+      const localUpdated=Number(localState?.[SYNC_META_KEY]?.[key]?.updatedAt)||0;
+      const cloudUpdated=Number(cloudState?.[SYNC_META_KEY]?.[key]?.updatedAt)||0;
+      if(cloudUpdated>localUpdated)merged[key]=cloud;
+    }
   }
+  for(const key of keys){
+    if(!key.includes(":bookmarkChanges:"))continue;
+    const bookmarksKey=key.replace(":bookmarkChanges:",":bookmarks:");
+    const bookmarks=new Set([...(cloudState?.[bookmarksKey]||[]),...(localState?.[bookmarksKey]||[])]);
+    for(const [questionId,change] of Object.entries(merged[key]||{})){
+      if(change?.bookmarked)bookmarks.add(questionId);else bookmarks.delete(questionId);
+    }
+    merged[bookmarksKey]=[...bookmarks].sort();
+  }
+  const metadata=merged[SYNC_META_KEY]||{};
+  for(const [key,change] of Object.entries(metadata))if(change?.deleted)delete merged[key];
   return merged;
 }
 

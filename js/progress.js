@@ -86,7 +86,12 @@ export function setBookmarked(id, on = true, options = {}) {
   const stored = readStored(key, [], storage);
   const bookmarks = new Set(Array.isArray(stored) ? stored : []);
   on ? bookmarks.add(id) : bookmarks.delete(id);
-  if (!writeStored(key, [...bookmarks], storage)) throw new Error("Bookmark could not be saved in this browser.");
+  const changesKey = scopedKey("bookmarkChanges", examId);
+  const changes = readStored(changesKey, {}, storage);
+  changes[id] = { bookmarked: Boolean(on), updatedAt: Date.now() };
+  if (!writeStored(changesKey, changes, storage) || !writeStored(key, [...bookmarks], storage)) {
+    throw new Error("Bookmark could not be saved in this browser.");
+  }
   return bookmarks.has(id);
 }
 
