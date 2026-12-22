@@ -33,12 +33,12 @@ All four changes preserve question IDs and correct-answer keys. The 2025/2026 ci
 - Questions: 1,026
 - Active reference instances: 1,128
 - Unique normalized URLs: 350
-- Pre-2022 reference instances: 285
+- Pre-2022 reference instances: 287
 - Missing publication years: 0
 - Missing URLs: 0
 - Pending individual currency review: 47 deduplicated source groups / 58 reference instances
 
-The two detail shards contain 559 and 569 reference instances, with 136 and 149 pre-2022 instances respectively. The summary, detail shards, README, and CMC regression-test assertions have been reconciled to these current totals.
+The two detail shards contain 565 and 580 reference instances, with 137 and 150 pre-2022 instances respectively. The summary, detail shards, README, and CMC regression-test assertions have been reconciled to these current totals.
 
 ## Remaining queue and limitations
 
@@ -80,3 +80,8 @@ The current companions were applied to every question that uses the retained fou
 - **2021 ACC/AHA/SCAI revascularization:** CMC-0252 and CMC-0707.
 
 The source records in both reference-audit shards now map to the exact question IDs and instance counts. The reconciled CMC inventory is **1,145 references**, **349 normalized URLs**, **285 pre-2022 instances**, and **47 pending groups / 58 pending instances**.
+
+
+## Final publication-year reconciliation — 2026-12-22
+
+The two newly mapped 2021 revascularization references (CMC-0252 and CMC-0707) increase the pre-2022 instance count by two. The reconciled total is **287 pre-2022 instances**: **137** in the 001–010 shard and **150** in the 011–021 shard. Total active references remain **1,145**, with **349 normalized URLs**, **47 pending source groups**, and **58 pending reference instances**.
