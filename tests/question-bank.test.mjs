@@ -1471,6 +1471,11 @@ test("2025-2026 FNP guideline refreshes preserve certification-specific clinical
   const ppgl = byId(emh, "FNP-EMH-0025");
   assert.ok(ppgl.references.some(reference => reference.url === "https://pmc.ncbi.nlm.nih.gov/articles/PMC12819074/" && reference.year === 2025));
   assert.ok(!ppgl.references.some(reference => reference.url === "https://doi.org/10.1210/jc.2014-1498"));
+  const tripleWhammy = byId(apm, "FNP-APM-0026");
+  assert.ok(tripleWhammy.references.some(reference => reference.url === "https://doi.org/10.1136/bmj.e8525" && reference.year === 2013));
+  assert.ok(tripleWhammy.references.some(reference => reference.url === "https://doi.org/10.1186/s40780-025-00485-8" && reference.year === 2025));
+  assert.ok(!tripleWhammy.references.some(reference => reference.url === "https://doi.org/10.1136/bmj.f6780"),
+    "the unrelated BMJ orbital-ultrasound DOI must not return to the triple-whammy question");
   const azithromycin = byId(apm, "FNP-APM-0030");
   assert.ok(azithromycin.references.some(reference => reference.url === "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/050733s052lbl.pdf" && reference.year === 2026));
   const sickleFever = byId(emh, "FNP-EMH-0040");
