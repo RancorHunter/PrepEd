@@ -206,3 +206,10 @@ Updated CMC inventory: **1,116 reference instances / 348 normalized URLs / 302 p
 - **Status epilepticus:** the Neurocritical Care Society's official guideline summary continues to list its 2012 status epilepticus guideline and was updated September 1, 2026; no replacement NCS status-epilepticus CPG was identified. The 2025 UK adult acute-status guideline is complementary, not an NCS replacement. CMC-0294, CMC-0434, and CMC-0448 retain the NCS source for urgent treatment escalation, refractory-status level-of-care, and cEEG monitoring. Their two PDF URL variants were canonicalized to the DOI and merged as one source group.
 
 CMC inventory remains **1,116 reference instances / 347 normalized URLs / 302 pre-2022 instances**. Pending currency review: **107 source groups / 162 reference instances**.
+
+
+## Additional focused source check — 2026-12-22
+
+- **Blunt cardiac injury screening:** EAST's official current PMG index continues to list the 2012 Blunt Cardiac Injury Screening guideline, and its guideline page remains active; the 1998 predecessor is archived. No replacement BCI screening PMG or update-in-process notice was identified. CMC-0558 and CMC-0559 remain aligned with the 2012 ECG/troponin screening recommendations.
+
+Current CMC pending currency queue: **106 source groups / 160 reference instances**.
