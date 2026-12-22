@@ -50,7 +50,7 @@ The 138 unique normalized pending source groups (233 reference instances) remain
 ## PPGL source retirement reconciliation — 2026-12-21
 
 - The Endocrine Society's 2014 pheochromocytoma/paraganglioma guideline was formally retired on December 2, 2022 (published correction notice, DOI 10.1210/clinem/dgad064). CMC-0544 and CMC-0713 no longer cite the retired guideline; both now cite the 2025 Japan Endocrine Society PPGL guideline (published online October 2025; 2026 journal issue). The newer guideline is recorded as a current supplementary source, not represented as a formal successor to the retired US guideline.
-- The two retired-source reference groups were removed and replaced by one shared current source group. CMC reference instances remain 1,110; unique normalized URL groups are now 349; pre-2022 references are 306. The remaining currency queue is 136 source groups / 231 reference instances.
+- The two retired-source reference groups were removed and replaced by one shared current source group. CMC reference instances remain 1,110; unique normalized URL groups are now 349; pre-2022 references are 306. The remaining currency queue is 134 source groups / 226 reference instances.
 
 
 ## Hyponatraemia guideline currency check — 2026-12-21
