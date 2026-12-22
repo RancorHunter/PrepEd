@@ -55,7 +55,7 @@ export async function initializeEmailAuth({
   };
   openButton.addEventListener("click",()=>{
     if(typeof dialog.showModal==="function")dialog.showModal();
-    if(!client)setMessage("Email sign-in is not connected yet. The secure backend must be configured before accounts can be created.");
+    if(!config?.url||!config?.publishableKey)setMessage("Email sign-in is not connected yet. The secure backend must be configured before accounts can be created.");
   });
   closeButton.addEventListener("click",()=>dialog.close());
   if(!config?.url||!config?.publishableKey){

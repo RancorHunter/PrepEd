@@ -121,8 +121,9 @@ try{
   await page.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
   await page.locator("#accountOpen").click();
   assert.equal(await page.locator("#authDialog").isVisible(),true,"email sign-in opens the account dialog");
-  assert.equal(await page.locator("#sendMagicLink").isDisabled(),true,"sign-in is safely gated until the Supabase project is configured");
-  assert.match(await page.locator("#authMessage").textContent(),/backend must be configured/i,"unconfigured email login explains the remaining setup requirement");
+  assert.equal(await page.locator("#sendMagicLink").isDisabled(),false,"email magic-link sign-in is enabled when the Supabase public project configuration exists");
+  assert.match(await page.locator("#authDialog p").first().textContent(),/no password needed/i,"account creation uses passwordless email links");
+  assert.doesNotMatch(await page.locator("#authMessage").textContent(),/backend must be configured/i,"configured sign-in does not show the old unconfigured-backend message");
   await page.locator("#authClose").click();
   const actual=Number(await page.locator("#bankCount").textContent());
   const expected=await page.evaluate(async()=>{

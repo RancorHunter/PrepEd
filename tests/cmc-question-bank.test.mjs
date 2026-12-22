@@ -171,3 +171,16 @@ test("CMC Ebstein anomaly question uses the 2025 adult congenital heart disease 
   assert.ok(question.references.some(reference => reference.url === "https://www.jacc.org/doi/full/10.1016/j.jacc.2025.09.006" && reference.year === 2025));
   assert.ok(!question.references.some(reference => reference.url.includes("5898606")));
 });
+
+test("CMC near-duplicate remediation distinguishes pancreatitis severity from local complications and pacemaker failure modes",()=>{
+  const byId=new Map(questions.map(question=>[question.id,question]));
+  const pancreatitis=byId.get("CMC-0416");
+  assert.match(pancreatitis.stem,/acute peripancreatic fluid collection/i);
+  assert.match(pancreatitis.rationale,/local complication/i);
+  assert.equal(pancreatitis.correctAnswer,"B");
+  const pacing=byId.get("CMC-0475");
+  assert.match(pacing.stem,/no pacing spikes/i);
+  assert.match(pacing.subcategory,/failure to pace/i);
+  assert.equal(pacing.correctAnswer,"A");
+  assert.notEqual(pacing.subcategory,byId.get("CMC-0037").subcategory);
+});
