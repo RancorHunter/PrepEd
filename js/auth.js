@@ -64,7 +64,7 @@ export async function initializeEmailAuth({
 
   const {createClient}=await import("https://esm.sh/@supabase/supabase-js@2.89.0");
   client=createClient(config.url,config.publishableKey,{
-    auth:{autoRefreshToken:true,persistSession:true,detectSessionInUrl:true,flowType:"pkce"}
+    auth:{autoRefreshToken:true,persistSession:true,detectSessionInUrl:true,flowType:"implicit"}
   });
 
   async function syncProgress(){
