@@ -186,3 +186,5 @@ CMC reference currency checks: the 2021 ESC heart-failure guideline remains the 
 - FNP: **189 pending source groups / 231 reference instances** (1,239 total reference instances; 754 normalized URLs; 315 pre-2022 instances).
 - CMC: **127 pending source groups / 203 reference instances** (1,109 total reference instances; 347 normalized URLs; 304 pre-2022 instances).
 - Additional FNP checks completed for ESE hyponatraemia, ACOG ectopic pregnancy, ACR rheumatoid arthritis, AASM OSA diagnostic testing, AAD melanoma, and USPSTF colorectal screening. CMC ELSO anticoagulation guideline listing checked.
+
+- FNP-APM-0026 received a supplementary 2025 nationwide cohort reference; FNP inventory is now **1,240 references / 755 normalized URLs / 315 pre-2022 references**, with 189 pending groups / 231 pending instances.
