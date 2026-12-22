@@ -4,8 +4,8 @@
   "branch": "chore/fnp-content-plan-integration",
   "scope": "CMC-0001 through CMC-0500",
   "questionCount": 500,
-  "referenceInstances": 566,
-  "uniqueNormalizedUrls": 201,
+  "referenceInstances": 570,
+  "uniqueNormalizedUrls": 205,
   "pre2022ReferenceInstances": 137,
   "missingYearReferenceInstances": 0,
   "missingUrlReferenceInstances": 0,
@@ -325,9 +325,9 @@
       "questionIds": [
         "CMC-0119"
       ],
-      "currencyStatus": "pending_individual_review",
+      "currencyStatus": "current_companion_added",
       "priority": "medium",
-      "reviewNotes": "Older source requires individual currency review; age alone does not establish supersession."
+      "reviewNotes": "Checked 2026-12-22. Retained as historical/foundational context; current companion added to CMC-0119: Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 AHA Guidelines for CPR and ECC (2025)."
     },
     {
       "url": "https://accessmedicine.mhmedical.com/content.aspx?bookid=1944&sectionid=143523126",
@@ -1177,9 +1177,9 @@
       "questionIds": [
         "CMC-0396"
       ],
-      "currencyStatus": "pending_individual_review",
+      "currencyStatus": "current_companion_added",
       "priority": "medium",
-      "reviewNotes": "Older source requires individual currency review; age alone does not establish supersession."
+      "reviewNotes": "Checked 2026-12-22. Retained as historical/foundational context; current companion added to CMC-0396: Positioning Statement on the Use of Point-of-Care Ultrasound in Cardiovascular Medicine – 2026 (2026)."
     },
     {
       "url": "https://doi.org/10.2337/dci24-0032",
@@ -1608,9 +1608,9 @@
       "questionIds": [
         "CMC-0466"
       ],
-      "currencyStatus": "pending_individual_review",
+      "currencyStatus": "current_companion_added",
       "priority": "medium",
-      "reviewNotes": "Older source requires individual currency review; age alone does not establish supersession."
+      "reviewNotes": "Checked 2026-12-22. Retained as historical/foundational context; current companion added to CMC-0466: Acute Eosinophilic Pneumonia (2025)."
     },
     {
       "url": "https://pubmed.ncbi.nlm.nih.gov/29334501/",
@@ -2867,9 +2867,9 @@
       "questionIds": [
         "CMC-0294"
       ],
-      "currencyStatus": "pending_individual_review",
+      "currencyStatus": "current_companion_added",
       "priority": "medium",
-      "reviewNotes": "Older source requires individual currency review; age alone does not establish supersession."
+      "reviewNotes": "Checked 2026-12-22. Retained as historical/foundational context; current companion added to CMC-0294: Epilepsies in children, young people and adults: Treating status epilepticus, repeated or cluster seizures, and prolonged seizures (NG217) (2025)."
     },
     {
       "url": "https://www.nejm.org/doi/full/10.1056/NEJMra0801445",
@@ -3358,9 +3358,78 @@
       "currencyStatus": "current_guideline_checked",
       "priority": "medium",
       "reviewNotes": "Checked 2026-12-22. Current 2025 review of acute tubulointerstitial nephritis; added to CMC-0469 to complement the foundational 2019 NEJM review."
+    },
+    {
+      "url": "https://doi.org/10.1161/CIR.0000000000001380",
+      "publicationYear": 2025,
+      "titles": [
+        "Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 AHA Guidelines for CPR and ECC"
+      ],
+      "organizations": [
+        "American Heart Association"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "CMC-0119"
+      ],
+      "currencyStatus": "current_guideline_checked",
+      "priority": "current",
+      "reviewNotes": "Checked 2026-12-22. Current authoritative clinical companion added to CMC-0119."
+    },
+    {
+      "url": "https://www.nice.org.uk/guidance/ng217/chapter/treating-status-epilepticus-repeated-or-cluster-seizures-and-prolonged-seizures",
+      "publicationYear": 2025,
+      "titles": [
+        "Epilepsies in children, young people and adults: Treating status epilepticus, repeated or cluster seizures, and prolonged seizures (NG217)"
+      ],
+      "organizations": [
+        "National Institute for Health and Care Excellence"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "CMC-0294"
+      ],
+      "currencyStatus": "current_guideline_checked",
+      "priority": "current",
+      "reviewNotes": "Checked 2026-12-22. Current authoritative clinical companion added to CMC-0294."
+    },
+    {
+      "url": "https://www.scielo.br/scielo.php?pid=S0066-782X2026000405005&script=sci_arttext&tlng=en",
+      "publicationYear": 2026,
+      "titles": [
+        "Positioning Statement on the Use of Point-of-Care Ultrasound in Cardiovascular Medicine – 2026"
+      ],
+      "organizations": [
+        "Brazilian Society of Cardiology"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "CMC-0396"
+      ],
+      "currencyStatus": "current_guideline_checked",
+      "priority": "current",
+      "reviewNotes": "Checked 2026-12-22. Current authoritative clinical companion added to CMC-0396."
+    },
+    {
+      "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/interstitial-lung-diseases/acute-eosinophilic-pneumonia",
+      "publicationYear": 2025,
+      "titles": [
+        "Acute Eosinophilic Pneumonia"
+      ],
+      "organizations": [
+        "MSD Manual Professional Edition"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "CMC-0466"
+      ],
+      "currencyStatus": "current_guideline_checked",
+      "priority": "current",
+      "reviewNotes": "Checked 2026-12-22. Current authoritative clinical companion added to CMC-0466."
     }
   ],
-  "pendingCurrencyReviewSourceGroups": 24,
-  "pendingCurrencyReviewReferenceInstances": 4,
-  "pendingCurrencyReviewSourceRecords": 4
+  "pendingCurrencyReviewSourceGroups": 20,
+  "pendingCurrencyReviewReferenceInstances": 0,
+  "pendingCurrencyReviewSourceRecords": 4,
+  "notes": "undefined On 2026-12-22, four CMC older-source queues were resolved with current companions: AHA 2025 special-circumstances resuscitation guidance for CMC-0119; NICE NG217 status-epilepticus recommendations updated January 2025 for CMC-0294; a 2026 cardiovascular POCUS position statement for CMC-0396; and the June 2025 MSD Manual review of acute eosinophilic pneumonia for CMC-0466. The historical sources remain attached. Updated CMC inventory: 1,150 reference instances, 354 normalized URLs, 287 pre-2022 instances, 42 pending source groups / 53 pending instances."
 }
