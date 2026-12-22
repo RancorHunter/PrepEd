@@ -2,11 +2,11 @@
 
 ## Summary
 
-- The CMC bank remains **1,025 questions**, with sequential IDs from `CMC-0001` through `CMC-1025`.
+- At the time of this 2026-12-21 remediation snapshot, the CMC bank contained 1,025 questions (`CMC-0001`–`CMC-1025`). The current integration branch has since expanded to 1,026 questions (`CMC-0001`–`CMC-1026`); see the dated 2026-11-19 blueprint-alignment entries below and the current `content/cmc/README.md`.
 - **105 unique question IDs** received objective refinement during duplicate/near-duplicate remediation and content-quality updates.
 - No CMC question records were deleted, and no question IDs were renumbered.
 - Exact-stem duplicate detection is now clear: **0 exact duplicate pairs**.
-- The bank remains reconciled to the four AACN blueprint domains: 211, 216, 453, and 145 questions.
+- The 211 / 216 / 453 / 145 domain counts are the historical 1,025-question snapshot, not the current inventory.
 
 The revisions replaced overlapping or overly broad tested objectives with more distinct clinical decisions, clarified diagnostic-versus-management objectives, and refreshed selected evidence references. Every revised item retains its original question ID and four-option format.
 
@@ -67,3 +67,12 @@ CMC-0069, CMC-0090, CMC-0104, CMC-0108, CMC-0111, CMC-0129, CMC-0130, CMC-0134, 
 - CMC bank now contains 1,026 sequential questions. Actual domain counts: Cardiovascular 207; Non-Cardiovascular 210; Therapeutic Interventions 458; Monitoring and Diagnostics 151.
 
 - CMC-0965 was differentiated from CMC-0489: it now tests HFNC for acute hypoxemic respiratory failure and cites the 2022 ERS HFNC guideline; CMC-0489 remains the Venturi-mask controlled-oxygen question for COPD. CMC-0965 moved to Therapeutic Interventions.
+
+
+## Current integration-head status — 2026-12-22
+
+- Current bank: 1,026 questions, `CMC-0001` through `CMC-1026`; actual domain counts: 207 / 209 / 459 / 151.
+- Duplicate audit: 0 exact normalized-stem pairs; 17 near-duplicate candidates reviewed and retained as distinct objectives; no questions deleted.
+- Reference currency work: replaced the 2018 methemoglobinemia reference in CMC-0268 and CMC-0516 with the 2025 AHA special-circumstances resuscitation guideline; replaced the 2018 resistant-hypertension statement in CMC-0780 with the 2025 multisociety adult hypertension guideline; replaced the 2021 SCCT coronary CTA consensus in CMC-0761 with the 2026 SCCT update; added the 2025 ISTH focused TTP update to CMC-0964 while retaining the 2020 guideline for its unchanged immune-TTP recommendations.
+- Current reference inventory: 1,127 instances / 350 normalized URLs / 286 pre-2022 instances; 0 missing years or URLs; 59 pending source groups / 87 pending reference instances.
+- Question IDs and answer keys were preserved in the reference updates.
