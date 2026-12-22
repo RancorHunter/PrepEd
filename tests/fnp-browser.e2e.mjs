@@ -500,7 +500,7 @@ try{
   await release.locator("#position").waitFor();
   await completeSession(release,answerIndex,{wrongAt:0});
 
-  // Standard CMC mode exposes the 1,025 evidence-based questions.
+  // Standard CMC mode exposes the 1,026 evidence-based questions.
   const cmcRelease=await context.newPage();
   await cmcRelease.goto(baseURL+"/fnp.html?certification=cmc",{waitUntil:"networkidle"});
   await cmcRelease.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1026");
