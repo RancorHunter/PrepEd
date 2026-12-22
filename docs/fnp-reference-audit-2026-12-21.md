@@ -161,3 +161,11 @@ The four checked source groups (five reference instances) were removed from the 
 - **Opioid-induced constipation:** AGA's current Opioid-Induced Constipation guideline pocket guide (page updated July 20, 2026) continues to present the 2019 AGA guideline recommendations: traditional laxatives as first-line treatment, with escalation to PAMORAs for laxative-refractory symptoms. No newer AGA replacement guideline was identified. FNP-APM-0028's initial scheduled laxative regimen remains aligned; both the guideline and technical-review source records are marked current-page checked.
 
 The two checked source groups (two reference instances) were removed from the pending currency queue. Current FNP queue: **173 source groups / 205 reference instances**.
+
+
+## Question-level reference scope correction — 2026-12-22
+
+- Removed ACOG Practice Bulletin No. 190 (gestational diabetes) from FNP-IMS-0029. That question tests diabetic ketoacidosis in a pregnant patient with type 1 diabetes, not gestational-diabetes screening or routine GDM management. The current ADA Standards of Care in Diabetes—2026 and 2024 multi-society hyperglycemic-crises consensus remain as the directly relevant references.
+- The 2018 ACOG source was removed from the active question-reference inventory and recorded in `supersededSources` as out-of-scope for this specific question objective; the question itself and its ID were preserved.
+
+Updated FNP inventory: **1,240 reference instances / 755 normalized URLs / 313 pre-2022 instances**. Remaining currency queue: **172 source groups / 204 reference instances**.
