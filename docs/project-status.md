@@ -18,31 +18,17 @@ PrepEd currently supports four real products. The inherited 36-card focused-test
 
 AANPCB and ANCC share the FNP source bank but use independent blueprint/domain mappings, eligibility rules, exam configurations, and progress namespaces. CMC and Barkley use their own banks and mappings.
 
-## FNP Content Plan and section navigation
+## Subject navigation and section sessions
 
-All 13 FNP category files were counted against their actual question records and taxonomy assignments. The Content Plan displays one authored total per category, not a target/actual ratio.
+The old certification content-plan panel, including its target/actual count rows, has been removed from all four certification views. Each certification now has a subject browser without question-count ratios.
 
-| FNP category | Authored questions |
-|---|---:|
-| Cardiovascular | 128 |
-| Respiratory and Infectious Disease | 84 |
-| Endocrine, Metabolic, and Hematology | 96 |
-| Gastrointestinal and Hepatobiliary | 102 |
-| Women's Health, Pregnancy, and Pediatrics | 133 |
-| Neurology and Psychiatry | 84 |
-| Musculoskeletal and Rheumatology | 75 |
-| Renal and Genitourinary | 84 |
-| Dermatology and HEENT | 74 |
-| Geriatrics, Prevention, Professional Practice, and Mixed Cases | 41 |
-| Advanced Pharmacology and Medication Safety | 58 |
-| Integrated Multisystem Cases | 59 |
-| Population Health, Screening, and Prevention | 66 |
-| **Total** | **1,084** |
+Selecting a subject opens a separate subject detail screen. The learner can review the subject name and available-question count, then explicitly choose **Start subject questions**. A back action returns to the subject list. During a section session, the learner can return to the subject screen without discarding the saved session. Each subject maintains its own session and exact question position across subject switching and browser reloads.
 
-Review/availability status is separate from authored totals: **1,065 clinically reviewed**, **18 pending clinical review**, **1 draft**, and **0 release-approved**. The 19 pending/draft questions are excluded from standard FNP sessions, while the Content Plan continues to show actual authored totals.
+- AANPCB FNP-C and ANCC FNP-BC: the shared FNP bank's 13 mapped subjects, using independent certification eligibility.
+- AACN CMC: its four blueprint domains.
+- Barkley Prep: its 15 subject sections.
 
-Each FNP section has an independent saved session and question position. Switching sections preserves other section positions; reload restores the last active section. CMC domains and Barkley subjects also have clickable section navigation. Progress is stored in browser local storage, scoped by certification and section.
-
+The subject browser is separate from the Build Your Own quiz subject selector, which remains available in the study-mode tools.
 ## CMC inventory
 
 CMC contains 1,026 unique sequential IDs (CMC-0001 through CMC-1026) across 21 batches.
@@ -74,7 +60,7 @@ The FNP audit records the replacement of superseded citations, including FNP-WHP
 
 ## Application architecture and study modes
 
-The application is a static HTML/CSS/JavaScript application. The selected certification supplies its own content, blueprint mappings, eligibility, exam settings, and progress namespace.
+The application is a static HTML/CSS/JavaScript application. The selected certification supplies its own content, blueprint mappings, eligibility, exam settings, and progress namespace. The learner interface uses a separate subject-detail screen before a subject-specific question session begins.
 
 The nine shared study modes are:
 1. Question of the Day
@@ -91,25 +77,24 @@ The integration branch includes certification-specific section navigation and sa
 
 ## Persistence and account decision
 
-- Current persistence is local browser storage. It supports anonymous, single-browser/single-device continuity, including separate certification and section sessions.
-- It does not synchronize across browsers or devices and can be lost if browser storage is cleared.
-- No Supabase project is available through the connected account. The repository has no Supabase project configuration, migrations, Auth client, or server-side user/session layer.
-- Secure cross-device accounts require an authorized backend project and configuration. No cosmetic login form or incomplete authentication flow has been added; no service-role key or other secret belongs in browser code.
+- Anonymous progress continues to use local browser storage until a learner signs in.
+- Passwordless email authentication and cloud-progress sync are implemented in the client integration using Supabase Auth magic links; no password is requested or stored.
+- The repository now includes a per-user `user_progress` table schema with row-level security, progress merge/sync logic, and a public-only Supabase configuration placeholder. No service-role or secret key is exposed in browser code.
+- **Account activation is pending:** the connected Supabase account currently has no projects. The project must be provisioned, the schema applied, email redirect URLs/SMTP configured, and its URL/publishable key added before sign-in can be used. Until then, the UI clearly reports that email sign-in is not connected and local progress remains functional.
 
 ## QA and integration state
 
-At latest integration head `1f7f2ea0836a5015c1c47ea943998af8f1b0531d`, both push and pull-request validation workflows completed successfully:
-- Question-bank, reference, clinical-review-inventory, blueprint, and structural checks passed.
-- **116 Node tests passed; 0 failed.**
-- The full Chromium/Playwright learner-workflow regression suite passed.
-- The hosted integration-preview smoke workflow passed its certification-selector, bank-count, question-loading, and mobile-layout checks.
+At latest integration head `e1377790cc0da55ccf0eb90fbcffa5e33b6f890d`, both push and pull-request validation workflows and the hosted integration-preview smoke workflow completed successfully:
+- Question-bank, reference, clinical-review-inventory, blueprint, structural, and unit checks passed.
+- **116 Node tests passed; 0 failed, 0 cancelled, 0 skipped.**
+- The full Chromium/Playwright learner-workflow regression suite passed, including subject-detail navigation, explicit Start actions, section-specific session recovery, certification switching, and study workflows.
+- Hosted preview smoke tests passed for all four certifications, question loading, answer feedback, and responsive layout.
 
-The PR description and this status file are reconciled to the current manifests and integration head. PR #5 remains draft and unmerged; production remains unchanged.
-
+PR #5 remains draft and unmerged; production remains unchanged.
 ## Outstanding integration prerequisites
 
 1. **CMC source-to-source reconciliation:** GitHub returns HTTP 404 for `RancorHunter/CMC-Question-Transfer` through the connected installation. The internal 1,026-question CMC bank is validated, but comparison with that separate source repository requires repository read access or an authoritative source export.
-2. **Cross-device accounts:** an authorized Supabase project (or other approved backend) and configuration are required before secure login and shared progress can be implemented.
+2. **Passwordless email accounts and cross-device sync:** the Supabase client, magic-link UI, sync logic, and RLS schema are in the integration branch. An authorized Supabase project, email delivery/redirect configuration, and public project settings are still required to activate the account flow.
 3. **FNP clinical review:** 18 questions remain pending clinical review and 1 remains a draft. Automated checks do not change those statuses.
 4. **Reference currency:** 145 FNP source groups / 172 instances and 57 CMC source groups / 84 instances remain in the individual currency-review queues.
 
