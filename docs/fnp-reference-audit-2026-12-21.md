@@ -72,3 +72,6 @@ The 206 pending source groups (263 reference instances) remain in the currency-r
 
 
 - ATA hypothyroidism: the ATA's current professional guideline index continues to list the 2014 thyroid hormone replacement guideline; no replacement adult hypothyroidism treatment CPG was identified. The source for FNP-EMH-0041 is marked current-guideline-page checked.
+
+
+- CHEST anticoagulant management: the 2012 guideline's INR 4.5–10/no-bleeding recommendations remain the applicable source identified in CHEST's later antithrombotic compendium. The 2022 CHEST guideline is a perioperative-management update, not a replacement for this objective. FNP-APM-0034's source is marked current-guideline-page checked.
