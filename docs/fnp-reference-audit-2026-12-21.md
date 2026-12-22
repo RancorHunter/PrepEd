@@ -66,3 +66,6 @@ The 206 pending source groups (263 reference instances) remain in the currency-r
 
 
 - ATA hyperthyroidism: the ATA professional guideline index continues to list the 2016 adult hyperthyroidism/thyrotoxicosis guideline, with no replacement ATA CPG identified. FNP-EMH-0026 also cites the 2026 multi-society thyroid-storm consensus for its acute treatment sequence. The 2016 ATA source is marked current-page checked.
+
+
+- CPPD: EULAR's 2011 Part I (terminology/diagnosis) and Part II (management) remain the foundational recommendation sets identified. The 2023 EULAR update addresses imaging and does not replace the diagnostic synovial-fluid finding or acute management recommendations tested in FNP-MSK-0023 and FNP-MSK-0926. Both older source groups are marked current-guideline-page checked.
