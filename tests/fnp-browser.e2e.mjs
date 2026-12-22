@@ -152,12 +152,12 @@ try{
   assert.equal(await page.locator("#position").textContent(),"1 / 128","Cardiovascular subject opens its assigned questions");
   await page.locator("#next").click();
   assert.equal(await page.locator("#position").textContent(),"2 / 128","section progress advances to question two");
-  await page.locator("#newSession").click();
+  await page.locator("#exitSession").click();
   await page.locator("#backToSubjects").click();
   await sections.nth(1).click();
   await page.locator("#startSubject").click();
   assert.equal(await page.locator("#position").textContent(),"1 / 84","Respiratory section opens independently");
-  await page.locator("#newSession").click();
+  await page.locator("#exitSession").click();
   await page.locator("#backToSubjects").click();
   await sections.nth(0).click();
   await page.locator("#startSubject").click();
