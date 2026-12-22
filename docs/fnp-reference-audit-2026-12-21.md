@@ -135,3 +135,14 @@ The machine-readable `data/fnp/reference-audit-current.json` is the canonical cu
 
 - FNP-APM-0026's 2013 triple-whammy AKI study had an incorrect DOI: `10.1136/bmj.f6780` resolves to an unrelated orbital-ultrasound anatomy quiz. Corrected to `10.1136/bmj.e8525`, the BMJ nested case-control study by Lapi et al. The 2025 nationwide cohort (DOI `10.1186/s40780-025-00485-8`) remains as supplementary evidence. The 2013 study is retained as foundational rather than described as superseded.
 - The question-level reference and canonical audit manifest now agree. FNP totals remain 1,240 instances / 755 normalized URLs / 315 pre-2022 instances; pending queue is now 180 groups / 213 instances.
+
+
+## Focused source-currency review — 2026-12-22 (additional)
+
+Four source groups covering five reference instances were checked against official professional-society guideline indexes and their mapped question objectives:
+
+- **ACR/Vasculitis Foundation GCA/Takayasu guideline (2021):** the ACR and Vasculitis Foundation official indexes continue to list the 2021 guideline. No replacement ACR/VF GCA/Takayasu guideline was identified. FNP-MSK-0019 also cites the 2025 EULAR large-vessel vasculitis recommendations as complementary updated guidance; FNP-MSK-0992 and FNP-NP-0015 additionally cite the 2023 EULAR imaging update.
+- **ACG colon ischemia guideline (2015):** ACG's official guideline index continues to list the colon ischemia guideline, with no replacement CPG identified. FNP-GI-0044 remains mapped to its initial-imaging objective. Its keyed option was clarified to include oral and IV contrast, matching the guideline recommendation and the existing rationale.
+- **SHEA/IDSA adult CDI focused update (2021):** IDSA continues to list the 2021 focused update as current. It directly supports fidaxomicin preference for initial nonfulminant adult CDI, with oral vancomycin an acceptable alternative. FNP-GI-0035 remains aligned.
+
+The four checked source groups (five reference instances) were removed from the pending currency queue. Current FNP queue: **176 source groups / 208 reference instances**. Canonical inventory remains **1,240 reference instances / 755 normalized URLs / 315 pre-2022 instances**. These are source-page currency checks, not independent clinical sign-off.
