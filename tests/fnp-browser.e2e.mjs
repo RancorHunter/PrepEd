@@ -326,7 +326,8 @@ try{
   assert.equal(await cmcPage.locator("#attemptCount").textContent(),"85","switching back restores the separate AACN CMC progress");
   await cmcPage.close();
 
-  // Barkley Prep: load its independent 550-question bank and subject catalog.
+  // Barkley Prep: load its independent 550-question bank, clickable subjects,
+  // and user-built practice session.
   const barkleyPage=await context.newPage();
   await barkleyPage.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
   await barkleyPage.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
@@ -334,10 +335,19 @@ try{
   await barkleyPage.locator("#examSelect").selectOption("barkley-prep");
   await barkleyPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="550");
   assert.equal(await barkleyPage.locator("#examSelect").inputValue(),"barkley-prep");
-  assert.ok(await barkleyPage.locator("[data-preset-id]").count()>=10,"Barkley exposes its own subject-based focused tests");
-  const barkleyAnswerIndex=await loadBarkleyAnswerIndex(barkleyPage);
-  await barkleyPage.locator('[data-preset-id="subject:cardiovascular"]').click();
+  const barkleySections=barkleyPage.locator("#categories .cat");
+  assert.equal(await barkleySections.count(),15,"Barkley Content Plan displays all 15 subjects");
+  const barkleyCardio=barkleyPage.locator('#categories .cat[data-subject-id="cardiovascular"]');
+  assert.equal(await barkleyCardio.count(),1);
+  await barkleyCardio.click();
+  assert.equal(await barkleyPage.locator("#position").textContent(),"1 / 46","Barkley cardiovascular subject opens all 46 assigned questions");
+  assert.match(await barkleyPage.locator("#modePill").textContent(),/Section Review/);
+  await barkleyPage.locator("#newSession").click();
+  await barkleyPage.locator("#customCount").fill("10");
+  await barkleyPage.locator("#customSubject").selectOption("cardiovascular");
+  await barkleyPage.locator("#buildCustom").click();
   assert.equal(await barkleyPage.locator("#position").textContent(),"1 / 10");
+  const barkleyAnswerIndex=await loadBarkleyAnswerIndex(barkleyPage);
   await barkleyPage.locator("#bookmark").click();
   await completeSession(barkleyPage,barkleyAnswerIndex);
   assert.equal(await barkleyPage.locator("#attemptCount").textContent(),"10","Barkley attempts are recorded in its own learner namespace");
