@@ -197,3 +197,9 @@ FNP reference inventory remains 1,240 instances; normalized URL groups are now 7
 The ACG chronic-pancreatitis, achalasia, IBS and dyspepsia guidelines; Tokyo Guidelines 2018; ASH 2019 ITP observation threshold; 2021 MG consensus; EAN trigeminal-neuralgia guideline; AACE 2020 osteoporosis guideline; and KDIGO 2017 CKD-MBD guideline were checked against official society pages. No replacement was identified for the mapped objectives. ASH 2026 explicitly retained the 2019 ITP observation threshold; AACE and KDIGO updates remain in development. The three URL variants for the ACG 2021 IBS guideline were consolidated to the canonical DOI.
 
 Current FNP inventory: 1,240 reference instances / 750 normalized URL groups / 312 pre-2022 reference instances / 225 pre-2022 URL groups / 147 pending source groups / 174 pending reference instances.
+
+
+## Current prenatal cfDNA screening guidance — 2026-12-22
+
+- **FNP-WHP-0054:** ACOG Practice Bulletin No. 226 (2020) is superseded by SMFM Consult Series #74 (published 2025 and endorsed by ACOG in its January 2026 Practice Advisory). Replaced the question's citation with the ACOG advisory/endorsed updated guidance. The tested principle remains that cfDNA is screening rather than diagnostic and a high-risk result warrants counseling and an offer of diagnostic testing.
+- Removed one source group and one reference instance from the pending currency queue. The question ID, answer key, and eligibility mappings were preserved.
