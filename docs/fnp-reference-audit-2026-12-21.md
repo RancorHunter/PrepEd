@@ -5,10 +5,10 @@
 - Questions: **1,084**
 - Reference instances: **1,240**
 - Normalized URL groups: **755**
-- References dated before 2022: **316**
+- References dated before 2022: **313**
 - Missing publication years: **0**
 - Missing URLs: **0**
-- Remaining older-source currency queue (latest reconciled inventory): **180 source groups / 213 reference instances**
+- Remaining older-source currency queue (latest reconciled inventory): **172 source groups / 204 reference instances**
 
 The full source inventory is maintained in data/fnp/reference-audit-current.json. The FNP test suite verifies both directions of the mapping: every question reference must map to a source group containing that question ID, and every source group must reconcile to the actual question references and instance count.
 
@@ -169,3 +169,8 @@ The two checked source groups (two reference instances) were removed from the pe
 - The 2018 ACOG source was removed from the active question-reference inventory and recorded in `supersededSources` as out-of-scope for this specific question objective; the question itself and its ID were preserved.
 
 Updated FNP inventory: **1,240 reference instances / 755 normalized URLs / 313 pre-2022 instances**. Remaining currency queue: **172 source groups / 204 reference instances**.
+
+
+## Inventory reconciliation — 2026-12-22
+
+The current question-linked inventory records 1,084 questions, 1,240 reference instances, 755 normalized URL groups, and 313 pre-2022 reference instances. The outstanding source-by-source currency queue is 172 normalized source groups covering 204 reference instances. Sources remain pending until their exact question-level objective has been checked against current authoritative guidance; age alone is not a reason to replace a reference.
