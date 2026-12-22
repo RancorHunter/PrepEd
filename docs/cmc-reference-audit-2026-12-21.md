@@ -234,3 +234,10 @@ Updated CMC reference inventory: **1,118 instances / 349 normalized URLs / 302 p
 - Replaced the 2015 ISTH DIC guidance in **CMC-0121, CMC-0322, and CMC-0963** with the 2025 ISTH SSC communication updating the definition/overt-DIC scoring framework and the 2026 ISTH SSC communication on global practice and diagnosis/management challenges. The 2025 update emphasizes early-phase disease and tailoring criteria to the underlying etiology; the 2026 communication supplies current practice context. All question IDs were preserved.
 
 Updated CMC reference inventory: **1,121 instances / 350 normalized URLs / 299 pre-2022 instances**. Pending currency review: **105 source groups / 157 reference instances**.
+
+
+## Additional focused source check — 2026-12-22
+
+- **HLH-2004 criteria:** retained as a recognized diagnostic/classification framework, but clarified its scope. The 2022 EULAR/ACR points to consider and 2023 HiHASC adult consensus emphasize that no single criteria set is sufficient across all populations and that HLH-2004 was developed for pediatric genetic-HLH treatment trials. CMC-0567 already cites both newer sources; its rationale appropriately emphasizes clinical context and the full inflammatory pattern.
+
+Current CMC pending currency queue: **104 source groups / 156 reference instances**.
