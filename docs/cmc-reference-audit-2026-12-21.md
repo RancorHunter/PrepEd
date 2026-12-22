@@ -157,3 +157,10 @@ One checked source group (six reference instances) was removed from the pending 
 - **CHEST VTE disease guideline:** CHEST's official pulmonary-vascular guideline index continues to list the August 2021 Antithrombotic Therapy for VTE Disease second update. The 2024 compendium consolidates 2012–2021 recommendations; CHEST's 2026 VTE update is listed as in development, not as a published replacement. CMC-0730's selected intervention for severe or limb-threatening iliofemoral DVT remains mapped to the 2021 source.
 
 One checked source group (one reference instance) was removed from the pending currency queue. Current CMC queue: **115 source groups / 178 reference instances**.
+
+
+## Additional focused source check — 2026-12-22
+
+- **EHRA NOAC practical guide:** the ESC's official NOAC/AF resource page continues to host the 2021 EHRA Practical Guide and associated materials; no later EHRA practical guide superseding it was identified. The 2024 ESC AF guideline is a separate updated AF CPG and does not replace the EHRA guide's detailed NOAC-use material. CMC-0432's conservative management of minor, controlled dabigatran bleeding remains aligned with the 2021 guide.
+
+One checked source group (one reference instance) was removed from the pending currency queue. Current CMC queue: **114 source groups / 177 reference instances**.
