@@ -70,7 +70,7 @@ test("standard CMC availability includes the evidence-based verified bank", () =
 // Keep these inventory assertions synchronized with data/cmc/reference-audit.json and both detail shards.
 test("all CMC references have publication years and match the maintained audit inventory", () => {
   const allReferences = questions.flatMap(question => question.references || []);
-  assert.equal(allReferences.length, 1145);
+  assert.equal(allReferences.length, 1146);
   assert.ok(allReferences.every(reference => Number.isInteger(reference.year)));
   const audit = read("data/cmc/reference-audit.json");
   assert.equal(audit.questionCount, 1026);
@@ -82,7 +82,7 @@ test("all CMC references have publication years and match the maintained audit i
   assert.equal(detailShards.reduce((sum, shard) => sum + shard.referenceInstances, 0), audit.referenceInstances);
   const normalizedUrls = new Set(detailShards.flatMap(shard => shard.sources.map(source => source.url.replace(/\/$/, "").toLowerCase())));
   assert.equal(normalizedUrls.size, audit.uniqueNormalizedUrls);
-  assert.equal(audit.uniqueNormalizedUrls, 349);
+  assert.equal(audit.uniqueNormalizedUrls, 350);
   assert.equal(audit.pre2022ReferenceInstances, 287);
   assert.equal(audit.missingYearReferenceInstances, 0);
   assert.equal(audit.missingUrlReferenceInstances, 0);
@@ -200,4 +200,5 @@ test("current CMC guideline companions cover hemodynamic monitoring, sarcoidosis
   for(const id of ["CMC-0359","CMC-0746"])has(id,"https://doi.org/10.1161/CIR.0000000000001240");
   for(const id of ["CMC-0274","CMC-0684","CMC-0744"])has(id,"https://www.jhltonline.org/article/S1053-2498(23)01842-9/fulltext");
   for(const id of ["CMC-0252","CMC-0707"])has(id,"https://doi.org/10.1161/cir.0000000000001038");
+  has("CMC-0469","https://doi.org/10.1053/j.akdh.2025.03.002");
 });

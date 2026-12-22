@@ -36,7 +36,7 @@ All four changes preserve question IDs and correct-answer keys. The 2025/2026 ci
 - Pre-2022 reference instances: 287
 - Missing publication years: 0
 - Missing URLs: 0
-- Pending individual currency review: 47 deduplicated source groups / 58 reference instances
+- Pending individual currency review: 46 deduplicated source groups / 57 reference instances
 
 The two detail shards contain 565 and 580 reference instances, with 137 and 150 pre-2022 instances respectively. The summary, detail shards, README, and CMC regression-test assertions have been reconciled to these current totals.
 
@@ -58,7 +58,7 @@ The remaining 52 deduplicated source groups / 78 reference instances still requi
 - The **2021 ACG upper-GI/ulcer bleeding guideline** remains the current ACG guideline for CMC-0065 and CMC-0163; the current guideline summary was updated September 2026.
 - The **2018 ASA moderate procedural sedation guideline** remains listed in the official ASA practice-parameter index.
 - The **2016 ATA hyperthyroidism/thyrotoxicosis guideline** remains listed in the official ATA professional-guidelines index; newer ATA thyroid guidelines address other domains.
-- After these checks and the DOI correction, the CMC inventory remains **1,145 reference instances**, with **349 normalized URLs**, **285 pre-2022 instances**, and **52 pending source groups / 78 pending reference instances**.
+- After these checks and the DOI correction, the CMC inventory remains **1,146 reference instances**, with **350 normalized URLs**, **285 pre-2022 instances**, and **52 pending source groups / 78 pending reference instances**.
 
 
 ## Current guideline companions added — 2026-12-22
@@ -85,3 +85,8 @@ The source records in both reference-audit shards now map to the exact question 
 ## Final publication-year reconciliation — 2026-12-22
 
 The two newly mapped 2021 revascularization references (CMC-0252 and CMC-0707) increase the pre-2022 instance count by two. The reconciled total is **287 pre-2022 instances**: **137** in the 001–010 shard and **150** in the 011–021 shard. Total active references remain **1,145**, with **349 normalized URLs**, **47 pending source groups**, and **58 pending reference instances**.
+
+
+## Acute interstitial nephritis reference update — 2026-12-22
+
+CMC-0469 now includes the 2025 review **Management of Acute Tubulointerstitial Nephritis** (DOI `10.1053/j.akdh.2025.03.002`) alongside the retained 2019 NEJM review. The 2019 source remains foundational; the newer review provides a current companion. The CMC inventory is now **1,146 references**, **350 normalized URLs**, **287 pre-2022 instances**, and **46 pending source groups / 57 pending reference instances**.
