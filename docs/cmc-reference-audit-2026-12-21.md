@@ -290,3 +290,10 @@ Updated CMC reference inventory: **1,125 instances / 352 normalized URLs / 301 p
 - **WSACS IAH/ACS consensus:** WSACS's official consensus-resources page continues to identify the 2013 consensus definitions and recommendations as the latest published IAH/ACS guideline. A 2024 international survey informed future updates, and a 2026 Delphi update is in development, but no replacement guideline has been published. CMC-0417 remains aligned with the published 2013 measurement/definition and management statements; recheck when the new guideline is released.
 
 Current CMC pending currency queue: **98 source groups / 145 reference instances**.
+
+
+## Additional focused source check — 2026-12-22
+
+- **PROSEVA trial:** the 2013 PROSEVA randomized trial remains the pivotal evidence establishing mortality benefit from prolonged prone positioning in appropriately selected severe ARDS. The 2024 ATS ARDS clinical practice guideline continues to recommend prone positioning for severe ARDS, corroborating the trial's ongoing relevance. CMC-0177 also cites the 2024 ATS guideline.
+
+Current CMC pending currency queue: **97 source groups / 144 reference instances**.
