@@ -529,6 +529,7 @@ try{
   assert.equal(await persistentPage.locator("#position").textContent(),"1 / 10","active session survives a full Chromium process restart");
   assert.match(await persistentPage.locator("#modePill").textContent(),/Quick 10/,"study mode survives a full Chromium process restart");
   assert.ok(Number(await persistentPage.locator("#attemptCount").textContent())>0,"completed-answer progress survives a full Chromium process restart");
+  await persistentPage.locator("#newSession").click();
   const persistentSections=persistentPage.locator("#categories .cat");
   await persistentSections.first().click();
   await persistentPage.locator("#startSubject").click();
