@@ -333,3 +333,10 @@ Current CMC pending currency queue: **93 source groups / 139 reference instances
 - **US hyponatremia expert-panel recommendations:** the 2013 US recommendations remain one of the principal US/European guideline frameworks referenced in the 2024 hyponatremia treatment-standard review. CMC-0183 and CMC-0481 also cite the 2024 treatment standard, including current discussion of desmopressin/free-water rescue and conservative correction limits. No replacement US expert-panel guideline was identified.
 
 Current CMC pending currency queue: **92 source groups / 137 reference instances**.
+
+
+## Additional focused source check — 2026-12-22
+
+- **EXTRIP lithium recommendations:** EXTRIP's official lithium page continues to present the 2015 lithium ECTR recommendations as its current lithium-specific guidance; its publications page lists later updates for other toxins but no newer lithium replacement. The current page retains the indications, cessation criteria, and preference for intermittent hemodialysis used by CMC-0364 and CMC-0388.
+
+Current CMC pending currency queue: **91 source groups / 135 reference instances**.
