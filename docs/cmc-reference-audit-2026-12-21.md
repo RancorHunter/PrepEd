@@ -45,3 +45,9 @@ The 138 unique normalized pending source groups (233 reference instances) remain
 
 - CMC-0117 adds the 2024 IDSA/ASM microbiology-laboratory diagnostic guide for paired catheter/peripheral blood cultures. The IDSA 2009 catheter-related infection guideline remains in the pending queue because the IDSA page states it is currently being updated.
 - CMC-0165, CMC-0813, and CMC-0822 now cite the 2024 AASLD acute-liver-failure practice guidance rather than the 2011 position paper. CMC-0966 retains the 2011 source for its specific hypoxic-hepatitis differential objective.
+
+
+## PPGL source retirement reconciliation — 2026-12-21
+
+- The Endocrine Society's 2014 pheochromocytoma/paraganglioma guideline was formally retired on December 2, 2022 (published correction notice, DOI 10.1210/clinem/dgad064). CMC-0544 and CMC-0713 no longer cite the retired guideline; both now cite the 2025 Japan Endocrine Society PPGL guideline (published online October 2025; 2026 journal issue). The newer guideline is recorded as a current supplementary source, not represented as a formal successor to the retired US guideline.
+- The two retired-source reference groups were removed and replaced by one shared current source group. CMC reference instances remain 1,110; unique normalized URL groups are now 349; pre-2022 references are 306. The remaining currency queue is 136 source groups / 231 reference instances.
