@@ -188,3 +188,9 @@ CMC reference currency checks: the 2021 ESC heart-failure guideline remains the 
 - Additional FNP checks completed for ESE hyponatraemia, ACOG ectopic pregnancy, ACR rheumatoid arthritis, AASM OSA diagnostic testing, AAD melanoma, and USPSTF colorectal screening. CMC ELSO anticoagulation guideline listing checked.
 
 - FNP-APM-0026 received a supplementary 2025 nationwide cohort reference; FNP inventory is now **1,240 references / 755 normalized URLs / 315 pre-2022 references**, with 189 pending groups / 231 pending instances.
+
+
+### December 22 source-review continuation
+- FNP: **184 pending source groups / 219 reference instances**; total **1,240 references / 755 normalized URLs / 315 pre-2022**. Reviewed the focused 2025/2026 ATS CAP update and the 2025 ACOG postpartum-hemorrhage device update; retained the older base guidelines for unaffected clinical scopes.
+- CMC: **127 pending source groups / 203 reference instances** remains the deduplicated pending inventory across the two audit shards. Shard files contain duplicate URL records across question ranges, so their raw source-entry count must not be mistaken for unique URL-group count.
+- The 2026 ATS noninvasive respiratory-support guideline was identified as a potential update to the 2017 ERS/ATS NIV source group. Question-level mapping is still being inspected before changing CMC references or rationales.
