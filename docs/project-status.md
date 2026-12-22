@@ -75,7 +75,7 @@ The selector includes AANPCB FNP-C, ANCC FNP-BC, AACN CMC, and Barkley Prep. Nin
 
 Validation covers FNP and CMC banks, reference/audit reconciliation, unit tests, overlap screens, static build, and real-browser regression. The hosted preview has a separate browser-smoke workflow. Preview: [preped-integration-preview.onrender.com](https://preped-integration-preview.onrender.com).
 
-**Current-head QA:** all three GitHub Actions runs for head commit `4d4f2ffaf068688f09ddd3fbc9b3fad8ae5cf19a` completed successfully on 2026-12-22:
+**Previously verified baseline (not the current head):** all three GitHub Actions runs for commit `4d4f2ffaf068688f09ddd3fbc9b3fad8ae5cf19a` completed successfully on 2026-12-22:
 - [Question-bank validation (push)](https://github.com/RancorHunter/PrepEd/actions/runs/50959390563) — success.
 - [Hosted preview smoke tests](https://github.com/RancorHunter/PrepEd/actions/runs/50959390635) — success.
 - [Question-bank validation (pull request)](https://github.com/RancorHunter/PrepEd/actions/runs/50959397743) — success, including structural/reference/review-inventory checks, unit tests, overlap artifacts, Chromium installation, and real-browser regression.
@@ -90,3 +90,22 @@ The preview smoke test checks the hosted integration URL. The separate expanded 
 - PR #5 remains draft and unmerged. Production remains unchanged; do not merge or deploy without explicit instruction.
 
 Counts above are repository inventory counts, not blueprint authoring targets. Unique question IDs and certification-specific mappings are preserved.
+
+
+## Authentication and cross-device progress assessment
+
+- The current app is a static HTML/CSS/JavaScript application served by the repository's Node static server; the repository contains no Supabase configuration, migrations, authentication client, or server-side user/session layer.
+- The connected Supabase account currently exposes **no projects** (`list_projects` returned an empty project list). There is therefore no provisioned Supabase project, URL, publishable key, schema, or Auth configuration to integrate or verify.
+- Local browser storage is appropriate for anonymous, single-device continuity and currently supports certification-scoped progress plus per-section active sessions. It does not synchronize progress across browsers or devices and can be lost when browser storage is cleared.
+- Cross-device continuity requires a real user identity and shared persistence. Do not add a cosmetic login form or ship client-only identity claims. Implementation is blocked pending a Supabase project (or another approved backend) and its authorized configuration. No secrets or service-role keys belong in browser code.
+
+## External source access blockers
+
+- The connected GitHub installation returns HTTP 404 for `RancorHunter/CMC-Question-Transfer`. The in-repository CMC bank remains internally validated, but source-to-source reconciliation cannot be completed without read access to that repository or a source export.
+- The current FNP and CMC reference queues remain open and explicitly itemized in the canonical machine-readable audit manifests. No source has been marked current solely because a check was attempted.
+
+## Latest integration-head verification
+
+- Current PR head: `e8b668fc22ef746cf6ec9c970fd8ee0f07ca8b67`.
+- Hosted preview smoke and full question-bank validation workflows have been triggered for the recent commits. The newest runs are queued/pending at the time of this status update; do not treat them as passed until completed.
+- The last completed full validation at commit `2bfb37dba8059f023439ea54935e147e4c645b7b` failed during the combined validation/unit-test step. Subsequent test updates removed stale assertions for the deleted 36-card panel and updated the section-plan copy assertion. The newest run must confirm these corrections.
