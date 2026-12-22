@@ -1,3 +1,13 @@
+## FNP Content Plan UI reconciliation (2026-12-22)
+
+- All 13 category JSON files were independently counted and checked against each question's `taxonomy.subjectId`.
+- Verified **1,084 unique FNP question IDs**, with no duplicate IDs or missing/mismatched category assignments. Both AANPCB and ANCC mappings mark all 1,084 as mapped/eligible in the bank.
+- Displayed authored totals: Cardiovascular 128; Respiratory and Infectious Disease 84; Endocrine, Metabolic, and Hematology 96; Gastrointestinal and Hepatobiliary 102; Women's Health, Pregnancy, and Pediatrics 133; Neurology and Psychiatry 84; Musculoskeletal and Rheumatology 75; Renal and Genitourinary 84; Dermatology and HEENT 74; Geriatrics, Prevention, Professional Practice, and Mixed Cases 41; Advanced Pharmacology and Medication Safety 58; Integrated Multisystem Cases 59; Population Health, Screening, and Prevention 66.
+- FNP Content Plan shows one total per section, not a target/actual ratio. Each section is a keyboard-accessible button that starts a section-specific study session using the selected certification's learner-availability rules.
+- The legacy 36-option focused-test catalog has been removed from the UI. It was inherited reverse-engineered placeholder content, not a list of 36 supported certifications. Four certification choices remain supported in the current app.
+- Interrupted sessions resume at the saved question in the same browser using local storage. Cross-device synchronization is not present; that would require user authentication and a shared persistence backend.
+- Regression tests now assert category counts, clickable section navigation, removal of the legacy catalog, and interrupted section-session restoration.
+
 # PrepEd — Project Status
 
 **Status date:** 2026-12-22  
