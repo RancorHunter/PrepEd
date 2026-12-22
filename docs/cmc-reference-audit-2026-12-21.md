@@ -43,7 +43,7 @@ The 138 unique normalized pending source groups (233 reference instances) remain
 
 ## Current guideline updates recorded
 
-- CMC-0117 adds the 2024 IDSA/ASM microbiology-laboratory diagnostic guide for paired catheter/peripheral blood cultures. The IDSA 2009 catheter-related infection guideline remains in the pending queue because the IDSA page states it is currently being updated.
+- CMC-0117 now relies on the 2024 IDSA/ASM microbiology-laboratory diagnostic guide for paired catheter/peripheral blood cultures and differential time-to-positivity. The archived 2009 IDSA catheter-related infection guideline, whose page says it is being updated, was removed from that question.
 - CMC-0165, CMC-0813, and CMC-0822 now cite the 2024 AASLD acute-liver-failure practice guidance rather than the 2011 position paper. CMC-0966 retains the 2011 source for its specific hypoxic-hepatitis differential objective.
 
 
@@ -73,3 +73,8 @@ The 138 unique normalized pending source groups (233 reference instances) remain
 
 - CMC-0409 now cites the 2025 ACC/AHA/HRS/ISACHD/SCAI adult congenital heart disease guideline. The 2025 multisociety guideline is a full revision of the 2018 AHA/ACC ACHD guideline and includes updated Ebstein anomaly recommendations; the 2020 ESC ACHD source was removed from this lesion-identification question.
 - Updated CMC reference inventory: 1,108 instances, 347 normalized URL groups, 304 pre-2022 instances, and 130 pending source groups / 222 pending reference instances.
+
+
+## Current reconciled inventory — December 22, 2026
+
+CMC reference inventory: 1,108 reference instances / 347 normalized URLs / 304 pre-2022 instances. Remaining currency queue: 130 unique source groups / 222 reference instances.
