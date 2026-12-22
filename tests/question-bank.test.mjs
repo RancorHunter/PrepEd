@@ -1489,3 +1489,11 @@ test("FNP pheochromocytoma question excludes the retired Endocrine Society PPGL 
   assert.ok(question.references.some(reference => reference.url.includes("EJ25-0165") && reference.year === 2026));
   assert.ok(!question.references.some(reference => reference.url.includes("jc.2014-1498") || reference.url.includes("/99/6/1915/2537399")));
 });
+
+
+test("FNP male hypogonadism question includes the 2026 Endocrine Society safety statement", () => {
+  const metadata = read("data/fnp/metadata.json");
+  const questions = metadata.categories.flatMap(category => read(category.file));
+  const question = questions.find(item => item.questionId === "FNP-EMH-0987");
+  assert.ok(question.references.some(reference => reference.url === "https://www.endocrine.org/news-and-advocacy/news-room/2026/statement-on-testosterone-replacement-therapy/" && reference.year === 2026));
+});
