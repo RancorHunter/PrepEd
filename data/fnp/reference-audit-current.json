@@ -3,10 +3,10 @@
   "generatedOn": "2026-12-22",
   "branch": "chore/fnp-content-plan-integration",
   "questionCount": 1084,
-  "referenceInstances": 1240,
-  "uniqueNormalizedUrls": 755,
-  "pre2022ReferenceInstances": 315,
-  "pre2022UniqueNormalizedUrls": 233,
+  "referenceInstances": 1241,
+  "uniqueNormalizedUrls": 756,
+  "pre2022ReferenceInstances": 320,
+  "pre2022UniqueNormalizedUrls": 232,
   "missingYearReferenceInstances": 0,
   "missingUrlReferenceInstances": 0,
   "statusDefinition": "Currency statuses and notes from the prior 800-question audit are retained where URLs match. Newly observed older sources are queued for individual review; publication age alone does not establish obsolescence.",
@@ -1931,24 +1931,6 @@
       "referenceInstances": 1,
       "questionIds": [
         "FNP-WHP-0136"
-      ],
-      "categories": [],
-      "currencyStatus": "pending_individual_review",
-      "priority": "standard",
-      "reviewNotes": "Older source requires individual currency review; publication age alone does not establish supersession."
-    },
-    {
-      "url": "https://doi.org/10.1097/AOG.0000000000002978",
-      "publicationYear": 2018,
-      "organizations": [
-        "American College of Obstetricians and Gynecologists"
-      ],
-      "titles": [
-        "ACOG Committee Opinion No. 760: Dysmenorrhea and Endometriosis in the Adolescent"
-      ],
-      "referenceInstances": 1,
-      "questionIds": [
-        "FNP-WHP-0038"
       ],
       "categories": [],
       "currencyStatus": "pending_individual_review",
@@ -13771,10 +13753,50 @@
       "currencyStatus": "not_age_flagged",
       "priority": "routine",
       "reviewNotes": "Recent observational cohort study adds contemporary support for AKI risk when NSAIDs are added to renin-angiotensin system inhibitors plus diuretics. It is supplementary evidence, not a guideline; interpret the Japanese claims-based design and low absolute event count in context."
+    },
+    {
+      "url": "https://doi.org/10.1016/j.jogc.2025.102840",
+      "publicationYear": 2025,
+      "organizations": [
+        "Society of Obstetricians and Gynaecologists of Canada"
+      ],
+      "titles": [
+        "Guideline No. 345: Primary Dysmenorrhea"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "FNP-WHP-0038"
+      ],
+      "categories": [
+        "Women's Health, Pregnancy, and Pediatrics"
+      ],
+      "currencyStatus": "current_2025_guideline",
+      "priority": "routine",
+      "reviewNotes": "2025 SOGC clinical practice guideline reviews investigation and treatment of primary dysmenorrhea. It supports empiric NSAID/hormonal treatment without delaying for pelvic examination or definitive diagnosis; it is the current replacement treatment source for this question."
+    },
+    {
+      "url": "https://doi.org/10.1097/AOG.0000000000006181",
+      "publicationYear": 2026,
+      "organizations": [
+        "American College of Obstetricians and Gynecologists"
+      ],
+      "titles": [
+        "Diagnosis of Endometriosis: ACOG Clinical Practice Guideline No. 11"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "FNP-WHP-0038"
+      ],
+      "categories": [
+        "Women's Health, Pregnancy, and Pediatrics"
+      ],
+      "currencyStatus": "current_2026_guideline",
+      "priority": "routine",
+      "reviewNotes": "2026 ACOG Clinical Practice Guideline No. 11 replaces Committee Opinion No. 760 and provides current clinical, imaging, and surgical evaluation/diagnosis recommendations for reproductive-aged adults and adolescents with suspected endometriosis."
     }
   ],
-  "pendingCurrencyReviewSourceGroups": 176,
-  "pendingCurrencyReviewReferenceInstances": 208,
+  "pendingCurrencyReviewSourceGroups": 175,
+  "pendingCurrencyReviewReferenceInstances": 207,
   "supersededSources": [
     {
       "url": "https://doi.org/10.1210/jc.2014-1498",
@@ -13814,6 +13836,24 @@
         "title": "Health Supervision for Children and Adolescents With Sickle Cell Disease: Clinical Report",
         "url": "https://doi.org/10.1542/peds.2024-066842",
         "year": 2024
+      }
+    },
+    {
+      "url": "https://doi.org/10.1097/AOG.0000000000002978",
+      "publicationYear": 2018,
+      "status": "withdrawn_and_replaced_by_ACOG_Clinical_Practice_Guideline_No_11_in_2026",
+      "questionIds": [
+        "FNP-WHP-0038"
+      ],
+      "replacement": {
+        "title": "Diagnosis of Endometriosis: ACOG Clinical Practice Guideline No. 11",
+        "url": "https://doi.org/10.1097/AOG.0000000000006181",
+        "year": 2026
+      },
+      "additionalCurrentTreatmentSource": {
+        "title": "Guideline No. 345: Primary Dysmenorrhea",
+        "url": "https://doi.org/10.1016/j.jogc.2025.102840",
+        "year": 2025
       }
     }
   ]
