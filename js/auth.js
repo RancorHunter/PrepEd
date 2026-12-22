@@ -49,6 +49,8 @@ export async function initializeEmailAuth({
     sendButton.hidden=Boolean(user);
     emailInput.closest("label").hidden=Boolean(user);
     signedEmail.textContent=user?"Signed in as "+user.email:"";
+    const syncNote=documentRef.getElementById("progressSyncNote");
+    if(syncNote)syncNote.textContent=user?"Signed in · checking cloud progress…":"Progress is saved on this device. Sign in with email to sync it across devices.";
     onUserChange(user);
   };
   openButton.addEventListener("click",()=>{
@@ -64,7 +66,7 @@ export async function initializeEmailAuth({
 
   const {createClient}=await import("https://esm.sh/@supabase/supabase-js@2.89.0");
   client=createClient(config.url,config.publishableKey,{
-    auth:{autoRefreshToken:true,persistSession:true,detectSessionInUrl:true,flowType:"implicit"}
+    auth:{autoRefreshToken:true,persistSession:true,detectSessionInUrl:true,flowType:"pkce"}
   });
 
   async function syncProgress(){
@@ -116,6 +118,7 @@ export async function initializeEmailAuth({
     finally{sendButton.disabled=false;}
   });
   signOutButton.addEventListener("click",async()=>{
+    clearTimeout(syncTimer);syncPending=false;
     const {error}=await client.auth.signOut();
     if(error)setMessage("Unable to sign out: "+error.message,"error");
     else{showUser(null);setMessage("You have been signed out.");}

@@ -31,3 +31,24 @@ test("cloud progress merges attempts, bookmarks, history, and newest active sect
   assert.equal(merged["preped:fnp:v1:theme"],"dark","local device settings take precedence");
   assert.equal(merged["preped:fnp:v1:lastActiveSessionScope:aanpcb-fnp-c"],"section:cardiovascular","cloud-only keys survive");
 });
+
+test("progress merge keeps certification namespaces isolated and preserves both local-only and cloud-only keys",()=>{
+  const local={
+    "preped:fnp:v1:progress:aanpcb-fnp-c":{attempts:[{questionId:"FNP-CV-0001",attemptedAt:"2026-12-22T10:00:00Z",selectedOptionId:"A"}]},
+    "preped:fnp:v1:bookmarks:cmc":["CMC-0001"],
+    "preped:fnp:v1:localOnly":{device:"desktop"}
+  };
+  const cloud={
+    "preped:fnp:v1:progress:ancc-fnp-bc":{attempts:[{questionId:"FNP-CV-0001",attemptedAt:"2026-12-22T10:00:00Z",selectedOptionId:"A"}]},
+    "preped:fnp:v1:bookmarks:cmc":["CMC-0002"],
+    "preped:fnp:v1:cloudOnly":{device:"tablet"}
+  };
+  const merged=mergeProgress(local,cloud);
+  assert.equal(merged["preped:fnp:v1:progress:aanpcb-fnp-c"].attempts.length,1);
+  assert.equal(merged["preped:fnp:v1:progress:ancc-fnp-bc"].attempts.length,1);
+  assert.deepEqual(merged["preped:fnp:v1:bookmarks:cmc"],["CMC-0002","CMC-0001"]);
+  assert.deepEqual(merged["preped:fnp:v1:localOnly"],{device:"desktop"});
+  assert.deepEqual(merged["preped:fnp:v1:cloudOnly"],{device:"tablet"});
+  assert.equal(local["preped:fnp:v1:bookmarks:cmc"].length,1);
+  assert.equal(cloud["preped:fnp:v1:bookmarks:cmc"].length,1);
+});
