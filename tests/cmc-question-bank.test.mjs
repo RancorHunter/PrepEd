@@ -69,7 +69,7 @@ test("standard CMC availability includes the evidence-based verified bank", () =
 
 test("all CMC references have publication years and match the maintained audit inventory", () => {
   const allReferences = questions.flatMap(question => question.references || []);
-  assert.equal(allReferences.length, 1108);
+  assert.equal(allReferences.length, 1109);
   assert.ok(allReferences.every(reference => Number.isInteger(reference.year)));
   const audit = read("data/cmc/reference-audit.json");
   assert.equal(audit.questionCount, 1026);
@@ -81,7 +81,7 @@ test("all CMC references have publication years and match the maintained audit i
   assert.equal(detailShards.reduce((sum, shard) => sum + shard.referenceInstances, 0), audit.referenceInstances);
   const normalizedUrls = new Set(detailShards.flatMap(shard => shard.sources.map(source => source.url.replace(/\/$/, "").toLowerCase())));
   assert.equal(normalizedUrls.size, audit.uniqueNormalizedUrls);
-  assert.equal(audit.uniqueNormalizedUrls, 347);
+  assert.equal(audit.uniqueNormalizedUrls, 348);
   assert.equal(audit.pre2022ReferenceInstances, 304);
   assert.equal(audit.missingYearReferenceInstances, 0);
   assert.equal(audit.missingUrlReferenceInstances, 0);
