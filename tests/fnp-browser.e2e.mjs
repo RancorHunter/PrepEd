@@ -320,16 +320,16 @@ try{
     attempts:JSON.parse(localStorage.getItem("preped:fnp:v1:progress:cmc")||'{"attempts":[]}').attempts,
     history:JSON.parse(localStorage.getItem("preped:fnp:v1:examHistory:cmc")||"[]")
   }));
-  assert.equal(cmcStored.attempts.length,85,"CMC focused and scored mock attempts are saved only in the CMC namespace");
-  assert.equal(cmcStored.history.length,2,"CMC focused session and full mock exam are saved to CMC history");
-  assert.equal(cmcStored.history[1].examTotalItems,90);
-  assert.equal(cmcStored.history[1].simulatedPretestItems,15);
+  assert.equal(cmcStored.attempts.length,75,"only scored CMC mock responses are saved in the CMC namespace");
+  assert.equal(cmcStored.history.length,1,"the completed CMC mock exam is saved to CMC history");
+  assert.equal(cmcStored.history[0].examTotalItems,90);
+  assert.equal(cmcStored.history[0].simulatedPretestItems,15);
   await cmcPage.locator("#examSelect").selectOption("aanpcb-fnp-c");
   await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1084");
   assert.equal(Number(await cmcPage.locator("#attemptCount").textContent()),aanpcbAttemptsBeforeCmc,"switching to AANPCB preserves its own prior progress without importing AACN CMC attempts");
   await cmcPage.locator("#examSelect").selectOption("cmc");
   await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1026");
-  assert.equal(await cmcPage.locator("#attemptCount").textContent(),"85","switching back restores the separate AACN CMC progress");
+  assert.equal(await cmcPage.locator("#attemptCount").textContent(),"75","switching back restores the separate AACN CMC progress");
   await cmcPage.close();
 
   // Barkley Prep: load its independent 550-question bank, clickable subjects,
