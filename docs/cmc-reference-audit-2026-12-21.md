@@ -116,3 +116,8 @@ Three pending source groups (five reference instances) were checked against ASH'
 - ASH 2020 DVT/PE treatment guideline: official ASH page records August 2022 review and continued monitoring without revision or retirement. Retained.
 
 Queue reconciled after this review: 122 source groups / 193 reference instances. This is a focused source-page check, not a claim that all remaining groups have been reviewed.
+
+
+## Audit reconciliation correction — 2026-12-22
+
+A cross-shard normalized-URL reconciliation found two source groups split across question-range shards with conflicting statuses. The ATA 2016 hyperthyroidism guideline remains listed on ATA's current professional index and is retained. The ISTH COVID-19 antithrombotic guideline has a 2024 update that modifies most of the 2022 recommendations and adds two recommendations; the 2024 update is now recorded as a focused update, and any COVID-specific question relying on changed recommendations must use the update. CMC pre-2022 references were recalculated from publication-year fields (300 instances). After merging duplicate URL records across shards, the pending currency queue is **120 unique URL groups / 196 reference instances**.
