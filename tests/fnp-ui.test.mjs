@@ -65,6 +65,12 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
   env.get("categories").children[0].click();
   assert.equal(env.get("position").textContent,"1 / 128","clicking a category starts a session with every eligible question in that section");
   assert.match(env.get("modePill").textContent,/Cardiovascular · Section Review/);
+  env.get("next").click();
+  assert.equal(env.get("position").textContent,"2 / 128");
+  env.get("categories").children[1].click();
+  assert.equal(env.get("position").textContent,"1 / 84","a different section starts its own independent session");
+  env.get("categories").children[0].click();
+  assert.equal(env.get("position").textContent,"2 / 128","returning to a section restores its saved position instead of restarting");
   env.get("newSession").click();
 
   env.modes.find(mode=>mode.dataset.mode==="quick").click();
