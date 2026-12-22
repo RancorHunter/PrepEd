@@ -64,7 +64,7 @@ Repository integrity:
 - Four answer choices, correct key, rationale, three distractor explanations, clinical pearl, and references are validated through the learner adapter.
 
 CMC reference inventory:
-- 1,108 reference instances across 347 normalized URL groups and 305 pre-2022 references.
+- 1,109 reference instances across 348 normalized URL groups and 305 pre-2022 references.
 - 311 references dated before 2022.
 - 0 references missing a publication year.
 - 0 references missing a URL.
@@ -152,7 +152,7 @@ CMC reference currency checks: the 2021 ESC heart-failure guideline remains the 
 - Validation follow-up: workflow run 50939993656 on earlier commit `f75ab86d` failed two audit assertions (CMC expected 350 URLs instead of the reconciled 349; FNP expected 1,238 references instead of the reconciled 1,239). The CMC test constants and FNP audit total were corrected afterward. A second run, 50941112388, then exposed an outdated CMC pre-2022 count (308 in the audit versus 305 in raw questions); the audit shards and summary were reconciled to the raw bank, and CMC-0409's superseded 2020 reference was replaced with 2025 guidance. A fresh full validation and hosted browser run is still required before merging.
 
 
-- CMC-0117 source correction: removed the archived 2009 IDSA catheter-infection guideline; the 2024 IDSA/ASM microbiology-laboratory guide directly supports paired catheter/peripheral blood cultures and differential time-to-positivity. Current CMC reference inventory is 1,108 instances / 347 normalized URL groups / 304 pre-2022 instances; pending queue 130 groups / 222 instances.
+- CMC-0117 source correction: removed the archived 2009 IDSA catheter-infection guideline; the 2024 IDSA/ASM microbiology-laboratory guide directly supports paired catheter/peripheral blood cultures and differential time-to-positivity. Current CMC reference inventory is 1,109 instances / 348 normalized URL groups / 304 pre-2022 instances; pending queue 130 groups / 222 instances.
 
 
 - CMC-0409 now cites the 2025 multisociety adult congenital heart disease guideline for Ebstein anomaly; the 2020 ESC ACHD reference was removed. FNP-APM-0034's CHEST 2012 INR-management source was checked against the later CHEST compendium and remains applicable; the 2022 CHEST update is perioperative only. Updated queues: FNP 198 / 254; CMC 130 / 222.
