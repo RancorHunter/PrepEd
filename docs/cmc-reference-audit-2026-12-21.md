@@ -164,3 +164,10 @@ One checked source group (one reference instance) was removed from the pending c
 - **EHRA NOAC practical guide:** the ESC's official NOAC/AF resource page continues to host the 2021 EHRA Practical Guide and associated materials; no later EHRA practical guide superseding it was identified. The 2024 ESC AF guideline is a separate updated AF CPG and does not replace the EHRA guide's detailed NOAC-use material. CMC-0432's conservative management of minor, controlled dabigatran bleeding remains aligned with the 2021 guide.
 
 One checked source group (one reference instance) was removed from the pending currency queue. Current CMC queue: **114 source groups / 177 reference instances**.
+
+
+## Question-level source replacement — 2026-12-22
+
+- **CMC-0878 metabolic syndrome:** replaced the 2005 AHA/NHLBI scientific statement with the 2009 multi-society *Harmonizing the Metabolic Syndrome* joint interim statement. The harmonized criteria state that three abnormal findings among five components qualify; waist measurement remains useful but is not an obligatory component. This more directly supports the question's multiple-component interpretation. The question ID and answer key were preserved.
+
+CMC reference inventory remains **1,111 instances / 348 normalized URLs / 304 pre-2022 instances**. Pending currency review decreases to **113 source groups / 176 reference instances**.
