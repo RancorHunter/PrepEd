@@ -340,3 +340,10 @@ Current CMC pending currency queue: **92 source groups / 137 reference instances
 - **EXTRIP lithium recommendations:** EXTRIP's official lithium page continues to present the 2015 lithium ECTR recommendations as its current lithium-specific guidance; its publications page lists later updates for other toxins but no newer lithium replacement. The current page retains the indications, cessation criteria, and preference for intermittent hemodialysis used by CMC-0364 and CMC-0388.
 
 Current CMC pending currency queue: **91 source groups / 135 reference instances**.
+
+
+## Current IABP source replacement — 2026-12-22
+
+- Replaced the 2015 percutaneous MCS consensus source for **CMC-0022 and CMC-0023** with the 2025 ACC/AHA ACS guideline. The current guideline explains IABP counterpulsation physiology (diastolic coronary augmentation and systolic afterload reduction) and clarifies that routine IABP use does not improve survival in all AMI-cardiogenic-shock patients. The revised rationales distinguish device mechanism from device indication.
+
+Updated CMC inventory: **1,126 instances / 351 normalized URLs / 298 pre-2022 instances**. Pending currency review: **90 source groups / 133 reference instances**.
