@@ -4,11 +4,11 @@
 
 - Questions: **1,084**
 - Reference instances: **1,240**
-- Normalized URL groups: **752**
+- Normalized URL groups: **750**
 - References dated before 2022: **312**
 - Missing publication years: **0**
 - Missing URLs: **0**
-- Remaining older-source currency queue (latest reconciled inventory): **159 source groups / 188 reference instances**
+- Remaining older-source currency queue (latest reconciled inventory): **147 source groups / 174 reference instances**
 
 The full source inventory is maintained in data/fnp/reference-audit-current.json. The FNP test suite verifies both directions of the mapping: every question reference must map to a source group containing that question ID, and every source group must reconcile to the actual question references and instance count.
 
@@ -190,3 +190,10 @@ The FNP bank remains at 1,084 questions and 1,240 reference instances / 755 norm
 - Canonicalized duplicate URL variants for the AGA 2020 guideline, ACOG PB181, and AAO-HNS sudden-hearing-loss guideline, preserving every question-level reference and question ID.
 
 FNP reference inventory remains 1,240 instances; normalized URL groups are now 752, pre-2022 instances 312 (227 pre-2022 URL groups), and the pending currency queue is 159 source groups / 188 reference instances.
+
+
+## Additional currency checks — 2026-12-22
+
+The ACG chronic-pancreatitis, achalasia, IBS and dyspepsia guidelines; Tokyo Guidelines 2018; ASH 2019 ITP observation threshold; 2021 MG consensus; EAN trigeminal-neuralgia guideline; AACE 2020 osteoporosis guideline; and KDIGO 2017 CKD-MBD guideline were checked against official society pages. No replacement was identified for the mapped objectives. ASH 2026 explicitly retained the 2019 ITP observation threshold; AACE and KDIGO updates remain in development. The three URL variants for the ACG 2021 IBS guideline were consolidated to the canonical DOI.
+
+Current FNP inventory: 1,240 reference instances / 750 normalized URL groups / 312 pre-2022 reference instances / 225 pre-2022 URL groups / 147 pending source groups / 174 pending reference instances.

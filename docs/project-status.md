@@ -70,7 +70,7 @@ The canonical manifests are `data/fnp/reference-audit-current.json`, `data/cmc/r
 
 | Bank | Reference instances | Normalized URL groups | Pre-2022 instances | Pending source groups | Pending reference instances |
 |---|---:|---:|---:|---:|---:|
-| FNP | 1,240 | 752 | 312 | 159 | 188 |
+| FNP | 1,240 | 750 | 312 | 147 | 174 |
 | CMC | 1,126 | 349 | 290 | 67 | 98 |
 
 Older publication dates are not, by themselves, proof that a source is obsolete. The remaining source groups require question-objective-specific currency checks. Missing publication years and URLs are zero in both current manifests.
@@ -119,7 +119,7 @@ The hosted preview smoke workflow also passed on this same head. The latest bran
 1. **CMC source-to-source reconciliation:** GitHub returns HTTP 404 for `RancorHunter/CMC-Question-Transfer` through the connected installation. The internal 1,026-question CMC bank is validated, but comparison with that separate source repository requires repository read access or a source export.
 2. **Cross-device accounts:** no Supabase project is available. Provisioning and authorized project configuration are required before secure login and shared progress can be implemented.
 3. **FNP clinical review:** 18 questions remain pending clinical review and 1 remains a draft. Automated structural, reference, and browser tests do not change those statuses.
-4. **Reference currency:** 159 FNP and 67 CMC normalized source groups remain in the individual currency-review queues.
+4. **Reference currency:** 147 FNP and 67 CMC normalized source groups remain in the individual currency-review queues.
 
 PR #5 remains draft and unmerged. Production remains unchanged. No valid question IDs or certification mappings have been removed to force counts to match targets.
 
@@ -137,3 +137,6 @@ FNP-WHP-0136's 2018 aspirin source was replaced with the 2021 ACOG/SMFM practice
 
 
 FNP URL variants for the AGA 2020 GI-evaluation guideline, ACOG PB181, and AAO-HNS sudden-hearing-loss guideline were consolidated to canonical official URLs. The current FNP reference queue is 159 normalized source groups / 188 reference instances.
+
+
+The ACG 2021 IBS guideline's DOI, LWW, and PubMed URL variants were consolidated to the DOI. Additional official-page currency checks confirmed the mapped ACG, Tokyo Guidelines, ASH ITP, MG consensus, EAN trigeminal-neuralgia, AACE osteoporosis, and KDIGO CKD-MBD sources remain current for their mapped objectives. Current FNP queue: 147 source groups / 174 reference instances.

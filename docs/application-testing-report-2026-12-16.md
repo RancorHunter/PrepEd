@@ -9,7 +9,7 @@ On integration head `58a852d581c07116a90dc21300cd54af261164c8` (push and pull-re
 - Hosted preview smoke tests: passed for certification selectors, question-bank counts, question loading, and mobile layout.
 - The browser suite covers the 13 FNP category buttons, four CMC domain buttons, 15 Barkley subject buttons, section-specific question loading, and restoration of FNP section position after a browser-process restart.
 - The current project inventory is documented in `docs/project-status.md`. FNP: 1,084 questions; 1,065 clinically reviewed, 18 pending clinical review, 1 draft. CMC: 1,026 evidence-based-verified questions.
-- The latest reference reconciliation records FNP 1,240 reference instances / 752 normalized URL groups / 312 pre-2022 instances / 159 pending source groups and CMC 1,126 reference instances / 349 normalized URL groups / 290 pre-2022 instances / 67 pending source groups.
+- The latest reference reconciliation records FNP 1,240 reference instances / 750 normalized URL groups / 312 pre-2022 instances / 147 pending source groups and CMC 1,126 reference instances / 349 normalized URL groups / 290 pre-2022 instances / 67 pending source groups.
 
 ## Changes after that passing code commit
 
@@ -187,3 +187,6 @@ Updated FNP-WHP-0136 to the 2021 ACOG/SMFM low-dose aspirin practice advisory an
 
 
 FNP official-source checks completed for ASMBS perioperative nutrition, AGA iron-deficiency GI evaluation, ACOG Rh D alloimmunization, EXTRIP metformin poisoning, EULAR APS, ATS home oxygen, and AAO-HNS sudden hearing loss. Duplicate source URLs were canonicalized without deleting references. Current FNP inventory: 1,240 references / 752 normalized URLs / 312 pre-2022 instances / 159 pending source groups / 188 pending reference instances.
+
+
+Additional FNP currency checks completed for the mapped ACG, Tokyo Guidelines, ASH ITP, MG consensus, EAN trigeminal-neuralgia, AACE osteoporosis, and KDIGO CKD-MBD sources. The ACG IBS guideline's duplicate DOI/LWW/PubMed URLs were canonicalized. Current FNP inventory: 1,240 references / 750 normalized URLs / 312 pre-2022 references / 147 pending source groups / 174 pending reference instances.
