@@ -191,3 +191,13 @@ test("CMC-0220 TRALI question cites the correct 2019 consensus DOI",()=>{
   assert.match(question.references[0].title,/transfusion-related acute lung injury/i);
   assert.ok(!question.references.some(reference=>reference.url==="https://doi.org/10.1161/CIRCULATIONAHA.119.040631"));
 });
+
+test("current CMC guideline companions cover hemodynamic monitoring, sarcoidosis, LVAD support, and SCAD",()=>{
+  const byId=new Map(questions.map(question=>[question.id,question]));
+  const has=(id,url)=>assert.ok(byId.get(id).references.some(reference=>reference.url===url),id+" includes its current guideline companion");
+  const esicm="https://pure.eur.nl/ws/portalfiles/portal/215348682/ESICM_guidelines_on_circulatory_shock_and_hemodynamic_monitoring_2025.pdf";
+  has("CMC-0196",esicm);has("CMC-0345",esicm);has("CMC-0495",esicm);
+  has("CMC-0359","https://doi.org/10.1161/CIR.0000000000001240");
+  has("CMC-0274","https://www.jhltonline.org/article/S1053-2498(23)01842-9/fulltext");
+  has("CMC-0252","https://doi.org/10.1161/CIR.0000000000001038");
+});
