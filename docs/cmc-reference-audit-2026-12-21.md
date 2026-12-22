@@ -276,3 +276,10 @@ Current CMC pending currency queue: **100 source groups / 148 reference instance
 - **CMC-0550 and CMC-0950 CPET:** added the 2021 ARTP Statement on Cardiopulmonary Exercise Testing as current practical guidance for indications, conduct, risk stratification, and interpretation. Retained the 2003 ATS/ACCP joint statement as the foundational joint methodology/interpretation source; no newer ATS/ACCP replacement was identified. CMC-0950's rationale now explicitly describes CPET patterns as mechanism clues rather than disease-specific diagnoses.
 
 Updated CMC reference inventory: **1,123 instances / 351 normalized URLs / 301 pre-2022 instances**. Pending currency review: **99 source groups / 146 reference instances**.
+
+
+## Additional source update — 2026-12-22
+
+- **CMC-0183 and CMC-0481 hyponatremia:** added the 2024 *Hyponatraemia—Treatment Standard* for current correction-limit, monitoring, and desmopressin/free-water rescue context. Reviewed the 2025 and July 2026 correction notices; they affect a urea dose unit/heading and a fluid-restriction decision panel, not the correction-limit or overcorrection-rescue objectives tested here.
+
+Updated CMC reference inventory: **1,125 instances / 352 normalized URLs / 301 pre-2022 instances**. Pending currency review remains **99 source groups / 146 reference instances**.
