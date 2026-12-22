@@ -171,6 +171,8 @@ try{
   await page.reload({waitUntil:"networkidle"});
   await page.locator("#questionArea.active").waitFor({timeout:30000});
   assert.equal(await page.locator("#position").textContent(),"2 / 128","a real browser reload restores the active section and exact question position");
+  await page.locator("#exitSession").click();
+  await page.locator("#backToSubjects").click();
   // Quick 10: intentionally miss one item, bookmark it, and verify complete feedback.
   await page.locator('[data-mode="quick"]').click();
   assert.equal(await page.locator("#position").textContent(),"1 / 10");
