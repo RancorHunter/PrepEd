@@ -354,3 +354,10 @@ Updated CMC inventory: **1,126 instances / 351 normalized URLs / 298 pre-2022 in
 - Replaced the 2015 FDA SGLT2 safety communication in **CMC-0594** and **CMC-0790** with the 2027 ADA Standards: Section 6 for sick-day interruption when oral intake cannot be maintained or AKI is a concern, and Section 16 for the perioperative hold (3–4 days; at least 3 days for empagliflozin) and postoperative euglycemic-DKA monitoring. The question IDs were preserved and the perioperative answer was made drug-specific.
 
 Updated CMC inventory: **1,126 instances / 352 normalized URLs / 296 pre-2022 instances**. Pending currency review: **89 source groups / 131 reference instances**.
+
+
+## Additional source update — 2026-12-22
+
+- **CMC-0293 physiologically difficult airway:** added the 2024 Current Anesthesiology Reports review and 2024 WFSA tutorial. Both reinforce that even brief apnea or inadequate minute ventilation in severe metabolic acidosis can rapidly worsen acidemia; avoid intubation when safely possible, minimize apnea when it is required, preserve spontaneous ventilation when feasible, and match compensatory minute ventilation. The 2015 conceptual framework remains foundational and is now supplemented by current sources.
+
+Updated CMC inventory: **1,128 instances / 354 normalized URLs / 296 pre-2022 instances**. Pending currency review: **88 source groups / 130 reference instances**.
