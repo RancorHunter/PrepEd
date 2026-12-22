@@ -107,12 +107,12 @@ The integration branch includes certification-specific section navigation and sa
 
 ## QA and integration state
 
-The latest completed checks on the integration code before the final documentation-only correction passed:
+The latest completed checks on integration head `58a852d581c07116a90dc21300cd54af261164c8` passed on both push and pull-request workflows:
 - Question-bank, reference, clinical-review-inventory, and unit checks: **116 Node tests, 0 failures**.
 - Full Chromium/Playwright real-browser regression suite: **passed**.
 - Hosted preview smoke tests for certification selectors, bank counts, question loading, and mobile layout: **passed**.
 
-The final audit-note correction changes no application or question-bank code; its new GitHub Actions validation and preview workflows are being rerun. Do not treat the final branch head as fully verified until those current-head workflows complete successfully.
+The hosted preview smoke workflow also passed on this same head. The latest branch head is verified by the push and pull-request validation workflows; production remains unchanged.
 
 ## Outstanding external blockers
 
