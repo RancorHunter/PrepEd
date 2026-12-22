@@ -361,3 +361,10 @@ Updated CMC inventory: **1,126 instances / 352 normalized URLs / 296 pre-2022 in
 - **CMC-0293 physiologically difficult airway:** added the 2024 Current Anesthesiology Reports review and 2024 WFSA tutorial. Both reinforce that even brief apnea or inadequate minute ventilation in severe metabolic acidosis can rapidly worsen acidemia; avoid intubation when safely possible, minimize apnea when it is required, preserve spontaneous ventilation when feasible, and match compensatory minute ventilation. The 2015 conceptual framework remains foundational and is now supplemented by current sources.
 
 Updated CMC inventory: **1,128 instances / 354 normalized URLs / 296 pre-2022 instances**. Pending currency review: **88 source groups / 130 reference instances**.
+
+
+## Additional source update — 2026-12-22
+
+- **CMC-0264 salicylate toxicity:** corrected the ACMT source's title and publication date to its actual March 13, 2013 approval date (the official PDF remains posted; no newer ACMT salicylate-specific replacement was identified) and added the 2025 Austin Clinical Toxicology Service guideline. Both support IV bicarbonate, volume/potassium correction, serial salicylate and blood-gas monitoring, preservation of compensatory ventilation, and dialysis assessment.
+
+Updated CMC inventory: **1,129 instances / 355 normalized URLs / 296 pre-2022 instances**. Pending currency review: **87 source groups / 129 reference instances**.
