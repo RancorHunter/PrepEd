@@ -1,0 +1,50 @@
+# CMC Reference Currency Review — 2026-12-22
+
+## Scope and method
+
+Reviewed the existing CMC reference audit shards, question-bank validator, blueprint-coverage audit, overlap audit, duplicate disposition report, objective-remediation log, and CMC project README before changing anything. The existing tools already cover structural validation, current blueprint domain counts, exact-stem duplicate detection, near-duplicate candidate screening, and reference-manifest-to-question mapping. No parallel duplicate or blueprint audit was added.
+
+The current bank remains 1,026 questions across 21 batches. The reference review was source-specific: a publication date alone was not treated as proof of supersession. Changes were limited to references where newer authoritative guidance directly addressed the tested objective.
+
+## Source decisions and question changes
+
+| Question(s) | Prior source | Decision | Current source |
+|---|---|---|---|
+| CMC-0268, CMC-0516 | 2018 methemoglobinemia recommendations | Replaced; 2025 AHA special-circumstances resuscitation guideline includes explicit life-threatening methemoglobinemia recommendations. | 2025 AHA CPR/ECC special circumstances, DOI 10.1161/CIR.0000000000001380 |
+| CMC-0780 | 2018 AHA resistant-hypertension scientific statement | Replaced by the 2025 multisociety adult hypertension guideline, which includes updated resistant-hypertension recommendations. | 2025 AHA/ACC adult hypertension guideline, DOI 10.1016/j.jacc.2025.05.007 |
+| CMC-0761 | 2021 SCCT coronary CTA consensus | Replaced by the 2026 SCCT interpretation/reporting update. The question remains about stable post-CABG graft-patency assessment using CCTA. | 2026 SCCT CCTA update, DOI 10.1016/j.jcct.2026.08.014 |
+| CMC-0964 | 2020 ISTH TTP guideline | Retained as foundational for acute immune-TTP treatment; added the 2025 focused update. The update reports no change to 2020 recommendations for immune TTP while revising congenital TTP recommendations. | 2025 ISTH focused update, DOI 10.1016/j.jtha.2025.06.002 |
+
+All four changes preserve question IDs and correct-answer keys. The 2025/2026 citations were added to the relevant question-level records and both audit shards were updated to reflect the active reference set.
+
+## Existing audit artifacts inspected
+
+- `scripts/validate-cmc-question-bank.mjs`: checks 21 batch boundaries, 1,026 sequential unique IDs, four-option structure, answer/rationale fields, adapter normalization, reference metadata, blueprint mappings, and exact normalized-stem duplicates.
+- `scripts/audit-cmc-blueprint-coverage.mjs`: checks keyword-level coverage for 11 explicit 2026 AACN topics. This is a focused coverage screen, not a full semantic blueprint audit.
+- `scripts/audit-cmc-question-overlap.mjs`: screens stem and correct-answer token similarity; candidate similarity is a review signal, not proof of duplication.
+- `tests/cmc-question-bank.test.mjs`: verifies bank totals, domain counts, adapter normalization, duplicate-free stems, learner availability, and reference inventory/question mappings.
+- `docs/cmc-duplicate-audit-2026-12-21.md`: records 0 exact duplicates and 17 reviewed near-duplicate candidates, all retained as distinct objectives.
+- `docs/cmc-objective-remediation-log-2026-12-21.md`: historical remediation log, updated to distinguish the earlier 1,025-question snapshot from the current 1,026-question bank.
+
+## Current reference inventory
+
+- Questions: 1,026
+- Active reference instances: 1,127
+- Unique normalized URLs: 350
+- Pre-2022 reference instances: 286
+- Missing publication years: 0
+- Missing URLs: 0
+- Pending individual currency review: 59 deduplicated source groups / 87 reference instances
+
+The two detail shards contain 559 and 568 reference instances, with 137 and 149 pre-2022 instances respectively. The summary, detail shards, README, and CMC regression-test assertions have been reconciled to these current totals.
+
+## Remaining queue and limitations
+
+The remaining 59 source groups / 87 instances still require objective-specific checks. They include older foundational textbooks, landmark trials, classification frameworks, and older society guidance. They should not be mass-replaced solely due to publication age. Priority should go to treatment recommendations, device/procedure guidance, and sources where a current society guideline may have superseded a prior statement. After each batch of decisions, rerun `npm run validate:cmc` and `npm test` so question records and source manifests remain synchronized.
+
+## Web-verified source checks
+
+- 2025 AHA methemoglobinemia recommendations: AHA 2025 special-circumstances guideline and CPR/ECC page.
+- 2025 resistant-hypertension guidance: 2025 AHA/ACC multisociety adult hypertension guideline.
+- 2026 coronary CTA guidance: 2026 SCCT expert consensus update.
+- 2025 TTP guidance: ISTH's official update page and the 2025 focused-update publication.
