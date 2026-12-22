@@ -73,10 +73,13 @@ async function resetSession(targetPage){
   await targetPage.locator("#questionArea.active").waitFor({state:"detached"});
 }
 
-async function completeRemainingSession(targetPage,answerIndex){
+async function completeRemainingSession(targetPage,answerIndex,{keepMissedId=null}={}){
   while(await targetPage.locator("#questionArea.active").count()){
     const submitted=await targetPage.locator("#feedback.show").count();
-    if(!submitted)await answerCurrent(targetPage,answerIndex);
+    if(!submitted){
+      const currentId=await targetPage.locator("#stem").getAttribute("data-question-id");
+      await answerCurrent(targetPage,answerIndex,{wrong:Boolean(keepMissedId&&currentId===keepMissedId)});
+    }
     await targetPage.locator("#next").click();
     if(await targetPage.locator("#results.show").count())break;
   }
@@ -195,6 +198,12 @@ try{
   assert.match(await page.locator("#progressDetails").textContent(),/1 bookmarked/,"bookmarks survive a real browser reload");
 
   // Interrupt a partially completed Quick 10, reload the app, and resume at the same question.
+  const originalMissedId=await page.evaluate(()=>{
+    const attempts=JSON.parse(localStorage.getItem("preped:fnp:v1:progress:aanpcb-fnp-c")||'{"attempts":[]}').attempts;
+    const latest=new Map();for(const attempt of attempts)latest.set(attempt.questionId,attempt);
+    return [...latest.values()].find(attempt=>!attempt.correct)?.questionId||null;
+  });
+  assert.ok(originalMissedId,"the first deliberately missed question remains available for review");
   await page.locator('[data-mode="quick"]').click();
   await answerCurrent(page,answerIndex);
   await page.locator("#next").click();
@@ -203,7 +212,7 @@ try{
   await page.locator("#questionArea.active").waitFor();
   assert.equal(await page.locator("#position").textContent(),"2 / 10","interrupted session resumes at its saved question");
   assert.match(await page.locator("#modePill").textContent(),/Quick 10/,"interrupted session restores its study mode");
-  await completeRemainingSession(page,answerIndex);
+  await completeRemainingSession(page,answerIndex,{keepMissedId:originalMissedId});
   await resetSession(page);
 
   // Missed Questions: the deliberately missed item appears and leaves the list after a correct retry.
