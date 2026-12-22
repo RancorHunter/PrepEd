@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { mergeProgress } from "../js/auth.js";
+import { mergeProgress, mergeProgressForUser } from "../js/auth.js";
+import { clearStoredState } from "../js/storage.js";
 
 test("cloud progress merges attempts, bookmarks, history, and newest active section without dropping remote-only state",()=>{
   const local={
@@ -51,4 +52,34 @@ test("progress merge keeps certification namespaces isolated and preserves both 
   assert.deepEqual(merged["preped:fnp:v1:cloudOnly"],{device:"tablet"});
   assert.equal(local["preped:fnp:v1:bookmarks:cmc"].length,1);
   assert.equal(cloud["preped:fnp:v1:bookmarks:cmc"].length,1);
+});
+
+test("switching email accounts never merges the previous account's local progress into the new account",()=>{
+  const local={"preped:fnp:v1:progress:aanpcb-fnp-c":{attempts:[{questionId:"FNP-CV-0001",attemptedAt:"2026-12-22T10:00:00Z",selectedOptionId:"A"}]}};
+  const cloud={"preped:fnp:v1:progress:aanpcb-fnp-c":{attempts:[{questionId:"FNP-CV-0002",attemptedAt:"2026-12-22T11:00:00Z",selectedOptionId:"B"}]}};
+  const switched=mergeProgressForUser(local,cloud,{previousUserId:"user-a",userId:"user-b"});
+  assert.deepEqual(switched,cloud,"a different account receives only its own cloud snapshot");
+  const same=mergeProgressForUser(local,cloud,{previousUserId:"user-a",userId:"user-a"});
+  assert.equal(same["preped:fnp:v1:progress:aanpcb-fnp-c"].attempts.length,2,"the same account still merges local and cloud attempts");
+});
+
+test("clearing account-scoped progress preserves non-progress settings and the account marker",()=>{
+  const values=new Map([
+    ["preped:fnp:v1:progress:aanpcb-fnp-c","{}"],
+    ["preped:fnp:v1:bookmarks:aanpcb-fnp-c","[]"],
+    ["preped:cloud-user-id","user-a"],
+    ["preped-theme","dark"]
+  ]);
+  const storage={
+    get length(){return values.size;},
+    key(index){return [...values.keys()][index]??null;},
+    getItem(key){return values.has(key)?values.get(key):null;},
+    setItem(key,value){values.set(key,String(value));},
+    removeItem(key){values.delete(key);}
+  };
+  assert.equal(clearStoredState(storage),true);
+  assert.equal(storage.getItem("preped:fnp:v1:progress:aanpcb-fnp-c"),null);
+  assert.equal(storage.getItem("preped:fnp:v1:bookmarks:aanpcb-fnp-c"),null);
+  assert.equal(storage.getItem("preped:cloud-user-id"),"user-a");
+  assert.equal(storage.getItem("preped-theme"),"dark");
 });

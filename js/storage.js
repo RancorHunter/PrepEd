@@ -33,3 +33,14 @@ export function importStoredState(state,storage){
   return true;
 }
 export{PREFIX as STORAGE_NAMESPACE};
+
+export function clearStoredState(storage){
+  const target=resolveStorage(storage);
+  if(!target)return false;
+  const keys=[];
+  for(let index=0;index<target.length;index++){
+    const key=target.key(index);
+    if(key?.startsWith(PREFIX))keys.push(key);
+  }
+  try{for(const key of keys)target.removeItem(key);return true;}catch{return false;}
+}

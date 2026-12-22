@@ -1,5 +1,7 @@
 import { SUPABASE_CONFIG } from "./supabase-config.js";
-import { exportStoredState, importStoredState } from "./storage.js";
+import { clearStoredState, exportStoredState, importStoredState } from "./storage.js";
+
+const CLOUD_USER_MARKER="preped:cloud-user-id";
 
 export function mergeProgress(localState, cloudState) {
   const merged={...(cloudState||{}),...(localState||{})};
@@ -21,6 +23,11 @@ export function mergeProgress(localState, cloudState) {
     }else if(local===undefined)merged[key]=cloud;
   }
   return merged;
+}
+
+export function mergeProgressForUser(localState,cloudState,{previousUserId=null,userId=null}={}){
+  if(previousUserId&&userId&&previousUserId!==userId)return {...(cloudState||{})};
+  return mergeProgress(localState,cloudState);
 }
 
 export async function initializeEmailAuth({
@@ -66,26 +73,45 @@ export async function initializeEmailAuth({
 
   const {createClient}=await import("https://esm.sh/@supabase/supabase-js@2.89.0");
   client=createClient(config.url,config.publishableKey,{
-    auth:{autoRefreshToken:true,persistSession:true,detectSessionInUrl:true,flowType:"pkce"}
+    auth:{autoRefreshToken:true,persistSession:true,detectSessionInUrl:true,flowType:"implicit"}
   });
 
   async function syncProgress(){
-    if(!user||syncInFlight)return;
+    const syncUser=user;
+    if(!syncUser)return;
+    if(syncInFlight){syncPending=true;return;}
     syncInFlight=true;
     try{
-      const local=exportStoredState();
-      const {data,error}=await client.from("user_progress").select("payload").eq("user_id",user.id).maybeSingle();
+      const storageRef=windowRef.localStorage;
+      if(!storageRef)throw new Error("Browser storage is unavailable for account-specific progress.");
+      const local=exportStoredState(storageRef);
+      const previousUserId=storageRef.getItem(CLOUD_USER_MARKER);
+      const {data,error}=await client.from("user_progress").select("payload").eq("user_id",syncUser.id).maybeSingle();
       if(error)throw error;
-      const merged=mergeProgress(local,data?.payload||{});
-      if(!importStoredState(merged))throw new Error("Could not restore saved progress on this device.");
-      const {error:saveError}=await client.from("user_progress").upsert({user_id:user.id,payload:merged},{onConflict:"user_id"});
+      if(user?.id!==syncUser.id)return;
+      const accountChanged=Boolean(previousUserId&&previousUserId!==syncUser.id);
+      const merged=mergeProgressForUser(local,data?.payload||{},{previousUserId,userId:syncUser.id});
+      if(accountChanged&&!clearStoredState(storageRef))throw new Error("Could not clear the previous account's local progress.");
+      if(!importStoredState(merged,storageRef))throw new Error("Could not restore saved progress on this device.");
+      if(user?.id!==syncUser.id)return;
+      const {error:saveError}=await client.from("user_progress").upsert({user_id:syncUser.id,payload:merged},{onConflict:"user_id"});
       if(saveError)throw saveError;
-      documentRef.getElementById("progressSyncNote").textContent="Signed in · progress is syncing across devices.";
+      if(user?.id!==syncUser.id)return;
+      storageRef.setItem(CLOUD_USER_MARKER,syncUser.id);
+      if(accountChanged){windowRef.location.reload();return;}
+      const syncNote=documentRef.getElementById("progressSyncNote");
+      if(syncNote)syncNote.textContent="Signed in · progress is syncing across devices.";
       setMessage("Your progress is synced to your email account.","good");
     }catch(error){
-      documentRef.getElementById("progressSyncNote").textContent="Signed in, but progress sync needs attention.";
-      setMessage("Progress sync error: "+error.message,"error");
-    }finally{syncInFlight=false;if(syncPending){syncPending=false;scheduleSync();}}
+      if(user?.id===syncUser.id){
+        const syncNote=documentRef.getElementById("progressSyncNote");
+        if(syncNote)syncNote.textContent="Signed in, but progress sync needs attention.";
+        setMessage("Progress sync error: "+error.message,"error");
+      }
+    }finally{
+      syncInFlight=false;
+      if(syncPending){syncPending=false;if(user)scheduleSync();}
+    }
   }
   function scheduleSync(){
     if(!user)return;
@@ -124,8 +150,11 @@ export async function initializeEmailAuth({
     else{showUser(null);setMessage("You have been signed out.");}
   });
   client.auth.onAuthStateChange((_event,session)=>{
-    showUser(session?.user||null);
-    if(session?.user)windowRef.setTimeout(()=>syncProgress(),0);
+    const nextUser=session?.user||null;
+    const previousId=user?.id||null;
+    showUser(nextUser);
+    if(nextUser&&previousId!==nextUser.id)scheduleSync();
+    else if(!nextUser){clearTimeout(syncTimer);syncPending=false;}
   });
   const {data,error}=await client.auth.getSession();
   if(error)setMessage("Unable to restore sign-in session: "+error.message,"error");
