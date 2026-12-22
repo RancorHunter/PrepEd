@@ -1510,3 +1510,21 @@ test("FNP male hypogonadism question includes the 2026 Endocrine Society safety 
   const question = questions.find(item => item.questionId === "FNP-EMH-0987");
   assert.ok(question.references.some(reference => reference.url === "https://www.endocrine.org/news-and-advocacy/news-room/2026/statement-on-testosterone-replacement-therapy/" && reference.year === 2026));
 });
+
+test("FNP reference-audit current guideline checks are reconciled",()=>{
+  const audit=read("data/fnp/reference-audit-current.json");
+  assert.equal(audit.referenceInstances,1240);
+  assert.equal(audit.uniqueNormalizedUrls,750);
+  assert.equal(audit.pre2022ReferenceInstances,311);
+  assert.equal(audit.pendingCurrencyReviewSourceGroups,141);
+  assert.equal(audit.pendingCurrencyReviewReferenceInstances,166);
+  for(const url of [
+    "https://doi.org/10.1097/AOG.0000000000004407",
+    "https://doi.org/10.1177/0194599819890327",
+    "https://jcsm.aasm.org/doi/10.5664/jcsm.8986",
+    "https://doi.org/10.1542/peds.2021-052228"
+  ]){
+    const source=audit.sources.find(item=>item.url===url);
+    assert.equal(source.currencyStatus,"current_guideline_page_checked",url);
+  }
+});
