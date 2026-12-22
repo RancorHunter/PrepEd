@@ -50,6 +50,8 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
   t.after(()=>{for(const [key,value] of Object.entries(previous)){if(value===undefined)delete globalThis[key];else globalThis[key]=value;}});
   const env=installEnvironment({search:"?preview=drafts",prompt:"hypertension"});
   const allQuestions=read("data/fnp/metadata.json").categories.flatMap(category=>read(category.file));
+  const learnerHtml=fs.readFileSync(path.join(root,"fnp.html"),"utf8");
+  assert.doesNotMatch(learnerHtml,/36 focused test options|presetTests|presetHeading/,"obsolete 36-option reverse-engineered catalog is removed from the learner interface");
   await import("../js/fnp-app.js?ui-test=all-modes");
   await waitFor(()=>Number.isInteger(Number(env.get("bankCount").textContent)) && Number(env.get("bankCount").textContent)>0);
   assert.match(env.get("status").textContent,/DEVELOPMENT PREVIEW/);
@@ -169,6 +171,25 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
   assert.match(release.get("progressDetails").textContent,/1 bookmarked/,"bookmarks survive app reload");
   release.modes.find(mode=>mode.dataset.mode==="daily").click();
   assert.equal(release.get("position").textContent,"1 / 1","standard learner sessions can load the reviewed FNP bank");
+});
+
+
+test("interrupted FNP section review resumes at the saved question",async t=>{
+  const previous={document:globalThis.document,window:globalThis.window,fetch:globalThis.fetch,localStorage:globalThis.localStorage,setInterval:globalThis.setInterval,clearInterval:globalThis.clearInterval};
+  t.after(()=>{for(const [key,value] of Object.entries(previous)){if(value===undefined)delete globalThis[key];else globalThis[key]=value;}});
+  const categories=read("data/fnp/metadata.json").categories;
+  const questions=read(categories[0].file);
+  const values=new Map();
+  values.set("preped:fnp:v1:activeSession:aanpcb-fnp-c",JSON.stringify({
+    examId:"aanpcb-fnp-c",mode:"Cardiovascular · Section Review",index:3,startedAt:"2026-12-21T12:00:00.000Z",
+    session:questions.map(question=>({questionId:question.questionId,scoring:"scored"})),
+    responses:{},selected:null,submitted:false,optionOrder:{},timerSeconds:0,timed:false,mock:null
+  }));
+  const env=installEnvironment({search:"?preview=drafts",values});
+  await import("../js/fnp-app.js?ui-test=resume-section");
+  await waitFor(()=>env.get("position").textContent==="4 / 128");
+  assert.match(env.get("modePill").textContent,/Cardiovascular · Section Review/);
+  assert.match(env.get("status").textContent,/Interrupted session restored/);
 });
 
 test("CMC content plan displays actual loaded AACN domain inventory",async t=>{
