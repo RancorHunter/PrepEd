@@ -227,3 +227,10 @@ Updated CMC reference inventory: **1,117 instances / 348 normalized URLs / 302 p
 - **CMC-0470 acute phosphate nephropathy:** added the 2025 clinicopathological analysis and literature review, which confirms calcium-phosphate tubular deposition after oral sodium-phosphate bowel preparations, associated risk factors, and potential persistent renal impairment. Retained the 2009 foundational review as supporting background.
 
 Updated CMC reference inventory: **1,118 instances / 349 normalized URLs / 302 pre-2022 instances**. Pending currency review remains **106 source groups / 160 reference instances**.
+
+
+## Current ISTH DIC guidance replacement — 2026-12-22
+
+- Replaced the 2015 ISTH DIC guidance in **CMC-0121, CMC-0322, and CMC-0963** with the 2025 ISTH SSC communication updating the definition/overt-DIC scoring framework and the 2026 ISTH SSC communication on global practice and diagnosis/management challenges. The 2025 update emphasizes early-phase disease and tailoring criteria to the underlying etiology; the 2026 communication supplies current practice context. All question IDs were preserved.
+
+Updated CMC reference inventory: **1,121 instances / 350 normalized URLs / 299 pre-2022 instances**. Pending currency review: **105 source groups / 157 reference instances**.
