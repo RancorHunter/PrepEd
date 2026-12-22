@@ -8,7 +8,7 @@
 - References dated before 2022: **304**
 - Missing publication years: **0**
 - Missing URLs: **0**
-- Remaining older-source currency queue: **138 normalized source groups / 233 reference instances**
+- Remaining older-source currency queue (latest reconciled inventory): **120 normalized source groups / 190 reference instances**
 
 The inventory is maintained in data/cmc/reference-audit.json and the two detailed audit shards. The CMC test suite verifies every reference URL against its source group, question-ID mapping, and reference-instance count.
 
@@ -38,7 +38,7 @@ CMC-0145 was revised to test interpretation of a high ScvO₂ despite persistent
 
 ## Remaining work
 
-The 138 unique normalized pending source groups (233 reference instances) remain in the currency-review queue. The two detailed shards can repeat a source URL when it is cited by questions in both ID ranges; the summary counts unique normalized URLs. Continue source-by-source review, prioritizing treatment-changing recommendations and high-risk topics. Do not replace a source solely because it is old; confirm that a newer guideline actually supersedes it and update affected question content when needed.
+Historical audit checkpoint: 138 unique normalized pending source groups (233 reference instances) remained in the currency-review queue at that point. The two detailed shards can repeat a source URL when it is cited by questions in both ID ranges; the summary counts unique normalized URLs. Continue source-by-source review, prioritizing treatment-changing recommendations and high-risk topics. Do not replace a source solely because it is old; confirm that a newer guideline actually supersedes it and update affected question content when needed.
 
 
 ## Current guideline updates recorded
@@ -120,4 +120,9 @@ Queue reconciled after this review: 122 source groups / 193 reference instances.
 
 ## Audit reconciliation correction — 2026-12-22
 
-A cross-shard normalized-URL reconciliation found two source groups split across question-range shards with conflicting statuses. The ATA 2016 hyperthyroidism guideline remains listed on ATA's current professional index and is retained. The ISTH COVID-19 antithrombotic guideline has a 2024 update that modifies most of the 2022 recommendations and adds two recommendations; the 2024 update is now recorded as a focused update, and any COVID-specific question relying on changed recommendations must use the update. CMC pre-2022 references reconcile to the question-level inventory and automated test assertion (304 instances). After merging duplicate URL records across shards, the pending currency queue is **120 unique URL groups / 196 reference instances**.
+A cross-shard normalized-URL reconciliation found two source groups split across question-range shards with conflicting statuses. The ATA 2016 hyperthyroidism guideline remains listed on ATA's current professional index and is retained. The ISTH COVID-19 antithrombotic guideline has a 2024 update that modifies most of the 2022 recommendations and adds two recommendations; the 2024 update is now recorded as a focused update, and any COVID-specific question relying on changed recommendations must use the update. CMC pre-2022 references reconcile to the question-level inventory and automated test assertion (304 instances). After merging duplicate URL records across shards, the pending currency queue is **120 unique URL groups / 190 reference instances**.
+
+
+## Latest reconciled inventory — 2026-12-22
+
+The machine-readable `data/cmc/reference-audit.json` is the canonical current inventory: 1,111 reference instances, 348 normalized URL groups, 304 pre-2022 instances, and 120 pending source groups / 190 pending reference instances. Earlier queue figures in this historical log are dated checkpoints, not current totals.
