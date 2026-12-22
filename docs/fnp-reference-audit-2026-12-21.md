@@ -105,3 +105,5 @@ These checks move three source groups and ten reference instances out of the pen
 - AAD cutaneous melanoma guideline: official AAD melanoma page continues to direct clinicians to its current melanoma guideline; no newer AAD replacement identified.
 - USPSTF colorectal cancer screening: official final recommendation remains the May 18, 2021 statement.
 - The three source groups above were checked and moved out of the pending queue. Current FNP inventory: 1,239 reference instances / 754 normalized URLs / 315 pre-2022 instances. Pending queue: **189 source groups / 231 reference instances**.
+
+- FNP-APM-0026 now includes the 2025 nationwide cohort study of AKI risk after NSAID addition to renin-angiotensin system inhibitor plus diuretic therapy. The 2013 BMJ study is retained as foundational evidence; the 2025 observational study is supplementary and does not alter the question's tested triple-whammy objective. FNP inventory increases to **1,240 reference instances / 755 normalized URLs**; pre-2022 count remains 315 and pending queue remains 189 groups / 231 instances.
