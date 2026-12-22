@@ -31,14 +31,14 @@ All four changes preserve question IDs and correct-answer keys. The 2025/2026 ci
 ## Current reference inventory
 
 - Questions: 1,026
-- Active reference instances: 1,130
-- Unique normalized URLs: 351
+- Active reference instances: 1,128
+- Unique normalized URLs: 350
 - Pre-2022 reference instances: 285
 - Missing publication years: 0
 - Missing URLs: 0
 - Pending individual currency review: 57 deduplicated source groups / 83 reference instances
 
-The two detail shards contain 560 and 570 reference instances, with 136 and 149 pre-2022 instances respectively. The summary, detail shards, README, and CMC regression-test assertions have been reconciled to these current totals.
+The two detail shards contain 559 and 569 reference instances, with 136 and 149 pre-2022 instances respectively. The summary, detail shards, README, and CMC regression-test assertions have been reconciled to these current totals.
 
 ## Remaining queue and limitations
 
