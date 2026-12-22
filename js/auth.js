@@ -1,7 +1,7 @@
 import { SUPABASE_CONFIG } from "./supabase-config.js";
 import { exportStoredState, importStoredState } from "./storage.js";
 
-function mergeProgress(localState, cloudState) {
+export function mergeProgress(localState, cloudState) {
   const merged={...(cloudState||{}),...(localState||{})};
   const keys=new Set([...Object.keys(localState||{}),...Object.keys(cloudState||{})]);
   for(const key of keys){
@@ -39,7 +39,7 @@ export async function initializeEmailAuth({
   const signedEmail=documentRef.getElementById("signedInEmail");
   const closeButton=documentRef.getElementById("authClose");
   const signOutButton=documentRef.getElementById("signOut");
-  let client=null,user=null,syncTimer=null,syncInFlight=false;
+  let client=null,user=null,syncTimer=null,syncInFlight=false,syncPending=false;
 
   const setMessage=(value,kind="")=>{message.textContent=value;message.className=kind;};
   const showUser=nextUser=>{
@@ -83,13 +83,16 @@ export async function initializeEmailAuth({
     }catch(error){
       documentRef.getElementById("progressSyncNote").textContent="Signed in, but progress sync needs attention.";
       setMessage("Progress sync error: "+error.message,"error");
-    }finally{syncInFlight=false;}
+    }finally{syncInFlight=false;if(syncPending){syncPending=false;scheduleSync();}}
   }
   function scheduleSync(){
     if(!user)return;
+    syncPending=true;
     clearTimeout(syncTimer);
     syncTimer=setTimeout(async()=>{
-      if(!user||syncInFlight)return;
+      if(!user)return;
+      if(syncInFlight)return;
+      syncPending=false;
       syncInFlight=true;
       try{
         const payload=exportStoredState();
@@ -97,7 +100,7 @@ export async function initializeEmailAuth({
         if(error)throw error;
         documentRef.getElementById("progressSyncNote").textContent="Signed in · progress is syncing across devices.";
       }catch(error){documentRef.getElementById("progressSyncNote").textContent="Progress sync error: "+error.message;}
-      finally{syncInFlight=false;}
+      finally{syncInFlight=false;if(syncPending){syncPending=false;scheduleSync();}}
     },700);
   }
   windowRef.addEventListener("preped:storage-change",scheduleSync);
