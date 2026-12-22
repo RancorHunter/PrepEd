@@ -87,9 +87,9 @@ The integration branch includes certification-specific section navigation and sa
 
 ## QA and integration state
 
-At the latest validated code-bearing integration revision `bbae4f5323d4e4ee904c81f9c4e3b93856d2acc2`, both push and pull-request validation workflows and the hosted integration-preview smoke workflow completed successfully:
+At the latest validated code-bearing integration revision `03b5b33d5386c51cff177d3dd992a2a886a0aa9f`, both push and pull-request validation workflows and the hosted integration-preview smoke workflow completed successfully:
 - Question-bank, reference, clinical-review-inventory, blueprint, structural, and unit checks passed.
-- **125 Node tests passed; 0 failed, 0 cancelled, 0 skipped.**
+- **126 Node tests passed; 0 failed, 0 cancelled, 0 skipped.**
 - The full Chromium/Playwright learner-workflow regression suite passed in both push and pull-request workflows, including subject-detail navigation, explicit Start actions, section-specific session recovery, certification switching, and study workflows. The randomized missed-question regression was made deterministic so repeat runs cannot accidentally clear the seeded missed item. Passwordless account progress merging is covered for attempt history, bookmarks, exam history, active subject sessions, cloud-only state, deletion tombstones, and account-switch isolation.
 - Hosted preview smoke tests passed for all four certifications, question loading, answer feedback, and responsive layout.
 
