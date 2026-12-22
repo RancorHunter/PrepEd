@@ -11,7 +11,7 @@ test("the shared certification selector exposes all four separate PrepEd options
   const modes=[...html.matchAll(/data-mode="([^"]+)"/g)].map(match=>match[1]);
   assert.deepEqual(modes,["daily","quick","timed","missed","weakest","custom","level","mock","concept"]);
   assert.match(html,/id="reviewBookmarks"/);
-  assert.match(html,/id="presetHeading"/);
+  assert.doesNotMatch(html,/presetHeading|presetTests|36 focused test options/);
   assert.match(html,/id="contentPlanTitle"/);
 });
 
@@ -21,7 +21,9 @@ test("the shared runtime loads Barkley separately and scopes learner state",asyn
   assert.ok(app.includes("if(config.id===state.examId&&config.loadQuestionBank)state.banks[config.id]=await config.loadQuestionBank();"));
   assert.match(app,/barkleySubjectCategories/);
   assert.match(app,/Full 550-question bank/);
-  assert.match(app,/activeSessionKey\(state\.examId\)/);
+  assert.match(app,/activeSessionKey\(state\.examId,scope\)/);
+  assert.match(app,/lastActiveSessionScopeKey\(state\.examId\)/);
+  assert.match(app,/restoreMostRecentActiveSession/);
   assert.match(app,/recordSessionResult\(state\.examId/);
   assert.match(app,/getBookmarkedQuestionIds\(state\.examId\)/);
 });
