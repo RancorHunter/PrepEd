@@ -11,8 +11,8 @@ PrepEd currently supports four real products. The inherited 36-card focused-test
 
 | Product | Authored question bank | Current learner availability |
 |---|---:|---|
-| AANPCB FNP-C | 1,084 shared FNP questions | 1,083 clinically reviewed questions |
-| ANCC FNP-BC | 1,084 shared FNP questions | 1,083 clinically reviewed questions, with independent ANCC mapping |
+| AANPCB FNP-C | 1,086 shared FNP questions | 1,085 clinically reviewed questions |
+| ANCC FNP-BC | 1,086 shared FNP questions | 1,085 clinically reviewed questions, with independent ANCC mapping |
 | AACN CMC | 1,026 | 1,026 evidence-based-verified records |
 | Barkley Prep | 550 | Separate question bank; records retain draft status |
 
@@ -109,4 +109,9 @@ FNP WHP review completion: FNP-WHP-0139–0156 were reviewed and promoted to cli
 
 ## FNP review-count reconciliation — 2026-12-23
 
-The WHP review batch FNP-WHP-0139–0156 is reflected consistently in the category bank, clinical-review inventory, and metadata: **1,083 clinically_reviewed / 0 pending clinical review / 1 draft**. The 18-item batch's correct-answer positions were redistributed across A–D to remove an all-A answer-position pattern without changing the correct clinical content. The remaining draft FNP-WHP-0075 is excluded from standard study sessions pending resolution of its historical identifier collision. FNP reference-currency queue: **113 source groups / 134 instances**.
+The WHP review batch FNP-WHP-0139–0156 is reflected consistently in the category bank, clinical-review inventory, and metadata: **1,085 clinically_reviewed / 0 pending clinical review / 1 draft**. The 18-item batch's correct-answer positions were redistributed across A–D to remove an all-A answer-position pattern without changing the correct clinical content. The remaining draft FNP-WHP-0138 is excluded from standard study sessions pending resolution of its historical identifier collision. FNP reference-currency queue: **113 source groups / 134 instances**.
+
+
+## WHP source-ID reconciliation — 2026-12-22
+
+Overall question 1005 is WHP-0055 (CBT); question 1025 is WHP-0075 (low-risk febrile infant); and question 1045 is WHP-0095 (fezolinetant). The prior WHP-0075 tamoxifen/gabapentin item is retained as WHP-0138; the fezolinetant hepatic-monitoring item is retained as WHP-0919; pregnancy pyelonephritis is WHP-0137. The missing pediatric RSV-prevention item from FNP-RI-1019 was restored as WHP-0135; WHP-0136 remains the transferred FNP-PH-0031 aspirin-prevention item. WHP now contains 135 questions; the FNP bank contains 1,086 questions, of which 1,085 are clinically reviewed and 1 remains a draft.
