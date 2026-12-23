@@ -109,7 +109,7 @@ FNP WHP review completion: FNP-WHP-0139–0156 and the final tamoxifen/CYP2D6 it
 
 ## FNP review-count reconciliation — 2026-12-23
 
-The WHP review batch FNP-WHP-0139–0156 is reflected consistently in the category bank, clinical-review inventory, and metadata: **1,086 clinically_reviewed / 0 pending clinical review / 0 draft**. The 18-item batch's correct-answer positions were redistributed across A–D to remove an all-A answer-position pattern without changing the correct clinical content. FNP-WHP-0138 was assigned its distinct ID after the historical collision was reconciled, then reviewed and included in standard study sessions. FNP reference-currency queue: **112 source groups / 133 instances**.
+The WHP review batch FNP-WHP-0139–0156 is reflected consistently in the category bank, clinical-review inventory, and metadata: **1,086 clinically_reviewed / 0 pending clinical review / 0 draft**. The 18-item batch's correct-answer positions were redistributed across A–D to remove an all-A answer-position pattern without changing the correct clinical content. FNP-WHP-0138 was assigned its distinct ID after the historical collision was reconciled, then reviewed and included in standard study sessions. FNP reference-currency queue: **101 source groups / 120 instances**.
 
 
 ## WHP source-ID reconciliation — 2026-12-22
