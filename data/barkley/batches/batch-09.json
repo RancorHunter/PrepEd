@@ -43,18 +43,18 @@
     },
     "clinicalPearl": "Use the lowest effective topical corticosteroid potency for the affected body site and severity. Thin skin areas, such as the face and intertriginous regions, generally require lower-potency preparations.",
     "references": [
-      "American Academy of Dermatology (AAD), Atopic Dermatitis Clinical Guidelines https://www.aad.org/member/clinical-quality/guidelines/atopic-dermatitis",
-      "American Academy of Pediatrics (AAP), Atopic Dermatitis Treatment Guidance. https://www.aad.org/member/clinical-quality/guidelines/atopic-dermatitis"
+      "American Academy of Pediatrics. Atopic Dermatitis: Update on Skin-Directed Management. Clinical Report. Pediatrics. 2025;155(6):e2025071812. https://doi.org/10.1542/peds.2025-071812",
+      "American Academy of Dermatology. Atopic Dermatitis Clinical Guidelines. https://www.aad.org/member/clinical-quality/guidelines/atopic-dermatitis"
     ],
     "taxonomy": {
-      "subjectId": "pediatrics-development",
+      "subjectId": "dermatology",
       "subtopic": "Atopic dermatitis",
       "difficulty": "moderate"
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "pediatrics-development"
+        "contentDomain": "dermatology"
       }
     },
     "reviewStatus": "draft"
@@ -64,7 +64,7 @@
     "questionId": "BARKLEY-0402",
     "number": 402,
     "topic": "Rosacea",
-    "stem": "A patient with HIV has a CD4 count of 90 cells/mm³ and is not taking opportunistic infection prophylaxis. Which medication is generally recommended to prevent Pneumocystis jirovecii pneumonia (PJP)?",
+    "stem": "A 46-year-old reports recurrent central facial redness and flushing, with papules and pustules over the cheeks and nose. There are no comedones. Symptoms worsen with heat, sunlight, and spicy foods. Which diagnosis is most likely?",
     "options": [
       {
         "id": "A",
@@ -103,18 +103,18 @@
     },
     "clinicalPearl": "Ask about triggers such as heat, sunlight, alcohol, spicy foods, and temperature changes. Persistent ocular symptoms warrant assessment for ocular rosacea.",
     "references": [
-      "American Academy of Dermatology, Rosacea Clinical Guidance https://www.aad.org/member/clinical-quality/guidelines/rosacea",
-      "National Institute for Health and Care Excellence (NICE), Rosacea Guidance. https://www.aad.org/member/clinical-quality/guidelines/rosacea"
+      "American Academy of Dermatology. Rosacea: Diagnosis and Treatment. https://www.aad.org/public/diseases/rosacea/treatment/diagnosis-treat",
+      "National Rosacea Society. Rosacea Diagnosis, Signs and Symptoms. https://www.rosacea.org/patients/diagnosis"
     ],
     "taxonomy": {
-      "subjectId": "general-primary-care",
+      "subjectId": "dermatology",
       "subtopic": "Rosacea",
       "difficulty": "moderate"
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "general-primary-care"
+        "contentDomain": "dermatology"
       }
     },
     "reviewStatus": "draft"
@@ -163,18 +163,18 @@
     },
     "clinicalPearl": "Cool a thermal burn with cool running water for about 20 minutes when feasible, avoid ice, and assess burn depth, location, size, and associated injuries. Refer burns involving critical areas or meeting American Burn Association burn-center criteria.",
     "references": [
-      "American Burn Association (ABA), Guidelines for Burn Patient Referral https://ameriburn.org/resources/burnreferral/",
-      "American Red Cross, Burn First Aid Guidance. https://ameriburn.org/resources/burnreferral/"
+      "American Burn Association. Burn Patient Referral Guidelines: burn depth and referral criteria. https://www.ameriburn.org/burn-care-team/resources/guidelines-for-burn-patient-referral",
+      "American Red Cross. Burns: Types, Symptoms and First Aid; cool running water for 5–20 minutes and avoid ice. https://www.redcross.org/take-a-class/resources/learn-first-aid/burns"
     ],
     "taxonomy": {
-      "subjectId": "renal-genitourinary",
+      "subjectId": "general-primary-care",
       "subtopic": "superficial partial-thickness burn",
       "difficulty": "moderate"
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "renal-genitourinary"
+        "contentDomain": "general-primary-care"
       }
     },
     "reviewStatus": "draft"
@@ -221,20 +221,20 @@
         }
       ]
     },
-    "clinicalPearl": "Amiodarone monitoring includes baseline ECG, chest radiograph, thyroid and liver tests; repeat thyroid and liver tests about every 6 months and ECG at least annually. Obtain chest imaging/pulmonary evaluation promptly for new cough or dyspnea; arrange ophthalmologic assessment for visual symptoms. Review drug interactions and bradycardia/QT effects.",
+    "clinicalPearl": "The adult Rule of Nines assigns 9% TBSA to each entire upper extremity, 18% to each lower extremity, 18% to the anterior trunk, 18% to the posterior trunk, 9% to the head/neck, and 1% to the perineum. Count partial- and full-thickness burns, not simple erythema; use Lund–Browder for children.",
     "references": [
-      "American Burn Association, Burn Size Assessment Guidance https://ameriburn.org/resources/burnreferral/",
-      "Advanced Trauma Life Support (ATLS), Burn Assessment. https://ameriburn.org/resources/burnreferral/"
+      "World Health Organization. Standards and Recommendations for Burns Care in Mass Casualty Incidents. 2024. Annex 2: Wallace Rule of Nines (adult upper limb 9%). https://www.ncbi.nlm.nih.gov/books/NBK609553/",
+      "NSW Agency for Clinical Innovation. Burn Size: Total Body Surface Area. February 2026: each adult arm 9%; exclude simple erythema. https://aci.health.nsw.gov.au/networks/burn-injury/resources/patient-management/size-tbsa"
     ],
     "taxonomy": {
-      "subjectId": "renal-genitourinary",
+      "subjectId": "general-primary-care",
       "subtopic": "entire adult arm accounts for approximately 9% of TBSA",
       "difficulty": "moderate"
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "renal-genitourinary"
+        "contentDomain": "general-primary-care"
       }
     },
     "reviewStatus": "draft"
@@ -283,8 +283,7 @@
     },
     "clinicalPearl": "Individual urticarial wheals typically resolve within 24 hours. Lesions persisting longer, especially with bruising or pain, should prompt consideration of alternative diagnoses such as urticarial vasculitis. Angioedema with respiratory symptoms requires emergency management.",
     "references": [
-      "American Academy of Allergy, Asthma & Immunology (AAAAI), Urticaria Practice Guidance https://doi.org/10.1111/all.15090",
-      "International EAACI/GA²LEN/EuroGuiDerm/APAAACI Urticaria Guideline. https://doi.org/10.1111/all.15090"
+      "Zuberbier T, et al. The International EAACI/GA²LEN/EuroGuiDerm/APAAACI Guideline for Urticaria. Allergy. 2022. Standard-dose second-generation H1 antihistamine is first-line. https://onlinelibrary.wiley.com/doi/10.1111/all.15090"
     ],
     "taxonomy": {
       "subjectId": "dermatology",
@@ -303,7 +302,7 @@
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0406",
     "number": 406,
-    "topic": "Mucopurulent discharge and eyelids stuck together after",
+    "topic": "Cumulative incidence (incidence proportion)",
     "stem": "A public health nurse reports that 120 residents developed influenza during a three-month period in a town where 4,000 residents were initially disease-free and at risk. What is the 3-month cumulative incidence (incidence proportion)?",
     "options": [
       {
@@ -343,12 +342,11 @@
     },
     "clinicalPearl": "Cumulative incidence (risk) is new cases divided by the disease-free population at the start of the interval. Always report the follow-up period; incidence rate instead uses person-time.",
     "references": [
-      "American Academy of Ophthalmology (AAO), Conjunctivitis Preferred Practice Pattern https://www.aao.org/education/preferred-practice-pattern/conjunctivitis-ppp",
-      "CDC, Clinical Overview of Pink Eye. https://www.aao.org/education/preferred-practice-pattern/conjunctivitis-ppp"
+      "CDC. Principles of Epidemiology in Public Health Practice, Lesson 3: Incidence Proportion or Risk. New cases during the interval divided by the initially disease-free population. https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section2.html"
     ],
     "taxonomy": {
       "subjectId": "professional-role-evidence",
-      "subtopic": "Mucopurulent discharge and eyelids stuck together after",
+      "subtopic": "Cumulative incidence (incidence proportion)",
       "difficulty": "moderate"
     },
     "examMappings": {
@@ -363,7 +361,7 @@
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0407",
     "number": 407,
-    "topic": "Viral conjunctivitis, frequently caused by adenovirus,",
+    "topic": "Point prevalence",
     "stem": "A clinician reviews a community health report stating that 600 people currently have asthma in a population of 10,000. What is the point prevalence of asthma?",
     "options": [
       {
@@ -403,12 +401,12 @@
     },
     "clinicalPearl": "Point prevalence is existing cases divided by the total population at a specified time. It is influenced by both incidence and disease duration.",
     "references": [
-      "CDC, Clinical Overview of Pink Eye https://www.cdc.gov/conjunctivitis/about/index.html",
-      "AAO, Conjunctivitis Preferred Practice Pattern. https://www.cdc.gov/conjunctivitis/about/index.html"
+      "CDC. Epidemiology Glossary: Point Prevalence. Number/proportion of existing cases at a specified point in time. https://www.cdc.gov/reproductive-health/glossary/",
+      "CDC. Principles of Epidemiology in Public Health Practice, Lesson 3: prevalence measures. https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section2.html"
     ],
     "taxonomy": {
       "subjectId": "professional-role-evidence",
-      "subtopic": "Viral conjunctivitis, frequently caused by adenovirus,",
+      "subtopic": "Point prevalence",
       "difficulty": "moderate"
     },
     "examMappings": {
@@ -463,8 +461,8 @@
     },
     "clinicalPearl": "First-line management includes allergen avoidance, cool compresses, and topical antihistamine/mast-cell stabilizer drops when needed. Persistent symptoms or visual changes require reassessment.",
     "references": [
-      "American Academy of Ophthalmology, Conjunctivitis Preferred Practice Pattern https://www.aao.org/education/preferred-practice-pattern/conjunctivitis-ppp",
-      "American College of Allergy, Asthma & Immunology, Eye Allergy Guidance. https://www.aao.org/education/preferred-practice-pattern/conjunctivitis-ppp"
+      "American Academy of Ophthalmology. Conjunctivitis Preferred Practice Pattern. https://www.aao.org/education/preferred-practice-pattern/conjunctivitis-ppp",
+      "American College of Allergy, Asthma & Immunology. Eye Allergy: Symptoms, triggers and treatment. https://acaai.org/allergies/allergic-conditions/eye-allergy/"
     ],
     "taxonomy": {
       "subjectId": "eyes-ears-nose-throat",
@@ -488,7 +486,7 @@
     "options": [
       {
         "id": "A",
-        "text": "Ginkgo and garlic supplements"
+        "text": "Administer an antipyretic and observe at home without urgent evaluation"
       },
       {
         "id": "B",
@@ -505,11 +503,11 @@
     ],
     "correctOptionId": "C",
     "rationale": {
-      "correctAnswer": "Ginkgo and garlic supplements may increase bleeding risk or complicate warfarin management. The magnitude of interaction varies by product and dose; review the specific supplement and monitor INR when changes occur. Evidence does not support treating ordinary fish-oil use as a universal clinically significant bleeding interaction.",
+      "correctAnswer": "A temperature of 38.5°C or higher in a child with sickle cell disease requires rapid assessment because functional asplenia increases the risk of invasive bacterial infection. Evaluation includes CBC with differential, reticulocyte count and blood culture, followed promptly by empiric parenteral antibiotics with appropriate coverage. Outpatient management may be possible only after evaluation and antibiotics in a carefully selected well-appearing child with reliable follow-up.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "Ginkgo and garlic have reported antiplatelet/bleeding interactions; concentrated fish oil has less consistent clinical evidence and should not be presented as a universal bleeding-risk interaction."
+          "whyIncorrect": "Antipyretics may improve comfort but must not delay urgent evaluation, blood culture and prompt parenteral antibiotic treatment in a febrile child with sickle cell disease."
         },
         {
           "optionId": "B",
@@ -521,10 +519,10 @@
         }
       ]
     },
-    "clinicalPearl": "Do not assume supplements are harmless. Ask about product, dose, formulation, and frequency; ginkgo and garlic can affect bleeding risk, and supplement changes may warrant closer INR monitoring. Evidence for clinically important bleeding from ordinary fish-oil doses is less consistent.",
+    "clinicalPearl": "For a child with sickle cell disease and temperature >=38.5°C, rapidly obtain history/exam, CBC with differential, reticulocyte count and blood culture, then promptly administer empiric parenteral antibiotics. Assess for acute chest syndrome, splenic sequestration, aplastic crisis and osteomyelitis. Some well-appearing children may be managed as outpatients only after evaluation and antibiotics with close follow-up.",
     "references": [
-      "NHLBI, Evidence-Based Management of Sickle Cell Disease https://www.nhlbi.nih.gov/health/sickle-cell-disease",
-      "CDC, Sickle Cell Disease and Infection Prevention. https://www.nhlbi.nih.gov/health/sickle-cell-disease"
+      "American Academy of Pediatrics. Health Supervision for Children and Adolescents With Sickle Cell Disease. Pediatrics. 2024;154(2):e2024066842. https://publications.aap.org/pediatrics/article/154/2/e2024066842/197803/Health-Supervision-for-Children-and-Adolescents",
+      "NHLBI. Evidence-Based Management of Sickle Cell Disease: Expert Panel Report, 2014, fever management. https://www.nhlbi.nih.gov/sites/default/files/media/docs/Evd-Bsd_SickleCellDis_Rep2014.pdf"
     ],
     "taxonomy": {
       "subjectId": "hematology-immunology",
@@ -583,8 +581,8 @@
     },
     "clinicalPearl": "Suspected childhood leukemia requires urgent referral to pediatric hematology/oncology. Avoid delaying evaluation by treating presumed nutritional anemia without investigating concerning features.",
     "references": [
-      "National Cancer Institute (NCI), Childhood Acute Lymphoblastic Leukemia https://www.cancer.gov/types/leukemia/patient/child-all-treatment-pdq",
-      "American Cancer Society, Signs and Symptoms of Childhood Leukemia. https://www.cancer.gov/types/leukemia/patient/child-all-treatment-pdq"
+      "American Cancer Society. Tests for Childhood Leukemia: CBC and peripheral blood smear are initial tests; marrow evaluation confirms diagnosis. https://www.cancer.org/cancer/types/leukemia-in-children/detection-diagnosis-staging/how-diagnosed.html",
+      "National Cancer Institute. Childhood Acute Lymphoblastic Leukemia: symptoms and diagnostic evaluation. https://www.cancer.gov/types/leukemia/patient/child-all-treatment-pdq"
     ],
     "taxonomy": {
       "subjectId": "hematology-immunology",
@@ -642,10 +640,6 @@
       ]
     },
     "clinicalPearl": "Review baseline viral load, CD4 count, resistance testing, hepatitis status, renal and hepatic function, drug interactions, and patient preferences. Discuss adherence and the benefits of sustained viral suppression.",
-    "references": [
-      "U.S. Department of Health and Human Services (DHHS), Guidelines for the Use of Antiretroviral Agents in Adults and Adolescents With HIV https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-arv",
-      "CDC, HIV Treatment. https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-arv"
-    ],
     "taxonomy": {
       "subjectId": "eyes-ears-nose-throat",
       "subtopic": "Antiretroviral therapy",
@@ -702,10 +696,6 @@
       ]
     },
     "clinicalPearl": "Review the current HIV opportunistic infection guideline for prophylaxis initiation and discontinuation criteria. Consider G6PD status, renal function, allergies, and alternative agents when TMP-SMX cannot be used.",
-    "references": [
-      "DHHS, Guidelines for the Prevention and Treatment of Opportunistic Infections in Adults and Adolescents With HIV https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/pneumocystis-pneumonia",
-      "NIH ClinicalInfo, Pneumocystis Pneumonia. https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/pneumocystis-pneumonia"
-    ],
     "taxonomy": {
       "subjectId": "preventive-health",
       "subtopic": "TMP-SMX",
@@ -762,10 +752,6 @@
       ]
     },
     "clinicalPearl": "Oral antiviral treatment with acyclovir, valacyclovir, or famciclovir can reduce symptom duration and viral shedding. Discuss transmission prevention, partner communication, and testing for other sexually transmitted infections.",
-    "references": [
-      "CDC, Sexually Transmitted Infections Treatment Guidelines—Genital Herpes https://www.cdc.gov/std/treatment-guidelines/genital-herpes.htm",
-      "CDC, STI Treatment Guidelines. https://www.cdc.gov/std/treatment-guidelines/genital-herpes.htm"
-    ],
     "taxonomy": {
       "subjectId": "eyes-ears-nose-throat",
       "subtopic": "Lesion-based HSV NAAT/PCR",
@@ -822,10 +808,6 @@
       ]
     },
     "clinicalPearl": "HPV vaccination prevents infection from several important oncogenic and wart-associated HPV types. Vaccination does not treat existing warts or established HPV infection.",
-    "references": [
-      "CDC, HPV and Cancer https://www.cdc.gov/std/treatment-guidelines/anogenital-warts.htm",
-      "CDC, Sexually Transmitted Infections Treatment Guidelines—Anogenital Warts. https://www.cdc.gov/std/treatment-guidelines/anogenital-warts.htm"
-    ],
     "taxonomy": {
       "subjectId": "general-primary-care",
       "subtopic": "HPV types 6 and 11 cause the majority of anogenital",
@@ -882,10 +864,6 @@
       ]
     },
     "clinicalPearl": "Avoid aspirin in children with varicella because of the association with Reye syndrome. High-risk patients may require antiviral treatment. Follow current isolation and school-return guidance.",
-    "references": [
-      "CDC, Clinical Overview of Chickenpox https://www.cdc.gov/chickenpox/hcp/clinical-overview/index.html",
-      "CDC, Chickenpox Treatment and Prevention. https://www.cdc.gov/chickenpox/hcp/clinical-overview/index.html"
-    ],
     "taxonomy": {
       "subjectId": "dermatology",
       "subtopic": "Varicella classically",
@@ -942,10 +920,6 @@
       ]
     },
     "clinicalPearl": "Early symptoms are nonspecific, and the classic rash may be absent initially. Treatment should be based on clinical suspicion and exposure history rather than waiting for confirmatory testing.",
-    "references": [
-      "CDC, Clinical Care of Rocky Mountain Spotted Fever https://www.cdc.gov/rocky-mountain-spotted-fever/hcp/clinical-care/index.html",
-      "CDC, Clinical Signs and Symptoms of Rocky Mountain Spotted Fever. https://www.cdc.gov/rocky-mountain-spotted-fever/hcp/clinical-care/index.html"
-    ],
     "taxonomy": {
       "subjectId": "neurology-psychiatry",
       "subtopic": "Doxycycline",
@@ -1002,10 +976,6 @@
       ]
     },
     "clinicalPearl": "Nirmatrelvir-ritonavir must be started within the recommended early treatment window, generally within five days of symptom onset. Assess renal function, hepatic considerations, contraindications, and drug interactions. Do not discontinue important medications without an appropriate plan.",
-    "references": [
-      "CDC, COVID-19 Treatment Clinical Care https://www.cdc.gov/covid/hcp/clinical-care/outpatient-treatment.html",
-      "FDA, Paxlovid Prescribing Information. https://www.cdc.gov/covid/hcp/clinical-care/outpatient-treatment.html"
-    ],
     "taxonomy": {
       "subjectId": "respiratory-infectious",
       "subtopic": "Ritonavir strongly inhibits CYP3A and",
@@ -1062,10 +1032,6 @@
       ]
     },
     "clinicalPearl": "Ask specifically about herbal products and supplements during medication reconciliation. Discuss reliable alternative contraception or a different treatment for mood symptoms when clinically appropriate.",
-    "references": [
-      "National Institutes of Health (NIH), National Center for Complementary and Integrative Health (NCCIH), St. John's Wort https://www.nccih.nih.gov/health/st-johns-wort",
-      "FDA, Drug Interactions and Hormonal Contraceptives. https://www.nccih.nih.gov/health/st-johns-wort"
-    ],
     "taxonomy": {
       "subjectId": "womens-health-pregnancy",
       "subtopic": "St",
@@ -1122,10 +1088,6 @@
       ]
     },
     "clinicalPearl": "Do not assume a supplement is harmless because it is sold over the counter. Ask about dose, formulation, and frequency, and monitor INR when medication or supplement changes may affect warfarin therapy.",
-    "references": [
-      "NCCIH, Dietary Supplements and Medication Interactions https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions",
-      "NIH Office of Dietary Supplements, Omega-3 Fatty Acids Fact Sheet. https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions"
-    ],
     "taxonomy": {
       "subjectId": "hematology-immunology",
       "subtopic": "Ginkgo and garlic supplements",
@@ -1182,11 +1144,6 @@
       ]
     },
     "clinicalPearl": "If TMP-SMX is necessary, coordinate closer INR monitoring and consider an alternative antibiotic when clinically appropriate. Counsel the patient to report unusual bruising, bleeding, black stools, or hematuria.",
-    "references": [
-      "FDA, Bactrim Prescribing Information https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9efda68d-25c1-4c7d-a6e1-8c70a2e48b42",
-      "University of Liverpool, Drug Interaction Resources https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9efda68d-25c1-4c7d-a6e1-8c70a2e48b42",
-      "Anticoagulation Forum, Warfarin Management Guidance. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9efda68d-25c1-4c7d-a6e1-8c70a2e48b42"
-    ],
     "taxonomy": {
       "subjectId": "respiratory-infectious",
       "subtopic": "TMP-SMX",
@@ -1243,10 +1200,6 @@
       ]
     },
     "clinicalPearl": "Avoid combining simvastatin with strong CYP3A4 inhibitors such as clarithromycin. Select an appropriate alternative antibiotic or manage the statin according to prescribing guidance.",
-    "references": [
-      "FDA, Simvastatin Prescribing Information https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dea5bd78-7f93-4bc4-a2e4-1b021f5fe098",
-      "FDA, Clarithromycin Prescribing Information. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dea5bd78-7f93-4bc4-a2e4-1b021f5fe098"
-    ],
     "taxonomy": {
       "subjectId": "respiratory-infectious",
       "subtopic": "Clarithromycin inhibits CYP3A4, which",
@@ -1303,10 +1256,6 @@
       ]
     },
     "clinicalPearl": "Use fluoroquinolones only when the expected benefit outweighs the risks and the indication supports their use. Counsel patients to stop the medication and seek medical advice for new tendon pain, neuropathic symptoms, or serious neurologic effects.",
-    "references": [
-      "FDA, Fluoroquinolone Antibacterial Drug Safety Communications https://www.fda.gov/drugs/drug-safety-and-availability/fda-updates-warnings-fluoroquinolone-antibiotics",
-      "FDA, Fluoroquinolone Prescribing Information. https://www.fda.gov/drugs/drug-safety-and-availability/fda-updates-warnings-fluoroquinolone-antibiotics"
-    ],
     "taxonomy": {
       "subjectId": "preventive-health",
       "subtopic": "Systemic fluoroquinolones carry important warnings for",
@@ -1363,10 +1312,6 @@
       ]
     },
     "clinicalPearl": "Review all prescription and OTC products because combination cold, pain, and opioid medications may contain acetaminophen. The maximum appropriate daily dose depends on liver status, alcohol use, nutrition, and other patient factors.",
-    "references": [
-      "FDA, Acetaminophen Information https://www.aasld.org/liver-fellow-network/core-series/back-basics/how-do-i-manage-pain-patients-cirrhosis",
-      "NIH LiverTox, Acetaminophen. https://www.aasld.org/liver-fellow-network/core-series/back-basics/how-do-i-manage-pain-patients-cirrhosis"
-    ],
     "taxonomy": {
       "subjectId": "gastrointestinal-hepatobiliary",
       "subtopic": "Excessive acetaminophen",
@@ -1423,10 +1368,6 @@
       ]
     },
     "clinicalPearl": "Obtain baseline thyroid and liver testing, chest imaging, and pulmonary assessment as appropriate. Monitor for new cough, dyspnea, unexplained fatigue, weight changes, visual symptoms, or other evidence of toxicity. ECG monitoring is also important.",
-    "references": [
-      "FDA, Amiodarone Prescribing Information https://doi.org/10.1161/CIR.0000000000001193",
-      "American Heart Association (AHA), Atrial Fibrillation Guidance. https://doi.org/10.1161/CIR.0000000000001193"
-    ],
     "taxonomy": {
       "subjectId": "cardiovascular",
       "subtopic": "Amiodarone",
@@ -1483,10 +1424,6 @@
       ]
     },
     "clinicalPearl": "Assess renal function, potassium, magnesium, medication interactions, ECG findings, and serum digoxin concentration when toxicity is suspected. A serum level must be interpreted in relation to the timing of the last dose.",
-    "references": [
-      "FDA, Digoxin Prescribing Information https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=51925501-ab5b-4e12-a67e-ec2b4b592e83",
-      "American College of Cardiology (ACC), Digoxin Clinical Guidance. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=51925501-ab5b-4e12-a67e-ec2b4b592e83"
-    ],
     "taxonomy": {
       "subjectId": "cardiovascular",
       "subtopic": "Hypokalemia increases digoxin binding to the",
@@ -1543,10 +1480,6 @@
       ]
     },
     "clinicalPearl": "Incidence describes the occurrence of new disease and is useful for evaluating risk and tracking outbreaks. Specify the population at risk and time interval when interpreting incidence.",
-    "references": [
-      "CDC, Principles of Epidemiology in Public Health Practice https://www.cdc.gov/csels/dsepd/ss1978/lesson3/section2.html",
-      "WHO, Epidemiological Concepts. https://www.cdc.gov/csels/dsepd/ss1978/lesson3/section2.html"
-    ],
     "taxonomy": {
       "subjectId": "professional-role-evidence",
       "subtopic": "Incidence measures new cases developing in an at-risk",
@@ -1603,10 +1536,6 @@
       ]
     },
     "clinicalPearl": "Prevalence is influenced by both disease incidence and disease duration. Chronic diseases may have high prevalence even when the rate of new cases is relatively low.",
-    "references": [
-      "CDC, Principles of Epidemiology in Public Health Practice https://www.cdc.gov/csels/dsepd/ss1978/lesson3/section2.html",
-      "National Cancer Institute, Dictionary of Cancer Terms—Prevalence. https://www.cdc.gov/csels/dsepd/ss1978/lesson3/section2.html"
-    ],
     "taxonomy": {
       "subjectId": "professional-role-evidence",
       "subtopic": "Prevalence represents the proportion of the population",
@@ -1663,10 +1592,6 @@
       ]
     },
     "clinicalPearl": "Positive predictive value generally increases as disease prevalence increases. A positive result may be less convincing in a very low-prevalence population.",
-    "references": [
-      "CDC, Principles of Epidemiology in Public Health Practice https://www.ncbi.nlm.nih.gov/books/NBK557491/",
-      "AHRQ, Methods Guide for Medical Test Reviews. https://www.ncbi.nlm.nih.gov/books/NBK557491/"
-    ],
     "taxonomy": {
       "subjectId": "professional-role-evidence",
       "subtopic": "Positive predictive value",
@@ -1723,10 +1648,6 @@
       ]
     },
     "clinicalPearl": "Use the absolute risk reduction expressed as a decimal. NNT should be interpreted with the length of follow-up and clinical importance of the outcome.",
-    "references": [
-      "Cochrane Handbook for Systematic Reviews of Interventions https://training.cochrane.org/handbook/current/chapter-15",
-      "AHRQ, Methods Guide for Comparative Effectiveness Reviews. https://training.cochrane.org/handbook/current/chapter-15"
-    ],
     "taxonomy": {
       "subjectId": "professional-role-evidence",
       "subtopic": "NNT = 1 ÷ absolute risk reduction",
@@ -1783,10 +1704,6 @@
       ]
     },
     "clinicalPearl": "Motivational interviewing supports patient autonomy and helps patients explore their own reasons for behavior change. Avoid arguing or imposing goals; use reflective listening and collaborative planning.",
-    "references": [
-      "Substance Abuse and Mental Health Services Administration (SAMHSA), Motivational Interviewing https://store.samhsa.gov/product/tip-35-enhancing-motivation-change-substance-use-disorder-treatment/pep19-02-01-003",
-      "Miller and Rollnick, Motivational Interviewing. https://store.samhsa.gov/product/tip-35-enhancing-motivation-change-substance-use-disorder-treatment/pep19-02-01-003"
-    ],
     "taxonomy": {
       "subjectId": "general-primary-care",
       "subtopic": "OARS represents open-ended questions, affirmations",
@@ -1843,10 +1760,6 @@
       ]
     },
     "clinicalPearl": "Address the patient directly, use short sentences, pause for interpretation, and confirm understanding with teach-back. Document interpreter use according to organizational policy.",
-    "references": [
-      "HHS Office of Minority Health, National CLAS Standards https://thinkculturalhealth.hhs.gov/clas/standards",
-      "AHRQ, Improving Patient Safety Systems for Patients With Limited English Proficiency. https://thinkculturalhealth.hhs.gov/clas/standards"
-    ],
     "taxonomy": {
       "subjectId": "pediatrics-development",
       "subtopic": "qualified medical interpreter",
@@ -1903,10 +1816,6 @@
       ]
     },
     "clinicalPearl": "Frame teach-back as a test of the clinician's explanation, not the patient's intelligence. For example: \"I want to make sure I explained this clearly. How will you take this medicine when you get home?\"",
-    "references": [
-      "AHRQ, Health Literacy Universal Precautions Toolkit https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html",
-      "AHRQ, Use the Teach-Back Method. https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html"
-    ],
     "taxonomy": {
       "subjectId": "professional-role-evidence",
       "subtopic": "Teach-back asks patients to explain information in",
@@ -1963,10 +1872,6 @@
       ]
     },
     "clinicalPearl": "Include community members and stakeholders in needs assessment. Programs are more likely to address meaningful barriers when they are designed with the population they intend to serve.",
-    "references": [
-      "CDC, Community Health Assessment and Improvement Planning https://www.cdc.gov/public-health-gateway/php/about/community-health-assessment.html",
-      "AHRQ, Community Health Improvement Resources. https://www.cdc.gov/public-health-gateway/php/about/community-health-assessment.html"
-    ],
     "taxonomy": {
       "subjectId": "preventive-health",
       "subtopic": "needs assessment identifies population health needs",
@@ -2023,10 +1928,6 @@
       ]
     },
     "clinicalPearl": "Use the patient's own language when appropriate, avoid assumptions about gender or partners, and explain why questions are being asked. Confidentiality limits should be explained when relevant.",
-    "references": [
-      "CDC, Sexually Transmitted Infections Treatment Guidelines https://www.cdc.gov/sti/hcp/clinical-guidance/sexual-history.html",
-      "CDC, A Guide to Taking a Sexual History. https://www.cdc.gov/sti/hcp/clinical-guidance/sexual-history.html"
-    ],
     "taxonomy": {
       "subjectId": "general-primary-care",
       "subtopic": "respectful, private, nonjudgmental history",
@@ -2083,10 +1984,6 @@
       ]
     },
     "clinicalPearl": "A defensible assessment connects subjective and objective findings to the diagnostic impression. Document uncertainty and important differential diagnoses when clinically relevant.",
-    "references": [
-      "American Medical Association (AMA), Principles of Medical Record Documentation https://www.ama-assn.org/practice-management/physician-health/medical-record-documentation",
-      "AHRQ, Clinical Documentation Guidance. https://www.ama-assn.org/practice-management/physician-health/medical-record-documentation"
-    ],
     "taxonomy": {
       "subjectId": "general-primary-care",
       "subtopic": "assessment summarizes the clinician's interpretation of",
@@ -2143,10 +2040,6 @@
       ]
     },
     "clinicalPearl": "Report suspected privacy incidents promptly through the organization's privacy or compliance process. HIPAA's minimum-necessary standard applies to many uses and disclosures, subject to specified exceptions.",
-    "references": [
-      "HHS Office for Civil Rights, HIPAA Privacy Rule https://www.hhs.gov/hipaa/for-professionals/privacy/index.html",
-      "HHS Office for Civil Rights, HIPAA Security Rule. https://www.hhs.gov/hipaa/for-professionals/privacy/index.html"
-    ],
     "taxonomy": {
       "subjectId": "general-primary-care",
       "subtopic": "HIPAA establishes federal privacy and security",
@@ -2203,10 +2096,6 @@
       ]
     },
     "clinicalPearl": "PDSA cycles are most useful when teams measure the effect of a change and use the findings to refine the intervention. Avoid implementing a large-scale change without testing its assumptions.",
-    "references": [
-      "Institute for Healthcare Improvement (IHI), Model for Improvement https://www.ihi.org/resources/how-to-improve/model-for-improvement",
-      "AHRQ, Quality Improvement Resources. https://www.ihi.org/resources/how-to-improve/model-for-improvement"
-    ],
     "taxonomy": {
       "subjectId": "general-primary-care",
       "subtopic": "PDSA stands for Plan, Do, Study, Act",
@@ -2263,10 +2152,6 @@
       ]
     },
     "clinicalPearl": "Febrile seizures usually occur between 6 months and 5 years of age. Evaluate the source of fever and the child's clinical condition rather than routinely ordering neuroimaging or EEG for an otherwise typical simple febrile seizure.",
-    "references": [
-      "Children's Hospital of Philadelphia, Febrile Seizures Clinical Pathway (revised 2024). https://www.chop.edu/clinical-pathway/febrile-seizures-without-neurologic-disease-clinical-pathway",
-      "MSD Manual Professional, Febrile Seizures. https://www.msdmanuals.com/professional/pediatrics/neurologic-disorders-in-children/febrile-seizures"
-    ],
     "taxonomy": {
       "subjectId": "pediatrics-development",
       "subtopic": "simple febrile seizure",
@@ -2323,10 +2208,6 @@
       ]
     },
     "clinicalPearl": "Confirm an elevated capillary result with a venous sample according to current CDC timing guidance. Assess the home environment, nutrition, iron status, and need for public health involvement.",
-    "references": [
-      "CDC, Recommended Actions Based on Blood Lead Level https://www.cdc.gov/lead-prevention/php/news-features/updates-blood-lead-reference-value.html",
-      "CDC, Blood Lead Reference Value. https://www.cdc.gov/lead-prevention/php/news-features/updates-blood-lead-reference-value.html"
-    ],
     "taxonomy": {
       "subjectId": "pediatrics-development",
       "subtopic": "level above the reference value warrants follow-up",
@@ -2383,10 +2264,6 @@
       ]
     },
     "clinicalPearl": "Evaluate serial growth measurements, dietary intake, feeding behavior, development, and social circumstances. Treatment should address the identified cause and support adequate nutritional intake.",
-    "references": [
-      "AAP, Growth Faltering in Children https://www.aap.org/en/patient-care/newborn-infant-and-early-childhood-nutrition/growth-faltering-in-newborns-and-infants/",
-      "WHO, Child Growth Standards. https://www.aap.org/en/patient-care/newborn-infant-and-early-childhood-nutrition/growth-faltering-in-newborns-and-infants/"
-    ],
     "taxonomy": {
       "subjectId": "pediatrics-development",
       "subtopic": "detailed history helps identify inadequate caloric",
@@ -2443,10 +2320,6 @@
       ]
     },
     "clinicalPearl": "Interpret BMI using age- and sex-specific growth charts in children and adolescents. Assess growth trajectory, comorbidities, family history, nutrition, activity, sleep, and psychosocial factors.",
-    "references": [
-      "CDC, Child and Teen BMI Categories https://www.cdc.gov/bmi/child-teen-calculator/bmi-categories.html",
-      "AAP, Clinical Practice Guideline for the Evaluation and Treatment of Children and Adolescents With Obesity. https://www.cdc.gov/bmi/child-teen-calculator/bmi-categories.html"
-    ],
     "taxonomy": {
       "subjectId": "eyes-ears-nose-throat",
       "subtopic": "Overweight",
@@ -2503,10 +2376,6 @@
       ]
     },
     "clinicalPearl": "Select medication based on the adolescent's clinical profile and the specific FDA indication. Discuss expected benefits, adverse effects, monitoring, access, and the chronic nature of obesity treatment.",
-    "references": [
-      "AAP, Clinical Practice Guideline for the Evaluation and Treatment of Children and Adolescents With Obesity https://doi.org/10.1542/peds.2022-060640",
-      "FDA, Pediatric Obesity Medication Prescribing Information. https://doi.org/10.1542/peds.2022-060640"
-    ],
     "taxonomy": {
       "subjectId": "endocrine-metabolic",
       "subtopic": "Medication",
@@ -2563,10 +2432,6 @@
       ]
     },
     "clinicalPearl": "Follow the car seat manufacturer's limits and the current AAP recommendations. Proper installation and correct harness use are essential.",
-    "references": [
-      "AAP, Child Passenger Safety https://www.healthychildren.org/English/safety-prevention/on-the-go/Pages/Car-Safety-Seats-Information-for-Families.aspx",
-      "National Highway Traffic Safety Administration (NHTSA), Car Seat Recommendations. https://www.healthychildren.org/English/safety-prevention/on-the-go/Pages/Car-Safety-Seats-Information-for-Families.aspx"
-    ],
     "taxonomy": {
       "subjectId": "pediatrics-development",
       "subtopic": "Children should remain rear-facing until they reach the",
@@ -2623,10 +2488,6 @@
       ]
     },
     "clinicalPearl": "Many children need a booster until approximately 4 feet 9 inches tall and between 8 and 12 years of age. Children younger than 13 should generally ride in the rear seat.",
-    "references": [
-      "AAP, Child Passenger Safety https://www.nhtsa.gov/vehicle-safety/car-seats-and-booster-seats",
-      "NHTSA, Seat Belt Fit and Booster Seat Guidance. https://www.nhtsa.gov/vehicle-safety/car-seats-and-booster-seats"
-    ],
     "taxonomy": {
       "subjectId": "pediatrics-development",
       "subtopic": "child",
@@ -2683,10 +2544,6 @@
       ]
     },
     "clinicalPearl": "Collect the tape sample first thing in the morning before bathing or toileting. Treatment commonly includes an appropriate antihelminthic agent with a repeat dose after two weeks; household treatment and hygiene measures may be recommended to reduce reinfection.",
-    "references": [
-      "CDC, Clinical Overview of Pinworm Infection https://www.cdc.gov/pinworm/hcp/clinical-overview/index.html",
-      "CDC, Diagnosing Pinworms. https://www.cdc.gov/pinworm/hcp/clinical-overview/index.html"
-    ],
     "taxonomy": {
       "subjectId": "pediatrics-development",
       "subtopic": "adhesive tape test",
@@ -2743,10 +2600,6 @@
       ]
     },
     "clinicalPearl": "After successful reduction, many children resume normal arm use within minutes. Obtain imaging or arrange further evaluation if reduction fails, the mechanism is atypical, or fracture is suspected.",
-    "references": [
-      "American Academy of Orthopaedic Surgeons (AAOS), Nursemaid's Elbow https://orthoinfo.aaos.org/en/diseases--conditions/nursemaids-elbow/",
-      "AAP, Pediatric Musculoskeletal Injury Guidance. https://orthoinfo.aaos.org/en/diseases--conditions/nursemaids-elbow/"
-    ],
     "taxonomy": {
       "subjectId": "pediatrics-development",
       "subtopic": "Radial head subluxation, or nursemaid's elbow,",
@@ -2803,10 +2656,6 @@
       ]
     },
     "clinicalPearl": "Management is usually conservative with activity modification, stretching, strengthening, and symptom control. Persistent symptoms or functional limitation warrant reassessment.",
-    "references": [
-      "AAOS, Osgood-Schlatter Disease https://orthoinfo.aaos.org/en/diseases--conditions/osgood-schlatter-disease-knee-pain/",
-      "AAP, Pediatric Sports Medicine Guidance. https://orthoinfo.aaos.org/en/diseases--conditions/osgood-schlatter-disease-knee-pain/"
-    ],
     "taxonomy": {
       "subjectId": "musculoskeletal-rheumatology",
       "subtopic": "Osgood-Schlatter disease",
@@ -2863,10 +2712,6 @@
       ]
     },
     "clinicalPearl": "Obtain appropriate hip and pelvic imaging and refer to pediatric orthopedics. Early recognition helps guide management and protect hip function.",
-    "references": [
-      "AAOS, Legg-Calvé-Perthes Disease https://orthoinfo.aaos.org/en/diseases--conditions/legg-calve-perthes-disease/",
-      "Pediatric Orthopaedic Society of North America (POSNA), Perthes Disease. https://orthoinfo.aaos.org/en/diseases--conditions/legg-calve-perthes-disease/"
-    ],
     "taxonomy": {
       "subjectId": "musculoskeletal-rheumatology",
       "subtopic": "Legg-Calvé-Perthes disease involves disruption of blood",
@@ -2923,10 +2768,6 @@
       ]
     },
     "clinicalPearl": "Septic arthritis is an orthopedic emergency. Evaluation commonly includes inflammatory markers, blood cultures, imaging, and urgent joint aspiration when indicated. Prompt antibiotics and drainage may be necessary.",
-    "references": [
-      "Pediatric Infectious Diseases Society (PIDS)/IDSA, Acute Bacterial Arthritis in Pediatrics Guideline https://doi.org/10.1093/jpids/piad089",
-      "POSNA, Septic Arthritis. https://doi.org/10.1093/jpids/piad089"
-    ],
     "taxonomy": {
       "subjectId": "musculoskeletal-rheumatology",
       "subtopic": "Fever, severe joint pain, painful restricted range of",
@@ -2983,10 +2824,6 @@
       ]
     },
     "clinicalPearl": "Interpret bilirubin using the infant's age in hours, gestational age, and neurotoxicity risk factors. Severe unconjugated hyperbilirubinemia can cause acute bilirubin encephalopathy and kernicterus.",
-    "references": [
-      "AAP, Clinical Practice Guideline Revision: Management of Hyperbilirubinemia in the Newborn Infant 35 or More Weeks of Gestation https://doi.org/10.1542/peds.2022-058859",
-      "CDC, Jaundice and Kernicterus. https://doi.org/10.1542/peds.2022-058859"
-    ],
     "taxonomy": {
       "subjectId": "pediatrics-development",
       "subtopic": "Early-onset jaundice",
