@@ -49,14 +49,14 @@ The authoritative totals below come from the current audit manifests, not older 
 
 | Bank | Reference instances | Normalized URL groups | Pre-2022 instances | Pending source groups | Pending reference instances |
 |---|---:|---:|---:|---:|---:|
-| FNP | 1,255 | 758 | 313 | 82 | 90 |
+| FNP | 1,256 | 759 | 313 | 70 | 72 |
 | CMC | 1,161 | 358 | 287 | 0 | 0 |
 
 Both current manifests report zero missing publication years and zero missing URLs. Publication age alone does not establish that a source is obsolete; remaining source groups require question-objective-specific currency checks.
 
 Recent CMC corrections and checks are recorded in `docs/cmc-reference-currency-review-2026-12-22.md` and the CMC audit manifests. The latest full-bank objective-overlap screen found 0 exact-stem duplicates and 15 similarity candidates; all 15 were reviewed as distinct objectives after differentiating two near-duplicate pairs. They include updated guidance for methemoglobinemia, resistant hypertension, coronary CTA, TTP, heat illness, and anaphylaxis; CMC-0038's implantation consensus was also checked against the ESC CIED reference library. Question IDs and answer keys were preserved.
 
-The FNP audit records the replacement of superseded citations, including FNP-WHP-0054's ACOG-endorsed SMFM Consult Series #74 source. Detailed source history is in `docs/fnp-reference-audit-2026-12-21.md` and `data/fnp/reference-audit-current.json`.
+The FNP audit records the replacement of superseded citations, including FNP-WHP-0028's updated cfDNA screening source, the ACOG-endorsed SMFM Consult Series #74. Detailed source history is in `docs/fnp-reference-audit-2026-12-21.md` and `data/fnp/reference-audit-current.json`.
 
 ## Application architecture and study modes
 
@@ -87,9 +87,9 @@ The integration branch includes certification-specific section navigation and sa
 
 ## QA and integration state
 
-At integration revision `66a655667acf066a63d7e4ff7487068336fd3d18`, both push and pull-request question-bank validation workflows and the hosted integration-preview smoke workflow completed successfully:
+At integration revision `09d4a66274d7eb71984c8055937accf99044e070`, both push and pull-request question-bank validation workflows and the hosted integration-preview smoke workflow completed successfully:
 - Question-bank, reference, clinical-review-inventory, blueprint, structural, unit, and browser checks passed.
-- **133 Node tests passed; 0 failed, 0 cancelled, 0 skipped.**
+- **138 Node tests passed; 0 failed, 0 cancelled, 0 skipped.**
 - The full Chromium/Playwright learner-workflow regression suite passed, including subject-button interaction, separate subject-detail screens, explicit Start actions, section-specific session recovery, certification switching, and study workflows.
 - The hosted integration preview at `https://preped-integration-preview.onrender.com/fnp.html` passed smoke checks for AANPCB FNP-C, ANCC FNP-BC, AACN CMC, and Barkley Prep: certification switching, bank counts, question loading, answer feedback, subject navigation, and responsive/mobile layout.
 - The obsolete FNP Content Plan panel and its target/actual ratios are absent from the shared certification UI. The subject browser uses real buttons; each opens its own detail screen and requires the learner to press **Start subject questions** before questions begin.
@@ -101,46 +101,34 @@ At integration revision `66a655667acf066a63d7e4ff7487068336fd3d18`, both push an
 3. **FNP clinical review:** all 1,086 questions are now marked `clinically_reviewed`; 0 remain pending and 0 remain draft.
 4. **Reference currency:** 70 FNP source groups / 72 instances and 0 CMC source groups / 0 instances remain in the individual currency-review queues.
 
-The PR currently has no submitted GitHub reviews or review comments. Automated CI passing is not a substitute for an independent code review. No valid question IDs or certification mappings have been removed to force counts to match targets.
+The PR currently has no submitted GitHub reviews or review comments. Automated CI passing is not a substitute for independent code review. No valid question IDs or certification mappings have been removed to force counts to match.
 
+## Reconciliation history and remaining external prerequisites
 
-FNP WHP review completion: FNP-WHP-0139–0156 and the final tamoxifen/CYP2D6 item FNP-WHP-0138 are clinically reviewed. The historical identifier collision is resolved; all 1,086 FNP questions are now available in standard FNP-C and FNP-BC study modes.
+### FNP bank and WHP identifiers
 
+The current integration bank contains **1,086 unique FNP questions across 13 categories**, all marked `clinically_reviewed`. There are no pending-clinical-review or draft FNP questions. WHP contains 135 questions. The WHP identifier reconciliation preserves the transferred items: FNP-RI-1019 is WHP-0135, FNP-PH-0031 is WHP-0136, pregnancy pyelonephritis is WHP-0137, and the tamoxifen/gabapentin question is WHP-0138. The historical overall question mappings are 1005 → WHP-0055 (CBT), 1025 → WHP-0075 (low-risk febrile infant), and 1045 → WHP-0095 (fezolinetant). WHP-0139–0156 were reviewed and included in standard FNP-C and FNP-BC sessions.
 
-## FNP review-count reconciliation — 2026-12-23
+The earlier 1,084-question count is a prior bank snapshot; the current reconciled integration bank is 1,086. The older manually supplied 1,104 snapshot remains 18 above the current unique-ID inventory, and those 18 additional IDs have not been established. The current total is taken from the 13 live category files and the generated coverage inventory.
 
-The WHP review batch FNP-WHP-0139–0156 is reflected consistently in the category bank, clinical-review inventory, and metadata: **1,086 clinically_reviewed / 0 pending clinical review / 0 draft**. The 18-item batch's correct-answer positions were redistributed across A–D to remove an all-A answer-position pattern without changing the correct clinical content. FNP-WHP-0138 was assigned its distinct ID after the historical collision was reconciled, then reviewed and included in standard study sessions. FNP reference-currency queue: **101 source groups / 120 instances**.
+### FNP and CMC reference reconciliation
 
+FNP reference inventory: **1,256 reference instances / 759 normalized URL groups / 313 pre-2022 instances**; **70 source groups / 72 instances** remain in the individual currency-review queue. The queue has been reduced through question-level checks of current AHA, ACC, AAP, ACOG/SMFM, ASAM, CDC, IDSA, NICE, AAOS, APA, AASLD, and other specialty guidance. Notable corrections include the 2025 WSES appendicitis guideline for FNP-GI-0051 and FNP-GI-0866; the official 2023 AUA testicular-cancer amendment for FNP-RGU-0032 and FNP-RGU-0985; and the ACOG-endorsed 2025 SMFM Consult Series #74 for FNP-WHP-0028. ACOG Practice Bulletin 226 is retained as historical provenance and marked superseded.
 
-## WHP source-ID reconciliation — 2026-12-22
+CMC reference inventory: **1,161 reference instances / 358 normalized URL groups / 287 pre-2022 instances**; **0 pending source groups / 0 pending instances**. All 19 previously pending CMC groups were reviewed; current companion references and superseded-source markers are recorded in the CMC batch audit shards. The cross-shard normalized URL count is 358, deduplicated across the two question-range manifests.
 
-Overall question 1005 is WHP-0055 (CBT); question 1025 is WHP-0075 (low-risk febrile infant); and question 1045 is WHP-0095 (fezolinetant). The prior WHP-0075 tamoxifen/gabapentin item is retained as WHP-0138; the fezolinetant hepatic-monitoring item is retained as WHP-0919; pregnancy pyelonephritis is WHP-0137. The missing pediatric RSV-prevention item from FNP-RI-1019 was restored as WHP-0135; WHP-0136 remains the transferred FNP-PH-0031 aspirin-prevention item. WHP contains 135 questions; all 1,086 FNP questions are clinically reviewed.
+### UI changes versus production
 
+The inherited **36-card focused-test catalog** was placeholder UI, not 36 supported certification exams. It is removed from all four certification views, along with the old Content Plan panel and target/actual question-count rows. The integration branch uses clickable subject buttons for AANPCB FNP-C, ANCC FNP-BC, AACN CMC, and Barkley Prep. Selecting a subject opens a separate subject-detail screen; questions do not start until the learner presses **Start subject questions**. Each section preserves its own question position and saved progress.
 
-## Deployed-site versus integration-preview status — 2026-12-22
+The integration preview at `https://preped-integration-preview.onrender.com/fnp.html` passed its four-certification smoke test at revision `09d4a66274d7eb71984c8055937accf99044e070`. The hosted smoke test verifies removal of both legacy UI sections, clickable subject navigation, subject-detail screens, explicit Start actions, question loading, answer feedback, certification switching, and responsive/mobile layout. The full Chromium/Playwright learner workflow also passed at this revision.
 
-The deployed Render service `PrepEd` still tracks `feat/barkley-prep-foundation` at commit `7c8a875f655673b8bb2ccc230155f1ed65be5032`. That deployed revision still contains the legacy content-plan panel and inherited 36-focused-test catalog, and its subject rows are not interactive buttons. The integration branch removes both legacy sections and replaces the subject rows with accessible buttons that open a separate subject-detail screen; the learner must press **Start subject questions** to begin. The integration preview at `https://preped-integration-preview.onrender.com/fnp.html` is live and its four-certification Playwright smoke test passed on `ec03aacf79d977a17324fe2b2088d6ebef1084df`. Production was not changed or deployed; PR #5 remains open and unmerged.
+The deployed Render service still tracks `feat/barkley-prep-foundation` at commit `7c8a875f655673b8bb2ccc230155f1ed65be5032`; it therefore still shows the legacy content-plan/36-card UI and noninteractive subject rows. **Production has not been changed or deployed.** PR #5 remains draft and unmerged, as previously directed.
 
+### External prerequisites
 
-The 2025 WSES Jerusalem appendicitis guideline is now cited by both FNP-GI-0051 and FNP-GI-0866; the 2020 WSES guideline is retained as historical context and marked superseded. Ten additional FNP current-source groups were checked and cleared, and the final source-ID collision item FNP-WHP-0138 was clinically reviewed. FNP source queue: **101 groups / 120 instances**.
+1. **CMC source-to-source reconciliation:** the connected GitHub installation receives HTTP 404 for `RancorHunter/CMC-Question-Transfer`. The user-provided historical ZIP was audited and contains CMC-0001–CMC-1025; the current bank preserves those IDs and adds CMC-1026. Completing a direct comparison with the separate repository still requires read access or an authoritative export.
+2. **Supabase email activation:** the free project, schema, RLS, client configuration, magic-link flow, and account-isolated cloud progress are provisioned. Production Site URL/redirect settings and SMTP are intentionally paused until the user resumes the Supabase setup.
+3. **Independent PR review:** PR #5 has no submitted GitHub reviews or review comments and no reviewers assigned. Automated validation is green; independent review remains a separate integration prerequisite.
 
-
-FNP source currency update (2026-12-22): eleven additional source groups / thirteen reference instances were checked. Current companions were added for KDIGO potassium management, NMS, status epilepticus, older-adult hyponatremia, ACE-inhibitor angioedema, and actinic keratosis. FNP audit now contains **1,253 reference instances / 757 normalized URL groups / 313 pre-2022 instances** with **90 pending source groups / 107 pending instances**.
-
-
-CMC source currency completion (2026-12-22): all 19 remaining CMC source groups / 19 instances were checked and cleared. Nine current companion references were added across hyperleukocytosis, acute colonic pseudo-obstruction, post-obstructive diuresis, fat embolism, ANCA-associated vasculitis, cancer-associated thrombocytopenia, ARDS neuromuscular blockade, Takotsubo syndrome, and acute eosinophilic pneumonia. The 2017 SCCM NMBA guideline and 2020 ACC ACS-PCI pathway were marked superseded. CMC audit now contains **1,161 reference instances / 358 normalized URL groups / 287 pre-2022 instances** with **0 pending source groups / 0 pending instances**.
-
-
-FNP currency review on 2026-12-22: eight source groups / seventeen reference instances were checked. The AUA 2023 testicular-cancer amendment was added to both mapped questions. FNP inventory: 1,255 references / 758 normalized URLs / 313 pre-2022 instances; pending queue: 82 groups / 90 instances.
-
-
-FNP currency review continued on 2026-12-22: six source groups / twelve reference instances were checked, leaving **76 groups / 78 instances** pending individual review.
-
-
-FNP-WHP-0028 now cites current ACOG-endorsed SMFM Consult Series #74; superseded PB226 is retained as historical context. The AASLD 2021 ascites/SBP/HRS guidance was checked and retained. FNP reference queue: **74 groups / 76 instances**.
-
-
-FNP currency review continued: the 2018 ACC/AHA/HRS bradycardia guideline and 2021 AHA CRAO statement were confirmed current for their mapped objectives. FNP queue: **72 groups / 74 instances**.
-
-
-FNP currency review continued: the AAOS 2021 non-arthroplasty knee OA guideline and APA 2019 depression guideline were checked; APA's update remains in progress. FNP queue: **70 groups / 72 instances**.
+No merge or production deployment has been performed.
