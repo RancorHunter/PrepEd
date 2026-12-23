@@ -1516,8 +1516,8 @@ test("FNP reference-audit current guideline checks are reconciled",()=>{
   assert.equal(audit.referenceInstances,1242);
   assert.equal(audit.uniqueNormalizedUrls,752);
   assert.equal(audit.pre2022ReferenceInstances,311);
-  assert.equal(audit.pendingCurrencyReviewSourceGroups,121);
-  assert.equal(audit.pendingCurrencyReviewReferenceInstances,144);
+  assert.equal(audit.pendingCurrencyReviewSourceGroups,113);
+  assert.equal(audit.pendingCurrencyReviewReferenceInstances,134);
   for(const url of [
     "https://doi.org/10.1097/AOG.0000000000004407",
     "https://doi.org/10.1177/0194599819890327",
