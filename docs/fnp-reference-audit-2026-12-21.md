@@ -334,3 +334,10 @@ FNP source currency queue: **70 groups / 72 reference instances**.
 Seven USPSTF groups / seven reference instances were checked: thyroid dysfunction screening; adult obesity behavioral interventions; ovarian cancer screening; PAD/ABI screening; cognitive impairment screening in older adults; adult hypertension screening; and vitamin D screening. The cognitive-impairment topic is explicitly update-in-progress; its 2020 final I statement remains the current final recommendation pending publication of a replacement. The other six final recommendations remain current on the official USPSTF pages.
 
 FNP source currency queue: **63 groups / 65 reference instances**.
+
+
+## Further USPSTF currency review — 2026-12-22
+
+Seven additional recommendation groups / seven reference instances were checked: HIV screening (update in progress; 2019 final remains in force), pancreatic cancer screening, skin cancer counseling, hearing loss screening in older adults, chlamydia/gonorrhea screening, low-dose aspirin for preeclampsia prevention, and prediabetes/type 2 diabetes screening.
+
+FNP source currency queue: **56 groups / 58 reference instances**.
