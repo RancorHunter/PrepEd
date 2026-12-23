@@ -226,8 +226,8 @@ test("FNP currency audit records current checks and the current AHA prevention w
   const audit = read("data/fnp/reference-audit-current.json");
   assert.equal(audit.referenceInstances, 1246);
   assert.equal(audit.uniqueNormalizedUrls, 752);
-  assert.equal(audit.pendingCurrencyReviewSourceGroups, 113);
-  assert.equal(audit.pendingCurrencyReviewReferenceInstances, 134);
+  assert.equal(audit.pendingCurrencyReviewSourceGroups, 112);
+  assert.equal(audit.pendingCurrencyReviewReferenceInstances, 133);
   const currentUrls = [
     "https://doi.org/10.1182/bloodadvances.2018024828",
     "https://doi.org/10.1161/CIR.0000000000000969",

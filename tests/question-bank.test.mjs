@@ -1418,7 +1418,7 @@ test("standard FNP availability includes all clinically reviewed content with no
   const available = questions.filter(question => releaseStatuses.includes(question.reviewStatus));
   assert.equal(available.length, 1086);
   assert.equal(questions.length, 1086);
-  assert.equal(questions.length - available.length, 1);
+  assert.equal(questions.length - available.length, 0);
   assert.ok(available.every(question => question.examMappings.aanpcbFnpC.eligible && question.examMappings.anccFnpBc.eligible));
 });
 
@@ -1534,8 +1534,8 @@ test("FNP reference-audit current guideline checks are reconciled",()=>{
   assert.equal(audit.referenceInstances,1246);
   assert.equal(audit.uniqueNormalizedUrls,752);
   assert.equal(audit.pre2022ReferenceInstances,311);
-  assert.equal(audit.pendingCurrencyReviewSourceGroups,113);
-  assert.equal(audit.pendingCurrencyReviewReferenceInstances,134);
+  assert.equal(audit.pendingCurrencyReviewSourceGroups,112);
+  assert.equal(audit.pendingCurrencyReviewReferenceInstances,133);
   for(const url of [
     "https://doi.org/10.1097/AOG.0000000000004407",
     "https://doi.org/10.1177/0194599819890327",
