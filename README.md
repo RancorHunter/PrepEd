@@ -4,8 +4,8 @@ PrepEd uses one shared application and one shared set of study modes. The **Cert
 
 | Dropdown option | Question bank | Configuration |
 |---|---:|---|
-| AANPCB FNP-C | 1,086 authored (1,085 available) | AANPCB blueprint, mappings, and learner progress |
-| ANCC FNP-BC | 1,086 shared FNP questions (1,085 available) | Separate ANCC blueprint, mappings, and learner progress |
+| AANPCB FNP-C | 1,086 authored and available | AANPCB blueprint, mappings, and learner progress |
+| ANCC FNP-BC | 1,086 shared FNP questions (1,086 available) | Separate ANCC blueprint, mappings, and learner progress |
 | Barkley Prep | 550 questions | Its own subject organization, question bank, and learner progress |
 | AACN CMC | 1,026 questions | AACN CMC blueprint, exam configuration, and learner progress |
 
