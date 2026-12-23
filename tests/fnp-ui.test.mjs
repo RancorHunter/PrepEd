@@ -291,3 +291,23 @@ test("FNP-RI-0059 includes current AADSM oral-appliance standards", () => {
   assert.equal(source.currencyStatus, "current_2025_guidance");
   assert.deepEqual(source.questionIds, ["FNP-RI-0059"]);
 });
+
+
+test("USPSTF source currency checks distinguish current recommendations from an update-in-progress topic", () => {
+  const audit = read("data/fnp/reference-audit-current.json");
+  const current = [
+    "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/thyroid-dysfunction-screening",
+    "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/obesity-in-adults-interventions",
+    "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/ovarian-cancer-screening",
+    "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/peripheral-artery-disease-in-adults-screening-with-the-ankle-brachial-index",
+    "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hypertension-in-adults-screening",
+    "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/vitamin-d-deficiency-screening"
+  ];
+  for (const url of current) {
+    const source = audit.sources.find(item => item.url === url);
+    assert.equal(source.currencyStatus, "current_recommendation_checked");
+    assert.equal(source.reviewedOn, "2026-12-22");
+  }
+  const cognitive = audit.sources.find(item => item.url === "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/cognitive-impairment-in-older-adults-screening");
+  assert.equal(cognitive.currencyStatus, "current_recommendation_update_in_progress");
+});
