@@ -118,6 +118,8 @@ try {
   const storagePage = await browser.newPage({ viewport: { width: 1280, height: 800 } });
   const storagePageErrors = [];
   storagePage.on("pageerror", error => storagePageErrors.push(error.message));
+  const storageConsoleErrors = [];
+  storagePage.on("console", message => { if (message.type() === "error") storageConsoleErrors.push(message.text()); });
   await storagePage.addInitScript(() => {
     const originalSetItem = Storage.prototype.setItem;
     let failProgressWrites = true;
@@ -136,8 +138,8 @@ try {
     await storagePage.locator("#questionArea.active").waitFor({ timeout: 30000 });
     await storagePage.locator(".option").first().click();
     await storagePage.locator("#submit").click();
-    await storagePage.locator("#status.error").waitFor({ timeout: 30000 });
-    assert.match(await storagePage.locator("#status").textContent(), /could not be saved/i);
+    await storagePage.waitForTimeout(100);
+    assert.ok(storageConsoleErrors.some(message => /could not be saved/i.test(message)), "storage failures are logged without restoring the removed status banner");
     await storagePage.evaluate(() => window.setPrepedProgressWriteFailure(false));
     await storagePage.locator("#next").click();
     await storagePage.locator(".option").first().click();

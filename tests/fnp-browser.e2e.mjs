@@ -3,6 +3,9 @@ import { rm } from "node:fs/promises";
 import { chromium } from "playwright";
 
 const baseURL=process.env.PREPED_URL||"http://127.0.0.1:4173";
+async function waitForLoadedBank(target, expectedCount=1084) {
+  await target.waitForFunction(expected => document.querySelector("#bankCount")?.textContent?.trim() === String(expected), expectedCount);
+}
 const browser=await chromium.launch({headless:true});
 const context=await browser.newContext({viewport:{width:1365,height:900}});
 const page=await context.newPage();
@@ -118,7 +121,7 @@ async function completeMockExam(targetPage,answerIndex,expectedScored,examId){
 
 try{
   await page.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
-  await page.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
+  await waitForLoadedBank(page,1084);
   await page.locator("#accountOpen").click();
   assert.equal(await page.locator("#authDialog").isVisible(),true,"email sign-in opens the account dialog");
   assert.equal(await page.locator("#sendMagicLink").isDisabled(),false,"email magic-link sign-in is enabled when the Supabase public project configuration exists");
@@ -194,7 +197,7 @@ try{
 
   // Reload: progress and bookmark state must survive.
   await page.reload({waitUntil:"networkidle"});
-  await page.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
+  await waitForLoadedBank(page,1084);
   assert.equal(await page.locator("#attemptCount").textContent(),"10","progress survives a real browser reload");
   assert.match(await page.locator("#progressDetails").textContent(),/1 bookmarked/,"bookmarks survive a real browser reload");
 
@@ -280,7 +283,7 @@ try{
   await page.close();
   const reopened=await context.newPage();
   await reopened.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
-  await reopened.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
+  await waitForLoadedBank(reopened,1084);
   assert.equal(await reopened.locator("#attemptCount").textContent(),progressBeforeReopen.attempts,"all study-mode progress survives closing and reopening the app page");
   assert.equal(await reopened.locator("#accuracy").textContent(),progressBeforeReopen.accuracy,"saved score accuracy is restored after reopening");
   assert.equal(await reopened.locator("#missedCount").textContent(),progressBeforeReopen.missed,"missed-question state is restored after reopening");
@@ -291,7 +294,7 @@ try{
   // one intentionally incorrect scored response, exact score, and persisted progress.
   const anccMock=await context.newPage();
   await anccMock.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
-  await anccMock.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
+  await waitForLoadedBank(anccMock,1084);
   await anccMock.locator("#examSelect").selectOption("ancc-fnp-bc");
   await anccMock.locator('[data-mode="mock"]').click();
   await anccMock.waitForFunction(()=>document.querySelector("#position")?.textContent==="1 / 175");
@@ -308,7 +311,7 @@ try{
   // one intentionally incorrect scored response, exact score, and persisted progress.
   const aanMock=await context.newPage();
   await aanMock.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
-  await aanMock.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
+  await waitForLoadedBank(aanMock,1084);
   await aanMock.locator("#examSelect").selectOption("aanpcb-fnp-c");
   await aanMock.locator('[data-mode="mock"]').click();
   await aanMock.waitForFunction(()=>document.querySelector("#position")?.textContent==="1 / 150");
@@ -323,7 +326,7 @@ try{
   // and 90-item mock with 75 scored and 15 simulated pretest items.
   const cmcPage=await context.newPage();
   await cmcPage.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
-  await cmcPage.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
+  await waitForLoadedBank(cmcPage,1084);
   const aanpcbAttemptsBeforeCmc=Number(await cmcPage.locator("#attemptCount").textContent());
   await cmcPage.locator("#examSelect").selectOption("cmc");
   await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1026");
@@ -390,7 +393,7 @@ try{
   // and user-built practice session.
   const barkleyPage=await context.newPage();
   await barkleyPage.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
-  await barkleyPage.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
+  await waitForLoadedBank(barkleyPage,1084);
   const fnpAttemptsBeforeBarkley=Number(await barkleyPage.locator("#attemptCount").textContent());
   await barkleyPage.locator("#examSelect").selectOption("barkley-prep");
   await barkleyPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="550");
@@ -528,7 +531,7 @@ try{
   const mobile=await context.newPage();
   await mobile.setViewportSize({width:390,height:844});
   await mobile.goto(baseURL+"/fnp.html?preview=drafts&certification=aanpcb-fnp-c",{waitUntil:"networkidle"});
-  await mobile.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
+  await waitForLoadedBank(mobile,1084);
   await mobile.locator('[data-mode="quick"]').click();
   const dimensions=await mobile.evaluate(()=>({
     viewport:document.documentElement.clientWidth,
@@ -573,7 +576,7 @@ try{
   await release.goto(baseURL+"/fnp.html?certification=aanpcb-fnp-c",{waitUntil:"networkidle"});
   await release.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1065");
   if(await release.locator("#questionArea.active").count()){await release.locator("#exitSession").click();if(await release.locator("#subjectDetail").isVisible())await release.locator("#backToSubjects").click();}
-  assert.doesNotMatch(await release.locator("#status").textContent(),/none match the current availability status/);
+  assert.equal(await release.locator("#status").count(),0,"no certification status banner is rendered");
   assert.equal(await release.locator("#bankCount").textContent(),"1065","standard FNP mode loads the 1,065 reviewed questions");
   assert.equal(await release.locator("#categories .cat b").count(),0,"subject browser does not show content-plan target/actual counts");
   assert.equal(await release.locator("h2").filter({hasText:/content plan/i}).count(),0,"FNP content plan is removed in standard learner mode");
