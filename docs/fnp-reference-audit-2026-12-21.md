@@ -320,3 +320,10 @@ FNP source currency queue: **74 groups / 76 reference instances**. Reference inv
 The 2018 ACC/AHA/HRS bradycardia guideline was checked against the current ACC guideline hub and the 2025 AHA adult ALS guideline, which continues to rely on it for comprehensive chronic bradycardia evaluation. The 2021 AHA central retinal artery occlusion scientific statement remains the current AHA statement identified on Professional Heart Daily. Both source groups / two reference instances were cleared.
 
 FNP source currency queue: **72 groups / 74 reference instances**.
+
+
+## Additional musculoskeletal and behavioral-health source checks — 2026-12-22
+
+The AAOS 2021 knee OA non-arthroplasty CPG remains the listed AAOS guideline for non-arthroplasty management; the 2023 AAOS knee OA CPG addresses surgical management and is not a replacement. APA's 2019 depression guideline remains the current published guideline while its update panel, appointed in 2025, works. Two groups / two reference instances were cleared.
+
+FNP source currency queue: **70 groups / 72 reference instances**.
