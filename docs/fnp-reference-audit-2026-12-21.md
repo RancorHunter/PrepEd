@@ -369,3 +369,10 @@ FNP source currency queue: **40 groups / 42 reference instances**.
 Eight current source groups / eight reference instances were checked: NICE CG113 anxiety/panic guidance (both page URLs), CDC 2021 STI guidance for BV/chlamydia/gonorrhea, NHLBI 2020 NAEPP asthma updates, ACOG Practice Bulletin 217 (reaffirmed 2026), and the AAN 2021 early Parkinson disease dopaminergic-therapy guideline. The eight mapped question references now record the current access date.
 
 FNP source currency queue: **32 groups / 34 reference instances**.
+
+
+## Additional ACC, AAO-HNS, JCIH, ATA, NICE, and USPSTF checks — 2026-12-22
+
+Eight source groups / nine reference instances were checked: ACC/AHA/HRS syncope guideline; AAO-HNS Ménière's disease CPG; both JCIH 2019 position-statement pages; ATA adult hypothyroidism and hyperthyroidism guidelines; NICE NG85 pancreatic-cancer guideline; and USPSTF asymptomatic carotid-artery stenosis screening.
+
+FNP source currency queue: **24 groups / 25 reference instances**.
