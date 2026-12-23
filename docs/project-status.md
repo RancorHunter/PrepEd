@@ -99,7 +99,7 @@ At integration revision `66a655667acf066a63d7e4ff7487068336fd3d18`, both push an
 1. **CMC source-to-source reconciliation:** GitHub returns HTTP 404 for `RancorHunter/CMC-Question-Transfer` through the connected installation. The internal 1,026-question CMC bank is validated, but comparison with that separate source repository requires repository read access or an authoritative source export.
 2. **Passwordless email activation:** the Supabase project, client config, schema, RLS, magic-link UI, and cloud sync are provisioned/implemented. Only the Supabase dashboard Site URL/redirect allow-list and production SMTP settings remain before real email sign-in can be verified.
 3. **FNP clinical review:** all 1,086 questions are now marked `clinically_reviewed`; 0 remain pending and 0 remain draft.
-4. **Reference currency:** 82 FNP source groups / 90 instances and 0 CMC source groups / 0 instances remain in the individual currency-review queues.
+4. **Reference currency:** 76 FNP source groups / 78 instances and 0 CMC source groups / 0 instances remain in the individual currency-review queues.
 
 The PR currently has no submitted GitHub reviews or review comments. Automated CI passing is not a substitute for an independent code review. No valid question IDs or certification mappings have been removed to force counts to match targets.
 
@@ -132,3 +132,6 @@ CMC source currency completion (2026-12-22): all 19 remaining CMC source groups 
 
 
 FNP currency review on 2026-12-22: eight source groups / seventeen reference instances were checked. The AUA 2023 testicular-cancer amendment was added to both mapped questions. FNP inventory: 1,255 references / 758 normalized URLs / 313 pre-2022 instances; pending queue: 82 groups / 90 instances.
+
+
+FNP currency review continued on 2026-12-22: six source groups / twelve reference instances were checked, leaving **76 groups / 78 instances** pending individual review.

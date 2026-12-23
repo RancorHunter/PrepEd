@@ -297,3 +297,10 @@ Additional 2026-12-22 source review: eleven groups / thirteen instances cleared.
 Eight source groups / seventeen reference instances were checked and cleared: ACC 2020 oral-anticoagulant bleeding pathway; ASAM alcohol-withdrawal guideline (official page updated August 2026); CDC STI Treatment Guidelines chapters for epididymitis, PID, and syphilis during pregnancy; Endocrine Society hypopituitarism guideline; AAO-HNS BPPV guideline (still the listed published guideline and cited by its 2026 quality measure); and the AUA 2019 early-stage testicular-cancer guideline, confirmed as amended in 2023. The official 2023 AUA amendment was added as a companion reference to FNP-RGU-0032 and FNP-RGU-0985.
 
 FNP source currency queue: **82 groups / 90 reference instances**. Reference inventory: **1,255 instances / 758 normalized URLs / 313 pre-2022 instances**.
+
+
+## Additional FNP currency review — 2026-12-22 (continued)
+
+Six further source groups / twelve reference instances were checked: AHA/ASA secondary stroke prevention; the joint AAN/ACR/IDSA Lyme guideline; NICE bronchiolitis NG9; NICE dementia NG97 (reviewed October 2025 with no guideline update warranted); USPSTF lung-cancer screening; and USPSTF unhealthy-alcohol-use screening (the 2018 final recommendation remains in force while a 2025 draft update is under review).
+
+FNP source currency queue: **76 groups / 78 reference instances**.
