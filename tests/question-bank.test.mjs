@@ -1391,6 +1391,24 @@ test("focused question filters respect certification domains and body systems", 
 });
 
 
+test("current FNP coverage inventory mirrors all 13 category files", () => {
+  const metadata = read("data/fnp/metadata.json");
+  const questions = metadata.categories.flatMap(category => read(category.file));
+  const coverage = read("data/fnp/coverage-inventory.json");
+  assert.equal(coverage.questionCount, questions.length);
+  assert.equal(coverage.questions.length, questions.length);
+  const byId = new Map(coverage.questions.map(item => [item.questionId, item]));
+  assert.equal(byId.size, questions.length, "coverage inventory IDs are unique");
+  for (const question of questions) {
+    const item = byId.get(question.questionId);
+    assert.ok(item, "coverage entry exists for " + question.questionId);
+    assert.equal(item.stem, question.stem, question.questionId + " stem matches");
+    assert.equal(item.reviewStatus, question.reviewStatus, question.questionId + " review status matches");
+    assert.deepEqual(item.references, question.references || [], question.questionId + " references match");
+  }
+  assert.equal(coverage.questions.filter(item => item.category === "womens-health-pregnancy-pediatrics").length, 135);
+});
+
 test("standard FNP availability includes reviewed content and excludes pending or draft items", () => {
   const metadata = read("data/fnp/metadata.json");
   const questions = metadata.categories.flatMap(category => read(category.file));
@@ -1513,7 +1531,7 @@ test("FNP male hypogonadism question includes the 2026 Endocrine Society safety 
 
 test("FNP reference-audit current guideline checks are reconciled",()=>{
   const audit=read("data/fnp/reference-audit-current.json");
-  assert.equal(audit.referenceInstances,1242);
+  assert.equal(audit.referenceInstances,1246);
   assert.equal(audit.uniqueNormalizedUrls,752);
   assert.equal(audit.pre2022ReferenceInstances,311);
   assert.equal(audit.pendingCurrencyReviewSourceGroups,113);
