@@ -80,6 +80,17 @@ test("all authored questions have unique IDs and file-matching subject taxonomy"
   }
 });
 
+test("authoritative FNP master JSON matches all category shards", () => {
+  const metadata = read("data/fnp/metadata.json");
+  const master = read(metadata.masterQuestionFile);
+  assert.ok(Array.isArray(master));
+  assert.equal(master.length, 1086);
+  assert.equal(new Set(master.map(question => question.questionId)).size, master.length);
+  for (const category of metadata.categories) {
+    assert.deepEqual(master.filter(question => question.taxonomy?.subjectId === category.id), read(category.file), category.id + " shard matches master");
+  }
+});
+
 test("scoreAttempt calculates raw practice score and preserves unanswered items", () => {
   const items = [
     { questionId: "Q1", correctOptionId: "B" },

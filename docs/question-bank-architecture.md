@@ -1,36 +1,65 @@
-# PrepEd FNP question bank architecture
+# PrepEd question-bank architecture
 
-A shared original-question bank serves both certifications. Every question maps independently to AANPCB FNP-C and ANCC FNP-BC. Subject allocation is a PrepEd authoring target, not an official exam blueprint.
+## FNP source of truth and category shards
 
-## Certification configurations
+The canonical FNP question bank is data/fnp/questions.json, a flat JSON array containing 1,086 unique question records. The static learner application loads this file once and filters subject sessions using each question's taxonomy.subjectId.
 
-- AANPCB: 150 total items, 135 scored, 15 simulated pretest. Scored domain counts: Assess 43, Diagnose 36, Plan 36, Evaluate 20. The published age-group counts form a second marginal classification.
-- ANCC (effective October 30, 2026): 175 total, 150 scored, 25 simulated pretest. Current official scored counts: Assessment 29, Diagnosis 26, Planning 29, Implementation 43, Evaluation 23. The 2026-effective outline retains the same domain counts as the prior September 28, 2022 outline.
-- PrepEd simulated pretest items are randomly selected practice questions, not actual or known board-exam pretest items, and are excluded from mock-exam scoring.
+The 13 files listed by data/fnp/metadata.json are generated category shards retained for category-level review, source-control diffs, and validation. They must match the master file exactly. After editing the master, run:
 
-## Question lifecycle
+```bash
+npm run sync:fnp-shards
+npm run check
+```
 
-`draft` -> `pending_clinical_review` -> `clinically_reviewed` -> `approved_for_release`. `needs_revision` returns an item to revision. The default selector includes only `approved_for_release`. A script passing is not a clinical endorsement. Clinical-content review is not equivalent to independent licensed-clinician sign-off or release approval.
+The synchronization script rebuilds category shards and their actual/authored counts from the master. The validator and test suite reject missing master data, duplicate IDs, count drift, taxonomy mismatches, or a shard that differs from its corresponding master subset. Do not edit a category shard as the sole source of a content change.
 
-## Content requirements
+A shared FNP bank serves both AANPCB FNP-C and ANCC FNP-BC. Every question has independent mappings for the two certifications. Subject allocation targets in metadata are PrepEd authoring baselines, not official exam blueprint percentages.
 
-Each question includes a clinical vignette, four A-D options, one best answer, a rationale for the correct answer, explanations for all three distractors, a clinical pearl, authoritative references, taxonomy, difficulty, age group, independent exam-domain mappings, and review status.
+### Current FNP inventory
 
-## Planned 1,000-item subject allocation
+| Category | Questions |
+|---|---:|
+| Cardiovascular | 128 |
+| Respiratory and Infectious Disease | 84 |
+| Endocrine, Metabolic, and Hematology | 96 |
+| Gastrointestinal and Hepatobiliary | 102 |
+| Women's Health, Pregnancy, and Pediatrics | 135 |
+| Neurology and Psychiatry | 84 |
+| Musculoskeletal and Rheumatology | 75 |
+| Renal and Genitourinary | 84 |
+| Dermatology and HEENT | 74 |
+| Geriatrics, Prevention, Professional Practice, and Mixed Cases | 41 |
+| Advanced Pharmacology and Medication Safety | 58 |
+| Integrated Multisystem Cases | 59 |
+| Population Health, Screening, and Prevention | 66 |
+| **Total** | **1,086** |
 
-See `data/fnp/metadata.json` for all 13 categories and their targets. The current bank contains 1,026 authored questions. All 1,026 are marked `clinically_reviewed` after documented editorial item-level clinical-content review; zero are `approved_for_release`. This review status is not an independent sign-off by a licensed clinician and does not authorize learner release.
+All 1,086 records currently carry reviewStatus clinically_reviewed, reflecting completed editorial review. Current metadata reports zero draft, pending-review, or needs-revision records. This status is separate from independent clinician sign-off and release approval; the approved_for_release count is zero.
 
-## Exam simulation
+## Certification blueprints
 
-- `buildBlueprintPracticeSet` builds a scored set aligned to the selected certification's scored domain counts.
-- For AANPCB, a dynamic max-flow allocation satisfies both published domain and age-group marginals without inventing official domain-by-age percentages. As an additional internal coverage safeguard, every AANPCB and ANCC domain × life-span age-group pool is non-empty. Generic `adult` tags are not assigned to a published age group.
-- `buildMockExam` adds randomly designated simulated pretest items to reproduce total exam length.
-- Simulated pretest items are not actual board pretest questions and are excluded from the practice score.
+- AANPCB FNP-C: 150 total items, 135 scored, 15 pretest. Scored domain counts: Assess 43, Diagnose 36, Plan 36, Evaluate 20. Published age-group counts total 135: newborn 3, infant 4, toddler 5, child 6, adolescent 12, young adult 30, middle adult 34, older adult 41. Age groups are a second marginal classification; do not invent a domain-by-age cross-tabulation.
+- ANCC FNP-BC: 175 total items, 150 scored, 25 pretest. Effective October 30, 2026. Scored domain counts: Assessment 29, Diagnosis 26, Planning 29, Implementation 43, Evaluation 23. Published percentages are rounded and may not total exactly 100%.
 
-## UI and persistence boundary
+Blueprint definitions and source metadata are maintained in data/fnp/blueprints/.
 
-The dedicated FNP experience is `fnp.html`, linked from the main `index.html` library. It is connected to the modular question, exam, progress, and storage engines. The FNP dashboard includes nine core study modes and 36 focused test presets (13 subjects, 8 age groups, 9 certification-domain tests, and 6 major body systems). The broader 36-certification library remains a prototype outside the FNP-specific implementation. Progress and bookmarks are stored in the current browser's LocalStorage; no account sync or cloud database is configured.
+## Other certification banks
 
-## Validation
+PrepEd currently has four certification views:
+- AANPCB FNP-C and ANCC FNP-BC share the FNP master bank but use separate mappings, eligibility, exam configuration, and progress namespaces.
+- AACN CMC uses its own 1,026-question bank and four blueprint domains.
+- Barkley Prep uses its own 550-question bank and 15 subject sections.
 
-Run `npm run check`. The workflow performs JavaScript syntax checks, structural validation, automated tests, a cross-category question-overlap screening pass, and a Playwright Chromium smoke test covering real page loading, answer/rationale display, persistence, mock-exam launch, release filtering, all 36 focused test options, and mobile viewport overflow. Automated validation does not establish clinical accuracy, guideline currency, originality, or independent clinical sign-off. All authored questions have been marked clinically_reviewed, but release approval remains zero.
+The former 36-card placeholder catalog is not a supported product catalog and is removed from the learner UI. The subject browser presents real clickable subject sections, opens a separate detail screen, and requires an explicit Start action before questions begin.
+
+## Application, progress, and authentication
+
+The application is a static HTML/CSS/JavaScript site. The learner interface retains nine shared study modes: Question of the Day, Quick 10, Timed Quiz, Missed Questions, Weakest Subject, Build Your Own, Level Up, Mock Exam, and Concept Quiz.
+
+Anonymous progress remains available in browser storage. Passwordless email magic-link authentication and Supabase cloud-progress sync are implemented. The Supabase project and owner-scoped RLS schema are provisioned; production Site URL, redirect allow-list, SMTP, and a real email-delivery test remain pending.
+
+## Reference currency and validation
+
+The current FNP reference manifest contains 1,269 reference instances, 769 normalized URL groups, and 315 pre-2022 instances; its pending currency-review queue is zero. Publication age alone does not establish supersession.
+
+Run npm run check for JavaScript syntax checks, FNP/CMC structural and reference validation, clinical-review inventory checks, automated tests, overlap screening, and the static build. The GitHub Actions workflow additionally runs Chromium browser regression. Automated checks do not establish clinical accuracy, originality, guideline currency, or independent clinical sign-off.

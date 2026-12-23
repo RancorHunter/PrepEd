@@ -101,6 +101,26 @@ for (const category of metadata.categories) {
   }
 }
 
+const masterQuestionFile = metadata.masterQuestionFile;
+if (typeof masterQuestionFile !== "string" || !fs.existsSync(path.join(root, masterQuestionFile))) {
+  errors.push("Missing authoritative FNP master question file: " + masterQuestionFile);
+} else {
+  const masterQuestions = read(masterQuestionFile);
+  if (!Array.isArray(masterQuestions)) {
+    errors.push(masterQuestionFile + " must contain a JSON array.");
+  } else {
+    if (masterQuestions.length !== totalQuestions) errors.push("FNP master question count does not match category shards.");
+    const masterIds = new Set(masterQuestions.map(question => question.questionId));
+    if (masterIds.size !== masterQuestions.length) errors.push("FNP master question file contains duplicate IDs.");
+    for (const category of metadata.categories) {
+      const shard = read(category.file);
+      const masterCategory = masterQuestions.filter(question => question.taxonomy?.subjectId === category.id);
+      if (JSON.stringify(masterCategory) !== JSON.stringify(shard)) errors.push("FNP master and category shard differ for " + category.id + ".");
+      if (category.actualCount !== masterCategory.length || category.authoredCount !== masterCategory.length) errors.push("FNP metadata count mismatch for " + category.id + ".");
+    }
+  }
+}
+
 for (const [file, expected] of [
   ["data/fnp/blueprints/aanpcb-fnp-c.json", 135],
   ["data/fnp/blueprints/ancc-fnp-bc.json", 150]
