@@ -46,14 +46,14 @@
       "2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease: aortic regurgitation assessment and echocardiography. https://doi.org/10.1161/CIR.0000000000000923"
     ],
     "taxonomy": {
-      "subjectId": "renal-genitourinary",
+      "subjectId": "womens-health-pregnancy",
       "subtopic": "Painless testicular mass evaluation",
       "difficulty": "moderate"
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "renal-genitourinary"
+        "contentDomain": "womens-health-pregnancy"
       }
     },
     "reviewStatus": "draft"
@@ -67,7 +67,7 @@
     "options": [
       {
         "id": "A",
-        "text": "Mitral valve prolapse"
+        "text": "EEG and brain imaging (MRI preferred; urgent CT when indicated), with glucose/electrolyte and toxicology testing guided by the clinical context"
       },
       {
         "id": "B",
@@ -84,11 +84,11 @@
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Displacement of one or both mitral valve leaflets into the left atrium during systole can produce a midsystolic click and late systolic murmur.",
+      "correctAnswer": "Evaluation of a first unprovoked seizure in an adult generally includes EEG and brain imaging (MRI is preferred for structural evaluation; urgent CT may be needed in the acute setting). Glucose, electrolytes, pregnancy testing when applicable, toxicology, medication review and other labs are guided by the presentation.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Produces a diastolic decrescendo murmur rather than a midsystolic click."
+          "whyIncorrect": "A first seizure requires evaluation; EEG and neuroimaging help identify structural causes and estimate recurrence risk. Laboratory testing is tailored to possible acute symptomatic causes."
         },
         {
           "optionId": "C",
@@ -100,7 +100,7 @@
         }
       ]
     },
-    "clinicalPearl": "A midsystolic click with a late systolic murmur suggests mitral valve prolapse. Echocardiography assesses mitral regurgitation and ventricular response; evaluate palpitations or syncope for arrhythmia rather than assuming the valve finding explains every symptom.",
+    "clinicalPearl": "For a first unprovoked adult seizure, arrange EEG and brain imaging (MRI preferred; CT urgently when indicated). Assess reversible causes such as hypoglycemia, electrolyte disturbance, intoxication/withdrawal, medication effects, pregnancy and infection. Antiseizure medication is individualized based on recurrence risk, EEG/imaging findings and patient preferences—not automatic for every first seizure.",
     "references": [
       "2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease: mitral valve prolapse and mitral regurgitation assessment. https://doi.org/10.1161/CIR.0000000000000923"
     ],
@@ -282,14 +282,14 @@
       "MacMahon H, et al. Guidelines for Management of Incidental Pulmonary Nodules Detected on CT Images: From the Fleischner Society. Radiology. 2017;284:228–243. https://doi.org/10.1148/radiol.2017161659"
     ],
     "taxonomy": {
-      "subjectId": "respiratory-infectious",
+      "subjectId": "neurology-psychiatry",
       "subtopic": "Pulmonary nodule growth",
       "difficulty": "moderate"
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "respiratory-infectious"
+        "contentDomain": "neurology-psychiatry"
       }
     },
     "reviewStatus": "draft"
@@ -298,7 +298,7 @@
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0356",
     "number": 356,
-    "topic": "Sarcoidosis",
+    "topic": "Initial laboratory evaluation of distal symmetric polyneuropathy",
     "stem": "A 39-year-old presents with persistent cough, fatigue, tender erythematous nodules on the shins, and bilateral hilar lymphadenopathy on chest imaging. Which diagnosis is most likely?",
     "options": [
       {
@@ -342,7 +342,7 @@
     ],
     "taxonomy": {
       "subjectId": "gastrointestinal-hepatobiliary",
-      "subtopic": "Sarcoidosis",
+      "subtopic": "Initial laboratory evaluation of distal symmetric polyneuropathy",
       "difficulty": "moderate"
     },
     "examMappings": {
@@ -477,7 +477,7 @@
     "questionId": "BARKLEY-0359",
     "number": 359,
     "topic": "Amenorrhea evaluation",
-    "stem": "A 27-year-old presents with amenorrhea and spontaneous milky nipple discharge. Which initial laboratory evaluation is most appropriate?",
+    "stem": "A 29-year-old reports recurrent nightmares, avoidance of reminders, persistent negative beliefs about self and detachment from others, hypervigilance, and intrusive memories 6 weeks after a traumatic event. Symptoms cause occupational and social impairment. Which diagnosis is most likely?",
     "options": [
       {
         "id": "A",
@@ -1837,7 +1837,10 @@
         "contentDomain": "preventive-health"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "ACOG Clinical Practice Guideline No. 4. Screening and Diagnosis of Mental Health Conditions During Pregnancy and Postpartum. Obstet Gynecol. 2023;141:1232–1261. EPDS and PHQ-9 screening, suicidality assessment. https://www.smfm.org/professionals/publications-clinical-guidelines/2023/acog-clinical-practice-guideline-4-screening-and-diagnosis-mental-health-conditions-during"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -1893,7 +1896,10 @@
         "contentDomain": "neurology-psychiatry"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "AAN/AES. Evidence-Based Guideline: Management of an Unprovoked First Seizure in Adults. Neurology. 2015. EEG and brain imaging inform recurrence risk and treatment decisions. https://pmc.ncbi.nlm.nih.gov/articles/PMC4527147/"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -1949,7 +1955,10 @@
         "contentDomain": "neurology-psychiatry"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "NICE. Bacterial Meningitis and Meningococcal Disease: Recognition, Diagnosis and Management (NG240). 2024, updated 2026. Blood cultures, prompt IV antibiotics, and LP/imaging sequencing. https://www.nice.org.uk/guidance/ng240/chapter/Recommendations"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -2005,7 +2014,11 @@
         "contentDomain": "neurology-psychiatry"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "Alzheimer's Association. About Alzheimer's Disease: medications for cognitive symptoms include cholinesterase inhibitors and memantine. https://www.alz.org/getmedia/853fc64a-53c8-474f-aa43-c4a5ae8772c1/alzheimers-dementia-about-alzheimers-disease-ts-2024.pdf",
+      "NICE. Dementia: Assessment, Management and Support (NG97): cholinesterase inhibitors for mild to moderate Alzheimer's disease. https://www.nice.org.uk/guidance/ng97"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -2061,7 +2074,11 @@
         "contentDomain": "eyes-ears-nose-throat"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "Patricios JS, et al. Consensus Statement on Concussion in Sport: 6th International Conference, Amsterdam 2022. Br J Sports Med. 2023;57:695–711. Graduated RTS, minimum 24 hours per step, medical authorization before head-impact risk. https://bjsm.bmj.com/content/57/11/695",
+      "CDC. Returning to Sports: 6-Step Return to Play Progression After Concussion. https://www.cdc.gov/heads-up/guidelines/returning-to-sports.html"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -2117,7 +2134,11 @@
         "contentDomain": "neurology-psychiatry"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "England JD, et al. Practice Parameter: Evaluation of Distal Symmetric Polyneuropathy—Role of Laboratory and Genetic Testing. Neurology. 2009;72:185–192. Highest-yield labs: glucose, B12 with metabolites, serum protein immunofixation. https://onlinelibrary.wiley.com/doi/10.1016/j.pmrj.2008.11.010",
+      "AAFP. Peripheral Neuropathy: Evaluation and Differential Diagnosis. 2020. https://www.aafp.org/afp/2020/1215/p732"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -2173,7 +2194,11 @@
         "contentDomain": "neurology-psychiatry"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "International Consensus Guidance for Management of Myasthenia Gravis: 2020 Update. Neurology. 2021;96:114–122. https://pmc.ncbi.nlm.nih.gov/articles/PMC7884987/",
+      "National Institute of Neurological Disorders and Stroke. Myasthenia Gravis. https://www.ninds.nih.gov/health-information/disorders/myasthenia-gravis"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -2229,7 +2254,10 @@
         "contentDomain": "neurology-psychiatry"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "European Academy of Neurology/Peripheral Nerve Society. Guideline on Diagnosis and Treatment of Guillain–Barré Syndrome. Eur J Neurol. 2023. https://onlinelibrary.wiley.com/doi/10.1111/ene.16073"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -2285,7 +2313,11 @@
         "contentDomain": "neurology-psychiatry"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "VA/DoD. Clinical Practice Guideline for Management of Posttraumatic Stress Disorder and Acute Stress Disorder. 2023. DSM-5-TR criteria and evidence-based treatment recommendations. https://healthquality.va.gov/healthquality/guidelines/mh/ptsd/va-dod-cpg-ptsd-full-cpg-edited-111624-v5-81825.pdf",
+      "National Center for PTSD. PTSD and DSM-5: four symptom domains and duration >1 month. Updated September 2026. https://ptsd.va.gov/professional/treat/essentials/dsm5_ptsd.asp"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -2341,7 +2373,11 @@
         "contentDomain": "neurology-psychiatry"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "NICE. Obsessive-Compulsive Disorder and Body Dysmorphic Disorder: Treatment (CG31). ERP/CBT and SSRIs for adults; treatment selection by severity. https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+      "International OCD Foundation. Exposure and Response Prevention (ERP). https://iocdf.org/about-ocd/ocd-treatment/erp/"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
