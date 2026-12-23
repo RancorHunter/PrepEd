@@ -327,3 +327,10 @@ FNP source currency queue: **72 groups / 74 reference instances**.
 The AAOS 2021 knee OA non-arthroplasty CPG remains the listed AAOS guideline for non-arthroplasty management; the 2023 AAOS knee OA CPG addresses surgical management and is not a replacement. APA's 2019 depression guideline remains the current published guideline while its update panel, appointed in 2025, works. Two groups / two reference instances were cleared.
 
 FNP source currency queue: **70 groups / 72 reference instances**.
+
+
+## Additional USPSTF recommendation currency review — 2026-12-22
+
+Seven USPSTF groups / seven reference instances were checked: thyroid dysfunction screening; adult obesity behavioral interventions; ovarian cancer screening; PAD/ABI screening; cognitive impairment screening in older adults; adult hypertension screening; and vitamin D screening. The cognitive-impairment topic is explicitly update-in-progress; its 2020 final I statement remains the current final recommendation pending publication of a replacement. The other six final recommendations remain current on the official USPSTF pages.
+
+FNP source currency queue: **63 groups / 65 reference instances**.
