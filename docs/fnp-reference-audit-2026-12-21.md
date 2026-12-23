@@ -376,3 +376,15 @@ FNP source currency queue: **32 groups / 34 reference instances**.
 Eight source groups / nine reference instances were checked: ACC/AHA/HRS syncope guideline; AAO-HNS Ménière's disease CPG; both JCIH 2019 position-statement pages; ATA adult hypothyroidism and hyperthyroidism guidelines; NICE NG85 pancreatic-cancer guideline; and USPSTF asymptomatic carotid-artery stenosis screening.
 
 FNP source currency queue: **24 groups / 25 reference instances**.
+
+
+## Current pyelonephritis, rotator cuff, and septic arthritis guidance — 2026-12-22
+
+Three questions received current guideline companions and updated explanations:
+- FNP-RGU-0006: IDSA 2025 complicated UTI guideline, emphasizing culture-directed definitive therapy.
+- FNP-MSK-0006: AAOS 2025 rotator cuff injuries CPG.
+- FNP-MSK-0015: 2023 EBJIS SANJO guideline for native-joint septic arthritis.
+
+The older AAFP reviews remain as background references but are marked historical_review_supplemented rather than treated as the only current source.
+
+FNP reference inventory: **1,259 instances / 762 normalized URLs / 313 pre-2022 instances**. Queue: **21 groups / 22 reference instances**.

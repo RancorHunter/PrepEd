@@ -349,6 +349,9 @@ test("additional USPSTF source checks preserve final recommendations and flag HI
     "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/low-dose-aspirin-use-for-the-prevention-of-morbidity-and-mortality-from-preeclampsia-preventive-medication",
     "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-for-prediabetes-and-type-2-diabetes",
     "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/carotid-artery-stenosis-screening",
+    "https://www.idsociety.org/practice-guideline/complicated-urinary-tract-infections",
+    "https://www.aaos.org/quality/quality-programs/rotator-cuff",
+    "https://jbji.copernicus.org/articles/8/29/2023/",
   ];
   for (const url of current) {
     const source = audit.sources.find(item => item.url === url);

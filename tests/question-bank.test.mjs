@@ -1534,8 +1534,8 @@ test("FNP reference-audit current guideline checks are reconciled",()=>{
   assert.equal(audit.referenceInstances,1256);
   assert.equal(audit.uniqueNormalizedUrls,759);
   assert.equal(audit.pre2022ReferenceInstances,313);
-  assert.equal(audit.pendingCurrencyReviewSourceGroups,24);
-  assert.equal(audit.pendingCurrencyReviewReferenceInstances,25);
+  assert.equal(audit.pendingCurrencyReviewSourceGroups,21);
+  assert.equal(audit.pendingCurrencyReviewReferenceInstances,22);
   for(const url of [
     "https://doi.org/10.1097/AOG.0000000000004407",
     "https://doi.org/10.1177/0194599819890327",
@@ -1665,5 +1665,18 @@ test("FNP current anxiety, STI, asthma, PROM, and Parkinson guidance references 
   for (const [file, id, url] of sources) {
     const question = read(file).find(item => item.questionId === id);
     assert.ok(question.references.some(reference => reference.url === url && reference.accessedOn === "2026-12-22"), id + " current source checked");
+  }
+});
+
+
+test("current IDSA, AAOS, and SANJO guidelines support pyelonephritis, rotator cuff, and septic arthritis items", () => {
+  const checks = [
+    ["data/fnp/questions/renal-genitourinary.json", "FNP-RGU-0006", "https://www.idsociety.org/practice-guideline/complicated-urinary-tract-infections"],
+    ["data/fnp/questions/musculoskeletal-rheumatology.json", "FNP-MSK-0006", "https://www.aaos.org/quality/quality-programs/rotator-cuff"],
+    ["data/fnp/questions/musculoskeletal-rheumatology.json", "FNP-MSK-0015", "https://jbji.copernicus.org/articles/8/29/2023/"]
+  ];
+  for (const [file, id, url] of checks) {
+    const question = read(file).find(item => item.questionId === id);
+    assert.ok(question.references.some(reference => reference.url === url && reference.year >= 2023), id + " includes current guideline");
   }
 });
