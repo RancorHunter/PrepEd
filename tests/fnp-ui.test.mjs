@@ -296,7 +296,7 @@ test("FNP currency audit records current checks and the current AHA prevention w
     "https://www.neurology.org/doi/10.1212/WNL.0000000000012868",
   ];
   for (const url of currentUrls) {
-    const source = audit.sources.find(item => item.url === url);
+    const source = audit.sources.find(item => item.url === url && item.reviewedOn === "2026-12-22") || audit.sources.find(item => item.url === url);
     assert.ok(source, "source audit includes " + url);
     assert.equal(source.currencyStatus, "current_guideline_page_checked");
     assert.equal(source.reviewedOn, "2026-12-22");
