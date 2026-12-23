@@ -355,3 +355,10 @@ FNP source currency queue: **48 groups / 50 reference instances**.
 Six further source groups / six reference instances were checked: ASGE foreign-body/food-impaction guidance; FDA TMP-SMX label context; USPSTF unhealthy-drug-use screening; USPSTF hepatitis C screening; the AUA acute-scrotum educational curriculum; and the AHA VGS endocarditis-prevention statement. The 2026 AHA IE diagnosis/management statement was distinguished from the 2021 prevention statement, which remains the current AHA prophylaxis guidance.
 
 FNP source currency queue: **42 groups / 44 reference instances**.
+
+
+## Additional ACOG guideline currency review — 2026-12-22
+
+ACOG's December 2026 List of Titles confirms Committee Opinion 783 (adnexal torsion in adolescents) was reaffirmed in 2021 and Practice Bulletin 228 (symptomatic uterine leiomyomas) was reaffirmed in 2025. Both remain listed as current documents; no replacement was identified. Two source groups / two reference instances were cleared.
+
+FNP source currency queue: **40 groups / 42 reference instances**.
