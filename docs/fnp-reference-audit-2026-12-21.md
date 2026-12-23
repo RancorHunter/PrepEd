@@ -2,13 +2,13 @@
 
 ## Current inventory
 
-- Questions: **1,084**
-- Reference instances: **1,240**
-- Normalized URL groups: **750**
-- References dated before 2022: **312**
+- Questions: **1,086**
+- Reference instances: **1,246**
+- Normalized URL groups: **752**
+- References dated before 2022: **311**
 - Missing publication years: **0**
 - Missing URLs: **0**
-- Remaining older-source currency queue (latest reconciled inventory): **147 source groups / 174 reference instances**
+- Remaining older-source currency queue (latest reconciled inventory): **113 source groups / 134 reference instances**
 
 The full source inventory is maintained in data/fnp/reference-audit-current.json. The FNP test suite verifies both directions of the mapping: every question reference must map to a source group containing that question ID, and every source group must reconcile to the actual question references and instance count.
 
@@ -268,7 +268,14 @@ Reviewed FNP-WHP-0139 through FNP-WHP-0156. All 18 items passed objective-unique
 
 Eight supporting source groups / ten reference instances were checked and cleared: SMFM ICP Consult #53; ACOG GBS CO797; ACOG magnesium-sulfate neuroprotection CO455; antenatal corticosteroids CO713; adolescent dysmenorrhea/endometriosis CO760; PPROM PB217; ASCCP 2019 risk-based guidelines; and CDC neonatal gonorrhea guidance.
 
-FNP review inventory: **1,083 clinically reviewed / 0 pending / 1 draft**. The single remaining draft, FNP-WHP-0138, is held for the unresolved historical ID collision between the tamoxifen/CYP2D6 item and the earlier user-requested menopause CBT ID assignment; it is not included in standard learner mode. FNP reference currency queue: **113 source groups / 134 reference instances**.
+FNP review inventory: **1,085 clinically reviewed / 0 pending / 1 draft**. The single remaining draft, FNP-WHP-0138 (tamoxifen/gabapentin), is retained but excluded from standard learner mode. Its identifier was reassigned during the WHP source-ID reconciliation; the historical collision is resolved. FNP reference currency queue: **113 source groups / 134 reference instances**.
 
 
 Overall question 1005 is WHP-0055 (CBT); question 1025 is WHP-0075 (low-risk febrile infant); and question 1045 is WHP-0095 (fezolinetant). The prior WHP-0075 tamoxifen/gabapentin item is retained as WHP-0138; the fezolinetant hepatic-monitoring item is retained as WHP-0919; pregnancy pyelonephritis is WHP-0137. The missing pediatric RSV-prevention item from FNP-RI-1019 was restored as WHP-0135; WHP-0136 remains the transferred FNP-PH-0031 aspirin-prevention item. WHP now contains 135 questions; the FNP bank contains 1,086 questions, of which 1,085 are clinically reviewed and 1 remains a draft.
+
+
+## Final WHP source-ID and reference reconciliation — 2026-12-22
+
+The final category bank contains **1,086 questions**, **1,246 reference instances**, **752 normalized URL groups**, and **311 pre-2022 reference instances**. The pending source-currency queue is **113 groups / 134 instances**.
+
+Overall question 1005 is WHP-0055 (CBT); question 1025 is WHP-0075 (low-risk febrile infant); and question 1045 is WHP-0095 (fezolinetant). The prior tamoxifen/gabapentin item is preserved as WHP-0138, the separate fezolinetant hepatic-monitoring item as WHP-0919, and pregnancy pyelonephritis as WHP-0137. The missing pediatric RSV-prevention item from FNP-RI-1019 was restored as WHP-0135; WHP-0136 remains the transferred FNP-PH-0031 aspirin-prevention item. Source-link mappings were updated to match the new IDs; no references were dropped.
