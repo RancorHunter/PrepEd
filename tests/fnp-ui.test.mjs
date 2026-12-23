@@ -279,6 +279,14 @@ test("FNP currency audit records current checks and the current AHA prevention w
     "https://www.asge.org/home/resources/publications/guidelines/management-of-ingested-foreign-bodies-and-food-impactions",
     "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents",
     "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2021/06/management-of-symptomatic-uterine-leiomyomas",
+    "https://www.nice.org.uk/guidance/cg113",
+    "https://www.nice.org.uk/guidance/cg113/chapter/Recommendations",
+    "https://www.cdc.gov/std/treatment-guidelines/bv.htm",
+    "https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm",
+    "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm",
+    "https://www.nhlbi.nih.gov/health-topics/asthma-management-guidelines-2020-updates",
+    "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/03/prelabor-rupture-of-membranes",
+    "https://www.neurology.org/doi/10.1212/WNL.0000000000012868",
   ];
   for (const url of currentUrls) {
     const source = audit.sources.find(item => item.url === url);

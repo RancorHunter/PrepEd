@@ -362,3 +362,10 @@ FNP source currency queue: **42 groups / 44 reference instances**.
 ACOG's December 2026 List of Titles confirms Committee Opinion 783 (adnexal torsion in adolescents) was reaffirmed in 2021 and Practice Bulletin 228 (symptomatic uterine leiomyomas) was reaffirmed in 2025. Both remain listed as current documents; no replacement was identified. Two source groups / two reference instances were cleared.
 
 FNP source currency queue: **40 groups / 42 reference instances**.
+
+
+## Additional NICE, CDC, NHLBI, ACOG, and AAN checks — 2026-12-22
+
+Eight current source groups / eight reference instances were checked: NICE CG113 anxiety/panic guidance (both page URLs), CDC 2021 STI guidance for BV/chlamydia/gonorrhea, NHLBI 2020 NAEPP asthma updates, ACOG Practice Bulletin 217 (reaffirmed 2026), and the AAN 2021 early Parkinson disease dopaminergic-therapy guideline. The eight mapped question references now record the current access date.
+
+FNP source currency queue: **32 groups / 34 reference instances**.

@@ -1534,8 +1534,8 @@ test("FNP reference-audit current guideline checks are reconciled",()=>{
   assert.equal(audit.referenceInstances,1256);
   assert.equal(audit.uniqueNormalizedUrls,759);
   assert.equal(audit.pre2022ReferenceInstances,313);
-  assert.equal(audit.pendingCurrencyReviewSourceGroups,40);
-  assert.equal(audit.pendingCurrencyReviewReferenceInstances,42);
+  assert.equal(audit.pendingCurrencyReviewSourceGroups,32);
+  assert.equal(audit.pendingCurrencyReviewReferenceInstances,34);
   for(const url of [
     "https://doi.org/10.1097/AOG.0000000000004407",
     "https://doi.org/10.1177/0194599819890327",
@@ -1648,4 +1648,22 @@ test("FNP-WHP-0915 tracks the July 2026 NICE NG88 update", () => {
   assert.equal(reference.accessedOn, "2026-12-22");
   const audit = read("data/fnp/reference-audit-current.json");
   assert.equal(audit.sources.find(item => item.url === reference.url).currencyStatus, "current_guideline_page_checked");
+});
+
+
+test("FNP current anxiety, STI, asthma, PROM, and Parkinson guidance references are refreshed", () => {
+  const sources = [
+    ["data/fnp/questions/neurology-psychiatry.json", "FNP-NP-0029", "https://www.nice.org.uk/guidance/cg113"],
+    ["data/fnp/questions/neurology-psychiatry.json", "FNP-NP-0876", "https://www.nice.org.uk/guidance/cg113/chapter/Recommendations"],
+    ["data/fnp/questions/womens-health-pregnancy-pediatrics.json", "FNP-WHP-0014", "https://www.cdc.gov/std/treatment-guidelines/bv.htm"],
+    ["data/fnp/questions/womens-health-pregnancy-pediatrics.json", "FNP-WHP-0959", "https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm"],
+    ["data/fnp/questions/womens-health-pregnancy-pediatrics.json", "FNP-WHP-0958", "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm"],
+    ["data/fnp/questions/womens-health-pregnancy-pediatrics.json", "FNP-WHP-0024", "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/03/prelabor-rupture-of-membranes"],
+    ["data/fnp/questions/neurology-psychiatry.json", "FNP-NP-0026", "https://www.neurology.org/doi/10.1212/WNL.0000000000012868"],
+    ["data/fnp/questions/respiratory-infectious.json", "FNP-RI-1013", "https://www.nhlbi.nih.gov/health-topics/asthma-management-guidelines-2020-updates"]
+  ];
+  for (const [file, id, url] of sources) {
+    const question = read(file).find(item => item.questionId === id);
+    assert.ok(question.references.some(reference => reference.url === url && reference.accessedOn === "2026-12-22"), id + " current source checked");
+  }
 });
