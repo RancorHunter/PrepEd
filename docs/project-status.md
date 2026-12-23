@@ -8,7 +8,7 @@
 
 ## Production deployment
 
-The integration work from PR #5 has been squash-merged into `feat/barkley-prep-foundation` and deployed. Render reports deployment `dep-dcm3dqtbedkc73eo8o9g` as **live**, built from app commit `4912e7de19463df1840ba4380e1ee419d43e052a`.
+The integration work from PR #5 has been squash-merged into `feat/barkley-prep-foundation` and deployed. Render confirms the current production branch deployment is **live**. The application code in production is commit `b88407bb1bd8206058c329b205464d74124e093d`; the latest status-only commit changes documentation, not runtime assets.
 
 The production interface now removes the legacy Content Plan panel and target/actual count rows across all four certifications, removes the inherited 36-card placeholder catalog, and provides real clickable subject sections. Selecting a subject opens a separate subject-detail screen; questions begin only after the learner selects **Start subject questions**. Subject-specific session position is retained when navigating back. Certification switching and the nine existing study modes remain available.
 
