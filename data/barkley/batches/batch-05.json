@@ -1832,8 +1832,8 @@
     },
     "clinicalPearl": "In adults and children age 5 years or older who can be reliably assessed, posterior-edge or tip tenderness of either malleolus in the malleolar zone is sufficient for ankle radiographs; inability to bear weight for four steps immediately after injury or in the ED is an independent criterion. Do not apply the rule when exclusion criteria make it unreliable, and assess neurovascular status.",
     "references": [
-      "Ottawa Ankle Rules validation literature",
-      "ACR Appropriateness Criteria for Acute Trauma to the Ankle."
+      "Ottawa Ankle Rules validation literature https://acsearch.acr.org/docs/69436/Narrative/",
+      "ACR Appropriateness Criteria for Acute Trauma to the Ankle. https://acsearch.acr.org/docs/69436/Narrative/"
     ],
     "taxonomy": {
       "subjectId": "eyes-ears-nose-throat",
@@ -1892,7 +1892,7 @@
     },
     "clinicalPearl": "If clinical suspicion for scaphoid fracture persists despite negative initial radiographs, immobilize the wrist and arrange prompt MRI or repeat imaging according to the local pathway. Early MRI can identify occult fracture; delayed diagnosis risks nonunion and avascular necrosis.",
     "references": [
-      "American College of Radiology, Acute Hand and Wrist Trauma Appropriateness Criteria."
+      "American College of Radiology, Acute Hand and Wrist Trauma Appropriateness Criteria. https://acsearch.acr.org/docs/69418/Narrative/"
     ],
     "taxonomy": {
       "subjectId": "musculoskeletal-rheumatology",
@@ -1951,17 +1951,17 @@
     },
     "clinicalPearl": "The drop-arm test may support a large rotator-cuff tear but is not sufficiently sensitive to exclude one when negative. Acute traumatic weakness or major loss of active motion warrants timely imaging and orthopedic assessment; distinguish weakness from pain-limited movement.",
     "references": [
-      "AAOS Management of Rotator Cuff Injuries Clinical Practice Guideline."
+      "AAOS Management of Rotator Cuff Injuries Clinical Practice Guideline. https://www.aaos.org/quality/quality-programs/rotator-cuff-injuries/"
     ],
     "taxonomy": {
-      "subjectId": "eyes-ears-nose-throat",
+      "subjectId": "musculoskeletal-rheumatology",
       "subtopic": "Rotator cuff tear",
       "difficulty": "moderate"
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "eyes-ears-nose-throat"
+        "contentDomain": "musculoskeletal-rheumatology"
       }
     },
     "reviewStatus": "draft"
@@ -2010,18 +2010,18 @@
     },
     "clinicalPearl": "A T-score of −2.5 or lower at the femoral neck, total hip, or lumbar spine establishes densitometric osteoporosis in postmenopausal women and men age 50 or older. Interpret alongside fragility-fracture history, clinical risk, falls, secondary causes, and treatment eligibility.",
     "references": [
-      "International Society for Clinical Densitometry",
-      "Bone Health and Osteoporosis Foundation Clinician's Guide."
+      "International Society for Clinical Densitometry https://doi.org/10.1007/s00198-021-05900-y",
+      "Bone Health and Osteoporosis Foundation Clinician's Guide. https://doi.org/10.1007/s00198-021-05900-y"
     ],
     "taxonomy": {
-      "subjectId": "womens-health-pregnancy",
+      "subjectId": "musculoskeletal-rheumatology",
       "subtopic": "Osteoporosis diagnosis",
       "difficulty": "moderate"
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "womens-health-pregnancy"
+        "contentDomain": "musculoskeletal-rheumatology"
       }
     },
     "reviewStatus": "draft"
@@ -2030,7 +2030,7 @@
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0235",
     "number": 235,
-    "topic": "Melanoma screening: ABCDE criteria",
+    "topic": "Melanoma recognition: ABCDE criteria",
     "stem": "A 56-year-old patient presents with a pigmented lesion on the upper back. The lesion has an irregular border, multiple colors, asymmetry, and recent enlargement. Which clinical framework helps identify concerning features of melanoma?",
     "options": [
       {
@@ -2070,18 +2070,18 @@
     },
     "clinicalPearl": "Use ABCDE (asymmetry, border, color, diameter, evolution) as a recognition aid, not a diagnostic test. Evolution or a “different” lesion is particularly concerning; melanoma may be smaller than 6 mm. Arrange timely dermoscopic assessment and biopsy of suspicious lesions.",
     "references": [
-      "American Academy of Dermatology",
-      "WHO Primary Care Skin Disease Guidance."
+      "American Academy of Dermatology https://www.aad.org/public/diseases/skin-cancer/find/at-risk/abcdes",
+      "WHO Primary Care Skin Disease Guidance. https://www.aad.org/public/diseases/skin-cancer/find/at-risk/abcdes"
     ],
     "taxonomy": {
-      "subjectId": "preventive-health",
+      "subjectId": "dermatology",
       "subtopic": "Melanoma screening: ABCDE criteria",
       "difficulty": "moderate"
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "preventive-health"
+        "contentDomain": "dermatology"
       }
     },
     "reviewStatus": "draft"
@@ -2130,17 +2130,17 @@
     },
     "clinicalPearl": "Basal cell carcinoma is locally invasive despite its low metastatic potential. Confirm suspected lesions histologically and select treatment by site, size, subtype, recurrence risk, and patient factors; high-risk facial sites often need specialist-directed treatment such as Mohs surgery.",
     "references": [
-      "American Academy of Dermatology Basal Cell Carcinoma Clinical Guidance."
+      "American Academy of Dermatology Basal Cell Carcinoma Clinical Guidance. https://www.aad.org/member/clinical-quality/guidelines/bcc"
     ],
     "taxonomy": {
-      "subjectId": "eyes-ears-nose-throat",
+      "subjectId": "dermatology",
       "subtopic": "Basal cell carcinoma",
       "difficulty": "moderate"
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "eyes-ears-nose-throat"
+        "contentDomain": "dermatology"
       }
     },
     "reviewStatus": "draft"
@@ -2189,8 +2189,8 @@
     },
     "clinicalPearl": "Actinic keratosis is a marker of cumulative ultraviolet damage and may progress to squamous cell carcinoma. Treat isolated lesions or field cancerization appropriately; biopsy lesions that are indurated, tender, rapidly growing, ulcerated, bleeding, or resistant to treatment.",
     "references": [
-      "American Academy of Dermatology Actinic Keratosis Clinical Guidance",
-      "WHO Skin Disease Guidance."
+      "American Academy of Dermatology Actinic Keratosis Clinical Guidance https://www.aad.org/member/clinical-quality/guidelines/actinic-keratosis",
+      "WHO Skin Disease Guidance. https://www.aad.org/member/clinical-quality/guidelines/actinic-keratosis"
     ],
     "taxonomy": {
       "subjectId": "dermatology",
@@ -2249,8 +2249,8 @@
     },
     "clinicalPearl": "Typical seborrheic keratoses are benign, waxy, and “stuck on,” but changing, symptomatic, inflamed, bleeding, or atypical lesions should be examined. Do not assume a pigmented lesion is benign solely because it resembles a seborrheic keratosis.",
     "references": [
-      "American Academy of Dermatology",
-      "standard dermatology clinical guidance."
+      "American Academy of Dermatology https://www.aad.org/public/diseases/a-z/seborrheic-keratoses-overview",
+      "standard dermatology clinical guidance. https://www.aad.org/public/diseases/a-z/seborrheic-keratoses-overview"
     ],
     "taxonomy": {
       "subjectId": "dermatology",
@@ -2309,7 +2309,7 @@
     },
     "clinicalPearl": "Psoriasis is associated with psoriatic arthritis. Ask about inflammatory joint pain, morning stiffness, swollen digits, and heel or tendon-insertion pain; suspected inflammatory arthritis merits timely rheumatology evaluation because early treatment can limit damage.",
     "references": [
-      "American Academy of Dermatology–National Psoriasis Foundation Guidelines."
+      "American Academy of Dermatology–National Psoriasis Foundation Guidelines. https://www.aad.org/member/clinical-quality/guidelines/psoriasis"
     ],
     "taxonomy": {
       "subjectId": "dermatology",
@@ -2368,8 +2368,8 @@
     },
     "clinicalPearl": "Pityriasis rosea is usually self-limited, but the presentation can overlap with secondary syphilis and other eruptions. Consider syphilis testing based on morphology, palm/sole involvement, exposure history, and risk; assess atypical, severe, or prolonged disease.",
     "references": [
-      "American Academy of Dermatology",
-      "standard dermatology clinical guidance."
+      "American Academy of Dermatology https://www.aafp.org/pubs/afp/issues/2018/0101/p38.html",
+      "standard dermatology clinical guidance. https://www.aafp.org/pubs/afp/issues/2018/0101/p38.html"
     ],
     "taxonomy": {
       "subjectId": "dermatology",
