@@ -1600,4 +1600,19 @@ test("WHP source identifiers and transferred questions are reconciled without du
   assert.equal(new Set(whp.map(item => item.questionId)).size, whp.length, "all WHP IDs remain unique");
 });
 
-test("FNP updated source companions are mapped to their intended questions",()=>{const byId=new Map(questions.map(q=>[q.questionId,q]));const expected=[["FNP-RGU-0847",urls[5]],["FNP-APM-0019",urls[0]],["FNP-NP-0022",urls[1]],["FNP-IMS-0011",urls[2]],["FNP-APM-0940",urls[3]],["FNP-DH-0025",urls[4]]];for(const [id,url] of expected)assert.ok(byId.get(id).references.some(r=>r.url===url),id+" includes current companion");});
+test("FNP updated source companions are mapped to their intended questions", () => {
+  const metadata = read("data/fnp/metadata.json");
+  const questions = metadata.categories.flatMap(category => read(category.file));
+  const byId = new Map(questions.map(question => [question.questionId, question]));
+  const expected = [
+    ["FNP-RGU-0847", "https://kdigo.org/guidelines/ckd-evaluation-and-management/"],
+    ["FNP-APM-0019", "https://doi.org/10.1056/NEJMra2404606"],
+    ["FNP-NP-0022", "https://www.neurocriticalcare.org/Portals/0/ENLS%205.0/ENLS%206.0/Protocol%20V6_0%20Status%20Epilepticus.pdf"],
+    ["FNP-IMS-0011", "https://doi.org/10.1038/s41574-025-01138-4"],
+    ["FNP-APM-0940", "https://doi.org/10.1503/cmaj.202308"],
+    ["FNP-DH-0025", "https://doi.org/10.1016/j.jaad.2022.04.013"]
+  ];
+  for (const [id, url] of expected) {
+    assert.ok(byId.get(id)?.references.some(reference => reference.url === url), id + " includes current companion");
+  }
+});
