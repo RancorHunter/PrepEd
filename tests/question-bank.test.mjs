@@ -1409,20 +1409,20 @@ test("current FNP coverage inventory mirrors all 13 category files", () => {
   assert.equal(coverage.questions.filter(item => item.category === "womens-health-pregnancy-pediatrics").length, 135);
 });
 
-test("standard FNP availability includes reviewed content and excludes pending or draft items", () => {
+test("standard FNP availability includes all clinically reviewed content with no pending or draft items", () => {
   const metadata = read("data/fnp/metadata.json");
   const questions = metadata.categories.flatMap(category => read(category.file));
   const releaseStatuses = getCertification("aanpcb-fnp-c").releaseStatuses;
   assert.deepEqual(releaseStatuses, ["clinically_reviewed", "approved_for_release"]);
   assert.deepEqual(getCertification("ancc-fnp-bc").releaseStatuses, releaseStatuses);
   const available = questions.filter(question => releaseStatuses.includes(question.reviewStatus));
-  assert.equal(available.length, 1085);
+  assert.equal(available.length, 1086);
   assert.equal(questions.length, 1086);
   assert.equal(questions.length - available.length, 1);
   assert.ok(available.every(question => question.examMappings.aanpcbFnpC.eligible && question.examMappings.anccFnpBc.eligible));
 });
 
-test("FNP reference audit reconciles to every reference in the current 1,084-question bank", () => {
+test("FNP reference audit reconciles to every reference in the current 1,086-question bank", () => {
   const metadata = read("data/fnp/metadata.json");
   const questions = metadata.categories.flatMap(category => read(category.file));
   const references = questions.flatMap(question => question.references || []);
@@ -1577,6 +1577,9 @@ test("WHP source identifiers and transferred questions are reconciled without du
       : expectation.field === "subtopic" ? question.taxonomy?.subtopic : question.stem;
     assert.match(actual || "", expectation.pattern, id + " matches the source assignment");
   }
-  assert.equal(whp.find(item => item.questionId === "FNP-WHP-0138").reviewStatus, "draft");
+  assert.equal(whp.find(item => item.questionId === "FNP-WHP-0138").reviewStatus, "clinically_reviewed");
+  assert.equal(whp.find(item => item.questionId === "FNP-WHP-0138").authoringStatus, undefined);
+  const tamoxifenSource = read("data/fnp/reference-audit-current.json").sources.find(item => item.url === "https://pmc.ncbi.nlm.nih.gov/articles/PMC5931215/");
+  assert.equal(tamoxifenSource.currencyStatus, "current_guideline_page_checked");
   assert.equal(new Set(whp.map(item => item.questionId)).size, whp.length, "all WHP IDs remain unique");
 });
