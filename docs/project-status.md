@@ -49,7 +49,7 @@ The authoritative totals below come from the current audit manifests, not older 
 
 | Bank | Reference instances | Normalized URL groups | Pre-2022 instances | Pending source groups | Pending reference instances |
 |---|---:|---:|---:|---:|---:|
-| FNP | 1,259 | 760 | 313 | 21 | 22 |
+| FNP | 1,260 | 761 | 313 | 19 | 20 |
 | CMC | 1,161 | 358 | 287 | 0 | 0 |
 
 Both current manifests report zero missing publication years and zero missing URLs. Publication age alone does not establish that a source is obsolete; remaining source groups require question-objective-specific currency checks.
@@ -162,3 +162,6 @@ FNP currency review continued: three AAFP review sources are historical_review_s
 
 
 **Current integration CI note (2026-12-23):** The latest full validation initially failed before unit/browser tests because the FNP audit's stored pending counts lagged its 21 pending source records / 22 reference instances. The manifest, matching regression assertions, and this status report have been reconciled; rerun validation is required before marking the head green. The hosted preview smoke passed for this head.
+
+
+FNP source updates on 2026-12-23: ACEP's 2019 acute-headache policy was confirmed as the current final policy (reconfirmed July 2025; 2026 revision remains draft). The 2019 HS guideline was superseded by the first joint 2026 AAD/HSF guideline; FNP-DH-0968 now cites the 2026 guideline and its rationale reflects biologic escalation, pain assessment, and tobacco cessation. Current FNP reference queue: 19 source groups / 20 instances.

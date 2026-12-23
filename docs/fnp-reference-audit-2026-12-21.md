@@ -395,3 +395,11 @@ FNP reference inventory: **1,259 instances / 762 normalized URLs / 313 pre-2022 
 The AAFP 2020 acute-pyelonephritis review, 2016 shoulder-pain review, and 2021 septic-arthritis review remain in the question records as background references. They are marked **historical_review_supplemented** because the mapped questions also cite the IDSA 2025 cUTI guideline, AAOS 2025 rotator-cuff CPG, and EBJIS 2023 SANJO guideline, respectively.
 
 FNP source currency queue: **18 groups / 19 reference instances**.
+
+
+## 2026-12-23 currency review addendum
+
+- ACEP acute-headache policy: the 2019 final policy was reconfirmed in July 2025; the 2026 revision remains draft, so the current source is retained and cleared.
+- Hidradenitis suppurativa: the 2019 North American guideline was superseded by the first joint AAD/HSF guideline published October 20, 2026. FNP-DH-0968 now includes the 2026 guideline, and the 2019 citation remains as historical provenance.
+
+Two pending source groups / two pending reference instances were cleared. The FNP reference queue is now 19 groups / 20 instances.

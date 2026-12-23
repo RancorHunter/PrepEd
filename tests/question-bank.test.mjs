@@ -1533,11 +1533,11 @@ test("FNP male hypogonadism question includes the 2026 Endocrine Society safety 
 
 test("FNP reference-audit current guideline checks are reconciled",()=>{
   const audit=read("data/fnp/reference-audit-current.json");
-  assert.equal(audit.referenceInstances,1259);
-  assert.equal(audit.uniqueNormalizedUrls,760);
+  assert.equal(audit.referenceInstances,1260);
+  assert.equal(audit.uniqueNormalizedUrls,761);
   assert.equal(audit.pre2022ReferenceInstances,313);
-  assert.equal(audit.pendingCurrencyReviewSourceGroups,21);
-  assert.equal(audit.pendingCurrencyReviewReferenceInstances,22);
+  assert.equal(audit.pendingCurrencyReviewSourceGroups,19);
+  assert.equal(audit.pendingCurrencyReviewReferenceInstances,20);
   for(const url of [
     "https://doi.org/10.1097/AOG.0000000000004407",
     "https://doi.org/10.1177/0194599819890327",
@@ -1701,4 +1701,15 @@ test("FNP metadata review summary matches the 1,086 question records", () => {
   assert.equal(metadata.reviewSummary.draft, 0);
   assert.equal(metadata.reviewSummary.needsRevision, 0);
   assert.equal(metadata.reviewSummary.approvedForRelease, 0);
+});
+
+test("FNP-DH-0968 uses the 2026 joint AAD/HSF hidradenitis guideline", () => {
+  const questions = read("data/fnp/questions/dermatology-heent.json");
+  const question = questions.find(item => item.questionId === "FNP-DH-0968");
+  assert.ok(question.references.some(reference => reference.year === 2026 && reference.url === "https://www.aad.org/member/clinical-quality/guidelines/hidradenitis-suppurativa"));
+  assert.match(question.rationale.correctAnswer, /strongly recommends biologic therapy/i);
+  assert.match(question.rationale.correctAnswer, /tobacco-cessation support/i);
+  const audit = read("data/fnp/reference-audit-current.json");
+  assert.equal(audit.sources.find(source => source.url === "https://www.hs-foundation.org/clinical-guidelines").currencyStatus, "superseded_guideline");
+  assert.equal(audit.sources.find(source => source.url === "https://www.aad.org/member/clinical-quality/guidelines/hidradenitis-suppurativa").currencyStatus, "current_guideline_page_checked");
 });
