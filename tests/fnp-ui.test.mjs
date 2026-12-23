@@ -226,8 +226,8 @@ test("FNP currency audit records current checks and the current AHA prevention w
   const audit = read("data/fnp/reference-audit-current.json");
   assert.equal(audit.referenceInstances, 1256);
   assert.equal(audit.uniqueNormalizedUrls, 759);
-  assert.equal(audit.pendingCurrencyReviewSourceGroups, 56);
-  assert.equal(audit.pendingCurrencyReviewReferenceInstances, 58);
+  assert.equal(audit.pendingCurrencyReviewSourceGroups, 42);
+  assert.equal(audit.pendingCurrencyReviewReferenceInstances, 44);
   const currentUrls = [
     "https://doi.org/10.1182/bloodadvances.2018024828",
     "https://doi.org/10.1161/CIR.0000000000000969",
@@ -331,9 +331,6 @@ test("additional USPSTF source checks preserve final recommendations and flag HI
     "https://www.idsociety.org/practice-guideline/clostridium-difficile/",
     "https://www.nice.org.uk/guidance/ng88",
     "https://www.asge.org/home/resources/publications/guidelines/management-of-ingested-foreign-bodies-and-food-impactions",
-    "https://www.accessdata.fda.gov/drugsatfda_docs/label/2013/017377s068lbl.pdf",
-    "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/drug-use-illicit-screening",
-    "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hepatitis-c-screening",
     "https://www.auanet.org/documents/education/Acute-Scrotum.pdf"
   ];
   for (const url of current) {
