@@ -81,3 +81,17 @@ jobs:
         env:
           PREPED_URL: http://127.0.0.1:4173
         run: npm run test:preview-smoke
+      - name: Wait for the live production application
+        env:
+          PREPED_URL: https://preped.onrender.com
+        run: |
+          for i in $(seq 1 36); do
+            if curl -fsS --max-time 10 "$PREPED_URL/fnp.html" >/dev/null; then exit 0; fi
+            sleep 10
+          done
+          echo "Production application did not respond: $PREPED_URL"
+          exit 1
+      - name: Run production-hosted browser smoke tests
+        env:
+          PREPED_URL: https://preped.onrender.com
+        run: npm run test:preview-smoke
