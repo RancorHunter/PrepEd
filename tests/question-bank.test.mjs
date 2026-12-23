@@ -1347,6 +1347,11 @@ test("newborn, infant, and adolescent additions close joint AANPCB/ANCC age-doma
     assert.equal(q.options.length, 4);
     assert.equal(q.rationale.distractors.length, 3);
     assert.ok(q.references.length > 0);
+    if (id === "FNP-WHP-1025") {
+      assert.match(q.stem, /second RSV season/);
+      assert.match(q.rationale.correctAnswer, /Down syndrome/);
+      assert.match(q.rationale.correctAnswer, /200 mg as two 100-mg/);
+    }
   }
 });
 
