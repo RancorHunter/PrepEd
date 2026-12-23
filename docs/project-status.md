@@ -92,14 +92,14 @@ At integration revision `09d4a66274d7eb71984c8055937accf99044e070`, both push an
 - **138 Node tests passed; 0 failed, 0 cancelled, 0 skipped.**
 - The full Chromium/Playwright learner-workflow regression suite passed, including subject-button interaction, separate subject-detail screens, explicit Start actions, section-specific session recovery, certification switching, and study workflows.
 - The hosted integration preview at `https://preped-integration-preview.onrender.com/fnp.html` passed smoke checks for AANPCB FNP-C, ANCC FNP-BC, AACN CMC, and Barkley Prep: certification switching, bank counts, question loading, answer feedback, subject navigation, and responsive/mobile layout.
-- The obsolete FNP Content Plan panel and its target/actual ratios are absent from the shared certification UI. The subject browser uses real buttons; each opens its own detail screen and requires the learner to press **Start subject questions** before questions begin.
+- The obsolete FNP Content Plan panel, target/actual ratios, and inherited 36-card placeholder catalog are absent from the integration UI. The subject browser uses real buttons; each opens its own detail screen and requires the learner to press **Start subject questions** before questions begin. The live production page is still the legacy deployment until an authorized merge/deployment.
 - Production remains unchanged. PR #5 remains draft and unmerged.
 ## Outstanding integration prerequisites
 
-1. **CMC source-to-source reconciliation:** GitHub returns HTTP 404 for `RancorHunter/CMC-Question-Transfer` through the connected installation. The internal 1,026-question CMC bank is validated, but comparison with that separate source repository requires repository read access or an authoritative source export.
+1. **CMC source provenance:** the original Library export `CMC Question Bank.zip` contains 1,025 unique sequential IDs (CMC-0001–CMC-1025) across 21 batches. The current integration bank contains 1,026 sequential IDs (CMC-0001–CMC-1026), preserving every source ID and adding CMC-1026. The connected GitHub installation still returns HTTP 404 for `RancorHunter/CMC-Question-Transfer`, so its commit history and exact repository-level content diff remain inaccessible; the uploaded archive resolves the source ID/count reconciliation.
 2. **Passwordless email activation:** the Supabase project, client config, schema, RLS, magic-link UI, and cloud sync are provisioned/implemented. Only the Supabase dashboard Site URL/redirect allow-list and production SMTP settings remain before real email sign-in can be verified.
 3. **FNP clinical review:** all 1,086 questions are now marked `clinically_reviewed`; 0 remain pending and 0 remain draft.
-4. **Reference currency:** 70 FNP source groups / 72 instances and 0 CMC source groups / 0 instances remain in the individual currency-review queues.
+4. **Reference currency:** 14 FNP source groups / 15 instances and 0 CMC source groups / 0 instances remain in the individual currency-review queues.
 
 The PR currently has no submitted GitHub reviews or review comments. Automated CI passing is not a substitute for independent code review. No valid question IDs or certification mappings have been removed to force counts to match.
 
@@ -113,7 +113,7 @@ The earlier 1,084-question count is a prior bank snapshot; the current reconcile
 
 ### FNP and CMC reference reconciliation
 
-FNP reference inventory: **1,256 reference instances / 759 normalized URL groups / 313 pre-2022 instances**; **18 source groups / 19 instances** remain in the individual currency-review queue. The queue has been reduced through question-level checks of current AHA, ACC, AAP, ACOG/SMFM, ASAM, CDC, IDSA, NICE, AAOS, APA, AASLD, and other specialty guidance. Notable corrections include the 2025 WSES appendicitis guideline for FNP-GI-0051 and FNP-GI-0866; the official 2023 AUA testicular-cancer amendment for FNP-RGU-0032 and FNP-RGU-0985; and the ACOG-endorsed 2025 SMFM Consult Series #74 for FNP-WHP-0028. ACOG Practice Bulletin 226 is retained as historical provenance and marked superseded.
+FNP reference inventory: **1,264 reference instances / 765 normalized URL groups / 314 pre-2022 instances**; **14 source groups / 15 instances** remain in the individual currency-review queue. The queue has been reduced through question-level checks of current AHA, ACC, AAP, ACOG/SMFM, ASAM, CDC, IDSA, NICE, AAOS, APA, AASLD, FDA labeling, and other specialty guidance. Notable corrections include the 2025 WSES appendicitis guideline for FNP-GI-0051 and FNP-GI-0866; the official 2023 AUA testicular-cancer amendment for FNP-RGU-0032 and FNP-RGU-0985; and the ACOG-endorsed 2025 SMFM Consult Series #74 for FNP-WHP-0028. ACOG Practice Bulletin 226 is retained as historical provenance and marked superseded.
 
 CMC reference inventory: **1,161 reference instances / 358 normalized URL groups / 287 pre-2022 instances**; **0 pending source groups / 0 pending instances**. All 19 previously pending CMC groups were reviewed; current companion references and superseded-source markers are recorded in the CMC batch audit shards. The cross-shard normalized URL count is 358, deduplicated across the two question-range manifests.
 
@@ -127,7 +127,7 @@ The deployed Render service still tracks `feat/barkley-prep-foundation` at commi
 
 ### External prerequisites
 
-1. **CMC source-to-source reconciliation:** the connected GitHub installation receives HTTP 404 for `RancorHunter/CMC-Question-Transfer`. The user-provided historical ZIP was audited and contains CMC-0001–CMC-1025; the current bank preserves those IDs and adds CMC-1026. Completing a direct comparison with the separate repository still requires read access or an authoritative export.
+1. **CMC source provenance:** the original Library export `CMC Question Bank.zip` contains 1,025 unique sequential IDs (CMC-0001–CMC-1025) across 21 batches. The current integration bank contains 1,026 sequential IDs (CMC-0001–CMC-1026), preserving every source ID and adding CMC-1026. The connected GitHub installation still returns HTTP 404 for `RancorHunter/CMC-Question-Transfer`, so its commit history and exact repository-level content diff remain inaccessible; the uploaded archive resolves the source ID/count reconciliation.
 2. **Supabase email activation:** the free project, schema, RLS, client configuration, magic-link flow, and account-isolated cloud progress are provisioned. Production Site URL/redirect settings and SMTP are intentionally paused until the user resumes the Supabase setup.
 3. **Independent PR review:** PR #5 has no submitted GitHub reviews or review comments and no reviewers assigned. Automated validation is green; independent review remains a separate integration prerequisite.
 
