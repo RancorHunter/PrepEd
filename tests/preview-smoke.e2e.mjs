@@ -23,13 +23,21 @@ async function verifySubjectNavigation(certification, expectedCount) {
   await page.goto(baseUrl + "/fnp.html?certification=" + certification, { waitUntil: "domcontentloaded" });
   await waitForBankCount(expectedCount);
   const subjects = page.locator("#categories .cat");
-  assert.ok(await subjects.count() > 0, certification + " exposes subject buttons");
+  const subjectCount = await subjects.count();
+  assert.ok(subjectCount > 0, certification + " exposes subject buttons");
   const first = subjects.first();
   assert.equal(await first.evaluate(element => element.tagName), "BUTTON", certification + " subject is a real button");
+  for (let index = 0; index < subjectCount; index++) {
+    await subjects.nth(index).click();
+    await page.locator("#subjectDetail").waitFor({ state: "visible", timeout: 15000 });
+    assert.ok((await page.locator("#subjectTitle").textContent()).trim().length > 0, certification + " opens a named subject detail screen");
+    assert.ok((await page.locator("#subjectQuestionCount").textContent()).match(/\d+ questions currently available/), certification + " shows the selected subject's available question count");
+    assert.equal(await page.locator("#questionArea.active").count(), 0, certification + " waits for the explicit Start action");
+    await page.locator("#backToSubjects").click();
+    await page.locator("#subjectBrowser").waitFor({ state: "visible", timeout: 15000 });
+  }
   await first.click();
   await page.locator("#subjectDetail").waitFor({ state: "visible", timeout: 15000 });
-  assert.equal(await page.locator("#questionArea.active").count(), 0, certification + " does not start questions before the explicit Start action");
-  assert.ok((await page.locator("#subjectQuestionCount").textContent()).match(/\d+ questions currently available/));
   await page.locator("#startSubject").click();
   await page.locator("#questionArea.active").waitFor({ timeout: 15000 });
   assert.match(await page.locator("#position").textContent(), /^1 \/ \d+$/, certification + " starts questions inside the selected subject");
