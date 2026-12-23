@@ -313,3 +313,10 @@ FNP-WHP-0028 now cites the 2025 SMFM Consult Series #74, endorsed by ACOG, which
 The AASLD 2021 ascites/SBP/HRS practice guidance was checked against the current AASLD guideline page and its June 2026 guideline review; no replacement was identified.
 
 FNP source currency queue: **74 groups / 76 reference instances**. Reference inventory: **1,256 instances / 759 normalized URLs / 313 pre-2022 instances**.
+
+
+## Additional cardiovascular/neurologic source checks — 2026-12-22
+
+The 2018 ACC/AHA/HRS bradycardia guideline was checked against the current ACC guideline hub and the 2025 AHA adult ALS guideline, which continues to rely on it for comprehensive chronic bradycardia evaluation. The 2021 AHA central retinal artery occlusion scientific statement remains the current AHA statement identified on Professional Heart Daily. Both source groups / two reference instances were cleared.
+
+FNP source currency queue: **72 groups / 74 reference instances**.
