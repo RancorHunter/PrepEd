@@ -633,7 +633,7 @@
     },
     "clinicalPearl": "Uncomplicated acute bronchitis is usually viral, so antibiotics do not meaningfully improve recovery and can cause harm. Exclude pneumonia and other treatable causes when indicated, provide symptom relief, and explain that cough can persist for several weeks.",
     "references": [
-      "CDC outpatient antibiotic prescribing guidance; evidence-based acute bronchitis recommendations."
+      "CDC outpatient antibiotic prescribing guidance; evidence-based acute bronchitis recommendations. https://www.cdc.gov/antibiotic-use/hcp/clinical-care/adult-outpatient.html"
     ],
     "taxonomy": {
       "subjectId": "respiratory-infectious",
@@ -657,7 +657,7 @@
     "options": [
       {
         "id": "A",
-        "text": "Obtain an appropriately timed nasopharyngeal pertussis PCR and initiate indicated macrolide treatment and public-health precautions."
+        "text": "Obtain a posterior nasopharyngeal PCR, start indicated macrolide treatment, and arrange postexposure prophylaxis for the infant contact as appropriate."
       },
       {
         "id": "B",
@@ -674,11 +674,11 @@
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Paroxysmal cough, inspiratory whoop, and post-tussive vomiting are characteristic of pertussis. Nasopharyngeal PCR is useful during the appropriate diagnostic window. Macrolide therapy is recommended in appropriate cases, particularly to reduce transmission, and close-contact precautions are important.",
+      "correctAnswer": "The paroxysmal cough, whoop, and post-tussive vomiting are characteristic of pertussis. At approximately 3 weeks, posterior nasopharyngeal PCR remains useful; adults should be treated within 3 weeks of cough onset when indicated. Because an infant is a high-risk close contact, assess promptly for postexposure prophylaxis within the CDC window.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Allergic rhinitis does not explain the characteristic prolonged paroxysmal cough."
+          "whyIncorrect": "Allergic rhinitis does not explain the characteristic prolonged paroxysmal cough and does not address protection of the infant contact."
         },
         {
           "optionId": "C",
@@ -690,9 +690,9 @@
         }
       ]
     },
-    "clinicalPearl": "A prolonged paroxysmal cough with whoop or post-tussive vomiting—especially with an infant contact—warrants prompt pertussis evaluation. At about three weeks of cough, obtain a posterior nasopharyngeal PCR while it remains useful and treat eligible patients with a macrolide under current public-health guidance; protect high-risk contacts.",
+    "clinicalPearl": "A prolonged paroxysmal cough with whoop or post-tussive vomiting—especially with an infant contact—warrants prompt pertussis evaluation. PCR is most sensitive during the first 3 weeks (and may be used through week 3–4); treat eligible adults within 3 weeks and arrange PEP for high-risk contacts/household contacts within CDC timing.",
     "references": [
-      "CDC pertussis PCR best practices; CDC treatment of pertussis (updated August 25, 2026)."
+      "CDC pertussis PCR best practices; CDC treatment of pertussis (updated August 25, 2026). https://www.cdc.gov/pertussis/php/pcr-bestpractices/index.html"
     ],
     "taxonomy": {
       "subjectId": "pediatrics-development",
@@ -751,7 +751,7 @@
     },
     "clinicalPearl": "An IGRA is generally preferred for TB infection testing in a person with prior BCG vaccination because BCG does not cause a positive IGRA. A positive result indicates TB infection but cannot distinguish latent infection from active disease.",
     "references": [
-      "CDC Clinical Testing Guidance for Tuberculosis: Interferon-Gamma Release Assay."
+      "CDC Clinical Testing Guidance for Tuberculosis: Interferon-Gamma Release Assay. https://www.cdc.gov/tb/hcp/testing-diagnosis/clinical-and-laboratory-diagnosis.html"
     ],
     "taxonomy": {
       "subjectId": "preventive-health",
@@ -810,7 +810,7 @@
     },
     "clinicalPearl": "After a positive TB screening test, assess symptoms and obtain chest radiography to evaluate for active disease; obtain sputum testing when symptoms or imaging warrant it. Only after active TB is excluded should the patient be classified and managed as having latent TB infection.",
     "references": [
-      "CDC Clinical Testing and Diagnosis for Tuberculosis; CDC latent tuberculosis infection guidance."
+      "CDC Clinical Testing and Diagnosis for Tuberculosis; CDC latent tuberculosis infection guidance. https://www.cdc.gov/tb/hcp/testing-diagnosis/clinical-and-laboratory-diagnosis.html"
     ],
     "taxonomy": {
       "subjectId": "preventive-health",
@@ -851,7 +851,7 @@
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "These are three common causes of chronic cough in adults with a normal chest radiograph. Medication history, particularly ACE-inhibitor use, should also be reviewed.",
+      "correctAnswer": "Upper airway cough syndrome, asthma, and GERD are three common causes of chronic cough with a normal chest radiograph. Nonasthmatic eosinophilic bronchitis is another important cause to consider, along with medication and exposure history.",
       "distractors": [
         {
           "optionId": "B",
@@ -869,17 +869,17 @@
     },
     "clinicalPearl": "In adults with chronic cough and a normal chest radiograph, upper airway cough syndrome, asthma (including cough-variant asthma), and GERD are common causes to evaluate. Review medication and exposure history as well; an ACE inhibitor can cause cough even without abnormal imaging.",
     "references": [
-      "CHEST chronic cough guideline and expert-panel reports; medication and exposure review."
+      "CHEST chronic cough guideline and expert-panel reports; medication and exposure review. https://journal.chestnet.org/article/S0012-3692(17)32918-5/fulltext"
     ],
     "taxonomy": {
-      "subjectId": "eyes-ears-nose-throat",
+      "subjectId": "respiratory-infectious",
       "subtopic": "Common causes of chronic cough",
       "difficulty": "moderate"
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "eyes-ears-nose-throat"
+        "contentDomain": "respiratory-infectious"
       }
     },
     "reviewStatus": "draft"
@@ -928,17 +928,17 @@
     },
     "clinicalPearl": "Recent major surgery followed by sudden dyspnea, pleuritic pain, tachycardia, and hypoxemia creates substantial concern for pulmonary embolism. This is not an outpatient watch-and-wait presentation: arrange immediate emergency evaluation and risk-appropriate diagnostic management.",
     "references": [
-      "Evidence-based pulmonary embolism diagnostic pathways; emergency assessment guided by clinical pretest probability and hemodynamic status."
+      "Evidence-based pulmonary embolism diagnostic pathways; emergency assessment guided by clinical pretest probability and hemodynamic status. https://www.jacc.org/doi/full/10.1016/j.jacc.2025.11.005"
     ],
     "taxonomy": {
-      "subjectId": "eyes-ears-nose-throat",
+      "subjectId": "cardiovascular",
       "subtopic": "Suspected pulmonary embolism",
       "difficulty": "moderate"
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "eyes-ears-nose-throat"
+        "contentDomain": "cardiovascular"
       }
     },
     "reviewStatus": "draft"
@@ -987,7 +987,7 @@
     },
     "clinicalPearl": "Diagnose suspected OSA with objective sleep testing, not symptoms or questionnaires alone. Polysomnography is the standard test; a technically adequate home sleep apnea test is suitable for selected uncomplicated adults with a high likelihood of moderate-to-severe OSA. A negative or inconclusive home test should be followed by polysomnography when suspicion remains.",
     "references": [
-      "American Academy of Sleep Medicine guideline for diagnostic testing of adult obstructive sleep apnea."
+      "American Academy of Sleep Medicine guideline for diagnostic testing of adult obstructive sleep apnea. https://pmc.ncbi.nlm.nih.gov/articles/PMC5337595/"
     ],
     "taxonomy": {
       "subjectId": "neurology-psychiatry",
@@ -1046,7 +1046,7 @@
     },
     "clinicalPearl": "Adults aged 65 or older and people with chronic lung disease are at increased risk for influenza complications. Start indicated antiviral treatment promptly even when presentation is beyond 48 hours; do not delay treatment while awaiting test results in high-risk patients.",
     "references": [
-      "CDC Influenza Antiviral Medications: Summary for Clinicians (March 10, 2026)."
+      "CDC Influenza Antiviral Medications: Summary for Clinicians (March 10, 2026). https://www.cdc.gov/flu/hcp/antivirals/summary-clinicians.html"
     ],
     "taxonomy": {
       "subjectId": "respiratory-infectious",
@@ -1105,7 +1105,7 @@
     },
     "clinicalPearl": "A laboratory HbA1c of at least 6.5% meets the diabetes threshold. In an asymptomatic person without unequivocal hyperglycemia, confirm the diagnosis with a second abnormal result; two HbA1c results at or above 6.5% satisfy confirmation.",
     "references": [
-      "American Diabetes Association, Standards of Care in Diabetes—2026, Section 2: Diagnosis and Classification of Diabetes."
+      "American Diabetes Association, Standards of Care in Diabetes—2026, Section 2: Diagnosis and Classification of Diabetes. https://doi.org/10.2337/dc26-S002"
     ],
     "taxonomy": {
       "subjectId": "endocrine-metabolic",
@@ -1164,7 +1164,7 @@
     },
     "clinicalPearl": "An HbA1c from 5.7% through 6.4% is in the ADA prediabetes range. It signals increased future diabetes risk and should prompt risk reduction and periodic follow-up, not a diagnosis of diabetes.",
     "references": [
-      "American Diabetes Association, Standards of Care in Diabetes—2026, Section 2: Diagnosis and Classification of Diabetes."
+      "American Diabetes Association, Standards of Care in Diabetes—2026, Section 2: Diagnosis and Classification of Diabetes. https://doi.org/10.2337/dc26-S002"
     ],
     "taxonomy": {
       "subjectId": "endocrine-metabolic",
