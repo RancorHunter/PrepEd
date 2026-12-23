@@ -22,6 +22,7 @@ for (const q of questions) {
   if (seen.has(q.questionId)) errors.push(`${q.questionId}: duplicate ID`);
   seen.add(q.questionId);
   if (!q.stem?.trim()) errors.push(`${q.questionId}: missing stem`);
+  if (!q.topic?.trim()) errors.push(`${q.questionId}: missing topic`);
   if (!Array.isArray(q.options) || q.options.length !== 4) errors.push(`${q.questionId}: must have exactly four options`);
   const optionIds = (q.options || []).map(o => o.id);
   if (new Set(optionIds).size !== 4 || !["A","B","C","D"].every(id => optionIds.includes(id))) errors.push(`${q.questionId}: option IDs must be A-D exactly once`);
@@ -48,6 +49,7 @@ for (const q of questions) {
   const a = ledger.get(q.questionId);
   if (!a) { errors.push(`${q.questionId}: missing audit record`); continue; }
   if (a.number !== q.number || a.subjectId !== q.taxonomy.subjectId) errors.push(`${q.questionId}: audit record identity/taxonomy mismatch`);
+  if (a.topic !== q.topic) errors.push(`${q.questionId}: audit record topic mismatch`);
   if (["verified_without_changes","corrected_and_verified"].includes(a.disposition)) {
     const required = ["clinical_accuracy","answer_key","four_options","correct_rationale","three_distractor_explanations","clinical_pearl","primary_reference_support","subject_mapping","clarity","educational_value"];
     if (required.some(s => !a.auditScope?.includes(s))) errors.push(`${q.questionId}: verified disposition missing audit scope`);
