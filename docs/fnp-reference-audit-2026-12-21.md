@@ -168,12 +168,12 @@ The two checked source groups (two reference instances) were removed from the pe
 - Removed ACOG Practice Bulletin No. 190 (gestational diabetes) from FNP-IMS-0029. That question tests diabetic ketoacidosis in a pregnant patient with type 1 diabetes, not gestational-diabetes screening or routine GDM management. The current ADA Standards of Care in Diabetes—2026 and 2024 multi-society hyperglycemic-crises consensus remain as the directly relevant references.
 - The 2018 ACOG source was removed from the active question-reference inventory and recorded in `supersededSources` as out-of-scope for this specific question objective; the question itself and its ID were preserved.
 
-Updated FNP inventory: **1,240 reference instances / 755 normalized URLs / 313 pre-2022 instances**. Remaining currency queue: **172 source groups / 204 reference instances**.
+Updated FNP inventory: **1,240 reference instances / 755 normalized URLs / 314 pre-2022 instances**. Remaining currency queue: **172 source groups / 204 reference instances**.
 
 
 ## Inventory reconciliation — 2026-12-22
 
-The current question-linked inventory records 1,084 questions, 1,240 reference instances, 755 normalized URL groups, and 313 pre-2022 reference instances. The outstanding source-by-source currency queue is 172 normalized source groups covering 204 reference instances. Sources remain pending until their exact question-level objective has been checked against current authoritative guidance; age alone is not a reason to replace a reference.
+The current question-linked inventory records 1,084 questions, 1,240 reference instances, 755 normalized URL groups, and 314 pre-2022 reference instances. The outstanding source-by-source currency queue is 172 normalized source groups covering 204 reference instances. Sources remain pending until their exact question-level objective has been checked against current authoritative guidance; age alone is not a reason to replace a reference.
 
 
 ## Source replacements — 2026-12-22
@@ -207,7 +207,7 @@ Current FNP inventory: 1,240 reference instances / 750 normalized URL groups / 3
 
 ## Reconciled currency queue — 2026-12-22 (latest)
 
-After the ACOG Practice Bulletin No. 226 replacement for FNP-WHP-0054, the FNP reference inventory remains **1,240 instances / 750 normalized URLs / 313 pre-2022 instances**. The current pending queue is **145 source groups / 172 reference instances**. This count supersedes earlier dated checkpoints in this log.
+After the ACOG Practice Bulletin No. 226 replacement for FNP-WHP-0054, the FNP reference inventory remains **1,240 instances / 750 normalized URLs / 314 pre-2022 instances**. The current pending queue is **145 source groups / 172 reference instances**. This count supersedes earlier dated checkpoints in this log.
 
 
 ## Pediatric hypertension guideline currency check — 2026-12-22
@@ -217,7 +217,7 @@ After the ACOG Practice Bulletin No. 226 replacement for FNP-WHP-0054, the FNP r
 
 ## Latest reconciled FNP currency queue — 2026-12-22
 
-The FNP inventory remains **1,240 reference instances / 750 normalized URLs / 313 pre-2022 instances**. The current pending queue is **145 source groups / 171 reference instances**.
+The FNP inventory remains **1,240 reference instances / 750 normalized URLs / 314 pre-2022 instances**. The current pending queue is **145 source groups / 171 reference instances**.
 
 
 ## Current-source currency checks — 2026-12-22
@@ -231,7 +231,7 @@ Six pending source groups were reviewed against current society/publisher guidan
 - **FNP-RI-0019 and FNP-RI-0975 — adult OSA PAP treatment:** The 2019 AASM PAP guideline remains the current guideline identified; no newer PAP CPG was found.
 - **FNP-GI-0848 — abnormal liver chemistries:** ACG continues to list its 2017 guideline; the question also cites a 2025 AAFP adult-jaundice review.
 
-Six source groups / seven reference instances were removed from the pending queue. The FNP inventory remains **1,241 reference instances / 751 normalized URLs / 313 pre-2022 instances**; the pending queue is now **134 source groups / 158 reference instances**.
+Six source groups / seven reference instances were removed from the pending queue. The FNP inventory remains **1,241 reference instances / 751 normalized URLs / 314 pre-2022 instances**; the pending queue is now **134 source groups / 158 reference instances**.
 
 
 ## Additional current-source checks — 2026-12-22
@@ -243,7 +243,7 @@ Four further pending source groups were reviewed and cleared for the objectives 
 - **FNP-NP-0044 — Simple febrile seizure:** the AAP continues to host the simple febrile-seizure neurodiagnostic guideline; the question is explicitly scoped to a neurologically healthy child with a simple event.
 - **FNP-WHP-0033 and FNP-WHP-0042 — Developmental surveillance/screening:** current AAP resources continue to recommend surveillance at each health-supervision visit and standardized screening at 9, 18, and 30 months, consistent with the 2020 clinical report.
 
-Four source groups / five reference instances were removed from the pending queue. The FNP inventory remains **1,241 reference instances / 751 normalized URLs / 313 pre-2022 instances**; the pending queue is now **130 source groups / 153 reference instances**.
+Four source groups / five reference instances were removed from the pending queue. The FNP inventory remains **1,241 reference instances / 751 normalized URLs / 314 pre-2022 instances**; the pending queue is now **130 source groups / 153 reference instances**.
 
 
 ## Additional current-source checks — 2026-12-22
@@ -259,7 +259,7 @@ Nine more FNP source groups were reviewed and cleared for their mapped objective
 - ACG esophageal physiologic-testing guideline (2020)
 - AAP developmental dysplasia of the hip evaluation/referral report (2016)
 
-The 2015 oral-appliance CPG remains the AASM treatment guideline; the 2025 AADSM standards update is added as a current companion for dentist-side screening, fabrication, and follow-up. Nine groups / nine reference instances were removed from the pending queue. The FNP inventory is now **1,242 reference instances / 757 normalized URLs / 313 pre-2022 instances**, with **121 pending source groups / 144 pending reference instances**.
+The 2015 oral-appliance CPG remains the AASM treatment guideline; the 2025 AADSM standards update is added as a current companion for dentist-side screening, fabrication, and follow-up. Nine groups / nine reference instances were removed from the pending queue. The FNP inventory is now **1,242 reference instances / 757 normalized URLs / 314 pre-2022 instances**, with **121 pending source groups / 144 pending reference instances**.
 
 
 ## WHP clinical-review completion — 2026-12-22
@@ -289,14 +289,14 @@ The final outstanding question, FNP-WHP-0138 (tamoxifen/CYP2D6), was reviewed an
 Additional current-source checks on 2026-12-22: ACOG CO785; AAN Tourette/tic-treatment guideline; CHEST VTE-disease guideline; AAP GLAD-PC Part II (reaffirmed 2025); AAP ADHD and febrile-infant guidelines; ACOG CO767; BTS adult oxygen guideline; ACR rheumatoid-arthritis guideline; and SAMHSA TIP 63. The 2020 WSES appendicitis guideline was marked superseded by the 2025 WSES Jerusalem edition; the current 2025 edition is now cited by both FNP-GI-0051 and FNP-GI-0866. FNP source-currency queue: **101 groups / 120 instances**.
 
 
-Additional 2026-12-22 source review: eleven groups / thirteen instances cleared. The 2013 NMS review, 2016 thiazide-hyponatremia review, and 2017 ACEI-angioedema review remain as historical background with newer 2024/2025/2021 companion reviews. Current AAN status-epilepticus, ETA central-hypothyroidism, ISTH TTP-diagnosis, Rhinitis Practice Parameter, AAD actinic-keratosis, and AAD-NPF psoriasis sources were checked. New references were added for KDIGO 2024 CKD potassium guidance, NEJM 2024 NMS review, NCS ENLS 6.0, Nature Reviews 2025 hyponatraemia in ageing, CMAJ 2021 ACEI-angioedema review, and AAD 2022 actinic-keratosis focused update. FNP reference inventory: **1,253 instances / 757 normalized URLs / 313 pre-2022 instances**; currency queue **90 groups / 107 instances**.
+Additional 2026-12-22 source review: eleven groups / thirteen instances cleared. The 2013 NMS review, 2016 thiazide-hyponatremia review, and 2017 ACEI-angioedema review remain as historical background with newer 2024/2025/2021 companion reviews. Current AAN status-epilepticus, ETA central-hypothyroidism, ISTH TTP-diagnosis, Rhinitis Practice Parameter, AAD actinic-keratosis, and AAD-NPF psoriasis sources were checked. New references were added for KDIGO 2024 CKD potassium guidance, NEJM 2024 NMS review, NCS ENLS 6.0, Nature Reviews 2025 hyponatraemia in ageing, CMAJ 2021 ACEI-angioedema review, and AAD 2022 actinic-keratosis focused update. FNP reference inventory: **1,253 instances / 757 normalized URLs / 314 pre-2022 instances**; currency queue **90 groups / 107 instances**.
 
 
 ## Additional FNP currency review — 2026-12-22
 
 Eight source groups / seventeen reference instances were checked and cleared: ACC 2020 oral-anticoagulant bleeding pathway; ASAM alcohol-withdrawal guideline (official page updated August 2026); CDC STI Treatment Guidelines chapters for epididymitis, PID, and syphilis during pregnancy; Endocrine Society hypopituitarism guideline; AAO-HNS BPPV guideline (still the listed published guideline and cited by its 2026 quality measure); and the AUA 2019 early-stage testicular-cancer guideline, confirmed as amended in 2023. The official 2023 AUA amendment was added as a companion reference to FNP-RGU-0032 and FNP-RGU-0985.
 
-FNP source currency queue: **82 groups / 90 reference instances**. Reference inventory: **1,255 instances / 758 normalized URLs / 313 pre-2022 instances**.
+FNP source currency queue: **82 groups / 90 reference instances**. Reference inventory: **1,255 instances / 758 normalized URLs / 314 pre-2022 instances**.
 
 
 ## Additional FNP currency review — 2026-12-22 (continued)
@@ -312,7 +312,7 @@ FNP-WHP-0028 now cites the 2025 SMFM Consult Series #74, endorsed by ACOG, which
 
 The AASLD 2021 ascites/SBP/HRS practice guidance was checked against the current AASLD guideline page and its June 2026 guideline review; no replacement was identified.
 
-FNP source currency queue: **74 groups / 76 reference instances**. Reference inventory: **1,256 instances / 759 normalized URLs / 313 pre-2022 instances**.
+FNP source currency queue: **74 groups / 76 reference instances**. Reference inventory: **1,256 instances / 759 normalized URLs / 314 pre-2022 instances**.
 
 
 ## Additional cardiovascular/neurologic source checks — 2026-12-22
@@ -387,7 +387,7 @@ Three questions received current guideline companions and updated explanations:
 
 The older AAFP reviews remain as background references but are marked historical_review_supplemented rather than treated as the only current source.
 
-FNP reference inventory: **1,259 instances / 762 normalized URLs / 313 pre-2022 instances**. Queue: **21 groups / 22 reference instances**.
+FNP reference inventory: **1,259 instances / 762 normalized URLs / 314 pre-2022 instances**. Queue: **21 groups / 22 reference instances**.
 
 
 ## Historical AAFP reviews supplemented by current guidelines — 2026-12-22

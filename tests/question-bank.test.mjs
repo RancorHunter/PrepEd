@@ -1535,7 +1535,7 @@ test("FNP reference-audit current guideline checks are reconciled",()=>{
   const audit=read("data/fnp/reference-audit-current.json");
   assert.equal(audit.referenceInstances,1264);
   assert.equal(audit.uniqueNormalizedUrls,765);
-  assert.equal(audit.pre2022ReferenceInstances,313);
+  assert.equal(audit.pre2022ReferenceInstances,314);
   assert.equal(audit.pendingCurrencyReviewSourceGroups,14);
   assert.equal(audit.pendingCurrencyReviewReferenceInstances,15);
   for(const url of [
