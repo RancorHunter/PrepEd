@@ -260,3 +260,12 @@ Nine more FNP source groups were reviewed and cleared for their mapped objective
 - AAP developmental dysplasia of the hip evaluation/referral report (2016)
 
 The 2015 oral-appliance CPG remains the AASM treatment guideline; the 2025 AADSM standards update is added as a current companion for dentist-side screening, fabrication, and follow-up. Nine groups / nine reference instances were removed from the pending queue. The FNP inventory is now **1,242 reference instances / 752 normalized URLs / 311 pre-2022 instances**, with **121 pending source groups / 144 pending reference instances**.
+
+
+## WHP clinical-review completion — 2026-12-22
+
+Reviewed FNP-WHP-0139 through FNP-WHP-0156. All 18 items passed objective-uniqueness, answer-key, distractor, rationale, clinical-pearl, and reference checks and were promoted from pending review to **clinically_reviewed**. The neonatal ocular-prophylaxis explanation was tightened to CDC wording: apply erythromycin as soon as possible after delivery.
+
+Eight supporting source groups / ten reference instances were checked and cleared: SMFM ICP Consult #53; ACOG GBS CO797; ACOG magnesium-sulfate neuroprotection CO455; antenatal corticosteroids CO713; adolescent dysmenorrhea/endometriosis CO760; PPROM PB217; ASCCP 2019 risk-based guidelines; and CDC neonatal gonorrhea guidance.
+
+FNP review inventory: **1,083 clinically reviewed / 0 pending / 1 draft**. The single remaining draft, FNP-WHP-0075, is held for the unresolved historical ID collision between the tamoxifen/CYP2D6 item and the earlier user-requested menopause CBT ID assignment; it is not included in standard learner mode. FNP reference currency queue: **113 source groups / 134 reference instances**.

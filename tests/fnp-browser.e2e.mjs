@@ -574,10 +574,10 @@ try{
   // Standard FNP mode exposes reviewed questions and excludes pending/draft items.
   const release=await context.newPage();
   await release.goto(baseURL+"/fnp.html?certification=aanpcb-fnp-c",{waitUntil:"networkidle"});
-  await release.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1065");
+  await release.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1083");
   if(await release.locator("#questionArea.active").count()){await release.locator("#exitSession").click();if(await release.locator("#subjectDetail").isVisible())await release.locator("#backToSubjects").click();}
   assert.equal(await release.locator("#status").count(),0,"no certification status banner is rendered");
-  assert.equal(await release.locator("#bankCount").textContent(),"1065","standard FNP mode loads the 1,065 reviewed questions");
+  assert.equal(await release.locator("#bankCount").textContent(),"1083","standard FNP mode loads the 1,083 reviewed questions");
   assert.equal(await release.locator("#categories .cat b").count(),0,"subject browser does not show content-plan target/actual counts");
   assert.equal(await release.locator("h2").filter({hasText:/content plan/i}).count(),0,"FNP content plan is removed in standard learner mode");
   await release.locator('[data-mode="quick"]').click();

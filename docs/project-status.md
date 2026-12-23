@@ -102,3 +102,6 @@ PR #5 remains draft and unmerged; production remains unchanged.
 4. **Reference currency:** 145 FNP source groups / 172 instances and 57 CMC source groups / 84 instances remain in the individual currency-review queues.
 
 The PR currently has no submitted GitHub reviews or review comments. Automated CI passing is not a substitute for an independent code review. No valid question IDs or certification mappings have been removed to force counts to match targets.
+
+
+FNP WHP review completion: FNP-WHP-0139–0156 were reviewed and promoted to clinically_reviewed; one draft remains held for the unresolved historical WHP ID collision involving the menopause/tamoxifen questions. All 18 reviewed questions are now available in standard FNP-C and FNP-BC study modes.
