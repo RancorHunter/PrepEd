@@ -388,3 +388,10 @@ Three questions received current guideline companions and updated explanations:
 The older AAFP reviews remain as background references but are marked historical_review_supplemented rather than treated as the only current source.
 
 FNP reference inventory: **1,259 instances / 762 normalized URLs / 313 pre-2022 instances**. Queue: **21 groups / 22 reference instances**.
+
+
+## Historical AAFP reviews supplemented by current guidelines — 2026-12-22
+
+The AAFP 2020 acute-pyelonephritis review, 2016 shoulder-pain review, and 2021 septic-arthritis review remain in the question records as background references. They are marked **historical_review_supplemented** because the mapped questions also cite the IDSA 2025 cUTI guideline, AAOS 2025 rotator-cuff CPG, and EBJIS 2023 SANJO guideline, respectively.
+
+FNP source currency queue: **18 groups / 19 reference instances**.

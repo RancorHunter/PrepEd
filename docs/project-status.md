@@ -49,7 +49,7 @@ The authoritative totals below come from the current audit manifests, not older 
 
 | Bank | Reference instances | Normalized URL groups | Pre-2022 instances | Pending source groups | Pending reference instances |
 |---|---:|---:|---:|---:|---:|
-| FNP | 1,259 | 762 | 313 | 21 | 22 |
+| FNP | 1,259 | 762 | 313 | 18 | 19 |
 | CMC | 1,161 | 358 | 287 | 0 | 0 |
 
 Both current manifests report zero missing publication years and zero missing URLs. Publication age alone does not establish that a source is obsolete; remaining source groups require question-objective-specific currency checks.
@@ -113,7 +113,7 @@ The earlier 1,084-question count is a prior bank snapshot; the current reconcile
 
 ### FNP and CMC reference reconciliation
 
-FNP reference inventory: **1,256 reference instances / 759 normalized URL groups / 313 pre-2022 instances**; **21 source groups / 22 instances** remain in the individual currency-review queue. The queue has been reduced through question-level checks of current AHA, ACC, AAP, ACOG/SMFM, ASAM, CDC, IDSA, NICE, AAOS, APA, AASLD, and other specialty guidance. Notable corrections include the 2025 WSES appendicitis guideline for FNP-GI-0051 and FNP-GI-0866; the official 2023 AUA testicular-cancer amendment for FNP-RGU-0032 and FNP-RGU-0985; and the ACOG-endorsed 2025 SMFM Consult Series #74 for FNP-WHP-0028. ACOG Practice Bulletin 226 is retained as historical provenance and marked superseded.
+FNP reference inventory: **1,256 reference instances / 759 normalized URL groups / 313 pre-2022 instances**; **18 source groups / 19 instances** remain in the individual currency-review queue. The queue has been reduced through question-level checks of current AHA, ACC, AAP, ACOG/SMFM, ASAM, CDC, IDSA, NICE, AAOS, APA, AASLD, and other specialty guidance. Notable corrections include the 2025 WSES appendicitis guideline for FNP-GI-0051 and FNP-GI-0866; the official 2023 AUA testicular-cancer amendment for FNP-RGU-0032 and FNP-RGU-0985; and the ACOG-endorsed 2025 SMFM Consult Series #74 for FNP-WHP-0028. ACOG Practice Bulletin 226 is retained as historical provenance and marked superseded.
 
 CMC reference inventory: **1,161 reference instances / 358 normalized URL groups / 287 pre-2022 instances**; **0 pending source groups / 0 pending instances**. All 19 previously pending CMC groups were reviewed; current companion references and superseded-source markers are recorded in the CMC batch audit shards. The cross-shard normalized URL count is 358, deduplicated across the two question-range manifests.
 
@@ -156,3 +156,6 @@ FNP currency review continued: eight ACC, AAO-HNS, JCIH, ATA, NICE, and USPSTF s
 
 
 FNP-GI and MSK source currency updates: IDSA 2025 cUTI, AAOS 2025 rotator cuff, and EBJIS 2023 SANJO guidelines are now cited by their mapped questions. FNP queue: **21 groups / 22 instances**.
+
+
+FNP currency review continued: three AAFP review sources are historical_review_supplemented by current IDSA 2025, AAOS 2025, and EBJIS 2023 guidelines. FNP queue: **18 groups / 19 instances**.
