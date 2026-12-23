@@ -90,9 +90,9 @@ test("all CMC references have publication years and match the maintained audit i
   const normalizeUrl = url => String(url || "").replace(/\/$/, "").toLowerCase();
   const pendingUniqueUrls = new Set(pendingSources.map(source => normalizeUrl(source.url)));
   assert.equal(pendingUniqueUrls.size, audit.pendingCurrencyReviewSourceGroups);
-  assert.equal(audit.pendingCurrencyReviewSourceGroups, 31);
+  assert.equal(audit.pendingCurrencyReviewSourceGroups, 19);
   assert.equal(pendingSources.reduce((sum, source) => sum + source.referenceInstances, 0), audit.pendingCurrencyReviewReferenceInstances);
-  assert.equal(audit.pendingCurrencyReviewReferenceInstances, 36);
+  assert.equal(audit.pendingCurrencyReviewReferenceInstances, 19);
   for (const shard of detailShards) {
     assert.equal(shard.uniqueNormalizedUrls, new Set(shard.sources.map(source => normalizeUrl(source.url))).size);
   }
