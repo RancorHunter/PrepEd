@@ -290,3 +290,10 @@ Additional current-source checks on 2026-12-22: ACOG CO785; AAN Tourette/tic-tre
 
 
 Additional 2026-12-22 source review: eleven groups / thirteen instances cleared. The 2013 NMS review, 2016 thiazide-hyponatremia review, and 2017 ACEI-angioedema review remain as historical background with newer 2024/2025/2021 companion reviews. Current AAN status-epilepticus, ETA central-hypothyroidism, ISTH TTP-diagnosis, Rhinitis Practice Parameter, AAD actinic-keratosis, and AAD-NPF psoriasis sources were checked. New references were added for KDIGO 2024 CKD potassium guidance, NEJM 2024 NMS review, NCS ENLS 6.0, Nature Reviews 2025 hyponatraemia in ageing, CMAJ 2021 ACEI-angioedema review, and AAD 2022 actinic-keratosis focused update. FNP reference inventory: **1,253 instances / 757 normalized URLs / 313 pre-2022 instances**; currency queue **90 groups / 107 instances**.
+
+
+## Additional FNP currency review — 2026-12-22
+
+Eight source groups / seventeen reference instances were checked and cleared: ACC 2020 oral-anticoagulant bleeding pathway; ASAM alcohol-withdrawal guideline (official page updated August 2026); CDC STI Treatment Guidelines chapters for epididymitis, PID, and syphilis during pregnancy; Endocrine Society hypopituitarism guideline; AAO-HNS BPPV guideline (still the listed published guideline and cited by its 2026 quality measure); and the AUA 2019 early-stage testicular-cancer guideline, confirmed as amended in 2023. The official 2023 AUA amendment was added as a companion reference to FNP-RGU-0032 and FNP-RGU-0985.
+
+FNP source currency queue: **82 groups / 90 reference instances**. Reference inventory: **1,255 instances / 758 normalized URLs / 313 pre-2022 instances**.

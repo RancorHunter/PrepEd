@@ -1616,3 +1616,13 @@ test("FNP updated source companions are mapped to their intended questions", () 
     assert.ok(byId.get(id)?.references.some(reference => reference.url === url), id + " includes current companion");
   }
 });
+
+
+test("FNP AUA 2023 testicular-cancer amendment is cited by both mapped questions", () => {
+  const questions = read("data/fnp/questions/renal-genitourinary.json");
+  for (const id of ["FNP-RGU-0032", "FNP-RGU-0985"]) {
+    assert.ok(questions.find(question => question.questionId === id).references.some(reference =>
+      reference.url === "https://www.auanet.org/documents/Guidelines/PDF/2023%20Guidelines/TC%20Unabridged%20091223.pdf"
+    ), id + " includes the official 2023 AUA amendment");
+  }
+});
