@@ -226,8 +226,8 @@ test("FNP currency audit records current checks and the current AHA prevention w
   const audit = read("data/fnp/reference-audit-current.json");
   assert.equal(audit.referenceInstances, 1242);
   assert.equal(audit.uniqueNormalizedUrls, 752);
-  assert.equal(audit.pendingCurrencyReviewSourceGroups, 121);
-  assert.equal(audit.pendingCurrencyReviewReferenceInstances, 144);
+  assert.equal(audit.pendingCurrencyReviewSourceGroups, 113);
+  assert.equal(audit.pendingCurrencyReviewReferenceInstances, 134);
   const currentUrls = [
     "https://doi.org/10.1182/bloodadvances.2018024828",
     "https://doi.org/10.1161/CIR.0000000000000969",
@@ -247,7 +247,15 @@ test("FNP currency audit records current checks and the current AHA prevention w
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC4481062/",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7607509/",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC9468980/",
-    "https://publications.aap.org/pediatrics/article/138/6/e20163107/52541/Evaluation-and-Referral-for-Developmental"
+    "https://publications.aap.org/pediatrics/article/138/6/e20163107/52541/Evaluation-and-Referral-for-Developmental",
+    "https://publications.smfm.org/publications/374-society-for-maternal-fetal-medicine-consult-series-53/",
+    "https://publications.smfm.org/publications/596-acog-committee-opinion-797-prevention-of-group-b/",
+    "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2010/03/magnesium-sulfate-before-anticipated-preterm-birth-for-neuroprotection",
+    "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2017/08/antenatal-corticosteroid-therapy-for-fetal-maturation",
+    "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2018/09/dysmenorrhea-and-endometriosis-in-the-adolescent",
+    "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/02/prelabor-rupture-of-membranes",
+    "https://www.asccp.org/guidelines",
+    "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-neonates.htm"
   ];
   for (const url of currentUrls) {
     const source = audit.sources.find(item => item.url === url);
