@@ -3,7 +3,7 @@
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0451",
     "number": 451,
-    "topic": "Hereditary hemochromatosis: elevated ferritin and transferrin saturation",
+    "topic": "Hirschsprung disease",
     "stem": "A 3-week-old infant is brought in for abdominal distention, poor feeding, and persistent constipation. The parents report that the infant did not pass meconium until approximately 72 hours after birth. Examination reveals abdominal distention. Which diagnosis should the NP suspect?",
     "options": [
       {
@@ -43,23 +43,26 @@
     },
     "clinicalPearl": "Delayed meconium passage beyond 48 hours in a term newborn warrants evaluation for Hirschsprung disease. Rectal suction biopsy confirms the diagnosis. Fever, explosive diarrhea, and abdominal distention may indicate Hirschsprung-associated enterocolitis, a medical emergency.",
     "taxonomy": {
-      "subjectId": "general-primary-care",
+      "subjectId": "gastrointestinal-hepatobiliary",
       "subtopic": "Hereditary hemochromatosis: elevated ferritin and transferrin saturation",
       "difficulty": "moderate"
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "general-primary-care"
+        "contentDomain": "gastrointestinal-hepatobiliary"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "National Institute of Diabetes and Digestive and Kidney Diseases. Hirschsprung Disease. https://www.niddk.nih.gov/health-information/digestive-diseases/hirschsprung-disease"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0452",
     "number": 452,
-    "topic": "Head lice: permethrin 1% treatment",
+    "topic": "Physiologic gastroesophageal reflux in infancy",
     "stem": "A 2-month-old infant is brought in because of frequent small-volume milk regurgitation after feedings. The infant is gaining weight appropriately, has normal urine output, and appears comfortable. There is no bilious vomiting, blood in the stool, or respiratory distress. What is the most appropriate initial management?",
     "options": [
       {
@@ -81,23 +84,23 @@
     ],
     "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "A confirmed serum potassium of 6.7 mmol/L is severe hyperkalemia and requires immediate cardiac monitoring, a 12-lead ECG, confirmation/assessment for hemolysis when appropriate, and urgent treatment planning. ECG changes increase urgency, but a normal ECG does not reliably exclude dangerous hyperkalemia or justify delaying treatment.",
+      "correctAnswer": "An otherwise thriving infant with frequent small-volume, nonbilious regurgitation and no alarm features most likely has physiologic gastroesophageal reflux. Initial management is reassurance, review of feeding volume and technique, and avoidance of overfeeding; routine acid suppression is not indicated.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "Acid suppression is not recommended for uncomplicated infant regurgitation in an otherwise thriving infant."
+          "whyIncorrect": "Acid suppression is not recommended for uncomplicated visible regurgitation in a thriving infant and has potential harms."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Endoscopy is not indicated for uncomplicated regurgitation without concerning features."
+          "whyIncorrect": "Endoscopy is not an initial test in a thriving infant without alarm features."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Thickening feeds may be considered in selected infants with troublesome visible regurgitation, but it is not automatically required for every infant."
+          "whyIncorrect": "Thickening feeds may be considered in selected cases after feeding assessment, but is not required for every infant and should be individualized."
         }
       ]
     },
-    "clinicalPearl": "Confirm active infestation by finding live lice; nits alone do not prove active infestation. Permethrin 1% kills live lice but not all unhatched eggs; retreat on day 9 if indicated by product guidance or live lice remain. Check close contacts and treat those with active infestation; avoid unnecessary household insecticide spraying.",
+    "clinicalPearl": "Assess growth, hydration, feeding history, and red flags such as bilious or forceful vomiting, hematemesis, poor weight gain, apnea, or marked distress. Avoid empiric acid suppression for uncomplicated infant regurgitation.",
     "taxonomy": {
       "subjectId": "gastrointestinal-hepatobiliary",
       "subtopic": "Head lice: permethrin 1% treatment",
@@ -109,13 +112,16 @@
         "contentDomain": "gastrointestinal-hepatobiliary"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "NASPGHAN/ESPGHAN. Pediatric Gastroesophageal Reflux Clinical Practice Guidelines. https://naspghan.org/files/Pediatric_Gastroesophageal_Reflux_Clinical.33.pdf"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0453",
     "number": 453,
-    "topic": "Confirm onychomycosis before systemic antifungal therapy",
+    "topic": "Candidal diaper dermatitis",
     "stem": "A 10-month-old presents with a persistent diaper rash involving the groin and skin folds. Examination reveals bright red plaques with small satellite papules extending beyond the main rash. Which treatment is most appropriate?",
     "options": [
       {
@@ -165,13 +171,17 @@
         "contentDomain": "dermatology"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "American Academy of Pediatrics. Diaper Rash. https://www.healthychildren.org/English/ages-stages/baby/diapers-clothing/Pages/Diaper-Rash.aspx",
+      "CDC. Vulvovaginal Candidiasis: STI Treatment Guidelines (Candida clinical guidance). https://www.cdc.gov/std/treatment-guidelines/candidiasis.htm"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0454",
     "number": 454,
-    "topic": "Universal pediatric lipid screening once at ages 9–11",
+    "topic": "Aspirin and Reye syndrome",
     "stem": "A parent asks whether aspirin can be given to a 9-year-old with influenza and a fever. Which response is most appropriate?",
     "options": [
       {
@@ -221,13 +231,16 @@
         "contentDomain": "respiratory-infectious"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "CDC. Reye Syndrome. https://www.cdc.gov/reye-syndrome/about/index.html"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0455",
     "number": 455,
-    "topic": "Scarlet fever: toxin-producing group A Streptococcus",
+    "topic": "Wilms tumor",
     "stem": "A 3-year-old is brought in for a painless, firm unilateral abdominal mass discovered by a caregiver. The child otherwise appears relatively well. Which diagnosis is most likely, and what examination precaution is important?",
     "options": [
       {
@@ -286,7 +299,7 @@
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0456",
     "number": 456,
-    "topic": "Risk-based LDL-C goals in contemporary dyslipidemia management",
+    "topic": "Neuroblastoma",
     "stem": "A 3-year-old presents with abdominal discomfort, decreased appetite, and a firm abdominal mass. Imaging identifies a mass arising from the adrenal region that extends across the midline. Which diagnosis is most likely?",
     "options": [
       {
@@ -308,23 +321,23 @@
     ],
     "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "The 2026 ACC/AHA guideline uses PREVENT-ASCVD risk estimation, clinical risk enhancers, and selective coronary artery calcium testing to guide primary-prevention treatment. LDL-C goals differ by risk category and clinical context; treatment intensity and targets should not be assigned without determining the applicable risk group.",
+      "correctAnswer": "Neuroblastoma commonly arises from the adrenal medulla or sympathetic chain and may present as an abdominal mass that crosses the midline. Imaging and prompt pediatric oncology evaluation are indicated.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "Wilms tumor typically arises from the kidney and classically presents as a unilateral flank mass that does not cross the midline."
+          "whyIncorrect": "Wilms tumor usually arises from the kidney and more often presents as a unilateral renal mass that does not typically cross the midline."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Hepatoblastoma arises in the liver and generally presents as a hepatic mass."
+          "whyIncorrect": "Hepatoblastoma arises from the liver and is associated with a hepatic mass, not an adrenal-region mass."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Pyloric stenosis causes progressive nonbilious vomiting in early infancy."
+          "whyIncorrect": "Pyloric stenosis causes progressive nonbilious vomiting in early infancy and does not produce an adrenal mass."
         }
       ]
     },
-    "clinicalPearl": "Use the 2026 ACC/AHA risk framework (PREVENT-ASCVD equations for primary prevention), clinical risk enhancers, family history and selective CAC when appropriate. LDL-C goals vary by risk category and established ASCVD status; reassess secondary causes, adherence, statin intensity and patient preferences.",
+    "clinicalPearl": "An abdominal mass that crosses the midline, especially with systemic or metastatic features, raises concern for neuroblastoma. Obtain appropriate imaging and refer urgently to pediatric oncology.",
     "taxonomy": {
       "subjectId": "hematology-immunology",
       "subtopic": "Risk-based LDL-C goals in contemporary dyslipidemia management",
@@ -336,13 +349,16 @@
         "contentDomain": "hematology-immunology"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "National Cancer Institute. Neuroblastoma Treatment (PDQ). https://www.cancer.gov/types/neuroblastoma/hp/neuroblastoma-treatment-pdq"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0457",
     "number": 457,
-    "topic": "Hip fracture after a fall: shortened, externally rotated leg",
+    "topic": "Imaging after a first febrile urinary tract infection",
     "stem": "A 10-month-old girl is treated for a first febrile urinary tract infection confirmed by an appropriately collected urine culture. She responds to treatment and is clinically improving. Under the 2026 AAP guideline for children younger than 5 years, which imaging study is recommended after a first febrile UTI?",
     "options": [
       {
@@ -392,13 +408,16 @@
         "contentDomain": "renal-genitourinary"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "American College of Radiology. ACR Appropriateness Criteria: Urinary Tract Infection—Child. https://acsearch.acr.org/docs/ isto/"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0458",
     "number": 458,
-    "topic": "Hordeolum (stye): painful acute eyelid nodule",
+    "topic": "Acute asthma: short-acting bronchodilator for immediate relief",
     "stem": "A patient with asthma develops acute wheezing and chest tightness. Which medication provides rapid bronchodilation for immediate symptom relief while the clinician reassesses the patient's controller regimen?",
     "options": [
       {
@@ -457,7 +476,7 @@
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0459",
     "number": 459,
-    "topic": "Chalazion: painless chronic meibomian gland nodule",
+    "topic": "Initial controller therapy for persistent asthma in preschool children",
     "stem": "A 4-year-old has cough and wheezing several days each week, nighttime symptoms, and repeated need for albuterol. The clinician determines that the child has persistent asthma. Which is the preferred initial controller treatment?",
     "options": [
       {
@@ -507,7 +526,11 @@
         "contentDomain": "respiratory-infectious"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention, 2026. https://ginasthma.org/2026-gina-strategy-report/",
+      "National Heart, Lung, and Blood Institute. 2020 Focused Updates to the Asthma Management Guidelines. https://www.nhlbi.nih.gov/health-topics/asthma-management-guidelines-2020-updates"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -572,7 +595,7 @@
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0461",
     "number": 461,
-    "topic": "Montelukast carries an FDA boxed warning for serious",
+    "topic": "Montelukast boxed warning: neuropsychiatric effects",
     "stem": "A 10-year-old with allergic rhinitis is prescribed montelukast. Which important safety issue should the NP discuss with the family?",
     "options": [
       {
@@ -612,23 +635,26 @@
     },
     "clinicalPearl": "For allergic rhinitis, reserve montelukast for patients who do not respond to or cannot tolerate alternative therapies. Counsel caregivers to monitor for behavioral or mood changes and discontinue the medication and seek clinical advice if concerning symptoms develop.",
     "taxonomy": {
-      "subjectId": "eyes-ears-nose-throat",
+      "subjectId": "respiratory-infectious",
       "subtopic": "Montelukast carries an FDA boxed warning for serious",
       "difficulty": "moderate"
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "eyes-ears-nose-throat"
+        "contentDomain": "respiratory-infectious"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "U.S. Food and Drug Administration. Boxed Warning about serious mental health side effects for montelukast. https://www.fda.gov/drugs/drug-safety-and-availability/fda-requires-boxed-warning-about-serious-mental-health-side-effects-asthma-and-allergy-drug"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0462",
     "number": 462,
-    "topic": "valved holding chamber with a properly fitted mask",
+    "topic": "Metered-dose inhaler with valved holding chamber and mask",
     "stem": "A 3-year-old with asthma has difficulty coordinating inhalation with actuation of a metered-dose inhaler. Which device best improves medication delivery?",
     "options": [
       {
@@ -678,13 +704,16 @@
         "contentDomain": "respiratory-infectious"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "American Lung Association. How to Use a Metered-Dose Inhaler with a Spacer and Mask. https://www.lung.org/lung-health-diseases/lung-disease-lookup/asthma/treatment/devices"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0463",
     "number": 463,
-    "topic": "2026 ACC/AHA guideline recommends lipid-profile",
+    "topic": "Adult lipid screening intervals",
     "stem": "A healthy 25-year-old asks how often cholesterol testing should occur. The patient has no known cardiovascular disease, diabetes, or major cardiovascular risk factors. According to the 2026 ACC/AHA dyslipidemia guideline, which response is most appropriate?",
     "options": [
       {
@@ -734,13 +763,16 @@
         "contentDomain": "cardiovascular"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "American College of Cardiology/American Heart Association. 2026 Guideline on the Management of Dyslipidemia. https://www.acc.org/Guidelines/Hubs/Dyslipidemia"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0464",
     "number": 464,
-    "topic": "2026 ACC/AHA guideline recommends a lipid profile once",
+    "topic": "Universal pediatric lipid screening at ages 9–11",
     "stem": "A healthy 10-year-old presents for a routine well-child visit. The parents ask whether cholesterol screening is appropriate at this age. Which recommendation is most consistent with pediatric lipid guidance?",
     "options": [
       {
@@ -790,13 +822,17 @@
         "contentDomain": "preventive-health"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "National Heart, Lung, and Blood Institute. Integrated Guidelines for Cardiovascular Health and Risk Reduction in Children and Adolescents. https://www.nhlbi.nih.gov/health-topics/integrated-guidelines-for-cardiovascular-health-and-risk-reduction-in-children-and-adolescents",
+      "American College of Cardiology/American Heart Association. 2026 Guideline on the Management of Dyslipidemia. https://www.acc.org/Guidelines/Hubs/Dyslipidemia"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0465",
     "number": 465,
-    "topic": "Lipoprotein(a), or Lp(a),",
+    "topic": "Lipoprotein(a) measurement in adult cardiovascular risk assessment",
     "stem": "A 42-year-old with a strong family history of premature coronary artery disease asks about additional lipid testing. Which lipid-related marker is recommended for measurement at least once in adulthood in contemporary cardiovascular prevention guidance?",
     "options": [
       {
@@ -846,13 +882,16 @@
         "contentDomain": "cardiovascular"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "American College of Cardiology/American Heart Association. 2026 Guideline on the Management of Dyslipidemia. https://www.acc.org/Guidelines/Hubs/Dyslipidemia"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0466",
     "number": 466,
-    "topic": "Contemporary dyslipidemia management uses risk",
+    "topic": "Risk-based LDL-C goals in dyslipidemia management",
     "stem": "A 59-year-old with multiple cardiovascular risk factors has an elevated calculated risk of ASCVD but no prior myocardial infarction, stroke, or peripheral arterial disease. The clinician is reviewing LDL goals under a contemporary risk-based prevention strategy. Which principle is most appropriate?",
     "options": [
       {
@@ -902,13 +941,16 @@
         "contentDomain": "cardiovascular"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "American College of Cardiology/American Heart Association. 2026 Guideline on the Management of Dyslipidemia. https://www.acc.org/Guidelines/Hubs/Dyslipidemia"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0467",
     "number": 467,
-    "topic": "goal below 55 mg/dL",
+    "topic": "LDL-C goal below 55 mg/dL in very high-risk ASCVD",
     "stem": "A 66-year-old with a history of myocardial infarction and a subsequent ischemic stroke is receiving maximally tolerated high-intensity statin therapy. The LDL remains above the treatment goal recommended for very high-risk ASCVD in contemporary guidance. Which target is commonly used in this high-risk category?",
     "options": [
       {
@@ -958,13 +1000,16 @@
         "contentDomain": "cardiovascular"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "American College of Cardiology/American Heart Association. 2026 Guideline on the Management of Dyslipidemia. https://www.acc.org/Guidelines/Hubs/Dyslipidemia"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0468",
     "number": 468,
-    "topic": "Severe hypertriglyceridemia, especially at levels of",
+    "topic": "Severe hypertriglyceridemia and pancreatitis risk",
     "stem": "A 48-year-old with type 2 diabetes has fasting triglycerides of 780 mg/dL. The patient reports occasional alcohol use and has recently gained weight. Which complication is of greatest concern with this degree of hypertriglyceridemia?",
     "options": [
       {
@@ -1014,13 +1059,16 @@
         "contentDomain": "endocrine-metabolic"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "American College of Cardiology. 2021 Expert Consensus Decision Pathway on Persistent Hypertriglyceridemia. https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2021/07/28/17/33/2021-ACC-ECDP-Hypertriglyceridemia"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0469",
     "number": 469,
-    "topic": "Ezetimibe reduces intestinal cholesterol absorption and",
+    "topic": "Ezetimibe as add-on LDL-lowering therapy",
     "stem": "A 61-year-old with established ASCVD remains above the recommended LDL threshold despite adherence to maximally tolerated high-intensity statin therapy. Which medication is an evidence-based option to add?",
     "options": [
       {
@@ -1070,13 +1118,16 @@
         "contentDomain": "cardiovascular"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "American College of Cardiology/American Heart Association. 2026 Guideline on the Management of Dyslipidemia. https://www.acc.org/Guidelines/Hubs/Dyslipidemia"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0470",
     "number": 470,
-    "topic": "Annual vaccination",
+    "topic": "Annual influenza vaccination",
     "stem": "A healthy 35-year-old asks whether an influenza vaccine is necessary because the patient received one last year. What is the best recommendation?",
     "options": [
       {
@@ -1126,7 +1177,10 @@
         "contentDomain": "preventive-health"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "CDC. Who Needs a Flu Vaccine. https://www.cdc.gov/flu/vaccines/vaccinations.html"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
