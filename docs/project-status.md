@@ -50,7 +50,7 @@ The authoritative totals below come from the current audit manifests, not older 
 | Bank | Reference instances | Normalized URL groups | Pre-2022 instances | Pending source groups | Pending reference instances |
 |---|---:|---:|---:|---:|---:|
 | FNP | 1,253 | 757 | 313 | 90 | 107 |
-| CMC | 1,161 | 359 | 287 | 0 | 0 |
+| CMC | 1,161 | 358 | 287 | 0 | 0 |
 
 Both current manifests report zero missing publication years and zero missing URLs. Publication age alone does not establish that a source is obsolete; remaining source groups require question-objective-specific currency checks.
 
@@ -128,4 +128,4 @@ The 2025 WSES Jerusalem appendicitis guideline is now cited by both FNP-GI-0051 
 FNP source currency update (2026-12-22): eleven additional source groups / thirteen reference instances were checked. Current companions were added for KDIGO potassium management, NMS, status epilepticus, older-adult hyponatremia, ACE-inhibitor angioedema, and actinic keratosis. FNP audit now contains **1,253 reference instances / 757 normalized URL groups / 313 pre-2022 instances** with **90 pending source groups / 107 pending instances**.
 
 
-CMC source currency completion (2026-12-22): all 19 remaining CMC source groups / 19 instances were checked and cleared. Nine current companion references were added across hyperleukocytosis, acute colonic pseudo-obstruction, post-obstructive diuresis, fat embolism, ANCA-associated vasculitis, cancer-associated thrombocytopenia, ARDS neuromuscular blockade, Takotsubo syndrome, and acute eosinophilic pneumonia. The 2017 SCCM NMBA guideline and 2020 ACC ACS-PCI pathway were marked superseded. CMC audit now contains **1,161 reference instances / 359 normalized URL groups / 287 pre-2022 instances** with **0 pending source groups / 0 pending instances**.
+CMC source currency completion (2026-12-22): all 19 remaining CMC source groups / 19 instances were checked and cleared. Nine current companion references were added across hyperleukocytosis, acute colonic pseudo-obstruction, post-obstructive diuresis, fat embolism, ANCA-associated vasculitis, cancer-associated thrombocytopenia, ARDS neuromuscular blockade, Takotsubo syndrome, and acute eosinophilic pneumonia. The 2017 SCCM NMBA guideline and 2020 ACC ACS-PCI pathway were marked superseded. CMC audit now contains **1,161 reference instances / 358 normalized URL groups / 287 pre-2022 instances** with **0 pending source groups / 0 pending instances**.

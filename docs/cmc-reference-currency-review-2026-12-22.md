@@ -46,4 +46,4 @@ All 19 remaining source groups / 19 reference instances were reviewed and cleare
 
 The 2017 SCCM NMBA guideline was marked superseded by the 2026 SCCM guideline. The 2020 ACC AF/VTE-PCI pathway was marked superseded for ACS-specific recommendations by the 2025 ACC/AHA ACS guideline. Earlier sources for hyperleukocytosis, post-obstructive diuresis, fat embolism, Takotsubo, cancer-associated thrombocytopenia, acute eosinophilic pneumonia, and acute phosphate nephropathy were retained as historical/foundational context where appropriate. Landmark trials (BRUISE CONTROL INFECTION, OCT plaque erosion, and LAAOS III) remain retained as current landmark evidence.
 
-Final CMC inventory: **1,161 reference instances / 359 normalized URL groups / 287 pre-2022 instances / 0 pending source groups / 0 pending reference instances**.
+Final CMC inventory: **1,161 reference instances / 358 normalized URL groups / 287 pre-2022 instances / 0 pending source groups / 0 pending reference instances**.
