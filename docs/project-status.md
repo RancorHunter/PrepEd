@@ -87,11 +87,11 @@ The integration branch includes certification-specific section navigation and sa
 
 ## QA and integration state
 
-At integration revision `09d4a66274d7eb71984c8055937accf99044e070`, both push and pull-request question-bank validation workflows and the hosted integration-preview smoke workflow completed successfully:
+At integration revision `6d21437375ecb289f795c001e6a887264e8b24fd`, both push and pull-request question-bank validation workflows and the hosted integration-preview smoke workflow completed successfully:
 - Question-bank, reference, clinical-review-inventory, blueprint, structural, unit, and browser checks passed.
-- **138 Node tests passed; 0 failed, 0 cancelled, 0 skipped.**
-- The full Chromium/Playwright learner-workflow regression suite passed, including subject-button interaction, separate subject-detail screens, explicit Start actions, section-specific session recovery, certification switching, and study workflows.
-- The hosted integration preview at `https://preped-integration-preview.onrender.com/fnp.html` passed smoke checks for AANPCB FNP-C, ANCC FNP-BC, AACN CMC, and Barkley Prep: certification switching, bank counts, question loading, answer feedback, subject navigation, and responsive/mobile layout.
+- **149 Node tests passed; 0 failed, 0 cancelled, 0 skipped.**
+- The full Chromium/Playwright learner-workflow regression suite passed, including FNP-C and ANCC subject-button click-through, separate subject-detail screens, explicit Start actions, mapped question loading, section-specific session recovery, certification switching, and study workflows.
+- The hosted integration preview at `https://preped-integration-preview.onrender.com/fnp.html` passed smoke checks at revision `6d21437375ecb289f795c001e6a887264e8b24fd` for AANPCB FNP-C, ANCC FNP-BC, AACN CMC, and Barkley Prep: certification switching, bank counts, question loading, answer feedback, subject navigation, and responsive/mobile layout.
 - The obsolete FNP Content Plan panel, target/actual ratios, and inherited 36-card placeholder catalog are absent from the integration UI. The subject browser uses real buttons; each opens its own detail screen and requires the learner to press **Start subject questions** before questions begin. The live production page is still the legacy deployment until an authorized merge/deployment.
 - Production remains unchanged. PR #5 remains draft and unmerged.
 ## Outstanding integration prerequisites
@@ -121,7 +121,7 @@ CMC reference inventory: **1,161 reference instances / 358 normalized URL groups
 
 The inherited **36-card focused-test catalog** was placeholder UI, not 36 supported certification exams. It is removed from all four certification views, along with the old Content Plan panel and target/actual question-count rows. The integration branch uses clickable subject buttons for AANPCB FNP-C, ANCC FNP-BC, AACN CMC, and Barkley Prep. Selecting a subject opens a separate subject-detail screen; questions do not start until the learner presses **Start subject questions**. Each section preserves its own question position and saved progress.
 
-The integration preview at `https://preped-integration-preview.onrender.com/fnp.html` passed its four-certification smoke test at revision `09d4a66274d7eb71984c8055937accf99044e070`. The hosted smoke test verifies removal of both legacy UI sections, clickable subject navigation, subject-detail screens, explicit Start actions, question loading, answer feedback, certification switching, and responsive/mobile layout. The full Chromium/Playwright learner workflow also passed at this revision.
+The integration preview at `https://preped-integration-preview.onrender.com/fnp.html` passed its four-certification smoke test at revision `6d21437375ecb289f795c001e6a887264e8b24fd`. The hosted smoke test verifies removal of both legacy UI sections, clickable subject navigation, subject-detail screens, explicit Start actions, question loading, answer feedback, certification switching, and responsive/mobile layout. The full Chromium/Playwright learner workflow also passed at this revision.
 
 The deployed Render service still tracks `feat/barkley-prep-foundation` at commit `7c8a875f655673b8bb2ccc230155f1ed65be5032`; it therefore still shows the legacy content-plan/36-card UI and noninteractive subject rows. **Production has not been changed or deployed.** PR #5 remains draft and unmerged, as previously directed.
 
@@ -161,7 +161,7 @@ FNP-GI and MSK source currency updates: IDSA 2025 cUTI, AAOS 2025 rotator cuff, 
 FNP currency review continued: three AAFP review sources are historical_review_supplemented by current IDSA 2025, AAOS 2025, and EBJIS 2023 guidelines. FNP queue: **18 groups / 19 instances**.
 
 
-**Current integration CI note (2026-12-23):** The latest full validation initially failed before unit/browser tests because the FNP audit's stored pending counts lagged its 21 pending source records / 22 reference instances. The manifest, matching regression assertions, and this status report have been reconciled; rerun validation is required before marking the head green. The hosted preview smoke passed for this head.
+**Current integration CI (2026-12-23):** The FNP reference manifest, normalized URL groups, pre-2022 counts, question-level coverage inventory, and regression assertions are reconciled. Current head `6d21437375ecb289f795c001e6a887264e8b24fd` passed both question-bank validation workflows and the hosted preview smoke. Node tests: **149 passed, 0 failed, 0 cancelled, 0 skipped**; Chromium/Playwright regression: **passed**.
 
 
 FNP source updates on 2026-12-23: ACEP's 2019 acute-headache policy was confirmed as the current final policy (reconfirmed July 2025; 2026 revision remains draft). The 2019 HS guideline was superseded by the first joint 2026 AAD/HSF guideline; FNP-DH-0968 now cites the 2026 guideline and its rationale reflects biologic escalation, pain assessment, and tobacco cessation. Current FNP reference queue: 19 source groups / 20 instances.

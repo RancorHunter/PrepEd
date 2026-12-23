@@ -416,3 +416,10 @@ ACP's official inactive-guidelines page lists its 2017 low-back-pain guideline a
 
 
 The official IDSA page was checked 2026-12-23; the 2018 ASCO/IDSA outpatient fever-and-neutropenia guideline remains the current joint update identified for this outpatient-management scope. One pending group / reference instance cleared.
+
+
+## Current FNP inventory reconciliation — 2026-12-23
+
+The Library source archive `FNP questions.zip` contains 1,084 unique question IDs across its 13 category files; the archive's coverage-inventory JSON is a duplicate representation and is not an additional question bank. The current integration bank contains 1,086 unique IDs. The manually supplied 1,104 category-count snapshot is 18 above both the source archive and current bank; no corresponding 18 extra source IDs are present in the archive.
+
+Current FNP reference inventory: **1,264 reference instances / 765 normalized URL groups / 314 pre-2022 instances**. Current individual source-currency queue: **14 groups / 15 reference instances**. All 13 category files reconcile to 1,086 unique questions; zero missing years or URLs.
