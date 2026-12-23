@@ -29,10 +29,10 @@ async function verifySubjectNavigation(certification, expectedCount) {
   await first.click();
   await page.locator("#subjectDetail").waitFor({ state: "visible", timeout: 15000 });
   assert.equal(await page.locator("#questionArea.active").count(), 0, certification + " does not start questions before the explicit Start action");
-  assert.ok((await page.locator("#subjectQuestionCount").textContent()).match(/\\d+ questions currently available/));
+  assert.ok((await page.locator("#subjectQuestionCount").textContent()).match(/\d+ questions currently available/));
   await page.locator("#startSubject").click();
   await page.locator("#questionArea.active").waitFor({ timeout: 15000 });
-  assert.match(await page.locator("#position").textContent(), /^1 \/ \\d+$/, certification + " starts questions inside the selected subject");
+  assert.match(await page.locator("#position").textContent(), /^1 \/ \d+$/, certification + " starts questions inside the selected subject");
   await page.locator("#exitSession").click();
   await page.locator("#subjectDetail").waitFor({ state: "visible", timeout: 15000 });
   await page.locator("#backToSubjects").click();
