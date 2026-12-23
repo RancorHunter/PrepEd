@@ -29,8 +29,9 @@ async function jsonFile(path) { const response=await fetch(path); if(!response.o
 async function loadBank() {
   try {
     state.metadata=await jsonFile("./data/fnp/metadata.json");
-    const fnpGroups=await Promise.all(state.metadata.categories.map(category=>jsonFile("./"+category.file)));
-    state.banks["aanpcb-fnp-c"]=fnpGroups.flat();
+    const fnpQuestions=await jsonFile("./"+state.metadata.masterQuestionFile);
+    if(!Array.isArray(fnpQuestions))throw new Error("The FNP master question file must contain a JSON array.");
+    state.banks["aanpcb-fnp-c"]=fnpQuestions;
     state.banks["ancc-fnp-bc"]=state.banks["aanpcb-fnp-c"];
     await Promise.all(listCertifications().map(async config=>{
       if(config.blueprintPath)state.blueprints[config.id]=await jsonFile(config.blueprintPath);
