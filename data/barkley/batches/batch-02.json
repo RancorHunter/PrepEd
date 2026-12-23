@@ -223,14 +223,14 @@
       "GOLD 2026 Report, follow-up pharmacologic treatment and eosinophil-guided ICS escalation. https://goldcopd.org/wp-content/uploads/2026/01/GOLD-REPORT-2026-v1.3-8Dec2025_WMV2.pdf"
     ],
     "taxonomy": {
-      "subjectId": "respiratory-infectious",
+      "subjectId": "endocrine-metabolic",
       "subtopic": "Adding inhaled corticosteroid therapy in COPD",
       "difficulty": "moderate"
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "respiratory-infectious"
+        "contentDomain": "endocrine-metabolic"
       }
     },
     "reviewStatus": "draft"
@@ -459,14 +459,14 @@
       "ATS/IDSA adult CAP guideline (2019), outpatient treatment with comorbidities. https://www.idsociety.org/practice-guideline/community-acquired-pneumonia-cap-in-adults"
     ],
     "taxonomy": {
-      "subjectId": "respiratory-infectious",
+      "subjectId": "endocrine-metabolic",
       "subtopic": "Outpatient pneumonia with comorbidities",
       "difficulty": "moderate"
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "respiratory-infectious"
+        "contentDomain": "endocrine-metabolic"
       }
     },
     "reviewStatus": "draft"
@@ -1813,7 +1813,7 @@
     },
     "clinicalPearl": "A normal overnight glucose followed by a rise before waking supports the dawn phenomenon, driven by early-morning counterregulatory hormones. Do not assume a Somogyi rebound without documented nocturnal hypoglycemia; review glucose trends and treatment timing before adjusting therapy.",
     "references": [
-      "ADA Standards of Care in Diabetes—2026; established diabetes management principles."
+      "ADA Standards of Care in Diabetes—2026; established diabetes management principles. https://diabetesjournals.org/care/issue/49/Supplement_1"
     ],
     "taxonomy": {
       "subjectId": "endocrine-metabolic",
@@ -1872,7 +1872,7 @@
     },
     "clinicalPearl": "Overt primary hypothyroidism produces low free T4 with elevated TSH because the pituitary increases stimulation in response to inadequate thyroid hormone. A low or inappropriately normal TSH with low free T4 suggests central hypothyroidism instead.",
     "references": [
-      "American Thyroid Association clinical guidance on hypothyroidism; standard thyroid-function testing recommendations."
+      "American Thyroid Association clinical guidance on hypothyroidism; standard thyroid-function testing recommendations. https://journals.sagepub.com/doi/10.1089/thy.2014.0028"
     ],
     "taxonomy": {
       "subjectId": "endocrine-metabolic",
@@ -1896,7 +1896,7 @@
     "options": [
       {
         "id": "A",
-        "text": "Approximately 6–8 weeks"
+        "text": "Approximately 4–6 weeks"
       },
       {
         "id": "B",
@@ -1913,7 +1913,7 @@
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "TSH generally requires several weeks to reach a new steady state after a levothyroxine dose adjustment. Reassessment at approximately 6–8 weeks is appropriate for most patients with primary hypothyroidism.",
+      "correctAnswer": "The American Thyroid Association recommends reassessing serum TSH approximately 4–6 weeks after a levothyroxine dose change, when the drug and TSH response approach steady state.",
       "distractors": [
         {
           "optionId": "B",
@@ -1929,9 +1929,9 @@
         }
       ]
     },
-    "clinicalPearl": "After changing levothyroxine in primary hypothyroidism, reassess TSH after approximately 6–8 weeks, when the drug effect and TSH response are closer to steady state. Recheck sooner only when a specific clinical circumstance warrants it.",
+    "clinicalPearl": "After changing levothyroxine in primary hypothyroidism, reassess TSH in approximately 4–6 weeks. Once stable, periodic monitoring (often annually) is appropriate unless clinical circumstances change.",
     "references": [
-      "American Thyroid Association guidance on hypothyroidism treatment and monitoring."
+      "American Thyroid Association guidance on hypothyroidism treatment and monitoring. https://journals.sagepub.com/doi/10.1089/thy.2014.0028"
     ],
     "taxonomy": {
       "subjectId": "endocrine-metabolic",
@@ -1990,7 +1990,7 @@
     },
     "clinicalPearl": "Levothyroxine absorption is reduced by food, calcium, and iron. Take it consistently with water on an empty stomach, typically 30–60 minutes before breakfast, and separate calcium or iron supplements by about 4 hours.",
     "references": [
-      "American Thyroid Association guidance on treatment of hypothyroidism."
+      "American Thyroid Association guidance on treatment of hypothyroidism. https://journals.sagepub.com/doi/10.1089/thy.2014.0028"
     ],
     "taxonomy": {
       "subjectId": "eyes-ears-nose-throat",
@@ -2049,7 +2049,7 @@
     },
     "clinicalPearl": "Diffuse goiter, hyperthyroid symptoms, and characteristic thyroid eye disease strongly suggest Graves disease, an autoimmune cause of hyperthyroidism. Confirm with thyroid function tests and, when appropriate, TSH-receptor antibodies; assess eye and cardiac complications.",
     "references": [
-      "American Thyroid Association guidance on hyperthyroidism and Graves disease."
+      "American Thyroid Association guidance on hyperthyroidism and Graves disease. https://journals.sagepub.com/doi/10.1089/thy.2016.0229"
     ],
     "taxonomy": {
       "subjectId": "endocrine-metabolic",
@@ -2090,7 +2090,7 @@
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Propylthiouracil is generally preferred during the first trimester because methimazole is associated with a characteristic pattern of congenital malformations when used early in pregnancy. After the first trimester, clinicians often consider switching to methimazole because PTU carries a risk of severe liver injury.",
+      "correctAnswer": "PTU is generally preferred for antithyroid treatment before 16 weeks of pregnancy because methimazole exposure early in pregnancy is associated with a characteristic pattern of congenital malformations. The 2026 ATA guideline does not recommend a preferred agent after 16 weeks because evidence is insufficient; the decision to continue PTU or switch to methimazole is individualized.",
       "distractors": [
         {
           "optionId": "B",
@@ -2098,7 +2098,7 @@
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Radioactive iodine is contraindicated during pregnancy."
+          "whyIncorrect": "Methimazole is generally avoided in early pregnancy when PTU is an appropriate alternative because of its association with characteristic embryopathy; after 16 weeks, the preferred agent is uncertain under the 2026 ATA guideline."
         },
         {
           "optionId": "D",
@@ -2106,9 +2106,9 @@
         }
       ]
     },
-    "clinicalPearl": "Propylthiouracil is generally preferred during the first trimester because methimazole exposure early in pregnancy is associated with a characteristic embryopathy. After the first trimester, clinicians commonly consider switching to methimazole (often around 16 weeks) to reduce the risk of severe PTU-associated liver injury; use the lowest effective dose with specialist/obstetric coordination.",
+    "clinicalPearl": "For active Graves disease requiring antithyroid treatment before 16 weeks of pregnancy, PTU is generally preferred. The 2026 ATA guideline states that after 16 weeks it is unclear whether PTU should be continued or switched to methimazole; individualize the choice, use the lowest effective dose, and monitor maternal thyroid function closely.",
     "references": [
-      "American Thyroid Association pregnancy and thyroid disease guidance."
+      "American Thyroid Association pregnancy and thyroid disease guidance. https://journals.sagepub.com/doi/10.1177/10507256261445624"
     ],
     "taxonomy": {
       "subjectId": "endocrine-metabolic",
@@ -2167,7 +2167,7 @@
     },
     "clinicalPearl": "Initial thyroid-nodule evaluation includes serum TSH and thyroid ultrasound. Ultrasound features, nodule size, cervical lymph nodes, and clinical risk determine whether fine-needle aspiration is indicated; a suppressed TSH may lead to radionuclide scanning for a hyperfunctioning nodule.",
     "references": [
-      "American Thyroid Association guidelines for evaluation of thyroid nodules."
+      "American Thyroid Association guidelines for evaluation of thyroid nodules. https://pmc.ncbi.nlm.nih.gov/articles/PMC4739132/"
     ],
     "taxonomy": {
       "subjectId": "endocrine-metabolic",
@@ -2226,7 +2226,7 @@
     },
     "clinicalPearl": "Progressive, discriminatory features such as wide violaceous striae, easy bruising, proximal weakness, and central weight gain warrant evaluation for Cushing syndrome. First review all glucocorticoid exposure; then use an accepted screening test (e.g., late-night salivary cortisol, 24-hour urinary free cortisol, or overnight dexamethasone suppression), not a random cortisol or ACTH level.",
     "references": [
-      "Endocrine Society clinical practice guideline for diagnosis of Cushing syndrome."
+      "Endocrine Society clinical practice guideline for diagnosis of Cushing syndrome. https://www.endocrine.org/clinical-practice-guidelines/diagnosis-of-cushing-syndrome"
     ],
     "taxonomy": {
       "subjectId": "eyes-ears-nose-throat",
@@ -2285,7 +2285,7 @@
     },
     "clinicalPearl": "Primary adrenal insufficiency causes cortisol deficiency and often aldosterone deficiency; elevated ACTH can cause hyperpigmentation, while aldosterone loss causes sodium wasting, hyperkalemia, and volume depletion. If adrenal crisis is suspected, give IV fluids and glucocorticoids promptly without delaying treatment for confirmatory testing.",
     "references": [
-      "Endocrine Society clinical practice guideline for primary adrenal insufficiency."
+      "Endocrine Society clinical practice guideline for primary adrenal insufficiency. https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency"
     ],
     "taxonomy": {
       "subjectId": "endocrine-metabolic",
@@ -2305,7 +2305,7 @@
     "questionId": "BARKLEY-0090",
     "number": 90,
     "topic": "Metabolic syndrome",
-    "stem": "A 55-year-old patient has abdominal obesity, triglycerides of 180 mg/dL, HDL cholesterol of 38 mg/dL, blood pressure of 138/88 mmHg, and fasting glucose of 108 mg/dL. How many criteria for metabolic syndrome are present?",
+    "stem": "A 55-year-old man has a waist circumference of 108 cm, triglycerides of 180 mg/dL, HDL cholesterol of 38 mg/dL, blood pressure of 138/88 mmHg, and fasting glucose of 108 mg/dL. How many criteria for metabolic syndrome are present?",
     "options": [
       {
         "id": "A",
@@ -2326,7 +2326,7 @@
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Metabolic syndrome is diagnosed when at least three of five criteria are present: increased waist circumference, elevated triglycerides, reduced HDL, elevated blood pressure, and elevated fasting glucose. This patient meets all five listed criteria.",
+      "correctAnswer": "Metabolic syndrome is diagnosed when at least three of five criteria are present: increased waist circumference (for many men, >102 cm), elevated triglycerides, reduced HDL (<40 mg/dL in men), elevated blood pressure, and elevated fasting glucose. This patient meets all five listed criteria.",
       "distractors": [
         {
           "optionId": "B",
@@ -2342,19 +2342,19 @@
         }
       ]
     },
-    "clinicalPearl": "Metabolic syndrome is present when at least 3 of 5 criteria are met: central obesity by waist circumference, triglycerides ≥150 mg/dL (or treatment), low HDL (<40 mg/dL in men or <50 mg/dL in women, or treatment), blood pressure ≥130/85 mmHg (or treatment), and fasting glucose ≥100 mg/dL (or treatment). This patient meets all five; document waist circumference to substantiate central obesity.",
+    "clinicalPearl": "Metabolic syndrome is present when at least 3 of 5 criteria are met: central obesity by waist circumference (use ethnicity-specific thresholds when applicable), triglycerides ≥150 mg/dL (or treatment), low HDL (<40 mg/dL in men or <50 mg/dL in women, or treatment), blood pressure ≥130/85 mmHg (or treatment), and fasting glucose ≥100 mg/dL (or treatment). This patient meets all five.",
     "references": [
-      "National Heart, Lung, and Blood Institute metabolic syndrome criteria; ADA Standards of Care in Diabetes—2026."
+      "National Heart, Lung, and Blood Institute metabolic syndrome criteria; ADA Standards of Care in Diabetes—2026. https://www.nhlbi.nih.gov/health/metabolic-syndrome/diagnosis"
     ],
     "taxonomy": {
-      "subjectId": "cardiovascular",
+      "subjectId": "endocrine-metabolic",
       "subtopic": "Metabolic syndrome",
       "difficulty": "moderate"
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "cardiovascular"
+        "contentDomain": "endocrine-metabolic"
       }
     },
     "reviewStatus": "draft"
