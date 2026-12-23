@@ -1565,7 +1565,7 @@ test("WHP source identifiers and transferred questions are reconciled without du
     "FNP-WHP-0095": { field: "answer", pattern: /fezolinetant/i },
     "FNP-WHP-0135": { field: "stem", pattern: /RSV season/i },
     "FNP-WHP-0136": { field: "answer", pattern: /81 mg of aspirin/i },
-    "FNP-WHP-0137": { field: "stem", pattern: /pyelonephritis/i },
+    "FNP-WHP-0137": { field: "subtopic", pattern: /pyelonephritis/i },
     "FNP-WHP-0138": { field: "stem", pattern: /tamoxifen/i },
     "FNP-WHP-0919": { field: "stem", pattern: /safety-monitoring plan/i }
   };
@@ -1574,7 +1574,7 @@ test("WHP source identifiers and transferred questions are reconciled without du
     assert.ok(question, "question exists: " + id);
     const actual = expectation.field === "answer"
       ? question.options.find(option => option.id === question.correctOptionId)?.text
-      : question.stem;
+      : expectation.field === "subtopic" ? question.taxonomy?.subtopic : question.stem;
     assert.match(actual || "", expectation.pattern, id + " matches the source assignment");
   }
   assert.equal(whp.find(item => item.questionId === "FNP-WHP-0138").reviewStatus, "draft");
