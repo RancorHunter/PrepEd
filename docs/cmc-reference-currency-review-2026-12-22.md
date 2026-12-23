@@ -100,3 +100,12 @@ CMC-0469 now includes the 2025 review **Management of Acute Tubulointerstitial N
 - CMC-0466: added the June 2025 MSD Manual Professional review of acute eosinophilic pneumonia.
 
 Historical references remain attached. Four pending source groups were cleared; pending queue is now 42 source groups / 53 reference instances.
+
+
+## Current-source reconciliation — 2026-12-22
+
+- **CMC-0599:** replaced the superseded 2019 ACC/AHA primary-prevention guideline with the 2026 multisociety primary-prevention guideline. The 2026 guideline explicitly retires the 2019 document and retains CAC scanning as a Class 1 recommendation for selected borderline/intermediate-risk adults when treatment uncertainty remains.
+- **CMC-0520 and CMC-0819:** added the 2026 AGA Clinical Practice Update on adult *C. difficile* infection, which directly addresses fulminant disease, high-dose vancomycin, IV metronidazole, rectal vancomycin with ileus, and multidisciplinary/surgical management. The 2021 IDSA/SHEA focused update remains attached for its scoped recommendations.
+- **CMC-0555, CMC-0560, CMC-0641, CMC-0854 and CMC-1001:** canonicalized the two publisher/DOI variants of the 2021 AHA/ASA secondary-stroke-prevention guideline. The 2026 acute ischemic stroke guideline does not replace secondary-prevention guidance.
+- **CMC-0772 and CMC-0881:** canonicalized AASM diagnostic-testing source URL variants and checked both the 2017 diagnostic-testing and 2019 PAP guidelines against current AASM guideline listings.
+- Current CMC inventory: **1,152 reference instances / 352 normalized URLs / 286 pre-2022 instances / 38 pending source groups / 43 pending reference instances**. All CMC references retain publication years and URLs.

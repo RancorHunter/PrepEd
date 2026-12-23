@@ -70,7 +70,7 @@ test("standard CMC availability includes the evidence-based verified bank", () =
 // Keep these inventory assertions synchronized with data/cmc/reference-audit.json and both detail shards.
 test("all CMC references have publication years and match the maintained audit inventory", () => {
   const allReferences = questions.flatMap(question => question.references || []);
-  assert.equal(allReferences.length, 1150);
+  assert.equal(allReferences.length, 1152);
   assert.ok(allReferences.every(reference => Number.isInteger(reference.year)));
   const audit = read("data/cmc/reference-audit.json");
   assert.equal(audit.questionCount, 1026);
@@ -82,15 +82,17 @@ test("all CMC references have publication years and match the maintained audit i
   assert.equal(detailShards.reduce((sum, shard) => sum + shard.referenceInstances, 0), audit.referenceInstances);
   const normalizedUrls = new Set(detailShards.flatMap(shard => shard.sources.map(source => source.url.replace(/\/$/, "").toLowerCase())));
   assert.equal(normalizedUrls.size, audit.uniqueNormalizedUrls);
-  assert.equal(audit.uniqueNormalizedUrls, 353);
-  assert.equal(audit.pre2022ReferenceInstances, 287);
+  assert.equal(audit.uniqueNormalizedUrls, 352);
+  assert.equal(audit.pre2022ReferenceInstances, 286);
   assert.equal(audit.missingYearReferenceInstances, 0);
   assert.equal(audit.missingUrlReferenceInstances, 0);
   const pendingSources = detailShards.flatMap(shard => shard.sources).filter(source => source.currencyStatus === "pending_individual_review");
   const normalizeUrl = url => String(url || "").replace(/\/$/, "").toLowerCase();
   const pendingUniqueUrls = new Set(pendingSources.map(source => normalizeUrl(source.url)));
   assert.equal(pendingUniqueUrls.size, audit.pendingCurrencyReviewSourceGroups);
+  assert.equal(audit.pendingCurrencyReviewSourceGroups, 38);
   assert.equal(pendingSources.reduce((sum, source) => sum + source.referenceInstances, 0), audit.pendingCurrencyReviewReferenceInstances);
+  assert.equal(audit.pendingCurrencyReviewReferenceInstances, 43);
   for (const shard of detailShards) {
     assert.equal(shard.uniqueNormalizedUrls, new Set(shard.sources.map(source => normalizeUrl(source.url))).size);
   }
@@ -204,3 +206,18 @@ test("current CMC guideline companions cover hemodynamic monitoring, sarcoidosis
 });
 
 test("CMC current companions refresh toxicology, status epilepticus, POCUS, and eosinophilic pneumonia sources",()=>{const byId=new Map(questions.map(q=>[q.id,q]));const has=(id,url)=>assert.ok(byId.get(id).references.some(r=>r.url===url),id+" includes current companion");has("CMC-0119","https://doi.org/10.1161/CIR.0000000000001380");has("CMC-0294","https://www.nice.org.uk/guidance/ng217/chapter/treating-status-epilepticus-repeated-or-cluster-seizures-and-prolonged-seizures");has("CMC-0396","https://www.scielo.br/scielo.php?pid=S0066-782X2026000405005&script=sci_arttext&tlng=en");has("CMC-0466","https://www.msdmanuals.com/professional/pulmonary-disorders/interstitial-lung-diseases/acute-eosinophilic-pneumonia");});
+
+
+test("CMC current-source refreshes replace superseded primary-prevention guidance and support fulminant CDI", () => {
+  const primary = questions.find(question => question.id === "CMC-0599");
+  assert.ok(primary.references.some(reference => reference.url === "https://doi.org/10.1016/j.jacc.2026.08.038" && reference.year === 2026));
+  assert.ok(!primary.references.some(reference => reference.url === "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000678"));
+  const audit = read("data/cmc/reference-audit-batches-011-021.json");
+  assert.ok(audit.sources.some(source => source.url === "https://doi.org/10.1016/j.jacc.2026.08.038" && source.currencyStatus === "current_2026_guideline"));
+  assert.ok(audit.supersededSources.some(source => source.url === "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000678" && source.supersededBy === "https://doi.org/10.1016/j.jacc.2026.08.038"));
+  for (const id of ["CMC-0520", "CMC-0819"]) {
+    const question = questions.find(item => item.id === id);
+    assert.ok(question.references.some(reference => reference.url === "https://doi.org/10.1016/j.cgh.2026.05.007" && reference.year === 2026));
+  }
+  assert.ok(audit.sources.some(source => source.url === "https://doi.org/10.1016/j.cgh.2026.05.007" && source.questionIds.includes("CMC-0520") && source.questionIds.includes("CMC-0819")));
+});

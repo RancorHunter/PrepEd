@@ -4,27 +4,12 @@
   "branch": "chore/fnp-content-plan-integration",
   "scope": "CMC-0501 through CMC-1026",
   "questionCount": 526,
-  "referenceInstances": 580,
-  "uniqueNormalizedUrls": 250,
-  "pre2022ReferenceInstances": 150,
+  "referenceInstances": 582,
+  "uniqueNormalizedUrls": 249,
+  "pre2022ReferenceInstances": 149,
   "missingYearReferenceInstances": 0,
   "missingUrlReferenceInstances": 0,
   "sources": [
-    {
-      "url": "https://aasm.org/resources/clinicalguidelines/diagnostic-testing-osa.pdf",
-      "publicationYear": 2017,
-      "titles": [
-        "AASM Clinical Practice Guideline for Diagnostic Testing for Adult Obstructive Sleep Apnea"
-      ],
-      "organizations": [],
-      "referenceInstances": 1,
-      "questionIds": [
-        "CMC-0881"
-      ],
-      "currencyStatus": "current_guideline_page_checked",
-      "priority": "medium",
-      "reviewNotes": "The AASM adult OSA diagnostic-testing guideline remains listed in the current guideline summary, which was updated October 19, 2026. Its recommendations remain PSG or technically adequate HSAT for uncomplicated adults at increased risk, with PSG preferred in specified comorbidities and after a negative/inconclusive HSAT when suspicion persists. No superseding AASM diagnostic-testing CPG was identified."
-    },
     {
       "url": "https://academic.oup.com/ehjcimaging/article/23/2/e1/6445779",
       "publicationYear": 2022,
@@ -588,21 +573,6 @@
       "currencyStatus": "not_age_flagged"
     },
     {
-      "url": "https://doi.org/10.1161/CIR.0000000000001380",
-      "publicationYear": 2025,
-      "titles": [
-        "2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care: Adult and Pediatric Special Circumstances of Resuscitation"
-      ],
-      "organizations": [],
-      "referenceInstances": 1,
-      "questionIds": [
-        "CMC-0516"
-      ],
-      "currencyStatus": "current_2025_guideline",
-      "priority": "high",
-      "reviewNotes": "Replaced the 2018 methemoglobinemia recommendations citation with the 2025 AHA special-circumstances guideline, which directly includes adult and pediatric life-threatening methemoglobinemia recommendations. The 2025 guideline supports methylene blue as first-line therapy and addresses alternatives for refractory/contraindicated cases. Checked 2026-12-22."
-    },
-    {
       "url": "https://doi.org/10.1002/art.41773",
       "publicationYear": 2021,
       "titles": [
@@ -734,6 +704,24 @@
       "currencyStatus": "pending_individual_review",
       "priority": "medium",
       "reviewNotes": "Older source requires individual currency review; age alone does not establish supersession."
+    },
+    {
+      "url": "https://doi.org/10.1016/j.cgh.2026.05.007",
+      "publicationYear": 2026,
+      "titles": [
+        "AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults: Expert Review"
+      ],
+      "organizations": [
+        "American Gastroenterological Association"
+      ],
+      "referenceInstances": 2,
+      "questionIds": [
+        "CMC-0520",
+        "CMC-0819"
+      ],
+      "currencyStatus": "current_2026_guidance",
+      "priority": "current",
+      "reviewNotes": "Published June 30, 2026. Provides current best-practice advice for fulminant CDI, including high-dose oral/enteral vancomycin, IV metronidazole, rectal vancomycin when ileus is present, and multidisciplinary management including surgery and critical care. Added to both mapped fulminant-CDI questions."
     },
     {
       "url": "https://doi.org/10.1016/j.chest.2021.07.055",
@@ -893,6 +881,39 @@
       "currencyStatus": "not_age_flagged"
     },
     {
+      "url": "https://doi.org/10.1016/j.jacc.2025.05.007",
+      "publicationYear": 2025,
+      "titles": [
+        "2025 AHA/ACC Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults"
+      ],
+      "organizations": [],
+      "referenceInstances": 1,
+      "questionIds": [
+        "CMC-0780"
+      ],
+      "currencyStatus": "current_2025_guideline",
+      "priority": "high",
+      "reviewNotes": "Replaced the 2018 AHA resistant-hypertension scientific statement for the mapped pseudo-resistant hypertension assessment objective with the 2025 multisociety adult hypertension guideline, which includes updated resistant-hypertension recommendations. Checked 2026-12-22."
+    },
+    {
+      "url": "https://doi.org/10.1016/j.jacc.2026.08.038",
+      "publicationYear": 2026,
+      "titles": [
+        "2026 ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA Guideline on the Primary Prevention of Cardiovascular Disease"
+      ],
+      "organizations": [
+        "American College of Cardiology",
+        "American Heart Association"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "CMC-0599"
+      ],
+      "currencyStatus": "current_2026_guideline",
+      "priority": "current",
+      "reviewNotes": "Replaces the 2019 ACC/AHA primary-prevention guideline. The 2026 guideline retains and strengthens CAC scanning for borderline/intermediate-risk adults when uncertainty remains about preventive pharmacotherapy. Checked 2026-12-22."
+    },
+    {
       "url": "https://doi.org/10.1016/j.jcct.2026.08.014",
       "publicationYear": 2026,
       "titles": [
@@ -963,6 +984,57 @@
       "reviewNotes": "Older source requires individual currency review; age alone does not establish supersession."
     },
     {
+      "url": "https://doi.org/10.1016/j.jtha.2025.03.038",
+      "publicationYear": 2025,
+      "titles": [
+        "Updated Definition and Scoring of Disseminated Intravascular Coagulation in 2025: ISTH SSC Communication"
+      ],
+      "organizations": [
+        "International Society on Thrombosis and Haemostasis"
+      ],
+      "currencyStatus": "current_2025_guidance",
+      "priority": "routine",
+      "reviewNotes": "2025 ISTH SSC communication updates the definition and overt DIC diagnostic scoring framework, emphasizes early-phase disease, and tailors criteria to underlying etiology.",
+      "referenceInstances": 1,
+      "questionIds": [
+        "CMC-0963"
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1016/j.jtha.2025.06.002",
+      "publicationYear": 2025,
+      "titles": [
+        "2025 Focused Update of the 2020 ISTH Guidelines for Management of Thrombotic Thrombocytopenic Purpura"
+      ],
+      "organizations": [
+        "International Society on Thrombosis and Haemostasis"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "CMC-0964"
+      ],
+      "currencyStatus": "current_2025_focused_update",
+      "priority": "high",
+      "reviewNotes": "2025 focused update of the 2020 ISTH TTP guideline. For immune TTP, no change to the 2020 recommendations was warranted; for congenital TTP, recommendations were updated. Used as companion guidance for CMC-0964, whose mapped emergency management objective is suspected immune TTP. Checked 2026-12-22."
+    },
+    {
+      "url": "https://doi.org/10.1016/j.jtha.2026.01.007",
+      "publicationYear": 2026,
+      "titles": [
+        "Global Practice and Challenges in the Diagnosis and Management of Disseminated Intravascular Coagulation: ISTH SSC Communication"
+      ],
+      "organizations": [
+        "International Society on Thrombosis and Haemostasis"
+      ],
+      "currencyStatus": "current_2026_guidance",
+      "priority": "routine",
+      "reviewNotes": "2026 ISTH SSC communication provides current global practice and challenges for DIC diagnosis and management; complements the 2025 updated definition and scoring framework.",
+      "referenceInstances": 1,
+      "questionIds": [
+        "CMC-0963"
+      ]
+    },
+    {
       "url": "https://doi.org/10.1016/j.kint.2020.06.017",
       "publicationYear": 2020,
       "titles": [
@@ -1009,6 +1081,26 @@
         "CMC-0637"
       ],
       "currencyStatus": "not_age_flagged"
+    },
+    {
+      "url": "https://doi.org/10.1016/S2665-9913(23)00273-4",
+      "publicationYear": 2024,
+      "titles": [
+        "Diagnosis and Investigation of Suspected Haemophagocytic Lymphohistiocytosis in Adults: 2023 HiHASC Consensus Guideline"
+      ],
+      "organizations": [
+        "Hyperinflammation and HLH Across Speciality Collaboration"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "CMC-0567"
+      ],
+      "categories": [
+        "II. Non-Cardiovascular Conditions"
+      ],
+      "currencyStatus": "not_age_flagged",
+      "priority": "routine",
+      "reviewNotes": "2024 adult consensus guideline supplements the historical HLH-2004 diagnostic criteria with current adult recognition and investigation guidance."
     },
     {
       "url": "https://doi.org/10.1053/j.gastro.2023.03.034",
@@ -1248,6 +1340,24 @@
       "currencyStatus": "not_age_flagged"
     },
     {
+      "url": "https://doi.org/10.1097/ADM.0000000000001299",
+      "publicationYear": 2024,
+      "titles": [
+        "The ASAM/AAAP Clinical Practice Guideline on the Management of Stimulant Use Disorder"
+      ],
+      "organizations": [
+        "American Society of Addiction Medicine",
+        "American Academy of Addiction Psychiatry"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "CMC-0991"
+      ],
+      "currencyStatus": "current_2024_guideline",
+      "priority": "routine",
+      "reviewNotes": "The 2024 ASAM/AAAP guideline addresses acute stimulant intoxication and stimulant-related chest pain. It recommends GABAergic agents for stimulant intoxication with chest pain; alternatives such as calcium-channel blockers or vasodilators may be used for cardiac ischemia, and if beta blockers are used, clinicians should consider agents with concomitant alpha-1 antagonism. It is the current treatment guidance replacing reliance on the 2008 cocaine-specific AHA statement for acute management."
+    },
+    {
       "url": "https://doi.org/10.1097/CCM.0000000000007075",
       "publicationYear": 2026,
       "titles": [
@@ -1326,6 +1436,24 @@
       "reviewNotes": "The 2025 ISTH focused update supersedes the 2020 document for the updated congenital TTP recommendations. It explicitly reports no change to 2020 recommendations for immune TTP, so the foundational 2020 citation remains relevant to the mapped urgent immune-TTP plasma-exchange objective. Add the 2025 focused update as a companion source. Checked 2026-12-22."
     },
     {
+      "url": "https://doi.org/10.1136/bmjresp-2021-001121",
+      "publicationYear": 2021,
+      "titles": [
+        "ARTP Statement on Cardiopulmonary Exercise Testing"
+      ],
+      "organizations": [
+        "Association for Respiratory Technology and Physiology"
+      ],
+      "referenceInstances": 2,
+      "questionIds": [
+        "CMC-0550",
+        "CMC-0950"
+      ],
+      "currencyStatus": "current_2021_statement",
+      "priority": "routine",
+      "reviewNotes": "2021 CPET practice statement updates practical indications, conduct, risk stratification, and interpretation. Added as current complementary guidance to the foundational ATS/ACCP joint statement."
+    },
+    {
       "url": "https://doi.org/10.1136/thorax-2022-219371",
       "publicationYear": 2023,
       "titles": [
@@ -1379,19 +1507,23 @@
       "reviewNotes": "The current ACC Syncope Guideline Hub and HRS clinical-guideline resource continue to list the 2017 ACC/AHA/HRS syncope guideline. No replacement syncope guideline was identified. The parallel JACC and Circulation publications are both retained as mapped to the same current guideline."
     },
     {
-      "url": "https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.108.191096",
-      "publicationYear": 2009,
+      "url": "https://doi.org/10.1161/CIR.0000000000000527",
+      "publicationYear": 2017,
       "titles": [
-        "AHA/ACCF/HRS ECG Standardization Recommendations"
+        "Update to Practice Standards for Electrocardiographic Monitoring in Hospital Settings: AHA Scientific Statement",
+        "AHA Scientific Statement: Update to Practice Standards for Electrocardiographic Monitoring in Hospital Settings"
       ],
-      "organizations": [],
-      "referenceInstances": 1,
+      "organizations": [
+        "American Heart Association"
+      ],
+      "referenceInstances": 2,
       "questionIds": [
-        "CMC-0595"
+        "CMC-0595",
+        "CMC-0877"
       ],
       "currencyStatus": "current_guideline_page_checked",
       "priority": "medium",
-      "reviewNotes": "The 2009 AHA/ACCF/HRS ECG standardization recommendations remain foundational for ECG measurement and interpretation. They are supplemented by the 2017 AHA hospital ECG-monitoring practice standards for setting-specific monitoring and QTc correction considerations."
+      "reviewNotes": "The 2017 AHA hospital ECG-monitoring practice-standards statement remains the current AHA practice-standard source identified for hospital ECG monitoring. It directly notes Bazett overcorrection at faster heart rates and discusses alternative correction formulas, supporting CMC-0595 and CMC-0877. The 2009 AHA/ACCF/HRS ECG standardization recommendations are retained as a separate foundational source for measurement and interpretation."
     },
     {
       "url": "https://doi.org/10.1161/CIR.0000000000000549",
@@ -1714,6 +1846,43 @@
       "currencyStatus": "not_age_flagged"
     },
     {
+      "url": "https://doi.org/10.1161/CIR.0000000000001380",
+      "publicationYear": 2025,
+      "titles": [
+        "2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care: Adult and Pediatric Special Circumstances of Resuscitation"
+      ],
+      "organizations": [],
+      "referenceInstances": 1,
+      "questionIds": [
+        "CMC-0516"
+      ],
+      "currencyStatus": "current_2025_guideline",
+      "priority": "high",
+      "reviewNotes": "Replaced the 2018 methemoglobinemia recommendations citation with the 2025 AHA special-circumstances guideline, which directly includes adult and pediatric life-threatening methemoglobinemia recommendations. The 2025 guideline supports methylene blue as first-line therapy and addresses alternatives for refractory/contraindicated cases. Checked 2026-12-22."
+    },
+    {
+      "url": "https://doi.org/10.1161/CIRCULATIONAHA.109.192644",
+      "publicationYear": 2009,
+      "titles": [
+        "Harmonizing the Metabolic Syndrome: Joint Interim Statement"
+      ],
+      "organizations": [
+        "International Diabetes Federation",
+        "National Heart, Lung, and Blood Institute",
+        "American Heart Association",
+        "World Heart Federation",
+        "International Atherosclerosis Society",
+        "International Association for the Study of Obesity"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "CMC-0878"
+      ],
+      "currencyStatus": "current_harmonized_criteria",
+      "priority": "routine",
+      "reviewNotes": "The 2009 multi-society joint interim statement harmonized metabolic-syndrome criteria: any three of five components qualify, with waist circumference remaining a useful screening measure rather than an obligatory criterion. It is more directly aligned with the question's multiple-component interpretation than the earlier 2005 AHA/NHLBI statement."
+    },
+    {
       "url": "https://doi.org/10.1161/CIRCULATIONAHA.109.192704",
       "publicationYear": 2010,
       "titles": [
@@ -1773,21 +1942,6 @@
       "reviewNotes": "2026 AHA scientific statement provides current standardized protocols for invasive hemodynamic assessment."
     },
     {
-      "url": "https://doi.org/10.1016/j.jacc.2025.05.007",
-      "publicationYear": 2025,
-      "titles": [
-        "2025 AHA/ACC Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults"
-      ],
-      "organizations": [],
-      "referenceInstances": 1,
-      "questionIds": [
-        "CMC-0780"
-      ],
-      "currencyStatus": "current_2025_guideline",
-      "priority": "high",
-      "reviewNotes": "Replaced the 2018 AHA resistant-hypertension scientific statement for the mapped pseudo-resistant hypertension assessment objective with the 2025 multisociety adult hypertension guideline, which includes updated resistant-hypertension recommendations. Checked 2026-12-22."
-    },
-    {
       "url": "https://doi.org/10.1161/HYP.0000000000000238",
       "publicationYear": 2024,
       "titles": [
@@ -1804,17 +1958,21 @@
       "url": "https://doi.org/10.1161/STR.0000000000000375",
       "publicationYear": 2021,
       "titles": [
-        "2021 AHA/ASA Guideline for the Prevention of Stroke in Patients With Stroke and Transient Ischemic Attack"
+        "2021 AHA/ASA Guideline for the Prevention of Stroke in Patients With Stroke and Transient Ischemic Attack",
+        "2021 AHA/ASA Secondary Stroke Prevention Guideline"
       ],
       "organizations": [],
-      "referenceInstances": 2,
+      "referenceInstances": 5,
       "questionIds": [
+        "CMC-0555",
+        "CMC-0560",
+        "CMC-0641",
         "CMC-0854",
         "CMC-1001"
       ],
-      "currencyStatus": "pending_individual_review",
-      "priority": "medium",
-      "reviewNotes": "Older source requires individual currency review; age alone does not establish supersession."
+      "currencyStatus": "current_guideline_checked",
+      "priority": "current",
+      "reviewNotes": "Checked 2026-12-22. The 2021 AHA/ASA guideline remains the current dedicated secondary-stroke-prevention guideline. The 2026 AHA/ASA acute ischemic stroke guideline explicitly leaves secondary prevention out of scope and refers readers to existing secondary-prevention guidance. Canonicalized both publisher/DOI URL variants."
     },
     {
       "url": "https://doi.org/10.1161/STR.0000000000000407",
@@ -2024,6 +2182,40 @@
       "currencyStatus": "not_age_flagged"
     },
     {
+      "url": "https://doi.org/10.2337/dc27-S006",
+      "publicationYear": 2027,
+      "titles": [
+        "6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2027"
+      ],
+      "organizations": [
+        "American Diabetes Association Professional Practice Committee for Diabetes"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "CMC-0594"
+      ],
+      "currencyStatus": "current_2027_guideline",
+      "priority": "routine",
+      "reviewNotes": "2027 ADA Standards Section 6 advises holding SGLT2 inhibitors when oral intake cannot be maintained or AKI is a concern; assess for DKA and recognize euglycemic presentations during illness."
+    },
+    {
+      "url": "https://doi.org/10.2337/dc27-S016",
+      "publicationYear": 2027,
+      "titles": [
+        "16. Diabetes Care in the Hospital: Standards of Care in Diabetes—2027"
+      ],
+      "organizations": [
+        "American Diabetes Association Professional Practice Committee for Diabetes"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "CMC-0790"
+      ],
+      "currencyStatus": "current_2027_guideline",
+      "priority": "routine",
+      "reviewNotes": "2027 ADA Standards Section 16 recommends holding SGLT2 inhibitors 3–4 days before elective surgery (at least 3 days for empagliflozin) and monitoring for DKA, including euglycemic DKA, after nonelective surgery."
+    },
+    {
       "url": "https://doi.org/10.2337/dci24-0032",
       "publicationYear": 2024,
       "titles": [
@@ -2057,16 +2249,18 @@
       "url": "https://doi.org/10.5664/jcsm.6506",
       "publicationYear": 2017,
       "titles": [
+        "AASM Clinical Practice Guideline for Diagnostic Testing for Adult Obstructive Sleep Apnea",
         "AASM Diagnostic Testing Guideline"
       ],
       "organizations": [],
-      "referenceInstances": 1,
+      "referenceInstances": 2,
       "questionIds": [
-        "CMC-0772"
+        "CMC-0772",
+        "CMC-0881"
       ],
-      "currencyStatus": "pending_individual_review",
-      "priority": "medium",
-      "reviewNotes": "Older source requires individual currency review; age alone does not establish supersession."
+      "currencyStatus": "current_guideline_checked",
+      "priority": "current",
+      "reviewNotes": "Checked 2026-12-22. The AASM diagnostic-testing guideline remains listed in the current guideline summary, updated October 19, 2026. The 2017 guideline remains applicable to PSG/HSAT selection and specified comorbidities. Canonicalized the DOI and AASM-hosted PDF URL variants."
     },
     {
       "url": "https://doi.org/10.5664/jcsm.7640",
@@ -2079,9 +2273,9 @@
       "questionIds": [
         "CMC-0881"
       ],
-      "currencyStatus": "pending_individual_review",
-      "priority": "medium",
-      "reviewNotes": "Older source requires individual currency review; age alone does not establish supersession."
+      "currencyStatus": "current_guideline_checked",
+      "priority": "current",
+      "reviewNotes": "Checked 2026-12-22. The 2019 AASM PAP treatment guideline remains the current AASM PAP clinical practice guideline identified; no replacement PAP CPG was found."
     },
     {
       "url": "https://doi.org/10.7326/ANNALS-25-00706",
@@ -2275,6 +2469,27 @@
       "currencyStatus": "not_age_flagged"
     },
     {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11017727/",
+      "publicationYear": 2023,
+      "titles": [
+        "The 2022 EULAR/ACR Points to Consider at the Early Stages of Diagnosis and Management of Suspected HLH/MAS"
+      ],
+      "organizations": [
+        "EULAR",
+        "American College of Rheumatology"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "CMC-0567"
+      ],
+      "categories": [
+        "II. Non-Cardiovascular Conditions"
+      ],
+      "currencyStatus": "not_age_flagged",
+      "priority": "routine",
+      "reviewNotes": "Current consensus points to consider emphasize early recognition, ferritin screening, broad laboratory evaluation, and context-specific diagnosis."
+    },
+    {
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4325860/",
       "publicationYear": 2015,
       "titles": [
@@ -2400,6 +2615,27 @@
         "CMC-0662"
       ],
       "currencyStatus": "not_age_flagged"
+    },
+    {
+      "url": "https://pure.eur.nl/ws/portalfiles/portal/215348682/ESICM_guidelines_on_circulatory_shock_and_hemodynamic_monitoring_2025.pdf",
+      "publicationYear": 2025,
+      "titles": [
+        "ESICM Guidelines on Circulatory Shock and Hemodynamic Monitoring"
+      ],
+      "organizations": [],
+      "referenceInstances": 7,
+      "questionIds": [
+        "CMC-0548",
+        "CMC-0549",
+        "CMC-0697",
+        "CMC-0797",
+        "CMC-0845",
+        "CMC-0846",
+        "CMC-0948"
+      ],
+      "currencyStatus": "current_guideline_checked",
+      "priority": "medium",
+      "reviewNotes": "Checked 2026-12-22. Current ESICM Clinical Practice Guidelines on Circulatory Shock and Hemodynamic Monitoring; added across the second CMC question-range shard to all mapped pulmonary-artery-catheter/hemodynamic questions."
     },
     {
       "url": "https://scai.org/quality-improvement-tools/quality-improvement-toolkits",
@@ -2585,21 +2821,6 @@
       "currencyStatus": "current_guideline_checked",
       "priority": "medium",
       "reviewNotes": "Checked 2026-12-22. Retained as the foundational AHA SCAD scientific statement; the 2021 ACC/AHA/SCAI Revascularization Guideline is added as the current companion across both shards."
-    },
-    {
-      "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000678",
-      "publicationYear": 2019,
-      "titles": [
-        "2019 ACC/AHA Primary Prevention Guideline"
-      ],
-      "organizations": [],
-      "referenceInstances": 1,
-      "questionIds": [
-        "CMC-0599"
-      ],
-      "currencyStatus": "pending_individual_review",
-      "priority": "medium",
-      "reviewNotes": "Older source requires individual currency review; age alone does not establish supersession."
     },
     {
       "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923",
@@ -2812,22 +3033,19 @@
       "currencyStatus": "not_age_flagged"
     },
     {
-      "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000375",
-      "publicationYear": 2021,
+      "url": "https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.108.191096",
+      "publicationYear": 2009,
       "titles": [
-        "2021 AHA/ASA Guideline for the Prevention of Stroke in Patients With Stroke and Transient Ischemic Attack",
-        "2021 AHA/ASA Secondary Stroke Prevention Guideline"
+        "AHA/ACCF/HRS ECG Standardization Recommendations"
       ],
       "organizations": [],
-      "referenceInstances": 3,
+      "referenceInstances": 1,
       "questionIds": [
-        "CMC-0555",
-        "CMC-0560",
-        "CMC-0641"
+        "CMC-0595"
       ],
-      "currencyStatus": "pending_individual_review",
+      "currencyStatus": "current_guideline_page_checked",
       "priority": "medium",
-      "reviewNotes": "Older source requires individual currency review; age alone does not establish supersession."
+      "reviewNotes": "The 2009 AHA/ACCF/HRS ECG standardization recommendations remain foundational for ECG measurement and interpretation. They are supplemented by the 2017 AHA hospital ECG-monitoring practice standards for setting-specific monitoring and QTc correction considerations."
     },
     {
       "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000407",
@@ -2895,6 +3113,24 @@
       "currencyStatus": "current_guideline_page_checked",
       "priority": "medium",
       "reviewNotes": "ASAM's official clinical-guidelines index (last updated July 10, 2026) continues to list the 2020 Alcohol Withdrawal Management guideline as its guideline for alcohol-withdrawal syndrome. No newer ASAM replacement was identified. Checked 2026-12-22."
+    },
+    {
+      "url": "https://www.asecho.org/guideline/left-ventricular-diastolic-function-by-echo/",
+      "publicationYear": 2025,
+      "titles": [
+        "Recommendations for the Evaluation of Left Ventricular Diastolic Function by Echocardiography and for Heart Failure With Preserved Ejection Fraction Diagnosis: An Update From ASE"
+      ],
+      "organizations": [
+        "American Society of Echocardiography"
+      ],
+      "referenceInstances": 2,
+      "questionIds": [
+        "CMC-0696",
+        "CMC-0876"
+      ],
+      "currencyStatus": "current_guideline_page_checked",
+      "priority": "medium",
+      "reviewNotes": "ASE published an updated LV diastolic-function/HFpEF echocardiography guideline in July 2025, explicitly superseding the 2016 ASE/EACVI guideline. CMC-0696's exercise diastolic stress echo use when resting indices are indeterminate and CMC-0876's integrated interpretation of e′ and E/e′ remain supported by the updated framework. Checked 2026-12-22."
     },
     {
       "url": "https://www.asecho.org/guideline/prosthetic-valve-function/",
@@ -3230,9 +3466,9 @@
         "CMC-0520",
         "CMC-0819"
       ],
-      "currencyStatus": "pending_individual_review",
-      "priority": "medium",
-      "reviewNotes": "Older source requires individual currency review; age alone does not establish supersession."
+      "currencyStatus": "current_guideline_checked",
+      "priority": "current",
+      "reviewNotes": "Checked 2026-12-22. IDSA/SHEA identifies the 2021 publication as a focused update; its fulminant-CDI recommendations are based on the 2017 guideline. The 2026 AGA Clinical Practice Update adds current expert advice on fulminant CDI and multidisciplinary management."
     },
     {
       "url": "https://www.ishlt.org/education-and-publications/standards-guidelines-detail/2023-ishlt-guidelines-for-mechanical-circulatory-support",
@@ -3563,6 +3799,22 @@
       "currencyStatus": "not_age_flagged"
     },
     {
+      "url": "https://www.jhltonline.org/article/S1053-2498(23)01842-9/fulltext",
+      "publicationYear": 2023,
+      "titles": [
+        "ISHLT Guidelines for Mechanical Circulatory Support"
+      ],
+      "organizations": [],
+      "referenceInstances": 2,
+      "questionIds": [
+        "CMC-0684",
+        "CMC-0744"
+      ],
+      "currencyStatus": "current_guideline_checked",
+      "priority": "medium",
+      "reviewNotes": "Checked 2026-12-22. Current 2023 ISHLT 10-year update; added to LVAD RV-failure and device-complication questions as a comprehensive durable mechanical-circulatory-support companion."
+    },
+    {
       "url": "https://www.jscai.org/article/S2772-9303(22)00012-7/fulltext",
       "publicationYear": 2022,
       "titles": [
@@ -3584,6 +3836,24 @@
         "CMC-0830"
       ],
       "currencyStatus": "not_age_flagged"
+    },
+    {
+      "url": "https://www.jstage.jst.go.jp/article/endocrj/73/1/73_EJ25-0165/_html/-char/en",
+      "publicationYear": 2026,
+      "titles": [
+        "Japan Endocrine Society Clinical Practice Guideline for the Diagnosis and Management of Pheochromocytoma and Paraganglioma 2025"
+      ],
+      "organizations": [
+        "Japan Endocrine Society"
+      ],
+      "referenceInstances": 2,
+      "questionIds": [
+        "CMC-0544",
+        "CMC-0713"
+      ],
+      "currencyStatus": "not_age_flagged",
+      "priority": "routine",
+      "reviewNotes": "Added as current PPGL guidance after confirming the 2014 Endocrine Society PPGL guideline was retired on December 2, 2022. This 2025 Japan Endocrine Society guideline (published online October 2025; 2026 journal issue) is a current supplementary source, not represented as a formal successor to the retired US guideline."
     },
     {
       "url": "https://www.merckmanuals.com/professional/endocrine-and-metabolic-disorders/electrolyte-disorders/hypermagnesemia",
@@ -3802,285 +4072,27 @@
       "currencyStatus": "current_2020_international_guidance_with_2023_companion",
       "priority": "medium",
       "reviewNotes": "The WAO 2020 international guidance remains applicable. The AAAAI/ACAAI 2023 practice-parameter update expressly complements, rather than replaces, the 2020 GRADE guideline. Both are retained for the mapped anaphylaxis objectives. Checked 2026-12-22."
-    },
-    {
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11017727/",
-      "publicationYear": 2023,
-      "titles": [
-        "The 2022 EULAR/ACR Points to Consider at the Early Stages of Diagnosis and Management of Suspected HLH/MAS"
-      ],
-      "organizations": [
-        "EULAR",
-        "American College of Rheumatology"
-      ],
-      "referenceInstances": 1,
-      "questionIds": [
-        "CMC-0567"
-      ],
-      "categories": [
-        "II. Non-Cardiovascular Conditions"
-      ],
-      "currencyStatus": "not_age_flagged",
-      "priority": "routine",
-      "reviewNotes": "Current consensus points to consider emphasize early recognition, ferritin screening, broad laboratory evaluation, and context-specific diagnosis."
-    },
-    {
-      "url": "https://doi.org/10.1016/S2665-9913(23)00273-4",
-      "publicationYear": 2024,
-      "titles": [
-        "Diagnosis and Investigation of Suspected Haemophagocytic Lymphohistiocytosis in Adults: 2023 HiHASC Consensus Guideline"
-      ],
-      "organizations": [
-        "Hyperinflammation and HLH Across Speciality Collaboration"
-      ],
-      "referenceInstances": 1,
-      "questionIds": [
-        "CMC-0567"
-      ],
-      "categories": [
-        "II. Non-Cardiovascular Conditions"
-      ],
-      "currencyStatus": "not_age_flagged",
-      "priority": "routine",
-      "reviewNotes": "2024 adult consensus guideline supplements the historical HLH-2004 diagnostic criteria with current adult recognition and investigation guidance."
-    },
-    {
-      "url": "https://www.jstage.jst.go.jp/article/endocrj/73/1/73_EJ25-0165/_html/-char/en",
-      "publicationYear": 2026,
-      "titles": [
-        "Japan Endocrine Society Clinical Practice Guideline for the Diagnosis and Management of Pheochromocytoma and Paraganglioma 2025"
-      ],
-      "organizations": [
-        "Japan Endocrine Society"
-      ],
-      "referenceInstances": 2,
-      "questionIds": [
-        "CMC-0544",
-        "CMC-0713"
-      ],
-      "currencyStatus": "not_age_flagged",
-      "priority": "routine",
-      "reviewNotes": "Added as current PPGL guidance after confirming the 2014 Endocrine Society PPGL guideline was retired on December 2, 2022. This 2025 Japan Endocrine Society guideline (published online October 2025; 2026 journal issue) is a current supplementary source, not represented as a formal successor to the retired US guideline."
-    },
-    {
-      "url": "https://doi.org/10.1161/CIRCULATIONAHA.109.192644",
-      "publicationYear": 2009,
-      "titles": [
-        "Harmonizing the Metabolic Syndrome: Joint Interim Statement"
-      ],
-      "organizations": [
-        "International Diabetes Federation",
-        "National Heart, Lung, and Blood Institute",
-        "American Heart Association",
-        "World Heart Federation",
-        "International Atherosclerosis Society",
-        "International Association for the Study of Obesity"
-      ],
-      "referenceInstances": 1,
-      "questionIds": [
-        "CMC-0878"
-      ],
-      "currencyStatus": "current_harmonized_criteria",
-      "priority": "routine",
-      "reviewNotes": "The 2009 multi-society joint interim statement harmonized metabolic-syndrome criteria: any three of five components qualify, with waist circumference remaining a useful screening measure rather than an obligatory criterion. It is more directly aligned with the question's multiple-component interpretation than the earlier 2005 AHA/NHLBI statement."
-    },
-    {
-      "url": "https://doi.org/10.1097/ADM.0000000000001299",
-      "publicationYear": 2024,
-      "titles": [
-        "The ASAM/AAAP Clinical Practice Guideline on the Management of Stimulant Use Disorder"
-      ],
-      "organizations": [
-        "American Society of Addiction Medicine",
-        "American Academy of Addiction Psychiatry"
-      ],
-      "referenceInstances": 1,
-      "questionIds": [
-        "CMC-0991"
-      ],
-      "currencyStatus": "current_2024_guideline",
-      "priority": "routine",
-      "reviewNotes": "The 2024 ASAM/AAAP guideline addresses acute stimulant intoxication and stimulant-related chest pain. It recommends GABAergic agents for stimulant intoxication with chest pain; alternatives such as calcium-channel blockers or vasodilators may be used for cardiac ischemia, and if beta blockers are used, clinicians should consider agents with concomitant alpha-1 antagonism. It is the current treatment guidance replacing reliance on the 2008 cocaine-specific AHA statement for acute management."
-    },
-    {
-      "url": "https://doi.org/10.1161/CIR.0000000000000527",
-      "publicationYear": 2017,
-      "titles": [
-        "Update to Practice Standards for Electrocardiographic Monitoring in Hospital Settings: AHA Scientific Statement",
-        "AHA Scientific Statement: Update to Practice Standards for Electrocardiographic Monitoring in Hospital Settings"
-      ],
-      "organizations": [
-        "American Heart Association"
-      ],
-      "referenceInstances": 2,
-      "questionIds": [
-        "CMC-0595",
-        "CMC-0877"
-      ],
-      "currencyStatus": "current_guideline_page_checked",
-      "priority": "medium",
-      "reviewNotes": "The 2017 AHA hospital ECG-monitoring practice-standards statement remains the current AHA practice-standard source identified for hospital ECG monitoring. It directly notes Bazett overcorrection at faster heart rates and discusses alternative correction formulas, supporting CMC-0595 and CMC-0877. The 2009 AHA/ACCF/HRS ECG standardization recommendations are retained as a separate foundational source for measurement and interpretation."
-    },
-    {
-      "url": "https://doi.org/10.1016/j.jtha.2025.03.038",
-      "publicationYear": 2025,
-      "titles": [
-        "Updated Definition and Scoring of Disseminated Intravascular Coagulation in 2025: ISTH SSC Communication"
-      ],
-      "organizations": [
-        "International Society on Thrombosis and Haemostasis"
-      ],
-      "currencyStatus": "current_2025_guidance",
-      "priority": "routine",
-      "reviewNotes": "2025 ISTH SSC communication updates the definition and overt DIC diagnostic scoring framework, emphasizes early-phase disease, and tailors criteria to underlying etiology.",
-      "referenceInstances": 1,
-      "questionIds": [
-        "CMC-0963"
-      ]
-    },
-    {
-      "url": "https://doi.org/10.1016/j.jtha.2026.01.007",
-      "publicationYear": 2026,
-      "titles": [
-        "Global Practice and Challenges in the Diagnosis and Management of Disseminated Intravascular Coagulation: ISTH SSC Communication"
-      ],
-      "organizations": [
-        "International Society on Thrombosis and Haemostasis"
-      ],
-      "currencyStatus": "current_2026_guidance",
-      "priority": "routine",
-      "reviewNotes": "2026 ISTH SSC communication provides current global practice and challenges for DIC diagnosis and management; complements the 2025 updated definition and scoring framework.",
-      "referenceInstances": 1,
-      "questionIds": [
-        "CMC-0963"
-      ]
-    },
-    {
-      "url": "https://doi.org/10.1136/bmjresp-2021-001121",
-      "publicationYear": 2021,
-      "titles": [
-        "ARTP Statement on Cardiopulmonary Exercise Testing"
-      ],
-      "organizations": [
-        "Association for Respiratory Technology and Physiology"
-      ],
-      "referenceInstances": 2,
-      "questionIds": [
-        "CMC-0550",
-        "CMC-0950"
-      ],
-      "currencyStatus": "current_2021_statement",
-      "priority": "routine",
-      "reviewNotes": "2021 CPET practice statement updates practical indications, conduct, risk stratification, and interpretation. Added as current complementary guidance to the foundational ATS/ACCP joint statement."
-    },
-    {
-      "url": "https://doi.org/10.2337/dc27-S006",
-      "publicationYear": 2027,
-      "titles": [
-        "6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2027"
-      ],
-      "organizations": [
-        "American Diabetes Association Professional Practice Committee for Diabetes"
-      ],
-      "referenceInstances": 1,
-      "questionIds": [
-        "CMC-0594"
-      ],
-      "currencyStatus": "current_2027_guideline",
-      "priority": "routine",
-      "reviewNotes": "2027 ADA Standards Section 6 advises holding SGLT2 inhibitors when oral intake cannot be maintained or AKI is a concern; assess for DKA and recognize euglycemic presentations during illness."
-    },
-    {
-      "url": "https://doi.org/10.2337/dc27-S016",
-      "publicationYear": 2027,
-      "titles": [
-        "16. Diabetes Care in the Hospital: Standards of Care in Diabetes—2027"
-      ],
-      "organizations": [
-        "American Diabetes Association Professional Practice Committee for Diabetes"
-      ],
-      "referenceInstances": 1,
-      "questionIds": [
-        "CMC-0790"
-      ],
-      "currencyStatus": "current_2027_guideline",
-      "priority": "routine",
-      "reviewNotes": "2027 ADA Standards Section 16 recommends holding SGLT2 inhibitors 3–4 days before elective surgery (at least 3 days for empagliflozin) and monitoring for DKA, including euglycemic DKA, after nonelective surgery."
-    },
-    {
-      "url": "https://www.asecho.org/guideline/left-ventricular-diastolic-function-by-echo/",
-      "publicationYear": 2025,
-      "titles": [
-        "Recommendations for the Evaluation of Left Ventricular Diastolic Function by Echocardiography and for Heart Failure With Preserved Ejection Fraction Diagnosis: An Update From ASE"
-      ],
-      "organizations": [
-        "American Society of Echocardiography"
-      ],
-      "referenceInstances": 2,
-      "questionIds": [
-        "CMC-0696",
-        "CMC-0876"
-      ],
-      "currencyStatus": "current_guideline_page_checked",
-      "priority": "medium",
-      "reviewNotes": "ASE published an updated LV diastolic-function/HFpEF echocardiography guideline in July 2025, explicitly superseding the 2016 ASE/EACVI guideline. CMC-0696's exercise diastolic stress echo use when resting indices are indeterminate and CMC-0876's integrated interpretation of e′ and E/e′ remain supported by the updated framework. Checked 2026-12-22."
-    },
-    {
-      "url": "https://doi.org/10.1016/j.jtha.2025.06.002",
-      "publicationYear": 2025,
-      "titles": [
-        "2025 Focused Update of the 2020 ISTH Guidelines for Management of Thrombotic Thrombocytopenic Purpura"
-      ],
-      "organizations": [
-        "International Society on Thrombosis and Haemostasis"
-      ],
-      "referenceInstances": 1,
-      "questionIds": [
-        "CMC-0964"
-      ],
-      "currencyStatus": "current_2025_focused_update",
-      "priority": "high",
-      "reviewNotes": "2025 focused update of the 2020 ISTH TTP guideline. For immune TTP, no change to the 2020 recommendations was warranted; for congenital TTP, recommendations were updated. Used as companion guidance for CMC-0964, whose mapped emergency management objective is suspected immune TTP. Checked 2026-12-22."
-    },
-    {
-      "url": "https://pure.eur.nl/ws/portalfiles/portal/215348682/ESICM_guidelines_on_circulatory_shock_and_hemodynamic_monitoring_2025.pdf",
-      "publicationYear": 2025,
-      "titles": [
-        "ESICM Guidelines on Circulatory Shock and Hemodynamic Monitoring"
-      ],
-      "organizations": [],
-      "referenceInstances": 7,
-      "questionIds": [
-        "CMC-0548",
-        "CMC-0549",
-        "CMC-0697",
-        "CMC-0797",
-        "CMC-0845",
-        "CMC-0846",
-        "CMC-0948"
-      ],
-      "currencyStatus": "current_guideline_checked",
-      "priority": "medium",
-      "reviewNotes": "Checked 2026-12-22. Current ESICM Clinical Practice Guidelines on Circulatory Shock and Hemodynamic Monitoring; added across the second CMC question-range shard to all mapped pulmonary-artery-catheter/hemodynamic questions."
-    },
-    {
-      "url": "https://www.jhltonline.org/article/S1053-2498(23)01842-9/fulltext",
-      "publicationYear": 2023,
-      "titles": [
-        "ISHLT Guidelines for Mechanical Circulatory Support"
-      ],
-      "organizations": [],
-      "referenceInstances": 2,
-      "questionIds": [
-        "CMC-0684",
-        "CMC-0744"
-      ],
-      "currencyStatus": "current_guideline_checked",
-      "priority": "medium",
-      "reviewNotes": "Checked 2026-12-22. Current 2023 ISHLT 10-year update; added to LVAD RV-failure and device-complication questions as a comprehensive durable mechanical-circulatory-support companion."
     }
   ],
   "pendingCurrencyReviewSourceGroups": 56,
   "pendingCurrencyReviewReferenceInstances": 53,
-  "pendingCurrencyReviewSourceRecords": 43
+  "pendingCurrencyReviewSourceRecords": 43,
+  "supersededSources": [
+    {
+      "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000678",
+      "publicationYear": 2019,
+      "titles": [
+        "2019 ACC/AHA Primary Prevention Guideline"
+      ],
+      "organizations": [],
+      "referenceInstances": 1,
+      "questionIds": [
+        "CMC-0599"
+      ],
+      "currencyStatus": "superseded_guideline",
+      "priority": "medium",
+      "reviewNotes": "Superseded by the 2026 ACC/AHA multisociety primary-prevention guideline, which explicitly retires and replaces the 2019 ACC/AHA primary-prevention guideline.",
+      "supersededBy": "https://doi.org/10.1016/j.jacc.2026.08.038"
+    }
+  ]
 }
