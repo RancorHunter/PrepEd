@@ -326,7 +326,7 @@ try{
   // and 90-item mock with 75 scored and 15 simulated pretest items.
   const cmcPage=await context.newPage();
   await cmcPage.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
-  await waitForLoadedBank(cmcPage,1026);
+  await cmcPage.locator("#examSelect").waitFor({state:"visible"});
   const aanpcbAttemptsBeforeCmc=Number(await cmcPage.locator("#attemptCount").textContent());
   await cmcPage.locator("#examSelect").selectOption("cmc");
   await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1026");
@@ -393,7 +393,7 @@ try{
   // and user-built practice session.
   const barkleyPage=await context.newPage();
   await barkleyPage.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
-  await waitForLoadedBank(barkleyPage,550);
+  await barkleyPage.locator("#examSelect").waitFor({state:"visible"});
   const fnpAttemptsBeforeBarkley=Number(await barkleyPage.locator("#attemptCount").textContent());
   await barkleyPage.locator("#examSelect").selectOption("barkley-prep");
   await barkleyPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="550");
