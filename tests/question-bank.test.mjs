@@ -567,7 +567,7 @@ test("all stored taxonomy body-system and age-group tags are non-empty strings",
 
 
 
-test("new hematology and pituitary questions preserve current guideline distinctions and draft status", () => {
+test("new hematology and pituitary questions preserve current guideline distinctions and editorial review status", () => {
   const questions = read("data/fnp/questions/endocrine-metabolic-hematology.json");
   const byId = id => questions.find(question => question.questionId === id);
   const itp = byId("FNP-EMH-0046");
@@ -591,7 +591,7 @@ test("new hematology and pituitary questions preserve current guideline distinct
 });
 
 
-test("new febrile-infant and Kawasaki questions follow AAP/AHA guidance and remain draft", () => {
+test("new febrile-infant and Kawasaki questions follow AAP/AHA guidance and are editorially reviewed", () => {
   const questions = read("data/fnp/questions/womens-health-pregnancy-pediatrics.json");
   const byId = id => questions.find(question => question.questionId === id);
   const febrileInfant = byId("FNP-WHP-0060");
@@ -612,7 +612,7 @@ test("new febrile-infant and Kawasaki questions follow AAP/AHA guidance and rema
 });
 
 
-test("new GI emergency questions use current guideline actions and remain draft", () => {
+test("new GI emergency questions use current guideline actions and are editorially reviewed", () => {
   const questions = read("data/fnp/questions/gastrointestinal-hepatobiliary.json");
   const byId = id => questions.find(question => question.questionId === id);
   const asuc = byId("FNP-GI-0049");
@@ -683,7 +683,7 @@ test("new croup, CKD, denosumab, and meningitis questions preserve guideline act
 });
 
 
-test("new ocular and autoimmune blistering questions preserve urgent management and draft status", () => {
+test("new ocular and autoimmune blistering questions preserve urgent management and editorial review status", () => {
   const questions = read("data/fnp/questions/dermatology-heent.json");
   const byId = id => questions.find(question => question.questionId === id);
   const chemical = byId("FNP-DH-0034");
@@ -1689,4 +1689,14 @@ test("historical AAFP reviews are supplemented by current IDSA, AAOS, and SANJO 
     "https://www.aafp.org/pubs/afp/issues/2016/0515/p924.html",
     "https://www.aafp.org/pubs/afp/issues/2021/1200/p589.html"
   ]) assert.equal(audit.sources.find(source => source.url === url).currencyStatus, "historical_review_supplemented");
+});
+
+test("FNP metadata review summary matches the 1,086 question records", () => {
+  const metadata = read("data/fnp/metadata.json");
+  assert.equal(metadata.reviewSummary.totalQuestions, 1086);
+  assert.equal(metadata.reviewSummary.clinicallyReviewed, 1086);
+  assert.equal(metadata.reviewSummary.pendingClinicalReview, 0);
+  assert.equal(metadata.reviewSummary.draft, 0);
+  assert.equal(metadata.reviewSummary.needsRevision, 0);
+  assert.equal(metadata.reviewSummary.approvedForRelease, 0);
 });
