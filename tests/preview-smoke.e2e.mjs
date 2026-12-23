@@ -37,6 +37,7 @@ async function verifySubjectNavigation(certification, expectedCount) {
   await page.locator("#subjectDetail").waitFor({ state: "visible", timeout: 15000 });
   await page.locator("#backToSubjects").click();
   await page.locator("#subjectBrowser").waitFor({ state: "visible", timeout: 15000 });
+  await page.evaluate(() => localStorage.clear()); // prevent the next certification smoke case from auto-restoring this test session
 }
 
 async function verifyQuickQuestion(certification, expectedCount) {
