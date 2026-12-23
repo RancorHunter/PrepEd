@@ -51,11 +51,11 @@ for (const q of questions) {
   if (["verified_without_changes","corrected_and_verified"].includes(a.disposition)) {
     const required = ["clinical_accuracy","answer_key","four_options","correct_rationale","three_distractor_explanations","clinical_pearl","primary_reference_support","subject_mapping","clarity","educational_value"];
     if (required.some(s => !a.auditScope?.includes(s))) errors.push(`${q.questionId}: verified disposition missing audit scope`);
-    if (!q.references.some(r => /https?:\\/\\//.test(r))) errors.push(`${q.questionId}: verified disposition lacks traceable URL reference`);
+    if (!q.references.some(r => r.startsWith("http://") || r.startsWith("https://")) ) errors.push(`${q.questionId}: verified disposition lacks traceable URL reference`);
     if (a.unresolved?.length) errors.push(`${q.questionId}: verified disposition has unresolved findings`);
   }
 }
 const counts = {};
 for (const a of ledger.values()) counts[a.disposition] = (counts[a.disposition] || 0) + 1;
 console.log(JSON.stringify({total:questions.length,uniqueIds:seen.size,auditRecords:ledger.size,dispositions:counts,structuralErrors:errors.length},null,2));
-if (errors.length) { console.error(errors.join("\\n")); process.exitCode = 1; }
+if (errors.length) { console.error(errors.join("\n")); process.exitCode = 1; }
