@@ -49,7 +49,7 @@ The authoritative totals below come from the current audit manifests, not older 
 
 | Bank | Reference instances | Normalized URL groups | Pre-2022 instances | Pending source groups | Pending reference instances |
 |---|---:|---:|---:|---:|---:|
-| FNP | 1,263 | 764 | 313 | 16 | 17 |
+| FNP | 1,264 | 765 | 313 | 15 | 16 |
 | CMC | 1,161 | 358 | 287 | 0 | 0 |
 
 Both current manifests report zero missing publication years and zero missing URLs. Publication age alone does not establish that a source is obsolete; remaining source groups require question-objective-specific currency checks.
@@ -168,3 +168,6 @@ FNP source updates on 2026-12-23: ACEP's 2019 acute-headache policy was confirme
 
 
 FDA label refresh — 2026-12-23: current 2026 FDA prescribing information was added to FNP-CV-0945 (apixaban), FNP-APM-0006 (linezolid), and FNP-IMS-0946 (gabapentin). Superseded 2017/2021 labels remain as historical provenance. The FNP currency queue is now 16 source groups / 17 reference instances.
+
+
+Low-back-pain guidance refresh — 2026-12-23: ACP's 2017 guideline is listed as inactive by ACP and is retained as historical provenance. FNP-MSK-0017 now cites current NICE NG59 (including July 2026 update information); the correct response and rationale emphasize normal activity, cautious NSAID use, and avoiding routine imaging. FNP currency queue: 15 groups / 16 instances.

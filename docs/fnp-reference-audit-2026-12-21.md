@@ -408,3 +408,8 @@ Two pending source groups / two pending reference instances were cleared. The FN
 ## 2026-12-23 FDA label refresh
 
 Current FDA labels revised in 2026 were added for apixaban (June 2026), linezolid/Zyvox (October 2026; serotonin-syndrome warning updated June 2026), and gabapentin/Neurontin (November 2026). Earlier FDA labels are retained as historical provenance and marked superseded. Three pending source groups / three reference instances were cleared.
+
+
+## 2026-12-23 low-back-pain guidance review
+
+ACP's official inactive-guidelines page lists its 2017 low-back-pain guideline as inactive. FNP-MSK-0017 retains it as historical provenance and now cites NICE NG59 (current guideline; July 2026 update information). The question wording was aligned with current recommendations for continued activity, NSAID risk assessment/lowest effective dose/shortest duration, and avoiding routine initial imaging. One pending group / instance cleared.
