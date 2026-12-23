@@ -67,12 +67,12 @@ async function verifyQuickQuestion(certification, expectedCount) {
 
 try {
   await page.goto(baseUrl + "/fnp.html?certification=aanpcb-fnp-c", { waitUntil: "domcontentloaded" });
-  await waitForBankCount(1085);
+  await waitForBankCount(1086);
   assert.deepEqual(await subjectNames(), expectedFnp, "AANPCB displays its complete subject list without the content-plan panel");
   assert.equal(await page.locator("h2").filter({hasText:/content plan/i}).count(), 0);
 
   await page.locator("#examSelect").selectOption("ancc-fnp-bc");
-  await waitForBankCount(1085);
+  await waitForBankCount(1086);
   assert.deepEqual(await subjectNames(), expectedFnp, "ANCC selector updates to the shared FNP subject list");
 
   await page.locator("#examSelect").selectOption("cmc");
@@ -97,7 +97,7 @@ try {
 
   // Verify that the primary study flow is fully keyboard-operable.
   await page.goto(baseUrl + "/fnp.html?certification=aanpcb-fnp-c", { waitUntil: "domcontentloaded" });
-  await waitForBankCount(1085);
+  await waitForBankCount(1086);
   const quickMode = page.locator('[data-mode="quick"]');
   await quickMode.focus();
   assert.equal(await quickMode.evaluate(element => element.tagName), "BUTTON");

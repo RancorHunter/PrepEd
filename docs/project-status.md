@@ -49,7 +49,7 @@ The authoritative totals below come from the current audit manifests, not older 
 
 | Bank | Reference instances | Normalized URL groups | Pre-2022 instances | Pending source groups | Pending reference instances |
 |---|---:|---:|---:|---:|---:|
-| FNP | 1,246 | 752 | 311 | 112 | 133 |
+| FNP | 1,247 | 752 | 311 | 101 | 120 |
 | CMC | 1,152 | 351 | 286 | 19 | 19 |
 
 Both current manifests report zero missing publication years and zero missing URLs. Publication age alone does not establish that a source is obsolete; remaining source groups require question-objective-specific currency checks.
@@ -99,7 +99,7 @@ At integration revision `66a655667acf066a63d7e4ff7487068336fd3d18`, both push an
 1. **CMC source-to-source reconciliation:** GitHub returns HTTP 404 for `RancorHunter/CMC-Question-Transfer` through the connected installation. The internal 1,026-question CMC bank is validated, but comparison with that separate source repository requires repository read access or an authoritative source export.
 2. **Passwordless email activation:** the Supabase project, client config, schema, RLS, magic-link UI, and cloud sync are provisioned/implemented. Only the Supabase dashboard Site URL/redirect allow-list and production SMTP settings remain before real email sign-in can be verified.
 3. **FNP clinical review:** all 1,086 questions are now marked `clinically_reviewed`; 0 remain pending and 0 remain draft.
-4. **Reference currency:** 112 FNP source groups / 133 instances and 19 CMC source groups / 19 instances remain in the individual currency-review queues.
+4. **Reference currency:** 101 FNP source groups / 120 instances and 19 CMC source groups / 19 instances remain in the individual currency-review queues.
 
 The PR currently has no submitted GitHub reviews or review comments. Automated CI passing is not a substitute for an independent code review. No valid question IDs or certification mappings have been removed to force counts to match targets.
 
@@ -120,3 +120,6 @@ Overall question 1005 is WHP-0055 (CBT); question 1025 is WHP-0075 (low-risk feb
 ## Deployed-site versus integration-preview status — 2026-12-22
 
 The deployed Render service `PrepEd` still tracks `feat/barkley-prep-foundation` at commit `7c8a875f655673b8bb2ccc230155f1ed65be5032`. That deployed revision still contains the legacy content-plan panel and inherited 36-focused-test catalog, and its subject rows are not interactive buttons. The integration branch removes both legacy sections and replaces the subject rows with accessible buttons that open a separate subject-detail screen; the learner must press **Start subject questions** to begin. The integration preview at `https://preped-integration-preview.onrender.com/fnp.html` is live and its four-certification Playwright smoke test passed on `ec03aacf79d977a17324fe2b2088d6ebef1084df`. Production was not changed or deployed; PR #5 remains open and unmerged.
+
+
+The 2025 WSES Jerusalem appendicitis guideline is now cited by both FNP-GI-0051 and FNP-GI-0866; the 2020 WSES guideline is retained as historical context and marked superseded. Ten additional FNP current-source groups were checked and cleared, and the final source-ID collision item FNP-WHP-0138 was clinically reviewed. FNP source queue: **101 groups / 120 instances**.

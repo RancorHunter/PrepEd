@@ -268,7 +268,7 @@ Reviewed FNP-WHP-0139 through FNP-WHP-0156. All 18 items passed objective-unique
 
 Eight supporting source groups / ten reference instances were checked and cleared: SMFM ICP Consult #53; ACOG GBS CO797; ACOG magnesium-sulfate neuroprotection CO455; antenatal corticosteroids CO713; adolescent dysmenorrhea/endometriosis CO760; PPROM PB217; ASCCP 2019 risk-based guidelines; and CDC neonatal gonorrhea guidance.
 
-FNP review inventory: **1,085 clinically reviewed / 0 pending / 1 draft**. The single remaining draft, FNP-WHP-0138 (tamoxifen/gabapentin), is retained but excluded from standard learner mode. Its identifier was reassigned during the WHP source-ID reconciliation; the historical collision is resolved. FNP reference currency queue: **113 source groups / 134 reference instances**.
+FNP review inventory: **1,086 clinically reviewed / 0 pending / 0 draft**. The final draft, FNP-WHP-0138 (tamoxifen/CYP2D6), was reviewed and promoted to clinically_reviewed after the WHP source-ID collision was resolved. FNP reference currency queue: **113 source groups / 134 reference instances**.
 
 
 Overall question 1005 is WHP-0055 (CBT); question 1025 is WHP-0075 (low-risk febrile infant); and question 1045 is WHP-0095 (fezolinetant). The prior WHP-0075 tamoxifen/gabapentin item is retained as WHP-0138; the fezolinetant hepatic-monitoring item is retained as WHP-0919; pregnancy pyelonephritis is WHP-0137. The missing pediatric RSV-prevention item from FNP-RI-1019 was restored as WHP-0135; WHP-0136 remains the transferred FNP-PH-0031 aspirin-prevention item. WHP now contains 135 questions; the FNP bank contains 1,086 questions, of which 1,085 are clinically reviewed and 1 remains a draft.
@@ -276,11 +276,14 @@ Overall question 1005 is WHP-0055 (CBT); question 1025 is WHP-0075 (low-risk feb
 
 ## Final WHP source-ID and reference reconciliation — 2026-12-22
 
-The final category bank contains **1,086 questions**, **1,246 reference instances**, **752 normalized URL groups**, and **311 pre-2022 reference instances**. The pending source-currency queue is **113 groups / 134 instances**.
+The final category bank contains **1,086 questions**, **1,247 reference instances**, **752 normalized URL groups**, and **311 pre-2022 reference instances**. The pending source-currency queue is **101 groups / 120 instances**.
 
 Overall question 1005 is WHP-0055 (CBT); question 1025 is WHP-0075 (low-risk febrile infant); and question 1045 is WHP-0095 (fezolinetant). The prior tamoxifen/gabapentin item is preserved as WHP-0138, the separate fezolinetant hepatic-monitoring item as WHP-0919, and pregnancy pyelonephritis as WHP-0137. The missing pediatric RSV-prevention item from FNP-RI-1019 was restored as WHP-0135; WHP-0136 remains the transferred FNP-PH-0031 aspirin-prevention item. Source-link mappings were updated to match the new IDs; no references were dropped.
 
 
 ## Final FNP review and current source reconciliation — 2026-12-22
 
-The final outstanding question, FNP-WHP-0138 (tamoxifen/CYP2D6), was reviewed and promoted to `clinically_reviewed`. The earlier identifier conflict is resolved: WHP-0055 is the menopause CBT item; WHP-0075 is the 42-day febrile-infant item; WHP-0095 is the fezolinetant treatment item; and the separate tamoxifen/CYP2D6 item is WHP-0138. CPIC's 2018 CYP2D6/tamoxifen guideline remains the current CPIC guideline identified; its current full text continues to recommend avoiding moderate and strong CYP2D6 inhibitors during tamoxifen treatment. No FNP question remains pending or draft: **1,086 clinically reviewed / 0 pending / 0 draft**. FNP reference currency queue: **112 source groups / 133 instances**.
+The final outstanding question, FNP-WHP-0138 (tamoxifen/CYP2D6), was reviewed and promoted to `clinically_reviewed`. The earlier identifier conflict is resolved: WHP-0055 is the menopause CBT item; WHP-0075 is the 42-day febrile-infant item; WHP-0095 is the fezolinetant treatment item; and the separate tamoxifen/CYP2D6 item is WHP-0138. CPIC's 2018 CYP2D6/tamoxifen guideline remains the current CPIC guideline identified; its current full text continues to recommend avoiding moderate and strong CYP2D6 inhibitors during tamoxifen treatment. No FNP question remains pending or draft: **1,086 clinically reviewed / 0 pending / 0 draft**. FNP reference currency queue: **101 source groups / 120 instances**.
+
+
+Additional current-source checks on 2026-12-22: ACOG CO785; AAN Tourette/tic-treatment guideline; CHEST VTE-disease guideline; AAP GLAD-PC Part II (reaffirmed 2025); AAP ADHD and febrile-infant guidelines; ACOG CO767; BTS adult oxygen guideline; ACR rheumatoid-arthritis guideline; and SAMHSA TIP 63. The 2020 WSES appendicitis guideline was marked superseded by the 2025 WSES Jerusalem edition; the current 2025 edition is now cited by both FNP-GI-0051 and FNP-GI-0866. FNP source-currency queue: **101 groups / 120 instances**.
