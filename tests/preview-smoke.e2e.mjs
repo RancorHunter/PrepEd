@@ -65,12 +65,12 @@ async function verifyQuickQuestion(certification, expectedCount) {
 
 try {
   await page.goto(baseUrl + "/fnp.html?certification=aanpcb-fnp-c", { waitUntil: "domcontentloaded" });
-  await waitForBankCount(1083);
+  await waitForBankCount(1085);
   assert.deepEqual(await subjectNames(), expectedFnp, "AANPCB displays its complete subject list without the content-plan panel");
   assert.equal(await page.locator("h2").filter({hasText:/content plan/i}).count(), 0);
 
   await page.locator("#examSelect").selectOption("ancc-fnp-bc");
-  await waitForBankCount(1083);
+  await waitForBankCount(1085);
   assert.deepEqual(await subjectNames(), expectedFnp, "ANCC selector updates to the shared FNP subject list");
 
   await page.locator("#examSelect").selectOption("cmc");
@@ -82,20 +82,20 @@ try {
   const barkleySubjects = await subjectNames();
   assert.equal(barkleySubjects.length, 15, "Barkley exposes all 15 subjects without count ratios");
 
-  await verifySubjectNavigation("aanpcb-fnp-c", 1083);
-  await verifySubjectNavigation("ancc-fnp-bc", 1083);
+  await verifySubjectNavigation("aanpcb-fnp-c", 1085);
+  await verifySubjectNavigation("ancc-fnp-bc", 1085);
   await verifySubjectNavigation("cmc", 1026);
   await verifySubjectNavigation("barkley-prep", 550);
 
-  await verifyQuickQuestion("aanpcb-fnp-c", 1083);
-  await verifyQuickQuestion("ancc-fnp-bc", 1083);
+  await verifyQuickQuestion("aanpcb-fnp-c", 1085);
+  await verifyQuickQuestion("ancc-fnp-bc", 1085);
   await verifyQuickQuestion("cmc", 1026);
   await verifyQuickQuestion("barkley-prep", 550);
 
 
   // Verify that the primary study flow is fully keyboard-operable.
   await page.goto(baseUrl + "/fnp.html?certification=aanpcb-fnp-c", { waitUntil: "domcontentloaded" });
-  await waitForBankCount(1083);
+  await waitForBankCount(1085);
   const quickMode = page.locator('[data-mode="quick"]');
   await quickMode.focus();
   assert.equal(await quickMode.evaluate(element => element.tagName), "BUTTON");
@@ -133,7 +133,7 @@ try {
   });
   try {
     await storagePage.goto(baseUrl + "/fnp.html?certification=aanpcb-fnp-c", { waitUntil: "domcontentloaded" });
-    await waitForBankCountOn(storagePage, 1083);
+    await waitForBankCountOn(storagePage, 1085);
     await storagePage.locator('[data-mode="quick"]').click();
     await storagePage.locator("#questionArea.active").waitFor({ timeout: 30000 });
     await storagePage.locator(".option").first().click();
@@ -149,7 +149,7 @@ try {
       return saved?.attempts?.length === 1;
     });
     await storagePage.reload({ waitUntil: "domcontentloaded" });
-    await waitForBankCountOn(storagePage, 1083);
+    await waitForBankCountOn(storagePage, 1085);
     assert.equal(await storagePage.evaluate(() => {
       const saved = JSON.parse(localStorage.getItem("preped:fnp:v1:progress:aanpcb-fnp-c") || "null");
       return saved?.attempts?.length || 0;

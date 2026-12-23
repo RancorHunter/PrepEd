@@ -1398,8 +1398,8 @@ test("standard FNP availability includes reviewed content and excludes pending o
   assert.deepEqual(releaseStatuses, ["clinically_reviewed", "approved_for_release"]);
   assert.deepEqual(getCertification("ancc-fnp-bc").releaseStatuses, releaseStatuses);
   const available = questions.filter(question => releaseStatuses.includes(question.reviewStatus));
-  assert.equal(available.length, 1083);
-  assert.equal(questions.length, 1084);
+  assert.equal(available.length, 1085);
+  assert.equal(questions.length, 1086);
   assert.equal(questions.length - available.length, 1);
   assert.ok(available.every(question => question.examMappings.aanpcbFnpC.eligible && question.examMappings.anccFnpBc.eligible));
 });
@@ -1532,7 +1532,7 @@ test("FNP reference-audit current guideline checks are reconciled",()=>{
 test("FNP appendicitis question cites the current 2025 WSES guideline",()=>{const q=read("data/fnp/questions/gastrointestinal-hepatobiliary.json").find(item=>item.questionId==="FNP-GI-0051");assert.ok(q.references.some(r=>r.url==="https://doi.org/10.1001/jamasurg.2025.6218"));const audit=read("data/fnp/reference-audit-current.json");assert.equal(audit.sources.find(s=>s.url==="https://pmc.ncbi.nlm.nih.gov/articles/PMC7386163/").currencyStatus,"superseded_guideline");});
 
 
-test("the final WHP batch is reviewed and the unresolved WHP-0075 draft remains withheld", () => {
+test("WHP source identifiers and transferred questions are reconciled without duplicate IDs", () => {
   const whp = read("data/fnp/questions/womens-health-pregnancy-pediatrics.json");
   for (let number = 139; number <= 156; number++) {
     const id = "FNP-WHP-" + String(number).padStart(4, "0");
@@ -1541,5 +1541,21 @@ test("the final WHP batch is reviewed and the unresolved WHP-0075 draft remains 
     assert.equal(question.reviewStatus, "clinically_reviewed", id + " has completed review");
     assert.equal(question.authoringStatus, undefined, id + " is no longer a draft");
   }
-  assert.equal(whp.find(item => item.questionId === "FNP-WHP-0075").reviewStatus, "draft");
+  const expected = {
+    "FNP-WHP-0055": /cognitive behavioral therapy/i,
+    "FNP-WHP-0075": /42-day-old term infant/i,
+    "FNP-WHP-0095": /fezolinetant/i,
+    "FNP-WHP-0135": /RSV season/i,
+    "FNP-WHP-0136": /low-dose aspirin/i,
+    "FNP-WHP-0137": /pyelonephritis/i,
+    "FNP-WHP-0138": /tamoxifen/i,
+    "FNP-WHP-0919": /safety-monitoring plan/i
+  };
+  for (const [id, pattern] of Object.entries(expected)) {
+    const question = whp.find(item => item.questionId === id);
+    assert.ok(question, "question exists: " + id);
+    assert.match(question.stem, pattern, id + " matches the source assignment");
+  }
+  assert.equal(whp.find(item => item.questionId === "FNP-WHP-0138").reviewStatus, "draft");
+  assert.equal(new Set(whp.map(item => item.questionId)).size, whp.length, "all WHP IDs remain unique");
 });
