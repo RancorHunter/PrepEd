@@ -321,7 +321,15 @@ test("additional USPSTF source checks preserve final recommendations and flag HI
     "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hearing-loss-in-older-adults-screening",
     "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/chlamydia-and-gonorrhea-screening",
     "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/low-dose-aspirin-use-for-the-prevention-of-morbidity-and-mortality-from-preeclampsia-preventive-medication",
-    "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-for-prediabetes-and-type-2-diabetes"
+    "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-for-prediabetes-and-type-2-diabetes",
+    "https://www.nice.org.uk/guidance/ng65",
+    "https://www.nice.org.uk/guidance/ng71",
+    "https://www.nice.org.uk/guidance/ng71/chapter/recommendations",
+    "https://www.nice.org.uk/guidance/ng100",
+    "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations",
+    "https://www.idsociety.org/practice-guideline/infectious-diarrhea/",
+    "https://www.idsociety.org/practice-guideline/clostridium-difficile/",
+    "https://www.nice.org.uk/guidance/ng88"
   ];
   for (const url of current) {
     const source = audit.sources.find(item => item.url === url);
