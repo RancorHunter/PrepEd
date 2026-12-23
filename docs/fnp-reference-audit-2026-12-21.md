@@ -304,3 +304,12 @@ FNP source currency queue: **82 groups / 90 reference instances**. Reference inv
 Six further source groups / twelve reference instances were checked: AHA/ASA secondary stroke prevention; the joint AAN/ACR/IDSA Lyme guideline; NICE bronchiolitis NG9; NICE dementia NG97 (reviewed October 2025 with no guideline update warranted); USPSTF lung-cancer screening; and USPSTF unhealthy-alcohol-use screening (the 2018 final recommendation remains in force while a 2025 draft update is under review).
 
 FNP source currency queue: **76 groups / 78 reference instances**.
+
+
+## Updated prenatal cfDNA screening source — 2026-12-22
+
+FNP-WHP-0028 now cites the 2025 SMFM Consult Series #74, endorsed by ACOG, which replaces the earlier SMFM cfDNA guidance. ACOG's January 2026 Practice Advisory replaces Practice Bulletin 226. The question's rationale and clinical pearl now state that cfDNA screening for trisomies 21, 18, and 13 should be routinely available to all obstetric patients regardless of age, while remaining a screening (not diagnostic) test. The 2020 PB226 citation remains in the record as superseded historical provenance.
+
+The AASLD 2021 ascites/SBP/HRS practice guidance was checked against the current AASLD guideline page and its June 2026 guideline review; no replacement was identified.
+
+FNP source currency queue: **74 groups / 76 reference instances**. Reference inventory: **1,256 instances / 759 normalized URLs / 313 pre-2022 instances**.

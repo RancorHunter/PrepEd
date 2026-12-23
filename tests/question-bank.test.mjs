@@ -1531,11 +1531,11 @@ test("FNP male hypogonadism question includes the 2026 Endocrine Society safety 
 
 test("FNP reference-audit current guideline checks are reconciled",()=>{
   const audit=read("data/fnp/reference-audit-current.json");
-  assert.equal(audit.referenceInstances,1255);
-  assert.equal(audit.uniqueNormalizedUrls,758);
+  assert.equal(audit.referenceInstances,1256);
+  assert.equal(audit.uniqueNormalizedUrls,759);
   assert.equal(audit.pre2022ReferenceInstances,313);
-  assert.equal(audit.pendingCurrencyReviewSourceGroups,76);
-  assert.equal(audit.pendingCurrencyReviewReferenceInstances,78);
+  assert.equal(audit.pendingCurrencyReviewSourceGroups,74);
+  assert.equal(audit.pendingCurrencyReviewReferenceInstances,76);
   for(const url of [
     "https://doi.org/10.1097/AOG.0000000000004407",
     "https://doi.org/10.1177/0194599819890327",
@@ -1625,4 +1625,16 @@ test("FNP AUA 2023 testicular-cancer amendment is cited by both mapped questions
       reference.url === "https://www.auanet.org/documents/Guidelines/PDF/2023%20Guidelines/TC%20Unabridged%20091223.pdf"
     ), id + " includes the official 2023 AUA amendment");
   }
+});
+
+
+test("FNP-WHP-0028 uses the 2025 ACOG-endorsed SMFM cfDNA guidance and retains PB226 as superseded history", () => {
+  const whp = read("data/fnp/questions/womens-health-pregnancy-pediatrics.json");
+  const question = whp.find(item => item.questionId === "FNP-WHP-0028");
+  assert.ok(question.references.some(reference => reference.url === "https://publications.smfm.org/publications/620-society-for-maternal-fetal-medicine-consult-series-74cell/"));
+  assert.ok(question.references.some(reference => reference.url === "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/10/screening-for-fetal-chromosomal-abnormalities"));
+  assert.match(question.rationale.correctAnswer, /all obstetric patients regardless of age/i);
+  const audit = read("data/fnp/reference-audit-current.json");
+  assert.equal(audit.sources.find(source => source.url === "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/10/screening-for-fetal-chromosomal-abnormalities").currencyStatus, "superseded_guideline");
+  assert.equal(audit.sources.find(source => source.url === "https://publications.smfm.org/publications/620-society-for-maternal-fetal-medicine-consult-series-74cell/").currencyStatus, "current_guideline_page_checked");
 });
