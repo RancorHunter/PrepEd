@@ -232,3 +232,15 @@ Six pending source groups were reviewed against current society/publisher guidan
 - **FNP-GI-0848 — abnormal liver chemistries:** ACG continues to list its 2017 guideline; the question also cites a 2025 AAFP adult-jaundice review.
 
 Six source groups / seven reference instances were removed from the pending queue. The FNP inventory remains **1,241 reference instances / 751 normalized URLs / 311 pre-2022 instances**; the pending queue is now **134 source groups / 158 reference instances**.
+
+
+## Additional current-source checks — 2026-12-22
+
+Four further pending source groups were reviewed and cleared for the objectives they support:
+
+- **FNP-EMH-0052 — Endocrine Society lipid management:** the Society's official guideline page continues to list the 2020 endocrine-disorders lipid guideline; no replacement was identified.
+- **FNP-GI-0040 — Microscopic colitis:** current UEG resources continue to cite the 2021 UEG/EMCG guideline; no replacement guideline was identified.
+- **FNP-NP-0044 — Simple febrile seizure:** the AAP continues to host the simple febrile-seizure neurodiagnostic guideline; the question is explicitly scoped to a neurologically healthy child with a simple event.
+- **FNP-WHP-0033 and FNP-WHP-0042 — Developmental surveillance/screening:** current AAP resources continue to recommend surveillance at each health-supervision visit and standardized screening at 9, 18, and 30 months, consistent with the 2020 clinical report.
+
+Four source groups / five reference instances were removed from the pending queue. The FNP inventory remains **1,241 reference instances / 751 normalized URLs / 311 pre-2022 instances**; the pending queue is now **130 source groups / 153 reference instances**.

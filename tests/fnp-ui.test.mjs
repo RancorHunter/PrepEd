@@ -225,15 +225,19 @@ test("FNP currency audit records current checks and the current AHA prevention w
   const audit = read("data/fnp/reference-audit-current.json");
   assert.equal(audit.referenceInstances, 1241);
   assert.equal(audit.uniqueNormalizedUrls, 751);
-  assert.equal(audit.pendingCurrencyReviewSourceGroups, 134);
-  assert.equal(audit.pendingCurrencyReviewReferenceInstances, 158);
+  assert.equal(audit.pendingCurrencyReviewSourceGroups, 130);
+  assert.equal(audit.pendingCurrencyReviewReferenceInstances, 153);
   const currentUrls = [
     "https://doi.org/10.1182/bloodadvances.2018024828",
     "https://doi.org/10.1161/CIR.0000000000000969",
     "https://doi.org/10.1148/radiol.2017161659",
     "https://doi.org/10.1212/WNL.0000000000004058",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC6374094/",
-    "https://gi.org/guideline/evaluation-of-abnormal-liver-chemistries/"
+    "https://gi.org/guideline/evaluation-of-abnormal-liver-chemistries/",
+    "https://doi.org/10.1210/clinem/dgaa674",
+    "https://doi.org/10.1177/2050640620951905",
+    "https://doi.org/10.1542/peds.2010-3318",
+    "https://doi.org/10.1542/peds.2019-3449"
   ];
   for (const url of currentUrls) {
     const source = audit.sources.find(item => item.url === url);
