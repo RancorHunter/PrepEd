@@ -11,8 +11,8 @@ PrepEd currently supports four real products. The inherited 36-card focused-test
 
 | Product | Authored question bank | Current learner availability |
 |---|---:|---|
-| AANPCB FNP-C | 1,084 shared FNP questions | 1,065 clinically reviewed questions |
-| ANCC FNP-BC | 1,084 shared FNP questions | 1,065 clinically reviewed questions, with independent ANCC mapping |
+| AANPCB FNP-C | 1,084 shared FNP questions | 1,083 clinically reviewed questions |
+| ANCC FNP-BC | 1,084 shared FNP questions | 1,083 clinically reviewed questions, with independent ANCC mapping |
 | AACN CMC | 1,026 | 1,026 evidence-based-verified records |
 | Barkley Prep | 550 | Separate question bank; records retain draft status |
 
@@ -49,7 +49,7 @@ The authoritative totals below come from the current audit manifests, not older 
 
 | Bank | Reference instances | Normalized URL groups | Pre-2022 instances | Pending source groups | Pending reference instances |
 |---|---:|---:|---:|---:|---:|
-| FNP | 1,241 | 751 | 311 | 140 | 165 |
+| FNP | 1,241 | 751 | 311 | 113 | 134 |
 | CMC | 1,150 | 354 | 287 | 42 | 53 |
 
 Both current manifests report zero missing publication years and zero missing URLs. Publication age alone does not establish that a source is obsolete; remaining source groups require question-objective-specific currency checks.
@@ -99,9 +99,14 @@ PR #5 remains draft and unmerged; production remains unchanged.
 1. **CMC source-to-source reconciliation:** GitHub returns HTTP 404 for `RancorHunter/CMC-Question-Transfer` through the connected installation. The internal 1,026-question CMC bank is validated, but comparison with that separate source repository requires repository read access or an authoritative source export.
 2. **Passwordless email activation:** the Supabase project, client config, schema, RLS, magic-link UI, and cloud sync are provisioned/implemented. Only the Supabase dashboard Site URL/redirect allow-list and production SMTP settings remain before real email sign-in can be verified.
 3. **FNP clinical review:** 18 questions remain pending clinical review and 1 remains a draft. Automated checks do not change those statuses.
-4. **Reference currency:** 145 FNP source groups / 172 instances and 57 CMC source groups / 84 instances remain in the individual currency-review queues.
+4. **Reference currency:** 113 FNP source groups / 134 instances and 57 CMC source groups / 84 instances remain in the individual currency-review queues.
 
 The PR currently has no submitted GitHub reviews or review comments. Automated CI passing is not a substitute for an independent code review. No valid question IDs or certification mappings have been removed to force counts to match targets.
 
 
 FNP WHP review completion: FNP-WHP-0139–0156 were reviewed and promoted to clinically_reviewed; one draft remains held for the unresolved historical WHP ID collision involving the menopause/tamoxifen questions. All 18 reviewed questions are now available in standard FNP-C and FNP-BC study modes.
+
+
+## FNP review-count reconciliation — 2026-12-23
+
+The WHP review batch FNP-WHP-0139–0156 is reflected consistently in the category bank, clinical-review inventory, and metadata: **1,083 clinically_reviewed / 0 pending clinical review / 1 draft**. The 18-item batch's correct-answer positions were redistributed across A–D to remove an all-A answer-position pattern without changing the correct clinical content. The remaining draft FNP-WHP-0075 is excluded from standard study sessions pending resolution of its historical identifier collision. FNP reference-currency queue: **113 source groups / 134 instances**.
