@@ -1,3 +1,5 @@
+> **Historical baseline notice (2026-12-21):** This report describes the pre-remediation 1,000-question bank as of 2026-12-15. The bank has since expanded to 1,025 questions and selected duplicate objectives were rewritten in the 2026-12-16 remediation pass. Do not use this file as the current duplicate count; use the project status report and the post-remediation audit when available.
+
 # CMC 1,000-Question Cross-Batch Duplicate-Objective Audit
 **Date:** 2026-12-15  
 **Branch:** `feat/cmc-certification-foundation`  

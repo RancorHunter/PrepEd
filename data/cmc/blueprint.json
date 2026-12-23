@@ -1,10 +1,11 @@
 {
-  "blueprintVersion": "AACN CMC Test Plan effective 2026-11-19; integrated 1,025-question bank",
+  "blueprintVersion": "AACN CMC Test Plan effective 2026-11-19; integrated 1,026-question bank",
   "certificationId": "cmc",
   "certificationName": "AACN Cardiac Medicine Certification (CMC)",
   "source": {
     "organization": "American Association of Critical-Care Nurses",
-    "effectiveDate": "2026-11-19"
+    "effectiveDate": "2026-11-19",
+    "url": "https://www.aacn.org/~/media/aacn-website/certification/get-certified/cmc-test-plan.pdf"
   },
   "exam": {
     "totalItems": 90,
@@ -18,42 +19,290 @@
       "label": "I. Cardiovascular Conditions",
       "scoredItems": 210,
       "publishedPercent": 21,
-      "bankQuestions": 211
+      "bankQuestions": 207
     },
     {
       "id": "non-cardiovascular-conditions",
       "label": "II. Non-Cardiovascular Conditions",
       "scoredItems": 210,
       "publishedPercent": 21,
-      "bankQuestions": 216
+      "bankQuestions": 209
     },
     {
       "id": "therapeutic-interventions",
       "label": "III. Therapeutic Interventions",
       "scoredItems": 440,
       "publishedPercent": 44,
-      "bankQuestions": 453
+      "bankQuestions": 459
     },
     {
       "id": "monitoring-and-diagnostics",
       "label": "IV. Monitoring and Diagnostics",
       "scoredItems": 140,
       "publishedPercent": 14,
-      "bankQuestions": 145
+      "bankQuestions": 151
     }
   ],
   "questionBank": {
-    "coreQuestions": 1025,
+    "coreQuestions": 1026,
     "supplementalQuestions": 0,
-    "totalSourceQuestions": 1025,
-    "formerSupplementalIds": "CMC-1001 through CMC-1025",
+    "totalSourceQuestions": 1026,
+    "formerSupplementalIds": "CMC-1001 through CMC-1025 (historically supplemental; now integrated into the core bank)",
     "supplementalExcludedFromBlueprint": false,
-    "allocationNote": "All 1,025 source questions, including CMC-1001 through CMC-1025, are included in the core bank. bankQuestions records the actual number of source questions per domain; scoredItems and publishedPercent retain AACN's official exam blueprint weights.",
+    "allocationNote": "All 1,026 source questions, including the formerly supplemental CMC-1001 through CMC-1025 and CMC-1026, are included in the core bank. bankQuestions records actual source questions per domain; scoredItems and publishedPercent retain AACN's official exam blueprint weights.",
     "allQuestionsIncludedInCoreBlueprint": true
   },
-  "releasePolicy": "Only questions marked release_approved may be used in learner sessions. evidence_based_verified is an editorial evidence-review status, not release approval.",
+  "releasePolicy": "Standard learner sessions may use questions marked evidence_based_verified or release_approved. Questions without either availability status remain excluded until their content status is updated.",
   "previewReviewStatuses": [
     "evidence_based_verified",
     "release_approved"
-  ]
+  ],
+  "topicAreas": [
+    {
+      "domainId": "cardiovascular-conditions",
+      "label": "Cardiac Conditions",
+      "topics": [
+        "Acute coronary syndrome (STEMI, NSTEMI, unstable angina, SCAD)",
+        "Cardiac tamponade",
+        "Cardiomyopathies",
+        "Dysrhythmias",
+        "Heart failure",
+        "Hypertensive urgency or emergency",
+        "Inflammatory and infectious conditions",
+        "Pericardial effusion",
+        "Pulmonary edema",
+        "Syncope",
+        "Valvular disorders",
+        "Cardiac arrest"
+      ]
+    },
+    {
+      "domainId": "cardiovascular-conditions",
+      "label": "Vascular Conditions",
+      "topics": [
+        "Acute arterial occlusion",
+        "Acute venous thrombosis",
+        "Aortic aneurysm or dissection",
+        "Dyslipidemia",
+        "Post-intervention vascular complications"
+      ]
+    },
+    {
+      "domainId": "non-cardiovascular-conditions",
+      "label": "Respiratory",
+      "topics": [
+        "Acute pulmonary embolus",
+        "Acute respiratory failure",
+        "Acute respiratory distress syndrome (ARDS)",
+        "Pleural space abnormalities (pneumothorax, pleural effusion)",
+        "Pulmonary hypertension",
+        "Sleep apnea"
+      ]
+    },
+    {
+      "domainId": "non-cardiovascular-conditions",
+      "label": "Endocrine",
+      "topics": [
+        "Diabetes mellitus",
+        "Metabolic syndrome",
+        "Thyroid disorders"
+      ]
+    },
+    {
+      "domainId": "non-cardiovascular-conditions",
+      "label": "Hematologic",
+      "topics": [
+        "Coagulopathies",
+        "Anemia"
+      ]
+    },
+    {
+      "domainId": "non-cardiovascular-conditions",
+      "label": "Neurologic",
+      "topics": [
+        "Cerebrovascular accidents (stroke)",
+        "Delirium"
+      ]
+    },
+    {
+      "domainId": "non-cardiovascular-conditions",
+      "label": "Renal",
+      "topics": [
+        "Acute kidney injury",
+        "Chronic kidney disease",
+        "Fluid, electrolyte, and acid-base imbalances"
+      ]
+    },
+    {
+      "domainId": "non-cardiovascular-conditions",
+      "label": "Multisystem",
+      "topics": [
+        "Multisystem organ dysfunction syndrome (MODS)",
+        "Shock states",
+        "Non-cardiac chest pain"
+      ]
+    },
+    {
+      "domainId": "non-cardiovascular-conditions",
+      "label": "Behavioral and Psychosocial",
+      "topics": [
+        "Substance use disorder"
+      ]
+    },
+    {
+      "domainId": "therapeutic-interventions",
+      "label": "Cardiac Procedures",
+      "topics": [
+        "Right heart catheterization",
+        "Left heart catheterization",
+        "Percutaneous coronary interventions",
+        "Pericardiocentesis",
+        "Intra-aortic balloon pumps",
+        "Ventricular assist devices (temporary and durable)",
+        "Percutaneous structural heart interventions (TAVR, TMVR)"
+      ]
+    },
+    {
+      "domainId": "therapeutic-interventions",
+      "label": "Vascular Procedures",
+      "topics": [
+        "Peripheral angiography and interventions",
+        "Carotid angiography and interventions",
+        "Endovascular grafts and stents",
+        "Catheter-directed thrombolysis"
+      ]
+    },
+    {
+      "domainId": "therapeutic-interventions",
+      "label": "Pharmacology",
+      "topics": [
+        "Antidysrhythmics",
+        "Anticoagulants",
+        "Diuretics",
+        "Inotropes",
+        "Platelet inhibitors",
+        "Thrombolytics",
+        "Vasoactive agents",
+        "Beta-blockers",
+        "Antidyslipidemic agents",
+        "Pulmonary vasodilators",
+        "Sedation and analgesia",
+        "Renin-angiotensin system inhibitors (ACE, ARB, ARNI)",
+        "Mineralocorticoid receptor antagonists",
+        "Sodium-glucose cotransporter-2 inhibitors",
+        "Calcium channel blockers"
+      ]
+    },
+    {
+      "domainId": "therapeutic-interventions",
+      "label": "Electrophysiologic Interventions",
+      "topics": [
+        "Temporary pacemakers",
+        "Permanent pacemakers",
+        "Cardiac resynchronization therapy",
+        "Implantable cardioverter defibrillator",
+        "External wearable defibrillator",
+        "Ablation",
+        "Cardioversion",
+        "Defibrillation"
+      ]
+    },
+    {
+      "domainId": "therapeutic-interventions",
+      "label": "Respiratory",
+      "topics": [
+        "Non-invasive ventilation",
+        "Mechanical ventilation",
+        "Pleural chest tubes and drains",
+        "Oxygen therapy delivery devices"
+      ]
+    },
+    {
+      "domainId": "therapeutic-interventions",
+      "label": "Renal",
+      "topics": [
+        "Renal replacement therapy (hemodialysis, CRRT, SCUF)"
+      ]
+    },
+    {
+      "domainId": "therapeutic-interventions",
+      "label": "Multisystem",
+      "topics": [
+        "Targeted temperature management",
+        "Palliative care",
+        "End-of-life care",
+        "Cardiac rehabilitation"
+      ]
+    },
+    {
+      "domainId": "monitoring-and-diagnostics",
+      "label": "Monitoring and Diagnostics",
+      "topics": [
+        "Hemodynamic monitoring",
+        "Echocardiography",
+        "Electrocardiography (ECG)",
+        "Laboratory testing",
+        "Cardiac stress testing",
+        "Remote cardiovascular monitoring",
+        "Cardiac MRI and CT",
+        "Arterial blood gases (ABG)",
+        "Venous blood gas (SvO2, ScvO2)",
+        "Pulse oximetry",
+        "End-tidal capnography (EtCO2)",
+        "Radiography"
+      ]
+    }
+  ],
+  "testableNursingActions": {
+    "performAndInterpret": [
+      "12-lead ECG",
+      "Continuous ECG monitoring",
+      "Invasive hemodynamic monitoring",
+      "Non-invasive hemodynamic monitoring",
+      "Physical assessment",
+      "Psychosocial assessment"
+    ],
+    "educateAndCounsel": "Educate and counsel patients, family, caregivers, and decision makers.",
+    "monitorAndFollowStandards": [
+      "Peri-operative care (pre- and post-)",
+      "Peri-procedural care (pre-, intra-, and post-)"
+    ],
+    "planOfCare": "Develop, educate, and modify goals and plans of care with patients, family, caregivers, and the interprofessional healthcare team.",
+    "recognizeAndManage": [
+      "Fluid, electrolyte, and acid-base abnormalities",
+      "Arterial access",
+      "Venous access",
+      "End-of-life care",
+      "Palliative care",
+      "Pharmacological therapy",
+      "Pulmonary therapeutic interventions",
+      "Capnography (EtCO2)",
+      "Cardioversion",
+      "Diagnostic and interventional cardiac catheterization",
+      "Diagnostic and interventional peripheral catheterization",
+      "Advanced cardiac life support",
+      "Implantable and wearable cardiac defibrillators",
+      "Invasive mechanical ventilation",
+      "Non-invasive ventilation",
+      "Oxygen therapy delivery devices",
+      "Pericardiocentesis",
+      "Durable mechanical circulatory support devices",
+      "Permanent pacing",
+      "SvO2 / ScvO2 monitoring",
+      "Temporary mechanical circulatory support devices",
+      "Temporary pacing",
+      "Thoracentesis"
+    ],
+    "managePatientsReceiving": [
+      "Continuous sedation",
+      "Procedural sedation",
+      "Percutaneous cardiac structural intervention",
+      "Targeted temperature management"
+    ],
+    "other": [
+      "Recognize indications for and manage patients undergoing diagnostic testing",
+      "Implement interventions to prevent hospital-acquired conditions",
+      "Identify and address health-related social needs and social determinants of health"
+    ]
+  }
 }

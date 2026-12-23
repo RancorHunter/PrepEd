@@ -23,7 +23,7 @@ function inferredPrepEdAgeGroup(stem) {
   if (age < 65) return "middle-adult";
   return "older-adult";
 }
-let totalQuestions = 0;
+let totalQuestions = 0, totalReferenceInstances = 0, pre2022ReferenceInstances = 0;
 
 if (metadata.initialMilestoneCount !== 1000 || metadata.maximumQuestionCount !== null || typeof metadata.expansionPolicy !== "string" || !metadata.expansionPolicy.includes("No fixed maximum")) errors.push("Question-bank expansion policy must preserve the 1,000-item milestone without imposing a maximum.");
 if (!fs.existsSync(path.join(root, metadata.schema))) errors.push("Missing question schema: " + metadata.schema);
@@ -44,6 +44,8 @@ for (const category of metadata.categories) {
   if (questions.length < category.targetCount) warnings.push(category.id + ": " + questions.length + "/" + category.targetCount + " authored.");
 
   for (const q of questions) {
+    totalReferenceInstances += (q.references ?? []).length;
+    pre2022ReferenceInstances += (q.references ?? []).filter(reference => Number.isInteger(reference.year) && reference.year < 2022).length;
     const id = q.questionId ?? "(missing)";
     if (!/^FNP-[A-Z0-9-]+-[0-9]{4}$/.test(id) || ids.has(id)) errors.push("Missing, malformed, or duplicate question ID: " + id);
     ids.add(id);
@@ -111,6 +113,22 @@ for (const [file, expected] of [
 }
 if (sum(read("data/fnp/blueprints/aanpcb-fnp-c.json").ageDistribution, "scoredItems") !== 135) {
   errors.push("AANPCB age-group counts must total 135.");
+}
+const referenceAudit = read("data/fnp/reference-audit-current.json");
+const pendingReferenceSources = referenceAudit.sources.filter(source => source.currencyStatus === "pending_individual_review");
+if (referenceAudit.referenceInstances !== totalReferenceInstances) errors.push("FNP reference-audit referenceInstances does not match question-bank references.");
+if (referenceAudit.uniqueNormalizedUrls !== referenceAudit.sources.length) errors.push("FNP reference-audit source-group count does not match uniqueNormalizedUrls.");
+if (referenceAudit.pre2022ReferenceInstances !== pre2022ReferenceInstances) errors.push("FNP reference-audit pre-2022 count does not match question-bank references.");
+if (referenceAudit.pendingCurrencyReviewSourceGroups !== pendingReferenceSources.length) errors.push("FNP pending source-group count does not match pending audit records.");
+if (referenceAudit.pendingCurrencyReviewReferenceInstances !== sum(pendingReferenceSources, "referenceInstances")) errors.push("FNP pending reference-instance count does not match pending audit records.");
+for (const url of [
+  "https://doi.org/10.1097/AOG.0000000000004407",
+  "https://doi.org/10.1177/0194599819890327",
+  "https://jcsm.aasm.org/doi/10.5664/jcsm.8986",
+  "https://doi.org/10.1542/peds.2021-052228"
+]) {
+  const source = referenceAudit.sources.find(item => item.url === url);
+  if (!source || source.currencyStatus !== "current_guideline_page_checked") errors.push("FNP current guideline currency check missing: " + url);
 }
 if (totalQuestions < metadata.initialMilestoneCount) warnings.push("Total authored questions: " + totalQuestions + "/" + metadata.initialMilestoneCount + " initial milestone.");
 for (const warning of warnings) console.warn("WARN:", warning);

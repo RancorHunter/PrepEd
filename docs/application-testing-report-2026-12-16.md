@@ -1,15 +1,37 @@
+# Verification addendum — 2026-12-22
+
+## Latest passing integration-code verification
+
+On integration head `58a852d581c07116a90dc21300cd54af261164c8` (push and pull-request workflows):
+
+- `npm run check`: passed, including **116 Node tests, 0 failures**, FNP/CMC bank validation, reference-inventory reconciliation, review-inventory checks, overlap artifacts, and static build.
+- `npm run test:browser`: passed in Chromium/Playwright against the built static application.
+- Hosted preview smoke tests: passed for certification selectors, question-bank counts, question loading, and mobile layout.
+- The browser suite covers the 13 FNP category buttons, four CMC domain buttons, 15 Barkley subject buttons, section-specific question loading, and restoration of FNP section position after a browser-process restart.
+- The current project inventory is documented in `docs/project-status.md`. FNP: 1,084 questions; 1,065 clinically reviewed, 18 pending clinical review, 1 draft. CMC: 1,026 evidence-based-verified questions.
+- The latest reference reconciliation records FNP 1,240 reference instances / 750 normalized URL groups / 312 pre-2022 instances / 147 pending source groups and CMC 1,126 reference instances / 349 normalized URL groups / 290 pre-2022 instances / 67 pending source groups.
+
+## Changes after that passing code commit
+
+Subsequent commits corrected the CMC audit note's pending-reference count and refreshed the project-status and README documentation. These commits do not change application code or question-bank content. GitHub Actions are rerunning on the new documentation head; the latest head must pass those workflows before the PR is considered fully verified.
+
+The connected GitHub installation still cannot read `RancorHunter/CMC-Question-Transfer` (HTTP 404), and the connected Supabase account has no available projects. These remain external prerequisites for CMC source-to-source reconciliation and cross-device accounts, respectively. No production deployment has occurred.
+
+---
+
 # PrepEd Application Testing Report — Expanded Verification
 
-**Execution date:** 2026-12-16  
+**Original expanded execution:** 2026-12-16  
+**Latest integration verification:** 2026-12-22  
 **Repository:** `RancorHunter/PrepEd`  
-**Branch:** `feat/fnp-question-bank-foundation`  
-**Final tested commit:** `d5aa6aa1a04e2b143fa1283299e1c25fe12349e6`  
+**Branch:** `chore/fnp-content-plan-integration`  
+**Latest fully passing integration commit:** `180fc2cf43deb4d2168c8517a8bca4e7fb19eb68`  
 **Successful push run:** [49844633631](https://github.com/RancorHunter/PrepEd/actions/runs/49844633631)  
 **Successful pull-request run:** [49844643383](https://github.com/RancorHunter/PrepEd/actions/runs/49844643383)
 
 ## Executive result
 
-**PASS — expanded automated tests and Chromium browser tests completed successfully against the built static PrepEd application.**
+**PASS on integration commit `180fc2c` — 116 Node tests and Chromium browser regression completed successfully against the built static PrepEd application.** Subsequent source-manifest and question-wording corrections are being revalidated on the newer branch head; see the current workflow runs before treating those later edits as verified.
 
 The workflow now runs `npm run check`, which validates the question bank, executes the Node test suite, audits question overlap, and builds the static application in `dist/`. It then serves that built artifact (not the source development directory) on loopback at port 4173 and launches Playwright Chromium against `/fnp.html?preview=drafts`.
 
@@ -20,7 +42,7 @@ No public site was deployed. The application was tested as a locally served stat
 | Check | Result |
 |---|---|
 | Question-bank structural validation | PASS — 1,084 questions |
-| Node automated tests | PASS — 73 passed, 0 failed |
+| Node automated tests | PASS — 116 passed, 0 failed (integration head `180fc2c`) |
 | Syntax checks | PASS |
 | Question overlap audit | PASS |
 | Static production build | PASS |
@@ -116,7 +138,7 @@ The end-to-end suite completes sessions through:
 - Concept Quiz
 - Build Your Own
 
-It also opens and validates all 36 configured preset tests, including their question availability, title, and certification mapping.
+The obsolete inherited 36-card preset catalog has since been removed. Current browser coverage instead verifies all 13 FNP category buttons, all four CMC domain buttons, all 15 Barkley subject buttons, section-specific question loading, and saved FNP section-position restoration. The 36-card catalog was reverse-engineered placeholder UI, not 36 supported certifications.
 
 Feedback is checked for correct-answer rationale, all three distractor explanations, clinical pearl, and references. Mobile layout is checked at a 390-pixel viewport for horizontal overflow.
 
@@ -137,7 +159,7 @@ Failures were observed during intermediate runs and corrected before the final s
 3. **Draft session release leakage:** A saved preview session could override the release-mode notice on reopening. Recovery now validates review status and certification eligibility before restoring a session; otherwise it clears the invalid saved session.
 4. **Age taxonomy test assumption:** ANCC does not publish fixed age quotas, and the shared taxonomy contains labels used by the AANPCB classification as well. The test was corrected to validate shared taxonomy labels against the published classification sets while asserting only ANCC's actual domain quotas.
 
-The final successful run on commit `d5aa6aa1a04e2b143fa1283299e1c25fe12349e6` passed all 73 Node tests and the full Playwright suite. The matching push and pull-request workflows both concluded successfully.
+The latest successful integration run on commit `180fc2cf43deb4d2168c8517a8bca4e7fb19eb68` passed all 116 Node tests and the full Playwright suite. The hosted preview smoke checks also passed for AANPCB FNP-C, ANCC FNP-BC, AACN CMC, and Barkley Prep. Subsequent reference-manifest and question-wording corrections were committed after that run and require a fresh successful run.
 
 ## Remaining release-readiness limitation
 
@@ -146,3 +168,25 @@ The metadata reports 1,084 authored questions and **0 questions approved for rel
 ## Scope statement
 
 This report confirms successful automated and browser testing of the built static PrepEd artifact in an isolated CI runner. It does not claim that the user's own computer, local installation, or private deployed endpoint has been tested. That final endpoint-specific check remains open until the test is run on that same machine or a private reachable endpoint is supplied.
+
+
+### CMC reference-audit extension — 2026-12-22
+
+The CMC source queue was further reduced by replacing the superseded 2020 BSH TLS guideline with the 2025 BSH update, removing an out-of-scope superseded ACOG citation from the acute pregnancy-DKA item, replacing the 2016 ASE diastolic-function guideline with the 2025 ASE update, and checking the mapped ASH anticoagulation, AHA ventricular-arrhythmia, and ACC/AHA/HRS bradycardia guidance against official society pages. Current CMC reference inventory: 1,126 instances / 349 normalized URL groups / 290 pre-2022 instances / 67 pending source groups / 98 pending reference instances.
+
+
+The 2025 ASE diastolic-function update replaced the legacy 2016 source for CMC-0496, CMC-0696, and CMC-0876. Updated CMC inventory: 1,126 references / 349 normalized URLs / 290 pre-2022 references / 78 pending source groups / 116 pending references.
+
+
+Additional CMC currency checks completed on 2026-12-22 against official ASH, AES, AASLD, ASAM, ASE, and FDA guideline pages. Current CMC pending queue: 67 normalized source groups / 98 reference instances.
+
+
+### FNP reference-audit extension — 2026-12-22
+
+Updated FNP-WHP-0136 to the 2021 ACOG/SMFM low-dose aspirin practice advisory and FNP-DH-0970 to the 2026 International Pressure Injury Guideline. Current FNP inventory: 1,240 reference instances / 755 normalized URLs / 312 pre-2022 instances / 170 pending source groups / 202 pending reference instances.
+
+
+FNP official-source checks completed for ASMBS perioperative nutrition, AGA iron-deficiency GI evaluation, ACOG Rh D alloimmunization, EXTRIP metformin poisoning, EULAR APS, ATS home oxygen, and AAO-HNS sudden hearing loss. Duplicate source URLs were canonicalized without deleting references. Current FNP inventory: 1,240 references / 752 normalized URLs / 312 pre-2022 instances / 159 pending source groups / 188 pending reference instances.
+
+
+Additional FNP currency checks completed for the mapped ACG, Tokyo Guidelines, ASH ITP, MG consensus, EAN trigeminal-neuralgia, AACE osteoporosis, and KDIGO CKD-MBD sources. The ACG IBS guideline's duplicate DOI/LWW/PubMed URLs were canonicalized. Current FNP inventory: 1,240 references / 750 normalized URLs / 312 pre-2022 references / 147 pending source groups / 174 pending reference instances.

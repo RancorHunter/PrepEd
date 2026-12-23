@@ -3,6 +3,9 @@ import { rm } from "node:fs/promises";
 import { chromium } from "playwright";
 
 const baseURL=process.env.PREPED_URL||"http://127.0.0.1:4173";
+async function waitForLoadedBank(target, expectedCount=1086) {
+  await target.waitForFunction(expected => document.querySelector("#bankCount")?.textContent?.trim() === String(expected), expectedCount);
+}
 const browser=await chromium.launch({headless:true});
 const context=await browser.newContext({viewport:{width:1365,height:900}});
 const page=await context.newPage();
@@ -73,10 +76,13 @@ async function resetSession(targetPage){
   await targetPage.locator("#questionArea.active").waitFor({state:"detached"});
 }
 
-async function completeRemainingSession(targetPage,answerIndex){
+async function completeRemainingSession(targetPage,answerIndex,{keepMissedId=null}={}){
   while(await targetPage.locator("#questionArea.active").count()){
     const submitted=await targetPage.locator("#feedback.show").count();
-    if(!submitted)await answerCurrent(targetPage,answerIndex);
+    if(!submitted){
+      const currentId=await targetPage.locator("#stem").getAttribute("data-question-id");
+      await answerCurrent(targetPage,answerIndex,{wrong:Boolean(keepMissedId&&currentId===keepMissedId)});
+    }
     await targetPage.locator("#next").click();
     if(await targetPage.locator("#results.show").count())break;
   }
@@ -115,7 +121,13 @@ async function completeMockExam(targetPage,answerIndex,expectedScored,examId){
 
 try{
   await page.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
-  await page.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
+  await waitForLoadedBank(page,1086);
+  await page.locator("#accountOpen").click();
+  assert.equal(await page.locator("#authDialog").isVisible(),true,"email sign-in opens the account dialog");
+  assert.equal(await page.locator("#sendMagicLink").isDisabled(),false,"email magic-link sign-in is enabled when the Supabase public project configuration exists");
+  assert.match(await page.locator("#authDialog p").first().textContent(),/no password needed/i,"account creation uses passwordless email links");
+  assert.doesNotMatch(await page.locator("#authMessage").textContent(),/backend must be configured/i,"configured sign-in does not show the old unconfigured-backend message");
+  await page.locator("#authClose").click();
   const actual=Number(await page.locator("#bankCount").textContent());
   const expected=await page.evaluate(async()=>{
     const metadata=await(await fetch("./data/fnp/metadata.json")).json();
@@ -124,21 +136,50 @@ try{
   assert.equal(actual,expected,"all authored FNP questions load in the development preview");
   assert.ok(actual>=1);
   const answerIndex=await loadAnswerIndex(page);
-  const presetIds=await page.locator("[data-preset-id]").evaluateAll(nodes=>nodes.map(node=>node.dataset.presetId));
-  assert.equal(presetIds.length,36,"the focused test catalog exposes 36 distinct options");
-  for(const presetId of presetIds){
-    await page.locator('[data-preset-id="'+presetId+'"]').click();
-    await page.locator("#questionArea.active").waitFor();
-    const total=Number((await page.locator("#position").textContent()).split("/")[1]?.trim());
-    assert.ok(total>0,presetId+" must start a non-empty test");
-    assert.ok((await page.locator("#modePill").textContent()).trim(),presetId+" must set a visible test title");
+  assert.equal(await page.locator("[data-preset-id]").count(),0,"the inherited 36-option placeholder catalog is removed");
+  const sections=page.locator("#categories .cat");
+  assert.equal(await sections.count(),13,"all 13 FNP subjects are available in the subject browser");
+  assert.equal(await page.locator("h2").filter({hasText:/content plan/i}).count(),0,"the content plan section is removed");
+  assert.equal(await sections.first().evaluate(node=>node.tagName),"BUTTON","subject rows are accessible buttons");
+  for(let index=0;index<await sections.count();index++){
+    const section=sections.nth(index);
+    await section.click();
+    assert.equal(await page.locator("#subjectDetail").isVisible(),true,"selecting a subject opens its own detail screen");
+    assert.equal(await page.locator("#questionArea").isVisible(),false,"subject detail is shown before questions start");
+    await page.locator("#startSubject").click();
+    const position=await page.locator("#position").textContent();
+    assert.match(position,/^1 \/ \d+$/,"each FNP subject starts only after the learner presses Start");
+    assert.ok(Number(position.split("/")[1])>0,"each FNP subject loads assigned questions");
+    await page.locator("#exitSession").click();
+    await page.locator("#backToSubjects").click();
   }
-  await page.locator('[data-preset-id="domain:aanpcb-fnp-c:assess"]').click();
-  assert.equal(await page.locator("#examSelect").inputValue(),"aanpcb-fnp-c","AANPCB domain presets select the AANPCB certification");
-  await page.locator('[data-preset-id="domain:ancc-fnp-bc:implementation"]').click();
-  assert.equal(await page.locator("#examSelect").inputValue(),"ancc-fnp-bc","ANCC domain presets select the ANCC certification");
-  await page.locator('[data-preset-id="domain:aanpcb-fnp-c:assess"]').click();
-
+  await sections.nth(0).click();
+  assert.equal(await page.locator("#subjectTitle").textContent(),"Cardiovascular","subject detail names the selected subject");
+  await page.locator("#startSubject").click();
+  assert.equal(await page.locator("#position").textContent(),"1 / 128","Cardiovascular subject opens its assigned questions");
+  await page.locator("#next").click();
+  assert.equal(await page.locator("#position").textContent(),"2 / 128","section progress advances to question two");
+  await page.locator("#exitSession").click();
+  await page.locator("#backToSubjects").click();
+  await sections.nth(1).click();
+  await page.locator("#startSubject").click();
+  assert.equal(await page.locator("#position").textContent(),"1 / 84","Respiratory section opens independently");
+  await page.locator("#exitSession").click();
+  await page.locator("#backToSubjects").click();
+  await sections.nth(0).click();
+  await page.locator("#startSubject").click();
+  assert.equal(await page.locator("#position").textContent(),"2 / 128","returning to Cardiovascular restores its own saved position");
+  const savedSection=await page.evaluate(()=>({
+    scope:localStorage.getItem("preped:fnp:v1:lastActiveSessionScope:aanpcb-fnp-c"),
+    session:localStorage.getItem("preped:fnp:v1:activeSession:aanpcb-fnp-c:section:cardiovascular")
+  }));
+  assert.equal(JSON.parse(savedSection.scope),"section:cardiovascular","the active subject pointer is saved");
+  assert.ok(savedSection.session,"the unfinished subject session is saved before reload");
+  await page.reload({waitUntil:"networkidle"});
+  await page.locator("#questionArea.active").waitFor({timeout:30000});
+  assert.equal(await page.locator("#position").textContent(),"2 / 128","a real browser reload restores the active section and exact question position");
+  await page.locator("#exitSession").click();
+  await page.locator("#backToSubjects").click();
   // Quick 10: intentionally miss one item, bookmark it, and verify complete feedback.
   await page.locator('[data-mode="quick"]').click();
   assert.equal(await page.locator("#position").textContent(),"1 / 10");
@@ -156,11 +197,17 @@ try{
 
   // Reload: progress and bookmark state must survive.
   await page.reload({waitUntil:"networkidle"});
-  await page.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
+  await waitForLoadedBank(page,1086);
   assert.equal(await page.locator("#attemptCount").textContent(),"10","progress survives a real browser reload");
   assert.match(await page.locator("#progressDetails").textContent(),/1 bookmarked/,"bookmarks survive a real browser reload");
 
   // Interrupt a partially completed Quick 10, reload the app, and resume at the same question.
+  const originalMissedId=await page.evaluate(()=>{
+    const attempts=JSON.parse(localStorage.getItem("preped:fnp:v1:progress:aanpcb-fnp-c")||'{"attempts":[]}').attempts;
+    const latest=new Map();for(const attempt of attempts)latest.set(attempt.questionId,attempt);
+    return [...latest.values()].find(attempt=>!attempt.correct)?.questionId||null;
+  });
+  assert.ok(originalMissedId,"the first deliberately missed question remains available for review");
   await page.locator('[data-mode="quick"]').click();
   await answerCurrent(page,answerIndex);
   await page.locator("#next").click();
@@ -169,7 +216,7 @@ try{
   await page.locator("#questionArea.active").waitFor();
   assert.equal(await page.locator("#position").textContent(),"2 / 10","interrupted session resumes at its saved question");
   assert.match(await page.locator("#modePill").textContent(),/Quick 10/,"interrupted session restores its study mode");
-  await completeRemainingSession(page,answerIndex);
+  await completeRemainingSession(page,answerIndex,{keepMissedId:originalMissedId});
   await resetSession(page);
 
   // Missed Questions: the deliberately missed item appears and leaves the list after a correct retry.
@@ -236,7 +283,7 @@ try{
   await page.close();
   const reopened=await context.newPage();
   await reopened.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
-  await reopened.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
+  await waitForLoadedBank(reopened,1086);
   assert.equal(await reopened.locator("#attemptCount").textContent(),progressBeforeReopen.attempts,"all study-mode progress survives closing and reopening the app page");
   assert.equal(await reopened.locator("#accuracy").textContent(),progressBeforeReopen.accuracy,"saved score accuracy is restored after reopening");
   assert.equal(await reopened.locator("#missedCount").textContent(),progressBeforeReopen.missed,"missed-question state is restored after reopening");
@@ -247,8 +294,20 @@ try{
   // one intentionally incorrect scored response, exact score, and persisted progress.
   const anccMock=await context.newPage();
   await anccMock.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
-  await anccMock.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
+  await waitForLoadedBank(anccMock,1086);
   await anccMock.locator("#examSelect").selectOption("ancc-fnp-bc");
+  const anccSections=anccMock.locator("#categories .cat");
+  assert.equal(await anccSections.count(),13,"ANCC subject browser displays all 13 mapped subjects");
+  assert.equal(await anccMock.locator("h2").filter({hasText:/content plan/i}).count(),0,"ANCC content plan is removed");
+  assert.equal(await anccMock.locator("[data-preset-id]").count(),0,"ANCC legacy 36-card placeholder catalog is removed");
+  assert.equal(await anccMock.locator("#status").count(),0,"ANCC bank-loaded/status banner is removed");
+  await anccSections.first().click();
+  assert.equal(await anccMock.locator("#subjectDetail").isVisible(),true,"ANCC subject opens a separate detail screen");
+  await anccMock.locator("#startSubject").click();
+  assert.match(await anccMock.locator("#position").textContent(),/^1 \/ \d+$/,"ANCC questions start only after explicit Start action");
+  assert.ok(Number((await anccMock.locator("#position").textContent()).split("/")[1])>0,"ANCC subject loads eligible mapped questions");
+  await anccMock.locator("#exitSession").click();
+  await anccMock.locator("#backToSubjects").click();
   await anccMock.locator('[data-mode="mock"]').click();
   await anccMock.waitForFunction(()=>document.querySelector("#position")?.textContent==="1 / 175");
   assert.match(await anccMock.locator("#timer").textContent(),/210:00/);
@@ -264,7 +323,7 @@ try{
   // one intentionally incorrect scored response, exact score, and persisted progress.
   const aanMock=await context.newPage();
   await aanMock.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
-  await aanMock.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
+  await waitForLoadedBank(aanMock,1086);
   await aanMock.locator("#examSelect").selectOption("aanpcb-fnp-c");
   await aanMock.locator('[data-mode="mock"]').click();
   await aanMock.waitForFunction(()=>document.querySelector("#position")?.textContent==="1 / 150");
@@ -275,16 +334,39 @@ try{
   assert.equal(aanResult.pretest,15);
   await aanMock.close();
 
-  // AACN CMC: load its separate 1,025-question bank, focused domain session,
+  // AACN CMC: load its separate 1,026-question bank, clickable domain sections,
   // and 90-item mock with 75 scored and 15 simulated pretest items.
   const cmcPage=await context.newPage();
   await cmcPage.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
-  await cmcPage.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
+  await cmcPage.locator("#examSelect").waitFor({state:"visible"});
   const aanpcbAttemptsBeforeCmc=Number(await cmcPage.locator("#attemptCount").textContent());
   await cmcPage.locator("#examSelect").selectOption("cmc");
-  await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1025");
+  await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1026");
   assert.equal(await cmcPage.locator("#examSelect").inputValue(),"cmc");
-  assert.equal(await cmcPage.locator("[data-preset-id]").count(),4,"CMC exposes all four blueprint-domain practice tests");
+  const cmcSections=cmcPage.locator("#categories .cat");
+  assert.equal(await cmcSections.count(),4,"CMC subject browser displays all four blueprint domains");
+  assert.equal(await cmcPage.locator("h2").filter({hasText:/content plan/i}).count(),0,"CMC content plan is removed");
+  for(let index=0;index<await cmcSections.count();index++){
+    await cmcSections.nth(index).click();
+    assert.equal(await cmcPage.locator("#subjectDetail").isVisible(),true,"CMC domain opens a separate detail screen");
+    await cmcPage.locator("#startSubject").click();
+    const position=await cmcPage.locator("#position").textContent();
+    assert.match(position,/^1 \/ \d+$/,"CMC domain starts only after Start is selected");
+    assert.ok(Number(position.split("/")[1])>0,"CMC domain loads assigned questions");
+    await cmcPage.locator("#exitSession").click();
+    await cmcPage.locator("#backToSubjects").click();
+  }
+  await cmcSections.first().click();
+  await cmcPage.locator("#startSubject").click();
+  assert.equal(await cmcPage.locator("#position").textContent(),"1 / 207","CMC cardiovascular domain opens all assigned questions");
+  assert.match(await cmcPage.locator("#modePill").textContent(),/Section Review/);
+  await cmcPage.evaluate(()=>{
+    document.querySelector("#questionArea")?.classList.remove("active");
+    localStorage.removeItem("preped:fnp:v1:activeSession:cmc:section:cardiovascular");
+    localStorage.removeItem("preped:fnp:v1:lastActiveSessionScope:cmc");
+  });
+  await cmcPage.goto(baseURL+"/fnp.html?preview=drafts&certification=cmc",{waitUntil:"networkidle"});
+  await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1026");
   const cmcAnswerIndex=await cmcPage.evaluate(async()=>{
     const out={};
     for(let n=1;n<=21;n++){
@@ -297,10 +379,6 @@ try{
     }
     return out;
   });
-  await cmcPage.locator('[data-preset-id="cmc-domain:cardiovascular-conditions"]').click();
-  assert.equal(await cmcPage.locator("#position").textContent(),"1 / 10");
-  await completeSession(cmcPage,cmcAnswerIndex);
-  await resetSession(cmcPage);
   await cmcPage.locator('[data-mode="mock"]').click();
   await cmcPage.waitForFunction(()=>document.querySelector("#position")?.textContent==="1 / 90");
   assert.match(await cmcPage.locator("#timer").textContent(),/120:00/);
@@ -311,30 +389,58 @@ try{
     attempts:JSON.parse(localStorage.getItem("preped:fnp:v1:progress:cmc")||'{"attempts":[]}').attempts,
     history:JSON.parse(localStorage.getItem("preped:fnp:v1:examHistory:cmc")||"[]")
   }));
-  assert.equal(cmcStored.attempts.length,85,"CMC focused and scored mock attempts are saved only in the CMC namespace");
-  assert.equal(cmcStored.history.length,2,"CMC focused session and full mock exam are saved to CMC history");
-  assert.equal(cmcStored.history[1].examTotalItems,90);
-  assert.equal(cmcStored.history[1].simulatedPretestItems,15);
+  assert.equal(cmcStored.attempts.length,75,"only scored CMC mock responses are saved in the CMC namespace");
+  assert.equal(cmcStored.history.length,1,"the completed CMC mock exam is saved to CMC history");
+  assert.equal(cmcStored.history[0].examTotalItems,90);
+  assert.equal(cmcStored.history[0].simulatedPretestItems,15);
   await cmcPage.locator("#examSelect").selectOption("aanpcb-fnp-c");
-  await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1084");
+  await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1086");
   assert.equal(Number(await cmcPage.locator("#attemptCount").textContent()),aanpcbAttemptsBeforeCmc,"switching to AANPCB preserves its own prior progress without importing AACN CMC attempts");
   await cmcPage.locator("#examSelect").selectOption("cmc");
-  await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1025");
-  assert.equal(await cmcPage.locator("#attemptCount").textContent(),"85","switching back restores the separate AACN CMC progress");
+  await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1026");
+  assert.equal(await cmcPage.locator("#attemptCount").textContent(),"75","switching back restores the separate AACN CMC progress");
   await cmcPage.close();
 
-  // Barkley Prep: load its independent 550-question bank and subject catalog.
+  // Barkley Prep: load its independent 550-question bank, clickable subjects,
+  // and user-built practice session.
   const barkleyPage=await context.newPage();
   await barkleyPage.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
-  await barkleyPage.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
+  await barkleyPage.locator("#examSelect").waitFor({state:"visible"});
   const fnpAttemptsBeforeBarkley=Number(await barkleyPage.locator("#attemptCount").textContent());
   await barkleyPage.locator("#examSelect").selectOption("barkley-prep");
   await barkleyPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="550");
   assert.equal(await barkleyPage.locator("#examSelect").inputValue(),"barkley-prep");
-  assert.ok(await barkleyPage.locator("[data-preset-id]").count()>=10,"Barkley exposes its own subject-based focused tests");
-  const barkleyAnswerIndex=await loadBarkleyAnswerIndex(barkleyPage);
-  await barkleyPage.locator('[data-preset-id="subject:cardiovascular"]').click();
+  const barkleySections=barkleyPage.locator("#categories .cat");
+  assert.equal(await barkleySections.count(),15,"Barkley subject browser displays all 15 subjects");
+  assert.equal(await barkleyPage.locator("h2").filter({hasText:/content plan/i}).count(),0,"Barkley content plan is removed");
+  for(let index=0;index<await barkleySections.count();index++){
+    await barkleySections.nth(index).click();
+    assert.equal(await barkleyPage.locator("#subjectDetail").isVisible(),true,"Barkley subject opens a separate detail screen");
+    await barkleyPage.locator("#startSubject").click();
+    const position=await barkleyPage.locator("#position").textContent();
+    assert.match(position,/^1 \/ \d+$/,"Barkley subject starts only after Start is selected");
+    assert.ok(Number(position.split("/")[1])>0,"Barkley subject loads assigned questions");
+    await barkleyPage.locator("#exitSession").click();
+    await barkleyPage.locator("#backToSubjects").click();
+  }
+  const barkleyCardio=barkleyPage.locator('#categories .cat[data-subject-id="cardiovascular"]');
+  assert.equal(await barkleyCardio.count(),1);
+  await barkleyCardio.click();
+  await barkleyPage.locator("#startSubject").click();
+  assert.equal(await barkleyPage.locator("#position").textContent(),"1 / 46","Barkley cardiovascular subject opens all 46 assigned questions");
+  assert.match(await barkleyPage.locator("#modePill").textContent(),/Section Review/);
+  await barkleyPage.evaluate(()=>{
+    document.querySelector("#questionArea")?.classList.remove("active");
+    localStorage.removeItem("preped:fnp:v1:activeSession:barkley-prep:section:cardiovascular");
+    localStorage.removeItem("preped:fnp:v1:lastActiveSessionScope:barkley-prep");
+  });
+  await barkleyPage.goto(baseURL+"/fnp.html?preview=drafts&certification=barkley-prep",{waitUntil:"networkidle"});
+  await barkleyPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="550");
+  await barkleyPage.locator("#customCount").fill("10");
+  await barkleyPage.locator("#customSubject").selectOption("cardiovascular");
+  await barkleyPage.locator("#buildCustom").click();
   assert.equal(await barkleyPage.locator("#position").textContent(),"1 / 10");
+  const barkleyAnswerIndex=await loadBarkleyAnswerIndex(barkleyPage);
   await barkleyPage.locator("#bookmark").click();
   await completeSession(barkleyPage,barkleyAnswerIndex);
   assert.equal(await barkleyPage.locator("#attemptCount").textContent(),"10","Barkley attempts are recorded in its own learner namespace");
@@ -345,7 +451,7 @@ try{
   assert.equal(barkleyStored.attempts.length,10);
   assert.equal(barkleyStored.history.length,1);
   await barkleyPage.locator("#examSelect").selectOption("aanpcb-fnp-c");
-  await barkleyPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1084");
+  await barkleyPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1086");
   assert.equal(Number(await barkleyPage.locator("#attemptCount").textContent()),fnpAttemptsBeforeBarkley,"Barkley attempts do not leak into AANPCB progress");
   await barkleyPage.locator("#examSelect").selectOption("barkley-prep");
   await barkleyPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="550");
@@ -437,7 +543,7 @@ try{
   const mobile=await context.newPage();
   await mobile.setViewportSize({width:390,height:844});
   await mobile.goto(baseURL+"/fnp.html?preview=drafts&certification=aanpcb-fnp-c",{waitUntil:"networkidle"});
-  await mobile.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("DEVELOPMENT PREVIEW"));
+  await waitForLoadedBank(mobile,1086);
   await mobile.locator('[data-mode="quick"]').click();
   const dimensions=await mobile.evaluate(()=>({
     viewport:document.documentElement.clientWidth,
@@ -461,14 +567,44 @@ try{
   assert.equal(await persistentPage.locator("#position").textContent(),"1 / 10","active session survives a full Chromium process restart");
   assert.match(await persistentPage.locator("#modePill").textContent(),/Quick 10/,"study mode survives a full Chromium process restart");
   assert.ok(Number(await persistentPage.locator("#attemptCount").textContent())>0,"completed-answer progress survives a full Chromium process restart");
+  await persistentPage.locator("#exitSession").click();
+  const persistentSections=persistentPage.locator("#categories .cat");
+  await persistentSections.first().click();
+  await persistentPage.locator("#startSubject").click();
+  await persistentPage.locator("#next").click();
+  assert.equal(await persistentPage.locator("#position").textContent(),"2 / 128","section session reaches the saved second cardiovascular item");
+  await persistentContext.close();
+  persistentContext=await chromium.launchPersistentContext(profilePath,{headless:true,viewport:{width:1365,height:900}});
+  persistentPage=persistentContext.pages()[0]||await persistentContext.newPage();
+  await persistentPage.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
+  await persistentPage.locator("#questionArea.active").waitFor();
+  assert.equal(await persistentPage.locator("#position").textContent(),"2 / 128","FNP section session survives closing and reopening the browser");
+  assert.match(await persistentPage.locator("#modePill").textContent(),/Section Review/,"the restored session remains in the selected FNP section");
   await persistentContext.close();
   await rm(profilePath,{recursive:true,force:true});
 
-  // Release mode must never expose draft questions.
+  // Standard FNP mode exposes reviewed questions and excludes pending/draft items.
   const release=await context.newPage();
   await release.goto(baseURL+"/fnp.html?certification=aanpcb-fnp-c",{waitUntil:"networkidle"});
-  await release.waitForFunction(()=>document.querySelector("#status")?.textContent.includes("none match the current availability status"));
-  assert.equal(await release.locator("#bankCount").textContent(),"0","draft questions are excluded from release mode");
+  await release.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1086");
+  if(await release.locator("#questionArea.active").count()){await release.locator("#exitSession").click();if(await release.locator("#subjectDetail").isVisible())await release.locator("#backToSubjects").click();}
+  assert.equal(await release.locator("#status").count(),0,"no certification status banner is rendered");
+  assert.equal(await release.locator("#bankCount").textContent(),"1086","standard FNP mode loads all 1,086 clinically reviewed questions");
+  assert.equal(await release.locator("#categories .cat b").count(),0,"subject browser does not show content-plan target/actual counts");
+  assert.equal(await release.locator("h2").filter({hasText:/content plan/i}).count(),0,"FNP content plan is removed in standard learner mode");
+  await release.locator('[data-mode="quick"]').click();
+  await release.locator("#position").waitFor();
+  await completeSession(release,answerIndex,{wrongAt:0});
+
+  // Standard CMC mode exposes the 1,026 evidence-based questions.
+  const cmcRelease=await context.newPage();
+  await cmcRelease.goto(baseURL+"/fnp.html?certification=cmc",{waitUntil:"networkidle"});
+  await cmcRelease.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1026");
+  if(await cmcRelease.locator("#questionArea.active").count()){await cmcRelease.locator("#exitSession").click();if(await cmcRelease.locator("#subjectDetail").isVisible())await cmcRelease.locator("#backToSubjects").click();}
+  assert.equal(await cmcRelease.locator("#examSelect").inputValue(),"cmc");
+  await cmcRelease.locator('[data-mode="quick"]').click();
+  await cmcRelease.locator("#position").waitFor();
+  await completeSession(cmcRelease,cmcAnswerIndex,{wrongAt:0});
 
   assert.deepEqual(pageErrors,[],"the application should not throw browser runtime errors");
 } finally {

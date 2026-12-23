@@ -77,7 +77,7 @@ export async function loadCmcQuestionBank({ fetchImpl = globalThis.fetch, basePa
     if (ids.has(question.questionId)) throw new Error("Duplicate CMC question ID: " + question.questionId);
     ids.add(question.questionId);
   }
-  if (questions.length !== 1025) throw new Error("Expected 1,025 CMC source questions, loaded " + questions.length);
+  if (questions.length !== 1026) throw new Error("Expected 1,026 CMC source questions, loaded " + questions.length);
   return questions;
 }
 

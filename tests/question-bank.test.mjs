@@ -7,6 +7,7 @@ import { allocateDomainQuotas } from "../js/exam-engine.js";
 import { examMapping, filterQuestions, scoreAttempt } from "../js/question-engine.js";
 import { buildBlueprintPracticeSet, buildMockExam, scoreMockExam } from "../js/exam-engine.js";
 import { getBookmarkedQuestionIds, getProgressSummary, recordAttempt, setBookmarked } from "../js/progress.js";
+import { getCertification } from "../js/certification-registry.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = p => JSON.parse(fs.readFileSync(path.join(root, p), "utf8"));
@@ -566,7 +567,7 @@ test("all stored taxonomy body-system and age-group tags are non-empty strings",
 
 
 
-test("new hematology and pituitary questions preserve current guideline distinctions and draft status", () => {
+test("new hematology and pituitary questions preserve current guideline distinctions and editorial review status", () => {
   const questions = read("data/fnp/questions/endocrine-metabolic-hematology.json");
   const byId = id => questions.find(question => question.questionId === id);
   const itp = byId("FNP-EMH-0046");
@@ -590,7 +591,7 @@ test("new hematology and pituitary questions preserve current guideline distinct
 });
 
 
-test("new febrile-infant and Kawasaki questions follow AAP/AHA guidance and remain draft", () => {
+test("new febrile-infant and Kawasaki questions follow AAP/AHA guidance and are editorially reviewed", () => {
   const questions = read("data/fnp/questions/womens-health-pregnancy-pediatrics.json");
   const byId = id => questions.find(question => question.questionId === id);
   const febrileInfant = byId("FNP-WHP-0060");
@@ -611,7 +612,7 @@ test("new febrile-infant and Kawasaki questions follow AAP/AHA guidance and rema
 });
 
 
-test("new GI emergency questions use current guideline actions and remain draft", () => {
+test("new GI emergency questions use current guideline actions and are editorially reviewed", () => {
   const questions = read("data/fnp/questions/gastrointestinal-hepatobiliary.json");
   const byId = id => questions.find(question => question.questionId === id);
   const asuc = byId("FNP-GI-0049");
@@ -682,7 +683,7 @@ test("new croup, CKD, denosumab, and meningitis questions preserve guideline act
 });
 
 
-test("new ocular and autoimmune blistering questions preserve urgent management and draft status", () => {
+test("new ocular and autoimmune blistering questions preserve urgent management and editorial review status", () => {
   const questions = read("data/fnp/questions/dermatology-heent.json");
   const byId = id => questions.find(question => question.questionId === id);
   const chemical = byId("FNP-DH-0034");
@@ -732,14 +733,15 @@ test("new dementia, perioperative GLP-1, hepatorenal syndrome-AKI, and febrile n
 
 test("new ovarian torsion, postpartum infection, lung screening, osteoporosis, and diverticular abscess items are mapped and draft", () => {
   const whp = read("data/fnp/questions/womens-health-pregnancy-pediatrics.json");
+  const apm = read("data/fnp/questions/advanced-pharmacology-medication-safety.json");
   const torsion = whp.find(question => question.questionId === "FNP-WHP-0062");
   assert.equal(torsion.correctOptionId, "B");
   assert.match(torsion.rationale.correctAnswer, /Doppler flow alone should not guide/i);
   const endometritis = whp.find(question => question.questionId === "FNP-WHP-0063");
   assert.equal(endometritis.correctOptionId, "B");
   assert.match(endometritis.rationale.correctAnswer, /clindamycin plus gentamicin/i);
-  const respiratory = read("data/fnp/questions/respiratory-infectious.json");
-  const lungScreen = respiratory.find(question => question.questionId === "FNP-RI-0051");
+  const populationHealth = read("data/fnp/questions/population-health-screening-prevention.json");
+  const lungScreen = populationHealth.find(question => question.questionId === "FNP-RI-0051");
   assert.equal(lungScreen.correctOptionId, "C");
   assert.match(lungScreen.rationale.correctAnswer, /at least a 20 pack-year/i);
   const msk = read("data/fnp/questions/musculoskeletal-rheumatology.json");
@@ -762,11 +764,11 @@ test("new PBC and perioperative SGLT2 questions reflect 2026 guidance", () => {
   const pbc = gi.find(question => question.questionId === "FNP-GI-0053");
   assert.equal(pbc.correctOptionId, "A");
   assert.match(pbc.rationale.correctAnswer, /ursodeoxycholic acid/i);
-  const emh = read("data/fnp/questions/endocrine-metabolic-hematology.json");
-  const perioperative = emh.find(question => question.questionId === "FNP-EMH-0051");
+  const apm = read("data/fnp/questions/advanced-pharmacology-medication-safety.json");
+  const perioperative = apm.find(question => question.questionId === "FNP-APM-0015");
   assert.equal(perioperative.correctOptionId, "A");
-  assert.match(perioperative.rationale.correctAnswer, /stopped at least 3 days before surgery/i);
-  assert.match(perioperative.rationale.correctAnswer, /eating and drinking normally/i);
+  assert.match(perioperative.rationale.correctAnswer, /withheld for at least three days/i);
+  assert.match(perioperative.rationale.correctAnswer, /oral intake return/i);
   for (const q of [pbc,perioperative]) {
     assert.equal(q.reviewStatus, "clinically_reviewed");
     assert.equal(q.rationale.distractors.length, 3);
@@ -1075,9 +1077,10 @@ test("integrated emergencies use pregnancy DKA, tumor-lysis, and febrile-neutrop
   const tls = byId("FNP-IMS-0030");
   assert.equal(tls.correctOptionId, "B");
   assert.match(tls.rationale.correctAnswer, /hyperkalemia, hyperphosphatemia, hyperuricemia/);
-  const neutropenia = byId("FNP-IMS-0031");
-  assert.equal(neutropenia.correctOptionId, "B");
-  assert.match(neutropenia.rationale.correctAnswer, /within 1 hour of triage/);
+  const hematology = read("data/fnp/questions/endocrine-metabolic-hematology.json");
+  const neutropenia = hematology.find(question => question.questionId === "FNP-EMH-0050");
+  assert.equal(neutropenia.correctOptionId, "A");
+  assert.match(neutropenia.rationale.correctAnswer, /within 1 hour of presentation/);
   for (const question of [pregnancyDka, tls, neutropenia]) assert.equal(question.reviewStatus, "clinically_reviewed");
 });
 
@@ -1192,9 +1195,9 @@ test("new cardiovascular questions reflect 2025 ACS and hypertension recommendat
 
 
 test("new geriatric prevention questions follow current RSV, influenza, and osteoporosis guidance", () => {
-  const geri = read("data/fnp/questions/geriatrics-prevention-professional-mixed.json");
-  const byId = id => geri.find(question => question.questionId === id);
-  const rsv = byId("FNP-GPP-0037");
+  const populationHealth = read("data/fnp/questions/population-health-screening-prevention.json");
+  const byId = id => populationHealth.find(question => question.questionId === id);
+  const rsv = byId("FNP-RI-0030");
   assert.equal(rsv.correctOptionId, "A");
   assert.match(rsv.rationale.correctAnswer, /50–74 years/);
   const flu = byId("FNP-GPP-0038");
@@ -1385,4 +1388,382 @@ test("focused question filters respect certification domains and body systems", 
     q.examMappings.anccFnpBc.contentDomain === "implementation" &&
     q.taxonomy.ageGroups.includes("infant")
   ));
+});
+
+
+test("current FNP coverage inventory mirrors all 13 category files", () => {
+  const metadata = read("data/fnp/metadata.json");
+  const questions = metadata.categories.flatMap(category => read(category.file));
+  const coverage = read("data/fnp/coverage-inventory.json");
+  assert.equal(coverage.questionCount, questions.length);
+  assert.equal(coverage.questions.length, questions.length);
+  const byId = new Map(coverage.questions.map(item => [item.questionId, item]));
+  assert.equal(byId.size, questions.length, "coverage inventory IDs are unique");
+  for (const question of questions) {
+    const item = byId.get(question.questionId);
+    assert.ok(item, "coverage entry exists for " + question.questionId);
+    assert.equal(item.stem, question.stem, question.questionId + " stem matches");
+    assert.equal(item.reviewStatus, question.reviewStatus, question.questionId + " review status matches");
+    assert.deepEqual(item.references, question.references || [], question.questionId + " references match");
+  }
+  assert.equal(coverage.questions.filter(item => item.category === "womens-health-pregnancy-pediatrics").length, 135);
+});
+
+test("standard FNP availability includes all clinically reviewed content with no pending or draft items", () => {
+  const metadata = read("data/fnp/metadata.json");
+  const questions = metadata.categories.flatMap(category => read(category.file));
+  const releaseStatuses = getCertification("aanpcb-fnp-c").releaseStatuses;
+  assert.deepEqual(releaseStatuses, ["clinically_reviewed", "approved_for_release"]);
+  assert.deepEqual(getCertification("ancc-fnp-bc").releaseStatuses, releaseStatuses);
+  const available = questions.filter(question => releaseStatuses.includes(question.reviewStatus));
+  assert.equal(available.length, 1086);
+  assert.equal(questions.length, 1086);
+  assert.equal(questions.length - available.length, 0);
+  assert.ok(available.every(question => question.examMappings.aanpcbFnpC.eligible && question.examMappings.anccFnpBc.eligible));
+});
+
+test("FNP reference audit reconciles to every reference in the current 1,086-question bank", () => {
+  const metadata = read("data/fnp/metadata.json");
+  const questions = metadata.categories.flatMap(category => read(category.file));
+  const references = questions.flatMap(question => question.references || []);
+  const audit = read("data/fnp/reference-audit-current.json");
+  const normalizedUrls = new Set(references.map(reference => String(reference.url || "").trim().replace(/\/+$/, "").toLowerCase()).filter(Boolean));
+  assert.equal(audit.questionCount, questions.length);
+  assert.equal(audit.referenceInstances, references.length);
+  assert.equal(audit.uniqueNormalizedUrls, normalizedUrls.size);
+  assert.equal(audit.sources.length, audit.uniqueNormalizedUrls, "one source record is stored per normalized URL");
+  assert.equal(audit.pre2022ReferenceInstances, references.filter(reference => Number.isInteger(reference.year) && reference.year < 2022).length);
+  assert.equal(audit.missingYearReferenceInstances, references.filter(reference => !Number.isInteger(reference.year)).length);
+  assert.equal(audit.missingUrlReferenceInstances, references.filter(reference => !String(reference.url || "").trim()).length);
+  const normalizeUrl = url => String(url || "").trim().replace(/\/+$/, "").toLowerCase();
+  assert.equal(new Set(audit.sources.map(source => normalizeUrl(source.url))).size, audit.sources.length, "source audit URLs are unique");
+  const sourceByUrl = new Map(audit.sources.map(source => [normalizeUrl(source.url), source]));
+  const referencesByUrl = new Map();
+  for (const question of questions) {
+    for (const reference of question.references || []) {
+      const key = normalizeUrl(reference.url);
+      if (!referencesByUrl.has(key)) referencesByUrl.set(key, { count: 0, questionIds: new Set() });
+      const group = referencesByUrl.get(key);
+      group.count++;
+      group.questionIds.add(question.questionId);
+      const source = sourceByUrl.get(key);
+      assert.ok(source, "FNP source inventory includes " + key);
+      assert.ok(source.questionIds.includes(question.questionId), question.questionId + " is mapped to " + key);
+    }
+  }
+  const pendingSources = audit.sources.filter(source => source.currencyStatus === "pending_individual_review");
+  assert.equal(pendingSources.length, audit.pendingCurrencyReviewSourceGroups);
+  assert.equal(pendingSources.reduce((sum, source) => sum + source.referenceInstances, 0), audit.pendingCurrencyReviewReferenceInstances);
+  assert.ok(audit.supersededSources.some(source => source.questionIds.includes("FNP-EMH-0025")));
+  assert.ok(audit.supersededSources.some(source => source.questionIds.includes("FNP-APM-0030")));
+  assert.ok(audit.supersededSources.some(source => source.questionIds.includes("FNP-EMH-0040")));
+  for (const source of audit.sources) {
+    const group = referencesByUrl.get(normalizeUrl(source.url));
+    assert.ok(group, "FNP audit has no unused source group for " + source.url);
+    assert.equal(source.referenceInstances, group.count, "FNP reference count for " + source.url);
+    assert.deepEqual([...source.questionIds].sort(), [...group.questionIds].sort(), "FNP question mapping for " + source.url);
+  }
+
+});
+
+test("2025-2026 FNP guideline refreshes preserve certification-specific clinical objectives", () => {
+  const cv = read("data/fnp/questions/cardiovascular.json");
+  const ri = read("data/fnp/questions/respiratory-infectious.json");
+  const emh = read("data/fnp/questions/endocrine-metabolic-hematology.json");
+  const whp = read("data/fnp/questions/womens-health-pregnancy-pediatrics.json");
+  const apm = read("data/fnp/questions/advanced-pharmacology-medication-safety.json");
+  const byId = (items, id) => items.find(question => question.questionId === id);
+  const valvular = "https://doi.org/10.1093/eurheartj/ehaf194";
+  const thyroid = "https://doi.org/10.1530/ETJ-23-0067";
+  const cap = "https://doi.org/10.1164/rccm.202507-1692ST";
+  const pericarditis = "https://doi.org/10.1093/eurheartj/ehaf192";
+  const acog = "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/06/gestational-hypertension-and-preeclampsia";
+  const surveillance = byId(cv, "FNP-CV-1023");
+  assert.match(surveillance.stem, /asymptomatic severe aortic stenosis/i);
+  assert.match(surveillance.rationale.correctAnswer, /6-month/);
+  assert.equal(surveillance.examMappings.aanpcbFnpC.practiceDomain, "evaluate");
+  assert.equal(surveillance.examMappings.anccFnpBc.contentDomain, "evaluation");
+  assert.ok(surveillance.references.some(reference => reference.url === valvular && reference.year === 2025));
+  assert.ok(byId(cv, "FNP-CV-1024").references.some(reference => reference.url === pericarditis && reference.year === 2025));
+  assert.ok(byId(ri, "FNP-RI-0810").references.some(reference => reference.url === cap && reference.year === 2026));
+  assert.ok(byId(emh, "FNP-EMH-0030").references.some(reference => reference.url === thyroid && reference.year === 2023));
+  assert.ok(byId(emh, "FNP-EMH-0037").clinicalPearl.includes("EU-TIRADS-specific thresholds"));
+  const cfDNA = byId(whp, "FNP-WHP-0054");
+  assert.ok(cfDNA.references.some(reference => reference.url === "https://www.acog.org/clinical/clinical-guidance/practice-advisory/articles/2026/01/screening-for-fetal-chromosomal-abnormalities" && reference.year === 2026));
+  assert.ok(!cfDNA.references.some(reference => reference.url === "https://doi.org/10.1097/AOG.0000000000004084"),
+    "the superseded ACOG Practice Bulletin No. 226 must not remain in the active question references");
+  const cfDNAAudit = read("data/fnp/reference-audit-current.json");
+  assert.ok(cfDNAAudit.supersededSources.some(source =>
+    source.url === "https://doi.org/10.1097/AOG.0000000000004084" && source.questionIds.includes("FNP-WHP-0054")
+  ));
+  const ppgl = byId(emh, "FNP-EMH-0025");
+  assert.ok(ppgl.references.some(reference => reference.url === "https://pmc.ncbi.nlm.nih.gov/articles/PMC12819074/" && reference.year === 2025));
+  assert.ok(!ppgl.references.some(reference => reference.url === "https://doi.org/10.1210/jc.2014-1498"));
+  const tripleWhammy = byId(apm, "FNP-APM-0026");
+  assert.ok(tripleWhammy.references.some(reference => reference.url === "https://doi.org/10.1136/bmj.e8525" && reference.year === 2013));
+  assert.ok(tripleWhammy.references.some(reference => reference.url === "https://doi.org/10.1186/s40780-025-00485-8" && reference.year === 2025));
+  assert.ok(!tripleWhammy.references.some(reference => reference.url === "https://doi.org/10.1136/bmj.f6780"),
+    "the unrelated BMJ orbital-ultrasound DOI must not return to the triple-whammy question");
+  const azithromycin = byId(apm, "FNP-APM-0030");
+  assert.ok(azithromycin.references.some(reference => reference.url === "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/050733s052lbl.pdf" && reference.year === 2026));
+  const sickleFever = byId(emh, "FNP-EMH-0040");
+  assert.ok(sickleFever.references.some(reference => reference.url === "https://doi.org/10.1542/peds.2024-066842" && reference.year === 2024));
+  assert.ok(!sickleFever.references.some(reference => reference.url === "https://www.nhlbi.nih.gov/sites/default/files/publications/56-364N.pdf"));
+  for (const id of ["FNP-WHP-0003", "FNP-WHP-0005", "FNP-WHP-0826"]) {
+    assert.ok(byId(whp, id).references.some(reference => reference.url === acog && reference.year === 2025));
+  }
+});
+
+
+test("FNP pheochromocytoma question excludes the retired Endocrine Society PPGL guideline", () => {
+  const metadata = read("data/fnp/metadata.json");
+  const questions = metadata.categories.flatMap(category => read(category.file));
+  const question = questions.find(item => item.questionId === "FNP-EMH-0819");
+  assert.ok(question.references.some(reference => reference.url.includes("EJ25-0165") && reference.year === 2026));
+  assert.ok(!question.references.some(reference => reference.url.includes("jc.2014-1498") || reference.url.includes("/99/6/1915/2537399")));
+});
+
+
+test("FNP male hypogonadism question includes the 2026 Endocrine Society safety statement", () => {
+  const metadata = read("data/fnp/metadata.json");
+  const questions = metadata.categories.flatMap(category => read(category.file));
+  const question = questions.find(item => item.questionId === "FNP-EMH-0987");
+  assert.ok(question.references.some(reference => reference.url === "https://www.endocrine.org/news-and-advocacy/news-room/2026/statement-on-testosterone-replacement-therapy/" && reference.year === 2026));
+});
+
+test("FNP reference-audit current guideline checks are reconciled",()=>{
+  const audit=read("data/fnp/reference-audit-current.json");
+  assert.equal(audit.referenceInstances,1269);
+  assert.equal(audit.uniqueNormalizedUrls,769);
+  assert.equal(audit.pre2022ReferenceInstances,315);
+  assert.equal(audit.pendingCurrencyReviewSourceGroups,0);
+  assert.equal(audit.pendingCurrencyReviewReferenceInstances,0);
+  for(const url of [
+    "https://doi.org/10.1097/AOG.0000000000004407",
+    "https://doi.org/10.1177/0194599819890327",
+    "https://jcsm.aasm.org/doi/10.5664/jcsm.8986",
+    "https://doi.org/10.1542/peds.2021-052228",
+    "https://doi.org/10.1056/NEJMra2404606",
+    "https://www.neurocriticalcare.org/Portals/0/ENLS%205.0/ENLS%206.0/Protocol%20V6_0%20Status%20Epilepticus.pdf",
+    "https://doi.org/10.1038/s41574-025-01138-4",
+    "https://doi.org/10.1503/cmaj.202308",
+    "https://doi.org/10.1016/j.jaad.2022.04.013",
+    "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+    "https://doi.org/10.1097/AOG.0000000000003411",
+    "https://doi.org/10.1212/WNL.0000000000007466",
+    "https://journal.chestnet.org/article/S0012-3692(21)01506-3/fulltext",
+    "https://publications.aap.org/pediatrics/article/141/3/e20174082/37636/Guidelines-for-Adolescent-Depression-in-Primary",
+    "https://publications.aap.org/pediatrics/article/144/4/e20192528/81590/Clinical-Practice-Guideline-for-the-Diagnosis",
+    "https://publications.aap.org/pediatrics/article/148/2/e2021052228/179783/Evaluation-and-Management-of-Well-Appearing",
+    "https://pubmed.ncbi.nlm.nih.gov/30575639/",
+    "https://thorax.bmj.com/content/72/Suppl_1/ii1",
+    "https://rheumatology.org/clinical-practice-guidelines/rheumatoid-arthritis",
+    "https://store.samhsa.gov/product/tip-63-medications-opioid-use-disorder/pep21-02-01-002"
+  ]){
+    const source=audit.sources.find(item=>item.url===url);
+    assert.equal(source.currencyStatus,"current_guideline_page_checked",url);
+  }
+});
+
+test("appendicitis questions cite the current 2025 WSES guideline and retain superseded sources as historical context",()=>{const qs=read("data/fnp/questions/gastrointestinal-hepatobiliary.json");for(const id of ["FNP-GI-0051","FNP-GI-0866"])assert.ok(qs.find(item=>item.questionId===id).references.some(r=>r.url==="https://doi.org/10.1001/jamasurg.2025.6218"),id);const audit=read("data/fnp/reference-audit-current.json");assert.equal(audit.sources.find(s=>s.url==="https://pmc.ncbi.nlm.nih.gov/articles/PMC7386163/").currencyStatus,"superseded_guideline");assert.equal(audit.sources.find(s=>s.url==="https://wjes.biomedcentral.com/articles/10.1186/s13017-020-00306-3").currencyStatus,"superseded_guideline");});
+
+
+test("WHP source identifiers and transferred questions are reconciled without duplicate IDs", () => {
+  const whp = read("data/fnp/questions/womens-health-pregnancy-pediatrics.json");
+  for (let number = 139; number <= 156; number++) {
+    const id = "FNP-WHP-" + String(number).padStart(4, "0");
+    const question = whp.find(item => item.questionId === id);
+    assert.ok(question, "question exists: " + id);
+    assert.equal(question.reviewStatus, "clinically_reviewed", id + " has completed review");
+    assert.equal(question.authoringStatus, undefined, id + " is no longer a draft");
+  }
+  const expected = {
+    "FNP-WHP-0055": { field: "answer", pattern: /cognitive behavioral therapy/i },
+    "FNP-WHP-0075": { field: "stem", pattern: /42-day-old term infant/i },
+    "FNP-WHP-0095": { field: "answer", pattern: /fezolinetant/i },
+    "FNP-WHP-0135": { field: "stem", pattern: /RSV season/i },
+    "FNP-WHP-0136": { field: "answer", pattern: /81 mg of aspirin/i },
+    "FNP-WHP-0137": { field: "subtopic", pattern: /pyelonephritis/i },
+    "FNP-WHP-0138": { field: "stem", pattern: /CYP2D6/i },
+    "FNP-WHP-0919": { field: "stem", pattern: /safety-monitoring plan/i }
+  };
+  for (const [id, expectation] of Object.entries(expected)) {
+    const question = whp.find(item => item.questionId === id);
+    assert.ok(question, "question exists: " + id);
+    const actual = expectation.field === "answer"
+      ? question.options.find(option => option.id === question.correctOptionId)?.text
+      : expectation.field === "subtopic" ? question.taxonomy?.subtopic : question.stem;
+    assert.match(actual || "", expectation.pattern, id + " matches the source assignment");
+  }
+  assert.equal(whp.find(item => item.questionId === "FNP-WHP-0138").reviewStatus, "clinically_reviewed");
+  assert.equal(whp.find(item => item.questionId === "FNP-WHP-0138").authoringStatus, undefined);
+  const tamoxifenSource = read("data/fnp/reference-audit-current.json").sources.find(item => item.url === "https://pmc.ncbi.nlm.nih.gov/articles/PMC5931215/");
+  assert.equal(tamoxifenSource.currencyStatus, "current_guideline_page_checked");
+  assert.equal(new Set(whp.map(item => item.questionId)).size, whp.length, "all WHP IDs remain unique");
+});
+
+test("FNP updated source companions are mapped to their intended questions", () => {
+  const metadata = read("data/fnp/metadata.json");
+  const questions = metadata.categories.flatMap(category => read(category.file));
+  const byId = new Map(questions.map(question => [question.questionId, question]));
+  const expected = [
+    ["FNP-RGU-0847", "https://kdigo.org/guidelines/ckd-evaluation-and-management/"],
+    ["FNP-APM-0019", "https://doi.org/10.1056/NEJMra2404606"],
+    ["FNP-NP-0022", "https://www.neurocriticalcare.org/Portals/0/ENLS%205.0/ENLS%206.0/Protocol%20V6_0%20Status%20Epilepticus.pdf"],
+    ["FNP-IMS-0011", "https://doi.org/10.1038/s41574-025-01138-4"],
+    ["FNP-APM-0940", "https://doi.org/10.1503/cmaj.202308"],
+    ["FNP-DH-0025", "https://doi.org/10.1016/j.jaad.2022.04.013"]
+  ];
+  for (const [id, url] of expected) {
+    assert.ok(byId.get(id)?.references.some(reference => reference.url === url), id + " includes current companion");
+  }
+});
+
+
+test("FNP AUA 2023 testicular-cancer amendment is cited by both mapped questions", () => {
+  const questions = read("data/fnp/questions/renal-genitourinary.json");
+  for (const id of ["FNP-RGU-0032", "FNP-RGU-0985"]) {
+    assert.ok(questions.find(question => question.questionId === id).references.some(reference =>
+      reference.url === "https://www.auanet.org/documents/Guidelines/PDF/2023%20Guidelines/TC%20Unabridged%20091223.pdf"
+    ), id + " includes the official 2023 AUA amendment");
+  }
+});
+
+
+test("FNP-WHP-0028 uses the 2025 ACOG-endorsed SMFM cfDNA guidance and retains PB226 as superseded history", () => {
+  const whp = read("data/fnp/questions/womens-health-pregnancy-pediatrics.json");
+  const question = whp.find(item => item.questionId === "FNP-WHP-0028");
+  assert.ok(question.references.some(reference => reference.url === "https://publications.smfm.org/publications/620-society-for-maternal-fetal-medicine-consult-series-74cell/"));
+  assert.ok(question.references.some(reference => reference.url === "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/10/screening-for-fetal-chromosomal-abnormalities"));
+  assert.match(question.rationale.correctAnswer, /all obstetric patients regardless of age/i);
+  const audit = read("data/fnp/reference-audit-current.json");
+  assert.equal(audit.sources.find(source => source.url === "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/10/screening-for-fetal-chromosomal-abnormalities").currencyStatus, "superseded_guideline");
+  assert.equal(audit.sources.find(source => source.url === "https://publications.smfm.org/publications/620-society-for-maternal-fetal-medicine-consult-series-74cell/").currencyStatus, "current_guideline_page_checked");
+});
+
+
+test("FNP-WHP-0915 tracks the July 2026 NICE NG88 update", () => {
+  const whp = read("data/fnp/questions/womens-health-pregnancy-pediatrics.json");
+  const question = whp.find(item => item.questionId === "FNP-WHP-0915");
+  const reference = question.references.find(item => item.url === "https://www.nice.org.uk/guidance/ng88");
+  assert.equal(reference.lastUpdated, "2026-07-07");
+  assert.equal(reference.accessedOn, "2026-12-22");
+  const audit = read("data/fnp/reference-audit-current.json");
+  assert.equal(audit.sources.find(item => item.url === reference.url).currencyStatus, "current_guideline_page_checked");
+});
+
+
+test("FNP current anxiety, STI, asthma, PROM, and Parkinson guidance references are refreshed", () => {
+  const sources = [
+    ["data/fnp/questions/neurology-psychiatry.json", "FNP-NP-0029", "https://www.nice.org.uk/guidance/cg113/chapter/Recommendations"],
+    ["data/fnp/questions/neurology-psychiatry.json", "FNP-NP-0876", "https://www.nice.org.uk/guidance/cg113"],
+    ["data/fnp/questions/womens-health-pregnancy-pediatrics.json", "FNP-WHP-0014", "https://www.cdc.gov/std/treatment-guidelines/bv.htm"],
+    ["data/fnp/questions/womens-health-pregnancy-pediatrics.json", "FNP-WHP-0959", "https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm"],
+    ["data/fnp/questions/womens-health-pregnancy-pediatrics.json", "FNP-WHP-0958", "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm"],
+    ["data/fnp/questions/womens-health-pregnancy-pediatrics.json", "FNP-WHP-0024", "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/03/prelabor-rupture-of-membranes"],
+    ["data/fnp/questions/neurology-psychiatry.json", "FNP-NP-0026", "https://www.neurology.org/doi/10.1212/WNL.0000000000012868"],
+    ["data/fnp/questions/respiratory-infectious.json", "FNP-RI-1013", "https://www.nhlbi.nih.gov/health-topics/asthma-management-guidelines-2020-updates"]
+  ];
+  for (const [file, id, url] of sources) {
+    const question = read(file).find(item => item.questionId === id);
+    assert.ok(question.references.some(reference => reference.url === url && reference.accessedOn === "2026-12-22"), id + " current source checked");
+  }
+});
+
+
+test("current IDSA, AAOS, and SANJO guidelines support pyelonephritis, rotator cuff, and septic arthritis items", () => {
+  const checks = [
+    ["data/fnp/questions/renal-genitourinary.json", "FNP-RGU-0006", "https://www.idsociety.org/practice-guideline/complicated-urinary-tract-infections"],
+    ["data/fnp/questions/musculoskeletal-rheumatology.json", "FNP-MSK-0006", "https://www.aaos.org/quality/quality-programs/rotator-cuff"],
+    ["data/fnp/questions/musculoskeletal-rheumatology.json", "FNP-MSK-0015", "https://jbji.copernicus.org/articles/8/29/2023/"]
+  ];
+  for (const [file, id, url] of checks) {
+    const question = read(file).find(item => item.questionId === id);
+    assert.ok(question.references.some(reference => reference.url === url && reference.year >= 2023), id + " includes current guideline");
+  }
+});
+
+
+test("historical AAFP reviews are supplemented by current IDSA, AAOS, and SANJO guidelines", () => {
+  const audit = read("data/fnp/reference-audit-current.json");
+  for (const url of [
+    "https://www.aafp.org/pubs/afp/issues/2020/0801/p173.html",
+    "https://www.aafp.org/pubs/afp/issues/2016/0515/p924.html",
+    "https://www.aafp.org/pubs/afp/issues/2021/1200/p589.html"
+  ]) assert.equal(audit.sources.find(source => source.url === url).currencyStatus, "historical_review_supplemented");
+});
+
+test("FNP metadata review summary matches the 1,086 question records", () => {
+  const metadata = read("data/fnp/metadata.json");
+  assert.equal(metadata.reviewSummary.totalQuestions, 1086);
+  assert.equal(metadata.reviewSummary.clinicallyReviewed, 1086);
+  assert.equal(metadata.reviewSummary.pendingClinicalReview, 0);
+  assert.equal(metadata.reviewSummary.draft, 0);
+  assert.equal(metadata.reviewSummary.needsRevision, 0);
+  assert.equal(metadata.reviewSummary.approvedForRelease, 0);
+});
+
+test("FNP-DH-0968 uses the 2026 joint AAD/HSF hidradenitis guideline", () => {
+  const questions = read("data/fnp/questions/dermatology-heent.json");
+  const question = questions.find(item => item.questionId === "FNP-DH-0968");
+  assert.ok(question.references.some(reference => reference.year === 2026 && reference.url === "https://www.aad.org/member/clinical-quality/guidelines/hidradenitis-suppurativa"));
+  assert.match(question.rationale.correctAnswer, /strongly recommends biologic therapy/i);
+  assert.match(question.rationale.correctAnswer, /tobacco-cessation support/i);
+  const audit = read("data/fnp/reference-audit-current.json");
+  assert.equal(audit.sources.find(source => source.url === "https://www.hs-foundation.org/clinical-guidelines").currencyStatus, "superseded_guideline");
+  assert.equal(audit.sources.find(source => source.url === "https://www.aad.org/member/clinical-quality/guidelines/hidradenitis-suppurativa").currencyStatus, "current_guideline_page_checked");
+});
+
+test("current FDA labels replace older apixaban, linezolid, and gabapentin labels", () => {
+  const audit = read("data/fnp/reference-audit-current.json");
+  const current = [
+    "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/202155s042lbl.pdf",
+    "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/21132s049lbl.pdf",
+    "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/1129s060%3B20235s080%3B20882s061lbl.pdf"
+  ];
+  for (const url of current) assert.equal(audit.sources.find(source => source.url === url).currencyStatus, "current_fda_label_checked");
+  for (const url of [
+    "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/202155s032lbl.pdf",
+    "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/206473s003lbl.pdf",
+    "https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/020235s064,020882s047,021129s046lbl.pdf"
+  ]) assert.equal(audit.sources.find(source => source.url === url).currencyStatus, "superseded_label");
+});
+
+test("FNP-MSK-0017 uses current NICE low-back-pain guidance and retains inactive ACP history", () => {
+  const questions = read("data/fnp/questions/musculoskeletal-rheumatology.json");
+  const question = questions.find(item => item.questionId === "FNP-MSK-0017");
+  assert.ok(question.references.some(reference => reference.url === "https://www.nice.org.uk/guidance/NG59/chapter/Recommendations"));
+  assert.match(question.rationale.correctAnswer, /normal activity as tolerated/i);
+  assert.match(question.rationale.correctAnswer, /Do not obtain routine imaging/i);
+  const audit = read("data/fnp/reference-audit-current.json");
+  assert.equal(audit.sources.find(source => source.url === "https://www.acponline.org/clinical-information/guidelines").currencyStatus, "inactive_guideline_historical");
+  assert.equal(audit.sources.find(source => source.url === "https://www.nice.org.uk/guidance/NG59/chapter/Recommendations").currencyStatus, "current_guideline_page_checked");
+});
+
+test("FNP neutropenic-fever reference remains the current official ASCO/IDSA outpatient guideline", () => {
+  const audit = read("data/fnp/reference-audit-current.json");
+  const source = audit.sources.find(item => item.url === "https://www.idsociety.org/practice-guideline/fever-and-neutropenia-in-adults-with-cancer/");
+  assert.equal(source.currencyStatus, "current_guideline_page_checked");
+  assert.equal(source.reviewedOn, "2026-12-23");
+});
+
+test("current FNP specialty companions and current FDA gabapentin label are mapped to their questions", () => {
+  const cases = [
+    ["data/fnp/questions/dermatology-heent.json","FNP-DH-0026","https://eyewiki.aao.org/Herpes_Zoster_Ophthalmicus"],
+    ["data/fnp/questions/advanced-pharmacology-medication-safety.json","FNP-APM-0008","https://www.lipid.org/resource/nla-scientific-statement-on-statin-intolerance-a-new-definition-and-key-considerations-for-ascvd-risk-reduction-in-the-statin-intolerant-patient/"],
+    ["data/fnp/questions/endocrine-metabolic-hematology.json","FNP-EMH-0022","https://pmc.ncbi.nlm.nih.gov/articles/PMC6140607/"],
+    ["data/fnp/questions/geriatrics-prevention-professional-mixed.json","FNP-GPP-0014","https://doi.org/10.1097/ASW.0000000000000208"],
+    ["data/fnp/questions/advanced-pharmacology-medication-safety.json","FNP-APM-1021","https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/1129s060%3B20235s080%3B20882s061lbl.pdf"]
+  ];
+  const audit = read("data/fnp/reference-audit-current.json");
+  for (const [path,id,url] of cases) {
+    const question = read(path).find(item => item.questionId === id);
+    assert.ok(question.references.some(reference => reference.url === url), id + " contains current companion " + url);
+    const source = audit.sources.find(item => item.url === url);
+    assert.ok(source, "audit record exists for " + url);
+    assert.notEqual(source.currencyStatus, "pending_individual_review");
+  }
+  const gab = audit.sources.find(item => item.url === "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/1129s060%3B20235s080%3B20882s061lbl.pdf");
+  assert.equal(gab.referenceInstances, 2);
+  assert.ok(gab.questionIds.includes("FNP-IMS-0946") && gab.questionIds.includes("FNP-APM-1021"));
 });

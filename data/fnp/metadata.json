@@ -1,7 +1,7 @@
 {
-  "questionBankVersion": "1.0.0",
+  "questionBankVersion": "2.0.0",
   "schema": "data/fnp/schema/question.schema.json",
-  "allocationStatus": "clinical_review_complete_pending_release_approval",
+  "allocationStatus": "editorial_review_complete_pending_independent_clinical_review_and_release_approval",
   "certifications": {
     "aanpcbFnpC": "data/fnp/blueprints/aanpcb-fnp-c.json",
     "anccFnpBc": "data/fnp/blueprints/ancc-fnp-bc.json"
@@ -11,41 +11,47 @@
       "id": "cardiovascular",
       "label": "Cardiovascular",
       "targetCount": 130,
+      "actualCount": 128,
       "file": "data/fnp/questions/cardiovascular.json",
-      "authoredCount": 130
+      "authoredCount": 128
     },
     {
       "id": "respiratory-infectious",
       "label": "Respiratory and Infectious Disease",
       "targetCount": 90,
+      "actualCount": 84,
       "file": "data/fnp/questions/respiratory-infectious.json",
-      "authoredCount": 90
+      "authoredCount": 84
     },
     {
       "id": "endocrine-metabolic-hematology",
       "label": "Endocrine, Metabolic, and Hematology",
       "targetCount": 100,
+      "actualCount": 96,
       "file": "data/fnp/questions/endocrine-metabolic-hematology.json",
-      "authoredCount": 100
+      "authoredCount": 96
     },
     {
       "id": "gastrointestinal-hepatobiliary",
       "label": "Gastrointestinal and Hepatobiliary",
       "targetCount": 80,
+      "actualCount": 102,
       "file": "data/fnp/questions/gastrointestinal-hepatobiliary.json",
-      "authoredCount": 103
+      "authoredCount": 102
     },
     {
       "id": "womens-health-pregnancy-pediatrics",
       "label": "Women's Health, Pregnancy, and Pediatrics",
       "targetCount": 110,
+      "actualCount": 135,
       "file": "data/fnp/questions/womens-health-pregnancy-pediatrics.json",
-      "authoredCount": 114
+      "authoredCount": 135
     },
     {
       "id": "neurology-psychiatry",
       "label": "Neurology and Psychiatry",
       "targetCount": 80,
+      "actualCount": 84,
       "file": "data/fnp/questions/neurology-psychiatry.json",
       "authoredCount": 84
     },
@@ -53,6 +59,7 @@
       "id": "musculoskeletal-rheumatology",
       "label": "Musculoskeletal and Rheumatology",
       "targetCount": 65,
+      "actualCount": 75,
       "file": "data/fnp/questions/musculoskeletal-rheumatology.json",
       "authoredCount": 75
     },
@@ -60,6 +67,7 @@
       "id": "renal-genitourinary",
       "label": "Renal and Genitourinary",
       "targetCount": 65,
+      "actualCount": 84,
       "file": "data/fnp/questions/renal-genitourinary.json",
       "authoredCount": 84
     },
@@ -67,36 +75,41 @@
       "id": "dermatology-heent",
       "label": "Dermatology and HEENT",
       "targetCount": 60,
+      "actualCount": 74,
       "file": "data/fnp/questions/dermatology-heent.json",
-      "authoredCount": 73
+      "authoredCount": 74
     },
     {
       "id": "geriatrics-prevention-professional-mixed",
       "label": "Geriatrics, Prevention, Professional Practice, and Mixed Cases",
       "targetCount": 60,
+      "actualCount": 41,
       "file": "data/fnp/questions/geriatrics-prevention-professional-mixed.json",
-      "authoredCount": 60
+      "authoredCount": 41
     },
     {
       "id": "advanced-pharmacology-medication-safety",
       "label": "Advanced Pharmacology and Medication Safety",
       "targetCount": 60,
+      "actualCount": 58,
       "file": "data/fnp/questions/advanced-pharmacology-medication-safety.json",
-      "authoredCount": 60
+      "authoredCount": 58
     },
     {
       "id": "integrated-multisystem",
       "label": "Integrated Multisystem Cases",
       "targetCount": 60,
+      "actualCount": 59,
       "file": "data/fnp/questions/integrated-multisystem.json",
-      "authoredCount": 60
+      "authoredCount": 59
     },
     {
       "id": "population-health-screening-prevention",
       "label": "Population Health, Screening, and Prevention",
       "targetCount": 40,
+      "actualCount": 66,
       "file": "data/fnp/questions/population-health-screening-prevention.json",
-      "authoredCount": 51
+      "authoredCount": 66
     }
   ],
   "reviewStatuses": [
@@ -106,16 +119,20 @@
     "approved_for_release",
     "needs_revision"
   ],
-  "releasePolicy": "Only approved_for_release questions are eligible for standard learner sessions. Software validation is not clinical review.",
+  "releasePolicy": "Standard learner sessions include questions with reviewStatus clinically_reviewed or approved_for_release. Questions marked pending_clinical_review, draft, or needs_revision are excluded. The clinically_reviewed status reflects the editorial review state described in reviewSummary.note; it is distinct from approved_for_release.",
   "note": "The original 1,000-item subject allocation is PrepEd's initial authoring baseline, not an official certification blueprint or a hard maximum. Every item has independent AANPCB and ANCC mapping.",
   "initialMilestoneCount": 1000,
   "maximumQuestionCount": null,
   "expansionPolicy": "No fixed maximum. Expand beyond the 1,000-item milestone when needed to close meaningful AANPCB/ANCC blueprint or life-span coverage gaps; do not add low-value or duplicate questions merely to increase count.",
   "reviewSummary": {
-    "totalQuestions": 1084,
-    "clinicallyReviewed": 1084,
+    "totalQuestions": 1086,
+    "clinicallyReviewed": 1086,
+    "pendingClinicalReview": 0,
+    "draft": 0,
+    "needsRevision": 0,
     "approvedForRelease": 0,
-    "reviewedOn": "2026-12-13",
-    "note": "All authored questions have undergone model editorial content review for clinical alignment, answer logic, rationale quality, and exam mapping. This is not independent clinician sign-off. Clinical review does not equal release approval; items remain ineligible for standard learner sessions until approved_for_release."
-  }
+    "reviewedOn": "2026-12-22",
+    "note": "All 1,086 question records currently carry reviewStatus clinically_reviewed. This is the editorial review state described in reviewSummary.note; it is not independent clinician sign-off. Release approval remains a separate status."
+  },
+  "masterQuestionFile": "data/fnp/questions.json"
 }

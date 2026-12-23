@@ -989,6 +989,13 @@
         "year": 2016,
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4854958/",
         "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Hyponatraemia in ageing",
+        "url": "https://doi.org/10.1038/s41574-025-01138-4",
+        "year": 2025,
+        "organization": "Nature Reviews Endocrinology",
+        "accessedOn": "2026-12-22"
       }
     ],
     "taxonomy": {
@@ -1809,6 +1816,13 @@
         "url": "https://www.atsjournals.org/doi/10.1164/rccm.201908-1581ST",
         "year": 2019,
         "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline",
+        "organization": "American Thoracic Society",
+        "url": "https://doi.org/10.1164/rccm.202507-1692ST",
+        "year": 2026,
+        "accessedOn": "2026-12-21"
       }
     ],
     "taxonomy": {
@@ -2598,13 +2612,6 @@
         "accessedOn": "2026-12-13"
       },
       {
-        "title": "Diabetes Mellitus in Pregnancy: ACOG Practice Bulletin",
-        "organization": "American College of Obstetricians and Gynecologists",
-        "year": 2018,
-        "url": "https://doi.org/10.1097/AOG.0000000000002702",
-        "accessedOn": "2026-12-13"
-      },
-      {
         "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report",
         "organization": "ADA, EASD, JBDS, AACE, and Diabetes Technology Society",
         "year": 2024,
@@ -2736,95 +2743,6 @@
         "adult"
       ],
       "drugAgents": []
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
-    "questionId": "FNP-IMS-0031",
-    "stem": "A 55-year-old receiving cytotoxic chemotherapy 10 days ago presents to an urgent care clinic with an oral temperature of 38.4°C (101.1°F). The absolute neutrophil count is 350 cells/µL. Blood pressure is currently stable. What is the most appropriate action?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Send the patient home with oral acetaminophen and repeat the CBC in 48 hours"
-      },
-      {
-        "id": "B",
-        "text": "Arrange immediate emergency evaluation, obtain appropriate cultures, and initiate empiric broad-spectrum antibiotics promptly, ideally within 1 hour of triage"
-      },
-      {
-        "id": "C",
-        "text": "Wait for a second fever measurement before contacting oncology"
-      },
-      {
-        "id": "D",
-        "text": "Start oral amoxicillin alone and reassess in one week"
-      }
-    ],
-    "correctOptionId": "B",
-    "rationale": {
-      "correctAnswer": "A single oral temperature of at least 38.3°C with an absolute neutrophil count below 500 cells/µL meets criteria for febrile neutropenia. This is an oncologic emergency because infection may progress rapidly despite initially stable vital signs. The patient requires urgent hospital-based evaluation, cultures, and prompt empiric broad-spectrum antibacterial therapy; ASCO/IDSA guidance recommends the initial empiric dose within 1 hour of triage.",
-      "distractors": [
-        {
-          "optionId": "A",
-          "whyIncorrect": "Outpatient observation is unsafe in a patient with febrile neutropenia unless strict validated low-risk criteria and an oncology-directed outpatient pathway are met."
-        },
-        {
-          "optionId": "C",
-          "whyIncorrect": "The single temperature meets the fever threshold; treatment should not be delayed for a second measurement."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "Oral amoxicillin alone does not provide the broad antipseudomonal coverage required for initial management of febrile neutropenia."
-        }
-      ]
-    },
-    "clinicalPearl": "A single oral temperature ≥38.3°C with ANC <500 cells/µL is febrile neutropenia; arrange urgent hospital assessment and prompt empiric broad-spectrum antibiotics.",
-    "references": [
-      {
-        "title": "ASCO/IDSA Clinical Practice Guideline Update for Outpatient Management of Fever and Neutropenia in Adults Treated for Malignancy",
-        "organization": "American Society of Clinical Oncology and Infectious Diseases Society of America",
-        "url": "https://www.idsociety.org/practice-guideline/fever-and-neutropenia-in-adults-with-cancer/",
-        "year": 2018,
-        "accessedOn": "2026-12-09"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "integrated-multisystem",
-      "subtopic": "recognition and immediate management of febrile neutropenia",
-      "bodySystems": [
-        "hematologic",
-        "infectious"
-      ],
-      "ageGroups": [
-        "middle-adult"
-      ],
-      "difficulty": "hard"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "plan"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "implementation"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "cardiovascular",
-        "head-eyes-ears-nose-throat",
-        "hematopoietic",
-        "immune"
-      ],
-      "ageGroups": [
-        "adult"
-      ],
-      "drugAgents": [
-        "analgesic",
-        "anti-infective"
-      ]
     }
   },
   {
@@ -4746,7 +4664,7 @@
     ],
     "correctOptionId": "C",
     "rationale": {
-      "correctAnswer": "Gabapentin is renally cleared and can accumulate in CKD, causing sedation, confusion, and myoclonus; evaluate other emergencies while reviewing dose and renal function.",
+      "correctAnswer": "Gabapentin is renally cleared and can accumulate in CKD, causing somnolence, sedation, dizziness, and confusion. The current FDA label requires renal-function-based dose adjustment and warns about respiratory depression with concomitant CNS depressants or underlying respiratory impairment. Evaluate other emergencies while reviewing renal function and holding or adjusting the dose.",
       "distractors": [
         {
           "optionId": "A",
@@ -4777,6 +4695,13 @@
         "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
         "year": 2024,
         "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "Neurontin (gabapentin) Prescribing Information",
+        "organization": "U.S. Food and Drug Administration",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/1129s060%3B20235s080%3B20882s061lbl.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-23"
       }
     ],
     "taxonomy": {

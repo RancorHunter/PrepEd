@@ -4,12 +4,12 @@ PrepEd uses one shared application and one shared set of study modes. The **Cert
 
 | Dropdown option | Question bank | Configuration |
 |---|---:|---|
-| AANPCB FNP-C | 1,084 questions | AANPCB blueprint, mappings, and learner progress |
-| ANCC FNP-BC | 1,084 shared FNP questions | Separate ANCC blueprint, mappings, and learner progress |
+| AANPCB FNP-C | 1,086 authored and available | AANPCB blueprint, mappings, and learner progress |
+| ANCC FNP-BC | 1,086 shared FNP questions (1,086 available) | Separate ANCC blueprint, mappings, and learner progress |
 | Barkley Prep | 550 questions | Its own subject organization, question bank, and learner progress |
-| AACN CMC | 1,025 questions | AACN CMC blueprint, exam configuration, and learner progress |
+| AACN CMC | 1,026 questions | AACN CMC blueprint, exam configuration, and learner progress |
 
-Barkley Prep is its own prep option. It is not another name for AANPCB FNP-C, ANCC FNP-BC, or AACN CMC. AACN CMC is a separate cardiac-medicine product. The FNP options share their underlying bank but retain independent blueprint eligibility, exam weighting, and learner records.
+Barkley Prep is its own prep option. It is not another name for AANPCB FNP-C, ANCC FNP-BC, or AACN CMC. AACN CMC is a separate cardiac-medicine product. The FNP options share their underlying bank but retain independent blueprint eligibility, exam weighting, and learner records. The inherited 36-card focused-test catalog from the reverse-engineered shell has been removed because it was placeholder content, not 36 supported certification exams. The long-term goal of expanding to 36 certifications is a future product roadmap, not a claim about current support.
 
 ## Shared Study Modes
 
@@ -27,6 +27,10 @@ Every dropdown option uses the same nine Study Modes:
 
 The modes and interface are shared. The selected product supplies its own questions, answer keys, explanations, clinical pearls, references, subject organization, exam settings where applicable, and progress namespace. Bookmarks remain available as a separate review utility.
 
+## Subject-first learner navigation
+
+The former FNP Content Plan panel and its target/actual count rows are not part of the learner interface. The four certification options use one subject browser that adapts to the selected bank. Subject rows are accessible buttons; selecting one opens a separate detail screen with its available-question count and a **Start subject questions** action. Questions do not begin until that action is selected. Returning to the subject list preserves the subject's saved session and question position. The old 36-card focused-test placeholder catalog is also removed.
+
 ## Barkley Prep bank
 
 - 550 numbered questions, BARKLEY-0001 through BARKLEY-0550.
@@ -38,7 +42,7 @@ The modes and interface are shared. The selected product supplies its own questi
 
 ## AACN CMC bank
 
-AACN CMC remains separate in content/cmc/ with question IDs CMC-0001 through CMC-1025, its own AACN blueprint, exam settings, and progress namespace. The CMC branch and question bank are not Barkley Prep.
+AACN CMC remains separate in content/cmc/ with question IDs CMC-0001 through CMC-1026, its own AACN blueprint (effective November 19, 2026), exam settings, and progress namespace. The CMC branch and question bank are not Barkley Prep.
 
 ## Validation and development
 
@@ -47,3 +51,15 @@ AACN CMC remains separate in content/cmc/ with question IDs CMC-0001 through CMC
 - Learner records are stored locally in certification-specific browser-storage namespaces.
 
 The current Barkley separation work is on feat/barkley-prep-foundation. It has not been merged into main.
+
+## Quality assurance and maintenance
+
+Run the complete local validation suite before merging or deploying:
+
+- `npm run check` — validates FNP and CMC question banks, certification/domain mappings, reference inventories, the structured clinical-review inventory, duplicate/near-duplicate screens, unit tests, and the static build.
+- `npm run test:browser` — runs the full Playwright learner-workflow regression suite across FNP, CMC, and Barkley Prep.
+- `npm run test:preview-smoke` — checks the hosted integration preview, certification selectors, removal of the obsolete FNP Content Plan panel and target/actual ratios, clickable subjects across all four certifications, subject-detail screens, explicit Start actions, question loading, answer feedback, and mobile layout.
+- `npm run build:clinical-review-inventory` — regenerates `data/clinical-review-inventory.json` after review-status changes.
+- `npm run audit:cmc-overlap` — generates the CMC objective-overlap report.
+
+The GitHub Actions validation workflow runs on relevant pushes and pull requests, supports manual dispatch, and includes a weekly scheduled run once the workflow is present on the repository's default branch. The hosted integration preview receives a lightweight smoke test on pushes and daily. Audit reports are retained as workflow artifacts.

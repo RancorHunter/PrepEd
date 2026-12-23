@@ -777,90 +777,6 @@
   },
   {
     "schemaVersion": "1.1.0",
-    "questionId": "FNP-EMH-0011",
-    "stem": "A 50-year-old with type 2 diabetes has an A1C of 6.8% but reports frequent symptomatic hypoglycemia while taking a sulfonylurea. What is the most appropriate management principle?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Reassess the treatment regimen and reduce or discontinue the hypoglycemia-causing medication as appropriate"
-      },
-      {
-        "id": "B",
-        "text": "Continue the same dose because A1C is near target"
-      },
-      {
-        "id": "C",
-        "text": "Add a second sulfonylurea"
-      },
-      {
-        "id": "D",
-        "text": "Ignore symptoms if the A1C is below 7%"
-      }
-    ],
-    "correctOptionId": "A",
-    "rationale": {
-      "correctAnswer": "A1C does not capture glycemic variability or hypoglycemia burden. Recurrent symptomatic hypoglycemia warrants medication reassessment and deintensification or substitution of hypoglycemia-causing agents when appropriate.",
-      "distractors": [
-        {
-          "optionId": "B",
-          "whyIncorrect": "A near-target A1C does not justify recurrent hypoglycemia; safety and individualized goals matter."
-        },
-        {
-          "optionId": "C",
-          "whyIncorrect": "Adding another sulfonylurea increases hypoglycemia risk."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "Symptoms of hypoglycemia require action even when the average A1C appears acceptable."
-        }
-      ]
-    },
-    "clinicalPearl": "Individualize glycemic targets and deintensify hypoglycemia-causing medications when recurrent lows occur.",
-    "references": [
-      {
-        "title": "Standards of Care in Diabetes—2026",
-        "organization": "ADA",
-        "url": "https://diabetesjournals.org/care/issue/49/Supplement_1",
-        "year": 2026,
-        "accessedOn": "2026-12-09"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "endocrine-metabolic-hematology",
-      "bodySystems": [
-        "endocrine"
-      ],
-      "ageGroups": [
-        "middle-adult"
-      ],
-      "difficulty": "moderate",
-      "subtopic": "Individualize glycemic targets and deintensify hypoglycemia-causing medications when recurrent lows "
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "evaluate"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "evaluation"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "endocrine"
-      ],
-      "ageGroups": [
-        "adult"
-      ],
-      "drugAgents": [
-        "endocrine"
-      ]
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
     "questionId": "FNP-EMH-0012",
     "stem": "A 43-year-old has a newly discovered thyroid nodule. TSH is suppressed. Which next diagnostic step is appropriate?",
     "options": [
@@ -1758,6 +1674,13 @@
         "url": "https://www.thyroid.org/graves-disease/",
         "year": 2016,
         "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "2018 European Thyroid Association Guideline for the Management of Graves' Hyperthyroidism",
+        "organization": "European Thyroid Association",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6140607/",
+        "year": 2018,
+        "accessedOn": "2026-12-23"
       }
     ],
     "taxonomy": {
@@ -1991,7 +1914,7 @@
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "The Endocrine Society recommends initial biochemical testing for pheochromocytoma or paraganglioma with plasma free metanephrines or urinary fractionated metanephrines. These metabolites are produced continuously within tumors and are more sensitive than episodic catecholamine measurements. Imaging generally follows biochemical evidence.",
+      "correctAnswer": "Current PPGL guidance recommends biochemical screening with fractionated catecholamines and their metabolites in blood or urine. Plasma free metanephrines or 24-hour urinary fractionated metanephrines are appropriate sensitive initial tests. Imaging generally follows biochemical evidence rather than preceding it.",
       "distractors": [
         {
           "optionId": "B",
@@ -2010,11 +1933,11 @@
     "clinicalPearl": "Use plasma free or 24-hour urinary fractionated metanephrines as the initial biochemical tests for suspected pheochromocytoma.",
     "references": [
       {
-        "title": "Pheochromocytoma and Paraganglioma: An Endocrine Society Clinical Practice Guideline",
-        "organization": "Endocrine Society",
-        "url": "https://doi.org/10.1210/jc.2014-1498",
-        "year": 2014,
-        "accessedOn": "2026-12-09"
+        "title": "Japan Endocrine Society Clinical Practice Guideline for the Diagnosis and Management of Pheochromocytoma and Paraganglioma 2025",
+        "organization": "Japan Endocrine Society",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12819074/",
+        "year": 2025,
+        "accessedOn": "2026-12-21"
       }
     ],
     "taxonomy": {
@@ -2454,6 +2377,13 @@
         "url": "https://doi.org/10.1089/thy.2015.0020",
         "year": 2015,
         "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "2023 European Thyroid Association Clinical Practice Guidelines for Thyroid Nodule Management",
+        "organization": "European Thyroid Association",
+        "url": "https://doi.org/10.1530/ETJ-23-0067",
+        "year": 2023,
+        "accessedOn": "2026-12-21"
       }
     ],
     "taxonomy": {
@@ -3046,7 +2976,7 @@
         }
       ]
     },
-    "clinicalPearl": "A high-suspicion thyroid nodule measuring ≥1 cm warrants ultrasound-guided FNA under ATA guidance.",
+    "clinicalPearl": "Apply the risk system specified: ATA high-suspicion nodules ≥1 cm warrant FNA; the 2023 ETA guideline uses EU-TIRADS-specific thresholds.",
     "references": [
       {
         "title": "2015 American Thyroid Association Management Guidelines for Adult Patients with Thyroid Nodules and Differentiated Thyroid Cancer",
@@ -3054,6 +2984,13 @@
         "url": "https://doi.org/10.1089/thy.2015.0020",
         "year": 2016,
         "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "2023 European Thyroid Association Clinical Practice Guidelines for Thyroid Nodule Management",
+        "organization": "European Thyroid Association",
+        "url": "https://doi.org/10.1530/ETJ-23-0067",
+        "year": 2023,
+        "accessedOn": "2026-12-21"
       }
     ],
     "taxonomy": {
@@ -3290,7 +3227,7 @@
     ],
     "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "Fever of at least 38.5°C in a patient with sickle cell disease requires immediate evaluation because functional asplenia increases the risk of invasive bacterial infection. Evaluation includes CBC with differential, reticulocyte count, and blood culture; prompt empiric parenteral antibiotics are indicated in children and adolescents according to clinical assessment and local protocols.",
+      "correctAnswer": "Fever in a child or adolescent with sickle cell disease requires rapid evaluation because functional asplenia increases the risk of invasive bacterial infection. The American Academy of Pediatrics recommends rapid triage and examination for temperatures in the 38.0–38.5°C range, urgent CBC and reticulocyte counts, blood culture, and prompt broad-spectrum parenteral antibiotics. At 38.6°C, this patient clearly meets the urgent-evaluation threshold.",
       "distractors": [
         {
           "optionId": "A",
@@ -3306,21 +3243,14 @@
         }
       ]
     },
-    "clinicalPearl": "In sickle cell disease, fever ≥38.5°C is an urgent event requiring prompt evaluation for invasive bacterial infection.",
+    "clinicalPearl": "In children and adolescents with sickle cell disease, fever ≥38.0–38.5°C warrants rapid evaluation, CBC/reticulocyte count, blood culture, and prompt parenteral antibiotics.",
     "references": [
       {
         "title": "Health Supervision for Children and Adolescents With Sickle Cell Disease: Clinical Report",
         "organization": "American Academy of Pediatrics / American Society of Pediatric Hematology/Oncology",
         "url": "https://doi.org/10.1542/peds.2024-066842",
         "year": 2024,
-        "accessedOn": "2026-12-13"
-      },
-      {
-        "title": "Evidence-Based Management of Sickle Cell Disease: Expert Panel Report, 2014",
-        "organization": "National Heart, Lung, and Blood Institute",
-        "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/56-364N.pdf",
-        "year": 2014,
-        "accessedOn": "2026-12-09"
+        "accessedOn": "2026-12-21"
       }
     ],
     "taxonomy": {
@@ -4244,102 +4174,6 @@
       "drugAgents": [
         "analgesic",
         "anti-infective"
-      ]
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
-    "questionId": "FNP-EMH-0051",
-    "stem": "A 64-year-old with type 2 diabetes takes empagliflozin and is scheduled for elective total knee arthroplasty. Renal function is stable and the patient has no acute illness. What preoperative instruction is most appropriate to reduce the risk of perioperative euglycemic diabetic ketoacidosis?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Stop empagliflozin 3 days before surgery and restart only when clinically stable and eating and drinking normally"
-      },
-      {
-        "id": "B",
-        "text": "Continue empagliflozin until the morning of surgery"
-      },
-      {
-        "id": "C",
-        "text": "Hold empagliflozin only on the day of surgery and restart the next morning regardless of oral intake"
-      },
-      {
-        "id": "D",
-        "text": "Discontinue empagliflozin permanently because all patients taking it develop perioperative ketoacidosis"
-      }
-    ],
-    "correctOptionId": "A",
-    "rationale": {
-      "correctAnswer": "The 2026 ADA Standards of Care recommend withholding SGLT2 inhibitors before elective surgery to reduce perioperative DKA risk. Empagliflozin should be stopped at least 3 days before surgery (ertugliflozin is generally stopped 4 days before). Restart only after the patient is clinically stable, adequately hydrated, and eating and drinking normally, with no evidence of ketosis.",
-      "distractors": [
-        {
-          "optionId": "B",
-          "whyIncorrect": "Continuing empagliflozin until the morning of surgery does not allow an adequate washout and increases the risk of perioperative euglycemic DKA, particularly during fasting and physiologic stress."
-        },
-        {
-          "optionId": "C",
-          "whyIncorrect": "Holding only on the day of surgery is insufficient for empagliflozin. The medication should be stopped at least 3 days before elective surgery and not restarted until recovery and normal oral intake."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "SGLT2 inhibitors do not need to be permanently discontinued in every patient undergoing surgery. They should be withheld for the recommended perioperative interval and restarted when it is clinically safe."
-        }
-      ]
-    },
-    "clinicalPearl": "Withhold empagliflozin for at least 3 days before elective surgery (4 days for ertugliflozin); restart only when the patient is clinically stable and eating and drinking normally.",
-    "references": [
-      {
-        "title": "16. Diabetes Care in the Hospital: Standards of Care in Diabetes—2026",
-        "organization": "American Diabetes Association",
-        "url": "https://doi.org/10.2337/dc26-s016",
-        "year": 2026,
-        "accessedOn": "2026-12-09"
-      },
-      {
-        "title": "9. Pharmacologic Approaches to Glycemic Treatment: Standards of Care in Diabetes—2026",
-        "organization": "American Diabetes Association",
-        "url": "https://doi.org/10.2337/dc26-s009",
-        "year": 2026,
-        "accessedOn": "2026-12-09"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "endocrine-metabolic-hematology",
-      "subtopic": "perioperative withholding of SGLT2 inhibitors to prevent euglycemic DKA",
-      "bodySystems": [
-        "endocrine",
-        "metabolic",
-        "renal"
-      ],
-      "ageGroups": [
-        "middle-adult"
-      ],
-      "difficulty": "moderate"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "assess"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "implementation"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "endocrine",
-        "genitourinary-and-renal",
-        "head-eyes-ears-nose-throat",
-        "musculoskeletal"
-      ],
-      "ageGroups": [
-        "adult"
-      ],
-      "drugAgents": [
-        "endocrine"
       ]
     }
   },
@@ -5485,93 +5319,6 @@
   },
   {
     "schemaVersion": "1.1.0",
-    "questionId": "FNP-EMH-0814",
-    "stem": "A 57-year-old patient with type 2 diabetes taking metformin develops significant vomiting and dehydration. Which medication instruction is most appropriate during this acute illness?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Continue metformin regardless of hydration status"
-      },
-      {
-        "id": "B",
-        "text": "Temporarily hold metformin during significant dehydration or acute illness and contact the treating clinician for guidance"
-      },
-      {
-        "id": "C",
-        "text": "Double the metformin dose"
-      },
-      {
-        "id": "D",
-        "text": "Add an over-the-counter potassium supplement"
-      }
-    ],
-    "correctOptionId": "B",
-    "rationale": {
-      "correctAnswer": "Significant dehydration and acute illness can increase the risk of acute kidney injury and metformin accumulation. Temporary withholding may be appropriate, with renal function and clinical status reassessed before restarting.",
-      "distractors": [
-        {
-          "optionId": "A",
-          "whyIncorrect": "Ignores the risk of acute kidney injury and metformin-associated lactic acidosis."
-        },
-        {
-          "optionId": "C",
-          "whyIncorrect": "Increases medication exposure without clinical justification."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "Potassium supplementation does not address the problem and may be harmful."
-        }
-      ]
-    },
-    "clinicalPearl": "Significant dehydration and acute illness can increase the risk of acute kidney injury and metformin accumulation.",
-    "references": [
-      {
-        "title": "Standards of Care in Diabetes—2026",
-        "organization": "American Diabetes Association",
-        "url": "https://diabetesjournals.org/care/issue/49/Supplement_1",
-        "year": 2026,
-        "accessedOn": "2026-12-12"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "endocrine-metabolic-hematology",
-      "subtopic": "metformin sick-day management",
-      "bodySystems": [
-        "endocrine",
-        "hematopoietic"
-      ],
-      "ageGroups": [
-        "middle-adult"
-      ],
-      "difficulty": "moderate"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "plan"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "implementation"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "endocrine",
-        "genitourinary-and-renal",
-        "hematopoietic"
-      ],
-      "ageGroups": [
-        "adult"
-      ],
-      "drugAgents": [
-        "endocrine"
-      ]
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
     "questionId": "FNP-EMH-0815",
     "stem": "A 52-year-old patient with a history of pituitary surgery has confirmed central hypothyroidism and is taking levothyroxine. TSH remains within the laboratory reference range, but free T4 is low. Which laboratory measure should guide levothyroxine dose adjustment?",
     "options": [
@@ -5957,13 +5704,6 @@
         "organization": "Japan Endocrine Society",
         "url": "https://www.jstage.jst.go.jp/article/endocrj/73/1/73_EJ25-0165/_html/-char/en",
         "year": 2026,
-        "accessedOn": "2026-12-12"
-      },
-      {
-        "title": "Pheochromocytoma and Paraganglioma: An Endocrine Society Clinical Practice Guideline",
-        "organization": "Endocrine Society",
-        "url": "https://academic.oup.com/jcem/article/99/6/1915/2537399",
-        "year": 2014,
         "accessedOn": "2026-12-12"
       }
     ],
@@ -7271,6 +7011,13 @@
         "url": "https://academic.oup.com/jcem/article/103/5/1715/4939465",
         "year": 2018,
         "accessedOn": "2026-12-12"
+      },
+      {
+        "title": "Endocrine Society Statement on Testosterone Replacement Therapy",
+        "organization": "Endocrine Society",
+        "url": "https://www.endocrine.org/news-and-advocacy/news-room/2026/statement-on-testosterone-replacement-therapy/",
+        "year": 2026,
+        "accessedOn": "2026-12-21"
       }
     ],
     "taxonomy": {
@@ -8024,7 +7771,7 @@
       },
       {
         "id": "C",
-        "text": "Promptly increase levothyroxine dose by about 20–30% and check TSH frequently with trimester-specific targets"
+        "text": "Promptly increase levothyroxine by about 25% when pregnancy is confirmed, individualize the adjustment, and check TSH about every 4 weeks during the first half of pregnancy"
       },
       {
         "id": "D",
@@ -8033,30 +7780,30 @@
     ],
     "correctOptionId": "C",
     "rationale": {
-      "correctAnswer": "Pregnancy increases thyroid hormone requirements early; patients with established hypothyroidism commonly need an immediate levothyroxine increase and close TSH monitoring.",
+      "correctAnswer": "Pregnancy increases levothyroxine requirements early. The 2026 ATA guideline advises that most women already taking levothyroxine will need an increase of about 25% by week 12 and about 50% by week 20. The dose can be increased at a positive pregnancy test, then individualized using the preconception TSH and dose to reduce the risk of overtreatment; check TSH approximately every 4 weeks during the first half of pregnancy.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Stop levothyroxine because fetal thyroid function is independent."
+          "whyIncorrect": "Stopping levothyroxine leaves maternal hypothyroidism untreated and can reduce thyroid hormone availability for fetal development."
         },
         {
           "optionId": "B",
-          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Wait until the second trimester to check TSH."
+          "whyIncorrect": "Waiting until the second trimester delays monitoring during the period when thyroid hormone requirements begin to rise."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Switch to liothyronine monotherapy."
+          "whyIncorrect": "Liothyronine monotherapy does not provide the maternal T4 availability needed for fetal central nervous system development."
         }
       ]
     },
-    "clinicalPearl": "Pregnancy increases thyroid hormone requirements early; patients with established hypothyroidism commonly need an immediate levothyroxine increase and close TSH monitoring.",
+    "clinicalPearl": "For established hypothyroidism, increase levothyroxine promptly after pregnancy is confirmed (often about 25%), individualize by preconception TSH and dose, and monitor TSH every 4 weeks in early pregnancy.",
     "references": [
       {
-        "title": "Guidelines of the American Thyroid Association for the Diagnosis and Management of Thyroid Disease During Pregnancy and the Postpartum",
+        "title": "American Thyroid Association 2026 Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum",
         "organization": "American Thyroid Association",
-        "url": "https://www.liebertpub.com/doi/10.1089/thy.2016.0457",
-        "year": 2017,
-        "accessedOn": "2026-12-13"
+        "url": "https://doi.org/10.1177/10507256261445624",
+        "year": 2026,
+        "accessedOn": "2026-12-21"
       }
     ],
     "taxonomy": {
@@ -8513,90 +8260,6 @@
       "anccFnpBc": {
         "eligible": true,
         "contentDomain": "evaluation"
-      }
-    },
-    "reviewStatus": "clinically_reviewed",
-    "anccClassifications": {
-      "bodySystems": [
-        "endocrine",
-        "hematopoietic"
-      ],
-      "ageGroups": [
-        "adult"
-      ],
-      "drugAgents": []
-    }
-  },
-  {
-    "schemaVersion": "1.1.0",
-    "questionId": "FNP-EMH-1027",
-    "stem": "A 58-year-old with diabetes takes an SGLT2 inhibitor and is scheduled for elective surgery requiring fasting. What is the appropriate perioperative instruction?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Withhold the SGLT2 inhibitor for 3 days before surgery (4 days for ertugliflozin) and resume when clinically stable and eating"
-      },
-      {
-        "id": "B",
-        "text": "Continue through the morning of surgery"
-      },
-      {
-        "id": "C",
-        "text": "Stop only after postoperative ketones rise"
-      },
-      {
-        "id": "D",
-        "text": "Double the dose the day before surgery"
-      }
-    ],
-    "correctOptionId": "A",
-    "rationale": {
-      "correctAnswer": "SGLT2 inhibitors are withheld before scheduled surgery to reduce perioperative euglycemic ketoacidosis risk; restart only when clinically stable and oral intake has resumed.",
-      "distractors": [
-        {
-          "optionId": "B",
-          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Continue through the morning of surgery."
-        },
-        {
-          "optionId": "C",
-          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Stop only after postoperative ketones rise."
-        },
-        {
-          "optionId": "D",
-          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Double the dose the day before surgery."
-        }
-      ]
-    },
-    "clinicalPearl": "SGLT2 inhibitors are withheld before scheduled surgery to reduce perioperative euglycemic ketoacidosis risk; restart only when clinically stable and oral intake has resumed.",
-    "references": [
-      {
-        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD",
-        "organization": "KDIGO",
-        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
-        "year": 2024,
-        "accessedOn": "2026-12-13"
-      }
-    ],
-    "taxonomy": {
-      "subjectId": "endocrine-metabolic-hematology",
-      "subtopic": "perioperative SGLT2 inhibitor withholding",
-      "bodySystems": [
-        "endocrine",
-        "hematopoietic"
-      ],
-      "ageGroups": [
-        "middle-adult"
-      ],
-      "difficulty": "moderate"
-    },
-    "examMappings": {
-      "aanpcbFnpC": {
-        "eligible": true,
-        "practiceDomain": "plan"
-      },
-      "anccFnpBc": {
-        "eligible": true,
-        "contentDomain": "planning"
       }
     },
     "reviewStatus": "clinically_reviewed",

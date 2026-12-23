@@ -4,8 +4,8 @@
   "questionRange": "CMC-0951–CMC-1000",
   "blueprintAllocation": {
     "I. Cardiovascular Conditions": 11,
-    "II. Non-Cardiovascular Conditions": 11,
-    "III. Therapeutic Interventions": 22,
+    "II. Non-Cardiovascular Conditions": 10,
+    "III. Therapeutic Interventions": 23,
     "IV. Monitoring and Diagnostics": 6
   },
   "questions": [
@@ -87,22 +87,22 @@
     {
       "id": "CMC-0954",
       "domain": "I. Cardiovascular Conditions",
-      "subcategory": "Chronic constrictive pericarditis",
-      "stem": "A patient with prior mediastinal radiation has edema, ascites, elevated JVP with a rapid y descent, and a pericardial knock. Echocardiography demonstrates respirophasic ventricular septal shift. Which diagnosis is most likely?",
+      "subcategory": "Medical treatment of transient inflammatory constrictive pericarditis",
+      "stem": "A patient develops constrictive physiology two weeks after an episode of acute pericarditis. C-reactive protein is elevated and cardiac MRI shows pericardial edema and enhancement, without calcification or evidence of longstanding fibrosis. What is the most appropriate initial management?",
       "options": {
-        "A": "Constrictive pericarditis",
-        "B": "Acute tamponade",
-        "C": "Dilated cardiomyopathy",
-        "D": "Severe isolated mitral regurgitation"
+        "A": "Treat the active inflammation with guideline-directed anti-inflammatory therapy, such as an NSAID plus colchicine, and reassess",
+        "B": "Proceed directly to complete pericardiectomy in every case",
+        "C": "Start thrombolytic therapy",
+        "D": "Implant a permanent pacemaker"
       },
       "correctAnswer": "A",
-      "rationale": "Prior radiation, systemic venous congestion, pericardial knock, and ventricular interdependence with respiratory septal shift support constrictive pericarditis.",
-      "distractorRationales": "B: Tamponade is an acute pericardial-pressure syndrome and does not typically produce the chronic systemic venous congestion, rapid y descent, pericardial knock, and respirophasic septal shift described.\nC: Dilated cardiomyopathy causes ventricular systolic dysfunction and chamber dilation, not the characteristic ventricular interdependence and constrictive physiology.\nD: Isolated severe mitral regurgitation does not explain the pericardial knock and respiratory ventricular septal shift.",
-      "clinicalPearl": "Differentiate constriction from restrictive myocardial disease using Doppler, tissue Doppler, CT/CMR, and invasive hemodynamics when needed.",
+      "rationale": "New constrictive physiology with elevated inflammatory markers and MRI evidence of active pericardial inflammation may represent transient inflammatory constriction. Treat the active pericarditis with appropriate anti-inflammatory therapy and follow symptoms, inflammatory markers, and imaging. Pericardiectomy is considered for persistent chronic constriction that does not resolve with medical management.",
+      "distractorRationales": "B: Immediate pericardiectomy is not the default for potentially reversible inflammatory constriction; reserve surgery for persistent chronic disease after appropriate assessment. C: Thrombolysis has no role in inflammatory pericardial constriction. D: Pacing does not treat the inflammatory restriction to cardiac filling.",
+      "clinicalPearl": "Active inflammatory constriction may be reversible with anti-inflammatory therapy; chronic fixed constriction may require pericardiectomy.",
       "references": [
         {
-          "title": "2025 ESC Guidelines for the Management of Myocarditis and Pericarditis — Constrictive Pericarditis",
-          "url": "https://academic.oup.com/eurheartj/article/46/40/3952/8234483",
+          "title": "2025 ESC Guidelines for the Management of Myocarditis and Pericarditis",
+          "url": "https://doi.org/10.1093/eurheartj/ehaf192",
           "year": 2025
         }
       ],
@@ -187,21 +187,21 @@
     {
       "id": "CMC-0958",
       "domain": "I. Cardiovascular Conditions",
-      "subcategory": "Low-flow low-gradient aortic stenosis",
-      "stem": "A patient with reduced LVEF has an aortic valve area of 0.8 cm², mean gradient 24 mm Hg, and low stroke-volume index. Which test can help distinguish true severe from pseudo-severe aortic stenosis?",
+      "subcategory": "Transcatheter versus surgical aortic valve replacement selection",
+      "stem": "An 82-year-old patient has symptomatic severe calcific aortic stenosis, suitable transfemoral access, no need for concomitant cardiac surgery, and an expected meaningful survival. Which approach is generally favored after Heart Team assessment?",
       "options": {
-        "A": "Low-dose dobutamine stress echocardiography",
-        "B": "Routine exercise ECG alone",
-        "C": "Carotid ultrasound",
-        "D": "Transesophageal bubble study"
+        "A": "Transcatheter aortic valve implantation is generally favored in an older patient with suitable anatomy and transfemoral access",
+        "B": "Balloon valvuloplasty as definitive lifelong treatment",
+        "C": "No valve intervention because the patient is older than 80",
+        "D": "Routine mitral valve replacement"
       },
       "correctAnswer": "A",
-      "rationale": "Low-dose dobutamine stress echocardiography assesses flow reserve and whether valve area remains severely restricted as flow increases, helping distinguish true severe from pseudo-severe disease.",
-      "distractorRationales": "B: A routine exercise ECG does not reliably distinguish true severe from pseudo-severe low-flow, low-gradient aortic stenosis in reduced LVEF; low-dose dobutamine stress echo assesses flow reserve and valve response.\nC: Carotid ultrasound evaluates extracranial carotid disease and does not determine aortic valve severity.\nD: A transesophageal bubble study evaluates shunt physiology and does not adjudicate low-flow aortic stenosis severity.",
-      "clinicalPearl": "Interpret valve area, gradient, flow, and LV function together; CT calcium scoring can help when stress echo is inconclusive.",
+      "rationale": "For an older patient with symptomatic severe aortic stenosis, suitable transfemoral anatomy, and no need for concomitant surgery, a transcatheter approach is commonly favored after shared Heart Team decision-making.",
+      "distractorRationales": "B: Balloon valvuloplasty is generally a bridge or palliative option, not definitive durable treatment. C: Age alone is not a reason to withhold valve intervention from an appropriate candidate. D: The pathology is aortic stenosis, not mitral valve disease.",
+      "clinicalPearl": "Choose TAVI or SAVR through a Heart Team using age, anatomy, life expectancy, surgical risk, comorbidity, and patient preference.",
       "references": [
         {
-          "title": "2025 ESC/EACTS Guidelines for the Management of Valvular Heart Disease — Low-Flow, Low-Gradient Aortic Stenosis",
+          "title": "2025 ESC/EACTS Guidelines for the Management of Valvular Heart Disease",
           "url": "https://academic.oup.com/eurheartj/article/46/44/4635/8234488",
           "year": 2025
         }
@@ -237,21 +237,21 @@
     {
       "id": "CMC-0960",
       "domain": "I. Cardiovascular Conditions",
-      "subcategory": "Aortic coarctation in adults",
-      "stem": "A 28-year-old has headaches, upper-extremity hypertension, weak femoral pulses, and a delayed femoral upstroke. Which finding is most consistent with native aortic coarctation?",
+      "subcategory": "Long-term surveillance after repaired aortic coarctation",
+      "stem": "An adult with repaired aortic coarctation has persistent upper-extremity hypertension despite no significant resting arm-leg gradient. Which follow-up strategy is most appropriate?",
       "options": {
-        "A": "A significant upper-to-lower extremity blood-pressure gradient",
-        "B": "Equal arm and leg pressures with bounding femoral pulses",
-        "C": "Isolated elevated pulmonary artery pressure",
-        "D": "A widened pulse pressure with bounding pulses in all extremities"
+        "A": "Lifelong blood-pressure surveillance and periodic cross-sectional imaging of the entire aorta for recoarctation and aneurysm",
+        "B": "Discharge from cardiovascular follow-up because the childhood repair was successful",
+        "C": "Annual coronary angiography as the only surveillance test",
+        "D": "No assessment unless femoral pulses disappear"
       },
       "correctAnswer": "A",
-      "rationale": "Coarctation produces upper-body hypertension and reduced or delayed lower-extremity perfusion, often with a measurable arm-leg pressure gradient.",
-      "distractorRationales": "B: Equal arm and leg pressures with bounding femoral pulses contradict the expected pressure gradient and delayed lower-extremity pulse transmission in coarctation.\nC: Pulmonary artery pressure is not the defining hemodynamic feature of native aortic coarctation.\nD: A widened pulse pressure with bounding pulses suggests a different hemodynamic state, such as significant aortic regurgitation, rather than fixed aortic narrowing.",
-      "clinicalPearl": "Image the entire aorta and assess associated bicuspid aortic valve and intracranial aneurysm risk.",
+      "rationale": "Patients remain at risk for systemic hypertension, recoarctation, and aortic aneurysm after repair. Lifelong clinical surveillance, blood-pressure assessment, and periodic CT or MR imaging are recommended.",
+      "distractorRationales": "B: Successful repair does not eliminate lifelong risks of hypertension and aortic complications. C: Coronary angiography does not evaluate the repaired aortic arch or the full aorta. D: Significant complications may develop before femoral pulses become absent.",
+      "clinicalPearl": "Repaired coarctation requires lifelong follow-up, including upper- and lower-extremity BP assessment and aortic imaging.",
       "references": [
         {
-          "title": "2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease — Coarctation",
+          "title": "2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease",
           "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001106",
           "year": 2022
         }
@@ -312,23 +312,28 @@
     {
       "id": "CMC-0963",
       "domain": "II. Non-Cardiovascular Conditions",
-      "subcategory": "Disseminated intravascular coagulation",
-      "stem": "A septic patient develops diffuse oozing from IV sites. Platelets and fibrinogen are low, PT is prolonged, and D-dimer is markedly elevated. Which process best explains these findings?",
+      "subcategory": "Transfusion support in bleeding-associated disseminated intravascular coagulation",
+      "stem": "A patient with septic shock and DIC has active bleeding, platelets of 18,000/µL, and fibrinogen of 75 mg/dL. Which blood-component support is most appropriate while treating the underlying infection?",
       "options": {
-        "A": "Systemic coagulation activation with consumption of platelets and clotting factors",
-        "B": "Isolated vitamin B12 deficiency",
-        "C": "Heparin-induced thrombocytopenia without coagulation activation",
-        "D": "Inherited factor VIII deficiency"
+        "A": "Platelet transfusion and fibrinogen replacement with cryoprecipitate or fibrinogen concentrate, guided by bleeding and procedural needs",
+        "B": "No blood components because DIC is treated only with heparin",
+        "C": "Routine red-cell transfusion to a hemoglobin of 14 g/dL regardless of symptoms",
+        "D": "Vitamin K alone as definitive treatment"
       },
       "correctAnswer": "A",
-      "rationale": "DIC causes systemic thrombin generation, fibrin formation, and consumption of platelets and coagulation factors, often with secondary fibrinolysis.",
-      "distractorRationales": "B: Vitamin B12 deficiency can cause cytopenias but does not explain the acute consumptive coagulopathy pattern with prolonged PT, low fibrinogen, and markedly elevated D-dimer in septic shock.\nC: HIT causes immune-mediated platelet activation and thrombosis but does not by itself explain the classic global factor-consumption and fibrinolysis pattern described.\nD: Inherited factor VIII deficiency causes an isolated intrinsic-pathway abnormality, typically prolonged aPTT, rather than thrombocytopenia, low fibrinogen, and elevated D-dimer.",
-      "clinicalPearl": "Treat the underlying trigger and use blood components for bleeding or procedures based on clinical need, not laboratory values alone.",
+      "rationale": "In actively bleeding DIC with severe thrombocytopenia and hypofibrinogenemia, provide platelet and fibrinogen replacement (cryoprecipitate or fibrinogen concentrate) while urgently treating the underlying infection. Component support is guided by bleeding, procedural needs, and serial laboratory trends.",
+      "distractorRationales": "B: Anticoagulation is not the sole treatment and is not appropriate as a substitute for hemostatic support in an actively bleeding patient. C: A liberal hemoglobin target is not indicated without a specific reason; red-cell transfusion is based on anemia, bleeding, and perfusion. D: Vitamin K does not correct the broad consumption of platelets and fibrinogen in DIC.",
+      "clinicalPearl": "Treat the trigger and replace platelets/fibrinogen for clinically significant bleeding or procedures rather than correcting every laboratory value in isolation.",
       "references": [
         {
-          "title": "ISTH Guidance on Diagnosis and Management of Disseminated Intravascular Coagulation",
-          "url": "https://doi.org/10.1111/jth.13155",
-          "year": 2015
+          "title": "Updated Definition and Scoring of Disseminated Intravascular Coagulation in 2025: ISTH SSC Communication",
+          "url": "https://doi.org/10.1016/j.jtha.2025.03.038",
+          "year": 2025
+        },
+        {
+          "title": "Global Practice and Challenges in the Diagnosis and Management of Disseminated Intravascular Coagulation: ISTH SSC Communication",
+          "url": "https://doi.org/10.1016/j.jtha.2026.01.007",
+          "year": 2026
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -354,6 +359,11 @@
           "title": "ISTH Guidelines for TTP",
           "url": "https://doi.org/10.1111/jth.15006",
           "year": 2020
+        },
+        {
+          "title": "2025 Focused Update of the 2020 ISTH Guidelines for Management of Thrombotic Thrombocytopenic Purpura",
+          "url": "https://doi.org/10.1016/j.jtha.2025.06.002",
+          "year": 2025
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -361,24 +371,25 @@
     },
     {
       "id": "CMC-0965",
-      "domain": "II. Non-Cardiovascular Conditions",
-      "subcategory": "Oxygen delivery device selection",
-      "stem": "A patient with COPD and acute hypercapnic respiratory failure is drowsy but arousable. The patient needs controlled supplemental oxygen while urgent assessment for ventilatory support proceeds. Which oxygen-delivery approach allows the most controlled FiO2?",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Oxygen therapy delivery devices — high-flow nasal cannula for acute hypoxemic respiratory failure",
+      "stem": "A patient with severe pneumonia has acute hypoxemic respiratory failure despite conventional nasal cannula at 6 L/min. The patient is awake, protecting the airway, and hemodynamically stable but needs escalating oxygen support. Which device can deliver heated, humidified gas at high flow with adjustable FiO2 while allowing spontaneous breathing?",
       "options": {
-        "A": "Venturi mask set to the prescribed oxygen concentration",
-        "B": "Simple face mask with flow adjusted by comfort alone",
-        "C": "Nonrebreather mask at an arbitrary low flow rate",
-        "D": "Nasal cannula at a fixed flow assumed to provide an exact FiO2"
+        "A": "High-flow nasal cannula (HFNC)",
+        "B": "Venturi mask set to a fixed oxygen concentration",
+        "C": "Simple face mask at conventional low flow",
+        "D": "Standard nasal cannula at 2 L/min"
       },
       "correctAnswer": "A",
-      "rationale": "A Venturi device entrains a controlled proportion of room air and can deliver a more predictable FiO2 than conventional low-flow devices. Oxygen should be titrated to the prescribed target, with blood-gas assessment and timely ventilatory support when indicated.",
-      "distractorRationales": "A: Correct. A Venturi mask provides controlled oxygen concentration.\nB: A simple mask does not provide the same precise FiO2 control.\nC: A nonrebreather is intended for high-concentration oxygen and must be operated with adequate flow.\nD: Nasal-cannula FiO2 varies with inspiratory flow, respiratory pattern, and fit.",
-      "clinicalPearl": "In patients at risk for hypercapnic respiratory failure, use controlled oxygen and reassess gas exchange; oxygen alone does not treat ventilatory failure.",
+      "rationale": "HFNC delivers heated, humidified gas at high flow with an adjustable FiO2 and can provide a small amount of positive airway pressure while the patient breathes spontaneously. The 2022 ERS guideline suggests HFNC over conventional oxygen therapy in hypoxemic acute respiratory failure. Monitor work of breathing, oxygenation, mental status, and trajectory closely; do not delay intubation when respiratory failure worsens.",
+      "distractorRationales": "B: A Venturi mask is useful when a precise fixed FiO2 is needed, such as controlled oxygen in COPD, but it does not provide heated, humidified high-flow support. C: A simple face mask provides conventional low-flow oxygen with less predictable FiO2 and is not the best escalation for persistent severe hypoxemia. D: A standard low-flow nasal cannula cannot provide the high flow or adjustable FiO2 required in this scenario.",
+      "clinicalPearl": "Use HFNC for selected patients with acute hypoxemic respiratory failure who need escalation beyond conventional oxygen; reassess frequently for failure and timely intubation.",
       "references": [
         {
-          "title": "British Thoracic Society Guideline for Oxygen Use in Adults in Healthcare and Emergency Settings",
-          "url": "https://thorax.bmj.com/content/72/Suppl_1/ii1",
-          "year": 2017
+          "title": "ERS Clinical Practice Guidelines: High-Flow Nasal Cannula in Acute Respiratory Failure",
+          "organization": "European Respiratory Society",
+          "url": "https://doi.org/10.1183/13993003.01574-2021",
+          "year": 2022
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -468,7 +479,7 @@
       "id": "CMC-0969",
       "domain": "II. Non-Cardiovascular Conditions",
       "subcategory": "Hepatorenal syndrome-AKI",
-      "stem": "A patient with decompensated cirrhosis develops AKI without shock, nephrotoxin exposure, or evidence of structural kidney disease. Renal function does not improve after appropriate volume assessment and albumin challenge. Which diagnosis should be considered?",
+      "stem": "A patient with decompensated cirrhosis and ascites develops AKI. Infection, bleeding, nephrotoxin exposure, obstruction, and structural kidney disease have been assessed. After appropriate volume resuscitation when clinically indicated, kidney function does not improve and no stronger alternative cause is identified. Which diagnosis should be considered?",
       "options": {
         "A": "Hepatorenal syndrome-AKI",
         "B": "Acute postrenal obstruction as the only possibility",
@@ -476,14 +487,19 @@
         "D": "Rhabdomyolysis"
       },
       "correctAnswer": "A",
-      "rationale": "In cirrhosis with ascites, AKI that persists after appropriate evaluation and volume management without an alternative primary cause raises concern for HRS-AKI.",
-      "distractorRationales": "B: Postrenal obstruction remains part of the AKI differential but is not the leading explanation after obstruction has been assessed and the clinical setting supports HRS-AKI; it should be excluded rather than assumed.\nC: Chronic hypertensive nephrosclerosis does not explain an acute functional decline in renal function in decompensated cirrhosis after the described evaluation.\nD: Rhabdomyolysis requires evidence of muscle injury and pigment nephropathy, such as elevated creatine kinase; it is not supported by the vignette.",
-      "clinicalPearl": "Evaluate for infection, bleeding, volume depletion, nephrotoxins, and structural renal disease before assigning HRS-AKI.",
+      "rationale": "The 2024 ADQI/International Club of Ascites consensus defines HRS-AKI in a patient with cirrhosis and ascites who has AKI, fails to improve within 24 hours after adequate volume resuscitation when indicated, and has no strong evidence for an alternative primary cause. A routine 48-hour albumin challenge is not required for every patient; volume expansion should be individualized to avoid fluid overload.",
+      "distractorRationales": "B: Postrenal obstruction should be assessed and excluded, but it is not the leading diagnosis when evaluation does not identify obstruction and the clinical criteria for HRS-AKI are met.\nC: Chronic hypertensive nephrosclerosis does not explain the acute functional decline in the described setting.\nD: Rhabdomyolysis requires evidence of muscle injury and pigment nephropathy, such as an elevated creatine kinase; it is not supported by this vignette.",
+      "clinicalPearl": "In cirrhosis with ascites, diagnose HRS-AKI after appropriate volume resuscitation when indicated and exclusion of strong alternative causes; a fixed 48-hour albumin challenge is not mandatory.",
       "references": [
         {
           "title": "AASLD Practice Guidance: Ascites, Spontaneous Bacterial Peritonitis, and Hepatorenal Syndrome",
           "url": "https://doi.org/10.1002/hep.31884",
           "year": 2021
+        },
+        {
+          "title": "Acute Kidney Injury in Patients With Cirrhosis: ADQI and International Club of Ascites Joint Multidisciplinary Consensus Meeting",
+          "url": "https://doi.org/10.1016/j.jhep.2024.03.031",
+          "year": 2024
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -567,23 +583,23 @@
     {
       "id": "CMC-0973",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Refractory ventricular fibrillation",
-      "stem": "A patient remains in ventricular fibrillation after multiple defibrillation attempts, high-quality CPR, epinephrine, and an antiarrhythmic. What should the team do next?",
+      "subcategory": "Electrical storm management after recurrent ventricular tachycardia",
+      "stem": "A patient with structural heart disease has four episodes of sustained monomorphic ventricular tachycardia requiring intervention within 24 hours. The patient is now stabilized after cardioversion. Which management strategy is most appropriate?",
       "options": {
-        "A": "Continue high-quality CPR, verify reversible causes and defibrillation technique, and consider advanced resuscitation options per system protocol",
-        "B": "Stop resuscitation because the first antiarrhythmic failed",
-        "C": "Give synchronized cardioversion",
-        "D": "Administer a calcium-channel blocker routinely"
+        "A": "Treat triggers, provide sedation and sympathetic suppression with beta-blockade plus antiarrhythmic therapy, and obtain urgent electrophysiology input",
+        "B": "Discharge because the patient is currently in sinus rhythm",
+        "C": "Give adenosine as long-term prophylaxis",
+        "D": "Avoid all beta-blockers because they increase ventricular arrhythmias"
       },
       "correctAnswer": "A",
-      "rationale": "Refractory VF requires uninterrupted high-quality CPR, optimized defibrillation, correction of reversible causes, and consideration of advanced strategies such as vector change, double sequential defibrillation, or ECPR only within appropriate protocols and expertise.",
-      "distractorRationales": "B: Failure of an initial antiarrhythmic does not establish futility; continue resuscitation and reassess reversible causes, CPR quality, and defibrillation delivery.\nC: Synchronized cardioversion is not used for pulseless ventricular fibrillation; VF requires unsynchronized defibrillation with CPR.\nD: Routine calcium-channel blocker administration does not treat refractory VF and is not part of standard cardiac-arrest management.",
-      "clinicalPearl": "Minimize pauses and verify pad contact, placement, and shock delivery during refractory arrest.",
+      "rationale": "Electrical storm requires urgent correction of ischemia, electrolyte abnormalities, and other triggers; sympathetic suppression, antiarrhythmic therapy, sedation when appropriate, and early electrophysiology evaluation are central to management. Catheter ablation may be needed for recurrent episodes.",
+      "distractorRationales": "B: Recurrent sustained VT is a high-risk emergency even when sinus rhythm is restored temporarily. C: Adenosine is not prophylaxis for recurrent scar-related VT. D: Beta-blockade often reduces adrenergic drive and is an important component of electrical-storm management when tolerated.",
+      "clinicalPearl": "Electrical storm requires trigger correction, sympathetic suppression, antiarrhythmics, and early EP involvement; consider ablation for recurrent VT.",
       "references": [
         {
-          "title": "2025 AHA Guidelines for CPR and ECC — Adult Advanced Life Support",
-          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
-          "year": 2025
+          "title": "2022 ESC Guidelines for the Management of Patients With Ventricular Arrhythmias and the Prevention of Sudden Cardiac Death",
+          "url": "https://doi.org/10.1093/eurheartj/ehac262",
+          "year": 2022
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -667,23 +683,23 @@
     {
       "id": "CMC-0977",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Acute coronary syndrome with cardiogenic shock",
-      "stem": "A patient with acute MI develops cardiogenic shock and is found to have multivessel coronary disease. What is the preferred initial revascularization strategy in most patients?",
+      "subcategory": "Temporary mechanical circulatory support in refractory cardiogenic shock",
+      "stem": "A patient with acute MI remains in cardiogenic shock with worsening end-organ hypoperfusion despite culprit-vessel revascularization and appropriate vasoactive support. Which next step is most appropriate in selected patients?",
       "options": {
-        "A": "Emergency culprit-vessel revascularization, with routine immediate multivessel PCI generally avoided",
-        "B": "Routine immediate PCI of every stenosis in all patients",
-        "C": "Medical therapy alone regardless of anatomy",
-        "D": "Delay culprit-vessel treatment until shock resolves"
+        "A": "Activate a multidisciplinary shock team to assess for temporary mechanical circulatory support based on shock phenotype and reversibility",
+        "B": "Automatically place an intra-aortic balloon pump in every patient regardless of hemodynamics",
+        "C": "Delay escalation until irreversible multiorgan failure develops",
+        "D": "Stop vasoactive support and observe"
       },
       "correctAnswer": "A",
-      "rationale": "In MI-related cardiogenic shock, urgent culprit-vessel revascularization is indicated; routine immediate multivessel PCI has been associated with worse outcomes compared with culprit-only PCI initially in most cases.",
-      "distractorRationales": "B: Routine immediate multivessel PCI in MI-related cardiogenic shock has been associated with worse outcomes than an initial culprit-lesion strategy in most patients; staged treatment is considered after stabilization.\nC: Medical therapy alone leaves the acute culprit coronary occlusion untreated in a patient with MI-related shock.\nD: Revascularization should not be delayed until shock resolves; urgent culprit-vessel reperfusion is central to management.",
-      "clinicalPearl": "Reassess nonculprit disease after stabilization and tailor staged treatment to the patient.",
+      "rationale": "Persistent cardiogenic shock after revascularization and medical stabilization warrants multidisciplinary reassessment. Temporary mechanical support may be considered in selected patients based on shock phenotype, reversibility, device risks, and institutional expertise.",
+      "distractorRationales": "B: Routine IABP placement for every patient with MI-related shock is not supported; device selection is individualized. C: Delaying escalation until irreversible organ failure reduces the opportunity for recovery or bridge therapy. D: Stopping support in ongoing shock is unsafe.",
+      "clinicalPearl": "Use a shock-team approach and match temporary support to the patient's hemodynamics, cause, and expected benefit.",
       "references": [
         {
-          "title": "2025 ACC/AHA Guideline for the Management of Acute Coronary Syndromes",
-          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.11.009",
-          "year": 2025
+          "title": "ISHLT/HFSA Guideline on Acute Mechanical Circulatory Support",
+          "url": "https://www.ishlt.org/education-and-publications/standards-guidelines-detail/the-ishlt-hfsa-guideline-on-acute-mechanical-circulatory-support",
+          "year": 2023
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -772,18 +788,18 @@
     {
       "id": "CMC-0981",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Acute ischemic stroke blood-pressure management before reperfusion",
-      "stem": "A patient with acute ischemic stroke is being evaluated for IV thrombolysis. BP is 198/112 mm Hg. Which action is appropriate before thrombolytic treatment?",
+      "subcategory": "Blood-pressure target after IV thrombolysis",
+      "stem": "A patient with acute ischemic stroke receives IV thrombolysis. Blood pressure is now 172/96 mm Hg. Which post-treatment target is appropriate during the first 24 hours?",
       "options": {
-        "A": "Carefully lower BP to below 185/110 mm Hg using an appropriate IV agent and reassess eligibility",
-        "B": "Lower BP immediately to below 120/80 mm Hg",
-        "C": "Withhold all BP treatment because hypertension is always protective",
-        "D": "Give a long-acting oral antihypertensive and delay stroke evaluation"
+        "A": "Maintain blood pressure below 180/105 mm Hg with protocolized monitoring",
+        "B": "Lower blood pressure immediately below 120/80 mm Hg in every patient",
+        "C": "Allow blood pressure to rise without limit",
+        "D": "Stop all neurologic and blood-pressure monitoring once thrombolysis is complete"
       },
       "correctAnswer": "A",
-      "rationale": "For eligible patients receiving IV thrombolysis, BP must be reduced below 185/110 mm Hg before treatment and maintained within protocol targets afterward. Avoid excessive reduction that could compromise cerebral perfusion.",
-      "distractorRationales": "B: Lowering BP to <120/80 is unnecessarily aggressive and can compromise cerebral perfusion; the pre-thrombolysis threshold is <185/110. C: Hypertension may be temporarily tolerated in selected non-reperfusion patients, but it must be lowered below the thrombolysis threshold before IV treatment. D: A long-acting oral drug is too slow and poorly titratable and must not delay acute stroke evaluation.",
-      "clinicalPearl": "Use stroke-specific BP thresholds; targets differ depending on reperfusion eligibility.",
+      "rationale": "After IV thrombolysis, blood pressure should generally be maintained below 180/105 mm Hg for the first 24 hours, with close neurologic and hemodynamic monitoring.",
+      "distractorRationales": "B: Excessive lowering may reduce cerebral perfusion and is not the standard universal target. C: Uncontrolled hypertension increases hemorrhagic transformation risk. D: Frequent neurologic and blood-pressure monitoring is essential after thrombolysis.",
+      "clinicalPearl": "The pre-thrombolysis threshold and post-thrombolysis maintenance target are distinct; continue protocolized monitoring for 24 hours.",
       "references": [
         {
           "title": "2026 AHA/ASA Guideline for the Early Management of Patients With Acute Ischemic Stroke",
@@ -897,23 +913,23 @@
     {
       "id": "CMC-0986",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Acute ischemic stroke with anticoagulant-associated hemorrhage risk",
-      "stem": "A patient with intracerebral hemorrhage is taking warfarin and has an INR of 3.4. Which reversal strategy is preferred?",
+      "subcategory": "Mechanical thrombectomy in anticoagulated large-vessel-occlusion stroke",
+      "stem": "A patient taking warfarin presents with a disabling acute ischemic stroke. INR is 3.2, and CT angiography shows a proximal middle cerebral artery occlusion. IV thrombolysis is contraindicated. What reperfusion option should still be urgently evaluated if the patient otherwise meets criteria?",
       "options": {
-        "A": "Four-factor prothrombin complex concentrate plus IV vitamin K",
-        "B": "Fresh frozen plasma alone in all patients",
-        "C": "Protamine sulfate",
-        "D": "Idarucizumab"
+        "A": "Mechanical thrombectomy",
+        "B": "No reperfusion treatment because anticoagulation excludes all intervention",
+        "C": "Immediate full-dose heparin infusion",
+        "D": "Routine carotid endarterectomy during the hyperacute stroke"
       },
       "correctAnswer": "A",
-      "rationale": "Warfarin-associated intracerebral hemorrhage requires rapid reversal; four-factor PCC provides prompt factor replacement and IV vitamin K sustains reversal.",
-      "distractorRationales": "B: Fresh frozen plasma can replace clotting factors when PCC is unavailable, but it is slower, requires larger volume, and is not preferred over four-factor PCC for rapid warfarin reversal in ICH.\nC: Protamine reverses unfractionated or low-molecular-weight heparin, not warfarin.\nD: Idarucizumab specifically reverses dabigatran and does not reverse warfarin.",
-      "clinicalPearl": "Treat anticoagulant-associated ICH as an emergency and coordinate reversal with neurocritical care.",
+      "rationale": "Warfarin with an elevated INR generally excludes IV thrombolysis, but it does not by itself exclude mechanical thrombectomy for an eligible large-vessel occlusion. Rapid stroke-team assessment is essential.",
+      "distractorRationales": "B: Anticoagulation does not automatically exclude endovascular thrombectomy. C: Full-dose heparin is not a substitute for reperfusion and may increase hemorrhagic risk. D: Carotid endarterectomy is not the hyperacute treatment for an intracranial large-vessel occlusion.",
+      "clinicalPearl": "Assess IV thrombolysis and endovascular thrombectomy eligibility separately; do not let thrombolysis exclusion delay thrombectomy evaluation.",
       "references": [
         {
-          "title": "2022 AHA/ASA Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage",
-          "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000407",
-          "year": 2022
+          "title": "2026 AHA/ASA Guideline for the Early Management of Patients With Acute Ischemic Stroke",
+          "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513",
+          "year": 2026
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -922,23 +938,28 @@
     {
       "id": "CMC-0987",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Acute dabigatran-associated major bleeding",
-      "stem": "A patient taking dabigatran develops life-threatening gastrointestinal hemorrhage with hemodynamic instability. Which specific reversal agent is indicated when available?",
+      "subcategory": "Periprocedural dabigatran interruption in renal impairment",
+      "stem": "A patient taking dabigatran for atrial fibrillation has an estimated creatinine clearance of 32 mL/min and is scheduled for a high-bleeding-risk procedure. Which perioperative principle is most appropriate?",
       "options": {
-        "A": "Idarucizumab",
-        "B": "Andexanet alfa",
-        "C": "Vitamin K",
-        "D": "Protamine sulfate"
+        "A": "Use a longer interruption interval based on renal function and procedural bleeding risk; routine heparin bridging is generally unnecessary",
+        "B": "Continue dabigatran through the procedure regardless of bleeding risk",
+        "C": "Stop dabigatran for the same short interval used in normal renal function",
+        "D": "Bridge every patient with therapeutic-dose heparin"
       },
       "correctAnswer": "A",
-      "rationale": "Idarucizumab is a specific monoclonal antibody fragment that binds dabigatran and is indicated for life-threatening or uncontrolled bleeding or urgent procedures.",
-      "distractorRationales": "B: Andexanet alfa is used for reversal of factor Xa inhibitors, not dabigatran, which is a direct thrombin inhibitor.\nC: Vitamin K reverses vitamin K antagonists such as warfarin and has no rapid specific reversal effect on dabigatran.\nD: Protamine reverses heparin products and does not neutralize dabigatran.",
-      "clinicalPearl": "Identify the exact anticoagulant before selecting a reversal agent; provide supportive hemostatic care and source control.",
+      "rationale": "Dabigatran is substantially renally cleared, so reduced renal function prolongs its anticoagulant effect. Interruption timing should account for creatinine clearance and procedural bleeding risk; routine heparin bridging is generally not needed for most DOAC-treated patients.",
+      "distractorRationales": "B: Continuing anticoagulation through a high-bleeding-risk procedure can cause serious bleeding. C: A normal-renal-function hold interval may leave clinically significant dabigatran effect in CKD. D: Routine therapeutic heparin bridging increases bleeding and is not recommended for most DOAC-treated patients.",
+      "clinicalPearl": "Dabigatran interruption is especially sensitive to renal function; calculate creatinine clearance and coordinate the hold/restart plan with the procedural team.",
       "references": [
         {
-          "title": "2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants",
-          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2020.04.053",
-          "year": 2020
+          "title": "2024 AHA/ACC Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery",
+          "url": "https://doi.org/10.1161/CIR.0000000000001285",
+          "year": 2024
+        },
+        {
+          "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
+          "url": "https://doi.org/10.1161/CIR.0000000000001193",
+          "year": 2023
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -947,22 +968,22 @@
     {
       "id": "CMC-0988",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Acute severe thrombocytopenia from HIT",
-      "stem": "A hospitalized patient has a platelet count fall of 55% on day 7 of unfractionated heparin exposure and develops a new proximal DVT. What is the immediate management?",
+      "subcategory": "Using a low 4Ts score to rule out HIT",
+      "stem": "A patient receiving unfractionated heparin has a 15% platelet decline on day 2, no new thrombosis, and a clear alternative explanation for thrombocytopenia. The calculated 4Ts score is 2. What is the best approach?",
       "options": {
-        "A": "Stop all heparin and begin a non-heparin anticoagulant while confirming the diagnosis",
-        "B": "Continue heparin until the PF4 assay returns",
-        "C": "Transfuse platelets routinely and withhold anticoagulation",
-        "D": "Start warfarin monotherapy immediately"
+        "A": "HIT is unlikely; do not order HIT laboratory testing and continue heparin if it remains clinically indicated",
+        "B": "Stop all heparin and begin a direct thrombin inhibitor despite the low score",
+        "C": "Start warfarin monotherapy immediately",
+        "D": "Transfuse platelets routinely to prevent HIT"
       },
       "correctAnswer": "A",
-      "rationale": "A high-probability clinical presentation of HIT with thrombosis requires immediate cessation of all heparin sources and initiation of a non-heparin anticoagulant; testing confirms the diagnosis.",
-      "distractorRationales": "B: Continuing heparin while awaiting PF4 testing exposes a patient with high-probability HIT and new thrombosis to ongoing platelet activation and thrombotic risk.\nC: Routine platelet transfusion is generally avoided in HIT unless there is serious bleeding or a high-risk procedure; withholding anticoagulation leaves active HIT-associated thrombosis untreated.\nD: Warfarin should not be started as monotherapy before platelet recovery in acute HIT because early protein C depletion can precipitate venous limb gangrene or skin necrosis.",
-      "clinicalPearl": "Use the 4Ts score to estimate pretest probability and avoid starting warfarin until platelet recovery.",
+      "rationale": "A low 4Ts score has a high negative predictive value for HIT. In a low-probability patient, HIT testing and empiric non-heparin anticoagulation are generally not indicated; reassess if the clinical picture changes.",
+      "distractorRationales": "B: Empiric treatment is appropriate for intermediate or high probability, not a low 4Ts score. C: Warfarin does not prevent HIT and should not be started for this reason. D: Platelet transfusion does not prevent HIT and is not indicated for a mild platelet decline without bleeding.",
+      "clinicalPearl": "Use the 4Ts score before ordering HIT tests; a low score generally rules out HIT and avoids unnecessary testing and anticoagulant changes.",
       "references": [
         {
           "title": "ASH 2018 Guidelines for Management of Venous Thromboembolism: Heparin-Induced Thrombocytopenia",
-          "url": "https://ashpublications.org/bloodadvances/article/2/22/3360/16129/American-Society-of-Hematology-2018-guidelines-for",
+          "url": "https://doi.org/10.1182/bloodadvances.2018024489",
           "year": 2018
         }
       ],
@@ -997,21 +1018,21 @@
     {
       "id": "CMC-0990",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Acute right-ventricular failure in pulmonary arterial hypertension",
-      "stem": "A patient with severe PAH develops acute RV failure, hypotension, and hypoxemia. Which immediate principle is appropriate?",
+      "subcategory": "Maintaining right-ventricular coronary perfusion in pulmonary arterial hypertension",
+      "stem": "A patient with severe pulmonary arterial hypertension develops acute right-ventricular failure. Which hemodynamic goal is especially important to preserve right-ventricular perfusion?",
       "options": {
-        "A": "Manage in expert critical care, support RV perfusion and oxygenation, avoid factors raising pulmonary vascular resistance, and consider targeted pulmonary vasodilator support",
-        "B": "Give large empiric fluid boluses without reassessment",
-        "C": "Use routine beta-blockade to reduce RV contractility",
-        "D": "Stop all PAH therapies abruptly"
+        "A": "Maintain systemic arterial pressure sufficient to perfuse the right coronary circulation while reducing pulmonary vascular resistance",
+        "B": "Allow systemic hypotension to reduce RV afterload",
+        "C": "Increase pulmonary vascular resistance with hypoxia and hypercapnia",
+        "D": "Give large fluid boluses until the central venous pressure is maximized"
       },
       "correctAnswer": "A",
-      "rationale": "Acute RV failure in PAH is high risk and requires expert hemodynamic support, correction of hypoxemia/acidosis, and individualized pulmonary vasodilator and vasoactive therapies.",
-      "distractorRationales": "B: Large empiric fluid boluses can overdistend the failing RV, worsen septal shift, and reduce LV filling; use small response-guided challenges only when indicated. C: Routine beta-blockade can reduce RV contractility and worsen low-output shock in acute PAH-related RV failure. D: Abruptly stopping PAH therapies can precipitate rebound pulmonary hypertension and further RV decompensation.",
-      "clinicalPearl": "Avoid RV overdistension from excess fluid and abrupt withdrawal of PAH therapy.",
+      "rationale": "The failing RV is vulnerable to ischemia when systemic pressure falls relative to RV pressure. Support systemic arterial pressure, optimize oxygenation and acid-base status, and reduce pulmonary vascular resistance with expert-guided therapy.",
+      "distractorRationales": "B: Systemic hypotension reduces right-coronary perfusion and can worsen RV ischemia. C: Hypoxia, hypercapnia, and acidosis raise pulmonary vascular resistance and increase RV afterload. D: Excessive volume can distend the RV, worsen septal shift, and impair LV filling.",
+      "clinicalPearl": "Preserve systemic pressure and RV coronary perfusion while avoiding hypoxia, hypercapnia, acidosis, and RV overdistension.",
       "references": [
         {
-          "title": "2022 ESC/ERS Pulmonary Hypertension Guidelines",
+          "title": "2022 ESC/ERS Guidelines for the Diagnosis and Treatment of Pulmonary Hypertension",
           "url": "https://doi.org/10.1093/eurheartj/ehac237",
           "year": 2022
         }
@@ -1031,14 +1052,24 @@
         "D": "Ergot alkaloid therapy"
       },
       "correctAnswer": "A",
-      "rationale": "Cocaine-associated sympathetic excess and coronary vasoconstriction are treated with supportive care, benzodiazepines, and nitrates; calcium-channel blockers may be used for persistent vasospasm.",
-      "distractorRationales": "B: Isolated nonselective beta-blockade is not the preferred initial approach to cocaine-associated coronary vasospasm and sympathetic excess; benzodiazepines and nitrates are appropriate acute therapies.\nC: Transient ST elevation with documented spasm does not justify thrombolysis without evidence of an acute thrombotic occlusion; evaluate for ACS and treat the demonstrated mechanism.\nD: Ergot alkaloids cause vasoconstriction and can aggravate coronary spasm.",
+      "rationale": "Cocaine-associated sympathetic excess and coronary vasoconstriction are treated with supportive care, benzodiazepines, and nitrates; calcium-channel blockers or other vasodilators may be used for persistent ischemia or vasospasm. Evaluate for ACS and other causes of chest pain. If beta blockers are used, current stimulant guidance advises considering an agent with alpha-1 antagonism rather than isolated nonselective beta blockade.",
+      "distractorRationales": "B: Isolated nonselective beta blockade is not preferred first-line therapy for acute stimulant-associated vasospasm; if a beta blocker is used, consider an agent with concomitant alpha-1 antagonism. C: Transient ST elevation with documented spasm does not justify thrombolysis without evidence of an acute thrombotic occlusion; evaluate for ACS and treat the demonstrated mechanism. D: Ergot alkaloids cause vasoconstriction and can aggravate coronary spasm.",
       "clinicalPearl": "Assess for ACS and complications; do not assume all cocaine-associated chest pain is benign vasospasm.",
       "references": [
         {
-          "title": "AHA Scientific Statement on Management of Cocaine-Associated Chest Pain and Myocardial Infarction",
-          "url": "https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.107.188950",
-          "year": 2008
+          "title": "The ASAM/AAAP Clinical Practice Guideline on the Management of Stimulant Use Disorder",
+          "url": "https://doi.org/10.1097/ADM.0000000000001299",
+          "year": 2024
+        },
+        {
+          "title": "2021 AHA/ACC Guideline for the Evaluation and Diagnosis of Chest Pain",
+          "url": "https://doi.org/10.1161/CIR.0000000000001029",
+          "year": 2021
+        },
+        {
+          "title": "2025 ACC/AHA Guideline for the Management of Acute Coronary Syndromes",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.11.009",
+          "year": 2025
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -1122,22 +1153,22 @@
     {
       "id": "CMC-0995",
       "domain": "IV. Monitoring and Diagnostics",
-      "subcategory": "Echocardiographic assessment of tamponade",
-      "stem": "A patient with a large pericardial effusion has hypotension and elevated JVP. Which echocardiographic finding most strongly supports cardiac tamponade physiology?",
+      "subcategory": "Post-cardiotomy loculated cardiac tamponade",
+      "stem": "A patient becomes hypotensive several days after cardiac surgery. Echocardiography shows a loculated posterior pericardial collection with chamber compression, and the patient is deteriorating. Which intervention is most appropriate?",
       "options": {
-        "A": "Right atrial systolic collapse and right ventricular early-diastolic collapse with respiratory Doppler variation",
-        "B": "Isolated LV hypertrophy",
-        "C": "A fixed aortic valve gradient",
-        "D": "Increased LV ejection fraction alone"
+        "A": "Urgent surgical re-exploration and drainage because a loculated post-operative collection may not be safely managed by routine percutaneous drainage",
+        "B": "Observe until the collection resolves spontaneously",
+        "C": "Give high-dose diuretics as definitive treatment",
+        "D": "Perform exercise stress echocardiography"
       },
       "correctAnswer": "A",
-      "rationale": "Right-sided chamber collapse during the relevant phases of the cardiac cycle and exaggerated respiratory variation in transvalvular flows support tamponade physiology, interpreted with clinical findings.",
-      "distractorRationales": "B: LV hypertrophy does not demonstrate pericardial pressure or impaired chamber filling and is not a characteristic tamponade sign.\nC: A fixed aortic valve gradient identifies valvular obstruction and does not support pericardial tamponade physiology.\nD: Ejection fraction alone cannot diagnose tamponade; chamber collapse and respiratory variation in filling are more directly supportive findings.",
-      "clinicalPearl": "Tamponade is a clinical-hemodynamic diagnosis; echo findings must be integrated with perfusion and examination.",
+      "rationale": "Post-cardiotomy tamponade may be loculated and can compress selected chambers without classic circumferential effusion findings. Hemodynamic deterioration requires urgent surgical assessment and drainage tailored to the collection's location.",
+      "distractorRationales": "B: Observation is unsafe in a deteriorating patient with chamber compression. C: Diuresis can worsen preload and does not relieve mechanical compression. D: Stress testing is contraindicated in acute hemodynamic compromise.",
+      "clinicalPearl": "Post-cardiotomy tamponade may be loculated and atypical; use urgent imaging and surgical assessment when the patient is unstable.",
       "references": [
         {
-          "title": "2025 ESC Guidelines for the Management of Myocarditis and Pericarditis — Cardiac Tamponade",
-          "url": "https://academic.oup.com/eurheartj/article/46/40/3952/8234483",
+          "title": "2025 ESC Guidelines for the Management of Myocarditis and Pericarditis",
+          "url": "https://doi.org/10.1093/eurheartj/ehaf192",
           "year": 2025
         }
       ],
@@ -1247,23 +1278,23 @@
     {
       "id": "CMC-1000",
       "domain": "IV. Monitoring and Diagnostics",
-      "subcategory": "Pulmonary artery catheter mixed venous oxygen saturation",
-      "stem": "A critically ill patient has a pulmonary artery catheter. Mixed venous oxygen saturation falls from 68% to 48% while arterial oxygen saturation remains stable. Which physiologic interpretation is most accurate?",
+      "subcategory": "Right atrial pressure waveform in severe tricuspid regurgitation",
+      "stem": "During right-heart catheterization in a patient with severe tricuspid regurgitation, the right-atrial pressure tracing shows prominent systolic waves. Which mechanism best explains this waveform?",
       "options": {
-        "A": "Reduced oxygen delivery relative to tissue oxygen consumption",
-        "B": "Improved systemic oxygen delivery",
-        "C": "A rise in arterial oxygen saturation",
-        "D": "A decrease in tissue oxygen extraction"
+        "A": "Regurgitant blood flows back into the right atrium during ventricular systole, producing giant V waves",
+        "B": "Atrial contraction produces unusually large a waves during ventricular diastole",
+        "C": "Pericardial constriction causes equalization of all diastolic pressures",
+        "D": "Cardiac tamponade abolishes the x descent"
       },
       "correctAnswer": "A",
-      "rationale": "Mixed venous oxygen saturation reflects the balance between systemic oxygen delivery and oxygen consumption. A fall indicates that tissues are extracting a greater fraction of delivered oxygen, which can occur when delivery falls (for example, from reduced cardiac output or hemoglobin) or when oxygen consumption rises. Stable arterial saturation alone does not distinguish these mechanisms.",
-      "distractorRationales": "B: Improved oxygen delivery, with oxygen consumption otherwise unchanged, would generally raise rather than lower mixed venous saturation. C: Arterial saturation is stated to be stable, and a rise in arterial saturation would not explain the observed fall. D: Reduced tissue oxygen extraction would generally increase mixed venous saturation, not decrease it.",
-      "clinicalPearl": "Interpret SvO2 as an integrated balance of delivery and consumption, not as a standalone measure of cardiac output.",
+      "rationale": "Severe tricuspid regurgitation sends blood from the right ventricle back into the right atrium during systole, producing prominent or giant systolic V waves on the right-atrial pressure tracing.",
+      "distractorRationales": "B: Large a waves reflect forceful atrial contraction against resistance to right-ventricular filling, not systolic regurgitation. C: Equalization of diastolic pressures is associated with constrictive or restrictive physiology, not the characteristic systolic V waves of TR. D: Tamponade alters the x and y descents but does not explain giant systolic V waves from regurgitant flow.",
+      "clinicalPearl": "Giant systolic V waves in the right-atrial waveform are a hemodynamic clue to severe tricuspid regurgitation.",
       "references": [
         {
-          "title": "Pulmonary artery catheterisation",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11589280/",
-          "year": 2024
+          "title": "2022 ESC/ERS Guidelines for the Diagnosis and Treatment of Pulmonary Hypertension",
+          "url": "https://doi.org/10.1093/eurheartj/ehac237",
+          "year": 2022
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",

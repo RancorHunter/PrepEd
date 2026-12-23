@@ -59,6 +59,11 @@
           "title": "AHA Scientific Statement: Spontaneous Coronary Artery Dissection — Current State of the Science",
           "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000564",
           "year": 2018
+        },
+        {
+          "title": "2021 ACC/AHA/SCAI Revascularization Guideline",
+          "url": "https://doi.org/10.1161/cir.0000000000001038",
+          "year": 2021
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -212,7 +217,7 @@
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
-      "authoringStatus": "needs_revision"
+      "authoringStatus": "complete_draft"
     },
     {
       "id": "CMC-0259",
@@ -251,19 +256,24 @@
         "D": "Avoid all vasodilators"
       },
       "correctAnswer": "C",
-      "rationale": "Benzodiazepines reduce sympathetic activation; nitrates treat vasoconstriction; evaluate for ACS.",
-      "distractorRationales": "A: Pure beta-blocker monotherapy is not the initial approach to acute cocaine-associated sympathetic toxicity and may worsen vasoconstriction in some settings. B: Fibrinolysis requires a defined eligible STEMI indication and exclusion of contraindications; intoxication alone is not an indication. D: Nitrates are useful for cocaine-related coronary vasoconstriction and hypertension when not contraindicated.",
+      "rationale": "Benzodiazepines reduce acute stimulant-related sympathetic activation; nitrates address coronary vasoconstriction while the patient undergoes standard ACS assessment. If beta-blockade is considered after initial stabilization, avoid isolated pure beta-blocker monotherapy and individualize agent selection; the ASAM/AAAP guideline advises considering agents with concomitant alpha-1 antagonism when beta blockers are used.",
+      "distractorRationales": "A: Isolated pure beta-blocker monotherapy is not the initial treatment for acute cocaine-associated sympathetic toxicity; if beta blockers are used, current stimulant guidance advises considering concomitant alpha-1 antagonism. B: Fibrinolysis requires a defined eligible STEMI indication and exclusion of contraindications; intoxication alone is not an indication. D: Nitrates are useful for cocaine-related coronary vasoconstriction and hypertension when not contraindicated.",
       "clinicalPearl": "Treat adrenergic excess and vasoconstriction while evaluating ACS.",
       "references": [
-        {
-          "title": "Management of Cocaine-Associated Chest Pain and Myocardial Infarction: AHA Scientific Statement",
-          "url": "https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.107.188950",
-          "year": 2008
-        },
         {
           "title": "2025 ACC/AHA Guideline for the Management of Acute Coronary Syndromes",
           "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.11.009",
           "year": 2025
+        },
+        {
+          "title": "The ASAM/AAAP Clinical Practice Guideline on the Management of Stimulant Use Disorder",
+          "url": "https://doi.org/10.1097/ADM.0000000000001299",
+          "year": 2024
+        },
+        {
+          "title": "2021 AHA/ACC Guideline for the Evaluation and Diagnosis of Chest Pain",
+          "url": "https://doi.org/10.1161/CIR.0000000000001029",
+          "year": 2021
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -272,22 +282,22 @@
     {
       "id": "CMC-0261",
       "domain": "I. Cardiovascular Conditions",
-      "subcategory": "Post-MI VSD",
-      "stem": "Three days after MI, shock and a new harsh holosystolic murmur at the lower left sternal border develop. Likely complication?",
+      "subcategory": "Definitive management of post-MI ventricular septal rupture",
+      "stem": "A patient develops cardiogenic shock from a large post-infarction ventricular septal rupture with a significant left-to-right shunt. Which definitive management strategy is generally indicated after immediate hemodynamic stabilization?",
       "options": {
-        "A": "Papillary muscle rupture",
-        "B": "Dressler syndrome",
-        "C": "Chronic ventricular aneurysm",
-        "D": "Ventricular septal rupture"
+        "A": "Medical therapy alone with outpatient echocardiographic surveillance",
+        "B": "Urgent surgical repair, using temporary mechanical circulatory support as a bridge when needed",
+        "C": "Routine thrombolysis to close the septal defect",
+        "D": "Observation until the shunt resolves spontaneously"
       },
-      "correctAnswer": "D",
-      "rationale": "Post-MI VSD creates acute left-to-right shunt, murmur, pulmonary edema, and shock; urgent echo and surgical consultation are required.",
-      "distractorRationales": "A: Papillary muscle rupture causes acute severe MR with an apical systolic murmur, not the typical lower-left-sternal-border shunt murmur. B: Dressler syndrome is a delayed immune-mediated pericarditis, not acute post-MI shunt shock. C: A chronic ventricular aneurysm develops later and does not create an acute left-to-right shunt.",
-      "clinicalPearl": "New murmur plus shock after MI is a mechanical-complication emergency.",
+      "correctAnswer": "B",
+      "rationale": "Post-MI ventricular septal rupture carries high mortality and requires urgent multidisciplinary assessment for definitive closure, usually surgical repair. Temporary mechanical circulatory support may be used in selected patients to stabilize hemodynamics as a bridge to repair; timing is individualized to anatomy and clinical status.",
+      "distractorRationales": "A: Medical therapy alone does not definitively correct a large shunt causing shock. C: Thrombolysis does not close the defect and can worsen bleeding risk. D: A significant post-infarction VSD is not expected to resolve safely without intervention.",
+      "clinicalPearl": "Post-MI VSD with shock is a surgical emergency; temporary support may bridge selected patients to definitive repair.",
       "references": [
         {
-          "title": "2025 ACC/AHA ACS Guideline",
-          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001309",
+          "title": "2025 ACC/AHA Guideline for the Management of Acute Coronary Syndromes",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.11.009",
           "year": 2025
         }
       ],
@@ -342,7 +352,7 @@
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
-      "authoringStatus": "needs_revision"
+      "authoringStatus": "complete_draft"
     },
     {
       "id": "CMC-0264",
@@ -356,14 +366,19 @@
         "D": "Charcoal alone"
       },
       "correctAnswer": "C",
-      "rationale": "Bicarbonate alkalinizes serum/urine, limits CNS entry, and increases renal elimination; correct potassium and assess dialysis.",
+      "rationale": "IV sodium bicarbonate is central therapy for significant salicylate toxicity: it alkalinizes serum to limit CNS penetration and alkalinizes urine to enhance renal elimination. Correct volume depletion and hypokalemia, monitor serial salicylate concentrations and blood gases, and consider hemodialysis for severe toxicity or clinical deterioration. Preserve compensatory hyperventilation; intubation can rapidly worsen acidemia if ventilation is not maintained.",
       "distractorRationales": "A: Intubation solely to normalize respiratory rate can remove compensatory hyperventilation and precipitate abrupt acidemia; intubate only for a clear indication with a ventilation plan. B: Urine acidification reduces salicylate elimination and increases CNS penetration. D: Activated charcoal may be an adjunct in selected early ingestions but does not replace systemic alkalinization in significant toxicity.",
-      "clinicalPearl": "Preserve compensatory hyperventilation in salicylate poisoning.",
+      "clinicalPearl": "Use IV bicarbonate with potassium, volume, and pH monitoring; preserve compensatory ventilation and assess early for dialysis when severe.",
       "references": [
         {
-          "title": "ACMT Salicylate Toxicity Guidance",
-          "url": "https://www.acmt.net/wp-content/uploads/2022/06/Salicylate-Toxicity.pdf",
-          "year": 2015
+          "title": "ACMT Guidance Document: Management Priorities in Salicylate Toxicity",
+          "url": "https://www.acmt.net/wp-content/uploads/2022/06/PRS_130313_Management-Priorities-in-Salicylate-Toxicity.pdf",
+          "year": 2013
+        },
+        {
+          "title": "Salicylate (Aspirin, Methyl salicylate, Choline salicylate) — Austin Clinical Toxicology Service Guideline, Version 4",
+          "url": "https://www.austin.org.au/Assets/Files/Salicylate%20Guideline_V4_8_2025.pdf",
+          "year": 2025
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -392,7 +407,7 @@
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
-      "authoringStatus": "needs_revision"
+      "authoringStatus": "complete_draft"
     },
     {
       "id": "CMC-0266",
@@ -417,7 +432,7 @@
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
-      "authoringStatus": "needs_revision"
+      "authoringStatus": "complete_draft"
     },
     {
       "id": "CMC-0267",
@@ -442,7 +457,7 @@
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
-      "authoringStatus": "needs_revision"
+      "authoringStatus": "complete_draft"
     },
     {
       "id": "CMC-0268",
@@ -461,9 +476,9 @@
       "clinicalPearl": "Use co-oximetry and assess G6PD before methylene blue.",
       "references": [
         {
-          "title": "Recommendations for Diagnosis and Treatment of Methemoglobinemia",
-          "url": "https://doi.org/10.1002/ajh.25365",
-          "year": 2018
+          "title": "2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care: Adult and Pediatric Special Circumstances of Resuscitation",
+          "url": "https://doi.org/10.1161/CIR.0000000000001380",
+          "year": 2025
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -481,14 +496,19 @@
         "D": "Stop serotonergic agents; supportive care, benzodiazepines, cooling"
       },
       "correctAnswer": "D",
-      "rationale": "Stop triggers, provide supportive care, benzodiazepines, and active cooling for severe hyperthermia.",
+      "rationale": "The recent addition of linezolid to sertraline creates a high-risk serotonergic drug interaction, and the combination of clonus, hyperreflexia, agitation, diaphoresis, and hyperthermia strongly supports serotonin toxicity. Stop the causative agents and provide supportive care, benzodiazepines, and active cooling for severe hyperthermia. Hunter criteria are a useful aid in high-risk exposure/interaction settings, but they should not be indiscriminately extrapolated to patients on stable serotonergic therapy.",
       "distractorRationales": "A: Dopamine antagonists can worsen serotonin toxicity and are not first-line treatment. B: Continuing serotonergic agents perpetuates the syndrome; acetaminophen does not control neuromuscular hyperactivity. C: Dantrolene is not routine sole therapy for serotonin syndrome and is more associated with malignant hyperthermia/NMS management.",
-      "clinicalPearl": "Clonus and hyperreflexia favor serotonin toxicity.",
+      "clinicalPearl": "Clonus and hyperreflexia after a high-risk serotonergic drug interaction favor serotonin toxicity; stop the triggers and provide supportive care.",
       "references": [
         {
           "title": "The Hunter Serotonin Toxicity Criteria: Simple and Accurate Diagnostic Decision Rules for Serotonin Toxicity",
           "url": "https://doi.org/10.1093/qjmed/hcg109",
           "year": 2003
+        },
+        {
+          "title": "Management of Serotonin Syndrome (Toxicity)",
+          "url": "https://doi.org/10.1111/bcp.16152",
+          "year": 2024
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -577,23 +597,23 @@
     {
       "id": "CMC-0273",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Impella hemolysis",
-      "stem": "On Impella, dark urine, rising plasma-free hemoglobin and LDH. Immediate response?",
+      "subcategory": "Troubleshooting an Impella suction alarm",
+      "stem": "A patient supported with an Impella develops recurrent suction alarms after aggressive diuresis. Echocardiography shows a small, underfilled left ventricle and the device position is otherwise appropriate. What is the most appropriate initial response?",
       "options": {
-        "A": "Increase speed without assessment",
-        "B": "Assume GI bleed and remove device",
-        "C": "Give thrombolytic empirically",
-        "D": "Assess position, suction, preload, and pump settings with MCS team"
+        "A": "Assess preload and right-ventricular function, correct hypovolemia if present, and adjust pump support with the device team",
+        "B": "Increase pump speed to the maximum setting immediately",
+        "C": "Assume pump thrombosis and administer thrombolysis without evaluation",
+        "D": "Ignore the alarm if the patient is awake"
       },
-      "correctAnswer": "D",
-      "rationale": "Hemolysis may reflect malposition, suction, inadequate preload, or excessive speed; assess device and hemodynamics.",
-      "distractorRationales": "A: Increasing pump speed without evaluating position, preload, and suction may worsen hemolysis. B: Device-related hemolysis should not be presumed to be GI bleeding; device removal without assessment is unsafe. C: Empiric thrombolysis is not appropriate without evidence of pump thrombosis and specialist evaluation.",
-      "clinicalPearl": "Check position and suction before changing pump speed.",
+      "correctAnswer": "A",
+      "rationale": "Suction alarms can occur when LV filling is inadequate, including from hypovolemia or RV failure. Assess volume status, RV function, and device position; correct the underlying cause and adjust support with the MCS team.",
+      "distractorRationales": "B: Increasing pump speed in an underfilled ventricle can worsen suction and cause injury. C: Thrombolysis is not indicated without evidence of pump thrombosis and can cause major bleeding. D: Recurrent suction alarms require prompt evaluation even if the patient is temporarily stable.",
+      "clinicalPearl": "Impella suction alarms often reflect inadequate LV preload; assess volume, RV function, and device position before changing pump speed.",
       "references": [
         {
-          "title": "SCAI Expert Consensus Statement on the Management of Patients With Cardiogenic Shock and Temporary Mechanical Circulatory Support",
-          "url": "https://www.jscai.org/article/S2772-9303(22)00012-7/fulltext",
-          "year": 2022
+          "title": "SCAI Expert Consensus Statement on the Management of Patients Supported With Impella",
+          "url": "https://www.scai.org/clinical-documents",
+          "year": 2023
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -619,6 +639,11 @@
           "title": "AHA Scientific Statement: Device Management and Complications in Patients With Durable Mechanical Circulatory Support",
           "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001057",
           "year": 2021
+        },
+        {
+          "title": "ISHLT Guidelines for Mechanical Circulatory Support",
+          "url": "https://www.jhltonline.org/article/S1053-2498(23)01842-9/fulltext",
+          "year": 2023
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -777,32 +802,32 @@
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
-      "authoringStatus": "needs_revision"
+      "authoringStatus": "complete_draft"
     },
     {
       "id": "CMC-0281",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "ARDS prone positioning",
-      "stem": "Severe ARDS remains hypoxemic despite lung-protective ventilation. Evidence-based intervention in selected patients?",
+      "subcategory": "VV-ECMO referral for refractory severe ARDS",
+      "stem": "A patient with severe ARDS remains profoundly hypoxemic despite lung-protective ventilation, optimized PEEP, and prolonged prone positioning. PaO₂/FiO₂ is 65. What escalation should be considered?",
       "options": {
-        "A": "High tidal volumes",
-        "B": "Paralysis for every patient",
-        "C": "Aggressive fluid loading",
-        "D": "Early prolonged prone positioning"
+        "A": "Urgent consultation with an experienced center for possible venovenous ECMO",
+        "B": "Increase tidal volume to 12 mL/kg actual body weight",
+        "C": "Stop PEEP and return the patient to supine positioning",
+        "D": "Delay escalation until multiorgan failure is irreversible"
       },
-      "correctAnswer": "D",
-      "rationale": "Prone positioning is recommended for selected patients with severe ARDS despite optimized lung-protective ventilation, generally in prolonged sessions (often 12–16 hours or more) and with a trained team. It is not an indiscriminate intervention for all hypoxemic patients.",
-      "distractorRationales": "A: High tidal volumes increase ventilator-induced lung injury. B: Neuromuscular blockade is not indicated for every ARDS patient and does not replace proven prone positioning in selected severe cases. C: Aggressive fluid loading can worsen pulmonary edema after shock resuscitation.",
-      "clinicalPearl": "Use prolonged prone sessions in appropriately selected severe ARDS, alongside lung-protective ventilation.",
+      "correctAnswer": "A",
+      "rationale": "For selected patients with severe, potentially reversible ARDS and refractory hypoxemia despite optimized conventional management, early referral to an experienced center for VV-ECMO evaluation is appropriate.",
+      "distractorRationales": "B: High tidal volumes increase ventilator-induced lung injury. C: Removing PEEP and abandoning prone positioning can worsen derecruitment and hypoxemia. D: Delaying referral until irreversible deterioration reduces the opportunity for rescue support.",
+      "clinicalPearl": "Consider early VV-ECMO-center consultation for severe refractory ARDS after lung-protective ventilation, optimized PEEP, and prone positioning.",
       "references": [
         {
-          "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: ATS Clinical Practice Guideline",
-          "url": "https://www.atsjournals.org/doi/10.1164/rccm.202311-2011ST",
-          "year": 2024
+          "title": "ELSO Guideline for Adult Respiratory Failure Managed With Venovenous ECMO",
+          "url": "https://doi.org/10.1097/MAT.0000000000001432",
+          "year": 2021
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
-      "authoringStatus": "needs_revision"
+      "authoringStatus": "complete_draft"
     },
     {
       "id": "CMC-0282",
@@ -826,9 +851,9 @@
           "year": 2025
         },
         {
-          "title": "ATS/ESICM/SCCM Clinical Practice Guideline: Mechanical Ventilation in Adult Patients With ARDS — Neuromuscular Blockade",
-          "url": "https://www.atsjournals.org/doi/10.1164/rccm.201703-0548ST",
-          "year": 2017
+          "title": "Society of Critical Care Medicine Guidelines for the Administration of Neuromuscular Blockade in Adults With ARDS",
+          "url": "https://sccm.org/clinical-resources/guidelines/guidelines/guidelines-for-the-administration-of-neuromuscular-blockade",
+          "year": 2026
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -862,23 +887,23 @@
     {
       "id": "CMC-0284",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Septic shock adjunct",
-      "stem": "Septic shock remains hypotensive on substantial norepinephrine after volume reassessment. Common adjunct?",
+      "subcategory": "Vasopressin dosing as an adjunct in septic shock",
+      "stem": "A patient with septic shock is receiving norepinephrine, and vasopressin is added as an adjunct. Which administration strategy is generally used?",
       "options": {
-        "A": "Nitroglycerin",
-        "B": "Loop diuretic",
-        "C": "Vasopressin",
-        "D": "Dobutamine in every case"
+        "A": "A fixed low-dose infusion, commonly 0.03 units/min, rather than titrating the dose to MAP",
+        "B": "Repeated IV boluses every five minutes until MAP normalizes",
+        "C": "A high-dose infusion titrated rapidly to supraphysiologic levels",
+        "D": "Vasopressin as the sole initial vasopressor before norepinephrine"
       },
-      "correctAnswer": "C",
-      "rationale": "Vasopressin is commonly added to norepinephrine to achieve MAP and reduce catecholamine dose.",
-      "distractorRationales": "A: Nitroglycerin lowers preload/afterload and may worsen persistent distributive hypotension. B: Loop diuretics do not restore vascular tone in vasopressor-dependent septic shock. D: Dobutamine is considered for selected cardiac dysfunction/low output, not automatically for all patients with persistent vasodilatory shock.",
-      "clinicalPearl": "Add vasopressin when norepinephrine requirements rise after reassessment.",
+      "correctAnswer": "A",
+      "rationale": "When used as an adjunct to norepinephrine in septic shock, vasopressin is generally administered as a fixed low-dose infusion, commonly 0.03 units/min. It is not usually titrated to MAP in the same way as catecholamine vasopressors because higher doses increase the risk of ischemic complications.",
+      "distractorRationales": "B: Repeated bolus dosing is not the standard septic-shock infusion strategy. C: High-dose vasopressin increases ischemic risk and is not routinely titrated to supraphysiologic levels. D: Norepinephrine remains the recommended first-line vasopressor; vasopressin is an adjunct.",
+      "clinicalPearl": "Use vasopressin as a fixed low-dose adjunct to norepinephrine; avoid escalating it to high doses.",
       "references": [
         {
-          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
-          "url": "https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
-          "year": 2026
+          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021",
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-guidelines-2021",
+          "year": 2021
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -887,21 +912,26 @@
     {
       "id": "CMC-0285",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Septic shock first pressor",
-      "stem": "A patient with septic shock needs vasopressor support. Preferred first-line agent?",
+      "subcategory": "When to add vasopressin in norepinephrine-treated septic shock",
+      "stem": "A patient with septic shock remains hypotensive after adequate fluid resuscitation and requires progressively higher doses of norepinephrine. Which vasopressor is commonly added as an adjunct to improve vascular tone and limit further catecholamine escalation?",
       "options": {
-        "A": "Dopamine in all patients",
-        "B": "Phenylephrine in all patients",
-        "C": "Nitroprusside",
-        "D": "Norepinephrine"
+        "A": "Vasopressin",
+        "B": "Nitroprusside",
+        "C": "Adenosine",
+        "D": "Verapamil"
       },
-      "correctAnswer": "D",
-      "rationale": "Norepinephrine is first-line; tailor adjuncts to rhythm, cardiac function, and perfusion.",
-      "distractorRationales": "A: Dopamine carries greater arrhythmia risk and is not the preferred routine first-line vasopressor. B: Phenylephrine is not the standard first-line agent and may reduce stroke volume in some patients. C: Nitroprusside is a vasodilator and can worsen septic hypotension.",
-      "clinicalPearl": "Norepinephrine remains first-line in septic shock.",
+      "correctAnswer": "A",
+      "rationale": "Vasopressin is commonly added to norepinephrine when septic shock remains hypotensive despite resuscitation and norepinephrine escalation. It acts through V1 receptors and may reduce norepinephrine requirements; it is an adjunct rather than a replacement for initial norepinephrine.",
+      "distractorRationales": "B: Nitroprusside is a vasodilator and can worsen hypotension. C: Adenosine is used for selected supraventricular tachycardias, not vasodilatory shock. D: Verapamil is a calcium-channel blocker that can worsen hypotension and depress cardiac function.",
+      "clinicalPearl": "Norepinephrine is first-line in septic shock; add vasopressin when MAP remains inadequate as norepinephrine requirements rise.",
       "references": [
         {
-          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021",
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-guidelines-2021",
+          "year": 2021
+        },
+        {
+          "title": "2026 Surviving Sepsis Campaign Adult Guidelines",
           "url": "https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
           "year": 2026
         }
@@ -912,21 +942,26 @@
     {
       "id": "CMC-0286",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Refractory septic shock",
-      "stem": "A patient remains vasopressor-dependent despite appropriate resuscitation and vasopressors. Which adjunct may be considered?",
+      "subcategory": "Hydrocortisone dosing in vasopressor-dependent septic shock",
+      "stem": "A patient with septic shock remains dependent on vasopressors despite adequate fluid resuscitation and vasopressor therapy. When adjunctive corticosteroid treatment is selected, which hydrocortisone regimen is commonly used in adults?",
       "options": {
-        "A": "IV hydrocortisone",
-        "B": "High-dose dexamethasone alone",
-        "C": "Fludrocortisone alone",
-        "D": "No adjunct exists"
+        "A": "Hydrocortisone 200 mg/day IV, given as 50 mg every 6 hours or by continuous infusion",
+        "B": "Hydrocortisone 10 mg orally once daily",
+        "C": "Hydrocortisone 1,000 mg IV every 4 hours",
+        "D": "Hydrocortisone 5 mg IV once, with no further doses"
       },
       "correctAnswer": "A",
-      "rationale": "IV hydrocortisone may be considered in ongoing vasopressor-dependent septic shock.",
-      "distractorRationales": "B: Dexamethasone alone is not the standard adjunct regimen for vasopressor-dependent septic shock. C: Fludrocortisone alone is not a substitute for IV hydrocortisone; combined regimens are protocol-dependent. D: IV corticosteroid adjunct therapy may be considered in ongoing vasopressor-dependent shock.",
-      "clinicalPearl": "Consider IV hydrocortisone in persistent vasopressor-dependent shock.",
+      "rationale": "A commonly used regimen for vasopressor-dependent septic shock is hydrocortisone 200 mg per day, administered as 50 mg IV every 6 hours or as a continuous infusion. Corticosteroids are adjunctive therapy for ongoing vasopressor requirements, not a substitute for source control, fluids, and vasopressors.",
+      "distractorRationales": "B: This is far below the commonly used stress-dose regimen and is not an acute septic-shock treatment. C: This dose is excessive and risks serious toxicity. D: A single 5-mg dose is not an effective stress-dose regimen.",
+      "clinicalPearl": "When hydrocortisone is used for vasopressor-dependent septic shock, the common adult regimen is 200 mg/day IV.",
       "references": [
         {
-          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021",
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-guidelines-2021",
+          "year": 2021
+        },
+        {
+          "title": "2026 Surviving Sepsis Campaign Adult Guidelines",
           "url": "https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
           "year": 2026
         }
@@ -957,7 +992,7 @@
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
-      "authoringStatus": "needs_revision"
+      "authoringStatus": "complete_draft"
     },
     {
       "id": "CMC-0288",
@@ -982,7 +1017,7 @@
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
-      "authoringStatus": "needs_revision"
+      "authoringStatus": "complete_draft"
     },
     {
       "id": "CMC-0289",
@@ -1087,7 +1122,7 @@
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
-      "authoringStatus": "needs_revision"
+      "authoringStatus": "complete_draft"
     },
     {
       "id": "CMC-0293",
@@ -1101,14 +1136,24 @@
         "D": "Minimize apnea and promptly match compensatory high minute ventilation"
       },
       "correctAnswer": "D",
-      "rationale": "Loss of compensatory hyperventilation can cause abrupt acidemia and cardiovascular collapse; prepare appropriate minute ventilation.",
+      "rationale": "Severe metabolic acidosis depends on compensatory hyperventilation to maintain pH. Even brief apnea or inadequate post-intubation minute ventilation can rapidly increase PaCO2, worsen acidemia, and precipitate cardiovascular collapse. Avoid intubation when it can safely be delayed; if required, minimize apnea, preserve spontaneous ventilation when feasible, and promptly match the patient's compensatory minute ventilation while treating the underlying cause.",
       "distractorRationales": "A: Low respiratory rate may fail to match the patient's pre-intubation compensatory minute ventilation and worsen acidemia. B: Deliberately normalizing PaCO₂ slowly is not the immediate priority; avoid a sudden rise in PaCO₂ during apnea/ventilation transition. C: Sedation without a planned ventilator strategy risks loss of compensation and cardiovascular collapse.",
-      "clinicalPearl": "Preserve compensatory ventilation during intubation.",
+      "clinicalPearl": "In severe metabolic acidosis, preserve compensatory ventilation: minimize apnea and match pre-intubation minute ventilation as closely as safely possible.",
       "references": [
         {
           "title": "The Physiologically Difficult Airway: A Conceptual Framework for Anticipating and Managing Hemodynamic and Respiratory Collapse",
           "url": "https://doi.org/10.1097/ALN.0000000000000924",
           "year": 2015
+        },
+        {
+          "title": "The Physiologically Difficult Airway and Management Considerations",
+          "url": "https://doi.org/10.1007/s40140-024-00629-w",
+          "year": 2024
+        },
+        {
+          "title": "ATOTW 517: The Physiologically Difficult Airway",
+          "url": "https://resources.wfsahq.org/wp-content/uploads/Tutorial_517.pdf",
+          "year": 2024
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -1132,13 +1177,19 @@
       "references": [
         {
           "title": "Neurocritical Care Society Guidelines for Evaluation and Management of Status Epilepticus",
-          "url": "https://www.neurocriticalcare.org/Portals/0/Docs/Resources/Status%20Epilepticus%20Guidelines-2012.pdf",
+          "url": "https://doi.org/10.1007/s12028-012-9695-z",
           "year": 2012
         },
         {
           "title": "ESETT Trial: Randomized Trial of Three Anticonvulsant Medications for Status Epilepticus",
           "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1905795",
           "year": 2019
+        },
+        {
+          "title": "Epilepsies in children, young people and adults: Treating status epilepticus, repeated or cluster seizures, and prolonged seizures (NG217)",
+          "url": "https://www.nice.org.uk/guidance/ng217/chapter/treating-status-epilepticus-repeated-or-cluster-seizures-and-prolonged-seizures",
+          "year": 2025,
+          "organization": "National Institute for Health and Care Excellence"
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -1237,7 +1288,7 @@
       "references": [
         {
           "title": "AHA Scientific Statement: Prevention of Torsade de Pointes in Hospital Settings",
-          "url": "https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.109.192704",
+          "url": "https://doi.org/10.1161/CIRCULATIONAHA.109.192704",
           "year": 2010
         }
       ],

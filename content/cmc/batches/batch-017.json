@@ -100,21 +100,21 @@
     {
       "id": "CMC-0804",
       "domain": "I. Cardiovascular Conditions",
-      "subcategory": "Carcinoid heart disease",
-      "stem": "A patient with metastatic neuroendocrine tumor has thickened, retracted tricuspid leaflets and severe regurgitation. What mechanism is most likely?",
+      "subcategory": "Carcinoid heart disease screening and surveillance",
+      "stem": "A patient with metastatic serotonin-secreting neuroendocrine tumor has persistently elevated urinary 5-HIAA but no cardiac symptoms. Which screening approach is most appropriate to detect carcinoid heart disease?",
       "options": {
-        "A": "Serotonin-mediated fibrotic plaque deposition on right-sided valves",
-        "B": "Immune-complex destruction of left-sided valves",
-        "C": "Acute papillary muscle rupture",
-        "D": "Calcific degeneration from kidney disease"
+        "A": "Measure NT-proBNP and obtain transthoracic echocardiography, with repeat surveillance based on biomarker level and clinical course",
+        "B": "Wait for right-sided heart failure before performing any cardiac assessment",
+        "C": "Use exercise ECG as the sole screening test",
+        "D": "Obtain coronary angiography every year"
       },
       "correctAnswer": "A",
-      "rationale": "Vasoactive substances, especially serotonin, promote endocardial fibrotic plaques. Right-sided valves are usually affected because pulmonary metabolism limits exposure of left-sided valves.",
-      "distractorRationales": "A: This is the characteristic pathophysiology.\nB: Immune-complex valvulitis is not typical.\nC: Papillary muscle rupture causes acute mitral regurgitation, not chronic right-sided leaflet retraction.\nD: Calcification does not produce the characteristic plaque-like retraction.",
-      "clinicalPearl": "Assess tumor/hormone control alongside valve severity.",
+      "rationale": "Carcinoid heart disease may be clinically silent until significant right-sided valve disease develops. NT-proBNP and echocardiography help identify cardiac involvement and guide surveillance.",
+      "distractorRationales": "B: Waiting for symptoms can miss progressive valve disease. C: Exercise ECG does not adequately assess characteristic valvular fibrosis and regurgitation. D: Routine coronary angiography does not screen for carcinoid valvulopathy.",
+      "clinicalPearl": "In patients with elevated 5-HIAA or suspected carcinoid syndrome, use biomarkers and echocardiography rather than waiting for overt right-heart failure.",
       "references": [
         {
-          "title": "2025 ESC/EACTS Guidelines for the Management of Valvular Heart Disease — Carcinoid Heart Disease",
+          "title": "2025 ESC/EACTS Guidelines for the Management of Valvular Heart Disease",
           "url": "https://academic.oup.com/eurheartj/article/46/44/4635/8234488",
           "year": 2025
         }
@@ -300,22 +300,23 @@
     {
       "id": "CMC-0812",
       "domain": "II. Non-Cardiovascular Conditions",
-      "subcategory": "Acute cholangitis with septic shock",
-      "stem": "A patient has fever, jaundice, RUQ pain, hypotension, and a dilated common bile duct. What is the key source-control intervention?",
+      "subcategory": "Diagnostic criteria for acute cholangitis",
+      "stem": "A patient has fever, leukocytosis, jaundice, elevated alkaline phosphatase, and imaging that shows common-bile-duct dilation with an obstructing stone. Which interpretation best fits the diagnostic framework for acute cholangitis?",
       "options": {
-        "A": "Urgent biliary drainage, usually ERCP, with antimicrobials and resuscitation",
-        "B": "Wait until liver tests normalize",
-        "C": "Cholecystectomy alone regardless of duct obstruction",
-        "D": "Fluid restriction and observation"
+        "A": "Systemic inflammation plus cholestasis plus imaging evidence of biliary obstruction",
+        "B": "Isolated hyperbilirubinemia without inflammatory findings or imaging abnormalities",
+        "C": "Gallstones alone without infection or cholestasis",
+        "D": "A normal biliary tree with isolated aminotransferase elevation"
       },
       "correctAnswer": "A",
-      "rationale": "Severe cholangitis requires antibiotics, hemodynamic support, and urgent biliary decompression. ERCP is generally preferred when feasible.",
-      "distractorRationales": "A: This achieves source control of infected obstruction.\nB: Waiting prolongs obstruction and infection.\nC: Cholecystectomy alone may not decompress the common duct.\nD: Observation is unsafe in septic shock.",
-      "clinicalPearl": "Antibiotics do not replace urgent biliary source control.",
+      "rationale": "Tokyo diagnostic criteria combine evidence of systemic inflammation, cholestasis, and imaging findings of biliary dilation or an obstructing cause. The combination supports acute cholangitis and guides severity assessment and drainage planning.",
+      "distractorRationales": "B: Cholestasis alone does not satisfy the full diagnostic framework. C: Gallstones without inflammation or cholestasis do not establish acute cholangitis. D: Isolated aminotransferase elevation with normal biliary imaging does not meet the described criteria.",
+      "clinicalPearl": "Use systemic inflammation, cholestasis, and imaging together; then grade severity to guide urgency of biliary drainage.",
       "references": [
         {
-          "title": "Tokyo Guidelines: Acute Cholangitis",
-          "url": "https://doi.org/10.1002/jhbp.509"
+          "title": "Tokyo Guidelines 2018: Diagnostic Criteria and Severity Grading of Acute Cholangitis",
+          "url": "https://doi.org/10.1002/jhbp.512",
+          "year": 2018
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -338,9 +339,10 @@
       "clinicalPearl": "Do not delay transfer while encephalopathy is still early.",
       "references": [
         {
-          "title": "AASLD Position Paper: The Management of Acute Liver Failure",
-          "url": "https://www.aasld.org/practice-guidelines/management-acute-liver-failure",
-          "year": 2011
+          "title": "AASLD Practice Guidance on Acute Liver Failure",
+          "organization": "American Association for the Study of Liver Diseases",
+          "url": "https://www.aasld.org/practice-guidelines/acute-liver-failure",
+          "year": 2024
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -366,6 +368,11 @@
           "title": "2021 ACR/Vasculitis Foundation Guideline for the Management of ANCA-Associated Vasculitis — Diffuse Alveolar Hemorrhage",
           "url": "https://doi.org/10.1002/art.41773",
           "year": 2021
+        },
+        {
+          "title": "EULAR Recommendations for the Management of ANCA-Associated Vasculitis: 2022 Update",
+          "url": "https://doi.org/10.1136/ard-2022-223764",
+          "year": 2024
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -374,18 +381,18 @@
     {
       "id": "CMC-0815",
       "domain": "II. Non-Cardiovascular Conditions",
-      "subcategory": "Severe acute chest syndrome requiring exchange transfusion",
-      "stem": "An adult with sickle cell disease develops acute chest syndrome with worsening hypoxemia and multilobar infiltrates. Which intervention should be considered with hematology and critical-care teams for severe or rapidly progressive disease?",
+      "subcategory": "Initial supportive management of acute chest syndrome",
+      "stem": "A patient with sickle cell disease is admitted with acute chest syndrome, mild hypoxemia, and a new pulmonary infiltrate but no progressive respiratory failure. Which initial management bundle is appropriate?",
       "options": {
-        "A": "Urgent red-cell exchange transfusion when severity criteria are met, alongside respiratory and supportive care",
-        "B": "Routine iron supplementation as sole treatment",
-        "C": "Avoid transfusion in all acute chest syndrome cases",
-        "D": "Therapeutic anticoagulation for every patient regardless of thrombosis"
+        "A": "Provide oxygen for hypoxemia, analgesia, incentive spirometry, empiric antibiotics, and cautious fluid management with close reassessment",
+        "B": "Give exchange transfusion to every patient regardless of severity",
+        "C": "Use iron supplementation as the primary acute treatment",
+        "D": "Restrict analgesia and avoid incentive spirometry"
       },
       "correctAnswer": "A",
-      "rationale": "Severe or rapidly progressive acute chest syndrome with worsening hypoxemia and multilobar disease warrants urgent hematology/critical-care involvement and consideration of red-cell exchange transfusion. Provide oxygen/ventilatory support, analgesia, incentive spirometry, and antibiotics as indicated; do not use iron or anticoagulation as substitutes.",
-      "distractorRationales": "B: Iron supplementation does not treat acute pulmonary inflammation or hypoxemia and is not the acute intervention for severe acute chest syndrome. C: Transfusion is not required for every mild case, but severe or rapidly progressive disease may require exchange transfusion; blanket avoidance is unsafe. D: Anticoagulation is reserved for a separate VTE indication and does not treat sickling-related acute chest syndrome.",
-      "clinicalPearl": "Consider red-cell exchange in severe or rapidly progressive acute chest syndrome with specialist input.",
+      "rationale": "Initial acute chest syndrome management includes oxygen when hypoxemic, appropriate analgesia, incentive spirometry, empiric antibiotics, and careful hydration while monitoring for deterioration. Simple transfusion or exchange transfusion is selected according to severity and trajectory.",
+      "distractorRationales": "B: Exchange transfusion is considered for severe or rapidly progressive disease, not every mild presentation. C: Iron does not treat acute pulmonary sickling injury. D: Inadequate analgesia and omission of incentive spirometry can worsen splinting and atelectasis.",
+      "clinicalPearl": "Treat acute chest syndrome early with oxygen as needed, antibiotics, analgesia, incentive spirometry, and careful fluid balance; escalate transfusion for severe or progressive disease.",
       "references": [
         {
           "title": "ASH 2020 Guidelines for Sickle Cell Disease: Transfusion Support — Acute Chest Syndrome",
@@ -491,6 +498,11 @@
           "title": "IDSA/SHEA Clinical Practice Guideline for the Management of Clostridioides difficile Infection in Adults — Fulminant Colitis and Toxic Megacolon",
           "url": "https://www.idsociety.org/practice-guideline/clostridioides-difficile-2021-focused-update/",
           "year": 2021
+        },
+        {
+          "title": "AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults: Expert Review",
+          "url": "https://doi.org/10.1016/j.cgh.2026.05.007",
+          "year": 2026
         }
       ],
       "authoringStatus": "complete_draft",
@@ -563,9 +575,10 @@
       "clinicalPearl": "Protect airway and cerebral perfusion and arrange urgent specialist/transplant-center care.",
       "references": [
         {
-          "title": "AASLD Position Paper: The Management of Acute Liver Failure — Cerebral Edema and Intracranial Hypertension",
-          "url": "https://www.aasld.org/practice-guidelines/management-acute-liver-failure",
-          "year": 2011
+          "title": "AASLD Practice Guidance on Acute Liver Failure",
+          "organization": "American Association for the Study of Liver Diseases",
+          "url": "https://www.aasld.org/practice-guidelines/acute-liver-failure",
+          "year": 2024
         }
       ],
       "authoringStatus": "complete_draft",
@@ -574,23 +587,23 @@
     {
       "id": "CMC-0823",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Temporary pacemaker failure to capture",
-      "stem": "A patient with a temporary transvenous pacemaker becomes hypotensive. Pacing spikes are not followed by QRS complexes. What is the immediate response?",
+      "subcategory": "Temporary pacemaker undersensing",
+      "stem": "A patient with a temporary transvenous pacemaker has intact capture, but pacing spikes appear despite clearly visible intrinsic QRS complexes. Which adjustment is most appropriate after checking lead connections and position?",
       "options": {
-        "A": "Assess patient, verify connections and lead position, increase output as needed, and provide backup support",
-        "B": "Turn output off",
-        "C": "Assume artifact without assessing the patient",
-        "D": "Increase sensitivity without checking capture threshold"
+        "A": "Increase sensing sensitivity by lowering the mV sensing threshold",
+        "B": "Decrease sensitivity by raising the mV threshold",
+        "C": "Increase pacing output voltage",
+        "D": "Turn off demand pacing and leave the patient unmonitored"
       },
       "correctAnswer": "A",
-      "rationale": "Pacing spikes without depolarization indicate failure to capture. Assess and stabilize the patient, then check connections, lead position, output, and capture threshold; provide alternative pacing if needed.",
-      "distractorRationales": "A: This treats instability and addresses capture failure.\nB: Turning off output removes support.\nC: Treat the finding as clinically significant until proven otherwise.\nD: Sensitivity affects sensing, not capture.",
-      "clinicalPearl": "Differentiate capture from sensing failure; verify mechanical as well as electrical capture.",
+      "rationale": "Pacing spikes occurring despite intrinsic QRS complexes indicate undersensing. Lowering the programmed mV threshold makes the device more sensitive to intrinsic cardiac signals and helps prevent inappropriate pacing.",
+      "distractorRationales": "B: Raising the mV threshold makes the pacemaker less sensitive and worsens undersensing. C: Output amplitude changes capture strength, not sensing. D: Disabling demand pacing without a safe alternative risks asynchronous pacing and is not the corrective step.",
+      "clinicalPearl": "Undersensing produces inappropriate pacing spikes; oversensing inhibits needed pacing. Confirm electrical and mechanical capture after adjustments.",
       "references": [
         {
-          "title": "2025 AHA Adult Bradycardia With a Pulse Algorithm",
-          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
-          "year": 2025
+          "title": "2021 ESC Guidelines on Cardiac Pacing and Cardiac Resynchronization Therapy",
+          "url": "https://academic.oup.com/eurheartj/article/42/35/3427/6358547",
+          "year": 2021
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -599,18 +612,18 @@
     {
       "id": "CMC-0824",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Temporary pacemaker undersensing",
-      "stem": "A temporary pacemaker emits spikes despite intrinsic QRS complexes, sometimes on the T wave. Which adjustment addresses undersensing?",
+      "subcategory": "Temporary pacemaker oversensing",
+      "stem": "A patient with a temporary transvenous pacemaker has intermittent pacing inhibition during skeletal-muscle artifact. The device is sensing noncardiac signals as intrinsic activity. Which adjustment can reduce oversensing?",
       "options": {
-        "A": "Increase sensitivity by lowering the millivolt sensing threshold",
-        "B": "Raise the millivolt threshold",
-        "C": "Lower pacing output",
-        "D": "Switch routinely to asynchronous pacing"
+        "A": "Lower the millivolt sensing threshold to make the device more sensitive",
+        "B": "Raise the millivolt sensing threshold to make the device less sensitive while confirming reliable intrinsic sensing",
+        "C": "Increase pacing output amplitude",
+        "D": "Increase the lower pacing rate without changing sensing"
       },
-      "correctAnswer": "A",
-      "rationale": "Undersensing means intrinsic depolarizations are missed. Lowering the millivolt threshold makes the device more sensitive.",
-      "distractorRationales": "A: Lower mV generally means greater sensitivity.\nB: Raising threshold worsens undersensing.\nC: Output affects capture, not sensing.\nD: Asynchronous pacing can create competitive pacing and R-on-T risk.",
-      "clinicalPearl": "Confirm sensing and capture at bedside; remember lower mV means greater sensitivity.",
+      "correctAnswer": "B",
+      "rationale": "Oversensing occurs when the pacemaker detects noncardiac signals and inhibits output. Raising the millivolt sensing threshold makes the device less sensitive and can reduce inappropriate inhibition; verify that true intrinsic cardiac signals remain reliably sensed.",
+      "distractorRationales": "A: Lowering the threshold increases sensitivity and can worsen oversensing. C: Output amplitude affects capture, not sensing. D: Increasing the lower rate does not correct inappropriate sensing of artifact.",
+      "clinicalPearl": "For oversensing, make the device less sensitive by increasing the mV threshold; confirm adequate sensing of true cardiac signals.",
       "references": [
         {
           "title": "2025 AHA Adult Bradycardia With a Pulse Algorithm — Temporary Pacing and Pacing Failure",
@@ -854,23 +867,28 @@
     {
       "id": "CMC-0834",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Acute severe aortic regurgitation from endocarditis",
-      "stem": "A patient with endocarditis develops pulmonary edema and shock from acute severe AR. Which principle is correct?",
+      "subcategory": "Acute destructive valve regurgitation in infective endocarditis",
+      "stem": "A patient with mitral-valve infective endocarditis suddenly develops severe dyspnea, pulmonary edema, hypotension, and a new apical holosystolic murmur. Which complication best explains the abrupt hemodynamic deterioration?",
       "options": {
-        "A": "Urgent surgical evaluation; use carefully selected bridge support and avoid marked bradycardia",
-        "B": "Outpatient oral antibiotics alone",
-        "C": "Aggressive beta-blockade to markedly slow heart rate",
-        "D": "Wait until vegetations disappear"
+        "A": "Acute severe mitral regurgitation from leaflet perforation or chordal destruction",
+        "B": "Periannular abscess involving the atrioventricular conduction system",
+        "C": "Chronic pulmonary hypertension with gradual right-ventricular remodeling",
+        "D": "Atrial fibrillation with a controlled ventricular response"
       },
       "correctAnswer": "A",
-      "rationale": "Acute severe AR causes abrupt LV volume overload and may rapidly cause shock. Urgent surgery is often required; bradycardia prolongs diastole and increases regurgitation.",
-      "distractorRationales": "B: Oral antibiotics alone do not correct acute severe aortic regurgitation causing pulmonary edema and shock; urgent surgical assessment is required alongside endocarditis treatment.\nC: Marked beta-blockade and bradycardia prolong diastole, increasing the time available for regurgitation and potentially worsening forward output in acute severe AR.\nD: Waiting for vegetations to disappear delays treatment of the immediate mechanical/hemodynamic emergency; acute severe AR with shock warrants urgent surgical evaluation.",
-      "clinicalPearl": "Acute severe AR with shock is a surgical emergency.",
+      "rationale": "Infective endocarditis can perforate valve leaflets or destroy supporting structures, causing acute severe regurgitation. The left atrium and ventricle have not had time to adapt, so regurgitant volume abruptly raises left-atrial and pulmonary venous pressures and can cause pulmonary edema and cardiogenic shock. Urgent echocardiography and endocarditis-team/cardiothoracic surgical assessment are required.",
+      "distractorRationales": "B: Periannular abscess is suggested by new conduction delay or block; it does not best explain the new severe apical regurgitant murmur and abrupt pulmonary edema. C: Chronic pulmonary hypertension causes gradual right-sided remodeling rather than sudden left-sided pulmonary edema. D: A controlled ventricular response does not explain acute destructive valve failure.",
+      "clinicalPearl": "New acute heart failure during infective endocarditis should prompt urgent assessment for destructive valve complications and acute severe regurgitation.",
       "references": [
         {
-          "title": "2023 ESC Guidelines for the Management of Endocarditis — Acute Severe Aortic Regurgitation and Surgery",
+          "title": "2023 ESC Guidelines for the Management of Endocarditis",
           "url": "https://academic.oup.com/eurheartj/article/44/39/3948/7243107",
           "year": 2023
+        },
+        {
+          "title": "2025 ESC/EACTS Guidelines for the Management of Valvular Heart Disease",
+          "url": "https://academic.oup.com/eurheartj/article/46/44/4635/8234488",
+          "year": 2025
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -979,21 +997,21 @@
     {
       "id": "CMC-0839",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Protamine-associated pulmonary vasoconstriction",
-      "stem": "Immediately after protamine, a patient develops acute pulmonary hypertension, RV dilation, and hypotension. What is the response?",
+      "subcategory": "Antithrombin deficiency and heparin resistance during cardiopulmonary bypass",
+      "stem": "During cardiopulmonary bypass, a patient has an inadequate activated clotting time despite an appropriate initial unfractionated-heparin dose. Additional heparin produces little response, and antithrombin activity is low. Which intervention most directly addresses the mechanism?",
       "options": {
-        "A": "Stop protamine and support systemic pressure/RV function; consider inhaled pulmonary vasodilator",
-        "B": "Give more protamine rapidly",
-        "C": "Give large fluid boluses as sole treatment",
-        "D": "Remove monitoring and observe"
+        "A": "Administer antithrombin concentrate, or plasma if concentrate is unavailable and appropriate",
+        "B": "Give protamine to increase heparin effect",
+        "C": "Stop anticoagulation and continue bypass without reassessment",
+        "D": "Administer a vitamin K antagonist during bypass"
       },
       "correctAnswer": "A",
-      "rationale": "Protamine can trigger severe pulmonary vasoconstriction and acute RV failure. Stop administration, support oxygenation and perfusion, and consider inhaled pulmonary vasodilators or mechanical support.",
-      "distractorRationales": "A: This removes the trigger and treats the physiology.\nB: Further protamine may intensify the reaction.\nC: Large fluid boluses may worsen RV distension.\nD: Close monitoring is essential.",
-      "clinicalPearl": "A sudden pulmonary pressure rise during protamine reversal suggests a protamine reaction.",
+      "rationale": "Unfractionated heparin requires antithrombin to exert its anticoagulant effect. Acquired antithrombin deficiency can cause heparin resistance during bypass; antithrombin replacement can restore heparin responsiveness.",
+      "distractorRationales": "B: Protamine reverses heparin and would worsen inadequate anticoagulation. C: Continuing bypass without adequate anticoagulation risks circuit thrombosis. D: Warfarin does not provide immediate anticoagulation for cardiopulmonary bypass.",
+      "clinicalPearl": "When ACT response is inadequate despite heparin, assess antithrombin activity and distinguish heparin resistance from assay or delivery problems.",
       "references": [
         {
-          "title": "2024 EACTS/EACTAIC/EBCP Guidelines on Cardiopulmonary Bypass in Adult Cardiac Surgery — Protamine Reactions",
+          "title": "2024 EACTS/EACTAIC/EBCP Guidelines on Cardiopulmonary Bypass in Adult Cardiac Surgery",
           "url": "https://doi.org/10.1093/ejcts/ezae354",
           "year": 2025
         }
@@ -1029,18 +1047,18 @@
     {
       "id": "CMC-0841",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "TACO prevention",
-      "stem": "An older patient with LV dysfunction and prior TACO needs RBC transfusion. Which strategy reduces recurrence risk?",
+      "subcategory": "Acute treatment of transfusion-associated circulatory overload",
+      "stem": "During RBC transfusion, an older patient with heart failure develops acute dyspnea, hypertension, elevated JVP, and bilateral pulmonary edema. TACO is suspected. What is the immediate management?",
       "options": {
-        "A": "Transfuse only necessary units slowly, reassess between units, and consider diuresis when appropriate",
-        "B": "Rapidly transfuse multiple units",
-        "C": "Give large crystalloid boluses with each unit",
-        "D": "Ignore volume status"
+        "A": "Stop the transfusion, provide oxygen and upright positioning, administer IV diuretic when appropriate, and notify the transfusion service",
+        "B": "Continue the transfusion at a faster rate",
+        "C": "Give a large crystalloid bolus",
+        "D": "Treat with intramuscular epinephrine as the only intervention"
       },
       "correctAnswer": "A",
-      "rationale": "TACO is hydrostatic pulmonary edema related to transfusion volume/rate and patient susceptibility. Use indication-based transfusion, slower infusion, single-unit reassessment, and individualized diuresis.",
-      "distractorRationales": "A: This limits acute volume burden.\nB: Rapid multi-unit transfusion increases risk.\nC: Crystalloid adds volume.\nD: Transfusion decisions require clinical context, not hemoglobin alone.",
-      "clinicalPearl": "Use single-unit transfusion with reassessment in high-risk patients.",
+      "rationale": "TACO is hydrostatic pulmonary edema associated with transfusion volume and patient susceptibility. Stop the transfusion, support oxygenation, reduce preload with diuresis when appropriate, and report the reaction for evaluation.",
+      "distractorRationales": "B: Continuing or accelerating the transfusion worsens volume overload. C: Additional crystalloid increases intravascular volume and pulmonary congestion. D: Epinephrine is used for anaphylaxis, not isolated hydrostatic TACO.",
+      "clinicalPearl": "Differentiate TACO from TRALI using volume status, blood pressure, JVP, and response to diuresis; stop the transfusion and notify the blood bank.",
       "references": [
         {
           "title": "AABB Association Bulletin #15-02: Transfusion-Associated Circulatory Overload (TACO)",
@@ -1094,7 +1112,8 @@
       "references": [
         {
           "title": "2024 Hyperglycemic Crises Consensus Report",
-          "url": "https://doi.org/10.2337/dci24-0032"
+          "url": "https://doi.org/10.2337/dci24-0032",
+          "year": 2024
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -1145,6 +1164,11 @@
           "title": "Pulmonary Artery Catheterization — Fick Principle and Cardiac Output Calculation",
           "url": "https://accessmedicine.mhmedical.com/content.aspx?bookid=1944&sectionid=143523126",
           "year": 2017
+        },
+        {
+          "title": "ESICM Guidelines on Circulatory Shock and Hemodynamic Monitoring",
+          "url": "https://pure.eur.nl/ws/portalfiles/portal/215348682/ESICM_guidelines_on_circulatory_shock_and_hemodynamic_monitoring_2025.pdf",
+          "year": 2025
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -1170,6 +1194,11 @@
           "title": "Pulmonary Artery Catheterization — Wedge Pressure Waveform and Validation",
           "url": "https://accessmedicine.mhmedical.com/content.aspx?bookid=1944&sectionid=143523126",
           "year": 2017
+        },
+        {
+          "title": "ESICM Guidelines on Circulatory Shock and Hemodynamic Monitoring",
+          "url": "https://pure.eur.nl/ws/portalfiles/portal/215348682/ESICM_guidelines_on_circulatory_shock_and_hemodynamic_monitoring_2025.pdf",
+          "year": 2025
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -1193,7 +1222,8 @@
       "references": [
         {
           "title": "2018 Updated Lake Louise Criteria",
-          "url": "https://doi.org/10.1016/j.jacc.2018.09.072"
+          "url": "https://doi.org/10.1016/j.jacc.2018.09.072",
+          "year": 2018
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -1252,23 +1282,23 @@
     {
       "id": "CMC-0850",
       "domain": "IV. Monitoring and Diagnostics",
-      "subcategory": "Arterial line underdamping",
-      "stem": "An arterial line has exaggerated systolic pressure, low diastolic pressure, and oscillations after a fast-flush test. What does this indicate?",
+      "subcategory": "Arterial pressure transducer leveling and zeroing",
+      "stem": "A patient is repositioned from supine to a 45-degree head-up position while an arterial pressure transducer remains fixed below the phlebostatic axis. The displayed pressure changes substantially without a clinical change. What should the clinician do?",
       "options": {
-        "A": "Underdamping causing systolic overestimation and diastolic underestimation",
-        "B": "Overdamping causing systolic overestimation",
-        "C": "Accurate measurement without artifact",
-        "D": "True wide pulse pressure with no technical concern"
+        "A": "Re-level the transducer at the phlebostatic axis and re-zero to atmospheric pressure",
+        "B": "Increase the monitor alarm limits to accept the new reading",
+        "C": "Flush the arterial catheter continuously until the pressure rises",
+        "D": "Treat the displayed change as true hypotension without checking setup"
       },
       "correctAnswer": "A",
-      "rationale": "Underdamping produces oscillation and exaggerates systolic while underestimating diastolic pressure; mean pressure is often less affected.",
-      "distractorRationales": "A: This is the characteristic underdamped pattern.\nB: Overdamping blunts systolic and raises diastolic estimates.\nC: The flush test demonstrates artifact.\nD: Validate the system before accepting a wide pulse pressure.",
-      "clinicalPearl": "Use the fast-flush test to distinguish underdamping from overdamping.",
+      "rationale": "Hydrostatic height differences between the arterial catheter tip and transducer alter measured pressure. Re-level at the phlebostatic axis and zero to atmosphere after repositioning to restore accuracy.",
+      "distractorRationales": "B: Changing alarm limits does not correct a measurement artifact. C: Flushing does not correct a transducer-leveling error and may be unsafe. D: Verify the measurement system before treating an unexpected pressure change in a clinically unchanged patient.",
+      "clinicalPearl": "Re-level and re-zero invasive pressure systems after patient or bed-position changes; check the waveform and tubing for other artifacts.",
       "references": [
         {
-          "title": "Arterial Lines — StatPearls: Fast-Flush Test and Dynamic Response",
-          "url": "https://www.ncbi.nlm.nih.gov/books/NBK499989/",
-          "year": 2025
+          "title": "Arterial Pressure Monitoring: Transducer Leveling and Zeroing",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK556127/",
+          "year": 2024
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",

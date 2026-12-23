@@ -1,63 +1,62 @@
-# Barkley Prep — Project Foundation
+# Barkley Prep — AACN CMC Project Foundation
 
 ## Product identity
-The official certification is AACN Cardiac Medicine Certification (CMC). Barkley Prep is the product name for this separate CMC preparation experience; it is not the FNP board-preparation product.
+
+The official certification is the AACN Cardiac Medicine Certification (CMC). Barkley Prep is PrepEd's separate CMC preparation product; it is not either FNP certification.
 
 ## Scope
-Barkley Prep is a standalone AACN CMC certification-preparation product inside PrepEd. It remains separate from the AANPCB FNP-C and ANCC FNP-BC products. It is independent of the FNP question bank and uses its own blueprint, content IDs, question bank, progress namespace, and exam configuration. Barkley Prep is integrated through the shared PrepEd certification application without changing the FNP bank or certification mappings.
+
+Barkley Prep uses its own AACN blueprint, CMC question IDs, content bank, progress namespace, and exam configuration. It is integrated through PrepEd's shared certification application without merging CMC content into the FNP bank.
 
 ## Governing blueprint
+
 Use the AACN Cardiac Medicine Certification (CMC) Test Plan effective November 19, 2026. The official exam weights remain:
+
 - I. Cardiovascular Conditions — 21%
 - II. Non-Cardiovascular Conditions — 21%
 - III. Therapeutic Interventions — 44%
 - IV. Monitoring and Diagnostics — 14%
 
-All 1,025 questions, including the 25 formerly supplemental IDs CMC-1001 through CMC-1025, are now included in the core question bank. Actual bank counts are:
-- I. Cardiovascular Conditions — 211 (20.59% of bank)
-- II. Non-Cardiovascular Conditions — 216 (21.07% of bank)
-- III. Therapeutic Interventions — 453 (44.20% of bank)
-- IV. Monitoring and Diagnostics — 145 (14.15% of bank)
+The current core bank contains **1,026 questions** across 21 batches. Batches 001–020 contain 50 questions each; batch 021 contains 26. The 25 formerly supplemental IDs CMC-1001 through CMC-1025 are integrated into the core bank, and CMC-1026 adds coverage for the explicit 2026 blueprint topic of pleural chest-tube air-leak troubleshooting.
 
-The bank counts include every question; they do not replace AACN's published exam weighting. Mock exams continue to use the official 21% / 21% / 44% / 14% distribution.
+Actual bank counts:
+
+| AACN CMC domain | Questions | Official exam weight |
+|---|---:|---:|
+| I. Cardiovascular Conditions | 207 | 21% |
+| II. Non-Cardiovascular Conditions | 209 | 21% |
+| III. Therapeutic Interventions | 459 | 44% |
+| IV. Monitoring and Diagnostics | 151 | 14% |
+| **Total** | **1,026** | **100%** |
+
+Bank counts describe the current source inventory. They do not replace AACN's published exam weighting. Mock exams use the official 21% / 21% / 44% / 14% distribution.
 
 Official test plan: https://www.aacn.org/~/media/aacn-website/certification/get-certified/cmc-test-plan.pdf
 
-AACN states the updated plan applies to exams taken on or after November 19, 2026. Do not substitute older blueprint weights.
+AACN states the updated plan applies to exams taken on or after November 19, 2026.
 
-## Bank production
-- Target: 1,025 original questions, including all 25 items previously labeled supplemental.
-- Production batch: 50 questions.
-- Batch allocation should rotate across all four domains while maintaining cumulative targets exactly by completion.
-- Every item: original scenario, four options, one best answer, rationale, rationale for each distractor, clinical pearl, references with publication year and URL, domain and subcategory.
-- Preserve stable sequential IDs CMC-0001 through CMC-1025. All 1,025 IDs are part of the core blueprint; none are excluded as supplemental.
-- Avoid duplicate tested objectives and superficial scenario rewrites.
+## Bank integrity
 
-## Review states
+- Stable sequential IDs: CMC-0001 through CMC-1026.
+- All 1,026 questions are included in the core bank; none are excluded as supplemental.
+- Every question is expected to include four answer options, one correct answer, a correct-answer rationale, explanations for the three distractors, a clinical pearl, references with publication year and URL, a blueprint domain, and a subcategory.
+- The automated validator checks batch counts, sequential and unique IDs, domain mapping, exact normalized-stem duplicates, adapter normalization, answer/rationale fields, clinical pearls, and reference metadata.
+- The full-bank objective-overlap screen is report-only: textual similarity is a review signal, not a deletion rule. Preserve distinct clinical objectives and stable IDs.
 
-The current 1,025-question bank is marked `evidence_based_verified`. This means answer keys, clinical reasoning, distractor explanations, and references have been checked against authoritative evidence. Evidence-based verification and release approval are separate statuses.
+## Review states and learner availability
 
 - `complete_draft`: authored with required fields.
-- `evidence_based_verified`: answer, rationale, distractors, and references have passed evidence-based review.
+- `evidence_based_verified`: answer, rationale, distractors, and references have passed evidence-based content checks.
 - `release_approved`: the item has passed the defined release checks and is eligible for standard learner sessions.
 
-Only `release_approved` questions may be used in standard learner sessions. Automated structural checks alone do not set this status.
-
-## Quality gates per batch
-1. Validate count, IDs, option count, answer key, rationale, distractor rationales, clinical pearl, references, and blueprint labels.
-2. Check internal duplicate concepts and scenario overlap against all prior batches.
-3. Verify references and clinical claims against current primary guidelines or authoritative specialty sources.
-4. Record unresolved clinical questions; do not silently guess.
-5. Commit the batch and audit report separately from production app integration.
+Standard CMC sessions currently include questions marked `evidence_based_verified` or `release_approved`. Questions in other states remain excluded until their recorded status changes.
 
 ## Examination configuration
-The bank blueprint now includes all 1,025 source questions. AACN's handbook describes a 90-question exam, of which 75 are scored and 15 are unscored pretest items, with a two-hour time limit. Use 90 questions / 120 minutes for mock-exam configuration, while explaining that practice allocation is approximate and not a promise of exact scored-item distribution.
 
-## First batch
-Batch 001 covers questions 1–50 with the following allocation:
-- Cardiovascular Conditions: 10
-- Non-Cardiovascular Conditions: 10
-- Therapeutic Interventions: 22
-- Monitoring and Diagnostics: 8
+AACN's exam has 90 items: 75 scored and 15 unscored pretest items, with a two-hour time limit. Mock-exam configuration uses 90 questions / 120 minutes. Practice allocations follow the official domain weights; they do not guarantee the exact distribution of scored items on an operational exam.
 
-Batch 001 questions have evidence-based verification recorded. They remain excluded from standard learner sessions until release_approved is explicitly recorded.
+## Reference currency inventory
+
+The current CMC bank contains 1,128 reference instances across 350 normalized URL groups. There are 285 reference instances dated before 2022, with zero missing publication years and zero missing URLs. The individual currency-review queue currently contains 57 deduplicated source groups / 84 reference instances. Other older sources have been checked and assigned an applicable status; publication age alone does not establish that a source is obsolete. The inventory was reconciled against the active question references on 2026-12-22.
+
+The maintained inventory is `data/cmc/reference-audit.json`; detailed question-level source records are in `data/cmc/reference-audit-batches-001-010.json` and `data/cmc/reference-audit-batches-011-021.json`.

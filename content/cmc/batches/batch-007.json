@@ -268,7 +268,7 @@
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
-      "authoringStatus": "needs_revision"
+      "authoringStatus": "complete_draft"
     },
     {
       "id": "CMC-0311",
@@ -302,8 +302,8 @@
     },
     {
       "id": "CMC-0312",
-      "domain": "II. Non-Cardiovascular Conditions",
-      "subcategory": "Adrenal crisis",
+      "domain": "III. Therapeutic Interventions",
+      "subcategory": "Pharmacology — acute adrenal crisis treatment",
       "stem": "Chronic steroid user presents with vomiting, hypotension, hyponatremia, and hypoglycemia. Immediate treatment?",
       "options": {
         "A": "IV hydrocortisone and isotonic fluid; do not delay",
@@ -323,7 +323,7 @@
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
-      "authoringStatus": "needs_revision"
+      "authoringStatus": "complete_draft"
     },
     {
       "id": "CMC-0313",
@@ -398,7 +398,7 @@
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
-      "authoringStatus": "needs_revision"
+      "authoringStatus": "complete_draft"
     },
     {
       "id": "CMC-0316",
@@ -442,9 +442,9 @@
       "clinicalPearl": "Rasburicase lowers existing urate; allopurinol prevents new formation.",
       "references": [
         {
-          "title": "British Society for Haematology Guideline: Diagnosis and Management of Tumour Lysis Syndrome",
-          "url": "https://onlinelibrary.wiley.com/doi/10.1111/bjh.16390",
-          "year": 2020
+          "title": "British Society for Haematology updated guidelines for the diagnosis and management of tumour lysis syndrome in adults and children with haematological malignancies: A focus on patient safety",
+          "url": "https://doi.org/10.1111/bjh.70092",
+          "year": 2025
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -492,9 +492,9 @@
       "clinicalPearl": "Cooling is definitive; antipyretics are ineffective.",
       "references": [
         {
-          "title": "Wilderness Medical Society Clinical Practice Guidelines for the Prevention and Treatment of Heat Illness",
-          "url": "https://journals.sagepub.com/doi/10.1016/j.wem.2019.07.003",
-          "year": 2019
+          "title": "Wilderness Medical Society Clinical Practice Guidelines for the Prevention and Treatment of Heat Illness: 2024 Update",
+          "url": "https://doi.org/10.1177/10806032241227924",
+          "year": 2024
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -562,14 +562,19 @@
         "D": "Ignore falling fibrinogen"
       },
       "correctAnswer": "B",
-      "rationale": "Treat the trigger; transfuse components according to bleeding, procedural risk, and clinical context.",
+      "rationale": "Treat the precipitating condition and tailor hemostatic support to active bleeding, planned procedures, and the evolving laboratory pattern. Do not transfuse simply to normalize every abnormal value; use platelets, plasma, or fibrinogen replacement when clinically indicated.",
       "distractorRationales": "A: Routine normalization of every coagulation value can expose patients to unnecessary transfusion and thrombosis; treat clinically significant bleeding and procedures. C: Therapeutic anticoagulation is not routine treatment for bleeding DIC and may worsen hemorrhage. D: Falling fibrinogen can signal consumptive coagulopathy and must be monitored in context.",
-      "clinicalPearl": "Treat cause and support hemostasis when needed.",
+      "clinicalPearl": "Treat the cause and use component therapy for active bleeding or procedures, not isolated laboratory abnormalities.",
       "references": [
         {
-          "title": "ISTH Scientific and Standardization Committee Guidance: Diagnosis and Management of Disseminated Intravascular Coagulation",
-          "url": "https://doi.org/10.1111/jth.13155",
-          "year": 2015
+          "title": "Updated Definition and Scoring of Disseminated Intravascular Coagulation in 2025: ISTH SSC Communication",
+          "url": "https://doi.org/10.1016/j.jtha.2025.03.038",
+          "year": 2025
+        },
+        {
+          "title": "Global Practice and Challenges in the Diagnosis and Management of Disseminated Intravascular Coagulation: ISTH SSC Communication",
+          "url": "https://doi.org/10.1016/j.jtha.2026.01.007",
+          "year": 2026
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
@@ -578,18 +583,18 @@
     {
       "id": "CMC-0323",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Temporary pacemaker failure to capture",
-      "stem": "Temporary pacemaker patient becomes hypotensive; pacing spikes are not followed by QRS complexes. First response?",
+      "subcategory": "Temporary pacemaker oversensing",
+      "stem": "A patient with a temporary transvenous pacemaker develops pauses because the device intermittently inhibits pacing when it senses T waves and electrical artifact as intrinsic cardiac activity. Which adjustment may correct the problem after checking lead connections?",
       "options": {
-        "A": "Adjust sensitivity only",
-        "B": "Assess patient and connections/lead position; restore effective pacing",
-        "C": "Turn off pacing",
-        "D": "Assume artifact"
+        "A": "Decrease sensing sensitivity by increasing the programmed mV threshold",
+        "B": "Increase sensing sensitivity by lowering the mV threshold",
+        "C": "Increase pacing output voltage only",
+        "D": "Turn off monitoring and leave the patient on demand pacing"
       },
-      "correctAnswer": "B",
-      "rationale": "Failure to capture can cause profound bradycardia; assess perfusion, verify connections and lead position, and restore effective pacing.",
-      "distractorRationales": "A: Sensitivity adjustment addresses sensing, not absent depolarization after a pacing stimulus; first assess patient, output, connections, and lead position. C: Turning pacing off removes support in a patient with pacing failure and may cause severe bradycardia/asystole. D: Absent QRS after pacing spikes suggests failure to capture until proven otherwise, not harmless artifact.",
-      "clinicalPearl": "Pacing spikes without QRS complexes mean failure to capture.",
+      "correctAnswer": "A",
+      "rationale": "Oversensing occurs when the pacemaker interprets non-QRS signals such as T waves or artifact as intrinsic activity, inhibiting needed pacing. Raising the mV sensing threshold makes the device less sensitive and may reduce inappropriate inhibition.",
+      "distractorRationales": "B: Lowering the mV threshold increases sensitivity and may worsen oversensing. C: Output amplitude affects capture, not sensing. D: Disabling monitoring is unsafe and does not correct the sensing problem.",
+      "clinicalPearl": "Oversensing inhibits pacing; undersensing causes inappropriate spikes despite intrinsic beats. Adjust sensitivity in the correct direction and verify capture and sensing.",
       "references": [
         {
           "title": "2021 ESC Guidelines on Cardiac Pacing and Cardiac Resynchronization Therapy",
@@ -628,21 +633,21 @@
     {
       "id": "CMC-0325",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Unstable narrow-complex tachycardia",
-      "stem": "Regular narrow-complex tachycardia at 190/min causes hypotension and confusion. Immediate intervention?",
+      "subcategory": "Pulseless ventricular tachycardia",
+      "stem": "A patient is found unresponsive and pulseless. The monitor shows a regular wide-complex ventricular tachycardia. Which immediate intervention is indicated?",
       "options": {
-        "A": "Unsynchronized defibrillation in all cases",
-        "B": "Synchronized cardioversion",
-        "C": "Adenosine while delaying shock",
-        "D": "Vagal maneuvers only"
+        "A": "Synchronized cardioversion",
+        "B": "Unsynchronized defibrillation with immediate CPR",
+        "C": "Adenosine followed by observation",
+        "D": "Atropine and transcutaneous pacing"
       },
       "correctAnswer": "B",
-      "rationale": "Tachycardia causing instability requires prompt synchronized cardioversion; sedation if feasible must not delay treatment.",
-      "distractorRationales": "A: Unsynchronized defibrillation is not the routine treatment for an organized regular narrow-complex tachycardia with a pulse; synchronized cardioversion is indicated when unstable. C: Adenosine should not delay electrical therapy in an unstable patient. D: Vagal maneuvers alone are inadequate with hypotension and altered mental status.",
-      "clinicalPearl": "Unstable tachycardia with a pulse: synchronized cardioversion.",
+      "rationale": "Pulseless ventricular tachycardia is a shockable cardiac-arrest rhythm. Begin high-quality CPR and deliver unsynchronized defibrillation as soon as possible, then resume CPR and follow the adult cardiac-arrest algorithm.",
+      "distractorRationales": "A: Synchronized cardioversion is used for selected unstable tachyarrhythmias with a pulse; synchronization is not used for pulseless VT. C: Adenosine is not the treatment for pulseless VT. D: Atropine and pacing do not treat a shockable pulseless rhythm.",
+      "clinicalPearl": "Pulseless VT is managed like VF: CPR and immediate unsynchronized defibrillation.",
       "references": [
         {
-          "title": "2025 AHA Adult Tachycardia With a Pulse Algorithm",
+          "title": "2025 AHA Adult Advanced Life Support Guidelines — Adult Cardiac Arrest and Defibrillation",
           "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
           "year": 2025
         }
@@ -723,7 +728,7 @@
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
-      "authoringStatus": "needs_revision"
+      "authoringStatus": "complete_draft"
     },
     {
       "id": "CMC-0329",
@@ -748,7 +753,7 @@
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
-      "authoringStatus": "needs_revision"
+      "authoringStatus": "complete_draft"
     },
     {
       "id": "CMC-0330",
@@ -862,10 +867,15 @@
         "D": "CPAP alone"
       },
       "correctAnswer": "C",
-      "rationale": "Noninvasive ventilation is appropriate for selected COPD exacerbations with acute hypercapnic respiratory acidosis when the patient can protect the airway and tolerate the interface. Reassess gas exchange, work of breathing, mental status, and hemodynamics; do not delay intubation when NIV fails or is contraindicated.",
-      "distractorRationales": "A: Uncontrolled high-concentration oxygen may worsen hypercapnia; titrate oxygen while treating ventilatory failure. B: Intubation is not required in every cooperative patient who can protect the airway; NIV is first-line when appropriate. D: CPAP alone does not provide the same inspiratory pressure support for acute hypercapnic acidosis as bilevel NIV.",
-      "clinicalPearl": "NIV is first-line ventilatory support for many COPD exacerbations with acute hypercapnic acidosis, provided no contraindication exists.",
+      "rationale": "Bilevel NIV is strongly recommended for acute hypercapnic respiratory failure. The 2026 ATS guideline also allows HFNC as a conditional alternative in selected patients with mild acidemia (for example, pH >7.25) only when close monitoring and prompt escalation to NIV are available. With the described acute respiratory acidosis, NIV remains the preferred answer; monitor closely and escalate if the patient deteriorates or fails to improve.",
+      "distractorRationales": "A: Uncontrolled high-concentration oxygen may worsen hypercapnia; titrate oxygen while treating ventilatory failure. B: Intubation is not required in every cooperative patient who can protect the airway; NIV is preferred when appropriate. D: CPAP alone does not provide the same inspiratory pressure support for acute hypercapnic acidosis as bilevel NIV.",
+      "clinicalPearl": "For acute hypercapnic respiratory failure, NIV remains preferred; HFNC may be considered only in selected mild-acidemia cases with close monitoring and immediate escalation capability.",
       "references": [
+        {
+          "title": "Noninvasive Respiratory Support for Adult Patients with Acute Respiratory Failure: An Official ATS Clinical Practice Guideline",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42371750/",
+          "year": 2026
+        },
         {
           "title": "Global Strategy for Prevention, Diagnosis and Management of COPD: 2026 GOLD Report",
           "url": "https://goldcopd.org/2026-gold-report-and-pocket-guide/",
@@ -878,7 +888,7 @@
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
-      "authoringStatus": "needs_revision"
+      "authoringStatus": "complete_draft"
     },
     {
       "id": "CMC-0335",
@@ -933,18 +943,18 @@
     {
       "id": "CMC-0337",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Severe asthma adjunct",
-      "stem": "Severe asthma persists despite inhaled beta-agonist, ipratropium, and systemic corticosteroid. Adjunct to consider?",
+      "subcategory": "Recognition of impending respiratory failure in status asthmaticus",
+      "stem": "A patient with severe asthma is receiving continuous inhaled beta-agonist, ipratropium, systemic corticosteroids, and IV magnesium. The patient becomes somnolent, can no longer speak in full sentences, has minimal air movement, and develops a rising PaCO2. What is the most appropriate next step?",
       "options": {
-        "A": "IV beta-blocker",
-        "B": "Mucolytic alone",
-        "C": "IV magnesium sulfate",
-        "D": "Sedation before airway assessment"
+        "A": "Prepare for controlled endotracheal intubation and mechanical ventilation by an experienced clinician",
+        "B": "Repeat IV magnesium and delay airway intervention",
+        "C": "Discharge the patient once wheezing becomes quieter",
+        "D": "Administer a beta blocker to reduce tachycardia"
       },
-      "correctAnswer": "C",
-      "rationale": "IV magnesium may be considered for severe exacerbation with inadequate response to initial inhaled therapy.",
-      "distractorRationales": "A: Beta-blockade can provoke bronchoconstriction and worsen severe asthma. B: Mucolytics do not provide the needed acute bronchodilation. D: Sedation before airway assessment can suppress respiratory drive and obscure impending failure.",
-      "clinicalPearl": "IV magnesium is an adjunct for selected severe exacerbations.",
+      "correctAnswer": "A",
+      "rationale": "Somnolence, inability to speak, minimal air movement, and rising PaCO2 indicate respiratory muscle fatigue and impending ventilatory failure. Do not delay airway management while repeatedly adding adjunctive medications. Intubation in severe asthma is high risk and should be performed by an experienced team using a strategy that allows prolonged expiration and limits dynamic hyperinflation.",
+      "distractorRationales": "B: Magnesium is an adjunct, but the patient is now showing signs of impending respiratory failure and needs airway planning. C: A quiet chest with poor air movement can indicate critical airflow obstruction, not improvement. D: Beta blockade can worsen bronchospasm and is inappropriate in acute severe asthma.",
+      "clinicalPearl": "Altered mentation, poor air movement, and rising PaCO2 in status asthmaticus signal impending respiratory failure; do not delay intubation when clinically indicated.",
       "references": [
         {
           "title": "Global Initiative for Asthma: Global Strategy for Asthma Management and Prevention 2026",
@@ -1033,7 +1043,7 @@
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
-      "authoringStatus": "needs_revision"
+      "authoringStatus": "complete_draft"
     },
     {
       "id": "CMC-0341",
@@ -1063,18 +1073,18 @@
     {
       "id": "CMC-0342",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "DKA potassium",
-      "stem": "DKA patient has serum potassium 3.1 mmol/L. What should occur before insulin?",
+      "subcategory": "Euglycemic DKA associated with SGLT2 inhibitors",
+      "stem": "A patient with type 2 diabetes taking empagliflozin presents with nausea, abdominal pain, an anion-gap metabolic acidosis, and elevated serum ketones. Glucose is 185 mg/dL. Which treatment is most appropriate?",
       "options": {
-        "A": "Start insulin immediately",
-        "B": "Give bicarbonate first",
-        "C": "Restrict potassium",
-        "D": "Replace potassium and delay insulin until K >3.5 mmol/L"
+        "A": "Stop the SGLT2 inhibitor and treat ketoacidosis with IV fluids, insulin plus dextrose, and potassium-guided monitoring",
+        "B": "Withhold insulin because glucose is below 250 mg/dL",
+        "C": "Give bicarbonate alone and discharge when glucose remains below 200 mg/dL",
+        "D": "Treat as uncomplicated gastroenteritis without evaluating the anion gap"
       },
-      "correctAnswer": "D",
-      "rationale": "When potassium is <3.5 mmol/L in DKA, replace potassium and delay insulin until K is >3.5 mmol/L. Monitor potassium frequently during insulin therapy and maintain it in the recommended range with protocolized replacement.",
-      "distractorRationales": "A: Insulin shifts potassium intracellularly and can precipitate life-threatening arrhythmia at K 3.1. B: Bicarbonate is not the first step for DKA-associated hypokalemia and is not routine DKA therapy. C: Potassium is depleted and requires replacement, not restriction.",
-      "clinicalPearl": "Hold insulin for DKA when K <3.5 mmol/L; replace first.",
+      "correctAnswer": "A",
+      "rationale": "SGLT2 inhibitors can cause euglycemic DKA with significant ketosis and acidosis despite only modest hyperglycemia. Stop the medication and treat DKA with fluids, insulin, dextrose to permit ongoing insulin, and close electrolyte monitoring.",
+      "distractorRationales": "B: Insulin is required to suppress ketogenesis even when glucose is not markedly elevated; dextrose is added to prevent hypoglycemia. C: Bicarbonate alone does not stop ketogenesis and is not routine DKA therapy. D: The anion-gap acidosis and ketones indicate a metabolic emergency, not uncomplicated gastroenteritis.",
+      "clinicalPearl": "Do not exclude DKA because glucose is below 250 mg/dL in a patient taking an SGLT2 inhibitor; check ketones and acid-base status.",
       "references": [
         {
           "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report",
@@ -1083,23 +1093,23 @@
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
-      "authoringStatus": "needs_revision"
+      "authoringStatus": "complete_draft"
     },
     {
       "id": "CMC-0343",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "DKA bicarbonate",
-      "stem": "Stable DKA patient has pH 7.16 and K 4.2. Appropriate treatment?",
+      "subcategory": "Transition from IV to subcutaneous insulin after DKA",
+      "stem": "A patient treated with IV insulin for DKA now has resolution of ketoacidosis, a closed anion gap, stable potassium, and is tolerating oral intake. How should insulin therapy be transitioned?",
       "options": {
-        "A": "Bicarbonate because pH <7.20",
-        "B": "Hold insulin until bicarbonate normal",
-        "C": "Bicarbonate for all anion-gap acidosis",
-        "D": "Fluids, insulin, potassium-guided care; no routine bicarbonate"
+        "A": "Administer subcutaneous basal insulin with an overlap before stopping the IV insulin infusion, then continue an appropriate basal-bolus regimen",
+        "B": "Stop IV insulin immediately and wait until glucose rises above 300 mg/dL before restarting insulin",
+        "C": "Use correction-scale insulin alone for the first 24 hours",
+        "D": "Discontinue all insulin because the anion gap has closed"
       },
-      "correctAnswer": "D",
-      "rationale": "Bicarbonate is not routine therapy for DKA. Consider it only in severe acidemia, generally pH <7.0, and not solely because serum bicarbonate is low as part of the diagnostic DKA picture.",
-      "distractorRationales": "A: pH 7.16 is above the <7.0 threshold at which bicarbonate may be considered in adult DKA. B: Insulin should not be delayed until bicarbonate normalizes when potassium is safe. C: Bicarbonate is not routine for all anion-gap acidosis and can cause hypokalemia and other harms.",
-      "clinicalPearl": "Do not confuse low bicarbonate as a DKA diagnostic feature with an indication to administer bicarbonate.",
+      "correctAnswer": "A",
+      "rationale": "When DKA resolves, transition to subcutaneous basal-bolus insulin. Give basal insulin with an appropriate overlap, commonly 1–2 hours before discontinuing the IV infusion, to prevent rebound hyperglycemia and recurrent ketosis.",
+      "distractorRationales": "B: Abruptly stopping IV insulin without basal coverage can cause rebound hyperglycemia and recurrent ketosis. C: Correction-only insulin does not provide adequate basal coverage after DKA. D: Resolution of ketoacidosis does not mean the underlying diabetes no longer requires insulin.",
+      "clinicalPearl": "Overlap subcutaneous basal insulin with the IV infusion before discontinuation to avoid an insulin gap and recurrent ketosis.",
       "references": [
         {
           "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report",
@@ -1108,23 +1118,23 @@
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",
-      "authoringStatus": "needs_revision"
+      "authoringStatus": "complete_draft"
     },
     {
       "id": "CMC-0344",
       "domain": "III. Therapeutic Interventions",
-      "subcategory": "Post-arrest temperature control",
-      "stem": "Comatose adult remains unresponsive after ROSC. Current AHA-consistent strategy?",
+      "subcategory": "Hemodynamic stabilization after return of spontaneous circulation",
+      "stem": "A comatose patient achieves return of spontaneous circulation after cardiac arrest but remains hypotensive with a mean arterial pressure of 54 mm Hg. Which post-arrest management goal is most appropriate?",
       "options": {
-        "A": "Rapid large-volume cold IV fluid",
-        "B": "Allow fever",
-        "C": "Rapidly rewarm spontaneous hypothermia",
-        "D": "Protocolized temperature control within 32–37.5°C for at least 36 hours"
+        "A": "Treat hypotension with individualized fluids and vasoactive support to avoid recurrent hypotension and maintain adequate perfusion, generally targeting MAP at least 65 mm Hg",
+        "B": "Allow MAP to remain below 55 mm Hg to reduce myocardial workload",
+        "C": "Give routine large-volume cold IV fluids as the primary treatment for hypotension",
+        "D": "Withhold vasopressors until neurologic prognosis is established"
       },
-      "correctAnswer": "D",
-      "rationale": "AHA recommends deliberate temperature control between 32°C and 37.5°C; maintaining control for at least 36 hours is reasonable.",
-      "distractorRationales": "A: Routine rapid cold-fluid infusion is not the recommended temperature-control method and can cause complications. B: Fever should be actively prevented in comatose post-arrest patients. C: Rapid rewarming of spontaneous hypothermia is not routinely recommended; control temperature and avoid abrupt changes.",
-      "clinicalPearl": "Post-arrest care uses protocolized temperature control.",
+      "correctAnswer": "A",
+      "rationale": "Post-arrest hypotension is associated with poor outcomes. Assess volume status and the cause of shock, use fluids when appropriate and vasoactive support as needed, and avoid hypotension; a MAP of at least 65 mm Hg is a common initial target, individualized to the patient.",
+      "distractorRationales": "B: Persistent hypotension compromises cerebral and coronary perfusion after ROSC. C: Cold-fluid boluses are not a routine hemodynamic strategy and can cause volume-related complications. D: Hemodynamic stabilization must begin immediately and should not wait for neurologic prognostication.",
+      "clinicalPearl": "After ROSC, prevent hypotension and support perfusion while evaluating the cause of shock; do not delay hemodynamic treatment for neurologic prognostication.",
       "references": [
         {
           "title": "2025 AHA Post-Cardiac Arrest Care Guideline",
@@ -1155,6 +1165,11 @@
           "title": "Pulmonary Artery Catheterization — Hemodynamic Measurement and Pulmonary Artery Occlusion Pressure",
           "url": "https://accessmedicine.mhmedical.com/content.aspx?bookid=1944&sectionid=143523126",
           "year": 2017
+        },
+        {
+          "title": "ESICM Guidelines on Circulatory Shock and Hemodynamic Monitoring",
+          "url": "https://pure.eur.nl/ws/portalfiles/portal/215348682/ESICM_guidelines_on_circulatory_shock_and_hemodynamic_monitoring_2025.pdf",
+          "year": 2025
         }
       ],
       "clinicalReviewStatus": "evidence_based_verified",

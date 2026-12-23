@@ -1,0 +1,39 @@
+name: PrepEd hosted preview smoke tests
+on:
+  push:
+    branches:
+      - "chore/fnp-content-plan-integration"
+  schedule:
+    - cron: "17 14 * * *"
+  workflow_dispatch:
+concurrency:
+  group: preped-hosted-preview-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  preview-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PREPED_URL: https://preped-integration-preview.onrender.com
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: chore/fnp-content-plan-integration
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install locked dependencies
+        run: npm ci
+      - name: Install Chromium
+        run: node node_modules/playwright/cli.js install --with-deps chromium
+      - name: Wait for the integration preview
+        run: |
+          for i in $(seq 1 36); do
+            if curl -fsS "$PREPED_URL/fnp.html" >/dev/null; then exit 0; fi
+            sleep 10
+          done
+          echo "Integration preview did not become available: $PREPED_URL"
+          exit 1
+      - name: Verify certification selectors, bank counts, question loading, and mobile layout
+        run: npm run test:preview-smoke
