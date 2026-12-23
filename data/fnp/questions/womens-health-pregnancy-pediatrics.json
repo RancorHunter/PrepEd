@@ -9890,44 +9890,44 @@
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-WHP-0138",
-    "stem": "A 53-year-old woman with a history of estrogen-receptor-positive breast cancer is taking tamoxifen and reports frequent menopausal hot flashes that disrupt her sleep. Her oncology team recommends avoiding systemic menopausal hormone therapy. Which medication is an appropriate nonhormonal option that can be particularly helpful for nighttime symptoms?",
+    "stem": "A 54-year-old woman with estrogen-receptor-positive breast cancer is taking tamoxifen. She reports bothersome hot flashes and asks about an antidepressant that could also reduce vasomotor symptoms. Which medication should be avoided because strong CYP2D6 inhibition can reduce conversion of tamoxifen to its active metabolite, endoxifen?",
     "options": [
       {
         "id": "A",
-        "text": "Gabapentin, started at a low dose at bedtime and titrated according to response and tolerability"
+        "text": "Venlafaxine"
       },
       {
         "id": "B",
-        "text": "Oral estradiol"
+        "text": "Gabapentin"
       },
       {
         "id": "C",
-        "text": "Paroxetine, without considering its interaction with tamoxifen"
+        "text": "Paroxetine"
       },
       {
         "id": "D",
-        "text": "Testosterone replacement therapy"
+        "text": "Oxybutynin"
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "rationale": {
-      "correctAnswer": "Gabapentin is an evidence-supported nonhormonal option for menopausal vasomotor symptoms and may be especially useful when nighttime hot flashes and sleep disruption are prominent. It should be started at a low dose and titrated based on response, sedation, dizziness, renal function, and fall risk. Treatment should be individualized in coordination with the patient's oncology team.",
+      "correctAnswer": "Paroxetine is a strong CYP2D6 inhibitor. CYP2D6 is needed to convert tamoxifen to endoxifen, its major active metabolite; strong inhibition can lower endoxifen exposure and potentially compromise tamoxifen effectiveness. Avoid paroxetine when a suitable alternative is available.",
       "distractors": [
         {
-          "optionId": "B",
-          "whyIncorrect": "Systemic estrogen is generally avoided in patients with a history of estrogen-receptor-positive breast cancer unless an exceptional individualized decision is made with oncology involvement."
+          "optionId": "A",
+          "whyIncorrect": "Venlafaxine has little clinically meaningful CYP2D6 inhibition and is commonly used as a nonhormonal option for vasomotor symptoms in patients taking tamoxifen."
         },
         {
-          "optionId": "C",
-          "whyIncorrect": "Paroxetine is a strong CYP2D6 inhibitor and can reduce conversion of tamoxifen to its active metabolite, endoxifen. It is generally avoided with tamoxifen when suitable alternatives are available."
+          "optionId": "B",
+          "whyIncorrect": "Gabapentin does not inhibit CYP2D6 and can reduce vasomotor symptoms, particularly when nighttime symptoms or sleep disruption predominate."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Testosterone is not an established treatment for menopausal vasomotor symptoms and is not an appropriate substitute for evidence-based nonhormonal options."
+          "whyIncorrect": "Oxybutynin does not meaningfully inhibit CYP2D6. Its anticholinergic adverse-effect burden must be considered, but it is not the interaction of concern with tamoxifen."
         }
       ]
     },
-    "clinicalPearl": "For vasomotor symptoms in a patient taking tamoxifen, consider nonhormonal options such as gabapentin. Avoid strong CYP2D6 inhibitors, including paroxetine and fluoxetine, when possible because they can reduce tamoxifen activation.",
+    "clinicalPearl": "Avoid strong CYP2D6 inhibitors such as paroxetine, fluoxetine, and bupropion in patients taking tamoxifen when suitable alternatives exist. Venlafaxine and gabapentin are commonly used nonhormonal options with less concern for reducing tamoxifen activation.",
     "references": [
       {
         "title": "The 2023 nonhormone therapy position statement of The North American Menopause Society",
@@ -9946,7 +9946,7 @@
     ],
     "taxonomy": {
       "subjectId": "womens-health-pregnancy-pediatrics",
-      "subtopic": "nonhormonal treatment of menopausal vasomotor symptoms in breast cancer survivor taking tamoxifen",
+      "subtopic": "CYP2D6 drug interactions that reduce tamoxifen activation",
       "bodySystems": [
         "reproductive",
         "psychological"

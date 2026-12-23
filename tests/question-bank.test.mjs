@@ -1566,7 +1566,7 @@ test("WHP source identifiers and transferred questions are reconciled without du
     "FNP-WHP-0135": { field: "stem", pattern: /RSV season/i },
     "FNP-WHP-0136": { field: "answer", pattern: /81 mg of aspirin/i },
     "FNP-WHP-0137": { field: "subtopic", pattern: /pyelonephritis/i },
-    "FNP-WHP-0138": { field: "stem", pattern: /tamoxifen/i },
+    "FNP-WHP-0138": { field: "stem", pattern: /CYP2D6/i },
     "FNP-WHP-0919": { field: "stem", pattern: /safety-monitoring plan/i }
   };
   for (const [id, expectation] of Object.entries(expected)) {
