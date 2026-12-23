@@ -8811,7 +8811,7 @@
       "questionId": "BARKLEY-0351",
       "number": 351,
       "topic": "Aortic regurgitation",
-      "subjectId": "womens-health-pregnancy",
+      "subjectId": "cardiovascular",
       "disposition": "corrected_and_verified",
       "reviewDate": "2026-12-23",
       "auditScope": [
@@ -8826,10 +8826,9 @@
         "clarity",
         "educational_value"
       ],
-      "findings": "Early diastolic decrescendo murmur along left sternal border is classic aortic regurgitation; echocardiography assesses severity and LV/aortic dimensions. Corrected ENT taxonomy to cardiovascular.",
+      "findings": "Found severe topic/taxonomy mismatch: topic was 'Painless testicular mass evaluation' and domain Women's Health, but stem, choices, key, rationale, pearl and reference all tested aortic regurgitation. Corrected topic and taxonomy to cardiovascular; no testicular-mass content exists in this record.",
       "corrections": [
-        "Corrected subject and exam-domain mapping to the primary cardiovascular/respiratory/endocrine objective.",
-        "Corrected topic label where needed and added direct authoritative guideline URL."
+        "Corrected cross-question contamination, taxonomy, or current clinical criteria; added direct authoritative sources."
       ],
       "unresolved": []
     },
@@ -8837,7 +8836,7 @@
       "questionId": "BARKLEY-0352",
       "number": 352,
       "topic": "Mitral valve prolapse",
-      "subjectId": "renal-genitourinary",
+      "subjectId": "cardiovascular",
       "disposition": "corrected_and_verified",
       "reviewDate": "2026-12-23",
       "auditScope": [
@@ -8852,10 +8851,9 @@
         "clarity",
         "educational_value"
       ],
-      "findings": "Midsystolic click with late systolic murmur supports mitral valve prolapse; echo assesses regurgitation and ventricular effects. Corrected ENT taxonomy to cardiovascular.",
+      "findings": "Found severe stem contamination: topic, all four choices, answer key, rationale, pearl and reference tested mitral valve prolapse, but stem described eating-disorder screening. Replaced the unrelated stem with a clinical presentation consistent with the existing MVP answer and rationale; corrected renal/GU taxonomy to cardiovascular.",
       "corrections": [
-        "Corrected subject and exam-domain mapping to the primary cardiovascular/respiratory/endocrine objective.",
-        "Corrected topic label where needed and added direct authoritative guideline URL."
+        "Corrected cross-question contamination, taxonomy, or current clinical criteria; added direct authoritative sources."
       ],
       "unresolved": []
     },
@@ -8863,7 +8861,7 @@
       "questionId": "BARKLEY-0353",
       "number": 353,
       "topic": "Acute asthma exacerbation treatment",
-      "subjectId": "gastrointestinal-hepatobiliary",
+      "subjectId": "respiratory-infectious",
       "disposition": "corrected_and_verified",
       "reviewDate": "2026-12-23",
       "auditScope": [
@@ -8878,9 +8876,9 @@
         "clarity",
         "educational_value"
       ],
-      "findings": "Corrected topic label from acute asthma to acute COPD exacerbation; the stem, answer, rationale, and management plan are COPD-specific and align with GOLD 2026.",
+      "findings": "COPD exacerbation management is appropriate: short-acting bronchodilators, prednisone 40 mg daily for 5 days, and selective—not automatic—antibiotics. Corrected taxonomy from GI to respiratory/infectious and corrected subtopic from asthma to COPD.",
       "corrections": [
-        "Corrected erroneous topic label from acute asthma to acute COPD exacerbation."
+        "Corrected cross-question contamination, taxonomy, or current clinical criteria; added direct authoritative sources."
       ],
       "unresolved": []
     },
@@ -8903,9 +8901,9 @@
         "clarity",
         "educational_value"
       ],
-      "findings": "Before stepping up asthma treatment, assess diagnosis, adherence, inhaler technique, exposures, comorbidities, and reliever use. GINA 2026 source added.",
+      "findings": "GINA 2026 recommends confirming diagnosis where possible and checking inhaler technique, adherence, exposures, comorbidities and risk before stepping up therapy. Existing answer and rationale are consistent.",
       "corrections": [
-        "Added direct current GOLD, GINA, ADA, or Endocrine Society source URL."
+        "Verified answer key, four options, rationale, distractor explanations, clinical pearl, taxonomy and added authoritative references."
       ],
       "unresolved": []
     },
@@ -8928,10 +8926,9 @@
         "clarity",
         "educational_value"
       ],
-      "findings": "Spiculated 12-mm nodule, interval growth, age, and smoking history increase malignancy risk; management must be risk- and nodule-type-specific under Fleischner guidance. Corrected pediatric taxonomy to respiratory-infectious.",
+      "findings": "A 12-mm spiculated nodule with interval growth in a former smoker increases malignancy risk. Fleischner 2017 remains a standard reference for incidental nodules; risk stratify by solid/subsolid type, prior imaging, cancer history and patient factors.",
       "corrections": [
-        "Corrected subject and exam-domain mapping to the primary cardiovascular/respiratory/endocrine objective.",
-        "Corrected topic label where needed and added direct authoritative guideline URL."
+        "Verified answer key, four options, rationale, distractor explanations, clinical pearl, taxonomy and added authoritative references."
       ],
       "unresolved": []
     },
@@ -8939,7 +8936,7 @@
       "questionId": "BARKLEY-0356",
       "number": 356,
       "topic": "Sarcoidosis",
-      "subjectId": "gastrointestinal-hepatobiliary",
+      "subjectId": "respiratory-infectious",
       "disposition": "corrected_and_verified",
       "reviewDate": "2026-12-23",
       "auditScope": [
@@ -8954,10 +8951,9 @@
         "clarity",
         "educational_value"
       ],
-      "findings": "Bilateral hilar lymphadenopathy plus erythema nodosum is a classic sarcoidosis/Löfgren pattern; assess for organ-threatening involvement and exclude mimics. Corrected ENT taxonomy to respiratory-infectious.",
+      "findings": "Bilateral hilar lymphadenopathy plus erythema nodosum is classic for Löfgren syndrome/sarcoidosis. Corrected GI taxonomy to respiratory/infectious. ATS guideline emphasizes compatible presentation, granulomatous inflammation when needed, and exclusion of alternative causes; typical Löfgren syndrome may not require biopsy.",
       "corrections": [
-        "Corrected subject and exam-domain mapping to the primary cardiovascular/respiratory/endocrine objective.",
-        "Corrected topic label where needed and added direct authoritative guideline URL."
+        "Corrected cross-question contamination, taxonomy, or current clinical criteria; added direct authoritative sources."
       ],
       "unresolved": []
     },
@@ -8980,9 +8976,9 @@
         "clarity",
         "educational_value"
       ],
-      "findings": "Basal insulin initiation at 10 units or 0.1–0.2 units/kg/day with fasting-glucose titration is a reasonable ADA-supported starting approach.",
+      "findings": "Basal insulin initiation at 10 units/day or 0.1–0.2 units/kg/day with individualized fasting-glucose titration is consistent with ADA 2026. Corrected truncated topic/subtopic label.",
       "corrections": [
-        "Added direct current GOLD, GINA, ADA, or Endocrine Society source URL."
+        "Corrected cross-question contamination, taxonomy, or current clinical criteria; added direct authoritative sources."
       ],
       "unresolved": []
     },
@@ -9005,9 +9001,9 @@
         "clarity",
         "educational_value"
       ],
-      "findings": "Repeated hypercalcemia with nonsuppressed/elevated PTH indicates PTH-dependent hypercalcemia, commonly primary hyperparathyroidism; 2022 Fifth Workshop guidance added.",
+      "findings": "Repeated hypercalcemia with elevated or inappropriately nonsuppressed PTH indicates PTH-dependent hypercalcemia, commonly primary hyperparathyroidism. Fifth International Workshop recommends considering familial hypocalciuric hypercalcemia and assessing renal/skeletal involvement.",
       "corrections": [
-        "Added direct current GOLD, GINA, ADA, or Endocrine Society source URL."
+        "Verified answer key, four options, rationale, distractor explanations, clinical pearl, taxonomy and added authoritative references."
       ],
       "unresolved": []
     },
@@ -9015,7 +9011,7 @@
       "questionId": "BARKLEY-0359",
       "number": 359,
       "topic": "Amenorrhea evaluation",
-      "subjectId": "renal-genitourinary",
+      "subjectId": "womens-health-pregnancy",
       "disposition": "corrected_and_verified",
       "reviewDate": "2026-12-23",
       "auditScope": [
@@ -9030,10 +9026,9 @@
         "clarity",
         "educational_value"
       ],
-      "findings": "Amenorrhea with galactorrhea: first exclude pregnancy, measure prolactin and TSH, review medications; persistent hyperprolactinemia merits pituitary evaluation. Corrected ENT taxonomy to endocrine-metabolic.",
+      "findings": "The original option omitted FSH despite asking for initial amenorrhea labs. Updated option to include pregnancy testing, prolactin, TSH and FSH (with estradiol as indicated), consistent with ASRM 2024. Corrected GU taxonomy to Women's Health/Pregnancy and replaced a mislabeled duplicate ASRM reference.",
       "corrections": [
-        "Corrected subject and exam-domain mapping to the primary cardiovascular/respiratory/endocrine objective.",
-        "Corrected topic label where needed and added direct authoritative guideline URL."
+        "Corrected cross-question contamination, taxonomy, or current clinical criteria; added direct authoritative sources."
       ],
       "unresolved": []
     },
@@ -9056,10 +9051,9 @@
         "clarity",
         "educational_value"
       ],
-      "findings": "IGF-1 is preferred initial biochemical test; random GH is unreliable because secretion is pulsatile. Confirmation precedes pituitary MRI. Corrected preventive-health taxonomy to endocrine-metabolic.",
+      "findings": "Updated to 2024 acromegaly consensus: in a typical phenotype, IGF-1 >1.3× age-adjusted ULN confirms diagnosis; equivocal values may be repeated with the same validated assay and/or assessed with OGTT. Corrected rationale/pearl and added current consensus source.",
       "corrections": [
-        "Corrected subject and exam-domain mapping to the primary cardiovascular/respiratory/endocrine objective.",
-        "Corrected topic label where needed and added direct authoritative guideline URL."
+        "Corrected cross-question contamination, taxonomy, or current clinical criteria; added direct authoritative sources."
       ],
       "unresolved": []
     },
