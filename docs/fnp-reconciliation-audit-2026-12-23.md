@@ -2,7 +2,7 @@
 
 ## Canonical bank and category shards
 
-The production FNP master file `data/fnp/questions.json` contains **1,086 records and 1,086 unique question IDs**. All 13 category JSON shards were fetched from the same production branch and compared against the master:
+The production FNP master file `data/fnp/questions.json` contains **1,086 records and 1,086 unique question IDs**. All 13 category JSON shards were compared against the master:
 
 - Master: 1,086 records / 1,086 unique IDs.
 - Category shards combined: 1,086 records / 1,086 unique IDs.
@@ -11,7 +11,7 @@ The production FNP master file `data/fnp/questions.json` contains **1,086 record
 - Extra records in shards: 0.
 - Category totals agree with the master taxonomy and `data/fnp/metadata.json`.
 
-The canonical master and shards are therefore in exact ID-set parity. The 13 category files remain synchronized derived files.
+The canonical master and shards are in exact ID-set parity. The 13 category files remain synchronized derived files.
 
 ## Distractor and question-structure audit
 
@@ -32,7 +32,7 @@ The previously identified cases FNP-RI-0020, FNP-GI-0019, FNP-WHP-0019, FNP-WHP-
 
 ## Duplicate and overlap screen
 
-The current FNP overlap artifact from GitHub Actions run 51410710209 reports:
+The current FNP overlap artifact reports:
 
 - Exact normalized-stem duplicate groups: 0.
 - Heuristic candidate pairs at the configured 0.55 threshold: 0.
@@ -52,16 +52,33 @@ The current FNP reference audit reports:
 
 Pre-2022 references were individually assessed against their mapped learning objectives. Publication age alone was not treated as evidence that a source is superseded.
 
-## Historical count reconciliation
+## Historical count and source-record reconciliation
 
-The uploaded Library file `FNP questions.zip` is an older snapshot. Its metadata and all 13 category arrays independently confirm **1,084 records with 1,084 unique IDs**. The production master currently contains 1,086 records. The snapshot is therefore 2 records smaller than the current bank; it is not evidence for the separate historical 1,104 claim.
+Two independently accessible source snapshots support **1,084 records / 1,084 unique IDs**:
 
-The archive contains the original records `FNP-RI-1019` (infant RSV immunoprophylaxis) and `FNP-PH-0031` (low-dose aspirin prophylaxis for preeclampsia). In the current master these same learning items are present as `FNP-WHP-0135` and `FNP-WHP-0136`, respectively. These are category/identifier transfers, not two additional questions.
+- The Library file `FNP questions.zip` contains 13 category arrays with 1,084 records and 1,084 unique IDs.
+- The Library file `PrepEd.zip` contains the same 13 FNP category-shard counts, totaling 1,084.
+- The repository's preserved 801–1000 source backup documents 200 numbered source questions; it is a provenance source, not an additional 200 records on top of the 1,084 archive.
 
-Current WHP taxonomy count is **135**, including both transferred records. The previously requested expected total of 136 remains one higher than the current bank. No question was fabricated or moved solely to force the target. The exact source-list item needed to resolve that final one-question difference has not yet been identified.
+No source archive or repository snapshot containing 1,104 unique FNP records was found. The historical category-count snapshot sums to 1,104, but its category values do not reconcile to the recoverable 1,084-record source snapshot or the current 1,086-record master. The difference of 18 between 1,104 and the current master is therefore **not a verified list of 18 missing question IDs**. No questions were fabricated or added to force that historical number.
 
-The separate historical snapshot of 1,104 remains 18 above the current 1,086 bank; the original records supporting that 1,104 count have not been recovered. Do not add placeholder or inferred records to close either difference.
+The Dec 20 source transcript for overall question numbers 951–1084 contains 134 numbered WHP IDs. However, 39 question-stem pairs are repeated in that transcript (IDs FNP-WHP-0056–0094 recur as FNP-WHP-0096–0134), leaving 95 distinct stems within those 134 entries. The numbered range is therefore not evidence of 134 distinct WHP questions. The duplicate-pair finding is based on normalized stems and should be retained as source-provenance evidence rather than treated as 39 current-bank deletions.
+
+The uploaded 1,084-record snapshot includes FNP-RI-1019 (infant RSV immunoprophylaxis) and FNP-PH-0031 (low-dose aspirin prophylaxis for preeclampsia). The current master preserves these learning items under WHP IDs FNP-WHP-0135 and FNP-WHP-0136, respectively. These are category/identifier transfers, not two new questions.
+
+## WHP 135-versus-136 reconciliation
+
+The current canonical master, WHP shard, and metadata all agree on **135 WHP records**. The two transfers above are present, as are the subsequent WHP additions and current category mappings.
+
+The older source ZIP contains two WHP records that are not retained as separate WHP items in the current master:
+
+- FNP-WHP-0040, supportive management of infant bronchiolitis, is not in the current master; the current bank covers bronchiolitis management in the Respiratory/Infectious category (FNP-RI-0918).
+- FNP-WHP-0046, initial topical therapy for adolescent acne, is not in the current master; the current bank covers initial topical acne management in Dermatology/HEENT (FNP-DH-0019).
+
+Those are subject-placement/overlap decisions, not evidence that a valid question should be forced back into WHP. The current master also includes FNP-WHP-0095 (nonhormonal menopausal vasomotor-symptom treatment), which is present in the later source transcript but absent from the older 1,084-record ZIP snapshot.
+
+The earlier expected WHP total of 136 is not supported by a 136-record unique source list. The current **135** is the verified count; no additional unique WHP source record has been identified to justify a 136th item. Do not move an unrelated question or restore a duplicate merely to match the historical count.
 
 ## Disposition
 
-No question content was changed during this audit. The source snapshot is retained as provenance; the current master and 13 shards remain canonical. Follow-up work is limited to recovering the exact original source list behind the 1,104 and WHP-136 expectations.
+The current master and all 13 shards remain canonical. No question content was changed during this reconciliation. The recoverable 1,084-record snapshots, the later transcript variants, and the 1,086-record current master now have their count differences and provenance documented. The unsupported 1,104 and 136 historical totals are not being treated as required bank sizes.

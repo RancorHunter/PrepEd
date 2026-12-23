@@ -24,6 +24,9 @@ async function verifySubjectNavigation(certification, expectedCount) {
   await waitForBankCount(expectedCount);
   assert.equal(await page.locator("#contentPlanTitle").count(), 0, certification + " has no legacy content-plan panel");
   assert.equal(await page.locator("#presetTests").count(), 0, certification + " has no inherited focused-test catalog");
+  assert.equal(await page.locator("#status").count(), 0, certification + " has no obsolete status banner");
+  assert.equal(await page.locator("#bankLoadedMessage").count(), 0, certification + " has no bank-loaded message");
+  assert.equal(await page.locator("#draftStatus").count(), 0, certification + " has no Barkley draft-status message");
   const subjects = page.locator("#categories .cat");
   const subjectCount = await subjects.count();
   assert.ok(subjectCount > 0, certification + " exposes subject buttons");
@@ -94,6 +97,22 @@ try {
   await verifyQuickQuestion("cmc", 1026);
   await verifyQuickQuestion("barkley-prep", 550);
 
+
+  // Verify Graphite & Ice Blue dark mode toggles and persists across reloads.
+  await page.goto(baseUrl + "/fnp.html?certification=aanpcb-fnp-c", { waitUntil: "domcontentloaded" });
+  await waitForBankCount(1086);
+  const themeToggle = page.locator("#themeToggle");
+  assert.equal(await themeToggle.isVisible(), true, "the global theme toggle is visible");
+  await themeToggle.click();
+  await page.waitForFunction(() => document.documentElement.dataset.theme === "dark");
+  await page.reload({ waitUntil: "domcontentloaded" });
+  await waitForBankCount(1086);
+  assert.equal(await page.locator("html").getAttribute("data-theme"), "dark", "dark mode persists after reload");
+  await page.locator("#themeToggle").click();
+  await page.waitForFunction(() => document.documentElement.dataset.theme === "light");
+  await page.reload({ waitUntil: "domcontentloaded" });
+  await waitForBankCount(1086);
+  assert.equal(await page.locator("html").getAttribute("data-theme"), "light", "light mode persists after reload");
 
   // Verify that the primary study flow is fully keyboard-operable.
   await page.goto(baseUrl + "/fnp.html?certification=aanpcb-fnp-c", { waitUntil: "domcontentloaded" });

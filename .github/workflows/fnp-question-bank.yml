@@ -77,3 +77,7 @@ jobs:
           exit 1
       - name: Run real-browser regression tests
         run: npm run test:browser
+      - name: Run cross-certification browser and storage-failure smoke tests
+        env:
+          PREPED_URL: http://127.0.0.1:4173
+        run: npm run test:preview-smoke
