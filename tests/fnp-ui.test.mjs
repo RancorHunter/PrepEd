@@ -176,7 +176,7 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
 
   const release=installEnvironment({search:"?certification=aanpcb-fnp-c",prompt:"hypertension",values:env.values});
   await import("../js/fnp-app.js?ui-test=release-gating");
-  await waitFor(()=>release.get("bankCount").textContent==="1085");
+  await waitFor(()=>release.get("bankCount").textContent==="1086");
   assert.equal(release.get("status").textContent,"");
   assert.equal(release.get("categories").children.length,13,"standard FNP view exposes all subjects without the content-plan panel");
   assert.equal(release.get("attemptCount").textContent,"145","AANPCB attempt history, including unanswered scored mock items, survives app reload");

@@ -11,8 +11,8 @@ PrepEd currently supports four real products. The inherited 36-card focused-test
 
 | Product | Authored question bank | Current learner availability |
 |---|---:|---|
-| AANPCB FNP-C | 1,086 shared FNP questions | 1,085 clinically reviewed questions |
-| ANCC FNP-BC | 1,086 shared FNP questions | 1,085 clinically reviewed questions, with independent ANCC mapping |
+| AANPCB FNP-C | 1,086 shared FNP questions | 1,086 clinically reviewed questions |
+| ANCC FNP-BC | 1,086 shared FNP questions | 1,086 clinically reviewed questions, with independent ANCC mapping |
 | AACN CMC | 1,026 | 1,026 evidence-based-verified records |
 | Barkley Prep | 550 | Separate question bank; records retain draft status |
 
@@ -49,8 +49,8 @@ The authoritative totals below come from the current audit manifests, not older 
 
 | Bank | Reference instances | Normalized URL groups | Pre-2022 instances | Pending source groups | Pending reference instances |
 |---|---:|---:|---:|---:|---:|
-| FNP | 1,246 | 752 | 311 | 113 | 134 |
-| CMC | 1,152 | 351 | 286 | 31 | 36 |
+| FNP | 1,246 | 752 | 311 | 112 | 133 |
+| CMC | 1,152 | 351 | 286 | 19 | 19 |
 
 Both current manifests report zero missing publication years and zero missing URLs. Publication age alone does not establish that a source is obsolete; remaining source groups require question-objective-specific currency checks.
 
@@ -98,20 +98,25 @@ At integration revision `66a655667acf066a63d7e4ff7487068336fd3d18`, both push an
 
 1. **CMC source-to-source reconciliation:** GitHub returns HTTP 404 for `RancorHunter/CMC-Question-Transfer` through the connected installation. The internal 1,026-question CMC bank is validated, but comparison with that separate source repository requires repository read access or an authoritative source export.
 2. **Passwordless email activation:** the Supabase project, client config, schema, RLS, magic-link UI, and cloud sync are provisioned/implemented. Only the Supabase dashboard Site URL/redirect allow-list and production SMTP settings remain before real email sign-in can be verified.
-3. **FNP clinical review:** 18 questions remain pending clinical review and 1 remains a draft. Automated checks do not change those statuses.
-4. **Reference currency:** 113 FNP source groups / 134 instances and 31 CMC source groups / 36 instances remain in the individual currency-review queues.
+3. **FNP clinical review:** all 1,086 questions are now marked `clinically_reviewed`; 0 remain pending and 0 remain draft.
+4. **Reference currency:** 112 FNP source groups / 133 instances and 19 CMC source groups / 19 instances remain in the individual currency-review queues.
 
 The PR currently has no submitted GitHub reviews or review comments. Automated CI passing is not a substitute for an independent code review. No valid question IDs or certification mappings have been removed to force counts to match targets.
 
 
-FNP WHP review completion: FNP-WHP-0139–0156 were reviewed and promoted to clinically_reviewed; one draft remains held for the unresolved historical WHP ID collision involving the menopause/tamoxifen questions. All 18 reviewed questions are now available in standard FNP-C and FNP-BC study modes.
+FNP WHP review completion: FNP-WHP-0139–0156 and the final tamoxifen/CYP2D6 item FNP-WHP-0138 are clinically reviewed. The historical identifier collision is resolved; all 1,086 FNP questions are now available in standard FNP-C and FNP-BC study modes.
 
 
 ## FNP review-count reconciliation — 2026-12-23
 
-The WHP review batch FNP-WHP-0139–0156 is reflected consistently in the category bank, clinical-review inventory, and metadata: **1,085 clinically_reviewed / 0 pending clinical review / 1 draft**. The 18-item batch's correct-answer positions were redistributed across A–D to remove an all-A answer-position pattern without changing the correct clinical content. The remaining draft FNP-WHP-0138 is excluded from standard study sessions pending resolution of its historical identifier collision. FNP reference-currency queue: **113 source groups / 134 instances**.
+The WHP review batch FNP-WHP-0139–0156 is reflected consistently in the category bank, clinical-review inventory, and metadata: **1,086 clinically_reviewed / 0 pending clinical review / 0 draft**. The 18-item batch's correct-answer positions were redistributed across A–D to remove an all-A answer-position pattern without changing the correct clinical content. FNP-WHP-0138 was assigned its distinct ID after the historical collision was reconciled, then reviewed and included in standard study sessions. FNP reference-currency queue: **112 source groups / 133 instances**.
 
 
 ## WHP source-ID reconciliation — 2026-12-22
 
-Overall question 1005 is WHP-0055 (CBT); question 1025 is WHP-0075 (low-risk febrile infant); and question 1045 is WHP-0095 (fezolinetant). The prior WHP-0075 tamoxifen/gabapentin item is retained as WHP-0138; the fezolinetant hepatic-monitoring item is retained as WHP-0919; pregnancy pyelonephritis is WHP-0137. The missing pediatric RSV-prevention item from FNP-RI-1019 was restored as WHP-0135; WHP-0136 remains the transferred FNP-PH-0031 aspirin-prevention item. WHP now contains 135 questions; the FNP bank contains 1,086 questions, of which 1,085 are clinically reviewed and 1 remains a draft.
+Overall question 1005 is WHP-0055 (CBT); question 1025 is WHP-0075 (low-risk febrile infant); and question 1045 is WHP-0095 (fezolinetant). The prior WHP-0075 tamoxifen/gabapentin item is retained as WHP-0138; the fezolinetant hepatic-monitoring item is retained as WHP-0919; pregnancy pyelonephritis is WHP-0137. The missing pediatric RSV-prevention item from FNP-RI-1019 was restored as WHP-0135; WHP-0136 remains the transferred FNP-PH-0031 aspirin-prevention item. WHP contains 135 questions; all 1,086 FNP questions are clinically reviewed.
+
+
+## Deployed-site versus integration-preview status — 2026-12-22
+
+The deployed Render service `PrepEd` still tracks `feat/barkley-prep-foundation` at commit `7c8a875f655673b8bb2ccc230155f1ed65be5032`. That deployed revision still contains the legacy content-plan panel and inherited 36-focused-test catalog, and its subject rows are not interactive buttons. The integration branch removes both legacy sections and replaces the subject rows with accessible buttons that open a separate subject-detail screen; the learner must press **Start subject questions** to begin. The integration preview at `https://preped-integration-preview.onrender.com/fnp.html` is live and its four-certification Playwright smoke test passed on `ec03aacf79d977a17324fe2b2088d6ebef1084df`. Production was not changed or deployed; PR #5 remains open and unmerged.

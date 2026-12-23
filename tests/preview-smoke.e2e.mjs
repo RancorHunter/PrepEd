@@ -22,6 +22,8 @@ async function subjectNames() {
 async function verifySubjectNavigation(certification, expectedCount) {
   await page.goto(baseUrl + "/fnp.html?certification=" + certification, { waitUntil: "domcontentloaded" });
   await waitForBankCount(expectedCount);
+  assert.equal(await page.locator("#contentPlanTitle").count(), 0, certification + " has no legacy content-plan panel");
+  assert.equal(await page.locator("#presetTests").count(), 0, certification + " has no inherited focused-test catalog");
   const subjects = page.locator("#categories .cat");
   const subjectCount = await subjects.count();
   assert.ok(subjectCount > 0, certification + " exposes subject buttons");
