@@ -1531,23 +1531,33 @@ test("FNP male hypogonadism question includes the 2026 Endocrine Society safety 
 
 test("FNP reference-audit current guideline checks are reconciled",()=>{
   const audit=read("data/fnp/reference-audit-current.json");
-  assert.equal(audit.referenceInstances,1246);
+  assert.equal(audit.referenceInstances,1247);
   assert.equal(audit.uniqueNormalizedUrls,752);
   assert.equal(audit.pre2022ReferenceInstances,311);
-  assert.equal(audit.pendingCurrencyReviewSourceGroups,112);
-  assert.equal(audit.pendingCurrencyReviewReferenceInstances,133);
+  assert.equal(audit.pendingCurrencyReviewSourceGroups,101);
+  assert.equal(audit.pendingCurrencyReviewReferenceInstances,120);
   for(const url of [
     "https://doi.org/10.1097/AOG.0000000000004407",
     "https://doi.org/10.1177/0194599819890327",
     "https://jcsm.aasm.org/doi/10.5664/jcsm.8986",
-    "https://doi.org/10.1542/peds.2021-052228"
+    "https://doi.org/10.1542/peds.2021-052228",
+    "https://doi.org/10.1097/AOG.0000000000003411",
+    "https://doi.org/10.1212/WNL.0000000000007466",
+    "https://journal.chestnet.org/article/S0012-3692(21)01506-3/fulltext",
+    "https://publications.aap.org/pediatrics/article/141/3/e20174082/37636/Guidelines-for-Adolescent-Depression-in-Primary",
+    "https://publications.aap.org/pediatrics/article/144/4/e20192528/81590/Clinical-Practice-Guideline-for-the-Diagnosis",
+    "https://publications.aap.org/pediatrics/article/148/2/e2021052228/179783/Evaluation-and-Management-of-Well-Appearing",
+    "https://pubmed.ncbi.nlm.nih.gov/30575639/",
+    "https://thorax.bmj.com/content/72/Suppl_1/ii1",
+    "https://rheumatology.org/clinical-practice-guidelines/rheumatoid-arthritis",
+    "https://store.samhsa.gov/product/tip-63-medications-opioid-use-disorder/pep21-02-01-002"
   ]){
     const source=audit.sources.find(item=>item.url===url);
     assert.equal(source.currencyStatus,"current_guideline_page_checked",url);
   }
 });
 
-test("FNP appendicitis question cites the current 2025 WSES guideline",()=>{const q=read("data/fnp/questions/gastrointestinal-hepatobiliary.json").find(item=>item.questionId==="FNP-GI-0051");assert.ok(q.references.some(r=>r.url==="https://doi.org/10.1001/jamasurg.2025.6218"));const audit=read("data/fnp/reference-audit-current.json");assert.equal(audit.sources.find(s=>s.url==="https://pmc.ncbi.nlm.nih.gov/articles/PMC7386163/").currencyStatus,"superseded_guideline");});
+test("appendicitis questions cite the current 2025 WSES guideline and retain superseded sources as historical context",()=>{const qs=read("data/fnp/questions/gastrointestinal-hepatobiliary.json");for(const id of ["FNP-GI-0051","FNP-GI-0866"])assert.ok(qs.find(item=>item.questionId===id).references.some(r=>r.url==="https://doi.org/10.1001/jamasurg.2025.6218"),id);const audit=read("data/fnp/reference-audit-current.json");assert.equal(audit.sources.find(s=>s.url==="https://pmc.ncbi.nlm.nih.gov/articles/PMC7386163/").currencyStatus,"superseded_guideline");assert.equal(audit.sources.find(s=>s.url==="https://wjes.biomedcentral.com/articles/10.1186/s13017-020-00306-3").currencyStatus,"superseded_guideline");});
 
 
 test("WHP source identifiers and transferred questions are reconciled without duplicate IDs", () => {
