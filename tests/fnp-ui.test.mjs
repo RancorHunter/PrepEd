@@ -329,7 +329,12 @@ test("additional USPSTF source checks preserve final recommendations and flag HI
     "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations",
     "https://www.idsociety.org/practice-guideline/infectious-diarrhea/",
     "https://www.idsociety.org/practice-guideline/clostridium-difficile/",
-    "https://www.nice.org.uk/guidance/ng88"
+    "https://www.nice.org.uk/guidance/ng88",
+    "https://www.asge.org/home/resources/publications/guidelines/management-of-ingested-foreign-bodies-and-food-impactions",
+    "https://www.accessdata.fda.gov/drugsatfda_docs/label/2013/017377s068lbl.pdf",
+    "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/drug-use-illicit-screening",
+    "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hepatitis-c-screening",
+    "https://www.auanet.org/documents/education/Acute-Scrotum.pdf"
   ];
   for (const url of current) {
     const source = audit.sources.find(item => item.url === url);
