@@ -59,6 +59,17 @@ test("CMC normalized question stems contain no exact duplicates", () => {
 });
 
 
+test("CMC VF and pulseless-VT items test distinct defibrillation-cycle decisions", () => {
+  const vf = questions.find(question => question.id === "CMC-0089");
+  const pvt = questions.find(question => question.id === "CMC-0325");
+  assert.equal(vf.subcategory, "Defibrillation");
+  assert.equal(pvt.subcategory, "Post-defibrillation CPR cycle");
+  assert.match(pvt.stem, /receives an unsynchronized defibrillation shock/i);
+  assert.equal(pvt.correctAnswer, "B");
+  assert.match(pvt.rationale, /resume high-quality CPR for 2 minutes/i);
+  assert.match(pvt.rationale, /reassess the rhythm at the end of the cycle/i);
+});
+
 test("standard CMC availability includes the evidence-based verified bank", () => {
   const statuses = getCertification("cmc").releaseStatuses;
   assert.deepEqual(statuses, ["evidence_based_verified", "release_approved"]);

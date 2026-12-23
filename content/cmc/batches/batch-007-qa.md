@@ -28,3 +28,6 @@ Monitoring (6): PA wedge validation; RV strain on echo; ABG interpretation; puls
 
 ## Release gate
 This is authoring/structural QA only. No item is clinically reviewed or release-approved. Qualified independent clinician review remains mandatory.
+
+
+**Overlap-audit follow-up (2026-12-23):** CMC-0325 was revised to assess the post-defibrillation CPR cycle and no longer duplicates the initial-shock objective in CMC-0089.
