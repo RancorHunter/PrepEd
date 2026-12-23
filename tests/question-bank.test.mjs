@@ -1533,11 +1533,11 @@ test("FNP male hypogonadism question includes the 2026 Endocrine Society safety 
 
 test("FNP reference-audit current guideline checks are reconciled",()=>{
   const audit=read("data/fnp/reference-audit-current.json");
-  assert.equal(audit.referenceInstances,1260);
-  assert.equal(audit.uniqueNormalizedUrls,761);
+  assert.equal(audit.referenceInstances,1263);
+  assert.equal(audit.uniqueNormalizedUrls,764);
   assert.equal(audit.pre2022ReferenceInstances,313);
-  assert.equal(audit.pendingCurrencyReviewSourceGroups,19);
-  assert.equal(audit.pendingCurrencyReviewReferenceInstances,20);
+  assert.equal(audit.pendingCurrencyReviewSourceGroups,16);
+  assert.equal(audit.pendingCurrencyReviewReferenceInstances,17);
   for(const url of [
     "https://doi.org/10.1097/AOG.0000000000004407",
     "https://doi.org/10.1177/0194599819890327",
@@ -1712,4 +1712,19 @@ test("FNP-DH-0968 uses the 2026 joint AAD/HSF hidradenitis guideline", () => {
   const audit = read("data/fnp/reference-audit-current.json");
   assert.equal(audit.sources.find(source => source.url === "https://www.hs-foundation.org/clinical-guidelines").currencyStatus, "superseded_guideline");
   assert.equal(audit.sources.find(source => source.url === "https://www.aad.org/member/clinical-quality/guidelines/hidradenitis-suppurativa").currencyStatus, "current_guideline_page_checked");
+});
+
+test("current FDA labels replace older apixaban, linezolid, and gabapentin labels", () => {
+  const audit = read("data/fnp/reference-audit-current.json");
+  const current = [
+    "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/202155s042lbl.pdf",
+    "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/21132s049lbl.pdf",
+    "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/1129s060%3B20235s080%3B20882s061lbl.pdf"
+  ];
+  for (const url of current) assert.equal(audit.sources.find(source => source.url === url).currencyStatus, "current_fda_label_checked");
+  for (const url of [
+    "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/202155s032lbl.pdf",
+    "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/206473s003lbl.pdf",
+    "https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/020235s064,020882s047,021129s046lbl.pdf"
+  ]) assert.equal(audit.sources.find(source => source.url === url).currencyStatus, "superseded_label");
 });

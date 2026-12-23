@@ -49,7 +49,7 @@ The authoritative totals below come from the current audit manifests, not older 
 
 | Bank | Reference instances | Normalized URL groups | Pre-2022 instances | Pending source groups | Pending reference instances |
 |---|---:|---:|---:|---:|---:|
-| FNP | 1,260 | 761 | 313 | 19 | 20 |
+| FNP | 1,263 | 764 | 313 | 16 | 17 |
 | CMC | 1,161 | 358 | 287 | 0 | 0 |
 
 Both current manifests report zero missing publication years and zero missing URLs. Publication age alone does not establish that a source is obsolete; remaining source groups require question-objective-specific currency checks.
@@ -165,3 +165,6 @@ FNP currency review continued: three AAFP review sources are historical_review_s
 
 
 FNP source updates on 2026-12-23: ACEP's 2019 acute-headache policy was confirmed as the current final policy (reconfirmed July 2025; 2026 revision remains draft). The 2019 HS guideline was superseded by the first joint 2026 AAD/HSF guideline; FNP-DH-0968 now cites the 2026 guideline and its rationale reflects biologic escalation, pain assessment, and tobacco cessation. Current FNP reference queue: 19 source groups / 20 instances.
+
+
+FDA label refresh — 2026-12-23: current 2026 FDA prescribing information was added to FNP-CV-0945 (apixaban), FNP-APM-0006 (linezolid), and FNP-IMS-0946 (gabapentin). Superseded 2017/2021 labels remain as historical provenance. The FNP currency queue is now 16 source groups / 17 reference instances.

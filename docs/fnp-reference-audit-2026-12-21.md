@@ -403,3 +403,8 @@ FNP source currency queue: **18 groups / 19 reference instances**.
 - Hidradenitis suppurativa: the 2019 North American guideline was superseded by the first joint AAD/HSF guideline published October 20, 2026. FNP-DH-0968 now includes the 2026 guideline, and the 2019 citation remains as historical provenance.
 
 Two pending source groups / two pending reference instances were cleared. The FNP reference queue is now 19 groups / 20 instances.
+
+
+## 2026-12-23 FDA label refresh
+
+Current FDA labels revised in 2026 were added for apixaban (June 2026), linezolid/Zyvox (October 2026; serotonin-syndrome warning updated June 2026), and gabapentin/Neurontin (November 2026). Earlier FDA labels are retained as historical provenance and marked superseded. Three pending source groups / three reference instances were cleared.
