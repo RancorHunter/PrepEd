@@ -88,7 +88,7 @@ Passwordless magic-link sign-in and cloud progress sync are implemented. Product
 
 ## Current QA
 
-On exact production commit `fb5730b98ff31ea74bb84b344ade59350547bbd0`, GitHub Actions run **51410130017** completed successfully:
+On exact production commit `5b9dddf3a570f13959a69b4adbbc87a304a39afa`, GitHub Actions run **51410710209** completed successfully:
 - **152 tests passed**
 - **0 failed**
 - **0 skipped**
