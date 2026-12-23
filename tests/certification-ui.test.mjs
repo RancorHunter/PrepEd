@@ -17,6 +17,7 @@ test("the shared certification selector exposes all four separate PrepEd options
   assert.match(html,/id="subjectDetail"/);
   assert.match(html,/id="startSubject"/);
   assert.doesNotMatch(html,/class="footnote"/,"the repeated certification-wide disclaimer footer is removed");
+  assert.doesNotMatch(html,/id="status"/,"certification load and draft-status banners are removed");
   assert.match(html,/id="authDialog"/);
   assert.match(html,/Sign in with email/);
 });

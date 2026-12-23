@@ -23,7 +23,7 @@ const activeSessionKey = (examId,scope="default") => "preped:fnp:v1:activeSessio
 const lastActiveSessionScopeKey = examId => "preped:fnp:v1:lastActiveSessionScope:" + examId;
 let loadError = null;
 
-function notice(message, kind="") { const el=$("status"); el.textContent=message; el.className="banner"+(kind?" "+kind:""); }
+function notice(message, kind="") { if(kind==="error") console.error(message); }
 function escapeText(value) { return String(value ?? ""); }
 async function jsonFile(path) { const response=await fetch(path); if(!response.ok) throw new Error("Unable to load "+path+" ("+response.status+")"); return response.json(); }
 async function loadBank() {
@@ -38,14 +38,9 @@ async function loadBank() {
     }));
     state.questions=state.banks[state.examId]||[];
     populateSubjectBrowser();updateMetrics();renderProgress();
-    const eligible=pool().length,label=getCertification(state.examId).name;
-    if(state.examId==="barkley-prep")notice(eligible+" Barkley Prep draft questions loaded. Draft status is not independent clinician approval.","");
-    else if(previewDrafts)notice("DEVELOPMENT PREVIEW · "+state.questions.length+" "+label+" questions loaded; "+eligible+" match this preview status. Evidence-based review and release approval are separate statuses; preview content is not available in standard learner mode.","");
-    else if(!eligible)notice(label+" bank loaded ("+state.questions.length+" authored questions), but none match the current availability status; use ?preview=drafts for internal testing only.","");
-    else notice(eligible+" eligible "+label+" questions loaded.","good");
   }catch(error){loadError=error;notice("The selected certification bank could not be loaded: "+error.message,"error");}
 }
-function homeElements(){return ["homeHero","status","homeMetrics","homeModes","builderSection","progressPanel","subjectBrowser"];}
+function homeElements(){return ["homeHero","homeMetrics","homeModes","builderSection","progressPanel","subjectBrowser"];}
 function showHome(){
   homeElements().forEach(id=>$(id)?.classList.remove("view-hidden"));
   $("subjectDetail").hidden=true;
@@ -280,19 +275,13 @@ $("examSelect").addEventListener("change",async()=>{
   state.examId=examSelect.value;state.selectedSubject=null;showHome();
   writeStored("selectedCertification", state.examId === "barkley-prep" ? state.examId : null);
   const config=getCertification(state.examId);
-  notice("Loading "+config.name+" question bank…");
   try{
     if(config.blueprintPath&&!state.blueprints[state.examId])state.blueprints[state.examId]=await jsonFile(config.blueprintPath);
     if(!state.banks[state.examId]&&config.loadQuestionBank)state.banks[state.examId]=await config.loadQuestionBank();
     state.questions=state.banks[state.examId]||[];
     populateSubjectBrowser();updateMetrics();renderProgress();
-    const eligible=pool().length,label=getCertification(state.examId).name;
-    if(state.examId==="barkley-prep")notice(eligible+" Barkley Prep draft questions loaded. Draft status is not independent clinician approval.","");
-    else if(previewDrafts)notice("DEVELOPMENT PREVIEW · "+state.questions.length+" "+label+" questions loaded; "+eligible+" match this preview status. Evidence-based review and release approval are separate statuses; preview content is not available in standard learner mode.","");
-    else if(!eligible)notice(label+" bank loaded ("+state.questions.length+" authored questions), but none match the current availability status; use ?preview=drafts for internal testing only.","");
-    else notice(eligible+" eligible "+label+" questions loaded.","good");
     restoreActiveSession();
-  }catch(error){notice("The selected certification bank could not be loaded: "+error.message,"error");}
+  }catch(error){loadError=error;notice("The selected certification bank could not be loaded: "+error.message,"error");}
 });
 document.querySelectorAll("[data-mode]").forEach(button=>button.addEventListener("click",()=>startMode(button.dataset.mode)));
 $("buildCustom").addEventListener("click",()=>{

@@ -54,7 +54,8 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
   assert.doesNotMatch(learnerHtml,/36 focused test options|presetTests|presetHeading/,"obsolete 36-option reverse-engineered catalog is removed from the learner interface");
   await import("../js/fnp-app.js?ui-test=all-modes");
   await waitFor(()=>Number.isInteger(Number(env.get("bankCount").textContent)) && Number(env.get("bankCount").textContent)>0);
-  assert.match(env.get("status").textContent,/DEVELOPMENT PREVIEW/);
+  assert.equal(env.get("status").textContent,"","successful bank loads do not display certification or draft-status banners");
+  assert.doesNotMatch(learnerHtml,/id="status"/,"the shared certification page contains no load-status banner");
   assert.equal(env.get("categories").children.length,13,"the subject browser lists all FNP subjects");
   assert.ok(env.get("categories").children.every(row=>row.tagName==="button"),"each subject is an accessible button");
   assert.match(env.get("categories").children[0].attributes["aria-label"],/Open Cardiovascular subject/);
