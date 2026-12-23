@@ -27,6 +27,10 @@ Every dropdown option uses the same nine Study Modes:
 
 The modes and interface are shared. The selected product supplies its own questions, answer keys, explanations, clinical pearls, references, subject organization, exam settings where applicable, and progress namespace. Bookmarks remain available as a separate review utility.
 
+## Subject-first learner navigation
+
+The former FNP Content Plan panel and its target/actual count rows are not part of the learner interface. The four certification options use one subject browser that adapts to the selected bank. Subject rows are accessible buttons; selecting one opens a separate detail screen with its available-question count and a **Start subject questions** action. Questions do not begin until that action is selected. Returning to the subject list preserves the subject's saved session and question position. The old 36-card focused-test placeholder catalog is also removed.
+
 ## Barkley Prep bank
 
 - 550 numbered questions, BARKLEY-0001 through BARKLEY-0550.
@@ -54,7 +58,7 @@ Run the complete local validation suite before merging or deploying:
 
 - `npm run check` — validates FNP and CMC question banks, certification/domain mappings, reference inventories, the structured clinical-review inventory, duplicate/near-duplicate screens, unit tests, and the static build.
 - `npm run test:browser` — runs the full Playwright learner-workflow regression suite across FNP, CMC, and Barkley Prep.
-- `npm run test:preview-smoke` — checks the hosted integration preview, certification selectors, content-plan totals, question loading, answer feedback, and mobile layout.
+- `npm run test:preview-smoke` — checks the hosted integration preview, certification selectors, removal of the obsolete FNP Content Plan panel and target/actual ratios, clickable subjects across all four certifications, subject-detail screens, explicit Start actions, question loading, answer feedback, and mobile layout.
 - `npm run build:clinical-review-inventory` — regenerates `data/clinical-review-inventory.json` after review-status changes.
 - `npm run audit:cmc-overlap` — generates the CMC objective-overlap report.
 
