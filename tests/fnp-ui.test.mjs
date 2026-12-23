@@ -260,7 +260,6 @@ test("FNP currency audit records current checks and the current AHA prevention w
     "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000628",
     "https://www.ahajournals.org/doi/10.1161/STR.0000000000000366",
     "https://www.aaos.org/quality/quality-programs/osteoarthritis-of-the-knee/",
-    "https://www.apa.org/depression-guideline",
     "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2020/07/15/15/34/2020-acc-expert-consensus-decision-pathway",
     "https://www.asam.org/quality-care/clinical-guidelines/alcohol-withdrawal-management-guideline",
     "https://www.cdc.gov/std/treatment-guidelines/epididymitis.htm",
@@ -276,6 +275,9 @@ test("FNP currency audit records current checks and the current AHA prevention w
     assert.equal(source.currencyStatus, "current_guideline_page_checked");
     assert.equal(source.reviewedOn, "2026-12-22");
   }
+  const apa = audit.sources.find(item => item.url === "https://www.apa.org/depression-guideline");
+  assert.equal(apa.currencyStatus, "current_guideline_update_in_progress");
+  assert.equal(apa.reviewedOn, "2026-12-22");
   const cv = read("data/fnp/questions/cardiovascular.json").find(question => question.questionId === "FNP-CV-0083");
   assert.ok(cv.references.some(reference => reference.url === "https://professional.heart.org/en/science-news/-/media/Files/Health-Topics/Infective-Endocarditis/Infective-Endocarditis-Wallet-Card.pdf" && reference.year === 2026));
 });
