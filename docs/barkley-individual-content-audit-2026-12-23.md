@@ -30,7 +30,7 @@ The original Library source `1-541.docx` was recovered and reconciled. All 541 s
 A second pass compared stems, choices, answer keys, rationales, pearls, references, topics, and taxonomy across the structured bank. It exposed **13 cross-record alignment defects** that were repaired:
 - `BARKLEY-0305`, `0308`, `0335`, and `0338`: restored the source-aligned infancy and school-age developmental items, scoliosis screening, and sports-clearance content; eliminated the duplicate stems.
 - `BARKLEY-0351`, `0357`, and `0359`: mismatched stems against valvular, insulin-initiation, and amenorrhea content.
-- `BARKLEY-0402`, `0410`, and `0455`: mismatched stems against rosacea, leukemia, and Wilms tumor content.
+- `BARKLEY-0402`, `0409`, `0410`, and `0455`: repaired rosacea, sickle-cell fever, leukemia, and Wilms tumor alignment.
 - `BARKLEY-0458` and `0460`: restored the source preschool asthma reliever item and corrected the unrelated Ménière stem.
 - `BARKLEY-0451`–`0459`: corrected inaccurate topic labels and taxonomy where the clinical stems/options identified different conditions; corrected the infant reflux rationale and neuroblastoma rationale.
 - `BARKLEY-0461` and `0522`, `0529`, `0530`: reconciled subject mappings to the actual learning objective.
@@ -56,13 +56,12 @@ The additional cross-record review also found missing reference lists in 78 reco
 - One matching audit record per question, with complete review scope and no unresolved findings for verified records.
 - Topic consistency and exact normalized-stem duplicates.
 
-A prior CI run exposed a validator null-guard defect and missing-reference/taxonomy mismatches. The validator guard was fixed; the missing references and metadata were repaired. The latest CI run must pass before the audit is treated as closed.
+A prior CI run exposed a validator null-guard defect, stale subject-count assertions, and missing-reference/taxonomy mismatches. These were repaired. The latest full local CI run passed, including question-bank checks, the 550-question mock exam, subject navigation, question rendering, progress persistence, keyboard operation, storage-failure handling, and mobile layout. A production-hosted browser smoke step has now been added for the next CI run.
 
 ## Remaining gates
 
-1. Obtain a green run of the full CI workflow, including browser regression jobs.
-2. Confirm the current hosted production build and exercise Barkley selection, subject navigation, question rendering, and progress persistence.
-3. Finish any final manual wording/clinical source spot-checks not covered by the structured comparison; source numbering and answer-key parity for 1–541 are reconciled, and 542–550 are supplemental.
-4. Confirm no unrelated FNP or CMC data was changed by the Barkley-only work.
+1. Complete the new live-production browser smoke job against `https://preped.onrender.com` (the local unit and browser regression suites are green).
+2. Finish any final manual wording/clinical source spot-checks not covered by the structured comparison; source numbering and answer-key parity for 1–541 are reconciled, and 542–550 are supplemental.
+3. Confirm no unrelated FNP or CMC question-bank data was changed by the Barkley-only work.
 
 **Current content checkpoint:** 550 / 550 questions have individual ledger entries; all 550 are marked `corrected_and_verified`. Structural/content remediation is committed, but the overall audit is not closed until the CI, production verification, and source reconciliation gates pass.
