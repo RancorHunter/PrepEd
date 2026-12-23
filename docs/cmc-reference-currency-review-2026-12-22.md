@@ -28,3 +28,22 @@ Twelve source groups / seventeen reference instances were checked against offici
 12. **Wilderness Medical Society accidental-hypothermia guideline (2019):** remains the latest WMS practice-guideline update identified.
 
 The current CMC source queue is **19 groups / 19 instances**. The remaining sources require objective-specific review; older publication year alone is not evidence of supersession.
+
+
+## Final CMC source-currency reconciliation — 2026-12-22
+
+All 19 remaining source groups / 19 reference instances were reviewed and cleared. Nine current companion references were added:
+
+- 2025/2026 Journal of Hospital Medicine review of hyperleukocytosis and leukostasis (CMC-0564).
+- 2021 ASCRS guideline for acute colonic pseudo-obstruction (CMC-0612).
+- 2025 post-obstructive hyperdiuresis mini-review (CMC-0613).
+- 2024 trauma-focused fat-embolism syndrome review (CMC-0715).
+- 2024 EULAR ANCA-associated vasculitis recommendations (CMC-0814).
+- 2022 EHA guideline for antithrombotic therapy in cancer-associated thrombocytopenia (CMC-0852).
+- 2026 SCCM guideline for neuromuscular blockade in adult ARDS (CMC-0862).
+- 2023 ESC cardiomyopathy guideline with a dedicated Takotsubo section (CMC-0871).
+- 2025 MSD Manual Professional review of acute eosinophilic pneumonia (CMC-0916).
+
+The 2017 SCCM NMBA guideline was marked superseded by the 2026 SCCM guideline. The 2020 ACC AF/VTE-PCI pathway was marked superseded for ACS-specific recommendations by the 2025 ACC/AHA ACS guideline. Earlier sources for hyperleukocytosis, post-obstructive diuresis, fat embolism, Takotsubo, cancer-associated thrombocytopenia, acute eosinophilic pneumonia, and acute phosphate nephropathy were retained as historical/foundational context where appropriate. Landmark trials (BRUISE CONTROL INFECTION, OCT plaque erosion, and LAAOS III) remain retained as current landmark evidence.
+
+Final CMC inventory: **1,161 reference instances / 359 normalized URL groups / 287 pre-2022 instances / 0 pending source groups / 0 pending reference instances**.

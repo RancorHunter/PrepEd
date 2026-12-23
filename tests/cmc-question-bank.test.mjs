@@ -70,7 +70,7 @@ test("standard CMC availability includes the evidence-based verified bank", () =
 // Keep these inventory assertions synchronized with data/cmc/reference-audit.json and both detail shards.
 test("all CMC references have publication years and match the maintained audit inventory", () => {
   const allReferences = questions.flatMap(question => question.references || []);
-  assert.equal(allReferences.length, 1152);
+  assert.equal(allReferences.length, 1161);
   assert.ok(allReferences.every(reference => Number.isInteger(reference.year)));
   const audit = read("data/cmc/reference-audit.json");
   assert.equal(audit.questionCount, 1026);
@@ -82,17 +82,17 @@ test("all CMC references have publication years and match the maintained audit i
   assert.equal(detailShards.reduce((sum, shard) => sum + shard.referenceInstances, 0), audit.referenceInstances);
   const normalizedUrls = new Set(detailShards.flatMap(shard => shard.sources.map(source => source.url.replace(/\/$/, "").toLowerCase())));
   assert.equal(normalizedUrls.size, audit.uniqueNormalizedUrls);
-  assert.equal(audit.uniqueNormalizedUrls, 351);
-  assert.equal(audit.pre2022ReferenceInstances, 286);
+  assert.equal(audit.uniqueNormalizedUrls, 359);
+  assert.equal(audit.pre2022ReferenceInstances, 287);
   assert.equal(audit.missingYearReferenceInstances, 0);
   assert.equal(audit.missingUrlReferenceInstances, 0);
   const pendingSources = detailShards.flatMap(shard => shard.sources).filter(source => source.currencyStatus === "pending_individual_review");
   const normalizeUrl = url => String(url || "").replace(/\/$/, "").toLowerCase();
   const pendingUniqueUrls = new Set(pendingSources.map(source => normalizeUrl(source.url)));
   assert.equal(pendingUniqueUrls.size, audit.pendingCurrencyReviewSourceGroups);
-  assert.equal(audit.pendingCurrencyReviewSourceGroups, 19);
+  assert.equal(audit.pendingCurrencyReviewSourceGroups, 0);
   assert.equal(pendingSources.reduce((sum, source) => sum + source.referenceInstances, 0), audit.pendingCurrencyReviewReferenceInstances);
-  assert.equal(audit.pendingCurrencyReviewReferenceInstances, 19);
+  assert.equal(audit.pendingCurrencyReviewReferenceInstances, 0);
   for (const shard of detailShards) {
     assert.equal(shard.uniqueNormalizedUrls, new Set(shard.sources.map(source => normalizeUrl(source.url))).size);
   }
@@ -240,3 +240,5 @@ test("CMC current-source audit includes current Tokyo, STS, HRS, WAO, and ISHNE 
   assert.equal(sts.referenceInstances, 3);
   assert.deepEqual(sts.questionIds, ["CMC-0580", "CMC-0717", "CMC-0720"]);
 });
+
+test("CMC final source-currency batch has current companions and no pending groups",()=>{const byId=new Map(questions.map(q=>[q.id,q]));const expected=[["CMC-0564","https://doi.org/10.1002/jhm.70199"],["CMC-0612","https://doi.org/10.1097/DCR.0000000000002159"],["CMC-0613","https://doi.org/10.1016/j.euros.2025.01.017"],["CMC-0715","https://pubmed.ncbi.nlm.nih.gov/39213184/"],["CMC-0814","https://doi.org/10.1136/ard-2022-223764"],["CMC-0852","https://doi.org/10.1097/HS9.0000000000000750"],["CMC-0862","https://www.sccm.org/clinical-resources/guidelines/guidelines/guidelines-for-the-administration-of-neuromuscular-blockade"],["CMC-0871","https://academic.oup.com/eurheartj/article/44/37/3503/7246608"],["CMC-0916","https://www.msdmanuals.com/professional/pulmonary-disorders/interstitial-lung-diseases/acute-eosinophilic-pneumonia"]];for(const [id,url] of expected)assert.ok(byId.get(id).references.some(r=>r.url===url),id+" includes current companion");const audit=read("data/cmc/reference-audit-batches-011-021.json");assert.equal(audit.sources.find(s=>s.url==="https://doi.org/10.1164/rccm.201610-2075ST").currencyStatus,"superseded_guideline");assert.equal(audit.sources.find(s=>s.url==="https://www.jacc.org/doi/10.1016/j.jacc.2020.09.011").currencyStatus,"superseded_guideline");assert.equal(audit.pendingCurrencyReviewSourceGroups,0);assert.equal(audit.pendingCurrencyReviewReferenceInstances,0);});
