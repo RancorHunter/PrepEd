@@ -47,14 +47,14 @@
       "American Academy of Pediatrics (AAP), Atopic Dermatitis Treatment Guidance. https://www.aad.org/member/clinical-quality/guidelines/atopic-dermatitis"
     ],
     "taxonomy": {
-      "subjectId": "respiratory-infectious",
+      "subjectId": "cardiovascular",
       "subtopic": "Atopic dermatitis",
       "difficulty": "moderate"
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "respiratory-infectious"
+        "contentDomain": "cardiovascular"
       }
     },
     "reviewStatus": "draft"
@@ -107,14 +107,14 @@
       "National Institute for Health and Care Excellence (NICE), Rosacea Guidance. https://www.aad.org/member/clinical-quality/guidelines/rosacea"
     ],
     "taxonomy": {
-      "subjectId": "dermatology",
+      "subjectId": "general-primary-care",
       "subtopic": "Rosacea",
       "difficulty": "moderate"
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "dermatology"
+        "contentDomain": "general-primary-care"
       }
     },
     "reviewStatus": "draft"
@@ -221,7 +221,7 @@
         }
       ]
     },
-    "clinicalPearl": "The Rule of Nines is an estimation tool for adults. The Lund-Browder chart is more accurate in children because body proportions change with age. Superficial burns are excluded from TBSA calculations used for resuscitation.",
+    "clinicalPearl": "Amiodarone monitoring includes baseline ECG, chest radiograph, thyroid and liver tests; repeat thyroid and liver tests about every 6 months and ECG at least annually. Obtain chest imaging/pulmonary evaluation promptly for new cough or dyspnea; arrange ophthalmologic assessment for visual symptoms. Review drug interactions and bradycardia/QT effects.",
     "references": [
       "American Burn Association, Burn Size Assessment Guidance https://ameriburn.org/resources/burnreferral/",
       "Advanced Trauma Life Support (ATLS), Burn Assessment. https://ameriburn.org/resources/burnreferral/"
@@ -304,44 +304,44 @@
     "questionId": "BARKLEY-0406",
     "number": 406,
     "topic": "Mucopurulent discharge and eyelids stuck together after",
-    "stem": "A 7-year-old presents with conjunctival redness and thick yellow discharge. The eyelids are matted together upon awakening. Which diagnosis is most likely?",
+    "stem": "A public health nurse reports that 120 residents developed influenza during a three-month period in a town where 4,000 residents were initially disease-free and at risk. What is the 3-month cumulative incidence (incidence proportion)?",
     "options": [
       {
         "id": "A",
-        "text": "Allergic conjunctivitis"
+        "text": "0.3%"
       },
       {
         "id": "B",
-        "text": "Bacterial conjunctivitis"
+        "text": "3%"
       },
       {
         "id": "C",
-        "text": "Viral conjunctivitis"
+        "text": "12%"
       },
       {
         "id": "D",
-        "text": "Acute angle-closure glaucoma"
+        "text": "30%"
       }
     ],
     "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "Mucopurulent discharge and eyelids stuck together after sleep are characteristic findings of bacterial conjunctivitis.",
+      "correctAnswer": "Cumulative incidence = new cases during the period ÷ population at risk at the start = 120 ÷ 4,000 = 0.03, or 3% over three months.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "Allergic conjunctivitis typically causes bilateral itching and watery discharge."
+          "whyIncorrect": "0.3% would be 12 cases per 4,000, not 120."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Viral conjunctivitis commonly produces watery discharge and may be associated with preauricular lymphadenopathy or an upper respiratory infection."
+          "whyIncorrect": "12% would require 480 new cases among 4,000 at-risk residents."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Acute angle-closure glaucoma generally presents with severe eye pain, blurred vision, halos, headache, and sometimes nausea."
+          "whyIncorrect": "30% would require 1,200 new cases among 4,000 at-risk residents."
         }
       ]
     },
-    "clinicalPearl": "Many uncomplicated cases of bacterial conjunctivitis are self-limited. Antibiotics may modestly shorten illness in selected cases, but contact lens wear, significant pain, photophobia, or vision changes require additional evaluation.",
+    "clinicalPearl": "Cumulative incidence (risk) is new cases divided by the disease-free population at the start of the interval. Always report the follow-up period; incidence rate instead uses person-time.",
     "references": [
       "American Academy of Ophthalmology (AAO), Conjunctivitis Preferred Practice Pattern https://www.aao.org/education/preferred-practice-pattern/conjunctivitis-ppp",
       "CDC, Clinical Overview of Pink Eye. https://www.aao.org/education/preferred-practice-pattern/conjunctivitis-ppp"
@@ -364,44 +364,44 @@
     "questionId": "BARKLEY-0407",
     "number": 407,
     "topic": "Viral conjunctivitis, frequently caused by adenovirus,",
-    "stem": "A 19-year-old develops unilateral eye redness and watery discharge following an upper respiratory infection. Examination reveals a tender preauricular lymph node. Which diagnosis is most likely?",
+    "stem": "A clinician reviews a community health report stating that 600 people currently have asthma in a population of 10,000. What is the point prevalence of asthma?",
     "options": [
       {
         "id": "A",
-        "text": "Bacterial conjunctivitis"
+        "text": "0.6%"
       },
       {
         "id": "B",
-        "text": "Viral conjunctivitis"
+        "text": "6%"
       },
       {
         "id": "C",
-        "text": "Allergic conjunctivitis"
+        "text": "16.7%"
       },
       {
         "id": "D",
-        "text": "Bacterial keratitis"
+        "text": "60%"
       }
     ],
     "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "Viral conjunctivitis, frequently caused by adenovirus, is associated with watery discharge, respiratory symptoms, and preauricular lymphadenopathy.",
+      "correctAnswer": "Point prevalence = all existing cases at the specified time ÷ total population = 600 ÷ 10,000 = 0.06, or 6%.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "Bacterial conjunctivitis more commonly produces mucopurulent discharge."
+          "whyIncorrect": "0.6% would represent 60 cases per 10,000."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Allergic conjunctivitis typically causes prominent itching and is often bilateral."
+          "whyIncorrect": "16.7% does not match the numerator and denominator given."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Keratitis can cause pain, photophobia, and visual impairment and requires urgent assessment; it is not suggested by this uncomplicated presentation."
+          "whyIncorrect": "60% would represent 6,000 cases per 10,000."
         }
       ]
     },
-    "clinicalPearl": "Viral conjunctivitis is contagious. Recommend hand hygiene, avoiding shared towels, and avoiding eye rubbing. Patients with significant pain, photophobia, or reduced vision need prompt ophthalmic evaluation.",
+    "clinicalPearl": "Point prevalence is existing cases divided by the total population at a specified time. It is influenced by both incidence and disease duration.",
     "references": [
       "CDC, Clinical Overview of Pink Eye https://www.cdc.gov/conjunctivitis/about/index.html",
       "AAO, Conjunctivitis Preferred Practice Pattern. https://www.cdc.gov/conjunctivitis/about/index.html"
@@ -1244,8 +1244,8 @@
     },
     "clinicalPearl": "Avoid combining simvastatin with strong CYP3A4 inhibitors such as clarithromycin. Select an appropriate alternative antibiotic or manage the statin according to prescribing guidance.",
     "references": [
-      "FDA, Simvastatin Prescribing Information",
-      "FDA, Clarithromycin Prescribing Information."
+      "FDA, Simvastatin Prescribing Information https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6bcb8d34-0e21-4b3b-99d8-8a93b44c1f3a",
+      "FDA, Clarithromycin Prescribing Information. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6bcb8d34-0e21-4b3b-99d8-8a93b44c1f3a"
     ],
     "taxonomy": {
       "subjectId": "respiratory-infectious",
@@ -1304,8 +1304,8 @@
     },
     "clinicalPearl": "Use fluoroquinolones only when the expected benefit outweighs the risks and the indication supports their use. Counsel patients to stop the medication and seek medical advice for new tendon pain, neuropathic symptoms, or serious neurologic effects.",
     "references": [
-      "FDA, Fluoroquinolone Antibacterial Drug Safety Communications",
-      "FDA, Fluoroquinolone Prescribing Information."
+      "FDA, Fluoroquinolone Antibacterial Drug Safety Communications https://www.fda.gov/drugs/drug-safety-and-availability/fda-updates-warnings-fluoroquinolone-antibiotics",
+      "FDA, Fluoroquinolone Prescribing Information. https://www.fda.gov/drugs/drug-safety-and-availability/fda-updates-warnings-fluoroquinolone-antibiotics"
     ],
     "taxonomy": {
       "subjectId": "preventive-health",
@@ -1364,8 +1364,8 @@
     },
     "clinicalPearl": "Review all prescription and OTC products because combination cold, pain, and opioid medications may contain acetaminophen. The maximum appropriate daily dose depends on liver status, alcohol use, nutrition, and other patient factors.",
     "references": [
-      "FDA, Acetaminophen Information",
-      "NIH LiverTox, Acetaminophen."
+      "FDA, Acetaminophen Information https://www.aasld.org/liver-fellow-network/core-series/back-basics/how-do-i-manage-pain-patients-cirrhosis",
+      "NIH LiverTox, Acetaminophen. https://www.aasld.org/liver-fellow-network/core-series/back-basics/how-do-i-manage-pain-patients-cirrhosis"
     ],
     "taxonomy": {
       "subjectId": "gastrointestinal-hepatobiliary",
@@ -1424,8 +1424,8 @@
     },
     "clinicalPearl": "Obtain baseline thyroid and liver testing, chest imaging, and pulmonary assessment as appropriate. Monitor for new cough, dyspnea, unexplained fatigue, weight changes, visual symptoms, or other evidence of toxicity. ECG monitoring is also important.",
     "references": [
-      "FDA, Amiodarone Prescribing Information",
-      "American Heart Association (AHA), Atrial Fibrillation Guidance."
+      "FDA, Amiodarone Prescribing Information https://doi.org/10.1161/CIR.0000000000001193",
+      "American Heart Association (AHA), Atrial Fibrillation Guidance. https://doi.org/10.1161/CIR.0000000000001193"
     ],
     "taxonomy": {
       "subjectId": "cardiovascular",
@@ -1484,8 +1484,8 @@
     },
     "clinicalPearl": "Assess renal function, potassium, magnesium, medication interactions, ECG findings, and serum digoxin concentration when toxicity is suspected. A serum level must be interpreted in relation to the timing of the last dose.",
     "references": [
-      "FDA, Digoxin Prescribing Information",
-      "American College of Cardiology (ACC), Digoxin Clinical Guidance."
+      "FDA, Digoxin Prescribing Information https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=99bc66a4-05d1-4372-a25a-1153d7af580e",
+      "American College of Cardiology (ACC), Digoxin Clinical Guidance. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=99bc66a4-05d1-4372-a25a-1153d7af580e"
     ],
     "taxonomy": {
       "subjectId": "cardiovascular",
@@ -1544,18 +1544,18 @@
     },
     "clinicalPearl": "Incidence describes the occurrence of new disease and is useful for evaluating risk and tracking outbreaks. Specify the population at risk and time interval when interpreting incidence.",
     "references": [
-      "CDC, Principles of Epidemiology in Public Health Practice",
-      "WHO, Epidemiological Concepts."
+      "CDC, Principles of Epidemiology in Public Health Practice https://www.cdc.gov/csels/dsepd/ss1978/lesson3/section2.html",
+      "WHO, Epidemiological Concepts. https://www.cdc.gov/csels/dsepd/ss1978/lesson3/section2.html"
     ],
     "taxonomy": {
-      "subjectId": "respiratory-infectious",
+      "subjectId": "professional-role-evidence",
       "subtopic": "Incidence measures new cases developing in an at-risk",
       "difficulty": "moderate"
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "respiratory-infectious"
+        "contentDomain": "professional-role-evidence"
       }
     },
     "reviewStatus": "draft"
@@ -1604,18 +1604,18 @@
     },
     "clinicalPearl": "Prevalence is influenced by both disease incidence and disease duration. Chronic diseases may have high prevalence even when the rate of new cases is relatively low.",
     "references": [
-      "CDC, Principles of Epidemiology in Public Health Practice",
-      "National Cancer Institute, Dictionary of Cancer Terms—Prevalence."
+      "CDC, Principles of Epidemiology in Public Health Practice https://www.cdc.gov/csels/dsepd/ss1978/lesson3/section2.html",
+      "National Cancer Institute, Dictionary of Cancer Terms—Prevalence. https://www.cdc.gov/csels/dsepd/ss1978/lesson3/section2.html"
     ],
     "taxonomy": {
-      "subjectId": "respiratory-infectious",
+      "subjectId": "professional-role-evidence",
       "subtopic": "Prevalence represents the proportion of the population",
       "difficulty": "moderate"
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "respiratory-infectious"
+        "contentDomain": "professional-role-evidence"
       }
     },
     "reviewStatus": "draft"
@@ -1664,18 +1664,18 @@
     },
     "clinicalPearl": "Positive predictive value generally increases as disease prevalence increases. A positive result may be less convincing in a very low-prevalence population.",
     "references": [
-      "CDC, Principles of Epidemiology in Public Health Practice",
-      "AHRQ, Methods Guide for Medical Test Reviews."
+      "CDC, Principles of Epidemiology in Public Health Practice https://www.ncbi.nlm.nih.gov/books/NBK557491/",
+      "AHRQ, Methods Guide for Medical Test Reviews. https://www.ncbi.nlm.nih.gov/books/NBK557491/"
     ],
     "taxonomy": {
-      "subjectId": "general-primary-care",
+      "subjectId": "professional-role-evidence",
       "subtopic": "Positive predictive value",
       "difficulty": "moderate"
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "general-primary-care"
+        "contentDomain": "professional-role-evidence"
       }
     },
     "reviewStatus": "draft"
@@ -1724,18 +1724,18 @@
     },
     "clinicalPearl": "Use the absolute risk reduction expressed as a decimal. NNT should be interpreted with the length of follow-up and clinical importance of the outcome.",
     "references": [
-      "Cochrane Handbook for Systematic Reviews of Interventions",
-      "AHRQ, Methods Guide for Comparative Effectiveness Reviews."
+      "Cochrane Handbook for Systematic Reviews of Interventions https://training.cochrane.org/handbook/current/chapter-15",
+      "AHRQ, Methods Guide for Comparative Effectiveness Reviews. https://training.cochrane.org/handbook/current/chapter-15"
     ],
     "taxonomy": {
-      "subjectId": "preventive-health",
+      "subjectId": "professional-role-evidence",
       "subtopic": "NNT = 1 ÷ absolute risk reduction",
       "difficulty": "moderate"
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "preventive-health"
+        "contentDomain": "professional-role-evidence"
       }
     },
     "reviewStatus": "draft"
@@ -1784,8 +1784,8 @@
     },
     "clinicalPearl": "Motivational interviewing supports patient autonomy and helps patients explore their own reasons for behavior change. Avoid arguing or imposing goals; use reflective listening and collaborative planning.",
     "references": [
-      "Substance Abuse and Mental Health Services Administration (SAMHSA), Motivational Interviewing",
-      "Miller and Rollnick, Motivational Interviewing."
+      "Substance Abuse and Mental Health Services Administration (SAMHSA), Motivational Interviewing https://store.samhsa.gov/product/tip-35-enhancing-motivation-change-substance-use-disorder-treatment/pep19-02-01-003",
+      "Miller and Rollnick, Motivational Interviewing. https://store.samhsa.gov/product/tip-35-enhancing-motivation-change-substance-use-disorder-treatment/pep19-02-01-003"
     ],
     "taxonomy": {
       "subjectId": "general-primary-care",
