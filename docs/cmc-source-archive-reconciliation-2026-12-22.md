@@ -107,3 +107,17 @@ The 21 primary batch files in the current integration branch were rechecked. The
 Current CMC reference audit: **1,161 reference instances / 358 normalized URL groups / 287 pre-2022 instances / 0 pending source groups / 0 pending reference instances**. All current CMC source-currency groups are cleared. The connected GitHub installation still returns 404 for the separate transfer repository, so its Git commit history and exact repository-level content diff cannot be retrieved; the uploaded archive is the verified historical source baseline.
 
 Current validated integration head: `963546f66c0521d600530313794f3d95e70456c0`. Both full validation workflows and the four-certification hosted preview smoke passed.
+
+
+## Supplemental seed-file collision audit — 2026-12-23
+
+A byte-level review of the uploaded ZIP identified an important distinction that the earlier phrase “duplicate seed subsets” did not fully describe:
+
+- The 21 primary JSON batches contain **1,025 records / 1,025 unique IDs**, CMC-0001 through CMC-1025.
+- Two supplemental seed files contain 24 additional rows whose IDs overlap the primary batches: 9 rows in `batch-016-seed-questions.json` (CMC-0751–CMC-0759) and 15 rows in `batch-018-seed-questions.json` (CMC-0851–CMC-0865).
+- The ZIP therefore contains 1,049 JSON rows but only 1,025 unique IDs. The 24 supplemental rows are not additional questions.
+- These are not all byte-for-byte duplicates. Nine seed rows have a different question stem from the corresponding primary-batch record: CMC-0751, CMC-0753, CMC-0854, CMC-0857, CMC-0858, CMC-0861, CMC-0863, CMC-0864, and CMC-0865. The other 15 retain the same stem but differ in one or more review-status, rationale, distractor, authoring-status, clinical-pearl, or reference fields.
+
+**Canonical-source decision:** the final primary batch records are authoritative for the current PrepEd bank; the supplemental seed rows are retained only as historical provenance and must not overwrite the final versions. The current `loadCmcQuestionBank` adapter requests exactly `batch-001.json` through `batch-021.json` and never loads either seed file. The CMC bank regression test independently reads those same 21 primary files and asserts 1,026 sequential unique IDs, so the conflicting seed rows cannot silently enter the learner bank.
+
+The primary archive domain counts remain 211 / 216 / 453 / 145 (1,025 total). The 24 seed rows are excluded from all primary inventory and blueprint counts. This audit clarifies the archive's version lineage without deleting or renumbering any current question.
