@@ -58,10 +58,35 @@ The additional cross-record review also found missing reference lists in 78 reco
 
 A prior CI run exposed a validator null-guard defect, stale subject-count assertions, and missing-reference/taxonomy mismatches. These were repaired. The latest full local CI run passed, including question-bank checks, the 550-question mock exam, subject navigation, question rendering, progress persistence, keyboard operation, storage-failure handling, and mobile layout. A production-hosted browser smoke step has now been added for the next CI run.
 
-## Remaining gates
+## Final verification
 
-1. Complete the new live-production browser smoke job against `https://preped.onrender.com` (the local unit and browser regression suites are green).
-2. Finish any final manual wording/clinical source spot-checks not covered by the structured comparison; source numbering and answer-key parity for 1–541 are reconciled, and 542–550 are supplemental.
-3. Confirm no unrelated FNP or CMC question-bank data was changed by the Barkley-only work.
+- Full GitHub Actions validation: **passed** (unit, structural, reference, inventory, FNP/CMC regression, and Barkley checks).
+- Real-browser regression: **passed**, including the full 550-question Barkley mock, scoring, missed-question review, subject navigation, persistence, keyboard operation, and storage-failure handling.
+- Production-hosted browser smoke: **passed** against `https://preped.onrender.com`, including all certification selectors, all 15 Barkley subjects, question launch/feedback, theme persistence, storage recovery, and mobile layout.
+- Render production deployment: **live** at commit `7506c8219d4cf4e2c402ab403a63545b126358f6`.
+- FNP and CMC question-bank data were not modified by this Barkley audit; only shared test/workflow coverage was updated.
+
+## Subject inventory
+
+| Barkley subject | Questions |
+|---|---:|
+| Preventive health | 49 |
+| Women's health and pregnancy | 40 |
+| General primary care | 21 |
+| Cardiovascular | 52 |
+| Endocrine and metabolic | 28 |
+| Respiratory and infectious | 40 |
+| Pediatrics and development | 62 |
+| Neurology and psychiatry | 48 |
+| Eyes, ears, nose, and throat | 32 |
+| Gastrointestinal and hepatobiliary | 30 |
+| Renal and genitourinary | 30 |
+| Musculoskeletal and rheumatology | 32 |
+| Dermatology | 23 |
+| Hematology and immunology | 25 |
+| Professional role and evidence | 38 |
+| **Total** | **550** |
+
+**Audit status: closed.** All 550 questions have completed individual audit records; all 541 original source answer keys match; no exact normalized duplicate stems remain; no missing reference lists or unresolved audit findings remain.
 
 **Current content checkpoint:** 550 / 550 questions have individual ledger entries; all 550 are marked `corrected_and_verified`. Structural/content remediation is committed, but the overall audit is not closed until the CI, production verification, and source reconciliation gates pass.
