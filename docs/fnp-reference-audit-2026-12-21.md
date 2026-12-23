@@ -218,3 +218,17 @@ After the ACOG Practice Bulletin No. 226 replacement for FNP-WHP-0054, the FNP r
 ## Latest reconciled FNP currency queue — 2026-12-22
 
 The FNP inventory remains **1,240 reference instances / 750 normalized URLs / 311 pre-2022 instances**. The current pending queue is **145 source groups / 171 reference instances**.
+
+
+## Current-source currency checks — 2026-12-22
+
+Six pending source groups were reviewed against current society/publisher guidance and cleared for their mapped objectives:
+
+- **FNP-CV-0051 — ASH VTE diagnosis:** ASH's official page records its February 2022 expert review and continued monitoring without revision or retirement.
+- **FNP-CV-0083 — infective-endocarditis prevention:** The 2026 AHA IE statement continues to identify the 2021 prevention statement as focused current guidance. The question's older wallet-card reference was replaced with the current 2026 AHA prevention wallet card.
+- **FNP-RI-0042 — incidental pulmonary nodules:** Fleischner 2017 remains the latest guideline identified; no replacement guideline was found.
+- **FNP-NP-0003 — migraine with aura:** The official ICHD-3 online criteria remain the current classification reference.
+- **FNP-RI-0019 and FNP-RI-0975 — adult OSA PAP treatment:** The 2019 AASM PAP guideline remains the current guideline identified; no newer PAP CPG was found.
+- **FNP-GI-0848 — abnormal liver chemistries:** ACG continues to list its 2017 guideline; the question also cites a 2025 AAFP adult-jaundice review.
+
+Six source groups / seven reference instances were removed from the pending queue. The FNP inventory remains **1,241 reference instances / 751 normalized URLs / 311 pre-2022 instances**; the pending queue is now **134 source groups / 158 reference instances**.

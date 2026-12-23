@@ -219,3 +219,28 @@ test("CMC subject selection opens a separate detail screen before section practi
   assert.equal(env.get("position").textContent,"1 / 207","Start opens all eligible questions in the selected CMC domain");
   assert.match(env.get("modePill").textContent,/Section Review/);
 });
+
+
+test("FNP currency audit records current checks and the current AHA prevention wallet card", () => {
+  const audit = read("data/fnp/reference-audit-current.json");
+  assert.equal(audit.referenceInstances, 1241);
+  assert.equal(audit.uniqueNormalizedUrls, 751);
+  assert.equal(audit.pendingCurrencyReviewSourceGroups, 134);
+  assert.equal(audit.pendingCurrencyReviewReferenceInstances, 158);
+  const currentUrls = [
+    "https://doi.org/10.1182/bloodadvances.2018024828",
+    "https://doi.org/10.1161/CIR.0000000000000969",
+    "https://doi.org/10.1148/radiol.2017161659",
+    "https://doi.org/10.1212/WNL.0000000000004058",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6374094/",
+    "https://gi.org/guideline/evaluation-of-abnormal-liver-chemistries/"
+  ];
+  for (const url of currentUrls) {
+    const source = audit.sources.find(item => item.url === url);
+    assert.ok(source, "source audit includes " + url);
+    assert.equal(source.currencyStatus, "current_guideline_page_checked");
+    assert.equal(source.reviewedOn, "2026-12-22");
+  }
+  const cv = read("data/fnp/questions/cardiovascular.json").find(question => question.questionId === "FNP-CV-0083");
+  assert.ok(cv.references.some(reference => reference.url === "https://professional.heart.org/en/science-news/-/media/Files/Health-Topics/Infective-Endocarditis/Infective-Endocarditis-Wallet-Card.pdf" && reference.year === 2026));
+});
