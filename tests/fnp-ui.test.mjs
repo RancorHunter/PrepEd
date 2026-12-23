@@ -255,7 +255,16 @@ test("FNP currency audit records current checks and the current AHA prevention w
     "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2018/09/dysmenorrhea-and-endometriosis-in-the-adolescent",
     "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/02/prelabor-rupture-of-membranes",
     "https://www.asccp.org/guidelines",
-    "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-neonates.htm"
+    "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-neonates.htm",
+    "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2020/07/15/15/34/2020-acc-expert-consensus-decision-pathway",
+    "https://www.asam.org/quality-care/clinical-guidelines/alcohol-withdrawal-management-guideline",
+    "https://www.cdc.gov/std/treatment-guidelines/epididymitis.htm",
+    "https://www.cdc.gov/std/treatment-guidelines/pid.htm",
+    "https://www.cdc.gov/std/treatment-guidelines/syphilis-pregnancy.htm",
+    "https://www.endocrine.org/clinical-practice-guidelines/hormone-replacement-in-hypopituitarism",
+    "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/bppv/",
+    "https://www.auanet.org/guidelines-and-quality/guidelines/testicular-cancer-guideline",
+    "https://www.auanet.org/documents/Guidelines/PDF/2023%20Guidelines/TC%20Unabridged%20091223.pdf"
   ];
   for (const url of currentUrls) {
     const source = audit.sources.find(item => item.url === url);
