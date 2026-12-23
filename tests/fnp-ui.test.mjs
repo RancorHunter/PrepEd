@@ -311,3 +311,23 @@ test("USPSTF source currency checks distinguish current recommendations from an 
   const cognitive = audit.sources.find(item => item.url === "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/cognitive-impairment-in-older-adults-screening");
   assert.equal(cognitive.currencyStatus, "current_recommendation_update_in_progress");
 });
+
+
+test("additional USPSTF source checks preserve final recommendations and flag HIV update in progress", () => {
+  const audit = read("data/fnp/reference-audit-current.json");
+  const current = [
+    "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/pancreatic-cancer-screening",
+    "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/skin-cancer-counseling",
+    "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hearing-loss-in-older-adults-screening",
+    "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/chlamydia-and-gonorrhea-screening",
+    "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/low-dose-aspirin-use-for-the-prevention-of-morbidity-and-mortality-from-preeclampsia-preventive-medication",
+    "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-for-prediabetes-and-type-2-diabetes"
+  ];
+  for (const url of current) {
+    const source = audit.sources.find(item => item.url === url);
+    assert.equal(source.currencyStatus, "current_recommendation_checked");
+    assert.equal(source.reviewedOn, "2026-12-22");
+  }
+  const hiv = audit.sources.find(item => item.url === "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/human-immunodeficiency-virus-hiv-infection-screening");
+  assert.equal(hiv.currencyStatus, "current_recommendation_update_in_progress");
+});
