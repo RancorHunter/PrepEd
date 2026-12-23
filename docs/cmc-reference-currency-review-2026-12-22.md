@@ -119,4 +119,4 @@ Historical references remain attached. Four pending source groups were cleared; 
 - **CMC-0565:** WAO 2020 remains the latest formal WAO anaphylaxis practice guidance; the 2026 WAO White Book is educational review material rather than a replacement guideline.
 - **CMC-0799:** HRS continues to host the 2017 ISHNE-HRS ambulatory ECG consensus; no replacement consensus was identified.
 
-The CMC currency queue is now **32 source groups / 36 reference instances**. The reconciled inventory remains **1,152 reference instances / 351 normalized URLs / 286 pre-2022 instances**.
+The CMC currency queue is now **31 source groups / 36 reference instances**. The reconciled inventory remains **1,152 reference instances / 351 normalized URLs / 286 pre-2022 instances**.
