@@ -50,7 +50,7 @@ The authoritative totals below come from the current audit manifests, not older 
 | Bank | Reference instances | Normalized URL groups | Pre-2022 instances | Pending source groups | Pending reference instances |
 |---|---:|---:|---:|---:|---:|
 | FNP | 1,241 | 751 | 311 | 113 | 134 |
-| CMC | 1,150 | 354 | 287 | 42 | 53 |
+| CMC | 1,152 | 351 | 286 | 31 | 36 |
 
 Both current manifests report zero missing publication years and zero missing URLs. Publication age alone does not establish that a source is obsolete; remaining source groups require question-objective-specific currency checks.
 
@@ -87,19 +87,19 @@ The integration branch includes certification-specific section navigation and sa
 
 ## QA and integration state
 
-At the latest validated code-bearing integration revision `03b5b33d5386c51cff177d3dd992a2a886a0aa9f`, both push and pull-request validation workflows and the hosted integration-preview smoke workflow completed successfully:
-- Question-bank, reference, clinical-review-inventory, blueprint, structural, and unit checks passed.
-- **126 Node tests passed; 0 failed, 0 cancelled, 0 skipped.**
-- The full Chromium/Playwright learner-workflow regression suite passed in both push and pull-request workflows, including subject-detail navigation, explicit Start actions, section-specific session recovery, certification switching, and study workflows. The randomized missed-question regression was made deterministic so repeat runs cannot accidentally clear the seeded missed item. Passwordless account progress merging is covered for attempt history, bookmarks, exam history, active subject sessions, cloud-only state, deletion tombstones, and account-switch isolation.
-- Hosted preview smoke tests passed for all four certifications, question loading, answer feedback, and responsive layout.
-
-PR #5 remains draft and unmerged; production remains unchanged.
+At integration revision `66a655667acf066a63d7e4ff7487068336fd3d18`, both push and pull-request question-bank validation workflows and the hosted integration-preview smoke workflow completed successfully:
+- Question-bank, reference, clinical-review-inventory, blueprint, structural, unit, and browser checks passed.
+- **133 Node tests passed; 0 failed, 0 cancelled, 0 skipped.**
+- The full Chromium/Playwright learner-workflow regression suite passed, including subject-button interaction, separate subject-detail screens, explicit Start actions, section-specific session recovery, certification switching, and study workflows.
+- The hosted integration preview at `https://preped-integration-preview.onrender.com/fnp.html` passed smoke checks for AANPCB FNP-C, ANCC FNP-BC, AACN CMC, and Barkley Prep: certification switching, bank counts, question loading, answer feedback, subject navigation, and responsive/mobile layout.
+- The obsolete FNP Content Plan panel and its target/actual ratios are absent from the shared certification UI. The subject browser uses real buttons; each opens its own detail screen and requires the learner to press **Start subject questions** before questions begin.
+- Production remains unchanged. PR #5 remains draft and unmerged.
 ## Outstanding integration prerequisites
 
 1. **CMC source-to-source reconciliation:** GitHub returns HTTP 404 for `RancorHunter/CMC-Question-Transfer` through the connected installation. The internal 1,026-question CMC bank is validated, but comparison with that separate source repository requires repository read access or an authoritative source export.
 2. **Passwordless email activation:** the Supabase project, client config, schema, RLS, magic-link UI, and cloud sync are provisioned/implemented. Only the Supabase dashboard Site URL/redirect allow-list and production SMTP settings remain before real email sign-in can be verified.
 3. **FNP clinical review:** 18 questions remain pending clinical review and 1 remains a draft. Automated checks do not change those statuses.
-4. **Reference currency:** 113 FNP source groups / 134 instances and 57 CMC source groups / 84 instances remain in the individual currency-review queues.
+4. **Reference currency:** 113 FNP source groups / 134 instances and 31 CMC source groups / 36 instances remain in the individual currency-review queues.
 
 The PR currently has no submitted GitHub reviews or review comments. Automated CI passing is not a substitute for an independent code review. No valid question IDs or certification mappings have been removed to force counts to match targets.
 
