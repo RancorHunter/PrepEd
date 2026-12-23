@@ -296,6 +296,17 @@ try{
   await anccMock.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
   await waitForLoadedBank(anccMock,1086);
   await anccMock.locator("#examSelect").selectOption("ancc-fnp-bc");
+  const anccSections=anccMock.locator("#categories .cat");
+  assert.equal(await anccSections.count(),13,"ANCC subject browser displays all 13 mapped subjects");
+  assert.equal(await anccMock.locator("h2").filter({hasText:/content plan/i}).count(),0,"ANCC content plan is removed");
+  assert.equal(await anccMock.locator("[data-preset-id]").count(),0,"ANCC legacy 36-card placeholder catalog is removed");
+  await anccSections.first().click();
+  assert.equal(await anccMock.locator("#subjectDetail").isVisible(),true,"ANCC subject opens a separate detail screen");
+  await anccMock.locator("#startSubject").click();
+  assert.match(await anccMock.locator("#position").textContent(),/^1 \/ \d+$/,"ANCC questions start only after explicit Start action");
+  assert.ok(Number((await anccMock.locator("#position").textContent()).split("/")[1])>0,"ANCC subject loads eligible mapped questions");
+  await anccMock.locator("#exitSession").click();
+  await anccMock.locator("#backToSubjects").click();
   await anccMock.locator('[data-mode="mock"]').click();
   await anccMock.waitForFunction(()=>document.querySelector("#position")?.textContent==="1 / 175");
   assert.match(await anccMock.locator("#timer").textContent(),/210:00/);
