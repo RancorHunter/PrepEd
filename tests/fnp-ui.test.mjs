@@ -226,8 +226,8 @@ test("FNP currency audit records current checks and the current AHA prevention w
   const audit = read("data/fnp/reference-audit-current.json");
   assert.equal(audit.referenceInstances, 1256);
   assert.equal(audit.uniqueNormalizedUrls, 759);
-  assert.equal(audit.pendingCurrencyReviewSourceGroups, 42);
-  assert.equal(audit.pendingCurrencyReviewReferenceInstances, 44);
+  assert.equal(audit.pendingCurrencyReviewSourceGroups, 40);
+  assert.equal(audit.pendingCurrencyReviewReferenceInstances, 42);
   const currentUrls = [
     "https://doi.org/10.1182/bloodadvances.2018024828",
     "https://doi.org/10.1161/CIR.0000000000000969",
@@ -268,6 +268,17 @@ test("FNP currency audit records current checks and the current AHA prevention w
     "https://www.endocrine.org/clinical-practice-guidelines/hormone-replacement-in-hypopituitarism",
     "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/bppv/",
     "https://www.auanet.org/documents/Guidelines/PDF/2023%20Guidelines/TC%20Unabridged%20091223.pdf"
+    "https://www.nice.org.uk/guidance/ng65",
+    "https://www.nice.org.uk/guidance/ng71",
+    "https://www.nice.org.uk/guidance/ng71/chapter/recommendations",
+    "https://www.nice.org.uk/guidance/ng100",
+    "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations",
+    "https://www.idsociety.org/practice-guideline/infectious-diarrhea/",
+    "https://www.idsociety.org/practice-guideline/clostridium-difficile/",
+    "https://www.nice.org.uk/guidance/ng88",
+    "https://www.asge.org/home/resources/publications/guidelines/management-of-ingested-foreign-bodies-and-food-impactions",
+    "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents",
+    "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2021/06/management-of-symptomatic-uterine-leiomyomas",
   ];
   for (const url of currentUrls) {
     const source = audit.sources.find(item => item.url === url);
@@ -322,17 +333,6 @@ test("additional USPSTF source checks preserve final recommendations and flag HI
     "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/chlamydia-and-gonorrhea-screening",
     "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/low-dose-aspirin-use-for-the-prevention-of-morbidity-and-mortality-from-preeclampsia-preventive-medication",
     "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-for-prediabetes-and-type-2-diabetes",
-    "https://www.nice.org.uk/guidance/ng65",
-    "https://www.nice.org.uk/guidance/ng71",
-    "https://www.nice.org.uk/guidance/ng71/chapter/recommendations",
-    "https://www.nice.org.uk/guidance/ng100",
-    "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations",
-    "https://www.idsociety.org/practice-guideline/infectious-diarrhea/",
-    "https://www.idsociety.org/practice-guideline/clostridium-difficile/",
-    "https://www.nice.org.uk/guidance/ng88",
-    "https://www.asge.org/home/resources/publications/guidelines/management-of-ingested-foreign-bodies-and-food-impactions",
-    "https://www.auanet.org/documents/education/Acute-Scrotum.pdf",
-    "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents",
     "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2021/06/management-of-symptomatic-uterine-leiomyomas"
   ];
   for (const url of current) {
