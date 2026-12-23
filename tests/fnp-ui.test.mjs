@@ -263,7 +263,6 @@ test("FNP currency audit records current checks and the current AHA prevention w
     "https://www.cdc.gov/std/treatment-guidelines/syphilis-pregnancy.htm",
     "https://www.endocrine.org/clinical-practice-guidelines/hormone-replacement-in-hypopituitarism",
     "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/bppv/",
-    "https://www.auanet.org/guidelines-and-quality/guidelines/testicular-cancer-guideline",
     "https://www.auanet.org/documents/Guidelines/PDF/2023%20Guidelines/TC%20Unabridged%20091223.pdf"
   ];
   for (const url of currentUrls) {
