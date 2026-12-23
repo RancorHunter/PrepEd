@@ -1,6 +1,6 @@
 # PrepEd — Current Project Status
 
-**Status date:** 2026-12-22  
+**Status date:** 2026-12-23  
 **Integration branch:** `chore/fnp-content-plan-integration`  
 **Integration PR:** [#5](https://github.com/RancorHunter/PrepEd/pull/5) — open, draft, unmerged  
 **Production:** unchanged; no deployment performed.
@@ -20,9 +20,9 @@ AANPCB and ANCC share the FNP source bank but use independent blueprint/domain m
 
 ## Subject navigation and section sessions
 
-The old certification content-plan panel, including its target/actual count rows, has been removed from all four certification views. Each certification now has a subject browser without question-count ratios.
+The old certification content-plan panel, including its target/actual count rows, is absent from the integration build across all four certification views. The live production page is still on the older deployment and has not yet received these changes. Each certification now has a subject browser without question-count ratios.
 
-Selecting a subject opens a separate subject detail screen. The learner can review the subject name and available-question count, then explicitly choose **Start subject questions**. A back action returns to the subject list. During a section session, the learner can return to the subject screen without discarding the saved session. Each subject maintains its own session and exact question position across subject switching and browser reloads.
+Selecting a subject opens a separate subject detail screen. The integration branch's Playwright suite exercises this click-through and explicit Start action for all 13 FNP subjects, all four CMC domains, and all 15 Barkley subjects. The learner can review the subject name and available-question count, then explicitly choose **Start subject questions**. A back action returns to the subject list. During a section session, the learner can return to the subject screen without discarding the saved session. Each subject maintains its own session and exact question position across subject switching and browser reloads.
 
 - AANPCB FNP-C and ANCC FNP-BC: the shared FNP bank's 13 mapped subjects, using independent certification eligibility.
 - AACN CMC: its four blueprint domains.
@@ -49,7 +49,7 @@ The authoritative totals below come from the current audit manifests, not older 
 
 | Bank | Reference instances | Normalized URL groups | Pre-2022 instances | Pending source groups | Pending reference instances |
 |---|---:|---:|---:|---:|---:|
-| FNP | 1,259 | 762 | 313 | 18 | 19 |
+| FNP | 1,259 | 762 | 313 | 21 | 22 |
 | CMC | 1,161 | 358 | 287 | 0 | 0 |
 
 Both current manifests report zero missing publication years and zero missing URLs. Publication age alone does not establish that a source is obsolete; remaining source groups require question-objective-specific currency checks.
@@ -159,3 +159,6 @@ FNP-GI and MSK source currency updates: IDSA 2025 cUTI, AAOS 2025 rotator cuff, 
 
 
 FNP currency review continued: three AAFP review sources are historical_review_supplemented by current IDSA 2025, AAOS 2025, and EBJIS 2023 guidelines. FNP queue: **18 groups / 19 instances**.
+
+
+**Current integration CI note (2026-12-23):** The latest full validation initially failed before unit/browser tests because the FNP audit's stored pending counts lagged its 21 pending source records / 22 reference instances. The manifest, matching regression assertions, and this status report have been reconciled; rerun validation is required before marking the head green. The hosted preview smoke passed for this head.
