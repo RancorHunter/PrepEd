@@ -109,3 +109,14 @@ Historical references remain attached. Four pending source groups were cleared; 
 - **CMC-0555, CMC-0560, CMC-0641, CMC-0854 and CMC-1001:** canonicalized the two publisher/DOI variants of the 2021 AHA/ASA secondary-stroke-prevention guideline. The 2026 acute ischemic stroke guideline does not replace secondary-prevention guidance.
 - **CMC-0772 and CMC-0881:** canonicalized AASM diagnostic-testing source URL variants and checked both the 2017 diagnostic-testing and 2019 PAP guidelines against current AASM guideline listings.
 - Current CMC inventory: **1,152 reference instances / 352 normalized URLs / 286 pre-2022 instances / 38 pending source groups / 43 pending reference instances**. All CMC references retain publication years and URLs.
+
+
+## Additional CMC current-source checks — 2026-12-22
+
+- **CMC-0812:** Tokyo Guidelines 2018 remains the official acute-cholangitis diagnostic/severity guidance listed by the Japanese Society of Hepato-Biliary-Pancreatic Surgery.
+- **CMC-0580, CMC-0717 and CMC-0720:** the 2021 STS/SCA/AmSECT/SABM patient blood-management guideline remains current. Two journal publication URLs were consolidated into one canonical source record.
+- **CMC-0755:** the 2019 HRS multisociety ventricular-arrhythmia ablation consensus remains the current HRS consensus identified.
+- **CMC-0565:** WAO 2020 remains the latest formal WAO anaphylaxis practice guidance; the 2026 WAO White Book is educational review material rather than a replacement guideline.
+- **CMC-0799:** HRS continues to host the 2017 ISHNE-HRS ambulatory ECG consensus; no replacement consensus was identified.
+
+The CMC currency queue is now **32 source groups / 36 reference instances**. The reconciled inventory remains **1,152 reference instances / 351 normalized URLs / 286 pre-2022 instances**.

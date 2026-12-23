@@ -82,7 +82,7 @@ test("all CMC references have publication years and match the maintained audit i
   assert.equal(detailShards.reduce((sum, shard) => sum + shard.referenceInstances, 0), audit.referenceInstances);
   const normalizedUrls = new Set(detailShards.flatMap(shard => shard.sources.map(source => source.url.replace(/\/$/, "").toLowerCase())));
   assert.equal(normalizedUrls.size, audit.uniqueNormalizedUrls);
-  assert.equal(audit.uniqueNormalizedUrls, 352);
+  assert.equal(audit.uniqueNormalizedUrls, 351);
   assert.equal(audit.pre2022ReferenceInstances, 286);
   assert.equal(audit.missingYearReferenceInstances, 0);
   assert.equal(audit.missingUrlReferenceInstances, 0);
@@ -90,9 +90,9 @@ test("all CMC references have publication years and match the maintained audit i
   const normalizeUrl = url => String(url || "").replace(/\/$/, "").toLowerCase();
   const pendingUniqueUrls = new Set(pendingSources.map(source => normalizeUrl(source.url)));
   assert.equal(pendingUniqueUrls.size, audit.pendingCurrencyReviewSourceGroups);
-  assert.equal(audit.pendingCurrencyReviewSourceGroups, 38);
+  assert.equal(audit.pendingCurrencyReviewSourceGroups, 32);
   assert.equal(pendingSources.reduce((sum, source) => sum + source.referenceInstances, 0), audit.pendingCurrencyReviewReferenceInstances);
-  assert.equal(audit.pendingCurrencyReviewReferenceInstances, 43);
+  assert.equal(audit.pendingCurrencyReviewReferenceInstances, 36);
   for (const shard of detailShards) {
     assert.equal(shard.uniqueNormalizedUrls, new Set(shard.sources.map(source => normalizeUrl(source.url))).size);
   }
@@ -220,4 +220,23 @@ test("CMC current-source refreshes replace superseded primary-prevention guidanc
     assert.ok(question.references.some(reference => reference.url === "https://doi.org/10.1016/j.cgh.2026.05.007" && reference.year === 2026));
   }
   assert.ok(audit.sources.some(source => source.url === "https://doi.org/10.1016/j.cgh.2026.05.007" && source.questionIds.includes("CMC-0520") && source.questionIds.includes("CMC-0819")));
+});
+
+test("CMC current-source audit includes current Tokyo, STS, HRS, WAO, and ISHNE guidance", () => {
+  const audit = read("data/cmc/reference-audit-batches-011-021.json");
+  const expected = [
+    "https://doi.org/10.1002/jhbp.512",
+    "https://doi.org/10.1016/j.athoracsur.2021.03.033",
+    "https://doi.org/10.1016/j.hrthm.2019.03.002",
+    "https://doi.org/10.1016/j.waojou.2020.100472",
+    "https://doi.org/10.1111/anec.12447"
+  ];
+  for (const url of expected) {
+    const source = audit.sources.find(item => item.url === url);
+    assert.ok(source, "current source exists: " + url);
+    assert.equal(source.currencyStatus, "current_guideline_checked");
+  }
+  const sts = audit.sources.find(item => item.url === "https://doi.org/10.1016/j.athoracsur.2021.03.033");
+  assert.equal(sts.referenceInstances, 3);
+  assert.deepEqual(sts.questionIds, ["CMC-0580", "CMC-0717", "CMC-0720"]);
 });
