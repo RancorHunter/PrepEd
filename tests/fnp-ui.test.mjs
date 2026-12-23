@@ -279,6 +279,13 @@ test("FNP currency audit records current checks and the current AHA prevention w
     "https://www.asge.org/home/resources/publications/guidelines/management-of-ingested-foreign-bodies-and-food-impactions",
     "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents",
     "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2021/06/management-of-symptomatic-uterine-leiomyomas",
+    "https://www.jacc.org/doi/10.1016/j.jacc.2017.03.003",
+    "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/menieres-disease/",
+    "https://www.jcih.org/JCIH_2019_Executive_Summary.pdf",
+    "https://www.jcih.org/posstatemts.htm",
+    "https://www.liebertpub.com/doi/10.1089/thy.2014.0028",
+    "https://www.liebertpub.com/doi/10.1089/thy.2016.0229",
+    "https://www.nice.org.uk/guidance/ng85",
     "https://www.nice.org.uk/guidance/cg113",
     "https://www.nice.org.uk/guidance/cg113/chapter/Recommendations",
     "https://www.cdc.gov/std/treatment-guidelines/bv.htm",
@@ -341,6 +348,7 @@ test("additional USPSTF source checks preserve final recommendations and flag HI
     "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/chlamydia-and-gonorrhea-screening",
     "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/low-dose-aspirin-use-for-the-prevention-of-morbidity-and-mortality-from-preeclampsia-preventive-medication",
     "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-for-prediabetes-and-type-2-diabetes",
+    "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/carotid-artery-stenosis-screening",
   ];
   for (const url of current) {
     const source = audit.sources.find(item => item.url === url);
