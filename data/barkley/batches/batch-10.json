@@ -81,7 +81,7 @@
     ],
     "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "Physiologic reflux is common during infancy. Reassurance, avoiding overfeeding, and reviewing appropriate feeding volumes are reasonable initial measures.",
+      "correctAnswer": "A confirmed serum potassium of 6.7 mmol/L is severe hyperkalemia and requires immediate cardiac monitoring, a 12-lead ECG, confirmation/assessment for hemolysis when appropriate, and urgent treatment planning. ECG changes increase urgency, but a normal ECG does not reliably exclude dangerous hyperkalemia or justify delaying treatment.",
       "distractors": [
         {
           "optionId": "A",
@@ -97,7 +97,7 @@
         }
       ]
     },
-    "clinicalPearl": "Evaluate for red flags such as bilious vomiting, hematemesis, poor weight gain, feeding refusal, dehydration, or respiratory complications. Always place infants supine for sleep, even when reflux is present.",
+    "clinicalPearl": "For potassium >6.5 mmol/L, arrange emergency assessment, cardiac monitoring and immediate ECG; do not rely on a normal ECG to exclude risk. Repeat/confirm the result if pseudohyperkalemia is plausible, but do not delay treatment in a high-risk or clinically unstable patient. ECG changes require IV calcium for membrane stabilization, followed by intracellular shifting and potassium removal.",
     "taxonomy": {
       "subjectId": "gastrointestinal-hepatobiliary",
       "subtopic": "Valved holding chamber with a properly fitted mask",
@@ -209,7 +209,7 @@
         }
       ]
     },
-    "clinicalPearl": "Use age-appropriate acetaminophen or ibuprofen when appropriate. Avoid aspirin and salicylate-containing products in children and teenagers with influenza or varicella unless specifically directed by a specialist.",
+    "clinicalPearl": "In chronic hyponatremia, avoid rapid correction because of osmotic demyelination risk. A common limit is <=10 mmol/L in the first 24 hours and <=8 mmol/L in each subsequent 24 hours; in high-risk patients (e.g., malnutrition, alcohol use disorder, advanced liver disease, hypokalemia or very low starting sodium), aim for 4–6 mmol/L/day and do not exceed 8 mmol/L in any 24 hours. Monitor sodium frequently and treat the cause.",
     "taxonomy": {
       "subjectId": "respiratory-infectious",
       "subtopic": "Universal pediatric lipid screening once at ages 9–11",
@@ -433,7 +433,7 @@
         }
       ]
     },
-    "clinicalPearl": "An inhaled SABA is the reliever for acute symptoms. For children ages 0–4 with recurrent infection-triggered wheezing (at least 3 lifetime episodes or 2 in the past year) and no symptoms between infections, NHLBI recommends a 7–10-day course of daily ICS started at the first sign of a respiratory infection, together with PRN SABA. Monitor growth and reassess diagnosis and exacerbation history.",
+    "clinicalPearl": "Carbamazepine and oxcarbazepine are first-line options for trigeminal neuralgia. Before carbamazepine, test HLA-B*15:02 in patients with ancestry from populations where the allele is prevalent (including Han Chinese, Thai and several other Southeast Asian groups); consider HLA-A*31:01 risk in relevant ancestry. Monitor CBC, liver tests and sodium; assess for rash, cytopenias, hepatic injury and hyponatremia.",
     "taxonomy": {
       "subjectId": "respiratory-infectious",
       "subtopic": "Severe hypertriglyceridemia and pancreatitis risk",
@@ -451,7 +451,7 @@
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0459",
     "number": 459,
-    "topic": "Ezetimibe as add-on LDL-lowering therapy",
+    "topic": "Dizziness evaluation: timing, triggers and associated symptoms",
     "stem": "A 4-year-old has cough and wheezing several days each week, nighttime symptoms, and repeated need for albuterol. The clinician determines that the child has persistent asthma. Which is the preferred initial controller treatment?",
     "options": [
       {
@@ -492,7 +492,7 @@
     "clinicalPearl": "Check inhaler technique, adherence, environmental triggers, and the accuracy of the diagnosis before stepping up therapy. Use an age-appropriate spacer and mask when needed.",
     "taxonomy": {
       "subjectId": "respiratory-infectious",
-      "subtopic": "Ezetimibe as add-on LDL-lowering therapy",
+      "subtopic": "Dizziness evaluation: timing, triggers and associated symptoms",
       "difficulty": "moderate"
     },
     "examMappings": {
@@ -508,7 +508,7 @@
     "questionId": "BARKLEY-0460",
     "number": 460,
     "topic": "GINA Step 1: low-dose ICS whenever SABA is taken in children 6–11",
-    "stem": "An 8-year-old has mild asthma symptoms and uses albuterol occasionally. The clinician wants to avoid SABA-only treatment and introduce inhaled corticosteroid exposure. Which approach is consistent with GINA guidance for children aged 6–11 with very mild asthma?",
+    "stem": "A 52-year-old reports recurrent spontaneous episodes of spinning vertigo lasting 30–90 minutes, with fluctuating unilateral low-frequency sensorineural hearing loss documented on audiometry, tinnitus, and aural fullness. Which diagnosis is most likely?",
     "options": [
       {
         "id": "A",
@@ -529,7 +529,7 @@
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "GINA recommends that children aged 6–11 receive ICS-containing treatment rather than SABA alone. One option at the lowest treatment step is taking low-dose ICS whenever SABA is taken.",
+      "correctAnswer": "Ménière disease is characterized by at least two spontaneous vertigo episodes lasting 20 minutes to 12 hours, audiometrically documented low- to mid-frequency sensorineural hearing loss in the affected ear, and fluctuating tinnitus or aural fullness, after excluding other causes.",
       "distractors": [
         {
           "optionId": "B",
@@ -1173,7 +1173,10 @@
         "contentDomain": "preventive-health"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "CDC. RSV Vaccine Guidance for Adults. Updated February 24, 2026: single dose for all adults >=75 and adults 50–74 at increased risk; not an annual vaccine. https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/adults.html"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -1229,7 +1232,12 @@
         "contentDomain": "renal-genitourinary"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "KDIGO. Acute Hyperkalemia in the Emergency Department: conference report and emergency treatment algorithm. https://pmc.ncbi.nlm.nih.gov/articles/PMC7448835/",
+      "AAFP. Potassium Disorders: Hypokalemia and Hyperkalemia. 2023. ECG and acute management. https://www.aafp.org/afp/2023/0100/potassium-disorders-hypokalemia-hyperkalemia",
+      "BMJ. Diagnosis and Management of Acute Hyperkalemia. 2026. https://www.bmj.com/content/394/bmj-2026-100287"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -1285,7 +1293,11 @@
         "contentDomain": "renal-genitourinary"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "AAFP. Potassium Disorders. 2026: thiazide diuretics increase renal potassium loss and hypokalemia risk. https://www.aafp.org/fpe/2026/565-acid-base-and-electrolyte-disorders/potassium-disorders",
+      "AAFP. Potassium Disorders: Hypokalemia and Hyperkalemia. 2023. https://www.aafp.org/afp/2023/0100/potassium-disorders-hypokalemia-hyperkalemia"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -1341,7 +1353,11 @@
         "contentDomain": "neurology-psychiatry"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "Hyponatraemia—Treatment Standard 2024. Nephrology Dialysis Transplantation. 2024;39:1583–1594. Correction targets and limits to prevent osmotic demyelination. https://academic.oup.com/ndt/article/39/10/1583/7713921",
+      "Treatment Guidelines for Hyponatremia. 2023 review of European and US/Irish expert-panel limits. https://pmc.ncbi.nlm.nih.gov/articles/PMC10843202/"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -1397,7 +1413,10 @@
         "contentDomain": "renal-genitourinary"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "KDIGO. 2021 Clinical Practice Guideline for the Management of Glomerular Diseases. Definition of nephrotic syndrome and nephrotic-range proteinuria in adults. https://kdigo.org/wp-content/uploads/2021/10/KDIGO-2021-Guideline-for-the-Management-of-Glomerular-Diseases.pdf"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -1453,7 +1472,10 @@
         "contentDomain": "renal-genitourinary"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "KDIGO. 2021 Clinical Practice Guideline for the Management of Glomerular Diseases: evaluation of hematuria, red cell casts and glomerular disease. https://kdigo.org/wp-content/uploads/2021/10/KDIGO-2021-Guideline-for-the-Management-of-Glomerular-Diseases.pdf"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -1509,7 +1531,10 @@
         "contentDomain": "musculoskeletal-rheumatology"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "American College of Rheumatology. 2020 Guideline for the Management of Gout: first-line flare therapies include NSAIDs, colchicine or glucocorticoids, selected by patient factors. https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/art.41247"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -1565,7 +1590,11 @@
         "contentDomain": "neurology-psychiatry"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "European Academy of Neurology. Guideline on Trigeminal Neuralgia. Eur J Neurol. 2019;26:831–849. Carbamazepine or oxcarbazepine first-line. https://onlinelibrary.wiley.com/doi/10.1111/ene.13950",
+      "DailyMed. Carbamazepine Prescribing Information: HLA-B*15:02 and HLA-A*31:01 associated severe cutaneous hypersensitivity risk. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6183e248-76a7-9a35-e063-6294a90a527d"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -1621,7 +1650,11 @@
         "contentDomain": "eyes-ears-nose-throat"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "Society for Academic Emergency Medicine. GRACE-3: Acute Dizziness and Vertigo in the Emergency Department. 2023. Use timing/triggers and targeted exam rather than symptom quality alone. https://www.saem.org/publications/grace/grace-3",
+      "American Academy of Otolaryngology–Head and Neck Surgery. Clinical Practice Guideline: Benign Paroxysmal Positional Vertigo (Update). https://aao-hnsfjournals.onlinelibrary.wiley.com/doi/full/10.1177/0194599816689667"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -1677,7 +1710,11 @@
         "contentDomain": "eyes-ears-nose-throat"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "American Academy of Otolaryngology–Head and Neck Surgery Foundation. Clinical Practice Guideline: Ménière's Disease. 2020. Definite disease criteria include >=2 vertigo episodes 20 minutes–12 hours, audiometric low-/mid-frequency SNHL and fluctuating aural symptoms. https://aao-hnsfjournals.onlinelibrary.wiley.com/doi/10.1177/0194599820909438",
+      "Bárány Society. Diagnostic Criteria for Ménière's Disease. https://pubmed.ncbi.nlm.nih.gov/25882471/"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
