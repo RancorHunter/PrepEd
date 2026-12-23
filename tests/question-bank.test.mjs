@@ -1534,8 +1534,8 @@ test("FNP reference-audit current guideline checks are reconciled",()=>{
   assert.equal(audit.referenceInstances,1256);
   assert.equal(audit.uniqueNormalizedUrls,759);
   assert.equal(audit.pre2022ReferenceInstances,313);
-  assert.equal(audit.pendingCurrencyReviewSourceGroups,21);
-  assert.equal(audit.pendingCurrencyReviewReferenceInstances,22);
+  assert.equal(audit.pendingCurrencyReviewSourceGroups,18);
+  assert.equal(audit.pendingCurrencyReviewReferenceInstances,19);
   for(const url of [
     "https://doi.org/10.1097/AOG.0000000000004407",
     "https://doi.org/10.1177/0194599819890327",
@@ -1679,4 +1679,14 @@ test("current IDSA, AAOS, and SANJO guidelines support pyelonephritis, rotator c
     const question = read(file).find(item => item.questionId === id);
     assert.ok(question.references.some(reference => reference.url === url && reference.year >= 2023), id + " includes current guideline");
   }
+});
+
+
+test("historical AAFP reviews are supplemented by current IDSA, AAOS, and SANJO guidelines", () => {
+  const audit = read("data/fnp/reference-audit-current.json");
+  for (const url of [
+    "https://www.aafp.org/pubs/afp/issues/2020/0801/p173.html",
+    "https://www.aafp.org/pubs/afp/issues/2016/0515/p924.html",
+    "https://www.aafp.org/pubs/afp/issues/2021/1200/p589.html"
+  ]) assert.equal(audit.sources.find(source => source.url === url).currencyStatus, "historical_review_supplemented");
 });
