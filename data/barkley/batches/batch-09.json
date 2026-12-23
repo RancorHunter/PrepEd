@@ -1500,44 +1500,44 @@
     "questionId": "BARKLEY-0426",
     "number": 426,
     "topic": "Incidence measures new cases developing in an at-risk",
-    "stem": "A public health nurse reports that 120 residents developed influenza during a three-month period in a town where 4,000 residents were initially disease-free and at risk. Which epidemiologic measure is being described?",
+    "stem": "A cohort study follows 2,000 adults who are free of a chronic disease at baseline. During follow-up, 40 new cases occur over 1,900 person-years of observation. What is the incidence rate per 1,000 person-years?",
     "options": [
       {
         "id": "A",
-        "text": "Prevalence"
+        "text": "2.1 cases per 1,000 person-years"
       },
       {
         "id": "B",
-        "text": "Incidence"
+        "text": "21.1 cases per 1,000 person-years"
       },
       {
         "id": "C",
-        "text": "Case fatality rate"
+        "text": "40 cases per 1,000 person-years"
       },
       {
         "id": "D",
-        "text": "Positive predictive value"
+        "text": "2.1% cumulative incidence"
       }
     ],
     "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "Incidence measures new cases developing in an at-risk population during a specified period.",
+      "correctAnswer": "Incidence rate = new cases ÷ total person-time = 40 ÷ 1,900 = 0.0211 cases per person-year, or approximately 21.1 cases per 1,000 person-years.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "Prevalence measures all existing cases in a population at a particular time or over a defined period."
+          "whyIncorrect": "This is tenfold too low; 40 ÷ 1,900 is approximately 0.0211, which equals 21.1 per 1,000 person-years."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Case fatality rate measures the proportion of diagnosed cases resulting in death."
+          "whyIncorrect": "Forty is the numerator (new cases), not the rate per 1,000 person-years."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Positive predictive value measures the probability that a positive test result represents true disease."
+          "whyIncorrect": "A cumulative incidence proportion uses the number at risk at baseline, not person-time; the question asks for an incidence rate."
         }
       ]
     },
-    "clinicalPearl": "Incidence describes the occurrence of new disease and is useful for evaluating risk and tracking outbreaks. Specify the population at risk and time interval when interpreting incidence.",
+    "clinicalPearl": "Incidence rate uses person-time in the denominator and is expressed as cases per person-time. Cumulative incidence uses the number of people initially at risk and is expressed as a proportion over a specified interval.",
     "taxonomy": {
       "subjectId": "professional-role-evidence",
       "subtopic": "Incidence measures new cases developing in an at-risk",
@@ -1551,8 +1551,7 @@
     },
     "reviewStatus": "draft",
     "references": [
-      "CDC. Principles of Epidemiology in Public Health Practice, Lesson 3: Incidence Proportion and Incidence Rate. https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section2.html",
-      "CDC/NCHS. Incidence: new cases arising during a prescribed period. https://www.cdc.gov/nchs/hus/sources-definitions/incidence.htm"
+      "CDC. Principles of Epidemiology in Public Health Practice, Third Edition: Lesson 3, Measures of Risk. https://www.cdc.gov/csels/dsepd/ss1978/lesson3/section2.html"
     ]
   },
   {
@@ -1560,44 +1559,44 @@
     "questionId": "BARKLEY-0427",
     "number": 427,
     "topic": "Prevalence represents the proportion of the population",
-    "stem": "A clinician reviews a community health report stating that 600 people currently have asthma in a population of 10,000. Which measure is represented?",
+    "stem": "A public health report counts every resident who had asthma at any point during the calendar year, including people whose symptoms were controlled or temporarily absent on the survey date. Which epidemiologic measure is being reported?",
     "options": [
       {
         "id": "A",
-        "text": "Incidence"
+        "text": "Point prevalence"
       },
       {
         "id": "B",
-        "text": "Prevalence"
+        "text": "Period prevalence"
       },
       {
         "id": "C",
-        "text": "Relative risk"
+        "text": "Cumulative incidence"
       },
       {
         "id": "D",
-        "text": "Number needed to treat"
+        "text": "Incidence rate"
       }
     ],
     "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "Prevalence represents the proportion of the population with the condition at a specified time or over a specified period.",
+      "correctAnswer": "Period prevalence includes all people who had the condition at any time during a specified interval. It differs from point prevalence, which counts existing cases at one specific time.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "Incidence counts new asthma diagnoses occurring during a defined period."
+          "whyIncorrect": "Point prevalence counts existing cases at a single specified time, not everyone affected at any point during the year."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Relative risk compares the probability of an outcome between exposed and unexposed groups."
+          "whyIncorrect": "Cumulative incidence counts new cases among people initially at risk during a defined interval."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Number needed to treat estimates how many people must receive an intervention to prevent one additional adverse outcome."
+          "whyIncorrect": "Incidence rate measures new cases relative to accumulated person-time."
         }
       ]
     },
-    "clinicalPearl": "Prevalence is influenced by both disease incidence and disease duration. Chronic diseases may have high prevalence even when the rate of new cases is relatively low.",
+    "clinicalPearl": "Point prevalence is a snapshot; period prevalence includes anyone who had the condition during the defined interval. Incidence measures new cases and requires a population at risk or person-time denominator.",
     "taxonomy": {
       "subjectId": "professional-role-evidence",
       "subtopic": "Prevalence represents the proportion of the population",
@@ -1611,8 +1610,7 @@
     },
     "reviewStatus": "draft",
     "references": [
-      "CDC. Principles of Epidemiology in Public Health Practice, Lesson 3: Point Prevalence includes existing cases at a specified point in time. https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section2.html",
-      "CDC/NCHS. Prevalence: cases present during a specified time. https://www.cdc.gov/nchs/hus/sources-definitions/prevalence.htm"
+      "CDC. Principles of Epidemiology in Public Health Practice, Third Edition: Lesson 3, Measures of Risk. https://www.cdc.gov/csels/dsepd/ss1978/lesson3/section2.html"
     ]
   },
   {
