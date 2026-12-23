@@ -244,3 +244,19 @@ Four further pending source groups were reviewed and cleared for the objectives 
 - **FNP-WHP-0033 and FNP-WHP-0042 — Developmental surveillance/screening:** current AAP resources continue to recommend surveillance at each health-supervision visit and standardized screening at 9, 18, and 30 months, consistent with the 2020 clinical report.
 
 Four source groups / five reference instances were removed from the pending queue. The FNP inventory remains **1,241 reference instances / 751 normalized URLs / 311 pre-2022 instances**; the pending queue is now **130 source groups / 153 reference instances**.
+
+
+## Additional current-source checks — 2026-12-22
+
+Nine more FNP source groups were reviewed and cleared for their mapped objectives:
+
+- AACC biotin-interference guidance (2020)
+- AAP identification and management of eating disorders report (2021)
+- Official ICHD-3 migraine-with-aura and medication-overuse-headache criteria (2018)
+- Idiopathic intracranial hypertension management consensus (2018)
+- AASM/AADSM oral-appliance treatment CPG (2015)
+- WAO anaphylaxis guidance (2020)
+- ACG esophageal physiologic-testing guideline (2020)
+- AAP developmental dysplasia of the hip evaluation/referral report (2016)
+
+The 2015 oral-appliance CPG remains the AASM treatment guideline; the 2025 AADSM standards update is added as a current companion for dentist-side screening, fabrication, and follow-up. Nine groups / nine reference instances were removed from the pending queue. The FNP inventory is now **1,242 reference instances / 752 normalized URLs / 311 pre-2022 instances**, with **121 pending source groups / 144 pending reference instances**.

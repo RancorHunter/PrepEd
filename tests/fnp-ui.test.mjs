@@ -223,10 +223,10 @@ test("CMC subject selection opens a separate detail screen before section practi
 
 test("FNP currency audit records current checks and the current AHA prevention wallet card", () => {
   const audit = read("data/fnp/reference-audit-current.json");
-  assert.equal(audit.referenceInstances, 1241);
-  assert.equal(audit.uniqueNormalizedUrls, 751);
-  assert.equal(audit.pendingCurrencyReviewSourceGroups, 130);
-  assert.equal(audit.pendingCurrencyReviewReferenceInstances, 153);
+  assert.equal(audit.referenceInstances, 1242);
+  assert.equal(audit.uniqueNormalizedUrls, 752);
+  assert.equal(audit.pendingCurrencyReviewSourceGroups, 121);
+  assert.equal(audit.pendingCurrencyReviewReferenceInstances, 144);
   const currentUrls = [
     "https://doi.org/10.1182/bloodadvances.2018024828",
     "https://doi.org/10.1161/CIR.0000000000000969",
@@ -237,7 +237,16 @@ test("FNP currency audit records current checks and the current AHA prevention w
     "https://doi.org/10.1210/clinem/dgaa674",
     "https://doi.org/10.1177/2050640620951905",
     "https://doi.org/10.1542/peds.2010-3318",
-    "https://doi.org/10.1542/peds.2019-3449"
+    "https://doi.org/10.1542/peds.2019-3449",
+    "https://doi.org/10.1093/jalm/jfz010",
+    "https://doi.org/10.1542/peds.2020-040279",
+    "https://ichd-3.org/1-migraine/1-2-migraine-with-aura/",
+    "https://ichd-3.org/8-headache-attributed-to-a-substance-or-its-withdrawal/8-2-medication-overuse-headache-moh/",
+    "https://jnnp.bmj.com/content/89/10/1088",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4481062/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7607509/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9468980/",
+    "https://publications.aap.org/pediatrics/article/138/6/e20163107/52541/Evaluation-and-Referral-for-Developmental"
   ];
   for (const url of currentUrls) {
     const source = audit.sources.find(item => item.url === url);
@@ -247,4 +256,14 @@ test("FNP currency audit records current checks and the current AHA prevention w
   }
   const cv = read("data/fnp/questions/cardiovascular.json").find(question => question.questionId === "FNP-CV-0083");
   assert.ok(cv.references.some(reference => reference.url === "https://professional.heart.org/en/science-news/-/media/Files/Health-Topics/Infective-Endocarditis/Infective-Endocarditis-Wallet-Card.pdf" && reference.year === 2026));
+});
+
+
+test("FNP-RI-0059 includes current AADSM oral-appliance standards", () => {
+  const question = read("data/fnp/questions/respiratory-infectious.json").find(item => item.questionId === "FNP-RI-0059");
+  assert.ok(question.references.some(reference => reference.url === "https://www.aadsm.org/standards_for_practice.php" && reference.year === 2025));
+  const audit = read("data/fnp/reference-audit-current.json");
+  const source = audit.sources.find(item => item.url === "https://www.aadsm.org/standards_for_practice.php");
+  assert.equal(source.currencyStatus, "current_2025_guidance");
+  assert.deepEqual(source.questionIds, ["FNP-RI-0059"]);
 });
