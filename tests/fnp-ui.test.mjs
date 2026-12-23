@@ -331,7 +331,9 @@ test("additional USPSTF source checks preserve final recommendations and flag HI
     "https://www.idsociety.org/practice-guideline/clostridium-difficile/",
     "https://www.nice.org.uk/guidance/ng88",
     "https://www.asge.org/home/resources/publications/guidelines/management-of-ingested-foreign-bodies-and-food-impactions",
-    "https://www.auanet.org/documents/education/Acute-Scrotum.pdf"
+    "https://www.auanet.org/documents/education/Acute-Scrotum.pdf",
+    "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents",
+    "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2021/06/management-of-symptomatic-uterine-leiomyomas"
   ];
   for (const url of current) {
     const source = audit.sources.find(item => item.url === url);
