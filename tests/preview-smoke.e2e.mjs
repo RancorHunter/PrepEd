@@ -19,6 +19,26 @@ async function waitForBankCount(expected) {
 async function subjectNames() {
   return page.locator("#categories .cat span").allTextContents();
 }
+async function verifySubjectNavigation(certification, expectedCount) {
+  await page.goto(baseUrl + "/fnp.html?certification=" + certification, { waitUntil: "domcontentloaded" });
+  await waitForBankCount(expectedCount);
+  const subjects = page.locator("#categories .cat");
+  assert.ok(await subjects.count() > 0, certification + " exposes subject buttons");
+  const first = subjects.first();
+  assert.equal(await first.evaluate(element => element.tagName), "BUTTON", certification + " subject is a real button");
+  await first.click();
+  await page.locator("#subjectDetail").waitFor({ state: "visible", timeout: 15000 });
+  assert.equal(await page.locator("#questionArea.active").count(), 0, certification + " does not start questions before the explicit Start action");
+  assert.ok((await page.locator("#subjectQuestionCount").textContent()).match(/\\d+ questions currently available/));
+  await page.locator("#startSubject").click();
+  await page.locator("#questionArea.active").waitFor({ timeout: 15000 });
+  assert.match(await page.locator("#position").textContent(), /^1 \/ \\d+$/, certification + " starts questions inside the selected subject");
+  await page.locator("#exitSession").click();
+  await page.locator("#subjectDetail").waitFor({ state: "visible", timeout: 15000 });
+  await page.locator("#backToSubjects").click();
+  await page.locator("#subjectBrowser").waitFor({ state: "visible", timeout: 15000 });
+}
+
 async function verifyQuickQuestion(certification, expectedCount) {
   await page.goto(baseUrl + "/fnp.html?certification=" + certification, { waitUntil: "domcontentloaded" });
   await waitForBankCount(expectedCount);
@@ -52,6 +72,11 @@ try {
   await waitForBankCount(550);
   const barkleySubjects = await subjectNames();
   assert.equal(barkleySubjects.length, 15, "Barkley exposes all 15 subjects without count ratios");
+
+  await verifySubjectNavigation("aanpcb-fnp-c", 1065);
+  await verifySubjectNavigation("ancc-fnp-bc", 1065);
+  await verifySubjectNavigation("cmc", 1026);
+  await verifySubjectNavigation("barkley-prep", 550);
 
   await verifyQuickQuestion("aanpcb-fnp-c", 1065);
   await verifyQuickQuestion("ancc-fnp-bc", 1065);
