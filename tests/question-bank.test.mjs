@@ -1531,16 +1531,22 @@ test("FNP male hypogonadism question includes the 2026 Endocrine Society safety 
 
 test("FNP reference-audit current guideline checks are reconciled",()=>{
   const audit=read("data/fnp/reference-audit-current.json");
-  assert.equal(audit.referenceInstances,1247);
-  assert.equal(audit.uniqueNormalizedUrls,752);
-  assert.equal(audit.pre2022ReferenceInstances,311);
-  assert.equal(audit.pendingCurrencyReviewSourceGroups,101);
-  assert.equal(audit.pendingCurrencyReviewReferenceInstances,120);
+  assert.equal(audit.referenceInstances,1253);
+  assert.equal(audit.uniqueNormalizedUrls,757);
+  assert.equal(audit.pre2022ReferenceInstances,313);
+  assert.equal(audit.pendingCurrencyReviewSourceGroups,90);
+  assert.equal(audit.pendingCurrencyReviewReferenceInstances,107);
   for(const url of [
     "https://doi.org/10.1097/AOG.0000000000004407",
     "https://doi.org/10.1177/0194599819890327",
     "https://jcsm.aasm.org/doi/10.5664/jcsm.8986",
     "https://doi.org/10.1542/peds.2021-052228",
+    "https://doi.org/10.1056/NEJMra2404606",
+    "https://www.neurocriticalcare.org/Portals/0/ENLS%205.0/ENLS%206.0/Protocol%20V6_0%20Status%20Epilepticus.pdf",
+    "https://doi.org/10.1038/s41574-025-01138-4",
+    "https://doi.org/10.1503/cmaj.202308",
+    "https://doi.org/10.1016/j.jaad.2022.04.013",
+    "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
     "https://doi.org/10.1097/AOG.0000000000003411",
     "https://doi.org/10.1212/WNL.0000000000007466",
     "https://journal.chestnet.org/article/S0012-3692(21)01506-3/fulltext",
@@ -1593,3 +1599,5 @@ test("WHP source identifiers and transferred questions are reconciled without du
   assert.equal(tamoxifenSource.currencyStatus, "current_guideline_page_checked");
   assert.equal(new Set(whp.map(item => item.questionId)).size, whp.length, "all WHP IDs remain unique");
 });
+
+test("FNP updated source companions are mapped to their intended questions",()=>{const byId=new Map(questions.map(q=>[q.questionId,q]));const expected=[["FNP-RGU-0847",urls[5]],["FNP-APM-0019",urls[0]],["FNP-NP-0022",urls[1]],["FNP-IMS-0011",urls[2]],["FNP-APM-0940",urls[3]],["FNP-DH-0025",urls[4]]];for(const [id,url] of expected)assert.ok(byId.get(id).references.some(r=>r.url===url),id+" includes current companion");});
