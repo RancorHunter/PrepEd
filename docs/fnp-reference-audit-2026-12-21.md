@@ -413,3 +413,6 @@ Current FDA labels revised in 2026 were added for apixaban (June 2026), linezoli
 ## 2026-12-23 low-back-pain guidance review
 
 ACP's official inactive-guidelines page lists its 2017 low-back-pain guideline as inactive. FNP-MSK-0017 retains it as historical provenance and now cites NICE NG59 (current guideline; July 2026 update information). The question wording was aligned with current recommendations for continued activity, NSAID risk assessment/lowest effective dose/shortest duration, and avoiding routine initial imaging. One pending group / instance cleared.
+
+
+The official IDSA page was checked 2026-12-23; the 2018 ASCO/IDSA outpatient fever-and-neutropenia guideline remains the current joint update identified for this outpatient-management scope. One pending group / reference instance cleared.

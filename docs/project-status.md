@@ -49,7 +49,7 @@ The authoritative totals below come from the current audit manifests, not older 
 
 | Bank | Reference instances | Normalized URL groups | Pre-2022 instances | Pending source groups | Pending reference instances |
 |---|---:|---:|---:|---:|---:|
-| FNP | 1,264 | 765 | 313 | 15 | 16 |
+| FNP | 1,264 | 765 | 313 | 14 | 15 |
 | CMC | 1,161 | 358 | 287 | 0 | 0 |
 
 Both current manifests report zero missing publication years and zero missing URLs. Publication age alone does not establish that a source is obsolete; remaining source groups require question-objective-specific currency checks.
@@ -171,3 +171,6 @@ FDA label refresh — 2026-12-23: current 2026 FDA prescribing information was a
 
 
 Low-back-pain guidance refresh — 2026-12-23: ACP's 2017 guideline is listed as inactive by ACP and is retained as historical provenance. FNP-MSK-0017 now cites current NICE NG59 (including July 2026 update information); the correct response and rationale emphasize normal activity, cautious NSAID use, and avoiding routine imaging. FNP currency queue: 15 groups / 16 instances.
+
+
+The official IDSA page was checked on 2026-12-23; the 2018 ASCO/IDSA outpatient fever-and-neutropenia guideline remains the current joint update identified. FNP currency queue: 14 source groups / 15 instances.

@@ -1536,8 +1536,8 @@ test("FNP reference-audit current guideline checks are reconciled",()=>{
   assert.equal(audit.referenceInstances,1264);
   assert.equal(audit.uniqueNormalizedUrls,765);
   assert.equal(audit.pre2022ReferenceInstances,313);
-  assert.equal(audit.pendingCurrencyReviewSourceGroups,15);
-  assert.equal(audit.pendingCurrencyReviewReferenceInstances,16);
+  assert.equal(audit.pendingCurrencyReviewSourceGroups,14);
+  assert.equal(audit.pendingCurrencyReviewReferenceInstances,15);
   for(const url of [
     "https://doi.org/10.1097/AOG.0000000000004407",
     "https://doi.org/10.1177/0194599819890327",
@@ -1738,4 +1738,11 @@ test("FNP-MSK-0017 uses current NICE low-back-pain guidance and retains inactive
   const audit = read("data/fnp/reference-audit-current.json");
   assert.equal(audit.sources.find(source => source.url === "https://www.acponline.org/clinical-information/guidelines").currencyStatus, "inactive_guideline_historical");
   assert.equal(audit.sources.find(source => source.url === "https://www.nice.org.uk/guidance/NG59/chapter/Recommendations").currencyStatus, "current_guideline_page_checked");
+});
+
+test("FNP neutropenic-fever reference remains the current official ASCO/IDSA outpatient guideline", () => {
+  const audit = read("data/fnp/reference-audit-current.json");
+  const source = audit.sources.find(item => item.url === "https://www.idsociety.org/practice-guideline/fever-and-neutropenia-in-adults-with-cancer/");
+  assert.equal(source.currencyStatus, "current_guideline_page_checked");
+  assert.equal(source.reviewedOn, "2026-12-23");
 });
