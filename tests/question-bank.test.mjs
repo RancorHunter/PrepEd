@@ -1431,6 +1431,8 @@ test("FNP reference audit reconciles to every reference in the current 1,086-que
   assert.equal(audit.questionCount, questions.length);
   assert.equal(audit.referenceInstances, references.length);
   assert.equal(audit.uniqueNormalizedUrls, normalizedUrls.size);
+  assert.equal(audit.sources.length, audit.uniqueNormalizedUrls, "one source record is stored per normalized URL");
+  assert.equal(new Set(audit.sources.map(source => String(source.url || "").trim().replace(/\\/+$/, "").toLowerCase())).size, audit.sources.length, "source audit URLs are unique");
   assert.equal(audit.pre2022ReferenceInstances, references.filter(reference => Number.isInteger(reference.year) && reference.year < 2022).length);
   assert.equal(audit.missingYearReferenceInstances, references.filter(reference => !Number.isInteger(reference.year)).length);
   assert.equal(audit.missingUrlReferenceInstances, references.filter(reference => !String(reference.url || "").trim()).length);
