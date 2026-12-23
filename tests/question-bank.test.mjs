@@ -1533,11 +1533,11 @@ test("FNP male hypogonadism question includes the 2026 Endocrine Society safety 
 
 test("FNP reference-audit current guideline checks are reconciled",()=>{
   const audit=read("data/fnp/reference-audit-current.json");
-  assert.equal(audit.referenceInstances,1264);
-  assert.equal(audit.uniqueNormalizedUrls,765);
-  assert.equal(audit.pre2022ReferenceInstances,314);
-  assert.equal(audit.pendingCurrencyReviewSourceGroups,14);
-  assert.equal(audit.pendingCurrencyReviewReferenceInstances,15);
+  assert.equal(audit.referenceInstances,1269);
+  assert.equal(audit.uniqueNormalizedUrls,769);
+  assert.equal(audit.pre2022ReferenceInstances,315);
+  assert.equal(audit.pendingCurrencyReviewSourceGroups,0);
+  assert.equal(audit.pendingCurrencyReviewReferenceInstances,0);
   for(const url of [
     "https://doi.org/10.1097/AOG.0000000000004407",
     "https://doi.org/10.1177/0194599819890327",
@@ -1745,4 +1745,25 @@ test("FNP neutropenic-fever reference remains the current official ASCO/IDSA out
   const source = audit.sources.find(item => item.url === "https://www.idsociety.org/practice-guideline/fever-and-neutropenia-in-adults-with-cancer/");
   assert.equal(source.currencyStatus, "current_guideline_page_checked");
   assert.equal(source.reviewedOn, "2026-12-23");
+});
+
+test("current FNP specialty companions and current FDA gabapentin label are mapped to their questions", () => {
+  const cases = [
+    ["data/fnp/questions/dermatology-heent.json","FNP-DH-0026","https://eyewiki.aao.org/Herpes_Zoster_Ophthalmicus"],
+    ["data/fnp/questions/advanced-pharmacology-medication-safety.json","FNP-APM-0008","https://www.lipid.org/resource/nla-scientific-statement-on-statin-intolerance-a-new-definition-and-key-considerations-for-ascvd-risk-reduction-in-the-statin-intolerant-patient/"],
+    ["data/fnp/questions/endocrine-metabolic-hematology.json","FNP-EMH-0022","https://pmc.ncbi.nlm.nih.gov/articles/PMC6140607/"],
+    ["data/fnp/questions/geriatrics-prevention-professional-mixed.json","FNP-GPP-0014","https://doi.org/10.1097/ASW.0000000000000208"],
+    ["data/fnp/questions/advanced-pharmacology-medication-safety.json","FNP-APM-1021","https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/1129s060%3B20235s080%3B20882s061lbl.pdf"]
+  ];
+  const audit = read("data/fnp/reference-audit-current.json");
+  for (const [path,id,url] of cases) {
+    const question = read(path).find(item => item.questionId === id);
+    assert.ok(question.references.some(reference => reference.url === url), id + " contains current companion " + url);
+    const source = audit.sources.find(item => item.url === url);
+    assert.ok(source, "audit record exists for " + url);
+    assert.notEqual(source.currencyStatus, "pending_individual_review");
+  }
+  const gab = audit.sources.find(item => item.url === "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/1129s060%3B20235s080%3B20882s061lbl.pdf");
+  assert.equal(gab.referenceInstances, 2);
+  assert.ok(gab.questionIds.includes("FNP-IMS-0946") && gab.questionIds.includes("FNP-APM-1021"));
 });

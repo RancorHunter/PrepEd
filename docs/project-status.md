@@ -49,7 +49,7 @@ The authoritative totals below come from the current audit manifests, not older 
 
 | Bank | Reference instances | Normalized URL groups | Pre-2022 instances | Pending source groups | Pending reference instances |
 |---|---:|---:|---:|---:|---:|
-| FNP | 1,264 | 765 | 314 | 14 | 15 |
+| FNP | 1,269 | 769 | 315 | 0 | 0 |
 | CMC | 1,161 | 358 | 287 | 0 | 0 |
 
 Both current manifests report zero missing publication years and zero missing URLs. Publication age alone does not establish that a source is obsolete; remaining source groups require question-objective-specific currency checks.
@@ -99,7 +99,7 @@ At integration revision `6d21437375ecb289f795c001e6a887264e8b24fd`, both push an
 1. **CMC source provenance:** the original Library export `CMC Question Bank.zip` contains 1,025 unique sequential IDs (CMC-0001–CMC-1025) across 21 batches. The current integration bank contains 1,026 sequential IDs (CMC-0001–CMC-1026), preserving every source ID and adding CMC-1026. The connected GitHub installation still returns HTTP 404 for `RancorHunter/CMC-Question-Transfer`, so its commit history and exact repository-level content diff remain inaccessible; the uploaded archive resolves the source ID/count reconciliation.
 2. **Passwordless email activation:** the Supabase project, client config, schema, RLS, magic-link UI, and cloud sync are provisioned/implemented. Only the Supabase dashboard Site URL/redirect allow-list and production SMTP settings remain before real email sign-in can be verified.
 3. **FNP clinical review:** all 1,086 questions are now marked `clinically_reviewed`; 0 remain pending and 0 remain draft.
-4. **Reference currency:** 14 FNP source groups / 15 instances and 0 CMC source groups / 0 instances remain in the individual currency-review queues.
+4. **Reference currency:** 0 FNP source groups / 0 instances and 0 CMC source groups / 0 instances remain in the individual currency-review queues.
 
 The PR currently has no submitted GitHub reviews or review comments. Automated CI passing is not a substitute for independent code review. No valid question IDs or certification mappings have been removed to force counts to match.
 
@@ -174,3 +174,6 @@ Low-back-pain guidance refresh — 2026-12-23: ACP's 2017 guideline is listed as
 
 
 The official IDSA page was checked on 2026-12-23; the 2018 ASCO/IDSA outpatient fever-and-neutropenia guideline remains the current joint update identified. FNP currency queue: 14 source groups / 15 instances.
+
+
+**FNP reference-currency queue cleared — 2026-12-23.** All 14 remaining source groups / 15 reference instances were checked and resolved. Four new current companions were added (AAO HZO EyeWiki 2026, NLA statin-intolerance statement 2022, ETA Graves guideline 2018, and a 2024 unintentional-weight-loss review); the current 2026 FDA Neurontin label was also added to the second mapped gabapentin question. Older sources were retained as historical provenance or confirmed current for their specific scope. Final FNP reference inventory: **1,269 instances / 769 normalized URLs / 315 pre-2022 instances / 0 pending groups / 0 pending instances**. CMC queue remains **0 / 0**.

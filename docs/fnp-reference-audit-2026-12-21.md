@@ -423,3 +423,10 @@ The official IDSA page was checked 2026-12-23; the 2018 ASCO/IDSA outpatient fev
 The Library source archive `FNP questions.zip` contains 1,084 unique question IDs across its 13 category files; the archive's coverage-inventory JSON is a duplicate representation and is not an additional question bank. The current integration bank contains 1,086 unique IDs. The manually supplied 1,104 category-count snapshot is 18 above both the source archive and current bank; no corresponding 18 extra source IDs are present in the archive.
 
 Current FNP reference inventory: **1,264 reference instances / 765 normalized URL groups / 314 pre-2022 instances**. Current individual source-currency queue: **14 groups / 15 reference instances**. All 13 category files reconcile to 1,086 unique questions; zero missing years or URLs.
+
+
+## Final FNP currency-queue closure — 2026-12-23
+
+All remaining **14 source groups / 15 reference instances** were individually reviewed and resolved. New current companions were added for HZO (AAO EyeWiki 2026), statin intolerance (NLA 2022), Graves hyperthyroidism (ETA 2018), and unintentional weight loss (2024 review). The current 2026 FDA Neurontin label was added to the second mapped gabapentin question. AAFP reviews were retained as current references where no replacement was identified, or classified as historical background when current companion guidance was already present. ACOG CO767, the Canadian BZRA deprescribing guideline, FDA's gabapentinoid respiratory-depression communication, and the HHS 2020 Smoking Cessation report were checked and retained as current for their scope.
+
+**Final FNP audit:** 1,269 reference instances / 769 normalized URL groups / 315 pre-2022 instances / 0 pending source groups / 0 pending reference instances.
