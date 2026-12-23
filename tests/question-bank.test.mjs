@@ -1653,8 +1653,8 @@ test("FNP-WHP-0915 tracks the July 2026 NICE NG88 update", () => {
 
 test("FNP current anxiety, STI, asthma, PROM, and Parkinson guidance references are refreshed", () => {
   const sources = [
-    ["data/fnp/questions/neurology-psychiatry.json", "FNP-NP-0029", "https://www.nice.org.uk/guidance/cg113"],
-    ["data/fnp/questions/neurology-psychiatry.json", "FNP-NP-0876", "https://www.nice.org.uk/guidance/cg113/chapter/Recommendations"],
+    ["data/fnp/questions/neurology-psychiatry.json", "FNP-NP-0029", "https://www.nice.org.uk/guidance/cg113/chapter/Recommendations"],
+    ["data/fnp/questions/neurology-psychiatry.json", "FNP-NP-0876", "https://www.nice.org.uk/guidance/cg113"],
     ["data/fnp/questions/womens-health-pregnancy-pediatrics.json", "FNP-WHP-0014", "https://www.cdc.gov/std/treatment-guidelines/bv.htm"],
     ["data/fnp/questions/womens-health-pregnancy-pediatrics.json", "FNP-WHP-0959", "https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm"],
     ["data/fnp/questions/womens-health-pregnancy-pediatrics.json", "FNP-WHP-0958", "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm"],
