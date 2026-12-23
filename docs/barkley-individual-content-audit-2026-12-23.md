@@ -23,15 +23,15 @@ All 550 active questions have an individual review record covering:
 - Subject/exam-domain mapping.
 - Clarity and educational value.
 
-The full ledger records findings and corrections per question. Learner-facing `reviewStatus` remains `draft`; the audit ledger is not a release-status control.
+The original Library source `1-541.docx` was recovered and reconciled. All 541 source question numbers are represented; all 541 answer-key letters now match the source answer key (the one mismatch was question 305, restored to the source's Erikson infancy item and answer C). Questions 542–550 are supplemental. A regression test now locks the 541 source answer-key entries. The full ledger records findings and corrections per question. Learner-facing `reviewStatus` remains `draft`; the audit ledger is not a release-status control.
 
 ## Cross-record integrity remediation
 
-A second pass compared stems, choices, answer keys, rationales, pearls, references, topics, and taxonomy across the structured bank. It exposed **12 cross-record alignment defects** that were repaired:
-- `BARKLEY-0305`, `0308`, `0335`, and `0338`: mismatched developmental/scoliosis/sports-clearance content and duplicate stems.
+A second pass compared stems, choices, answer keys, rationales, pearls, references, topics, and taxonomy across the structured bank. It exposed **13 cross-record alignment defects** that were repaired:
+- `BARKLEY-0305`, `0308`, `0335`, and `0338`: restored the source-aligned infancy and school-age developmental items, scoliosis screening, and sports-clearance content; eliminated the duplicate stems.
 - `BARKLEY-0351`, `0357`, and `0359`: mismatched stems against valvular, insulin-initiation, and amenorrhea content.
 - `BARKLEY-0402`, `0410`, and `0455`: mismatched stems against rosacea, leukemia, and Wilms tumor content.
-- `BARKLEY-0458` and `0460`: asthma content was paired with unrelated axial-spondyloarthritis/Ménière stems.
+- `BARKLEY-0458` and `0460`: restored the source preschool asthma reliever item and corrected the unrelated Ménière stem.
 - `BARKLEY-0451`–`0459`: corrected inaccurate topic labels and taxonomy where the clinical stems/options identified different conditions; corrected the infant reflux rationale and neuroblastoma rationale.
 - `BARKLEY-0461` and `0522`, `0529`, `0530`: reconciled subject mappings to the actual learning objective.
 
@@ -62,7 +62,7 @@ A prior CI run exposed a validator null-guard defect and missing-reference/taxon
 
 1. Obtain a green run of the full CI workflow, including browser regression jobs.
 2. Confirm the current hosted production build and exercise Barkley selection, subject navigation, question rendering, and progress persistence.
-3. Complete a final source-to-structured-bank reconciliation against the original 1–541 Word source and supplemental 542–550 records, where source material is accessible.
+3. Finish any final manual wording/clinical source spot-checks not covered by the structured comparison; source numbering and answer-key parity for 1–541 are reconciled, and 542–550 are supplemental.
 4. Confirm no unrelated FNP or CMC data was changed by the Barkley-only work.
 
 **Current content checkpoint:** 550 / 550 questions have individual ledger entries; all 550 are marked `corrected_and_verified`. Structural/content remediation is committed, but the overall audit is not closed until the CI, production verification, and source reconciliation gates pass.
