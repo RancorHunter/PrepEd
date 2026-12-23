@@ -24,3 +24,11 @@ test("Barkley audit register individually verifies every active question with co
   for(const q of all){assert.ok(q.references?.some(r=>r.includes("http://")||r.includes("https://")),q.questionId+" traceable references");}
   assert.equal(new Set(all.map(q=>q.stem.toLowerCase().replace(/[^a-z0-9]+/g," ").trim())).size,550,"exact normalized stem duplicates");
 });
+
+
+test("Barkley questions 1–541 preserve the original source answer key", () => {
+  const sourceAnswerKey = "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABCAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAABCABDCADBCDBACBADBCDBACDCDABDABBCDBCADBCACBCBACDBABCADBCADBACBACBDACADBCABDCABCBDCABCBDABCABCAABCBABBCADBCDACBCADBCABDCDABCDBACABCACACBACDBACBABCDABCBBACDCABDCBDACBACDBCACBCADBACBDACBDACBDABCDABCCABCDBBCDCBACBCBBACABBBBBBBBABCBCBBABBBBBCBCBBBABBABCBCBABABBABABBBAABCBAABBBBBAAACABAABABAAABAAACAAAAABBBBBBBBBACBBBBBBBABABABBBABBCCBBBABCBBCBBCBBCBBBACBBBABBBBAAABBBAABDAABBBBAAAAABBBBAAAAAAAAAAAAAAAABABBCBCBBBBBBBABBBBBBACDBCBBBBABCBBBABABBBC"; // Reconciled from Library source 1-541.docx.
+  const all=[];
+  for (let i=1;i<=12;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  for(const q of all.filter(q=>q.number<=541)) assert.equal(q.correctOptionId,sourceAnswerKey[q.number-1],q.questionId+" source answer key");
+});
