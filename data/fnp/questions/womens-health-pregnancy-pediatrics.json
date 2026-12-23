@@ -4518,65 +4518,63 @@
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-WHP-0055",
-    "stem": "A 25-year-old at 24 weeks' gestation presents with fever, nausea, right flank pain, and costovertebral-angle tenderness. Urinalysis shows pyuria. What is the most appropriate initial management?",
+    "stem": "A 50-year-old experiencing menopause reports bothersome hot flashes and night sweats. She prefers to avoid medication and asks whether a structured behavioral intervention can help. Which nonpharmacologic treatment is strongly recommended by the 2026 VA/DoD menopause guideline for vasomotor symptoms?",
     "options": [
       {
         "id": "A",
-        "text": "Treat as uncomplicated cystitis with outpatient nitrofurantoin alone"
+        "text": "Cognitive behavioral therapy"
       },
       {
         "id": "B",
-        "text": "Admit for initial inpatient management with parenteral antibiotics and urine culture"
+        "text": "Routine long-term benzodiazepine therapy"
       },
       {
         "id": "C",
-        "text": "Delay antibiotics until the urine culture result returns"
+        "text": "Progesterone monotherapy"
       },
       {
         "id": "D",
-        "text": "Use cranberry supplements and increase oral fluids only"
+        "text": "Thyroid hormone supplementation despite normal thyroid testing"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Pyelonephritis in pregnancy is associated with maternal and fetal complications. ACOG recommends initial inpatient management with parenteral antibiotics, urine culture, and adjustment of therapy based on susceptibility results. Antibiotics are continued until clinical improvement, followed by an appropriate oral course to complete treatment.",
+      "correctAnswer": "The 2026 VA/DoD Clinical Practice Guideline for Menopause recommends cognitive behavioral therapy (CBT) to manage menopausal vasomotor symptoms. CBT is a structured behavioral intervention and a nonpharmacologic option for reducing symptom burden and improving coping and functioning. Offer or refer for an evidence-based menopause-focused CBT program when available and consistent with the patient's preferences.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "Nitrofurantoin does not achieve adequate renal tissue levels for pyelonephritis and outpatient treatment is not the recommended initial approach in pregnancy."
+          "optionId": "B",
+          "whyIncorrect": "Benzodiazepines are not a recommended routine treatment for menopausal vasomotor symptoms and expose patients to sedation, falls, tolerance, and dependence."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Treatment should begin promptly after obtaining cultures; waiting for results risks progression to sepsis and obstetric complications."
+          "whyIncorrect": "Progesterone monotherapy is a medication-based intervention, not a behavioral treatment; the 2026 VA/DoD guideline suggests against progestogen monotherapy for vasomotor symptoms."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Supportive measures alone are inadequate for pyelonephritis during pregnancy."
+          "whyIncorrect": "Thyroid hormone is not indicated when thyroid function is normal and does not treat menopausal vasomotor symptoms; evaluate and treat thyroid disease only when clinically established."
         }
       ]
     },
-    "clinicalPearl": "Suspected pyelonephritis in pregnancy generally requires initial inpatient treatment with parenteral antibiotics and urine culture.",
+    "clinicalPearl": "Menopause-focused cognitive behavioral therapy is a strongly recommended nonpharmacologic option for vasomotor symptoms; it can be offered without initiating systemic hormone therapy.",
     "references": [
       {
-        "title": "Urinary Tract Infections in Pregnant Individuals: ACOG Clinical Consensus",
-        "organization": "American College of Obstetricians and Gynecologists",
-        "url": "https://doi.org/10.1097/AOG.0000000000005269",
-        "year": 2023,
-        "accessedOn": "2026-12-09"
+        "title": "VA/DoD Clinical Practice Guideline for the Management of Menopause (2026)",
+        "organization": "U.S. Department of Veterans Affairs and Department of Defense",
+        "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/WH/menopause/Menopause-CPG_2026-Guideline_v1_20260930.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-21"
       }
     ],
     "taxonomy": {
       "subjectId": "womens-health-pregnancy-pediatrics",
-      "subtopic": "pyelonephritis during pregnancy",
-      "ageGroups": [
-        "young-adult"
-      ],
-      "difficulty": "hard",
+      "subtopic": "cognitive behavioral therapy for menopausal vasomotor symptoms",
       "bodySystems": [
-        "women-health",
-        "renal",
-        "infectious"
-      ]
+        "reproductive"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
@@ -4585,23 +4583,18 @@
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "implementation"
+        "contentDomain": "planning"
       }
     },
     "reviewStatus": "clinically_reviewed",
     "anccClassifications": {
       "bodySystems": [
-        "genitourinary-and-renal",
-        "head-eyes-ears-nose-throat",
-        "immune",
         "reproductive"
       ],
       "ageGroups": [
-        "young-adult"
+        "adult"
       ],
-      "drugAgents": [
-        "anti-infective"
-      ]
+      "drugAgents": []
     }
   },
   {
@@ -6282,99 +6275,84 @@
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-WHP-0075",
-    "stem": "A 53-year-old woman with a history of estrogen-receptor-positive breast cancer is taking tamoxifen and reports frequent menopausal hot flashes that disrupt her sleep. Her oncology team recommends avoiding systemic menopausal hormone therapy. Which medication is an appropriate nonhormonal option that can be particularly helpful for nighttime symptoms?",
+    "stem": "A 42-day-old term infant has a documented rectal temperature of 38.2°C (100.8°F). The infant is well appearing, feeding normally, and has no focal source. Urinalysis is negative, blood culture has been obtained, procalcitonin is 0.12 ng/mL, absolute neutrophil count is 2,500/µL, and C-reactive protein is 6 mg/L. Caregivers are reliable and can return within 24 hours. Which management is appropriate under the AAP 29–60-day pathway?",
     "options": [
       {
         "id": "A",
-        "text": "Gabapentin, started at a low dose at bedtime and titrated according to response and tolerability"
+        "text": "After shared decision-making, home observation without empiric antibiotics may be appropriate with reliable follow-up within 24 hours; CSF testing is not routinely required when urinalysis and inflammatory markers are normal"
       },
       {
         "id": "B",
-        "text": "Oral estradiol"
+        "text": "Hospitalize every well-appearing infant aged 29–60 days and give parenteral antibiotics regardless of test results"
       },
       {
         "id": "C",
-        "text": "Paroxetine, without considering its interaction with tamoxifen"
+        "text": "Discharge without blood culture or follow-up because the urinalysis is negative"
       },
       {
         "id": "D",
-        "text": "Testosterone replacement therapy"
+        "text": "Perform lumbar puncture and give antibiotics solely because the temperature is at least 38.0°C"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Gabapentin is an evidence-supported nonhormonal option for menopausal vasomotor symptoms and may be especially useful when nighttime hot flashes and sleep disruption are prominent. It should be started at a low dose and titrated based on response, sedation, dizziness, renal function, and fall risk. Treatment should be individualized in coordination with the patient's oncology team.",
+      "correctAnswer": "For a well-appearing term infant aged 29–60 days, the AAP pathway uses urinalysis, blood culture, and inflammatory markers to stratify risk. When urinalysis and inflammatory markers are normal, cerebrospinal fluid testing and empiric antibiotics are not routinely required; home observation may be appropriate after shared decision-making when caregivers are reliable and follow-up within 24 hours is assured. The blood culture must be tracked and the family given clear return precautions.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Systemic estrogen is generally avoided in patients with a history of estrogen-receptor-positive breast cancer unless an exceptional individualized decision is made with oncology involvement."
+          "whyIncorrect": "The AAP pathway allows selected low-risk 29–60-day infants to be managed at home without empiric antibiotics when the evaluation is reassuring and follow-up is reliable."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Paroxetine is a strong CYP2D6 inhibitor and can reduce conversion of tamoxifen to its active metabolite, endoxifen. It is generally avoided with tamoxifen when suitable alternatives are available."
+          "whyIncorrect": "A negative urinalysis alone is not sufficient; blood culture and inflammatory markers are part of the risk assessment, and close follow-up is essential."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Testosterone is not an established treatment for menopausal vasomotor symptoms and is not an appropriate substitute for evidence-based nonhormonal options."
+          "whyIncorrect": "Routine lumbar puncture and empiric antibiotics are not required for every well-appearing 29–60-day infant with normal urinalysis and inflammatory markers."
         }
       ]
     },
-    "clinicalPearl": "For vasomotor symptoms in a patient taking tamoxifen, consider nonhormonal options such as gabapentin. Avoid strong CYP2D6 inhibitors, including paroxetine and fluoxetine, when possible because they can reduce tamoxifen activation.",
+    "clinicalPearl": "For well-appearing febrile infants 29–60 days old, normal urinalysis and inflammatory markers may support home observation without empiric antibiotics when blood culture is obtained and reliable 24-hour follow-up is assured.",
     "references": [
       {
-        "title": "The 2023 nonhormone therapy position statement of The North American Menopause Society",
-        "organization": "The North American Menopause Society",
-        "year": 2023,
-        "url": "https://pubmed.ncbi.nlm.nih.gov/37252752/",
-        "accessedOn": "2026-12-20"
-      },
-      {
-        "title": "Clinical Pharmacogenetics Implementation Consortium (CPIC) Guideline for CYP2D6 and Tamoxifen Therapy",
-        "organization": "Clinical Pharmacogenetics Implementation Consortium (CPIC)",
-        "year": 2018,
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5931215/",
-        "accessedOn": "2026-12-20"
+        "title": "Evaluation and Management of Well-Appearing Febrile Infants 8 to 60 Days Old",
+        "organization": "American Academy of Pediatrics",
+        "url": "https://doi.org/10.1542/peds.2021-052228",
+        "year": 2021,
+        "accessedOn": "2026-12-13"
       }
     ],
     "taxonomy": {
       "subjectId": "womens-health-pregnancy-pediatrics",
-      "subtopic": "nonhormonal treatment of menopausal vasomotor symptoms in breast cancer survivor taking tamoxifen",
+      "subtopic": "low-risk 29–60-day febrile infant outpatient management",
       "bodySystems": [
-        "reproductive",
-        "psychological"
+        "reproductive"
       ],
       "ageGroups": [
-        "middle-adult"
+        "infant"
       ],
-      "difficulty": "moderate"
+      "difficulty": "hard"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "plan"
+        "practiceDomain": "assess"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "planning"
+        "contentDomain": "assessment"
       }
     },
-    "reviewStatus": "draft",
+    "reviewStatus": "clinically_reviewed",
     "anccClassifications": {
       "bodySystems": [
-        "endocrine",
-        "psychiatric",
         "reproductive"
       ],
       "ageGroups": [
-        "adult"
+        "infant"
       ],
-      "drugAgents": [
-        "endocrine",
-        "psychiatric",
-        "reproductive"
-      ]
-    },
-    "authoringStatus": "draft"
+      "drugAgents": []
+    }
   },
   {
     "schemaVersion": "1.1.0",
@@ -8125,72 +8103,79 @@
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-WHP-0919",
-    "stem": "A 42-day-old term infant has a documented rectal temperature of 38.2°C (100.8°F). The infant is well appearing, feeding normally, and has no focal source. Urinalysis is negative, blood culture has been obtained, procalcitonin is 0.12 ng/mL, absolute neutrophil count is 2,500/µL, and C-reactive protein is 6 mg/L. Caregivers are reliable and can return within 24 hours. Which management is appropriate under the AAP 29–60-day pathway?",
+    "stem": "A 53-year-old woman with a history of estrogen-receptor-positive breast cancer reports frequent menopausal hot flashes and is avoiding systemic menopausal hormone therapy. After shared decision-making, she starts fezolinetant. Which safety-monitoring plan is required by the current FDA-approved prescribing information?",
     "options": [
       {
         "id": "A",
-        "text": "After shared decision-making, home observation without empiric antibiotics may be appropriate with reliable follow-up within 24 hours; CSF testing is not routinely required when urinalysis and inflammatory markers are normal"
+        "text": "Obtain baseline hepatic laboratory tests, repeat them monthly for the first 3 months, and again at months 6 and 9"
       },
       {
         "id": "B",
-        "text": "Hospitalize every well-appearing infant aged 29–60 days and give parenteral antibiotics regardless of test results"
+        "text": "No liver testing is needed if the patient has no history of liver disease"
       },
       {
         "id": "C",
-        "text": "Discharge without blood culture or follow-up because the urinalysis is negative"
+        "text": "Check hepatic laboratory tests only if symptoms of liver injury develop"
       },
       {
         "id": "D",
-        "text": "Perform lumbar puncture and give antibiotics solely because the temperature is at least 38.0°C"
+        "text": "Obtain baseline hepatic laboratory tests and repeat them annually"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "For a well-appearing term infant aged 29–60 days, the AAP pathway uses urinalysis, blood culture, and inflammatory markers to stratify risk. When urinalysis and inflammatory markers are normal, cerebrospinal fluid testing and empiric antibiotics are not routinely required; home observation may be appropriate after shared decision-making when caregivers are reliable and follow-up within 24 hours is assured. The blood culture must be tracked and the family given clear return precautions.",
+      "correctAnswer": "Fezolinetant carries an FDA boxed warning for hepatotoxicity. Before initiation, obtain hepatic laboratory tests including ALT, AST, alkaline phosphatase, and total/direct bilirubin. Do not initiate treatment if ALT or AST is at least 2 times the upper limit of normal or total bilirubin is at least 2 times the upper limit of normal. Repeat hepatic laboratory tests monthly for the first 3 months and at months 6 and 9. Counsel the patient to stop the medication and seek prompt assessment if symptoms suggest liver injury.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "The AAP pathway allows selected low-risk 29–60-day infants to be managed at home without empiric antibiotics when the evaluation is reassuring and follow-up is reliable."
+          "whyIncorrect": "Absence of known liver disease does not remove the boxed-warning monitoring requirement; baseline testing is required before starting fezolinetant."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "A negative urinalysis alone is not sufficient; blood culture and inflammatory markers are part of the risk assessment, and close follow-up is essential."
+          "whyIncorrect": "Waiting for symptoms is inadequate because liver injury may be detected through scheduled laboratory monitoring; baseline and scheduled follow-up tests are required."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Routine lumbar puncture and empiric antibiotics are not required for every well-appearing 29–60-day infant with normal urinalysis and inflammatory markers."
+          "whyIncorrect": "Annual testing is less frequent than the FDA-approved schedule, which requires monthly tests for the first 3 months and additional tests at months 6 and 9."
         }
       ]
     },
-    "clinicalPearl": "For well-appearing febrile infants 29–60 days old, normal urinalysis and inflammatory markers may support home observation without empiric antibiotics when blood culture is obtained and reliable 24-hour follow-up is assured.",
+    "clinicalPearl": "Fezolinetant requires baseline hepatic testing and scheduled follow-up testing monthly for 3 months, then at months 6 and 9 because of its boxed hepatotoxicity warning.",
     "references": [
       {
-        "title": "Evaluation and Management of Well-Appearing Febrile Infants 8 to 60 Days Old",
-        "organization": "American Academy of Pediatrics",
-        "url": "https://doi.org/10.1542/peds.2021-052228",
-        "year": 2021,
-        "accessedOn": "2026-12-13"
+        "title": "VEOZAH (fezolinetant) Prescribing Information",
+        "organization": "U.S. Food and Drug Administration; DailyMed",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cae9f798-24f9-4580-a4fc-e6c710cbda3c",
+        "year": 2026,
+        "accessedOn": "2026-12-21"
+      },
+      {
+        "title": "FDA Adds Warning About Rare Occurrence of Serious Liver Injury With Use of Veozah (Fezolinetant) for Hot Flashes Due to Menopause",
+        "organization": "U.S. Food and Drug Administration",
+        "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-warning-about-rare-occurrence-serious-liver-injury-use-veozah-fezolinetant-hot-flashes-due",
+        "year": 2024,
+        "accessedOn": "2026-12-21"
       }
     ],
     "taxonomy": {
       "subjectId": "womens-health-pregnancy-pediatrics",
-      "subtopic": "low-risk 29–60-day febrile infant outpatient management",
+      "subtopic": "hepatic safety monitoring for fezolinetant used for menopausal vasomotor symptoms",
       "bodySystems": [
         "reproductive"
       ],
       "ageGroups": [
-        "infant"
+        "middle-adult"
       ],
-      "difficulty": "hard"
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "assess"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "assessment"
+        "contentDomain": "planning"
       }
     },
     "reviewStatus": "clinically_reviewed",
@@ -8199,9 +8184,11 @@
         "reproductive"
       ],
       "ageGroups": [
-        "infant"
+        "adult"
       ],
-      "drugAgents": []
+      "drugAgents": [
+        "neurological"
+      ]
     }
   },
   {
@@ -9814,63 +9801,65 @@
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-WHP-0137",
-    "stem": "A 50-year-old experiencing menopause reports bothersome hot flashes and night sweats. She prefers to avoid medication and asks whether a structured behavioral intervention can help. Which nonpharmacologic treatment is strongly recommended by the 2026 VA/DoD menopause guideline for vasomotor symptoms?",
+    "stem": "A 25-year-old at 24 weeks' gestation presents with fever, nausea, right flank pain, and costovertebral-angle tenderness. Urinalysis shows pyuria. What is the most appropriate initial management?",
     "options": [
       {
         "id": "A",
-        "text": "Cognitive behavioral therapy"
+        "text": "Treat as uncomplicated cystitis with outpatient nitrofurantoin alone"
       },
       {
         "id": "B",
-        "text": "Routine long-term benzodiazepine therapy"
+        "text": "Admit for initial inpatient management with parenteral antibiotics and urine culture"
       },
       {
         "id": "C",
-        "text": "Progesterone monotherapy"
+        "text": "Delay antibiotics until the urine culture result returns"
       },
       {
         "id": "D",
-        "text": "Thyroid hormone supplementation despite normal thyroid testing"
+        "text": "Use cranberry supplements and increase oral fluids only"
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "The 2026 VA/DoD Clinical Practice Guideline for Menopause recommends cognitive behavioral therapy (CBT) to manage menopausal vasomotor symptoms. CBT is a structured behavioral intervention and a nonpharmacologic option for reducing symptom burden and improving coping and functioning. Offer or refer for an evidence-based menopause-focused CBT program when available and consistent with the patient's preferences.",
+      "correctAnswer": "Pyelonephritis in pregnancy is associated with maternal and fetal complications. ACOG recommends initial inpatient management with parenteral antibiotics, urine culture, and adjustment of therapy based on susceptibility results. Antibiotics are continued until clinical improvement, followed by an appropriate oral course to complete treatment.",
       "distractors": [
         {
-          "optionId": "B",
-          "whyIncorrect": "Benzodiazepines are not a recommended routine treatment for menopausal vasomotor symptoms and expose patients to sedation, falls, tolerance, and dependence."
+          "optionId": "A",
+          "whyIncorrect": "Nitrofurantoin does not achieve adequate renal tissue levels for pyelonephritis and outpatient treatment is not the recommended initial approach in pregnancy."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Progesterone monotherapy is a medication-based intervention, not a behavioral treatment; the 2026 VA/DoD guideline suggests against progestogen monotherapy for vasomotor symptoms."
+          "whyIncorrect": "Treatment should begin promptly after obtaining cultures; waiting for results risks progression to sepsis and obstetric complications."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Thyroid hormone is not indicated when thyroid function is normal and does not treat menopausal vasomotor symptoms; evaluate and treat thyroid disease only when clinically established."
+          "whyIncorrect": "Supportive measures alone are inadequate for pyelonephritis during pregnancy."
         }
       ]
     },
-    "clinicalPearl": "Menopause-focused cognitive behavioral therapy is a strongly recommended nonpharmacologic option for vasomotor symptoms; it can be offered without initiating systemic hormone therapy.",
+    "clinicalPearl": "Suspected pyelonephritis in pregnancy generally requires initial inpatient treatment with parenteral antibiotics and urine culture.",
     "references": [
       {
-        "title": "VA/DoD Clinical Practice Guideline for the Management of Menopause (2026)",
-        "organization": "U.S. Department of Veterans Affairs and Department of Defense",
-        "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/WH/menopause/Menopause-CPG_2026-Guideline_v1_20260930.pdf",
-        "year": 2026,
-        "accessedOn": "2026-12-21"
+        "title": "Urinary Tract Infections in Pregnant Individuals: ACOG Clinical Consensus",
+        "organization": "American College of Obstetricians and Gynecologists",
+        "url": "https://doi.org/10.1097/AOG.0000000000005269",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
       }
     ],
     "taxonomy": {
       "subjectId": "womens-health-pregnancy-pediatrics",
-      "subtopic": "cognitive behavioral therapy for menopausal vasomotor symptoms",
-      "bodySystems": [
-        "reproductive"
-      ],
+      "subtopic": "pyelonephritis during pregnancy",
       "ageGroups": [
-        "middle-adult"
+        "young-adult"
       ],
-      "difficulty": "moderate"
+      "difficulty": "hard",
+      "bodySystems": [
+        "women-health",
+        "renal",
+        "infectious"
+      ]
     },
     "examMappings": {
       "aanpcbFnpC": {
@@ -9879,82 +9868,88 @@
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "planning"
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "clinically_reviewed",
     "anccClassifications": {
       "bodySystems": [
+        "genitourinary-and-renal",
+        "head-eyes-ears-nose-throat",
+        "immune",
         "reproductive"
       ],
       "ageGroups": [
-        "adult"
+        "young-adult"
       ],
-      "drugAgents": []
+      "drugAgents": [
+        "anti-infective"
+      ]
     }
   },
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-WHP-0138",
-    "stem": "A 53-year-old woman with a history of estrogen-receptor-positive breast cancer reports frequent menopausal hot flashes and is avoiding systemic menopausal hormone therapy. After shared decision-making, she starts fezolinetant. Which safety-monitoring plan is required by the current FDA-approved prescribing information?",
+    "stem": "A 53-year-old woman with a history of estrogen-receptor-positive breast cancer is taking tamoxifen and reports frequent menopausal hot flashes that disrupt her sleep. Her oncology team recommends avoiding systemic menopausal hormone therapy. Which medication is an appropriate nonhormonal option that can be particularly helpful for nighttime symptoms?",
     "options": [
       {
         "id": "A",
-        "text": "Obtain baseline hepatic laboratory tests, repeat them monthly for the first 3 months, and again at months 6 and 9"
+        "text": "Gabapentin, started at a low dose at bedtime and titrated according to response and tolerability"
       },
       {
         "id": "B",
-        "text": "No liver testing is needed if the patient has no history of liver disease"
+        "text": "Oral estradiol"
       },
       {
         "id": "C",
-        "text": "Check hepatic laboratory tests only if symptoms of liver injury develop"
+        "text": "Paroxetine, without considering its interaction with tamoxifen"
       },
       {
         "id": "D",
-        "text": "Obtain baseline hepatic laboratory tests and repeat them annually"
+        "text": "Testosterone replacement therapy"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Fezolinetant carries an FDA boxed warning for hepatotoxicity. Before initiation, obtain hepatic laboratory tests including ALT, AST, alkaline phosphatase, and total/direct bilirubin. Do not initiate treatment if ALT or AST is at least 2 times the upper limit of normal or total bilirubin is at least 2 times the upper limit of normal. Repeat hepatic laboratory tests monthly for the first 3 months and at months 6 and 9. Counsel the patient to stop the medication and seek prompt assessment if symptoms suggest liver injury.",
+      "correctAnswer": "Gabapentin is an evidence-supported nonhormonal option for menopausal vasomotor symptoms and may be especially useful when nighttime hot flashes and sleep disruption are prominent. It should be started at a low dose and titrated based on response, sedation, dizziness, renal function, and fall risk. Treatment should be individualized in coordination with the patient's oncology team.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Absence of known liver disease does not remove the boxed-warning monitoring requirement; baseline testing is required before starting fezolinetant."
+          "whyIncorrect": "Systemic estrogen is generally avoided in patients with a history of estrogen-receptor-positive breast cancer unless an exceptional individualized decision is made with oncology involvement."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Waiting for symptoms is inadequate because liver injury may be detected through scheduled laboratory monitoring; baseline and scheduled follow-up tests are required."
+          "whyIncorrect": "Paroxetine is a strong CYP2D6 inhibitor and can reduce conversion of tamoxifen to its active metabolite, endoxifen. It is generally avoided with tamoxifen when suitable alternatives are available."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Annual testing is less frequent than the FDA-approved schedule, which requires monthly tests for the first 3 months and additional tests at months 6 and 9."
+          "whyIncorrect": "Testosterone is not an established treatment for menopausal vasomotor symptoms and is not an appropriate substitute for evidence-based nonhormonal options."
         }
       ]
     },
-    "clinicalPearl": "Fezolinetant requires baseline hepatic testing and scheduled follow-up testing monthly for 3 months, then at months 6 and 9 because of its boxed hepatotoxicity warning.",
+    "clinicalPearl": "For vasomotor symptoms in a patient taking tamoxifen, consider nonhormonal options such as gabapentin. Avoid strong CYP2D6 inhibitors, including paroxetine and fluoxetine, when possible because they can reduce tamoxifen activation.",
     "references": [
       {
-        "title": "VEOZAH (fezolinetant) Prescribing Information",
-        "organization": "U.S. Food and Drug Administration; DailyMed",
-        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cae9f798-24f9-4580-a4fc-e6c710cbda3c",
-        "year": 2026,
-        "accessedOn": "2026-12-21"
+        "title": "The 2023 nonhormone therapy position statement of The North American Menopause Society",
+        "organization": "The North American Menopause Society",
+        "year": 2023,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37252752/",
+        "accessedOn": "2026-12-20"
       },
       {
-        "title": "FDA Adds Warning About Rare Occurrence of Serious Liver Injury With Use of Veozah (Fezolinetant) for Hot Flashes Due to Menopause",
-        "organization": "U.S. Food and Drug Administration",
-        "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-warning-about-rare-occurrence-serious-liver-injury-use-veozah-fezolinetant-hot-flashes-due",
-        "year": 2024,
-        "accessedOn": "2026-12-21"
+        "title": "Clinical Pharmacogenetics Implementation Consortium (CPIC) Guideline for CYP2D6 and Tamoxifen Therapy",
+        "organization": "Clinical Pharmacogenetics Implementation Consortium (CPIC)",
+        "year": 2018,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5931215/",
+        "accessedOn": "2026-12-20"
       }
     ],
     "taxonomy": {
       "subjectId": "womens-health-pregnancy-pediatrics",
-      "subtopic": "hepatic safety monitoring for fezolinetant used for menopausal vasomotor symptoms",
+      "subtopic": "nonhormonal treatment of menopausal vasomotor symptoms in breast cancer survivor taking tamoxifen",
       "bodySystems": [
-        "reproductive"
+        "reproductive",
+        "psychological"
       ],
       "ageGroups": [
         "middle-adult"
@@ -9971,18 +9966,23 @@
         "contentDomain": "planning"
       }
     },
-    "reviewStatus": "clinically_reviewed",
+    "reviewStatus": "draft",
     "anccClassifications": {
       "bodySystems": [
+        "endocrine",
+        "psychiatric",
         "reproductive"
       ],
       "ageGroups": [
         "adult"
       ],
       "drugAgents": [
-        "neurological"
+        "endocrine",
+        "psychiatric",
+        "reproductive"
       ]
-    }
+    },
+    "authoringStatus": "draft"
   },
   {
     "schemaVersion": "1.1.0",
@@ -11465,6 +11465,191 @@
         "adult"
       ],
       "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-WHP-0135",
+    "stem": "A healthy 2-month-old infant is seen in October before the first RSV season. The mother did not receive maternal RSV vaccine during pregnancy. Which intervention is recommended to protect the infant from severe RSV disease?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Administer an age-appropriate long-acting RSV monoclonal antibody, such as nirsevimab or clesrovimab"
+      },
+      {
+        "id": "B",
+        "text": "Give the infant an adult RSV vaccine"
+      },
+      {
+        "id": "C",
+        "text": "Wait until the infant develops bronchiolitis before considering prevention"
+      },
+      {
+        "id": "D",
+        "text": "Give both maternal RSV vaccine and infant antibody because both are routinely required"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Infants younger than 8 months entering their first RSV season should receive an infant RSV antibody if maternal vaccination was not given, status is unknown, or birth occurred within 14 days of maternal vaccination. Most infants need either maternal vaccination or an infant antibody, not both. These products are monoclonal antibodies, not vaccines.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Adult RSV vaccines are not licensed or recommended for infants."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Passive immunization is preventive and should be given before exposure/season rather than waiting for illness."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Most infants do not need both maternal RSV vaccination and infant monoclonal antibody; eligibility depends on maternal vaccination timing and infant risk."
+        }
+      ]
+    },
+    "clinicalPearl": "For infants entering their first RSV season, use maternal RSV vaccination or infant nirsevimab/clesrovimab according to maternal vaccination timing; most infants do not need both.",
+    "references": [
+      {
+        "title": "RSV Immunization Guidance for Infants and Young Children",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/infants-young-children.html",
+        "year": 2025,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "infant RSV immunoprophylaxis when maternal vaccination was not received",
+      "bodySystems": [
+        "respiratory",
+        "immune"
+      ],
+      "ageGroups": [
+        "infant"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "respiratory",
+        "immune"
+      ],
+      "ageGroups": [
+        "infant"
+      ],
+      "drugAgents": [
+        "immunizing"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-WHP-0095",
+    "stem": "A 53-year-old woman with a history of estrogen-receptor-positive breast cancer reports frequent menopausal hot flashes that interfere with sleep. Her oncologist recommends avoiding systemic menopausal hormone therapy. She asks about nonhormonal treatment options. Which medication is an appropriate option?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fezolinetant"
+      },
+      {
+        "id": "B",
+        "text": "Oral estradiol"
+      },
+      {
+        "id": "C",
+        "text": "Combined estrogen-progestin therapy"
+      },
+      {
+        "id": "D",
+        "text": "Testosterone replacement therapy"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Fezolinetant is a neurokinin-3 (NK3) receptor antagonist approved for moderate-to-severe menopausal vasomotor symptoms. It is a nonhormonal treatment option for women who cannot or prefer not to use hormone therapy. Review contraindications and drug interactions, and obtain baseline and scheduled hepatic testing because serious liver injury has been reported.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Systemic estradiol is generally avoided in a patient with a history of estrogen-receptor-positive breast cancer unless an individualized oncology-led decision supports its use."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Combined systemic estrogen-progestin therapy is generally inappropriate in this clinical context because it exposes the patient to systemic menopausal hormones."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Testosterone is not an established treatment for menopausal hot flashes."
+        }
+      ]
+    },
+    "clinicalPearl": "Fezolinetant is a nonhormonal option for moderate-to-severe menopausal vasomotor symptoms. Obtain baseline liver tests and follow the current label's scheduled monitoring; coordinate treatment decisions with the oncology team.",
+    "references": [
+      {
+        "title": "The 2023 nonhormone therapy position statement of The North American Menopause Society",
+        "organization": "The North American Menopause Society",
+        "year": 2023,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37252752/",
+        "accessedOn": "2026-12-22"
+      },
+      {
+        "title": "VEOZAH (fezolinetant) Prescribing Information",
+        "organization": "U.S. Food and Drug Administration; DailyMed",
+        "year": 2026,
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cae9f798-24f9-4580-a4fc-e6c710cbda3c",
+        "accessedOn": "2026-12-22"
+      },
+      {
+        "title": "FDA Adds Warning About Rare Occurrence of Serious Liver Injury With Use of Veozah (Fezolinetant) for Hot Flashes Due to Menopause",
+        "organization": "U.S. Food and Drug Administration",
+        "year": 2024,
+        "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-warning-about-rare-occurrence-serious-liver-injury-use-veozah-fezolinetant-hot-flashes-due",
+        "accessedOn": "2026-12-22"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "nonhormonal pharmacologic treatment of menopausal vasomotor symptoms",
+      "bodySystems": [
+        "reproductive",
+        "endocrine"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "reproductive"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "neurological"
+      ]
     }
   }
 ]
