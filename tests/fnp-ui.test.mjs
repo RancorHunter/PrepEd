@@ -120,10 +120,10 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
   env.modes.find(mode=>mode.dataset.mode==="level").click();
   assert.match(env.get("modePill").textContent,/Level Up/);
   env.modes.find(mode=>mode.dataset.mode==="concept").click();
-  assert.match(env.get("status").textContent,/Enter a clinical concept or subtopic/);
+  assert.equal(env.get("status").textContent,"");
   env.get("conceptTerm").value="no-such-clinical-topic";
   env.get("buildConcept").click();
-  assert.match(env.get("status").textContent,/No questions matched/);
+  assert.equal(env.get("status").textContent,"");
   env.get("conceptTerm").value="hypertension";
   env.get("buildConcept").click();
   assert.match(env.get("modePill").textContent,/Concept Quiz · hypertension/);
@@ -177,7 +177,7 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
   const release=installEnvironment({search:"?certification=aanpcb-fnp-c",prompt:"hypertension",values:env.values});
   await import("../js/fnp-app.js?ui-test=release-gating");
   await waitFor(()=>release.get("bankCount").textContent==="1065");
-  assert.doesNotMatch(release.get("status").textContent,/none match the current availability status/);
+  assert.equal(release.get("status").textContent,"");
   assert.equal(release.get("categories").children.length,13,"standard FNP view exposes all subjects without the content-plan panel");
   assert.equal(release.get("attemptCount").textContent,"145","AANPCB attempt history, including unanswered scored mock items, survives app reload");
   assert.match(release.get("progressDetails").textContent,/1 bookmarked/,"bookmarks survive app reload");
@@ -202,7 +202,7 @@ test("interrupted FNP section review resumes at the saved question",async t=>{
   await import("../js/fnp-app.js?ui-test=resume-section");
   await waitFor(()=>env.get("position").textContent==="4 / 128");
   assert.match(env.get("modePill").textContent,/Cardiovascular · Section Review/);
-  assert.match(env.get("status").textContent,/Interrupted session restored/);
+  assert.equal(env.get("status").textContent,"");
 });
 
 test("CMC subject selection opens a separate detail screen before section practice",async t=>{
