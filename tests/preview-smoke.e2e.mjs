@@ -84,13 +84,13 @@ try {
   const barkleySubjects = await subjectNames();
   assert.equal(barkleySubjects.length, 15, "Barkley exposes all 15 subjects without count ratios");
 
-  await verifySubjectNavigation("aanpcb-fnp-c", 1085);
-  await verifySubjectNavigation("ancc-fnp-bc", 1085);
+  await verifySubjectNavigation("aanpcb-fnp-c", 1086);
+  await verifySubjectNavigation("ancc-fnp-bc", 1086);
   await verifySubjectNavigation("cmc", 1026);
   await verifySubjectNavigation("barkley-prep", 550);
 
-  await verifyQuickQuestion("aanpcb-fnp-c", 1085);
-  await verifyQuickQuestion("ancc-fnp-bc", 1085);
+  await verifyQuickQuestion("aanpcb-fnp-c", 1086);
+  await verifyQuickQuestion("ancc-fnp-bc", 1086);
   await verifyQuickQuestion("cmc", 1026);
   await verifyQuickQuestion("barkley-prep", 550);
 
@@ -135,7 +135,7 @@ try {
   });
   try {
     await storagePage.goto(baseUrl + "/fnp.html?certification=aanpcb-fnp-c", { waitUntil: "domcontentloaded" });
-    await waitForBankCountOn(storagePage, 1085);
+    await waitForBankCountOn(storagePage, 1086);
     await storagePage.locator('[data-mode="quick"]').click();
     await storagePage.locator("#questionArea.active").waitFor({ timeout: 30000 });
     await storagePage.locator(".option").first().click();
@@ -151,7 +151,7 @@ try {
       return saved?.attempts?.length === 1;
     });
     await storagePage.reload({ waitUntil: "domcontentloaded" });
-    await waitForBankCountOn(storagePage, 1085);
+    await waitForBankCountOn(storagePage, 1086);
     assert.equal(await storagePage.evaluate(() => {
       const saved = JSON.parse(localStorage.getItem("preped:fnp:v1:progress:aanpcb-fnp-c") || "null");
       return saved?.attempts?.length || 0;
