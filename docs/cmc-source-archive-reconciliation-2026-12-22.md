@@ -98,3 +98,12 @@ The CMC test suite at that historical head asserted 1,026 sequential unique IDs,
 4. Retain `CMC-1026` as the later blueprint-gap addition.
 5. Keep authoring completeness, evidence-based verification, clinical review, and release approval as distinct concepts.
 6. Continue source-by-source reference currency review; do not reject a source solely because it predates 2022.
+
+
+## Final source-ID and reference reconciliation — 2026-12-23
+
+The 21 primary batch files in the current integration branch were rechecked. They contain **1,026 questions** with unique contiguous IDs CMC-0001 through CMC-1026. The uploaded source ZIP contains **1,025 questions** with unique contiguous IDs CMC-0001 through CMC-1025. Therefore every source ID is present in the current bank, with CMC-1026 as the sole additional integration-branch item. The source ZIP's seed subsets are duplicates of primary-batch questions and are not additional records.
+
+Current CMC reference audit: **1,161 reference instances / 358 normalized URL groups / 287 pre-2022 instances / 0 pending source groups / 0 pending reference instances**. All current CMC source-currency groups are cleared. The connected GitHub installation still returns 404 for the separate transfer repository, so its Git commit history and exact repository-level content diff cannot be retrieved; the uploaded archive is the verified historical source baseline.
+
+Current validated integration head: `963546f66c0521d600530313794f3d95e70456c0`. Both full validation workflows and the four-certification hosted preview smoke passed.

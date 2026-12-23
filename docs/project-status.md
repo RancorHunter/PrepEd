@@ -87,11 +87,11 @@ The integration branch includes certification-specific section navigation and sa
 
 ## QA and integration state
 
-At integration revision `6d21437375ecb289f795c001e6a887264e8b24fd`, both push and pull-request question-bank validation workflows and the hosted integration-preview smoke workflow completed successfully:
+At integration revision `963546f66c0521d600530313794f3d95e70456c0`, both push and pull-request question-bank validation workflows and the hosted integration-preview smoke workflow completed successfully:
 - Question-bank, reference, clinical-review-inventory, blueprint, structural, unit, and browser checks passed.
-- **149 Node tests passed; 0 failed, 0 cancelled, 0 skipped.**
-- The full Chromium/Playwright learner-workflow regression suite passed, including FNP-C and ANCC subject-button click-through, separate subject-detail screens, explicit Start actions, mapped question loading, section-specific session recovery, certification switching, and study workflows.
-- The hosted integration preview at `https://preped-integration-preview.onrender.com/fnp.html` passed smoke checks at revision `6d21437375ecb289f795c001e6a887264e8b24fd` for AANPCB FNP-C, ANCC FNP-BC, AACN CMC, and Barkley Prep: certification switching, bank counts, question loading, answer feedback, subject navigation, and responsive/mobile layout.
+- **150 Node tests passed; 0 failed, 0 cancelled, 0 skipped.**
+- The full Chromium/Playwright learner-workflow regression suite passed, including FNP-C and ANCC subject-button click-through, separate subject-detail screens, explicit Start actions, mapped question loading, absence of legacy Content Plan/36-card/status banners across certifications, section-specific session recovery, certification switching, and study workflows.
+- The hosted integration preview at `https://preped-integration-preview.onrender.com/fnp.html` passed smoke checks at revision `963546f66c0521d600530313794f3d95e70456c0` for AANPCB FNP-C, ANCC FNP-BC, AACN CMC, and Barkley Prep: certification switching, bank counts, question loading, answer feedback, subject navigation, and responsive/mobile layout.
 - The obsolete FNP Content Plan panel, target/actual ratios, and inherited 36-card placeholder catalog are absent from the integration UI. The subject browser uses real buttons; each opens its own detail screen and requires the learner to press **Start subject questions** before questions begin. The live production page is still the legacy deployment until an authorized merge/deployment.
 - Production remains unchanged. PR #5 remains draft and unmerged.
 ## Outstanding integration prerequisites
@@ -121,7 +121,7 @@ CMC reference inventory: **1,161 reference instances / 358 normalized URL groups
 
 The inherited **36-card focused-test catalog** was placeholder UI, not 36 supported certification exams. It is removed from all four certification views, along with the old Content Plan panel and target/actual question-count rows. The integration branch uses clickable subject buttons for AANPCB FNP-C, ANCC FNP-BC, AACN CMC, and Barkley Prep. Selecting a subject opens a separate subject-detail screen; questions do not start until the learner presses **Start subject questions**. Each section preserves its own question position and saved progress.
 
-The integration preview at `https://preped-integration-preview.onrender.com/fnp.html` passed its four-certification smoke test at revision `6d21437375ecb289f795c001e6a887264e8b24fd`. The hosted smoke test verifies removal of both legacy UI sections, clickable subject navigation, subject-detail screens, explicit Start actions, question loading, answer feedback, certification switching, and responsive/mobile layout. The full Chromium/Playwright learner workflow also passed at this revision.
+The integration preview at `https://preped-integration-preview.onrender.com/fnp.html` passed its four-certification smoke test at revision `963546f66c0521d600530313794f3d95e70456c0`. The hosted smoke test verifies removal of both legacy UI sections, clickable subject navigation, subject-detail screens, explicit Start actions, question loading, answer feedback, certification switching, and responsive/mobile layout. The full Chromium/Playwright learner workflow also passed at this revision.
 
 The deployed Render service still tracks `feat/barkley-prep-foundation` at commit `7c8a875f655673b8bb2ccc230155f1ed65be5032`; it therefore still shows the legacy content-plan/36-card UI and noninteractive subject rows. **Production has not been changed or deployed.** PR #5 remains draft and unmerged, as previously directed.
 
