@@ -2,7 +2,7 @@
 
 **Status date:** 2026-12-23  
 **Production branch:** `feat/barkley-prep-foundation`  
-**Production app commit:** `4912e7de19463df1840ba4380e1ee419d43e052a`  
+**Production app commit:** `b88407bb1bd8206058c329b205464d74124e093d`  
 **Render service:** `srv-dcils7vavr4c73ceo200`  
 **Production URL:** https://preped.onrender.com/fnp.html
 
@@ -91,16 +91,16 @@ Passwordless magic-link sign-in and cloud progress sync are implemented. Product
 
 ## Current QA
 
-On app commit `4912e7de19463df1840ba4380e1ee419d43e052a`, GitHub Actions run **51437400334** completed successfully:
+On app commit `b88407bb1bd8206058c329b205464d74124e093d`, both GitHub Actions runs **51438952641** (push) and **51438963788** (pull request) completed successfully:
 
 - **152 automated tests passed**
 - **0 failed**
 - **0 skipped**
-- Question-bank validation, reference checks, clinical-review inventory, FNP/CMC overlap artifacts, and blueprint/domain checks passed.
-- Full Chromium browser regression passed, including AANPCB FNP-C, ANCC FNP-BC, AACN CMC, Barkley Prep, subject-specific screens, explicit Start, question feedback, mock-exam scoring, progress isolation, session recovery, and mobile layout.
-- Expanded CI preview smoke passed for all four certifications and added storage-failure handling, dark/light theme persistence, keyboard navigation, and checks that obsolete status/bank-loaded/draft banners remain absent.
+- Question-bank validation, reference checks, review inventory, FNP/CMC overlap artifacts, blueprint/domain checks, and static build passed.
+- Full Chromium browser regression passed for AANPCB FNP-C, ANCC FNP-BC, AACN CMC, and Barkley Prep, including subject detail, explicit Start, question feedback, mock-exam scoring, progress isolation, session recovery, and mobile layout.
+- Expanded CI-local preview smoke passed for all four certifications and added storage-failure handling, dark/light theme persistence, keyboard navigation, and checks that obsolete status, bank-loaded, and draft-status banners remain absent.
 
-The browser scripts run against the CI-local static preview. They do not constitute a live browser session against the public Render URL. The separate production URL check remains blocked by DNS resolution in the execution environment.
+The browser tests run against the CI-local static preview. They do not constitute a live browser session against the public Render URL. A separate production URL check remains blocked because the execution environment cannot resolve `preped.onrender.com` via DNS. Render nevertheless reports the app-bearing deployment above as live.
 ## Remaining external or reconciliation tasks
 
 1. The 1,104 historical source master and all 20 duplicate-removal records have been recovered and archived. The current 1,086 count reconciles exactly.
