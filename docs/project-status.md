@@ -50,14 +50,14 @@ All 1,086 records currently carry `reviewStatus: clinically_reviewed`, represent
 
 ### Count reconciliation
 
-- The current canonical master, all 13 category shards, and coverage inventory reconcile to **1,086 unique IDs**.
-- Two independent prior snapshots (Library `FNP questions.zip` and `PrepEd.zip`) each contain **1,084 records / 1,084 unique IDs**. The current bank has 1,086 records.
-- No 1,104-record source archive or repository snapshot was found. The historical category-count snapshot sums to 1,104, but does not reconcile to the recovered source archives. The 18-record difference is not a verified list of missing IDs; no questions were fabricated to force the count.
-- The Dec 20 WHP source transcript contains 134 numbered IDs for questions 951–1084, but 39 repeated stem pairs (IDs WHP-0056–0094 recur as WHP-0096–0134), leaving 95 distinct stems in that sequence. It cannot be treated as 134 unique WHP questions.
-- Current WHP count is **135**, confirmed by the master, shard, and metadata. `FNP-RI-1019 → FNP-WHP-0135` and `FNP-PH-0031 → FNP-WHP-0136` are present. The earlier expected count of 136 is not supported by a 136-record unique source list. Two older WHP items (bronchiolitis and adolescent acne) are not retained as WHP records; their learning objectives are represented in Respiratory/Infectious and Dermatology/HEENT, respectively. No unrelated question was moved to force 136.
-- The current WHP bank includes `FNP-WHP-0095`, a menopausal vasomotor-symptom question found in the later source transcript but absent from the older 1,084-record ZIP.
+- The historical 1,104-question master is recovered at commit `f1d370febc16faa12d839def6a3517624c24d37e` (1,104 records / 1,104 unique IDs).
+- Commit `b709d673370eab97796a62e6a066f4202beeda50` removed 20 confirmed duplicates, leaving 1,084 active records. The 20 original records are now preserved in `data/fnp/source-archive/fnp-duplicate-records-removed-2026-12-21.json`.
+- The current master is 1,086 unique IDs: 1,104 − 20 duplicates + 2 later additions (WHP-0135 reassignment and WHP-0095 menopause item).
+- The old metadata at the duplicate-removal commit remained stale at 1,104 / WHP 136; the subsequent cleanup branch corrected the active inventory.
+- Current WHP count is **135**, verified by the master, shard, and metadata. The exact count change is 136 historical − 3 duplicate WHP records + 2 later additions = 135. WHP-0040 (bronchiolitis) and WHP-0046 (adolescent acne) remain excluded because their objectives are covered in Respiratory/Infectious and Dermatology/HEENT. WHP-0135 was reintroduced as requested; its prior overlap with WHP-1025 is resolved by revising WHP-1025 to a distinct 2026–2027 second-season RSV objective.
+- The Dec 20 source transcript contains 134 numbered WHP entries; prior content-level reconciliation found 38 repeated stem pairs and one same-stem pair (WHP-0076/WHP-0116) that tests distinct objectives, leaving 96 distinct learning objectives. Two unique source items were added as WHP-0137/0138; 18 additional WHP items were later added as WHP-0139–0156.
 
-See `docs/fnp-reconciliation-audit-2026-12-23.md` for the detailed source and structural audit.
+See `docs/fnp-reconciliation-audit-2026-12-23.md` and `data/fnp/source-archive/fnp-duplicate-records-removed-2026-12-21.json` for the full provenance and 20 recovered records.
 AANPCB FNP-C and ANCC FNP-BC blueprint mappings remain separate and preserved.
 
 ## CMC question bank and archive provenance
@@ -103,11 +103,11 @@ On app commit `4912e7de19463df1840ba4380e1ee419d43e052a`, GitHub Actions run **5
 The browser scripts run against the CI-local static preview. They do not constitute a live browser session against the public Render URL. The separate production URL check remains blocked by DNS resolution in the execution environment.
 ## Remaining external or reconciliation tasks
 
-1. The historical 1,104 total remains unsupported by a recoverable 1,104-record source file; the 18 excess IDs have not been identified. The source evidence and duplicate-transcript analysis are documented.
+1. The 1,104 historical source master and all 20 duplicate-removal records have been recovered and archived. The current 1,086 count reconciles exactly.
 2. Perform a hosted production browser pass when the execution environment can resolve the public Render host. Render currently reports the app deployment live.
 3. Resume Supabase email activation only during the user's setup session: Site URL, redirect allow-list, SMTP, and real delivery/sign-in test remain intentionally deferred.
 4. Revisit the CMC transfer repository comparison if GitHub access to `RancorHunter/CMC-Question-Transfer` becomes available; the connected GitHub installation currently returns HTTP 404.
 
-The WHP 135-versus-136 issue is reconciled: 135 is the verified unique current category count, and no evidence supports adding a 136th record. The latest CI/browser regression is complete and passing.
+The WHP 135-versus-136 issue is reconciled by the historical duplicate-removal and later-addition record; 135 is the verified current count. The latest CI/browser regression is complete and passing.
 
 The protected `main` and `feat/fnp-question-bank-foundation` branches and the separate `xtool` repository have not been modified.

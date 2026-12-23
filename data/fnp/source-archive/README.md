@@ -9,3 +9,8 @@
 - The review artifacts are maintained under `docs/clinical-review/`. The bank has since expanded to 1,020 total questions; questions 1001–1020 are separately registered in `docs/clinical-review/fnp-1001-1020-expansion-register.csv`.
 
 Do not edit this archive to apply corrections. Apply changes to derived application records so the original source remains auditable.
+
+
+## Historical duplicate-removal archive
+
+`fnp-duplicate-records-removed-2026-12-21.json` preserves the 20 original records removed from the 1,104-question master by commit `b709d673370eab97796a62e6a066f4202beeda50`. The preceding commit `f1d370febc16faa12d839def6a3517624c24d37e` contains the 1,104-record source master. The archive is provenance only and is not loaded into the learner bank. FNP-WHP-0135 was later reintroduced under the requested WHP reassignment; the overlapping WHP-1025 item was revised to a distinct second-season RSV objective.

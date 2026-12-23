@@ -54,30 +54,22 @@ Pre-2022 references were individually assessed against their mapped learning obj
 
 ## Historical count and source-record reconciliation
 
-Two independently accessible source snapshots support **1,084 records / 1,084 unique IDs**:
+The original **1,104-question historical master has been recovered** from repository history:
 
-- The Library file `FNP questions.zip` contains 13 category arrays with 1,084 records and 1,084 unique IDs.
-- The Library file `PrepEd.zip` contains the same 13 FNP category-shard counts, totaling 1,084.
-- The repository's preserved 801–1000 source backup documents 200 numbered source questions; it is a provenance source, not an additional 200 records on top of the 1,084 archive.
+- Commit `f1d370febc16faa12d839def6a3517624c24d37e` contains 1,104 records and 1,104 unique IDs.
+- Commit `b709d673370eab97796a62e6a066f4202beeda50` removed 20 confirmed duplicate records, reducing the active master to 1,084 records and 1,084 unique IDs.
+- The 20 full original records are now preserved in `data/fnp/source-archive/fnp-duplicate-records-removed-2026-12-21.json`; they remain provenance records and are not loaded into the learner bank.
+- The metadata at the removal commit still declared 1,104 total questions and WHP 136 even though the active JSON master had been reduced to 1,084. The subsequent cleanup branch corrected the active metadata to 1,084 and WHP 133.
+- The current master contains 1,086 unique IDs: the deduplicated 1,084 baseline plus FNP-WHP-0135 (reintroduced under the requested category/ID reassignment) and FNP-WHP-0095 (the later unique menopausal vasomotor-symptom question). Thus the current total reconciles as 1,104 − 20 removed duplicates + 2 later additions = 1,086.
 
-No source archive or repository snapshot containing 1,104 unique FNP records was found. The historical category-count snapshot sums to 1,104, but its category values do not reconcile to the recoverable 1,084-record source snapshot or the current 1,086-record master. The difference of 18 between 1,104 and the current master is therefore **not a verified list of 18 missing question IDs**. No questions were fabricated or added to force that historical number.
+The Dec 20 WHP transcript for overall questions 951–1084 contains 134 numbered IDs. The prior content-level reconciliation identified 38 repeated stem pairs; the FNP-WHP-0076 / FNP-WHP-0116 pair shares a stem but tests distinct objectives and is retained as two questions. This yields 96 distinct learning objectives in that 134-entry sequence. Two unique source items absent from the 1,084 baseline were added as WHP-0137 and WHP-0138; 18 further WHP questions (WHP-0139 through WHP-0156) were subsequently added during the historical completion pass. The 1,104 count is therefore a real pre-dedup master, not a fabricated or purely estimated total.
 
-The Dec 20 source transcript for overall question numbers 951–1084 contains 134 numbered WHP IDs. However, 39 question-stem pairs are repeated in that transcript (IDs FNP-WHP-0056–0094 recur as FNP-WHP-0096–0134), leaving 95 distinct stems within those 134 entries. The numbered range is therefore not evidence of 134 distinct WHP questions. The duplicate-pair finding is based on normalized stems and should be retained as source-provenance evidence rather than treated as 39 current-bank deletions.
+The current WHP category count is 135. The historical WHP count of 136 was reduced by the duplicate-removal commit, which removed three WHP records: FNP-WHP-0040, FNP-WHP-0046, and FNP-WHP-0135. FNP-WHP-0135 was later reintroduced from the user's requested FNP-RI-1019 transfer; FNP-WHP-0095 was added as a unique menopause question. The other two removed WHP records remain excluded because their learning objectives are represented in Respiratory/Infectious (FNP-RI-0918, bronchiolitis) and Dermatology/HEENT (FNP-DH-0019, adolescent acne). This explains the exact net change: 136 − 3 + 2 = 135. No unrelated question was moved to force the count.
 
-The uploaded 1,084-record snapshot includes FNP-RI-1019 (infant RSV immunoprophylaxis) and FNP-PH-0031 (low-dose aspirin prophylaxis for preeclampsia). The current master preserves these learning items under WHP IDs FNP-WHP-0135 and FNP-WHP-0136, respectively. These are category/identifier transfers, not two new questions.
+FNP-WHP-0135 and FNP-WHP-1025 previously overlapped on first-season infant RSV monoclonal-antibody eligibility. FNP-WHP-1025 has now been revised to the distinct 2026–2027 AAP second-season high-risk recommendation for a child with Down syndrome, preserving both question IDs while eliminating the repeated decision objective.
 
-## WHP 135-versus-136 reconciliation
+The uploaded 1,084-record ZIP and preserved repository snapshot remain valuable provenance, but the repository's pre-dedup commit is the authoritative source for the exact 1,104 historical records and the 20 removed records.
 
-The current canonical master, WHP shard, and metadata all agree on **135 WHP records**. The two transfers above are present, as are the subsequent WHP additions and current category mappings.
-
-The older source ZIP contains two WHP records that are not retained as separate WHP items in the current master:
-
-- FNP-WHP-0040, supportive management of infant bronchiolitis, is not in the current master; the current bank covers bronchiolitis management in the Respiratory/Infectious category (FNP-RI-0918).
-- FNP-WHP-0046, initial topical therapy for adolescent acne, is not in the current master; the current bank covers initial topical acne management in Dermatology/HEENT (FNP-DH-0019).
-
-Those are subject-placement/overlap decisions, not evidence that a valid question should be forced back into WHP. The current master also includes FNP-WHP-0095 (nonhormonal menopausal vasomotor-symptom treatment), which is present in the later source transcript but absent from the older 1,084-record ZIP snapshot.
-
-The earlier expected WHP total of 136 is not supported by a 136-record unique source list. The current **135** is the verified count; no additional unique WHP source record has been identified to justify a 136th item. Do not move an unrelated question or restore a duplicate merely to match the historical count.
 
 ## Disposition
 

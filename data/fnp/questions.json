@@ -44904,70 +44904,70 @@
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-WHP-1025",
-    "stem": "A 6-month-old infant born in April is entering the first respiratory syncytial virus (RSV) season in October. The mother did not receive RSV vaccine during pregnancy, and there is no documentation of maternal vaccination. Which preventive plan is recommended?",
+    "stem": "A 14-month-old child with Down syndrome received nirsevimab during the first RSV season and is entering a second RSV season. Which prevention plan is recommended?",
     "options": [
       {
         "id": "A",
-        "text": "No RSV prevention until the child is at least 2 years old"
+        "text": "Administer nirsevimab 200 mg intramuscularly as two 100-mg injections shortly before or early in the second RSV season"
       },
       {
         "id": "B",
-        "text": "Give either nirsevimab or clesrovimab before or during the RSV season; do not routinely give both maternal RSV vaccine and infant antibody"
+        "text": "No additional RSV immunization is needed because the child received nirsevimab during the first season"
       },
       {
         "id": "C",
-        "text": "Administer both nirsevimab and clesrovimab at the same visit"
+        "text": "Give clesrovimab 105 mg because it is the preferred product for second-season protection"
       },
       {
         "id": "D",
-        "text": "Use palivizumab for every healthy infant as the preferred routine option"
+        "text": "Give maternal RSVpreF vaccine to the child's parent instead of immunizing the child"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "An infant younger than 8 months who is entering the first RSV season should receive a long-acting infant RSV monoclonal antibody if the mother did not receive RSV vaccine during pregnancy, maternal vaccination status is unknown, or the infant was born within 14 days of maternal vaccination. Current CDC guidance includes nirsevimab or clesrovimab. Most infants need either maternal vaccination or infant antibody, not both.",
+      "correctAnswer": "The 2026–2027 AAP recommendations include children 8 through 19 months at increased risk of severe RSV disease who are entering their second RSV season. Down syndrome and other chromosomal differences associated with higher risk are included. Eligibility applies regardless of maternal RSV vaccination or prior receipt of an infant RSV antibody during the first season. Nirsevimab is the recommended product for second-season use; the dose is 200 mg as two 100-mg intramuscular injections.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "The infant is younger than 8 months and is entering the first RSV season, so prevention is indicated now rather than waiting until age 2 years."
+          "optionId": "B",
+          "whyIncorrect": "Prior first-season nirsevimab does not remove eligibility for a second-season dose when the child meets current high-risk criteria."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Routine administration of both infant monoclonal antibodies is not recommended; one appropriate product is selected."
+          "whyIncorrect": "Clesrovimab is for eligible infants younger than 8 months entering their first RSV season; nirsevimab is the product used for second-season protection."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Palivizumab is not the preferred routine option for all healthy infants; current guidance recommends nirsevimab or clesrovimab for eligible infants."
+          "whyIncorrect": "Maternal RSVpreF vaccination is given during pregnancy to protect a newborn; it is not an immunization strategy for a toddler entering a second RSV season."
         }
       ]
     },
-    "clinicalPearl": "For infants younger than 8 months entering their first RSV season, use nirsevimab or clesrovimab when maternal RSV vaccination was not received, is unknown, or occurred within 14 days of birth.",
+    "clinicalPearl": "For the 2026–2027 season, AAP recommends second-season RSV immunization for eligible high-risk children 8–19 months, including children with Down syndrome; use nirsevimab 200 mg as two 100-mg injections.",
     "references": [
       {
         "title": "Recommendations for the Prevention of Respiratory Syncytial Virus Disease in Infants and Children: Policy Statement",
         "organization": "American Academy of Pediatrics Committee on Infectious Diseases",
         "url": "https://doi.org/10.1542/peds.2026-079047",
         "year": 2026,
-        "accessedOn": "2026-12-13"
+        "accessedOn": "2026-12-23"
       },
       {
         "title": "RSV Immunization Guidance for Infants and Young Children",
         "organization": "Centers for Disease Control and Prevention",
         "url": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/infants-young-children.html",
         "year": 2025,
-        "accessedOn": "2026-12-13"
+        "accessedOn": "2026-12-23"
       }
     ],
     "taxonomy": {
       "subjectId": "womens-health-pregnancy-pediatrics",
-      "subtopic": "first-season RSV monoclonal antibody prevention for eligible infants",
+      "subtopic": "second-season RSV immunoprophylaxis for high-risk children with Down syndrome",
       "bodySystems": [
         "respiratory",
-        "pediatric",
-        "preventive"
+        "immune",
+        "preventive-care"
       ],
       "ageGroups": [
-        "infant"
+        "toddler"
       ],
       "difficulty": "moderate"
     },
@@ -44978,18 +44978,21 @@
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "planning"
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "clinically_reviewed",
     "anccClassifications": {
       "bodySystems": [
-        "respiratory"
+        "respiratory",
+        "immune"
       ],
       "ageGroups": [
-        "infant"
+        "toddler"
       ],
-      "drugAgents": []
+      "drugAgents": [
+        "immunizing"
+      ]
     }
   },
   {
