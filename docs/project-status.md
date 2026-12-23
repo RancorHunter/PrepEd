@@ -2,13 +2,13 @@
 
 **Status date:** 2026-12-23  
 **Production branch:** `feat/barkley-prep-foundation`  
-**Production commit:** `e8b349746ba3ba8de66fecab5e7f1cd14a8f31d5`  
+**Production commit:** `fb5730b98ff31ea74bb84b344ade59350547bbd0`  
 **Render service:** `srv-dcils7vavr4c73ceo200`  
 **Production URL:** https://preped.onrender.com/fnp.html
 
 ## Production deployment
 
-The integration work from PR #5 has been squash-merged into `feat/barkley-prep-foundation` and deployed. Render reports deployment `dep-dclvg00ifm8c73fjh510` as **live**, built from commit `e8b349746ba3ba8de66fecab5e7f1cd14a8f31d5`.
+The integration work from PR #5 has been squash-merged into `feat/barkley-prep-foundation` and deployed. Render reports deployment `dep-dcm1a50ae00c73atu380` as **live**, built from commit `e8b349746ba3ba8de66fecab5e7f1cd14a8f31d5`.
 
 The production interface now removes the legacy Content Plan panel and target/actual count rows across all four certifications, removes the inherited 36-card placeholder catalog, and provides real clickable subject sections. Selecting a subject opens a separate subject-detail screen; questions begin only after the learner selects **Start subject questions**. Subject-specific session position is retained when navigating back. Certification switching and the nine existing study modes remain available.
 
@@ -27,7 +27,7 @@ AANPCB and ANCC share the FNP question records but retain separate eligibility r
 
 ## FNP question bank
 
-The production FNP bank contains **1,086 unique questions across 13 category files**:
+The production FNP bank contains **1,086 unique questions** in the canonical master file, with 13 synchronized category shards:
 
 | Category | Actual |
 |---|---:|
@@ -50,10 +50,10 @@ All 1,086 records currently carry `reviewStatus: clinically_reviewed`, represent
 
 ### Count reconciliation still open
 
-- The 13 category files and coverage inventory independently reconcile to **1,086 unique IDs**.
+- The canonical master file, all 13 category shards, and coverage inventory reconcile to **1,086 unique IDs**. The app loads data/fnp/questions.json; category shards are regenerated from it by npm run sync:fnp-shards and are checked for exact parity.
 - The older user-supplied total of **1,104** is 18 higher. Those 18 additional source IDs have not been established in the accessible source material; no records were fabricated or added to force the historical total.
 - WHP currently contains **135** records. The transfer mappings are present and regression-tested: `FNP-RI-1019 → FNP-WHP-0135`, `FNP-PH-0031 → FNP-WHP-0136`, pregnancy pyelonephritis → `FNP-WHP-0137`, and tamoxifen/CYP2D6 → `FNP-WHP-0138`. The prior requested WHP total of 136 is one higher than the current category file and remains subject to source-list reconciliation.
-- The older 1,084 count is a prior bank snapshot, not the current inventory.
+- The older 1,084 count is independently confirmed by the Library archive FNP questions.zip: 1,084 records and 1,084 unique IDs across 13 categories. It is a prior snapshot, not the current inventory. That archive contains the original FNP-RI-1019 and FNP-PH-0031 records now mapped to WHP-0135 and WHP-0136.
 
 AANPCB FNP-C and ANCC FNP-BC blueprint mappings remain separate and preserved.
 
@@ -84,8 +84,8 @@ Passwordless magic-link sign-in and cloud progress sync are implemented. Product
 
 ## Current QA
 
-On exact production commit `e8b349746ba3ba8de66fecab5e7f1cd14a8f31d5`, GitHub Actions run **51383159411** completed successfully:
-- **150 tests passed**
+On exact production commit `fb5730b98ff31ea74bb84b344ade59350547bbd0`, GitHub Actions run **51408954132** completed successfully:
+- **151 tests passed**
 - **0 failed**
 - **0 skipped**
 - FNP and CMC structural, ID, reference, rationale, and domain-count checks passed.

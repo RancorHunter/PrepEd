@@ -11,6 +11,10 @@ PrepEd uses one shared application and one shared set of study modes. The **Cert
 
 Barkley Prep is its own prep option. It is not another name for AANPCB FNP-C, ANCC FNP-BC, or AACN CMC. AACN CMC is a separate cardiac-medicine product. The FNP options share their underlying bank but retain independent blueprint eligibility, exam weighting, and learner records. The inherited 36-card focused-test catalog from the reverse-engineered shell has been removed because it was placeholder content, not 36 supported certification exams. The long-term goal of expanding to 36 certifications is a future product roadmap, not a claim about current support.
 
+## FNP master question bank
+
+The canonical FNP bank is data/fnp/questions.json (1,086 unique records). The 13 subject JSON files are synchronized category shards retained for subject-level review and validation. Edit the master file, then run npm run sync:fnp-shards followed by npm run check; the validator rejects any master/shard mismatch.
+
 ## Shared Study Modes
 
 Every dropdown option uses the same nine Study Modes:
@@ -48,7 +52,7 @@ AACN CMC remains separate in content/cmc/ with question IDs CMC-0001 through CMC
 
 - npm run check runs syntax checks, question validation, Node tests, overlap checks, and the static build.
 - npm run test:browser runs browser-based certification and study-flow checks.
-- Learner records are stored locally in certification-specific browser-storage namespaces.
+- Anonymous learner progress is stored locally in certification-specific browser-storage namespaces. Passwordless email magic-link authentication and Supabase cloud-progress sync are implemented for signed-in learners. Production email delivery remains pending Site URL, redirect allow-list, and SMTP configuration.
 
 The current Barkley separation work is on feat/barkley-prep-foundation. It has not been merged into main.
 
@@ -56,7 +60,8 @@ The current Barkley separation work is on feat/barkley-prep-foundation. It has n
 
 Run the complete local validation suite before merging or deploying:
 
-- `npm run check` — validates FNP and CMC question banks, certification/domain mappings, reference inventories, the structured clinical-review inventory, duplicate/near-duplicate screens, unit tests, and the static build.
+- `npm run sync:fnp-shards` — rebuilds the 13 FNP category shards and metadata counts from the canonical master JSON.
+- `npm run check` — validates FNP master/shard parity, CMC question banks, certification/domain mappings, reference inventories, the structured clinical-review inventory, duplicate/near-duplicate screens, unit tests, and the static build.
 - `npm run test:browser` — runs the full Playwright learner-workflow regression suite across FNP, CMC, and Barkley Prep.
 - `npm run test:preview-smoke` — checks the hosted integration preview, certification selectors, removal of the obsolete FNP Content Plan panel and target/actual ratios, clickable subjects across all four certifications, subject-detail screens, explicit Start actions, question loading, answer feedback, and mobile layout.
 - `npm run build:clinical-review-inventory` — regenerates `data/clinical-review-inventory.json` after review-status changes.
