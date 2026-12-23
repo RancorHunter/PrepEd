@@ -61,6 +61,10 @@ AANPCB FNP-C and ANCC FNP-BC blueprint mappings remain separate and preserved.
 
 CMC contains **1,026 unique sequential IDs** (`CMC-0001` through `CMC-1026`) across 21 primary JSON batches. The uploaded `CMC Question Bank.zip` contains 1,025 unique primary archive IDs plus 24 supplemental seed rows that collide with primary IDs. Nine seed rows have different stems; the other 15 share stems but differ in other fields. The learner adapter and validation suite load only the 21 primary batches, so supplemental seeds cannot silently overwrite final records. Primary batch records are canonical; seed files are historical provenance.
 
+
+
+The 2026-12-23 overlap review found zero exact-stem duplicate pairs. The initial 15 heuristic candidates were manually reviewed; CMC-0325 was revised to separate post-defibrillation management from the initial shock question CMC-0089. The latest CI artifact reports 14 remaining candidates, none exact-stem duplicates, and no longer flags CMC-0089/CMC-0325. The 14 remaining pairs are documented as complementary clinical objectives in docs/cmc-objective-overlap-review-2026-12-23.md.
+
 The connected GitHub installation returns HTTP 404 for `RancorHunter/CMC-Question-Transfer`. The uploaded archive supports the source count and collision audit, but the separate repository's commit history and exact repository-level diff remain inaccessible.
 
 ## Reference currency inventories
@@ -84,8 +88,8 @@ Passwordless magic-link sign-in and cloud progress sync are implemented. Product
 
 ## Current QA
 
-On exact production commit `fb5730b98ff31ea74bb84b344ade59350547bbd0`, GitHub Actions run **51408954132** completed successfully:
-- **151 tests passed**
+On exact production commit `fb5730b98ff31ea74bb84b344ade59350547bbd0`, GitHub Actions run **51410130017** completed successfully:
+- **152 tests passed**
 - **0 failed**
 - **0 skipped**
 - FNP and CMC structural, ID, reference, rationale, and domain-count checks passed.

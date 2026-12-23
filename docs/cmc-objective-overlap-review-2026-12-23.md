@@ -28,4 +28,4 @@ The CMC overlap screen examined all 1,026 sequential questions. The initial run 
 
 CMC-0325 retains its ID, domain, correct option B, and 2025 AHA reference. Its learning objective is now specifically the immediate post-shock sequence: resume high-quality CPR for 2 minutes, obtain IV/IO access during that cycle, and reassess rhythm after the cycle. A regression assertion protects the distinction from CMC-0089.
 
-The next CI overlap artifact is the verification gate for the revised pair. The remaining candidate pairs are retained because they assess complementary clinical decisions rather than repeat the same question objective.
+The latest CI run (51410130017) completed successfully: zero exact-stem duplicate pairs and 14 heuristic candidate pairs remain. The revised CMC-0089/CMC-0325 pair no longer appears in the candidate list. The remaining 14 pairs were manually reviewed and retained because they assess complementary clinical decisions rather than repeat the same question objective.
