@@ -51,7 +51,7 @@ for (const q of questions) {
   if (["verified_without_changes","corrected_and_verified"].includes(a.disposition)) {
     const required = ["clinical_accuracy","answer_key","four_options","correct_rationale","three_distractor_explanations","clinical_pearl","primary_reference_support","subject_mapping","clarity","educational_value"];
     if (required.some(s => !a.auditScope?.includes(s))) errors.push(`${q.questionId}: verified disposition missing audit scope`);
-    if (!q.references.some(r => r.includes("http://") || r.includes("https://")) ) errors.push(`${q.questionId}: verified disposition lacks traceable URL reference`);
+    if (!Array.isArray(q.references) || !q.references.some(r => typeof r === "string" && (r.includes("http://") || r.includes("https://")))) errors.push(`${q.questionId}: verified disposition lacks traceable URL reference`);
     if (a.unresolved?.length) errors.push(`${q.questionId}: verified disposition has unresolved findings`);
   }
 }
