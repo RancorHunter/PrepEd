@@ -341,3 +341,10 @@ FNP source currency queue: **63 groups / 65 reference instances**.
 Seven additional recommendation groups / seven reference instances were checked: HIV screening (update in progress; 2019 final remains in force), pancreatic cancer screening, skin cancer counseling, hearing loss screening in older adults, chlamydia/gonorrhea screening, low-dose aspirin for preeclampsia prevention, and prediabetes/type 2 diabetes screening.
 
 FNP source currency queue: **56 groups / 58 reference instances**.
+
+
+## NICE and IDSA guideline currency review — 2026-12-22
+
+Eight source groups / eight reference instances were checked: NICE NG65 spondyloarthritis, NG71 Parkinson's disease (two page URLs), NG100 rheumatoid arthritis (reviewed November 2024 with no update warranted), NG148 acute kidney injury (updated October 2024), NG88 heavy menstrual bleeding (updated July 7, 2026), IDSA infectious diarrhea, and the IDSA/SHEA 2021 C. difficile focused update. FNP-WHP-0915 now records the NG88 page's July 2026 update date; the ferritin-testing recommendation change does not alter the LNG-IUS treatment answer.
+
+FNP source currency queue: **48 groups / 50 reference instances**.

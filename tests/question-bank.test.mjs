@@ -1534,8 +1534,8 @@ test("FNP reference-audit current guideline checks are reconciled",()=>{
   assert.equal(audit.referenceInstances,1256);
   assert.equal(audit.uniqueNormalizedUrls,759);
   assert.equal(audit.pre2022ReferenceInstances,313);
-  assert.equal(audit.pendingCurrencyReviewSourceGroups,56);
-  assert.equal(audit.pendingCurrencyReviewReferenceInstances,58);
+  assert.equal(audit.pendingCurrencyReviewSourceGroups,48);
+  assert.equal(audit.pendingCurrencyReviewReferenceInstances,50);
   for(const url of [
     "https://doi.org/10.1097/AOG.0000000000004407",
     "https://doi.org/10.1177/0194599819890327",
@@ -1637,4 +1637,15 @@ test("FNP-WHP-0028 uses the 2025 ACOG-endorsed SMFM cfDNA guidance and retains P
   const audit = read("data/fnp/reference-audit-current.json");
   assert.equal(audit.sources.find(source => source.url === "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/10/screening-for-fetal-chromosomal-abnormalities").currencyStatus, "superseded_guideline");
   assert.equal(audit.sources.find(source => source.url === "https://publications.smfm.org/publications/620-society-for-maternal-fetal-medicine-consult-series-74cell/").currencyStatus, "current_guideline_page_checked");
+});
+
+
+test("FNP-WHP-0915 tracks the July 2026 NICE NG88 update", () => {
+  const whp = read("data/fnp/questions/womens-health-pregnancy-pediatrics.json");
+  const question = whp.find(item => item.questionId === "FNP-WHP-0915");
+  const reference = question.references.find(item => item.url === "https://www.nice.org.uk/guidance/ng88");
+  assert.equal(reference.lastUpdated, "2026-07-07");
+  assert.equal(reference.accessedOn, "2026-12-22");
+  const audit = read("data/fnp/reference-audit-current.json");
+  assert.equal(audit.sources.find(item => item.url === reference.url).currencyStatus, "current_guideline_page_checked");
 });
