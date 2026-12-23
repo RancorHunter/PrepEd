@@ -224,7 +224,7 @@ test("CMC subject selection opens a separate detail screen before section practi
 
 test("FNP currency audit records current checks and the current AHA prevention wallet card", () => {
   const audit = read("data/fnp/reference-audit-current.json");
-  assert.equal(audit.referenceInstances, 1242);
+  assert.equal(audit.referenceInstances, 1246);
   assert.equal(audit.uniqueNormalizedUrls, 752);
   assert.equal(audit.pendingCurrencyReviewSourceGroups, 113);
   assert.equal(audit.pendingCurrencyReviewReferenceInstances, 134);
