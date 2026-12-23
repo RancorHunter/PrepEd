@@ -2,17 +2,17 @@
 
 **Status date:** 2026-12-23  
 **Production branch:** `feat/barkley-prep-foundation`  
-**Production commit:** `fb5730b98ff31ea74bb84b344ade59350547bbd0`  
+**Production app commit:** `4912e7de19463df1840ba4380e1ee419d43e052a`  
 **Render service:** `srv-dcils7vavr4c73ceo200`  
 **Production URL:** https://preped.onrender.com/fnp.html
 
 ## Production deployment
 
-The integration work from PR #5 has been squash-merged into `feat/barkley-prep-foundation` and deployed. Render reports deployment `dep-dcm1a50ae00c73atu380` as **live**, built from commit `e8b349746ba3ba8de66fecab5e7f1cd14a8f31d5`.
+The integration work from PR #5 has been squash-merged into `feat/barkley-prep-foundation` and deployed. Render reports deployment `dep-dcm3dqtbedkc73eo8o9g` as **live**, built from app commit `4912e7de19463df1840ba4380e1ee419d43e052a`.
 
 The production interface now removes the legacy Content Plan panel and target/actual count rows across all four certifications, removes the inherited 36-card placeholder catalog, and provides real clickable subject sections. Selecting a subject opens a separate subject-detail screen; questions begin only after the learner selects **Start subject questions**. Subject-specific session position is retained when navigating back. Certification switching and the nine existing study modes remain available.
 
-Render confirms the deployment is live. A separate hosted-browser run against the public production URL is still outstanding because the execution environment could not resolve the public host during the last attempt. CI Chromium regression passed on the exact production commit; this is not being represented as a hosted production browser test.
+Render confirms the deployment is live. CI Chromium regression and the expanded cross-certification browser/storage/theme smoke tests passed against the checked-out production app build. A separate browser run against the public Render URL remains outstanding: both web access and the container currently fail DNS resolution for `preped.onrender.com`. CI preview verification is not being represented as a hosted production browser test.
 
 ## Supported certification products
 
@@ -48,13 +48,16 @@ The production FNP bank contains **1,086 unique questions** in the canonical mas
 
 All 1,086 records currently carry `reviewStatus: clinically_reviewed`, representing the completed editorial review state. This is separate from independent clinical sign-off and release approval. Current metadata reports zero draft, pending-review, or needs-revision records.
 
-### Count reconciliation still open
+### Count reconciliation
 
-- The canonical master file, all 13 category shards, and coverage inventory reconcile to **1,086 unique IDs**. The app loads data/fnp/questions.json; category shards are regenerated from it by npm run sync:fnp-shards and are checked for exact parity.
-- The older user-supplied total of **1,104** is 18 higher. Those 18 additional source IDs have not been established in the accessible source material; no records were fabricated or added to force the historical total.
-- WHP currently contains **135** records. The transfer mappings are present and regression-tested: `FNP-RI-1019 → FNP-WHP-0135`, `FNP-PH-0031 → FNP-WHP-0136`, pregnancy pyelonephritis → `FNP-WHP-0137`, and tamoxifen/CYP2D6 → `FNP-WHP-0138`. The prior requested WHP total of 136 is one higher than the current category file and remains subject to source-list reconciliation.
-- The older 1,084 count is independently confirmed by the Library archive FNP questions.zip: 1,084 records and 1,084 unique IDs across 13 categories. It is a prior snapshot, not the current inventory. That archive contains the original FNP-RI-1019 and FNP-PH-0031 records now mapped to WHP-0135 and WHP-0136.
+- The current canonical master, all 13 category shards, and coverage inventory reconcile to **1,086 unique IDs**.
+- Two independent prior snapshots (Library `FNP questions.zip` and `PrepEd.zip`) each contain **1,084 records / 1,084 unique IDs**. The current bank has 1,086 records.
+- No 1,104-record source archive or repository snapshot was found. The historical category-count snapshot sums to 1,104, but does not reconcile to the recovered source archives. The 18-record difference is not a verified list of missing IDs; no questions were fabricated to force the count.
+- The Dec 20 WHP source transcript contains 134 numbered IDs for questions 951–1084, but 39 repeated stem pairs (IDs WHP-0056–0094 recur as WHP-0096–0134), leaving 95 distinct stems in that sequence. It cannot be treated as 134 unique WHP questions.
+- Current WHP count is **135**, confirmed by the master, shard, and metadata. `FNP-RI-1019 → FNP-WHP-0135` and `FNP-PH-0031 → FNP-WHP-0136` are present. The earlier expected count of 136 is not supported by a 136-record unique source list. Two older WHP items (bronchiolitis and adolescent acne) are not retained as WHP records; their learning objectives are represented in Respiratory/Infectious and Dermatology/HEENT, respectively. No unrelated question was moved to force 136.
+- The current WHP bank includes `FNP-WHP-0095`, a menopausal vasomotor-symptom question found in the later source transcript but absent from the older 1,084-record ZIP.
 
+See `docs/fnp-reconciliation-audit-2026-12-23.md` for the detailed source and structural audit.
 AANPCB FNP-C and ANCC FNP-BC blueprint mappings remain separate and preserved.
 
 ## CMC question bank and archive provenance
@@ -88,22 +91,23 @@ Passwordless magic-link sign-in and cloud progress sync are implemented. Product
 
 ## Current QA
 
-On exact production commit `5b9dddf3a570f13959a69b4adbbc87a304a39afa`, GitHub Actions run **51410710209** completed successfully:
-- **152 tests passed**
+On app commit `4912e7de19463df1840ba4380e1ee419d43e052a`, GitHub Actions run **51437400334** completed successfully:
+
+- **152 automated tests passed**
 - **0 failed**
 - **0 skipped**
-- FNP and CMC structural, ID, reference, rationale, and domain-count checks passed.
-- Objective-overlap and clinical-review inventory artifacts generated.
-- Chromium browser regression passed.
+- Question-bank validation, reference checks, clinical-review inventory, FNP/CMC overlap artifacts, and blueprint/domain checks passed.
+- Full Chromium browser regression passed, including AANPCB FNP-C, ANCC FNP-BC, AACN CMC, Barkley Prep, subject-specific screens, explicit Start, question feedback, mock-exam scoring, progress isolation, session recovery, and mobile layout.
+- Expanded CI preview smoke passed for all four certifications and added storage-failure handling, dark/light theme persistence, keyboard navigation, and checks that obsolete status/bank-loaded/draft banners remain absent.
 
-The successful Chromium regression is a CI browser test against the checked-out application build. A hosted production browser pass remains outstanding until the public Render host is reachable from the execution environment.
-
+The browser scripts run against the CI-local static preview. They do not constitute a live browser session against the public Render URL. The separate production URL check remains blocked by DNS resolution in the execution environment.
 ## Remaining external or reconciliation tasks
 
-1. Reconcile the 18-question difference between the historical 1,104 snapshot and the current 1,086 unique-ID bank using original source records.
-2. Reconcile the one-question WHP difference (current 135 versus prior expected 136) against the original source list.
-3. Perform a hosted production browser pass when the execution environment can reach the public Render host.
-4. Resume Supabase email activation when the user is ready to configure Site URL, redirects, and SMTP.
-5. Revisit the CMC transfer repository comparison if GitHub access to that repository becomes available.
+1. The historical 1,104 total remains unsupported by a recoverable 1,104-record source file; the 18 excess IDs have not been identified. The source evidence and duplicate-transcript analysis are documented.
+2. Perform a hosted production browser pass when the execution environment can resolve the public Render host. Render currently reports the app deployment live.
+3. Resume Supabase email activation only during the user's setup session: Site URL, redirect allow-list, SMTP, and real delivery/sign-in test remain intentionally deferred.
+4. Revisit the CMC transfer repository comparison if GitHub access to `RancorHunter/CMC-Question-Transfer` becomes available; the connected GitHub installation currently returns HTTP 404.
+
+The WHP 135-versus-136 issue is reconciled: 135 is the verified unique current category count, and no evidence supports adding a 136th record. The latest CI/browser regression is complete and passing.
 
 The protected `main` and `feat/fnp-question-bank-foundation` branches and the separate `xtool` repository have not been modified.
