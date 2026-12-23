@@ -29,7 +29,7 @@
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "Antibiotics are not indicated without evidence of bacterial infection."
+          "whyIncorrect": "An adult companion should not be the default interpreter for a complex medication discussion. Under Section 1557, reliance on an unqualified adult is limited to an emergency or a specific private request by the patient with a qualified interpreter also present to confirm the communication."
         },
         {
           "optionId": "C",
@@ -41,20 +41,20 @@
         }
       ]
     },
-    "clinicalPearl": "Use the lowest effective topical corticosteroid potency for the affected body site and severity. Thin skin areas, such as the face and intertriginous regions, generally require lower-potency preparations.",
+    "clinicalPearl": "Offer a qualified medical interpreter at no cost and address the patient directly. Under the 2024 Section 1557 rule, an unqualified adult companion may be used only in limited circumstances (e.g., a specific private request with a qualified interpreter also present to confirm, or an emergency when no qualified interpreter is immediately available). Minor children are not routine interpreters.",
     "references": [
       "American Academy of Pediatrics. Atopic Dermatitis: Update on Skin-Directed Management. Clinical Report. Pediatrics. 2025;155(6):e2025071812. https://doi.org/10.1542/peds.2025-071812",
       "American Academy of Dermatology. Atopic Dermatitis Clinical Guidelines. https://www.aad.org/member/clinical-quality/guidelines/atopic-dermatitis"
     ],
     "taxonomy": {
-      "subjectId": "respiratory-infectious",
+      "subjectId": "professional-role-evidence",
       "subtopic": "Clarithromycin–simvastatin CYP3A4 interaction",
       "difficulty": "moderate"
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "respiratory-infectious"
+        "contentDomain": "professional-role-evidence"
       }
     },
     "reviewStatus": "draft"
@@ -519,7 +519,7 @@
         }
       ]
     },
-    "clinicalPearl": "Review product, dose and formulation. Ginkgo and garlic are associated with increased warfarin effect/bleeding. Ordinary fish-oil doses have not consistently increased clinically significant bleeding; high-dose purified EPA may modestly increase risk. Monitor INR when starting or stopping botanicals or high-dose supplements.",
+    "clinicalPearl": "For a venous BLL of 3.5–9 µg/dL, assess exposure sources, report according to jurisdiction, review iron status/nutrition and developmental progress, and arrange repeat venous testing at about 3 months, then 6–9 months as levels decline. If the initial result is capillary, confirm with venous testing within 3 months. No safe level of lead exposure is known.",
     "references": [
       "American Academy of Pediatrics. Health Supervision for Children and Adolescents With Sickle Cell Disease. Pediatrics. 2024;154(2):e2024066842. https://publications.aap.org/pediatrics/article/154/2/e2024066842/197803/Health-Supervision-for-Children-and-Adolescents",
       "NHLBI. Evidence-Based Management of Sickle Cell Disease: Expert Panel Report, 2014, fever management. https://www.nhlbi.nih.gov/sites/default/files/media/docs/Evd-Bsd_SickleCellDis_Rep2014.pdf"
@@ -542,7 +542,7 @@
     "questionId": "BARKLEY-0410",
     "number": 410,
     "topic": "OARS motivational interviewing framework",
-    "stem": "An 8-year-old presents with progressive fatigue, unexplained bruising, pallor, and persistent bone pain. Which initial diagnostic evaluation is most appropriate?",
+    "stem": "A 15-month-old has dropped across two major weight percentile lines since the 6-month visit, and current weight-for-length is below the 5th percentile. The caregiver reports that meals are frequently interrupted and the child consumes mostly juice and snack foods. What is the most appropriate initial step?",
     "options": [
       {
         "id": "A",
@@ -1847,7 +1847,11 @@
         "contentDomain": "pediatrics-development"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "HHS Office for Civil Rights. Section 1557 Final Rule: Language Access Provisions. Qualified interpreter requirements and limited exceptions for unqualified adult companions/minors. 2024. https://www.hhs.gov/sites/default/files/ocr-dcl-section-1557-language-access.pdf",
+      "45 CFR §92.201. Meaningful access for individuals with limited English proficiency. https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-92/section-92.201"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -1903,7 +1907,11 @@
         "contentDomain": "professional-role-evidence"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "Agency for Healthcare Research and Quality. Health Literacy Universal Precautions Toolkit, Tool 5: Use the Teach-Back Method. https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html",
+      "AHRQ. Tool: Teach-Back. https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/teachback.html"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -1959,7 +1967,10 @@
         "contentDomain": "preventive-health"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "CDC. Community Health Assessment and Group Evaluation (CHANGE) Action Guide: assess community needs, assets, priorities and barriers. https://www.cdc.gov/healthy-places/php/healthy-communities/"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -2015,7 +2026,10 @@
         "contentDomain": "general-primary-care"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "CDC. Guide to Taking a Sexual History: the Five Ps—partners, practices, protection from STIs, past history of STIs, and pregnancy intention. https://www.cdc.gov/sti/hcp/clinical-guidance/taking-a-sexual-history.html"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -2071,7 +2085,10 @@
         "contentDomain": "general-primary-care"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "StatPearls. SOAP Notes. NCBI Bookshelf: subjective, objective, assessment and plan documentation. https://www.ncbi.nlm.nih.gov/books/NBK482263/"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -2127,7 +2144,11 @@
         "contentDomain": "general-primary-care"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "HHS. HIPAA Privacy Rule: permitted uses/disclosures and protections for protected health information. https://www.hhs.gov/hipaa/for-professionals/privacy/index.html",
+      "HHS. HIPAA Breach Notification Rule: impermissible disclosures and required risk assessment/notification. https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -2183,7 +2204,11 @@
         "contentDomain": "general-primary-care"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "Institute for Healthcare Improvement. Model for Improvement: PDSA cycles test changes on a small scale and refine based on results. https://www.ihi.org/library/model-for-improvement/testing-changes",
+      "IHI. PDSA Worksheet. https://www.ihi.org/library/tools/plan-do-study-act-pdsa-worksheet"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -2239,7 +2264,10 @@
         "contentDomain": "pediatrics-development"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "American Academy of Pediatrics. Neurodiagnostic Evaluation of the Child With a Simple Febrile Seizure. Pediatrics. 2011;127:389–394. EEG, labs and neuroimaging are not routinely indicated in a neurologically healthy child with a simple febrile seizure. https://publications.aap.org/pediatrics/article/127/2/389/65189/Neurodiagnostic-Evaluation-of-the-Child-With-a"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -2295,7 +2323,11 @@
         "contentDomain": "pediatrics-development"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "CDC. Recommended Actions Based on Blood Lead Level: venous BLL 3.5–9 µg/dL, follow-up testing at about 3 months and then 6–9 months as it declines. https://www.cdc.gov/lead-prevention/hcp/clinical-guidance/",
+      "CDC. Blood Lead Reference Value: 3.5 µg/dL for children. https://www.cdc.gov/lead-prevention/php/news-features/updates-blood-lead-reference-value.html"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -2351,7 +2383,10 @@
         "contentDomain": "pediatrics-development"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "American Academy of Pediatrics. Clinical Practice Guideline for Diagnosis and Management of Faltering Weight. Pediatrics. 2026;157(4):e2025075764. Initial evaluation requires thorough history, physical/developmental assessment, family/social history, growth and feeding history; routine testing not indicated without focal signs. https://publications.aap.org/pediatrics/article/157/4/e2025075764/206901/Clinical-Practice-Guideline-for-Diagnosis-and"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
