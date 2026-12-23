@@ -2382,17 +2382,20 @@
     },
     "clinicalPearl": "For limited, localized nonbullous impetigo, topical mupirocin or another guideline-supported topical agent is appropriate. Numerous lesions, outbreaks, systemic symptoms, or ecthyma may require oral therapy; consider local resistance patterns and hygiene to limit transmission.",
     "taxonomy": {
-      "subjectId": "pediatrics-development",
+      "subjectId": "dermatology",
       "subtopic": "Impetigo",
       "difficulty": "moderate"
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "pediatrics-development"
+        "contentDomain": "dermatology"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "Infectious Diseases Society of America. 2014 Skin and Soft Tissue Infection Guideline: localized nonbullous impetigo may be treated with topical mupirocin or retapamulin twice daily for 5 days. https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -2448,7 +2451,10 @@
         "contentDomain": "dermatology"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "Infectious Diseases Society of America. 2014 Skin and Soft Tissue Infection Guideline: incision and drainage is primary treatment for cutaneous abscess; adjunct antibiotics depend on systemic signs, host defenses, severity, and risk factors. https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -2494,17 +2500,21 @@
     },
     "clinicalPearl": "Apply permethrin 5% as directed, commonly from the neck down for 8–14 hours, and repeat about 7 days later when recommended by the regimen. Treat household and close contacts simultaneously, even if asymptomatic; persistent itch alone can last weeks after eradication.",
     "taxonomy": {
-      "subjectId": "eyes-ears-nose-throat",
+      "subjectId": "dermatology",
       "subtopic": "Scabies",
       "difficulty": "moderate"
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "eyes-ears-nose-throat"
+        "contentDomain": "dermatology"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "CDC. Clinical Care of Scabies: permethrin 5% applied neck down for 8–14 hours is first-line for classic scabies. https://www.cdc.gov/scabies/hcp/clinical-care/",
+      "CDC. Preventing Scabies: simultaneous management of close contacts and environmental measures. https://www.cdc.gov/scabies/prevention/"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -2550,17 +2560,21 @@
     },
     "clinicalPearl": "Tinea capitis requires systemic antifungal therapy because topical agents do not adequately reach infected hair shafts. Select griseofulvin or terbinafine based on likely organism, local epidemiology, age, and contraindications; adjunctive antifungal shampoo can reduce transmission but is not curative alone.",
     "taxonomy": {
-      "subjectId": "pediatrics-development",
+      "subjectId": "dermatology",
       "subtopic": "Tinea capitis",
       "difficulty": "moderate"
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "pediatrics-development"
+        "contentDomain": "dermatology"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "American Academy of Dermatology. Tinea Capitis: Diagnosis and Treatment. https://www.aad.org/public/diseases/a-z/tinea-capitis-treatment",
+      "American Academy of Pediatrics. Red Book: Dermatophyte Infections (tinea capitis) treatment guidance. https://publications.aap.org/redbook"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -2616,7 +2630,10 @@
         "contentDomain": "dermatology"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "CDC. Clinical Overview of Shingles (Herpes Zoster): acyclovir, valacyclovir, or famciclovir; treatment most effective when started within 72 hours. https://www.cdc.gov/shingles/hcp/clinical-overview/"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -2672,7 +2689,11 @@
         "contentDomain": "eyes-ears-nose-throat"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "American Academy of Ophthalmology. Herpes Zoster Ophthalmicus: Clinical Pearls. https://www.aao.org/eyenet/article/herpes-zoster-ophthalmicus-pearls",
+      "American Academy of Ophthalmology EyeWiki. Herpes Zoster Ophthalmicus: Hutchinson sign and ocular assessment. https://eyewiki.aao.org/Herpes_Zoster_Ophthalmicus"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -2716,7 +2737,7 @@
         }
       ]
     },
-    "clinicalPearl": "Isotretinoin is highly teratogenic. Follow the current FDA-approved iPLEDGE REMS requirements for enrollment, pregnancy testing, counseling, and pregnancy prevention; requirements changed in 2026, including options for subsequent home testing when the prescriber permits. Verify current program instructions rather than relying on older workflows.",
+    "clinicalPearl": "Isotretinoin is highly teratogenic. Follow the FDA-approved iPLEDGE REMS as currently implemented (modifications effective November 15, 2026): required pre-treatment pregnancy tests must be completed in a medical setting; if the prescriber permits, subsequent monthly tests during and after treatment may be completed outside a medical setting, including at home, with procedures to minimize misinterpretation or falsification. Follow current contraception, counseling, and dispensing requirements.",
     "taxonomy": {
       "subjectId": "womens-health-pregnancy",
       "subtopic": "Isotretinoin safety",
@@ -2728,7 +2749,11 @@
         "contentDomain": "womens-health-pregnancy"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "FDA. iPLEDGE Risk Evaluation and Mitigation Strategy (REMS): modifications implemented November 15, 2026; pre-treatment pregnancy tests in medical setting, subsequent monthly tests may be completed at home if prescriber permits. https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/ipledge-risk-evaluation-and-mitigation-strategy-rems",
+      "FDA. Questions and Answers on the iPLEDGE REMS. https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/questions-and-answers-ipledge-rems"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -2774,17 +2799,21 @@
     },
     "clinicalPearl": "For acne, combine an oral tetracycline-class antibiotic with benzoyl peroxide and appropriate topical retinoid therapy; avoid antibiotic monotherapy and limit duration, then maintain control with topical treatment. Avoid doxycycline in pregnancy; review age-specific labeling and current guidance when prescribing to young children.",
     "taxonomy": {
-      "subjectId": "preventive-health",
+      "subjectId": "dermatology",
       "subtopic": "Doxycycline and acne",
       "difficulty": "moderate"
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "preventive-health"
+        "contentDomain": "dermatology"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "American Academy of Dermatology. Updated Guidelines for the Management of Acne: limit oral antibiotics and use oral/topical antibiotics with benzoyl peroxide. https://www.aad.org/news/updated-guidelines-acne-management",
+      "FDA. Doxycycline Hyclate Prescribing Information: warnings regarding pregnancy and tooth/bone development through age 8. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9f00b2c9-e628-4265-8530-3258dd3cdcd5"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -2840,7 +2869,11 @@
         "contentDomain": "dermatology"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "DermNet. Erythema Multiforme: target lesions, HSV association, and distinction from SJS/TEN. https://dermnetnz.org/topics/erythema-multiforme",
+      "MSD Manual Professional. Erythema Multiforme (reviewed September 2026). https://www.msdmanuals.com/professional/dermatologic-disorders/hypersensitivity-and-reactive-skin-disorders/erythema-multiforme"
+    ]
   },
   {
     "schemaVersion": "1.0.0",
@@ -2896,6 +2929,10 @@
         "contentDomain": "dermatology"
       }
     },
-    "reviewStatus": "draft"
+    "reviewStatus": "draft",
+    "references": [
+      "Vanderbilt University Medical Center. Stevens-Johnson Syndrome/Toxic Epidermal Necrolysis Management Guidelines. 2025: immediate cessation of offending agent and hospital/burn ICU supportive care. https://www.vumc.org/burn/sites/default/files/public_files/Protocols/SJSTEN-Guidelines-2025-07.pdf",
+      "MSD Manual Professional. Stevens-Johnson Syndrome and Toxic Epidermal Necrolysis: immediate drug discontinuation and inpatient supportive care. https://www.msdmanuals.com/professional/dermatologic-disorders/hypersensitivity-and-reactive-skin-disorders/stevens-johnson-syndrome-sjs-and-toxic-epidermal-necrolysis-ten"
+    ]
   }
 ]
