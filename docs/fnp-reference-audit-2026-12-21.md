@@ -348,3 +348,10 @@ FNP source currency queue: **56 groups / 58 reference instances**.
 Eight source groups / eight reference instances were checked: NICE NG65 spondyloarthritis, NG71 Parkinson's disease (two page URLs), NG100 rheumatoid arthritis (reviewed November 2024 with no update warranted), NG148 acute kidney injury (updated October 2024), NG88 heavy menstrual bleeding (updated July 7, 2026), IDSA infectious diarrhea, and the IDSA/SHEA 2021 C. difficile focused update. FNP-WHP-0915 now records the NG88 page's July 2026 update date; the ferritin-testing recommendation change does not alter the LNG-IUS treatment answer.
 
 FNP source currency queue: **48 groups / 50 reference instances**.
+
+
+## Additional specialty-source checks — 2026-12-22
+
+Six further source groups / six reference instances were checked: ASGE foreign-body/food-impaction guidance; FDA TMP-SMX label context; USPSTF unhealthy-drug-use screening; USPSTF hepatitis C screening; the AUA acute-scrotum educational curriculum; and the AHA VGS endocarditis-prevention statement. The 2026 AHA IE diagnosis/management statement was distinguished from the 2021 prevention statement, which remains the current AHA prophylaxis guidance.
+
+FNP source currency queue: **42 groups / 44 reference instances**.
