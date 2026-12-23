@@ -257,6 +257,8 @@ test("FNP currency audit records current checks and the current AHA prevention w
     "https://www.asccp.org/guidelines",
     "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-neonates.htm",
     "https://publications.smfm.org/publications/620-society-for-maternal-fetal-medicine-consult-series-74cell/",
+    "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000628",
+    "https://www.ahajournals.org/doi/10.1161/STR.0000000000000366",
     "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2020/07/15/15/34/2020-acc-expert-consensus-decision-pathway",
     "https://www.asam.org/quality-care/clinical-guidelines/alcohol-withdrawal-management-guideline",
     "https://www.cdc.gov/std/treatment-guidelines/epididymitis.htm",
