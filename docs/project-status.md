@@ -1,5 +1,27 @@
 # PrepEd — Current Project Status
 
+**Current baseline:** 2026-12-24  
+**Production branch:** `Unified-PrepEd-release`  
+**Production commit:** `40fc60c07d978e70af5bbf0f19f30efcd3d99585`  
+**Render service:** `srv-dcils7vavr4c73ceo200`  
+**Production URL:** https://preped.onrender.com/fnp.html
+
+## Current release baseline — supersedes the historical snapshot below
+
+The unified release is the authoritative production branch. Render is configured to deploy this branch with the `checksPass` gate; the live deployment is commit `40fc60c07d978e70af5bbf0f19f30efcd3d99585`. The deployment is live. The production service is a static site built with `npm run check && npm run build:static`, publishing `dist`. This audit's release-candidate branch is separate and must not be deployed or merged without approval.
+
+Current question-bank inventory: FNP-C/FNP-BC share 1,093 questions; AACN CMC has 1,030; Barkley Prep has 553. The FNP banks have separate certification mappings and progress namespaces. CMC and Barkley have separate banks, exam behavior, and progress namespaces.
+
+The existing nine study modes are shared across the four certification views. The current CI suite is defined by `npm run check`, `npm run test:browser`, and `npm run test:preview-smoke`. The latest recorded production-commit workflow run is 51637563947 and completed successfully. This establishes CI success for that commit, not a live browser session against the public Render URL.
+
+The public production host could not be fetched through the available browser/web execution environment during this audit. Render confirms the deployment is live, but direct production browser acceptance remains separately unverified until an environment can reach the public endpoint.
+
+Supabase email/SMTP activation remains intentionally deferred. No authentication configuration or production environment variables are changed by this audit.
+
+---
+
+## Historical project snapshot — 2026-12-23 (superseded)
+
 **Status date:** 2026-12-23  
 **Production branch:** `feat/barkley-prep-foundation`  
 **Production app commit:** `b88407bb1bd8206058c329b205464d74124e093d`  

@@ -4,16 +4,16 @@ PrepEd uses one shared application and one shared set of study modes. The **Cert
 
 | Dropdown option | Question bank | Configuration |
 |---|---:|---|
-| AANPCB FNP-C | 1,087 authored and available | AANPCB blueprint, mappings, and learner progress |
-| ANCC FNP-BC | 1,087 shared FNP questions (1,087 available) | Separate ANCC blueprint, mappings, and learner progress |
-| Barkley Prep | 550 questions | Its own subject organization, question bank, and learner progress |
-| AACN CMC | 1,026 questions | AACN CMC blueprint, exam configuration, and learner progress |
+| AANPCB FNP-C | 1,093 authored and available | AANPCB blueprint, mappings, and learner progress |
+| ANCC FNP-BC | 1,093 shared FNP questions (1,093 available) | Separate ANCC blueprint, mappings, and learner progress |
+| Barkley Prep | 553 questions | Its own subject organization, question bank, and learner progress |
+| AACN CMC | 1,030 questions | AACN CMC blueprint, exam configuration, and learner progress |
 
 Barkley Prep is its own prep option. It is not another name for AANPCB FNP-C, ANCC FNP-BC, or AACN CMC. AACN CMC is a separate cardiac-medicine product. The FNP options share their underlying bank but retain independent blueprint eligibility, exam weighting, and learner records. The inherited 36-card focused-test catalog from the reverse-engineered shell has been removed because it was placeholder content, not 36 supported certification exams. The long-term goal of expanding to 36 certifications is a future product roadmap, not a claim about current support.
 
 ## FNP master question bank
 
-The canonical FNP bank is data/fnp/questions.json (1,087 unique records). The 13 subject JSON files are synchronized category shards retained for subject-level review and validation. Edit the master file, then run npm run sync:fnp-shards followed by npm run check; the validator rejects any master/shard mismatch.
+The canonical FNP bank is data/fnp/questions.json (1,093 unique records). The 13 subject JSON files are synchronized category shards retained for subject-level review and validation. Edit the master file, then run npm run sync:fnp-shards followed by npm run check; the validator rejects any master/shard mismatch.
 
 The current FNP bank includes original item `FNP-GPP-1087`, which addresses responsible verification of AI-generated clinical documentation, a current ANCC Implementation objective and an AANPCB assessment/safety objective.
 
@@ -39,16 +39,16 @@ The former FNP Content Plan panel and its target/actual count rows are not part 
 
 ## Barkley Prep bank
 
-- 550 numbered questions, BARKLEY-0001 through BARKLEY-0550.
-- Stored in data/barkley/batches/ in 12 batches.
+- 553 numbered questions, BARKLEY-0001 through BARKLEY-0553.
+- Stored in data/barkley/batches/ in 13 batches.
 - Each record includes four options, the correct answer, a rationale, explanations for the three distractors, a clinical pearl, references, and a subject classification.
-- The original 1-541.docx remains an unchanged source artifact in the user's Library; nine supplemental questions (542–550) were added to the structured bank.
-- The standardized learner-facing Word copy uses a real Heading 2 for every question so Word's Navigation Pane lists all 541 original source questions and topics; the nine supplemental questions need to be incorporated in a refreshed learner-facing export.
+- The original 1-541.docx remains an unchanged source artifact in the user's Library; 12 supplemental questions (542–553) are included in the structured bank.
+- The standardized learner-facing Word copy uses a real Heading 2 for every question so Word's Navigation Pane lists all 541 original source questions and topics; the 12 supplemental questions need to be incorporated in a refreshed learner-facing export.
 - Questions currently retain draft status. This is not a claim of independent clinician approval.
 
 ## AACN CMC bank
 
-AACN CMC remains separate in content/cmc/ with question IDs CMC-0001 through CMC-1026, its own AACN blueprint (effective November 19, 2026), exam settings, and progress namespace. The CMC branch and question bank are not Barkley Prep.
+AACN CMC remains separate in content/cmc/ with question IDs CMC-0001 through CMC-1030, its own AACN blueprint (effective November 19, 2026), exam settings, and progress namespace. The CMC branch and question bank are not Barkley Prep.
 
 ## Validation and development
 
@@ -56,7 +56,7 @@ AACN CMC remains separate in content/cmc/ with question IDs CMC-0001 through CMC
 - npm run test:browser runs browser-based certification and study-flow checks.
 - Anonymous learner progress is stored locally in certification-specific browser-storage namespaces. Passwordless email magic-link authentication and Supabase cloud-progress sync are implemented for signed-in learners. Production email delivery remains pending Site URL, redirect allow-list, and SMTP configuration.
 
-The current Barkley separation work is on feat/barkley-prep-foundation. It has not been merged into main.
+The unified certification release is maintained on `Unified-PrepEd-release`. The former Barkley production branch was retired after its work was integrated. The protected `main`, FNP foundation, and CMC foundation branches remain separate.
 
 ## Quality assurance and maintenance
 

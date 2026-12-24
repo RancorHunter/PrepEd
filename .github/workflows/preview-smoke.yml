@@ -16,10 +16,10 @@ jobs:
     env:
       PREPED_URL: https://preped-integration-preview.onrender.com
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7.0.1
         with:
           ref: chore/fnp-content-plan-integration
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: 22
           cache: npm

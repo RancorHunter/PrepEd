@@ -2,6 +2,7 @@ name: PrepEd question-bank validation
 on:
   push:
     branches:
+      - "qa/production-readiness-acceptance"
       - "feat/fnp-question-bank-foundation"
       - "integration/unified-certifications"
       - "Unified-PrepEd-release"
@@ -15,21 +16,27 @@ on:
   schedule:
     - cron: "0 14 * * 1"
   workflow_dispatch:
+permissions:
+  contents: read
 concurrency:
   group: preped-validation-${{ github.ref }}
   cancel-in-progress: true
 jobs:
   validate:
+    permissions:
+      contents: read
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: 22
           cache: npm
       - name: Install locked dependencies
         run: npm ci
+      - name: Audit locked npm dependencies
+        run: npm audit --audit-level=high
       - name: Run question-bank, reference, review-inventory, and unit checks
         run: npm run check
       - name: Generate FNP objective-overlap audit artifact
@@ -38,7 +45,7 @@ jobs:
         run: npm run audit:overlap
       - name: Upload FNP objective-overlap audit
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: fnp-objective-overlap-screen-${{ github.run_id }}
           path: artifacts/fnp-objective-overlap-screen.json
@@ -49,7 +56,7 @@ jobs:
         run: npm run audit:cmc-overlap
       - name: Upload CMC objective-overlap audit
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: cmc-objective-overlap-screen-${{ github.run_id }}
           path: data/cmc/duplicate-screen-latest.json
@@ -57,7 +64,7 @@ jobs:
           retention-days: 90
       - name: Upload clinical-review inventory
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: clinical-review-inventory-${{ github.run_id }}
           path: data/clinical-review-inventory.json

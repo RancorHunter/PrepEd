@@ -23,26 +23,34 @@ const activeSessionKey = (examId,scope="default") => "preped:fnp:v1:activeSessio
 const lastActiveSessionScopeKey = examId => "preped:fnp:v1:lastActiveSessionScope:" + examId;
 let loadError = null;
 
-function notice(message, kind="") { if(kind==="error") console.error(message); }
+function notice(message, kind="") { const output=$("appMessage"); if(output){output.textContent=message||"";if(message)output.dataset.kind=kind;else delete output.dataset.kind;} if(kind==="error") console.error(message); }
 function escapeText(value) { return String(value ?? ""); }
 async function jsonFile(path) { const response=await fetch(path); if(!response.ok) throw new Error("Unable to load "+path+" ("+response.status+")"); return response.json(); }
-async function loadBank() {
-  try {
-    state.metadata=await jsonFile("./data/fnp/metadata.json");
+async function ensureFnpBankLoaded(){
+  if(!state.metadata)state.metadata=await jsonFile("./data/fnp/metadata.json");
+  if(!Array.isArray(state.banks["aanpcb-fnp-c"])){
     const fnpQuestions=await jsonFile("./"+state.metadata.masterQuestionFile);
     if(!Array.isArray(fnpQuestions))throw new Error("The FNP master question file must contain a JSON array.");
     state.banks["aanpcb-fnp-c"]=fnpQuestions;
     state.banks["ancc-fnp-bc"]=state.banks["aanpcb-fnp-c"];
+  }
+}
+async function loadBank() {
+  try {
+    await ensureFnpBankLoaded();
     await Promise.all(listCertifications().map(async config=>{
       if(config.blueprintPath)state.blueprints[config.id]=await jsonFile(config.blueprintPath);
       if(config.id===state.examId&&config.loadQuestionBank)state.banks[config.id]=await config.loadQuestionBank();
     }));
     state.questions=state.banks[state.examId]||[];
+    loadError=null;
+    notice("");
     populateSubjectBrowser();updateMetrics();renderProgress();
   }catch(error){loadError=error;notice("The selected certification bank could not be loaded: "+error.message,"error");}
 }
 function homeElements(){return ["homeHero","homeMetrics","homeModes","builderSection","progressPanel","subjectBrowser"];}
 function showHome(){
+  notice("");
   homeElements().forEach(id=>$(id)?.classList.remove("view-hidden"));
   $("subjectDetail").hidden=true;
   $("questionArea").classList.remove("active");
@@ -50,6 +58,7 @@ function showHome(){
   examSelect.disabled=false;
 }
 function showSubjectDetail(subject){
+  notice("");
   state.selectedSubject=subject;
   const available=pool({subjectIds:[subject.id]});
   $("subjectTitle").textContent=subject.label;
@@ -146,6 +155,7 @@ function stopTimer(){ if(state.timerId){clearInterval(state.timerId);state.timer
 function startTimer(seconds){ stopTimer(); state.timerSeconds=seconds; const tick=()=>{const m=String(Math.floor(state.timerSeconds/60)).padStart(2,"0"),s=String(state.timerSeconds%60).padStart(2,"0");$("timer").textContent="Time "+m+":"+s;if(state.timerSeconds<=0){stopTimer();finishSession(true);}else state.timerSeconds--;saveActiveSession();};tick();state.timerId=setInterval(tick,1000);saveActiveSession(); }
 function start(mode, questions, mock=null, timed=false, sessionScope="default") {
   if(!questions.length){notice("No eligible questions were found for this mode. Try another mode or check the selected certification and review status.","error");return;}
+  notice("");
   stopTimer(); homeElements().forEach(id=>$(id)?.classList.add("view-hidden")); $("subjectDetail").hidden=true; examSelect.disabled=true; state.mode=mode; state.sessionScope=sessionScope; state.session=questions; state.mock=mock; state.index=0; state.startedAt=new Date().toISOString(); state.responses={}; state.selected=null; state.submitted=false; state.optionOrder={};
   $("results").classList.remove("show"); $("questionArea").classList.add("active"); $("exitSession").hidden=false;$("exitSession").textContent=sessionScope.startsWith("section:")?"← Back to subject":"← Back to study"; renderQuestion();
   if(timed) startTimer(mock?state.blueprints[state.examId].exam.durationMinutes*60:15*60);
@@ -204,8 +214,9 @@ function renderQuestion(){
     const button=document.createElement("button");button.className="option";button.dataset.optionId=option.id;
     button.textContent=label+". "+option.text;
     if(state.selected===option.id)button.classList.add("selected");
+    button.setAttribute("aria-pressed",String(state.selected===option.id));
     if(state.submitted){button.disabled=true;if(option.id===question.correctOptionId)button.classList.add("correct");else if(option.id===state.selected)button.classList.add("wrong");}
-    button.addEventListener("click",()=>{if(state.submitted)return;state.selected=option.id;document.querySelectorAll(".option").forEach(x=>x.classList.toggle("selected",x===button));saveActiveSession();});
+    button.addEventListener("click",()=>{if(state.submitted)return;state.selected=option.id;document.querySelectorAll(".option").forEach(x=>{const selected=x===button;x.classList.toggle("selected",selected);x.setAttribute("aria-pressed",String(selected));});saveActiveSession();});
     $("options").append(button);
   });
   const bookmarked=getBookmarkedQuestionIds(state.examId).includes(question.questionId);$("bookmark").textContent=bookmarked?"★ Bookmarked":"☆ Bookmark";
@@ -272,17 +283,29 @@ function renderProgress(){
   $("progressDetails").textContent=summary.attempts+" attempts · "+summary.correct+" correct · "+summary.incorrect+" incorrect · "+bookmarks.length+" bookmarked · "+history.length+" completed sessions"+(latest?" · Recent: "+latest:"")+".";
 
 }
+let certificationLoadRequest=0;
 $("examSelect").addEventListener("change",async()=>{
-  state.examId=examSelect.value;state.selectedSubject=null;showHome();
+  const requestedExamId=examSelect.value;
+  const requestId=++certificationLoadRequest;
+  state.examId=requestedExamId;state.selectedSubject=null;showHome();
+  loadError=null;notice("");
   writeStored("selectedCertification", state.examId === "barkley-prep" ? state.examId : null);
-  const config=getCertification(state.examId);
+  const config=getCertification(requestedExamId);
   try{
-    if(config.blueprintPath&&!state.blueprints[state.examId])state.blueprints[state.examId]=await jsonFile(config.blueprintPath);
-    if(!state.banks[state.examId]&&config.loadQuestionBank)state.banks[state.examId]=await config.loadQuestionBank();
-    state.questions=state.banks[state.examId]||[];
+    if(requestedExamId==="aanpcb-fnp-c"||requestedExamId==="ancc-fnp-bc")await ensureFnpBankLoaded();
+    if(requestId!==certificationLoadRequest)return;
+    if(config.blueprintPath&&!state.blueprints[requestedExamId])state.blueprints[requestedExamId]=await jsonFile(config.blueprintPath);
+    if(requestId!==certificationLoadRequest)return;
+    if(!state.banks[requestedExamId]&&config.loadQuestionBank)state.banks[requestedExamId]=await config.loadQuestionBank();
+    if(requestId!==certificationLoadRequest)return;
+    state.questions=state.banks[requestedExamId]||[];
+    loadError=null;
     populateSubjectBrowser();updateMetrics();renderProgress();
     restoreActiveSession();
-  }catch(error){loadError=error;notice("The selected certification bank could not be loaded: "+error.message,"error");}
+  }catch(error){
+    if(requestId!==certificationLoadRequest)return;
+    loadError=error;notice("The selected certification bank could not be loaded: "+error.message,"error");
+  }
 });
 document.querySelectorAll("[data-mode]").forEach(button=>button.addEventListener("click",()=>startMode(button.dataset.mode)));
 $("buildCustom").addEventListener("click",()=>{
