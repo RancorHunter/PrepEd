@@ -4,8 +4,8 @@ PrepEd uses one shared application and one shared set of study modes. The **Cert
 
 | Dropdown option | Question bank | Configuration |
 |---|---:|---|
-| AANPCB FNP-C | 1,086 authored and available | AANPCB blueprint, mappings, and learner progress |
-| ANCC FNP-BC | 1,086 shared FNP questions (1,086 available) | Separate ANCC blueprint, mappings, and learner progress |
+| AANPCB FNP-C | 1,087 authored and available | AANPCB blueprint, mappings, and learner progress |
+| ANCC FNP-BC | 1,087 shared FNP questions (1,087 available) | Separate ANCC blueprint, mappings, and learner progress |
 | Barkley Prep | 550 questions | Its own subject organization, question bank, and learner progress |
 | AACN CMC | 1,026 questions | AACN CMC blueprint, exam configuration, and learner progress |
 
@@ -13,7 +13,9 @@ Barkley Prep is its own prep option. It is not another name for AANPCB FNP-C, AN
 
 ## FNP master question bank
 
-The canonical FNP bank is data/fnp/questions.json (1,086 unique records). The 13 subject JSON files are synchronized category shards retained for subject-level review and validation. Edit the master file, then run npm run sync:fnp-shards followed by npm run check; the validator rejects any master/shard mismatch.
+The canonical FNP bank is data/fnp/questions.json (1,087 unique records). The 13 subject JSON files are synchronized category shards retained for subject-level review and validation. Edit the master file, then run npm run sync:fnp-shards followed by npm run check; the validator rejects any master/shard mismatch.
+
+The current FNP bank includes original item `FNP-GPP-1087`, which addresses responsible verification of AI-generated clinical documentation, a current ANCC Implementation objective and an AANPCB assessment/safety objective.
 
 ## Shared Study Modes
 
