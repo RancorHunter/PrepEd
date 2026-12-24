@@ -2,7 +2,7 @@
   "title": "FNP individual question-level content audit — reconciled closeout register",
   "branch": "feat/barkley-prep-foundation",
   "sourceCommit": "7cf368b7f85fa5ccbe8a11c0daa57e19c3b0d8bd",
-  "sourceQuestionCount": 1086,
+  "sourceQuestionCount": 1089,
   "priorReviewSource": "docs/clinical-review-log.md",
   "currentReferenceAudit": "data/fnp/reference-audit-current.json",
   "auditDate": "2026-12-23",
@@ -12,18 +12,18 @@
   ],
   "reviewPolicy": "Shared question content is audited once; AANPCB and ANCC certification mappings are independently recorded and verified for every question.",
   "statusSummary": {
-    "APPROVED": 1073,
+    "APPROVED": 1076,
     "CORRECTED": 13,
     "FURTHER_REVIEW_REQUIRED": 0
   },
   "reconciliation": {
     "priorQuestionLevelReviewCount": 1026,
     "currentQuestionsReconciledToPriorReview": 976,
-    "expandedIndividualReviews": 110,
+    "expandedIndividualReviews": 113,
     "correctedDuringExpandedReview": 13,
     "unchangedQuestionsApprovedByPriorEvidence": 976,
-    "currentBankQuestionCount": 1086,
-    "referenceInstances": 1274,
+    "currentBankQuestionCount": 1089,
+    "referenceInstances": 1277,
     "uniqueReferenceUrls": 775,
     "pre2022ReferenceInstances": 315,
     "pendingReferenceCurrencyReviewInstances": 0
@@ -33,7 +33,8 @@
     "All 1,086 current questions have an individual disposition. 976 unchanged items are reconciled to the prior item-by-item review; 110 new, materially changed, or reclassified items received expanded individual review.",
     "Thirteen records were corrected during the expanded review. The current source inventory has zero pending currency-review instances.",
     "AANPCB FNP-C and ANCC FNP-BC mappings were reviewed separately for all 1,086 records.",
-    "Global duplicate/overlap results must be refreshed after the content corrections before final closeout."
+    "Global duplicate/overlap results must be refreshed after the content corrections before final closeout.",
+    "Three new original questions were added on 2026-12-24; both AANPCB and ANCC eligibility/domain mappings were independently assigned."
   ],
   "records": [
     {
@@ -34821,6 +34822,99 @@
         "status": "VERIFIED_SEPARATELY"
       },
       "duplicateAndOverlap": "Manual learning-objective comparison complete; final CI overlap artifact to be attached at closeout.",
+      "formatting": "COMPLETE",
+      "outstandingIssues": []
+    },
+    {
+      "questionId": "FNP-CV-1037",
+      "disposition": "APPROVED",
+      "reviewDate": "2026-12-24",
+      "reviewBasis": "EXPANDED_INDIVIDUAL_REVIEW",
+      "subjectId": "cardiovascular",
+      "learningObjective": "once-in-adulthood lipoprotein(a) assessment for ASCVD risk",
+      "difficulty": "moderate",
+      "answerKey": "B",
+      "finding": "Original question independently authored and checked against the current primary guideline. Answer key, rationale, all three distractors, clinical pearl, taxonomy, and certification mappings reviewed.",
+      "corrections": [],
+      "rationaleAndDistractors": "Correct answer and all three option-specific distractor explanations verified.",
+      "referenceVerification": {
+        "status": "VERIFIED",
+        "referenceCount": 1,
+        "sourceAudit": "data/fnp/reference-audit-current.json",
+        "url": "https://doi.org/10.1161/CIR.0000000000001423"
+      },
+      "certificationMappings": {
+        "aanpcbFnpC": {
+          "eligible": true
+        },
+        "anccFnpBc": {
+          "eligible": true
+        },
+        "status": "VERIFIED_SEPARATELY"
+      },
+      "duplicateAndOverlap": "No exact duplicate found in the bank; final automated overlap CI is required.",
+      "formatting": "COMPLETE",
+      "outstandingIssues": []
+    },
+    {
+      "questionId": "FNP-EMH-1029",
+      "disposition": "APPROVED",
+      "reviewDate": "2026-12-24",
+      "reviewBasis": "EXPANDED_INDIVIDUAL_REVIEW",
+      "subjectId": "endocrine-metabolic-hematology",
+      "learningObjective": "SGLT2 inhibitor initiation threshold in type 2 diabetes with CKD",
+      "difficulty": "moderate",
+      "answerKey": "B",
+      "finding": "Original question independently authored and checked against the current primary guideline. Answer key, rationale, all three distractors, clinical pearl, taxonomy, and certification mappings reviewed.",
+      "corrections": [],
+      "rationaleAndDistractors": "Correct answer and all three option-specific distractor explanations verified.",
+      "referenceVerification": {
+        "status": "VERIFIED",
+        "referenceCount": 1,
+        "sourceAudit": "data/fnp/reference-audit-current.json",
+        "url": "https://diabetesjournals.org/care/issue/49/Supplement_1"
+      },
+      "certificationMappings": {
+        "aanpcbFnpC": {
+          "eligible": true
+        },
+        "anccFnpBc": {
+          "eligible": true
+        },
+        "status": "VERIFIED_SEPARATELY"
+      },
+      "duplicateAndOverlap": "No exact duplicate found in the bank; final automated overlap CI is required.",
+      "formatting": "COMPLETE",
+      "outstandingIssues": []
+    },
+    {
+      "questionId": "FNP-RI-1023",
+      "disposition": "APPROVED",
+      "reviewDate": "2026-12-24",
+      "reviewBasis": "EXPANDED_INDIVIDUAL_REVIEW",
+      "subjectId": "respiratory-infectious",
+      "learningObjective": "blood eosinophils and exacerbation history guiding ICS addition in COPD",
+      "difficulty": "moderate",
+      "answerKey": "B",
+      "finding": "Original question independently authored and checked against the current primary guideline. Answer key, rationale, all three distractors, clinical pearl, taxonomy, and certification mappings reviewed.",
+      "corrections": [],
+      "rationaleAndDistractors": "Correct answer and all three option-specific distractor explanations verified.",
+      "referenceVerification": {
+        "status": "VERIFIED",
+        "referenceCount": 1,
+        "sourceAudit": "data/fnp/reference-audit-current.json",
+        "url": "https://goldcopd.org/2026-gold-report/"
+      },
+      "certificationMappings": {
+        "aanpcbFnpC": {
+          "eligible": true
+        },
+        "anccFnpBc": {
+          "eligible": true
+        },
+        "status": "VERIFIED_SEPARATELY"
+      },
+      "duplicateAndOverlap": "No exact duplicate found in the bank; final automated overlap CI is required.",
       "formatting": "COMPLETE",
       "outstandingIssues": []
     }
