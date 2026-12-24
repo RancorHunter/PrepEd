@@ -4,11 +4,11 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-test("Barkley bank has 550 sequential unique questions", () => {
+test("Barkley bank has 553 sequential unique questions", () => {
   const all = [];
   for (let i=1;i<=12;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
-  assert.equal(all.length,550);
-  assert.equal(new Set(all.map(q=>q.questionId)).size,550);
+  assert.equal(all.length,553);
+  assert.equal(new Set(all.map(q=>q.questionId)).size,553);
   all.sort((a,b)=>a.number-b.number);
   all.forEach((q,i)=>{assert.equal(q.number,i+1);assert.equal(q.questionId,`BARKLEY-${String(i+1).padStart(4,"0")}`);});
 });
@@ -17,12 +17,12 @@ test("Barkley audit register individually verifies every active question with co
   for (let i=1;i<=12;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
   const reg=JSON.parse(fs.readFileSync(path.join(root,"data/barkley/clinical-review/audit-register.json"),"utf8"));
   const byId=new Map(reg.questions.map(q=>[q.questionId,q]));
-  assert.equal(byId.size,550);
+  assert.equal(byId.size,553);
   for(const q of all){assert.ok(byId.has(q.questionId),`missing audit record ${q.questionId}`);assert.equal(byId.get(q.questionId).subjectId,q.taxonomy.subjectId);}
   const required=["clinical_accuracy","answer_key","four_options","correct_rationale","three_distractor_explanations","clinical_pearl","primary_reference_support","subject_mapping","clarity","educational_value"];
   for(const q of reg.questions){assert.equal(q.disposition,"corrected_and_verified",q.questionId);assert.ok(required.every(s=>q.auditScope.includes(s)),q.questionId+" audit scope");assert.deepEqual(q.unresolved,[],q.questionId+" unresolved findings");}
   for(const q of all){assert.ok(q.references?.some(r=>r.includes("http://")||r.includes("https://")),q.questionId+" traceable references");}
-  assert.equal(new Set(all.map(q=>q.stem.toLowerCase().replace(/[^a-z0-9]+/g," ").trim())).size,550,"exact normalized stem duplicates");
+  assert.equal(new Set(all.map(q=>q.stem.toLowerCase().replace(/[^a-z0-9]+/g," ").trim())).size,553,"exact normalized stem duplicates");
 });
 
 
