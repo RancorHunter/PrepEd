@@ -55,8 +55,12 @@ async function verifySubjectNavigation(certification, expectedCount) {
 }
 
 async function verifyQuickQuestion(certification, expectedCount) {
+  const bankLoadStartedAt = Date.now();
   await page.goto(baseUrl + "/fnp.html?certification=" + certification, { waitUntil: "domcontentloaded" });
   await waitForBankCount(expectedCount);
+  const bankReadyMs = Date.now() - bankLoadStartedAt;
+  assert.ok(bankReadyMs < 30000, certification + " question bank becomes ready within the 30-second load budget");
+  console.log(certification + ": bank ready in " + bankReadyMs + "ms");
   await page.locator('[data-mode="quick"]').click();
   await page.locator("#questionArea.active").waitFor({ timeout: 30000 });
   await page.locator(".option").first().click();
