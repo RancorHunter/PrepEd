@@ -2,10 +2,10 @@
   "schemaVersion": "1.0.0",
   "auditName": "PrepEd individual CMC audit",
   "bank": "AACN CMC",
-  "branch": "feat/barkley-prep-foundation",
+  "branch": "feat/certification-question-expansion-2026-12",
   "sourcePath": "content/cmc/batches/",
-  "sourceQuestionCount": 1029,
-  "uniqueQuestionIds": 1029,
+  "sourceQuestionCount": 1030,
+  "uniqueQuestionIds": 1030,
   "criteria": [
     "answer_key_correctness",
     "correct_answer_rationale",
@@ -23,14 +23,14 @@
     "FURTHER_REVIEW_REQUIRED": "At least one required criterion remains unverified or unresolved."
   },
   "statusSummary": {
-    "total": 1029,
-    "approved": 1029,
+    "total": 1030,
+    "approved": 1030,
     "corrected": 0,
     "furtherReviewRequired": 0,
     "priorBatchReportsReconciled": 1025,
-    "newQuestionIndividuallyAudited": 4,
+    "newQuestionIndividuallyAudited": 5,
     "updatedAt": "2026-12-24",
-    "note": "All 1,029 CMC questions now have an individual expanded-audit disposition. This audit status is separate from any release approval process."
+    "note": "All 1,030 CMC questions now have an individual expanded-audit disposition. This audit status is separate from any release approval process."
   },
   "records": [
     {
@@ -75150,6 +75150,86 @@
         "difficultyAndConstruction": "Appropriate CMC-level application; options are distinct and one answer is best supported by current guideline.",
         "formatting": "Four options, one key, complete correct rationale, three distractor explanations, clinical pearl, and primary reference.",
         "method": "Original question individually reviewed against the 2026 AHA/ACC multisociety hypertrophic cardiomyopathy guideline and the official AACN CMC blueprint.",
+        "corrections": [],
+        "unresolved": []
+      }
+    },
+    {
+      "questionId": "CMC-1030",
+      "certificationApplicability": [
+        "cmc"
+      ],
+      "sourcePath": "content/cmc/batches/batch-023.json",
+      "reviewDisposition": "APPROVED",
+      "priorReviewEvidence": {
+        "clinicalReviewStatus": "evidence_based_verified",
+        "note": "New original question individually reviewed against current FDA digoxin prescribing information and peer-reviewed consensus guidance."
+      },
+      "originalReviewFindings": [
+        "The FDA label describes a 6–8-hour tissue-distribution phase and recommends sampling just before the next dose or at least 6 hours after the last dose. Renal impairment prolongs digoxin elimination; clinical findings and electrolyte status must be considered."
+      ],
+      "correctnessAssessment": "VERIFIED",
+      "rationaleAssessment": "VERIFIED",
+      "distractorAssessments": [
+        {
+          "optionId": "B",
+          "assessment": "VERIFIED; An early post-dose value alone does not establish life-threatening toxicity or justify digoxin immune Fab."
+        },
+        {
+          "optionId": "C",
+          "assessment": "VERIFIED; Renal impairment reduces digoxin clearance and increases exposure; it does not accelerate elimination."
+        },
+        {
+          "optionId": "D",
+          "assessment": "VERIFIED; A 2-hour concentration is obtained during the tissue-distribution phase and is not equivalent to a trough."
+        }
+      ],
+      "referenceVerification": {
+        "status": "VERIFIED_AGAINST_CURRENT_PRIMARY_LABEL_AND_PEER_REVIEWED_CONSENSUS",
+        "referenceCount": 2,
+        "urls": [
+          "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021648s013lbl.pdf",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC10599802/"
+        ],
+        "evidencePath": "content/cmc/clinical-review/batch-023-evidence-based-review-2026-12-24.md"
+      },
+      "blueprintAlignment": {
+        "status": "VERIFIED_AGAINST_CMC_DOMAIN_AND_OBJECTIVE",
+        "domain": "IV. Monitoring and Diagnostics",
+        "learningObjective": "Post-distribution serum digoxin concentration timing and interpretation"
+      },
+      "duplicateScreening": {
+        "status": "VERIFIED_NO_EXACT_OR_NEAR_DUPLICATE_FOUND",
+        "evidencePath": "content/cmc/clinical-review/batch-023-evidence-based-review-2026-12-24.md"
+      },
+      "difficultyAndConstruction": {
+        "status": "VERIFIED; clinically relevant application requiring interpretation of drug-level timing, renal function, electrolyte risk, and clinical findings"
+      },
+      "formattingAndCompleteness": {
+        "status": "VERIFIED; four options, one answer key, complete rationale, all three distractor explanations, clinical pearl, and two current references"
+      },
+      "corrections": [],
+      "outstandingIssues": [],
+      "questionLocator": {
+        "questionId": "CMC-1030",
+        "batchNumber": 23
+      },
+      "expandedReview": {
+        "reviewedAt": "2026-12-24",
+        "reviewMethod": "Original question individually reviewed against the 2025 FDA-approved digoxin prescribing information and the 2023 peer-reviewed consensus review; mapped to the current AACN CMC blueprint.",
+        "answerKey": "VERIFIED_A",
+        "correctRationale": "VERIFIED; the 2-hour sample is within the 6–8-hour distribution phase; renal impairment and hypokalemia increase toxicity risk; clinical findings should guide immediate management and a properly timed level should be obtained.",
+        "distractors": {
+          "B": "VERIFIED; early level alone does not indicate life-threatening toxicity or Fab.",
+          "C": "VERIFIED; renal impairment decreases clearance.",
+          "D": "VERIFIED; early post-dose concentration is not a trough."
+        },
+        "references": "VERIFIED against current FDA label and peer-reviewed consensus review.",
+        "blueprintAndObjective": "IV. Monitoring and Diagnostics — post-distribution serum digoxin concentration timing and interpretation.",
+        "duplicateScreen": "Full existing CMC bank search found two digoxin items: CMC-0081 tests recognition of toxicity; CMC-0982 tests antidote for life-threatening toxicity. Neither tests early post-dose level timing; no exact or near-duplicate objective found.",
+        "difficultyAndConstruction": "Appropriate CMC-level application; one defensible best answer and plausible distractors.",
+        "formatting": "Four options, one key, complete rationale, three distractor explanations, clinical pearl, and two current references.",
+        "method": "Original question individually reviewed against the 2025 FDA-approved digoxin prescribing information and the 2023 peer-reviewed consensus review.",
         "corrections": [],
         "unresolved": []
       }
