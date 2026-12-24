@@ -6,7 +6,7 @@ import { fileURLToPath } from "node:url";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = relative => JSON.parse(fs.readFileSync(path.join(root, relative), "utf8"));
-const batches = Array.from({ length: 22 }, (_, index) => {
+const batches = Array.from({ length: 23 }, (_, index) => {
   const number = String(index + 1).padStart(3, "0");
   const batch = read("content/cmc/batches/batch-" + number + ".json");
   return Array.isArray(batch) ? batch : batch.questions;
@@ -46,16 +46,16 @@ test("all pre-2022 CMC references map to completed source-currency reviews", () 
 test("CMC reference inventory and source-year corrections reconcile", () => {
   const summary = read("data/cmc/reference-audit.json");
   const references = questions.flatMap(question => question.references || []);
-  assert.equal(questions.length, 1029);
-  assert.equal(references.length, 1167);
-  assert.equal(new Set(references.map(reference => normalizeUrl(reference.url))).size, 362);
-  assert.equal(summary.referenceInstances, 1167);
-  assert.equal(summary.uniqueNormalizedUrls, 362);
+  assert.equal(questions.length, 1030);
+  assert.equal(references.length, 1169);
+  assert.equal(new Set(references.map(reference => normalizeUrl(reference.url))).size, 364);
+  assert.equal(summary.referenceInstances, 1169);
+  assert.equal(summary.uniqueNormalizedUrls, 364);
   assert.equal(summary.pre2022ReferenceInstances, 284);
   assert.equal(summary.pendingCurrencyReviewSourceGroups, 0);
   assert.equal(summary.pendingCurrencyReviewReferenceInstances, 0);
   assert.equal(auditFiles[0].pre2022ReferenceInstances, 135);
-  assert.equal(auditFiles[1].pre2022ReferenceInstances, 149);
+  assert.equal(auditFiles[1].pre2022ReferenceInstances, 149);\n  assert.equal(auditFiles[2].pre2022ReferenceInstances, 0);
 });
 
 test("CMC targeted guideline references use their exact current sources and publication years", () => {
