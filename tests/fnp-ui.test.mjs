@@ -64,7 +64,7 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
   assert.equal(env.get("subjectDetail").hidden,false,"clicking a subject opens a separate detail screen");
   assert.equal(env.get("position").textContent,"","questions do not start until the learner chooses Start");
   env.get("startSubject").click();
-  assert.equal(env.get("position").textContent,"1 / 128","Start opens all eligible questions assigned to the subject");
+  assert.equal(env.get("position").textContent,"1 / 129","Start opens all eligible questions assigned to the subject");
   assert.match(env.get("modePill").textContent,/Cardiovascular · Section Review/);
   env.get("next").click();
   assert.equal(env.get("position").textContent,"2 / 128");
@@ -176,7 +176,7 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
 
   const release=installEnvironment({search:"?certification=aanpcb-fnp-c",prompt:"hypertension",values:env.values});
   await import("../js/fnp-app.js?ui-test=release-gating");
-  await waitFor(()=>release.get("bankCount").textContent==="1089");
+  await waitFor(()=>release.get("bankCount").textContent==="1090");
   assert.equal(release.get("status").textContent,"");
   assert.equal(release.get("categories").children.length,13,"standard FNP view exposes all subjects without the content-plan panel");
   assert.equal(release.get("attemptCount").textContent,"145","AANPCB attempt history, including unanswered scored mock items, survives app reload");
@@ -200,7 +200,7 @@ test("interrupted FNP section review resumes at the saved question",async t=>{
   values.set("preped:fnp:v1:lastActiveSessionScope:aanpcb-fnp-c",JSON.stringify("section:cardiovascular"));
   const env=installEnvironment({search:"?preview=drafts",values});
   await import("../js/fnp-app.js?ui-test=resume-section");
-  await waitFor(()=>env.get("position").textContent==="4 / 128");
+  await waitFor(()=>env.get("position").textContent==="4 / 129");
   assert.match(env.get("modePill").textContent,/Cardiovascular · Section Review/);
   assert.equal(env.get("status").textContent,"");
 });
@@ -217,15 +217,15 @@ test("CMC subject selection opens a separate detail screen before section practi
   assert.equal(env.get("subjectDetail").hidden,false);
   assert.equal(env.get("position").textContent,"");
   env.get("startSubject").click();
-  assert.equal(env.get("position").textContent,"1 / 207","Start opens all eligible questions in the selected CMC domain");
+  assert.equal(env.get("position").textContent,"1 / 208","Start opens all eligible questions in the selected CMC domain");
   assert.match(env.get("modePill").textContent,/Section Review/);
 });
 
 
 test("FNP currency audit records current checks and the current AHA prevention wallet card", () => {
   const audit = read("data/fnp/reference-audit-current.json");
-  assert.equal(audit.referenceInstances, 1274);
-  assert.equal(audit.uniqueNormalizedUrls, 775);
+  assert.equal(audit.referenceInstances, 1279);
+  assert.equal(audit.uniqueNormalizedUrls, 777);
   assert.equal(audit.pendingCurrencyReviewSourceGroups, 0);
   assert.equal(audit.pendingCurrencyReviewReferenceInstances, 0);
   const currentUrls = [
