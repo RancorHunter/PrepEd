@@ -18,7 +18,7 @@
 
 ## Distractor review
 
-- **B:** Incorrect. An early 2-hour concentration alone does not establish life-threatening toxicity or justify Fab. The case does not describe ventricular arrhythmia, hemodynamic instability, or significant hyperkalemia.
+- **B:** Incorrect. An early 2-hour concentration alone does not establish life-threatening toxicity or justify Fab. The case describes stable hemodynamics and no high-grade AV block, ventricular arrhythmia, or significant hyperkalemia.
 - **C:** Incorrect. Renal impairment decreases digoxin clearance and increases exposure; it does not accelerate elimination. The symptoms and ECG changes argue against giving the next dose before reassessment.
 - **D:** Incorrect. A post-dose level collected during the 6–8-hour distribution phase is not equivalent to a trough.
 
