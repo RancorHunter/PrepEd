@@ -146,8 +146,8 @@ PrepEd should use these reports only to identify legitimate clinical objectives.
 
 ## Official blueprint anchors
 
-- AANPCB's current public FNP exam page describes 150 multiple-choice items and the four clinical domains Assess, Diagnose, Plan, and Evaluate, with a separate lifespan distribution. [AANPCB FNP exam](https://www.aanpcert.org/certify/fnp-exam/).
-- ANA's ANCC FNP review page states that its course aligns with the FNP-BC exam outline effective October 30, 2026. [ANA FNP-BC review course](https://www.nursingworld.org/continuing-education/FNP-Review-2609/).
+- AANPCB's current public FNP exam page describes 150 multiple-choice items, 135 scored items, four clinical domains (Assess 43/32%, Diagnose 36/26.5%, Plan 36/26.5%, Evaluate 20/15%), and the cross-cutting lifespan distribution: newborn 3, infant 4, toddler 5, child 6, adolescent 12, young adult 30, middle adult 35, older adult 40. [AANPCB FNP exam](https://www.aanpcert.org/certify/fnp-exam/).
+- ANCC's official FNP Test Content Outline effective October 30, 2026 assigns 26 Assessment (17%), 25 Diagnosis (17%), 29 Planning (19%), 50 Implementation (33%), and 20 Evaluation (13%) scored items. [Official ANCC FNP Test Content Outline (PDF)](https://www.nursingworld.org/globalassets/study-aids/family-nurse-practitioner-tco_04062026.pdf).
 - AACN announced revised CMC/CSC test plans effective November 19, 2026. [AACN revised CMC/CSC exam plans](https://www.aacn.org/newsroom/revised-cmc-csc-exams-launch-nov-19-2026).
 
 ## Clinical validation sources for question-authoring leads
@@ -176,3 +176,34 @@ The expansion branch was inspected directly:
 4. Older reports are retained for longitudinal topic leads, but clinical recommendations and exam formats must be checked against current official sources.
 5. Search indexing is imperfect; deleted, private, inaccessible, or unindexed content may be missed.
 6. The thread register captures useful surfaced material, not every Reddit mention of FNP or CMC.
+
+
+## PrepEd changes made from this research
+
+- Added **FNP-DH-0994**, an original molluscum contagiosum recognition and conservative-management question. A full-text scan of the preceding 1,090-question FNP master bank found no molluscum-specific item. The item is mapped to AANPCB Plan and ANCC Implementation, with all three distractors explained and two current CDC references. It is present in the master bank, dermatology shard, coverage inventory, metadata, clinical-review inventory, reference audit, and individual audit register.
+- FNP bank count is now **1,091** on this expansion branch. The new question is editorially reviewed and remains pending independent clinical review and release approval.
+- Corrected the ANCC blueprint JSON: the existing file had already been labeled effective October 30, 2026 but retained the old 2022 domain counts. It now matches the official 2026 outline (26/25/29/50/20). The official outline's increased Implementation allocation (33%) and explicit responsible/ethical technology content are now reflected.
+- Corrected the AANPCB age-distribution counts to the current official page (middle adult 35 and older adult 40; previously stored as 34 and 41).
+- Added automated assertions for the current ANCC domain counts, official source URL, and AANPCB lifespan distribution.
+
+### Existing FNP blueprint-mapping distribution
+
+A programmatic count of the 1,091 FNP question records after adding FNP-DH-0994 gives:
+
+| Certification view | Domain | Bank records mapped | Share of bank | Official exam share |
+|---|---|---:|---:|---:|
+| AANPCB FNP-C | Assess | 261 | 23.9% | 32% |
+| AANPCB FNP-C | Diagnose | 193 | 17.7% | 26.5% |
+| AANPCB FNP-C | Plan | 520 | 47.7% | 26.5% |
+| AANPCB FNP-C | Evaluate | 117 | 10.7% | 15% |
+| ANCC FNP-BC | Assessment | 254 | 23.3% | 17% |
+| ANCC FNP-BC | Diagnosis | 191 | 17.5% | 17% |
+| ANCC FNP-BC | Planning | 228 | 20.9% | 19% |
+| ANCC FNP-BC | Implementation | 322 | 29.5% | 33% |
+| ANCC FNP-BC | Evaluation | 96 | 8.8% | 13% |
+
+This is the share of bank records carrying each mapping, **not** a claim that the exam will contain those proportions or that every mapped question has equal psychometric value. It does expose a bank-allocation issue: AANPCB Plan is heavily overrepresented while Assess, Diagnose, and Evaluate are underrepresented; ANCC Evaluation and Implementation are underrepresented relative to their new outline. Future expansion should prioritize those mapped domains while maintaining lifespan and clinical-category coverage.
+
+### CMC integration decision
+
+The CMC bank remains at **1,029** questions and 22 batches. No Reddit-derived CMC question was inserted in this pass because the bank already contains substantial material in the strongest reported topic clusters, including digoxin toxicity, temporary pacemaker oversensing/undersensing, cardiac tamponade, IABP timing, LVAD alarms, PA catheter waveforms, valve disorders, SGLT2 sick-day management, and HFrEF medication optimization. A complete semantic comparison of all 1,029 CMC items is still required before adding another question; a keyword-only sample is not enough to justify a new item.
