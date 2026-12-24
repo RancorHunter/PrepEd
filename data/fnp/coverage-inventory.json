@@ -36800,22 +36800,23 @@
     {
       "questionId": "FNP-CV-1037",
       "category": "cardiovascular",
-      "stem": "A 48-year-old adult with no known atherosclerotic cardiovascular disease has a routine lipid profile showing an LDL-C of 112 mg/dL. There is no prior lipoprotein(a) result. Which additional test is recommended at least once in adulthood to refine lifetime ASCVD risk assessment?",
-      "subtopic": "once-in-adulthood lipoprotein(a) assessment for ASCVD risk",
-      "difficulty": "moderate",
+      "stem": "A 63-year-old adult with type 2 diabetes, chronic kidney disease, and triglycerides of 230 mg/dL is taking a maximally tolerated statin. LDL-C is 62 mg/dL and non-HDL-C is at the individualized goal. Which additional laboratory measurement may help determine whether further lipid-lowering therapy is warranted?",
+      "subtopic": "apoB measurement to guide lipid-lowering intensification after LDL-C goal attainment",
+      "difficulty": "hard",
       "bodySystems": [
-        "cardiovascular"
+        "cardiovascular",
+        "endocrine"
       ],
       "ageGroups": [
         "middle-adult"
       ],
       "aanpcb": {
         "eligible": true,
-        "practiceDomain": "assess"
+        "practiceDomain": "plan"
       },
       "ancc": {
         "eligible": true,
-        "contentDomain": "assessment"
+        "contentDomain": "planning"
       },
       "references": [
         {
@@ -36827,16 +36828,16 @@
         }
       ],
       "reviewStatus": "clinically_reviewed",
-      "clinicalPearl": "Measure Lp(a) at least once in adulthood; fasting is unnecessary, and elevated values are a risk-enhancing factor."
+      "clinicalPearl": "In patients with diabetes, CKM syndrome, ASCVD, or high triglycerides already receiving lipid-lowering therapy, apoB can help assess residual atherogenic particle burden after LDL-C goals are reached."
     },
     {
       "questionId": "FNP-EMH-1029",
       "category": "endocrine-metabolic-hematology",
-      "stem": "A 59-year-old adult with type 2 diabetes has chronic kidney disease with an eGFR of 23 mL/min/1.73 m² and persistent albuminuria. The patient is not receiving dialysis and has no contraindication to an SGLT2 inhibitor. Which treatment approach is supported by current diabetes guidance?",
-      "subtopic": "SGLT2 inhibitor initiation threshold in type 2 diabetes with CKD",
-      "difficulty": "moderate",
+      "stem": "A 58-year-old adult with stage 4 chronic kidney disease who is not receiving dialysis has hemoglobin 9.8 g/dL, ferritin 180 ng/mL, and transferrin saturation 20%. There is no active infection or evidence of ongoing blood loss. Which initial treatment is supported by the 2026 KDIGO anemia guideline?",
+      "subtopic": "iron initiation thresholds for anemia in nondialysis CKD",
+      "difficulty": "hard",
       "bodySystems": [
-        "endocrine",
+        "hematopoietic",
         "genitourinary-and-renal"
       ],
       "ageGroups": [
@@ -36852,27 +36853,27 @@
       },
       "references": [
         {
-          "title": "Standards of Care in Diabetes—2026, Chronic Kidney Disease and Risk Management",
-          "organization": "American Diabetes Association",
-          "url": "https://diabetesjournals.org/care/issue/49/Supplement_1",
+          "title": "KDIGO 2026 Clinical Practice Guideline for the Management of Anemia in Chronic Kidney Disease",
+          "organization": "Kidney Disease: Improving Global Outcomes",
+          "url": "https://kdigo.org/guidelines/anemia-in-ckd/",
           "year": 2026,
           "accessedOn": "2026-12-24"
         }
       ],
       "reviewStatus": "clinically_reviewed",
-      "clinicalPearl": "For type 2 diabetes with CKD, consider an SGLT2 inhibitor at eGFR ≥20 mL/min/1.73 m² for kidney and cardiovascular protection."
+      "clinicalPearl": "In nondialysis CKD with anemia, consider iron when ferritin is 100–300 ng/mL and TSAT is below 25%; correct iron deficiency before ESA therapy."
     },
     {
       "questionId": "FNP-RI-1023",
       "category": "respiratory-infectious",
-      "stem": "A 64-year-old adult with COPD has had two moderate exacerbations requiring systemic corticosteroids despite adherence to a LABA/LAMA inhaler. The blood eosinophil count is 360 cells/µL, and there is no history of recurrent pneumonia. Which medication adjustment is most appropriate to discuss?",
-      "subtopic": "blood eosinophils and exacerbation history guiding ICS addition in COPD",
+      "stem": "A 29-year-old adult with asthma uses a short-acting bronchodilator only a few times per month. The patient has no current inhaled corticosteroid prescription and asks whether a rescue inhaler alone is sufficient. Which treatment approach is preferred by the 2026 GINA strategy for adults and adolescents?",
+      "subtopic": "ICS-formoterol anti-inflammatory reliever strategy in adult asthma",
       "difficulty": "moderate",
       "bodySystems": [
         "respiratory"
       ],
       "ageGroups": [
-        "middle-adult"
+        "young-adult"
       ],
       "aanpcb": {
         "eligible": true,
@@ -36880,19 +36881,19 @@
       },
       "ancc": {
         "eligible": true,
-        "contentDomain": "planning"
+        "contentDomain": "implementation"
       },
       "references": [
         {
-          "title": "Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 Report",
-          "organization": "Global Initiative for Chronic Obstructive Lung Disease",
-          "url": "https://goldcopd.org/2026-gold-report/",
+          "title": "Global Strategy for Asthma Management and Prevention, 2026",
+          "organization": "Global Initiative for Asthma",
+          "url": "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf",
           "year": 2026,
           "accessedOn": "2026-12-24"
         }
       ],
       "reviewStatus": "clinically_reviewed",
-      "clinicalPearl": "In COPD with exacerbations despite LABA/LAMA, use exacerbation history and blood eosinophils to guide ICS addition; do not use ICS alone."
+      "clinicalPearl": "For adults and adolescents with asthma, GINA 2026 prefers an ICS-containing reliever strategy; avoid SABA-only or LABA-only treatment."
     }
   ]
 }
