@@ -84,7 +84,7 @@ test("authoritative FNP master JSON matches all category shards", () => {
   const metadata = read("data/fnp/metadata.json");
   const master = read(metadata.masterQuestionFile);
   assert.ok(Array.isArray(master));
-  assert.equal(master.length, 1086);
+  assert.equal(master.length, 1089);
   assert.equal(new Set(master.map(question => question.questionId)).size, master.length);
   for (const category of metadata.categories) {
     assert.deepEqual(master.filter(question => question.taxonomy?.subjectId === category.id), read(category.file), category.id + " shard matches master");
@@ -1432,8 +1432,8 @@ test("standard FNP availability includes all clinically reviewed content with no
   assert.deepEqual(releaseStatuses, ["clinically_reviewed", "approved_for_release"]);
   assert.deepEqual(getCertification("ancc-fnp-bc").releaseStatuses, releaseStatuses);
   const available = questions.filter(question => releaseStatuses.includes(question.reviewStatus));
-  assert.equal(available.length, 1086);
-  assert.equal(questions.length, 1086);
+  assert.equal(available.length, 1089);
+  assert.equal(questions.length, 1089);
   assert.equal(questions.length - available.length, 0);
   assert.ok(available.every(question => question.examMappings.aanpcbFnpC.eligible && question.examMappings.anccFnpBc.eligible));
 });
@@ -1711,8 +1711,8 @@ test("historical AAFP reviews are supplemented by current IDSA, AAOS, and SANJO 
 
 test("FNP metadata review summary matches the 1,086 question records", () => {
   const metadata = read("data/fnp/metadata.json");
-  assert.equal(metadata.reviewSummary.totalQuestions, 1086);
-  assert.equal(metadata.reviewSummary.clinicallyReviewed, 1086);
+  assert.equal(metadata.reviewSummary.totalQuestions, 1089);
+  assert.equal(metadata.reviewSummary.clinicallyReviewed, 1089);
   assert.equal(metadata.reviewSummary.pendingClinicalReview, 0);
   assert.equal(metadata.reviewSummary.draft, 0);
   assert.equal(metadata.reviewSummary.needsRevision, 0);
