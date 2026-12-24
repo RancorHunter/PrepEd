@@ -75015,7 +75015,7 @@
         "note": "Existing bank status and source-level reference/overlap reviews are prior evidence, not a complete per-question audit against every expanded criterion."
       },
       "originalReviewFindings": [
-        "2026 AHA/ACC PE guideline; systemic thrombolysis plus anticoagulation is reasonable in selected highest-risk PE with acceptable bleeding risk."
+        "Original LVAD low-flow alarm question individually checked against the 2023 ISHLT mechanical circulatory support guideline; prioritizes patient stability, LVAD-team contact, controller/device review, reversible causes, and safe escalation."
       ],
       "correctnessAssessment": "VERIFIED",
       "rationaleAssessment": "VERIFIED",
@@ -75035,12 +75035,13 @@
       ],
       "referenceVerification": {
         "status": "VERIFIED_AGAINST_CURRENT_PRIMARY_GUIDELINE",
-        "referenceCount": 1
+        "referenceCount": 1,
+        "url": "https://www.ishlt.org/docs/default-source/standards-guidelines/2023_guideline_ishlt_mcs10yearupdate.pdf"
       },
       "blueprintAlignment": {
         "status": "VERIFIED_AGAINST_CMC_DOMAIN_AND_OBJECTIVE",
-        "domain": "II. Non-Cardiovascular Conditions",
-        "learningObjective": "High-risk acute pulmonary embolism with hemodynamic instability"
+        "domain": "I. Cardiovascular Conditions",
+        "learningObjective": "Initial response to a low-flow left ventricular assist device alarm"
       },
       "duplicateScreening": {
         "status": "VERIFIED_NO_EXACT_OR_NEAR_DUPLICATE_FOUND"
@@ -75068,13 +75069,14 @@
           "D": "VERIFIED_INCORRECT; bubbling indicates ongoing air leak and does not establish resolution."
         },
         "references": "VERIFIED; 2023 BTS clinical statement and online appendix directly address continuous bubbling, checking disconnection/dislodgement/loose connections, and avoiding clamping of a bubbling tube.",
-        "blueprintAndObjective": "High-risk acute pulmonary embolism with hemodynamic instability",
+        "blueprintAndObjective": "Initial response to a low-flow left ventricular assist device alarm",
         "duplicateScreen": "VERIFIED; exact-stem screen returned zero duplicates; CMC-1026 was not in the 14 remaining candidate pairs.",
         "difficultyAndConstruction": "VERIFIED; scenario requires safe first-line troubleshooting and prioritization in a stable patient; all options are distinct and clinically meaningful.",
         "formatting": "VERIFIED; four options, one key, full rationale, three option-specific distractor explanations, pearl, and reference.",
-        "method": "Original question individually checked against the official 2026 AACN CMC plan and current primary guideline.",
+        "method": "Original question individually checked against the 2023 ISHLT MCS guideline and CMC cardiovascular domain.",
         "corrections": [],
-        "unresolved": []
+        "unresolved": [],
+        "findings": "No exact or near-duplicate LVAD alarm question found in the CMC bank; safe assessment and escalation sequence verified."
       }
     },
     {
