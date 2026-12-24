@@ -207,3 +207,83 @@ This is the share of bank records carrying each mapping, **not** a claim that th
 ### CMC integration decision
 
 The CMC bank remains at **1,029** questions and 22 batches. No Reddit-derived CMC question was inserted in this pass because the bank already contains substantial material in the strongest reported topic clusters, including digoxin toxicity, temporary pacemaker oversensing/undersensing, cardiac tamponade, IABP timing, LVAD alarms, PA catheter waveforms, valve disorders, SGLT2 sick-day management, and HFrEF medication optimization. A complete semantic comparison of all 1,029 CMC items is still required before adding another question; a keyword-only sample is not enough to justify a new item.
+
+
+### Additional FNP candidate threads reviewed in comment-level detail
+
+| Date | Thread | Additional evidence |
+|---|---|---|
+| 2026-08-01 | [Passed FNP ANCC](https://www.reddit.com/r/NursePractitionerSub/comments/1vdwqm9/passed_fnp_ancc/) | Firsthand ANCC pass report: candidate recalls one newborn-face image identified as milia; specifically recommends research, ethics, scope of practice, clinical guidelines, and primary/secondary/tertiary prevention. Commenter corroborates a similar exam experience and emphasizes safety and first/initial steps. |
+| 2026-06-12 | [Failed AANP passed ANCC](https://www.reddit.com/r/NursePractitionerSub/comments/1u4df5k/failed_aanp_passed_ancc/) | Firsthand account of an AANP attempt followed by an ANCC pass. Candidate focused remediation heavily on pharmacology and weak areas. It provides useful pathway/preparation context but little independent item-level topic recall. |
+| 2026-09-23 | [Pass AANP exam 9/23/26](https://www.reddit.com/r/NursePractitionerSub/comments/1womad3/pass_aanp_exam_92326/) | Firsthand AANP pass report; emphasizes learning from rationales and applying major diseases, presentations, diagnostics, treatments, medications, and guidelines rather than memorizing item banks. Commenters describe switching from a failed AANP attempt to ANCC, illustrating different candidate pathways. |
+
+The August 2026 ANCC report adds a second independent visual dermatology lead—milia—alongside the earlier report of a molluscum image. The two diagnoses test different morphology and management objectives; both were absent as named learning objectives from the prior FNP bank. This research pass therefore added separate original questions rather than reusing one broad “newborn rash” item.
+
+## Original research-led FNP questions added to the expansion branch
+
+These questions are original PrepEd content. They are not transcriptions or reconstructions of candidate-recalled exam questions.
+
+### FNP-DH-0994 — Molluscum contagiosum: clinical recognition and conservative management
+
+**Certification mapping:** AANPCB FNP-C — Plan; ANCC FNP-BC — Implementation.  
+**Blueprint category:** Dermatology and HEENT.  
+**Difficulty:** Moderate.
+
+A healthy 6-year-old has several 2–5 mm, firm, pearly flesh-colored papules with central umbilication on the trunk and flexural arms. The lesions are mildly pruritic but not painful. There is no surrounding cellulitis, extensive eczema, genital involvement, or immunocompromising condition. What is the most appropriate initial management?
+
+A. Explain that the infection is usually self-limited, recommend observation, and advise covering visible lesions and avoiding shared towels.  
+B. Begin oral acyclovir to eradicate the viral infection.  
+C. Apply topical imiquimod routinely to every lesion until it resolves.  
+D. Perform immediate curettage of all lesions to prevent permanent scarring.
+
+**Correct answer: A.**
+
+**Rationale:** The pearly, centrally umbilicated papules are characteristic of molluscum contagiosum. In an otherwise healthy child with limited, uncomplicated lesions, observation is appropriate because the infection commonly resolves spontaneously. Counsel the family to avoid scratching or picking, wash hands, avoid sharing towels or clothing, and cover lesions when practical to reduce transmission.
+
+- **B is incorrect:** Acyclovir treats susceptible herpesvirus infections and is not indicated for molluscum contagiosum, which is caused by a poxvirus.
+- **C is incorrect:** Imiquimod has not demonstrated reliable benefit in children and is not recommended for pediatric molluscum because of limited efficacy and potential adverse effects.
+- **D is incorrect:** Curettage can cause pain, irritation, and scarring. Routine physical removal is unnecessary for an otherwise healthy child with uncomplicated lesions.
+
+**Clinical pearl:** Molluscum contagiosum is usually diagnosed clinically by small pearly papules with central umbilication. Healthy children generally do not need treatment or school exclusion; cover lesions and avoid sharing towels to limit spread.
+
+**References:**
+- [CDC — Clinical Overview of Molluscum Contagiosum](https://www.cdc.gov/molluscum-contagiosum/hcp/clinical-overview/) (updated April 15, 2025).
+- [CDC — About Molluscum Contagiosum](https://www.cdc.gov/molluscum-contagiosum/about/index.html) (updated November 20, 2025).
+
+### FNP-DH-0995 — Neonatal milia: visual identification and reassurance
+
+**Certification mapping:** AANPCB FNP-C — Diagnose; ANCC FNP-BC — Diagnosis.  
+**Blueprint category:** Dermatology and HEENT.  
+**Difficulty:** Easy.
+
+A 3-day-old term infant has numerous 1–2 mm white, pearly papules over the nose and cheeks. The lesions were present at birth, have no surrounding erythema, and the infant is feeding normally and is afebrile. What is the most likely diagnosis?
+
+A. Neonatal milia.  
+B. Neonatal acne.  
+C. Erythema toxicum neonatorum.  
+D. Neonatal candidiasis.
+
+**Correct answer: A.**
+
+**Rationale:** Neonatal milia are tiny keratin-filled cysts that commonly appear as white or pearly papules on the nose and cheeks and are often present at birth. The diagnosis is clinical; no testing or treatment is needed. The lesions typically resolve spontaneously during the first weeks of life.
+
+- **B is incorrect:** Neonatal acne is more inflammatory, with papules or pustules, and typically appears after the first 1–2 weeks rather than as noninflamed pearly papules present at birth.
+- **C is incorrect:** Erythema toxicum usually develops after birth with erythematous macules or papules and central papulopustules; it is not characterized by noninflamed pearly cysts present at birth.
+- **D is incorrect:** Neonatal candidiasis more often causes erythematous plaques or pustules in moist or diaper areas, not isolated pearly facial papules in a well newborn.
+
+**Clinical pearl:** Milia are benign keratin-filled cysts, commonly present at birth on the newborn's nose and cheeks. Reassure caregivers; do not squeeze, scrape, or prescribe medication.
+
+**References:**
+- [MedlinePlus — Milia](https://medlineplus.gov/ency/article/001367.htm) (reviewed April 6, 2025).
+- [Stanford Medicine — Newborn Nursery: Skin](https://med.stanford.edu/newborns/professional-education/photo-gallery/skin.html).
+
+## Updated PrepEd inventory and test status
+
+- FNP master bank: **1,092** unique question records.
+- Dermatology/HEENT shard: **76** records.
+- CMC bank: **1,029** questions across 22 batches.
+- Barkley Prep bank: **553** questions.
+- FNP references: **1,283** reference instances across **781** unique normalized URLs; zero pending reference-currency-review instances.
+- FNP individual audit register: **1,092** records; 1,079 approved, 13 corrected, zero further-review-required. The two newly added questions are editorially reviewed and still pending independent clinical review and release approval.
+- FNP overlap screen: 1,091-question run reported zero exact duplicate groups, one candidate pair manually reviewed as distinct, zero unresolved. A fresh overlap run is required after the second new question.
+- CMC overlap screen: 1,029 questions, zero exact-stem pairs, 14 similarity candidate pairs. Similarity candidates include near-neighbor learning objectives such as RV infarction lead selection versus preload management, transcatheter valve interventions, HUS mechanism versus management, and myocarditis diagnosis versus imaging/management. These are review candidates, not automatically duplicates.
