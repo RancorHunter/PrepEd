@@ -24,6 +24,6 @@ test("CMC bank covers newly explicit 2026 blueprint topics", () => {
     questions.push(...(Array.isArray(batch) ? batch : batch.questions));
   }
   const report = buildCoverageReport(questions);
-  assert.equal(report.questionCount, 1026);
+  assert.equal(report.questionCount, 1029);
   assert.deepEqual(report.gaps, []);
 });
