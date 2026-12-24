@@ -2,10 +2,10 @@
   "schemaVersion": "1.1.0",
   "banks": {
     "fnp": {
-      "questionCount": 1086,
+      "questionCount": 1090,
       "reviewStatusField": "reviewStatus",
       "statusCounts": {
-        "clinically_reviewed": 1086
+        "clinically_reviewed": 1090
       },
       "queuedCount": 0,
       "queue": [],
@@ -13,17 +13,17 @@
         "editorialReview": {
           "statusField": "reviewStatus",
           "completedStatus": "clinically_reviewed",
-          "completedCount": 1086,
+          "completedCount": 1090,
           "queuedCount": 0,
           "statusCounts": {
-            "clinically_reviewed": 1086
+            "clinically_reviewed": 1090
           }
         },
         "independentClinicalReviewAndRelease": {
           "status": "editorial_review_complete_pending_independent_clinical_review_and_release_approval",
           "approvedStatus": "approved_for_release",
           "approvedCount": 0,
-          "pendingApprovalCount": 1086,
+          "pendingApprovalCount": 1090,
           "pendingQuestionIds": [
             "FNP-APM-0001",
             "FNP-APM-0002",
@@ -212,6 +212,7 @@
             "FNP-CV-1034",
             "FNP-CV-1035",
             "FNP-CV-1036",
+            "FNP-CV-1037",
             "FNP-DH-0001",
             "FNP-DH-0002",
             "FNP-DH-0003",
@@ -381,6 +382,7 @@
             "FNP-EMH-1025",
             "FNP-EMH-1026",
             "FNP-EMH-1028",
+            "FNP-EMH-1029",
             "FNP-GI-0001",
             "FNP-GI-0002",
             "FNP-GI-0003",
@@ -976,6 +978,7 @@
             "FNP-RI-1020",
             "FNP-RI-1021",
             "FNP-RI-1022",
+            "FNP-RI-1023",
             "FNP-WHP-0001",
             "FNP-WHP-0002",
             "FNP-WHP-0003",
@@ -1076,6 +1079,7 @@
             "FNP-WHP-0154",
             "FNP-WHP-0155",
             "FNP-WHP-0156",
+            "FNP-WHP-0157",
             "FNP-WHP-0823",
             "FNP-WHP-0824",
             "FNP-WHP-0825",
@@ -1112,15 +1116,15 @@
             "FNP-WHP-1025",
             "FNP-WHP-1026"
           ],
-          "note": "All 1,086 question records currently carry reviewStatus clinically_reviewed. This is the editorial review state described in reviewSummary.note; it is not independent clinician sign-off. Release approval remains a separate status."
+          "note": "All 1,090 question records currently carry reviewStatus clinically_reviewed. This is the editorial review state, not independent clinician sign-off. Release approval remains a separate status."
         }
       }
     },
     "cmc": {
-      "questionCount": 1026,
+      "questionCount": 1029,
       "reviewStatusField": "clinicalReviewStatus",
       "statusCounts": {
-        "evidence_based_verified": 1026
+        "evidence_based_verified": 1029
       },
       "queuedCount": 0,
       "queue": []
