@@ -17,6 +17,51 @@ async function waitForBankCountOn(target, expected) {
 async function waitForBankCount(expected) {
   await waitForBankCountOn(page, expected);
 }
+
+async function assertVisibleTextContrast(target, label) {
+  const failures = await target.evaluate(() => {
+    const parse = value => {
+      const match = value.match(/rgba?\\((\\d+),\\s*(\\d+),\\s*(\\d+)(?:,\\s*([\\d.]+))?\\)/);
+      return match ? [Number(match[1]), Number(match[2]), Number(match[3]), match[4] === undefined ? 1 : Number(match[4])] : null;
+    };
+    const luminance = rgb => {
+      const channels = rgb.slice(0, 3).map(value => {
+        const v = value / 255;
+        return v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4;
+      });
+      return 0.2126 * channels[0] + 0.7152 * channels[1] + 0.0722 * channels[2];
+    };
+    const ratio = (a, b) => {
+      const x = luminance(a), y = luminance(b);
+      return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05);
+    };
+    const selectors = ["body", ".brand", ".eyebrow", ".muted", ".mode", ".primary", ".secondary", ".pill", ".stem", ".option", ".feedback", ".timer", ".cat"];
+    const failures = [];
+    for (const selector of selectors) {
+      const element = [...document.querySelectorAll(selector)].find(node => {
+        const style = getComputedStyle(node), rect = node.getBoundingClientRect();
+        return rect.width > 0 && rect.height > 0 && style.visibility !== "hidden" && style.display !== "none";
+      });
+      if (!element) continue;
+      const style = getComputedStyle(element);
+      const foreground = parse(style.color);
+      if (!foreground || foreground[3] < 0.99) continue;
+      let node = element, background = null;
+      while (node) {
+        const candidate = parse(getComputedStyle(node).backgroundColor);
+        if (candidate && candidate[3] > 0.01) { background = candidate; break; }
+        node = node.parentElement;
+      }
+      if (!background || background[3] < 0.99) continue;
+      const large = Number.parseFloat(style.fontSize) >= 24 || (Number.parseFloat(style.fontSize) >= 18.66 && Number(style.fontWeight) >= 700);
+      const minimum = large ? 3 : 4.5;
+      const actual = ratio(foreground, background);
+      if (actual + 0.01 < minimum) failures.push({ selector, actual: Number(actual.toFixed(2)), required: minimum });
+    }
+    return failures;
+  });
+  assert.deepEqual(failures, [], label + " visible text meets sampled WCAG AA contrast thresholds");
+}
 async function subjectNames() {
   return page.locator("#categories .cat span").allTextContents();
 }
@@ -59,6 +104,7 @@ async function verifyQuickQuestion(certification, expectedCount) {
   await page.goto(baseUrl + "/fnp.html?certification=" + certification, { waitUntil: "domcontentloaded" });
   await waitForBankCount(expectedCount);
   const bankReadyMs = Date.now() - bankLoadStartedAt;
+  await assertVisibleTextContrast(page, certification + " light theme");
   assert.ok(bankReadyMs < 30000, certification + " question bank becomes ready within the 30-second load budget");
   console.log(certification + ": bank ready in " + bankReadyMs + "ms");
   await page.locator('[data-mode="quick"]').click();
