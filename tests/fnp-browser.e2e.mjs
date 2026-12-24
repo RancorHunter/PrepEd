@@ -3,7 +3,7 @@ import { rm } from "node:fs/promises";
 import { chromium } from "playwright";
 
 const baseURL=process.env.PREPED_URL||"http://127.0.0.1:4173";
-async function waitForLoadedBank(target, expectedCount=1090) {
+async function waitForLoadedBank(target, expectedCount=1091) {
   await target.waitForFunction(expected => document.querySelector("#bankCount")?.textContent?.trim() === String(expected), expectedCount);
 }
 const browser=await chromium.launch({headless:true});
@@ -121,13 +121,13 @@ async function completeMockExam(targetPage,answerIndex,expectedScored,examId){
 
 try{
   await page.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
-  await waitForLoadedBank(page,1090);
+  await waitForLoadedBank(page,1091);
   assert.equal(await page.locator("#themeToggle").isVisible(),true,"theme toggle is visible in the header");
   await page.locator("#themeToggle").click();
   assert.equal(await page.locator("html").getAttribute("data-theme"),"dark","theme toggle applies dark mode");
   assert.equal(await page.evaluate(()=>localStorage.getItem("preped-theme")),"dark","dark-mode preference is persisted");
   await page.reload({waitUntil:"networkidle"});
-  await waitForLoadedBank(page,1090);
+  await waitForLoadedBank(page,1091);
   assert.equal(await page.locator("html").getAttribute("data-theme"),"dark","dark mode survives a page refresh");
   await page.locator("#themeToggle").click();
   assert.equal(await page.locator("html").getAttribute("data-theme"),"light","theme can be switched back to light mode");
@@ -216,7 +216,7 @@ try{
 
   // Reload: progress and bookmark state must survive.
   await page.reload({waitUntil:"networkidle"});
-  await waitForLoadedBank(page,1090);
+  await waitForLoadedBank(page,1091);
   assert.equal(await page.locator("#attemptCount").textContent(),"10","progress survives a real browser reload");
   assert.match(await page.locator("#progressDetails").textContent(),/1 bookmarked/,"bookmarks survive a real browser reload");
 
@@ -302,7 +302,7 @@ try{
   await page.close();
   const reopened=await context.newPage();
   await reopened.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
-  await waitForLoadedBank(reopened,1090);
+  await waitForLoadedBank(reopened,1091);
   assert.equal(await reopened.locator("#attemptCount").textContent(),progressBeforeReopen.attempts,"all study-mode progress survives closing and reopening the app page");
   assert.equal(await reopened.locator("#accuracy").textContent(),progressBeforeReopen.accuracy,"saved score accuracy is restored after reopening");
   assert.equal(await reopened.locator("#missedCount").textContent(),progressBeforeReopen.missed,"missed-question state is restored after reopening");
@@ -313,7 +313,7 @@ try{
   // one intentionally incorrect scored response, exact score, and persisted progress.
   const anccMock=await context.newPage();
   await anccMock.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
-  await waitForLoadedBank(anccMock,1090);
+  await waitForLoadedBank(anccMock,1091);
   await anccMock.locator("#examSelect").selectOption("ancc-fnp-bc");
   const anccSections=anccMock.locator("#categories .cat");
   assert.equal(await anccSections.count(),13,"ANCC subject browser displays all 13 mapped subjects");
@@ -342,7 +342,7 @@ try{
   // one intentionally incorrect scored response, exact score, and persisted progress.
   const aanMock=await context.newPage();
   await aanMock.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
-  await waitForLoadedBank(aanMock,1090);
+  await waitForLoadedBank(aanMock,1091);
   await aanMock.locator("#examSelect").selectOption("aanpcb-fnp-c");
   await aanMock.locator('[data-mode="mock"]').click();
   await aanMock.waitForFunction(()=>document.querySelector("#position")?.textContent==="1 / 150");
@@ -413,7 +413,7 @@ try{
   assert.equal(cmcStored.history[0].examTotalItems,90);
   assert.equal(cmcStored.history[0].simulatedPretestItems,15);
   await cmcPage.locator("#examSelect").selectOption("aanpcb-fnp-c");
-  await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1090");
+  await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1091");
   assert.equal(Number(await cmcPage.locator("#attemptCount").textContent()),aanpcbAttemptsBeforeCmc,"switching to AANPCB preserves its own prior progress without importing AACN CMC attempts");
   await cmcPage.locator("#examSelect").selectOption("cmc");
   await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1029");
@@ -470,7 +470,7 @@ try{
   assert.equal(barkleyStored.attempts.length,10);
   assert.equal(barkleyStored.history.length,1);
   await barkleyPage.locator("#examSelect").selectOption("aanpcb-fnp-c");
-  await barkleyPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1090");
+  await barkleyPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1091");
   assert.equal(Number(await barkleyPage.locator("#attemptCount").textContent()),fnpAttemptsBeforeBarkley,"Barkley attempts do not leak into AANPCB progress");
   await barkleyPage.locator("#examSelect").selectOption("barkley-prep");
   await barkleyPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="553");
@@ -562,7 +562,7 @@ try{
   const mobile=await context.newPage();
   await mobile.setViewportSize({width:390,height:844});
   await mobile.goto(baseURL+"/fnp.html?preview=drafts&certification=aanpcb-fnp-c",{waitUntil:"networkidle"});
-  await waitForLoadedBank(mobile,1090);
+  await waitForLoadedBank(mobile,1091);
   await mobile.locator('[data-mode="quick"]').click();
   const dimensions=await mobile.evaluate(()=>({
     viewport:document.documentElement.clientWidth,
@@ -605,10 +605,10 @@ try{
   // Standard FNP mode exposes reviewed questions and excludes pending/draft items.
   const release=await context.newPage();
   await release.goto(baseURL+"/fnp.html?certification=aanpcb-fnp-c",{waitUntil:"networkidle"});
-  await release.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1090");
+  await release.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1091");
   if(await release.locator("#questionArea.active").count()){await release.locator("#exitSession").click();if(await release.locator("#subjectDetail").isVisible())await release.locator("#backToSubjects").click();}
   assert.equal(await release.locator("#status").count(),0,"no certification status banner is rendered");
-  assert.equal(await release.locator("#bankCount").textContent(),"1090","standard FNP mode loads all 1,090 clinically reviewed questions");
+  assert.equal(await release.locator("#bankCount").textContent(),"1091","standard FNP mode loads all 1,090 clinically reviewed questions");
   assert.equal(await release.locator("#categories .cat b").count(),0,"subject browser does not show content-plan target/actual counts");
   assert.equal(await release.locator("h2").filter({hasText:/content plan/i}).count(),0,"FNP content plan is removed in standard learner mode");
   await release.locator('[data-mode="quick"]').click();
