@@ -12,6 +12,8 @@ test("AANPCB FNP-C mock exam uses 150 items, 135 scored, 15 pretest, and 180 min
   assert.deepEqual(blueprint.exam, { totalItems: 150, scoredItems: 135, pretestItems: 15, durationMinutes: 180 });
   assert.equal(blueprint.domains.reduce((sum, domain) => sum + domain.scoredItems, 0), 135);
   assert.equal(blueprint.ageDistribution.reduce((sum, age) => sum + age.scoredItems, 0), 135);
+  assert.deepEqual(blueprint.ageDistribution.map(age => age.scoredItems), [3, 4, 5, 6, 12, 30, 35, 40]);
+  assert.equal(blueprint.source.verifiedOn, "2026-12-24");
 });
 
 test("ANCC FNP-BC mock exam uses 175 items, 150 scored, 25 pretest, and 210 minutes", async () => {
