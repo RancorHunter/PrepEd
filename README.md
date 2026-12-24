@@ -42,8 +42,8 @@ The former FNP Content Plan panel and its target/actual count rows are not part 
 - 553 numbered questions, BARKLEY-0001 through BARKLEY-0553.
 - Stored in data/barkley/batches/ in 13 batches.
 - Each record includes four options, the correct answer, a rationale, explanations for the three distractors, a clinical pearl, references, and a subject classification.
-- The original 1-541.docx remains an unchanged source artifact in the user's Library; nine supplemental questions (542–550) were added to the structured bank.
-- The standardized learner-facing Word copy uses a real Heading 2 for every question so Word's Navigation Pane lists all 541 original source questions and topics; the nine supplemental questions need to be incorporated in a refreshed learner-facing export.
+- The original 1-541.docx remains an unchanged source artifact in the user's Library; 12 supplemental questions (542–553) are included in the structured bank.
+- The standardized learner-facing Word copy uses a real Heading 2 for every question so Word's Navigation Pane lists all 541 original source questions and topics; the 12 supplemental questions need to be incorporated in a refreshed learner-facing export.
 - Questions currently retain draft status. This is not a claim of independent clinician approval.
 
 ## AACN CMC bank
