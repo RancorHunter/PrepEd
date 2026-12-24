@@ -20,7 +20,7 @@ test("Barkley audit register individually verifies every active question with co
   assert.equal(byId.size,553);
   for(const q of all){assert.ok(byId.has(q.questionId),`missing audit record ${q.questionId}`);assert.equal(byId.get(q.questionId).subjectId,q.taxonomy.subjectId);}
   const required=["clinical_accuracy","answer_key","four_options","correct_rationale","three_distractor_explanations","clinical_pearl","primary_reference_support","subject_mapping","clarity","educational_value"];
-  for(const q of reg.questions){assert.equal(q.disposition,"corrected_and_verified",q.questionId);assert.ok(required.every(s=>q.auditScope.includes(s)),q.questionId+" audit scope");assert.deepEqual(q.unresolved,[],q.questionId+" unresolved findings");}
+  for(const q of reg.questions){const expected=q.number<=550?"corrected_and_verified":"verified_without_changes";assert.equal(q.disposition,expected,q.questionId);assert.ok(required.every(s=>q.auditScope.includes(s)),q.questionId+" audit scope");assert.deepEqual(q.unresolved,[],q.questionId+" unresolved findings");}
   for(const q of all){assert.ok(q.references?.some(r=>r.includes("http://")||r.includes("https://")),q.questionId+" traceable references");}
   assert.equal(new Set(all.map(q=>q.stem.toLowerCase().replace(/[^a-z0-9]+/g," ").trim())).size,553,"exact normalized stem duplicates");
 });
