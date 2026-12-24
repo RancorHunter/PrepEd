@@ -38,8 +38,8 @@ All 1,093 records currently carry reviewStatus clinically_reviewed, reflecting c
 
 ## Certification blueprints
 
-- AANPCB FNP-C: 150 total items, 135 scored, 15 pretest. Scored domain counts: Assess 43, Diagnose 36, Plan 36, Evaluate 20. Published age-group counts total 135: newborn 3, infant 4, toddler 5, child 6, adolescent 12, young adult 30, middle adult 34, older adult 41. Age groups are a second marginal classification; do not invent a domain-by-age cross-tabulation.
-- ANCC FNP-BC: 175 total items, 150 scored, 25 pretest. Effective October 30, 2026. Scored domain counts: Assessment 29, Diagnosis 26, Planning 29, Implementation 43, Evaluation 23. Published percentages are rounded and may not total exactly 100%.
+- AANPCB FNP-C: 150 total items, 135 scored, 15 pretest. Scored domain counts: Assess 43, Diagnose 36, Plan 36, Evaluate 20. Published age-group counts total 135: newborn 3, infant 4, toddler 5, child 6, adolescent 12, young adult 30, middle adult 35, older adult 40. Prenatal content is included in adolescent, young-adult, and middle-adult classifications. Age groups are a second marginal classification; do not invent a domain-by-age cross-tabulation.
+- ANCC FNP-BC: 175 total items, 150 scored, 25 pretest. Effective October 30, 2026. Scored domain counts: Assessment 26, Diagnosis 25, Planning 29, Implementation 50, Evaluation 20. Published percentages are rounded (17%, 17%, 19%, 33%, and 13%). Published percentages are rounded and may not total exactly 100%.
 
 Blueprint definitions and source metadata are maintained in data/fnp/blueprints/.
 
