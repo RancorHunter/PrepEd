@@ -11,17 +11,7 @@ const referenceAuditFiles = [
   read("data/cmc/reference-audit-batches-011-021.json")
 ];
 const referenceAuditSummary = read("data/cmc/reference-audit.json");
-const normalizeReferenceUrl = value => {
-  const url = new URL(value);
-  url.hash = "";
-  url.hostname = url.hostname.toLowerCase();
-  if (url.hostname === "doi.org") url.pathname = url.pathname.toLowerCase();
-  while (url.pathname.length > 1 && url.pathname.endsWith("/")) {
-    url.pathname = url.pathname.slice(0, -1);
-  }
-  const normalized = url.toString();
-  return normalized.endsWith("/") ? normalized.slice(0, -1) : normalized;
-};
+const normalizeReferenceUrl = value => String(value).trim().toLowerCase().replace(/\/+$/, "");
 const referenceAuditByUrl = new Map();
 for (const source of referenceAuditFiles.flatMap(file => file.sources || [])) {
   const key = normalizeReferenceUrl(source.url);
@@ -129,7 +119,7 @@ if (pre2022ReferenceInstances !== 284) errors.push("Expected 284 pre-2022 CMC re
 if (auditedPre2022ReferenceInstances !== pre2022ReferenceInstances) errors.push("Not all pre-2022 CMC references have completed currency-review records");
 if (referenceAuditSummary.referenceInstances !== referenceInstanceCount) errors.push("CMC root reference-audit instance total does not match the question bank");
 if (referenceAuditSummary.pre2022ReferenceInstances !== pre2022ReferenceInstances) errors.push("CMC root reference-audit pre-2022 total does not match the question bank");
-if (referenceAuditSummary.uniqueNormalizedUrls !== normalizedReferenceUrls.size) errors.push("CMC root reference-audit normalized URL total does not match the question bank");
+if (referenceAuditSummary.uniqueNormalizedUrls !== normalizedReferenceUrls.size) errors.push("CMC root reference-audit normalized URL total does not match the question bank: expected " + referenceAuditSummary.uniqueNormalizedUrls + ", found " + normalizedReferenceUrls.size);
 if (referenceAuditSummary.pendingCurrencyReviewSourceGroups !== 0 || referenceAuditSummary.pendingCurrencyReviewReferenceInstances !== 0) errors.push("CMC source-currency audit still contains pending items");
 if (referenceAuditFiles[0].pre2022ReferenceInstances + referenceAuditFiles[1].pre2022ReferenceInstances !== pre2022ReferenceInstances) errors.push("CMC source-currency audit shard pre-2022 totals do not reconcile");
 

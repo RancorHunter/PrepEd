@@ -16,17 +16,7 @@ const auditFiles = [
   read("data/cmc/reference-audit-batches-001-010.json"),
   read("data/cmc/reference-audit-batches-011-021.json")
 ];
-const normalizeUrl = value => {
-  const url = new URL(value);
-  url.hash = "";
-  url.hostname = url.hostname.toLowerCase();
-  if (url.hostname === "doi.org") url.pathname = url.pathname.toLowerCase();
-  while (url.pathname.length > 1 && url.pathname.endsWith("/")) {
-    url.pathname = url.pathname.slice(0, -1);
-  }
-  const normalized = url.toString();
-  return normalized.endsWith("/") ? normalized.slice(0, -1) : normalized;
-};
+const normalizeUrl = value => String(value).trim().toLowerCase().replace(/\/+$/, "");
 const sourceByUrl = new Map();
 for (const source of auditFiles.flatMap(file => file.sources || [])) {
   const key = normalizeUrl(source.url);
