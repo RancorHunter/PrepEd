@@ -23,7 +23,7 @@ const activeSessionKey = (examId,scope="default") => "preped:fnp:v1:activeSessio
 const lastActiveSessionScopeKey = examId => "preped:fnp:v1:lastActiveSessionScope:" + examId;
 let loadError = null;
 
-function notice(message, kind="") { if(kind==="error") console.error(message); }
+function notice(message, kind="") { const output=$("appMessage"); if(output){output.textContent=message||"";if(message)output.dataset.kind=kind;else delete output.dataset.kind;} if(kind==="error") console.error(message); }
 function escapeText(value) { return String(value ?? ""); }
 async function jsonFile(path) { const response=await fetch(path); if(!response.ok) throw new Error("Unable to load "+path+" ("+response.status+")"); return response.json(); }
 async function loadBank() {
@@ -38,6 +38,8 @@ async function loadBank() {
       if(config.id===state.examId&&config.loadQuestionBank)state.banks[config.id]=await config.loadQuestionBank();
     }));
     state.questions=state.banks[state.examId]||[];
+    loadError=null;
+    notice("");
     populateSubjectBrowser();updateMetrics();renderProgress();
   }catch(error){loadError=error;notice("The selected certification bank could not be loaded: "+error.message,"error");}
 }
@@ -204,8 +206,9 @@ function renderQuestion(){
     const button=document.createElement("button");button.className="option";button.dataset.optionId=option.id;
     button.textContent=label+". "+option.text;
     if(state.selected===option.id)button.classList.add("selected");
+    button.setAttribute("aria-pressed",String(state.selected===option.id));
     if(state.submitted){button.disabled=true;if(option.id===question.correctOptionId)button.classList.add("correct");else if(option.id===state.selected)button.classList.add("wrong");}
-    button.addEventListener("click",()=>{if(state.submitted)return;state.selected=option.id;document.querySelectorAll(".option").forEach(x=>x.classList.toggle("selected",x===button));saveActiveSession();});
+    button.addEventListener("click",()=>{if(state.submitted)return;state.selected=option.id;document.querySelectorAll(".option").forEach(x=>{const selected=x===button;x.classList.toggle("selected",selected);x.setAttribute("aria-pressed",String(selected));});saveActiveSession();});
     $("options").append(button);
   });
   const bookmarked=getBookmarkedQuestionIds(state.examId).includes(question.questionId);$("bookmark").textContent=bookmarked?"★ Bookmarked":"☆ Bookmark";
@@ -272,17 +275,27 @@ function renderProgress(){
   $("progressDetails").textContent=summary.attempts+" attempts · "+summary.correct+" correct · "+summary.incorrect+" incorrect · "+bookmarks.length+" bookmarked · "+history.length+" completed sessions"+(latest?" · Recent: "+latest:"")+".";
 
 }
+let certificationLoadRequest=0;
 $("examSelect").addEventListener("change",async()=>{
-  state.examId=examSelect.value;state.selectedSubject=null;showHome();
+  const requestedExamId=examSelect.value;
+  const requestId=++certificationLoadRequest;
+  state.examId=requestedExamId;state.selectedSubject=null;showHome();
+  loadError=null;notice("");
   writeStored("selectedCertification", state.examId === "barkley-prep" ? state.examId : null);
-  const config=getCertification(state.examId);
+  const config=getCertification(requestedExamId);
   try{
-    if(config.blueprintPath&&!state.blueprints[state.examId])state.blueprints[state.examId]=await jsonFile(config.blueprintPath);
-    if(!state.banks[state.examId]&&config.loadQuestionBank)state.banks[state.examId]=await config.loadQuestionBank();
-    state.questions=state.banks[state.examId]||[];
+    if(config.blueprintPath&&!state.blueprints[requestedExamId])state.blueprints[requestedExamId]=await jsonFile(config.blueprintPath);
+    if(requestId!==certificationLoadRequest)return;
+    if(!state.banks[requestedExamId]&&config.loadQuestionBank)state.banks[requestedExamId]=await config.loadQuestionBank();
+    if(requestId!==certificationLoadRequest)return;
+    state.questions=state.banks[requestedExamId]||[];
+    loadError=null;
     populateSubjectBrowser();updateMetrics();renderProgress();
     restoreActiveSession();
-  }catch(error){loadError=error;notice("The selected certification bank could not be loaded: "+error.message,"error");}
+  }catch(error){
+    if(requestId!==certificationLoadRequest)return;
+    loadError=error;notice("The selected certification bank could not be loaded: "+error.message,"error");
+  }
 });
 document.querySelectorAll("[data-mode]").forEach(button=>button.addEventListener("click",()=>startMode(button.dataset.mode)));
 $("buildCustom").addEventListener("click",()=>{
