@@ -94460,5 +94460,87 @@
       ],
       "drugAgents": []
     }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-RI-1023",
+    "stem": "A 58-year-old adult with COPD has never received an RSV vaccine. The patient has no acute illness and asks whether vaccination is recommended at this age and whether it must be repeated every year. Which response is most accurate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Recommend one dose of an RSV vaccine because chronic lung disease places adults aged 50–74 at increased risk; additional annual doses are not currently recommended"
+      },
+      {
+        "id": "B",
+        "text": "Defer vaccination until age 75 because chronic lung disease does not change the age threshold"
+      },
+      {
+        "id": "C",
+        "text": "Recommend an RSV vaccine every autumn, regardless of prior vaccination"
+      },
+      {
+        "id": "D",
+        "text": "Recommend vaccination only after a laboratory-confirmed RSV infection"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "CDC recommends a single dose of RSV vaccine for adults aged 50–74 years who are at increased risk of severe RSV illness. Chronic lung disease, including COPD, is a qualifying risk factor. RSV vaccination is not currently an annual vaccine; people who have already received one dose should not receive another dose at this time. Eligible adults may be vaccinated at any time, with late summer or early fall preferred before typical seasonal circulation.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The recommendation includes adults aged 50–74 who have qualifying risk factors; COPD is specifically listed."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "CDC currently recommends a single dose, not annual revaccination."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Vaccination is preventive and is recommended based on age and risk, not only after a prior RSV infection."
+        }
+      ]
+    },
+    "clinicalPearl": "Adults aged 50–74 with COPD qualify for one RSV vaccine dose; it is not currently an annual vaccine.",
+    "references": [
+      {
+        "title": "RSV Vaccine Guidance for Adults",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/adults.html",
+        "year": 2026,
+        "accessedOn": "2026-12-24"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "single-dose RSV vaccination for adults aged 50–74 with chronic lung disease",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
   }
 ]
