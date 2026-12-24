@@ -353,14 +353,14 @@ try{
   assert.equal(aanResult.pretest,15);
   await aanMock.close();
 
-  // AACN CMC: load its separate 1,029-question bank, clickable domain sections,
+  // AACN CMC: load its separate 1,030-question bank, clickable domain sections,
   // and 90-item mock with 75 scored and 15 simulated pretest items.
   const cmcPage=await context.newPage();
   await cmcPage.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
   await cmcPage.locator("#examSelect").waitFor({state:"visible"});
   const aanpcbAttemptsBeforeCmc=Number(await cmcPage.locator("#attemptCount").textContent());
   await cmcPage.locator("#examSelect").selectOption("cmc");
-  await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1029");
+  await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1030");
   assert.equal(await cmcPage.locator("#examSelect").inputValue(),"cmc");
   const cmcSections=cmcPage.locator("#categories .cat");
   assert.equal(await cmcSections.count(),4,"CMC subject browser displays all four blueprint domains");
@@ -385,10 +385,10 @@ try{
     localStorage.removeItem("preped:fnp:v1:lastActiveSessionScope:cmc");
   });
   await cmcPage.goto(baseURL+"/fnp.html?preview=drafts&certification=cmc",{waitUntil:"networkidle"});
-  await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1029");
+  await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1030");
   const cmcAnswerIndex=await cmcPage.evaluate(async()=>{
     const out={};
-    for(let n=1;n<=22;n++){
+    for(let n=1;n<=23;n++){
       const name="batch-"+String(n).padStart(3,"0")+".json";
       const response=await fetch("./content/cmc/batches/"+name);
       if(!response.ok)throw new Error("Missing CMC batch "+name);
@@ -416,7 +416,7 @@ try{
   await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1092");
   assert.equal(Number(await cmcPage.locator("#attemptCount").textContent()),aanpcbAttemptsBeforeCmc,"switching to AANPCB preserves its own prior progress without importing AACN CMC attempts");
   await cmcPage.locator("#examSelect").selectOption("cmc");
-  await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1029");
+  await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1030");
   assert.equal(await cmcPage.locator("#attemptCount").textContent(),"75","switching back restores the separate AACN CMC progress");
   await cmcPage.close();
 
@@ -615,10 +615,10 @@ try{
   await release.locator("#position").waitFor();
   await completeSession(release,answerIndex,{wrongAt:0});
 
-  // Standard CMC mode exposes the 1,029 evidence-based questions.
+  // Standard CMC mode exposes the 1,030 evidence-based questions.
   const cmcRelease=await context.newPage();
   await cmcRelease.goto(baseURL+"/fnp.html?certification=cmc",{waitUntil:"networkidle"});
-  await cmcRelease.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1029");
+  await cmcRelease.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1030");
   if(await cmcRelease.locator("#questionArea.active").count()){await cmcRelease.locator("#exitSession").click();if(await cmcRelease.locator("#subjectDetail").isVisible())await cmcRelease.locator("#backToSubjects").click();}
   assert.equal(await cmcRelease.locator("#examSelect").inputValue(),"cmc");
   await cmcRelease.locator('[data-mode="quick"]').click();
