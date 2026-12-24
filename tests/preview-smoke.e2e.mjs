@@ -80,6 +80,10 @@ try {
   await page.locator("#conceptTerm").fill("");
   await page.locator('[data-mode="concept"]').click();
   assert.match(await page.locator("#appMessage").textContent(), /Enter a clinical concept/, "Concept Quiz explains its required search term");
+  const runtimeConsoleErrors = [];
+  const failedRequests = [];
+  page.on("console", message => { if (message.type() === "error") runtimeConsoleErrors.push(message.text()); });
+  page.on("requestfailed", request => failedRequests.push({ url: request.url(), error: request.failure()?.errorText }));
   assert.deepEqual(await subjectNames(), expectedFnp, "AANPCB displays its complete subject list without the content-plan panel");
   assert.equal(await page.locator("h2").filter({hasText:/content plan/i}).count(), 0);
 
@@ -195,6 +199,8 @@ try {
   const mobileLayoutFits = await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth);
   assert.equal(mobileLayoutFits, true, "mobile layout has no horizontal page overflow");
   assert.deepEqual(pageErrors, [], "no uncaught browser page errors");
+  assert.deepEqual(runtimeConsoleErrors, [], "no unexpected browser console errors across certification views");
+  assert.deepEqual(failedRequests, [], "no failed network requests across certification views");
 
   // A failed initial FNP metadata fetch must be recoverable by changing views
   // and returning to either FNP certification.
