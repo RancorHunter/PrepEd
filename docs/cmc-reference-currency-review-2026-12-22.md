@@ -64,3 +64,6 @@ Validated integration head: `963546f66c0521d600530313794f3d95e70456c0`; question
 - The 284 pre-2022 reference instances are all linked to completed source-audit records with currency dispositions and review notes. The CMC validator now enforces this linkage and reports zero unresolved pre-2022 currency reviews instead of emitting age-only warnings.
 
 Final inventory: **1,164 reference instances / 361 normalized URL groups / 284 pre-2022 instances / 0 pending source groups / 0 pending reference instances**.
+
+
+Final production validation: GitHub Actions run 51504256681 (run 3397) passed all 161 unit/structural/reference tests, real-browser regression, cross-certification browser/storage-failure smoke, and production-hosted browser smoke. The CMC source-currency check reported 284/284 pre-2022 references linked to completed reviews, with zero unresolved. The production deployment for application-content commit 971bb271dc4fc2b8db222fe8b0882308d9e0b7bf is live (dep-dcm9ebbbc2fs73bodsl0).

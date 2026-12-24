@@ -3,9 +3,9 @@
 **Last reconciled:** 2026-12-24  
 **Repository:** RancorHunter/PrepEd  
 **Authorized branch:** `feat/barkley-prep-foundation`  
-**Latest verified application-content commit:** `c7dd2278aedb7910efc59e596ef30c7084564972`  
-**Verified production deploy for that application-content commit:** `dep-dcm96gs0916s73borq2g` — live  
-**Latest verified full CI/browser run:** `51501873138` (run 3389) — success; 158 unit tests passed, 0 failed, 0 skipped; real-browser and production-hosted browser smoke steps passed
+**Latest verified application-content commit:** `971bb271dc4fc2b8db222fe8b0882308d9e0b7bf`  
+**Verified production deploy for that application-content commit:** `dep-dcm9ebbbc2fs73bodsl0` — live  
+**Latest verified full CI/browser run:** `51504256681` (run 3397) — success; 161 unit tests passed, 0 failed, 0 skipped; real-browser and production-hosted browser smoke steps passed
 
 This file is the single persistent closeout tracker. Update this document and the three individual audit registers as actual question-level work is completed. Do not recreate audit registers, repeat completed checks, or infer completion from prior status labels.
 
@@ -131,14 +131,14 @@ The following functionality is implemented and covered by the current browser re
 - Question loading, answer feedback, progress, and storage-failure handling.
 - Four-certification and mobile production smoke checks.
 
-Latest full GitHub Actions run `51501873138` (run 3389) completed successfully:
+Latest full GitHub Actions run `51504256681` (run 3397) completed successfully:
 - Unit/structural/reference/review-inventory checks: passed.
 - Real-browser regression: passed, including the new dark-mode persistence and AANPCB/ANCC selector-switching assertions.
 - Cross-certification browser/storage-failure smoke tests: passed.
 - Production-hosted smoke tests for FNP, CMC, Barkley, and mobile layout: passed.
-- Test totals: 158 passed, 0 failed, 0 skipped.
+- Test totals: 161 passed, 0 failed, 0 skipped.
 
-The run on commit `c7dd2278aedb7910efc59e596ef30c7084564972` completed all steps successfully: the 158-test suite (158 passed, 0 failed, 0 skipped), FNP and CMC overlap artifact generation, real-browser regression, cross-certification browser/storage-failure smoke, and production-hosted browser smoke against `https://preped.onrender.com`. The Render deployment `dep-dcm96gs0916s73borq2g` for the same application-content commit is live.
+The run on commit `971bb271dc4fc2b8db222fe8b0882308d9e0b7bf` completed all steps successfully: the 161-test suite (161 passed, 0 failed, 0 skipped), FNP and CMC overlap artifact generation, real-browser regression, cross-certification browser/storage-failure smoke, and production-hosted browser smoke against `https://preped.onrender.com`. The Render deployment `dep-dcm9ebbbc2fs73bodsl0` for the same application-content commit is live.
 
 ## 8. Remaining work
 

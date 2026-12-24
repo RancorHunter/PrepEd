@@ -100,3 +100,6 @@ The archived records remain preserved in data/fnp/source-archive/fnp-duplicate-r
 ## Disposition
 
 The current master and all 13 shards remain canonical. The historical count reconciliation preserves the 20 removed source records in the provenance archive. A separate subsequent overlap correction revised FNP-WHP-1025 to the 2026–2027 second-season high-risk RSV recommendation so it tests a distinct objective from FNP-WHP-0135. The recoverable 1,084-record ZIP, exact 1,104-record repository master, archived duplicate records, and 1,086-record current master now have their count differences and provenance documented.
+
+
+Final automated closeout: the production-branch CI run 51504256681 passed the FNP overlap adjudication, all 161 unit/structural/reference tests, and the real-browser and production-hosted smoke suites. The 1,104-to-1,086 source reconciliation and WHP 135 active-count result are now covered by the documented source archive and per-record disposition map.

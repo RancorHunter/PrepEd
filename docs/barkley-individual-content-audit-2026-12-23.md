@@ -56,14 +56,14 @@ The additional cross-record review also found missing reference lists in 78 reco
 - One matching audit record per question, with complete review scope and no unresolved findings for verified records.
 - Topic consistency and exact normalized-stem duplicates.
 
-A prior CI run exposed a validator null-guard defect, stale subject-count assertions, and missing-reference/taxonomy mismatches. These were repaired. The current GitHub Actions run 51501873138 passed the full 158-test unit/structural suite, real-browser regression, cross-certification browser/storage-failure smoke, and production-hosted browser smoke.
+A prior CI run exposed a validator null-guard defect, stale subject-count assertions, and missing-reference/taxonomy mismatches. These were repaired. The current GitHub Actions run 51504256681 passed the full 161-test unit/structural suite, real-browser regression, cross-certification browser/storage-failure smoke, and production-hosted browser smoke.
 
 ## Final verification
 
 - Full GitHub Actions validation: **passed** (unit, structural, reference, inventory, FNP/CMC regression, and Barkley checks).
 - Real-browser regression: **passed**, including the full 550-question Barkley mock, scoring, missed-question review, subject navigation, persistence, keyboard operation, and storage-failure handling.
 - Production-hosted browser smoke: **passed** against `https://preped.onrender.com`, including all certification selectors, all 15 Barkley subjects, question launch/feedback, theme persistence, storage recovery, and mobile layout.
-- Render production deployment: **live** on the current audited application-content commit `c7dd2278aedb7910efc59e596ef30c7084564972` (`dep-dcm96gs0916s73borq2g`).
+- Render production deployment: **live** on the current audited application-content commit `971bb271dc4fc2b8db222fe8b0882308d9e0b7bf` (`dep-dcm9ebbbc2fs73bodsl0`).
 - FNP and CMC question-bank data were not modified by this Barkley audit; only shared test/workflow coverage was updated.
 
 ## Subject inventory
