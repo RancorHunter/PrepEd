@@ -31,10 +31,10 @@ test("CMC expanded audit register covers all 1,029 unique questions", () => {
   }
 });
 
-test("Barkley expanded register preserves and reconciles all 550 individual reviews", () => {
+test("Barkley expanded register preserves and reconciles all 553 individual reviews", () => {
   const register = read("../data/audits/barkley-expanded-audit-register.json");
-  assert.equal(register.records.length, 550);
-  assert.equal(new Set(register.records.map(q => q.questionId)).size, 550);
+  assert.equal(register.records.length, 553);
+  assert.equal(new Set(register.records.map(q => q.questionId)).size, 553);
   assert.equal(register.statusSummary.corrected, 550);
   assert.equal(register.statusSummary.furtherReviewRequired, 0);
   for (const q of register.records) {
