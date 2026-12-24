@@ -34833,7 +34833,7 @@
       "learningObjective": "responsible verification of AI-generated clinical documentation",
       "difficulty": "moderate",
       "answerKey": "A",
-      "finding": "The item directly tests the ANCC FNP-BC Implementation objective for responsible use of information technology and comprehensive documentation. The correct action is to validate AI-generated text against the encounter and source chart, correct clinically material errors before signing, and preserve clinician accountability. The business associate agreement addresses PHI safeguards, not factual validation.",
+      "finding": "The item directly tests the ANCC FNP-BC Implementation objective for responsible use of information technology and comprehensive documentation. The correct action is to validate AI-generated text against the encounter and source chart, correct clinically material errors before signing, and preserve clinician accountability. The business associate agreement addresses PHI safeguards, not factual validation. The same safe chart-verification objective also supports AANPCB's evidence-informed, legal/ethical practice expectations and is mapped to its Assess domain because it requires validating patient medication/allergy information before authentication.",
       "corrections": [],
       "rationaleAndDistractors": "Correct answer and all three distractor explanations individually reviewed for single-best-answer defensibility.",
       "referenceVerification": {
@@ -34843,8 +34843,8 @@
       },
       "certificationMappings": {
         "aanpcbFnpC": {
-          "eligible": false,
-          "practiceDomain": null
+          "eligible": true,
+          "practiceDomain": "assess"
         },
         "anccFnpBc": {
           "eligible": true,
