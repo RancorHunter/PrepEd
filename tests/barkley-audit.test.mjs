@@ -6,7 +6,7 @@ import { fileURLToPath } from "node:url";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 test("Barkley bank has 553 sequential unique questions", () => {
   const all = [];
-  for (let i=1;i<=12;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  for (let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
   assert.equal(all.length,553);
   assert.equal(new Set(all.map(q=>q.questionId)).size,553);
   all.sort((a,b)=>a.number-b.number);
@@ -14,7 +14,7 @@ test("Barkley bank has 553 sequential unique questions", () => {
 });
 test("Barkley audit register individually verifies every active question with complete scope and evidence", () => {
   const all=[];
-  for (let i=1;i<=12;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  for (let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
   const reg=JSON.parse(fs.readFileSync(path.join(root,"data/barkley/clinical-review/audit-register.json"),"utf8"));
   const byId=new Map(reg.questions.map(q=>[q.questionId,q]));
   assert.equal(byId.size,553);
@@ -29,6 +29,6 @@ test("Barkley audit register individually verifies every active question with co
 test("Barkley questions 1–541 preserve the original source answer key", () => {
   const sourceAnswerKey = "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABCAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAABCABDCADBCDBACBADBCDBACDCDABDABBCDBCADBCACBCBACDBABCADBCADBACBACBDACADBCABDCABCBDCABCBDABCABCAABCBABBCADBCDACBCADBCABDCDABCDBACABCACACBACDBACBABCDABCBBACDCABDCBDACBACDBCACBCADBACBDACBDACBDABCDABCCABCDBBCDCBACBCBBACABBBBBBBBABCBCBBABBBBBCBCBBBABBABCBCBABABBABABBBAABCBAABBBBBAAACABAABABAAABAAACAAAAABBBBBBBBBACBBBBBBBABABABBBABBCCBBBABCBBCBBCBBCBBBACBBBABBBBAAABBBAABDAABBBBAAAAABBBBAAAAAAAAAAAAAAAABABBCBCBBBBBBBABBBBBBACDBCBBBBABCBBBABABBBC"; // Reconciled from Library source 1-541.docx.
   const all=[];
-  for (let i=1;i<=12;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  for (let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
   for(const q of all.filter(q=>q.number<=541)) assert.equal(q.correctOptionId,sourceAnswerKey[q.number-1],q.questionId+" source answer key");
 });
