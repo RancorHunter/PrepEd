@@ -124,3 +124,4 @@ The separate branch `feat/certification-question-expansion-2026-12` adds 3 origi
 - FNP reference inventory now reconciles to 1,285 reference instances across 783 normalized URLs; 316 pre-2022 instances remain classified for currency tracking, with no pending currency-review queue.
 - CMC is at 1,030 questions; Barkley Prep is at 553. Their updated question, audit, blueprint, and reference artifacts are included.
 - The existing Render production service remains attached to `Unified-PrepEd-release`, with auto-deploy gated on successful checks. The release validation workflow is being run against the merged branch before deployment.
+- CMC source-domain reconciliation after the merged batch-019 revision: Cardiovascular 207; Non-Cardiovascular 211; Therapeutic Interventions 460; Monitoring and Diagnostics 152 (1,030 total). The CMC blueprint and coverage assertion now match these source records.
