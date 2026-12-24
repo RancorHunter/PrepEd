@@ -136,7 +136,7 @@ The complete validation workflow on commit `c80119fa125c077d7dc648b39fce4b7df6d8
 - Production-hosted browser smoke: passed.
 - FNP and CMC overlap audit artifacts generated and uploaded.
 
-A final documentation-only commit and its CI rerun are still required after this crosswalk is committed.
+The crosswalk and supporting inventories are committed on this branch. The full validation run on commit `68ad00f82ec23c5239379039b179d9e21539c95e` passed; the final provenance/status-only update is validated by the subsequent branch-head workflow.
 
 ## 8. Safeguards
 
