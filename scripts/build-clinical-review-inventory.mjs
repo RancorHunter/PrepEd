@@ -44,7 +44,7 @@ if (missingFnpReviewMetadata.length) {
 }
 
 const cmcQuestions = [];
-for (let batchNumber = 1; batchNumber <= 21; batchNumber++) {
+for (let batchNumber = 1; batchNumber <= 22; batchNumber++) {
   const batchPath = "content/cmc/batches/batch-" + String(batchNumber).padStart(3, "0") + ".json";
   const batch = readJson(batchPath);
   cmcQuestions.push(...(Array.isArray(batch) ? batch : batch.questions));
