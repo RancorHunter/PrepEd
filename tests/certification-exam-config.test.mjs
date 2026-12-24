@@ -27,15 +27,15 @@ test("ANCC FNP-BC mock exam uses 175 items, 150 scored, 25 pretest, and 210 minu
   assert.ok(blueprint.notes.some(note => note.includes("responsible and ethical use of information technology")));
 });
 
-test("CMC core blueprint includes all 1,029 questions and all former supplemental IDs", async () => {
+test("CMC core blueprint includes all 1,030 questions and all former supplemental IDs", async () => {
   const blueprint = JSON.parse(await readFile(new URL("../data/cmc/blueprint.json", import.meta.url), "utf8"));
-  assert.equal(blueprint.questionBank.coreQuestions, 1029);
+  assert.equal(blueprint.questionBank.coreQuestions, 1030);
   assert.equal(blueprint.questionBank.supplementalQuestions, 0);
   assert.equal(blueprint.questionBank.supplementalExcludedFromBlueprint, false);
-  assert.equal(blueprint.domains.reduce((sum, domain) => sum + domain.bankQuestions, 0), 1029);
+  assert.equal(blueprint.domains.reduce((sum, domain) => sum + domain.bankQuestions, 0), 1030);
   assert.equal(blueprint.domains.reduce((sum, domain) => sum + domain.scoredItems, 0), 1000);
   assert.deepEqual(blueprint.domains.map(domain => domain.publishedPercent), [21, 21, 44, 14]);
-  assert.deepEqual(blueprint.domains.map(domain => domain.bankQuestions), [208, 210, 460, 151]);
+  assert.deepEqual(blueprint.domains.map(domain => domain.bankQuestions), [208, 210, 460, 152]);
   assert.deepEqual(allocateDomainQuotas(blueprint.domains, 75), {
     "cardiovascular-conditions": 16,
     "non-cardiovascular-conditions": 16,
