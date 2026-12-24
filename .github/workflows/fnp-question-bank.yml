@@ -2,6 +2,7 @@ name: PrepEd question-bank validation
 on:
   push:
     branches:
+      - "qa/production-readiness-acceptance"
       - "feat/fnp-question-bank-foundation"
       - "integration/unified-certifications"
       - "Unified-PrepEd-release"
