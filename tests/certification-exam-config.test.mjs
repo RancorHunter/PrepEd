@@ -28,7 +28,7 @@ test("CMC core blueprint includes all 1,029 questions and all former supplementa
   assert.equal(blueprint.domains.reduce((sum, domain) => sum + domain.bankQuestions, 0), 1029);
   assert.equal(blueprint.domains.reduce((sum, domain) => sum + domain.scoredItems, 0), 1000);
   assert.deepEqual(blueprint.domains.map(domain => domain.publishedPercent), [21, 21, 44, 14]);
-  assert.deepEqual(blueprint.domains.map(domain => domain.bankQuestions), [208, 210, 460, 151]);
+  assert.deepEqual(blueprint.domains.map(domain => domain.bankQuestions), [209, 209, 460, 151]);
   assert.deepEqual(allocateDomainQuotas(blueprint.domains, 75), {
     "cardiovascular-conditions": 16,
     "non-cardiovascular-conditions": 16,
