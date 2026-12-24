@@ -4,7 +4,7 @@
   "bank": "Barkley Prep",
   "branch": "feat/barkley-prep-foundation",
   "sourceAuditPath": "data/barkley/clinical-review/audit-register.json",
-  "sourceAuditRecordCount": 550,
+  "sourceAuditRecordCount": 553,
   "criteria": [
     "answer_key_correctness",
     "correct_answer_rationale",
@@ -22,14 +22,14 @@
     "FURTHER_REVIEW_REQUIRED": "At least one expanded criterion remains unverified or unresolved."
   },
   "statusSummary": {
-    "total": 550,
-    "approved": 0,
+    "total": 553,
+    "approved": 3,
     "corrected": 550,
     "furtherReviewRequired": 0,
     "sourceIndividualAuditReconciled": true,
     "sourceAuditPath": "data/barkley/clinical-review/audit-register.json",
-    "sourceAuditRecordCount": 550,
-    "updatedAt": "2026-12-23"
+    "sourceAuditRecordCount": 553,
+    "updatedAt": "2026-12-24"
   },
   "records": [
     {
@@ -56589,6 +56589,315 @@
       },
       "formattingAndCompleteness": {
         "status": "VERIFIED"
+      }
+    },
+    {
+      "questionId": "BARKLEY-0551",
+      "certificationApplicability": [
+        "barkley-prep"
+      ],
+      "sourcePath": "data/barkley/batches/batch-13.json",
+      "reviewDisposition": "APPROVED",
+      "priorAudit": {
+        "disposition": "verified_without_changes",
+        "reviewDate": "2026-12-24",
+        "auditScope": [
+          "clinical_accuracy",
+          "answer_key",
+          "four_options",
+          "correct_rationale",
+          "three_distractor_explanations",
+          "clinical_pearl",
+          "primary_reference_support",
+          "subject_mapping",
+          "clarity",
+          "educational_value"
+        ],
+        "findings": "New question individually verified against current primary guideline.",
+        "corrections": [],
+        "unresolved": []
+      },
+      "expandedReview": {
+        "reviewedAt": "2026-12-24",
+        "reviewMethod": "New original question individually checked against the current primary guideline and existing Barkley subject inventory.",
+        "answerKey": "VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT",
+        "correctRationale": "VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT",
+        "distractors": "ALL_FOUR_OPTIONS_AND_THREE_DISTRACTOR_EXPLANATIONS_VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT",
+        "references": "PRIMARY_REFERENCE_SUPPORT_VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT",
+        "blueprintAndObjective": "SUBJECT_MAPPING_VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT",
+        "duplicateScreen": "GLOBAL_STEM_AND_OBJECTIVE_SCREEN_COMPLETED; exact duplicates 0; seven candidate pairs manually reviewed; two overlap pairs rewritten; remaining pairs retained as distinct objectives.",
+        "difficultyAndConstruction": "CLARITY_AND_EDUCATIONAL_VALUE_VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT; four-option single-best-answer construction reviewed.",
+        "formatting": "QUESTION_FORMAT_AND_REQUIRED_CONTENT_VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT",
+        "evidencePath": "data/barkley/clinical-review/audit-register.json",
+        "priorReviewScope": [
+          "clinical_accuracy",
+          "answer_key",
+          "four_options",
+          "correct_rationale",
+          "three_distractor_explanations",
+          "clinical_pearl",
+          "primary_reference_support",
+          "subject_mapping",
+          "clarity",
+          "educational_value"
+        ],
+        "findings": "Question, answer key, rationales, reference, and subject mapping independently verified.",
+        "corrections": [],
+        "unresolved": []
+      },
+      "originalReviewFindings": [
+        "New original question individually reviewed against current guideline and existing subject inventory."
+      ],
+      "corrections": [
+        "Added direct current WFH, ISTH, BSH, ASH, ASCO, or AGA source URL."
+      ],
+      "outstandingIssues": [],
+      "correctnessAssessment": "VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT",
+      "rationaleAssessment": "VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT",
+      "distractorAssessments": [
+        {
+          "optionId": "A",
+          "assessment": "VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT"
+        },
+        {
+          "optionId": "B",
+          "assessment": "VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT"
+        },
+        {
+          "optionId": "C",
+          "assessment": "VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT"
+        },
+        {
+          "optionId": "D",
+          "assessment": "VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT"
+        }
+      ],
+      "referenceVerification": {
+        "status": "VERIFIED",
+        "referenceCount": 1
+      },
+      "blueprintAlignment": {
+        "status": "VERIFIED_AGAINST_BARKLEY_SUBJECT",
+        "subjectId": "respiratory-infectious"
+      },
+      "duplicateScreening": {
+        "status": "VERIFIED_NO_EXACT_DUPLICATE; final CI overlap check required"
+      },
+      "difficultyAndConstruction": {
+        "status": "VERIFIED_CLARITY_AND_EDUCATIONAL_VALUE"
+      },
+      "formattingAndCompleteness": {
+        "status": "VERIFIED"
+      },
+      "questionLocator": {
+        "questionId": "BARKLEY-0551",
+        "batchNumber": 13
+      }
+    },
+    {
+      "questionId": "BARKLEY-0552",
+      "certificationApplicability": [
+        "barkley-prep"
+      ],
+      "sourcePath": "data/barkley/batches/batch-13.json",
+      "reviewDisposition": "APPROVED",
+      "priorAudit": {
+        "disposition": "verified_without_changes",
+        "reviewDate": "2026-12-24",
+        "auditScope": [
+          "clinical_accuracy",
+          "answer_key",
+          "four_options",
+          "correct_rationale",
+          "three_distractor_explanations",
+          "clinical_pearl",
+          "primary_reference_support",
+          "subject_mapping",
+          "clarity",
+          "educational_value"
+        ],
+        "findings": "New question individually verified against current primary guideline.",
+        "corrections": [],
+        "unresolved": []
+      },
+      "expandedReview": {
+        "reviewedAt": "2026-12-24",
+        "reviewMethod": "New original question individually checked against the current primary guideline and existing Barkley subject inventory.",
+        "answerKey": "VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT",
+        "correctRationale": "VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT",
+        "distractors": "ALL_FOUR_OPTIONS_AND_THREE_DISTRACTOR_EXPLANATIONS_VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT",
+        "references": "PRIMARY_REFERENCE_SUPPORT_VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT",
+        "blueprintAndObjective": "SUBJECT_MAPPING_VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT",
+        "duplicateScreen": "GLOBAL_STEM_AND_OBJECTIVE_SCREEN_COMPLETED; exact duplicates 0; seven candidate pairs manually reviewed; two overlap pairs rewritten; remaining pairs retained as distinct objectives.",
+        "difficultyAndConstruction": "CLARITY_AND_EDUCATIONAL_VALUE_VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT; four-option single-best-answer construction reviewed.",
+        "formatting": "QUESTION_FORMAT_AND_REQUIRED_CONTENT_VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT",
+        "evidencePath": "data/barkley/clinical-review/audit-register.json",
+        "priorReviewScope": [
+          "clinical_accuracy",
+          "answer_key",
+          "four_options",
+          "correct_rationale",
+          "three_distractor_explanations",
+          "clinical_pearl",
+          "primary_reference_support",
+          "subject_mapping",
+          "clarity",
+          "educational_value"
+        ],
+        "findings": "Question, answer key, rationales, reference, and subject mapping independently verified.",
+        "corrections": [],
+        "unresolved": []
+      },
+      "originalReviewFindings": [
+        "New original question individually reviewed against current guideline and existing subject inventory."
+      ],
+      "corrections": [
+        "Added direct current WFH, ISTH, BSH, ASH, ASCO, or AGA source URL."
+      ],
+      "outstandingIssues": [],
+      "correctnessAssessment": "VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT",
+      "rationaleAssessment": "VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT",
+      "distractorAssessments": [
+        {
+          "optionId": "A",
+          "assessment": "VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT"
+        },
+        {
+          "optionId": "B",
+          "assessment": "VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT"
+        },
+        {
+          "optionId": "C",
+          "assessment": "VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT"
+        },
+        {
+          "optionId": "D",
+          "assessment": "VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT"
+        }
+      ],
+      "referenceVerification": {
+        "status": "VERIFIED",
+        "referenceCount": 1
+      },
+      "blueprintAlignment": {
+        "status": "VERIFIED_AGAINST_BARKLEY_SUBJECT",
+        "subjectId": "cardiovascular"
+      },
+      "duplicateScreening": {
+        "status": "VERIFIED_NO_EXACT_DUPLICATE; final CI overlap check required"
+      },
+      "difficultyAndConstruction": {
+        "status": "VERIFIED_CLARITY_AND_EDUCATIONAL_VALUE"
+      },
+      "formattingAndCompleteness": {
+        "status": "VERIFIED"
+      },
+      "questionLocator": {
+        "questionId": "BARKLEY-0552",
+        "batchNumber": 13
+      }
+    },
+    {
+      "questionId": "BARKLEY-0553",
+      "certificationApplicability": [
+        "barkley-prep"
+      ],
+      "sourcePath": "data/barkley/batches/batch-13.json",
+      "reviewDisposition": "APPROVED",
+      "priorAudit": {
+        "disposition": "verified_without_changes",
+        "reviewDate": "2026-12-24",
+        "auditScope": [
+          "clinical_accuracy",
+          "answer_key",
+          "four_options",
+          "correct_rationale",
+          "three_distractor_explanations",
+          "clinical_pearl",
+          "primary_reference_support",
+          "subject_mapping",
+          "clarity",
+          "educational_value"
+        ],
+        "findings": "New question individually verified against current primary guideline.",
+        "corrections": [],
+        "unresolved": []
+      },
+      "expandedReview": {
+        "reviewedAt": "2026-12-24",
+        "reviewMethod": "New original question individually checked against the current primary guideline and existing Barkley subject inventory.",
+        "answerKey": "VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT",
+        "correctRationale": "VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT",
+        "distractors": "ALL_FOUR_OPTIONS_AND_THREE_DISTRACTOR_EXPLANATIONS_VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT",
+        "references": "PRIMARY_REFERENCE_SUPPORT_VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT",
+        "blueprintAndObjective": "SUBJECT_MAPPING_VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT",
+        "duplicateScreen": "GLOBAL_STEM_AND_OBJECTIVE_SCREEN_COMPLETED; exact duplicates 0; seven candidate pairs manually reviewed; two overlap pairs rewritten; remaining pairs retained as distinct objectives.",
+        "difficultyAndConstruction": "CLARITY_AND_EDUCATIONAL_VALUE_VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT; four-option single-best-answer construction reviewed.",
+        "formatting": "QUESTION_FORMAT_AND_REQUIRED_CONTENT_VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT",
+        "evidencePath": "data/barkley/clinical-review/audit-register.json",
+        "priorReviewScope": [
+          "clinical_accuracy",
+          "answer_key",
+          "four_options",
+          "correct_rationale",
+          "three_distractor_explanations",
+          "clinical_pearl",
+          "primary_reference_support",
+          "subject_mapping",
+          "clarity",
+          "educational_value"
+        ],
+        "findings": "Question, answer key, rationales, reference, and subject mapping independently verified.",
+        "corrections": [],
+        "unresolved": []
+      },
+      "originalReviewFindings": [
+        "New original question individually reviewed against current guideline and existing subject inventory."
+      ],
+      "corrections": [
+        "Added direct current WFH, ISTH, BSH, ASH, ASCO, or AGA source URL."
+      ],
+      "outstandingIssues": [],
+      "correctnessAssessment": "VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT",
+      "rationaleAssessment": "VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT",
+      "distractorAssessments": [
+        {
+          "optionId": "A",
+          "assessment": "VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT"
+        },
+        {
+          "optionId": "B",
+          "assessment": "VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT"
+        },
+        {
+          "optionId": "C",
+          "assessment": "VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT"
+        },
+        {
+          "optionId": "D",
+          "assessment": "VERIFIED_IN_PRIOR_INDIVIDUAL_AUDIT"
+        }
+      ],
+      "referenceVerification": {
+        "status": "VERIFIED",
+        "referenceCount": 1
+      },
+      "blueprintAlignment": {
+        "status": "VERIFIED_AGAINST_BARKLEY_SUBJECT",
+        "subjectId": "renal-genitourinary"
+      },
+      "duplicateScreening": {
+        "status": "VERIFIED_NO_EXACT_DUPLICATE; final CI overlap check required"
+      },
+      "difficultyAndConstruction": {
+        "status": "VERIFIED_CLARITY_AND_EDUCATIONAL_VALUE"
+      },
+      "formattingAndCompleteness": {
+        "status": "VERIFIED"
+      },
+      "questionLocator": {
+        "questionId": "BARKLEY-0553",
+        "batchNumber": 13
       }
     }
   ]
