@@ -188,16 +188,16 @@ The expansion branch was inspected directly:
 
 ### Existing FNP blueprint-mapping distribution
 
-A programmatic count of the 1,091 FNP question records after adding FNP-DH-0994 gives:
+A programmatic count of the 1,092 FNP question records after adding FNP-DH-0994 and FNP-DH-0995 gives:
 
 | Certification view | Domain | Bank records mapped | Share of bank | Official exam share |
 |---|---|---:|---:|---:|
 | AANPCB FNP-C | Assess | 261 | 23.9% | 32% |
-| AANPCB FNP-C | Diagnose | 193 | 17.7% | 26.5% |
+| AANPCB FNP-C | Diagnose | 194 | 17.8% | 26.5% |
 | AANPCB FNP-C | Plan | 520 | 47.7% | 26.5% |
 | AANPCB FNP-C | Evaluate | 117 | 10.7% | 15% |
 | ANCC FNP-BC | Assessment | 254 | 23.3% | 17% |
-| ANCC FNP-BC | Diagnosis | 191 | 17.5% | 17% |
+| ANCC FNP-BC | Diagnosis | 192 | 17.6% | 17% |
 | ANCC FNP-BC | Planning | 228 | 20.9% | 19% |
 | ANCC FNP-BC | Implementation | 322 | 29.5% | 33% |
 | ANCC FNP-BC | Evaluation | 96 | 8.8% | 13% |
