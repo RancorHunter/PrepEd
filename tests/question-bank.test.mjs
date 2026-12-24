@@ -1438,7 +1438,7 @@ test("standard FNP availability includes all clinically reviewed content with no
   assert.ok(available.every(question => question.examMappings.aanpcbFnpC.eligible && question.examMappings.anccFnpBc.eligible));
 });
 
-test("FNP reference audit reconciles to every reference in the current 1,092-question bank", () => {
+test("FNP reference audit reconciles to every reference in the current 1,093-question bank", () => {
   const metadata = read("data/fnp/metadata.json");
   const questions = metadata.categories.flatMap(category => read(category.file));
   const references = questions.flatMap(question => question.references || []);
@@ -1709,7 +1709,7 @@ test("historical AAFP reviews are supplemented by current IDSA, AAOS, and SANJO 
   ]) assert.equal(audit.sources.find(source => source.url === url).currencyStatus, "historical_review_supplemented");
 });
 
-test("FNP metadata review summary matches the 1,090 question records", () => {
+test("FNP metadata review summary matches the 1,093 question records", () => {
   const metadata = read("data/fnp/metadata.json");
   assert.equal(metadata.reviewSummary.totalQuestions, 1093);
   assert.equal(metadata.reviewSummary.clinicallyReviewed, 1093);
