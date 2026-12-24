@@ -175,19 +175,19 @@ try{
   await sections.nth(0).click();
   assert.equal(await page.locator("#subjectTitle").textContent(),"Cardiovascular","subject detail names the selected subject");
   await page.locator("#startSubject").click();
-  assert.equal(await page.locator("#position").textContent(),"1 / 128","Cardiovascular subject opens its assigned questions");
+  assert.equal(await page.locator("#position").textContent(),"1 / 129","Cardiovascular subject opens its assigned questions");
   await page.locator("#next").click();
-  assert.equal(await page.locator("#position").textContent(),"2 / 128","section progress advances to question two");
+  assert.equal(await page.locator("#position").textContent(),"2 / 129","section progress advances to question two");
   await page.locator("#exitSession").click();
   await page.locator("#backToSubjects").click();
   await sections.nth(1).click();
   await page.locator("#startSubject").click();
-  assert.equal(await page.locator("#position").textContent(),"1 / 84","Respiratory section opens independently");
+  assert.equal(await page.locator("#position").textContent(),"1 / 85","Respiratory section opens independently");
   await page.locator("#exitSession").click();
   await page.locator("#backToSubjects").click();
   await sections.nth(0).click();
   await page.locator("#startSubject").click();
-  assert.equal(await page.locator("#position").textContent(),"2 / 128","returning to Cardiovascular restores its own saved position");
+  assert.equal(await page.locator("#position").textContent(),"2 / 129","returning to Cardiovascular restores its own saved position");
   const savedSection=await page.evaluate(()=>({
     scope:localStorage.getItem("preped:fnp:v1:lastActiveSessionScope:aanpcb-fnp-c"),
     session:localStorage.getItem("preped:fnp:v1:activeSession:aanpcb-fnp-c:section:cardiovascular")
@@ -196,7 +196,7 @@ try{
   assert.ok(savedSection.session,"the unfinished subject session is saved before reload");
   await page.reload({waitUntil:"networkidle"});
   await page.locator("#questionArea.active").waitFor({timeout:30000});
-  assert.equal(await page.locator("#position").textContent(),"2 / 128","a real browser reload restores the active section and exact question position");
+  assert.equal(await page.locator("#position").textContent(),"2 / 129","a real browser reload restores the active section and exact question position");
   await page.locator("#exitSession").click();
   await page.locator("#backToSubjects").click();
   // Quick 10: intentionally miss one item, bookmark it, and verify complete feedback.
@@ -377,7 +377,7 @@ try{
   }
   await cmcSections.first().click();
   await cmcPage.locator("#startSubject").click();
-  assert.equal(await cmcPage.locator("#position").textContent(),"1 / 207","CMC cardiovascular domain opens all assigned questions");
+  assert.equal(await cmcPage.locator("#position").textContent(),"1 / 208","CMC cardiovascular domain opens all assigned questions");
   assert.match(await cmcPage.locator("#modePill").textContent(),/Section Review/);
   await cmcPage.evaluate(()=>{
     document.querySelector("#questionArea")?.classList.remove("active");
@@ -591,13 +591,13 @@ try{
   await persistentSections.first().click();
   await persistentPage.locator("#startSubject").click();
   await persistentPage.locator("#next").click();
-  assert.equal(await persistentPage.locator("#position").textContent(),"2 / 128","section session reaches the saved second cardiovascular item");
+  assert.equal(await persistentPage.locator("#position").textContent(),"2 / 129","section session reaches the saved second cardiovascular item");
   await persistentContext.close();
   persistentContext=await chromium.launchPersistentContext(profilePath,{headless:true,viewport:{width:1365,height:900}});
   persistentPage=persistentContext.pages()[0]||await persistentContext.newPage();
   await persistentPage.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
   await persistentPage.locator("#questionArea.active").waitFor();
-  assert.equal(await persistentPage.locator("#position").textContent(),"2 / 128","FNP section session survives closing and reopening the browser");
+  assert.equal(await persistentPage.locator("#position").textContent(),"2 / 129","FNP section session survives closing and reopening the browser");
   assert.match(await persistentPage.locator("#modePill").textContent(),/Section Review/,"the restored session remains in the selected FNP section");
   await persistentContext.close();
   await rm(profilePath,{recursive:true,force:true});
