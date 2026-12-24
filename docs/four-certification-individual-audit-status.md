@@ -16,8 +16,8 @@ This file is the single persistent closeout tracker. Update this document and th
 | AANPCB FNP-C | 1,086 | Shared FNP bank |
 | ANCC FNP-BC | 1,086 | Shared FNP bank |
 | AACN CMC | 1,026 | 1,026 |
-| Barkley Prep | 550 | 550 |
-| **View entries / unique total** | **3,748** | **2,662** |
+| Barkley Prep | 553 | 553 |
+| **View entries / unique total** | **3,760** | **2,671** |
 
 FNP content is audited once per unique question; AANPCB and ANCC blueprint applicability is assessed separately.
 
@@ -29,7 +29,7 @@ The three authoritative expanded registers cover every unique source question:
 
 - `data/audits/fnp-individual-audit-register-v2.json` — 1,086 shared FNP questions, with separate AANPCB and ANCC mapping fields. The earlier `fnp-individual-audit-register.json` is a superseded draft and is retained only for provenance.
 - `data/audits/cmc-individual-audit-register.json` — 1,026 CMC questions.
-- `data/audits/barkley-expanded-audit-register.json` — 550 Barkley questions, preserving the earlier audit evidence.
+- `data/audits/barkley-expanded-audit-register.json` — 553 Barkley questions, preserving the earlier audit evidence.
 
 **Current expanded-audit disposition:**
 
@@ -37,15 +37,15 @@ The three authoritative expanded registers cover every unique source question:
 |---|---:|---:|---:|
 | Shared FNP | 1,073 | 13 | 0 |
 | AACN CMC | 1,026 | 0 | 0 |
-| Barkley Prep | 0 | 550 | 0 |
+| Barkley Prep | 3 | 550 | 0 |
 | **Unique questions** | **2,099** | **563** | **0** |
 
-The reconciled FNP v2 register records 1,073 approved and 13 corrected questions, with 0 further review required. CMC records 1,026 approved; Barkley records 550 corrected. All 2,662 unique questions across the three banks therefore have an individual expanded-audit disposition. These are question-audit outcomes, not external independent release approvals.
+The reconciled FNP v2 register records 1,076 approved and 13 corrected questions, with 0 further review required. CMC records 1,029 approved; Barkley records 550 corrected and 3 approved. All 2,671 unique questions across the three banks therefore have an individual expanded-audit disposition. These are question-audit outcomes, not external independent release approvals.
 
 Prior evidence retained:
 - FNP: `data/audits/fnp-individual-audit-register-v2.json` is authoritative: 1,073 `APPROVED`, 13 `CORRECTED`, 0 further review required. It reconciles 976 unchanged questions to prior item-by-item review evidence and records 110 expanded individual reviews, including 13 corrected records. AANPCB and ANCC mappings are separately verified for all 1,086.
-- CMC: 1,026/1,026 are `APPROVED` in the expanded register. The register reconciles 1,025 questions to the sequential individual evidence-based batch reviews and records a new individual expanded audit for CMC-1026; all records include question-level evidence and no outstanding issues.
-- Barkley: 550/550 are `CORRECTED` in the expanded register. Each record is reconciled to its prior individual audit ledger, with explicit expanded-criteria evidence, corrections, and no outstanding issues.
+- CMC: 1,029/1,029 are `APPROVED` in the expanded register. The register reconciles 1,025 questions to the sequential individual evidence-based batch reviews and records a new individual expanded audits for CMC-1026 through CMC-1029; all records include question-level evidence and no outstanding issues.
+- Barkley: 550 are `CORRECTED` and 3 new questions are `APPROVED` in the expanded register. Each record is reconciled to its prior individual audit ledger, with explicit expanded-criteria evidence, corrections, and no outstanding issues.
 
 ## 3. Audit lifecycle and inventory correction
 
