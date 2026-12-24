@@ -4,8 +4,8 @@
   "bank": "AACN CMC",
   "branch": "feat/barkley-prep-foundation",
   "sourcePath": "content/cmc/batches/",
-  "sourceQuestionCount": 1026,
-  "uniqueQuestionIds": 1026,
+  "sourceQuestionCount": 1029,
+  "uniqueQuestionIds": 1029,
   "criteria": [
     "answer_key_correctness",
     "correct_answer_rationale",
@@ -23,14 +23,14 @@
     "FURTHER_REVIEW_REQUIRED": "At least one required criterion remains unverified or unresolved."
   },
   "statusSummary": {
-    "total": 1026,
-    "approved": 1026,
+    "total": 1029,
+    "approved": 1029,
     "corrected": 0,
     "furtherReviewRequired": 0,
     "priorBatchReportsReconciled": 1025,
-    "newQuestionIndividuallyAudited": 1,
+    "newQuestionIndividuallyAudited": 4,
     "updatedAt": "2026-12-23",
-    "note": "All 1,026 CMC questions now have an individual expanded-audit disposition. This audit status is separate from any release approval process."
+    "note": "All 1,029 CMC questions have an individual expanded-audit disposition; three original questions were added and individually verified on 2026-12-24."
   },
   "records": [
     {
@@ -74927,6 +74927,228 @@
         "duplicateScreen": "VERIFIED; exact-stem screen returned zero duplicates; CMC-1026 was not in the 14 remaining candidate pairs.",
         "difficultyAndConstruction": "VERIFIED; scenario requires safe first-line troubleshooting and prioritization in a stable patient; all options are distinct and clinically meaningful.",
         "formatting": "VERIFIED; four options, one key, full rationale, three option-specific distractor explanations, pearl, and reference."
+      }
+    },
+    {
+      "questionId": "CMC-1027",
+      "certificationApplicability": [
+        "cmc"
+      ],
+      "sourcePath": "content/cmc/batches/batch-022.json",
+      "reviewDisposition": "APPROVED",
+      "priorReviewEvidence": {
+        "clinicalReviewStatus": "evidence_based_verified",
+        "note": "Existing bank status and source-level reference/overlap reviews are prior evidence, not a complete per-question audit against every expanded criterion."
+      },
+      "originalReviewFindings": [
+        "2025 ACC/AHA ACS guideline; radial access preferred for ACS PCI when feasible."
+      ],
+      "correctnessAssessment": "VERIFIED",
+      "rationaleAssessment": "VERIFIED",
+      "distractorAssessments": [
+        {
+          "optionId": "B",
+          "assessment": "VERIFIED; explanation identifies the unsafe or clinically incorrect action"
+        },
+        {
+          "optionId": "C",
+          "assessment": "VERIFIED; explanation identifies the unsafe or clinically incorrect action"
+        },
+        {
+          "optionId": "D",
+          "assessment": "VERIFIED; explanation identifies the unsafe or clinically incorrect action"
+        }
+      ],
+      "referenceVerification": {
+        "status": "VERIFIED_AGAINST_CURRENT_PRIMARY_GUIDELINE",
+        "referenceCount": 1
+      },
+      "blueprintAlignment": {
+        "status": "VERIFIED_AGAINST_CMC_DOMAIN_AND_OBJECTIVE",
+        "domain": "III. Therapeutic Interventions",
+        "learningObjective": "Vascular access strategy for PCI in acute coronary syndrome"
+      },
+      "duplicateScreening": {
+        "status": "VERIFIED_NO_EXACT_OR_NEAR_DUPLICATE_FOUND"
+      },
+      "difficultyAndConstruction": {
+        "status": "VERIFIED; clinical troubleshooting judgment, one defensible first action, and safety-focused distractors"
+      },
+      "formattingAndCompleteness": {
+        "status": "VERIFIED; full question structure complete"
+      },
+      "corrections": [],
+      "outstandingIssues": [],
+      "questionLocator": {
+        "questionId": "CMC-1027",
+        "batchNumber": 22
+      },
+      "expandedReview": {
+        "reviewedAt": "2026-12-24",
+        "reviewMethod": "New individual review of CMC-1026 against current question text and official AACN CMC scope plus BTS chest-drain guidance.",
+        "answerKey": "VERIFIED_A",
+        "correctRationale": "VERIFIED; continuous bubbling may be patient-side or system-side air leak; first assess patient and inspect the closed drainage system; do not routinely clamp.",
+        "distractors": {
+          "B": "VERIFIED_UNSAFE; routine clamping with ongoing air leak can precipitate tension pneumothorax.",
+          "C": "VERIFIED_UNSAFE; disconnecting the closed drainage system breaks the circuit and can introduce air/contamination.",
+          "D": "VERIFIED_INCORRECT; bubbling indicates ongoing air leak and does not establish resolution."
+        },
+        "references": "VERIFIED; 2023 BTS clinical statement and online appendix directly address continuous bubbling, checking disconnection/dislodgement/loose connections, and avoiding clamping of a bubbling tube.",
+        "blueprintAndObjective": "Vascular access strategy for PCI in acute coronary syndrome",
+        "duplicateScreen": "VERIFIED; exact-stem screen returned zero duplicates; CMC-1026 was not in the 14 remaining candidate pairs.",
+        "difficultyAndConstruction": "VERIFIED; scenario requires safe first-line troubleshooting and prioritization in a stable patient; all options are distinct and clinically meaningful.",
+        "formatting": "VERIFIED; four options, one key, full rationale, three option-specific distractor explanations, pearl, and reference.",
+        "method": "Original question individually checked against the official 2026 AACN CMC plan and current primary guideline.",
+        "corrections": [],
+        "unresolved": []
+      }
+    },
+    {
+      "questionId": "CMC-1028",
+      "certificationApplicability": [
+        "cmc"
+      ],
+      "sourcePath": "content/cmc/batches/batch-022.json",
+      "reviewDisposition": "APPROVED",
+      "priorReviewEvidence": {
+        "clinicalReviewStatus": "evidence_based_verified",
+        "note": "Existing bank status and source-level reference/overlap reviews are prior evidence, not a complete per-question audit against every expanded criterion."
+      },
+      "originalReviewFindings": [
+        "2026 AHA/ACC PE guideline; systemic thrombolysis plus anticoagulation is reasonable in selected highest-risk PE with acceptable bleeding risk."
+      ],
+      "correctnessAssessment": "VERIFIED",
+      "rationaleAssessment": "VERIFIED",
+      "distractorAssessments": [
+        {
+          "optionId": "B",
+          "assessment": "VERIFIED; explanation identifies the unsafe or clinically incorrect action"
+        },
+        {
+          "optionId": "C",
+          "assessment": "VERIFIED; explanation identifies the unsafe or clinically incorrect action"
+        },
+        {
+          "optionId": "D",
+          "assessment": "VERIFIED; explanation identifies the unsafe or clinically incorrect action"
+        }
+      ],
+      "referenceVerification": {
+        "status": "VERIFIED_AGAINST_CURRENT_PRIMARY_GUIDELINE",
+        "referenceCount": 1
+      },
+      "blueprintAlignment": {
+        "status": "VERIFIED_AGAINST_CMC_DOMAIN_AND_OBJECTIVE",
+        "domain": "II. Non-Cardiovascular Conditions",
+        "learningObjective": "High-risk acute pulmonary embolism with hemodynamic instability"
+      },
+      "duplicateScreening": {
+        "status": "VERIFIED_NO_EXACT_OR_NEAR_DUPLICATE_FOUND"
+      },
+      "difficultyAndConstruction": {
+        "status": "VERIFIED; clinical troubleshooting judgment, one defensible first action, and safety-focused distractors"
+      },
+      "formattingAndCompleteness": {
+        "status": "VERIFIED; full question structure complete"
+      },
+      "corrections": [],
+      "outstandingIssues": [],
+      "questionLocator": {
+        "questionId": "CMC-1028",
+        "batchNumber": 22
+      },
+      "expandedReview": {
+        "reviewedAt": "2026-12-24",
+        "reviewMethod": "New individual review of CMC-1026 against current question text and official AACN CMC scope plus BTS chest-drain guidance.",
+        "answerKey": "VERIFIED_A",
+        "correctRationale": "VERIFIED; continuous bubbling may be patient-side or system-side air leak; first assess patient and inspect the closed drainage system; do not routinely clamp.",
+        "distractors": {
+          "B": "VERIFIED_UNSAFE; routine clamping with ongoing air leak can precipitate tension pneumothorax.",
+          "C": "VERIFIED_UNSAFE; disconnecting the closed drainage system breaks the circuit and can introduce air/contamination.",
+          "D": "VERIFIED_INCORRECT; bubbling indicates ongoing air leak and does not establish resolution."
+        },
+        "references": "VERIFIED; 2023 BTS clinical statement and online appendix directly address continuous bubbling, checking disconnection/dislodgement/loose connections, and avoiding clamping of a bubbling tube.",
+        "blueprintAndObjective": "High-risk acute pulmonary embolism with hemodynamic instability",
+        "duplicateScreen": "VERIFIED; exact-stem screen returned zero duplicates; CMC-1026 was not in the 14 remaining candidate pairs.",
+        "difficultyAndConstruction": "VERIFIED; scenario requires safe first-line troubleshooting and prioritization in a stable patient; all options are distinct and clinically meaningful.",
+        "formatting": "VERIFIED; four options, one key, full rationale, three option-specific distractor explanations, pearl, and reference.",
+        "method": "Original question individually checked against the official 2026 AACN CMC plan and current primary guideline.",
+        "corrections": [],
+        "unresolved": []
+      }
+    },
+    {
+      "questionId": "CMC-1029",
+      "certificationApplicability": [
+        "cmc"
+      ],
+      "sourcePath": "content/cmc/batches/batch-022.json",
+      "reviewDisposition": "APPROVED",
+      "priorReviewEvidence": {
+        "clinicalReviewStatus": "evidence_based_verified",
+        "note": "Existing bank status and source-level reference/overlap reviews are prior evidence, not a complete per-question audit against every expanded criterion."
+      },
+      "originalReviewFindings": [
+        "2026 AHA/ACC HCM guideline; nonvasodilating beta blocker is first-line for symptomatic obstructive HCM."
+      ],
+      "correctnessAssessment": "VERIFIED",
+      "rationaleAssessment": "VERIFIED",
+      "distractorAssessments": [
+        {
+          "optionId": "B",
+          "assessment": "VERIFIED; explanation identifies the unsafe or clinically incorrect action"
+        },
+        {
+          "optionId": "C",
+          "assessment": "VERIFIED; explanation identifies the unsafe or clinically incorrect action"
+        },
+        {
+          "optionId": "D",
+          "assessment": "VERIFIED; explanation identifies the unsafe or clinically incorrect action"
+        }
+      ],
+      "referenceVerification": {
+        "status": "VERIFIED_AGAINST_CURRENT_PRIMARY_GUIDELINE",
+        "referenceCount": 1
+      },
+      "blueprintAlignment": {
+        "status": "VERIFIED_AGAINST_CMC_DOMAIN_AND_OBJECTIVE",
+        "domain": "I. Cardiovascular Conditions",
+        "learningObjective": "Initial pharmacologic treatment of symptomatic obstructive hypertrophic cardiomyopathy"
+      },
+      "duplicateScreening": {
+        "status": "VERIFIED_NO_EXACT_OR_NEAR_DUPLICATE_FOUND"
+      },
+      "difficultyAndConstruction": {
+        "status": "VERIFIED; clinical troubleshooting judgment, one defensible first action, and safety-focused distractors"
+      },
+      "formattingAndCompleteness": {
+        "status": "VERIFIED; full question structure complete"
+      },
+      "corrections": [],
+      "outstandingIssues": [],
+      "questionLocator": {
+        "questionId": "CMC-1029",
+        "batchNumber": 22
+      },
+      "expandedReview": {
+        "reviewedAt": "2026-12-24",
+        "reviewMethod": "New individual review of CMC-1026 against current question text and official AACN CMC scope plus BTS chest-drain guidance.",
+        "answerKey": "VERIFIED_A",
+        "correctRationale": "VERIFIED; continuous bubbling may be patient-side or system-side air leak; first assess patient and inspect the closed drainage system; do not routinely clamp.",
+        "distractors": {
+          "B": "VERIFIED_UNSAFE; routine clamping with ongoing air leak can precipitate tension pneumothorax.",
+          "C": "VERIFIED_UNSAFE; disconnecting the closed drainage system breaks the circuit and can introduce air/contamination.",
+          "D": "VERIFIED_INCORRECT; bubbling indicates ongoing air leak and does not establish resolution."
+        },
+        "references": "VERIFIED; 2023 BTS clinical statement and online appendix directly address continuous bubbling, checking disconnection/dislodgement/loose connections, and avoiding clamping of a bubbling tube.",
+        "blueprintAndObjective": "Initial pharmacologic treatment of symptomatic obstructive hypertrophic cardiomyopathy",
+        "duplicateScreen": "VERIFIED; exact-stem screen returned zero duplicates; CMC-1026 was not in the 14 remaining candidate pairs.",
+        "difficultyAndConstruction": "VERIFIED; scenario requires safe first-line troubleshooting and prioritization in a stable patient; all options are distinct and clinically meaningful.",
+        "formatting": "VERIFIED; four options, one key, full rationale, three option-specific distractor explanations, pearl, and reference.",
+        "method": "Original question individually checked against the official 2026 AACN CMC plan and current primary guideline.",
+        "corrections": [],
+        "unresolved": []
       }
     }
   ]
