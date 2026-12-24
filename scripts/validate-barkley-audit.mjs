@@ -6,7 +6,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const batchDir = path.join(root, "data/barkley/batches");
 const registerPath = path.join(root, "data/barkley/clinical-review/audit-register.json");
 const questions = [];
-for (let i = 1; i <= 12; i++) {
+for (let i = 1; i <= 13; i++) {
   const file = path.join(batchDir, `batch-${String(i).padStart(2, "0")}.json`);
   const batch = JSON.parse(fs.readFileSync(file, "utf8"));
   if (!Array.isArray(batch)) throw new Error(`Batch ${i} is not an array`);
@@ -40,7 +40,7 @@ for (const q of questions) {
     else normalizedStems.set(stemKey, q.questionId);
   }
 }
-if (questions.length !== 550) errors.push(`Expected 550 questions; found ${questions.length}`);
+if (questions.length !== 553) errors.push(`Expected 553 questions; found ${questions.length}`);
 if (seen.size !== questions.length) errors.push("Question IDs are not unique");
 const ledger = new Map((register.questions || []).map(q => [q.questionId, q]));
 if (register.inventoryCount !== questions.length) errors.push("Audit register inventoryCount does not match question inventory");
