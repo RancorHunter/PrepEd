@@ -31,10 +31,10 @@ test("AANPCB blueprint totals 135 scored and 150 total items", () => {
 test("current ANCC blueprint totals 150 scored and 175 total items", () => {
   const blueprint = read("data/fnp/blueprints/ancc-fnp-bc.json");
   assert.equal(sum(blueprint.domains), 150);
-  assert.deepEqual(blueprint.domains.map(x => x.scoredItems), [29, 26, 29, 43, 23]);
-  assert.deepEqual(blueprint.domains.map(x => x.publishedPercent), [19, 17, 19, 29, 15]);
+  assert.deepEqual(blueprint.domains.map(x => x.scoredItems), [26, 25, 29, 50, 20]);
+  assert.deepEqual(blueprint.domains.map(x => x.publishedPercent), [17, 17, 19, 33, 13]);
   assert.equal(blueprint.source.effectiveDate, "2026-10-30");
-  assert.equal(blueprint.source.testContentOutline, "https://www.nursingworld.org/globalassets/family-nurse-practitioner-tco_08292025-for-webposting.pdf");
+  assert.equal(blueprint.source.testContentOutline, "https://www.nursingworld.org/globalassets/study-aids/family-nurse-practitioner-tco_04062026.pdf");
   assert.equal(blueprint.secondaryClassifications.bodySystems.length, 13);
   assert.equal(blueprint.secondaryClassifications.drugAgents.length, 12);
   assert.equal(blueprint.secondaryClassifications.ageGroups.length, 8);
@@ -53,7 +53,7 @@ test("ANCC mock exam follows the October 30, 2026 scored domain distribution", (
     domain.id,
     scored.filter(item => item.question.examMappings.anccFnpBc.contentDomain === domain.id).length
   ]));
-  assert.deepEqual(counts, { assessment: 29, diagnosis: 26, planning: 29, implementation: 43, evaluation: 23 });
+  assert.deepEqual(counts, { assessment: 26, diagnosis: 25, planning: 29, implementation: 50, evaluation: 20 });
   const mock = buildMockExam(questions, blueprint, { reviewStatuses: ["clinically_reviewed"] });
   assert.equal(mock.items.length, 175);
   assert.equal(mock.scoredItems, 150);
@@ -84,7 +84,7 @@ test("authoritative FNP master JSON matches all category shards", () => {
   const metadata = read("data/fnp/metadata.json");
   const master = read(metadata.masterQuestionFile);
   assert.ok(Array.isArray(master));
-  assert.equal(master.length, 1087);
+  assert.equal(master.length, 1093);
   assert.equal(new Set(master.map(question => question.questionId)).size, master.length);
   for (const category of metadata.categories) {
     assert.deepEqual(master.filter(question => question.taxonomy?.subjectId === category.id), read(category.file), category.id + " shard matches master");
@@ -1422,7 +1422,7 @@ test("current FNP coverage inventory mirrors all 13 category files", () => {
     assert.equal(item.reviewStatus, question.reviewStatus, question.questionId + " review status matches");
     assert.deepEqual(item.references, question.references || [], question.questionId + " references match");
   }
-  assert.equal(coverage.questions.filter(item => item.category === "womens-health-pregnancy-pediatrics").length, 135);
+  assert.equal(coverage.questions.filter(item => item.category === "womens-health-pregnancy-pediatrics").length, 136);
 });
 
 test("standard FNP availability includes all clinically reviewed content with no pending or draft items", () => {
@@ -1432,13 +1432,13 @@ test("standard FNP availability includes all clinically reviewed content with no
   assert.deepEqual(releaseStatuses, ["clinically_reviewed", "approved_for_release"]);
   assert.deepEqual(getCertification("ancc-fnp-bc").releaseStatuses, releaseStatuses);
   const available = questions.filter(question => releaseStatuses.includes(question.reviewStatus));
-  assert.equal(available.length, 1087);
-  assert.equal(questions.length, 1087);
+  assert.equal(available.length, 1093);
+  assert.equal(questions.length, 1093);
   assert.equal(questions.length - available.length, 0);
   assert.ok(available.every(question => question.examMappings.aanpcbFnpC.eligible && question.examMappings.anccFnpBc.eligible));
 });
 
-test("FNP reference audit reconciles to every reference in the current 1,087-question bank", () => {
+test("FNP reference audit reconciles to every reference in the current 1,092-question bank", () => {
   const metadata = read("data/fnp/metadata.json");
   const questions = metadata.categories.flatMap(category => read(category.file));
   const references = questions.flatMap(question => question.references || []);
@@ -1549,9 +1549,9 @@ test("FNP male hypogonadism question includes the 2026 Endocrine Society safety 
 
 test("FNP reference-audit current guideline checks are reconciled",()=>{
   const audit=read("data/fnp/reference-audit-current.json");
-  assert.equal(audit.referenceInstances,1276);
-  assert.equal(audit.uniqueNormalizedUrls,777);
-  assert.equal(audit.pre2022ReferenceInstances,315);
+  assert.equal(audit.referenceInstances,1285);
+  assert.equal(audit.uniqueNormalizedUrls,783);
+  assert.equal(audit.pre2022ReferenceInstances,316);
   assert.equal(audit.pendingCurrencyReviewSourceGroups,0);
   assert.equal(audit.pendingCurrencyReviewReferenceInstances,0);
   for(const url of [
@@ -1709,10 +1709,10 @@ test("historical AAFP reviews are supplemented by current IDSA, AAOS, and SANJO 
   ]) assert.equal(audit.sources.find(source => source.url === url).currencyStatus, "historical_review_supplemented");
 });
 
-test("FNP metadata review summary matches the 1,086 question records", () => {
+test("FNP metadata review summary matches the 1,090 question records", () => {
   const metadata = read("data/fnp/metadata.json");
-  assert.equal(metadata.reviewSummary.totalQuestions, 1087);
-  assert.equal(metadata.reviewSummary.clinicallyReviewed, 1087);
+  assert.equal(metadata.reviewSummary.totalQuestions, 1093);
+  assert.equal(metadata.reviewSummary.clinicallyReviewed, 1093);
   assert.equal(metadata.reviewSummary.pendingClinicalReview, 0);
   assert.equal(metadata.reviewSummary.draft, 0);
   assert.equal(metadata.reviewSummary.needsRevision, 0);

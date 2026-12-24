@@ -19,11 +19,11 @@ test("CMC blueprint reflects the current AACN test plan and topic hierarchy", ()
 
 test("CMC bank covers newly explicit 2026 blueprint topics", () => {
   const questions = [];
-  for (let number = 1; number <= 21; number++) {
+  for (let number = 1; number <= 22; number++) {
     const batch = read("content/cmc/batches/batch-" + String(number).padStart(3, "0") + ".json");
     questions.push(...(Array.isArray(batch) ? batch : batch.questions));
   }
   const report = buildCoverageReport(questions);
-  assert.equal(report.questionCount, 1026);
+  assert.equal(report.questionCount, 1029);
   assert.deepEqual(report.gaps, []);
 });

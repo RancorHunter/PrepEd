@@ -1,8 +1,8 @@
 {
   "inventoryVersion": "1.0.0",
-  "generatedFromBranch": "feat/barkley-prep-foundation",
-  "generatedFromCommit": "c80119fa125c077d7dc648b39fce4b7df6d8b920",
-  "questionCount": 1087,
+  "generatedFromBranch": "Unified-PrepEd-release",
+  "generatedFromCommit": "fca114dc1eb612eebc5d4832923a9e28c6efe5f3",
+  "questionCount": 1093,
   "questions": [
     {
       "questionId": "FNP-CV-0001",
@@ -36796,6 +36796,220 @@
       ],
       "reviewStatus": "clinically_reviewed",
       "clinicalPearl": "For an adult ≥50 years with no prior PCV, PCV20 or PCV21 completes the pneumococcal series without PPSV23; PCV15 requires a later PPSV23 dose."
+    },
+    {
+      "questionId": "FNP-CV-1037",
+      "category": "cardiovascular",
+      "stem": "A 58-year-old adult with triglycerides of 320 mg/dL has a standard lipid profile with LDL-C estimated using the Friedewald equation. The clinician wants the most accurate routine estimate to guide cardiovascular risk management. Which calculation method is preferred by the 2026 ACC/AHA dyslipidemia guideline?",
+      "subtopic": "selection of LDL-C estimation equation in dyslipidemia",
+      "difficulty": "moderate",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "aanpcb": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "ancc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      },
+      "references": [
+        {
+          "title": "2026 ACC/AHA Guideline on the Management of Dyslipidemia",
+          "organization": "American College of Cardiology and American Heart Association",
+          "url": "https://doi.org/10.1161/CIR.0000000000001423",
+          "year": 2026,
+          "accessedOn": "2026-12-24"
+        }
+      ],
+      "reviewStatus": "clinically_reviewed",
+      "clinicalPearl": "For routine LDL-C estimation, the 2026 guideline prefers Martin/Hopkins or Sampson/NIH over Friedewald, especially when triglycerides are elevated."
+    },
+    {
+      "questionId": "FNP-EMH-1029",
+      "category": "endocrine-metabolic-hematology",
+      "stem": "A 64-year-old adult with stage 4 chronic kidney disease has persistent anemia after iron deficiency and other reversible causes have been addressed. The patient has active malignancy and had an ischemic stroke three months ago. A specialist is considering a hypoxia-inducible factor prolyl-hydroxylase inhibitor (HIF-PHI) as an oral alternative to an erythropoiesis-stimulating agent. Which safety consideration is most important?",
+      "subtopic": "HIF-PHI safety in CKD anemia with active malignancy or recent thrombosis",
+      "difficulty": "hard",
+      "bodySystems": [
+        "hematopoietic",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "aanpcb": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "ancc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      },
+      "references": [
+        {
+          "title": "KDIGO 2026 Clinical Practice Guideline for the Management of Anemia in Chronic Kidney Disease",
+          "organization": "Kidney Disease: Improving Global Outcomes",
+          "url": "https://kdigo.org/guidelines/anemia-in-ckd/",
+          "year": 2026,
+          "accessedOn": "2026-12-24"
+        }
+      ],
+      "reviewStatus": "clinically_reviewed",
+      "clinicalPearl": "In CKD anemia, ESAs remain first-line over HIF-PHIs; avoid HIF-PHIs with active malignancy or a recent cardiovascular/vascular thrombotic event."
+    },
+    {
+      "questionId": "FNP-WHP-0157",
+      "category": "womens-health-pregnancy-pediatrics",
+      "stem": "A 30-year-old with a singleton pregnancy and reliable dating is seen for a routine prenatal visit at 30 weeks. Fundal height measures 25 cm. The patient has a normal body mass index and no uterine fibroids. What is the most appropriate next step?",
+      "subtopic": "fundal height discrepancy prompting ultrasound evaluation for fetal growth restriction",
+      "difficulty": "moderate",
+      "bodySystems": [
+        "reproductive"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "aanpcb": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "ancc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      },
+      "references": [
+        {
+          "title": "Tailored Prenatal Care Delivery for Pregnant Individuals: ACOG Clinical Consensus No. 8",
+          "organization": "American College of Obstetricians and Gynecologists",
+          "url": "https://doi.org/10.1097/AOG.0000000000005889",
+          "year": 2025,
+          "accessedOn": "2026-12-24"
+        },
+        {
+          "title": "Fetal Growth Restriction: ACOG Practice Bulletin No. 227",
+          "organization": "American College of Obstetricians and Gynecologists",
+          "url": "https://doi.org/10.1097/AOG.0000000000004251",
+          "year": 2021,
+          "accessedOn": "2026-12-24"
+        }
+      ],
+      "reviewStatus": "clinically_reviewed",
+      "clinicalPearl": "Measure fundal height at prenatal visits after 24 weeks; a discrepancy greater than 3 cm from gestational age should prompt ultrasound assessment of fetal growth."
+    },
+    {
+      "questionId": "FNP-RI-1023",
+      "category": "respiratory-infectious",
+      "stem": "A 58-year-old adult with COPD has never received an RSV vaccine. The patient has no acute illness and asks whether vaccination is recommended at this age and whether it must be repeated every year. Which response is most accurate?",
+      "subtopic": "single-dose RSV vaccination for adults aged 50–74 with chronic lung disease",
+      "difficulty": "moderate",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "aanpcb": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "ancc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      },
+      "references": [
+        {
+          "title": "RSV Vaccine Guidance for Adults",
+          "organization": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/adults.html",
+          "year": 2026,
+          "accessedOn": "2026-12-24"
+        }
+      ],
+      "reviewStatus": "clinically_reviewed",
+      "clinicalPearl": "Adults aged 50–74 with COPD qualify for one RSV vaccine dose; it is not currently an annual vaccine."
+    },
+    {
+      "questionId": "FNP-DH-0994",
+      "category": "dermatology-heent",
+      "stem": "A healthy 6-year-old has several 2–5 mm, firm, pearly flesh-colored papules with central umbilication on the trunk and flexural arms. The lesions are mildly pruritic but not painful. There is no surrounding cellulitis, extensive eczema, genital involvement, or immunocompromising condition. What is the most appropriate initial management?",
+      "subtopic": "clinical recognition and conservative management of molluscum contagiosum",
+      "difficulty": "moderate",
+      "bodySystems": [
+        "integumentary"
+      ],
+      "ageGroups": [
+        "child"
+      ],
+      "aanpcb": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "ancc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      },
+      "references": [
+        {
+          "title": "Clinical Overview of Molluscum Contagiosum",
+          "organization": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/molluscum-contagiosum/hcp/clinical-overview/",
+          "year": 2025,
+          "accessedOn": "2026-12-24"
+        },
+        {
+          "title": "About Molluscum Contagiosum",
+          "organization": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/molluscum-contagiosum/about/index.html",
+          "year": 2025,
+          "accessedOn": "2026-12-24"
+        }
+      ],
+      "reviewStatus": "clinically_reviewed",
+      "clinicalPearl": "Molluscum contagiosum is usually diagnosed clinically by small pearly papules with central umbilication. Healthy children generally do not need treatment or school exclusion; cover lesions and avoid sharing towels to limit spread."
+    },
+    {
+      "questionId": "FNP-DH-0995",
+      "category": "dermatology-heent",
+      "stem": "A 3-day-old term infant has numerous 1–2 mm white, pearly papules over the nose and cheeks. The lesions were present at birth, have no surrounding erythema, and the infant is feeding normally and is afebrile. What is the most likely diagnosis?",
+      "subtopic": "clinical identification and reassurance for neonatal milia",
+      "difficulty": "easy",
+      "bodySystems": [
+        "integumentary"
+      ],
+      "ageGroups": [
+        "newborn"
+      ],
+      "aanpcb": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "ancc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      },
+      "references": [
+        {
+          "title": "Milia",
+          "organization": "MedlinePlus Medical Encyclopedia",
+          "url": "https://medlineplus.gov/ency/article/001367.htm",
+          "year": 2025,
+          "accessedOn": "2026-12-24"
+        },
+        {
+          "title": "Newborn Nursery: Skin — Milia",
+          "organization": "Stanford Medicine",
+          "url": "https://med.stanford.edu/newborns/professional-education/photo-gallery/skin.html",
+          "year": 2026,
+          "accessedOn": "2026-12-24"
+        }
+      ],
+      "reviewStatus": "clinically_reviewed",
+      "clinicalPearl": "Milia are benign keratin-filled cysts, commonly present at birth on the newborn's nose and cheeks. Reassure caregivers; do not squeeze, scrape, or prescribe medication."
     },
     {
       "questionId": "FNP-GPP-1087",

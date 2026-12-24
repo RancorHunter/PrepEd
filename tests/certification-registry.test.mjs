@@ -83,7 +83,7 @@ test("CMC mock exam excludes simulated pretest items from the scored denominator
   assert.equal(mock.items.filter(item => item.scoring === "simulated-pretest").length, 1);
 });
 
-test("CMC batch loader normalizes all 1,026 source items without losing IDs", async () => {
+test("CMC batch loader normalizes all 1,030 source items without losing IDs", async () => {
   const { loadCmcQuestionBank } = await import("../js/cmc-question-adapter.js");
   const { readFile } = await import("node:fs/promises");
   const path = new URL("../content/cmc/batches/", import.meta.url);
@@ -98,17 +98,17 @@ test("CMC batch loader normalizes all 1,026 source items without losing IDs", as
       }
     }
   });
-  assert.equal(questions.length, 1026);
+  assert.equal(questions.length, 1030);
   const correctedRosc = questions.find(question => question.questionId === "CMC-0663");
   assert.equal(correctedRosc.correctOptionId, "A");
   assert.deepEqual(correctedRosc.rationale.distractors.map(item => item.optionId).sort(), ["B", "C", "D"]);
-  assert.equal(new Set(questions.map(question => question.questionId)).size, 1026);
+  assert.equal(new Set(questions.map(question => question.questionId)).size, 1030);
   assert.equal(questions[0].questionId, "CMC-0001");
-  assert.ok(questions.some(question => question.questionId === "CMC-1026"));
+  assert.ok(questions.some(question => question.questionId === "CMC-1030"));
 });
 
 
-test("Barkley Prep loads 550 independent questions with complete answer and teaching fields", async () => {
+test("Barkley Prep loads 553 independent questions with complete answer and teaching fields", async () => {
   const root = new URL("../data/barkley/batches/", import.meta.url);
   const questions = await loadBarkleyQuestionBank({
     fetchImpl: async url => {
@@ -121,11 +121,11 @@ test("Barkley Prep loads 550 independent questions with complete answer and teac
       }
     }
   });
-  assert.equal(questions.length, 550);
+  assert.equal(questions.length, 553);
   assert.equal(questions[0].questionId, "BARKLEY-0001");
-  assert.equal(questions.at(-1).questionId, "BARKLEY-0550");
-  assert.equal(new Set(questions.map(question => question.questionId)).size, 550);
+  assert.equal(questions.at(-1).questionId, "BARKLEY-0553");
+  assert.equal(new Set(questions.map(question => question.questionId)).size, 553);
   assert.ok(questions.every(question => question.options.length === 4 && question.rationale.distractors.length === 3));
-  assert.equal(filterQuestions(questions, { examId: "barkley-prep", reviewStatuses: ["draft"] }).length, 550);
+  assert.equal(filterQuestions(questions, { examId: "barkley-prep", reviewStatuses: ["draft"] }).length, 553);
   assert.equal(filterQuestions(questions, { examId: "cmc", reviewStatuses: ["draft"] }).length, 0);
 });

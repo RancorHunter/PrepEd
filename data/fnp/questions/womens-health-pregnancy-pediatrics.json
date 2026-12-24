@@ -11661,5 +11661,94 @@
         "neurological"
       ]
     }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-WHP-0157",
+    "stem": "A 30-year-old with a singleton pregnancy and reliable dating is seen for a routine prenatal visit at 30 weeks. Fundal height measures 25 cm. The patient has a normal body mass index and no uterine fibroids. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arrange ultrasonography to evaluate fetal growth"
+      },
+      {
+        "id": "B",
+        "text": "Reassure the patient because a 5-cm discrepancy is expected in the third trimester"
+      },
+      {
+        "id": "C",
+        "text": "Repeat fundal height only at the 6-week postpartum visit"
+      },
+      {
+        "id": "D",
+        "text": "Proceed directly to delivery because fetal growth restriction is confirmed"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Fundal height should be measured at routine prenatal visits after 24 weeks. A discrepancy greater than 3 cm between fundal height in centimeters and gestational age in weeks raises concern for fetal growth restriction and warrants ultrasonographic evaluation. Fundal height is a screening measure, not a diagnostic test; ultrasound is used to assess fetal biometry and growth.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A 5-cm discrepancy is greater than the commonly used 3-cm threshold and should not be dismissed."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Waiting until postpartum would miss an opportunity to assess fetal growth during pregnancy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A low fundal height does not confirm fetal growth restriction or establish a need for delivery; ultrasound is needed for evaluation."
+        }
+      ]
+    },
+    "clinicalPearl": "Measure fundal height at prenatal visits after 24 weeks; a discrepancy greater than 3 cm from gestational age should prompt ultrasound assessment of fetal growth.",
+    "references": [
+      {
+        "title": "Tailored Prenatal Care Delivery for Pregnant Individuals: ACOG Clinical Consensus No. 8",
+        "organization": "American College of Obstetricians and Gynecologists",
+        "url": "https://doi.org/10.1097/AOG.0000000000005889",
+        "year": 2025,
+        "accessedOn": "2026-12-24"
+      },
+      {
+        "title": "Fetal Growth Restriction: ACOG Practice Bulletin No. 227",
+        "organization": "American College of Obstetricians and Gynecologists",
+        "url": "https://doi.org/10.1097/AOG.0000000000004251",
+        "year": 2021,
+        "accessedOn": "2026-12-24"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "fundal height discrepancy prompting ultrasound evaluation for fetal growth restriction",
+      "bodySystems": [
+        "reproductive"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "reproductive"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
   }
 ]

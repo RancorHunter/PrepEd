@@ -111,3 +111,8 @@ The browser tests run against the CI-local static preview. They do not constitut
 The WHP 135-versus-136 issue is reconciled by the historical duplicate-removal and later-addition record; 135 is the verified current count. The latest CI/browser regression is complete and passing.
 
 The protected `main` and `feat/fnp-question-bank-foundation` branches and the separate `xtool` repository have not been modified.
+
+
+## 2026-12-24 question expansion
+
+The separate branch `feat/certification-question-expansion-2026-12` adds 3 original FNP questions (shared by FNP-C and FNP-BC), 3 CMC questions, and 3 Barkley Prep questions. Current bank totals on that branch: FNP 1,089; CMC 1,029; Barkley 553. CI and browser regression for the expanded inventory are pending; the branch has not been deployed. Supabase email activation remains deferred.

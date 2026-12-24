@@ -3,7 +3,7 @@ import { rm } from "node:fs/promises";
 import { chromium } from "playwright";
 
 const baseURL=process.env.PREPED_URL||"http://127.0.0.1:4173";
-async function waitForLoadedBank(target, expectedCount=1087) {
+async function waitForLoadedBank(target, expectedCount=1093) {
   await target.waitForFunction(expected => document.querySelector("#bankCount")?.textContent?.trim() === String(expected), expectedCount);
 }
 const browser=await chromium.launch({headless:true});
@@ -27,7 +27,7 @@ async function loadAnswerIndex(targetPage){
 async function loadBarkleyAnswerIndex(targetPage){
   return targetPage.evaluate(async()=>{
     const out={};
-    for(let n=1;n<=12;n++){
+    for(let n=1;n<=13;n++){
       const name="batch-"+String(n).padStart(2,"0")+".json";
       const response=await fetch("./data/barkley/batches/"+name);
       if(!response.ok)throw new Error("Missing Barkley batch "+name);
@@ -121,13 +121,13 @@ async function completeMockExam(targetPage,answerIndex,expectedScored,examId){
 
 try{
   await page.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
-  await waitForLoadedBank(page,1087);
+  await waitForLoadedBank(page,1093);
   assert.equal(await page.locator("#themeToggle").isVisible(),true,"theme toggle is visible in the header");
   await page.locator("#themeToggle").click();
   assert.equal(await page.locator("html").getAttribute("data-theme"),"dark","theme toggle applies dark mode");
   assert.equal(await page.evaluate(()=>localStorage.getItem("preped-theme")),"dark","dark-mode preference is persisted");
   await page.reload({waitUntil:"networkidle"});
-  await waitForLoadedBank(page,1087);
+  await waitForLoadedBank(page,1093);
   assert.equal(await page.locator("html").getAttribute("data-theme"),"dark","dark mode survives a page refresh");
   await page.locator("#themeToggle").click();
   assert.equal(await page.locator("html").getAttribute("data-theme"),"light","theme can be switched back to light mode");
@@ -175,19 +175,19 @@ try{
   await sections.nth(0).click();
   assert.equal(await page.locator("#subjectTitle").textContent(),"Cardiovascular","subject detail names the selected subject");
   await page.locator("#startSubject").click();
-  assert.equal(await page.locator("#position").textContent(),"1 / 128","Cardiovascular subject opens its assigned questions");
+  assert.equal(await page.locator("#position").textContent(),"1 / 129","Cardiovascular subject opens its assigned questions");
   await page.locator("#next").click();
-  assert.equal(await page.locator("#position").textContent(),"2 / 128","section progress advances to question two");
+  assert.equal(await page.locator("#position").textContent(),"2 / 129","section progress advances to question two");
   await page.locator("#exitSession").click();
   await page.locator("#backToSubjects").click();
   await sections.nth(1).click();
   await page.locator("#startSubject").click();
-  assert.equal(await page.locator("#position").textContent(),"1 / 84","Respiratory section opens independently");
+  assert.equal(await page.locator("#position").textContent(),"1 / 85","Respiratory section opens independently");
   await page.locator("#exitSession").click();
   await page.locator("#backToSubjects").click();
   await sections.nth(0).click();
   await page.locator("#startSubject").click();
-  assert.equal(await page.locator("#position").textContent(),"2 / 128","returning to Cardiovascular restores its own saved position");
+  assert.equal(await page.locator("#position").textContent(),"2 / 129","returning to Cardiovascular restores its own saved position");
   const savedSection=await page.evaluate(()=>({
     scope:localStorage.getItem("preped:fnp:v1:lastActiveSessionScope:aanpcb-fnp-c"),
     session:localStorage.getItem("preped:fnp:v1:activeSession:aanpcb-fnp-c:section:cardiovascular")
@@ -196,7 +196,7 @@ try{
   assert.ok(savedSection.session,"the unfinished subject session is saved before reload");
   await page.reload({waitUntil:"networkidle"});
   await page.locator("#questionArea.active").waitFor({timeout:30000});
-  assert.equal(await page.locator("#position").textContent(),"2 / 128","a real browser reload restores the active section and exact question position");
+  assert.equal(await page.locator("#position").textContent(),"2 / 129","a real browser reload restores the active section and exact question position");
   await page.locator("#exitSession").click();
   await page.locator("#backToSubjects").click();
   // Quick 10: intentionally miss one item, bookmark it, and verify complete feedback.
@@ -216,7 +216,7 @@ try{
 
   // Reload: progress and bookmark state must survive.
   await page.reload({waitUntil:"networkidle"});
-  await waitForLoadedBank(page,1087);
+  await waitForLoadedBank(page,1093);
   assert.equal(await page.locator("#attemptCount").textContent(),"10","progress survives a real browser reload");
   assert.match(await page.locator("#progressDetails").textContent(),/1 bookmarked/,"bookmarks survive a real browser reload");
 
@@ -302,7 +302,7 @@ try{
   await page.close();
   const reopened=await context.newPage();
   await reopened.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
-  await waitForLoadedBank(reopened,1087);
+  await waitForLoadedBank(reopened,1093);
   assert.equal(await reopened.locator("#attemptCount").textContent(),progressBeforeReopen.attempts,"all study-mode progress survives closing and reopening the app page");
   assert.equal(await reopened.locator("#accuracy").textContent(),progressBeforeReopen.accuracy,"saved score accuracy is restored after reopening");
   assert.equal(await reopened.locator("#missedCount").textContent(),progressBeforeReopen.missed,"missed-question state is restored after reopening");
@@ -313,7 +313,7 @@ try{
   // one intentionally incorrect scored response, exact score, and persisted progress.
   const anccMock=await context.newPage();
   await anccMock.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
-  await waitForLoadedBank(anccMock,1087);
+  await waitForLoadedBank(anccMock,1093);
   await anccMock.locator("#examSelect").selectOption("ancc-fnp-bc");
   const anccSections=anccMock.locator("#categories .cat");
   assert.equal(await anccSections.count(),13,"ANCC subject browser displays all 13 mapped subjects");
@@ -342,7 +342,7 @@ try{
   // one intentionally incorrect scored response, exact score, and persisted progress.
   const aanMock=await context.newPage();
   await aanMock.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
-  await waitForLoadedBank(aanMock,1087);
+  await waitForLoadedBank(aanMock,1093);
   await aanMock.locator("#examSelect").selectOption("aanpcb-fnp-c");
   await aanMock.locator('[data-mode="mock"]').click();
   await aanMock.waitForFunction(()=>document.querySelector("#position")?.textContent==="1 / 150");
@@ -353,14 +353,14 @@ try{
   assert.equal(aanResult.pretest,15);
   await aanMock.close();
 
-  // AACN CMC: load its separate 1,026-question bank, clickable domain sections,
+  // AACN CMC: load its separate 1,030-question bank, clickable domain sections,
   // and 90-item mock with 75 scored and 15 simulated pretest items.
   const cmcPage=await context.newPage();
   await cmcPage.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
   await cmcPage.locator("#examSelect").waitFor({state:"visible"});
   const aanpcbAttemptsBeforeCmc=Number(await cmcPage.locator("#attemptCount").textContent());
   await cmcPage.locator("#examSelect").selectOption("cmc");
-  await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1026");
+  await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1030");
   assert.equal(await cmcPage.locator("#examSelect").inputValue(),"cmc");
   const cmcSections=cmcPage.locator("#categories .cat");
   assert.equal(await cmcSections.count(),4,"CMC subject browser displays all four blueprint domains");
@@ -377,7 +377,7 @@ try{
   }
   await cmcSections.first().click();
   await cmcPage.locator("#startSubject").click();
-  assert.equal(await cmcPage.locator("#position").textContent(),"1 / 206","CMC cardiovascular domain opens all assigned questions");
+  assert.equal(await cmcPage.locator("#position").textContent(),"1 / 208","CMC cardiovascular domain opens all assigned questions");
   assert.match(await cmcPage.locator("#modePill").textContent(),/Section Review/);
   await cmcPage.evaluate(()=>{
     document.querySelector("#questionArea")?.classList.remove("active");
@@ -385,10 +385,10 @@ try{
     localStorage.removeItem("preped:fnp:v1:lastActiveSessionScope:cmc");
   });
   await cmcPage.goto(baseURL+"/fnp.html?preview=drafts&certification=cmc",{waitUntil:"networkidle"});
-  await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1026");
+  await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1030");
   const cmcAnswerIndex=await cmcPage.evaluate(async()=>{
     const out={};
-    for(let n=1;n<=21;n++){
+    for(let n=1;n<=23;n++){
       const name="batch-"+String(n).padStart(3,"0")+".json";
       const response=await fetch("./content/cmc/batches/"+name);
       if(!response.ok)throw new Error("Missing CMC batch "+name);
@@ -413,21 +413,21 @@ try{
   assert.equal(cmcStored.history[0].examTotalItems,90);
   assert.equal(cmcStored.history[0].simulatedPretestItems,15);
   await cmcPage.locator("#examSelect").selectOption("aanpcb-fnp-c");
-  await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1087");
+  await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1093");
   assert.equal(Number(await cmcPage.locator("#attemptCount").textContent()),aanpcbAttemptsBeforeCmc,"switching to AANPCB preserves its own prior progress without importing AACN CMC attempts");
   await cmcPage.locator("#examSelect").selectOption("cmc");
-  await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1026");
+  await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1030");
   assert.equal(await cmcPage.locator("#attemptCount").textContent(),"75","switching back restores the separate AACN CMC progress");
   await cmcPage.close();
 
-  // Barkley Prep: load its independent 550-question bank, clickable subjects,
+  // Barkley Prep: load its independent 553-question bank, clickable subjects,
   // and user-built practice session.
   const barkleyPage=await context.newPage();
   await barkleyPage.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
   await barkleyPage.locator("#examSelect").waitFor({state:"visible"});
   const fnpAttemptsBeforeBarkley=Number(await barkleyPage.locator("#attemptCount").textContent());
   await barkleyPage.locator("#examSelect").selectOption("barkley-prep");
-  await barkleyPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="550");
+  await barkleyPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="553");
   assert.equal(await barkleyPage.locator("#examSelect").inputValue(),"barkley-prep");
   const barkleySections=barkleyPage.locator("#categories .cat");
   assert.equal(await barkleySections.count(),15,"Barkley subject browser displays all 15 subjects");
@@ -446,7 +446,7 @@ try{
   assert.equal(await barkleyCardio.count(),1);
   await barkleyCardio.click();
   await barkleyPage.locator("#startSubject").click();
-  assert.equal(await barkleyPage.locator("#position").textContent(),"1 / 52","Barkley cardiovascular subject opens all 52 assigned questions");
+  assert.equal(await barkleyPage.locator("#position").textContent(),"1 / 53","Barkley cardiovascular subject opens all 53 assigned questions");
   assert.match(await barkleyPage.locator("#modePill").textContent(),/Section Review/);
   await barkleyPage.evaluate(()=>{
     document.querySelector("#questionArea")?.classList.remove("active");
@@ -454,7 +454,7 @@ try{
     localStorage.removeItem("preped:fnp:v1:lastActiveSessionScope:barkley-prep");
   });
   await barkleyPage.goto(baseURL+"/fnp.html?preview=drafts&certification=barkley-prep",{waitUntil:"networkidle"});
-  await barkleyPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="550");
+  await barkleyPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="553");
   await barkleyPage.locator("#customCount").fill("10");
   await barkleyPage.locator("#customSubject").selectOption("cardiovascular");
   await barkleyPage.locator("#buildCustom").click();
@@ -470,31 +470,31 @@ try{
   assert.equal(barkleyStored.attempts.length,10);
   assert.equal(barkleyStored.history.length,1);
   await barkleyPage.locator("#examSelect").selectOption("aanpcb-fnp-c");
-  await barkleyPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1087");
+  await barkleyPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1093");
   assert.equal(Number(await barkleyPage.locator("#attemptCount").textContent()),fnpAttemptsBeforeBarkley,"Barkley attempts do not leak into AANPCB progress");
   await barkleyPage.locator("#examSelect").selectOption("barkley-prep");
-  await barkleyPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="550");
+  await barkleyPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="553");
   assert.equal(await barkleyPage.locator("#attemptCount").textContent(),"10","Barkley progress is restored independently");
-  // Bookmarking and a full 550-question mock exam: preserve the first answer,
+  // Bookmarking and a full 553-question mock exam: preserve the first answer,
   // interrupt/reload, resume at item 2, skip one item, and submit an exact score.
   await barkleyPage.reload({waitUntil:"networkidle"});
-  await barkleyPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="550");
+  await barkleyPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="553");
   assert.match(await barkleyPage.locator("#progressDetails").textContent(),/1 bookmarked/);
   await barkleyPage.locator('[data-mode="mock"]').click();
-  await barkleyPage.waitForFunction(()=>document.querySelector("#position")?.textContent==="1 / 550");
+  await barkleyPage.waitForFunction(()=>document.querySelector("#position")?.textContent==="1 / 553");
   assert.equal(await barkleyPage.locator("#timer").textContent(),"","Barkley full-bank mock practice has no invented credential time limit");
   assert.equal(await barkleyPage.locator("#examSelect").isDisabled(),true);
   assert.match(await barkleyPage.locator("#modePill").textContent(),/Mock Exam/);
   await answerCurrent(barkleyPage,barkleyAnswerIndex);
   await barkleyPage.locator("#next").click();
-  assert.equal(await barkleyPage.locator("#position").textContent(),"2 / 550");
+  assert.equal(await barkleyPage.locator("#position").textContent(),"2 / 553");
   await barkleyPage.reload({waitUntil:"networkidle"});
   await barkleyPage.locator("#questionArea.active").waitFor();
-  assert.equal(await barkleyPage.locator("#position").textContent(),"2 / 550","interrupted Barkley mock exam restores its exact position");
+  assert.equal(await barkleyPage.locator("#position").textContent(),"2 / 553","interrupted Barkley mock exam restores its exact position");
   assert.match(await barkleyPage.locator("#modePill").textContent(),/Mock Exam/);
   assert.equal(await barkleyPage.locator("#timer").textContent(),"","restored Barkley exam remains untimed");
   await barkleyPage.evaluate(answerIndex=>{
-    for(let index=1;index<550;index++){
+    for(let index=1;index<553;index++){
       if(index===1){
         document.querySelector("#next").click(); // leave question 2 unanswered and continue
         continue;
@@ -515,17 +515,17 @@ try{
     }
   },barkleyAnswerIndex);
   await barkleyPage.locator("#results.show").waitFor();
-  assert.match(await barkleyPage.locator("#resultSummary").textContent(),/^548 correct · 2 incorrect or unanswered · 99\.6% across 550 scored questions/);
+  assert.match(await barkleyPage.locator("#resultSummary").textContent(),/^551 correct · 2 incorrect or unanswered · 99\.6% across 553 scored questions/);
   const finalBarkley=await barkleyPage.evaluate(()=>({
     progress:JSON.parse(localStorage.getItem("preped:fnp:v1:progress:barkley-prep")||'{"attempts":[]}'),
     history:JSON.parse(localStorage.getItem("preped:fnp:v1:examHistory:barkley-prep")||"[]"),
     bookmarks:JSON.parse(localStorage.getItem("preped:fnp:v1:bookmarks:barkley-prep")||"[]")
   }));
-  assert.equal(finalBarkley.progress.attempts.length,560,"all 550 mock items, including the unanswered item, and the 10-item focused test are persisted");
+  assert.equal(finalBarkley.progress.attempts.length,563,"all 553 mock items, including the unanswered item, and the 10-item focused test are persisted");
   assert.equal(finalBarkley.history.length,2,"focused practice and completed Barkley mock exam are both in Barkley history");
   assert.equal(finalBarkley.history[1].isMockExam,true);
-  assert.equal(finalBarkley.history[1].examTotalItems,550);
-  assert.equal(finalBarkley.history[1].scoredItems,550);
+  assert.equal(finalBarkley.history[1].examTotalItems,553);
+  assert.equal(finalBarkley.history[1].scoredItems,553);
   assert.equal(finalBarkley.history[1].simulatedPretestItems,0);
   assert.equal(finalBarkley.history[1].durationMinutes,null);
   assert.equal(finalBarkley.bookmarks.length,1);
@@ -539,7 +539,7 @@ try{
   await barkleyPage.close();
   const barkleyReopened=await context.newPage();
   await barkleyReopened.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
-  await barkleyReopened.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="550");
+  await barkleyReopened.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="553");
   assert.equal(await barkleyReopened.locator("#examSelect").inputValue(),"barkley-prep","the selected Barkley certification is restored on app reopen");
   assert.equal(await barkleyReopened.locator("#attemptCount").textContent(),barkleyBeforeReopen.attempts,"Barkley attempt history survives closing and reopening the app");
   assert.equal(await barkleyReopened.locator("#accuracy").textContent(),barkleyBeforeReopen.accuracy);
@@ -547,14 +547,14 @@ try{
   assert.equal(await barkleyReopened.locator("#progressDetails").textContent(),barkleyBeforeReopen.details);
   // Starting a fresh Barkley mock after completion must create a new exam and persist it.
   await barkleyReopened.locator('[data-mode="mock"]').click();
-  await barkleyReopened.waitForFunction(()=>document.querySelector("#position")?.textContent==="1 / 550");
+  await barkleyReopened.waitForFunction(()=>document.querySelector("#position")?.textContent==="1 / 553");
   const restartedAt=await barkleyReopened.evaluate(()=>JSON.parse(localStorage.getItem("preped:fnp:v1:activeSession:barkley-prep")).startedAt);
   await barkleyReopened.close();
   const restartedBarkley=await context.newPage();
   await restartedBarkley.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
   await restartedBarkley.locator("#questionArea.active").waitFor();
   assert.equal(await restartedBarkley.locator("#examSelect").inputValue(),"barkley-prep");
-  assert.equal(await restartedBarkley.locator("#position").textContent(),"1 / 550","a restarted Barkley mock remains recoverable after reopening");
+  assert.equal(await restartedBarkley.locator("#position").textContent(),"1 / 553","a restarted Barkley mock remains recoverable after reopening");
   assert.equal(await restartedBarkley.evaluate(()=>JSON.parse(localStorage.getItem("preped:fnp:v1:activeSession:barkley-prep")).startedAt),restartedAt);
   await restartedBarkley.close();
 
@@ -562,7 +562,7 @@ try{
   const mobile=await context.newPage();
   await mobile.setViewportSize({width:390,height:844});
   await mobile.goto(baseURL+"/fnp.html?preview=drafts&certification=aanpcb-fnp-c",{waitUntil:"networkidle"});
-  await waitForLoadedBank(mobile,1087);
+  await waitForLoadedBank(mobile,1093);
   await mobile.locator('[data-mode="quick"]').click();
   const dimensions=await mobile.evaluate(()=>({
     viewport:document.documentElement.clientWidth,
@@ -591,13 +591,13 @@ try{
   await persistentSections.first().click();
   await persistentPage.locator("#startSubject").click();
   await persistentPage.locator("#next").click();
-  assert.equal(await persistentPage.locator("#position").textContent(),"2 / 128","section session reaches the saved second cardiovascular item");
+  assert.equal(await persistentPage.locator("#position").textContent(),"2 / 129","section session reaches the saved second cardiovascular item");
   await persistentContext.close();
   persistentContext=await chromium.launchPersistentContext(profilePath,{headless:true,viewport:{width:1365,height:900}});
   persistentPage=persistentContext.pages()[0]||await persistentContext.newPage();
   await persistentPage.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
   await persistentPage.locator("#questionArea.active").waitFor();
-  assert.equal(await persistentPage.locator("#position").textContent(),"2 / 128","FNP section session survives closing and reopening the browser");
+  assert.equal(await persistentPage.locator("#position").textContent(),"2 / 129","FNP section session survives closing and reopening the browser");
   assert.match(await persistentPage.locator("#modePill").textContent(),/Section Review/,"the restored session remains in the selected FNP section");
   await persistentContext.close();
   await rm(profilePath,{recursive:true,force:true});
@@ -605,20 +605,20 @@ try{
   // Standard FNP mode exposes reviewed questions and excludes pending/draft items.
   const release=await context.newPage();
   await release.goto(baseURL+"/fnp.html?certification=aanpcb-fnp-c",{waitUntil:"networkidle"});
-  await release.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1087");
+  await release.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1093");
   if(await release.locator("#questionArea.active").count()){await release.locator("#exitSession").click();if(await release.locator("#subjectDetail").isVisible())await release.locator("#backToSubjects").click();}
   assert.equal(await release.locator("#status").count(),0,"no certification status banner is rendered");
-  assert.equal(await release.locator("#bankCount").textContent(),"1087","standard FNP mode loads all 1,087 clinically reviewed questions");
+  assert.equal(await release.locator("#bankCount").textContent(),"1093","standard FNP mode loads all 1,090 clinically reviewed questions");
   assert.equal(await release.locator("#categories .cat b").count(),0,"subject browser does not show content-plan target/actual counts");
   assert.equal(await release.locator("h2").filter({hasText:/content plan/i}).count(),0,"FNP content plan is removed in standard learner mode");
   await release.locator('[data-mode="quick"]').click();
   await release.locator("#position").waitFor();
   await completeSession(release,answerIndex,{wrongAt:0});
 
-  // Standard CMC mode exposes the 1,026 evidence-based questions.
+  // Standard CMC mode exposes the 1,030 evidence-based questions.
   const cmcRelease=await context.newPage();
   await cmcRelease.goto(baseURL+"/fnp.html?certification=cmc",{waitUntil:"networkidle"});
-  await cmcRelease.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1026");
+  await cmcRelease.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1030");
   if(await cmcRelease.locator("#questionArea.active").count()){await cmcRelease.locator("#exitSession").click();if(await cmcRelease.locator("#subjectDetail").isVisible())await cmcRelease.locator("#backToSubjects").click();}
   assert.equal(await cmcRelease.locator("#examSelect").inputValue(),"cmc");
   await cmcRelease.locator('[data-mode="quick"]').click();

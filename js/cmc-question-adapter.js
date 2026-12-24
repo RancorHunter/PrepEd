@@ -1,4 +1,4 @@
-const BATCH_COUNT = 21;
+const BATCH_COUNT = 23;
 const DOMAIN_IDS = Object.freeze({
   "I. Cardiovascular Conditions": "cardiovascular-conditions",
   "II. Non-Cardiovascular Conditions": "non-cardiovascular-conditions",
@@ -77,7 +77,7 @@ export async function loadCmcQuestionBank({ fetchImpl = globalThis.fetch, basePa
     if (ids.has(question.questionId)) throw new Error("Duplicate CMC question ID: " + question.questionId);
     ids.add(question.questionId);
   }
-  if (questions.length !== 1026) throw new Error("Expected 1,026 CMC source questions, loaded " + questions.length);
+  if (questions.length !== 1030) throw new Error("Expected 1,030 CMC source questions, loaded " + questions.length);
   return questions;
 }
 

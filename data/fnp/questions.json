@@ -94206,6 +94206,523 @@
   },
   {
     "schemaVersion": "1.1.0",
+    "questionId": "FNP-CV-1037",
+    "stem": "A 58-year-old adult with triglycerides of 320 mg/dL has a standard lipid profile with LDL-C estimated using the Friedewald equation. The clinician wants the most accurate routine estimate to guide cardiovascular risk management. Which calculation method is preferred by the 2026 ACC/AHA dyslipidemia guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue using the Friedewald equation in all patients because it is the most accurate at every triglyceride level"
+      },
+      {
+        "id": "B",
+        "text": "Use the Martin/Hopkins or Sampson/NIH equation rather than the Friedewald equation"
+      },
+      {
+        "id": "C",
+        "text": "Replace LDL-C estimation with a D-dimer level"
+      },
+      {
+        "id": "D",
+        "text": "Order invasive coronary angiography to calculate LDL-C"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2026 ACC/AHA dyslipidemia guideline prefers either the Martin/Hopkins equation or the Sampson/NIH equation over the Friedewald equation for estimating LDL-C from a standard lipid profile. These newer equations improve estimation accuracy, particularly when triglycerides are elevated or LDL-C is low, and can better support treatment decisions.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The Friedewald equation is less reliable in some settings, including elevated triglycerides and low LDL-C; current guidance prefers Martin/Hopkins or Sampson/NIH."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "D-dimer evaluates selected thromboembolic presentations and is unrelated to LDL-C estimation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Invasive coronary angiography is not used to calculate LDL-C and is not indicated for routine lipid assessment."
+        }
+      ]
+    },
+    "clinicalPearl": "For routine LDL-C estimation, the 2026 guideline prefers Martin/Hopkins or Sampson/NIH over Friedewald, especially when triglycerides are elevated.",
+    "references": [
+      {
+        "title": "2026 ACC/AHA Guideline on the Management of Dyslipidemia",
+        "organization": "American College of Cardiology and American Heart Association",
+        "url": "https://doi.org/10.1161/CIR.0000000000001423",
+        "year": 2026,
+        "accessedOn": "2026-12-24"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "selection of LDL-C estimation equation in dyslipidemia",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-EMH-1029",
+    "stem": "A 64-year-old adult with stage 4 chronic kidney disease has persistent anemia after iron deficiency and other reversible causes have been addressed. The patient has active malignancy and had an ischemic stroke three months ago. A specialist is considering a hypoxia-inducible factor prolyl-hydroxylase inhibitor (HIF-PHI) as an oral alternative to an erythropoiesis-stimulating agent. Which safety consideration is most important?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A HIF-PHI should be avoided because active malignancy and a recent cardiovascular thrombotic event are important safety concerns"
+      },
+      {
+        "id": "B",
+        "text": "A HIF-PHI is preferred because oral therapy eliminates thrombotic risk"
+      },
+      {
+        "id": "C",
+        "text": "A HIF-PHI should be combined routinely with an ESA to improve response"
+      },
+      {
+        "id": "D",
+        "text": "A HIF-PHI is indicated only when ferritin is above 700 ng/mL"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The 2026 KDIGO anemia guideline suggests ESAs rather than HIF-PHIs as first-line pharmacologic therapy after correctable causes are addressed. HIF-PHIs should not be used in people with active malignancy or a recent cardiovascular or vascular thrombotic event because of safety concerns. Anemia treatment should be individualized with specialist input, weighing symptoms, transfusion risk, comorbidities, and patient preferences.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Oral administration does not eliminate cardiovascular or thrombotic risk; active malignancy and a recent stroke are reasons to avoid HIF-PHI therapy."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Routine combination of a HIF-PHI with an ESA is not recommended and may increase risk without established benefit."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Ferritin above 700 ng/mL is a threshold at which routine iron is generally withheld; it is not an indication for HIF-PHI therapy."
+        }
+      ]
+    },
+    "clinicalPearl": "In CKD anemia, ESAs remain first-line over HIF-PHIs; avoid HIF-PHIs with active malignancy or a recent cardiovascular/vascular thrombotic event.",
+    "references": [
+      {
+        "title": "KDIGO 2026 Clinical Practice Guideline for the Management of Anemia in Chronic Kidney Disease",
+        "organization": "Kidney Disease: Improving Global Outcomes",
+        "url": "https://kdigo.org/guidelines/anemia-in-ckd/",
+        "year": 2026,
+        "accessedOn": "2026-12-24"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "HIF-PHI safety in CKD anemia with active malignancy or recent thrombosis",
+      "bodySystems": [
+        "hematopoietic",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "hard"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "hematopoietic",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "hematologic"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-WHP-0157",
+    "stem": "A 30-year-old with a singleton pregnancy and reliable dating is seen for a routine prenatal visit at 30 weeks. Fundal height measures 25 cm. The patient has a normal body mass index and no uterine fibroids. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arrange ultrasonography to evaluate fetal growth"
+      },
+      {
+        "id": "B",
+        "text": "Reassure the patient because a 5-cm discrepancy is expected in the third trimester"
+      },
+      {
+        "id": "C",
+        "text": "Repeat fundal height only at the 6-week postpartum visit"
+      },
+      {
+        "id": "D",
+        "text": "Proceed directly to delivery because fetal growth restriction is confirmed"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Fundal height should be measured at routine prenatal visits after 24 weeks. A discrepancy greater than 3 cm between fundal height in centimeters and gestational age in weeks raises concern for fetal growth restriction and warrants ultrasonographic evaluation. Fundal height is a screening measure, not a diagnostic test; ultrasound is used to assess fetal biometry and growth.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A 5-cm discrepancy is greater than the commonly used 3-cm threshold and should not be dismissed."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Waiting until postpartum would miss an opportunity to assess fetal growth during pregnancy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A low fundal height does not confirm fetal growth restriction or establish a need for delivery; ultrasound is needed for evaluation."
+        }
+      ]
+    },
+    "clinicalPearl": "Measure fundal height at prenatal visits after 24 weeks; a discrepancy greater than 3 cm from gestational age should prompt ultrasound assessment of fetal growth.",
+    "references": [
+      {
+        "title": "Tailored Prenatal Care Delivery for Pregnant Individuals: ACOG Clinical Consensus No. 8",
+        "organization": "American College of Obstetricians and Gynecologists",
+        "url": "https://doi.org/10.1097/AOG.0000000000005889",
+        "year": 2025,
+        "accessedOn": "2026-12-24"
+      },
+      {
+        "title": "Fetal Growth Restriction: ACOG Practice Bulletin No. 227",
+        "organization": "American College of Obstetricians and Gynecologists",
+        "url": "https://doi.org/10.1097/AOG.0000000000004251",
+        "year": 2021,
+        "accessedOn": "2026-12-24"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "subtopic": "fundal height discrepancy prompting ultrasound evaluation for fetal growth restriction",
+      "bodySystems": [
+        "reproductive"
+      ],
+      "ageGroups": [
+        "young-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "reproductive"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-RI-1023",
+    "stem": "A 58-year-old adult with COPD has never received an RSV vaccine. The patient has no acute illness and asks whether vaccination is recommended at this age and whether it must be repeated every year. Which response is most accurate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Recommend one dose of an RSV vaccine because chronic lung disease places adults aged 50–74 at increased risk; additional annual doses are not currently recommended"
+      },
+      {
+        "id": "B",
+        "text": "Defer vaccination until age 75 because chronic lung disease does not change the age threshold"
+      },
+      {
+        "id": "C",
+        "text": "Recommend an RSV vaccine every autumn, regardless of prior vaccination"
+      },
+      {
+        "id": "D",
+        "text": "Recommend vaccination only after a laboratory-confirmed RSV infection"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "CDC recommends a single dose of RSV vaccine for adults aged 50–74 years who are at increased risk of severe RSV illness. Chronic lung disease, including COPD, is a qualifying risk factor. RSV vaccination is not currently an annual vaccine; people who have already received one dose should not receive another dose at this time. Eligible adults may be vaccinated at any time, with late summer or early fall preferred before typical seasonal circulation.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The recommendation includes adults aged 50–74 who have qualifying risk factors; COPD is specifically listed."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "CDC currently recommends a single dose, not annual revaccination."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Vaccination is preventive and is recommended based on age and risk, not only after a prior RSV infection."
+        }
+      ]
+    },
+    "clinicalPearl": "Adults aged 50–74 with COPD qualify for one RSV vaccine dose; it is not currently an annual vaccine.",
+    "references": [
+      {
+        "title": "RSV Vaccine Guidance for Adults",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/adults.html",
+        "year": 2026,
+        "accessedOn": "2026-12-24"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "single-dose RSV vaccination for adults aged 50–74 with chronic lung disease",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-DH-0994",
+    "stem": "A healthy 6-year-old has several 2–5 mm, firm, pearly flesh-colored papules with central umbilication on the trunk and flexural arms. The lesions are mildly pruritic but not painful. There is no surrounding cellulitis, extensive eczema, genital involvement, or immunocompromising condition. What is the most appropriate initial management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Explain that the infection is usually self-limited, recommend observation, and advise covering visible lesions and avoiding shared towels"
+      },
+      {
+        "id": "B",
+        "text": "Begin oral acyclovir to eradicate the viral infection"
+      },
+      {
+        "id": "C",
+        "text": "Apply topical imiquimod routinely to every lesion until it resolves"
+      },
+      {
+        "id": "D",
+        "text": "Perform immediate curettage of all lesions to prevent permanent scarring"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The pearly, centrally umbilicated papules are characteristic of molluscum contagiosum. In an otherwise healthy child with limited, uncomplicated lesions, observation is appropriate because the infection commonly resolves spontaneously. Counsel the family to avoid scratching or picking, wash hands, avoid sharing towels or clothing, and cover lesions when practical to reduce transmission.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Acyclovir treats susceptible herpesvirus infections and is not an indicated treatment for molluscum contagiosum, which is caused by a poxvirus."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Imiquimod has not demonstrated reliable benefit in children and is not recommended for pediatric molluscum because of limited efficacy and potential adverse effects."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Curettage can cause pain, irritation, and scarring. Routine physical removal is unnecessary for an otherwise healthy child with uncomplicated lesions."
+        }
+      ]
+    },
+    "clinicalPearl": "Molluscum contagiosum is usually diagnosed clinically by small pearly papules with central umbilication. Healthy children generally do not need treatment or school exclusion; cover lesions and avoid sharing towels to limit spread.",
+    "references": [
+      {
+        "title": "Clinical Overview of Molluscum Contagiosum",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/molluscum-contagiosum/hcp/clinical-overview/",
+        "year": 2025,
+        "accessedOn": "2026-12-24"
+      },
+      {
+        "title": "About Molluscum Contagiosum",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/molluscum-contagiosum/about/index.html",
+        "year": 2025,
+        "accessedOn": "2026-12-24"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "clinical recognition and conservative management of molluscum contagiosum",
+      "bodySystems": [
+        "integumentary"
+      ],
+      "ageGroups": [
+        "child"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "integumentary"
+      ],
+      "ageGroups": [
+        "school-age"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-DH-0995",
+    "stem": "A 3-day-old term infant has numerous 1–2 mm white, pearly papules over the nose and cheeks. The lesions were present at birth, have no surrounding erythema, and the infant is feeding normally and is afebrile. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Neonatal milia"
+      },
+      {
+        "id": "B",
+        "text": "Neonatal acne"
+      },
+      {
+        "id": "C",
+        "text": "Erythema toxicum neonatorum"
+      },
+      {
+        "id": "D",
+        "text": "Neonatal candidiasis"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Neonatal milia are tiny keratin-filled cysts that commonly appear as white or pearly papules on the nose and cheeks and are often present at birth. The diagnosis is clinical; no testing or treatment is needed. The lesions typically resolve spontaneously during the first weeks of life.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Neonatal acne is more inflammatory, with papules or pustules, and typically appears after the first 1–2 weeks rather than as noninflamed pearly papules present at birth."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Erythema toxicum usually develops after birth with erythematous macules or papules and central papulopustules; it is not characterized by persistent noninflamed pearly cysts present at birth."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Neonatal candidiasis more often causes erythematous plaques or pustules in moist or diaper areas, not isolated pearly facial papules in a well newborn."
+        }
+      ]
+    },
+    "clinicalPearl": "Milia are benign keratin-filled cysts, commonly present at birth on the newborn's nose and cheeks. Reassure caregivers; do not squeeze, scrape, or prescribe medication.",
+    "references": [
+      {
+        "title": "Milia",
+        "organization": "MedlinePlus Medical Encyclopedia",
+        "url": "https://medlineplus.gov/ency/article/001367.htm",
+        "year": 2025,
+        "accessedOn": "2026-12-24"
+      },
+      {
+        "title": "Newborn Nursery: Skin — Milia",
+        "organization": "Stanford Medicine",
+        "url": "https://med.stanford.edu/newborns/professional-education/photo-gallery/skin.html",
+        "year": 2026,
+        "accessedOn": "2026-12-24"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "clinical identification and reassurance for neonatal milia",
+      "bodySystems": [
+        "integumentary"
+      ],
+      "ageGroups": [
+        "newborn"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "integumentary"
+      ],
+      "ageGroups": [
+        "newborn"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
     "questionId": "FNP-GPP-1087",
     "stem": "A 46-year-old patient is seen for a follow-up visit. With the patient's consent, the clinic uses an organization-approved ambient voice-recognition tool with an appropriate business associate agreement to draft the EHR note. Before signing, the NP notices that the generated note records a medication dose increase that was never discussed and states that the patient has no medication allergies, although the chart lists a severe penicillin allergy. What is the most appropriate action?",
     "options": [

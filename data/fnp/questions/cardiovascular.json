@@ -10964,5 +10964,87 @@
       ],
       "drugAgents": []
     }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-CV-1037",
+    "stem": "A 58-year-old adult with triglycerides of 320 mg/dL has a standard lipid profile with LDL-C estimated using the Friedewald equation. The clinician wants the most accurate routine estimate to guide cardiovascular risk management. Which calculation method is preferred by the 2026 ACC/AHA dyslipidemia guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue using the Friedewald equation in all patients because it is the most accurate at every triglyceride level"
+      },
+      {
+        "id": "B",
+        "text": "Use the Martin/Hopkins or Sampson/NIH equation rather than the Friedewald equation"
+      },
+      {
+        "id": "C",
+        "text": "Replace LDL-C estimation with a D-dimer level"
+      },
+      {
+        "id": "D",
+        "text": "Order invasive coronary angiography to calculate LDL-C"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2026 ACC/AHA dyslipidemia guideline prefers either the Martin/Hopkins equation or the Sampson/NIH equation over the Friedewald equation for estimating LDL-C from a standard lipid profile. These newer equations improve estimation accuracy, particularly when triglycerides are elevated or LDL-C is low, and can better support treatment decisions.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The Friedewald equation is less reliable in some settings, including elevated triglycerides and low LDL-C; current guidance prefers Martin/Hopkins or Sampson/NIH."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "D-dimer evaluates selected thromboembolic presentations and is unrelated to LDL-C estimation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Invasive coronary angiography is not used to calculate LDL-C and is not indicated for routine lipid assessment."
+        }
+      ]
+    },
+    "clinicalPearl": "For routine LDL-C estimation, the 2026 guideline prefers Martin/Hopkins or Sampson/NIH over Friedewald, especially when triglycerides are elevated.",
+    "references": [
+      {
+        "title": "2026 ACC/AHA Guideline on the Management of Dyslipidemia",
+        "organization": "American College of Cardiology and American Heart Association",
+        "url": "https://doi.org/10.1161/CIR.0000000000001423",
+        "year": 2026,
+        "accessedOn": "2026-12-24"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "selection of LDL-C estimation equation in dyslipidemia",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
   }
 ]

@@ -1,12 +1,12 @@
 {
   "auditVersion": "1.2.0",
-  "generatedOn": "2026-12-23",
-  "branch": "feat/barkley-prep-foundation",
-  "questionCount": 1087,
-  "referenceInstances": 1276,
-  "uniqueNormalizedUrls": 777,
-  "pre2022ReferenceInstances": 315,
-  "pre2022UniqueNormalizedUrls": 227,
+  "generatedOn": "2026-12-24",
+  "branch": "Unified-PrepEd-release",
+  "questionCount": 1093,
+  "referenceInstances": 1285,
+  "uniqueNormalizedUrls": 783,
+  "pre2022ReferenceInstances": 316,
+  "pre2022UniqueNormalizedUrls": 228,
   "missingYearReferenceInstances": 0,
   "missingUrlReferenceInstances": 0,
   "statusDefinition": "All source groups have completed objective-specific currency review or have been classified as current, superseded, inactive historical provenance, or historical sources supplemented by current guidance. The pending individual currency-review queue is zero; publication age alone does not establish obsolescence.",
@@ -3070,7 +3070,7 @@
         "2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Dyslipidemia",
         "2026 ACC/AHA Guideline on the Management of Dyslipidemia"
       ],
-      "referenceInstances": 13,
+      "referenceInstances": 14,
       "questionIds": [
         "FNP-CV-0016",
         "FNP-CV-0028",
@@ -3084,7 +3084,8 @@
         "FNP-CV-0072",
         "FNP-CV-0086",
         "FNP-CV-0091",
-        "FNP-CV-0092"
+        "FNP-CV-0092",
+        "FNP-CV-1037"
       ],
       "categories": [],
       "currencyStatus": "current_2026_guideline",
@@ -5321,9 +5322,10 @@
       "titles": [
         "KDIGO 2026 Clinical Practice Guideline for the Management of Anemia in Chronic Kidney Disease"
       ],
-      "referenceInstances": 1,
+      "referenceInstances": 2,
       "questionIds": [
-        "FNP-RGU-0022"
+        "FNP-RGU-0022",
+        "FNP-EMH-1029"
       ],
       "categories": [],
       "currencyStatus": "not_age_flagged",
@@ -10497,9 +10499,10 @@
       "titles": [
         "RSV Vaccine Guidance for Adults"
       ],
-      "referenceInstances": 1,
+      "referenceInstances": 2,
       "questionIds": [
-        "FNP-RI-0030"
+        "FNP-RI-0030",
+        "FNP-RI-1023"
       ],
       "categories": [],
       "currencyStatus": "not_age_flagged",
@@ -14318,6 +14321,120 @@
       "categories": [],
       "currencyStatus": "not_age_flagged",
       "priority": "routine"
+    },
+    {
+      "url": "https://doi.org/10.1097/AOG.0000000000005889",
+      "publicationYear": 2025,
+      "titles": [
+        "Tailored Prenatal Care Delivery for Pregnant Individuals: ACOG Clinical Consensus No. 8"
+      ],
+      "organizations": [
+        "American College of Obstetricians and Gynecologists"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "FNP-WHP-0157"
+      ],
+      "currencyStatus": "not_age_flagged"
+    },
+    {
+      "url": "https://doi.org/10.1097/AOG.0000000000004251",
+      "publicationYear": 2021,
+      "titles": [
+        "Fetal Growth Restriction: ACOG Practice Bulletin No. 227"
+      ],
+      "organizations": [
+        "American College of Obstetricians and Gynecologists"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "FNP-WHP-0157"
+      ],
+      "currencyStatus": "current_guideline_checked"
+    },
+    {
+      "url": "https://www.cdc.gov/molluscum-contagiosum/hcp/clinical-overview/",
+      "publicationYear": 2025,
+      "organizations": [
+        "Centers for Disease Control and Prevention"
+      ],
+      "titles": [
+        "Clinical Overview of Molluscum Contagiosum"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "FNP-DH-0994"
+      ],
+      "categories": [
+        "dermatology-heent"
+      ],
+      "currencyStatus": "current_reference_checked",
+      "priority": "routine",
+      "reviewedOn": "2026-12-24",
+      "reviewNotes": "CDC clinical overview updated April 15, 2025; confirms clinical morphology, self-limited course, and avoidance of routine destructive removal in otherwise healthy patients."
+    },
+    {
+      "url": "https://www.cdc.gov/molluscum-contagiosum/about/index.html",
+      "publicationYear": 2025,
+      "organizations": [
+        "Centers for Disease Control and Prevention"
+      ],
+      "titles": [
+        "About Molluscum Contagiosum"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "FNP-DH-0994"
+      ],
+      "categories": [
+        "dermatology-heent"
+      ],
+      "currencyStatus": "current_reference_checked",
+      "priority": "routine",
+      "reviewedOn": "2026-12-24",
+      "reviewNotes": "CDC patient guidance updated November 20, 2025; supports observation in healthy patients, covering lesions, hand hygiene, and avoiding shared towels."
+    },
+    {
+      "url": "https://medlineplus.gov/ency/article/001367.htm",
+      "publicationYear": 2025,
+      "organizations": [
+        "U.S. National Library of Medicine"
+      ],
+      "titles": [
+        "Milia"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "FNP-DH-0995"
+      ],
+      "categories": [
+        "dermatology-heent"
+      ],
+      "currencyStatus": "current_reference_checked",
+      "priority": "routine",
+      "reviewedOn": "2026-12-24",
+      "reviewNotes": "MedlinePlus review date 2025-04-06; confirms typical neonatal appearance, clinical diagnosis, and spontaneous resolution without treatment."
+    },
+    {
+      "url": "https://med.stanford.edu/newborns/professional-education/photo-gallery/skin.html",
+      "publicationYear": 2026,
+      "organizations": [
+        "Stanford Medicine"
+      ],
+      "titles": [
+        "Newborn Nursery: Skin — Milia"
+      ],
+      "referenceInstances": 1,
+      "questionIds": [
+        "FNP-DH-0995"
+      ],
+      "categories": [
+        "dermatology-heent"
+      ],
+      "currencyStatus": "current_reference_checked",
+      "priority": "routine",
+      "reviewedOn": "2026-12-24",
+      "reviewNotes": "Stanford newborn nursery teaching resource distinguishes milia present at birth from later-onset neonatal acne and describes spontaneous resolution."
     },
     {
       "url": "https://www.aanp.org/practice/practice-management/technology/artificial-intelligence-ai-professional-resources-and-education/using-ai-in-your-practice",

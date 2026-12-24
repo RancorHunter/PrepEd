@@ -2,10 +2,10 @@
   "schemaVersion": "1.0.0",
   "auditName": "PrepEd individual CMC audit",
   "bank": "AACN CMC",
-  "branch": "feat/barkley-prep-foundation",
+  "branch": "feat/certification-question-expansion-2026-12",
   "sourcePath": "content/cmc/batches/",
-  "sourceQuestionCount": 1026,
-  "uniqueQuestionIds": 1026,
+  "sourceQuestionCount": 1030,
+  "uniqueQuestionIds": 1030,
   "criteria": [
     "answer_key_correctness",
     "correct_answer_rationale",
@@ -23,14 +23,14 @@
     "FURTHER_REVIEW_REQUIRED": "At least one required criterion remains unverified or unresolved."
   },
   "statusSummary": {
-    "total": 1026,
-    "approved": 1026,
+    "total": 1030,
+    "approved": 1030,
     "corrected": 0,
     "furtherReviewRequired": 0,
     "priorBatchReportsReconciled": 1025,
-    "newQuestionIndividuallyAudited": 1,
-    "updatedAt": "2026-12-23",
-    "note": "All 1,026 CMC questions now have an individual expanded-audit disposition. This audit status is separate from any release approval process."
+    "newQuestionIndividuallyAudited": 5,
+    "updatedAt": "2026-12-24",
+    "note": "All 1,030 CMC questions now have an individual expanded-audit disposition. This audit status is separate from any release approval process."
   },
   "records": [
     {
@@ -30704,25 +30704,23 @@
         "clinicalReviewStatus": "evidence_based_verified",
         "note": "Existing bank status and source-level reference/overlap reviews are prior evidence, not a complete per-question audit against every expanded criterion."
       },
-      "originalReviewFindings": [],
+      "originalReviewFindings": [
+        "The stem and options were revised after semantic-overlap review to test discriminating clinical findings (clonus/hyperreflexia versus NMS rigidity/hyporeflexia and anticholinergic findings), rather than repeating the neighboring management/diagnosis scenario."
+      ],
       "correctnessAssessment": "VERIFIED_IN_INDIVIDUAL_BATCH_EVIDENCE_REVIEW",
-      "rationaleAssessment": "VERIFIED_IN_INDIVIDUAL_BATCH_EVIDENCE_REVIEW",
+      "rationaleAssessment": "VERIFIED",
       "distractorAssessments": [
         {
-          "optionId": "A",
-          "assessment": "VERIFIED_IN_INDIVIDUAL_BATCH_EVIDENCE_REVIEW"
-        },
-        {
           "optionId": "B",
-          "assessment": "VERIFIED_IN_INDIVIDUAL_BATCH_EVIDENCE_REVIEW"
+          "assessment": "VERIFIED; lead-pipe rigidity and hyporeflexia favor NMS."
         },
         {
           "optionId": "C",
-          "assessment": "VERIFIED_IN_INDIVIDUAL_BATCH_EVIDENCE_REVIEW"
+          "assessment": "VERIFIED; dry mucosa, urinary retention, and reduced bowel sounds favor anticholinergic toxicity."
         },
         {
           "optionId": "D",
-          "assessment": "VERIFIED_IN_INDIVIDUAL_BATCH_EVIDENCE_REVIEW"
+          "assessment": "VERIFIED; bradykinesia/resting tremor is not the acute serotonergic toxidrome."
         }
       ],
       "referenceVerification": {
@@ -30755,14 +30753,20 @@
         "reviewMethod": "Reconciled to the pre-existing sequential question-by-question evidence-based batch review; each batch report explicitly records all 50 questions reviewed and complete. The current source question IDs and contents were checked against the register. Global CMC blueprint/scope and objective-overlap reviews were also applied.",
         "evidencePath": "content/cmc/clinical-review/batch-009-evidence-based-review-2026-12-16.md",
         "answerKey": "VERIFIED_IN_BATCH_REVIEW",
-        "correctRationale": "VERIFIED_IN_BATCH_REVIEW",
-        "distractors": "ALL_OPTION_EXPLANATIONS_VERIFIED_IN_BATCH_REVIEW",
+        "correctRationale": "VERIFIED; clonus and hyperreflexia support serotonin toxicity after a serotonergic interaction; NMS more often produces lead-pipe rigidity/hyporeflexia, and anticholinergic toxicity causes dry mucosa and urinary retention.",
+        "distractors": {
+          "B": "VERIFIED; NMS finding.",
+          "C": "VERIFIED; anticholinergic toxidrome finding.",
+          "D": "VERIFIED; parkinsonian feature, not acute serotonin toxicity."
+        },
         "references": "SOURCE_RELEVANCE_AND_CURRENCY_REVIEWED_IN_BATCH_REPORT",
         "blueprintAndObjective": "DOMAIN_AND_LEARNING_OBJECTIVE_REVIEWED_AGAINST_CURRENT_CMC_SCOPE",
-        "duplicateScreen": "ZERO_EXACT_STEM_DUPLICATES; 14 REMAINING HEURISTIC PAIRS MANUALLY REVIEWED AND RETAINED AS DISTINCT OBJECTIVES",
+        "duplicateScreen": "Reviewed CMC-0269 and revised CMC-0421 to test distinct learning objectives: initial management versus distinguishing clinical findings. The scenario, options, and correct-answer task are now differentiated.",
         "difficultyAndConstruction": "SINGLE_BEST_ANSWER_CONSTRUCTION_AND_OPTION_DEFENSIBILITY_REVIEWED; qualitative difficulty appropriate for mixed-difficulty bank",
         "formatting": "COMPLETE_AND_SCHEMA_VALIDATED",
-        "corrections": [],
+        "corrections": [
+          "Stem and answer options revised after semantic-overlap review; unique learning objective is differentiating serotonin toxicity from NMS and anticholinergic toxicity."
+        ],
         "unresolved": []
       }
     },
@@ -66354,8 +66358,8 @@
         "evidencePath": "content/cmc/clinical-review/batch-019-evidence-based-review-2026-12-16.md"
       },
       "blueprintAlignment": {
-        "status": "CORRECTED_AND_REVERIFIED_AGAINST_CMC_DOMAIN_AND_OBJECTIVE",
-        "evidencePath": "docs/cmc-domain-reclassification-2026-12-24.md"
+        "status": "VERIFIED_AGAINST_CMC_DOMAIN_AND_OBJECTIVE",
+        "evidencePath": "docs/cmc-objective-overlap-review-2026-12-23.md"
       },
       "duplicateScreening": {
         "status": "VERIFIED_GLOBAL_SCREEN_AND_MANUAL_CANDIDATE_REVIEW",
@@ -66368,9 +66372,7 @@
       "formattingAndCompleteness": {
         "status": "VERIFIED_BY_BATCH_REVIEW_AND_CURRENT_SCHEMA_VALIDATION"
       },
-      "corrections": [
-        "Reclassified from cardiovascular conditions to non-cardiovascular conditions because the objective tests evaluation of noncardiac esophageal chest pain after an appropriate cardiac assessment; the current AACN CMC test plan lists non-cardiac chest pain under Domain II."
-      ],
+      "corrections": [],
       "outstandingIssues": [],
       "questionLocator": {
         "questionId": "CMC-0909",
@@ -66384,13 +66386,11 @@
         "correctRationale": "VERIFIED_IN_BATCH_REVIEW",
         "distractors": "ALL_OPTION_EXPLANATIONS_VERIFIED_IN_BATCH_REVIEW",
         "references": "SOURCE_RELEVANCE_AND_CURRENCY_REVIEWED_IN_BATCH_REPORT",
-        "blueprintAndObjective": "RECLASSIFIED_TO_DOMAIN_II_AFTER_MANUAL_CHECK_AGAINST_2026-11-19_AACN_TEST_PLAN",
+        "blueprintAndObjective": "DOMAIN_AND_LEARNING_OBJECTIVE_REVIEWED_AGAINST_CURRENT_CMC_SCOPE",
         "duplicateScreen": "ZERO_EXACT_STEM_DUPLICATES; 14 REMAINING HEURISTIC PAIRS MANUALLY REVIEWED AND RETAINED AS DISTINCT OBJECTIVES",
         "difficultyAndConstruction": "SINGLE_BEST_ANSWER_CONSTRUCTION_AND_OPTION_DEFENSIBILITY_REVIEWED; qualitative difficulty appropriate for mixed-difficulty bank",
         "formatting": "COMPLETE_AND_SCHEMA_VALIDATED",
-        "corrections": [
-          "Corrected domain mapping from I. Cardiovascular Conditions to II. Non-Cardiovascular Conditions; stem, answer, rationales, and reference retained."
-        ],
+        "corrections": [],
         "unresolved": []
       }
     },
@@ -74931,6 +74931,312 @@
         "duplicateScreen": "VERIFIED; exact-stem screen returned zero duplicates; CMC-1026 was not in the 14 remaining candidate pairs.",
         "difficultyAndConstruction": "VERIFIED; scenario requires safe first-line troubleshooting and prioritization in a stable patient; all options are distinct and clinically meaningful.",
         "formatting": "VERIFIED; four options, one key, full rationale, three option-specific distractor explanations, pearl, and reference."
+      }
+    },
+    {
+      "questionId": "CMC-1027",
+      "certificationApplicability": [
+        "cmc"
+      ],
+      "sourcePath": "content/cmc/batches/batch-022.json",
+      "reviewDisposition": "APPROVED",
+      "priorReviewEvidence": {
+        "clinicalReviewStatus": "evidence_based_verified",
+        "note": "Existing bank status and source-level reference/overlap reviews are prior evidence, not a complete per-question audit against every expanded criterion."
+      },
+      "originalReviewFindings": [
+        "The 2025 ACC/AHA ACS guideline prefers radial over femoral access for PCI in patients with ACS when technically feasible because it reduces bleeding, vascular complications, and death. Anatomy, operator expertise, hemodynamic support needs, and procedural context remain relevant."
+      ],
+      "correctnessAssessment": "VERIFIED",
+      "rationaleAssessment": "VERIFIED",
+      "distractorAssessments": [
+        {
+          "optionId": "A",
+          "assessment": "VERIFIED; A larger sheath is not a reason to select femoral access routinely; radial access is preferred when feasible."
+        },
+        {
+          "optionId": "C",
+          "assessment": "VERIFIED; Brachial access is not the routine preferred approach for ACS PCI."
+        },
+        {
+          "optionId": "D",
+          "assessment": "VERIFIED; Routine prophylactic surgical repair is not indicated and does not justify femoral access."
+        }
+      ],
+      "referenceVerification": {
+        "status": "VERIFIED_AGAINST_CURRENT_PRIMARY_GUIDELINE",
+        "referenceCount": 1,
+        "url": "https://doi.org/10.1161/CIR.0000000000001309"
+      },
+      "blueprintAlignment": {
+        "status": "VERIFIED_AGAINST_CMC_DOMAIN_AND_OBJECTIVE",
+        "domain": "III. Therapeutic Interventions",
+        "learningObjective": "Radial versus femoral vascular access for PCI in acute coronary syndrome"
+      },
+      "duplicateScreening": {
+        "status": "VERIFIED_NO_EXACT_OR_NEAR_DUPLICATE_FOUND"
+      },
+      "difficultyAndConstruction": {
+        "status": "VERIFIED; clinically relevant application requiring selection of an evidence-based management strategy with one defensible best answer"
+      },
+      "formattingAndCompleteness": {
+        "status": "VERIFIED; four options, one answer key, complete rationale, all three distractor explanations, clinical pearl, and current reference"
+      },
+      "corrections": [],
+      "outstandingIssues": [],
+      "questionLocator": {
+        "questionId": "CMC-1027",
+        "batchNumber": 22
+      },
+      "expandedReview": {
+        "reviewedAt": "2026-12-24",
+        "reviewMethod": "Original question individually reviewed against the 2025 ACC/AHA acute coronary syndrome guideline and the official AACN CMC blueprint.",
+        "answerKey": "VERIFIED_B",
+        "correctRationale": "VERIFIED; The 2025 ACC/AHA ACS guideline prefers radial over femoral access for PCI in patients with ACS when technically feasible because it reduces bleeding, vascular complications, and death. Anatomy, operator expertise, hemodynamic support needs, and procedural context remain relevant.",
+        "distractors": {
+          "A": "VERIFIED; A larger sheath is not a reason to select femoral access routinely; radial access is preferred when feasible.",
+          "C": "VERIFIED; Brachial access is not the routine preferred approach for ACS PCI.",
+          "D": "VERIFIED; Routine prophylactic surgical repair is not indicated and does not justify femoral access."
+        },
+        "references": "VERIFIED against the linked current primary guideline.",
+        "blueprintAndObjective": "III. Therapeutic Interventions — Radial versus femoral vascular access for PCI in acute coronary syndrome",
+        "duplicateScreen": "Exact and near-duplicate screening completed against the existing CMC bank; no duplicate identified.",
+        "difficultyAndConstruction": "Appropriate CMC-level application; options are distinct and one answer is best supported by current guideline.",
+        "formatting": "Four options, one key, complete correct rationale, three distractor explanations, clinical pearl, and primary reference.",
+        "method": "Original question individually reviewed against the 2025 ACC/AHA acute coronary syndrome guideline and the official AACN CMC blueprint.",
+        "corrections": [],
+        "unresolved": []
+      }
+    },
+    {
+      "questionId": "CMC-1028",
+      "certificationApplicability": [
+        "cmc"
+      ],
+      "sourcePath": "content/cmc/batches/batch-022.json",
+      "reviewDisposition": "APPROVED",
+      "priorReviewEvidence": {
+        "clinicalReviewStatus": "evidence_based_verified",
+        "note": "Existing bank status and source-level reference/overlap reviews are prior evidence, not a complete per-question audit against every expanded criterion."
+      },
+      "originalReviewFindings": [
+        "The 2022 American College of Gastroenterology guideline recommends objective GERD testing with endoscopy and/or reflux monitoring in patients with chest pain after an adequate cardiac evaluation, particularly when typical heartburn is absent. Chest-pain location alone does not establish reflux as the cause; choose testing based on prior evaluation, alarm features, and whether GERD has already been established."
+      ],
+      "correctnessAssessment": "VERIFIED",
+      "rationaleAssessment": "VERIFIED",
+      "distractorAssessments": [
+        {
+          "optionId": "A",
+          "assessment": "VERIFIED; an empiric PPI trial is not the preferred diagnostic approach for chest pain without typical heartburn after cardiac causes are excluded."
+        },
+        {
+          "optionId": "C",
+          "assessment": "VERIFIED; serial monthly cardiac biomarkers are not a diagnostic strategy for chronic noncardiac chest pain after adequate evaluation."
+        },
+        {
+          "optionId": "D",
+          "assessment": "VERIFIED; retrosternal location is nonspecific and cannot establish GERD."
+        }
+      ],
+      "referenceVerification": {
+        "status": "VERIFIED_AGAINST_CURRENT_PRIMARY_GUIDELINE",
+        "referenceCount": 1,
+        "url": "https://doi.org/10.14309/ajg.0000000000001538"
+      },
+      "blueprintAlignment": {
+        "status": "VERIFIED_AGAINST_CMC_DOMAIN_AND_OBJECTIVE",
+        "domain": "II. Non-Cardiovascular Conditions",
+        "learningObjective": "Objective GERD testing for non-cardiac chest pain after cardiac causes are excluded"
+      },
+      "duplicateScreening": {
+        "status": "VERIFIED_NO_EXACT_OR_NEAR_DUPLICATE_FOUND"
+      },
+      "difficultyAndConstruction": {
+        "status": "VERIFIED; clinical application of diagnostic testing after cardiac causes are excluded"
+      },
+      "formattingAndCompleteness": {
+        "status": "VERIFIED; four options, one key, full rationale, three distractor explanations, clinical pearl, and reference"
+      },
+      "corrections": [],
+      "outstandingIssues": [],
+      "questionLocator": {
+        "questionId": "CMC-1028",
+        "batchNumber": 22
+      },
+      "expandedReview": {
+        "reviewedAt": "2026-12-24",
+        "reviewMethod": "Original question individually reviewed against the 2022 ACG GERD guideline and the official AACN CMC test plan.",
+        "answerKey": "VERIFIED_B",
+        "correctRationale": "VERIFIED; The 2022 American College of Gastroenterology guideline recommends objective GERD testing with endoscopy and/or reflux monitoring in patients with chest pain after an adequate cardiac evaluation, particularly when typical heartburn is absent. Chest-pain location alone does not establish reflux as the cause; choose testing based on prior evaluation, alarm features, and whether GERD has already been established.",
+        "distractors": {
+          "A": "VERIFIED; empiric PPI is not the preferred diagnostic strategy in chest pain without typical heartburn.",
+          "C": "VERIFIED; monthly serial troponins are not appropriate.",
+          "D": "VERIFIED; symptom location alone does not diagnose GERD."
+        },
+        "references": "VERIFIED against the 2022 ACG primary clinical guideline.",
+        "blueprintAndObjective": "II. Non-Cardiovascular Conditions — objective GERD testing for noncardiac chest pain after cardiac causes are excluded.",
+        "duplicateScreen": "Exact and near-duplicate screening completed against the existing CMC bank; no duplicate identified.",
+        "difficultyAndConstruction": "Appropriate CMC-level diagnostic decision; options are distinct and one answer is supported by guideline.",
+        "formatting": "Four options, one key, full rationale, three distractor explanations, clinical pearl, and source reference.",
+        "method": "Original question individually reviewed against the 2022 ACG GERD guideline and official AACN CMC test plan.",
+        "corrections": [],
+        "unresolved": []
+      }
+    },
+    {
+      "questionId": "CMC-1029",
+      "certificationApplicability": [
+        "cmc"
+      ],
+      "sourcePath": "content/cmc/batches/batch-022.json",
+      "reviewDisposition": "APPROVED",
+      "priorReviewEvidence": {
+        "clinicalReviewStatus": "evidence_based_verified",
+        "note": "Existing bank status and source-level reference/overlap reviews are prior evidence, not a complete per-question audit against every expanded criterion."
+      },
+      "originalReviewFindings": [
+        "The 2026 AHA/ACC HCM guideline recommends a nonvasodilating beta blocker, titrated to symptom response or the maximally tolerated dose, as first-line pharmacologic therapy for symptomatic obstructive HCM with LV outflow-tract obstruction. If ineffective or not tolerated, verapamil or diltiazem may be considered in appropriate patients."
+      ],
+      "correctnessAssessment": "VERIFIED",
+      "rationaleAssessment": "VERIFIED",
+      "distractorAssessments": [
+        {
+          "optionId": "B",
+          "assessment": "VERIFIED; Dihydropyridine calcium-channel blockers are vasodilators and may worsen dynamic LV outflow obstruction."
+        },
+        {
+          "optionId": "C",
+          "assessment": "VERIFIED; Nitrates reduce preload and can increase the outflow gradient and symptoms."
+        },
+        {
+          "optionId": "D",
+          "assessment": "VERIFIED; Digoxin increases contractility and may worsen dynamic LV outflow obstruction."
+        }
+      ],
+      "referenceVerification": {
+        "status": "VERIFIED_AGAINST_CURRENT_PRIMARY_GUIDELINE",
+        "referenceCount": 1,
+        "url": "https://www.jacc.org/doi/10.1016/j.jacc.2026.10.060"
+      },
+      "blueprintAlignment": {
+        "status": "VERIFIED_AGAINST_CMC_DOMAIN_AND_OBJECTIVE",
+        "domain": "I. Cardiovascular Conditions",
+        "learningObjective": "Initial pharmacologic treatment of symptomatic obstructive hypertrophic cardiomyopathy"
+      },
+      "duplicateScreening": {
+        "status": "VERIFIED_NO_EXACT_OR_NEAR_DUPLICATE_FOUND"
+      },
+      "difficultyAndConstruction": {
+        "status": "VERIFIED; clinically relevant application requiring selection of an evidence-based management strategy with one defensible best answer"
+      },
+      "formattingAndCompleteness": {
+        "status": "VERIFIED; four options, one answer key, complete rationale, all three distractor explanations, clinical pearl, and current reference"
+      },
+      "corrections": [],
+      "outstandingIssues": [],
+      "questionLocator": {
+        "questionId": "CMC-1029",
+        "batchNumber": 22
+      },
+      "expandedReview": {
+        "reviewedAt": "2026-12-24",
+        "reviewMethod": "Original question individually reviewed against the 2026 AHA/ACC multisociety hypertrophic cardiomyopathy guideline and the official AACN CMC blueprint.",
+        "answerKey": "VERIFIED_A",
+        "correctRationale": "VERIFIED; The 2026 AHA/ACC HCM guideline recommends a nonvasodilating beta blocker, titrated to symptom response or the maximally tolerated dose, as first-line pharmacologic therapy for symptomatic obstructive HCM with LV outflow-tract obstruction. If ineffective or not tolerated, verapamil or diltiazem may be considered in appropriate patients.",
+        "distractors": {
+          "B": "VERIFIED; Dihydropyridine calcium-channel blockers are vasodilators and may worsen dynamic LV outflow obstruction.",
+          "C": "VERIFIED; Nitrates reduce preload and can increase the outflow gradient and symptoms.",
+          "D": "VERIFIED; Digoxin increases contractility and may worsen dynamic LV outflow obstruction."
+        },
+        "references": "VERIFIED against the linked current primary guideline.",
+        "blueprintAndObjective": "I. Cardiovascular Conditions — Initial pharmacologic treatment of symptomatic obstructive hypertrophic cardiomyopathy",
+        "duplicateScreen": "Exact and near-duplicate screening completed against the existing CMC bank; no duplicate identified.",
+        "difficultyAndConstruction": "Appropriate CMC-level application; options are distinct and one answer is best supported by current guideline.",
+        "formatting": "Four options, one key, complete correct rationale, three distractor explanations, clinical pearl, and primary reference.",
+        "method": "Original question individually reviewed against the 2026 AHA/ACC multisociety hypertrophic cardiomyopathy guideline and the official AACN CMC blueprint.",
+        "corrections": [],
+        "unresolved": []
+      }
+    },
+    {
+      "questionId": "CMC-1030",
+      "certificationApplicability": [
+        "cmc"
+      ],
+      "sourcePath": "content/cmc/batches/batch-023.json",
+      "reviewDisposition": "APPROVED",
+      "priorReviewEvidence": {
+        "clinicalReviewStatus": "evidence_based_verified",
+        "note": "New original question individually reviewed against current FDA digoxin prescribing information and peer-reviewed consensus guidance."
+      },
+      "originalReviewFindings": [
+        "The FDA label describes a 6–8-hour tissue-distribution phase and recommends sampling just before the next dose or at least 6 hours after the last dose. Renal impairment prolongs digoxin elimination; clinical findings and electrolyte status must be considered.",
+        "The patient is hemodynamically stable and has no high-grade AV block or ventricular arrhythmia; the early concentration alone does not indicate an immediate Fab requirement."
+      ],
+      "correctnessAssessment": "VERIFIED",
+      "rationaleAssessment": "VERIFIED",
+      "distractorAssessments": [
+        {
+          "optionId": "B",
+          "assessment": "VERIFIED; An early post-dose value alone does not establish life-threatening toxicity or justify digoxin immune Fab."
+        },
+        {
+          "optionId": "C",
+          "assessment": "VERIFIED; Renal impairment reduces digoxin clearance and increases exposure; it does not accelerate elimination."
+        },
+        {
+          "optionId": "D",
+          "assessment": "VERIFIED; A 2-hour concentration is obtained during the tissue-distribution phase and is not equivalent to a trough."
+        }
+      ],
+      "referenceVerification": {
+        "status": "VERIFIED_AGAINST_CURRENT_PRIMARY_LABEL_AND_PEER_REVIEWED_CONSENSUS",
+        "referenceCount": 2,
+        "urls": [
+          "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021648s013lbl.pdf",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC10599802/"
+        ],
+        "evidencePath": "content/cmc/clinical-review/batch-023-evidence-based-review-2026-12-24.md"
+      },
+      "blueprintAlignment": {
+        "status": "VERIFIED_AGAINST_CMC_DOMAIN_AND_OBJECTIVE",
+        "domain": "IV. Monitoring and Diagnostics",
+        "learningObjective": "Post-distribution serum digoxin concentration timing and interpretation"
+      },
+      "duplicateScreening": {
+        "status": "VERIFIED_NO_EXACT_OR_NEAR_DUPLICATE_FOUND",
+        "evidencePath": "content/cmc/clinical-review/batch-023-evidence-based-review-2026-12-24.md"
+      },
+      "difficultyAndConstruction": {
+        "status": "VERIFIED; clinically relevant application requiring interpretation of drug-level timing, renal function, electrolyte risk, and clinical findings"
+      },
+      "formattingAndCompleteness": {
+        "status": "VERIFIED; four options, one answer key, complete rationale, all three distractor explanations, clinical pearl, and two current references"
+      },
+      "corrections": [],
+      "outstandingIssues": [],
+      "questionLocator": {
+        "questionId": "CMC-1030",
+        "batchNumber": 23
+      },
+      "expandedReview": {
+        "reviewedAt": "2026-12-24",
+        "reviewMethod": "Original question individually reviewed against the 2025 FDA-approved digoxin prescribing information and the 2023 peer-reviewed consensus review; mapped to the current AACN CMC blueprint.",
+        "answerKey": "VERIFIED_A",
+        "correctRationale": "VERIFIED; the 2-hour sample is within the 6–8-hour distribution phase; renal impairment and hypokalemia increase toxicity risk; the patient is stable without high-grade block or ventricular arrhythmia, so hold digoxin, evaluate clinically and obtain a properly timed level.",
+        "distractors": {
+          "B": "VERIFIED; early level alone does not indicate life-threatening toxicity or Fab.",
+          "C": "VERIFIED; renal impairment decreases clearance.",
+          "D": "VERIFIED; early post-dose concentration is not a trough."
+        },
+        "references": "VERIFIED against current FDA label and peer-reviewed consensus review.",
+        "blueprintAndObjective": "IV. Monitoring and Diagnostics — post-distribution serum digoxin concentration timing and interpretation.",
+        "duplicateScreen": "Full existing CMC bank search found two digoxin items: CMC-0081 tests recognition of toxicity; CMC-0982 tests antidote for life-threatening toxicity. Neither tests early post-dose level timing; no exact or near-duplicate objective found.",
+        "difficultyAndConstruction": "Appropriate CMC-level application; one defensible best answer and plausible distractors.",
+        "formatting": "Four options, one key, complete rationale, three distractor explanations, clinical pearl, and two current references.",
+        "method": "Original question individually reviewed against the 2025 FDA-approved digoxin prescribing information and the 2023 peer-reviewed consensus review.",
+        "corrections": [],
+        "unresolved": []
       }
     }
   ]

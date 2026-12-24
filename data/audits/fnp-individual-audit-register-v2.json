@@ -1,8 +1,8 @@
 {
   "title": "FNP individual question-level content audit — reconciled closeout register",
-  "branch": "feat/barkley-prep-foundation",
-  "sourceCommit": "c80119fa125c077d7dc648b39fce4b7df6d8b920",
-  "sourceQuestionCount": 1087,
+  "branch": "Unified-PrepEd-release",
+  "sourceCommit": "fca114dc1eb612eebc5d4832923a9e28c6efe5f3",
+  "sourceQuestionCount": 1093,
   "priorReviewSource": "docs/clinical-review-log.md",
   "currentReferenceAudit": "data/fnp/reference-audit-current.json",
   "auditDate": "2026-12-24",
@@ -12,28 +12,32 @@
   ],
   "reviewPolicy": "Shared question content is audited once; AANPCB and ANCC certification mappings are independently recorded and verified for every question.",
   "statusSummary": {
-    "APPROVED": 1074,
+    "APPROVED": 1080,
     "CORRECTED": 13,
     "FURTHER_REVIEW_REQUIRED": 0
   },
   "reconciliation": {
     "priorQuestionLevelReviewCount": 1026,
     "currentQuestionsReconciledToPriorReview": 976,
-    "expandedIndividualReviews": 110,
+    "expandedIndividualReviews": 116,
     "correctedDuringExpandedReview": 13,
     "unchangedQuestionsApprovedByPriorEvidence": 976,
-    "currentBankQuestionCount": 1086,
-    "referenceInstances": 1274,
-    "uniqueReferenceUrls": 775,
-    "pre2022ReferenceInstances": 315,
+    "currentBankQuestionCount": 1092,
+    "referenceInstances": 1283,
+    "uniqueReferenceUrls": 781,
+    "pre2022ReferenceInstances": 316,
     "pendingReferenceCurrencyReviewInstances": 0
   },
   "notes": [
     "The inherited reviewStatus field was not accepted as proof of content review. Prior review was reconciled by exact current question content against the historical individual review log.",
-    "All 1,086 current questions have an individual disposition. 976 unchanged items are reconciled to the prior item-by-item review; 110 new, materially changed, or reclassified items received expanded individual review.",
-    "Thirteen records were corrected during the expanded review. The current source inventory has zero pending currency-review instances.",
-    "AANPCB FNP-C and ANCC FNP-BC mappings were reviewed separately for all 1,086 records.",
-    "Global duplicate/overlap results must be refreshed after the content corrections before final closeout."
+    "All 1,092 current questions have an individual disposition: 976 unchanged items are reconciled to the prior item-by-item review and 116 items received expanded individual review. Thirteen records were corrected during expanded review.",
+    "The current source inventory has zero pending reference-currency-review instances; every current reference instance has a URL and publication year.",
+    "AANPCB FNP-C and ANCC FNP-BC mappings are recorded and checked separately for all 1,092 questions.",
+    "Global duplicate/overlap results must be refreshed after the latest content additions before final closeout.",
+    "The bank includes four original questions added during the December 24 expansion work: FNP-CV-1037, FNP-EMH-1029, FNP-WHP-0157, and FNP-RI-1023.",
+    "Added FNP-DH-0994, an original molluscum contagiosum recognition and conservative-management question based on a publicly reported ANCC study topic and validated against current CDC guidance.",
+    "Added FNP-DH-0995, an original neonatal milia recognition question based on a publicly reported ANCC visual-topic report and validated against MedlinePlus and Stanford Medicine newborn guidance.",
+    "FNP-DH-0994 and FNP-DH-0995 are editorially reviewed and mapped independently to AANPCB FNP-C and ANCC FNP-BC; both remain pending independent clinical review and release approval."
   ],
   "records": [
     {
@@ -34822,6 +34826,205 @@
       },
       "duplicateAndOverlap": "Manual learning-objective comparison complete; final CI overlap artifact to be attached at closeout.",
       "formatting": "COMPLETE",
+      "outstandingIssues": []
+    },
+    {
+      "questionId": "FNP-CV-1037",
+      "disposition": "APPROVED",
+      "reviewDate": "2026-12-24",
+      "reviewBasis": "EXPANDED_INDIVIDUAL_REVIEW",
+      "subjectId": "cardiovascular",
+      "learningObjective": "selection of LDL-C estimation equation in dyslipidemia",
+      "difficulty": "moderate",
+      "answerKey": "B",
+      "finding": "The 2026 ACC/AHA dyslipidemia guideline prefers Martin/Hopkins or Sampson/NIH equations over Friedewald for routine LDL-C estimation, improving accuracy especially with elevated triglycerides or low LDL-C.",
+      "corrections": [],
+      "rationaleAndDistractors": "Correct answer and all three option-specific distractor explanations verified.",
+      "referenceVerification": {
+        "status": "VERIFIED",
+        "referenceCount": 1,
+        "sourceAudit": "data/fnp/reference-audit-current.json",
+        "url": "https://doi.org/10.1161/CIR.0000000000001423"
+      },
+      "certificationMappings": {
+        "aanpcbFnpC": {
+          "eligible": true,
+          "practiceDomain": "assess"
+        },
+        "anccFnpBc": {
+          "eligible": true,
+          "contentDomain": "assessment"
+        },
+        "status": "VERIFIED_SEPARATELY"
+      },
+      "duplicateAndOverlap": "Question identity reconciled to the FNP master source; no exact duplicate found in the corresponding subject inventory.",
+      "formatting": "COMPLETE",
+      "outstandingIssues": []
+    },
+    {
+      "questionId": "FNP-EMH-1029",
+      "disposition": "APPROVED",
+      "reviewDate": "2026-12-24",
+      "reviewBasis": "EXPANDED_INDIVIDUAL_REVIEW",
+      "subjectId": "endocrine-metabolic-hematology",
+      "learningObjective": "HIF-PHI safety in CKD anemia with active malignancy or recent thrombosis",
+      "difficulty": "hard",
+      "answerKey": "A",
+      "finding": "The 2026 KDIGO anemia guideline suggests ESAs rather than HIF-PHIs as first-line pharmacologic therapy after correctable causes are addressed; HIF-PHIs should not be used with active malignancy or a recent cardiovascular/vascular thrombotic event.",
+      "corrections": [],
+      "rationaleAndDistractors": "Correct answer and all three option-specific distractor explanations verified.",
+      "referenceVerification": {
+        "status": "VERIFIED",
+        "referenceCount": 1,
+        "sourceAudit": "data/fnp/reference-audit-current.json",
+        "url": "https://kdigo.org/guidelines/anemia-in-ckd/"
+      },
+      "certificationMappings": {
+        "aanpcbFnpC": {
+          "eligible": true,
+          "practiceDomain": "plan"
+        },
+        "anccFnpBc": {
+          "eligible": true,
+          "contentDomain": "planning"
+        },
+        "status": "VERIFIED_SEPARATELY"
+      },
+      "duplicateAndOverlap": "Question identity reconciled to the FNP master source; no exact duplicate found in the corresponding subject inventory.",
+      "formatting": "COMPLETE",
+      "outstandingIssues": []
+    },
+    {
+      "questionId": "FNP-WHP-0157",
+      "disposition": "APPROVED",
+      "reviewDate": "2026-12-24",
+      "reviewBasis": "EXPANDED_INDIVIDUAL_REVIEW",
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "learningObjective": "fundal height discrepancy prompting ultrasound evaluation for fetal growth restriction",
+      "difficulty": "moderate",
+      "answerKey": "A",
+      "finding": "Original question independently authored and verified against current ACOG prenatal-care consensus and fetal-growth guidance. Fundal height is a screening measure; a discrepancy greater than 3 cm prompts ultrasonographic evaluation rather than a diagnosis of FGR.",
+      "corrections": [],
+      "rationaleAndDistractors": "Correct next step and all three distractor explanations verified.",
+      "referenceVerification": {
+        "status": "VERIFIED",
+        "referenceCount": 2,
+        "sourceAudit": "data/fnp/reference-audit-current.json",
+        "urls": [
+          "https://doi.org/10.1097/AOG.0000000000005889",
+          "https://doi.org/10.1097/AOG.0000000000004251"
+        ]
+      },
+      "certificationMappings": {
+        "aanpcbFnpC": {
+          "eligible": true,
+          "practiceDomain": "diagnose"
+        },
+        "anccFnpBc": {
+          "eligible": true,
+          "contentDomain": "diagnosis"
+        },
+        "status": "VERIFIED_SEPARATELY"
+      },
+      "duplicateAndOverlap": "No exact or near-duplicate fundal-height/fetal-growth screening item found in the existing WHP inventory.",
+      "formatting": "COMPLETE",
+      "outstandingIssues": []
+    },
+    {
+      "questionId": "FNP-RI-1023",
+      "disposition": "APPROVED",
+      "reviewDate": "2026-12-24",
+      "reviewBasis": "EXPANDED_INDIVIDUAL_REVIEW",
+      "subjectId": "respiratory-infectious",
+      "learningObjective": "single-dose RSV vaccination for adults aged 50–74 with chronic lung disease",
+      "difficulty": "moderate",
+      "answerKey": "A",
+      "finding": "Original adult RSV vaccination question individually checked against current CDC 2026 adult guidance. Adults aged 50–74 with COPD qualify for one dose; annual repeat dosing is not recommended.",
+      "corrections": [],
+      "rationaleAndDistractors": "Verified against the current clinical scenario; correct answer and all three distractor explanations reviewed.",
+      "referenceVerification": {
+        "status": "VERIFIED",
+        "referenceCount": 1,
+        "sourceAudit": "data/fnp/reference-audit-current.json",
+        "url": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/adults.html"
+      },
+      "certificationMappings": {
+        "aanpcbFnpC": {
+          "eligible": true,
+          "practiceDomain": "plan"
+        },
+        "anccFnpBc": {
+          "eligible": true,
+          "contentDomain": "implementation"
+        },
+        "status": "VERIFIED_SEPARATELY"
+      },
+      "duplicateAndOverlap": "No existing adult RSV vaccination question found in the FNP inventory; existing RSV questions cover maternal, infant, and pediatric populations.",
+      "formatting": "COMPLETE",
+      "outstandingIssues": []
+    },
+    {
+      "questionId": "FNP-DH-0994",
+      "disposition": "APPROVED",
+      "reviewDate": "2026-12-24",
+      "reviewBasis": "NEW_RESEARCH_LED_QUESTION_INDIVIDUALLY_REVIEWED",
+      "subjectId": "dermatology-heent",
+      "learningObjective": "clinical recognition and conservative management of molluscum contagiosum",
+      "difficulty": "moderate",
+      "answerKey": "A",
+      "finding": "Classic pearly centrally umbilicated papules in a healthy child are consistent with molluscum contagiosum; observation with transmission-prevention counseling is appropriate for uncomplicated disease.",
+      "corrections": [],
+      "rationaleAndDistractors": "Correct answer and all three distractors reviewed. Routine destructive removal is not needed in an otherwise healthy child and may cause pain or scarring; imiquimod is not recommended for children; acyclovir does not treat molluscum.",
+      "referenceVerification": {
+        "status": "VERIFIED",
+        "referenceCount": 2,
+        "sourceAudit": "data/fnp/reference-audit-current.json"
+      },
+      "certificationMappings": {
+        "aanpcbFnpC": {
+          "eligible": true,
+          "practiceDomain": "plan"
+        },
+        "anccFnpBc": {
+          "eligible": true,
+          "contentDomain": "implementation"
+        },
+        "status": "VERIFIED_SEPARATELY"
+      },
+      "duplicateAndOverlap": "No molluscum-specific question or matching learning objective was found in the preceding 1,090-question FNP master bank. Related dermatology questions test distinct diagnoses and management objectives.",
+      "dispositionNotes": "New original question based on public candidate-reported topic coverage; clinical content independently verified against CDC clinical overview and patient guidance. Pending independent clinical review and release approval.",
+      "outstandingIssues": []
+    },
+    {
+      "questionId": "FNP-DH-0995",
+      "disposition": "APPROVED",
+      "reviewDate": "2026-12-24",
+      "reviewBasis": "NEW_RESEARCH_LED_QUESTION_INDIVIDUALLY_REVIEWED",
+      "subjectId": "dermatology-heent",
+      "learningObjective": "clinical identification and reassurance for neonatal milia",
+      "difficulty": "easy",
+      "answerKey": "A",
+      "finding": "Tiny white pearly papules present at birth on a well newborn's nose and cheeks are characteristic of neonatal milia, a benign keratin cyst condition requiring no treatment.",
+      "corrections": [],
+      "rationaleAndDistractors": "Correct answer and all three distractors reviewed. Neonatal acne generally appears later and is more inflammatory; erythema toxicum has erythematous macules/papules with central pustules; candidiasis does not present as isolated pearly facial papules.",
+      "referenceVerification": {
+        "status": "VERIFIED",
+        "referenceCount": 2,
+        "sourceAudit": "data/fnp/reference-audit-current.json"
+      },
+      "certificationMappings": {
+        "aanpcbFnpC": {
+          "eligible": true,
+          "practiceDomain": "diagnose"
+        },
+        "anccFnpBc": {
+          "eligible": true,
+          "contentDomain": "diagnosis"
+        },
+        "status": "VERIFIED_SEPARATELY"
+      },
+      "duplicateAndOverlap": "No neonatal-milia-specific item or matching learning objective was found in the preceding 1,091-question FNP master bank. Existing newborn and dermatology items test distinct conditions.",
+      "dispositionNotes": "New original question based on publicly reported ANCC visual topic; independently validated against MedlinePlus and Stanford Medicine newborn guidance. Pending independent clinical review and release approval.",
       "outstandingIssues": []
     },
     {

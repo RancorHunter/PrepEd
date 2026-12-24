@@ -7,7 +7,7 @@ import { filterQuestions } from "../js/question-engine.js";
 import { BARKLEY_SUBJECTS, getBarkleySubjectCategories, getBarkleySubjectQuestions } from "../js/barkley-subjects.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const questions = Array.from({ length: 12 }, (_, index) =>
+const questions = Array.from({ length: 13 }, (_, index) =>
   JSON.parse(fs.readFileSync(path.join(root, "data/barkley/batches", "batch-" + String(index + 1).padStart(2, "0") + ".json"), "utf8"))
 ).flat();
 
@@ -15,7 +15,7 @@ test("Barkley subject navigation always exposes all 15 named subjects, including
   const categories = getBarkleySubjectCategories(questions);
   assert.equal(BARKLEY_SUBJECTS.length, 15);
   assert.deepEqual(categories.map(({ id }) => id), BARKLEY_SUBJECTS.map(({ id }) => id));
-  assert.equal(categories.reduce((sum, category) => sum + category.authoredCount, 0), 550);
+  assert.equal(categories.reduce((sum, category) => sum + category.authoredCount, 0), 553);
 });
 
 test("Barkley subject counts and selected-subject results match the actual bank", () => {
