@@ -53,7 +53,7 @@ for (const item of candidates) {
 const sorted = [...deduped.values()].sort((a, b) => Number(b.exactStem) - Number(a.exactStem) || Number(b.sameCorrectAnswer) - Number(a.sameCorrectAnswer) || b.similarity - a.similarity);
 const report = {
   generatedAt: new Date().toISOString(),
-  scope: { questions: questions.length, firstId: questions[0]?.id, lastId: questions.at(-1)?.id, batches: 21 },
+  scope: { questions: questions.length, firstId: questions[0]?.id, lastId: questions.at(-1)?.id, batches: 22 },
   method: { metric: "Jaccard similarity over normalized clinical-stem and correct-answer tokens", tokenSimilarityThreshold: 0.42, sameSubcategoryThreshold: 0.3, sameCorrectAnswerStemThreshold: 0.25, answerSimilarityThreshold: 0.75, combinedAnswerStemThreshold: 0.2, stopwordCount: stop.size },
   exactStemPairs: sorted.filter(item => item.exactStem).map(item => ({ ids: [item.questionA.id, item.questionB.id], similarity: item.similarity })),
   candidatePairCount: sorted.length,
