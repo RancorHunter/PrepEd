@@ -10968,44 +10968,44 @@
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-CV-1037",
-    "stem": "A 48-year-old adult with no known atherosclerotic cardiovascular disease has a routine lipid profile showing an LDL-C of 112 mg/dL. There is no prior lipoprotein(a) result. Which additional test is recommended at least once in adulthood to refine lifetime ASCVD risk assessment?",
+    "stem": "A 63-year-old adult with type 2 diabetes, chronic kidney disease, and triglycerides of 230 mg/dL is taking a maximally tolerated statin. LDL-C is 62 mg/dL and non-HDL-C is at the individualized goal. Which additional laboratory measurement may help determine whether further lipid-lowering therapy is warranted?",
     "options": [
       {
         "id": "A",
-        "text": "A fasting lipoprotein(a) concentration"
+        "text": "Apolipoprotein B (apoB)"
       },
       {
         "id": "B",
-        "text": "A lipoprotein(a) concentration, which does not require fasting"
+        "text": "Serial high-sensitivity troponin"
       },
       {
         "id": "C",
-        "text": "Annual apolipoprotein(a) genetic sequencing"
+        "text": "D-dimer"
       },
       {
         "id": "D",
-        "text": "A repeat LDL-C measurement every month for one year"
+        "text": "Fasting insulin concentration"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "The 2026 ACC/AHA dyslipidemia guideline recommends measuring Lp(a) at least once in all adults for ASCVD risk assessment. Lp(a) is predominantly genetically determined, is relatively stable over time, and fasting is not required. An elevated result can support more intensive management of modifiable risk factors and cascade testing of first-degree relatives in appropriate settings.",
+      "correctAnswer": "The 2026 ACC/AHA dyslipidemia guideline states that measuring apoB is reasonable in adults receiving lipid-lowering therapy, particularly those with ASCVD, cardiovascular-kidney-metabolic syndrome, type 2 diabetes, and/or elevated triglycerides, to guide further treatment intensification once LDL-C and/or non-HDL-C goals are achieved. ApoB reflects the number of atherogenic lipoprotein particles and can identify residual particle-related risk.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "Fasting is not required for Lp(a) measurement; it can be obtained with a routine lipid assessment."
+          "optionId": "B",
+          "whyIncorrect": "Troponin evaluates myocardial injury in an acute clinical context and does not quantify residual atherogenic particle burden."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Clinical risk assessment uses a measured Lp(a) concentration; routine genetic sequencing is not recommended."
+          "whyIncorrect": "D-dimer is used in selected thromboembolic evaluations and does not guide lipid-lowering intensification."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Serial monthly LDL-C testing is not recommended for this purpose and does not substitute for a once-in-adulthood Lp(a) assessment."
+          "whyIncorrect": "Fasting insulin is not the recommended marker for residual atherogenic lipoprotein particle burden or lipid-treatment intensification."
         }
       ]
     },
-    "clinicalPearl": "Measure Lp(a) at least once in adulthood; fasting is unnecessary, and elevated values are a risk-enhancing factor.",
+    "clinicalPearl": "In patients with diabetes, CKM syndrome, ASCVD, or high triglycerides already receiving lipid-lowering therapy, apoB can help assess residual atherogenic particle burden after LDL-C goals are reached.",
     "references": [
       {
         "title": "2026 ACC/AHA Guideline on the Management of Dyslipidemia",
@@ -11017,34 +11017,38 @@
     ],
     "taxonomy": {
       "subjectId": "cardiovascular",
-      "subtopic": "once-in-adulthood lipoprotein(a) assessment for ASCVD risk",
+      "subtopic": "apoB measurement to guide lipid-lowering intensification after LDL-C goal attainment",
       "bodySystems": [
-        "cardiovascular"
+        "cardiovascular",
+        "endocrine"
       ],
       "ageGroups": [
         "middle-adult"
       ],
-      "difficulty": "moderate"
+      "difficulty": "hard"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "assess"
+        "practiceDomain": "plan"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "assessment"
+        "contentDomain": "planning"
       }
     },
     "reviewStatus": "clinically_reviewed",
     "anccClassifications": {
       "bodySystems": [
-        "cardiovascular"
+        "cardiovascular",
+        "endocrine"
       ],
       "ageGroups": [
         "adult"
       ],
-      "drugAgents": []
+      "drugAgents": [
+        "cardiovascular"
+      ]
     }
   }
 ]
