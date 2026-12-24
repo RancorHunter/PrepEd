@@ -8018,58 +8018,58 @@
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-EMH-1024",
-    "stem": "A patient with type 2 diabetes has A1c 9.1%, eGFR 42, UACR 380 mg/g, and no symptoms of hyperglycemic crisis. Which treatment priority best addresses kidney and cardiovascular risk?",
+    "stem": "A 64-year-old with type 2 diabetes has stable CKD with eGFR 42 mL/min/1.73 m² and takes metformin 1,000 mg twice daily. There is no acute illness or hypoxia. What is the most appropriate metformin plan?",
     "options": [
       {
         "id": "A",
-        "text": "Avoid SGLT2 inhibitors because eGFR is below 60"
+        "text": "Reduce the total metformin dose to about 1,000 mg daily and monitor renal function more frequently"
       },
       {
         "id": "B",
-        "text": "Start an SGLT2 inhibitor with proven kidney benefit if not contraindicated, alongside individualized glucose and BP management"
+        "text": "Continue 2,000 mg daily without reassessment until eGFR falls below 15"
       },
       {
         "id": "C",
-        "text": "Use metformin alone as the only cardiorenal therapy"
+        "text": "Stop metformin permanently because any eGFR below 60 is an absolute contraindication"
       },
       {
         "id": "D",
-        "text": "Use a thiazolidinedione to prevent CKD progression"
+        "text": "Increase metformin because reduced renal clearance lowers its glucose-lowering effect"
       }
     ],
     "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "SGLT2 inhibitors with proven benefit are recommended for eligible type 2 diabetes with CKD; glycemic effect may diminish at lower eGFR while cardiorenal benefit persists.",
+      "correctAnswer": "Metformin can generally be continued when eGFR is at least 30 mL/min/1.73 m², but ADA/KDIGO guidance recommends reducing the total daily dose to 1,000 mg when eGFR is 30–44. Monitor kidney function more frequently and temporarily hold metformin during acute illness, hypoxia, dehydration, or other circumstances that increase lactic-acidosis risk. Discontinue if eGFR falls below 30.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Avoid SGLT2 inhibitors because eGFR is below 60."
+          "optionId": "B",
+          "whyIncorrect": "At eGFR 42, continuing 2,000 mg daily without dose adjustment increases accumulation risk; dose reduction and closer monitoring are recommended."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Use metformin alone as the only cardiorenal therapy."
+          "whyIncorrect": "An eGFR of 42 is not an absolute contraindication to continuing metformin; use a reduced dose with monitoring."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Use a thiazolidinedione to prevent CKD progression."
+          "whyIncorrect": "Reduced renal clearance increases metformin exposure rather than reducing its glucose-lowering effect; increasing the dose is unsafe."
         }
       ]
     },
-    "clinicalPearl": "SGLT2 inhibitors with proven benefit are recommended for eligible type 2 diabetes with CKD; glycemic effect may diminish at lower eGFR while cardiorenal benefit persists.",
+    "clinicalPearl": "At eGFR 30–44, reduce metformin to a maximum total dose of about 1,000 mg/day and monitor kidney function closely.",
     "references": [
       {
-        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD",
-        "organization": "KDIGO",
-        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
-        "year": 2024,
-        "accessedOn": "2026-12-13"
+        "title": "Diabetes Management in Chronic Kidney Disease: A Consensus Report by the ADA and KDIGO",
+        "organization": "American Diabetes Association and KDIGO",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9870667/",
+        "year": 2022,
+        "accessedOn": "2026-12-23"
       },
       {
-        "title": "Standards of Care in Diabetes—2026",
+        "title": "Chronic Kidney Disease and Risk Management: Standards of Care in Diabetes—2026",
         "organization": "American Diabetes Association",
-        "url": "https://professional.diabetes.org/standards-of-care",
+        "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S246/163927/11-Chronic-Kidney-Disease-and-Risk-Management",
         "year": 2026,
-        "accessedOn": "2026-12-13"
+        "accessedOn": "2026-12-23"
       }
     ],
     "taxonomy": {
@@ -8277,45 +8277,52 @@
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-EMH-1028",
-    "stem": "A 63-year-old with type 2 diabetes has a new diagnosis of metabolic dysfunction-associated steatotic liver disease and obesity. Which approach is most appropriate in primary care?",
+    "stem": "A 63-year-old with type 2 diabetes, obesity, and hepatic steatosis has a FIB-4 score of 1.8. AST and ALT are only mildly elevated, and the patient is not acutely ill. What is the most appropriate next step in fibrosis risk assessment?",
     "options": [
       {
         "id": "A",
-        "text": "Order liver biopsy for every patient"
+        "text": "Obtain a second-line test such as vibration-controlled transient elastography or an enhanced liver fibrosis (ELF) test"
       },
       {
         "id": "B",
-        "text": "Assess fibrosis risk with a validated noninvasive pathway such as FIB-4 and refer for further evaluation when risk is indeterminate or high"
+        "text": "Reassure the patient that mild aminotransferase elevations exclude advanced fibrosis"
       },
       {
         "id": "C",
-        "text": "Assume normal aminotransferases exclude fibrosis"
+        "text": "Proceed directly to liver biopsy in every patient with FIB-4 above 1.3"
       },
       {
         "id": "D",
-        "text": "Treat with an herbal supplement without staging"
+        "text": "Repeat routine liver enzymes only and do not assess fibrosis risk"
       }
     ],
     "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "MASLD in diabetes carries increased fibrosis risk; use noninvasive fibrosis risk stratification and escalate evaluation for indeterminate or high-risk results.",
+      "correctAnswer": "For adults aged 35–64, a FIB-4 of 1.3–2.67 is an indeterminate range. The 2026 AHA/ACC/ADA/ASN CKM guideline recommends second-line risk assessment with VCTE or ELF rather than relying on aminotransferases or proceeding directly to biopsy. Refer to hepatology when second-line testing is high risk or results are discordant with clinical findings.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Order liver biopsy for every patient."
+          "optionId": "B",
+          "whyIncorrect": "Normal or mildly elevated AST/ALT does not exclude clinically significant fibrosis; aminotransferases alone are insufficient for risk stratification."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Assume normal aminotransferases exclude fibrosis."
+          "whyIncorrect": "FIB-4 in the indeterminate range calls for noninvasive second-line testing, not automatic biopsy."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Treat with an herbal supplement without staging."
+          "whyIncorrect": "Serial liver enzymes alone do not adequately stage fibrosis; use a sequential noninvasive assessment pathway."
         }
       ]
     },
-    "clinicalPearl": "MASLD in diabetes carries increased fibrosis risk; use noninvasive fibrosis risk stratification and escalate evaluation for indeterminate or high-risk results.",
+    "clinicalPearl": "For adults aged 35–64 with MASLD and FIB-4 1.3–2.67, obtain VCTE or ELF as the second step; do not rely on liver enzymes alone.",
     "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for the Prevention, Detection, Evaluation, and Management of Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/doi/10.1016/j.jacc.2026.03.056",
+        "year": 2026,
+        "accessedOn": "2026-12-23"
+      },
       {
         "title": "AASLD Practice Guidance on the Clinical Assessment and Management of Nonalcoholic Fatty Liver Disease",
         "organization": "American Association for the Study of Liver Diseases",

@@ -9150,45 +9150,52 @@
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-CV-1016",
-    "stem": "Diabetes, CKD, eGFR 72, UACR 180; best added cardiorenal therapy?",
+    "stem": "A 58-year-old with type 2 diabetes has albuminuric CKD despite a maximally tolerated ACE inhibitor. eGFR is 72 mL/min/1.73 m² and urine albumin-to-creatinine ratio is 180 mg/g. Which additional medication class has proven kidney and cardiovascular benefit?",
     "options": [
       {
         "id": "A",
-        "text": "SGLT2 inhibitor with proven cardiorenal benefit"
+        "text": "An SGLT2 inhibitor, even if A1C is already near target"
       },
       {
         "id": "B",
-        "text": "Sulfonylurea"
+        "text": "A sulfonylurea because lowering A1C is the only way to slow diabetic kidney disease"
       },
       {
         "id": "C",
-        "text": "Thiazolidinedione"
+        "text": "A thiazolidinedione because fluid retention protects kidney perfusion"
       },
       {
         "id": "D",
-        "text": "Acarbose"
+        "text": "A DPP-4 inhibitor because this class has the strongest evidence for preventing kidney failure"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "SGLT2 inhibitors with proven benefit reduce cardiovascular and kidney events in eligible people with type 2 diabetes and CKD.",
+      "correctAnswer": "For type 2 diabetes with CKD, an SGLT2 inhibitor with demonstrated kidney and cardiovascular benefit is recommended when eGFR is at least 20 mL/min/1.73 m². Benefit is not dependent on the need for additional glucose lowering. Continue appropriate RAAS blockade and monitor volume status, kidney function, and adverse effects.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Sulfonylurea."
+          "whyIncorrect": "Sulfonylureas lower glucose but do not provide the same proven kidney-failure and heart-failure protection and increase hypoglycemia risk."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Thiazolidinedione."
+          "whyIncorrect": "Thiazolidinediones can cause sodium retention and worsen edema or heart failure; they are not kidney-protective therapy."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Acarbose."
+          "whyIncorrect": "DPP-4 inhibitors may help glycemic control but do not have the same demonstrated kidney and heart-failure outcome benefits as SGLT2 inhibitors."
         }
       ]
     },
-    "clinicalPearl": "SGLT2 inhibitors with proven benefit reduce cardiovascular and kidney events in eligible people with type 2 diabetes and CKD.",
+    "clinicalPearl": "In type 2 diabetes with CKD, use an SGLT2 inhibitor with proven outcome benefit when eGFR permits, even when A1C is at goal.",
     "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for the Prevention, Detection, Evaluation, and Management of Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://professional.heart.org/en/science-news/2026-guideline-for-the-prevention-detection-evaluation-and-management-of-ckm-syndrome",
+        "year": 2026,
+        "accessedOn": "2026-12-23"
+      },
       {
         "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
         "organization": "AHA/ACC/ADA/ASN",
@@ -9234,45 +9241,52 @@
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-CV-1017",
-    "stem": "Primary prevention, LDL 178, premature family history, borderline risk; if statin decision uncertain?",
+    "stem": "A 47-year-old without known ASCVD has LDL-C 178 mg/dL, a 10-year PREVENT-ASCVD risk of 4%, and a father who had an MI at age 49. The patient is uncertain about starting lipid-lowering medication. Which additional assessment can help refine the shared prevention decision?",
     "options": [
       {
         "id": "A",
-        "text": "Routine invasive angiography"
+        "text": "Measure lipoprotein(a) and consider coronary artery calcium scoring, recognizing that a strong premature family history remains a risk enhancer"
       },
       {
         "id": "B",
-        "text": "Shared risk discussion and selective coronary artery calcium scoring"
+        "text": "Order a treadmill ECG to determine whether an asymptomatic patient has coronary plaque"
       },
       {
         "id": "C",
-        "text": "Aspirin instead of LDL treatment"
+        "text": "Defer all risk assessment until LDL-C reaches 190 mg/dL"
       },
       {
         "id": "D",
-        "text": "Defer discussion until age 65"
+        "text": "Use a normal resting ECG to rule out subclinical atherosclerosis"
       }
     ],
     "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "Primary prevention decisions integrate absolute risk, risk enhancers, preferences, and selective CAC testing.",
+      "correctAnswer": "LDL-C 160–189 mg/dL and a strong family history of premature ASCVD are risk-enhancing findings. Current prevention and dyslipidemia guidance supports measuring lipoprotein(a) at least once and using coronary artery calcium selectively when treatment decisions remain uncertain. A CAC score of zero should not automatically override a strong family history or other major risk enhancers; treatment should be individualized through shared decision-making.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Routine invasive angiography."
+          "optionId": "B",
+          "whyIncorrect": "Exercise ECG is not a screening test for coronary plaque in an asymptomatic person and does not replace risk assessment."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Aspirin instead of LDL treatment."
+          "whyIncorrect": "LDL-C below 190 mg/dL does not eliminate risk; family history and LDL-C 160–189 mg/dL are important risk enhancers."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Defer discussion until age 65."
+          "whyIncorrect": "A resting ECG can be normal despite substantial subclinical atherosclerosis and cannot rule it out."
         }
       ]
     },
-    "clinicalPearl": "Primary prevention decisions integrate absolute risk, risk enhancers, preferences, and selective CAC testing.",
+    "clinicalPearl": "Use risk enhancers, one-time Lp(a), and selective CAC to refine prevention decisions; do not let CAC=0 erase a strong premature family history.",
     "references": [
+      {
+        "title": "2026 AHA/ACC Guideline for the Prevention of Cardiovascular Disease",
+        "organization": "AHA/ACC",
+        "url": "https://www.jacc.org/doi/10.1016/j.jacc.2026.03.041",
+        "year": 2026,
+        "accessedOn": "2026-12-23"
+      },
       {
         "title": "2026 ACC/AHA Multisociety Guideline on the Management of Dyslipidemia",
         "organization": "ACC/AHA multisociety",
@@ -9402,45 +9416,52 @@
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-CV-1019",
-    "stem": "Apixaban patient scheduled for colonoscopy with possible polypectomy; plan?",
+    "stem": "A 72-year-old with nonvalvular atrial fibrillation takes apixaban 5 mg twice daily and has an eGFR of 65 mL/min/1.73 m². Colonoscopy with anticipated polypectomy is scheduled. There is no mechanical valve or recent stroke. Which peri-procedural plan is most appropriate?",
     "options": [
       {
         "id": "A",
-        "text": "Continue unchanged for every procedure"
+        "text": "Continue apixaban without interruption and take the morning dose before polypectomy"
       },
       {
         "id": "B",
-        "text": "Bridge every interruption"
+        "text": "Stop apixaban for seven days and bridge with therapeutic enoxaparin"
       },
       {
         "id": "C",
-        "text": "Stop permanently"
+        "text": "Stop apixaban one day before, bridge with heparin, and restart the evening after polypectomy"
       },
       {
         "id": "D",
-        "text": "Procedure-specific DOAC interruption and resumption based on bleeding risk and renal function; usually no heparin bridge"
+        "text": "Withhold apixaban for two days before this high-bleeding-risk procedure, do not use heparin bridging, and resume 48–72 hours afterward once hemostasis is secure"
       }
     ],
     "correctOptionId": "D",
     "rationale": {
-      "correctAnswer": "Periprocedural DOAC management is individualized; routine heparin bridging is generally avoided.",
+      "correctAnswer": "For an elective high-bleeding-risk procedure such as colonoscopy with anticipated polypectomy, CHEST guidance suggests withholding apixaban for two days before the procedure. Routine heparin bridging is not recommended for DOAC interruption. Resume 48–72 hours after a high-bleeding-risk procedure when adequate hemostasis is confirmed; coordinate with the proceduralist and individualize for renal function and thrombotic risk.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Continue unchanged for every procedure."
+          "whyIncorrect": "Continuing full-dose apixaban through anticipated polypectomy increases procedural bleeding risk."
         },
         {
           "optionId": "B",
-          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Bridge every interruption."
+          "whyIncorrect": "A seven-day interruption is generally excessive for apixaban, and bridging increases bleeding without routine benefit for DOAC interruption."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Stop permanently."
+          "whyIncorrect": "A one-day hold may be inadequate for a high-bleeding-risk procedure, heparin bridging is not routinely indicated, and same-evening resumption is too early after polypectomy."
         }
       ]
     },
-    "clinicalPearl": "Periprocedural DOAC management is individualized; routine heparin bridging is generally avoided.",
+    "clinicalPearl": "For high-bleeding-risk procedures, usually hold apixaban two days before, avoid heparin bridging, and resume 48–72 hours after hemostasis is secure.",
     "references": [
+      {
+        "title": "Perioperative Management of Antithrombotic Therapy: CHEST Clinical Practice Guideline",
+        "organization": "American College of Chest Physicians",
+        "url": "https://journal.chestnet.org/article/S0012-3692(22)01359-9/fulltext",
+        "year": 2022,
+        "accessedOn": "2026-12-23"
+      },
       {
         "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
         "organization": "ACC/AHA/ACCP/HRS",
@@ -9654,45 +9675,52 @@
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-CV-1022",
-    "stem": "HFrEF, eGFR 38, no contraindication; additional foundational medication class?",
+    "stem": "A 69-year-old with symptomatic HFrEF (LVEF 30%) remains NYHA class III despite guideline-directed therapy. Hemoglobin is 11.8 g/dL, ferritin is 80 ng/mL, and transferrin saturation is 17%. Which additional treatment is recommended to improve heart-failure symptoms and quality of life?",
     "options": [
       {
         "id": "A",
-        "text": "Thiazolidinedione"
+        "text": "Start an erythropoiesis-stimulating agent to raise hemoglobin to the normal range"
       },
       {
         "id": "B",
-        "text": "Verapamil"
+        "text": "Give oral iron alone because IV iron has no role in heart failure"
       },
       {
         "id": "C",
-        "text": "SGLT2 inhibitor with evidence in heart failure"
+        "text": "Offer intravenous iron replacement, such as ferric carboxymaltose or ferric derisomaltose, after evaluating the iron deficiency"
       },
       {
         "id": "D",
-        "text": "Chronic NSAID"
+        "text": "Transfuse red blood cells until hemoglobin is above 14 g/dL"
       }
     ],
     "correctOptionId": "C",
     "rationale": {
-      "correctAnswer": "SGLT2 inhibitors reduce HF events in HFrEF regardless of diabetes status.",
+      "correctAnswer": "The 2026 ESC heart-failure guideline recommends IV iron in symptomatic HFrEF with iron deficiency to alleviate symptoms and improve quality of life; it should also be considered to reduce heart-failure hospitalization. This patient meets iron-deficiency criteria. Erythropoiesis-stimulating agents have not improved outcomes and may increase thromboembolic risk.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Thiazolidinedione."
+          "whyIncorrect": "Erythropoiesis-stimulating agents are not recommended for heart-failure-associated anemia because they have not improved outcomes and may increase thromboembolic events."
         },
         {
           "optionId": "B",
-          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Verapamil."
+          "whyIncorrect": "Oral iron has not shown the same clinical benefit in symptomatic HFrEF; current guideline recommendations specifically support IV iron in eligible patients."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Chronic NSAID."
+          "whyIncorrect": "There is no indication for transfusion to an arbitrary hemoglobin target in a stable patient with mild anemia; transfusion carries volume and other risks."
         }
       ]
     },
-    "clinicalPearl": "SGLT2 inhibitors reduce HF events in HFrEF regardless of diabetes status.",
+    "clinicalPearl": "In symptomatic HFrEF, assess ferritin and transferrin saturation; IV iron is recommended for iron deficiency to improve symptoms and quality of life.",
     "references": [
+      {
+        "title": "2026 ESC Guidelines for the Management of Heart Failure",
+        "organization": "European Society of Cardiology",
+        "url": "https://academic.oup.com/eurheartj/article/47/38/5346/8766302",
+        "year": 2026,
+        "accessedOn": "2026-12-23"
+      },
       {
         "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
         "organization": "AHA/ACC/HFSA",
@@ -9913,44 +9941,44 @@
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-CV-1025",
-    "stem": "Stable exertional chest pain, interpretable ECG, can exercise; testing approach?",
+    "stem": "A 64-year-old has stable exertional chest pressure and an intermediate pretest likelihood of obstructive coronary disease. The resting ECG shows left bundle branch block, and severe knee osteoarthritis prevents adequate treadmill exercise. Which noninvasive test strategy is most appropriate?",
     "options": [
       {
         "id": "A",
-        "text": "Invasive angiography for all"
+        "text": "Exercise ECG without imaging because the baseline ECG is fully interpretable"
       },
       {
         "id": "B",
-        "text": "Select noninvasive functional testing or coronary CT angiography based on patient factors"
+        "text": "Coronary CT angiography or pharmacologic stress imaging, selected according to renal function, coronary calcification, and patient factors"
       },
       {
         "id": "C",
-        "text": "Resting ECG excludes CAD"
+        "text": "No testing because symptoms are stable"
       },
       {
         "id": "D",
-        "text": "D-dimer"
+        "text": "Serial high-sensitivity troponins over several weeks to diagnose stable coronary disease"
       }
     ],
     "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "Stable chest-pain testing depends on clinical likelihood, exercise ability, ECG, and need for anatomic or functional information.",
+      "correctAnswer": "For stable chest pain with intermediate-to-high clinical likelihood and no known CAD, coronary CT angiography or stress imaging is appropriate. Baseline left bundle branch block makes exercise ECG interpretation unreliable, and inability to exercise limits treadmill testing. Select CCTA or pharmacologic stress imaging based on renal function, coronary calcification, contraindications, and local expertise.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Invasive angiography for all."
+          "whyIncorrect": "Left bundle branch block makes exercise ECG interpretation unreliable, and the patient cannot achieve adequate treadmill workload."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Resting ECG excludes CAD."
+          "whyIncorrect": "Stable symptoms do not eliminate the need for risk-based evaluation when the likelihood of obstructive CAD is intermediate."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: D-dimer."
+          "whyIncorrect": "Serial troponins evaluate acute myocardial injury, not as a weeks-long diagnostic test for stable exertional chest pain."
         }
       ]
     },
-    "clinicalPearl": "Stable chest-pain testing depends on clinical likelihood, exercise ability, ECG, and need for anatomic or functional information.",
+    "clinicalPearl": "For intermediate-risk stable chest pain, choose CCTA or stress imaging; baseline LBBB and inability to exercise make a plain treadmill ECG inappropriate.",
     "references": [
       {
         "title": "2021 AHA/ACC Guideline for the Evaluation and Diagnosis of Chest Pain",
@@ -9997,44 +10025,44 @@
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-CV-1026",
-    "stem": "Symptomatic PAD asks about improving walking function; recommend?",
+    "stem": "A 67-year-old with objectively confirmed PAD reports reproducible calf claudication after walking two blocks. There is no rest pain, ulceration, or tissue loss, and symptoms limit daily activity. What is the recommended initial nonpharmacologic treatment?",
     "options": [
       {
         "id": "A",
-        "text": "Bed rest"
+        "text": "Refer for supervised exercise therapy or a structured community-based walking program with progression and symptom monitoring"
       },
       {
         "id": "B",
-        "text": "Long-term opioids"
+        "text": "Recommend bed rest until the ABI improves"
       },
       {
         "id": "C",
-        "text": "Supervised or structured community-based exercise therapy"
+        "text": "Proceed directly to lower-extremity revascularization before medical therapy or exercise"
       },
       {
         "id": "D",
-        "text": "Avoid walking"
+        "text": "Prescribe chronic opioid therapy to allow continued walking"
       }
     ],
     "correctOptionId": "C",
     "rationale": {
-      "correctAnswer": "Structured exercise improves walking performance and quality of life in symptomatic PAD.",
+      "correctAnswer": "Structured exercise therapy, including supervised exercise therapy or a structured community-based program, is a first-line treatment for chronic symptomatic PAD. It improves walking performance, functional status, and quality of life. Revascularization is considered for functionally limiting claudication that persists despite guideline-directed medical therapy and structured exercise, or urgently for chronic limb-threatening ischemia.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Bed rest."
+          "optionId": "B",
+          "whyIncorrect": "Bed rest worsens deconditioning and does not improve claudication or walking function."
         },
         {
-          "optionId": "B",
-          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Long-term opioids."
+          "optionId": "C",
+          "whyIncorrect": "Revascularization is not the first step for uncomplicated claudication before guideline-directed medical therapy and structured exercise."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Avoid walking."
+          "whyIncorrect": "Chronic opioids do not treat the underlying PAD and expose the patient to avoidable harms."
         }
       ]
     },
-    "clinicalPearl": "Structured exercise improves walking performance and quality of life in symptomatic PAD.",
+    "clinicalPearl": "Structured exercise therapy is first-line for chronic symptomatic PAD; reserve revascularization for persistent lifestyle-limiting symptoms or limb threat.",
     "references": [
       {
         "title": "2024 Guideline for the Management of Lower Extremity Peripheral Artery Disease",
@@ -10081,44 +10109,44 @@
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-CV-1027",
-    "stem": "Resistant hypertension on ACEi, CCB, thiazide-like diuretic; potassium/eGFR permit; next drug?",
+    "stem": "A 56-year-old has blood pressure readings averaging 154/92 mm Hg despite confirmed adherence to maximally tolerated lisinopril, amlodipine, and chlorthalidone. Home and ambulatory readings confirm hypertension. eGFR is 68 mL/min/1.73 m² and potassium is 4.1 mmol/L. Which fourth-line medication is preferred if no contraindication exists?",
     "options": [
       {
         "id": "A",
-        "text": "Second ACE inhibitor"
+        "text": "Add spironolactone with potassium and renal-function monitoring"
       },
       {
         "id": "B",
-        "text": "Short-acting nifedipine"
+        "text": "Add a second ACE inhibitor from a different brand"
       },
       {
         "id": "C",
-        "text": "ACEi plus ARB"
+        "text": "Stop chlorthalidone and use a short-acting oral clonidine dose only when BP is high"
       },
       {
         "id": "D",
-        "text": "Mineralocorticoid receptor antagonist such as spironolactone with monitoring"
+        "text": "Add a non-dihydropyridine calcium-channel blocker without reviewing the current regimen"
       }
     ],
     "correctOptionId": "D",
     "rationale": {
-      "correctAnswer": "An MRA is an effective fourth-line option after optimized triple therapy when potassium and renal function permit.",
+      "correctAnswer": "After confirming adherence, accurate measurement, out-of-office hypertension, and an optimized ACEi/ARB plus long-acting dihydropyridine CCB plus thiazide-like diuretic regimen, spironolactone is an evidence-supported fourth-line agent for resistant hypertension when eGFR and potassium permit. Monitor potassium and renal function after initiation and dose changes; evaluate secondary causes and contributing drugs.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Second ACE inhibitor."
-        },
-        {
           "optionId": "B",
-          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: Short-acting nifedipine."
+          "whyIncorrect": "Combining two ACE inhibitors provides no additional benefit and increases adverse effects; use one appropriate RAAS blocker."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "This is not appropriate because it fails to address the clinical problem or conflicts with current recommendations: ACEi plus ARB."
+          "whyIncorrect": "Intermittent short-acting clonidine does not provide durable control and can cause rebound hypertension; it is not the preferred fourth-line option."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Adding another agent without verifying the standard three-drug regimen and secondary causes is not the evidence-based next step; nondihydropyridine agents may create conduction or interaction concerns."
         }
       ]
     },
-    "clinicalPearl": "An MRA is an effective fourth-line option after optimized triple therapy when potassium and renal function permit.",
+    "clinicalPearl": "For true resistant hypertension despite optimized ACEi/ARB, CCB, and thiazide-like diuretic therapy, add spironolactone when potassium and eGFR permit.",
     "references": [
       {
         "title": "2025 High Blood Pressure Guideline",
@@ -26187,58 +26215,58 @@
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-EMH-1024",
-    "stem": "A patient with type 2 diabetes has A1c 9.1%, eGFR 42, UACR 380 mg/g, and no symptoms of hyperglycemic crisis. Which treatment priority best addresses kidney and cardiovascular risk?",
+    "stem": "A 64-year-old with type 2 diabetes has stable CKD with eGFR 42 mL/min/1.73 m² and takes metformin 1,000 mg twice daily. There is no acute illness or hypoxia. What is the most appropriate metformin plan?",
     "options": [
       {
         "id": "A",
-        "text": "Avoid SGLT2 inhibitors because eGFR is below 60"
+        "text": "Reduce the total metformin dose to about 1,000 mg daily and monitor renal function more frequently"
       },
       {
         "id": "B",
-        "text": "Start an SGLT2 inhibitor with proven kidney benefit if not contraindicated, alongside individualized glucose and BP management"
+        "text": "Continue 2,000 mg daily without reassessment until eGFR falls below 15"
       },
       {
         "id": "C",
-        "text": "Use metformin alone as the only cardiorenal therapy"
+        "text": "Stop metformin permanently because any eGFR below 60 is an absolute contraindication"
       },
       {
         "id": "D",
-        "text": "Use a thiazolidinedione to prevent CKD progression"
+        "text": "Increase metformin because reduced renal clearance lowers its glucose-lowering effect"
       }
     ],
     "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "SGLT2 inhibitors with proven benefit are recommended for eligible type 2 diabetes with CKD; glycemic effect may diminish at lower eGFR while cardiorenal benefit persists.",
+      "correctAnswer": "Metformin can generally be continued when eGFR is at least 30 mL/min/1.73 m², but ADA/KDIGO guidance recommends reducing the total daily dose to 1,000 mg when eGFR is 30–44. Monitor kidney function more frequently and temporarily hold metformin during acute illness, hypoxia, dehydration, or other circumstances that increase lactic-acidosis risk. Discontinue if eGFR falls below 30.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Avoid SGLT2 inhibitors because eGFR is below 60."
+          "optionId": "B",
+          "whyIncorrect": "At eGFR 42, continuing 2,000 mg daily without dose adjustment increases accumulation risk; dose reduction and closer monitoring are recommended."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Use metformin alone as the only cardiorenal therapy."
+          "whyIncorrect": "An eGFR of 42 is not an absolute contraindication to continuing metformin; use a reduced dose with monitoring."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Use a thiazolidinedione to prevent CKD progression."
+          "whyIncorrect": "Reduced renal clearance increases metformin exposure rather than reducing its glucose-lowering effect; increasing the dose is unsafe."
         }
       ]
     },
-    "clinicalPearl": "SGLT2 inhibitors with proven benefit are recommended for eligible type 2 diabetes with CKD; glycemic effect may diminish at lower eGFR while cardiorenal benefit persists.",
+    "clinicalPearl": "At eGFR 30–44, reduce metformin to a maximum total dose of about 1,000 mg/day and monitor kidney function closely.",
     "references": [
       {
-        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD",
-        "organization": "KDIGO",
-        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
-        "year": 2024,
-        "accessedOn": "2026-12-13"
+        "title": "Diabetes Management in Chronic Kidney Disease: A Consensus Report by the ADA and KDIGO",
+        "organization": "American Diabetes Association and KDIGO",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9870667/",
+        "year": 2022,
+        "accessedOn": "2026-12-23"
       },
       {
-        "title": "Standards of Care in Diabetes—2026",
+        "title": "Chronic Kidney Disease and Risk Management: Standards of Care in Diabetes—2026",
         "organization": "American Diabetes Association",
-        "url": "https://professional.diabetes.org/standards-of-care",
+        "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S246/163927/11-Chronic-Kidney-Disease-and-Risk-Management",
         "year": 2026,
-        "accessedOn": "2026-12-13"
+        "accessedOn": "2026-12-23"
       }
     ],
     "taxonomy": {
@@ -26446,45 +26474,52 @@
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-EMH-1028",
-    "stem": "A 63-year-old with type 2 diabetes has a new diagnosis of metabolic dysfunction-associated steatotic liver disease and obesity. Which approach is most appropriate in primary care?",
+    "stem": "A 63-year-old with type 2 diabetes, obesity, and hepatic steatosis has a FIB-4 score of 1.8. AST and ALT are only mildly elevated, and the patient is not acutely ill. What is the most appropriate next step in fibrosis risk assessment?",
     "options": [
       {
         "id": "A",
-        "text": "Order liver biopsy for every patient"
+        "text": "Obtain a second-line test such as vibration-controlled transient elastography or an enhanced liver fibrosis (ELF) test"
       },
       {
         "id": "B",
-        "text": "Assess fibrosis risk with a validated noninvasive pathway such as FIB-4 and refer for further evaluation when risk is indeterminate or high"
+        "text": "Reassure the patient that mild aminotransferase elevations exclude advanced fibrosis"
       },
       {
         "id": "C",
-        "text": "Assume normal aminotransferases exclude fibrosis"
+        "text": "Proceed directly to liver biopsy in every patient with FIB-4 above 1.3"
       },
       {
         "id": "D",
-        "text": "Treat with an herbal supplement without staging"
+        "text": "Repeat routine liver enzymes only and do not assess fibrosis risk"
       }
     ],
     "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "MASLD in diabetes carries increased fibrosis risk; use noninvasive fibrosis risk stratification and escalate evaluation for indeterminate or high-risk results.",
+      "correctAnswer": "For adults aged 35–64, a FIB-4 of 1.3–2.67 is an indeterminate range. The 2026 AHA/ACC/ADA/ASN CKM guideline recommends second-line risk assessment with VCTE or ELF rather than relying on aminotransferases or proceeding directly to biopsy. Refer to hepatology when second-line testing is high risk or results are discordant with clinical findings.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Order liver biopsy for every patient."
+          "optionId": "B",
+          "whyIncorrect": "Normal or mildly elevated AST/ALT does not exclude clinically significant fibrosis; aminotransferases alone are insufficient for risk stratification."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Assume normal aminotransferases exclude fibrosis."
+          "whyIncorrect": "FIB-4 in the indeterminate range calls for noninvasive second-line testing, not automatic biopsy."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "This choice is not appropriate because it does not address the underlying endocrine or hematologic problem: Treat with an herbal supplement without staging."
+          "whyIncorrect": "Serial liver enzymes alone do not adequately stage fibrosis; use a sequential noninvasive assessment pathway."
         }
       ]
     },
-    "clinicalPearl": "MASLD in diabetes carries increased fibrosis risk; use noninvasive fibrosis risk stratification and escalate evaluation for indeterminate or high-risk results.",
+    "clinicalPearl": "For adults aged 35–64 with MASLD and FIB-4 1.3–2.67, obtain VCTE or ELF as the second step; do not rely on liver enzymes alone.",
     "references": [
+      {
+        "title": "2026 AHA/ACC/ADA/ASN Guideline for the Prevention, Detection, Evaluation, and Management of Cardiovascular-Kidney-Metabolic Syndrome",
+        "organization": "AHA/ACC/ADA/ASN",
+        "url": "https://www.jacc.org/doi/10.1016/j.jacc.2026.03.056",
+        "year": 2026,
+        "accessedOn": "2026-12-23"
+      },
       {
         "title": "AASLD Practice Guidance on the Clinical Assessment and Management of Nonalcoholic Fatty Liver Disease",
         "organization": "American Association for the Study of Liver Diseases",
@@ -86885,44 +86920,44 @@
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0936",
-    "stem": "A 54-year-old patient with diabetes, CKD, and HFrEF develops vomiting and poor intake while taking an ACE inhibitor, SGLT2 inhibitor, and diuretic. Creatinine rises and orthostasis is present. What is the safest immediate outpatient action?",
+    "stem": "A 69-year-old with diabetes, CKD, and HFrEF takes an ACE inhibitor, an SGLT2 inhibitor, and a loop diuretic. After two days of vomiting and poor intake, the patient is dizzy on standing, has dry mucous membranes, and creatinine has risen from 1.4 to 2.0 mg/dL. What is the safest immediate outpatient response if the patient is hemodynamically stable and can maintain oral intake?",
     "options": [
       {
         "id": "A",
-        "text": "Continue every medication unchanged"
+        "text": "Arrange same-day assessment, temporarily hold the ACE inhibitor, SGLT2 inhibitor, and diuretic while volume depleted, assess electrolytes/renal function, and provide a clear restart plan after recovery"
       },
       {
         "id": "B",
-        "text": "Assess volume depletion and acute illness, temporarily hold appropriate sick-day medicines, arrange urgent labs and close reassessment"
+        "text": "Continue all medications unchanged because kidney-protective drugs should never be held"
       },
       {
         "id": "C",
-        "text": "Double the diuretic"
+        "text": "Permanently discontinue all heart-failure and kidney-protective medications"
       },
       {
         "id": "D",
-        "text": "Add an NSAID for discomfort"
+        "text": "Add an NSAID for nausea-related discomfort and repeat creatinine in one month"
       }
     ],
     "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "Acute volume depletion can precipitate AKI and hypotension; review sick-day medication holds, restore volume when appropriate, and reassess renal function and electrolytes promptly.",
+      "correctAnswer": "The presentation suggests volume depletion with acute kidney injury and orthostatic symptoms. Arrange same-day clinical assessment and laboratory evaluation. During significant vomiting, poor intake, and volume depletion, temporarily withhold medications that can worsen hypotension or AKI (including ACE inhibitor, SGLT2 inhibitor, and diuretic) when clinically appropriate, restore fluid intake if safe, and specify when each medication should be restarted. Escalate to emergency care for inability to maintain fluids, hypotension, confusion, oliguria, or worsening symptoms.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Continue every medication unchanged."
+          "optionId": "B",
+          "whyIncorrect": "Continuing these medications unchanged during active volume depletion and AKI can worsen hypotension and kidney injury."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Double the diuretic."
+          "whyIncorrect": "A temporary sick-day hold is not the same as permanent discontinuation; reassess and restart indicated therapies after recovery."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Add an NSAID for discomfort."
+          "whyIncorrect": "NSAIDs can worsen renal perfusion and AKI, and waiting a month is unsafe with a new creatinine rise and orthostatic symptoms."
         }
       ]
     },
-    "clinicalPearl": "Acute volume depletion can precipitate AKI and hypotension; review sick-day medication holds, restore volume when appropriate, and reassess renal function and electrolytes promptly.",
+    "clinicalPearl": "During significant vomiting and volume depletion, assess urgently, temporarily hold selected hemodynamically active medications when appropriate, and document a safe restart plan.",
     "references": [
       {
         "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD",
@@ -87255,44 +87290,44 @@
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0940",
-    "stem": "A 61-year-old with COPD, HF, and CKD presents with worsening dyspnea, edema, and hypoxemia. Which initial approach is most appropriate?",
+    "stem": "A 72-year-old with COPD, HFpEF, and CKD presents with new dyspnea and oxygen saturation of 88% on room air. There is no clear fever or sputum change. What is the most appropriate initial evaluation?",
     "options": [
       {
         "id": "A",
-        "text": "Urgently assess oxygenation, volume status, ECG, chest imaging, renal function, and natriuretic peptide in clinical context"
+        "text": "Assess airway, work of breathing, vital signs, volume status, and oxygenation; obtain ECG, chest imaging, and targeted laboratory testing to distinguish pulmonary, cardiac, and infectious causes"
       },
       {
         "id": "B",
-        "text": "Assume COPD exacerbation and prescribe antibiotics without assessment"
+        "text": "Assume COPD exacerbation and prescribe antibiotics without examination or testing"
       },
       {
         "id": "C",
-        "text": "Give large-volume IV fluids before evaluating congestion"
+        "text": "Assume heart failure and give high-dose diuretics before assessing volume status"
       },
       {
         "id": "D",
-        "text": "Attribute symptoms to CKD alone"
+        "text": "Order spirometry as the only immediate test and defer acute assessment"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Dyspnea in overlapping cardiopulmonary disease requires urgent integrated assessment; natriuretic peptides and imaging must be interpreted with renal function and clinical findings.",
+      "correctAnswer": "Acute dyspnea and hypoxemia in a patient with COPD, HFpEF, and CKD require prompt assessment for multiple potentially coexisting causes. Stabilize oxygenation and evaluate work of breathing and hemodynamics, then use examination, ECG, chest radiography, CBC/chemistry, and natriuretic peptide or other testing as clinically indicated. Avoid anchoring on a single chronic diagnosis.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Assume COPD exacerbation and prescribe antibiotics without assessment."
+          "whyIncorrect": "Antibiotics are not indicated solely by a history of COPD; the patient needs evaluation for cardiac, pulmonary, thromboembolic, and infectious causes."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Give large-volume IV fluids before evaluating congestion."
+          "whyIncorrect": "Empiric high-dose diuresis without assessing volume status can worsen kidney function or hypotension and may miss other causes."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Attribute symptoms to CKD alone."
+          "whyIncorrect": "Spirometry is not the immediate test for acute hypoxemia; stabilize and investigate the acute cardiopulmonary presentation first."
         }
       ]
     },
-    "clinicalPearl": "Dyspnea in overlapping cardiopulmonary disease requires urgent integrated assessment; natriuretic peptides and imaging must be interpreted with renal function and clinical findings.",
+    "clinicalPearl": "In multimorbid patients with acute dyspnea, stabilize first and assess for concurrent cardiac, pulmonary, infectious, and thromboembolic causes.",
     "references": [
       {
         "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
@@ -87895,44 +87930,44 @@
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0947",
-    "stem": "A 54-year-old patient with diabetes, CKD, and hypertension has UACR 420 mg/g and eGFR 52. Which treatment foundation is appropriate if tolerated and not contraindicated?",
+    "stem": "A 62-year-old with diabetes and albuminuric CKD is inadvertently taking both lisinopril and losartan prescribed by different clinicians. Potassium is 5.5 mmol/L and creatinine has risen 28% from baseline. What is the most appropriate medication-safety action?",
     "options": [
       {
         "id": "A",
-        "text": "ACE inhibitor plus ARB combination"
+        "text": "Stop one of the two renin-angiotensin system blockers and continue a single ACE inhibitor or ARB if tolerated, with repeat potassium and renal-function testing"
       },
       {
         "id": "B",
-        "text": "NSAID for renal protection"
+        "text": "Continue both drugs because dual blockade provides superior kidney protection"
       },
       {
         "id": "C",
-        "text": "Avoid SGLT2 therapy in all CKD"
+        "text": "Add potassium supplementation to offset the creatinine rise"
       },
       {
         "id": "D",
-        "text": "Maximally tolerated ACE inhibitor or ARB, an SGLT2 inhibitor with kidney benefit, and individualized BP/glycemic management"
+        "text": "Stop all kidney-protective treatment permanently"
       }
     ],
     "correctOptionId": "D",
     "rationale": {
-      "correctAnswer": "Albuminuric diabetic CKD benefits from RAS inhibition and SGLT2 therapy when eligible; monitor eGFR and potassium and avoid dual ACEi/ARB therapy.",
+      "correctAnswer": "Combining an ACE inhibitor with an ARB is not recommended for diabetic CKD because dual RAAS blockade increases hyperkalemia, hypotension, and acute kidney injury without improving clinical outcomes. Continue one maximally tolerated ACE inhibitor or ARB if appropriate, address reversible contributors, and repeat potassium and creatinine after the medication change.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: ACE inhibitor plus ARB combination."
-        },
-        {
           "optionId": "B",
-          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: NSAID for renal protection."
+          "whyIncorrect": "Dual ACEi/ARB therapy increases adverse events without added kidney or cardiovascular benefit."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Avoid SGLT2 therapy in all CKD."
+          "whyIncorrect": "Potassium supplementation would worsen the existing hyperkalemia and does not address the creatinine rise."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The correct response is to stop duplicate RAAS blockade, not permanently abandon all evidence-based kidney-protective therapy."
         }
       ]
     },
-    "clinicalPearl": "Albuminuric diabetic CKD benefits from RAS inhibition and SGLT2 therapy when eligible; monitor eGFR and potassium and avoid dual ACEi/ARB therapy.",
+    "clinicalPearl": "Never combine an ACE inhibitor and ARB for routine diabetic CKD; use one RAAS blocker and monitor potassium and creatinine.",
     "references": [
       {
         "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD",
@@ -87988,44 +88023,44 @@
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-IMS-0948",
-    "stem": "A 54-year-old patient with atrial fibrillation on apixaban has a fall with head strike but no loss of consciousness and feels well. What is the safest advice?",
+    "stem": "A 76-year-old taking apixaban for atrial fibrillation falls and strikes the head. The patient denies loss of consciousness and appears neurologically intact. What is the most appropriate action?",
     "options": [
       {
         "id": "A",
-        "text": "Urgent emergency assessment for possible intracranial bleeding despite initially mild symptoms"
+        "text": "Arrange immediate emergency-department assessment for noncontrast head CT and observation/disposition based on findings and clinical course"
       },
       {
         "id": "B",
-        "text": "Observe at home because there is no headache"
+        "text": "Observe at home without evaluation because there was no loss of consciousness"
       },
       {
         "id": "C",
-        "text": "Skip one apixaban dose and resume without assessment"
+        "text": "Stop apixaban for one dose and obtain an outpatient skull radiograph next week"
       },
       {
         "id": "D",
-        "text": "Take aspirin for pain"
+        "text": "Order a routine outpatient MRI only if headache persists for several days"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Anticoagulated patients with head trauma need prompt evaluation because intracranial hemorrhage can occur despite initially reassuring symptoms.",
+      "correctAnswer": "Anticoagulated patients with minor head injury have increased risk of intracranial hemorrhage, and a normal initial neurologic examination or absence of loss of consciousness does not reliably exclude bleeding. Arrange urgent ED evaluation for noncontrast head CT and clinical observation/disposition according to imaging, symptoms, and anticoagulation status. Provide clear return precautions and coordinate any interruption or reversal of apixaban with the treating team.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Observe at home because there is no headache."
+          "whyIncorrect": "A normal appearance and no loss of consciousness do not safely exclude intracranial hemorrhage in a patient taking apixaban."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Skip one apixaban dose and resume without assessment."
+          "whyIncorrect": "A skull radiograph does not evaluate intracranial bleeding, and delayed outpatient imaging is unsafe."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "This option is unsafe or incomplete because it does not address the interacting conditions: Take aspirin for pain."
+          "whyIncorrect": "MRI is not the initial test for acute traumatic intracranial hemorrhage; noncontrast CT is the appropriate first-line study."
         }
       ]
     },
-    "clinicalPearl": "Anticoagulated patients with head trauma need prompt evaluation because intracranial hemorrhage can occur despite initially reassuring symptoms.",
+    "clinicalPearl": "Minor head trauma on anticoagulation warrants urgent ED assessment and consideration of noncontrast head CT even without loss of consciousness.",
     "references": [
       {
         "title": "Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the Emergency Department With Mild Traumatic Brain Injury",
