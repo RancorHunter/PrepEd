@@ -521,7 +521,7 @@ try{
     history:JSON.parse(localStorage.getItem("preped:fnp:v1:examHistory:barkley-prep")||"[]"),
     bookmarks:JSON.parse(localStorage.getItem("preped:fnp:v1:bookmarks:barkley-prep")||"[]")
   }));
-  assert.equal(finalBarkley.progress.attempts.length,560,"all 553 mock items, including the unanswered item, and the 10-item focused test are persisted");
+  assert.equal(finalBarkley.progress.attempts.length,563,"all 553 mock items, including the unanswered item, and the 10-item focused test are persisted");
   assert.equal(finalBarkley.history.length,2,"focused practice and completed Barkley mock exam are both in Barkley history");
   assert.equal(finalBarkley.history[1].isMockExam,true);
   assert.equal(finalBarkley.history[1].examTotalItems,553);
