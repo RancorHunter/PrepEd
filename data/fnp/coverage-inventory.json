@@ -1,7 +1,7 @@
 {
   "inventoryVersion": "1.0.0",
-  "generatedFromBranch": "chore/fnp-content-plan-integration",
-  "generatedFromCommit": "963546f66c0521d600530313794f3d95e70456c0",
+  "generatedFromBranch": "feat/barkley-prep-foundation",
+  "generatedFromCommit": "f9a8f064a0705e8652c82a64842cfaeb2347b605",
   "questionCount": 1086,
   "questions": [
     {
@@ -3542,7 +3542,7 @@
     {
       "questionId": "FNP-CV-1016",
       "category": "cardiovascular",
-      "stem": "Diabetes, CKD, eGFR 72, UACR 180; best added cardiorenal therapy?",
+      "stem": "A 58-year-old with type 2 diabetes has albuminuric CKD despite a maximally tolerated ACE inhibitor. eGFR is 72 mL/min/1.73 m² and urine albumin-to-creatinine ratio is 180 mg/g. Which additional medication class has proven kidney and cardiovascular benefit?",
       "subtopic": "SGLT2 therapy in diabetic CKD",
       "difficulty": "moderate",
       "bodySystems": [
@@ -3561,6 +3561,13 @@
       },
       "references": [
         {
+          "title": "2026 AHA/ACC/ADA/ASN Guideline for the Prevention, Detection, Evaluation, and Management of Cardiovascular-Kidney-Metabolic Syndrome",
+          "organization": "AHA/ACC/ADA/ASN",
+          "url": "https://professional.heart.org/en/science-news/2026-guideline-for-the-prevention-detection-evaluation-and-management-of-ckm-syndrome",
+          "year": 2026,
+          "accessedOn": "2026-12-23"
+        },
+        {
           "title": "2026 AHA/ACC/ADA/ASN Guideline for Cardiovascular-Kidney-Metabolic Syndrome",
           "organization": "AHA/ACC/ADA/ASN",
           "url": "https://www.jacc.org/guidelines/cardiovascular-kidney-metabolic",
@@ -3569,12 +3576,12 @@
         }
       ],
       "reviewStatus": "clinically_reviewed",
-      "clinicalPearl": "SGLT2 inhibitors with proven benefit reduce cardiovascular and kidney events in eligible people with type 2 diabetes and CKD."
+      "clinicalPearl": "In type 2 diabetes with CKD, use an SGLT2 inhibitor with proven outcome benefit when eGFR permits, even when A1C is at goal."
     },
     {
       "questionId": "FNP-CV-1017",
       "category": "cardiovascular",
-      "stem": "Primary prevention, LDL 178, premature family history, borderline risk; if statin decision uncertain?",
+      "stem": "A 47-year-old without known ASCVD has LDL-C 178 mg/dL, a 10-year PREVENT-ASCVD risk of 4%, and a father who had an MI at age 49. The patient is uncertain about starting lipid-lowering medication. Which additional assessment can help refine the shared prevention decision?",
       "subtopic": "CAC for primary prevention",
       "difficulty": "moderate",
       "bodySystems": [
@@ -3593,6 +3600,13 @@
       },
       "references": [
         {
+          "title": "2026 AHA/ACC Guideline for the Prevention of Cardiovascular Disease",
+          "organization": "AHA/ACC",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2026.03.041",
+          "year": 2026,
+          "accessedOn": "2026-12-23"
+        },
+        {
           "title": "2026 ACC/AHA Multisociety Guideline on the Management of Dyslipidemia",
           "organization": "ACC/AHA multisociety",
           "url": "https://professional.heart.org/en/science-news/2026-guideline-on-the-management-of-dyslipidemia",
@@ -3601,7 +3615,7 @@
         }
       ],
       "reviewStatus": "clinically_reviewed",
-      "clinicalPearl": "Primary prevention decisions integrate absolute risk, risk enhancers, preferences, and selective CAC testing."
+      "clinicalPearl": "Use risk enhancers, one-time Lp(a), and selective CAC to refine prevention decisions; do not let CAC=0 erase a strong premature family history."
     },
     {
       "questionId": "FNP-CV-1018",
@@ -3638,14 +3652,14 @@
     {
       "questionId": "FNP-CV-1019",
       "category": "cardiovascular",
-      "stem": "Apixaban patient scheduled for colonoscopy with possible polypectomy; plan?",
+      "stem": "A 72-year-old with nonvalvular atrial fibrillation takes apixaban 5 mg twice daily and has an eGFR of 65 mL/min/1.73 m². Colonoscopy with anticipated polypectomy is scheduled. There is no mechanical valve or recent stroke. Which peri-procedural plan is most appropriate?",
       "subtopic": "periprocedural DOAC management",
       "difficulty": "moderate",
       "bodySystems": [
         "cardiovascular"
       ],
       "ageGroups": [
-        "middle-adult"
+        "older-adult"
       ],
       "aanpcb": {
         "eligible": true,
@@ -3657,6 +3671,13 @@
       },
       "references": [
         {
+          "title": "Perioperative Management of Antithrombotic Therapy: CHEST Clinical Practice Guideline",
+          "organization": "American College of Chest Physicians",
+          "url": "https://journal.chestnet.org/article/S0012-3692(22)01359-9/fulltext",
+          "year": 2022,
+          "accessedOn": "2026-12-23"
+        },
+        {
           "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
           "organization": "ACC/AHA/ACCP/HRS",
           "url": "https://www.jacc.org/doi/10.1016/j.jacc.2023.08.017",
@@ -3665,7 +3686,7 @@
         }
       ],
       "reviewStatus": "clinically_reviewed",
-      "clinicalPearl": "Periprocedural DOAC management is individualized; routine heparin bridging is generally avoided."
+      "clinicalPearl": "For high-bleeding-risk procedures, usually hold apixaban two days before, avoid heparin bridging, and resume 48–72 hours after hemostasis is secure."
     },
     {
       "questionId": "FNP-CV-1020",
@@ -3734,14 +3755,14 @@
     {
       "questionId": "FNP-CV-1022",
       "category": "cardiovascular",
-      "stem": "HFrEF, eGFR 38, no contraindication; additional foundational medication class?",
+      "stem": "A 69-year-old with symptomatic HFrEF (LVEF 30%) remains NYHA class III despite guideline-directed therapy. Hemoglobin is 11.8 g/dL, ferritin is 80 ng/mL, and transferrin saturation is 17%. Which additional treatment is recommended to improve heart-failure symptoms and quality of life?",
       "subtopic": "SGLT2 inhibitor for HFrEF",
       "difficulty": "moderate",
       "bodySystems": [
         "cardiovascular"
       ],
       "ageGroups": [
-        "middle-adult"
+        "older-adult"
       ],
       "aanpcb": {
         "eligible": true,
@@ -3753,6 +3774,13 @@
       },
       "references": [
         {
+          "title": "2026 ESC Guidelines for the Management of Heart Failure",
+          "organization": "European Society of Cardiology",
+          "url": "https://academic.oup.com/eurheartj/article/47/38/5346/8766302",
+          "year": 2026,
+          "accessedOn": "2026-12-23"
+        },
+        {
           "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
           "organization": "AHA/ACC/HFSA",
           "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001063",
@@ -3761,7 +3789,7 @@
         }
       ],
       "reviewStatus": "clinically_reviewed",
-      "clinicalPearl": "SGLT2 inhibitors reduce HF events in HFrEF regardless of diabetes status."
+      "clinicalPearl": "In symptomatic HFrEF, assess ferritin and transferrin saturation; IV iron is recommended for iron deficiency to improve symptoms and quality of life."
     },
     {
       "questionId": "FNP-CV-1023",
@@ -3837,7 +3865,7 @@
     {
       "questionId": "FNP-CV-1025",
       "category": "cardiovascular",
-      "stem": "Stable exertional chest pain, interpretable ECG, can exercise; testing approach?",
+      "stem": "A 64-year-old has stable exertional chest pressure and an intermediate pretest likelihood of obstructive coronary disease. The resting ECG shows left bundle branch block, and severe knee osteoarthritis prevents adequate treadmill exercise. Which noninvasive test strategy is most appropriate?",
       "subtopic": "stable chest pain testing",
       "difficulty": "moderate",
       "bodySystems": [
@@ -3864,19 +3892,19 @@
         }
       ],
       "reviewStatus": "clinically_reviewed",
-      "clinicalPearl": "Stable chest-pain testing depends on clinical likelihood, exercise ability, ECG, and need for anatomic or functional information."
+      "clinicalPearl": "For intermediate-risk stable chest pain, choose CCTA or stress imaging; baseline LBBB and inability to exercise make a plain treadmill ECG inappropriate."
     },
     {
       "questionId": "FNP-CV-1026",
       "category": "cardiovascular",
-      "stem": "Symptomatic PAD asks about improving walking function; recommend?",
+      "stem": "A 67-year-old with objectively confirmed PAD reports reproducible calf claudication after walking two blocks. There is no rest pain, ulceration, or tissue loss, and symptoms limit daily activity. What is the recommended initial nonpharmacologic treatment?",
       "subtopic": "exercise therapy for PAD",
       "difficulty": "moderate",
       "bodySystems": [
         "cardiovascular"
       ],
       "ageGroups": [
-        "middle-adult"
+        "older-adult"
       ],
       "aanpcb": {
         "eligible": true,
@@ -3896,12 +3924,12 @@
         }
       ],
       "reviewStatus": "clinically_reviewed",
-      "clinicalPearl": "Structured exercise improves walking performance and quality of life in symptomatic PAD."
+      "clinicalPearl": "Structured exercise therapy is first-line for chronic symptomatic PAD; reserve revascularization for persistent lifestyle-limiting symptoms or limb threat."
     },
     {
       "questionId": "FNP-CV-1027",
       "category": "cardiovascular",
-      "stem": "Resistant hypertension on ACEi, CCB, thiazide-like diuretic; potassium/eGFR permit; next drug?",
+      "stem": "A 56-year-old has blood pressure readings averaging 154/92 mm Hg despite confirmed adherence to maximally tolerated lisinopril, amlodipine, and chlorthalidone. Home and ambulatory readings confirm hypertension. eGFR is 68 mL/min/1.73 m² and potassium is 4.1 mmol/L. Which fourth-line medication is preferred if no contraindication exists?",
       "subtopic": "fourth-line resistant hypertension",
       "difficulty": "moderate",
       "bodySystems": [
@@ -3928,7 +3956,7 @@
         }
       ],
       "reviewStatus": "clinically_reviewed",
-      "clinicalPearl": "An MRA is an effective fourth-line option after optimized triple therapy when potassium and renal function permit."
+      "clinicalPearl": "For true resistant hypertension despite optimized ACEi/ARB, CCB, and thiazide-like diuretic therapy, add spironolactone when potassium and eGFR permit."
     },
     {
       "questionId": "FNP-CV-1028",
@@ -10167,7 +10195,7 @@
     {
       "questionId": "FNP-EMH-1024",
       "category": "endocrine-metabolic-hematology",
-      "stem": "A patient with type 2 diabetes has A1c 9.1%, eGFR 42, UACR 380 mg/g, and no symptoms of hyperglycemic crisis. Which treatment priority best addresses kidney and cardiovascular risk?",
+      "stem": "A 64-year-old with type 2 diabetes has stable CKD with eGFR 42 mL/min/1.73 m² and takes metformin 1,000 mg twice daily. There is no acute illness or hypoxia. What is the most appropriate metformin plan?",
       "subtopic": "SGLT2 therapy for diabetic CKD",
       "difficulty": "moderate",
       "bodySystems": [
@@ -10187,22 +10215,22 @@
       },
       "references": [
         {
-          "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD",
-          "organization": "KDIGO",
-          "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
-          "year": 2024,
-          "accessedOn": "2026-12-13"
+          "title": "Diabetes Management in Chronic Kidney Disease: A Consensus Report by the ADA and KDIGO",
+          "organization": "American Diabetes Association and KDIGO",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9870667/",
+          "year": 2022,
+          "accessedOn": "2026-12-23"
         },
         {
-          "title": "Standards of Care in Diabetes—2026",
+          "title": "Chronic Kidney Disease and Risk Management: Standards of Care in Diabetes—2026",
           "organization": "American Diabetes Association",
-          "url": "https://professional.diabetes.org/standards-of-care",
+          "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S246/163927/11-Chronic-Kidney-Disease-and-Risk-Management",
           "year": 2026,
-          "accessedOn": "2026-12-13"
+          "accessedOn": "2026-12-23"
         }
       ],
       "reviewStatus": "clinically_reviewed",
-      "clinicalPearl": "SGLT2 inhibitors with proven benefit are recommended for eligible type 2 diabetes with CKD; glycemic effect may diminish at lower eGFR while cardiorenal benefit persists."
+      "clinicalPearl": "At eGFR 30–44, reduce metformin to a maximum total dose of about 1,000 mg/day and monitor kidney function closely."
     },
     {
       "questionId": "FNP-EMH-1025",
@@ -10273,7 +10301,7 @@
     {
       "questionId": "FNP-EMH-1028",
       "category": "endocrine-metabolic-hematology",
-      "stem": "A 63-year-old with type 2 diabetes has a new diagnosis of metabolic dysfunction-associated steatotic liver disease and obesity. Which approach is most appropriate in primary care?",
+      "stem": "A 63-year-old with type 2 diabetes, obesity, and hepatic steatosis has a FIB-4 score of 1.8. AST and ALT are only mildly elevated, and the patient is not acutely ill. What is the most appropriate next step in fibrosis risk assessment?",
       "subtopic": "MASLD fibrosis risk stratification in diabetes",
       "difficulty": "moderate",
       "bodySystems": [
@@ -10293,6 +10321,13 @@
       },
       "references": [
         {
+          "title": "2026 AHA/ACC/ADA/ASN Guideline for the Prevention, Detection, Evaluation, and Management of Cardiovascular-Kidney-Metabolic Syndrome",
+          "organization": "AHA/ACC/ADA/ASN",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2026.03.056",
+          "year": 2026,
+          "accessedOn": "2026-12-23"
+        },
+        {
           "title": "AASLD Practice Guidance on the Clinical Assessment and Management of Nonalcoholic Fatty Liver Disease",
           "organization": "American Association for the Study of Liver Diseases",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10735173/",
@@ -10301,7 +10336,7 @@
         }
       ],
       "reviewStatus": "clinically_reviewed",
-      "clinicalPearl": "MASLD in diabetes carries increased fibrosis risk; use noninvasive fibrosis risk stratification and escalate evaluation for indeterminate or high-risk results."
+      "clinicalPearl": "For adults aged 35–64 with MASLD and FIB-4 1.3–2.67, obtain VCTE or ELF as the second step; do not rely on liver enzymes alone."
     },
     {
       "questionId": "FNP-GI-0001",
@@ -14677,7 +14712,7 @@
         }
       ],
       "reviewStatus": "clinically_reviewed",
-      "clinicalPearl": "Offer prenatal screening and diagnostic options to all pregnant patients regardless of age; explain that cfDNA is screening, not diagnosis."
+      "clinicalPearl": "Offer cfDNA screening for trisomies 21, 18, and 13 to all pregnant patients regardless of age; it remains a screening test, not a diagnostic test."
     },
     {
       "questionId": "FNP-WHP-0029",
@@ -17542,7 +17577,7 @@
         }
       ],
       "reviewStatus": "clinically_reviewed",
-      "clinicalPearl": "For infants younger than 8 months entering their first RSV season, use nirsevimab or clesrovimab when maternal RSV vaccination was not received, is unknown, or occurred within 14 days of birth."
+      "clinicalPearl": "For the 2026–2027 season, AAP recommends second-season RSV immunization for eligible high-risk children 8–19 months, including children with Down syndrome; use nirsevimab 200 mg as two 100-mg injections."
     },
     {
       "questionId": "FNP-WHP-1026",
@@ -21331,7 +21366,7 @@
         }
       ],
       "reviewStatus": "clinically_reviewed",
-      "clinicalPearl": "Preserved passive range of motion with pain on resisted shoulder movement suggests rotator cuff pathology."
+      "clinicalPearl": "Pain with resisted abduction and preserved passive motion supports rotator cuff pathology; use the current AAOS rotator cuff guideline for adult management."
     },
     {
       "questionId": "FNP-MSK-0007",
@@ -21639,7 +21674,7 @@
         }
       ],
       "reviewStatus": "clinically_reviewed",
-      "clinicalPearl": "After synovial and blood cultures are obtained, treat suspected septic arthritis promptly with empiric IV antibiotics and urgent orthopedic drainage assessment."
+      "clinicalPearl": "For suspected native-joint septic arthritis, obtain synovial and blood cultures first when the patient is stable, then promptly start empiric antibiotics and arrange drainage/source control."
     },
     {
       "questionId": "FNP-MSK-0016",
@@ -23852,7 +23887,7 @@
         }
       ],
       "reviewStatus": "clinically_reviewed",
-      "clinicalPearl": "Obtain a urine culture in suspected pyelonephritis and tailor antimicrobial therapy to susceptibility results."
+      "clinicalPearl": "Obtain urine culture before empiric treatment when feasible, then narrow or adjust antibiotics to the culture and susceptibility results."
     },
     {
       "questionId": "FNP-RGU-0007",
@@ -33867,7 +33902,7 @@
     {
       "questionId": "FNP-IMS-0936",
       "category": "integrated-multisystem",
-      "stem": "A 54-year-old patient with diabetes, CKD, and HFrEF develops vomiting and poor intake while taking an ACE inhibitor, SGLT2 inhibitor, and diuretic. Creatinine rises and orthostasis is present. What is the safest immediate outpatient action?",
+      "stem": "A 69-year-old with diabetes, CKD, and HFrEF takes an ACE inhibitor, an SGLT2 inhibitor, and a loop diuretic. After two days of vomiting and poor intake, the patient is dizzy on standing, has dry mucous membranes, and creatinine has risen from 1.4 to 2.0 mg/dL. What is the safest immediate outpatient response if the patient is hemodynamically stable and can maintain oral intake?",
       "subtopic": "multimorbidity sick-day management and AKI",
       "difficulty": "hard",
       "bodySystems": [
@@ -33876,7 +33911,7 @@
         "genitourinary-and-renal"
       ],
       "ageGroups": [
-        "middle-adult"
+        "older-adult"
       ],
       "aanpcb": {
         "eligible": true,
@@ -33903,7 +33938,7 @@
         }
       ],
       "reviewStatus": "clinically_reviewed",
-      "clinicalPearl": "Acute volume depletion can precipitate AKI and hypotension; review sick-day medication holds, restore volume when appropriate, and reassess renal function and electrolytes promptly."
+      "clinicalPearl": "During significant vomiting and volume depletion, assess urgently, temporarily hold selected hemodynamically active medications when appropriate, and document a safe restart plan."
     },
     {
       "questionId": "FNP-IMS-0937",
@@ -34029,7 +34064,7 @@
     {
       "questionId": "FNP-IMS-0940",
       "category": "integrated-multisystem",
-      "stem": "A 61-year-old with COPD, HF, and CKD presents with worsening dyspnea, edema, and hypoxemia. Which initial approach is most appropriate?",
+      "stem": "A 72-year-old with COPD, HFpEF, and CKD presents with new dyspnea and oxygen saturation of 88% on room air. There is no clear fever or sputum change. What is the most appropriate initial evaluation?",
       "subtopic": "integrated dyspnea evaluation in COPD HF and CKD",
       "difficulty": "hard",
       "bodySystems": [
@@ -34038,7 +34073,7 @@
         "genitourinary-and-renal"
       ],
       "ageGroups": [
-        "middle-adult"
+        "older-adult"
       ],
       "aanpcb": {
         "eligible": true,
@@ -34065,7 +34100,7 @@
         }
       ],
       "reviewStatus": "clinically_reviewed",
-      "clinicalPearl": "Dyspnea in overlapping cardiopulmonary disease requires urgent integrated assessment; natriuretic peptides and imaging must be interpreted with renal function and clinical findings."
+      "clinicalPearl": "In multimorbid patients with acute dyspnea, stabilize first and assess for concurrent cardiac, pulmonary, infectious, and thromboembolic causes."
     },
     {
       "questionId": "FNP-IMS-0941",
@@ -34302,7 +34337,7 @@
     {
       "questionId": "FNP-IMS-0947",
       "category": "integrated-multisystem",
-      "stem": "A 54-year-old patient with diabetes, CKD, and hypertension has UACR 420 mg/g and eGFR 52. Which treatment foundation is appropriate if tolerated and not contraindicated?",
+      "stem": "A 62-year-old with diabetes and albuminuric CKD is inadvertently taking both lisinopril and losartan prescribed by different clinicians. Potassium is 5.5 mmol/L and creatinine has risen 28% from baseline. What is the most appropriate medication-safety action?",
       "subtopic": "albuminuric diabetic CKD foundational therapy",
       "difficulty": "hard",
       "bodySystems": [
@@ -34338,12 +34373,12 @@
         }
       ],
       "reviewStatus": "clinically_reviewed",
-      "clinicalPearl": "Albuminuric diabetic CKD benefits from RAS inhibition and SGLT2 therapy when eligible; monitor eGFR and potassium and avoid dual ACEi/ARB therapy."
+      "clinicalPearl": "Never combine an ACE inhibitor and ARB for routine diabetic CKD; use one RAAS blocker and monitor potassium and creatinine."
     },
     {
       "questionId": "FNP-IMS-0948",
       "category": "integrated-multisystem",
-      "stem": "A 54-year-old patient with atrial fibrillation on apixaban has a fall with head strike but no loss of consciousness and feels well. What is the safest advice?",
+      "stem": "A 76-year-old taking apixaban for atrial fibrillation falls and strikes the head. The patient denies loss of consciousness and appears neurologically intact. What is the most appropriate action?",
       "subtopic": "head injury in anticoagulated patient",
       "difficulty": "hard",
       "bodySystems": [
@@ -34351,7 +34386,7 @@
         "cardiovascular"
       ],
       "ageGroups": [
-        "middle-adult"
+        "older-adult"
       ],
       "aanpcb": {
         "eligible": true,
@@ -34371,7 +34406,7 @@
         }
       ],
       "reviewStatus": "clinically_reviewed",
-      "clinicalPearl": "Anticoagulated patients with head trauma need prompt evaluation because intracranial hemorrhage can occur despite initially reassuring symptoms."
+      "clinicalPearl": "Minor head trauma on anticoagulation warrants urgent ED assessment and consideration of noncontrast head CT even without loss of consciousness."
     },
     {
       "questionId": "FNP-IMS-0949",

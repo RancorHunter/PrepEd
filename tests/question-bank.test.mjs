@@ -1549,8 +1549,8 @@ test("FNP male hypogonadism question includes the 2026 Endocrine Society safety 
 
 test("FNP reference-audit current guideline checks are reconciled",()=>{
   const audit=read("data/fnp/reference-audit-current.json");
-  assert.equal(audit.referenceInstances,1269);
-  assert.equal(audit.uniqueNormalizedUrls,769);
+  assert.equal(audit.referenceInstances,1274);
+  assert.equal(audit.uniqueNormalizedUrls,775);
   assert.equal(audit.pre2022ReferenceInstances,315);
   assert.equal(audit.pendingCurrencyReviewSourceGroups,0);
   assert.equal(audit.pendingCurrencyReviewReferenceInstances,0);
