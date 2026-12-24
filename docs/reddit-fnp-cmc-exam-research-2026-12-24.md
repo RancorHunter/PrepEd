@@ -1,0 +1,178 @@
+# Reddit research ledger: FNP and CMC certification exams
+
+**Research date:** 2026-12-24  
+**Repository:** RancorHunter/PrepEd  
+**Research branch:** feat/certification-question-expansion-2026-12  
+**Scope:** Publicly indexed Reddit posts and accessible comment threads concerning AANPCB FNP-C, ANCC FNP-BC, and AACN CMC candidate experiences, study questions, reported topic areas, and preparation resources.
+
+## Executive findings
+
+This search located multiple independent candidate-experience threads for FNP and several for CMC. The clearest recurring educational signals are:
+
+- **FNP:** diagnosis and first-line management across the lifespan; pediatric milestones and pediatric conditions; women's health and pregnancy; dermatologic image recognition; anemia and thyroid disorders; common primary-care infections; medication counseling and contraindications; diagnostic test selection; screening/prevention; and, particularly for ANCC, research, leadership, ethics, and scope-of-practice material.
+- **CMC:** chronic/outpatient heart-failure pharmacotherapy; digoxin toxicity and medication adverse effects; STEMI/NSTEMI recognition and management; advanced hemodynamics and pulmonary-artery catheter interpretation; valvular auscultation and pressure effects; pacemaker/temporary pacing troubleshooting; post-PCI and post-catheterization complications; diagnostic test selection; and ABG/ventilator interactions.
+
+These are **candidate-reported study leads**, not a reliable forecast of any individual examination. Reddit samples are self-selected, recollections are incomplete, exam forms differ, and candidates sometimes conflate exam content with practice-bank content. No frequency below should be interpreted as an exam weighting.
+
+## Research method and evidence grading
+
+Searches used combinations of exam names, certification abbreviations, candidate experience, passed/failed reports, topic terms, and phrases such as “exam questions,” “what was on,” “recalled,” “real questions,” and “practice questions.” Communities searched or surfaced included r/nursepractitioner, r/FNPStudy, r/NursePractitionerSub, r/nursing, r/GetStudying, and broader Reddit indexing.
+
+Evidence labels:
+- **Firsthand:** author states they recently sat for or passed/failed the exam.
+- **Comment corroboration:** a separate commenter reports a similar topic or experience.
+- **Secondhand/advice:** advice from someone who does not clearly state they personally sat for that exam.
+- **Promotional:** product/resource marketing or recommendation.
+- **Unverified similarity claim:** candidate says a commercial question bank contained similar or near-identical questions; not independently verifiable and not a basis for reproducing those items.
+
+Only publicly accessible post-level material and comments visible to the search/indexing tools were reviewed. Reddit search is not exhaustive; deleted, private, unindexed, or inaccessible threads are not represented.
+
+## FNP: source register
+
+| Date shown by Reddit | Community | Thread | Evidence and useful findings |
+|---|---|---|---|
+| 2026-12-01 | r/FNPStudy | [FNP AANP — those that tested and passed](https://www.reddit.com/r/FNPStudy/comments/1y9s9rj/fnp_aanpthose_that_tested_and_passed/) | Firsthand pass/fail discussion. Emphasizes blueprint domains, clinical reasoning, age/sex context, and practice-question rationales. |
+| 2026-12-10 to 2026-12-19 | r/FNPStudy | [Should I reschedule AANP?](https://www.reddit.com/r/FNPStudy/comments/1yhmwtt/should_i_reschedule_aanp/) | Recent candidate and commenters report passing; limited topic detail, useful as current preparation context. |
+| 2026-10-03; follow-up 2026-10-07 | r/NursePractitionerSub | [Passed AANP!!!!!](https://www.reddit.com/r/NursePractitionerSub/comments/1wwvu69/passed_aanp/) | Firsthand pass report: middle-aged cases, thyroid and anemia, pediatric milestones and pediatric diseases, migraine, abdominal pain, otitis media, sinus infection, neurologic examination, diabetes treatment, and cardiac issues. A failed-candidate comment reports older-adult questions and difficulty interpreting wordy stems. |
+| 2026-09-15 onward | r/nursepractitioner | [Sharing my AANP FNP experiences here](https://www.reddit.com/r/nursepractitioner/comments/1whd4h1/) | Firsthand pass report; candidate notes specific/minor-detail items and variation between forms. A comment independently mentions prevention/screening, diabetes, hypertension, asthma/COPD, pediatric rashes, and women's health. |
+| 2026-09-2026 | r/FNPStudy | [I PASSED AANP SEPT/2026 — Sarah Michelle scores not the best](https://www.reddit.com/r/FNPStudy/comments/1wb9kcb/i_passed_aanp_sept2026_sarah_michelle_scores_not/) | Detailed firsthand report: disease recognition and treatment, generic/brand names, medication education, characteristic symptoms, diagnostic maneuvers/tests, age-specific differential diagnosis, newborn jaundice, and anemia in comments. |
+| 2026-09-18 | r/FNPStudy | [Passed AANP FNP 9/18/26](https://www.reddit.com/r/FNPStudy/comments/1wk2x9a/) | Firsthand pass report and study-resource comparison. Flags conflicting COPD group recommendations across prep materials and the need to verify against current guidelines. |
+| 2026-08-29 | r/nursepractitioner | [Passed AANP 8/29/26!!](https://www.reddit.com/r/nursepractitioner/comments/1w2yi8e/) | Firsthand report: guideline currency discrepancies; COPD group nomenclature; developmental milestone differences; medication treatment for AOM, rhinosinusitis, skin infection; STI/PID treatment mnemonics; contraception contraindications; murmurs; cranial nerves; age-appropriate diagnosis. |
+| 2026-08-02 | r/nursepractitioner | [Passed ANCC!](https://www.reddit.com/r/nursepractitioner/comments/1lomx0p/) | Firsthand FNP-BC pass report: professional practice, research, and leadership were the hardest areas for this candidate; one image question reported. |
+| 2026-08-02 | r/NursePractitionerSub | [Passed FNP ANCC](https://www.reddit.com/r/NursePractitionerSub/comments/1vdwqm9/passed_fnp_ancc/) | Firsthand preparation report; supports practice-question/rationale review, but limited specific topic recall. |
+| 2026-07-21 | r/nursepractitioner | [FNP test](https://www.reddit.com/r/nursepractitioner/comments/1v2kpcb/) | Firsthand ANCC candidate discussion and replies: ECG, dermatology image (molluscum), Erikson stages, pediatric milestones, research, and scope of practice. A commenter claims some practice-bank questions were exact; unverified and not reproduced. |
+| 2026-06-30 | r/nursepractitioner | [Passed ANCC!](https://www.reddit.com/r/nursepractitioner/comments/1lomx0p/) | Firsthand ANCC report: professional practice/research/leadership identified as difficult. |
+| 2026-06-27 | r/GetStudying | [AANP](https://www.reddit.com/r/GetStudying/comments/1ri3uvh/) | Firsthand AANP report: broad study strategy; not a detailed recall of exam content. |
+| 2026-04-28 | r/nursepractitioner | [Passed my AANP!](https://www.reddit.com/r/nursepractitioner/comments/1sy9yxe/) | Firsthand pass report: common topics studied included respiratory, cardiovascular, endocrine, and pediatrics; reports that some questions felt obscure. |
+| 2026-01-08; follow-up 2026-06-12 | r/nursepractitioner | [ANCC FNP exam — what were the questions like and what prepared you best?](https://www.reddit.com/r/nursepractitioner/comments/1q7poqb/) | Candidate asks about BoardVitals/APEA; later commenter reports passing, but few topic specifics. |
+| 2025-09-2026 | r/nursepractitioner | [Just passed my ANCC FNP exam!!!](https://www.reddit.com/r/nursepractitioner/comments/1mj4qax/) | Firsthand report: medication add-on/switch decisions, nonpharmacologic first-line measures, a few common lab-value questions, and a single image. Candidate reports two practice-bank items seemed nearly word-for-word; this is an unverified similarity claim. |
+| 2025-04-25 | r/nursepractitioner | [Exam prep](https://www.reddit.com/r/nursepractitioner/comments/1k7vb7j/) | Firsthand AANP pass report; recommends daily questions and rationales, image-supported explanations, and review of common topics. |
+| 2025-03-12 | r/nursepractitioner | [My two cents on NP exam and NP](https://www.reddit.com/r/nursepractitioner/comments/1j9pyk4/) | Firsthand failed AANP and ANCC attempts; study-resource experience rather than useful topic recall. |
+| 2023-07-30 | r/nursepractitioner | [Talk to me about AANP exam](https://www.reddit.com/r/nursepractitioner/comments/15dw4ag/) | Candidate comments report more pediatric, dermatology, and pregnancy items on one form; another reports many frail older-adult scenarios, illustrating form variability. |
+| 2023-02-28 | r/nursepractitioner | [I passed the ANCC after failing the AANP twice!!](https://www.reddit.com/r/u_Sufficient-String-15/comments/11eblwm/) | Firsthand report describes a first AANP form with more OB and pediatrics than expected; candidate then focused review on weak areas. |
+| 2021-07-03 | r/nursepractitioner | [ANCC FNP exam](https://www.reddit.com/r/nursepractitioner/comments/od64xj/) | Older firsthand report of image, matching/ranking, hotspot, and select-all-that-apply formats. Format recollection may be outdated. |
+| 2020-01-16 | r/nursepractitioner | [I passed my AANP FNP exam, here's what I know](https://www.reddit.com/r/nursepractitioner/comments/epochu/) | Older firsthand report: hepatitis B serology, AOM, TB, pneumonia; primarily diagnostic framing. Clinical guidance should be revalidated before reuse. |
+
+### FNP topic synthesis
+
+**Repeatedly reported across independent threads (stronger Reddit signal):**
+- Pediatric development, milestones, and age-dependent disease recognition.
+- Women's health, pregnancy, contraception, and STI/PID treatment.
+- Dermatologic recognition, including image-based rash/lesion identification.
+- Common primary-care diagnosis and first-line treatment.
+- Medication counseling, contraindications, adverse effects, and next-step medication selection.
+- Diagnostic test selection and interpretation.
+- Respiratory, cardiovascular, and endocrine conditions.
+- Prevention and screening.
+- Older-adult presentations and age-specific differentials.
+
+**More specific, lower-frequency but worthwhile leads:**
+- Newborn jaundice and phototherapy decision-making.
+- Molluscum contagiosum recognition and counseling.
+- Thyroid disease and anemia in middle-aged adults.
+- Terazosin/BPH medication counseling.
+- Intermittent claudication and PAD recognition.
+- Erikson developmental stages.
+- Cranial nerve examination and neurologic assessment.
+- Murmur identification.
+- Hepatitis B serology.
+- Research methods, leadership, scope of practice, and professional ethics (particularly ANCC-reported).
+- COPD classification changes and conflicting older study materials.
+
+### FNP exam-view implications
+
+AANPCB FNP-C candidates describe predominantly clinical assessment, diagnosis, planning, and evaluation. ANCC FNP-BC reports additionally flag professional practice, research, and leadership. These distinctions should be implemented through the official, current exam mappings, not by assuming that a Reddit anecdote defines a blueprint.
+
+## CMC: source register
+
+| Date shown by Reddit | Community | Thread | Evidence and useful findings |
+|---|---|---|---|
+| 2026-05-2026 | r/nursing | [Does anyone have advice for studying for the CMC exam?](https://www.reddit.com/r/nursing/comments/1sz6xis/does_anyone_have_advice_for_studying_for_the_cmc/) | Firsthand pass report in comments: niche medications and diagnostic tests; chronic/outpatient management; digoxin toxicity and rhythm changes; ACS; chronic HF remodeling therapies; external defibrillator education; metabolic syndrome; shock profiles/PA catheter interpretation; murmurs/heart sounds; MI localization and reciprocal changes; electrolyte effects on ECG; pacemaker malfunction; ABG/ARDS/ventilator changes; DKA ABGs; echo/duplex/CT selection. Additional commenters mention post-cath interventions, tamponade, CHF, medication reactions, temporary/permanent pacing, and post-arrest care. |
+| 2026-03-28 to 2026-05-01 | r/nursing | [CMC exam](https://www.reddit.com/r/nursing/comments/1s68wkc/) | Firsthand pass report: more non-ICU/oral HF medications than expected; medication sequencing and contraindications rather than exact starting doses; limited study-resource availability. |
+| 2025-12-03 | r/nursing | [Passed my CMC (cardiac medicine certification)](https://www.reddit.com/r/nursing/comments/1pcv9ml/) | Firsthand pass report: overlap with CCRN cardiac material, plus pacemakers, ICDs, diagnostic imaging, balloon pumps, valvular disorders, and PCI. |
+| 2025-05-26 | r/nursing | [CMC](https://www.reddit.com/r/nursing/comments/1jnpq9r/) | Firsthand pass report: candidate used AACN practice questions; community groups helped with 12-lead ECG, echo, heart sounds, and murmurs. |
+| 2024-07-30 | r/nursing | [Just passed the CMC!](https://www.reddit.com/r/nursing/comments/1effk19/) | Firsthand pass report: digoxin, advanced hemodynamics, PA pressures, valvular disease, and pre-/post-PCI care. Comment thread adds Swan-Ganz, pulmonary hypertension, balloon pumps, STEMI management, and valve-related PA pressure interpretation. |
+| 2020-10-28 | r/nursing | [CMC exam...](https://www.reddit.com/r/nursing/comments/jjvof7/) | Older firsthand pass report; limited topic details. |
+
+### CMC topic synthesis
+
+**Repeated or corroborated by multiple candidates:**
+- Advanced hemodynamics, PA pressures, cardiac output, and shock profiles.
+- Oral/chronic heart-failure medication use, sequencing, contraindications, and remodeling therapy.
+- ACS, STEMI/NSTEMI, infarct localization, and management.
+- Pacemakers, temporary pacing, and ICDs.
+- Valvular disorders, auscultation, and hemodynamic effects.
+- Digoxin adverse effects/toxicity.
+- PCI and postprocedural management.
+- Diagnostic imaging and test selection.
+
+**Specific, lower-frequency but worthwhile leads:**
+- External defibrillator education.
+- Metabolic syndrome.
+- ABG interpretation, DKA, ARDS, and ventilator adjustments.
+- Electrolyte-associated ECG changes.
+- Cardiac tamponade after catheter-based procedures.
+- Post-cardiac-arrest care.
+- Duplex ultrasound versus echocardiography versus CT.
+- Medication alternatives after allergy/intolerance.
+
+## Topic recurrence: qualitative evidence matrix
+
+This matrix counts **distinct surfaced discussion threads**, not examination appearances. A topic can occur more than once in a single thread; this is not counted as independent corroboration.
+
+| Topic cluster | FNP threads with signal | CMC threads with signal | Interpretation |
+|---|---:|---:|---|
+| Lifespan/pediatric milestones and pediatric disease | 6+ | — | Strong FNP preparation signal |
+| Women's health, pregnancy, contraception, STI/PID | 4+ | — | Strong FNP preparation signal |
+| Dermatology and visual recognition | 4+ | — | Strong FNP preparation signal |
+| Common diagnosis and treatment / pharmacology | 8+ | 4+ | Strong across both |
+| Screening, prevention, primary-care follow-up | 3+ | — | Recurrent FNP signal |
+| Research, ethics, leadership, scope | 3+ | — | Especially relevant to ANCC reports |
+| Chronic HF pharmacotherapy | 2+ | 4+ | Strong CMC signal; outpatient focus underemphasized by some candidates |
+| Hemodynamics / PA catheter / shock | — | 4+ | Strong CMC signal |
+| ECG / ACS / infarct localization | 3+ | 4+ | Strong across FNP and CMC at different depth |
+| Pacemakers / ICD / pacing | — | 4+ | Strong CMC signal |
+| Valvular disease / murmurs | 2+ | 3+ | Recurring across both, depth differs |
+| Digoxin toxicity | — | 3+ | Repeated CMC signal |
+| PCI / post-cath / tamponade | — | 3+ | Repeated CMC signal |
+| ABG / ventilation / DKA | — | 2+ | CMC-specific lead |
+| Diagnostic test selection | 3+ | 3+ | Recurrent across both |
+
+## Public claims about question banks and “actual” questions
+
+Some candidates say commercial practice banks were similar to their examination, or that one or more questions appeared almost verbatim. These are subjective, unverifiable recollections. This search did **not** establish an authenticated public repository of leaked AACN/AANPCB/ANCC examination questions or answer keys. Posts recommending official paid practice banks, commercial Q-banks, Quizlet, or other study aids are resource recommendations, not proof that their contents are leaked or authorized retired items.
+
+PrepEd should use these reports only to identify legitimate clinical objectives. Do not reproduce a candidate's remembered stem, answer choices, screenshots, proprietary test-bank items, or claimed recalled exam question. Write independent scenarios and independently verify the answer.
+
+## Official blueprint anchors
+
+- AANPCB's current public FNP exam page describes 150 multiple-choice items and the four clinical domains Assess, Diagnose, Plan, and Evaluate, with a separate lifespan distribution. [AANPCB FNP exam](https://www.aanpcert.org/certify/fnp-exam/).
+- ANA's ANCC FNP review page states that its course aligns with the FNP-BC exam outline effective October 30, 2026. [ANA FNP-BC review course](https://www.nursingworld.org/continuing-education/FNP-Review-2609/).
+- AACN announced revised CMC/CSC test plans effective November 19, 2026. [AACN revised CMC/CSC exam plans](https://www.aacn.org/newsroom/revised-cmc-csc-exams-launch-nov-19-2026).
+
+## Clinical validation sources for question-authoring leads
+
+- Newborn jaundice: AAP 2022 hyperbilirubinemia guideline, including serum confirmation when TcB is at/within 3 mg/dL of the phototherapy threshold or is at least 15 mg/dL. [AAP guideline](https://publications.aap.org/pediatrics/article/150/3/e2022058859/188443).
+- Molluscum: AAD guidance describes clinical diagnosis and watchful waiting as reasonable for many immunocompetent children; treatment is individualized. [AAD overview](https://www.aad.org/public/diseases/a-z/molluscum-contagiosum-overview).
+- HFrEF: AHA/ACC/HFSA foundational therapy includes ARNI/ACEi/ARB, evidence-based beta blocker, MRA, and SGLT2 inhibitor; eligibility and monitoring matter. [ACC guideline summary](https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2022/03/29/19/53/2022-aha-acc-hfsa-heart-failure-guideline-gl-hf).
+- Digoxin toxicity: FDA labeling identifies increased risk with impaired renal function and electrolyte disorders; toxicity can involve multiple dysrhythmias. [FDA digoxin labeling](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021648s013lbl.pdf). A peer-reviewed consensus review emphasizes clinical assessment, ECG, renal function, electrolytes, and cautious interpretation of serum levels. [Consensus review](https://pmc.ncbi.nlm.nih.gov/articles/PMC10599802/).
+
+## PrepEd audit notes and integration gate
+
+The expansion branch was inspected directly:
+- FNP bank: **1,090** question records in `data/fnp/questions.json`.
+- CMC bank: **1,029** source questions; the CMC adapter currently hardcodes **22** batches and validates the 1,029-question total.
+- The FNP category inventory has several count mismatches against historical target snapshots; this Reddit research does not resolve the historical 1,084-versus-1,104 source-record discrepancy.
+- The FNP bank already contains questions in several candidate-reported areas (for example: migraine, AOM, rhinosinusitis, contraception with migraine aura, menopause therapy, thyroid disease, anemia, murmurs, and COPD). Topic presence alone is not a reason to add another item.
+- A preliminary keyword sample of 53 CMC questions found existing items on digoxin toxicity, echo/Doppler, pulmonary hypertension, PA catheter interpretation, IABP complications, and PCI. This is **not** a complete duplicate audit of all 1,029 CMC items.
+
+**Integration status:** No Reddit-derived question has been inserted into either bank by this research pass. The CMC batch loader, count assertions, blueprint, inventory, and regression tests must be updated together if a new batch is approved. A full-bank semantic duplicate review is required before adding any candidate. The next safe step is to author candidate questions in a separate review queue, compare them against the complete banks, validate current references, then integrate only genuinely distinct objectives on this expansion branch.
+
+## Limitations
+
+1. Reddit posts are self-selected and cannot estimate actual exam blueprint frequency.
+2. Candidate recollections may be incomplete, mistaken, outdated, or influenced by practice questions.
+3. Exam forms differ; an individual report is not a guarantee that a topic will appear.
+4. Older reports are retained for longitudinal topic leads, but clinical recommendations and exam formats must be checked against current official sources.
+5. Search indexing is imperfect; deleted, private, inaccessible, or unindexed content may be missed.
+6. The thread register captures useful surfaced material, not every Reddit mention of FNP or CMC.
