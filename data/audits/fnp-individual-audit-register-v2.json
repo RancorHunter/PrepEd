@@ -1,41 +1,42 @@
 {
   "title": "FNP individual question-level content audit — reconciled closeout register",
-  "branch": "feat/barkley-prep-foundation",
-  "sourceCommit": "7cf368b7f85fa5ccbe8a11c0daa57e19c3b0d8bd",
-  "sourceQuestionCount": 1090,
+  "branch": "feat/certification-question-expansion-2026-12",
+  "sourceCommit": "fea2b3d82412ba4689f774313ee13aab70ccc88d",
+  "sourceQuestionCount": 1091,
   "priorReviewSource": "docs/clinical-review-log.md",
   "currentReferenceAudit": "data/fnp/reference-audit-current.json",
-  "auditDate": "2026-12-23",
+  "auditDate": "2026-12-24",
   "certificationViews": [
     "AANPCB FNP-C",
     "ANCC FNP-BC"
   ],
   "reviewPolicy": "Shared question content is audited once; AANPCB and ANCC certification mappings are independently recorded and verified for every question.",
   "statusSummary": {
-    "APPROVED": 1077,
+    "APPROVED": 1078,
     "CORRECTED": 13,
     "FURTHER_REVIEW_REQUIRED": 0
   },
   "reconciliation": {
     "priorQuestionLevelReviewCount": 1026,
     "currentQuestionsReconciledToPriorReview": 976,
-    "expandedIndividualReviews": 114,
+    "expandedIndividualReviews": 115,
     "correctedDuringExpandedReview": 13,
     "unchangedQuestionsApprovedByPriorEvidence": 976,
-    "currentBankQuestionCount": 1090,
-    "referenceInstances": 1279,
-    "uniqueReferenceUrls": 777,
+    "currentBankQuestionCount": 1091,
+    "referenceInstances": 1281,
+    "uniqueReferenceUrls": 779,
     "pre2022ReferenceInstances": 316,
     "pendingReferenceCurrencyReviewInstances": 0
   },
   "notes": [
     "The inherited reviewStatus field was not accepted as proof of content review. Prior review was reconciled by exact current question content against the historical individual review log.",
-    "All 1,086 current questions have an individual disposition. 976 unchanged items are reconciled to the prior item-by-item review; 110 new, materially changed, or reclassified items received expanded individual review.",
-    "Thirteen records were corrected during the expanded review. The current source inventory has zero pending currency-review instances.",
-    "AANPCB FNP-C and ANCC FNP-BC mappings were reviewed separately for all 1,086 records.",
-    "Global duplicate/overlap results must be refreshed after the content corrections before final closeout.",
-    "Three new original questions were added on 2026-12-24; both AANPCB and ANCC eligibility/domain mappings were independently assigned.",
-    "Added FNP-RI-1023, an original adult RSV immunization item, on 2026-12-24; mapped separately to AANPCB FNP-C and ANCC FNP-BC."
+    "All 1,091 current questions have an individual disposition: 976 unchanged items are reconciled to the prior item-by-item review and 115 items received expanded individual review. Thirteen records were corrected during expanded review.",
+    "The current source inventory has zero pending reference-currency-review instances; every current reference instance has a URL and publication year.",
+    "AANPCB FNP-C and ANCC FNP-BC mappings are recorded and checked separately for all 1,091 questions.",
+    "Global duplicate/overlap results must be refreshed after the latest content addition before final closeout.",
+    "The bank includes four original questions added during the December 24 expansion work: FNP-CV-1037, FNP-EMH-1029, FNP-WHP-0157, and FNP-RI-1023.",
+    "Added FNP-DH-0994, an original molluscum contagiosum recognition and conservative-management question derived from a publicly reported ANCC study topic and independently validated against current CDC clinical guidance. No molluscum-specific item was found in the prior 1,090-question master bank.",
+    "FNP-DH-0994 is editorially reviewed and mapped independently to AANPCB Plan and ANCC Implementation; it remains pending independent clinical review and release approval."
   ],
   "records": [
     {
@@ -34960,6 +34961,37 @@
       "duplicateAndOverlap": "No existing adult RSV vaccination question found in the FNP inventory; existing RSV questions cover maternal, infant, and pediatric populations.",
       "formatting": "COMPLETE",
       "outstandingIssues": []
+    },
+    {
+      "questionId": "FNP-DH-0994",
+      "disposition": "APPROVED",
+      "reviewDate": "2026-12-24",
+      "reviewBasis": "NEW_RESEARCH_LED_QUESTION_INDIVIDUALLY_REVIEWED",
+      "subjectId": "dermatology-heent",
+      "learningObjective": "clinical recognition and conservative management of molluscum contagiosum",
+      "difficulty": "moderate",
+      "answerKey": "A",
+      "finding": "Classic pearly centrally umbilicated papules in a healthy child are consistent with molluscum contagiosum; observation with transmission-prevention counseling is appropriate for uncomplicated disease.",
+      "corrections": [],
+      "rationaleAndDistractors": "Correct answer and all three distractors reviewed. Routine destructive removal is not needed in an otherwise healthy child and may cause pain or scarring; imiquimod is not recommended for children; acyclovir does not treat molluscum.",
+      "referenceVerification": {
+        "status": "VERIFIED",
+        "referenceCount": 2,
+        "sourceAudit": "data/fnp/reference-audit-current.json"
+      },
+      "certificationMappings": {
+        "aanpcbFnpC": {
+          "eligible": true,
+          "practiceDomain": "plan"
+        },
+        "anccFnpBc": {
+          "eligible": true,
+          "contentDomain": "implementation"
+        },
+        "status": "VERIFIED_SEPARATELY"
+      },
+      "duplicateAndOverlap": "No molluscum-specific question or matching learning objective was found in the preceding 1,090-question FNP master bank. Related dermatology questions test distinct diagnoses and management objectives.",
+      "dispositionNotes": "New original question based on public candidate-reported topic coverage; clinical content independently verified against CDC clinical overview and patient guidance. Pending independent clinical review and release approval."
     }
   ]
 }
