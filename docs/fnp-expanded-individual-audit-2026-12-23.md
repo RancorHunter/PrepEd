@@ -25,7 +25,7 @@ The expanded review covered 110 questions: newly introduced or previously unrevi
 2. Current questions with no material content or taxonomy changes were reconciled to the prior individual review evidence.
 3. Newly introduced, previously unreviewed, materially changed, and reclassified questions received an expanded question-level review of the clinical objective, answer key, rationale, all distractors, references, difficulty/construction, and certification mappings.
 4. The current reference inventory was regenerated after content corrections.
-5. The final CI duplicate/overlap artifact is required as the last global check after the content changes.
+5. The final CI duplicate/overlap artifact was regenerated on commit c7dd2278aedb7910efc59e596ef30c7084564972; the single heuristic candidate pair was manually reviewed as distinct objectives and the unresolved count is zero.
 
 ## Corrections made
 
@@ -57,4 +57,4 @@ Each question's AANPCB FNP-C and ANCC FNP-BC mapping is separately recorded in `
 
 ## Final release checks
 
-The question-level content audit is complete. The post-correction CI duplicate/overlap screen, complete test suite, and production deployment verification remain mandatory before the overall four-certification assignment can be declared closed.
+The final FNP overlap screen reports 0 exact-stem duplicate groups, 1 candidate pair manually reviewed as distinct objectives, and 0 unresolved candidates. The full GitHub Actions run 51501873138 passed all 158 unit/structural/reference tests, the real-browser regression, cross-certification browser smoke, and production-hosted browser smoke. The production deployment for application-content commit c7dd2278aedb7910efc59e596ef30c7084564972 is live (dep-dcm96gs0916s73borq2g). The FNP individual content audit and its global overlap closeout are complete.

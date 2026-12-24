@@ -32,12 +32,7 @@ The previously identified cases FNP-RI-0020, FNP-GI-0019, FNP-WHP-0019, FNP-WHP-
 
 ## Duplicate and overlap screen
 
-The current FNP overlap artifact reports:
-
-- Exact normalized-stem duplicate groups: 0.
-- Heuristic candidate pairs at the configured 0.55 threshold: 0.
-
-This rules out detected exact-stem duplicates and threshold-level candidates under the current screen; it is not a guarantee that every pair of clinical objectives is distinct.
+The final FNP overlap screen reports 0 exact normalized-stem duplicate groups and 1 heuristic candidate pair. FNP-CV-1016 and FNP-RGU-0036 were manually adjudicated as distinct objectives: initial SGLT2 inhibitor therapy versus finerenone add-on after ACE-inhibitor plus SGLT2 therapy. The candidate is recorded in data/fnp/overlap-manual-review.json; unresolved candidate pairs: 0. The screen is a candidate-finding aid, not a substitute for clinical-objective review.
 
 ## Reference inventory
 
@@ -70,6 +65,37 @@ FNP-WHP-0135 and FNP-WHP-1025 previously overlapped on first-season infant RSV m
 
 The uploaded 1,084-record ZIP and preserved repository snapshot remain valuable provenance, but the repository's pre-dedup commit is the authoritative source for the exact 1,104 historical records and the 20 removed records.
 
+
+
+
+## Archived duplicate-record disposition map
+
+The pre-deduplication master contained 20 archived records. The 19 that remain excluded map to retained questions with the same learning objective; the remaining archived record, WHP-0135, was reintroduced under its original ID.
+
+| Archived ID | Retained current ID | Shared learning objective |
+|---|---|---|
+| FNP-CV-0025 | FNP-CV-0013 | Aortic-stenosis diagnostic echocardiography |
+| FNP-CV-1032 | FNP-APM-0036 | Apixaban dose reduction for nonvalvular AF |
+| FNP-EMH-0011 | FNP-EMH-1020 | Deintensification for recurrent hypoglycemia |
+| FNP-EMH-0051 | FNP-APM-0015 | Perioperative SGLT2-inhibitor withholding |
+| FNP-EMH-0814 | FNP-EMH-0029 | Metformin / SGLT2 sick-day medication management during acute illness |
+| FNP-EMH-1027 | FNP-APM-0015 | Perioperative SGLT2-inhibitor withholding |
+| FNP-GI-0008 | FNP-GI-0069 | Colonoscopy after a positive FIT |
+| FNP-GPM-0842 | FNP-GI-0069 | Colonoscopy after a positive FIT |
+| FNP-GPM-0841 | FNP-NP-0006 | Initial evaluation of progressive cognitive decline |
+| FNP-GPM-0892 | FNP-MSK-0005 | Osteoporosis lifestyle and fracture prevention |
+| FNP-GPP-0007 | FNP-GPM-0840 | Fall-risk / functional-mobility assessment |
+| FNP-IMS-0031 | FNP-EMH-0050 | Emergency management of chemotherapy-associated febrile neutropenia |
+| FNP-CV-0029 | FNP-PH-0009 | One-time AAA screening in men aged 65–75 who have ever smoked |
+| FNP-GPM-0893 | FNP-GPM-1022 | No routine AAA screening in never-smoking men aged 65–75 without family history |
+| FNP-GPP-0037 | FNP-RI-0030 | RSV vaccination in adults aged 50–74 at increased risk |
+| FNP-PH-0004 | FNP-RI-0030 | RSV vaccination in adults aged 50–74 at increased risk |
+| FNP-RI-0812 | FNP-RI-0035 | Initial evaluation and infection control for suspected pulmonary TB |
+| FNP-WHP-0040 | FNP-RI-0918 | Supportive management of infant bronchiolitis |
+| FNP-WHP-0046 | FNP-DH-0019 | Initial topical combination therapy for moderate acne |
+| FNP-WHP-0135 | FNP-WHP-0135 | First-season infant RSV immunoprophylaxis when maternal vaccination was not received (reintroduced) |
+
+The archived records remain preserved in data/fnp/source-archive/fnp-duplicate-records-removed-2026-12-21.json; this map is an identity/provenance reconciliation, not an instruction to load the archived duplicates into the learner bank.
 
 ## Disposition
 

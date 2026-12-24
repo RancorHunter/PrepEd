@@ -3,9 +3,9 @@
 **Last reconciled:** 2026-12-24  
 **Repository:** RancorHunter/PrepEd  
 **Authorized branch:** `feat/barkley-prep-foundation`  
-**Latest verified code commit at this update:** `d277131279b2cf216cfc1a8e9ac01bcdc7a3b5de`  
-**Latest verified production deploy:** `dep-dcm7qn3l550s73ec8r2g` — live  
-**Latest verified CI run:** `51487903964` (run 3365) — 158 passed, 0 failed, 0 skipped
+**Latest verified application-content commit:** `c7dd2278aedb7910efc59e596ef30c7084564972`  
+**Verified production deploy for that application-content commit:** `dep-dcm96gs0916s73borq2g` — live  
+**Latest verified full CI/browser run:** `51501873138` (run 3389) — success; 158 unit tests passed, 0 failed, 0 skipped; real-browser and production-hosted browser smoke steps passed
 
 This file is the single persistent closeout tracker. Update this document and the three individual audit registers as actual question-level work is completed. Do not recreate audit registers, repeat completed checks, or infer completion from prior status labels.
 
@@ -25,9 +25,9 @@ Current FNP category counts (sum 1,086): cardiovascular 128; respiratory/infecti
 
 ## 2. Expanded individual-audit registers
 
-The three existing registers are authoritative and already cover every unique source question:
+The three authoritative expanded registers cover every unique source question:
 
-- `data/audits/fnp-individual-audit-register.json` — 1,086 shared FNP questions, with separate AANPCB and ANCC mapping fields.
+- `data/audits/fnp-individual-audit-register-v2.json` — 1,086 shared FNP questions, with separate AANPCB and ANCC mapping fields. The earlier `fnp-individual-audit-register.json` is a superseded draft and is retained only for provenance.
 - `data/audits/cmc-individual-audit-register.json` — 1,026 CMC questions.
 - `data/audits/barkley-expanded-audit-register.json` — 550 Barkley questions, preserving the earlier audit evidence.
 
@@ -61,31 +61,41 @@ The inventory now records these separately in `data/clinical-review-inventory.js
 
 ## 4. Historical FNP count and WHP reconciliation
 
-**Unresolved: 1,086 current questions versus the historical 1,104 count (difference: 18).**
+**Resolved: the exact 1,104-question historical master and the full 20-record duplicate archive have been recovered.**
 
-Historical category totals supplied for the 1,104 snapshot were: 130, 85, 100, 104, 136, 84, 75, 84, 74, 44, 58, 60, and 70. The current category counts are listed in section 1. The full original source records for all 13 historical categories have not been recovered; do not add or invent 18 questions to force the count.
+- Source master: commit `f1d370febc16faa12d839def6a3517624c24d37e` — 1,104 records and 1,104 unique IDs.
+- Duplicate-removal commit: `b709d673370eab97796a62e6a066f4202beeda50` — 20 original duplicate records removed; the complete original records are preserved in `data/fnp/source-archive/fnp-duplicate-records-removed-2026-12-21.json`.
+- Current master: 1,086 unique records = 1,104 − 20 archived duplicates + 2 later active records. Of the 20 archived records, 19 remain excluded because their objectives are represented by retained questions; `FNP-WHP-0135` was reintroduced under the same ID. The other later active record is `FNP-WHP-0095`, a distinct nonhormonal menopause-treatment question.
 
-**WHP:** current category count is 135; historical expectation is 136. No ID renumbering or question insertion has been made.
+| Category | Historical 1,104 | Current 1,086 | Net change |
+|---|---:|---:|---:|
+| Cardiovascular | 130 | 128 | −2 |
+| Respiratory / Infectious | 85 | 84 | −1 |
+| Endocrine / Metabolic / Hematology | 100 | 96 | −4 |
+| Gastrointestinal / Hepatobiliary | 104 | 102 | −2 |
+| Women's Health / Pregnancy / Pediatrics | 136 | 135 | −1 |
+| Neurology / Psychiatry | 84 | 84 | 0 |
+| Musculoskeletal / Rheumatology | 75 | 75 | 0 |
+| Renal / Genitourinary | 84 | 84 | 0 |
+| Dermatology / HEENT | 74 | 74 | 0 |
+| Geriatrics / Prevention / Professional / Mixed | 44 | 41 | −3 |
+| Advanced Pharmacology / Medication Safety | 58 | 58 | 0 |
+| Integrated Multisystem | 60 | 59 | −1 |
+| Population Health / Screening / Prevention | 70 | 66 | −4 |
+| **Total** | **1,104** | **1,086** | **−18** |
 
-Source recovery findings:
-- The archived WHP source file `Pasted text(2).txt` contains 134 WHP ID labels.
-- Those 134 labels resolve to 95 unique normalized question stems; 39 entries repeat an already represented stem.
-- 92 of the 95 unique stems have an exact stem match somewhere in the current FNP master.
-- Three unique source stems do not have an exact current-bank stem match. Two have related current questions in respiratory/infectious and dermatology/HEENT; one RSV item appears to have been rewritten.
-- The source archive covers WHP material only and is not the original 1,104-question, 13-category source archive. It cannot establish the full 18-question difference or independently prove a WHP total of 136.
+**WHP is resolved at 135 active questions, not 136.** The historical 136 count lost two net active records after duplicate cleanup: `FNP-WHP-0040` (infant bronchiolitis) is represented by `FNP-RI-0918`, and `FNP-WHP-0046` (adolescent acne) is represented by `FNP-DH-0019`. The third removed WHP record, `FNP-WHP-0135`, was reintroduced under its original ID for first-season infant RSV immunoprophylaxis. The later unique `FNP-WHP-0095` menopause item brings the active WHP count to 135. A WHP ID suffix is a stable identifier, not a promise that the active category contains that many records.
 
-Specific identity finding:
-- Current `FNP-WHP-1026` exactly matches archived Question 1084 / historical `FNP-WHP-0134`. Preserve the current stable ID unless historical progress/reference dependencies are fully checked.
-- Current `FNP-WHP-0135` and `FNP-WHP-0136` exist and their expected content is covered by the source-identifier regression test.
-- Historical IDs `FNP-RI-1019` and `FNP-PH-0031` are absent from the current master. Their exact identity-to-new-ID lineage still needs confirmation from the historical repository/conversation records.
-- The source archive has duplicate and changed identifiers; do not infer that a missing old ID means a missing question.
+The source ZIP reassignment lineage is verified: `FNP-RI-1019` (infant RSV prevention) → `FNP-WHP-0135`; `FNP-PH-0031` (preeclampsia prevention) → `FNP-WHP-0136`. Both current IDs exist with the intended content. Current `FNP-WHP-1026` retains the historical WHP-0134 identity/content mapping; no ID renumbering is needed.
+
+The complete per-record retained-equivalent mapping for all 20 archived records is documented in `docs/fnp-reconciliation-audit-2026-12-23.md`. No question was added merely to force historical counts.
 
 ## 5. Reference-audit evidence retained
 
 FNP:
 - 1,086 questions.
-- 1,269 reference instances.
-- 769 unique normalized URLs.
+- 1,274 reference instances.
+- 775 unique normalized URLs.
 - 315 pre-2022 reference instances.
 - 0 pending currency-review reference instances.
 - 8 superseded sources explicitly classified in the audit.
@@ -98,9 +108,17 @@ CMC:
 - 0 pending currency-review reference instances.
 - Historical/superseded sources are explicitly classified in the source audit.
 
-The CMC validator still prints 287 generic pre-2022 age warnings. Those are not 287 unresolved currency-review items: the CMC reference audit currently records zero pending currency-review instances. Continue to inspect source dispositions in context; age alone does not establish supersession.
+The CMC validator still prints 287 generic pre-2022 age warnings. Those are not unresolved currency-review items: the CMC reference audit records zero pending currency-review instances. Publication age alone does not establish supersession.
 
-## 6. Application functionality and regression
+## 6. Duplicate and objective-overlap closeout
+
+- FNP: 0 exact normalized-stem duplicate groups; 1 similarity candidate manually reviewed as distinct objectives (`FNP-CV-1016` SGLT2 initiation versus `FNP-RGU-0036` finerenone add-on after ACEi plus SGLT2); 0 unresolved candidates.
+- CMC: 0 exact-stem duplicate pairs; 14 remaining heuristic candidates were individually reviewed and retained as distinct clinical decisions. The previously too-similar CMC-0089 / CMC-0325 pair was revised and no longer appears in the candidate list.
+- Barkley: 0 exact normalized-stem duplicates; 7 high-similarity candidates manually reviewed, with 2 revised to distinct objectives and the remaining 5 retained as distinct.
+
+The FNP automated overlap script now requires explicit manual adjudication for heuristic candidates; a candidate is not treated as unresolved merely because a lexical similarity threshold was crossed.
+
+## 7. Application functionality and regression
 
 The following functionality is implemented and covered by the current browser regression:
 
@@ -113,27 +131,22 @@ The following functionality is implemented and covered by the current browser re
 - Question loading, answer feedback, progress, and storage-failure handling.
 - Four-certification and mobile production smoke checks.
 
-Latest CI run `51487903964` completed successfully:
+Latest full GitHub Actions run `51501873138` (run 3389) completed successfully:
 - Unit/structural/reference/review-inventory checks: passed.
 - Real-browser regression: passed, including the new dark-mode persistence and AANPCB/ANCC selector-switching assertions.
 - Cross-certification browser/storage-failure smoke tests: passed.
 - Production-hosted smoke tests for FNP, CMC, Barkley, and mobile layout: passed.
 - Test totals: 158 passed, 0 failed, 0 skipped.
 
-Latest production deployment `dep-dcm7qn3l550s73ec8r2g` is live on the authorized branch. The deployment commit is `d277131279b2cf216cfc1a8e9ac01bcdc7a3b5de`.
+The run on commit `c7dd2278aedb7910efc59e596ef30c7084564972` completed all steps successfully: the 158-test suite (158 passed, 0 failed, 0 skipped), FNP and CMC overlap artifact generation, real-browser regression, cross-certification browser/storage-failure smoke, and production-hosted browser smoke against `https://preped.onrender.com`. The Render deployment `dep-dcm96gs0916s73borq2g` for the same application-content commit is live.
 
-## 7. Remaining work — do not mark complete prematurely
+## 8. Remaining work
 
-1. Recover the full 13-category source records behind the historical 1,104 count and reconcile all 18 records.
-2. Resolve the WHP 135-versus-136 difference and the exact lineage of `FNP-RI-1019` / `FNP-PH-0031`.
-3. Complete the post-correction global duplicate/overlap screen and retain explicit manual adjudication for any similarity candidates.
-4. Recover the original 13-category source records behind the historical 1,104 count and reconcile the 18-question difference.
-5. Resolve the WHP 135-versus-136 lineage, including historical `FNP-RI-1019` and `FNP-PH-0031`, without changing stable IDs until source identity and progress dependencies are verified.
-6. Re-run the full test suite and live production verification after the overlap closeout changes.
+No independently actionable content-audit, historical-count, WHP-numbering, overlap-screen, or application-regression items remain open. Supabase email activation remains deliberately deferred to the user's separate setup session.
 
-## 8. Deferred work and protection
+## 9. Deferred work and protection
 
 - Supabase email activation remains deferred until the user's separate setup session.
 - Do not modify `main`, `feat/fnp-question-bank-foundation`, or the separate `xtool` repository.
 - All further authorized changes remain on `feat/barkley-prep-foundation`.
-- Do not claim the expanded question-level audit is complete while any register remains `FURTHER_REVIEW_REQUIRED`.
+- All three authoritative individual audit registers now show zero `FURTHER_REVIEW_REQUIRED` questions.

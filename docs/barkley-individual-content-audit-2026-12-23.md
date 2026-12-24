@@ -56,14 +56,14 @@ The additional cross-record review also found missing reference lists in 78 reco
 - One matching audit record per question, with complete review scope and no unresolved findings for verified records.
 - Topic consistency and exact normalized-stem duplicates.
 
-A prior CI run exposed a validator null-guard defect, stale subject-count assertions, and missing-reference/taxonomy mismatches. These were repaired. The latest full local CI run passed, including question-bank checks, the 550-question mock exam, subject navigation, question rendering, progress persistence, keyboard operation, storage-failure handling, and mobile layout. A production-hosted browser smoke step has now been added for the next CI run.
+A prior CI run exposed a validator null-guard defect, stale subject-count assertions, and missing-reference/taxonomy mismatches. These were repaired. The current GitHub Actions run 51501873138 passed the full 158-test unit/structural suite, real-browser regression, cross-certification browser/storage-failure smoke, and production-hosted browser smoke.
 
 ## Final verification
 
 - Full GitHub Actions validation: **passed** (unit, structural, reference, inventory, FNP/CMC regression, and Barkley checks).
 - Real-browser regression: **passed**, including the full 550-question Barkley mock, scoring, missed-question review, subject navigation, persistence, keyboard operation, and storage-failure handling.
 - Production-hosted browser smoke: **passed** against `https://preped.onrender.com`, including all certification selectors, all 15 Barkley subjects, question launch/feedback, theme persistence, storage recovery, and mobile layout.
-- Render production deployment: **live** at commit `7506c8219d4cf4e2c402ab403a63545b126358f6`.
+- Render production deployment: **live** on the current audited application-content commit `c7dd2278aedb7910efc59e596ef30c7084564972` (`dep-dcm96gs0916s73borq2g`).
 - FNP and CMC question-bank data were not modified by this Barkley audit; only shared test/workflow coverage was updated.
 
 ## Subject inventory
@@ -89,4 +89,4 @@ A prior CI run exposed a validator null-guard defect, stale subject-count assert
 
 **Audit status: closed.** All 550 questions have completed individual audit records; all 541 original source answer keys match; no exact normalized duplicate stems remain; no missing reference lists or unresolved audit findings remain.
 
-**Current content checkpoint:** 550 / 550 questions have individual ledger entries; all 550 are marked `corrected_and_verified`. Structural/content remediation is committed, but the overall audit is not closed until the CI, production verification, and source reconciliation gates pass.
+**Current content checkpoint:** 550 / 550 questions have individual ledger entries; all 550 are marked `corrected_and_verified`. The CI, production-hosted browser regression, and source-reconciliation gates have passed. The Barkley individual content audit is closed.
