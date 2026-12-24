@@ -23,9 +23,9 @@
     "correctedDuringExpandedReview": 13,
     "unchangedQuestionsApprovedByPriorEvidence": 976,
     "currentBankQuestionCount": 1089,
-    "referenceInstances": 1277,
-    "uniqueReferenceUrls": 775,
-    "pre2022ReferenceInstances": 315,
+    "referenceInstances": 1278,
+    "uniqueReferenceUrls": 777,
+    "pre2022ReferenceInstances": 316,
     "pendingReferenceCurrencyReviewInstances": 0
   },
   "notes": [
@@ -34892,35 +34892,38 @@
       "outstandingIssues": []
     },
     {
-      "questionId": "FNP-RI-1023",
+      "questionId": "FNP-WHP-0155",
       "disposition": "APPROVED",
       "reviewDate": "2026-12-24",
       "reviewBasis": "EXPANDED_INDIVIDUAL_REVIEW",
-      "subjectId": "respiratory-infectious",
-      "learningObjective": "ICS-formoterol anti-inflammatory reliever strategy in adult asthma",
+      "subjectId": "womens-health-pregnancy-pediatrics",
+      "learningObjective": "fundal height discrepancy prompting ultrasound evaluation for fetal growth restriction",
       "difficulty": "moderate",
       "answerKey": "A",
-      "finding": "GINA 2026 prefers an ICS-containing reliever strategy (Track 1 ICS-formoterol) for adults and adolescents; SABA-only and LABA-only treatment are not preferred.",
+      "finding": "Original question independently authored and verified against current ACOG prenatal-care consensus and fetal-growth guidance. Fundal height is a screening measure; a discrepancy greater than 3 cm prompts ultrasonographic evaluation rather than a diagnosis of FGR.",
       "corrections": [],
-      "rationaleAndDistractors": "Correct answer and all three option-specific distractor explanations verified.",
+      "rationaleAndDistractors": "Correct next step and all three distractor explanations verified.",
       "referenceVerification": {
         "status": "VERIFIED",
-        "referenceCount": 1,
+        "referenceCount": 2,
         "sourceAudit": "data/fnp/reference-audit-current.json",
-        "url": "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"
+        "urls": [
+          "https://doi.org/10.1097/AOG.0000000000005889",
+          "https://doi.org/10.1097/AOG.0000000000004251"
+        ]
       },
       "certificationMappings": {
         "aanpcbFnpC": {
           "eligible": true,
-          "practiceDomain": "plan"
+          "practiceDomain": "diagnose"
         },
         "anccFnpBc": {
           "eligible": true,
-          "contentDomain": "implementation"
+          "contentDomain": "diagnosis"
         },
         "status": "VERIFIED_SEPARATELY"
       },
-      "duplicateAndOverlap": "No exact duplicate found in the bank; final automated overlap CI is required.",
+      "duplicateAndOverlap": "No exact or near-duplicate fundal-height/fetal-growth screening item found in the existing WHP inventory.",
       "formatting": "COMPLETE",
       "outstandingIssues": []
     }
