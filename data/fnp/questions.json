@@ -94203,5 +94203,257 @@
         "immunizing"
       ]
     }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-CV-1037",
+    "stem": "A 48-year-old adult with no known atherosclerotic cardiovascular disease has a routine lipid profile showing an LDL-C of 112 mg/dL. There is no prior lipoprotein(a) result. Which additional test is recommended at least once in adulthood to refine lifetime ASCVD risk assessment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A fasting lipoprotein(a) concentration"
+      },
+      {
+        "id": "B",
+        "text": "A lipoprotein(a) concentration, which does not require fasting"
+      },
+      {
+        "id": "C",
+        "text": "Annual apolipoprotein(a) genetic sequencing"
+      },
+      {
+        "id": "D",
+        "text": "A repeat LDL-C measurement every month for one year"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2026 ACC/AHA dyslipidemia guideline recommends measuring Lp(a) at least once in all adults for ASCVD risk assessment. Lp(a) is predominantly genetically determined, is relatively stable over time, and fasting is not required. An elevated result can support more intensive management of modifiable risk factors and cascade testing of first-degree relatives in appropriate settings.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Fasting is not required for Lp(a) measurement; it can be obtained with a routine lipid assessment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Clinical risk assessment uses a measured Lp(a) concentration; routine genetic sequencing is not recommended."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Serial monthly LDL-C testing is not recommended for this purpose and does not substitute for a once-in-adulthood Lp(a) assessment."
+        }
+      ]
+    },
+    "clinicalPearl": "Measure Lp(a) at least once in adulthood; fasting is unnecessary, and elevated values are a risk-enhancing factor.",
+    "references": [
+      {
+        "title": "2026 ACC/AHA Guideline on the Management of Dyslipidemia",
+        "organization": "American College of Cardiology and American Heart Association",
+        "url": "https://doi.org/10.1161/CIR.0000000000001423",
+        "year": 2026,
+        "accessedOn": "2026-12-24"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "once-in-adulthood lipoprotein(a) assessment for ASCVD risk",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-EMH-1029",
+    "stem": "A 59-year-old adult with type 2 diabetes has chronic kidney disease with an eGFR of 23 mL/min/1.73 m² and persistent albuminuria. The patient is not receiving dialysis and has no contraindication to an SGLT2 inhibitor. Which treatment approach is supported by current diabetes guidance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Avoid SGLT2 inhibitors because eGFR is below 30 mL/min/1.73 m²"
+      },
+      {
+        "id": "B",
+        "text": "Initiate an SGLT2 inhibitor for kidney and cardiovascular protection if otherwise appropriate, because eGFR is at least 20 mL/min/1.73 m²"
+      },
+      {
+        "id": "C",
+        "text": "Use an SGLT2 inhibitor only if the patient also has heart failure"
+      },
+      {
+        "id": "D",
+        "text": "Wait until eGFR falls below 15 mL/min/1.73 m² before considering kidney-protective therapy"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The ADA Standards of Care in Diabetes—2026 recommend an SGLT2 inhibitor for people with type 2 diabetes and CKD when eGFR is at least 20 mL/min/1.73 m² to reduce CKD progression and cardiovascular events. If tolerated, therapy is generally continued until kidney replacement therapy begins; assess volume status, genital infection risk, and sick-day/perioperative precautions.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The recommended eGFR threshold for kidney and cardiovascular benefit is at least 20 mL/min/1.73 m², not 30."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The CKD indication is independent of a concurrent heart-failure diagnosis."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Waiting for advanced kidney failure would forgo an evidence-based opportunity to slow CKD progression."
+        }
+      ]
+    },
+    "clinicalPearl": "For type 2 diabetes with CKD, consider an SGLT2 inhibitor at eGFR ≥20 mL/min/1.73 m² for kidney and cardiovascular protection.",
+    "references": [
+      {
+        "title": "Standards of Care in Diabetes—2026, Chronic Kidney Disease and Risk Management",
+        "organization": "American Diabetes Association",
+        "url": "https://diabetesjournals.org/care/issue/49/Supplement_1",
+        "year": 2026,
+        "accessedOn": "2026-12-24"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "SGLT2 inhibitor initiation threshold in type 2 diabetes with CKD",
+      "bodySystems": [
+        "endocrine",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "endocrine"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-RI-1023",
+    "stem": "A 64-year-old adult with COPD has had two moderate exacerbations requiring systemic corticosteroids despite adherence to a LABA/LAMA inhaler. The blood eosinophil count is 360 cells/µL, and there is no history of recurrent pneumonia. Which medication adjustment is most appropriate to discuss?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Replace both long-acting bronchodilators with inhaled corticosteroid monotherapy"
+      },
+      {
+        "id": "B",
+        "text": "Add an inhaled corticosteroid to the LABA/LAMA regimen to provide triple therapy"
+      },
+      {
+        "id": "C",
+        "text": "Discontinue maintenance inhalers and use short-acting albuterol only"
+      },
+      {
+        "id": "D",
+        "text": "Add an inhaled corticosteroid only during the next acute exacerbation"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "For COPD patients who continue to exacerbate on LABA/LAMA therapy, blood eosinophil count helps estimate the likelihood of benefit from adding an inhaled corticosteroid. A history of recurrent exacerbations and an eosinophil count of 360 cells/µL support escalation to ICS/LABA/LAMA triple therapy, with shared decision-making and monitoring for pneumonia and other adverse effects.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "ICS should not be used as monotherapy for COPD; long-acting bronchodilation should be maintained."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Stopping maintenance bronchodilators would remove effective baseline therapy in a patient with ongoing exacerbations."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "An ICS is a maintenance controller when indicated, not a rescue medication used only during an acute exacerbation."
+        }
+      ]
+    },
+    "clinicalPearl": "In COPD with exacerbations despite LABA/LAMA, use exacerbation history and blood eosinophils to guide ICS addition; do not use ICS alone.",
+    "references": [
+      {
+        "title": "Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 Report",
+        "organization": "Global Initiative for Chronic Obstructive Lung Disease",
+        "url": "https://goldcopd.org/2026-gold-report/",
+        "year": 2026,
+        "accessedOn": "2026-12-24"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "blood eosinophils and exacerbation history guiding ICS addition in COPD",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "respiratory"
+      ]
+    }
   }
 ]
