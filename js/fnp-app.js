@@ -26,13 +26,18 @@ let loadError = null;
 function notice(message, kind="") { const output=$("appMessage"); if(output){output.textContent=message||"";if(message)output.dataset.kind=kind;else delete output.dataset.kind;} if(kind==="error") console.error(message); }
 function escapeText(value) { return String(value ?? ""); }
 async function jsonFile(path) { const response=await fetch(path); if(!response.ok) throw new Error("Unable to load "+path+" ("+response.status+")"); return response.json(); }
-async function loadBank() {
-  try {
-    state.metadata=await jsonFile("./data/fnp/metadata.json");
+async function ensureFnpBankLoaded(){
+  if(!state.metadata)state.metadata=await jsonFile("./data/fnp/metadata.json");
+  if(!Array.isArray(state.banks["aanpcb-fnp-c"])){
     const fnpQuestions=await jsonFile("./"+state.metadata.masterQuestionFile);
     if(!Array.isArray(fnpQuestions))throw new Error("The FNP master question file must contain a JSON array.");
     state.banks["aanpcb-fnp-c"]=fnpQuestions;
     state.banks["ancc-fnp-bc"]=state.banks["aanpcb-fnp-c"];
+  }
+}
+async function loadBank() {
+  try {
+    await ensureFnpBankLoaded();
     await Promise.all(listCertifications().map(async config=>{
       if(config.blueprintPath)state.blueprints[config.id]=await jsonFile(config.blueprintPath);
       if(config.id===state.examId&&config.loadQuestionBank)state.banks[config.id]=await config.loadQuestionBank();
@@ -287,6 +292,8 @@ $("examSelect").addEventListener("change",async()=>{
   writeStored("selectedCertification", state.examId === "barkley-prep" ? state.examId : null);
   const config=getCertification(requestedExamId);
   try{
+    if(requestedExamId==="aanpcb-fnp-c"||requestedExamId==="ancc-fnp-bc")await ensureFnpBankLoaded();
+    if(requestId!==certificationLoadRequest)return;
     if(config.blueprintPath&&!state.blueprints[requestedExamId])state.blueprints[requestedExamId]=await jsonFile(config.blueprintPath);
     if(requestId!==certificationLoadRequest)return;
     if(!state.banks[requestedExamId]&&config.loadQuestionBank)state.banks[requestedExamId]=await config.loadQuestionBank();
