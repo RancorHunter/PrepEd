@@ -73,7 +73,7 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
   env.get("backToSubjects").click();
   env.get("categories").children[1].click();
   env.get("startSubject").click();
-  assert.equal(env.get("position").textContent,"1 / 84","a different section starts its own independent session");
+  assert.equal(env.get("position").textContent,"1 / 85","a different section starts its own independent session");
   env.get("exitSession").click();
   env.get("backToSubjects").click();
   env.get("categories").children[0].click();
