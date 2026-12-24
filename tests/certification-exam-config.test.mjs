@@ -23,7 +23,7 @@ test("ANCC FNP-BC mock exam uses 175 items, 150 scored, 25 pretest, and 210 minu
   assert.deepEqual(blueprint.domains.map(domain => domain.scoredItems), [26, 25, 29, 50, 20]);
   assert.deepEqual(blueprint.domains.map(domain => domain.publishedPercent), [17, 17, 19, 33, 13]);
   assert.equal(blueprint.source.effectiveDate, "2026-10-30");
-  assert.match(blueprint.source.testContentOutline, /family-nurse-practitioner-tco_04062026\\.pdf/);
+  assert.match(blueprint.source.testContentOutline, /family-nurse-practitioner-tco_04062026\.pdf$/);
   assert.ok(blueprint.notes.some(note => note.includes("responsible and ethical use of information technology")));
 });
 
