@@ -2,10 +2,10 @@
   "schemaVersion": "1.1.0",
   "banks": {
     "fnp": {
-      "questionCount": 1091,
+      "questionCount": 1092,
       "reviewStatusField": "reviewStatus",
       "statusCounts": {
-        "clinically_reviewed": 1091
+        "clinically_reviewed": 1092
       },
       "queuedCount": 0,
       "queue": [],
@@ -13,17 +13,17 @@
         "editorialReview": {
           "statusField": "reviewStatus",
           "completedStatus": "clinically_reviewed",
-          "completedCount": 1091,
+          "completedCount": 1092,
           "queuedCount": 0,
           "statusCounts": {
-            "clinically_reviewed": 1091
+            "clinically_reviewed": 1092
           }
         },
         "independentClinicalReviewAndRelease": {
           "status": "editorial_review_complete_pending_independent_clinical_review_and_release_approval",
           "approvedStatus": "approved_for_release",
           "approvedCount": 0,
-          "pendingApprovalCount": 1091,
+          "pendingApprovalCount": 1092,
           "pendingQuestionIds": [
             "FNP-APM-0001",
             "FNP-APM-0002",
@@ -287,6 +287,7 @@
             "FNP-DH-0972",
             "FNP-DH-0993",
             "FNP-DH-0994",
+            "FNP-DH-0995",
             "FNP-EMH-0001",
             "FNP-EMH-0003",
             "FNP-EMH-0004",
@@ -1117,7 +1118,7 @@
             "FNP-WHP-1025",
             "FNP-WHP-1026"
           ],
-          "note": "All 1,091 question records currently carry reviewStatus clinically_reviewed. This is the editorial review state, not independent clinician sign-off. Release approval remains a separate status."
+          "note": "All 1,092 question records currently carry reviewStatus clinically_reviewed. This is the editorial review state, not independent clinician sign-off. Release approval remains a separate status."
         }
       }
     },
