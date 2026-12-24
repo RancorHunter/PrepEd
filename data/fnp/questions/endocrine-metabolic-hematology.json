@@ -8368,64 +8368,64 @@
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-EMH-1029",
-    "stem": "A 59-year-old adult with type 2 diabetes has chronic kidney disease with an eGFR of 23 mL/min/1.73 m² and persistent albuminuria. The patient is not receiving dialysis and has no contraindication to an SGLT2 inhibitor. Which treatment approach is supported by current diabetes guidance?",
+    "stem": "A 58-year-old adult with stage 4 chronic kidney disease who is not receiving dialysis has hemoglobin 9.8 g/dL, ferritin 180 ng/mL, and transferrin saturation 20%. There is no active infection or evidence of ongoing blood loss. Which initial treatment is supported by the 2026 KDIGO anemia guideline?",
     "options": [
       {
         "id": "A",
-        "text": "Avoid SGLT2 inhibitors because eGFR is below 30 mL/min/1.73 m²"
+        "text": "Begin iron supplementation, selecting oral or intravenous therapy according to severity, preferences, tolerability, availability, and cost"
       },
       {
         "id": "B",
-        "text": "Initiate an SGLT2 inhibitor for kidney and cardiovascular protection if otherwise appropriate, because eGFR is at least 20 mL/min/1.73 m²"
+        "text": "Start an erythropoiesis-stimulating agent before correcting iron deficiency"
       },
       {
         "id": "C",
-        "text": "Use an SGLT2 inhibitor only if the patient also has heart failure"
+        "text": "Withhold iron because ferritin is above 100 ng/mL"
       },
       {
         "id": "D",
-        "text": "Wait until eGFR falls below 15 mL/min/1.73 m² before considering kidney-protective therapy"
+        "text": "Transfuse red blood cells to normalize hemoglobin immediately"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "The ADA Standards of Care in Diabetes—2026 recommend an SGLT2 inhibitor for people with type 2 diabetes and CKD when eGFR is at least 20 mL/min/1.73 m² to reduce CKD progression and cardiovascular events. If tolerated, therapy is generally continued until kidney replacement therapy begins; assess volume status, genital infection risk, and sick-day/perioperative precautions.",
+      "correctAnswer": "For people with anemia and CKD who are not receiving hemodialysis, KDIGO 2026 suggests initiating iron when ferritin is 100–300 ng/mL and transferrin saturation is below 25%. With ferritin 180 ng/mL and TSAT 20%, iron treatment is appropriate. Route selection should reflect patient values, degree of anemia and iron deficiency, tolerability, availability, and cost. Correctable causes should be addressed before considering ESA therapy.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "The recommended eGFR threshold for kidney and cardiovascular benefit is at least 20 mL/min/1.73 m², not 30."
+          "optionId": "B",
+          "whyIncorrect": "Iron deficiency should be addressed before initiating an ESA; otherwise response may be limited and ESA exposure increased."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "The CKD indication is independent of a concurrent heart-failure diagnosis."
+          "whyIncorrect": "For nondialysis CKD, ferritin 100–300 ng/mL with TSAT below 25% is within the guideline-supported iron-initiation range."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Waiting for advanced kidney failure would forgo an evidence-based opportunity to slow CKD progression."
+          "whyIncorrect": "A stable patient with chronic anemia at this hemoglobin level does not automatically require transfusion to normalize hemoglobin; iron deficiency should be treated and decisions individualized."
         }
       ]
     },
-    "clinicalPearl": "For type 2 diabetes with CKD, consider an SGLT2 inhibitor at eGFR ≥20 mL/min/1.73 m² for kidney and cardiovascular protection.",
+    "clinicalPearl": "In nondialysis CKD with anemia, consider iron when ferritin is 100–300 ng/mL and TSAT is below 25%; correct iron deficiency before ESA therapy.",
     "references": [
       {
-        "title": "Standards of Care in Diabetes—2026, Chronic Kidney Disease and Risk Management",
-        "organization": "American Diabetes Association",
-        "url": "https://diabetesjournals.org/care/issue/49/Supplement_1",
+        "title": "KDIGO 2026 Clinical Practice Guideline for the Management of Anemia in Chronic Kidney Disease",
+        "organization": "Kidney Disease: Improving Global Outcomes",
+        "url": "https://kdigo.org/guidelines/anemia-in-ckd/",
         "year": 2026,
         "accessedOn": "2026-12-24"
       }
     ],
     "taxonomy": {
       "subjectId": "endocrine-metabolic-hematology",
-      "subtopic": "SGLT2 inhibitor initiation threshold in type 2 diabetes with CKD",
+      "subtopic": "iron initiation thresholds for anemia in nondialysis CKD",
       "bodySystems": [
-        "endocrine",
+        "hematopoietic",
         "genitourinary-and-renal"
       ],
       "ageGroups": [
         "middle-adult"
       ],
-      "difficulty": "moderate"
+      "difficulty": "hard"
     },
     "examMappings": {
       "aanpcbFnpC": {
@@ -8440,14 +8440,14 @@
     "reviewStatus": "clinically_reviewed",
     "anccClassifications": {
       "bodySystems": [
-        "endocrine",
+        "hematopoietic",
         "genitourinary-and-renal"
       ],
       "ageGroups": [
         "adult"
       ],
       "drugAgents": [
-        "endocrine"
+        "hematologic"
       ]
     }
   }
