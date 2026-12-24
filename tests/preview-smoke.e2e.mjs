@@ -203,7 +203,7 @@ try {
   await fnpRecoveryPage.route("**/data/fnp/metadata.json", async route => {
     if (failFnpMetadataOnce) {
       failFnpMetadataOnce = false;
-      await route.abort();
+      await route.fulfill({ status: 503, body: "simulated temporary metadata failure" });
       return;
     }
     await route.continue();
@@ -226,7 +226,7 @@ try {
   await recoveryPage.route("**/content/cmc/batches/batch-001.json", async route => {
     if (failCmcOnce) {
       failCmcOnce = false;
-      await route.abort();
+      await route.fulfill({ status: 503, body: "simulated temporary CMC batch failure" });
       return;
     }
     await route.continue();
