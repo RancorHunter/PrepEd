@@ -8,7 +8,7 @@ import { getCertification } from "../js/certification-registry.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = relative => JSON.parse(fs.readFileSync(path.join(root, relative), "utf8"));
-const batches = Array.from({ length: 21 }, (_, index) => {
+const batches = Array.from({ length: 22 }, (_, index) => {
   const number = String(index + 1).padStart(3, "0");
   const batch = read("content/cmc/batches/batch-" + number + ".json");
   return Array.isArray(batch) ? batch : batch.questions;
