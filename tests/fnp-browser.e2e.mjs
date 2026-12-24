@@ -135,7 +135,7 @@ try{
   await page.locator("#examSelect").selectOption("ancc-fnp-bc");
   await page.locator("#categories .cat").first().click();
   assert.equal(await page.locator("#subjectDetail").isVisible(),true,"switching to ANCC from the selector loads its subject browser");
-  assert.ok(Number((await page.locator("#subjectQuestionCount").textContent()).match(/\\d+/)?.[0])>0,"ANCC subject has eligible questions");
+  assert.ok(Number((await page.locator("#subjectQuestionCount").textContent()).match(/\d+/)?.[0])>0,"ANCC subject has eligible questions");
   await page.locator("#backToSubjects").click();
   await page.locator("#examSelect").selectOption("aanpcb-fnp-c");
   await page.locator("#categories .cat").first().click();
