@@ -353,7 +353,7 @@ try{
   assert.equal(aanResult.pretest,15);
   await aanMock.close();
 
-  // AACN CMC: load its separate 1,026-question bank, clickable domain sections,
+  // AACN CMC: load its separate 1,029-question bank, clickable domain sections,
   // and 90-item mock with 75 scored and 15 simulated pretest items.
   const cmcPage=await context.newPage();
   await cmcPage.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
@@ -388,7 +388,7 @@ try{
   await cmcPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1029");
   const cmcAnswerIndex=await cmcPage.evaluate(async()=>{
     const out={};
-    for(let n=1;n<=21;n++){
+    for(let n=1;n<=22;n++){
       const name="batch-"+String(n).padStart(3,"0")+".json";
       const response=await fetch("./content/cmc/batches/"+name);
       if(!response.ok)throw new Error("Missing CMC batch "+name);
@@ -615,7 +615,7 @@ try{
   await release.locator("#position").waitFor();
   await completeSession(release,answerIndex,{wrongAt:0});
 
-  // Standard CMC mode exposes the 1,026 evidence-based questions.
+  // Standard CMC mode exposes the 1,029 evidence-based questions.
   const cmcRelease=await context.newPage();
   await cmcRelease.goto(baseURL+"/fnp.html?certification=cmc",{waitUntil:"networkidle"});
   await cmcRelease.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1029");
