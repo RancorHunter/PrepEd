@@ -133,14 +133,14 @@ The following functionality is implemented and covered by the current browser re
 - Question loading, answer feedback, progress, and storage-failure handling.
 - Four-certification and mobile production smoke checks.
 
-Latest full GitHub Actions run `51504256681` (run 3397) completed successfully:
+Latest full GitHub Actions run `51619689913` on commit `68ad00f82ec23c5239379039b179d9e21539c95e` completed successfully:
 - Unit/structural/reference/review-inventory checks: passed.
 - Real-browser regression: passed, including the new dark-mode persistence and AANPCB/ANCC selector-switching assertions.
 - Cross-certification browser/storage-failure smoke tests: passed.
 - Production-hosted smoke tests for FNP, CMC, Barkley, and mobile layout: passed.
 - Test totals: 161 passed, 0 failed, 0 skipped.
 
-The run on commit `971bb271dc4fc2b8db222fe8b0882308d9e0b7bf` completed all steps successfully: the 161-test suite (161 passed, 0 failed, 0 skipped), FNP and CMC overlap artifact generation, real-browser regression, cross-certification browser/storage-failure smoke, and production-hosted browser smoke against `https://preped.onrender.com`. The Render deployment `dep-dcm9ebbbc2fs73bodsl0` for the same application-content commit is live.
+The run on commit `68ad00f82ec23c5239379039b179d9e21539c95e` completed all steps successfully: the 161-test suite (161 passed, 0 failed, 0 skipped), FNP and CMC overlap artifact generation, real-browser regression, cross-certification browser/storage-failure smoke, and production-hosted browser smoke against `https://preped.onrender.com`. No production deployment was performed as part of this authorization. The final provenance/status-only update is validated by the subsequent branch-head workflow.
 
 ## 8. Remaining work
 
