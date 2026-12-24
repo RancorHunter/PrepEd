@@ -8364,5 +8364,91 @@
       ],
       "drugAgents": []
     }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-EMH-1029",
+    "stem": "A 59-year-old adult with type 2 diabetes has chronic kidney disease with an eGFR of 23 mL/min/1.73 m² and persistent albuminuria. The patient is not receiving dialysis and has no contraindication to an SGLT2 inhibitor. Which treatment approach is supported by current diabetes guidance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Avoid SGLT2 inhibitors because eGFR is below 30 mL/min/1.73 m²"
+      },
+      {
+        "id": "B",
+        "text": "Initiate an SGLT2 inhibitor for kidney and cardiovascular protection if otherwise appropriate, because eGFR is at least 20 mL/min/1.73 m²"
+      },
+      {
+        "id": "C",
+        "text": "Use an SGLT2 inhibitor only if the patient also has heart failure"
+      },
+      {
+        "id": "D",
+        "text": "Wait until eGFR falls below 15 mL/min/1.73 m² before considering kidney-protective therapy"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The ADA Standards of Care in Diabetes—2026 recommend an SGLT2 inhibitor for people with type 2 diabetes and CKD when eGFR is at least 20 mL/min/1.73 m² to reduce CKD progression and cardiovascular events. If tolerated, therapy is generally continued until kidney replacement therapy begins; assess volume status, genital infection risk, and sick-day/perioperative precautions.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "The recommended eGFR threshold for kidney and cardiovascular benefit is at least 20 mL/min/1.73 m², not 30."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The CKD indication is independent of a concurrent heart-failure diagnosis."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Waiting for advanced kidney failure would forgo an evidence-based opportunity to slow CKD progression."
+        }
+      ]
+    },
+    "clinicalPearl": "For type 2 diabetes with CKD, consider an SGLT2 inhibitor at eGFR ≥20 mL/min/1.73 m² for kidney and cardiovascular protection.",
+    "references": [
+      {
+        "title": "Standards of Care in Diabetes—2026, Chronic Kidney Disease and Risk Management",
+        "organization": "American Diabetes Association",
+        "url": "https://diabetesjournals.org/care/issue/49/Supplement_1",
+        "year": 2026,
+        "accessedOn": "2026-12-24"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine-metabolic-hematology",
+      "subtopic": "SGLT2 inhibitor initiation threshold in type 2 diabetes with CKD",
+      "bodySystems": [
+        "endocrine",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "endocrine",
+        "genitourinary-and-renal"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "endocrine"
+      ]
+    }
   }
 ]
