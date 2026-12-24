@@ -196,6 +196,33 @@ try {
   assert.equal(mobileLayoutFits, true, "mobile layout has no horizontal page overflow");
   assert.deepEqual(pageErrors, [], "no uncaught browser page errors");
 
+  // A transient bank-load failure must recover after selecting another view
+  // and retrying the original certification.
+  const recoveryPage = await browser.newPage({ viewport: { width: 1280, height: 800 } });
+  let failCmcOnce = true;
+  await recoveryPage.route("**/content/cmc/batches/batch-001.json", async route => {
+    if (failCmcOnce) {
+      failCmcOnce = false;
+      await route.abort();
+      return;
+    }
+    await route.continue();
+  });
+  await recoveryPage.goto(baseUrl + "/fnp.html?certification=aanpcb-fnp-c", { waitUntil: "domcontentloaded" });
+  await waitForBankCountOn(recoveryPage, 1093);
+  await recoveryPage.locator("#examSelect").selectOption("cmc");
+  await recoveryPage.waitForFunction(() => /Unable to load CMC batch 001/.test(document.querySelector("#appMessage")?.textContent || ""));
+  await recoveryPage.locator("#examSelect").selectOption("aanpcb-fnp-c");
+  await waitForBankCountOn(recoveryPage, 1093);
+  await recoveryPage.locator('[data-mode="quick"]').click();
+  await recoveryPage.locator("#questionArea.active").waitFor({ timeout: 30000 });
+  assert.equal(await recoveryPage.locator("#position").textContent(), "1 / 10", "a successful certification switch clears a prior load error and restores study mode");
+  await recoveryPage.locator("#exitSession").click();
+  await recoveryPage.locator("#examSelect").selectOption("cmc");
+  await waitForBankCountOn(recoveryPage, 1030);
+  assert.equal(await recoveryPage.locator("#appMessage").textContent(), "", "a successful bank retry clears the load error");
+  await recoveryPage.close();
+
   // A delayed failure from an abandoned certification request must not poison
   // the newly selected certification or leave its study modes disabled.
   const racePage = await browser.newPage({ viewport: { width: 1280, height: 800 } });
