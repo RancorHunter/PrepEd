@@ -21,3 +21,6 @@ services:
       - path: /*
         name: Strict-Transport-Security
         value: max-age=31536000
+      - path: /*
+        name: Content-Security-Policy
+        value: "default-src 'self'; script-src 'self' https://esm.sh; style-src 'self' 'unsafe-inline'; connect-src 'self' https://ljawmtymhkdqgbkudzmi.supabase.co wss://ljawmtymhkdqgbkudzmi.supabase.co; img-src 'self' data: blob:; font-src 'self' data:; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'; upgrade-insecure-requests"
