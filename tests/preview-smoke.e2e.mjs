@@ -196,6 +196,29 @@ try {
   assert.equal(mobileLayoutFits, true, "mobile layout has no horizontal page overflow");
   assert.deepEqual(pageErrors, [], "no uncaught browser page errors");
 
+  // A failed initial FNP metadata fetch must be recoverable by changing views
+  // and returning to either FNP certification.
+  const fnpRecoveryPage = await browser.newPage({ viewport: { width: 1280, height: 800 } });
+  let failFnpMetadataOnce = true;
+  await fnpRecoveryPage.route("**/data/fnp/metadata.json", async route => {
+    if (failFnpMetadataOnce) {
+      failFnpMetadataOnce = false;
+      await route.abort();
+      return;
+    }
+    await route.continue();
+  });
+  await fnpRecoveryPage.goto(baseUrl + "/fnp.html?certification=aanpcb-fnp-c", { waitUntil: "domcontentloaded" });
+  await fnpRecoveryPage.waitForFunction(() => /Unable to load \.\/data\/fnp\/metadata\.json/.test(document.querySelector("#appMessage")?.textContent || ""));
+  await fnpRecoveryPage.locator("#examSelect").selectOption("cmc");
+  await waitForBankCountOn(fnpRecoveryPage, 1030);
+  await fnpRecoveryPage.locator("#examSelect").selectOption("ancc-fnp-bc");
+  await waitForBankCountOn(fnpRecoveryPage, 1093);
+  await fnpRecoveryPage.locator('[data-mode="quick"]').click();
+  await fnpRecoveryPage.locator("#questionArea.active").waitFor({ timeout: 30000 });
+  assert.equal(await fnpRecoveryPage.locator("#position").textContent(), "1 / 10", "FNP question modes recover after a failed initial metadata request");
+  await fnpRecoveryPage.close();
+
   // A transient bank-load failure must recover after selecting another view
   // and retrying the original certification.
   const recoveryPage = await browser.newPage({ viewport: { width: 1280, height: 800 } });
