@@ -70,12 +70,12 @@ async function verifyQuickQuestion(certification, expectedCount) {
 
 try {
   await page.goto(baseUrl + "/fnp.html?certification=aanpcb-fnp-c", { waitUntil: "domcontentloaded" });
-  await waitForBankCount(1086);
+  await waitForBankCount(1087);
   assert.deepEqual(await subjectNames(), expectedFnp, "AANPCB displays its complete subject list without the content-plan panel");
   assert.equal(await page.locator("h2").filter({hasText:/content plan/i}).count(), 0);
 
   await page.locator("#examSelect").selectOption("ancc-fnp-bc");
-  await waitForBankCount(1086);
+  await waitForBankCount(1087);
   assert.deepEqual(await subjectNames(), expectedFnp, "ANCC selector updates to the shared FNP subject list");
 
   await page.locator("#examSelect").selectOption("cmc");
@@ -87,36 +87,36 @@ try {
   const barkleySubjects = await subjectNames();
   assert.equal(barkleySubjects.length, 15, "Barkley exposes all 15 subjects without count ratios");
 
-  await verifySubjectNavigation("aanpcb-fnp-c", 1086);
-  await verifySubjectNavigation("ancc-fnp-bc", 1086);
+  await verifySubjectNavigation("aanpcb-fnp-c", 1087);
+  await verifySubjectNavigation("ancc-fnp-bc", 1087);
   await verifySubjectNavigation("cmc", 1026);
   await verifySubjectNavigation("barkley-prep", 550);
 
-  await verifyQuickQuestion("aanpcb-fnp-c", 1086);
-  await verifyQuickQuestion("ancc-fnp-bc", 1086);
+  await verifyQuickQuestion("aanpcb-fnp-c", 1087);
+  await verifyQuickQuestion("ancc-fnp-bc", 1087);
   await verifyQuickQuestion("cmc", 1026);
   await verifyQuickQuestion("barkley-prep", 550);
 
 
   // Verify Graphite & Ice Blue dark mode toggles and persists across reloads.
   await page.goto(baseUrl + "/fnp.html?certification=aanpcb-fnp-c", { waitUntil: "domcontentloaded" });
-  await waitForBankCount(1086);
+  await waitForBankCount(1087);
   const themeToggle = page.locator("#themeToggle");
   assert.equal(await themeToggle.isVisible(), true, "the global theme toggle is visible");
   await themeToggle.click();
   await page.waitForFunction(() => document.documentElement.dataset.theme === "dark");
   await page.reload({ waitUntil: "domcontentloaded" });
-  await waitForBankCount(1086);
+  await waitForBankCount(1087);
   assert.equal(await page.locator("html").getAttribute("data-theme"), "dark", "dark mode persists after reload");
   await page.locator("#themeToggle").click();
   await page.waitForFunction(() => document.documentElement.dataset.theme === "light");
   await page.reload({ waitUntil: "domcontentloaded" });
-  await waitForBankCount(1086);
+  await waitForBankCount(1087);
   assert.equal(await page.locator("html").getAttribute("data-theme"), "light", "light mode persists after reload");
 
   // Verify that the primary study flow is fully keyboard-operable.
   await page.goto(baseUrl + "/fnp.html?certification=aanpcb-fnp-c", { waitUntil: "domcontentloaded" });
-  await waitForBankCount(1086);
+  await waitForBankCount(1087);
   const quickMode = page.locator('[data-mode="quick"]');
   await quickMode.focus();
   assert.equal(await quickMode.evaluate(element => element.tagName), "BUTTON");
@@ -154,7 +154,7 @@ try {
   });
   try {
     await storagePage.goto(baseUrl + "/fnp.html?certification=aanpcb-fnp-c", { waitUntil: "domcontentloaded" });
-    await waitForBankCountOn(storagePage, 1086);
+    await waitForBankCountOn(storagePage, 1087);
     await storagePage.locator('[data-mode="quick"]').click();
     await storagePage.locator("#questionArea.active").waitFor({ timeout: 30000 });
     await storagePage.locator(".option").first().click();
@@ -170,7 +170,7 @@ try {
       return saved?.attempts?.length === 1;
     });
     await storagePage.reload({ waitUntil: "domcontentloaded" });
-    await waitForBankCountOn(storagePage, 1086);
+    await waitForBankCountOn(storagePage, 1087);
     assert.equal(await storagePage.evaluate(() => {
       const saved = JSON.parse(localStorage.getItem("preped:fnp:v1:progress:aanpcb-fnp-c") || "null");
       return saved?.attempts?.length || 0;
