@@ -31,6 +31,8 @@ jobs:
           cache: npm
       - name: Install locked dependencies
         run: npm ci
+      - name: Audit locked npm dependencies
+        run: npm audit --audit-level=high
       - name: Run question-bank, reference, review-inventory, and unit checks
         run: npm run check
       - name: Generate FNP objective-overlap audit artifact
