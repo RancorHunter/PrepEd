@@ -7251,61 +7251,61 @@
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-RI-1023",
-    "stem": "A 64-year-old adult with COPD has had two moderate exacerbations requiring systemic corticosteroids despite adherence to a LABA/LAMA inhaler. The blood eosinophil count is 360 cells/µL, and there is no history of recurrent pneumonia. Which medication adjustment is most appropriate to discuss?",
+    "stem": "A 29-year-old adult with asthma uses a short-acting bronchodilator only a few times per month. The patient has no current inhaled corticosteroid prescription and asks whether a rescue inhaler alone is sufficient. Which treatment approach is preferred by the 2026 GINA strategy for adults and adolescents?",
     "options": [
       {
         "id": "A",
-        "text": "Replace both long-acting bronchodilators with inhaled corticosteroid monotherapy"
+        "text": "As-needed low-dose ICS-formoterol as an anti-inflammatory reliever"
       },
       {
         "id": "B",
-        "text": "Add an inhaled corticosteroid to the LABA/LAMA regimen to provide triple therapy"
+        "text": "SABA-only treatment with no inhaled corticosteroid exposure"
       },
       {
         "id": "C",
-        "text": "Discontinue maintenance inhalers and use short-acting albuterol only"
+        "text": "Daily oral prednisone for prevention"
       },
       {
         "id": "D",
-        "text": "Add an inhaled corticosteroid only during the next acute exacerbation"
+        "text": "Long-acting beta-agonist monotherapy as needed"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "For COPD patients who continue to exacerbate on LABA/LAMA therapy, blood eosinophil count helps estimate the likelihood of benefit from adding an inhaled corticosteroid. A history of recurrent exacerbations and an eosinophil count of 360 cells/µL support escalation to ICS/LABA/LAMA triple therapy, with shared decision-making and monitoring for pneumonia and other adverse effects.",
+      "correctAnswer": "GINA 2026 prefers Track 1 treatment using low-dose ICS-formoterol as an anti-inflammatory reliever for adults and adolescents with asthma. This approach provides rapid bronchodilation while delivering inhaled corticosteroid with symptom relief, reducing the risk associated with SABA-only treatment. The exact regimen should be selected according to symptom pattern, risk, local approval, and shared decision-making.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "ICS should not be used as monotherapy for COPD; long-acting bronchodilation should be maintained."
+          "optionId": "B",
+          "whyIncorrect": "SABA-only treatment does not address airway inflammation and is not the preferred GINA approach for adults and adolescents."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Stopping maintenance bronchodilators would remove effective baseline therapy in a patient with ongoing exacerbations."
+          "whyIncorrect": "Daily systemic corticosteroids are not appropriate for mild asthma because of substantial adverse effects."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "An ICS is a maintenance controller when indicated, not a rescue medication used only during an acute exacerbation."
+          "whyIncorrect": "LABA monotherapy is unsafe in asthma because it does not provide anti-inflammatory treatment."
         }
       ]
     },
-    "clinicalPearl": "In COPD with exacerbations despite LABA/LAMA, use exacerbation history and blood eosinophils to guide ICS addition; do not use ICS alone.",
+    "clinicalPearl": "For adults and adolescents with asthma, GINA 2026 prefers an ICS-containing reliever strategy; avoid SABA-only or LABA-only treatment.",
     "references": [
       {
-        "title": "Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 Report",
-        "organization": "Global Initiative for Chronic Obstructive Lung Disease",
-        "url": "https://goldcopd.org/2026-gold-report/",
+        "title": "Global Strategy for Asthma Management and Prevention, 2026",
+        "organization": "Global Initiative for Asthma",
+        "url": "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf",
         "year": 2026,
         "accessedOn": "2026-12-24"
       }
     ],
     "taxonomy": {
       "subjectId": "respiratory-infectious",
-      "subtopic": "blood eosinophils and exacerbation history guiding ICS addition in COPD",
+      "subtopic": "ICS-formoterol anti-inflammatory reliever strategy in adult asthma",
       "bodySystems": [
         "respiratory"
       ],
       "ageGroups": [
-        "middle-adult"
+        "young-adult"
       ],
       "difficulty": "moderate"
     },
@@ -7316,7 +7316,7 @@
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "planning"
+        "contentDomain": "implementation"
       }
     },
     "reviewStatus": "clinically_reviewed",
