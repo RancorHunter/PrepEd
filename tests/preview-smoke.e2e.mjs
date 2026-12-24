@@ -70,16 +70,16 @@ async function verifyQuickQuestion(certification, expectedCount) {
 
 try {
   await page.goto(baseUrl + "/fnp.html?certification=aanpcb-fnp-c", { waitUntil: "domcontentloaded" });
-  await waitForBankCount(1090);
+  await waitForBankCount(1092);
   assert.deepEqual(await subjectNames(), expectedFnp, "AANPCB displays its complete subject list without the content-plan panel");
   assert.equal(await page.locator("h2").filter({hasText:/content plan/i}).count(), 0);
 
   await page.locator("#examSelect").selectOption("ancc-fnp-bc");
-  await waitForBankCount(1090);
+  await waitForBankCount(1092);
   assert.deepEqual(await subjectNames(), expectedFnp, "ANCC selector updates to the shared FNP subject list");
 
   await page.locator("#examSelect").selectOption("cmc");
-  await waitForBankCount(1029);
+  await waitForBankCount(1030);
   assert.deepEqual(await subjectNames(), expectedCmc, "CMC selector updates to its four study domains");
 
   await page.locator("#examSelect").selectOption("barkley-prep");
@@ -87,36 +87,36 @@ try {
   const barkleySubjects = await subjectNames();
   assert.equal(barkleySubjects.length, 15, "Barkley exposes all 15 subjects without count ratios");
 
-  await verifySubjectNavigation("aanpcb-fnp-c", 1090);
-  await verifySubjectNavigation("ancc-fnp-bc", 1090);
-  await verifySubjectNavigation("cmc", 1029);
+  await verifySubjectNavigation("aanpcb-fnp-c", 1092);
+  await verifySubjectNavigation("ancc-fnp-bc", 1092);
+  await verifySubjectNavigation("cmc", 1030);
   await verifySubjectNavigation("barkley-prep", 553);
 
-  await verifyQuickQuestion("aanpcb-fnp-c", 1090);
-  await verifyQuickQuestion("ancc-fnp-bc", 1090);
-  await verifyQuickQuestion("cmc", 1029);
+  await verifyQuickQuestion("aanpcb-fnp-c", 1092);
+  await verifyQuickQuestion("ancc-fnp-bc", 1092);
+  await verifyQuickQuestion("cmc", 1030);
   await verifyQuickQuestion("barkley-prep", 553);
 
 
   // Verify Graphite & Ice Blue dark mode toggles and persists across reloads.
   await page.goto(baseUrl + "/fnp.html?certification=aanpcb-fnp-c", { waitUntil: "domcontentloaded" });
-  await waitForBankCount(1090);
+  await waitForBankCount(1092);
   const themeToggle = page.locator("#themeToggle");
   assert.equal(await themeToggle.isVisible(), true, "the global theme toggle is visible");
   await themeToggle.click();
   await page.waitForFunction(() => document.documentElement.dataset.theme === "dark");
   await page.reload({ waitUntil: "domcontentloaded" });
-  await waitForBankCount(1090);
+  await waitForBankCount(1092);
   assert.equal(await page.locator("html").getAttribute("data-theme"), "dark", "dark mode persists after reload");
   await page.locator("#themeToggle").click();
   await page.waitForFunction(() => document.documentElement.dataset.theme === "light");
   await page.reload({ waitUntil: "domcontentloaded" });
-  await waitForBankCount(1090);
+  await waitForBankCount(1092);
   assert.equal(await page.locator("html").getAttribute("data-theme"), "light", "light mode persists after reload");
 
   // Verify that the primary study flow is fully keyboard-operable.
   await page.goto(baseUrl + "/fnp.html?certification=aanpcb-fnp-c", { waitUntil: "domcontentloaded" });
-  await waitForBankCount(1090);
+  await waitForBankCount(1092);
   const quickMode = page.locator('[data-mode="quick"]');
   await quickMode.focus();
   assert.equal(await quickMode.evaluate(element => element.tagName), "BUTTON");
@@ -154,7 +154,7 @@ try {
   });
   try {
     await storagePage.goto(baseUrl + "/fnp.html?certification=aanpcb-fnp-c", { waitUntil: "domcontentloaded" });
-    await waitForBankCountOn(storagePage, 1090);
+    await waitForBankCountOn(storagePage, 1092);
     await storagePage.locator('[data-mode="quick"]').click();
     await storagePage.locator("#questionArea.active").waitFor({ timeout: 30000 });
     await storagePage.locator(".option").first().click();
@@ -170,7 +170,7 @@ try {
       return saved?.attempts?.length === 1;
     });
     await storagePage.reload({ waitUntil: "domcontentloaded" });
-    await waitForBankCountOn(storagePage, 1090);
+    await waitForBankCountOn(storagePage, 1092);
     assert.equal(await storagePage.evaluate(() => {
       const saved = JSON.parse(localStorage.getItem("preped:fnp:v1:progress:aanpcb-fnp-c") || "null");
       return saved?.attempts?.length || 0;
@@ -182,7 +182,7 @@ try {
 
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto(baseUrl + "/fnp.html?certification=cmc", { waitUntil: "domcontentloaded" });
-  await waitForBankCount(1029);
+  await waitForBankCount(1030);
   const mobileLayoutFits = await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth);
   assert.equal(mobileLayoutFits, true, "mobile layout has no horizontal page overflow");
   assert.deepEqual(pageErrors, [], "no uncaught browser page errors");
