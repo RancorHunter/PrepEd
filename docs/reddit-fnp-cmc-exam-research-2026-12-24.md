@@ -206,7 +206,7 @@ This is the share of bank records carrying each mapping, **not** a claim that th
 
 ### CMC integration decision
 
-The CMC bank remains at **1,029** questions and 22 batches. No Reddit-derived CMC question was inserted in this pass because the bank already contains substantial material in the strongest reported topic clusters, including digoxin toxicity, temporary pacemaker oversensing/undersensing, cardiac tamponade, IABP timing, LVAD alarms, PA catheter waveforms, valve disorders, SGLT2 sick-day management, and HFrEF medication optimization. A complete semantic comparison of all 1,029 CMC items is still required before adding another question; a keyword-only sample is not enough to justify a new item.
+The CMC bank previously contained 1,029 questions and 22 batches. It already covered the major reported topic clusters, including digoxin toxicity, temporary pacing, tamponade, IABP timing, LVAD alarms, PA catheter waveforms, valve disorders, SGLT2 sick-day management, and HFrEF medication optimization. However, the two existing digoxin items (CMC-0081 and CMC-0982) addressed toxicity recognition and antidote use, not interpretation of an early post-dose serum concentration. A distinct original item was therefore added as CMC-1030 in a new 23rd batch. This question tests timing of a post-distribution concentration and clinical interpretation in renal impairment; it is not a paraphrase of a Reddit-recalled question.
 
 
 ### Additional FNP candidate threads reviewed in comment-level detail
@@ -281,9 +281,37 @@ D. Neonatal candidiasis.
 
 - FNP master bank: **1,092** unique question records.
 - Dermatology/HEENT shard: **76** records.
-- CMC bank: **1,029** questions across 22 batches.
+- CMC bank: **1,030** questions across 23 batches.
 - Barkley Prep bank: **553** questions.
 - FNP references: **1,283** reference instances across **781** unique normalized URLs; zero pending reference-currency-review instances.
 - FNP individual audit register: **1,092** records; 1,079 approved, 13 corrected, zero further-review-required. The two newly added questions are editorially reviewed and still pending independent clinical review and release approval.
 - FNP overlap screen: 1,091-question run reported zero exact duplicate groups, one candidate pair manually reviewed as distinct, zero unresolved. A fresh overlap run is required after the second new question.
 - CMC overlap screen: 1,029 questions, zero exact-stem pairs, 14 similarity candidate pairs. Similarity candidates include near-neighbor learning objectives such as RV infarction lead selection versus preload management, transcatheter valve interventions, HUS mechanism versus management, and myocarditis diagnosis versus imaging/management. These are review candidates, not automatically duplicates.
+
+
+### CMC-1030 — Post-distribution serum digoxin concentration timing and interpretation
+
+**Certification mapping:** AACN CMC — IV. Monitoring and Diagnostics.  
+**Difficulty:** Moderate.
+
+A 74-year-old with atrial fibrillation and HFrEF takes digoxin 0.125 mg daily. After several days of diarrhea, creatinine rises and eGFR falls from 54 to 23 mL/min/1.73 m². The patient reports nausea and poor appetite; ECG shows sinus bradycardia with new PR prolongation, and potassium is 3.2 mmol/L. A serum digoxin concentration of 2.2 ng/mL was drawn 2 hours after the morning dose. Which interpretation and next step are most appropriate?
+
+A. The sample was drawn during the tissue-distribution phase and cannot be used alone to quantify toxicity; hold digoxin while evaluating the clinical findings, renal function, ECG, and electrolytes, and obtain a trough or a level at least 6 hours after the last dose.  
+B. The concentration confirms severe toxicity and, by itself, requires immediate digoxin immune Fab.  
+C. The level is falsely low because acute renal impairment accelerates digoxin clearance; administer the scheduled dose.  
+D. Any post-dose concentration is equivalent to a trough and can be compared directly with the therapeutic target.
+
+**Correct answer: A.**
+
+**Rationale:** Digoxin undergoes a 6–8-hour tissue-distribution phase after administration. A concentration drawn only 2 hours after a dose is an early post-dose value and should not be interpreted as a post-distribution concentration or used alone to diagnose toxicity or adjust therapy. FDA labeling recommends sampling just before the next scheduled dose or at least 6 hours after the last dose. Renal impairment reduces digoxin clearance and prolongs its half-life; hypokalemia increases myocardial sensitivity. This patient has clinical findings concerning for toxicity, so hold further digoxin while evaluating the ECG, renal function, potassium, magnesium, symptoms, and medication interactions. Interpret a properly timed concentration in that clinical context. Digoxin immune Fab is reserved for life-threatening toxicity features and is not indicated solely by this early sample.
+
+- **B is incorrect:** An early 2-hour concentration alone does not establish life-threatening toxicity or justify Fab. The case does not describe ventricular arrhythmia, hemodynamic instability, or significant hyperkalemia.
+- **C is incorrect:** Renal impairment decreases digoxin clearance and increases exposure; it does not accelerate elimination. The symptoms and ECG changes argue against giving the next dose without reassessment.
+- **D is incorrect:** An early post-dose concentration is not equivalent to a trough; the tissue-distribution phase must be allowed to occur.
+
+**Clinical pearl:** For a clinically useful digoxin concentration, draw just before the next dose or at least 6 hours after the last dose. Always interpret the result alongside symptoms, ECG, renal function, potassium, magnesium, and interacting medications.
+
+**References:**
+- [FDA — Digoxin Tablets Prescribing Information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021648s013lbl.pdf) (2025).
+- [Diagnosis and practical management of digoxin toxicity: a narrative review and consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC10599802/) (2023).
+
