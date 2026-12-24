@@ -210,7 +210,7 @@ test("CMC subject selection opens a separate detail screen before section practi
   t.after(()=>{for(const [key,value] of Object.entries(previous)){if(value===undefined)delete globalThis[key];else globalThis[key]=value;}});
   const env=installEnvironment({search:"?certification=cmc"});
   await import("../js/fnp-app.js?ui-test=cmc-subject-browser");
-  await waitFor(()=>env.get("bankCount").textContent==="1029");
+  await waitFor(()=>env.get("bankCount").textContent==="1030");
   assert.equal(env.get("categories").children.length,4);
   assert.ok(env.get("categories").children.every(row=>row.tagName==="button"));
   env.get("categories").children[0].click();
