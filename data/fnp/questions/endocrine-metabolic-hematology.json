@@ -8368,44 +8368,44 @@
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-EMH-1029",
-    "stem": "A 58-year-old adult with stage 4 chronic kidney disease who is not receiving dialysis has hemoglobin 9.8 g/dL, ferritin 180 ng/mL, and transferrin saturation 20%. There is no active infection or evidence of ongoing blood loss. Which initial treatment is supported by the 2026 KDIGO anemia guideline?",
+    "stem": "A 64-year-old adult with stage 4 chronic kidney disease has persistent anemia after iron deficiency and other reversible causes have been addressed. The patient has active malignancy and had an ischemic stroke three months ago. A specialist is considering a hypoxia-inducible factor prolyl-hydroxylase inhibitor (HIF-PHI) as an oral alternative to an erythropoiesis-stimulating agent. Which safety consideration is most important?",
     "options": [
       {
         "id": "A",
-        "text": "Begin iron supplementation, selecting oral or intravenous therapy according to severity, preferences, tolerability, availability, and cost"
+        "text": "A HIF-PHI should be avoided because active malignancy and a recent cardiovascular thrombotic event are important safety concerns"
       },
       {
         "id": "B",
-        "text": "Start an erythropoiesis-stimulating agent before correcting iron deficiency"
+        "text": "A HIF-PHI is preferred because oral therapy eliminates thrombotic risk"
       },
       {
         "id": "C",
-        "text": "Withhold iron because ferritin is above 100 ng/mL"
+        "text": "A HIF-PHI should be combined routinely with an ESA to improve response"
       },
       {
         "id": "D",
-        "text": "Transfuse red blood cells to normalize hemoglobin immediately"
+        "text": "A HIF-PHI is indicated only when ferritin is above 700 ng/mL"
       }
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "For people with anemia and CKD who are not receiving hemodialysis, KDIGO 2026 suggests initiating iron when ferritin is 100–300 ng/mL and transferrin saturation is below 25%. With ferritin 180 ng/mL and TSAT 20%, iron treatment is appropriate. Route selection should reflect patient values, degree of anemia and iron deficiency, tolerability, availability, and cost. Correctable causes should be addressed before considering ESA therapy.",
+      "correctAnswer": "The 2026 KDIGO anemia guideline suggests ESAs rather than HIF-PHIs as first-line pharmacologic therapy after correctable causes are addressed. HIF-PHIs should not be used in people with active malignancy or a recent cardiovascular or vascular thrombotic event because of safety concerns. Anemia treatment should be individualized with specialist input, weighing symptoms, transfusion risk, comorbidities, and patient preferences.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "Iron deficiency should be addressed before initiating an ESA; otherwise response may be limited and ESA exposure increased."
+          "whyIncorrect": "Oral administration does not eliminate cardiovascular or thrombotic risk; active malignancy and a recent stroke are reasons to avoid HIF-PHI therapy."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "For nondialysis CKD, ferritin 100–300 ng/mL with TSAT below 25% is within the guideline-supported iron-initiation range."
+          "whyIncorrect": "Routine combination of a HIF-PHI with an ESA is not recommended and may increase risk without established benefit."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "A stable patient with chronic anemia at this hemoglobin level does not automatically require transfusion to normalize hemoglobin; iron deficiency should be treated and decisions individualized."
+          "whyIncorrect": "Ferritin above 700 ng/mL is a threshold at which routine iron is generally withheld; it is not an indication for HIF-PHI therapy."
         }
       ]
     },
-    "clinicalPearl": "In nondialysis CKD with anemia, consider iron when ferritin is 100–300 ng/mL and TSAT is below 25%; correct iron deficiency before ESA therapy.",
+    "clinicalPearl": "In CKD anemia, ESAs remain first-line over HIF-PHIs; avoid HIF-PHIs with active malignancy or a recent cardiovascular/vascular thrombotic event.",
     "references": [
       {
         "title": "KDIGO 2026 Clinical Practice Guideline for the Management of Anemia in Chronic Kidney Disease",
@@ -8417,7 +8417,7 @@
     ],
     "taxonomy": {
       "subjectId": "endocrine-metabolic-hematology",
-      "subtopic": "iron initiation thresholds for anemia in nondialysis CKD",
+      "subtopic": "HIF-PHI safety in CKD anemia with active malignancy or recent thrombosis",
       "bodySystems": [
         "hematopoietic",
         "genitourinary-and-renal"
