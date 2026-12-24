@@ -7,7 +7,7 @@ import { filterQuestions } from "../js/question-engine.js";
 import { BARKLEY_SUBJECTS, getBarkleySubjectCategories, getBarkleySubjectQuestions } from "../js/barkley-subjects.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const questions = Array.from({ length: 12 }, (_, index) =>
+const questions = Array.from({ length: 13 }, (_, index) =>
   JSON.parse(fs.readFileSync(path.join(root, "data/barkley/batches", "batch-" + String(index + 1).padStart(2, "0") + ".json"), "utf8"))
 ).flat();
 
