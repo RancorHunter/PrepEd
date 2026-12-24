@@ -59,7 +59,9 @@ async function verifyQuickQuestion(certification, expectedCount) {
   await page.locator('[data-mode="quick"]').click();
   await page.locator("#questionArea.active").waitFor({ timeout: 30000 });
   await page.locator(".option").first().click();
+  assert.equal(await page.locator(".option").first().getAttribute("aria-pressed"), "true", certification + " exposes the selected answer state to assistive technology");
   await page.locator("#submit").click();
+  assert.equal(await page.locator("#feedback").getAttribute("aria-live"), "polite", certification + " announces answer feedback to assistive technology");
   await page.waitForFunction(() => {
     const feedback = document.querySelector("#feedback");
     return feedback && feedback.textContent.trim().length > 30;
@@ -71,6 +73,13 @@ async function verifyQuickQuestion(certification, expectedCount) {
 try {
   await page.goto(baseUrl + "/fnp.html?certification=aanpcb-fnp-c", { waitUntil: "domcontentloaded" });
   await waitForBankCount(1093);
+  await page.locator('[data-mode="missed"]').click();
+  assert.match(await page.locator("#appMessage").textContent(), /No eligible questions/, "empty Missed Questions explains why no session started");
+  await page.locator('[data-mode="weakest"]').click();
+  assert.match(await page.locator("#appMessage").textContent(), /Answer some questions first/, "Weakest Subject explains its attempt-history requirement");
+  await page.locator("#conceptTerm").fill("");
+  await page.locator('[data-mode="concept"]').click();
+  assert.match(await page.locator("#appMessage").textContent(), /Enter a clinical concept/, "Concept Quiz explains its required search term");
   assert.deepEqual(await subjectNames(), expectedFnp, "AANPCB displays its complete subject list without the content-plan panel");
   assert.equal(await page.locator("h2").filter({hasText:/content plan/i}).count(), 0);
 
@@ -186,6 +195,34 @@ try {
   const mobileLayoutFits = await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth);
   assert.equal(mobileLayoutFits, true, "mobile layout has no horizontal page overflow");
   assert.deepEqual(pageErrors, [], "no uncaught browser page errors");
+
+  // A delayed failure from an abandoned certification request must not poison
+  // the newly selected certification or leave its study modes disabled.
+  const racePage = await browser.newPage({ viewport: { width: 1280, height: 800 } });
+  let delayedCmcAbort = false;
+  await racePage.route("**/content/cmc/batches/batch-001.json", async route => {
+    if (!delayedCmcAbort) {
+      delayedCmcAbort = true;
+      await new Promise(resolve => setTimeout(resolve, 600));
+      await route.abort();
+      return;
+    }
+    await route.continue();
+  });
+  await racePage.goto(baseUrl + "/fnp.html?certification=aanpcb-fnp-c", { waitUntil: "domcontentloaded" });
+  await waitForBankCountOn(racePage, 1093);
+  await racePage.locator("#examSelect").selectOption("cmc");
+  await racePage.locator("#examSelect").selectOption("barkley-prep");
+  await waitForBankCountOn(racePage, 553);
+  await racePage.waitForTimeout(800);
+  assert.equal(await racePage.locator("#examSelect").inputValue(), "barkley-prep", "a delayed CMC request cannot change the selected Barkley certification");
+  assert.equal(await racePage.locator("#bankCount").textContent(), "553", "a delayed CMC request cannot overwrite the Barkley bank");
+  assert.equal(await racePage.locator("#appMessage").textContent(), "", "an abandoned CMC request cannot show a stale load error");
+  await racePage.locator('[data-mode="quick"]').click();
+  await racePage.locator("#questionArea.active").waitFor({ timeout: 30000 });
+  assert.equal(await racePage.locator("#position").textContent(), "1 / 10", "Barkley study modes remain usable after a stale request fails");
+  await racePage.close();
+
   console.log("Hosted preview smoke checks passed for FNP, CMC, Barkley, and mobile layout.");
 } finally {
   await browser.close();
