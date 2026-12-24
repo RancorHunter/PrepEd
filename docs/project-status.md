@@ -116,3 +116,11 @@ The protected `main` and `feat/fnp-question-bank-foundation` branches and the se
 ## 2026-12-24 question expansion
 
 The separate branch `feat/certification-question-expansion-2026-12` adds 3 original FNP questions (shared by FNP-C and FNP-BC), 3 CMC questions, and 3 Barkley Prep questions. Current bank totals on that branch: FNP 1,089; CMC 1,029; Barkley 553. CI and browser regression for the expanded inventory are pending; the branch has not been deployed. Supabase email activation remains deferred.
+
+## Unified production release reconciliation — 2026-12-24
+
+- PR #7 (original FNP/CMC/Barkley expansion and candidate-research report) was merged into `Unified-PrepEd-release` without force-pushing or changing `main`.
+- The FNP master bank reconciles to **1,093 unique questions**: the 1,092-question expansion plus the previously preserved unified-branch item `FNP-GPP-1087`. The master, category shard, metadata, coverage inventory, individual audit register, clinical-review inventory, and reference audit were reconciled to the same total.
+- FNP reference inventory now reconciles to 1,285 reference instances across 783 normalized URLs; 316 pre-2022 instances remain classified for currency tracking, with no pending currency-review queue.
+- CMC is at 1,030 questions; Barkley Prep is at 553. Their updated question, audit, blueprint, and reference artifacts are included.
+- The existing Render production service remains attached to `Unified-PrepEd-release`, with auto-deploy gated on successful checks. The release validation workflow is being run against the merged branch before deployment.
