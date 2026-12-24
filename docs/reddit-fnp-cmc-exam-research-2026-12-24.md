@@ -140,7 +140,7 @@ This matrix counts **distinct surfaced discussion threads**, not examination app
 
 ## Public claims about question banks and “actual” questions
 
-Some candidates say commercial practice banks were similar to their examination, or that one or more questions appeared almost verbatim. These are subjective, unverifiable recollections. This search did **not** establish an authenticated public repository of leaked AACN/AANPCB/ANCC examination questions or answer keys. Posts recommending official paid practice banks, commercial Q-banks, Quizlet, or other study aids are resource recommendations, not proof that their contents are leaked or authorized retired items.
+Some candidates say commercial practice banks were similar to their examination, or that one or more questions appeared almost verbatim. These are subjective, unverifiable recollections. This search did **not** establish an authenticated public repository of leaked AACN/AANPCB/ANCC examination questions or answer keys. Multiple candidates claim commercial practice-bank items were similar to, or nearly identical with, their exams; those claims are subjective and cannot establish that the material is official, retired, or authorized. Posts recommending official paid practice banks, commercial Q-banks, Quizlet, or other study aids are resource recommendations, not proof that their contents are leaked or authorized retired items.
 
 PrepEd should use these reports only to identify legitimate clinical objectives. Do not reproduce a candidate's remembered stem, answer choices, screenshots, proprietary test-bank items, or claimed recalled exam question. Write independent scenarios and independently verify the answer.
 
@@ -315,3 +315,23 @@ D. Any post-dose concentration is equivalent to a trough and can be compared dir
 - [FDA — Digoxin Tablets Prescribing Information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021648s013lbl.pdf) (2025).
 - [Diagnosis and practical management of digoxin toxicity: a narrative review and consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC10599802/) (2023).
 
+
+
+### Additional CMC candidate discussions reviewed
+
+| Date | Community | Thread | Evidence and useful findings |
+|---|---|---|---|
+| 2026-04-22; comments through 2026-11 | r/IntensiveCare | [Recently passed CCRN, CMC, and CSC. AMA](https://www.reddit.com/r/IntensiveCare/comments/1srhq9z/) | Firsthand pass report and comment-level follow-up. Candidate reports hypertensive emergencies, selecting among dopamine/dobutamine/milrinone, and more abstract “key-detail” questions; this candidate saw fewer IABP/mechanical-support items than expected. A later commenter reports drug interactions/allergic reactions and pacemaker/temporary ventricular pacing adjustments. |
+| 2026-05-30; comments 2026-06-04 to 2026-06-07 | r/nursing | [Does anyone here have CMC certification?](https://www.reddit.com/r/nursing/comments/1trmj7t/) | Candidate later reports passing with 54/75. A commenter says the AACN practice bank felt similar but flags one item they believed was wrong about exercise stress testing in unstable angina. This is an unverified candidate critique, not a verified defect; it is a reminder to validate every practice item against current clinical guidance. |
+| 2025-10-02 | r/nursing | [Cardiac Medicine Certification (CMC)](https://www.reddit.com/r/nursing/comments/1nw9ri6/) | Firsthand pass report; candidate found the exam harder than expected and recommends using more than one preparation source. Limited specific item recall. |
+| 2024-04-24; follow-up 2024-09-12 | r/nursing | [Just passed the CMC exam](https://www.reddit.com/r/nursing/comments/1bxm8th/) | Candidate and commenters discuss AACN practice questions and make subjective claims that some were very similar to the exam. This is an unverified similarity claim; no actual exam text was reproduced. |
+
+The new CMC discussion adds several topic leads: hypertensive emergencies; selection among inotropes; drug interactions and medication allergies; temporary pacemaker/TVP adjustment; and careful ECG-stress-test contraindication reasoning. These are topic-level leads only. The new CMC-1030 item addresses the narrower digoxin concentration-timing gap, not any recalled stem.
+
+### CMC topic synthesis — additional reported details
+
+- **Hemodynamic pharmacology:** choosing an inotrope according to the hemodynamic problem, not memorizing a drug in isolation; distinguish dopamine, dobutamine, and milrinone effects and risks.
+- **Hypertensive emergencies:** recognize acute target-organ injury and select an appropriate titratable IV agent based on the clinical syndrome.
+- **Medication safety:** interactions, allergy/adverse-reaction recognition, and outpatient medication maintenance.
+- **Temporary pacing:** recognize and troubleshoot sensing/capture problems and know when temporary ventricular pacing parameters need reassessment.
+- **Stress testing:** do not use exercise stress testing during active/unstable ischemia; confirm safety and test selection against current ACS/chest-pain guidance before using any practice-bank explanation.
