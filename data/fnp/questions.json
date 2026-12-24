@@ -94631,5 +94631,94 @@
       ],
       "drugAgents": []
     }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-DH-0995",
+    "stem": "A 3-day-old term infant has numerous 1–2 mm white, pearly papules over the nose and cheeks. The lesions were present at birth, have no surrounding erythema, and the infant is feeding normally and is afebrile. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Neonatal milia"
+      },
+      {
+        "id": "B",
+        "text": "Neonatal acne"
+      },
+      {
+        "id": "C",
+        "text": "Erythema toxicum neonatorum"
+      },
+      {
+        "id": "D",
+        "text": "Neonatal candidiasis"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Neonatal milia are tiny keratin-filled cysts that commonly appear as white or pearly papules on the nose and cheeks and are often present at birth. The diagnosis is clinical; no testing or treatment is needed. The lesions typically resolve spontaneously during the first weeks of life.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Neonatal acne is more inflammatory, with papules or pustules, and typically appears after the first 1–2 weeks rather than as noninflamed pearly papules present at birth."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Erythema toxicum usually develops after birth with erythematous macules or papules and central papulopustules; it is not characterized by persistent noninflamed pearly cysts present at birth."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Neonatal candidiasis more often causes erythematous plaques or pustules in moist or diaper areas, not isolated pearly facial papules in a well newborn."
+        }
+      ]
+    },
+    "clinicalPearl": "Milia are benign keratin-filled cysts, commonly present at birth on the newborn's nose and cheeks. Reassure caregivers; do not squeeze, scrape, or prescribe medication.",
+    "references": [
+      {
+        "title": "Milia",
+        "organization": "MedlinePlus Medical Encyclopedia",
+        "url": "https://medlineplus.gov/ency/article/001367.htm",
+        "year": 2025,
+        "accessedOn": "2026-12-24"
+      },
+      {
+        "title": "Newborn Nursery: Skin — Milia",
+        "organization": "Stanford Medicine",
+        "url": "https://med.stanford.edu/newborns/professional-education/photo-gallery/skin.html",
+        "year": 2026,
+        "accessedOn": "2026-12-24"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "clinical identification and reassurance for neonatal milia",
+      "bodySystems": [
+        "integumentary"
+      ],
+      "ageGroups": [
+        "newborn"
+      ],
+      "difficulty": "easy"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "diagnose"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "diagnosis"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "integumentary"
+      ],
+      "ageGroups": [
+        "newborn"
+      ],
+      "drugAgents": []
+    }
   }
 ]
