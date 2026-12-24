@@ -176,7 +176,7 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
 
   const release=installEnvironment({search:"?certification=aanpcb-fnp-c",prompt:"hypertension",values:env.values});
   await import("../js/fnp-app.js?ui-test=release-gating");
-  await waitFor(()=>release.get("bankCount").textContent==="1086");
+  await waitFor(()=>release.get("bankCount").textContent==="1089");
   assert.equal(release.get("status").textContent,"");
   assert.equal(release.get("categories").children.length,13,"standard FNP view exposes all subjects without the content-plan panel");
   assert.equal(release.get("attemptCount").textContent,"145","AANPCB attempt history, including unanswered scored mock items, survives app reload");
@@ -210,7 +210,7 @@ test("CMC subject selection opens a separate detail screen before section practi
   t.after(()=>{for(const [key,value] of Object.entries(previous)){if(value===undefined)delete globalThis[key];else globalThis[key]=value;}});
   const env=installEnvironment({search:"?certification=cmc"});
   await import("../js/fnp-app.js?ui-test=cmc-subject-browser");
-  await waitFor(()=>env.get("bankCount").textContent==="1026");
+  await waitFor(()=>env.get("bankCount").textContent==="1029");
   assert.equal(env.get("categories").children.length,4);
   assert.ok(env.get("categories").children.every(row=>row.tagName==="button"));
   env.get("categories").children[0].click();
