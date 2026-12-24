@@ -40,7 +40,7 @@ let pre2022ReferenceInstances = 0;
 let auditedPre2022ReferenceInstances = 0;
 const normalizedReferenceUrls = new Set();
 
-for (let batchNumber = 1; batchNumber <= 21; batchNumber++) {
+for (let batchNumber = 1; batchNumber <= 22; batchNumber++) {
   const name = "batch-" + String(batchNumber).padStart(3, "0") + ".json";
   const batch = read("content/cmc/batches/" + name);
   const questions = Array.isArray(batch) ? batch : batch.questions;
@@ -48,7 +48,7 @@ for (let batchNumber = 1; batchNumber <= 21; batchNumber++) {
     errors.push(name + ": missing questions array");
     continue;
   }
-  const expectedBatchCount = batchNumber === 21 ? 26 : 50;
+  const expectedBatchCount = batchNumber === 21 ? 26 : batchNumber === 22 ? 3 : 50;
   if (questions.length !== expectedBatchCount) errors.push(name + ": expected " + expectedBatchCount + " questions, found " + questions.length);
   if (batch.batch !== undefined && batch.batch !== batchNumber) errors.push(name + ": batch number metadata mismatch");
 
@@ -113,8 +113,8 @@ for (let batchNumber = 1; batchNumber <= 21; batchNumber++) {
   }
 }
 
-if (total !== 1026) errors.push("Expected 1,026 CMC questions, found " + total);
-if (referenceInstanceCount !== 1164) errors.push("Expected 1,164 CMC reference instances, found " + referenceInstanceCount);
+if (total !== 1029) errors.push("Expected 1,029 CMC questions, found " + total);
+if (referenceInstanceCount !== 1167) errors.push("Expected 1,167 CMC reference instances, found " + referenceInstanceCount);
 if (pre2022ReferenceInstances !== 284) errors.push("Expected 284 pre-2022 CMC reference instances, found " + pre2022ReferenceInstances);
 if (auditedPre2022ReferenceInstances !== pre2022ReferenceInstances) errors.push("Not all pre-2022 CMC references have completed currency-review records");
 if (referenceAuditSummary.referenceInstances !== referenceInstanceCount) errors.push("CMC root reference-audit instance total does not match the question bank");
