@@ -14,7 +14,8 @@ const batches = Array.from({ length: 23 }, (_, index) => {
 const questions = batches.flat();
 const auditFiles = [
   read("data/cmc/reference-audit-batches-001-010.json"),
-  read("data/cmc/reference-audit-batches-011-021.json")
+  read("data/cmc/reference-audit-batches-011-021.json"),
+  read("data/cmc/reference-audit-batches-022-023.json")
 ];
 const normalizeUrl = value => String(value).trim().toLowerCase().replace(/\/+$/, "");
 const sourceByUrl = new Map();
