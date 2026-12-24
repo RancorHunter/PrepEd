@@ -30704,25 +30704,23 @@
         "clinicalReviewStatus": "evidence_based_verified",
         "note": "Existing bank status and source-level reference/overlap reviews are prior evidence, not a complete per-question audit against every expanded criterion."
       },
-      "originalReviewFindings": [],
+      "originalReviewFindings": [
+        "The stem and options were revised after semantic-overlap review to test discriminating clinical findings (clonus/hyperreflexia versus NMS rigidity/hyporeflexia and anticholinergic findings), rather than repeating the neighboring management/diagnosis scenario."
+      ],
       "correctnessAssessment": "VERIFIED_IN_INDIVIDUAL_BATCH_EVIDENCE_REVIEW",
-      "rationaleAssessment": "VERIFIED_IN_INDIVIDUAL_BATCH_EVIDENCE_REVIEW",
+      "rationaleAssessment": "VERIFIED",
       "distractorAssessments": [
         {
-          "optionId": "A",
-          "assessment": "VERIFIED_IN_INDIVIDUAL_BATCH_EVIDENCE_REVIEW"
-        },
-        {
           "optionId": "B",
-          "assessment": "VERIFIED_IN_INDIVIDUAL_BATCH_EVIDENCE_REVIEW"
+          "assessment": "VERIFIED; lead-pipe rigidity and hyporeflexia favor NMS."
         },
         {
           "optionId": "C",
-          "assessment": "VERIFIED_IN_INDIVIDUAL_BATCH_EVIDENCE_REVIEW"
+          "assessment": "VERIFIED; dry mucosa, urinary retention, and reduced bowel sounds favor anticholinergic toxicity."
         },
         {
           "optionId": "D",
-          "assessment": "VERIFIED_IN_INDIVIDUAL_BATCH_EVIDENCE_REVIEW"
+          "assessment": "VERIFIED; bradykinesia/resting tremor is not the acute serotonergic toxidrome."
         }
       ],
       "referenceVerification": {
@@ -30755,14 +30753,20 @@
         "reviewMethod": "Reconciled to the pre-existing sequential question-by-question evidence-based batch review; each batch report explicitly records all 50 questions reviewed and complete. The current source question IDs and contents were checked against the register. Global CMC blueprint/scope and objective-overlap reviews were also applied.",
         "evidencePath": "content/cmc/clinical-review/batch-009-evidence-based-review-2026-12-16.md",
         "answerKey": "VERIFIED_IN_BATCH_REVIEW",
-        "correctRationale": "VERIFIED_IN_BATCH_REVIEW",
-        "distractors": "ALL_OPTION_EXPLANATIONS_VERIFIED_IN_BATCH_REVIEW",
+        "correctRationale": "VERIFIED; clonus and hyperreflexia support serotonin toxicity after a serotonergic interaction; NMS more often produces lead-pipe rigidity/hyporeflexia, and anticholinergic toxicity causes dry mucosa and urinary retention.",
+        "distractors": {
+          "B": "VERIFIED; NMS finding.",
+          "C": "VERIFIED; anticholinergic toxidrome finding.",
+          "D": "VERIFIED; parkinsonian feature, not acute serotonin toxicity."
+        },
         "references": "SOURCE_RELEVANCE_AND_CURRENCY_REVIEWED_IN_BATCH_REPORT",
         "blueprintAndObjective": "DOMAIN_AND_LEARNING_OBJECTIVE_REVIEWED_AGAINST_CURRENT_CMC_SCOPE",
-        "duplicateScreen": "ZERO_EXACT_STEM_DUPLICATES; 14 REMAINING HEURISTIC PAIRS MANUALLY REVIEWED AND RETAINED AS DISTINCT OBJECTIVES",
+        "duplicateScreen": "Reviewed CMC-0269 and revised CMC-0421 to test distinct learning objectives: initial management versus distinguishing clinical findings. The scenario, options, and correct-answer task are now differentiated.",
         "difficultyAndConstruction": "SINGLE_BEST_ANSWER_CONSTRUCTION_AND_OPTION_DEFENSIBILITY_REVIEWED; qualitative difficulty appropriate for mixed-difficulty bank",
         "formatting": "COMPLETE_AND_SCHEMA_VALIDATED",
-        "corrections": [],
+        "corrections": [
+          "Stem and answer options revised after semantic-overlap review; unique learning objective is differentiating serotonin toxicity from NMS and anticholinergic toxicity."
+        ],
         "unresolved": []
       }
     },
