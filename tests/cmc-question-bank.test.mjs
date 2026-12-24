@@ -8,7 +8,7 @@ import { getCertification } from "../js/certification-registry.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = relative => JSON.parse(fs.readFileSync(path.join(root, relative), "utf8"));
-const batches = Array.from({ length: 22 }, (_, index) => {
+const batches = Array.from({ length: 23 }, (_, index) => {
   const number = String(index + 1).padStart(3, "0");
   const batch = read("content/cmc/batches/batch-" + number + ".json");
   return Array.isArray(batch) ? batch : batch.questions;
@@ -16,11 +16,11 @@ const batches = Array.from({ length: 22 }, (_, index) => {
 const questions = batches.flat();
 
 test("CMC bank contains 1,029 sequential, unique question IDs", () => {
-  assert.equal(questions.length, 1029);
+  assert.equal(questions.length, 1030);
   const ids = questions.map(question => question.id);
-  assert.equal(new Set(ids).size, 1029);
+  assert.equal(new Set(ids).size, 1030);
   assert.equal(ids[0], "CMC-0001");
-  assert.equal(ids.at(-1), "CMC-1029");
+  assert.equal(ids.at(-1), "CMC-1030");
   ids.forEach((id, index) => assert.equal(id, "CMC-" + String(index + 1).padStart(4, "0")));
 });
 
@@ -33,7 +33,7 @@ test("CMC domain counts reconcile to the current AACN blueprint inventory", () =
     counts[domain.id]++;
   }
   for (const domain of blueprint.domains) assert.equal(counts[domain.id], domain.bankQuestions, domain.label);
-  assert.equal(Object.values(counts).reduce((sum, count) => sum + count, 0), 1029);
+  assert.equal(Object.values(counts).reduce((sum, count) => sum + count, 0), 1030);
 });
 
 test("all CMC source questions normalize through the learner adapter", () => {
@@ -73,7 +73,7 @@ test("CMC VF and pulseless-VT items test distinct defibrillation-cycle decisions
 test("standard CMC availability includes the evidence-based verified bank", () => {
   const statuses = getCertification("cmc").releaseStatuses;
   assert.deepEqual(statuses, ["evidence_based_verified", "release_approved"]);
-  assert.equal(questions.filter(question => statuses.includes(question.clinicalReviewStatus)).length, 1029);
+  assert.equal(questions.filter(question => statuses.includes(question.clinicalReviewStatus)).length, 1030);
   assert.ok(questions.every(question => question.authoringStatus === "complete_draft"));
 });
 
@@ -81,19 +81,20 @@ test("standard CMC availability includes the evidence-based verified bank", () =
 // Keep these inventory assertions synchronized with data/cmc/reference-audit.json and both detail shards.
 test("all CMC references have publication years and match the maintained audit inventory", () => {
   const allReferences = questions.flatMap(question => question.references || []);
-  assert.equal(allReferences.length, 1167);
+  assert.equal(allReferences.length, 1169);
   assert.ok(allReferences.every(reference => Number.isInteger(reference.year)));
   const audit = read("data/cmc/reference-audit.json");
-  assert.equal(audit.questionCount, 1029);
+  assert.equal(audit.questionCount, 1030);
   assert.equal(audit.referenceInstances, allReferences.length);
   const detailShards = [
     read("data/cmc/reference-audit-batches-001-010.json"),
-    read("data/cmc/reference-audit-batches-011-021.json")
+    read("data/cmc/reference-audit-batches-011-021.json"),
+    read("data/cmc/reference-audit-batches-022-023.json")
   ];
   assert.equal(detailShards.reduce((sum, shard) => sum + shard.referenceInstances, 0), audit.referenceInstances);
   const normalizedUrls = new Set(detailShards.flatMap(shard => shard.sources.map(source => source.url.replace(/\/$/, "").toLowerCase())));
   assert.equal(normalizedUrls.size, audit.uniqueNormalizedUrls);
-  assert.equal(audit.uniqueNormalizedUrls, 362);
+  assert.equal(audit.uniqueNormalizedUrls, 364);
   assert.equal(audit.pre2022ReferenceInstances, 284);
   assert.equal(audit.missingYearReferenceInstances, 0);
   assert.equal(audit.missingUrlReferenceInstances, 0);
@@ -108,10 +109,10 @@ test("all CMC references have publication years and match the maintained audit i
     assert.equal(shard.uniqueNormalizedUrls, new Set(shard.sources.map(source => normalizeUrl(source.url))).size);
   }
   const referenceShards = detailShards;
-  const rawByShard = [new Map(), new Map()];
+  const rawByShard = [new Map(), new Map(), new Map()];
   questions.forEach(question => {
     const questionNumber = Number(question.id.split("-")[1]);
-    const shardIndex = questionNumber <= 500 ? 0 : 1;
+    const shardIndex = questionNumber <= 500 ? 0 : questionNumber <= 1029 ? 1 : 2;
     for (const reference of question.references || []) {
       const key = normalizeUrl(reference.url);
       if (!rawByShard[shardIndex].has(key)) rawByShard[shardIndex].set(key, []);
