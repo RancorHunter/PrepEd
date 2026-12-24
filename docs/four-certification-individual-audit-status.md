@@ -44,7 +44,7 @@ The reconciled FNP v2 register records 1,076 approved and 13 corrected questions
 
 Prior evidence retained:
 - FNP: `data/audits/fnp-individual-audit-register-v2.json` is authoritative: 1,073 `APPROVED`, 13 `CORRECTED`, 0 further review required. It reconciles 976 unchanged questions to prior item-by-item review evidence and records 110 expanded individual reviews, including 13 corrected records. AANPCB and ANCC mappings are separately verified for all 1,086.
-- CMC: 1,029/1,029 are `APPROVED` in the expanded register. The register reconciles 1,025 questions to the sequential individual evidence-based batch reviews and records a new individual expanded audits for CMC-1026 through CMC-1029; all records include question-level evidence and no outstanding issues.
+- CMC: 1,029/1,029 are `APPROVED` in the expanded register. The register reconciles 1,025 questions to the sequential individual evidence-based batch reviews and records a new individual expanded audits for CMC-1027 through CMC-1029; all records include question-level evidence and no outstanding issues.
 - Barkley: 550 are `CORRECTED` and 3 new questions are `APPROVED` in the expanded register. Each record is reconciled to its prior individual audit ledger, with explicit expanded-criteria evidence, corrections, and no outstanding issues.
 
 ## 3. Audit lifecycle and inventory correction
@@ -150,3 +150,8 @@ No independently actionable content-audit, historical-count, WHP-numbering, over
 - Do not modify `main`, `feat/fnp-question-bank-foundation`, or the separate `xtool` repository.
 - All further authorized changes remain on `feat/barkley-prep-foundation`.
 - All three authoritative individual audit registers now show zero `FURTHER_REVIEW_REQUIRED` questions.
+
+
+## 2026-12-24 original-question expansion update
+
+Added three original, current-guideline-based questions to the shared FNP-C/FNP-BC bank, three to CMC, and three to Barkley Prep. The resulting unique-bank inventories are FNP 1,089, CMC 1,029, and Barkley 553 (2,671 unique questions; 3,760 certification-view entries). Each addition has an individual audit-register entry, subject/domain mapping, four choices, answer rationale, three distractor explanations, clinical pearl, and source references. This expansion branch has not yet completed CI/browser regression and has not been deployed; prior baseline test/deployment results do not validate these new additions.
