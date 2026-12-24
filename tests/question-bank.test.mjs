@@ -1513,7 +1513,7 @@ test("2025-2026 FNP guideline refreshes preserve certification-specific clinical
     source.url === "https://doi.org/10.1097/AOG.0000000000004084" && source.questionIds.includes("FNP-WHP-0054")
   ));
   const ppgl = byId(emh, "FNP-EMH-0025");
-  assert.ok(ppgl.references.some(reference => reference.url === "https://pmc.ncbi.nlm.nih.gov/articles/PMC12839074/" && reference.year === 2025));
+  assert.ok(ppgl.references.some(reference => reference.url === "https://pmc.ncbi.nlm.nih.gov/articles/PMC12819074/" && reference.year === 2025));
   assert.ok(!ppgl.references.some(reference => reference.url === "https://doi.org/10.1210/jc.2014-1498"));
   const tripleWhammy = byId(apm, "FNP-APM-0026");
   assert.ok(tripleWhammy.references.some(reference => reference.url === "https://doi.org/10.1136/bmj.e8525" && reference.year === 2013));
