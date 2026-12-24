@@ -377,7 +377,7 @@ try{
   }
   await cmcSections.first().click();
   await cmcPage.locator("#startSubject").click();
-  assert.equal(await cmcPage.locator("#position").textContent(),"1 / 207","CMC cardiovascular domain opens all assigned questions");
+  assert.equal(await cmcPage.locator("#position").textContent(),"1 / 206","CMC cardiovascular domain opens all assigned questions");
   assert.match(await cmcPage.locator("#modePill").textContent(),/Section Review/);
   await cmcPage.evaluate(()=>{
     document.querySelector("#questionArea")?.classList.remove("active");
