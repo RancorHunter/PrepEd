@@ -47,10 +47,10 @@ test("CMC reference inventory and source-year corrections reconcile", () => {
   const summary = read("data/cmc/reference-audit.json");
   const references = questions.flatMap(question => question.references || []);
   assert.equal(questions.length, 1029);
-  assert.equal(references.length, 1167);
-  assert.equal(new Set(references.map(reference => normalizeUrl(reference.url))).size, 361);
-  assert.equal(summary.referenceInstances, 1167);
-  assert.equal(summary.uniqueNormalizedUrls, 361);
+  assert.equal(references.length, 1168);
+  assert.equal(new Set(references.map(reference => normalizeUrl(reference.url))).size, 362);
+  assert.equal(summary.referenceInstances, 1168);
+  assert.equal(summary.uniqueNormalizedUrls, 362);
   assert.equal(summary.pre2022ReferenceInstances, 284);
   assert.equal(summary.pendingCurrencyReviewSourceGroups, 0);
   assert.equal(summary.pendingCurrencyReviewReferenceInstances, 0);
