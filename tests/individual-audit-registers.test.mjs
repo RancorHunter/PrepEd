@@ -6,10 +6,10 @@ const read = path => JSON.parse(fs.readFileSync(new URL(path, import.meta.url), 
 
 test("FNP expanded individual audit register covers both certification mappings for all 1,090 questions", () => {
   const register = read("../data/audits/fnp-individual-audit-register-v2.json");
-  assert.equal(register.sourceQuestionCount, 1090);
-  assert.equal(register.records.length, 1090);
-  assert.equal(new Set(register.records.map(q => q.questionId)).size, 1090);
-  assert.deepEqual(register.statusSummary, { APPROVED: 1077, CORRECTED: 13, FURTHER_REVIEW_REQUIRED: 0 });
+  assert.equal(register.sourceQuestionCount, 1091);
+  assert.equal(register.records.length, 1091);
+  assert.equal(new Set(register.records.map(q => q.questionId)).size, 1091);
+  assert.deepEqual(register.statusSummary, { APPROVED: 1078, CORRECTED: 13, FURTHER_REVIEW_REQUIRED: 0 });
   for (const q of register.records) {
     assert.ok(q.finding, q.questionId + " requires an individual finding");
     assert.ok(q.referenceVerification.status === "VERIFIED", q.questionId + " reference review");
