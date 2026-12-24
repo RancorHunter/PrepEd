@@ -30,7 +30,7 @@
     "priorBatchReportsReconciled": 1025,
     "newQuestionIndividuallyAudited": 4,
     "updatedAt": "2026-12-24",
-    "note": "All 1,029 CMC questions have an individual expanded-audit disposition; three original questions were added and individually verified on 2026-12-24."
+    "note": "All 1,029 CMC questions now have an individual expanded-audit disposition. This audit status is separate from any release approval process."
   },
   "records": [
     {
@@ -75016,42 +75016,42 @@
         "note": "Existing bank status and source-level reference/overlap reviews are prior evidence, not a complete per-question audit against every expanded criterion."
       },
       "originalReviewFindings": [
-        "For selected patients with highest-risk acute PE and hemodynamic collapse when advanced therapy is being considered and bleeding risk is acceptable, the 2026 AHA/ACC multisociety guideline considers systemic thrombolysis plus anticoagulation reasonable over anticoagulation alone to reduce mortality. Assess contraindications and available catheter-based or surgical options urgently."
+        "The 2022 American College of Gastroenterology guideline recommends objective GERD testing with endoscopy and/or reflux monitoring in patients with chest pain after an adequate cardiac evaluation, particularly when typical heartburn is absent. Chest-pain location alone does not establish reflux as the cause; choose testing based on prior evaluation, alarm features, and whether GERD has already been established."
       ],
       "correctnessAssessment": "VERIFIED",
       "rationaleAssessment": "VERIFIED",
       "distractorAssessments": [
         {
           "optionId": "A",
-          "assessment": "VERIFIED; Anticoagulation is essential, but anticoagulation alone may be insufficient in selected patients with hemodynamic collapse."
+          "assessment": "VERIFIED; an empiric PPI trial is not the preferred diagnostic approach for chest pain without typical heartburn after cardiac causes are excluded."
         },
         {
           "optionId": "C",
-          "assessment": "VERIFIED; Diuresis does not treat the obstructing thrombus and may worsen preload-dependent right-ventricular failure."
+          "assessment": "VERIFIED; serial monthly cardiac biomarkers are not a diagnostic strategy for chronic noncardiac chest pain after adequate evaluation."
         },
         {
           "optionId": "D",
-          "assessment": "VERIFIED; Do not delay urgent reperfusion decisions for routine repeat imaging in an unstable patient."
+          "assessment": "VERIFIED; retrosternal location is nonspecific and cannot establish GERD."
         }
       ],
       "referenceVerification": {
         "status": "VERIFIED_AGAINST_CURRENT_PRIMARY_GUIDELINE",
         "referenceCount": 1,
-        "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.11.005"
+        "url": "https://doi.org/10.14309/ajg.0000000000001538"
       },
       "blueprintAlignment": {
         "status": "VERIFIED_AGAINST_CMC_DOMAIN_AND_OBJECTIVE",
         "domain": "II. Non-Cardiovascular Conditions",
-        "learningObjective": "Reperfusion strategy for high-risk acute pulmonary embolism with hemodynamic instability"
+        "learningObjective": "Objective GERD testing for non-cardiac chest pain after cardiac causes are excluded"
       },
       "duplicateScreening": {
         "status": "VERIFIED_NO_EXACT_OR_NEAR_DUPLICATE_FOUND"
       },
       "difficultyAndConstruction": {
-        "status": "VERIFIED; clinically relevant application requiring selection of an evidence-based management strategy with one defensible best answer"
+        "status": "VERIFIED; clinical application of diagnostic testing after cardiac causes are excluded"
       },
       "formattingAndCompleteness": {
-        "status": "VERIFIED; four options, one answer key, complete rationale, all three distractor explanations, clinical pearl, and current reference"
+        "status": "VERIFIED; four options, one key, full rationale, three distractor explanations, clinical pearl, and reference"
       },
       "corrections": [],
       "outstandingIssues": [],
@@ -75061,20 +75061,20 @@
       },
       "expandedReview": {
         "reviewedAt": "2026-12-24",
-        "reviewMethod": "Original question individually reviewed against the 2026 AHA/ACC multisociety acute pulmonary embolism guideline and the official AACN CMC blueprint.",
+        "reviewMethod": "Original question individually reviewed against the 2022 ACG GERD guideline and the official AACN CMC test plan.",
         "answerKey": "VERIFIED_B",
-        "correctRationale": "VERIFIED; For selected patients with highest-risk acute PE and hemodynamic collapse when advanced therapy is being considered and bleeding risk is acceptable, the 2026 AHA/ACC multisociety guideline considers systemic thrombolysis plus anticoagulation reasonable over anticoagulation alone to reduce mortality. Assess contraindications and available catheter-based or surgical options urgently.",
+        "correctRationale": "VERIFIED; The 2022 American College of Gastroenterology guideline recommends objective GERD testing with endoscopy and/or reflux monitoring in patients with chest pain after an adequate cardiac evaluation, particularly when typical heartburn is absent. Chest-pain location alone does not establish reflux as the cause; choose testing based on prior evaluation, alarm features, and whether GERD has already been established.",
         "distractors": {
-          "A": "VERIFIED; Anticoagulation is essential, but anticoagulation alone may be insufficient in selected patients with hemodynamic collapse.",
-          "C": "VERIFIED; Diuresis does not treat the obstructing thrombus and may worsen preload-dependent right-ventricular failure.",
-          "D": "VERIFIED; Do not delay urgent reperfusion decisions for routine repeat imaging in an unstable patient."
+          "A": "VERIFIED; empiric PPI is not the preferred diagnostic strategy in chest pain without typical heartburn.",
+          "C": "VERIFIED; monthly serial troponins are not appropriate.",
+          "D": "VERIFIED; symptom location alone does not diagnose GERD."
         },
-        "references": "VERIFIED against the linked current primary guideline.",
-        "blueprintAndObjective": "II. Non-Cardiovascular Conditions — Reperfusion strategy for high-risk acute pulmonary embolism with hemodynamic instability",
+        "references": "VERIFIED against the 2022 ACG primary clinical guideline.",
+        "blueprintAndObjective": "II. Non-Cardiovascular Conditions — objective GERD testing for noncardiac chest pain after cardiac causes are excluded.",
         "duplicateScreen": "Exact and near-duplicate screening completed against the existing CMC bank; no duplicate identified.",
-        "difficultyAndConstruction": "Appropriate CMC-level application; options are distinct and one answer is best supported by current guideline.",
-        "formatting": "Four options, one key, complete correct rationale, three distractor explanations, clinical pearl, and primary reference.",
-        "method": "Original question individually reviewed against the 2026 AHA/ACC multisociety acute pulmonary embolism guideline and the official AACN CMC blueprint.",
+        "difficultyAndConstruction": "Appropriate CMC-level diagnostic decision; options are distinct and one answer is supported by guideline.",
+        "formatting": "Four options, one key, full rationale, three distractor explanations, clinical pearl, and source reference.",
+        "method": "Original question individually reviewed against the 2022 ACG GERD guideline and official AACN CMC test plan.",
         "corrections": [],
         "unresolved": []
       }
