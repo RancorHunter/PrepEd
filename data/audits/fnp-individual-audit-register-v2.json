@@ -1,8 +1,8 @@
 {
   "title": "FNP individual question-level content audit — reconciled closeout register",
   "branch": "feat/certification-question-expansion-2026-12",
-  "sourceCommit": "fea2b3d82412ba4689f774313ee13aab70ccc88d",
-  "sourceQuestionCount": 1091,
+  "sourceCommit": "fca114dc1eb612eebc5d4832923a9e28c6efe5f3",
+  "sourceQuestionCount": 1092,
   "priorReviewSource": "docs/clinical-review-log.md",
   "currentReferenceAudit": "data/fnp/reference-audit-current.json",
   "auditDate": "2026-12-24",
@@ -12,31 +12,32 @@
   ],
   "reviewPolicy": "Shared question content is audited once; AANPCB and ANCC certification mappings are independently recorded and verified for every question.",
   "statusSummary": {
-    "APPROVED": 1078,
+    "APPROVED": 1079,
     "CORRECTED": 13,
     "FURTHER_REVIEW_REQUIRED": 0
   },
   "reconciliation": {
     "priorQuestionLevelReviewCount": 1026,
     "currentQuestionsReconciledToPriorReview": 976,
-    "expandedIndividualReviews": 115,
+    "expandedIndividualReviews": 116,
     "correctedDuringExpandedReview": 13,
     "unchangedQuestionsApprovedByPriorEvidence": 976,
-    "currentBankQuestionCount": 1091,
-    "referenceInstances": 1281,
-    "uniqueReferenceUrls": 779,
+    "currentBankQuestionCount": 1092,
+    "referenceInstances": 1283,
+    "uniqueReferenceUrls": 781,
     "pre2022ReferenceInstances": 316,
     "pendingReferenceCurrencyReviewInstances": 0
   },
   "notes": [
     "The inherited reviewStatus field was not accepted as proof of content review. Prior review was reconciled by exact current question content against the historical individual review log.",
-    "All 1,091 current questions have an individual disposition: 976 unchanged items are reconciled to the prior item-by-item review and 115 items received expanded individual review. Thirteen records were corrected during expanded review.",
+    "All 1,092 current questions have an individual disposition: 976 unchanged items are reconciled to the prior item-by-item review and 116 items received expanded individual review. Thirteen records were corrected during expanded review.",
     "The current source inventory has zero pending reference-currency-review instances; every current reference instance has a URL and publication year.",
-    "AANPCB FNP-C and ANCC FNP-BC mappings are recorded and checked separately for all 1,091 questions.",
-    "Global duplicate/overlap results must be refreshed after the latest content addition before final closeout.",
+    "AANPCB FNP-C and ANCC FNP-BC mappings are recorded and checked separately for all 1,092 questions.",
+    "Global duplicate/overlap results must be refreshed after the latest content additions before final closeout.",
     "The bank includes four original questions added during the December 24 expansion work: FNP-CV-1037, FNP-EMH-1029, FNP-WHP-0157, and FNP-RI-1023.",
-    "Added FNP-DH-0994, an original molluscum contagiosum recognition and conservative-management question derived from a publicly reported ANCC study topic and independently validated against current CDC clinical guidance. No molluscum-specific item was found in the prior 1,090-question master bank.",
-    "FNP-DH-0994 is editorially reviewed and mapped independently to AANPCB Plan and ANCC Implementation; it remains pending independent clinical review and release approval."
+    "Added FNP-DH-0994, an original molluscum contagiosum recognition and conservative-management question based on a publicly reported ANCC study topic and validated against current CDC guidance.",
+    "Added FNP-DH-0995, an original neonatal milia recognition question based on a publicly reported ANCC visual-topic report and validated against MedlinePlus and Stanford Medicine newborn guidance.",
+    "FNP-DH-0994 and FNP-DH-0995 are editorially reviewed and mapped independently to AANPCB FNP-C and ANCC FNP-BC; both remain pending independent clinical review and release approval."
   ],
   "records": [
     {
@@ -34992,6 +34993,38 @@
       },
       "duplicateAndOverlap": "No molluscum-specific question or matching learning objective was found in the preceding 1,090-question FNP master bank. Related dermatology questions test distinct diagnoses and management objectives.",
       "dispositionNotes": "New original question based on public candidate-reported topic coverage; clinical content independently verified against CDC clinical overview and patient guidance. Pending independent clinical review and release approval.",
+      "outstandingIssues": []
+    },
+    {
+      "questionId": "FNP-DH-0995",
+      "disposition": "APPROVED",
+      "reviewDate": "2026-12-24",
+      "reviewBasis": "NEW_RESEARCH_LED_QUESTION_INDIVIDUALLY_REVIEWED",
+      "subjectId": "dermatology-heent",
+      "learningObjective": "clinical identification and reassurance for neonatal milia",
+      "difficulty": "easy",
+      "answerKey": "A",
+      "finding": "Tiny white pearly papules present at birth on a well newborn's nose and cheeks are characteristic of neonatal milia, a benign keratin cyst condition requiring no treatment.",
+      "corrections": [],
+      "rationaleAndDistractors": "Correct answer and all three distractors reviewed. Neonatal acne generally appears later and is more inflammatory; erythema toxicum has erythematous macules/papules with central pustules; candidiasis does not present as isolated pearly facial papules.",
+      "referenceVerification": {
+        "status": "VERIFIED",
+        "referenceCount": 2,
+        "sourceAudit": "data/fnp/reference-audit-current.json"
+      },
+      "certificationMappings": {
+        "aanpcbFnpC": {
+          "eligible": true,
+          "practiceDomain": "diagnose"
+        },
+        "anccFnpBc": {
+          "eligible": true,
+          "contentDomain": "diagnosis"
+        },
+        "status": "VERIFIED_SEPARATELY"
+      },
+      "duplicateAndOverlap": "No neonatal-milia-specific item or matching learning objective was found in the preceding 1,091-question FNP master bank. Existing newborn and dermatology items test distinct conditions.",
+      "dispositionNotes": "New original question based on publicly reported ANCC visual topic; independently validated against MedlinePlus and Stanford Medicine newborn guidance. Pending independent clinical review and release approval.",
       "outstandingIssues": []
     }
   ]
