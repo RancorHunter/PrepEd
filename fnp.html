@@ -138,8 +138,8 @@ html[data-theme="dark"] .option.wrong{background:#4a302e;color:#ffd0c6;border-co
 
 <section class="panel section" id="builderSection"><h2>Build your own quiz</h2><div class="builder"><label class="field">Question count<input id="customCount" type="number" min="1" max="50" value="10"></label><label class="field">Subject<select id="customSubject"><option value="">All subjects</option></select></label><button class="primary" id="buildCustom">Build quiz</button><label class="field">Clinical concept or subtopic<input id="conceptTerm" type="search" placeholder="e.g., hypertension"></label><button class="secondary" id="buildConcept">Start concept quiz</button></div></section>
 <section id="questionArea" class="panel question">
-<div class="qhead"><div><span id="modePill" class="pill">QUICK 10</span><div id="qMeta" class="qmeta"></div></div><div><span id="timer" class="timer"></span><span id="position" class="muted"></span></div></div>
-<div id="stem" class="stem"></div><div id="options" class="options"></div>
+<div class="qhead"><div><span id="modePill" class="pill">QUICK 10</span><div id="qMeta" class="qmeta"></div></div><div><span id="timer" class="timer"></span><span id="position" class="muted" aria-live="polite" aria-atomic="true"></span></div></div>
+<div id="stem" class="stem" aria-live="polite" aria-atomic="true"></div><div id="options" class="options"></div>
 <div class="qactions"><div><button id="exitSession" class="secondary" type="button" hidden>← Back to subject</button> <button id="bookmark" class="secondary">☆ Bookmark</button></div><div><button id="previous" class="secondary">Previous</button> <button id="submit" class="primary">Check answer</button> <button id="next" class="primary" hidden>Next</button></div></div>
 <div id="feedback" class="feedback" aria-live="polite" aria-atomic="true"></div>
 </section>
