@@ -5,8 +5,7 @@
   "supplemental": false,
   "note": "Three original, evidence-verified questions added after the 1,026-question baseline; all are mapped to the AACN CMC test plan effective 11/19/2026.",
   "blueprintAllocation": {
-    "I. Cardiovascular Conditions": 1,
-    "II. Non-Cardiovascular Conditions": 1,
+    "I. Cardiovascular Conditions": 2,
     "III. Therapeutic Interventions": 1
   },
   "questions": [
@@ -38,24 +37,24 @@
     },
     {
       "id": "CMC-1028",
-      "domain": "II. Non-Cardiovascular Conditions",
-      "subcategory": "High-risk acute pulmonary embolism with hemodynamic instability",
-      "stem": "A patient with acute pulmonary embolism has persistent systolic blood pressure below 90 mm Hg, right-ventricular dysfunction, and no contraindication to thrombolysis. The team is considering advanced reperfusion therapy. Which treatment strategy is reasonable under the 2026 multisociety guideline?",
+      "domain": "I. Cardiovascular Conditions",
+      "subcategory": "Initial response to a low-flow left ventricular assist device alarm",
+      "stem": "A patient with a continuous-flow left ventricular assist device presents to the emergency department with dizziness and a new low-flow alarm. The patient is awake and has a palpable blood pressure, but the mean arterial pressure is below the patient's usual range. What is the most appropriate initial approach?",
       "options": {
-        "A": "Anticoagulation alone in every case, regardless of shock",
-        "B": "Systemic thrombolysis with anticoagulation may be used rather than anticoagulation alone to reduce mortality",
-        "C": "Routine diuresis without anticoagulation",
-        "D": "Delay all treatment until repeat CT angiography confirms clot progression"
+        "A": "Silence the alarm and discharge if the patient can speak normally",
+        "B": "Assess clinical stability, contact the LVAD team, and evaluate the controller/device data and reversible causes of low flow",
+        "C": "Disconnect the driveline and reconnect it to reset the pump",
+        "D": "Increase pump speed without consulting the implanting center"
       },
       "correctAnswer": "B",
-      "rationale": "For acute PE in the highest-risk categories with hemodynamic collapse and acceptable bleeding risk when advanced therapy is being considered, the 2026 AHA/ACC multisociety guideline considers systemic thrombolysis plus anticoagulation reasonable over anticoagulation alone to reduce mortality. The decision requires rapid assessment of bleeding risk, contraindications, and availability of catheter-based or surgical options.",
-      "distractorRationales": "A: Anticoagulation is essential, but anticoagulation alone may be insufficient in selected patients with hemodynamic collapse. C: Diuresis does not treat the obstructing thrombus and may worsen preload-dependent right-ventricular failure. D: Reperfusion decisions should not be delayed for routine repeat imaging when the patient is unstable.",
-      "clinicalPearl": "In high-risk PE with persistent hypotension, assess urgently for reperfusion therapy; systemic thrombolysis is reasonable when bleeding risk is acceptable and advanced therapy is being considered.",
+      "rationale": "The 2023 ISHLT mechanical circulatory support guideline emphasizes assessing clinical stability first, then reviewing alarm history and controller/device data and examining external components. Low-flow alarms may reflect hypovolemia or bleeding, right-ventricular failure, arrhythmia, tamponade, hypertension, inflow/outflow obstruction, or device malfunction. Major alarms or suspected device dysfunction require urgent in-person assessment by trained LVAD staff and coordination with the implanting center. Do not disconnect the driveline or independently change pump settings.",
+      "distractorRationales": "A: A low-flow alarm with dizziness and a low MAP requires prompt assessment; silencing the alarm and discharging risks missing hypoperfusion or device failure. C: Disconnecting the driveline can cause pump stoppage and is not a routine troubleshooting step. D: Pump speed adjustments require LVAD specialist assessment and device-specific guidance; empiric changes can worsen the problem.",
+      "clinicalPearl": "For an LVAD low-flow alarm, assess the patient first, contact the LVAD team, interrogate device data, and evaluate reversible causes; never disconnect the driveline or independently change pump settings.",
       "references": [
         {
-          "title": "2026 AHA/ACC Multisociety Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults",
-          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.11.005",
-          "year": 2026,
+          "title": "The 2023 ISHLT Guidelines for Mechanical Circulatory Support: A 10-Year Update",
+          "url": "https://www.ishlt.org/docs/default-source/standards-guidelines/2023_guideline_ishlt_mcs10yearupdate.pdf",
+          "year": 2023,
           "accessedOn": "2026-12-24"
         }
       ],
