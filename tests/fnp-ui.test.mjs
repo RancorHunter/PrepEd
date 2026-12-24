@@ -67,7 +67,7 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
   assert.equal(env.get("position").textContent,"1 / 129","Start opens all eligible questions assigned to the subject");
   assert.match(env.get("modePill").textContent,/Cardiovascular · Section Review/);
   env.get("next").click();
-  assert.equal(env.get("position").textContent,"2 / 128");
+  assert.equal(env.get("position").textContent,"2 / 129");
   env.get("exitSession").click();
   assert.equal(env.get("subjectDetail").hidden,false,"leaving a section returns to its detail screen without discarding progress");
   env.get("backToSubjects").click();
@@ -78,7 +78,7 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
   env.get("backToSubjects").click();
   env.get("categories").children[0].click();
   env.get("startSubject").click();
-  assert.equal(env.get("position").textContent,"2 / 128","returning to a section restores its saved position instead of restarting");
+  assert.equal(env.get("position").textContent,"2 / 129","returning to a section restores its saved position instead of restarting");
   env.get("newSession").click();
 
   env.modes.find(mode=>mode.dataset.mode==="quick").click();
