@@ -10968,44 +10968,44 @@
   {
     "schemaVersion": "1.1.0",
     "questionId": "FNP-CV-1037",
-    "stem": "A 63-year-old adult with type 2 diabetes, chronic kidney disease, and triglycerides of 230 mg/dL is taking a maximally tolerated statin. LDL-C is 62 mg/dL and non-HDL-C is at the individualized goal. Which additional laboratory measurement may help determine whether further lipid-lowering therapy is warranted?",
+    "stem": "A 58-year-old adult with triglycerides of 320 mg/dL has a standard lipid profile with LDL-C estimated using the Friedewald equation. The clinician wants the most accurate routine estimate to guide cardiovascular risk management. Which calculation method is preferred by the 2026 ACC/AHA dyslipidemia guideline?",
     "options": [
       {
         "id": "A",
-        "text": "Apolipoprotein B (apoB)"
+        "text": "Continue using the Friedewald equation in all patients because it is the most accurate at every triglyceride level"
       },
       {
         "id": "B",
-        "text": "Serial high-sensitivity troponin"
+        "text": "Use the Martin/Hopkins or Sampson/NIH equation rather than the Friedewald equation"
       },
       {
         "id": "C",
-        "text": "D-dimer"
+        "text": "Replace LDL-C estimation with a D-dimer level"
       },
       {
         "id": "D",
-        "text": "Fasting insulin concentration"
+        "text": "Order invasive coronary angiography to calculate LDL-C"
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "The 2026 ACC/AHA dyslipidemia guideline states that measuring apoB is reasonable in adults receiving lipid-lowering therapy, particularly those with ASCVD, cardiovascular-kidney-metabolic syndrome, type 2 diabetes, and/or elevated triglycerides, to guide further treatment intensification once LDL-C and/or non-HDL-C goals are achieved. ApoB reflects the number of atherogenic lipoprotein particles and can identify residual particle-related risk.",
+      "correctAnswer": "The 2026 ACC/AHA dyslipidemia guideline prefers either the Martin/Hopkins equation or the Sampson/NIH equation over the Friedewald equation for estimating LDL-C from a standard lipid profile. These newer equations improve estimation accuracy, particularly when triglycerides are elevated or LDL-C is low, and can better support treatment decisions.",
       "distractors": [
         {
-          "optionId": "B",
-          "whyIncorrect": "Troponin evaluates myocardial injury in an acute clinical context and does not quantify residual atherogenic particle burden."
+          "optionId": "A",
+          "whyIncorrect": "The Friedewald equation is less reliable in some settings, including elevated triglycerides and low LDL-C; current guidance prefers Martin/Hopkins or Sampson/NIH."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "D-dimer is used in selected thromboembolic evaluations and does not guide lipid-lowering intensification."
+          "whyIncorrect": "D-dimer evaluates selected thromboembolic presentations and is unrelated to LDL-C estimation."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Fasting insulin is not the recommended marker for residual atherogenic lipoprotein particle burden or lipid-treatment intensification."
+          "whyIncorrect": "Invasive coronary angiography is not used to calculate LDL-C and is not indicated for routine lipid assessment."
         }
       ]
     },
-    "clinicalPearl": "In patients with diabetes, CKM syndrome, ASCVD, or high triglycerides already receiving lipid-lowering therapy, apoB can help assess residual atherogenic particle burden after LDL-C goals are reached.",
+    "clinicalPearl": "For routine LDL-C estimation, the 2026 guideline prefers Martin/Hopkins or Sampson/NIH over Friedewald, especially when triglycerides are elevated.",
     "references": [
       {
         "title": "2026 ACC/AHA Guideline on the Management of Dyslipidemia",
@@ -11017,38 +11017,34 @@
     ],
     "taxonomy": {
       "subjectId": "cardiovascular",
-      "subtopic": "apoB measurement to guide lipid-lowering intensification after LDL-C goal attainment",
+      "subtopic": "selection of LDL-C estimation equation in dyslipidemia",
       "bodySystems": [
-        "cardiovascular",
-        "endocrine"
+        "cardiovascular"
       ],
       "ageGroups": [
         "middle-adult"
       ],
-      "difficulty": "hard"
+      "difficulty": "moderate"
     },
     "examMappings": {
       "aanpcbFnpC": {
         "eligible": true,
-        "practiceDomain": "plan"
+        "practiceDomain": "assess"
       },
       "anccFnpBc": {
         "eligible": true,
-        "contentDomain": "planning"
+        "contentDomain": "assessment"
       }
     },
     "reviewStatus": "clinically_reviewed",
     "anccClassifications": {
       "bodySystems": [
-        "cardiovascular",
-        "endocrine"
+        "cardiovascular"
       ],
       "ageGroups": [
         "adult"
       ],
-      "drugAgents": [
-        "cardiovascular"
-      ]
+      "drugAgents": []
     }
   }
 ]
