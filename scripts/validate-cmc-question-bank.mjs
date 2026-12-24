@@ -122,7 +122,7 @@ if (referenceAuditSummary.referenceInstances !== referenceInstanceCount) errors.
 if (referenceAuditSummary.pre2022ReferenceInstances !== pre2022ReferenceInstances) errors.push("CMC root reference-audit pre-2022 total does not match the question bank");
 if (referenceAuditSummary.uniqueNormalizedUrls !== normalizedReferenceUrls.size) errors.push("CMC root reference-audit normalized URL total does not match the question bank: expected " + referenceAuditSummary.uniqueNormalizedUrls + ", found " + normalizedReferenceUrls.size);
 if (referenceAuditSummary.pendingCurrencyReviewSourceGroups !== 0 || referenceAuditSummary.pendingCurrencyReviewReferenceInstances !== 0) errors.push("CMC source-currency audit still contains pending items");
-if (referenceAuditFiles[0].pre2022ReferenceInstances + referenceAuditFiles[1].pre2022ReferenceInstances !== pre2022ReferenceInstances) errors.push("CMC source-currency audit shard pre-2022 totals do not reconcile");
+if (referenceAuditFiles.reduce((sum, file) => sum + file.pre2022ReferenceInstances, 0) !== pre2022ReferenceInstances) errors.push("CMC source-currency audit shard pre-2022 totals do not reconcile");
 
 if (blueprint.questionBank?.coreQuestions !== total || blueprint.questionBank?.totalSourceQuestions !== total) errors.push("CMC blueprint questionBank totals do not reconcile to the source bank");
 if (!blueprint.source?.url || blueprint.source?.effectiveDate !== "2026-11-19") errors.push("CMC blueprint source/effective date is missing or outdated");
