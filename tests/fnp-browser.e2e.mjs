@@ -515,7 +515,7 @@ try{
     }
   },barkleyAnswerIndex);
   await barkleyPage.locator("#results.show").waitFor();
-  assert.match(await barkleyPage.locator("#resultSummary").textContent(),/^548 correct · 2 incorrect or unanswered · 99\.6% across 553 scored questions/);
+  assert.match(await barkleyPage.locator("#resultSummary").textContent(),/^551 correct · 2 incorrect or unanswered · 99\.6% across 553 scored questions/);
   const finalBarkley=await barkleyPage.evaluate(()=>({
     progress:JSON.parse(localStorage.getItem("preped:fnp:v1:progress:barkley-prep")||'{"attempts":[]}'),
     history:JSON.parse(localStorage.getItem("preped:fnp:v1:examHistory:barkley-prep")||"[]"),
