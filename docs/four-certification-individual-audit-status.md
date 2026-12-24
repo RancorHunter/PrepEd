@@ -1,10 +1,15 @@
-# Four-certification individual content audit — execution baseline
+# Four-certification individual content audit — authoritative closeout tracker
 
-**Branch:** feat/barkley-prep-foundation  
-**Baseline commit:** e1b8be50fd297c2152abbd63318e33f8efe12620  
-**Audit tracking commits:** FNP b69ca4055cb9383b1ebee3d96852b02706a23a0e; Barkley fb49a98c617145023b98bd9852341eb4b3acec07; CMC ac7d1075df5103a7c8d5c26402acd2bbebc6432f; register tests 87ea915ec87a3dd7ca39ad7abd96e87765c0fd24.
+**Last reconciled:** 2026-12-24  
+**Repository:** RancorHunter/PrepEd  
+**Authorized branch:** `feat/barkley-prep-foundation`  
+**Latest verified code commit at this update:** `d277131279b2cf216cfc1a8e9ac01bcdc7a3b5de`  
+**Latest verified production deploy:** `dep-dcm7qn3l550s73ec8r2g` — live  
+**Latest verified CI run:** `51487903964` (run 3365) — 158 passed, 0 failed, 0 skipped
 
-## Authoritative inventory
+This file is the single persistent closeout tracker. Update this document and the three individual audit registers as actual question-level work is completed. Do not recreate audit registers, repeat completed checks, or infer completion from prior status labels.
+
+## 1. Authoritative bank inventory
 
 | Certification view | Questions in view | Unique underlying bank |
 |---|---:|---:|
@@ -14,40 +19,122 @@
 | Barkley Prep | 550 | 550 |
 | **View entries / unique total** | **3,748** | **2,662** |
 
-FNP content is reviewed once per unique question, with separate AANPCB and ANCC blueprint assessments.
+FNP content is audited once per unique question; AANPCB and ANCC blueprint applicability is assessed separately.
 
-## Existing review evidence versus expanded audit
+Current FNP category counts (sum 1,086): cardiovascular 128; respiratory/infectious 84; endocrine/metabolic/hematology 96; gastrointestinal/hepatobiliary 102; women's health/pregnancy/pediatrics 135; neurology/psychiatry 84; musculoskeletal/rheumatology 75; renal/genitourinary 84; dermatology/HEENT 74; geriatrics/prevention/professional/mixed 41; advanced pharmacology/medication safety 58; integrated multisystem 59; population health/screening/prevention 66.
 
-- **FNP:** 1,086/1,086 records carry reviewStatus: clinically_reviewed. Existing structural and reference artifacts do not prove that every expanded criterion was individually reverified. The new register records both blueprint mappings and explicitly leaves expanded review pending.
-- **CMC:** 1,026/1,026 records carry clinicalReviewStatus: evidence_based_verified. Existing question-linked reference inventories and duplicate/blueprint artifacts are retained as prior evidence; they do not by themselves prove the full expanded per-question audit.
-- **Barkley:** 550/550 have prior audit entries with corrected_and_verified. Those entries document a defined earlier audit scope. The expanded register preserves each prior finding and identifies the additional checks still requiring explicit evidence.
+## 2. Expanded individual-audit registers
 
-## New traceability artifacts
+The three existing registers are authoritative and already cover every unique source question:
 
-- data/audits/fnp-individual-audit-register.json — 1,086 unique FNP records, both certification mappings.
-- data/audits/cmc-individual-audit-register.json — 1,026 CMC records.
-- data/audits/barkley-expanded-audit-register.json — 550 Barkley records linked to prior audit findings.
-- tests/individual-audit-registers.test.mjs — count, uniqueness, applicability, required-field, and disposition checks.
+- `data/audits/fnp-individual-audit-register.json` — 1,086 shared FNP questions, with separate AANPCB and ANCC mapping fields.
+- `data/audits/cmc-individual-audit-register.json` — 1,026 CMC questions.
+- `data/audits/barkley-expanded-audit-register.json` — 550 Barkley questions, preserving the earlier audit evidence.
 
-## Current expanded-audit disposition
+**Current expanded-audit disposition:**
 
-| Bank | Approved | Corrected in this expanded audit | Further review required |
+| Bank | Approved | Corrected in expanded audit | Further review required |
 |---|---:|---:|---:|
 | Shared FNP | 0 | 0 | 1,086 |
-| CMC | 0 | 0 | 1,026 |
-| Barkley | 0 | 0 | 550 |
+| AACN CMC | 0 | 0 | 1,026 |
+| Barkley Prep | 0 | 0 | 550 |
 | **Unique questions** | **0** | **0** | **2,662** |
 
-These are honest expanded-audit statuses, not a claim that the earlier review work was invalid. Existing prior evidence is retained, but the expanded audit will not mark a question approved until the individual criteria and final version are traceably verified.
+All 2,662 records remain `FURTHER_REVIEW_REQUIRED`. The registers intentionally do not treat existing review labels as proof of completion.
 
-## Findings and work still required
+Prior evidence retained:
+- FNP: 1,086/1,086 have `reviewStatus: clinically_reviewed`, which represents the documented editorial review state, not independent expanded-audit approval.
+- CMC: 1,026/1,026 have `clinicalReviewStatus: evidence_based_verified`; existing source and reference audits are retained as prior evidence, not a substitute for the expanded per-question review.
+- Barkley: 550/550 have prior `corrected_and_verified` records. The expanded register preserves those findings but still requires explicit confirmation against the expanded criteria.
 
-1. The FNP source has a clinically_reviewed flag, but the question record itself does not contain a full per-question review ledger. The expanded register closes the traceability gap, not the content-review work.
-2. CMC uses a mixture of raw-array and wrapped batch JSON representations. The existing adapter/validator supports both. This is a format inconsistency, not by itself a question defect.
-3. Existing CMC reference audit reports 1,161 reference instances, including 287 pre-2022 instances; age alone is not treated as supersession. Every question-reference mapping still needs individual content-level verification in the expanded audit.
-4. Existing FNP overlap screening reports zero exact normalized-stem duplicates and zero threshold candidates; objective-level near-duplicate review remains necessary.
-5. Existing Barkley review entries do not, by themselves, establish all requested fields such as separate evidence notes for each distractor, reference accessibility/currency, detailed learning-objective alignment, and explicit difficulty scoring.
+## 3. Audit lifecycle and inventory correction
 
-## Release gate
+Commit `454b44e45d933c2d99a115ea39acd372399b5879` corrected the FNP inventory so editorial review and independent clinical review/release approval are reported separately.
 
-No production deployment is authorized by this audit baseline alone. Content corrections and deployment must follow verified per-question findings, passing full CI, browser regression, and data-integrity checks. Supabase email activation remains deferred.
+Current FNP lifecycle:
+- Editorially reviewed: 1,086.
+- Editorial review queue: 0.
+- Independently approved for release: 0.
+- Pending independent clinical review/release approval: 1,086.
+
+The inventory now records these separately in `data/clinical-review-inventory.json`. A zero editorial queue must not be interpreted as zero questions awaiting independent review or release approval.
+
+## 4. Historical FNP count and WHP reconciliation
+
+**Unresolved: 1,086 current questions versus the historical 1,104 count (difference: 18).**
+
+Historical category totals supplied for the 1,104 snapshot were: 130, 85, 100, 104, 136, 84, 75, 84, 74, 44, 58, 60, and 70. The current category counts are listed in section 1. The full original source records for all 13 historical categories have not been recovered; do not add or invent 18 questions to force the count.
+
+**WHP:** current category count is 135; historical expectation is 136. No ID renumbering or question insertion has been made.
+
+Source recovery findings:
+- The archived WHP source file `Pasted text(2).txt` contains 134 WHP ID labels.
+- Those 134 labels resolve to 95 unique normalized question stems; 39 entries repeat an already represented stem.
+- 92 of the 95 unique stems have an exact stem match somewhere in the current FNP master.
+- Three unique source stems do not have an exact current-bank stem match. Two have related current questions in respiratory/infectious and dermatology/HEENT; one RSV item appears to have been rewritten.
+- The source archive covers WHP material only and is not the original 1,104-question, 13-category source archive. It cannot establish the full 18-question difference or independently prove a WHP total of 136.
+
+Specific identity finding:
+- Current `FNP-WHP-1026` exactly matches archived Question 1084 / historical `FNP-WHP-0134`. Preserve the current stable ID unless historical progress/reference dependencies are fully checked.
+- Current `FNP-WHP-0135` and `FNP-WHP-0136` exist and their expected content is covered by the source-identifier regression test.
+- Historical IDs `FNP-RI-1019` and `FNP-PH-0031` are absent from the current master. Their exact identity-to-new-ID lineage still needs confirmation from the historical repository/conversation records.
+- The source archive has duplicate and changed identifiers; do not infer that a missing old ID means a missing question.
+
+## 5. Reference-audit evidence retained
+
+FNP:
+- 1,086 questions.
+- 1,269 reference instances.
+- 769 unique normalized URLs.
+- 315 pre-2022 reference instances.
+- 0 pending currency-review reference instances.
+- 8 superseded sources explicitly classified in the audit.
+
+CMC:
+- 1,026 questions.
+- 1,161 reference instances.
+- 358 unique normalized URLs.
+- 287 pre-2022 reference instances.
+- 0 pending currency-review reference instances.
+- Historical/superseded sources are explicitly classified in the source audit.
+
+The CMC validator still prints 287 generic pre-2022 age warnings. Those are not 287 unresolved currency-review items: the CMC reference audit currently records zero pending currency-review instances. Continue to inspect source dispositions in context; age alone does not establish supersession.
+
+## 6. Application functionality and regression
+
+The following functionality is implemented and covered by the current browser regression:
+
+- Clickable subject rows and a separate subject-detail screen with a start-question action.
+- Subject question selection and return navigation across FNP-C, FNP-BC, CMC, and Barkley.
+- Removal of the inherited content-plan/status banner elements covered by the browser assertions.
+- Certification selector works from the study home screen; the selector is intentionally disabled during an active quiz/mock session to prevent changing certification mid-session, and is restored when the session ends.
+- Graphite & Ice Blue styling and visible top-right theme toggle.
+- Dark-mode preference persists after refresh.
+- Question loading, answer feedback, progress, and storage-failure handling.
+- Four-certification and mobile production smoke checks.
+
+Latest CI run `51487903964` completed successfully:
+- Unit/structural/reference/review-inventory checks: passed.
+- Real-browser regression: passed, including the new dark-mode persistence and AANPCB/ANCC selector-switching assertions.
+- Cross-certification browser/storage-failure smoke tests: passed.
+- Production-hosted smoke tests for FNP, CMC, Barkley, and mobile layout: passed.
+- Test totals: 158 passed, 0 failed, 0 skipped.
+
+Latest production deployment `dep-dcm7qn3l550s73ec8r2g` is live on the authorized branch. The deployment commit is `d277131279b2cf216cfc1a8e9ac01bcdc7a3b5de`.
+
+## 7. Remaining work — do not mark complete prematurely
+
+1. Recover the full 13-category source records behind the historical 1,104 count and reconcile all 18 records.
+2. Resolve the WHP 135-versus-136 difference and the exact lineage of `FNP-RI-1019` / `FNP-PH-0031`.
+3. Complete the individual expanded audit for all 1,086 FNP questions, with separate AANPCB and ANCC mapping assessments.
+4. Complete the individual expanded audit for all 1,026 CMC questions.
+5. Complete the expanded audit for all 550 Barkley questions, using prior review findings as evidence rather than automatically approving them.
+6. Update the individual registers with question-specific findings, evidence, corrections, and final dispositions as each audit is actually completed.
+7. Re-run the full test suite and live production verification after any content or application changes.
+
+## 8. Deferred work and protection
+
+- Supabase email activation remains deferred until the user's separate setup session.
+- Do not modify `main`, `feat/fnp-question-bank-foundation`, or the separate `xtool` repository.
+- All further authorized changes remain on `feat/barkley-prep-foundation`.
+- Do not claim the expanded question-level audit is complete while any register remains `FURTHER_REVIEW_REQUIRED`.
