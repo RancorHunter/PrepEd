@@ -7247,5 +7247,89 @@
         "anti-infective"
       ]
     }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-RI-1023",
+    "stem": "A 64-year-old adult with COPD has had two moderate exacerbations requiring systemic corticosteroids despite adherence to a LABA/LAMA inhaler. The blood eosinophil count is 360 cells/µL, and there is no history of recurrent pneumonia. Which medication adjustment is most appropriate to discuss?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Replace both long-acting bronchodilators with inhaled corticosteroid monotherapy"
+      },
+      {
+        "id": "B",
+        "text": "Add an inhaled corticosteroid to the LABA/LAMA regimen to provide triple therapy"
+      },
+      {
+        "id": "C",
+        "text": "Discontinue maintenance inhalers and use short-acting albuterol only"
+      },
+      {
+        "id": "D",
+        "text": "Add an inhaled corticosteroid only during the next acute exacerbation"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "For COPD patients who continue to exacerbate on LABA/LAMA therapy, blood eosinophil count helps estimate the likelihood of benefit from adding an inhaled corticosteroid. A history of recurrent exacerbations and an eosinophil count of 360 cells/µL support escalation to ICS/LABA/LAMA triple therapy, with shared decision-making and monitoring for pneumonia and other adverse effects.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "ICS should not be used as monotherapy for COPD; long-acting bronchodilation should be maintained."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Stopping maintenance bronchodilators would remove effective baseline therapy in a patient with ongoing exacerbations."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "An ICS is a maintenance controller when indicated, not a rescue medication used only during an acute exacerbation."
+        }
+      ]
+    },
+    "clinicalPearl": "In COPD with exacerbations despite LABA/LAMA, use exacerbation history and blood eosinophils to guide ICS addition; do not use ICS alone.",
+    "references": [
+      {
+        "title": "Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 Report",
+        "organization": "Global Initiative for Chronic Obstructive Lung Disease",
+        "url": "https://goldcopd.org/2026-gold-report/",
+        "year": 2026,
+        "accessedOn": "2026-12-24"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "respiratory-infectious",
+      "subtopic": "blood eosinophils and exacerbation history guiding ICS addition in COPD",
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "planning"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "respiratory"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": [
+        "respiratory"
+      ]
+    }
   }
 ]
