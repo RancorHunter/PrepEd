@@ -2,10 +2,10 @@
   "schemaVersion": "1.1.0",
   "banks": {
     "fnp": {
-      "questionCount": 1092,
+      "questionCount": 1093,
       "reviewStatusField": "reviewStatus",
       "statusCounts": {
-        "clinically_reviewed": 1092
+        "clinically_reviewed": 1093
       },
       "queuedCount": 0,
       "queue": [],
@@ -13,11 +13,12 @@
         "editorialReview": {
           "statusField": "reviewStatus",
           "completedStatus": "clinically_reviewed",
-          "completedCount": 1092,
+          "completedCount": 1093,
           "queuedCount": 0,
           "statusCounts": {
-            "clinically_reviewed": 1092
-          }
+            "clinically_reviewed": 1093
+          },
+          "note": "All 1,093 records carry the editorial review status clinically_reviewed; this is distinct from independent clinical release approval."
         },
         "independentClinicalReviewAndRelease": {
           "status": "editorial_review_complete_pending_independent_clinical_review_and_release_approval",

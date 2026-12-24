@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: PrepEd
+    runtime: static
+    repo: https://github.com/RancorHunter/PrepEd
+    branch: Unified-PrepEd-release
+    buildCommand: npm run check && npm run build:static
+    staticPublishPath: ./dist
+    autoDeployTrigger: checksPass

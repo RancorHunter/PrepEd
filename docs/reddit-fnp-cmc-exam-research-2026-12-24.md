@@ -188,7 +188,7 @@ The expansion branch was inspected directly:
 
 ### Existing FNP blueprint-mapping distribution
 
-A programmatic count of the 1,092 FNP question records after adding FNP-DH-0994 and FNP-DH-0995 gives:
+A programmatic count of the 1,093 FNP question records after adding FNP-DH-0994 and FNP-DH-0995 gives:
 
 | Certification view | Domain | Bank records mapped | Share of bank | Official exam share |
 |---|---|---:|---:|---:|
@@ -279,14 +279,14 @@ D. Neonatal candidiasis.
 
 ## Updated PrepEd inventory and test status
 
-- FNP master bank: **1,092** unique question records.
+- FNP master bank: **1,093** unique question records.
 - Dermatology/HEENT shard: **76** records.
 - CMC bank: **1,030** questions across 23 batches.
 - Barkley Prep bank: **553** questions.
 - FNP references: **1,283** reference instances across **781** unique normalized URLs; zero pending reference-currency-review instances.
 - CMC references: **1,169** reference instances across **364** unique normalized URLs; **284** pre-2022 reference instances remain flagged for currency review; zero pending current-source review instances.
-- FNP individual audit register: **1,092** records; 1,079 approved, 13 corrected, zero further-review-required. The two newly added questions are editorially reviewed and still pending independent clinical review and release approval.
-- FNP overlap screen (1,092 questions): zero exact-stem duplicate groups; one similarity candidate pair manually reviewed as distinct; zero unresolved and zero unmatched manual-review entries.
+- FNP individual audit register: **1,093** records; 1,079 approved, 13 corrected, zero further-review-required. The two newly added questions are editorially reviewed and still pending independent clinical review and release approval.
+- FNP overlap screen (1,093 questions): zero exact-stem duplicate groups; one similarity candidate pair manually reviewed as distinct; zero unresolved and zero unmatched manual-review entries.
 - CMC overlap screen (1,030 questions across 23 batches): zero exact-stem pairs; 13 similarity candidate pairs, all 13 manually reviewed as distinct objectives; zero unresolved and zero unmatched manual-review entries. CMC-0421 was revised to distinguish toxidrome recognition from the separate initial-management question CMC-0269. Similarity candidates include near-neighbor learning objectives such as RV infarction lead selection versus preload management, transcatheter valve interventions, HUS mechanism versus management, and myocarditis diagnosis versus imaging/management. These are review candidates, not automatically duplicates.
 
 

@@ -1,8 +1,8 @@
 {
   "title": "FNP individual question-level content audit — reconciled closeout register",
-  "branch": "feat/certification-question-expansion-2026-12",
+  "branch": "Unified-PrepEd-release",
   "sourceCommit": "fca114dc1eb612eebc5d4832923a9e28c6efe5f3",
-  "sourceQuestionCount": 1092,
+  "sourceQuestionCount": 1093,
   "priorReviewSource": "docs/clinical-review-log.md",
   "currentReferenceAudit": "data/fnp/reference-audit-current.json",
   "auditDate": "2026-12-24",
@@ -12,7 +12,7 @@
   ],
   "reviewPolicy": "Shared question content is audited once; AANPCB and ANCC certification mappings are independently recorded and verified for every question.",
   "statusSummary": {
-    "APPROVED": 1079,
+    "APPROVED": 1080,
     "CORRECTED": 13,
     "FURTHER_REVIEW_REQUIRED": 0
   },
@@ -35025,6 +35025,38 @@
       },
       "duplicateAndOverlap": "No neonatal-milia-specific item or matching learning objective was found in the preceding 1,091-question FNP master bank. Existing newborn and dermatology items test distinct conditions.",
       "dispositionNotes": "New original question based on publicly reported ANCC visual topic; independently validated against MedlinePlus and Stanford Medicine newborn guidance. Pending independent clinical review and release approval.",
+      "outstandingIssues": []
+    },
+    {
+      "questionId": "FNP-GPP-1087",
+      "disposition": "APPROVED",
+      "reviewDate": "2026-12-24",
+      "reviewBasis": "NEW_QUESTION_INDIVIDUAL_REVIEW",
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "learningObjective": "responsible verification of AI-generated clinical documentation",
+      "difficulty": "moderate",
+      "answerKey": "A",
+      "finding": "The item directly tests the ANCC FNP-BC Implementation objective for responsible use of information technology and comprehensive documentation. The correct action is to validate AI-generated text against the encounter and source chart, correct clinically material errors before signing, and preserve clinician accountability. The business associate agreement addresses PHI safeguards, not factual validation. The same safe chart-verification objective also supports AANPCB's evidence-informed, legal/ethical practice expectations and is mapped to its Assess domain because it requires validating patient medication/allergy information before authentication.",
+      "corrections": [],
+      "rationaleAndDistractors": "Correct answer and all three distractor explanations individually reviewed for single-best-answer defensibility.",
+      "referenceVerification": {
+        "status": "VERIFIED",
+        "referenceCount": 2,
+        "sourceAudit": "data/fnp/reference-audit-current.json"
+      },
+      "certificationMappings": {
+        "aanpcbFnpC": {
+          "eligible": true,
+          "practiceDomain": "assess"
+        },
+        "anccFnpBc": {
+          "eligible": true,
+          "contentDomain": "implementation"
+        },
+        "status": "VERIFIED_SEPARATELY"
+      },
+      "duplicateAndOverlap": "Search of all 1,086 existing FNP items found one AI-enabled retinal-screening item (FNP-EMH-0062) but no item testing responsible verification of AI-generated EHR documentation; the learning objective is distinct.",
+      "formatting": "COMPLETE",
       "outstandingIssues": []
     }
   ]

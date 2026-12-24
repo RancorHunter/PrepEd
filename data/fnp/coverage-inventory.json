@@ -1,8 +1,8 @@
 {
   "inventoryVersion": "1.0.0",
-  "generatedFromBranch": "feat/certification-question-expansion-2026-12",
+  "generatedFromBranch": "Unified-PrepEd-release",
   "generatedFromCommit": "fca114dc1eb612eebc5d4832923a9e28c6efe5f3",
-  "questionCount": 1092,
+  "questionCount": 1093,
   "questions": [
     {
       "questionId": "FNP-CV-0001",
@@ -37010,6 +37010,45 @@
       ],
       "reviewStatus": "clinically_reviewed",
       "clinicalPearl": "Milia are benign keratin-filled cysts, commonly present at birth on the newborn's nose and cheeks. Reassure caregivers; do not squeeze, scrape, or prescribe medication."
+    },
+    {
+      "questionId": "FNP-GPP-1087",
+      "category": "geriatrics-prevention-professional-mixed",
+      "stem": "A 46-year-old patient is seen for a follow-up visit. With the patient's consent, the clinic uses an organization-approved ambient voice-recognition tool with an appropriate business associate agreement to draft the EHR note. Before signing, the NP notices that the generated note records a medication dose increase that was never discussed and states that the patient has no medication allergies, although the chart lists a severe penicillin allergy. What is the most appropriate action?",
+      "subtopic": "responsible verification of AI-generated clinical documentation",
+      "difficulty": "moderate",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "aanpcb": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "ancc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      },
+      "references": [
+        {
+          "title": "Using AI in Your Practice: A Guide for Nurse Practitioners",
+          "organization": "American Association of Nurse Practitioners",
+          "url": "https://www.aanp.org/practice/practice-management/technology/artificial-intelligence-ai-professional-resources-and-education/using-ai-in-your-practice",
+          "year": 2026,
+          "accessedOn": "2026-12-24"
+        },
+        {
+          "title": "Privacy Rule: Business Associates",
+          "organization": "U.S. Department of Health and Human Services",
+          "url": "https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/business-associates/index.html",
+          "year": 2026,
+          "accessedOn": "2026-12-24"
+        }
+      ],
+      "reviewStatus": "clinically_reviewed",
+      "clinicalPearl": "Treat AI-generated documentation as an unverified draft: check it against the encounter and chart, correct errors, protect PHI, and authenticate only an accurate record."
     }
   ]
 }
