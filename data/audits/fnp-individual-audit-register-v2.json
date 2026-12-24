@@ -3490,9 +3490,14 @@
         },
         "status": "VERIFIED_SEPARATELY"
       },
-      "duplicateAndOverlap": "Manual learning-objective comparison complete; final CI overlap artifact to be attached at closeout.",
+      "duplicateAndOverlap": "MANUALLY_REVIEWED_DISTINCT_OBJECTIVES; see data/fnp/overlap-manual-review.json",
       "formatting": "COMPLETE",
-      "outstandingIssues": []
+      "outstandingIssues": [],
+      "overlapReview": {
+        "status": "DISTINCT_OBJECTIVES",
+        "pairedQuestionId": "FNP-RGU-0036",
+        "rationale": "These are sequential, complementary treatment decisions rather than duplicates. FNP-CV-1016 tests initiating an SGLT2 inhibitor for albuminuric type 2 diabetic CKD despite near-target A1C in a patient on ACE-inhibitor therapy. FNP-RGU-0036 tests adding finerenone only after persistent albuminuria despite maximally tolerated ACE-inhibitor and existing SGLT2-inhibitor therapy, with eGFR and potassium eligibility. The medications, treatment sequence, eligibility criteria, mechanism, monitoring, and learning objectives differ."
+      }
     },
     {
       "questionId": "FNP-CV-1017",
@@ -23730,9 +23735,14 @@
         },
         "status": "VERIFIED_SEPARATELY"
       },
-      "duplicateAndOverlap": "Manual learning-objective comparison complete; final CI overlap artifact to be attached at closeout.",
+      "duplicateAndOverlap": "MANUALLY_REVIEWED_DISTINCT_OBJECTIVES; see data/fnp/overlap-manual-review.json",
       "formatting": "COMPLETE",
-      "outstandingIssues": []
+      "outstandingIssues": [],
+      "overlapReview": {
+        "status": "DISTINCT_OBJECTIVES",
+        "pairedQuestionId": "FNP-CV-1016",
+        "rationale": "These are sequential, complementary treatment decisions rather than duplicates. FNP-CV-1016 tests initiating an SGLT2 inhibitor for albuminuric type 2 diabetic CKD despite near-target A1C in a patient on ACE-inhibitor therapy. FNP-RGU-0036 tests adding finerenone only after persistent albuminuria despite maximally tolerated ACE-inhibitor and existing SGLT2-inhibitor therapy, with eGFR and potassium eligibility. The medications, treatment sequence, eligibility criteria, mechanism, monitoring, and learning objectives differ."
+      }
     },
     {
       "questionId": "FNP-RGU-0037",

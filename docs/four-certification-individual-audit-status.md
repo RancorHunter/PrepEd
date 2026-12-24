@@ -35,15 +35,15 @@ The three existing registers are authoritative and already cover every unique so
 
 | Bank | Approved | Corrected in expanded audit | Further review required |
 |---|---:|---:|---:|
-| Shared FNP | 0 | 0 | 1,086 |
+| Shared FNP | 1,073 | 13 | 0 |
 | AACN CMC | 1,026 | 0 | 0 |
 | Barkley Prep | 0 | 550 | 0 |
-| **Unique questions** | **1,026** | **550** | **1,086** |
+| **Unique questions** | **2,099** | **563** | **0** |
 
-The register-level reconciliation confirms that the CMC audit is complete for all 1,026 questions (`APPROVED`) and the Barkley expanded audit is complete for all 550 questions (`CORRECTED`). Only the 1,086-question shared FNP expanded audit remains pending. These dispositions are question-audit outcomes, not a claim of external independent release approval.
+The reconciled FNP v2 register records 1,073 approved and 13 corrected questions, with 0 further review required. CMC records 1,026 approved; Barkley records 550 corrected. All 2,662 unique questions across the three banks therefore have an individual expanded-audit disposition. These are question-audit outcomes, not external independent release approvals.
 
 Prior evidence retained:
-- FNP: 1,086/1,086 have `reviewStatus: clinically_reviewed`, which represents the documented editorial review state, not independent expanded-audit approval.
+- FNP: `data/audits/fnp-individual-audit-register-v2.json` is authoritative: 1,073 `APPROVED`, 13 `CORRECTED`, 0 further review required. It reconciles 976 unchanged questions to prior item-by-item review evidence and records 110 expanded individual reviews, including 13 corrected records. AANPCB and ANCC mappings are separately verified for all 1,086.
 - CMC: 1,026/1,026 are `APPROVED` in the expanded register. The register reconciles 1,025 questions to the sequential individual evidence-based batch reviews and records a new individual expanded audit for CMC-1026; all records include question-level evidence and no outstanding issues.
 - Barkley: 550/550 are `CORRECTED` in the expanded register. Each record is reconciled to its prior individual audit ledger, with explicit expanded-criteria evidence, corrections, and no outstanding issues.
 
@@ -126,10 +126,10 @@ Latest production deployment `dep-dcm7qn3l550s73ec8r2g` is live on the authorize
 
 1. Recover the full 13-category source records behind the historical 1,104 count and reconcile all 18 records.
 2. Resolve the WHP 135-versus-136 difference and the exact lineage of `FNP-RI-1019` / `FNP-PH-0031`.
-3. Complete the individual expanded audit for all 1,086 FNP questions, with separate AANPCB and ANCC mapping assessments.
-4. Update the FNP register with question-specific findings, evidence, corrections, and final dispositions as the audit is actually completed.
-5. Reconcile each of the 13 historical category source records and the WHP ID lineage; do not infer missing question identity from counts alone.
-6. Re-run the full test suite and live production verification after any content or application changes.
+3. Complete the post-correction global duplicate/overlap screen and retain explicit manual adjudication for any similarity candidates.
+4. Recover the original 13-category source records behind the historical 1,104 count and reconcile the 18-question difference.
+5. Resolve the WHP 135-versus-136 lineage, including historical `FNP-RI-1019` and `FNP-PH-0031`, without changing stable IDs until source identity and progress dependencies are verified.
+6. Re-run the full test suite and live production verification after the overlap closeout changes.
 
 ## 8. Deferred work and protection
 

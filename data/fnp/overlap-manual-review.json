@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "1.0.0",
+  "reviewPolicy": "Automated similarity candidates require explicit human learning-objective adjudication. Only pairs marked DISTINCT_OBJECTIVES with a rationale are considered resolved; exact duplicate stems always fail.",
+  "reviewedPairs": [
+    {
+      "questionIds": [
+        "FNP-CV-1016",
+        "FNP-RGU-0036"
+      ],
+      "disposition": "DISTINCT_OBJECTIVES",
+      "reviewedAt": "2026-12-24",
+      "rationale": "These are sequential, complementary treatment decisions rather than duplicates. FNP-CV-1016 tests initiating an SGLT2 inhibitor for albuminuric type 2 diabetic CKD despite near-target A1C in a patient on ACE-inhibitor therapy. FNP-RGU-0036 tests adding finerenone only after persistent albuminuria despite maximally tolerated ACE-inhibitor and existing SGLT2-inhibitor therapy, with eGFR and potassium eligibility. The medications, treatment sequence, eligibility criteria, mechanism, monitoring, and learning objectives differ.",
+      "evidence": [
+        "FNP-CV-1016: 2026 AHA/ACC/ADA/ASN cardiovascular-kidney-metabolic guideline references in the question record.",
+        "FNP-RGU-0036: KDIGO 2024 CKD Guideline executive summary reference in the question record."
+      ]
+    }
+  ]
+}
