@@ -2,7 +2,7 @@
 
 ## FNP source of truth and category shards
 
-The canonical FNP question bank is data/fnp/questions.json, a flat JSON array containing 1,086 unique question records. The static learner application loads this file once and filters subject sessions using each question's taxonomy.subjectId.
+The canonical FNP question bank is data/fnp/questions.json, a flat JSON array containing 1,093 unique question records. The static learner application loads this file once and filters subject sessions using each question's taxonomy.subjectId.
 
 The 13 files listed by data/fnp/metadata.json are generated category shards retained for category-level review, source-control diffs, and validation. They must match the master file exactly. After editing the master, run:
 
@@ -19,22 +19,22 @@ A shared FNP bank serves both AANPCB FNP-C and ANCC FNP-BC. Every question has i
 
 | Category | Questions |
 |---|---:|
-| Cardiovascular | 128 |
-| Respiratory and Infectious Disease | 84 |
-| Endocrine, Metabolic, and Hematology | 96 |
+| Cardiovascular | 129 |
+| Respiratory and Infectious Disease | 85 |
+| Endocrine, Metabolic, and Hematology | 97 |
 | Gastrointestinal and Hepatobiliary | 102 |
-| Women's Health, Pregnancy, and Pediatrics | 135 |
+| Women's Health, Pregnancy, and Pediatrics | 136 |
 | Neurology and Psychiatry | 84 |
 | Musculoskeletal and Rheumatology | 75 |
 | Renal and Genitourinary | 84 |
-| Dermatology and HEENT | 74 |
-| Geriatrics, Prevention, Professional Practice, and Mixed Cases | 41 |
+| Dermatology and HEENT | 76 |
+| Geriatrics, Prevention, Professional Practice, and Mixed Cases | 42 |
 | Advanced Pharmacology and Medication Safety | 58 |
 | Integrated Multisystem Cases | 59 |
 | Population Health, Screening, and Prevention | 66 |
-| **Total** | **1,086** |
+| **Total** | **1,093** |
 
-All 1,086 records currently carry reviewStatus clinically_reviewed, reflecting completed editorial review. Current metadata reports zero draft, pending-review, or needs-revision records. This status is separate from independent clinician sign-off and release approval; the approved_for_release count is zero.
+All 1,093 records currently carry reviewStatus clinically_reviewed, reflecting completed editorial review. Current metadata reports zero draft, pending-review, or needs-revision records. This status is separate from independent clinician sign-off and release approval; the approved_for_release count is zero.
 
 ## Certification blueprints
 
@@ -47,8 +47,8 @@ Blueprint definitions and source metadata are maintained in data/fnp/blueprints/
 
 PrepEd currently has four certification views:
 - AANPCB FNP-C and ANCC FNP-BC share the FNP master bank but use separate mappings, eligibility, exam configuration, and progress namespaces.
-- AACN CMC uses its own 1,026-question bank and four blueprint domains.
-- Barkley Prep uses its own 550-question bank and 15 subject sections.
+- AACN CMC uses its own 1,030-question bank and four blueprint domains.
+- Barkley Prep uses its own 553-question bank and 15 subject sections.
 
 The former 36-card placeholder catalog is not a supported product catalog and is removed from the learner UI. The subject browser presents real clickable subject sections, opens a separate detail screen, and requires an explicit Start action before questions begin.
 
