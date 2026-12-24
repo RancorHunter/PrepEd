@@ -10964,5 +10964,87 @@
       ],
       "drugAgents": []
     }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-CV-1037",
+    "stem": "A 48-year-old adult with no known atherosclerotic cardiovascular disease has a routine lipid profile showing an LDL-C of 112 mg/dL. There is no prior lipoprotein(a) result. Which additional test is recommended at least once in adulthood to refine lifetime ASCVD risk assessment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A fasting lipoprotein(a) concentration"
+      },
+      {
+        "id": "B",
+        "text": "A lipoprotein(a) concentration, which does not require fasting"
+      },
+      {
+        "id": "C",
+        "text": "Annual apolipoprotein(a) genetic sequencing"
+      },
+      {
+        "id": "D",
+        "text": "A repeat LDL-C measurement every month for one year"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2026 ACC/AHA dyslipidemia guideline recommends measuring Lp(a) at least once in all adults for ASCVD risk assessment. Lp(a) is predominantly genetically determined, is relatively stable over time, and fasting is not required. An elevated result can support more intensive management of modifiable risk factors and cascade testing of first-degree relatives in appropriate settings.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Fasting is not required for Lp(a) measurement; it can be obtained with a routine lipid assessment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Clinical risk assessment uses a measured Lp(a) concentration; routine genetic sequencing is not recommended."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Serial monthly LDL-C testing is not recommended for this purpose and does not substitute for a once-in-adulthood Lp(a) assessment."
+        }
+      ]
+    },
+    "clinicalPearl": "Measure Lp(a) at least once in adulthood; fasting is unnecessary, and elevated values are a risk-enhancing factor.",
+    "references": [
+      {
+        "title": "2026 ACC/AHA Guideline on the Management of Dyslipidemia",
+        "organization": "American College of Cardiology and American Heart Association",
+        "url": "https://doi.org/10.1161/CIR.0000000000001423",
+        "year": 2026,
+        "accessedOn": "2026-12-24"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "once-in-adulthood lipoprotein(a) assessment for ASCVD risk",
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "assessment"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "cardiovascular"
+      ],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
   }
 ]
