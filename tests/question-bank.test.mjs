@@ -84,7 +84,7 @@ test("authoritative FNP master JSON matches all category shards", () => {
   const metadata = read("data/fnp/metadata.json");
   const master = read(metadata.masterQuestionFile);
   assert.ok(Array.isArray(master));
-  assert.equal(master.length, 1091);
+  assert.equal(master.length, 1092);
   assert.equal(new Set(master.map(question => question.questionId)).size, master.length);
   for (const category of metadata.categories) {
     assert.deepEqual(master.filter(question => question.taxonomy?.subjectId === category.id), read(category.file), category.id + " shard matches master");
@@ -1432,13 +1432,13 @@ test("standard FNP availability includes all clinically reviewed content with no
   assert.deepEqual(releaseStatuses, ["clinically_reviewed", "approved_for_release"]);
   assert.deepEqual(getCertification("ancc-fnp-bc").releaseStatuses, releaseStatuses);
   const available = questions.filter(question => releaseStatuses.includes(question.reviewStatus));
-  assert.equal(available.length, 1091);
-  assert.equal(questions.length, 1091);
+  assert.equal(available.length, 1092);
+  assert.equal(questions.length, 1092);
   assert.equal(questions.length - available.length, 0);
   assert.ok(available.every(question => question.examMappings.aanpcbFnpC.eligible && question.examMappings.anccFnpBc.eligible));
 });
 
-test("FNP reference audit reconciles to every reference in the current 1,091-question bank", () => {
+test("FNP reference audit reconciles to every reference in the current 1,092-question bank", () => {
   const metadata = read("data/fnp/metadata.json");
   const questions = metadata.categories.flatMap(category => read(category.file));
   const references = questions.flatMap(question => question.references || []);
@@ -1513,7 +1513,7 @@ test("2025-2026 FNP guideline refreshes preserve certification-specific clinical
     source.url === "https://doi.org/10.1097/AOG.0000000000004084" && source.questionIds.includes("FNP-WHP-0054")
   ));
   const ppgl = byId(emh, "FNP-EMH-0025");
-  assert.ok(ppgl.references.some(reference => reference.url === "https://pmc.ncbi.nlm.nih.gov/articles/PMC12819074/" && reference.year === 2025));
+  assert.ok(ppgl.references.some(reference => reference.url === "https://pmc.ncbi.nlm.nih.gov/articles/PMC12839074/" && reference.year === 2025));
   assert.ok(!ppgl.references.some(reference => reference.url === "https://doi.org/10.1210/jc.2014-1498"));
   const tripleWhammy = byId(apm, "FNP-APM-0026");
   assert.ok(tripleWhammy.references.some(reference => reference.url === "https://doi.org/10.1136/bmj.e8525" && reference.year === 2013));
@@ -1549,8 +1549,8 @@ test("FNP male hypogonadism question includes the 2026 Endocrine Society safety 
 
 test("FNP reference-audit current guideline checks are reconciled",()=>{
   const audit=read("data/fnp/reference-audit-current.json");
-  assert.equal(audit.referenceInstances,1281);
-  assert.equal(audit.uniqueNormalizedUrls,779);
+  assert.equal(audit.referenceInstances,1283);
+  assert.equal(audit.uniqueNormalizedUrls,781);
   assert.equal(audit.pre2022ReferenceInstances,316);
   assert.equal(audit.pendingCurrencyReviewSourceGroups,0);
   assert.equal(audit.pendingCurrencyReviewReferenceInstances,0);
@@ -1711,8 +1711,8 @@ test("historical AAFP reviews are supplemented by current IDSA, AAOS, and SANJO 
 
 test("FNP metadata review summary matches the 1,090 question records", () => {
   const metadata = read("data/fnp/metadata.json");
-  assert.equal(metadata.reviewSummary.totalQuestions, 1091);
-  assert.equal(metadata.reviewSummary.clinicallyReviewed, 1091);
+  assert.equal(metadata.reviewSummary.totalQuestions, 1092);
+  assert.equal(metadata.reviewSummary.clinicallyReviewed, 1092);
   assert.equal(metadata.reviewSummary.pendingClinicalReview, 0);
   assert.equal(metadata.reviewSummary.draft, 0);
   assert.equal(metadata.reviewSummary.needsRevision, 0);
