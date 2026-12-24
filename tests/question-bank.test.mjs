@@ -1438,7 +1438,7 @@ test("standard FNP availability includes all clinically reviewed content with no
   assert.ok(available.every(question => question.examMappings.aanpcbFnpC.eligible && question.examMappings.anccFnpBc.eligible));
 });
 
-test("FNP reference audit reconciles to every reference in the current 1,086-question bank", () => {
+test("FNP reference audit reconciles to every reference in the current 1,087-question bank", () => {
   const metadata = read("data/fnp/metadata.json");
   const questions = metadata.categories.flatMap(category => read(category.file));
   const references = questions.flatMap(question => question.references || []);
