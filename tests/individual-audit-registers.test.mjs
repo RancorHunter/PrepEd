@@ -19,11 +19,11 @@ test("FNP expanded individual audit register covers both certification mappings 
   }
 });
 
-test("CMC expanded audit register covers all 1,026 unique questions", () => {
+test("CMC expanded audit register covers all 1,029 unique questions", () => {
   const register = read("../data/audits/cmc-individual-audit-register.json");
-  assert.equal(register.records.length, 1026);
-  assert.equal(new Set(register.records.map(q => q.questionId)).size, 1026);
-  assert.deepEqual(register.statusSummary, { total: 1026, approved: 1026, corrected: 0, furtherReviewRequired: 0, priorBatchReportsReconciled: 1025, newQuestionIndividuallyAudited: 1, updatedAt: "2026-12-23", note: "All 1,026 CMC questions now have an individual expanded-audit disposition. This audit status is separate from any release approval process." });
+  assert.equal(register.records.length, 1029);
+  assert.equal(new Set(register.records.map(q => q.questionId)).size, 1029);
+  assert.deepEqual(register.statusSummary, { total: 1029, approved: 1029, corrected: 0, furtherReviewRequired: 0, priorBatchReportsReconciled: 1025, newQuestionIndividuallyAudited: 4, updatedAt: "2026-12-24", note: "All 1,029 CMC questions now have an individual expanded-audit disposition. This audit status is separate from any release approval process." });
   for (const q of register.records) {
     assert.equal(q.reviewDisposition, "APPROVED", q.questionId);
     assert.ok(q.expandedReview, q.questionId + " missing expanded review");
