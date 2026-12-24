@@ -34831,10 +34831,10 @@
       "reviewDate": "2026-12-24",
       "reviewBasis": "EXPANDED_INDIVIDUAL_REVIEW",
       "subjectId": "cardiovascular",
-      "learningObjective": "once-in-adulthood lipoprotein(a) assessment for ASCVD risk",
+      "learningObjective": "apoB measurement to guide lipid-lowering intensification after LDL-C goal attainment",
       "difficulty": "moderate",
-      "answerKey": "B",
-      "finding": "Original question independently authored and checked against the current primary guideline. Answer key, rationale, all three distractors, clinical pearl, taxonomy, and certification mappings reviewed.",
+      "answerKey": "A",
+      "finding": "ApoB can identify residual atherogenic particle burden in patients with diabetes/CKM or elevated triglycerides receiving lipid-lowering therapy after LDL-C and/or non-HDL-C goals are achieved.",
       "corrections": [],
       "rationaleAndDistractors": "Correct answer and all three option-specific distractor explanations verified.",
       "referenceVerification": {
@@ -34845,10 +34845,12 @@
       },
       "certificationMappings": {
         "aanpcbFnpC": {
-          "eligible": true
+          "eligible": true,
+          "practiceDomain": "plan"
         },
         "anccFnpBc": {
-          "eligible": true
+          "eligible": true,
+          "contentDomain": "planning"
         },
         "status": "VERIFIED_SEPARATELY"
       },
@@ -34862,24 +34864,26 @@
       "reviewDate": "2026-12-24",
       "reviewBasis": "EXPANDED_INDIVIDUAL_REVIEW",
       "subjectId": "endocrine-metabolic-hematology",
-      "learningObjective": "SGLT2 inhibitor initiation threshold in type 2 diabetes with CKD",
+      "learningObjective": "iron initiation thresholds for anemia in nondialysis CKD",
       "difficulty": "moderate",
-      "answerKey": "B",
-      "finding": "Original question independently authored and checked against the current primary guideline. Answer key, rationale, all three distractors, clinical pearl, taxonomy, and certification mappings reviewed.",
+      "answerKey": "A",
+      "finding": "Ferritin 180 ng/mL with TSAT 20% in nondialysis CKD meets KDIGO 2026 criteria to initiate iron; route is individualized and correctable causes precede ESA therapy.",
       "corrections": [],
       "rationaleAndDistractors": "Correct answer and all three option-specific distractor explanations verified.",
       "referenceVerification": {
         "status": "VERIFIED",
         "referenceCount": 1,
         "sourceAudit": "data/fnp/reference-audit-current.json",
-        "url": "https://diabetesjournals.org/care/issue/49/Supplement_1"
+        "url": "https://kdigo.org/guidelines/anemia-in-ckd/"
       },
       "certificationMappings": {
         "aanpcbFnpC": {
-          "eligible": true
+          "eligible": true,
+          "practiceDomain": "plan"
         },
         "anccFnpBc": {
-          "eligible": true
+          "eligible": true,
+          "contentDomain": "planning"
         },
         "status": "VERIFIED_SEPARATELY"
       },
@@ -34893,24 +34897,26 @@
       "reviewDate": "2026-12-24",
       "reviewBasis": "EXPANDED_INDIVIDUAL_REVIEW",
       "subjectId": "respiratory-infectious",
-      "learningObjective": "blood eosinophils and exacerbation history guiding ICS addition in COPD",
+      "learningObjective": "ICS-formoterol anti-inflammatory reliever strategy in adult asthma",
       "difficulty": "moderate",
-      "answerKey": "B",
-      "finding": "Original question independently authored and checked against the current primary guideline. Answer key, rationale, all three distractors, clinical pearl, taxonomy, and certification mappings reviewed.",
+      "answerKey": "A",
+      "finding": "GINA 2026 prefers an ICS-containing reliever strategy (Track 1 ICS-formoterol) for adults and adolescents; SABA-only and LABA-only treatment are not preferred.",
       "corrections": [],
       "rationaleAndDistractors": "Correct answer and all three option-specific distractor explanations verified.",
       "referenceVerification": {
         "status": "VERIFIED",
         "referenceCount": 1,
         "sourceAudit": "data/fnp/reference-audit-current.json",
-        "url": "https://goldcopd.org/2026-gold-report/"
+        "url": "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"
       },
       "certificationMappings": {
         "aanpcbFnpC": {
-          "eligible": true
+          "eligible": true,
+          "practiceDomain": "plan"
         },
         "anccFnpBc": {
-          "eligible": true
+          "eligible": true,
+          "contentDomain": "implementation"
         },
         "status": "VERIFIED_SEPARATELY"
       },
