@@ -59,15 +59,36 @@ const cmcQueue = cmcQuestions
   }))
   .sort((a, b) => a.questionId.localeCompare(b.questionId));
 
+const fnpReleaseApproved = fnpQuestions.filter(question => question.reviewStatus === "approved_for_release");
+const fnpReleasePending = fnpQuestions.filter(question => question.reviewStatus !== "approved_for_release");
+const fnpReviewLifecycle = {
+  editorialReview: {
+    statusField: "reviewStatus",
+    completedStatus: "clinically_reviewed",
+    completedCount: fnpQuestions.filter(question => question.reviewStatus === "clinically_reviewed").length,
+    queuedCount: fnpQueue.length,
+    statusCounts: sortedCounts(fnpQuestions, "reviewStatus")
+  },
+  independentClinicalReviewAndRelease: {
+    status: metadata.allocationStatus,
+    approvedStatus: "approved_for_release",
+    approvedCount: fnpReleaseApproved.length,
+    pendingApprovalCount: fnpReleasePending.length,
+    pendingQuestionIds: fnpReleasePending.map(question => question.questionId).sort(),
+    note: metadata.reviewSummary?.note || "Independent clinical review and release approval status is not documented."
+  }
+};
+
 const inventory = {
-  schemaVersion: "1.0.0",
+  schemaVersion: "1.1.0",
   banks: {
     fnp: {
       questionCount: fnpQuestions.length,
       reviewStatusField: "reviewStatus",
       statusCounts: sortedCounts(fnpQuestions, "reviewStatus"),
       queuedCount: fnpQueue.length,
-      queue: fnpQueue
+      queue: fnpQueue,
+      reviewLifecycle: fnpReviewLifecycle
     },
     cmc: {
       questionCount: cmcQuestions.length,
