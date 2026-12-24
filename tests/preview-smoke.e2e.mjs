@@ -178,11 +178,13 @@ try {
   await page.reload({ waitUntil: "domcontentloaded" });
   await waitForBankCount(1093);
   assert.equal(await page.locator("html").getAttribute("data-theme"), "dark", "dark mode persists after reload");
+  await assertVisibleTextContrast(page, "FNP-C dark theme");
   await page.locator("#themeToggle").click();
   await page.waitForFunction(() => document.documentElement.dataset.theme === "light");
   await page.reload({ waitUntil: "domcontentloaded" });
   await waitForBankCount(1093);
   assert.equal(await page.locator("html").getAttribute("data-theme"), "light", "light mode persists after reload");
+  await assertVisibleTextContrast(page, "FNP-C light theme after reload");
 
   // Verify that the primary study flow is fully keyboard-operable.
   await page.goto(baseUrl + "/fnp.html?certification=aanpcb-fnp-c", { waitUntil: "domcontentloaded" });
