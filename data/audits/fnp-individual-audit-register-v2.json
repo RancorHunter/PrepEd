@@ -2,7 +2,7 @@
   "title": "FNP individual question-level content audit — reconciled closeout register",
   "branch": "feat/barkley-prep-foundation",
   "sourceCommit": "7cf368b7f85fa5ccbe8a11c0daa57e19c3b0d8bd",
-  "sourceQuestionCount": 1089,
+  "sourceQuestionCount": 1090,
   "priorReviewSource": "docs/clinical-review-log.md",
   "currentReferenceAudit": "data/fnp/reference-audit-current.json",
   "auditDate": "2026-12-23",
@@ -12,18 +12,18 @@
   ],
   "reviewPolicy": "Shared question content is audited once; AANPCB and ANCC certification mappings are independently recorded and verified for every question.",
   "statusSummary": {
-    "APPROVED": 1076,
+    "APPROVED": 1077,
     "CORRECTED": 13,
     "FURTHER_REVIEW_REQUIRED": 0
   },
   "reconciliation": {
     "priorQuestionLevelReviewCount": 1026,
     "currentQuestionsReconciledToPriorReview": 976,
-    "expandedIndividualReviews": 113,
+    "expandedIndividualReviews": 114,
     "correctedDuringExpandedReview": 13,
     "unchangedQuestionsApprovedByPriorEvidence": 976,
-    "currentBankQuestionCount": 1089,
-    "referenceInstances": 1278,
+    "currentBankQuestionCount": 1090,
+    "referenceInstances": 1279,
     "uniqueReferenceUrls": 777,
     "pre2022ReferenceInstances": 316,
     "pendingReferenceCurrencyReviewInstances": 0
@@ -34,7 +34,8 @@
     "Thirteen records were corrected during the expanded review. The current source inventory has zero pending currency-review instances.",
     "AANPCB FNP-C and ANCC FNP-BC mappings were reviewed separately for all 1,086 records.",
     "Global duplicate/overlap results must be refreshed after the content corrections before final closeout.",
-    "Three new original questions were added on 2026-12-24; both AANPCB and ANCC eligibility/domain mappings were independently assigned."
+    "Three new original questions were added on 2026-12-24; both AANPCB and ANCC eligibility/domain mappings were independently assigned.",
+    "Added FNP-RI-1023, an original adult RSV immunization item, on 2026-12-24; mapped separately to AANPCB FNP-C and ANCC FNP-BC."
   ],
   "records": [
     {
@@ -34924,6 +34925,39 @@
         "status": "VERIFIED_SEPARATELY"
       },
       "duplicateAndOverlap": "No exact or near-duplicate fundal-height/fetal-growth screening item found in the existing WHP inventory.",
+      "formatting": "COMPLETE",
+      "outstandingIssues": []
+    },
+    {
+      "questionId": "FNP-RI-1023",
+      "disposition": "APPROVED",
+      "reviewDate": "2026-12-24",
+      "reviewBasis": "EXPANDED_INDIVIDUAL_REVIEW",
+      "subjectId": "respiratory-infectious",
+      "learningObjective": "single-dose RSV vaccination for adults aged 50–74 with chronic lung disease",
+      "difficulty": "moderate",
+      "answerKey": "A",
+      "finding": "Original adult RSV vaccination question individually checked against current CDC 2026 adult guidance. Adults aged 50–74 with COPD qualify for one dose; annual repeat dosing is not recommended.",
+      "corrections": [],
+      "rationaleAndDistractors": "Verified against the current clinical scenario; correct answer and all three distractor explanations reviewed.",
+      "referenceVerification": {
+        "status": "VERIFIED",
+        "referenceCount": 1,
+        "sourceAudit": "data/fnp/reference-audit-current.json",
+        "url": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/adults.html"
+      },
+      "certificationMappings": {
+        "aanpcbFnpC": {
+          "eligible": true,
+          "practiceDomain": "plan"
+        },
+        "anccFnpBc": {
+          "eligible": true,
+          "contentDomain": "implementation"
+        },
+        "status": "VERIFIED_SEPARATELY"
+      },
+      "duplicateAndOverlap": "No existing adult RSV vaccination question found in the FNP inventory; existing RSV questions cover maternal, infant, and pediatric populations.",
       "formatting": "COMPLETE",
       "outstandingIssues": []
     }
