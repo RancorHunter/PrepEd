@@ -94542,5 +94542,94 @@
       ],
       "drugAgents": []
     }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-DH-0994",
+    "stem": "A healthy 6-year-old has several 2–5 mm, firm, pearly flesh-colored papules with central umbilication on the trunk and flexural arms. The lesions are mildly pruritic but not painful. There is no surrounding cellulitis, extensive eczema, genital involvement, or immunocompromising condition. What is the most appropriate initial management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Explain that the infection is usually self-limited, recommend observation, and advise covering visible lesions and avoiding shared towels"
+      },
+      {
+        "id": "B",
+        "text": "Begin oral acyclovir to eradicate the viral infection"
+      },
+      {
+        "id": "C",
+        "text": "Apply topical imiquimod routinely to every lesion until it resolves"
+      },
+      {
+        "id": "D",
+        "text": "Perform immediate curettage of all lesions to prevent permanent scarring"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The pearly, centrally umbilicated papules are characteristic of molluscum contagiosum. In an otherwise healthy child with limited, uncomplicated lesions, observation is appropriate because the infection commonly resolves spontaneously. Counsel the family to avoid scratching or picking, wash hands, avoid sharing towels or clothing, and cover lesions when practical to reduce transmission.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Acyclovir treats susceptible herpesvirus infections and is not an indicated treatment for molluscum contagiosum, which is caused by a poxvirus."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Imiquimod has not demonstrated reliable benefit in children and is not recommended for pediatric molluscum because of limited efficacy and potential adverse effects."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Curettage can cause pain, irritation, and scarring. Routine physical removal is unnecessary for an otherwise healthy child with uncomplicated lesions."
+        }
+      ]
+    },
+    "clinicalPearl": "Molluscum contagiosum is usually diagnosed clinically by small pearly papules with central umbilication. Healthy children generally do not need treatment or school exclusion; cover lesions and avoid sharing towels to limit spread.",
+    "references": [
+      {
+        "title": "Clinical Overview of Molluscum Contagiosum",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/molluscum-contagiosum/hcp/clinical-overview/",
+        "year": 2025,
+        "accessedOn": "2026-12-24"
+      },
+      {
+        "title": "About Molluscum Contagiosum",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/molluscum-contagiosum/about/index.html",
+        "year": 2025,
+        "accessedOn": "2026-12-24"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatology-heent",
+      "subtopic": "clinical recognition and conservative management of molluscum contagiosum",
+      "bodySystems": [
+        "integumentary"
+      ],
+      "ageGroups": [
+        "child"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": true,
+        "practiceDomain": "plan"
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [
+        "integumentary"
+      ],
+      "ageGroups": [
+        "school-age"
+      ],
+      "drugAgents": []
+    }
   }
 ]
