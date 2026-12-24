@@ -23,7 +23,7 @@ All 553 active questions have an individual review record covering:
 - Subject/exam-domain mapping.
 - Clarity and educational value.
 
-The original Library source `1-541.docx` was recovered and reconciled. All 541 source question numbers are represented; all 541 answer-key letters now match the source answer key (the one mismatch was question 305, restored to the source's Erikson infancy item and answer C). Questions 542–550 are supplemental. A regression test now locks the 541 source answer-key entries. The full ledger records findings and corrections per question. Learner-facing `reviewStatus` remains `draft`; the audit ledger is not a release-status control.
+The original Library source `1-541.docx` was recovered and reconciled. All 541 source question numbers are represented; all 541 answer-key letters now match the source answer key (the one mismatch was question 305, restored to the source's Erikson infancy item and answer C). Questions 542–550 are supplemental; questions 551–553 are new original additions authored and individually reviewed on 2026-12-24. A regression test now locks the 541 source answer-key entries. The full ledger records findings and corrections per question. Learner-facing `reviewStatus` remains `draft`; the audit ledger is not a release-status control.
 
 ## Cross-record integrity remediation
 
@@ -89,4 +89,4 @@ A prior CI run exposed a validator null-guard defect, stale subject-count assert
 
 **Audit status: closed.** All 553 questions have completed individual audit records; all 541 original source answer keys match; no exact normalized duplicate stems remain; no missing reference lists or unresolved audit findings remain.
 
-**Current content checkpoint:** 553 / 553 questions have individual ledger entries; 550 are marked `corrected_and_verified` and 3 new questions are individually verified without changes. The CI, production-hosted browser regression, and source-reconciliation gates have passed. The Barkley individual content audit is closed.
+**Current content checkpoint:** 553 / 553 questions have individual ledger entries; 550 are marked `corrected_and_verified` and 3 new questions are individually verified without changes. The baseline CI and production-hosted browser regression passed for the 550-question inventory before this expansion. The three new questions are individually reviewed, but the 553-question CI/browser regression remains pending on the expansion branch; no production deployment has occurred.
