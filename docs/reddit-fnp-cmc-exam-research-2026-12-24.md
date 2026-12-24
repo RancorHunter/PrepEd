@@ -284,6 +284,7 @@ D. Neonatal candidiasis.
 - CMC bank: **1,030** questions across 23 batches.
 - Barkley Prep bank: **553** questions.
 - FNP references: **1,283** reference instances across **781** unique normalized URLs; zero pending reference-currency-review instances.
+- CMC references: **1,169** reference instances across **364** unique normalized URLs; **284** pre-2022 reference instances remain flagged for currency review; zero pending current-source review instances.
 - FNP individual audit register: **1,092** records; 1,079 approved, 13 corrected, zero further-review-required. The two newly added questions are editorially reviewed and still pending independent clinical review and release approval.
 - FNP overlap screen (1,092 questions): zero exact-stem duplicate groups; one similarity candidate pair manually reviewed as distinct; zero unresolved and zero unmatched manual-review entries.
 - CMC overlap screen (1,030 questions across 23 batches): zero exact-stem pairs; 13 similarity candidate pairs, all 13 manually reviewed as distinct objectives; zero unresolved and zero unmatched manual-review entries. CMC-0421 was revised to distinguish toxidrome recognition from the separate initial-management question CMC-0269. Similarity candidates include near-neighbor learning objectives such as RV infarction lead selection versus preload management, transcatheter valve interventions, HUS mechanism versus management, and myocarditis diagnosis versus imaging/management. These are review candidates, not automatically duplicates.
@@ -294,7 +295,7 @@ D. Neonatal candidiasis.
 **Certification mapping:** AACN CMC — IV. Monitoring and Diagnostics.  
 **Difficulty:** Moderate.
 
-A 74-year-old with atrial fibrillation and HFrEF takes digoxin 0.125 mg daily. After several days of diarrhea, creatinine rises and eGFR falls from 54 to 23 mL/min/1.73 m². The patient reports nausea and poor appetite; ECG shows sinus bradycardia with new PR prolongation, and potassium is 3.2 mmol/L. A serum digoxin concentration of 2.2 ng/mL was drawn 2 hours after the morning dose. Which interpretation and next step are most appropriate?
+A 74-year-old with atrial fibrillation and HFrEF takes digoxin 0.125 mg daily. After several days of diarrhea, creatinine rises and eGFR falls from 54 to 23 mL/min/1.73 m². The patient reports nausea and poor appetite; ECG shows sinus bradycardia with new PR prolongation, and potassium is 3.2 mmol/L. Blood pressure is stable, with no high-grade AV block or ventricular arrhythmia. A serum digoxin concentration of 2.2 ng/mL was drawn 2 hours after the morning dose. Which interpretation and next step are most appropriate?
 
 A. The sample was drawn during the tissue-distribution phase and cannot be used alone to quantify toxicity; hold digoxin while evaluating the clinical findings, renal function, ECG, and electrolytes, and obtain a trough or a level at least 6 hours after the last dose.  
 B. The concentration confirms severe toxicity and, by itself, requires immediate digoxin immune Fab.  
@@ -305,7 +306,7 @@ D. Any post-dose concentration is equivalent to a trough and can be compared dir
 
 **Rationale:** Digoxin undergoes a 6–8-hour tissue-distribution phase after administration. A concentration drawn only 2 hours after a dose is an early post-dose value and should not be interpreted as a post-distribution concentration or used alone to diagnose toxicity or adjust therapy. FDA labeling recommends sampling just before the next scheduled dose or at least 6 hours after the last dose. Renal impairment reduces digoxin clearance and prolongs its half-life; hypokalemia increases myocardial sensitivity. This patient has clinical findings concerning for toxicity, so hold further digoxin while evaluating the ECG, renal function, potassium, magnesium, symptoms, and medication interactions. Interpret a properly timed concentration in that clinical context. Digoxin immune Fab is reserved for life-threatening toxicity features and is not indicated solely by this early sample.
 
-- **B is incorrect:** An early 2-hour concentration alone does not establish life-threatening toxicity or justify Fab. The case does not describe ventricular arrhythmia, hemodynamic instability, or significant hyperkalemia.
+- **B is incorrect:** An early 2-hour concentration alone does not establish life-threatening toxicity or justify Fab. The case describes stable hemodynamics and no high-grade AV block, ventricular arrhythmia, or significant hyperkalemia.
 - **C is incorrect:** Renal impairment decreases digoxin clearance and increases exposure; it does not accelerate elimination. The symptoms and ECG changes argue against giving the next dose without reassessment.
 - **D is incorrect:** An early post-dose concentration is not equivalent to a trough; the tissue-distribution phase must be allowed to occur.
 
