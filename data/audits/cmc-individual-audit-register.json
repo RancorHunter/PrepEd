@@ -66354,8 +66354,8 @@
         "evidencePath": "content/cmc/clinical-review/batch-019-evidence-based-review-2026-12-16.md"
       },
       "blueprintAlignment": {
-        "status": "VERIFIED_AGAINST_CMC_DOMAIN_AND_OBJECTIVE",
-        "evidencePath": "docs/cmc-objective-overlap-review-2026-12-23.md"
+        "status": "CORRECTED_AND_REVERIFIED_AGAINST_CMC_DOMAIN_AND_OBJECTIVE",
+        "evidencePath": "docs/cmc-domain-reclassification-2026-12-24.md"
       },
       "duplicateScreening": {
         "status": "VERIFIED_GLOBAL_SCREEN_AND_MANUAL_CANDIDATE_REVIEW",
@@ -66368,7 +66368,9 @@
       "formattingAndCompleteness": {
         "status": "VERIFIED_BY_BATCH_REVIEW_AND_CURRENT_SCHEMA_VALIDATION"
       },
-      "corrections": [],
+      "corrections": [
+        "Reclassified from cardiovascular conditions to non-cardiovascular conditions because the objective tests evaluation of noncardiac esophageal chest pain after an appropriate cardiac assessment; the current AACN CMC test plan lists non-cardiac chest pain under Domain II."
+      ],
       "outstandingIssues": [],
       "questionLocator": {
         "questionId": "CMC-0909",
@@ -66382,11 +66384,13 @@
         "correctRationale": "VERIFIED_IN_BATCH_REVIEW",
         "distractors": "ALL_OPTION_EXPLANATIONS_VERIFIED_IN_BATCH_REVIEW",
         "references": "SOURCE_RELEVANCE_AND_CURRENCY_REVIEWED_IN_BATCH_REPORT",
-        "blueprintAndObjective": "DOMAIN_AND_LEARNING_OBJECTIVE_REVIEWED_AGAINST_CURRENT_CMC_SCOPE",
+        "blueprintAndObjective": "RECLASSIFIED_TO_DOMAIN_II_AFTER_MANUAL_CHECK_AGAINST_2026-11-19_AACN_TEST_PLAN",
         "duplicateScreen": "ZERO_EXACT_STEM_DUPLICATES; 14 REMAINING HEURISTIC PAIRS MANUALLY REVIEWED AND RETAINED AS DISTINCT OBJECTIVES",
         "difficultyAndConstruction": "SINGLE_BEST_ANSWER_CONSTRUCTION_AND_OPTION_DEFENSIBILITY_REVIEWED; qualitative difficulty appropriate for mixed-difficulty bank",
         "formatting": "COMPLETE_AND_SCHEMA_VALIDATED",
-        "corrections": [],
+        "corrections": [
+          "Corrected domain mapping from I. Cardiovascular Conditions to II. Non-Cardiovascular Conditions; stem, answer, rationales, and reference retained."
+        ],
         "unresolved": []
       }
     },
