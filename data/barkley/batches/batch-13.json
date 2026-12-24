@@ -3,51 +3,51 @@
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0551",
     "number": 551,
-    "topic": "COPD exacerbation prevention: inhaled corticosteroid escalation",
-    "stem": "A 67-year-old with COPD continues to have exacerbations despite adherence to LABA/LAMA therapy. The patient has had two moderate exacerbations in the past year, and the blood eosinophil count is 340 cells/µL. Which maintenance-treatment adjustment is most appropriate to consider?",
+    "topic": "RSV vaccination in adults aged 50–74 with chronic lung disease",
+    "stem": "A 59-year-old with COPD has never received an RSV vaccine and asks whether vaccination is recommended before the upcoming RSV season. Which response is most accurate under current CDC guidance?",
     "options": [
       {
         "id": "A",
-        "text": "Replace LABA/LAMA with inhaled corticosteroid monotherapy"
+        "text": "Give one dose of an FDA-licensed RSV vaccine because chronic lung disease places adults aged 50–74 at increased risk; it is not an annual vaccine"
       },
       {
         "id": "B",
-        "text": "Add an inhaled corticosteroid and continue long-acting bronchodilation as triple therapy"
+        "text": "Wait until age 75 because adults younger than 75 are not eligible"
       },
       {
         "id": "C",
-        "text": "Stop maintenance therapy and use short-acting albuterol only"
+        "text": "Give an RSV vaccine every year regardless of prior vaccination"
       },
       {
         "id": "D",
-        "text": "Use an inhaled corticosteroid only during acute exacerbations"
+        "text": "Do not vaccinate unless the patient has had a previous hospitalization for RSV"
       }
     ],
-    "correctOptionId": "B",
+    "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "For patients with COPD who continue to exacerbate on LABA/LAMA, exacerbation history and blood eosinophil count help identify those likely to benefit from adding an inhaled corticosteroid. A count around or above 300 cells/µL and recurrent exacerbations support escalation to ICS/LABA/LAMA triple therapy, with monitoring for pneumonia and other adverse effects.",
+      "correctAnswer": "CDC recommends a single dose of an FDA-licensed RSV vaccine for adults aged 50–74 who are at increased risk of severe RSV illness. Chronic lung disease, including COPD, is a qualifying risk factor. RSV vaccination is not currently annual; adults who have already received one dose should not receive another at this time. Vaccination may be given at any time, although late summer or early fall is preferred before typical RSV circulation.",
       "distractors": [
         {
-          "optionId": "A",
-          "whyIncorrect": "Inhaled corticosteroid monotherapy is not appropriate maintenance treatment for COPD; long-acting bronchodilators should be maintained."
+          "optionId": "B",
+          "whyIncorrect": "The recommendation includes adults aged 50–74 with increased risk, not only those aged 75 and older."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Stopping maintenance bronchodilation removes effective baseline treatment and is not appropriate in a patient with recurrent exacerbations."
+          "whyIncorrect": "RSV vaccine is currently a single-dose recommendation, not an annual vaccine."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "When indicated, an inhaled corticosteroid is part of ongoing maintenance therapy, not a rescue medication used only during exacerbations."
+          "whyIncorrect": "A prior RSV hospitalization is not required; COPD itself is a qualifying risk factor for adults aged 50–74."
         }
       ]
     },
-    "clinicalPearl": "For COPD exacerbations despite LABA/LAMA, consider ICS addition when eosinophils and exacerbation history support benefit; avoid ICS monotherapy.",
+    "clinicalPearl": "Adults aged 50–74 with chronic lung disease qualify for one RSV vaccine dose; do not repeat annually after a prior dose.",
     "references": [
-      "Global Initiative for Chronic Obstructive Lung Disease (GOLD). Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 Report. https://goldcopd.org/2026-gold-report/"
+      "CDC. RSV Vaccine Guidance for Adults. Updated February 24, 2026. https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/adults.html"
     ],
     "taxonomy": {
       "subjectId": "respiratory-infectious",
-      "subtopic": "eosinophil-guided inhaled corticosteroid escalation in COPD",
+      "subtopic": "single-dose RSV vaccination in adults aged 50–74 with chronic lung disease",
       "difficulty": "moderate"
     },
     "examMappings": {
