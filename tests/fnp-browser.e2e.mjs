@@ -608,7 +608,7 @@ try{
   await release.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="1087");
   if(await release.locator("#questionArea.active").count()){await release.locator("#exitSession").click();if(await release.locator("#subjectDetail").isVisible())await release.locator("#backToSubjects").click();}
   assert.equal(await release.locator("#status").count(),0,"no certification status banner is rendered");
-  assert.equal(await release.locator("#bankCount").textContent(),"1087","standard FNP mode loads all 1,086 clinically reviewed questions");
+  assert.equal(await release.locator("#bankCount").textContent(),"1087","standard FNP mode loads all 1,087 clinically reviewed questions");
   assert.equal(await release.locator("#categories .cat b").count(),0,"subject browser does not show content-plan target/actual counts");
   assert.equal(await release.locator("h2").filter({hasText:/content plan/i}).count(),0,"FNP content plan is removed in standard learner mode");
   await release.locator('[data-mode="quick"]').click();
