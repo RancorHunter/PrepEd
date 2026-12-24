@@ -7,15 +7,15 @@
 
 ## Authoritative inventory
 
-- Active bank: **550 questions** in 12 JSON batches.
-- IDs: `BARKLEY-0001` through `BARKLEY-0550`.
+- Active bank: **553 questions** in 13 JSON batches.
+- IDs: `BARKLEY-0001` through `BARKLEY-0553`.
 - Original source: `1-541.docx` in the user's ChatGPT Library; nine supplemental questions cover 542–550.
 - Audit ledger: `data/barkley/clinical-review/audit-register.json`.
 - Each active question has one ledger entry; every entry is currently marked `corrected_and_verified`.
 
 ## Individual content review
 
-All 550 active questions have an individual review record covering:
+All 553 active questions have an individual review record covering:
 - Clinical accuracy and the keyed answer.
 - All four answer options and the three distractor explanations.
 - Correct-answer rationale and clinical pearl.
@@ -48,7 +48,7 @@ The additional cross-record review also found missing reference lists in 78 reco
 ## Automated validation
 
 `scripts/validate-barkley-audit.mjs` and `tests/barkley-audit.test.mjs` validate:
-- 550-question inventory and sequential unique IDs.
+- 553-question inventory and sequential unique IDs.
 - Four-option structure and valid answer key.
 - Complete correct and distractor rationales.
 - Clinical pearls and traceable references.
@@ -61,7 +61,7 @@ A prior CI run exposed a validator null-guard defect, stale subject-count assert
 ## Final verification
 
 - Full GitHub Actions validation: **passed** (unit, structural, reference, inventory, FNP/CMC regression, and Barkley checks).
-- Real-browser regression: **passed**, including the full 550-question Barkley mock, scoring, missed-question review, subject navigation, persistence, keyboard operation, and storage-failure handling.
+- Real-browser regression: **passed**, including the full 553-question Barkley mock, scoring, missed-question review, subject navigation, persistence, keyboard operation, and storage-failure handling.
 - Production-hosted browser smoke: **passed** against `https://preped.onrender.com`, including all certification selectors, all 15 Barkley subjects, question launch/feedback, theme persistence, storage recovery, and mobile layout.
 - Render production deployment: **live** on the current audited application-content commit `971bb271dc4fc2b8db222fe8b0882308d9e0b7bf` (`dep-dcm9ebbbc2fs73bodsl0`).
 - FNP and CMC question-bank data were not modified by this Barkley audit; only shared test/workflow coverage was updated.
@@ -85,8 +85,8 @@ A prior CI run exposed a validator null-guard defect, stale subject-count assert
 | Dermatology | 23 |
 | Hematology and immunology | 25 |
 | Professional role and evidence | 38 |
-| **Total** | **550** |
+| **Total** | **553** |
 
-**Audit status: closed.** All 550 questions have completed individual audit records; all 541 original source answer keys match; no exact normalized duplicate stems remain; no missing reference lists or unresolved audit findings remain.
+**Audit status: closed.** All 553 questions have completed individual audit records; all 541 original source answer keys match; no exact normalized duplicate stems remain; no missing reference lists or unresolved audit findings remain.
 
-**Current content checkpoint:** 550 / 550 questions have individual ledger entries; all 550 are marked `corrected_and_verified`. The CI, production-hosted browser regression, and source-reconciliation gates have passed. The Barkley individual content audit is closed.
+**Current content checkpoint:** 553 / 553 questions have individual ledger entries; 550 are marked `corrected_and_verified` and 3 new questions are individually verified without changes. The CI, production-hosted browser regression, and source-reconciliation gates have passed. The Barkley individual content audit is closed.
