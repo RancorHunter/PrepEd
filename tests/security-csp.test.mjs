@@ -30,3 +30,14 @@ test("Render CSP restricts scripts and framing while allowing required Supabase 
   assert.match(policy, /frame-ancestors 'none'/);
   assert.match(policy, /form-action 'self'/);
 });
+
+test("core learner controls expose accessible names, focus, and live feedback", async () => {
+  const app = await readFile(new URL("../js/fnp-app.js", import.meta.url), "utf8");
+  assert.match(html, /<dialog[^>]*aria-labelledby="authDialogTitle"/);
+  assert.match(html, /<h2 id="authDialogTitle">Continue with email<\/h2>/);
+  assert.match(html, /<label[^>]*for="authEmail"/);
+  assert.match(html, /aria-live="polite"/);
+  assert.match(html, /:focus-visible/);
+  assert.match(app, /aria-pressed/);
+  assert.match(app, /aria-live/);
+});
