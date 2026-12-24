@@ -15,7 +15,7 @@ test("Barkley subject navigation always exposes all 15 named subjects, including
   const categories = getBarkleySubjectCategories(questions);
   assert.equal(BARKLEY_SUBJECTS.length, 15);
   assert.deepEqual(categories.map(({ id }) => id), BARKLEY_SUBJECTS.map(({ id }) => id));
-  assert.equal(categories.reduce((sum, category) => sum + category.authoredCount, 0), 550);
+  assert.equal(categories.reduce((sum, category) => sum + category.authoredCount, 0), 553);
 });
 
 test("Barkley subject counts and selected-subject results match the actual bank", () => {
