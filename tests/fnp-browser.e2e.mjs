@@ -122,6 +122,25 @@ async function completeMockExam(targetPage,answerIndex,expectedScored,examId){
 try{
   await page.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
   await waitForLoadedBank(page,1086);
+  assert.equal(await page.locator("#themeToggle").isVisible(),true,"theme toggle is visible in the header");
+  await page.locator("#themeToggle").click();
+  assert.equal(await page.locator("html").getAttribute("data-theme"),"dark","theme toggle applies dark mode");
+  assert.equal(await page.evaluate(()=>localStorage.getItem("preped-theme")),"dark","dark-mode preference is persisted");
+  await page.reload({waitUntil:"networkidle"});
+  await waitForLoadedBank(page,1086);
+  assert.equal(await page.locator("html").getAttribute("data-theme"),"dark","dark mode survives a page refresh");
+  await page.locator("#themeToggle").click();
+  assert.equal(await page.locator("html").getAttribute("data-theme"),"light","theme can be switched back to light mode");
+  assert.equal(await page.locator("#examSelect").isDisabled(),false,"certification selector is enabled on the study home screen");
+  await page.locator("#examSelect").selectOption("ancc-fnp-bc");
+  await page.locator("#categories .cat").first().click();
+  assert.equal(await page.locator("#subjectDetail").isVisible(),true,"switching to ANCC from the selector loads its subject browser");
+  assert.ok(Number((await page.locator("#subjectQuestionCount").textContent()).match(/\\d+/)?.[0])>0,"ANCC subject has eligible questions");
+  await page.locator("#backToSubjects").click();
+  await page.locator("#examSelect").selectOption("aanpcb-fnp-c");
+  await page.locator("#categories .cat").first().click();
+  assert.equal(await page.locator("#subjectDetail").isVisible(),true,"switching back to AANPCB works without a reload");
+  await page.locator("#backToSubjects").click();
   await page.locator("#accountOpen").click();
   assert.equal(await page.locator("#authDialog").isVisible(),true,"email sign-in opens the account dialog");
   assert.equal(await page.locator("#sendMagicLink").isDisabled(),false,"email magic-link sign-in is enabled when the Supabase public project configuration exists");
