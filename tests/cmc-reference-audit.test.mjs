@@ -55,7 +55,8 @@ test("CMC reference inventory and source-year corrections reconcile", () => {
   assert.equal(summary.pendingCurrencyReviewSourceGroups, 0);
   assert.equal(summary.pendingCurrencyReviewReferenceInstances, 0);
   assert.equal(auditFiles[0].pre2022ReferenceInstances, 135);
-  assert.equal(auditFiles[1].pre2022ReferenceInstances, 149);\n  assert.equal(auditFiles[2].pre2022ReferenceInstances, 0);
+  assert.equal(auditFiles[1].pre2022ReferenceInstances, 149);
+  assert.equal(auditFiles[2].pre2022ReferenceInstances, 0);
 });
 
 test("CMC targeted guideline references use their exact current sources and publication years", () => {
