@@ -30,7 +30,7 @@ export function buildCoverageReport(questions) {
 
 function loadQuestions() {
   const questions = [];
-  for (let number = 1; number <= 22; number++) {
+  for (let number = 1; number <= 23; number++) {
     const batch = read("content/cmc/batches/batch-" + String(number).padStart(3, "0") + ".json");
     questions.push(...(Array.isArray(batch) ? batch : batch.questions));
   }
