@@ -4,7 +4,7 @@ import { fileURLToPath } from "node:url";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const questions = [];
-for (let batchNumber = 1; batchNumber <= 21; batchNumber++) {
+for (let batchNumber = 1; batchNumber <= 22; batchNumber++) {
   const file = path.join(root, "content/cmc/batches/batch-" + String(batchNumber).padStart(3, "0") + ".json");
   const batch = JSON.parse(fs.readFileSync(file, "utf8"));
   questions.push(...(Array.isArray(batch) ? batch : batch.questions));
