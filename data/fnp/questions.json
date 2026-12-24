@@ -94203,5 +94203,92 @@
         "immunizing"
       ]
     }
+  },
+  {
+    "schemaVersion": "1.1.0",
+    "questionId": "FNP-GPP-1087",
+    "stem": "A 46-year-old patient is seen for a follow-up visit. With the patient's consent, the clinic uses an organization-approved ambient voice-recognition tool with an appropriate business associate agreement to draft the EHR note. Before signing, the NP notices that the generated note records a medication dose increase that was never discussed and states that the patient has no medication allergies, although the chart lists a severe penicillin allergy. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Verify the generated note against the encounter and relevant chart data, correct the medication and allergy errors, and sign only after confirming the record is accurate"
+      },
+      {
+        "id": "B",
+        "text": "Sign the note because the tool is organization-approved and covered by a business associate agreement, then correct it if the patient notices an error"
+      },
+      {
+        "id": "C",
+        "text": "Leave the generated note unchanged and add a separate addendum at the next visit"
+      },
+      {
+        "id": "D",
+        "text": "Ask a medical assistant to verify and sign the AI-generated note on the NP's behalf"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Ambient documentation systems can reduce documentation burden, but generated text remains a draft that requires clinician review. The NP must compare it with what occurred during the encounter and the relevant chart data, correct the inaccurate medication and allergy entries, and authenticate only an accurate record. A business associate agreement addresses safeguards for protected health information; it does not validate the accuracy of AI-generated clinical content.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "An approved tool and a business associate agreement do not guarantee factual accuracy. Signing an incorrect medication plan or allergy record could propagate a preventable safety risk."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Known errors should be corrected before the note is authenticated. Deferring correction leaves an inaccurate record available to influence subsequent care."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The NP cannot transfer responsibility for the clinical accuracy of the note they authenticate to an assistant who did not conduct the encounter or make the clinical decisions."
+        }
+      ]
+    },
+    "clinicalPearl": "Treat AI-generated documentation as an unverified draft: check it against the encounter and chart, correct errors, protect PHI, and authenticate only an accurate record.",
+    "references": [
+      {
+        "title": "Using health AI in the exam room: What doctors should consider",
+        "organization": "American Medical Association",
+        "url": "https://www.ama-assn.org/practice-management/digital-health/using-health-ai-exam-room-what-doctors-should-consider",
+        "year": 2025,
+        "accessedOn": "2026-12-24"
+      },
+      {
+        "title": "Privacy Rule: Business Associates",
+        "organization": "U.S. Department of Health and Human Services",
+        "url": "https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/business-associates/index.html",
+        "year": 2026,
+        "accessedOn": "2026-12-24"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "geriatrics-prevention-professional-mixed",
+      "subtopic": "responsible verification of AI-generated clinical documentation",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "difficulty": "moderate"
+    },
+    "examMappings": {
+      "aanpcbFnpC": {
+        "eligible": false,
+        "practiceDomain": null
+      },
+      "anccFnpBc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      }
+    },
+    "reviewStatus": "clinically_reviewed",
+    "anccClassifications": {
+      "bodySystems": [],
+      "ageGroups": [
+        "adult"
+      ],
+      "drugAgents": []
+    }
   }
 ]
