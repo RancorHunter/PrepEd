@@ -45,6 +45,7 @@ async function loadBank() {
 }
 function homeElements(){return ["homeHero","homeMetrics","homeModes","builderSection","progressPanel","subjectBrowser"];}
 function showHome(){
+  notice("");
   homeElements().forEach(id=>$(id)?.classList.remove("view-hidden"));
   $("subjectDetail").hidden=true;
   $("questionArea").classList.remove("active");
@@ -52,6 +53,7 @@ function showHome(){
   examSelect.disabled=false;
 }
 function showSubjectDetail(subject){
+  notice("");
   state.selectedSubject=subject;
   const available=pool({subjectIds:[subject.id]});
   $("subjectTitle").textContent=subject.label;
@@ -148,6 +150,7 @@ function stopTimer(){ if(state.timerId){clearInterval(state.timerId);state.timer
 function startTimer(seconds){ stopTimer(); state.timerSeconds=seconds; const tick=()=>{const m=String(Math.floor(state.timerSeconds/60)).padStart(2,"0"),s=String(state.timerSeconds%60).padStart(2,"0");$("timer").textContent="Time "+m+":"+s;if(state.timerSeconds<=0){stopTimer();finishSession(true);}else state.timerSeconds--;saveActiveSession();};tick();state.timerId=setInterval(tick,1000);saveActiveSession(); }
 function start(mode, questions, mock=null, timed=false, sessionScope="default") {
   if(!questions.length){notice("No eligible questions were found for this mode. Try another mode or check the selected certification and review status.","error");return;}
+  notice("");
   stopTimer(); homeElements().forEach(id=>$(id)?.classList.add("view-hidden")); $("subjectDetail").hidden=true; examSelect.disabled=true; state.mode=mode; state.sessionScope=sessionScope; state.session=questions; state.mock=mock; state.index=0; state.startedAt=new Date().toISOString(); state.responses={}; state.selected=null; state.submitted=false; state.optionOrder={};
   $("results").classList.remove("show"); $("questionArea").classList.add("active"); $("exitSession").hidden=false;$("exitSession").textContent=sessionScope.startsWith("section:")?"← Back to subject":"← Back to study"; renderQuestion();
   if(timed) startTimer(mock?state.blueprints[state.examId].exam.durationMinutes*60:15*60);
