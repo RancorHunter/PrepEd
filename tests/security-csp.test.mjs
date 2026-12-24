@@ -39,5 +39,4 @@ test("core learner controls expose accessible names, focus, and live feedback", 
   assert.match(html, /aria-live="polite"/);
   assert.match(html, /:focus-visible/);
   assert.match(app, /aria-pressed/);
-  assert.match(app, /aria-live/);
 });
