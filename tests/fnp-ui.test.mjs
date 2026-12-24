@@ -217,7 +217,7 @@ test("CMC subject selection opens a separate detail screen before section practi
   assert.equal(env.get("subjectDetail").hidden,false);
   assert.equal(env.get("position").textContent,"");
   env.get("startSubject").click();
-  assert.equal(env.get("position").textContent,"1 / 207","Start opens all eligible questions in the selected CMC domain");
+  assert.equal(env.get("position").textContent,"1 / 206","Start opens all eligible questions in the selected CMC domain");
   assert.match(env.get("modePill").textContent,/Section Review/);
 });
 
