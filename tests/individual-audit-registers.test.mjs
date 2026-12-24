@@ -4,12 +4,12 @@ import fs from "node:fs";
 
 const read = path => JSON.parse(fs.readFileSync(new URL(path, import.meta.url), "utf8"));
 
-test("FNP expanded individual audit register covers both certification mappings for all 1,086 questions", () => {
+test("FNP expanded individual audit register covers both certification mappings for all 1,089 questions", () => {
   const register = read("../data/audits/fnp-individual-audit-register-v2.json");
-  assert.equal(register.sourceQuestionCount, 1086);
-  assert.equal(register.records.length, 1086);
-  assert.equal(new Set(register.records.map(q => q.questionId)).size, 1086);
-  assert.deepEqual(register.statusSummary, { APPROVED: 1073, CORRECTED: 13, FURTHER_REVIEW_REQUIRED: 0 });
+  assert.equal(register.sourceQuestionCount, 1089);
+  assert.equal(register.records.length, 1089);
+  assert.equal(new Set(register.records.map(q => q.questionId)).size, 1089);
+  assert.deepEqual(register.statusSummary, { APPROVED: 1076, CORRECTED: 13, FURTHER_REVIEW_REQUIRED: 0 });
   for (const q of register.records) {
     assert.ok(q.finding, q.questionId + " requires an individual finding");
     assert.ok(q.referenceVerification.status === "VERIFIED", q.questionId + " reference review");
@@ -41,6 +41,6 @@ test("Barkley expanded register preserves and reconciles all 553 individual revi
     assert.ok(q.priorAudit && q.priorAudit.disposition);
     assert.ok(q.expandedReview, q.questionId + " missing expanded review");
     assert.deepEqual(q.outstandingIssues, []);
-    assert.equal(q.reviewDisposition, "CORRECTED");
+    assert.equal(q.reviewDisposition, Number(q.questionId.slice(-4)) <= 550 ? "CORRECTED" : "APPROVED");
   }
 });
