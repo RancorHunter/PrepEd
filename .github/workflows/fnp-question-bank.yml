@@ -82,6 +82,7 @@ jobs:
           PREPED_URL: http://127.0.0.1:4173
         run: npm run test:preview-smoke
       - name: Wait for the live production application
+        if: github.event_name != 'pull_request'
         env:
           PREPED_URL: https://preped.onrender.com
         run: |
@@ -92,6 +93,7 @@ jobs:
           echo "Production application did not respond: $PREPED_URL"
           exit 1
       - name: Run production-hosted browser smoke tests
+        if: github.event_name != 'pull_request'
         env:
           PREPED_URL: https://preped.onrender.com
         run: npm run test:preview-smoke
