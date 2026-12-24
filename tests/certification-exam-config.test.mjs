@@ -18,6 +18,11 @@ test("ANCC FNP-BC mock exam uses 175 items, 150 scored, 25 pretest, and 210 minu
   const blueprint = await readBlueprint("ancc-fnp-bc.json");
   assert.deepEqual(blueprint.exam, { totalItems: 175, scoredItems: 150, pretestItems: 25, durationMinutes: 210 });
   assert.equal(blueprint.domains.reduce((sum, domain) => sum + domain.scoredItems, 0), 150);
+  assert.deepEqual(blueprint.domains.map(domain => domain.scoredItems), [26, 25, 29, 50, 20]);
+  assert.deepEqual(blueprint.domains.map(domain => domain.publishedPercent), [17, 17, 19, 33, 13]);
+  assert.equal(blueprint.source.effectiveDate, "2026-10-30");
+  assert.match(blueprint.source.testContentOutline, /family-nurse-practitioner-tco_04062026\\.pdf/);
+  assert.ok(blueprint.notes.some(note => note.includes("responsible and ethical use of information technology")));
 });
 
 test("CMC core blueprint includes all 1,029 questions and all former supplemental IDs", async () => {
