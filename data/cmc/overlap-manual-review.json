@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "1.0.0",
+  "reviewedOn": "2026-12-24",
+  "scope": "All similarity candidates produced by the 1,029-question CMC overlap screen before CMC-1030 was added. Re-run after batch 23; any new candidate pairs must be individually reviewed.",
+  "reviewStandard": "A similarity candidate is not automatically a duplicate. Compare the tested learning objective, clinical decision, patient context, and correct-answer task. Pairs marked DISTINCT_OBJECTIVES test different knowledge or decisions and should be retained.",
+  "dispositions": [
+    {
+      "ids": [
+        "CMC-0542",
+        "CMC-0673"
+      ],
+      "disposition": "DISTINCT_OBJECTIVES",
+      "rationale": "CMC-0542 tests transcatheter mitral edge-to-edge repair selection and mitral anatomy; CMC-0673 tests tricuspid transcatheter repair and right-sided valve selection. Different valves, anatomy, and intervention criteria."
+    },
+    {
+      "ids": [
+        "CMC-0103",
+        "CMC-0527"
+      ],
+      "disposition": "DISTINCT_OBJECTIVES",
+      "rationale": "CMC-0103 tests ECG lead selection/recognition of right ventricular infarction; CMC-0527 tests preload-sensitive hemodynamic management after RV infarction. Diagnosis and management are complementary but distinct objectives."
+    },
+    {
+      "ids": [
+        "CMC-0648",
+        "CMC-0748"
+      ],
+      "disposition": "DISTINCT_OBJECTIVES",
+      "rationale": "CMC-0648 tests coronary flow reserve as a microvascular assessment; CMC-0748 tests acetylcholine vasoreactivity/provocation. Different physiologic tests and interpretations."
+    },
+    {
+      "ids": [
+        "CMC-0370",
+        "CMC-0390"
+      ],
+      "disposition": "DISTINCT_OBJECTIVES",
+      "rationale": "CMC-0370 tests HUS pathophysiology and the Shiga-toxin mechanism; CMC-0390 tests clinical management and supportive-care priorities. Mechanism versus management."
+    },
+    {
+      "ids": [
+        "CMC-0066",
+        "CMC-0342"
+      ],
+      "disposition": "DISTINCT_OBJECTIVES",
+      "rationale": "CMC-0066 tests recognition of euglycemic DKA in an SGLT2-treated patient; CMC-0342 tests immediate treatment of the established metabolic emergency. Recognition versus treatment."
+    },
+    {
+      "ids": [
+        "CMC-0211",
+        "CMC-0925"
+      ],
+      "disposition": "DISTINCT_OBJECTIVES",
+      "rationale": "CMC-0211 addresses unstable pre-excited atrial fibrillation requiring synchronized cardioversion; CMC-0925 addresses the stable patient and avoidance of AV-nodal blocking drugs. The stability-dependent management branches are distinct."
+    },
+    {
+      "ids": [
+        "CMC-0207",
+        "CMC-0952"
+      ],
+      "disposition": "DISTINCT_OBJECTIVES",
+      "rationale": "CMC-0207 tests clinical suspicion/diagnosis of cardiac sarcoidosis; CMC-0952 tests advanced imaging selection and interpretation for active myocardial inflammation."
+    },
+    {
+      "ids": [
+        "CMC-0207",
+        "CMC-0692"
+      ],
+      "disposition": "DISTINCT_OBJECTIVES",
+      "rationale": "CMC-0207 tests recognition of cardiac sarcoidosis; CMC-0692 tests treatment/management after diagnosis. Different clinical decisions."
+    },
+    {
+      "ids": [
+        "CMC-0452",
+        "CMC-0701"
+      ],
+      "disposition": "DISTINCT_OBJECTIVES",
+      "rationale": "CMC-0452 tests coronary artery fistula pathophysiology and hemodynamic consequences; CMC-0701 tests when an identified fistula warrants closure. Mechanism versus intervention threshold."
+    },
+    {
+      "ids": [
+        "CMC-0356",
+        "CMC-0627"
+      ],
+      "disposition": "DISTINCT_OBJECTIVES",
+      "rationale": "CMC-0356 tests recognition of antibody-mediated rejection after heart transplant; CMC-0627 tests treatment/management of established rejection. Diagnosis versus management."
+    },
+    {
+      "ids": [
+        "CMC-0110",
+        "CMC-0304"
+      ],
+      "disposition": "DISTINCT_OBJECTIVES",
+      "rationale": "CMC-0110 tests recognition and severity assessment of acute limb ischemia; CMC-0304 tests immediate anticoagulation/initial treatment after recognition."
+    },
+    {
+      "ids": [
+        "CMC-0043",
+        "CMC-0548"
+      ],
+      "disposition": "DISTINCT_OBJECTIVES",
+      "rationale": "CMC-0043 tests calculation/interpretation of cardiac index; CMC-0548 tests Fick cardiac-output calculation from oxygen consumption and arteriovenous oxygen difference. Related hemodynamics, different calculations."
+    },
+    {
+      "ids": [
+        "CMC-0061",
+        "CMC-0798"
+      ],
+      "disposition": "DISTINCT_OBJECTIVES",
+      "rationale": "CMC-0061 tests clinical diagnosis/recognition of myocarditis; CMC-0798 tests cardiac MRI tissue-characterization findings. Clinical syndrome versus imaging interpretation."
+    }
+  ]
+}
