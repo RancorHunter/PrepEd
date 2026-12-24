@@ -2,7 +2,7 @@
   "inventoryVersion": "1.0.0",
   "generatedFromBranch": "feat/barkley-prep-foundation",
   "generatedFromCommit": "f9a8f064a0705e8652c82a64842cfaeb2347b605",
-  "questionCount": 1086,
+  "questionCount": 1087,
   "questions": [
     {
       "questionId": "FNP-CV-0001",
@@ -36796,6 +36796,45 @@
       ],
       "reviewStatus": "clinically_reviewed",
       "clinicalPearl": "For an adult ≥50 years with no prior PCV, PCV20 or PCV21 completes the pneumococcal series without PPSV23; PCV15 requires a later PPSV23 dose."
+    },
+    {
+      "questionId": "FNP-GPP-1087",
+      "category": "geriatrics-prevention-professional-mixed",
+      "stem": "A 46-year-old patient is seen for a follow-up visit. With the patient's consent, the clinic uses an organization-approved ambient voice-recognition tool with an appropriate business associate agreement to draft the EHR note. Before signing, the NP notices that the generated note records a medication dose increase that was never discussed and states that the patient has no medication allergies, although the chart lists a severe penicillin allergy. What is the most appropriate action?",
+      "subtopic": "responsible verification of AI-generated clinical documentation",
+      "difficulty": "moderate",
+      "bodySystems": [
+        "multisystem"
+      ],
+      "ageGroups": [
+        "middle-adult"
+      ],
+      "aanpcb": {
+        "eligible": true,
+        "practiceDomain": "assess"
+      },
+      "ancc": {
+        "eligible": true,
+        "contentDomain": "implementation"
+      },
+      "references": [
+        {
+          "title": "Using AI in Your Practice: A Guide for Nurse Practitioners",
+          "organization": "American Association of Nurse Practitioners",
+          "url": "https://www.aanp.org/practice/practice-management/technology/artificial-intelligence-ai-professional-resources-and-education/using-ai-in-your-practice",
+          "year": 2026,
+          "accessedOn": "2026-12-24"
+        },
+        {
+          "title": "Privacy Rule: Business Associates",
+          "organization": "U.S. Department of Health and Human Services",
+          "url": "https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/business-associates/index.html",
+          "year": 2026,
+          "accessedOn": "2026-12-24"
+        }
+      ],
+      "reviewStatus": "clinically_reviewed",
+      "clinicalPearl": "Treat AI-generated documentation as an unverified draft: check it against the encounter and chart, correct errors, protect PHI, and authenticate only an accurate record."
     }
   ]
 }
