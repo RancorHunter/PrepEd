@@ -102,13 +102,13 @@ FNP:
 
 CMC:
 - 1,026 questions.
-- 1,161 reference instances.
-- 358 unique normalized URLs.
-- 287 pre-2022 reference instances.
+- 1,164 reference instances.
+- 361 unique normalized URLs.
+- 284 pre-2022 reference instances.
 - 0 pending currency-review reference instances.
 - Historical/superseded sources are explicitly classified in the source audit.
 
-The CMC validator still prints 287 generic pre-2022 age warnings. Those are not unresolved currency-review items: the CMC reference audit records zero pending currency-review instances. Publication age alone does not establish supersession.
+The CMC validator now links each pre-2022 reference to its completed source-currency record: 284/284 matched, 0 unresolved. Age alone is not treated as supersession, and the previous generic age-warning flood has been removed. The validator also reconciles the 1,164 reference instances and 361 normalized URLs against the root inventory.
 
 ## 6. Duplicate and objective-overlap closeout
 

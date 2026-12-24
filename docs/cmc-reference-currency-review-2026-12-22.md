@@ -3,9 +3,9 @@
 ## Current inventory
 
 - Questions: **1,026**
-- Reference instances: **1,152**
-- Normalized URL groups: **351**
-- References dated before 2022: **286**
+- Reference instances: **1,164**
+- Normalized URL groups: **361**
+- References dated before 2022: **284**
 - Missing publication years: **0**
 - Missing URLs: **0**
 - Remaining pending currency queue: **19 source groups / 19 reference instances**
@@ -46,7 +46,7 @@ All 19 remaining source groups / 19 reference instances were reviewed and cleare
 
 The 2017 SCCM NMBA guideline was marked superseded by the 2026 SCCM guideline. The 2020 ACC AF/VTE-PCI pathway was marked superseded for ACS-specific recommendations by the 2025 ACC/AHA ACS guideline. Earlier sources for hyperleukocytosis, post-obstructive diuresis, fat embolism, Takotsubo, cancer-associated thrombocytopenia, acute eosinophilic pneumonia, and acute phosphate nephropathy were retained as historical/foundational context where appropriate. Landmark trials (BRUISE CONTROL INFECTION, OCT plaque erosion, and LAAOS III) remain retained as current landmark evidence.
 
-Final CMC inventory: **1,161 reference instances / 358 normalized URL groups / 287 pre-2022 instances / 0 pending source groups / 0 pending reference instances**.
+Final CMC inventory: **1,164 reference instances / 361 normalized URL groups / 284 pre-2022 instances / 0 pending source groups / 0 pending reference instances**.
 
 
 ## Final CMC reference-currency closure — 2026-12-23
@@ -54,3 +54,13 @@ Final CMC inventory: **1,161 reference instances / 358 normalized URL groups / 2
 All remaining CMC source groups were reviewed and cleared. The final consolidated CMC reference inventory is **1,161 reference instances / 358 normalized URL groups / 287 pre-2022 instances / 0 pending source groups / 0 pending reference instances**. This supersedes the earlier checkpoint figures above; the current root manifest and both audit shards are synchronized.
 
 Validated integration head: `963546f66c0521d600530313794f3d95e70456c0`; question-bank validation and hosted preview smoke passed.
+
+
+## Final source-year and validator reconciliation — 2026-12-23
+
+- CMC-0371 and CMC-0419 now cite the AAOS acute-compartment-syndrome guideline published November 18, 2025.
+- CMC-0420, CMC-0439, and CMC-0472 now cite the direct PVA autonomic-dysreflexia guideline PDF (publication date June 2023), replacing a general guideline-index URL and correcting the stale 2021 year on CMC-0472.
+- CMC-0962 and CMC-0970 now cite the exact 2025 AHA palliative-care scientific statement DOI. CMC-1011 now cites the exact 2021 AHA psychological-health statement DOI rather than the generic Circulation journal page.
+- The 284 pre-2022 reference instances are all linked to completed source-audit records with currency dispositions and review notes. The CMC validator now enforces this linkage and reports zero unresolved pre-2022 currency reviews instead of emitting age-only warnings.
+
+Final inventory: **1,164 reference instances / 361 normalized URL groups / 284 pre-2022 instances / 0 pending source groups / 0 pending reference instances**.
