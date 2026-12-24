@@ -36,16 +36,16 @@ The three existing registers are authoritative and already cover every unique so
 | Bank | Approved | Corrected in expanded audit | Further review required |
 |---|---:|---:|---:|
 | Shared FNP | 0 | 0 | 1,086 |
-| AACN CMC | 0 | 0 | 1,026 |
-| Barkley Prep | 0 | 0 | 550 |
-| **Unique questions** | **0** | **0** | **2,662** |
+| AACN CMC | 1,026 | 0 | 0 |
+| Barkley Prep | 0 | 550 | 0 |
+| **Unique questions** | **1,026** | **550** | **1,086** |
 
-All 2,662 records remain `FURTHER_REVIEW_REQUIRED`. The registers intentionally do not treat existing review labels as proof of completion.
+The register-level reconciliation confirms that the CMC audit is complete for all 1,026 questions (`APPROVED`) and the Barkley expanded audit is complete for all 550 questions (`CORRECTED`). Only the 1,086-question shared FNP expanded audit remains pending. These dispositions are question-audit outcomes, not a claim of external independent release approval.
 
 Prior evidence retained:
 - FNP: 1,086/1,086 have `reviewStatus: clinically_reviewed`, which represents the documented editorial review state, not independent expanded-audit approval.
-- CMC: 1,026/1,026 have `clinicalReviewStatus: evidence_based_verified`; existing source and reference audits are retained as prior evidence, not a substitute for the expanded per-question review.
-- Barkley: 550/550 have prior `corrected_and_verified` records. The expanded register preserves those findings but still requires explicit confirmation against the expanded criteria.
+- CMC: 1,026/1,026 are `APPROVED` in the expanded register. The register reconciles 1,025 questions to the sequential individual evidence-based batch reviews and records a new individual expanded audit for CMC-1026; all records include question-level evidence and no outstanding issues.
+- Barkley: 550/550 are `CORRECTED` in the expanded register. Each record is reconciled to its prior individual audit ledger, with explicit expanded-criteria evidence, corrections, and no outstanding issues.
 
 ## 3. Audit lifecycle and inventory correction
 
@@ -127,10 +127,9 @@ Latest production deployment `dep-dcm7qn3l550s73ec8r2g` is live on the authorize
 1. Recover the full 13-category source records behind the historical 1,104 count and reconcile all 18 records.
 2. Resolve the WHP 135-versus-136 difference and the exact lineage of `FNP-RI-1019` / `FNP-PH-0031`.
 3. Complete the individual expanded audit for all 1,086 FNP questions, with separate AANPCB and ANCC mapping assessments.
-4. Complete the individual expanded audit for all 1,026 CMC questions.
-5. Complete the expanded audit for all 550 Barkley questions, using prior review findings as evidence rather than automatically approving them.
-6. Update the individual registers with question-specific findings, evidence, corrections, and final dispositions as each audit is actually completed.
-7. Re-run the full test suite and live production verification after any content or application changes.
+4. Update the FNP register with question-specific findings, evidence, corrections, and final dispositions as the audit is actually completed.
+5. Reconcile each of the 13 historical category source records and the WHP ID lineage; do not infer missing question identity from counts alone.
+6. Re-run the full test suite and live production verification after any content or application changes.
 
 ## 8. Deferred work and protection
 
