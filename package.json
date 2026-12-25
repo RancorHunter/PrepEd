@@ -10,7 +10,7 @@
     "dev": "node scripts/serve.mjs",
     "build:static": "node scripts/build-static.mjs",
     "audit:overlap": "node scripts/audit-question-overlap.mjs",
-    "test:browser": "node tests/fnp-browser.e2e.mjs",
+    "test:browser": "node tests/auth-browser.e2e.mjs && node tests/fnp-browser.e2e.mjs",
     "validate:cmc": "node scripts/validate-cmc-question-bank.mjs",
     "audit:cmc-overlap": "node scripts/audit-cmc-question-overlap.mjs --write",
     "build:clinical-review-inventory": "node scripts/build-clinical-review-inventory.mjs --write",
@@ -18,7 +18,8 @@
     "test:preview-smoke": "node tests/preview-smoke.e2e.mjs",
     "audit:cmc-blueprint": "node scripts/audit-cmc-blueprint-coverage.mjs",
     "sync:fnp-shards": "node scripts/sync-fnp-question-shards.mjs",
-    "audit:barkley": "node scripts/validate-barkley-audit.mjs"
+    "audit:barkley": "node scripts/validate-barkley-audit.mjs",
+    "test:auth-browser": "node tests/auth-browser.e2e.mjs"
   },
   "devDependencies": {
     "playwright": "1.66.0"
