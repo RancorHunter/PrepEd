@@ -8,6 +8,8 @@ async function waitForLoadedBank(target, expectedCount=1093) {
 }
 const browser=await chromium.launch({headless:true});
 const context=await browser.newContext({viewport:{width:1365,height:900}});
+await context.route("https://esm.sh/@supabase/supabase-js@2.89.0",route=>route.fulfill({status:200,contentType:"application/javascript",body:"let user=null;const readUser=()=>localStorage.getItem(\"preped:e2e-auth\")===\"1\"?{id:\"e2e-user\",app_metadata:{username:\"e2e_learner\"},user_metadata:{username:\"e2e_learner\"}}:null;export function createClient(){user=readUser();let listener=null;const session=()=>user?{access_token:\"test-access\",refresh_token:\"test-refresh\",user}:null;const auth={onAuthStateChange(fn){listener=fn;return{data:{subscription:{unsubscribe(){}}}}},async getSession(){user=readUser();return{data:{session:session()},error:null}},async signInWithPassword({email,password}){if(password===\"wrong-password\")return{data:{user:null,session:null},error:{message:\"Invalid login credentials\"}};const username=email.split(\"@\")[0];user={id:\"test-user\",app_metadata:{username},user_metadata:{username}};localStorage.setItem(\"preped:e2e-auth\",\"1\");listener?.(\"SIGNED_IN\",session());return{data:{user,session:session()},error:null}},async signOut(){user=null;localStorage.removeItem(\"preped:e2e-auth\");listener?.(\"SIGNED_OUT\",null);return{error:null}}};const from=()=>({select(){return this},eq(){return this},async maybeSingle(){return{data:null,error:null}},async upsert(){return{error:null}}});return{auth,from}}"}));
+await context.addInitScript(()=>localStorage.setItem("preped:e2e-auth","1"));
 const page=await context.newPage();
 const pageErrors=[];
 page.on("pageerror",error=>pageErrors.push(error.message));
@@ -141,11 +143,12 @@ try{
   await page.locator("#categories .cat").first().click();
   assert.equal(await page.locator("#subjectDetail").isVisible(),true,"switching back to AANPCB works without a reload");
   await page.locator("#backToSubjects").click();
+  assert.equal(await page.locator("#authGate").isHidden(),true,"an authenticated learner can access the learner application");
   await page.locator("#accountOpen").click();
-  assert.equal(await page.locator("#authDialog").isVisible(),true,"email sign-in opens the account dialog");
-  assert.equal(await page.locator("#sendMagicLink").isDisabled(),false,"email magic-link sign-in is enabled when the Supabase public project configuration exists");
-  assert.match(await page.locator("#authDialog p").first().textContent(),/no password needed/i,"account creation uses passwordless email links");
-  assert.doesNotMatch(await page.locator("#authMessage").textContent(),/backend must be configured/i,"configured sign-in does not show the old unconfigured-backend message");
+  assert.equal(await page.locator("#authDialog").isVisible(),true,"the account menu opens the authentication dialog");
+  assert.equal(await page.locator("#signedInUsername").textContent(),"Signed in as e2e_learner","the account menu shows the username, not an email address");
+  assert.equal(await page.locator("#authFields").isHidden(),true,"credential fields are hidden while signed in");
+  assert.equal(await page.locator("#signOut").isVisible(),true,"the account menu offers logout");
   await page.locator("#authClose").click();
   const actual=Number(await page.locator("#bankCount").textContent());
   const expected=await page.evaluate(async()=>{
