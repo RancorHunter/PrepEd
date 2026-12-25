@@ -4,6 +4,12 @@ import { clearStoredState, exportStoredState, importStoredState, SYNC_META_KEY }
 const CLOUD_USER_MARKER="preped:cloud-user-id";
 const AUTH_EMAIL_DOMAIN="users.preped.invalid";
 
+export function claimProgressSyncOwner(storage,previousUserId,userId){
+  const accountChanged=Boolean(previousUserId&&previousUserId!==userId);
+  if(!accountChanged)storage.setItem(CLOUD_USER_MARKER,userId);
+  return accountChanged;
+}
+
 export function normalizeUsername(value){
   const username=String(value??"").trim().toLowerCase();
   if(!/^[a-z0-9][a-z0-9_]{2,23}$/.test(username)){
@@ -156,20 +162,20 @@ export async function initializeUsernameAuth({
     try{
       const storageRef=windowRef.localStorage;
       if(!storageRef)throw new Error("Browser storage is unavailable for account-specific progress.");
-      const local=exportStoredState(storageRef);
       const previousUserId=storageRef.getItem(CLOUD_USER_MARKER);
+      const accountChanged=claimProgressSyncOwner(storageRef,previousUserId,syncUser.id);
+      const local=exportStoredState(storageRef);
       const {data,error}=await client.from("user_progress").select("payload").eq("user_id",syncUser.id).maybeSingle();
       if(error)throw error;
       if(user?.id!==syncUser.id)return;
-      const accountChanged=Boolean(previousUserId&&previousUserId!==syncUser.id);
       const merged=mergeProgressForUser(local,data?.payload||{},{previousUserId,userId:syncUser.id});
       if(accountChanged&&!clearStoredState(storageRef))throw new Error("Could not clear the previous account's local progress.");
       if(!importStoredState(merged,storageRef))throw new Error("Could not restore saved progress on this device.");
+      if(accountChanged)storageRef.setItem(CLOUD_USER_MARKER,syncUser.id);
       if(user?.id!==syncUser.id)return;
       const {error:saveError}=await client.from("user_progress").upsert({user_id:syncUser.id,payload:merged},{onConflict:"user_id"});
       if(saveError)throw saveError;
       if(user?.id!==syncUser.id)return;
-      storageRef.setItem(CLOUD_USER_MARKER,syncUser.id);
       if(accountChanged){windowRef.location.reload();return;}
       const syncNote=byId("progressSyncNote");
       if(syncNote)syncNote.textContent="Signed in · progress is syncing across devices.";

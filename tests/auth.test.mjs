@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
-import { mergeProgress, mergeProgressForUser } from "../js/auth.js";
+import { claimProgressSyncOwner, mergeProgress, mergeProgressForUser } from "../js/auth.js";
 import { clearStoredState, SYNC_META_KEY } from "../js/storage.js";
 
 test("cloud progress merges attempts, bookmarks, history, and newest active section without dropping remote-only state",()=>{
@@ -137,4 +137,24 @@ test("username registration keeps Supabase secret credentials server-side and ex
   assert.match(edge,/SUPABASE_SECRET_KEYS/);
   assert.match(config,/\[functions\.username-register\][\s\S]*verify_jwt\s*=\s*false/);
   assert.doesNotMatch(browserAuth,/SUPABASE_SECRET_KEYS|SUPABASE_SERVICE_ROLE_KEY|service_role/i);
+});
+
+test("claims the first account's progress marker before sync so a failed sync cannot leak it to another account",()=>{
+  const values=new Map();
+  const storage={
+    getItem(key){return values.has(key)?values.get(key):null;},
+    setItem(key,value){values.set(key,String(value));}
+  };
+  const marker="preped:cloud-user-id";
+  const firstPrevious=storage.getItem(marker);
+  assert.equal(claimProgressSyncOwner(storage,firstPrevious,"user-a"),false);
+  assert.equal(storage.getItem(marker),"user-a","first account ownership is recorded before the cloud request");
+  // Simulate the first account's cloud request failing: the marker remains user-a.
+  const secondPrevious=storage.getItem(marker);
+  assert.equal(claimProgressSyncOwner(storage,secondPrevious,"user-b"),true);
+  assert.equal(storage.getItem(marker),"user-a","a different account does not inherit the previous marker before its local state is cleared");
+  // The sync flow changes the marker only after restoring the destination account's cloud snapshot.
+  storage.setItem(marker,"user-b");
+  assert.equal(claimProgressSyncOwner(storage,storage.getItem(marker),"user-b"),false);
+  assert.equal(storage.getItem(marker),"user-b");
 });

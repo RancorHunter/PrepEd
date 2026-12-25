@@ -7,19 +7,32 @@ async function waitForLoadedBank(target, expectedCount=1093) {
   await target.waitForFunction(expected => document.querySelector("#bankCount")?.textContent?.trim() === String(expected), expectedCount);
 }
 async function exposeLearnerForUnauthenticatedRegression(target){
+  // Wait until auth initialization has either restored a user or opened its
+  // unauthenticated sign-in dialog; otherwise a late auth callback can re-hide
+  // the learner app after this test helper exposes it.
+  await target.waitForFunction(()=>{
+    const dialog=document.querySelector("#authDialog");
+    const account=document.querySelector("#accountOpen");
+    const message=document.querySelector("#authMessage")?.textContent||"";
+    return Boolean(dialog?.open || (account&&account.textContent.trim()!=="Sign in") || account?.disabled || /could not initialize/i.test(message));
+  },null,{timeout:15000});
   await target.evaluate(()=>{
     const gate=document.querySelector("#authGate");
     const app=document.querySelector("#learnerApp");
     const controls=document.querySelector("#learnerHeaderControls");
+    const dialog=document.querySelector("#authDialog");
     if(gate)gate.hidden=true;
     if(app)app.hidden=false;
     if(controls)controls.hidden=false;
+    // Regression pages deliberately exercise learner UI without a live auth session.
+    // Close the sign-in modal too, otherwise its backdrop intercepts clicks.
+    if(dialog?.open)dialog.close();
   });
 }
 const browser=await chromium.launch({headless:true});
 const context=await browser.newContext({viewport:{width:1365,height:900}});
 await context.route("https://esm.sh/@supabase/supabase-js@2.89.0",route=>route.fulfill({status:200,contentType:"application/javascript",headers:{"Access-Control-Allow-Origin":"*"},body:"let user=null;const readUser=()=>localStorage.getItem(\"preped:e2e-auth\")===\"1\"?{id:\"e2e-user\",app_metadata:{username:\"e2e_learner\"},user_metadata:{username:\"e2e_learner\"}}:null;export function createClient(){user=readUser();let listener=null;const session=()=>user?{access_token:\"test-access\",refresh_token:\"test-refresh\",user}:null;const auth={onAuthStateChange(fn){listener=fn;return{data:{subscription:{unsubscribe(){}}}}},async getSession(){user=readUser();return{data:{session:session()},error:null}},async signInWithPassword({email,password}){if(password===\"wrong-password\")return{data:{user:null,session:null},error:{message:\"Invalid login credentials\"}};const username=email.split(\"@\")[0];user={id:\"test-user\",app_metadata:{username},user_metadata:{username}};localStorage.setItem(\"preped:e2e-auth\",\"1\");listener?.(\"SIGNED_IN\",session());return{data:{user,session:session()},error:null}},async signOut(){user=null;localStorage.removeItem(\"preped:e2e-auth\");listener?.(\"SIGNED_OUT\",null);return{error:null}}};const from=()=>({select(){return this},eq(){return this},async maybeSingle(){return{data:null,error:null}},async upsert(){return{error:null}}});return{auth,from}}"}));
-await context.addInitScript(()=>localStorage.setItem("preped:e2e-auth","1"));
+await context.addInitScript(()=>{try{localStorage.setItem("preped:e2e-auth","1");}catch{}});
 const page=await context.newPage();
 const pageErrors=[];
 page.on("pageerror",error=>pageErrors.push(error.message));
@@ -160,6 +173,8 @@ try{
   assert.equal(await page.locator("#authFields").isHidden(),true,"credential fields are hidden while signed in");
   assert.equal(await page.locator("#signOut").isVisible(),true,"the account menu offers logout");
   await page.locator("#authClose").click();
+  await page.locator("#authDialog").evaluate(dialog=>{if(dialog.open)dialog.close();});
+  assert.equal(await page.locator("#authDialog").isVisible(),false,"the account dialog is closed before learner-mode regression tests");
   const actual=Number(await page.locator("#bankCount").textContent());
   const expected=await page.evaluate(async()=>{
     const metadata=await(await fetch("./data/fnp/metadata.json")).json();
@@ -612,6 +627,7 @@ try{
   persistentContext=await chromium.launchPersistentContext(profilePath,{headless:true,viewport:{width:1365,height:900}});
   persistentPage=persistentContext.pages()[0]||await persistentContext.newPage();
   await persistentPage.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
+  await exposeLearnerForUnauthenticatedRegression(persistentPage);
   await persistentPage.locator("#questionArea.active").waitFor();
   assert.equal(await persistentPage.locator("#position").textContent(),"2 / 129","FNP section session survives closing and reopening the browser");
   assert.match(await persistentPage.locator("#modePill").textContent(),/Section Review/,"the restored session remains in the selected FNP section");

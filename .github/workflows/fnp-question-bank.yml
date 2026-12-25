@@ -32,6 +32,10 @@ jobs:
         run: npm ci
       - name: Run question-bank, reference, review-inventory, and unit checks
         run: npm run check
+
+      - name: Verify live Supabase username registration and password auth without creating accounts
+        if: github.event_name == 'pull_request'
+        run: npm run test:auth-live
       - name: Generate FNP objective-overlap audit artifact
         if: always()
         continue-on-error: true
@@ -82,7 +86,7 @@ jobs:
           PREPED_URL: http://127.0.0.1:4173
         run: npm run test:preview-smoke
       - name: Wait for the live production application
-        if: github.event_name != 'pull_request' && !contains(github.event.head_commit.message, 'Integrate PR')
+        if: github.event_name == 'workflow_dispatch' || github.event_name == 'schedule'
         env:
           PREPED_URL: https://preped.onrender.com
         run: |
@@ -93,7 +97,7 @@ jobs:
           echo "Production application did not respond: $PREPED_URL"
           exit 1
       - name: Run production-hosted browser smoke tests
-        if: github.event_name != 'pull_request' && !contains(github.event.head_commit.message, 'Integrate PR')
+        if: github.event_name == 'workflow_dispatch' || github.event_name == 'schedule'
         env:
           PREPED_URL: https://preped.onrender.com
         run: npm run test:preview-smoke

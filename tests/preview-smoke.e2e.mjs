@@ -10,8 +10,28 @@ page.on("pageerror", error => pageErrors.push(error.message));
 const expectedFnp = ["Cardiovascular","Respiratory and Infectious Disease","Endocrine, Metabolic, and Hematology","Gastrointestinal and Hepatobiliary","Women's Health, Pregnancy, and Pediatrics","Neurology and Psychiatry","Musculoskeletal and Rheumatology","Renal and Genitourinary","Dermatology and HEENT","Geriatrics, Prevention, Professional Practice, and Mixed Cases","Advanced Pharmacology and Medication Safety","Integrated Multisystem Cases","Population Health, Screening, and Prevention"];
 const expectedCmc = ["I. Cardiovascular Conditions","II. Non-Cardiovascular Conditions","III. Therapeutic Interventions","IV. Monitoring and Diagnostics"];
 
+async function exposeLearnerForUnauthenticatedRegression(target) {
+  await target.waitForFunction(() => {
+    const app = document.querySelector("#learnerApp");
+    const dialog = document.querySelector("#authDialog");
+    const account = document.querySelector("#accountOpen");
+    const message = document.querySelector("#authMessage")?.textContent || "";
+    return Boolean((app && !app.hidden) || dialog?.open || account?.disabled || (account && account.textContent.trim() !== "Sign in") || /could not initialize/i.test(message));
+  }, null, { timeout: 15000 });
+  await target.evaluate(() => {
+    const gate = document.querySelector("#authGate");
+    const app = document.querySelector("#learnerApp");
+    const controls = document.querySelector("#learnerHeaderControls");
+    const dialog = document.querySelector("#authDialog");
+    if (gate) gate.hidden = true;
+    if (app) app.hidden = false;
+    if (controls) controls.hidden = false;
+    if (dialog?.open) dialog.close();
+  });
+}
 async function waitForBankCountOn(target, expected) {
   await target.waitForFunction(value => document.querySelector("#bankCount")?.textContent?.trim() === String(value), expected, { timeout: 120000 });
+  await exposeLearnerForUnauthenticatedRegression(target);
 }
 async function waitForBankCount(expected) {
   await waitForBankCountOn(page, expected);
