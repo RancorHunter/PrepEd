@@ -59,8 +59,7 @@ try {
   await page.waitForFunction(() => document.querySelector("#learnerApp")?.hidden);
   assert.equal(await page.locator("#authGate").isVisible(), true, "logout returns to the protected gate");
   assert.equal(await page.locator("#authDialog[open]").count(), 1);
-  await page.locator("#authModeToggle").click();
-  assert.equal(await page.locator("#authTitle").textContent(), "Welcome back", "the login screen is distinct from registration mode");
+  assert.equal(await page.locator("#authTitle").textContent(), "Welcome back", "logout returns the learner to the login screen");
   await page.locator("#authUsername").fill("test_learner");
   await page.locator("#authPassword").fill("wrong-password");
   await page.locator("#authSubmit").click();
