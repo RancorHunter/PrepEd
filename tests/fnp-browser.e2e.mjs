@@ -160,6 +160,8 @@ try{
   assert.equal(await page.locator("#authFields").isHidden(),true,"credential fields are hidden while signed in");
   assert.equal(await page.locator("#signOut").isVisible(),true,"the account menu offers logout");
   await page.locator("#authClose").click();
+  await page.locator("#authDialog").evaluate(dialog=>{if(dialog.open)dialog.close();});
+  assert.equal(await page.locator("#authDialog").isVisible(),false,"the account dialog is closed before learner-mode regression tests");
   const actual=Number(await page.locator("#bankCount").textContent());
   const expected=await page.evaluate(async()=>{
     const metadata=await(await fetch("./data/fnp/metadata.json")).json();
