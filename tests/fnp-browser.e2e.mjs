@@ -627,6 +627,7 @@ try{
   persistentContext=await chromium.launchPersistentContext(profilePath,{headless:true,viewport:{width:1365,height:900}});
   persistentPage=persistentContext.pages()[0]||await persistentContext.newPage();
   await persistentPage.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
+  await exposeLearnerForUnauthenticatedRegression(persistentPage);
   await persistentPage.locator("#questionArea.active").waitFor();
   assert.equal(await persistentPage.locator("#position").textContent(),"2 / 129","FNP section session survives closing and reopening the browser");
   assert.match(await persistentPage.locator("#modePill").textContent(),/Section Review/,"the restored session remains in the selected FNP section");
