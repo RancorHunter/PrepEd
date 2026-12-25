@@ -62,7 +62,7 @@ test("Barkley attempts, missed questions, subject statistics, bookmarks, and exa
   assert.equal(summary.attempts, 2);
   assert.equal(summary.correct, 1);
   assert.deepEqual(summary.missedQuestionIds, ["BARKLEY-0002"]);
-  assert.deepEqual(summary.bySubject.cardiovascular, { attempts: 2, correct: 1 });
+  assert.deepEqual(summary.bySubject.cardiovascular, { attempts: 2, correct: 1, completedQuestionIds: ["BARKLEY-0001", "BARKLEY-0002"], completed: 2 });
   setBookmarked("BARKLEY-0001", true, { examId: "barkley-prep", storage });
   assert.deepEqual(getBookmarkedQuestionIds("barkley-prep", storage), ["BARKLEY-0001"]);
   assert.deepEqual(getBookmarkedQuestionIds("aanpcb-fnp-c", storage), []);
@@ -91,4 +91,18 @@ test("unbookmarking records a sync tombstone while preserving the certification-
   const changes=JSON.parse(storage.getItem(STORAGE_NAMESPACE+"bookmarkChanges:aanpcb-fnp-c"));
   assert.equal(changes["FNP-TEST-1"].bookmarked,false);
   assert.ok(Number.isFinite(changes["FNP-TEST-1"].updatedAt));
+});
+
+test("subject completion counts distinct attempted question IDs, including incorrect answers",()=>{
+  const storage=new MemoryStorage();
+  const first={...fnpQuestion,questionId:"FNP-COMPLETE-1"};
+  const second={...fnpQuestion,questionId:"FNP-COMPLETE-2"};
+  recordAttempt(first,"A",{examId:"aanpcb-fnp-c",storage});
+  recordAttempt(first,"B",{examId:"aanpcb-fnp-c",storage});
+  recordAttempt(second,"D",{examId:"aanpcb-fnp-c",storage});
+  const summary=getProgressSummary({examId:"aanpcb-fnp-c",storage});
+  assert.equal(summary.attempts,3,"all attempts remain in the existing attempt history");
+  assert.equal(summary.bySubject.cardiovascular.completed,2,"a repeated question counts only once");
+  assert.deepEqual(summary.bySubject.cardiovascular.completedQuestionIds,["FNP-COMPLETE-1","FNP-COMPLETE-2"]);
+  assert.equal(summary.bySubject.cardiovascular.correct,1,"incorrect attempts still count as completed");
 });

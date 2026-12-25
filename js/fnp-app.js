@@ -22,6 +22,7 @@ const letters = ["A","B","C","D"];
 const activeSessionKey = (examId,scope="default") => "preped:fnp:v1:activeSession:" + examId + (scope==="default"?"":":"+scope);
 const lastActiveSessionScopeKey = examId => "preped:fnp:v1:lastActiveSessionScope:" + examId;
 let loadError = null;
+const subjectProgressNodes = new Map();
 
 function notice(message, kind="") { if(kind==="error") console.error(message); }
 function escapeText(value) { return String(value ?? ""); }
@@ -63,7 +64,7 @@ function showSubjectDetail(subject){
   $("subjectDetail").scrollIntoView({behavior:"smooth",block:"start"});
 }
 function populateSubjectBrowser(){
-  const container=$("categories");container.replaceChildren();
+  const container=$("categories");container.replaceChildren();subjectProgressNodes.clear();
   const subject=$("customSubject");while(subject.options&&subject.options.length>1)subject.remove(1);
   const isCmc=state.examId==="cmc",isBarkley=state.examId==="barkley-prep";
   const categories=isCmc?state.blueprints.cmc.domains.map(domain=>({id:domain.id,label:domain.label})):isBarkley?barkleySubjectCategories():state.metadata.categories;
@@ -72,7 +73,9 @@ function populateSubjectBrowser(){
     row.setAttribute("aria-label","Open "+category.label+" subject");
     row.title="View study options for "+category.label;
     const name=document.createElement("span");name.textContent=category.label;
-    row.append(name);
+    const progress=document.createElement("b");progress.className="subject-progress";progress.dataset.subjectProgress=category.id;
+    progress.textContent="0/0";
+    row.append(name,progress);subjectProgressNodes.set(category.id,progress);
     row.addEventListener("click",()=>showSubjectDetail(category));
     container.append(row);
     const option=document.createElement("option");option.value=category.id;option.textContent=category.label;subject.append(option);
@@ -261,9 +264,29 @@ function finishSession(timeExpired=false){
   $("reviewMissed").hidden=!getProgressSummary({examId:state.examId}).missedQuestionIds.length;
   renderProgress();updateMetrics();$("results").scrollIntoView({behavior:"smooth",block:"start"});
 }
+function renderSubjectProgress(){
+  const summary=getProgressSummary({examId:state.examId});
+  const categories=state.examId==="cmc"
+    ? (state.blueprints.cmc?.domains||[]).map(domain=>({id:domain.id,label:domain.label}))
+    : state.examId==="barkley-prep" ? barkleySubjectCategories() : (state.metadata?.categories||[]);
+  for(const category of categories){
+    const counter=subjectProgressNodes.get(category.id);
+    if(!counter)continue;
+    const available=pool({subjectIds:[category.id]});
+    const availableIds=new Set(available.map(question=>question.questionId));
+    const completedIds=new Set(summary.bySubject[category.id]?.completedQuestionIds||[]);
+    let completed=0;
+    for(const id of completedIds)if(availableIds.has(id))completed++;
+    counter.textContent=completed+"/"+available.length;
+    const row=counter.parentElement;
+    row?.setAttribute("aria-label",category.label+" "+completed+" of "+available.length+" questions completed");
+    if(row)row.title=category.label+" · "+completed+"/"+available.length+" questions completed";
+  }
+}
 function updateMetrics(){
   const summary=getProgressSummary({examId:state.examId});$("attemptCount").textContent=String(summary.attempts);$("accuracy").textContent=summary.attempts?summary.accuracyPercent+"%":"—";$("missedCount").textContent=String(summary.missedQuestionIds.length);
   $("bankCount").textContent=String(pool().length);
+  renderSubjectProgress();
 }
 function renderProgress(){
   const summary=getProgressSummary({examId:state.examId}),bookmarks=getBookmarkedQuestionIds(state.examId),history=getExamHistory(state.examId);

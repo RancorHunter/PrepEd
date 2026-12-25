@@ -186,6 +186,10 @@ try{
   assert.equal(await page.locator("[data-preset-id]").count(),0,"the inherited 36-option placeholder catalog is removed");
   const sections=page.locator("#categories .cat");
   assert.equal(await sections.count(),13,"all 13 FNP subjects are available in the subject browser");
+  const subjectFractions=await sections.locator(".subject-progress").allTextContents();
+  assert.equal(subjectFractions.length,13,"every FNP subject displays completed/available progress");
+  assert.ok(subjectFractions.every(value=>/^\d+\/\d+$/.test(value)),"subject progress uses numeric completed/available fractions");
+  assert.equal(subjectFractions.reduce((sum,value)=>sum+Number(value.split("/")[1]),0),1093,"FNP subject denominators equal the 1,093-question released bank");
   assert.equal(await page.locator("h2").filter({hasText:/content plan/i}).count(),0,"the content plan section is removed");
   assert.equal(await sections.first().evaluate(node=>node.tagName),"BUTTON","subject rows are accessible buttons");
   for(let index=0;index<await sections.count();index++){
@@ -641,7 +645,7 @@ try{
   if(await release.locator("#questionArea.active").count()){await release.locator("#exitSession").click();if(await release.locator("#subjectDetail").isVisible())await release.locator("#backToSubjects").click();}
   assert.equal(await release.locator("#status").count(),0,"no certification status banner is rendered");
   assert.equal(await release.locator("#bankCount").textContent(),"1093","standard FNP mode loads all 1,090 clinically reviewed questions");
-  assert.equal(await release.locator("#categories .cat b").count(),0,"subject browser does not show content-plan target/actual counts");
+  assert.equal(await release.locator("#categories .cat b:not(.subject-progress)").count(),0,"subject browser does not show content-plan target/actual counts");
   assert.equal(await release.locator("h2").filter({hasText:/content plan/i}).count(),0,"FNP content plan is removed in standard learner mode");
   await release.locator('[data-mode="quick"]').click();
   await release.locator("#position").waitFor();
