@@ -86,7 +86,8 @@ AACN's December 10, 2026 certification-administration FAQ states that CMC exam a
 
 ## Remaining acceptance work
 
-- Complete a full item-level evidence and clinical-content audit across all three banks, recording corrections and unresolved items rather than treating structural validation as proof of clinical accuracy.
+- All three current item-level audit registers now reconcile to the active banks: FNP 1,093 records (1,080 approved and 13 corrected; 0 further-review items), CMC 1,030 approved (0 further-review items), and Barkley 553 records (550 corrected/verified and 3 verified without changes; 0 further-review items). Keep these registers synchronized whenever questions change; do not restart completed whole-bank audits.
+- Current reference audits also report zero pending currency-review items: FNP 1,285 reference instances / 783 normalized URLs / 316 pre-2022 instances; CMC 1,169 reference instances / 364 normalized URLs / 284 pre-2022 instances.
 - Finish defining the 36-option roadmap so every planned option has a precise product/mode meaning, unique purpose, configuration, and acceptance test. The current supported catalog remains four products and nine study modes.
 - Continue the comprehensive auth, progress, storage, security, and cross-certification regression checks as code changes are made.
 - Reconcile any remaining stale documentation and generated audit inventories with the current release.
