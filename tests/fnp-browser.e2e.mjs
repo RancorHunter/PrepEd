@@ -644,6 +644,27 @@ try{
   await cmcRelease.locator("#position").waitFor();
   await completeSession(cmcRelease,cmcAnswerIndex,{wrongAt:0});
 
+  // Signing out while inside a quiz and signing back in must land on home,
+  // not restore the hidden question view from before logout.
+  const authCheck=await context.newPage();
+  await authCheck.goto(baseURL+"/fnp.html?preview=drafts&certification=aanpcb-fnp-c",{waitUntil:"networkidle"});
+  await waitForLoadedBank(authCheck,1093);
+  await authCheck.locator('[data-mode="quick"]').click();
+  await answerCurrent(authCheck,answerIndex);
+  await authCheck.locator("#next").click();
+  assert.equal(await authCheck.locator("#position").textContent(),"2 / 10");
+  await authCheck.locator("#accountOpen").click();
+  await authCheck.locator("#signOut").click();
+  await authCheck.locator("#authUsername").fill("e2e_learner");
+  await authCheck.locator("#authPassword").fill("valid-password-123");
+  await authCheck.locator("#authSubmit").click();
+  await authCheck.locator("#authDialog").waitFor({state:"hidden"});
+  await authCheck.waitForFunction(()=>document.querySelector("#authGate")?.hidden===true);
+  assert.equal(await authCheck.locator("#questionArea.active").count(),0,"sign-in always returns to the main study page");
+  assert.equal(await authCheck.locator("#homeHero").isVisible(),true,"the home page is visible after sign-in");
+  assert.ok(await authCheck.evaluate(()=>localStorage.getItem("preped:fnp:v1:activeSession:aanpcb-fnp-c")),"the interrupted session remains saved after signing in");
+  await authCheck.close();
+
   assert.deepEqual(pageErrors,[],"the application should not throw browser runtime errors");
 } finally {
   await browser.close();
