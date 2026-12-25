@@ -59,6 +59,17 @@ try {
   await page.waitForFunction(() => document.querySelector("#learnerApp")?.hidden);
   assert.equal(await page.locator("#authGate").isVisible(), true, "logout returns to the protected gate");
   assert.equal(await page.locator("#authDialog[open]").count(), 1);
+  await page.locator("#authModeToggle").click();
+  assert.equal(await page.locator("#authTitle").textContent(), "Welcome back", "the login screen is distinct from registration mode");
+  await page.locator("#authUsername").fill("test_learner");
+  await page.locator("#authPassword").fill("wrong-password");
+  await page.locator("#authSubmit").click();
+  await page.locator("#authMessage").filter({ hasText: "Invalid login credentials" }).waitFor();
+  assert.equal(await page.locator("#learnerApp").isHidden(), true, "invalid credentials do not unlock learner features");
+  await page.locator("#authPassword").fill("valid-password-for-test");
+  await page.locator("#authSubmit").click();
+  await page.waitForFunction(() => !document.querySelector("#learnerApp")?.hidden);
+  assert.equal(await page.locator("#accountOpen").textContent(), "test_learner", "an existing learner can sign in again");
   assert.deepEqual(errors, [], "authentication screens have no browser runtime errors");
   process.stdout.write("Username-auth browser checks passed (Supabase network calls mocked).\\n");
 } finally {
