@@ -75,8 +75,8 @@ function showSubjectDetail(subject){
 function populateSubjectBrowser(){
   const container=$("categories");container.replaceChildren();subjectProgressNodes.clear();
   const subject=$("customSubject");while(subject.options&&subject.options.length>1)subject.remove(1);
-  const isCmc=state.examId==="cmc",isBarkley=state.examId==="barkley-prep";
-  const categories=isCmc?state.blueprints.cmc.domains.map(domain=>({id:domain.id,label:domain.label})):isBarkley?barkleySubjectCategories():state.metadata.categories;
+  const isCmc=state.examId==="cmc",isBarkley=state.examId==="barkley-prep",isCcrn=state.examId==="ccrn-adult-direct-care";
+  const categories=isCmc||isCcrn?state.blueprints[state.examId].domains.map(domain=>({id:domain.id,label:domain.label})):isBarkley?barkleySubjectCategories():state.metadata.categories;
   categories.forEach(category=>{
     const row=document.createElement("button");row.type="button";row.className="cat";row.dataset.subjectId=category.id;
     row.setAttribute("aria-label","Open "+category.label+" subject");
@@ -272,8 +272,8 @@ function finishSession(timeExpired=false){
 }
 function renderSubjectProgress(){
   const summary=getProgressSummary({examId:state.examId});
-  const categories=state.examId==="cmc"
-    ? (state.blueprints.cmc?.domains||[]).map(domain=>({id:domain.id,label:domain.label}))
+  const categories=state.examId==="cmc"||state.examId==="ccrn-adult-direct-care"
+    ? (state.blueprints[state.examId]?.domains||[]).map(domain=>({id:domain.id,label:domain.label}))
     : state.examId==="barkley-prep" ? barkleySubjectCategories() : (state.metadata?.categories||[]);
   for(const category of categories){
     const counter=subjectProgressNodes.get(category.id);
