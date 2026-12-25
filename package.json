@@ -20,7 +20,8 @@
     "sync:fnp-shards": "node scripts/sync-fnp-question-shards.mjs",
     "audit:barkley": "node scripts/validate-barkley-audit.mjs",
     "test:auth-browser": "node tests/auth-browser.e2e.mjs",
-    "test:auth-live": "node tests/username-register-live-smoke.mjs"
+    "test:auth-live": "node tests/username-register-live-smoke.mjs",
+    "test:accessibility": "node tests/accessibility-axe.e2e.mjs"
   },
   "devDependencies": {
     "playwright": "1.66.0"
