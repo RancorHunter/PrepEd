@@ -11,10 +11,11 @@ const examSelect = $("examSelect");
 const params = new URLSearchParams(window.location.search);
 const previewDrafts = params.get("preview") === "drafts";
 const requestedCertification = params.get("certification");
-if (requestedCertification && listCertifications().some(item => item.id === requestedCertification)) examSelect.value = requestedCertification;
-else {
-  const savedCertification = readStored("selectedCertification", null);
-  if (savedCertification === "barkley-prep") examSelect.value = savedCertification;
+const validCertifications=listCertifications().map(item=>item.id);
+if(requestedCertification&&validCertifications.includes(requestedCertification))examSelect.value=requestedCertification;
+else{
+  const savedCertification=readStored("selectedCertification",null);
+  if(validCertifications.includes(savedCertification))examSelect.value=savedCertification;
 }
 const statusesFor = examId => { const config=getCertification(examId); return previewDrafts ? config.previewStatuses : config.releaseStatuses; };
 const state = { metadata:null, blueprints:{}, banks:{}, questions:[], examId:examSelect.value, session:[], index:0, responses:{}, selected:null, submitted:false, timerSeconds:0, timerId:null, mode:"", mock:null, optionDisplay:new Map(), optionOrder:{}, startedAt:null, selectedSubject:null };
@@ -299,7 +300,7 @@ function renderProgress(){
 }
 $("examSelect").addEventListener("change",async()=>{
   state.examId=examSelect.value;state.selectedSubject=null;showHome();
-  writeStored("selectedCertification", state.examId === "barkley-prep" ? state.examId : null);
+  writeStored("selectedCertification",state.examId);
   const config=getCertification(state.examId);
   try{
     if(config.blueprintPath&&!state.blueprints[state.examId])state.blueprints[state.examId]=await jsonFile(config.blueprintPath);
