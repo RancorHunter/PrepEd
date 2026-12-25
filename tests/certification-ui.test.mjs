@@ -38,7 +38,7 @@ test("the shared runtime loads Barkley separately and scopes learner state",asyn
   assert.match(app,/lastActiveSessionScopeKey\(state\.examId\)/);
   assert.match(app,/if\(restoreActiveSession\(scope\)\)return;/,"a learner can explicitly resume a saved subject session after choosing that subject");
   assert.doesNotMatch(app,/restoreMostRecentActiveSession/,"page initialization must not force-restore the previous study session");
-  assert.match(app,/onUserChange:user=>\{if\(user\)returnToHome\(\);\}/,"every successful login returns the learner to the main study page");
+  assert.match(app,/if\(nextUserId&&nextUserId!==activeAuthUserId\)returnToHome\(\)/,"a new authenticated user returns to home without disrupting token refreshes");
   assert.match(app,/function returnToHome\(\)/,"the app has an explicit home reset for login");
   assert.match(app,/recordSessionResult\(state\.examId/);
   assert.match(app,/getBookmarkedQuestionIds\(state\.examId\)/);
