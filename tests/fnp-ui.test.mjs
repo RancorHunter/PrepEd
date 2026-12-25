@@ -211,6 +211,20 @@ test("interrupted FNP section review waits on home until the learner explicitly 
   assert.equal(env.get("status").textContent,"");
 });
 
+test("refresh keeps the selected certification but returns to the main page",async t=>{
+  const previous={document:globalThis.document,window:globalThis.window,fetch:globalThis.fetch,localStorage:globalThis.localStorage,setInterval:globalThis.setInterval,clearInterval:globalThis.clearInterval};
+  t.after(()=>{for(const [key,value] of Object.entries(previous)){if(value===undefined)delete globalThis[key];else globalThis[key]=value;}});
+  const values=new Map([["preped:fnp:v1:selectedCertification",JSON.stringify("cmc")]]);
+  const env=installEnvironment({values});
+  await import("../js/fnp-app.js?ui-test=selected-cert-refresh");
+  await waitFor(()=>env.get("bankCount").textContent==="1030");
+  assert.equal(env.get("examSelect").value,"cmc","refresh retains the certification the learner was using");
+  assert.equal(env.get("questionArea").classList.contains("active"),false,"refresh opens the main page instead of an interrupted exam");
+  env.get("examSelect").value="ancc-fnp-bc";
+  env.get("examSelect").dispatch("change");
+  await waitFor(()=>JSON.parse(values.get("preped:fnp:v1:selectedCertification"))==="ancc-fnp-bc");
+});
+
 test("CMC subject selection opens a separate detail screen before section practice",async t=>{
   const previous={document:globalThis.document,window:globalThis.window,fetch:globalThis.fetch,localStorage:globalThis.localStorage,setInterval:globalThis.setInterval,clearInterval:globalThis.clearInterval};
   t.after(()=>{for(const [key,value] of Object.entries(previous)){if(value===undefined)delete globalThis[key];else globalThis[key]=value;}});
