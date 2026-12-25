@@ -31,7 +31,7 @@ The four products currently use these nine study modes:
 
 Bookmarks and subject-level progress are additional learner utilities. Subject counters show completed distinct questions over eligible questions, for example `20/23`. Incorrectly answered questions count as completed; repeating the same question does not increase the completed count.
 
-The previously discussed 36-option catalog remains a roadmap item, not a current feature claim. The inherited 36-card placeholder catalog was removed. Do not reintroduce placeholder entries or count the nine study modes as 36; each future option must have a real question pool, distinct purpose, configuration, and test coverage.
+The long-term product target is **36 distinct nursing certification/exam products**, not 36 study modes. The current application supports four product views; 32 additional products are not yet implemented. The inherited 36-card placeholder catalog was removed because it did not contain validated banks and blueprints. Add future products only when each has an official blueprint, original question bank, eligibility mapping, exam settings, separate progress namespace, and regression tests. The nine study modes are shared across the four current products.
 
 ## Question-bank architecture
 
