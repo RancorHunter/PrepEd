@@ -1,0 +1,813 @@
+{
+  "sectionId": "respiratory",
+  "sectionLabel": "Respiratory",
+  "targetQuestions": 72,
+  "completedQuestions": 12,
+  "questionRange": {
+    "first": 79,
+    "last": 90
+  },
+  "questions": [
+    {
+      "questionId": "CCRN-ADULT-0079",
+      "number": 79,
+      "title": "ARDS with refractory hypoxemia and prone positioning",
+      "stem": "A patient with severe ARDS remains profoundly hypoxemic despite lung-protective ventilation and appropriate PEEP. The patient is hemodynamically stable enough for repositioning. Which intervention should the nurse anticipate? ",
+      "options": [
+        {
+          "id": "A",
+          "text": "Increase tidal volume substantially to normalize PaCO2"
+        },
+        {
+          "id": "B",
+          "text": "Prone positioning with a coordinated team while maintaining airway and device security"
+        },
+        {
+          "id": "C",
+          "text": "Place the patient supine with the head flat for the remainder of the shift"
+        },
+        {
+          "id": "D",
+          "text": "Discontinue PEEP to reduce intrathoracic pressure"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Prone positioning is recommended for selected patients with severe ARDS because it can improve ventilation-perfusion matching and outcomes when performed for prolonged sessions by a trained team. Maintain lung-protective ventilation, secure the endotracheal tube and lines, protect pressure points, and monitor oxygenation and hemodynamics.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Higher tidal volumes increase ventilator-induced lung injury risk and are not the response to refractory hypoxemia."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Prolonged supine positioning forfeits a potentially beneficial intervention in severe ARDS."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Abruptly removing PEEP can worsen alveolar derecruitment and hypoxemia."
+          }
+        ]
+      },
+      "clinicalPearl": "In severe ARDS, prone positioning is a coordinated evidence-based intervention; protect the airway, lines, and pressure points.",
+      "references": [
+        {
+          "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
+          "organization": "American Thoracic Society",
+          "year": 2024,
+          "url": "https://doi.org/10.1164/rccm.202311-2011ST"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Severe ARDS and prolonged prone positioning",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0080",
+      "number": 80,
+      "title": "ARDS and lung-protective tidal volume",
+      "stem": "A mechanically ventilated patient with ARDS has a predicted body weight of 70 kg. Which initial tidal-volume strategy is most consistent with lung-protective ventilation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Approximately 420 mL (6 mL/kg predicted body weight), with plateau-pressure monitoring and adjustment"
+        },
+        {
+          "id": "B",
+          "text": "700 mL based on actual body weight"
+        },
+        {
+          "id": "C",
+          "text": "900 mL to prevent permissive hypercapnia"
+        },
+        {
+          "id": "D",
+          "text": "A fixed tidal volume of 10 mL/kg regardless of mechanics"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Lung-protective ventilation generally begins near 6 mL/kg predicted body weight, with adjustment within the recommended low-tidal-volume range and a goal of limiting plateau pressure. Predicted—not actual—body weight is used because lung size correlates more closely with height and sex than current body mass.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Actual body weight overestimates lung size in many critically ill patients and risks excessive tidal volume."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Large tidal volumes increase volutrauma and ventilator-induced lung injury."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "A fixed 10 mL/kg strategy is not lung protective and ignores respiratory mechanics."
+          }
+        ]
+      },
+      "clinicalPearl": "Calculate tidal volume from predicted body weight, not actual body weight, and monitor plateau pressure.",
+      "references": [
+        {
+          "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
+          "organization": "American Thoracic Society",
+          "year": 2024,
+          "url": "https://doi.org/10.1164/rccm.202311-2011ST"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "ARDS low-tidal-volume ventilation",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0081",
+      "number": 81,
+      "title": "Acute severe asthma with impending ventilatory failure",
+      "stem": "A patient with status asthmaticus becomes increasingly fatigued. Wheezing diminishes, air movement is poor, and PaCO2 rises from 28 to 52 mm Hg despite marked tachypnea. How should the nurse interpret this change?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Improvement because less wheezing indicates resolved bronchospasm"
+        },
+        {
+          "id": "B",
+          "text": "Expected compensation that requires no escalation"
+        },
+        {
+          "id": "C",
+          "text": "A reassuring normalization of ventilation"
+        },
+        {
+          "id": "D",
+          "text": "Impending ventilatory failure from respiratory muscle fatigue and worsening airflow obstruction"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "In severe asthma, a rising or normalizing PaCO2 in a patient who was previously hypocapnic can indicate fatigue and inadequate alveolar ventilation. Diminishing wheeze may reflect critically reduced airflow rather than improvement. Escalate immediately, prepare for advanced airway management if deterioration continues, and continue aggressive prescribed bronchodilator and anti-inflammatory therapy.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Less wheezing with poor air movement can indicate a silent chest and critical obstruction, not recovery."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "A rising PaCO2 in a tiring patient is a danger sign, not a reason to defer escalation."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Normalization of PaCO2 is not reassuring when work of breathing and fatigue are worsening."
+          }
+        ]
+      },
+      "clinicalPearl": "In severe asthma, a rising PaCO2 and quieter chest with poor air movement signal possible impending respiratory arrest.",
+      "references": [
+        {
+          "title": "Global Strategy for the Diagnosis, Management, and Prevention of Chronic Obstructive Pulmonary Disease",
+          "organization": "Global Initiative for Chronic Obstructive Lung Disease",
+          "year": 2025,
+          "url": "https://goldcopd.org/2025-gold-report/"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Status asthmaticus with rising PaCO2 and fatigue",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0082",
+      "number": 82,
+      "title": "COPD exacerbation and controlled oxygen therapy",
+      "stem": "A patient with severe COPD exacerbation is somnolent and hypoxemic. Which oxygen strategy is most appropriate while urgent blood-gas assessment and ventilatory support are arranged?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Withhold oxygen until the PaCO2 is known"
+        },
+        {
+          "id": "B",
+          "text": "Target an SpO2 of 100% with unrestricted high-flow oxygen in every case"
+        },
+        {
+          "id": "C",
+          "text": "Titrate supplemental oxygen to an initial SpO2 target of 88%–92%, reassessing gas exchange and clinical response"
+        },
+        {
+          "id": "D",
+          "text": "Use oxygen only if the patient becomes apneic"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "For most patients with COPD at risk of hypercapnic respiratory failure, controlled oxygen targeting 88%–92% is appropriate while obtaining blood gases and evaluating the need for noninvasive or invasive ventilation. Avoid both untreated hypoxemia and unnecessary hyperoxia; titrate to the clinical context and reassess frequently.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Hypoxemia requires treatment; oxygen should not be withheld while awaiting blood gases."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Routine unrestricted oxygen to 100% can worsen hypercapnia in susceptible patients and is not the default target."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Oxygen is indicated for hypoxemia before apnea occurs; waiting risks tissue hypoxia."
+          }
+        ]
+      },
+      "clinicalPearl": "In COPD exacerbation with hypercapnia risk, titrate oxygen—often targeting SpO2 88%–92%—and reassess blood gases.",
+      "references": [
+        {
+          "title": "Global Strategy for the Diagnosis, Management, and Prevention of Chronic Obstructive Pulmonary Disease",
+          "organization": "Global Initiative for Chronic Obstructive Lung Disease",
+          "year": 2025,
+          "url": "https://goldcopd.org/2025-gold-report/"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "COPD exacerbation with risk of hypercapnic respiratory failure",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0083",
+      "number": 83,
+      "title": "COPD exacerbation requiring noninvasive ventilation",
+      "stem": "A patient with COPD exacerbation has persistent respiratory distress, pH 7.27, PaCO2 68 mm Hg, and is awake, cooperative, and able to protect the airway. Which intervention should the nurse anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Immediate extubation and discontinuation of respiratory support"
+        },
+        {
+          "id": "B",
+          "text": "Noninvasive ventilation with close monitoring for response and failure criteria"
+        },
+        {
+          "id": "C",
+          "text": "Sedation to suppress respiratory drive before reassessment"
+        },
+        {
+          "id": "D",
+          "text": "Routine administration of a large opioid dose to reduce respiratory rate"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Acute hypercapnic respiratory acidosis in an appropriate, cooperative patient is a common indication for noninvasive ventilation. Monitor work of breathing, mental status, gas exchange, mask tolerance, and hemodynamics. Escalate promptly if the patient cannot protect the airway, deteriorates, or fails to improve.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "The patient has acute ventilatory failure and requires support, not withdrawal of respiratory assistance."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Noninvasive ventilation is appropriate when airway protection and cooperation are adequate, with close reassessment."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Sedation may impair airway protection and worsen hypoventilation; it is not a prerequisite for NIV."
+          },
+          {
+            "whyIncorrect": "Opioids can depress ventilation and are not routine treatment for hypercapnic respiratory failure."
+          }
+        ]
+      },
+      "clinicalPearl": "Use NIV for selected COPD exacerbations with acute hypercapnic acidosis, but define and monitor failure criteria.",
+      "references": [
+        {
+          "title": "Global Strategy for the Diagnosis, Management, and Prevention of Chronic Obstructive Pulmonary Disease",
+          "organization": "Global Initiative for Chronic Obstructive Lung Disease",
+          "year": 2025,
+          "url": "https://goldcopd.org/2025-gold-report/"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "COPD exacerbation with acute hypercapnic respiratory acidosis",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0084",
+      "number": 84,
+      "title": "Pulmonary embolism with obstructive shock",
+      "stem": "A patient suddenly develops severe dyspnea, syncope, hypotension, jugular venous distention, and acute right-ventricular dilation on bedside echocardiography. Pulmonary embolism is strongly suspected. What is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Urgent escalation for high-risk PE management while supporting oxygenation and circulation and preparing for definitive diagnostic/therapeutic decisions"
+        },
+        {
+          "id": "B",
+          "text": "Encourage ambulation to prevent venous stasis"
+        },
+        {
+          "id": "C",
+          "text": "Treat as uncomplicated anxiety and reassess in one hour"
+        },
+        {
+          "id": "D",
+          "text": "Administer an empiric large fluid load without reassessing right-ventricular function"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Syncope, shock, and acute RV dilation suggest high-risk pulmonary embolism with obstructive physiology. This is immediately life-threatening and requires emergency multidisciplinary escalation, hemodynamic and oxygenation support, and rapid decisions about imaging and reperfusion therapy based on stability and contraindications. Avoid delaying treatment for nonessential testing.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Ambulation is unsafe in shock and does not treat acute pulmonary vascular obstruction."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "The objective signs indicate obstructive shock, not an isolated anxiety episode."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Large fluid loads can worsen RV dilation and impair LV filling; volume must be cautious and individualized."
+          }
+        ]
+      },
+      "clinicalPearl": "Suspected PE with shock and RV strain is a high-risk emergency requiring rapid escalation and reperfusion assessment.",
+      "references": [
+        {
+          "title": "2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest Pain",
+          "organization": "AHA/ACC",
+          "year": 2021,
+          "url": "https://doi.org/10.1161/CIR.0000000000001029"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "High-risk pulmonary embolism with obstructive shock",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0085",
+      "number": 85,
+      "title": "Massive hemoptysis and airway protection",
+      "stem": "A mechanically ventilated patient develops sudden massive hemoptysis with rapidly worsening oxygenation. The bleeding source is believed to be in the right lung. Which immediate positioning strategy is appropriate while the team secures the airway and controls bleeding?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Place the patient with the suspected bleeding lung down"
+        },
+        {
+          "id": "B",
+          "text": "Place the suspected bleeding lung uppermost to drain blood toward the healthy lung"
+        },
+        {
+          "id": "C",
+          "text": "Position flat and supine regardless of bleeding side"
+        },
+        {
+          "id": "D",
+          "text": "Extubate immediately to allow coughing"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "When the bleeding side is known, placing the affected lung down helps protect the contralateral, nonbleeding lung from blood contamination while urgent airway and hemorrhage-control measures proceed. Coordinate positioning with the airway team and maintain oxygenation; massive hemoptysis is an airway emergency.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "The bleeding lung down helps limit spillover into the better-functioning lung."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Placing the bleeding lung uppermost can allow blood to contaminate the unaffected lung."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "A fixed supine position does not protect the unaffected lung in unilateral massive bleeding."
+          },
+          {
+            "whyIncorrect": "Extubation during massive hemoptysis and respiratory compromise is unsafe."
+          }
+        ]
+      },
+      "clinicalPearl": "In unilateral massive hemoptysis, place the bleeding lung down when feasible to protect the unaffected lung.",
+      "references": [
+        {
+          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021",
+          "organization": "SCCM/ESICM",
+          "year": 2021,
+          "url": "https://doi.org/10.1007/s00134-021-06506-y"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Massive unilateral hemoptysis and airway protection",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0086",
+      "number": 86,
+      "title": "Ventilator-associated pneumonia prevention and assessment",
+      "stem": "A ventilated patient develops fever, purulent secretions, worsening oxygenation, and a new infiltrate. Which approach is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assume colonization and avoid clinical evaluation"
+        },
+        {
+          "id": "B",
+          "text": "Obtain ordered respiratory and blood cultures promptly when feasible, assess for other causes, and coordinate timely empiric therapy based on clinical risk and local guidance"
+        },
+        {
+          "id": "C",
+          "text": "Delay all evaluation until ventilator liberation"
+        },
+        {
+          "id": "D",
+          "text": "Change the ventilator circuit on a fixed daily schedule as the primary treatment"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "New infiltrate with fever, purulent secretions, and worsening oxygenation raises concern for ventilator-associated pneumonia but is not diagnostic alone. Assess the full clinical picture, obtain appropriate cultures before antibiotics when this does not delay urgent treatment, evaluate competing diagnoses, and coordinate empiric therapy with subsequent de-escalation based on results and response.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "These findings warrant assessment; dismissing them as colonization can delay treatment of infection."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "This is the appropriate diagnostic and treatment approach, balancing cultures with timely therapy."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Waiting for extubation delays evaluation of a potentially serious infection."
+          },
+          {
+            "whyIncorrect": "Routine scheduled circuit changes do not treat VAP and are not the primary prevention or treatment strategy."
+          }
+        ]
+      },
+      "clinicalPearl": "Suspect VAP from the whole clinical picture; obtain appropriate cultures without delaying necessary antibiotics.",
+      "references": [
+        {
+          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021",
+          "organization": "SCCM/ESICM",
+          "year": 2021,
+          "url": "https://doi.org/10.1007/s00134-021-06506-y"
+        },
+        {
+          "title": "ATS/IDSA Clinical Practice Guideline for the Diagnosis and Treatment of Adults with Community-acquired Pneumonia",
+          "organization": "ATS/IDSA",
+          "year": 2019,
+          "url": "https://doi.org/10.1164/rccm.201908-1581ST"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Suspected ventilator-associated pneumonia",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0087",
+      "number": 87,
+      "title": "Ventilator dyssynchrony with high peak airway pressure",
+      "stem": "A ventilated patient develops a sudden increase in peak inspiratory pressure. Plateau pressure is unchanged, expiratory flow returns to baseline, and the patient is coughing against the ventilator. Which cause is most likely?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reduced lung compliance from worsening diffuse alveolar injury"
+        },
+        {
+          "id": "B",
+          "text": "A tension pneumothorax until proven otherwise despite stable plateau pressure"
+        },
+        {
+          "id": "C",
+          "text": "Increased airway resistance from secretions, bronchospasm, or endotracheal-tube obstruction"
+        },
+        {
+          "id": "D",
+          "text": "A decrease in airway resistance"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Peak pressure reflects both airway resistance and elastic pressure, whereas plateau pressure more closely reflects alveolar pressure and respiratory-system compliance. An increased peak pressure with unchanged plateau pressure points toward increased airway resistance. Assess the patient and circuit, suction if indicated, evaluate bronchospasm and tube patency, and escalate if instability or other signs suggest an emergency.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Reduced compliance generally raises both peak and plateau pressures."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "A tension pneumothorax is a clinical emergency when suspected, but unchanged plateau pressure and evidence of resistance make it less likely as the best explanation here; assess for instability and do not dismiss it if clinical signs emerge."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Airway resistance is increased, not decreased, when peak pressure rises while plateau pressure is unchanged."
+          }
+        ]
+      },
+      "clinicalPearl": "High peak with unchanged plateau pressure suggests increased airway resistance; high peak and high plateau suggest reduced compliance.",
+      "references": [
+        {
+          "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
+          "organization": "American Thoracic Society",
+          "year": 2024,
+          "url": "https://doi.org/10.1164/rccm.202311-2011ST"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Ventilator high peak pressure with stable plateau pressure",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0088",
+      "number": 88,
+      "title": "Auto-PEEP and dynamic hyperinflation",
+      "stem": "A patient with severe obstructive lung disease is ventilated at a high respiratory rate. The expiratory flow waveform does not return to zero before the next breath, and hypotension develops. Which intervention should the nurse anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Increase respiratory rate to shorten expiratory time"
+        },
+        {
+          "id": "B",
+          "text": "Increase tidal volume to overcome trapped gas"
+        },
+        {
+          "id": "C",
+          "text": "Disconnect the ventilator permanently"
+        },
+        {
+          "id": "D",
+          "text": "Reduce minute ventilation as appropriate, prolong expiratory time, and assess for dynamic hyperinflation and hemodynamic compromise"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Failure of expiratory flow to return to baseline suggests incomplete exhalation and air trapping. Dynamic hyperinflation/auto-PEEP increases intrathoracic pressure, impairs venous return, and can cause hypotension. Management generally reduces minute ventilation as clinically appropriate, lengthens expiratory time, treats airflow obstruction, and reassesses hemodynamics; acute instability requires urgent bedside evaluation.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "A higher rate further shortens expiratory time and worsens air trapping."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Increasing tidal volume increases the volume that must be exhaled and can worsen hyperinflation."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Permanent ventilator disconnection is not a definitive strategy; temporary disconnection may be considered by trained clinicians in acute severe hypotension while evaluating auto-PEEP, but ongoing ventilatory support must be restored safely."
+          }
+        ]
+      },
+      "clinicalPearl": "Expiratory flow that never returns to zero suggests air trapping; auto-PEEP can reduce venous return and cause hypotension.",
+      "references": [
+        {
+          "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
+          "organization": "American Thoracic Society",
+          "year": 2024,
+          "url": "https://doi.org/10.1164/rccm.202311-2011ST"
+        },
+        {
+          "title": "Global Strategy for the Diagnosis, Management, and Prevention of Chronic Obstructive Pulmonary Disease",
+          "organization": "Global Initiative for Chronic Obstructive Lung Disease",
+          "year": 2025,
+          "url": "https://goldcopd.org/2025-gold-report/"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Dynamic hyperinflation and auto-PEEP in obstructive lung disease",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0089",
+      "number": 89,
+      "title": "Acute respiratory failure from tension pneumothorax",
+      "stem": "A mechanically ventilated patient suddenly becomes hypotensive and severely hypoxemic. The right chest has absent breath sounds, the trachea is deviated, and peak airway pressure rises sharply. What should the nurse do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Activate emergency response and prepare for immediate decompression by a qualified clinician; do not delay for radiography"
+        },
+        {
+          "id": "B",
+          "text": "Obtain a routine chest radiograph before notifying the provider"
+        },
+        {
+          "id": "C",
+          "text": "Increase PEEP and wait for the next arterial blood gas"
+        },
+        {
+          "id": "D",
+          "text": "Place the patient in Trendelenburg and observe"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "The abrupt combination of shock, unilateral absent breath sounds, worsening hypoxemia, and ventilator pressure changes is concerning for tension pneumothorax. This is a clinical emergency requiring immediate escalation and decompression by a qualified clinician; imaging must not delay treatment when the diagnosis is clinically apparent.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "The presentation is sufficiently concerning that waiting for radiography can be fatal."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Increasing PEEP may worsen intrathoracic pressure and delay lifesaving decompression."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Observation and positioning do not relieve tension physiology."
+          }
+        ]
+      },
+      "clinicalPearl": "Tension pneumothorax in an unstable ventilated patient is a clinical diagnosis; do not delay decompression for imaging.",
+      "references": [
+        {
+          "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
+          "organization": "American Thoracic Society",
+          "year": 2024,
+          "url": "https://doi.org/10.1164/rccm.202311-2011ST"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Tension pneumothorax causing obstructive shock during mechanical ventilation",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0090",
+      "number": 90,
+      "title": "Acute respiratory failure with suspected aspiration",
+      "stem": "A patient with depressed consciousness vomits, develops abrupt coughing and hypoxemia, and has coarse breath sounds. Which immediate nursing priority is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Offer oral fluids to clear the airway"
+        },
+        {
+          "id": "B",
+          "text": "Place the patient flat and delay suctioning to avoid stimulation"
+        },
+        {
+          "id": "C",
+          "text": "Protect the airway, position to reduce further aspiration when feasible, suction as indicated, provide oxygen, and urgently assess need for advanced airway support"
+        },
+        {
+          "id": "D",
+          "text": "Administer an oral antitussive and reassess in two hours"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Acute aspiration with impaired consciousness threatens airway patency and gas exchange. Prioritize airway protection, positioning that limits further aspiration when feasible, suctioning of accessible material, oxygenation, and rapid assessment for respiratory support or intubation. Evaluate for evolving aspiration pneumonitis and secondary infection over time.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Oral fluids increase aspiration risk in a patient with impaired consciousness."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "A flat position can worsen aspiration risk and delays airway care."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Antitussives do not address airway contamination or hypoxemia and oral medication is unsafe in this context."
+          }
+        ]
+      },
+      "clinicalPearl": "After witnessed aspiration with altered consciousness, airway protection and oxygenation take priority over oral medication or observation.",
+      "references": [
+        {
+          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021",
+          "organization": "SCCM/ESICM",
+          "year": 2021,
+          "url": "https://doi.org/10.1007/s00134-021-06506-y"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Aspiration event with acute hypoxemic respiratory failure",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    }
+  ]
+}
