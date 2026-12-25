@@ -522,7 +522,9 @@ try{
   assert.match(await barkleyPage.locator("#progressDetails").textContent(),/1 bookmarked/);
   await barkleyPage.locator('[data-mode="mock"]').click();
   await barkleyPage.waitForFunction(()=>document.querySelector("#position")?.textContent==="1 / 100");
-  assert.equal(await barkleyPage.locator("#timer").textContent(),"","Barkley mock has no invented credential time limit");
+  assert.match(await barkleyPage.locator("#timer").textContent(),/100:00/,"Barkley mock starts with a 100-minute timer");
+  await barkleyPage.waitForTimeout(1200);
+  assert.match(await barkleyPage.locator("#timer").textContent(),/99:59|99:58/,"Barkley mock timer counts down while the exam is active");
   assert.equal(await barkleyPage.locator("#examSelect").isDisabled(),true);
   assert.match(await barkleyPage.locator("#modePill").textContent(),/Mock Exam/);
   await answerCurrent(barkleyPage,barkleyAnswerIndex,{wrong:true});
@@ -541,7 +543,7 @@ try{
   assert.equal(finalBarkley.history[1].examTotalItems,100);
   assert.equal(finalBarkley.history[1].scoredItems,100);
   assert.equal(finalBarkley.history[1].simulatedPretestItems,0);
-  assert.equal(finalBarkley.history[1].durationMinutes,null);
+  assert.equal(finalBarkley.history[1].durationMinutes,100);
   assert.equal(finalBarkley.bookmarks.length,1);
   assert.equal(await barkleyPage.locator("#missedCount").textContent(),"1","the incorrect Barkley mock response is available for review");
   const barkleyBeforeReopen={
