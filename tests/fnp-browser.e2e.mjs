@@ -7,6 +7,15 @@ async function waitForLoadedBank(target, expectedCount=1093) {
   await target.waitForFunction(expected => document.querySelector("#bankCount")?.textContent?.trim() === String(expected), expectedCount);
 }
 async function exposeLearnerForUnauthenticatedRegression(target){
+  // Wait until auth initialization has either restored a user or opened its
+  // unauthenticated sign-in dialog; otherwise a late auth callback can re-hide
+  // the learner app after this test helper exposes it.
+  await target.waitForFunction(()=>{
+    const dialog=document.querySelector("#authDialog");
+    const account=document.querySelector("#accountOpen");
+    const message=document.querySelector("#authMessage")?.textContent||"";
+    return Boolean(dialog?.open || (account&&account.textContent.trim()!=="Sign in") || account?.disabled || /could not initialize/i.test(message));
+  },null,{timeout:15000});
   await target.evaluate(()=>{
     const gate=document.querySelector("#authGate");
     const app=document.querySelector("#learnerApp");
@@ -16,7 +25,7 @@ async function exposeLearnerForUnauthenticatedRegression(target){
     if(app)app.hidden=false;
     if(controls)controls.hidden=false;
     // Regression pages deliberately exercise learner UI without a live auth session.
-    // Close the initial sign-in modal too, otherwise its backdrop intercepts clicks.
+    // Close the sign-in modal too, otherwise its backdrop intercepts clicks.
     if(dialog?.open)dialog.close();
   });
 }
