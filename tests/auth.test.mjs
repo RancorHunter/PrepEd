@@ -110,3 +110,19 @@ test("cloud sync propagates deleted sessions and per-question bookmark removals"
   assert.equal(Object.hasOwn(merged,sessionKey),false,"a newer local deletion prevents a cleared session from reappearing");
   assert.deepEqual(merged[bookmarkKey],["FNP-CV-0002"],"a newer unbookmark action overrides the stale cloud bookmark");
 });
+
+test("username authentication normalizes usernames and creates deterministic internal Auth identifiers", async()=>{
+  const {normalizeUsername,usernameToAuthEmail}=await import("../js/auth.js");
+  assert.equal(normalizeUsername("  PrepEd_Student  "),"preped_student");
+  assert.equal(usernameToAuthEmail("PrepEd_Student"),"preped_student@users.preped.invalid");
+  assert.throws(()=>normalizeUsername("ab"),/3–24/);
+  assert.throws(()=>normalizeUsername("has spaces"),/3–24/);
+  assert.throws(()=>normalizeUsername("@invalid"),/3–24/);
+  assert.throws(()=>normalizeUsername("a".repeat(25)),/3–24/);
+});
+
+test("account switching uses only the destination account cloud snapshot",()=>{
+  const local={"preped:fnp:v1:progress:aanpcb-fnp-c":{attempts:[{questionId:"FNP-CV-0001"}]}};
+  const cloud={"preped:fnp:v1:progress:aanpcb-fnp-c":{attempts:[{questionId:"FNP-CV-0002"}]}};
+  assert.deepEqual(mergeProgressForUser(local,cloud,{previousUserId:"learner-a",userId:"learner-b"}),cloud);
+});
