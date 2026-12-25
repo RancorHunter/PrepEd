@@ -50,6 +50,14 @@ function showHome(){
   $("results").classList.remove("show");
   examSelect.disabled=false;
 }
+function returnToHome(){
+  stopTimer();
+  state.session=[];state.sessionScope="default";state.index=0;state.responses={};
+  state.selected=null;state.submitted=false;state.mock=null;state.mode="";
+  state.selectedSubject=null;
+  showHome();
+  window.scrollTo(0,0);
+}
 function showSubjectDetail(subject){
   state.selectedSubject=subject;
   const available=pool({subjectIds:[subject.id]});
@@ -138,12 +146,6 @@ function restoreActiveSession(scope="default"){
   if(saved.timed&&Number(saved.timerSeconds)>0)startTimer(Number(saved.timerSeconds));
   notice("Interrupted session restored. You can continue where you left off.","good");
   return true;
-}
-function restoreMostRecentActiveSession(){
-  let scope="default";
-  try{const rawScope=localStorage.getItem(lastActiveSessionScopeKey(state.examId));if(rawScope){try{scope=JSON.parse(rawScope);}catch{scope=rawScope;}}}catch{}
-  if(restoreActiveSession(scope))return true;
-  return scope==="default"?false:restoreActiveSession("default");
 }
 function stopTimer(){ if(state.timerId){clearInterval(state.timerId);state.timerId=null;} state.timerSeconds=0; $("timer").textContent=""; }
 function startTimer(seconds){ stopTimer(); state.timerSeconds=seconds; const tick=()=>{const m=String(Math.floor(state.timerSeconds/60)).padStart(2,"0"),s=String(state.timerSeconds%60).padStart(2,"0");$("timer").textContent="Time "+m+":"+s;if(state.timerSeconds<=0){stopTimer();finishSession(true);}else state.timerSeconds--;saveActiveSession();};tick();state.timerId=setInterval(tick,1000);saveActiveSession(); }
@@ -304,7 +306,6 @@ $("examSelect").addEventListener("change",async()=>{
     if(!state.banks[state.examId]&&config.loadQuestionBank)state.banks[state.examId]=await config.loadQuestionBank();
     state.questions=state.banks[state.examId]||[];
     populateSubjectBrowser();updateMetrics();renderProgress();
-    restoreActiveSession();
   }catch(error){loadError=error;notice("The selected certification bank could not be loaded: "+error.message,"error");}
 });
 document.querySelectorAll("[data-mode]").forEach(button=>button.addEventListener("click",()=>startMode(button.dataset.mode)));
@@ -323,6 +324,6 @@ $("reviewMissed").addEventListener("click",()=>{ $("results").classList.remove("
 $("reviewBookmarks").addEventListener("click",()=>startMode("bookmarks"));
 $("newSession").addEventListener("click",()=>{clearActiveSession();stopTimer();state.session=[];$("results").classList.remove("show");$("questionArea").classList.remove("active");if(state.sessionScope?.startsWith("section:")&&state.selectedSubject)showSubjectDetail(state.selectedSubject);else showHome();window.scrollTo({top:0,behavior:"smooth"});});
 window.addEventListener("beforeunload",()=>{saveActiveSession();if(state.timerId){clearInterval(state.timerId);state.timerId=null;}});
-async function initialize(){await loadBank();if(!loadError)restoreMostRecentActiveSession();}
+async function initialize(){await loadBank();}
 initialize();
-initializeUsernameAuth().catch(error=>{const message=$("authMessage");if(message)message.textContent="PrepEd account sign-in could not initialize: "+error.message;});
+initializeUsernameAuth({onUserChange:user=>{if(user)returnToHome();}}).catch(error=>{const message=$("authMessage");if(message)message.textContent="PrepEd account sign-in could not initialize: "+error.message;});
