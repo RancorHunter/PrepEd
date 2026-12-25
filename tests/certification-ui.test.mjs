@@ -19,7 +19,13 @@ test("the shared certification selector exposes all four separate PrepEd options
   assert.doesNotMatch(html,/class="footnote"/,"the repeated certification-wide disclaimer footer is removed");
   assert.doesNotMatch(html,/id="status"/,"certification load and draft-status banners are removed");
   assert.match(html,/id="authDialog"/);
-  assert.match(html,/Sign in with email/);
+  assert.match(html,/id="authUsername"/);
+  assert.match(html,/id="authPassword"/);
+  assert.match(html,/No email address is required/);
+  assert.match(html,/id="authGate"/);
+  assert.match(html,/id="learnerApp" hidden/);
+  assert.match(html,/id="learnerHeaderControls"[^>]*hidden/);
+  assert.doesNotMatch(html,/id="authEmail"|Sign in with email|magic link/i);
 });
 
 test("the shared runtime loads Barkley separately and scopes learner state",async()=>{
