@@ -1,0 +1,840 @@
+{
+  "sectionId": "endocrine-hematology-gi-renal-integumentary",
+  "sectionLabel": "Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary",
+  "targetQuestions": 126,
+  "completedQuestions": 72,
+  "questionRange": {
+    "first": 211,
+    "last": 222
+  },
+  "questions": [
+    {
+      "questionId": "CCRN-ADULT-0211",
+      "number": 211,
+      "title": "Severe DKA with refractory hypokalemia",
+      "stem": "A patient with DKA has glucose 610 mg/dL, pH 7.08, potassium 2.8 mEq/L, and ventricular ectopy. What should occur before insulin?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Replace potassium with cardiac monitoring and defer insulin until potassium is above 3.3 mEq/L."
+        },
+        {
+          "id": "B",
+          "text": "D"
+        },
+        {
+          "id": "C",
+          "text": "K"
+        },
+        {
+          "id": "D",
+          "text": "A"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Insulin shifts potassium intracellularly and may precipitate fatal hypokalemia. Correct the potassium deficit first, monitor the ECG, and reassess frequently before initiating insulin.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Start IV insulin immediately"
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Give bicarbonate as the first intervention"
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Restrict potassium because acidosis causes hyperkalemia"
+          }
+        ]
+      },
+      "clinicalPearl": "DKA with potassium below 3.3 mEq/L: replace potassium before insulin.",
+      "references": [
+        {
+          "url": "https://doi.org/10.2337/dci24-0032",
+          "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report",
+          "organization": "ADA and international diabetes organizations",
+          "year": 2024
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "hard",
+        "difficulty": [
+          "Insulin worsens intracellular potassium shift and can trigger life-threatening arrhythmia when potassium is already critically low.",
+          "Bicarbonate is not the first intervention and may further lower serum potassium.",
+          "DKA causes total-body potassium depletion; restriction worsens the deficit."
+        ],
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0212",
+      "number": 212,
+      "title": "Adrenal crisis with refractory hypotension",
+      "stem": "A patient with primary adrenal insufficiency develops vomiting, abdominal pain, sodium 124, potassium 6.0, and shock during infection. What treatment is immediate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Give IV hydrocortisone promptly with isotonic fluid resuscitation and treat the precipitating illness."
+        },
+        {
+          "id": "B",
+          "text": "A"
+        },
+        {
+          "id": "C",
+          "text": "d"
+        },
+        {
+          "id": "D",
+          "text": "r"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Suspected adrenal crisis is treated immediately with parenteral glucocorticoid and isotonic fluid; do not delay for confirmatory testing. Correct hypoglycemia and electrolyte abnormalities while treating the cause.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Wait for cosyntropin testing before treatment"
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Give potassium and restrict sodium"
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Use vasopressors alone and defer glucocorticoids"
+          }
+        ]
+      },
+      "clinicalPearl": "In suspected adrenal crisis, give parenteral hydrocortisone and isotonic fluids without waiting for testing.",
+      "references": [
+        {
+          "url": "https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency",
+          "title": "Primary Adrenal Insufficiency: Clinical Practice Guideline",
+          "organization": "Endocrine Society",
+          "year": 2016
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "hard",
+        "difficulty": [
+          "Testing must not delay treatment in shock with suspected adrenal crisis.",
+          "Potassium is elevated, and sodium restriction worsens volume depletion.",
+          "Vasopressors do not replace deficient cortisol or volume resuscitation."
+        ],
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0213",
+      "number": 213,
+      "title": "Febrile neutropenia with septic shock",
+      "stem": "A patient receiving induction chemotherapy has ANC 100/mm³, fever 39.2°C, lactate 4.8, and hypotension. Cultures are obtained promptly. What is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Administer immediate empiric IV antipseudomonal antibiotics and initiate sepsis resuscitation."
+        },
+        {
+          "id": "B",
+          "text": "N"
+        },
+        {
+          "id": "C",
+          "text": "e"
+        },
+        {
+          "id": "D",
+          "text": "u"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Profound neutropenia with fever and shock is a time-critical emergency. Cultures should not delay broad-spectrum antipseudomonal therapy and hemodynamic support.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Wait for culture identification"
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Use oral antibiotics and reassess tomorrow"
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Give an antipyretic and observe"
+          }
+        ]
+      },
+      "clinicalPearl": "In neutropenic shock, cultures must not delay immediate broad-spectrum IV antibiotics.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1200/JCO.2017.77.6211",
+          "title": "IDSA Clinical Practice Guideline for Antimicrobial Agents in Neutropenic Patients with Cancer",
+          "organization": "Infectious Diseases Society of America",
+          "year": 2018
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "hard",
+        "difficulty": [
+          "Waiting for cultures permits rapid progression of bacteremia and shock.",
+          "Oral outpatient therapy is inappropriate in profound neutropenia with shock.",
+          "Fever may be the only infection sign in neutropenia and must be treated as an emergency."
+        ],
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0214",
+      "number": 214,
+      "title": "Upper GI hemorrhage with airway compromise",
+      "stem": "A patient with massive hematemesis becomes somnolent, has pooled blood in the oropharynx, and cannot protect the airway. What takes priority alongside hemorrhage resuscitation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Activate experienced airway support and prepare for controlled endotracheal intubation."
+        },
+        {
+          "id": "B",
+          "text": "G"
+        },
+        {
+          "id": "C",
+          "text": "I"
+        },
+        {
+          "id": "D",
+          "text": " "
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Impaired consciousness with ongoing massive hematemesis creates immediate aspiration and hypoxemia risk. Secure a controlled airway while resuscitation and urgent endoscopic management proceed.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Give oral proton-pump inhibitor and wait"
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Proceed to endoscopy without addressing airway failure"
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Place supine and encourage oral fluids"
+          }
+        ]
+      },
+      "clinicalPearl": "In severe hematemesis, protect the airway when consciousness and clearance are failing.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1016/j.gie.2020.09.039",
+          "title": "ACG Clinical Guideline: Upper Gastrointestinal and Ulcer Bleeding",
+          "organization": "American College of Gastroenterology",
+          "year": 2021
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "hard",
+        "difficulty": [
+          "Oral medication is unsafe in a somnolent patient with active hematemesis.",
+          "Airway and oxygenation threats must be managed concurrently before sedation and transport.",
+          "Supine positioning and oral fluids increase aspiration risk."
+        ],
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0215",
+      "number": 215,
+      "title": "Acute mesenteric ischemia",
+      "stem": "A patient with atrial fibrillation develops abrupt severe abdominal pain out of proportion to examination, metabolic acidosis, and rising lactate. Which study is urgent?",
+      "options": [
+        {
+          "id": "A",
+          "text": "CT angiography of the abdomen and pelvis with IV contrast."
+        },
+        {
+          "id": "B",
+          "text": "G"
+        },
+        {
+          "id": "C",
+          "text": "I"
+        },
+        {
+          "id": "D",
+          "text": " "
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Acute mesenteric ischemia may initially have a deceptively benign examination. CT angiography rapidly evaluates mesenteric perfusion; obtain early surgical and vascular consultation.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Routine abdominal radiograph and defer imaging"
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Give laxative and reassess"
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Wait for peritoneal signs before consultation"
+          }
+        ]
+      },
+      "clinicalPearl": "Pain out of proportion with embolic risk warrants urgent CTA and early surgical involvement.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1016/j.jvs.2022.06.100",
+          "title": "Society for Vascular Surgery Guidelines on Acute Mesenteric Ischemia",
+          "organization": "Society for Vascular Surgery",
+          "year": 2022
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "hard",
+        "difficulty": [
+          "Plain radiography is insensitive early and cannot assess mesenteric arterial patency.",
+          "A laxative is inappropriate in suspected bowel ischemia and delays evaluation.",
+          "Peritoneal signs may indicate advanced infarction; do not wait for late findings."
+        ],
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0216",
+      "number": 216,
+      "title": "Acute liver failure with hypoglycemia",
+      "stem": "A patient without chronic liver disease develops INR 3.2, confusion, rapidly rising aminotransferases, and recurrent glucose 48 mg/dL. What plan is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Provide intensive supportive care, correct hypoglycemia, monitor for cerebral edema, and urgently consult a liver-transplant center."
+        },
+        {
+          "id": "B",
+          "text": "A"
+        },
+        {
+          "id": "C",
+          "text": "c"
+        },
+        {
+          "id": "D",
+          "text": "u"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Acute liver failure with encephalopathy can deteriorate rapidly. Correct hypoglycemia, monitor neurologic status and complications, and arrange early specialist/transplant-center involvement.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Give prophylactic plasma to normalize INR in all cases"
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Treat as uncomplicated chronic hepatic encephalopathy and defer transfer"
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Restrict glucose administration"
+          }
+        ]
+      },
+      "clinicalPearl": "Acute liver failure with encephalopathy requires prompt glucose correction and early transplant-center consultation.",
+      "references": [
+        {
+          "url": "https://www.aasld.org/practice-guidelines/acute-liver-failure",
+          "title": "Management of Acute Liver Failure: Update",
+          "organization": "American Association for the Study of Liver Diseases",
+          "year": 2023
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "hard",
+        "difficulty": [
+          "Routine plasma correction without bleeding or a planned procedure may obscure prognostic trends and cause volume harm.",
+          "Acute liver failure is distinct from stable chronic cirrhosis and requires early specialist involvement.",
+          "Hypoglycemia is dangerous and must be promptly corrected."
+        ],
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0217",
+      "number": 217,
+      "title": "Citrate accumulation during CRRT",
+      "stem": "During regional citrate anticoagulation, a CRRT patient develops a rising total-to-ionized calcium ratio, metabolic acidosis, and increasing calcium infusion needs. What complication is likely?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Citrate accumulation with impaired citrate metabolism."
+        },
+        {
+          "id": "B",
+          "text": "R"
+        },
+        {
+          "id": "C",
+          "text": "e"
+        },
+        {
+          "id": "D",
+          "text": "n"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "A rising total/ionized calcium ratio, escalating calcium requirements, and acidosis during citrate anticoagulation suggest accumulation, especially with impaired hepatic metabolism or poor perfusion. Reassess citrate delivery and follow protocol.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Citrate-related metabolic alkalosis with falling calcium needs"
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Heparin-induced thrombocytopenia"
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Expected finding requiring no action"
+          }
+        ]
+      },
+      "clinicalPearl": "Rising calcium ratio plus acidosis and escalating calcium replacement during citrate CRRT suggests accumulation.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1186/s13054-023-04408-5",
+          "title": "Regional Citrate Anticoagulation for CRRT: Current Evidence and Practical Considerations",
+          "organization": "Critical Care",
+          "year": 2023
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "hard",
+        "difficulty": [
+          "Accumulation is associated with impaired metabolism and acidosis; effective citrate metabolism can instead contribute to alkalosis.",
+          "HIT does not explain the characteristic calcium ratio and acid-base pattern.",
+          "This trend indicates a potentially serious complication requiring reassessment."
+        ],
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0218",
+      "number": 218,
+      "title": "Postrenal AKI from urinary retention",
+      "stem": "A critically ill patient develops oliguria, rising creatinine, suprapubic fullness, and history of prostatic enlargement. Which bedside action is most useful first?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Perform a bladder scan and assess for urinary retention or catheter obstruction."
+        },
+        {
+          "id": "B",
+          "text": "P"
+        },
+        {
+          "id": "C",
+          "text": "o"
+        },
+        {
+          "id": "D",
+          "text": "s"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "A bladder scan rapidly identifies lower urinary tract retention as a reversible cause of postrenal AKI. Check catheter patency and arrange prompt decompression when obstruction is confirmed.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Give loop diuretic before assessing bladder volume"
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Restrict fluids and wait 24 hours"
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Begin dialysis without evaluating obstruction"
+          }
+        ]
+      },
+      "clinicalPearl": "With oliguria and suprapubic fullness, assess bladder volume and catheter patency first.",
+      "references": [
+        {
+          "url": "https://kdigo.org/guidelines/acute-kidney-injury/",
+          "title": "KDIGO Clinical Practice Guideline for Acute Kidney Injury",
+          "organization": "Kidney Disease: Improving Global Outcomes",
+          "year": 2012
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "moderate",
+        "difficulty": [
+          "Diuretics do not relieve mechanical obstruction and delay recognition.",
+          "Waiting risks ongoing obstructive injury.",
+          "Dialysis is reserved for urgent indications; identify and relieve reversible obstruction."
+        ],
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0219",
+      "number": 219,
+      "title": "Necrotizing soft-tissue infection",
+      "stem": "A patient with diabetes has rapidly spreading erythema, pain beyond visible skin changes, bullae, crepitus, and septic shock. What is essential with broad-spectrum antibiotics?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Urgent surgical exploration and debridement; do not delay source control for imaging when suspicion is high."
+        },
+        {
+          "id": "B",
+          "text": "I"
+        },
+        {
+          "id": "C",
+          "text": "n"
+        },
+        {
+          "id": "D",
+          "text": "t"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Pain out of proportion, rapid progression, bullae, crepitus, and shock suggest necrotizing infection. Survival depends on urgent operative source control plus antibiotics and resuscitation.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Obtain MRI before notifying surgery regardless of stability"
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Apply topical antimicrobial cream"
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Observe erythema for several hours"
+          }
+        ]
+      },
+      "clinicalPearl": "Suspected necrotizing infection is a surgical emergency requiring urgent source control.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1093/cid/ciu296",
+          "title": "IDSA Practice Guidelines for Skin and Soft Tissue Infections",
+          "organization": "Infectious Diseases Society of America",
+          "year": 2014
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "hard",
+        "difficulty": [
+          "Imaging must not delay exploration in shock with compelling clinical suspicion.",
+          "Topical therapy cannot treat deep fascial infection or shock.",
+          "Delay permits rapid progression and worsening systemic toxicity."
+        ],
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0220",
+      "number": 220,
+      "title": "Severe hypercalcemia of malignancy",
+      "stem": "A patient with metastatic cancer has calcium 15.2 mg/dL, confusion, constipation, and shortened QT. Which initial treatment is anticipated?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Begin isotonic IV fluid repletion with cardiopulmonary monitoring, then administer antiresorptive therapy as prescribed."
+        },
+        {
+          "id": "B",
+          "text": "E"
+        },
+        {
+          "id": "C",
+          "text": "l"
+        },
+        {
+          "id": "D",
+          "text": "e"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Severe symptomatic hypercalcemia requires prompt volume restoration when tolerated; antiresorptive therapy is added, and calcitonin may provide a rapid temporary effect.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Restrict fluids and administer calcium"
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Give thiazide diuretic to increase calcium excretion"
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Delay treatment for several days"
+          }
+        ]
+      },
+      "clinicalPearl": "For severe symptomatic hypercalcemia, restore volume when tolerated and add antiresorptive therapy.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1210/clinem/dgac621",
+          "title": "Treatment of Hypercalcemia of Malignancy in Adults: Endocrine Society Guideline",
+          "organization": "Endocrine Society",
+          "year": 2023
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "hard",
+        "difficulty": [
+          "Fluid restriction worsens volume depletion; calcium supplementation is contraindicated.",
+          "Thiazides increase renal calcium reabsorption and can worsen hypercalcemia.",
+          "Severe symptomatic hypercalcemia requires prompt treatment and monitoring."
+        ],
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0221",
+      "number": 221,
+      "title": "Acute compartment syndrome after compression",
+      "stem": "A patient rescued after prolonged limb compression reports escalating pain despite analgesia, pain with passive stretch, and tense swelling. Distal pulses remain palpable. What is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Notify surgery immediately for urgent compartment-pressure assessment and possible fasciotomy."
+        },
+        {
+          "id": "B",
+          "text": "C"
+        },
+        {
+          "id": "C",
+          "text": "o"
+        },
+        {
+          "id": "D",
+          "text": "m"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Pain out of proportion and pain with passive stretch are early warning signs. Pulses may remain present until late; their presence does not exclude compartment syndrome.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Reassure because palpable pulses exclude the diagnosis"
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Apply tight circumferential compression"
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Elevate well above heart and reassess next shift"
+          }
+        ]
+      },
+      "clinicalPearl": "Preserved pulses do not rule out compartment syndrome; escalating pain requires urgent evaluation.",
+      "references": [
+        {
+          "url": "https://www.aaos.org/quality/quality-programs/acute-compartment-syndrome/",
+          "title": "Management of Acute Compartment Syndrome: Evidence-Based Clinical Practice Guideline",
+          "organization": "American Academy of Orthopaedic Surgeons",
+          "year": 2025
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "hard",
+        "difficulty": [
+          "Pulses can remain palpable despite dangerous compartment pressure.",
+          "External compression may further increase compartment pressure.",
+          "Marked elevation may reduce perfusion pressure; urgent surgical evaluation is required."
+        ],
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0222",
+      "number": 222,
+      "title": "Rhabdomyolysis with AKI risk",
+      "stem": "A patient found down after prolonged immobilization has CK 48,000 U/L, dark urine, and rising creatinine. There is no fluid overload. What initial intervention is appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Initiate isotonic crystalloid with close monitoring of urine output, electrolytes, and volume status."
+        },
+        {
+          "id": "B",
+          "text": "R"
+        },
+        {
+          "id": "C",
+          "text": "h"
+        },
+        {
+          "id": "D",
+          "text": "a"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Muscle breakdown releases myoglobin and intracellular electrolytes, risking AKI and hyperkalemia. Early isotonic fluids support renal perfusion when tolerated; monitor for overload and electrolyte emergencies.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Restrict fluids to prevent myoglobin entry into kidneys"
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Replace potassium because muscle injury causes depletion"
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Give loop diuretics as sole treatment"
+          }
+        ]
+      },
+      "clinicalPearl": "Early isotonic fluids may reduce AKI risk in rhabdomyolysis; titrate to perfusion and volume tolerance.",
+      "references": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK448168/",
+          "title": "Rhabdomyolysis",
+          "organization": "StatPearls/NCBI Bookshelf",
+          "year": 2024
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "moderate",
+        "difficulty": [
+          "Fluid restriction can worsen renal hypoperfusion and pigment-associated injury.",
+          "Cellular breakdown commonly releases potassium and can cause hyperkalemia.",
+          "Diuretics do not replace appropriate volume resuscitation and assessment."
+        ],
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    }
+  ]
+}
