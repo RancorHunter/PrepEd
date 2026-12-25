@@ -71,15 +71,6 @@ jobs:
         run: node node_modules/playwright/cli.js install --with-deps chromium
       - name: Install pinned axe-core audit engine
         run: npm install --no-save --package-lock=false axe-core@4.10.3
-      - name: Run automated WCAG 2.1 AA accessibility audit
-        env:
-          PREPED_URL: http://127.0.0.1:4173
-        run: npm run test:accessibility
-      - name: Run automated WCAG 2.1 AA audit against production
-        if: github.event_name == 'pull_request'
-        env:
-          PREPED_URL: https://preped.onrender.com
-        run: npm run test:accessibility
       - name: Start PrepEd web server
         run: |
           PREPED_ROOT=dist npm run dev > /tmp/preped-server.log 2>&1 &
@@ -90,6 +81,15 @@ jobs:
           done
           cat /tmp/preped-server.log
           exit 1
+      - name: Run automated WCAG 2.1 AA accessibility audit
+        env:
+          PREPED_URL: http://127.0.0.1:4173
+        run: npm run test:accessibility
+      - name: Run automated WCAG 2.1 AA audit against production
+        if: github.event_name == 'pull_request'
+        env:
+          PREPED_URL: https://preped.onrender.com
+        run: npm run test:accessibility
       - name: Run real-browser regression tests
         run: npm run test:browser
       - name: Run cross-certification browser and storage-failure smoke tests
