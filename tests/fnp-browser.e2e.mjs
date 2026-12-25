@@ -463,7 +463,7 @@ try{
   // Barkley Prep: load its independent 553-question bank, clickable subjects,
   // and user-built practice session.
   const barkleyPage=await context.newPage();
-  await barkleyPage.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
+  await barkleyPage.goto(baseURL+"/fnp.html?preview=drafts&certification=aanpcb-fnp-c",{waitUntil:"networkidle"});
   await barkleyPage.locator("#examSelect").waitFor({state:"visible"});
   const fnpAttemptsBeforeBarkley=Number(await barkleyPage.locator("#attemptCount").textContent());
   await barkleyPage.locator("#examSelect").selectOption("barkley-prep");
