@@ -62,7 +62,7 @@ export function buildProportionalMockExam(questions, subjects, {
   [...allocation].sort((a, b) => b.remainder - a.remainder || a.index - b.index)
     .slice(0, remaining).forEach(item => { allocation[item.index].allocated += 1; });
   if (allocation.some(item => item.allocated < 1)) {
-    throw new Error("The 100-question allocation cannot represent every Barkley subject");
+    throw new Error("The " + totalItems + "-question allocation cannot represent every Barkley subject");
   }
   const selected = [];
   for (const subject of allocation) {
