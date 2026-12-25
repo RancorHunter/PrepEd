@@ -60,9 +60,15 @@ export function getProgressSummary({ examId = "aanpcb-fnp-c", storage } = {}) {
   const bySubject = {};
   for (const item of attempts) {
     if (!item.subjectId) continue;
-    bySubject[item.subjectId] ??= { attempts: 0, correct: 0 };
+    bySubject[item.subjectId] ??= { attempts: 0, correct: 0, completedQuestionIds: [] };
     bySubject[item.subjectId].attempts++;
     if (item.correct) bySubject[item.subjectId].correct++;
+    if (!bySubject[item.subjectId].completedQuestionIds.includes(item.questionId)) {
+      bySubject[item.subjectId].completedQuestionIds.push(item.questionId);
+    }
+  }
+  for (const subject of Object.values(bySubject)) {
+    subject.completed = subject.completedQuestionIds.length;
   }
   const latestByQuestion = new Map();
   for (const item of attempts) latestByQuestion.set(item.questionId, item);
