@@ -210,15 +210,15 @@ function renderQuestion(){
     const button=document.createElement("button");button.className="option";button.dataset.optionId=option.id;
     button.textContent=label+". "+option.text;
     if(state.selected===option.id)button.classList.add("selected");
-    if(state.submitted){button.disabled=true;if(state.reviewMode){if(option.id===question.correctOptionId)button.classList.add("correct");else if(option.id===state.selected)button.classList.add("wrong");}}
+    if(state.submitted){button.disabled=true;if(!state.mock||state.reviewMode){if(option.id===question.correctOptionId)button.classList.add("correct");else if(option.id===state.selected)button.classList.add("wrong");}}
     button.addEventListener("click",()=>{if(state.submitted)return;state.selected=option.id;document.querySelectorAll(".option").forEach(x=>x.classList.toggle("selected",x===button));saveActiveSession();});
     $("options").append(button);
   });
   const bookmarked=getBookmarkedQuestionIds(state.examId).includes(question.questionId);$("bookmark").textContent=bookmarked?"★ Bookmarked":"☆ Bookmark";
   $("previous").disabled=state.index===0;$("submit").hidden=state.reviewMode||state.submitted;$("next").hidden=false;
   $("next").textContent=state.reviewMode?(state.index===state.session.length-1?"Finish review":"Next review"):(state.index===state.session.length-1?"Finish session":state.submitted?"Next":"Skip");
-  $("feedback").classList.toggle("show",state.reviewMode&&state.submitted);
-  if(state.reviewMode&&state.submitted)renderFeedback(question,state.selected);
+  $("feedback").classList.toggle("show",(!state.mock||state.reviewMode)&&state.submitted);
+  if((!state.mock||state.reviewMode)&&state.submitted)renderFeedback(question,state.selected);
   saveActiveSession();
 }
 function renderFeedback(question,selected){
@@ -258,7 +258,7 @@ function startMockReview(){if(!state.mock)return;state.reviewMode=true;state.ind
 function finishMockReview(){state.reviewMode=false;$("questionArea").classList.remove("active");$("results").classList.add("show");$("bookmark").hidden=false;$("results").scrollIntoView({behavior:"smooth",block:"start"});}
 function finishSession(timeExpired=false){
   stopTimer();examSelect.disabled=false;clearActiveSession();
-  for(const item of state.session){if(item.scoring==="simulated-pretest")continue;try{recordAttempt(item.question,state.responses[item.question.questionId]??null,{examId:state.examId});}catch(error){notice("A mock-exam response could not be saved: "+error.message,"error");}}
+  for(const item of state.session){if(item.scoring==="simulated-pretest")continue;const answered=Object.hasOwn(state.responses,item.question.questionId);if(!state.mock&&answered)continue;try{recordAttempt(item.question,answered?state.responses[item.question.questionId]:null,{examId:state.examId});}catch(error){notice("A session response could not be saved: "+error.message,"error");}}
   const items=state.session.map(x=>x.question);
   const score=state.mock?scoreMockExam(state.mock,state.responses):scoreAttempt(items,state.responses);
   try{recordSessionResult(state.examId,{mode:state.mode,total:score.total,correct:score.correct,incorrect:score.incorrect,percent:score.percent,isMockExam:Boolean(state.mock),examTotalItems:state.mock?.totalItems??null,scoredItems:state.mock?.scoredItems??null,simulatedPretestItems:state.mock?.simulatedPretestItems??0,durationMinutes:state.mock?.durationMinutes??null,timeExpired,startedAt:state.startedAt});}catch(error){notice("Session finished, but exam history could not be saved: "+error.message,"error");}
