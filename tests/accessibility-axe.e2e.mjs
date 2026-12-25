@@ -45,10 +45,19 @@ async function routeSupabase(context) {
       body: sdk
     })
   );
+  // Serve axe from a same-origin URL so the production CSP can stay strict.
+  await context.route("**/__axe__/axe.min.js", route =>
+    route.fulfill({
+      status: 200,
+      contentType: "application/javascript",
+      headers: { "Cache-Control": "no-store" },
+      body: axe.source
+    })
+  );
 }
 
 async function audit(page, label) {
-  await page.addScriptTag({ content: axe.source });
+  await page.addScriptTag({ url: baseURL + "/__axe__/axe.min.js" });
   const result = await page.evaluate(async () => axe.run(document, {
     runOnly: {
       type: "tag",
