@@ -1,0 +1,804 @@
+{
+  "sectionId": "endocrine-hematology-gi-renal-integumentary",
+  "sectionLabel": "Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary",
+  "targetQuestions": 126,
+  "completedQuestions": 60,
+  "questionRange": {
+    "first": 199,
+    "last": 210
+  },
+  "questions": [
+    {
+      "questionId": "CCRN-ADULT-0199",
+      "number": 199,
+      "title": "Myxedema coma with hypoventilation and hypothermia",
+      "stem": "An older adult with untreated hypothyroidism is lethargic, hypothermic, bradycardic, and hypoventilating. Sodium is 126 mEq/L and glucose is 58 mg/dL. Which treatment should the nurse anticipate urgently?",
+      "options": [
+        {
+          "id": "A",
+          "text": "IV thyroid hormone with stress-dose glucocorticoid coverage, supportive ventilation, and cautious correction of metabolic abnormalities"
+        },
+        {
+          "id": "B",
+          "text": "Oral levothyroxine alone and routine discharge planning"
+        },
+        {
+          "id": "C",
+          "text": "Active external rewarming with rapid high-temperature warming as the only intervention"
+        },
+        {
+          "id": "D",
+          "text": "Fluid restriction and beta-blockade as definitive therapy"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": {
+          "B": "Oral absorption may be unreliable in a critically ill patient and oral replacement alone is too slow for this emergency.",
+          "C": "Aggressive external rewarming can cause peripheral vasodilation and cardiovascular collapse; controlled supportive warming is preferred while treating the endocrine cause.",
+          "D": "Beta-blockade can worsen bradycardia and hypotension, and fluid restriction does not treat myxedema coma."
+        },
+        "distractors": [
+          {
+            "optionId": "B"
+          },
+          {
+            "optionId": "C"
+          },
+          {
+            "optionId": "D"
+          }
+        ]
+      },
+      "clinicalPearl": "Prioritize IV thyroid replacement and empiric glucocorticoid coverage in suspected myxedema coma.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1210/jc.2014-1636",
+          "title": "Guidelines for the Treatment of Hypothyroidism: Prepared by the American Thyroid Association Task Force on Thyroid Hormone Replacement",
+          "organization": "American Thyroid Association",
+          "year": 2014
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "hard",
+        "difficulty": "Myxedema coma with respiratory and metabolic compromise",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0200",
+      "number": 200,
+      "title": "Thyroid storm with atrial fibrillation and shock",
+      "stem": "A patient with untreated Graves disease develops fever, agitation, atrial fibrillation with rapid ventricular response, diarrhea, and hypotension. Which treatment sequence is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Administer a thionamide, then iodine after the thionamide, with glucocorticoids and supportive critical care"
+        },
+        {
+          "id": "B",
+          "text": "Administer iodine first, followed immediately by levothyroxine"
+        },
+        {
+          "id": "C",
+          "text": "Treat with beta-blocker alone and defer antithyroid therapy"
+        },
+        {
+          "id": "D",
+          "text": "Begin radioactive iodine as the immediate treatment for the unstable patient"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": {
+          "B": "Iodine given before a thionamide can provide substrate for new hormone synthesis; levothyroxine would worsen thyrotoxicosis.",
+          "C": "Beta-blockade alone does not inhibit thyroid hormone synthesis or release and may be dangerous in decompensated cardiac failure.",
+          "D": "Radioactive iodine is not an immediate rescue therapy and is unsuitable as acute treatment in an unstable patient."
+        },
+        "distractors": [
+          {
+            "optionId": "B"
+          },
+          {
+            "optionId": "C"
+          },
+          {
+            "optionId": "D"
+          }
+        ]
+      },
+      "clinicalPearl": "In thyroid storm, give a thionamide before iodine; assess cardiac function before aggressive beta-blockade.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1089/thy.2016.0229",
+          "title": "2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis",
+          "organization": "American Thyroid Association",
+          "year": 2016
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "hard",
+        "difficulty": "Thyroid storm treatment sequence",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0201",
+      "number": 201,
+      "title": "SIADH with worsening neurologic symptoms",
+      "stem": "A patient with small-cell lung cancer has serum sodium 116 mEq/L, low serum osmolality, concentrated urine, and new confusion. The patient is hemodynamically stable and has no seizure. Which initial plan is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Institute fluid restriction and close neurologic and sodium monitoring; consider hypertonic saline if symptoms become severe or worsen"
+        },
+        {
+          "id": "B",
+          "text": "Administer hypotonic maintenance fluids to dilute the urine"
+        },
+        {
+          "id": "C",
+          "text": "Give desmopressin to increase renal water retention"
+        },
+        {
+          "id": "D",
+          "text": "Encourage unrestricted oral water intake"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": {
+          "B": "Hypotonic fluids add free water and can worsen hyponatremia and cerebral edema.",
+          "C": "Desmopressin promotes water retention and is not treatment for SIADH.",
+          "D": "Unrestricted water intake worsens dilutional hyponatremia."
+        },
+        "distractors": [
+          {
+            "optionId": "B"
+          },
+          {
+            "optionId": "C"
+          },
+          {
+            "optionId": "D"
+          }
+        ]
+      },
+      "clinicalPearl": "In SIADH, limit free water and monitor sodium correction closely; escalate to hypertonic saline for severe neurologic symptoms.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1530/EJE-13-1020",
+          "title": "Clinical Practice Guideline on Diagnosis and Treatment of Hyponatraemia",
+          "organization": "European Society of Endocrinology/ESICM/ERA-EDTA",
+          "year": 2014
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "moderate",
+        "difficulty": "SIADH with symptomatic hypotonic hyponatremia",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0202",
+      "number": 202,
+      "title": "Central diabetes insipidus with severe hypernatremia",
+      "stem": "Following pituitary surgery, a patient has urine output of 700 mL/hr, intense thirst, serum sodium 160 mEq/L, and very dilute urine. Which intervention should the nurse anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Administer desmopressin as prescribed and replace free-water deficit with carefully monitored fluid therapy"
+        },
+        {
+          "id": "B",
+          "text": "Restrict all fluids until urine output decreases"
+        },
+        {
+          "id": "C",
+          "text": "Administer a loop diuretic to reduce urine volume"
+        },
+        {
+          "id": "D",
+          "text": "Give hypertonic saline to lower serum sodium"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": {
+          "B": "Fluid restriction worsens dehydration and hypernatremia in a patient losing large volumes of electrolyte-free water.",
+          "C": "A loop diuretic can worsen water loss and does not correct central ADH deficiency.",
+          "D": "Hypertonic saline raises sodium further and is contraindicated for hypernatremia treatment."
+        },
+        "distractors": [
+          {
+            "optionId": "B"
+          },
+          {
+            "optionId": "C"
+          },
+          {
+            "optionId": "D"
+          }
+        ]
+      },
+      "clinicalPearl": "After pituitary surgery, hypotonic polyuria with rising sodium suggests central DI; replace water and treat the ADH deficit.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1210/jc.2018-00042",
+          "title": "Diagnosis and Management of Central Diabetes Insipidus in Adults",
+          "organization": "Society for Endocrinology",
+          "year": 2018
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "hard",
+        "difficulty": "Central DI with postoperative hypernatremia",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0203",
+      "number": 203,
+      "title": "Tumor lysis syndrome with evolving acute kidney injury",
+      "stem": "A patient with bulky lymphoma develops rising uric acid, potassium 6.2 mEq/L, phosphate 7.1 mg/dL, low calcium, and increasing creatinine after chemotherapy. Which action is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Initiate urgent tumor-lysis management with cardiac monitoring, treatment of hyperkalemia, and urate-lowering therapy as prescribed"
+        },
+        {
+          "id": "B",
+          "text": "Replace calcium routinely to normalize the laboratory value despite absence of symptoms"
+        },
+        {
+          "id": "C",
+          "text": "Administer potassium-containing fluids to prevent arrhythmias"
+        },
+        {
+          "id": "D",
+          "text": "Delay intervention until the next scheduled chemistry panel"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": {
+          "B": "Routine calcium replacement in asymptomatic tumor-lysis hypocalcemia can increase calcium-phosphate deposition; treat symptomatic hypocalcemia or specific emergencies.",
+          "C": "Potassium supplementation worsens hyperkalemia and may precipitate fatal dysrhythmia.",
+          "D": "The electrolyte abnormalities are already dangerous and require immediate treatment, not delayed reassessment."
+        },
+        "distractors": [
+          {
+            "optionId": "B"
+          },
+          {
+            "optionId": "C"
+          },
+          {
+            "optionId": "D"
+          }
+        ]
+      },
+      "clinicalPearl": "Tumor lysis syndrome can rapidly cause fatal hyperkalemia and AKI; treat the potassium emergency and monitor continuously.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1200/JCO.2010.31.143 シ",
+          "title": "Tumor Lysis Syndrome: A Clinical Review",
+          "organization": "Journal of Clinical Oncology",
+          "year": 2010
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "hard",
+        "difficulty": "Tumor lysis syndrome with hyperkalemia and AKI",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0204",
+      "number": 204,
+      "title": "Acute hemolytic transfusion reaction during red-cell infusion",
+      "stem": "Minutes after a red-cell transfusion begins, a patient develops fever, flank pain, hypotension, and dark urine. Which action should the nurse take first?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Stop the transfusion immediately, maintain IV access with normal saline using new tubing, and initiate the transfusion-reaction protocol"
+        },
+        {
+          "id": "B",
+          "text": "Slow the transfusion and administer an antipyretic"
+        },
+        {
+          "id": "C",
+          "text": "Flush the remaining blood in the tubing into the patient"
+        },
+        {
+          "id": "D",
+          "text": "Discard the blood bag without notifying the blood bank"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": {
+          "B": "Continuing at a slower rate exposes the patient to more incompatible blood and can worsen hemolysis and shock.",
+          "C": "Flushing residual blood from the tubing delivers additional incompatible product.",
+          "D": "The blood bank must be notified and the product returned with required documentation and specimens for investigation."
+        },
+        "distractors": [
+          {
+            "optionId": "B"
+          },
+          {
+            "optionId": "C"
+          },
+          {
+            "optionId": "D"
+          }
+        ]
+      },
+      "clinicalPearl": "Suspected acute hemolytic reaction: stop the transfusion immediately; never flush residual blood into the patient.",
+      "references": [
+        {
+          "url": "https://www.aabb.org/news-resources/resources/transfusion-reaction",
+          "title": "AABB Transfusion Reaction Resources",
+          "organization": "AABB",
+          "year": 2024
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "hard",
+        "difficulty": "Acute hemolytic transfusion reaction",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0205",
+      "number": 205,
+      "title": "Transfusion-related acute lung injury after plasma",
+      "stem": "A patient develops acute hypoxemia and bilateral pulmonary infiltrates within several hours of plasma transfusion. There is no evidence of left atrial hypertension or fluid overload. Which interpretation and response are most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Suspect TRALI, stop the transfusion, provide supportive oxygenation, and report the reaction to the transfusion service"
+        },
+        {
+          "id": "B",
+          "text": "Diagnose TACO and administer repeated diuretics without further assessment"
+        },
+        {
+          "id": "C",
+          "text": "Continue the transfusion because pulmonary symptoms are expected"
+        },
+        {
+          "id": "D",
+          "text": "Treat as anaphylaxis with epinephrine as the only intervention despite no allergic features"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": {
+          "B": "TACO is hydrostatic pulmonary edema associated with circulatory overload; the scenario specifically lacks evidence of elevated filling pressures or volume overload, and repeated diuresis may worsen instability.",
+          "C": "Continuing transfusion can worsen a suspected serious transfusion reaction and is unsafe.",
+          "D": "There are no described features of anaphylaxis, and epinephrine alone does not address the likely transfusion-associated lung injury."
+        },
+        "distractors": [
+          {
+            "optionId": "B"
+          },
+          {
+            "optionId": "C"
+          },
+          {
+            "optionId": "D"
+          }
+        ]
+      },
+      "clinicalPearl": "New hypoxemia with bilateral edema after transfusion requires stopping the product and distinguishing TRALI from TACO.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1111/trf.15311",
+          "title": "A consensus redefinition of transfusion-related acute lung injury",
+          "organization": "International Society of Blood Transfusion/Transfusion",
+          "year": 2019
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "hard",
+        "difficulty": "TRALI versus TACO after transfusion",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0206",
+      "number": 206,
+      "title": "Acute bowel obstruction with strangulation warning signs",
+      "stem": "A patient with a history of abdominal surgery has colicky pain, vomiting, abdominal distention, and obstipation. The pain becomes continuous, temperature rises, and lactate increases. Which response is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Escalate urgently for surgical evaluation of possible strangulation or bowel ischemia while maintaining NPO status and resuscitation"
+        },
+        {
+          "id": "B",
+          "text": "Administer a laxative and encourage oral fluids"
+        },
+        {
+          "id": "C",
+          "text": "Begin enteral feeding to stimulate peristalsis"
+        },
+        {
+          "id": "D",
+          "text": "Observe until bowel sounds become absent"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": {
+          "B": "Laxatives and oral intake are inappropriate in suspected mechanical obstruction with possible ischemia and may worsen distention or delay surgery.",
+          "C": "Enteral feeding is unsafe during suspected high-grade obstruction and potential bowel compromise.",
+          "D": "Waiting for absent bowel sounds delays care; clinical deterioration already warrants urgent escalation."
+        },
+        "distractors": [
+          {
+            "optionId": "B"
+          },
+          {
+            "optionId": "C"
+          },
+          {
+            "optionId": "D"
+          }
+        ]
+      },
+      "clinicalPearl": "In bowel obstruction, continuous pain, fever, tachycardia, peritoneal signs, or rising lactate suggest ischemia and require urgent escalation.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1007/s00268-017-4229-0",
+          "title": "Bologna Guidelines for Diagnosis and Management of Adhesive Small Bowel Obstruction",
+          "organization": "World Society of Emergency Surgery",
+          "year": 2018
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "hard",
+        "difficulty": "Small-bowel obstruction with possible strangulation",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0207",
+      "number": 207,
+      "title": "Acute compartment syndrome after circumferential burn",
+      "stem": "A patient with a deep circumferential forearm burn develops increasing pain, paresthesia, tense tissue, and diminished distal Doppler signals. Which intervention should the nurse anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Urgent surgical assessment for escharotomy or fasciotomy as indicated, with frequent neurovascular reassessment"
+        },
+        {
+          "id": "B",
+          "text": "Elevate the limb and apply a tight circumferential compression wrap"
+        },
+        {
+          "id": "C",
+          "text": "Wait for complete loss of the distal pulse before notifying the burn team"
+        },
+        {
+          "id": "D",
+          "text": "Apply ice directly to the burned tissue"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": {
+          "B": "A tight wrap increases external pressure and can worsen perfusion compromise.",
+          "C": "Pulse loss is a late finding; pain, paresthesia, tense compartments, and deteriorating Doppler signals require early escalation.",
+          "D": "Direct ice can cause further tissue injury and hypothermia and does not relieve constriction."
+        },
+        "distractors": [
+          {
+            "optionId": "B"
+          },
+          {
+            "optionId": "C"
+          },
+          {
+            "optionId": "D"
+          }
+        ]
+      },
+      "clinicalPearl": "With circumferential burns, worsening perfusion requires early escalation before pulses disappear.",
+      "references": [
+        {
+          "url": "https://ameriburn.org/resources/burn-care-resources/",
+          "title": "American Burn Association Burn Patient Referral and Clinical Practice Resources",
+          "organization": "American Burn Association",
+          "year": 2024
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "hard",
+        "difficulty": "Circumferential burn with threatened distal perfusion",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0208",
+      "number": 208,
+      "title": "CRRT citrate anticoagulation with citrate accumulation",
+      "stem": "A patient receiving regional citrate anticoagulation during CRRT develops worsening metabolic acidosis, increasing total-calcium-to-ionized-calcium ratio, and escalating calcium infusion requirements. Which complication should the nurse suspect?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Citrate accumulation with impaired citrate metabolism; notify the CRRT team and reassess anticoagulation and calcium management"
+        },
+        {
+          "id": "B",
+          "text": "Circuit clotting from inadequate citrate because the calcium infusion is too high"
+        },
+        {
+          "id": "C",
+          "text": "Respiratory alkalosis from excessive citrate clearance"
+        },
+        {
+          "id": "D",
+          "text": "Hypercalcemia caused by excessive calcium removal"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": {
+          "B": "The described pattern is not simply circuit clotting; a rising total-to-ionized calcium ratio with systemic acidosis and escalating calcium needs points toward citrate accumulation.",
+          "C": "Citrate accumulation is associated with metabolic acidosis, not respiratory alkalosis from excessive clearance.",
+          "D": "The pattern indicates low ionized calcium despite increasing calcium replacement, not hypercalcemia from calcium removal."
+        },
+        "distractors": [
+          {
+            "optionId": "B"
+          },
+          {
+            "optionId": "C"
+          },
+          {
+            "optionId": "D"
+          }
+        ]
+      },
+      "clinicalPearl": "During citrate-anticoagulated CRRT, rising total/ionized calcium ratio plus acidosis and rising calcium needs suggests citrate accumulation.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1186/s13054-020-03028-5",
+          "title": "Regional Citrate Anticoagulation in Continuous Renal Replacement Therapy: A Systematic Review and Meta-analysis",
+          "organization": "Critical Care",
+          "year": 2020
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "hard",
+        "difficulty": "Citrate accumulation during CRRT",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0209",
+      "number": 209,
+      "title": "Acute renal replacement therapy access infection with bacteremia",
+      "stem": "A patient receiving intermittent hemodialysis through a tunneled catheter develops rigors and hypotension shortly after dialysis begins. Blood cultures from the catheter and peripheral site are obtained. Which action should the nurse anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Treat as catheter-related bloodstream infection with prompt antimicrobial therapy and assessment for catheter removal or exchange based on severity and organism"
+        },
+        {
+          "id": "B",
+          "text": "Continue dialysis through the catheter without notifying the team"
+        },
+        {
+          "id": "C",
+          "text": "Administer prophylactic anticoagulation as the only intervention"
+        },
+        {
+          "id": "D",
+          "text": "Wait for final culture identification before beginning sepsis treatment"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": {
+          "B": "Continuing use without evaluation may worsen bacteremia and septic deterioration; urgent escalation and source assessment are required.",
+          "C": "Anticoagulation does not treat infection or sepsis and is not an adequate response.",
+          "D": "Empiric therapy should not be delayed in an unstable patient while awaiting final cultures."
+        },
+        "distractors": [
+          {
+            "optionId": "B"
+          },
+          {
+            "optionId": "C"
+          },
+          {
+            "optionId": "D"
+          }
+        ]
+      },
+      "clinicalPearl": "Rigors during dialysis through a central catheter should prompt immediate evaluation for catheter-related bloodstream infection and sepsis.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1093/cid/cis803",
+          "title": "Clinical Practice Guidelines for the Diagnosis and Management of Intravascular Catheter-Related Infection",
+          "organization": "IDSA",
+          "year": 2009
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "hard",
+        "difficulty": "Hemodialysis catheter-related bloodstream infection",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0210",
+      "number": 210,
+      "title": "Necrotizing soft-tissue infection with septic shock",
+      "stem": "A patient with diabetes presents with rapidly spreading erythema, severe pain out of proportion to examination, bullae, crepitus, fever, and hypotension. Which intervention is most time critical?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Immediate surgical consultation for exploration and debridement with broad-spectrum IV antibiotics and sepsis resuscitation"
+        },
+        {
+          "id": "B",
+          "text": "Obtain MRI before contacting surgery to confirm the diagnosis"
+        },
+        {
+          "id": "C",
+          "text": "Treat with oral antibiotics and reassess in 24 hours"
+        },
+        {
+          "id": "D",
+          "text": "Apply topical antimicrobial cream and elevate the affected limb"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": {
+          "B": "MRI can delay definitive source control; imaging should not postpone operative evaluation in a clinically unstable patient with high suspicion.",
+          "C": "Oral therapy is inadequate for a life-threatening deep soft-tissue infection with shock.",
+          "D": "Topical treatment cannot reach the deep fascial infection and delays definitive surgical source control."
+        },
+        "distractors": [
+          {
+            "optionId": "B"
+          },
+          {
+            "optionId": "C"
+          },
+          {
+            "optionId": "D"
+          }
+        ]
+      },
+      "clinicalPearl": "Suspected necrotizing infection is a surgical emergency; do not delay exploration for imaging in an unstable patient.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1093/cid/ciu296",
+          "title": "Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by IDSA",
+          "organization": "Infectious Diseases Society of America",
+          "year": 2014
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "hard",
+        "difficulty": "Necrotizing soft-tissue infection and urgent source control",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    }
+  ]
+}
