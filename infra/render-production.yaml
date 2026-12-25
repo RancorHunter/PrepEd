@@ -7,3 +7,22 @@ services:
     buildCommand: npm run check && npm run build:static
     staticPublishPath: ./dist
     autoDeployTrigger: checksPass
+    headers:
+      - path: /*
+        name: Content-Security-Policy
+        value: "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; script-src 'self' 'sha256-ijN7iDMNQTPSNn1PXtBZmEUJIJttaYB/kHWanGXjMkY=' https://esm.sh; style-src 'self' 'unsafe-inline'; connect-src 'self' https://ljawmtymhkdqgbkudzmi.supabase.co; img-src 'self' data: blob:; font-src 'self' data:; upgrade-insecure-requests"
+      - path: /*
+        name: Strict-Transport-Security
+        value: max-age=31536000; includeSubDomains
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: X-Frame-Options
+        value: DENY
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /*
+        name: Permissions-Policy
+        value: camera=(), microphone=(), geolocation=()
