@@ -1,6 +1,6 @@
 import { filterQuestions, shuffle, scoreAttempt, mappingKeyForCertification } from "./question-engine.js";
 import { getCertification, listCertifications } from "./certification-registry.js";
-import { buildMockExam, scoreMockExam } from "./exam-engine.js";
+import { buildMockExam, buildProportionalMockExam, scoreMockExam } from "./exam-engine.js";
 import { getBookmarkedQuestionIds, getProgressSummary, recordAttempt, setBookmarked, recordSessionResult, getExamHistory } from "./progress.js";
 import { readStored, writeStored, removeStored } from "./storage.js";
 import { getBarkleySubjectCategories } from "./barkley-subjects.js";
@@ -11,10 +11,11 @@ const examSelect = $("examSelect");
 const params = new URLSearchParams(window.location.search);
 const previewDrafts = params.get("preview") === "drafts";
 const requestedCertification = params.get("certification");
-if (requestedCertification && listCertifications().some(item => item.id === requestedCertification)) examSelect.value = requestedCertification;
-else {
-  const savedCertification = readStored("selectedCertification", null);
-  if (savedCertification === "barkley-prep") examSelect.value = savedCertification;
+const validCertifications=listCertifications().map(item=>item.id);
+if(requestedCertification&&validCertifications.includes(requestedCertification))examSelect.value=requestedCertification;
+else{
+  const savedCertification=readStored("selectedCertification",null);
+  if(validCertifications.includes(savedCertification))examSelect.value=savedCertification;
 }
 const statusesFor = examId => { const config=getCertification(examId); return previewDrafts ? config.previewStatuses : config.releaseStatuses; };
 const state = { metadata:null, blueprints:{}, banks:{}, questions:[], examId:examSelect.value, session:[], index:0, responses:{}, selected:null, submitted:false, timerSeconds:0, timerId:null, mode:"", mock:null, optionDisplay:new Map(), optionOrder:{}, startedAt:null, selectedSubject:null };
@@ -49,6 +50,14 @@ function showHome(){
   $("questionArea").classList.remove("active");
   $("results").classList.remove("show");
   examSelect.disabled=false;
+}
+function returnToHome(){
+  stopTimer();
+  state.session=[];state.sessionScope="default";state.index=0;state.responses={};
+  state.selected=null;state.submitted=false;state.mock=null;state.mode="";
+  state.selectedSubject=null;
+  showHome();
+  window.scrollTo(0,0);
 }
 function showSubjectDetail(subject){
   state.selectedSubject=subject;
@@ -139,12 +148,6 @@ function restoreActiveSession(scope="default"){
   notice("Interrupted session restored. You can continue where you left off.","good");
   return true;
 }
-function restoreMostRecentActiveSession(){
-  let scope="default";
-  try{const rawScope=localStorage.getItem(lastActiveSessionScopeKey(state.examId));if(rawScope){try{scope=JSON.parse(rawScope);}catch{scope=rawScope;}}}catch{}
-  if(restoreActiveSession(scope))return true;
-  return scope==="default"?false:restoreActiveSession("default");
-}
 function stopTimer(){ if(state.timerId){clearInterval(state.timerId);state.timerId=null;} state.timerSeconds=0; $("timer").textContent=""; }
 function startTimer(seconds){ stopTimer(); state.timerSeconds=seconds; const tick=()=>{const m=String(Math.floor(state.timerSeconds/60)).padStart(2,"0"),s=String(state.timerSeconds%60).padStart(2,"0");$("timer").textContent="Time "+m+":"+s;if(state.timerSeconds<=0){stopTimer();finishSession(true);}else state.timerSeconds--;saveActiveSession();};tick();state.timerId=setInterval(tick,1000);saveActiveSession(); }
 function start(mode, questions, mock=null, timed=false, sessionScope="default") {
@@ -178,7 +181,7 @@ function startMode(mode) {
     start("Level Up · "+(found.length?target:"mixed practice"),q(shuffle(progressionPool).slice(0,10)));return;
   }
   if(mode==="mock"){
-    if(state.examId==="barkley-prep"){const items=q(shuffle(available));const mock={certificationId:state.examId,totalItems:items.length,durationMinutes:null,scoredItems:items.length,simulatedPretestItems:0,items,notice:"Full-bank practice exam; no official blueprint or time limit is assigned."};start("Mock Exam · Full 553-question bank",items,mock,false);return;}
+    if(state.examId==="barkley-prep"){try{const mock=buildProportionalMockExam(available,barkleySubjectCategories(),{totalItems:100});start("Mock Exam · 100 Questions",mock.items,mock,false);}catch(error){notice(error.message,"error");}return;}
     try{const mock=buildMockExam(state.questions,state.blueprints[state.examId],{examId:state.examId,reviewStatuses:statusesFor(state.examId)});start("Mock Exam",mock.items,mock,true);}
     catch(error){notice(error.message+(error.shortages?" · "+JSON.stringify(error.shortages):error.shortage?" · "+JSON.stringify(error.shortage):""),"error");}
     return;
@@ -297,14 +300,13 @@ function renderProgress(){
 }
 $("examSelect").addEventListener("change",async()=>{
   state.examId=examSelect.value;state.selectedSubject=null;showHome();
-  writeStored("selectedCertification", state.examId === "barkley-prep" ? state.examId : null);
+  writeStored("selectedCertification",state.examId);
   const config=getCertification(state.examId);
   try{
     if(config.blueprintPath&&!state.blueprints[state.examId])state.blueprints[state.examId]=await jsonFile(config.blueprintPath);
     if(!state.banks[state.examId]&&config.loadQuestionBank)state.banks[state.examId]=await config.loadQuestionBank();
     state.questions=state.banks[state.examId]||[];
     populateSubjectBrowser();updateMetrics();renderProgress();
-    restoreActiveSession();
   }catch(error){loadError=error;notice("The selected certification bank could not be loaded: "+error.message,"error");}
 });
 document.querySelectorAll("[data-mode]").forEach(button=>button.addEventListener("click",()=>startMode(button.dataset.mode)));
@@ -323,6 +325,11 @@ $("reviewMissed").addEventListener("click",()=>{ $("results").classList.remove("
 $("reviewBookmarks").addEventListener("click",()=>startMode("bookmarks"));
 $("newSession").addEventListener("click",()=>{clearActiveSession();stopTimer();state.session=[];$("results").classList.remove("show");$("questionArea").classList.remove("active");if(state.sessionScope?.startsWith("section:")&&state.selectedSubject)showSubjectDetail(state.selectedSubject);else showHome();window.scrollTo({top:0,behavior:"smooth"});});
 window.addEventListener("beforeunload",()=>{saveActiveSession();if(state.timerId){clearInterval(state.timerId);state.timerId=null;}});
-async function initialize(){await loadBank();if(!loadError)restoreMostRecentActiveSession();}
+async function initialize(){await loadBank();}
 initialize();
-initializeUsernameAuth().catch(error=>{const message=$("authMessage");if(message)message.textContent="PrepEd account sign-in could not initialize: "+error.message;});
+let activeAuthUserId=null;
+initializeUsernameAuth({onUserChange:user=>{
+  const nextUserId=user?.id||null;
+  if(nextUserId&&nextUserId!==activeAuthUserId)returnToHome();
+  activeAuthUserId=nextUserId;
+}}).catch(error=>{const message=$("authMessage");if(message)message.textContent="PrepEd account sign-in could not initialize: "+error.message;});

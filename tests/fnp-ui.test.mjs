@@ -186,7 +186,7 @@ test("FNP browser app exercises study modes, scoring, persistence, and both mock
 });
 
 
-test("interrupted FNP section review resumes at the saved question",async t=>{
+test("interrupted FNP section review waits on home until the learner explicitly resumes it",async t=>{
   const previous={document:globalThis.document,window:globalThis.window,fetch:globalThis.fetch,localStorage:globalThis.localStorage,setInterval:globalThis.setInterval,clearInterval:globalThis.clearInterval};
   t.after(()=>{for(const [key,value] of Object.entries(previous)){if(value===undefined)delete globalThis[key];else globalThis[key]=value;}});
   const categories=read("data/fnp/metadata.json").categories;
@@ -200,9 +200,29 @@ test("interrupted FNP section review resumes at the saved question",async t=>{
   values.set("preped:fnp:v1:lastActiveSessionScope:aanpcb-fnp-c",JSON.stringify("section:cardiovascular"));
   const env=installEnvironment({search:"?preview=drafts",values});
   await import("../js/fnp-app.js?ui-test=resume-section");
-  await waitFor(()=>env.get("position").textContent==="4 / 129");
+  await waitFor(()=>env.get("bankCount").textContent==="1093");
+  assert.equal(env.get("position").textContent,"","refresh starts on the main page instead of automatically reopening a saved question");
+  assert.equal(env.get("questionArea").classList.contains("active"),false);
+  assert.equal(env.get("homeHero").classList.contains("view-hidden"),false);
+  env.get("categories").children[0].click();
+  env.get("startSubject").click();
+  assert.equal(env.get("position").textContent,"4 / 129","the saved section remains available for explicit resumption");
   assert.match(env.get("modePill").textContent,/Cardiovascular · Section Review/);
   assert.equal(env.get("status").textContent,"");
+});
+
+test("refresh keeps the selected certification but returns to the main page",async t=>{
+  const previous={document:globalThis.document,window:globalThis.window,fetch:globalThis.fetch,localStorage:globalThis.localStorage,setInterval:globalThis.setInterval,clearInterval:globalThis.clearInterval};
+  t.after(()=>{for(const [key,value] of Object.entries(previous)){if(value===undefined)delete globalThis[key];else globalThis[key]=value;}});
+  const values=new Map([["preped:fnp:v1:selectedCertification",JSON.stringify("cmc")]]);
+  const env=installEnvironment({values});
+  await import("../js/fnp-app.js?ui-test=selected-cert-refresh");
+  await waitFor(()=>env.get("bankCount").textContent==="1030");
+  assert.equal(env.get("examSelect").value,"cmc","refresh retains the certification the learner was using");
+  assert.equal(env.get("questionArea").classList.contains("active"),false,"refresh opens the main page instead of an interrupted exam");
+  env.get("examSelect").value="ancc-fnp-bc";
+  env.get("examSelect").dispatch("change");
+  await waitFor(()=>JSON.parse(values.get("preped:fnp:v1:selectedCertification"))==="ancc-fnp-bc");
 });
 
 test("CMC subject selection opens a separate detail screen before section practice",async t=>{

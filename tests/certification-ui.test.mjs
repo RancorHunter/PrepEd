@@ -33,10 +33,13 @@ test("the shared runtime loads Barkley separately and scopes learner state",asyn
   assert.ok(app.includes("if(config.blueprintPath)state.blueprints[config.id]=await jsonFile(config.blueprintPath);"));
   assert.ok(app.includes("if(config.id===state.examId&&config.loadQuestionBank)state.banks[config.id]=await config.loadQuestionBank();"));
   assert.match(app,/barkleySubjectCategories/);
-  assert.match(app,/Full 553-question bank/);
+  assert.match(app,/Mock Exam · 100 Questions/);
   assert.match(app,/activeSessionKey\(state\.examId,scope\)/);
   assert.match(app,/lastActiveSessionScopeKey\(state\.examId\)/);
-  assert.match(app,/restoreMostRecentActiveSession/);
+  assert.match(app,/if\(restoreActiveSession\(scope\)\)return;/,"a learner can explicitly resume a saved subject session after choosing that subject");
+  assert.doesNotMatch(app,/restoreMostRecentActiveSession/,"page initialization must not force-restore the previous study session");
+  assert.match(app,/if\(nextUserId&&nextUserId!==activeAuthUserId\)returnToHome\(\)/,"a new authenticated user returns to home without disrupting token refreshes");
+  assert.match(app,/function returnToHome\(\)/,"the app has an explicit home reset for login");
   assert.match(app,/recordSessionResult\(state\.examId/);
   assert.match(app,/getBookmarkedQuestionIds\(state\.examId\)/);
 });
