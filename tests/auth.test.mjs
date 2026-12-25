@@ -1,5 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
 import { mergeProgress, mergeProgressForUser } from "../js/auth.js";
 import { clearStoredState, SYNC_META_KEY } from "../js/storage.js";
 
@@ -125,4 +126,15 @@ test("account switching uses only the destination account cloud snapshot",()=>{
   const local={"preped:fnp:v1:progress:aanpcb-fnp-c":{attempts:[{questionId:"FNP-CV-0001"}]}};
   const cloud={"preped:fnp:v1:progress:aanpcb-fnp-c":{attempts:[{questionId:"FNP-CV-0002"}]}};
   assert.deepEqual(mergeProgressForUser(local,cloud,{previousUserId:"learner-a",userId:"learner-b"}),cloud);
+});
+
+test("username registration keeps Supabase secret credentials server-side and exposes only the public registration endpoint",async()=>{
+  const edge=await readFile(new URL("../supabase/functions/username-register/index.ts",import.meta.url),"utf8");
+  const browserAuth=await readFile(new URL("../js/auth.js",import.meta.url),"utf8");
+  const config=await readFile(new URL("../supabase/config.toml",import.meta.url),"utf8");
+  assert.match(edge,/auth\.admin\.createUser/);
+  assert.match(edge,/email_confirm:\s*true/);
+  assert.match(edge,/SUPABASE_SECRET_KEYS/);
+  assert.match(config,/\[functions\.username-register\][\s\S]*verify_jwt\s*=\s*false/);
+  assert.doesNotMatch(browserAuth,/SUPABASE_SECRET_KEYS|SUPABASE_SERVICE_ROLE_KEY|service_role/i);
 });
