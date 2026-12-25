@@ -1,5 +1,5 @@
 import "jsr:@supabase/functions-js/edge-runtime.d.ts";
-import { createClient } from "https://esm.sh/@supabase/supabase-js@2.89.0";
+import { createClient } from "npm:@supabase/supabase-js@2.89.0";
 
 const EMAIL_DOMAIN = "users.preped.invalid";
 const allowedOrigins = new Set([
@@ -30,9 +30,15 @@ Deno.serve(async (request: Request) => {
   if (request.method === "OPTIONS") return new Response("ok", { headers: corsHeaders(origin) });
   if (request.method !== "POST") return json(405, { error: "Method not allowed." }, origin);
 
+  if (Number(request.headers.get("content-length") || 0) > 4096) return json(413, { error: "Registration request is too large." }, origin);
   const ip = request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "unknown";
   const now = Date.now();
   const recent = (attempts.get(ip) || []).filter((timestamp) => now - timestamp < 15 * 60_000);
+  if (attempts.size > 1000) {
+    for (const [key, timestamps] of attempts) {
+      if (!timestamps.some((timestamp) => now - timestamp < 15 * 60_000)) attempts.delete(key);
+    }
+  }
   if (recent.length >= 5) return json(429, { error: "Too many registration attempts. Please try again later." }, origin);
   recent.push(now);
   attempts.set(ip, recent);
@@ -66,10 +72,11 @@ Deno.serve(async (request: Request) => {
       app_metadata: { username }
     });
     if (error) {
-      const message = /already|exists|duplicate/i.test(error.message)
+      const duplicate = /already|exists|duplicate/i.test(error.message);
+      const message = duplicate
         ? "That username is already taken."
         : "Unable to create this account. Please check your details and try again.";
-      return json(409, { error: message }, origin);
+      return json(duplicate ? 409 : 400, { error: message }, origin);
     }
     return json(201, { created: true, userId: data.user.id }, origin);
   } catch (_error) {
