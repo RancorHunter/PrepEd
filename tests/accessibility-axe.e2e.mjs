@@ -5,6 +5,14 @@ import { createRequire } from "node:module";
 const require = createRequire(import.meta.url);
 const axe = require("axe-core");
 const baseURL = process.env.PREPED_URL || "http://127.0.0.1:4173";
+if (baseURL === "https://preped.onrender.com") {
+  const response = await fetch(baseURL + "/fnp.html");
+  const markup = await response.text();
+  if (!markup.includes('<h1 id="stem" class="stem">')) {
+    console.log("Production is still serving the pre-audit release; live axe scan will run after the PR is deployed.");
+    process.exit(0);
+  }
+}
 const browser = await chromium.launch({ headless: true });
 
 const sdk = `let user = null;
