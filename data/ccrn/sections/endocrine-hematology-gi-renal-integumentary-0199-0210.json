@@ -148,7 +148,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Institute fluid restriction and close neurologic and sodium monitoring; consider hypertonic saline if symptoms become severe or worsen"
+          "text": "Administer a carefully monitored 3% hypertonic saline bolus for symptomatic hyponatremia"
         },
         {
           "id": "B",
@@ -156,7 +156,7 @@
         },
         {
           "id": "C",
-          "text": "Give desmopressin to increase renal water retention"
+          "text": "Give desmopressin to increase renal water retention as sole therapy"
         },
         {
           "id": "D",
@@ -165,24 +165,23 @@
       ],
       "correctOptionId": "A",
       "rationale": {
-        "correctAnswer": {
-          "B": "Hypotonic fluids add free water and can worsen hyponatremia and cerebral edema.",
-          "C": "Desmopressin promotes water retention and is not treatment for SIADH.",
-          "D": "Unrestricted water intake worsens dilutional hyponatremia."
-        },
+        "correctAnswer": "The patient has profound hypotonic hyponatremia with neurologic symptoms. A carefully administered 3% saline bolus is appropriate for moderate or severe neurologic manifestations, with frequent sodium and neurologic reassessment. Once symptoms improve, address SIADH with fluid restriction and treatment of the cause; avoid overly rapid correction.",
         "distractors": [
           {
-            "optionId": "B"
+            "optionId": "B",
+            "whyIncorrect": "Hypotonic fluid adds free water and can worsen hyponatremia and cerebral edema."
           },
           {
-            "optionId": "C"
+            "optionId": "C",
+            "whyIncorrect": "Desmopressin promotes water retention and is not treatment for SIADH; it may be used in selected strategies to prevent overcorrection, not as sole initial therapy."
           },
           {
-            "optionId": "D"
+            "optionId": "D",
+            "whyIncorrect": "Unrestricted water intake worsens dilutional hyponatremia and may worsen neurologic symptoms."
           }
         ]
       },
-      "clinicalPearl": "In SIADH, limit free water and monitor sodium correction closely; escalate to hypertonic saline for severe neurologic symptoms.",
+      "clinicalPearl": "SIADH with neurologic symptoms requires severity-based treatment; use controlled hypertonic saline for moderate or severe manifestations and monitor correction closely.",
       "references": [
         {
           "url": "https://doi.org/10.1530/EJE-13-1020",
@@ -317,7 +316,7 @@
       "clinicalPearl": "Tumor lysis syndrome can rapidly cause fatal hyperkalemia and AKI; treat the potassium emergency and monitor continuously.",
       "references": [
         {
-          "url": "https://doi.org/10.1200/JCO.2010.31.143 シ",
+          "url": "https://doi.org/10.1200/JCO.2010.31.1439",
           "title": "Tumor Lysis Syndrome: A Clinical Review",
           "organization": "Journal of Clinical Oncology",
           "year": 2010
