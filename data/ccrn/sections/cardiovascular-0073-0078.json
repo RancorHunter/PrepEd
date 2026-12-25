@@ -1,0 +1,414 @@
+{
+  "sectionId": "cardiovascular",
+  "sectionLabel": "Cardiovascular",
+  "targetQuestions": 78,
+  "completedQuestions": 6,
+  "questionRange": {
+    "first": 73,
+    "last": 78
+  },
+  "questions": [
+    {
+      "questionId": "CCRN-ADULT-0073",
+      "number": 73,
+      "title": "Critical aortic stenosis with acute decompensation",
+      "stem": "A patient with known severe aortic stenosis develops pulmonary edema, cool extremities, and hypotension. Which principle should guide immediate hemodynamic management while the team prepares definitive valve intervention?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Give large empiric fluid boluses regardless of lung findings"
+        },
+        {
+          "id": "B",
+          "text": "Avoid abrupt reductions in preload or systemic vascular resistance; urgently escalate for monitored, individualized support and valve-team evaluation"
+        },
+        {
+          "id": "C",
+          "text": "Administer a rapid high-dose vasodilator to normalize afterload"
+        },
+        {
+          "id": "D",
+          "text": "Delay escalation until a repeat outpatient echocardiogram is obtained"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Severe aortic stenosis creates a fixed outflow obstruction; abrupt preload reduction or vasodilation can worsen hypotension and coronary perfusion. Management requires close monitoring, cautious individualized support, and urgent specialist evaluation for definitive treatment.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Large fluid boluses can worsen pulmonary edema and must not be given indiscriminately in a congested patient."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Rapid vasodilation may precipitate profound hypotension in a patient dependent on adequate preload and perfusion pressure."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Acute pulmonary edema and shock require immediate escalation, not outpatient reassessment."
+          }
+        ]
+      },
+      "clinicalPearl": "In critical aortic stenosis, preserve perfusion while avoiding abrupt hemodynamic shifts; definitive valve assessment is urgent.",
+      "references": [
+        {
+          "title": "2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease",
+          "organization": "ACC/AHA",
+          "year": 2021,
+          "url": "https://doi.org/10.1161/CIR.0000000000000923"
+        },
+        {
+          "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+          "organization": "AHA/ACC/HFSA",
+          "year": 2022,
+          "url": "https://doi.org/10.1161/CIR.0000000000001063"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Severe aortic stenosis with acute pulmonary edema and shock",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute cardiovascular deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0074",
+      "number": 74,
+      "title": "Infective endocarditis with new conduction delay",
+      "stem": "A patient with infective endocarditis develops a new PR-interval prolongation that progresses on serial ECGs. The patient is febrile and has a new murmur. Which complication is the priority concern?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A benign effect of fever that requires no further evaluation"
+        },
+        {
+          "id": "B",
+          "text": "A pericardial friction rub from uncomplicated viral illness"
+        },
+        {
+          "id": "C",
+          "text": "Perivalvular extension or aortic-root abscess involving the conduction system"
+        },
+        {
+          "id": "D",
+          "text": "Expected variation in AV conduction during sleep"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "New or progressive AV conduction delay in infective endocarditis raises concern for periannular extension, including an aortic-root or perivalvular abscess near the conduction system. This is a high-risk complication requiring urgent cardiology/infectious-disease and surgical evaluation, repeat imaging as directed, and continuous rhythm surveillance.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Fever does not adequately explain a progressive conduction abnormality in a patient with endocarditis."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "A friction rub is not the finding described and would not explain progressive PR prolongation."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Sleep-related variation does not account for a new progressive conduction delay in active endocarditis."
+          }
+        ]
+      },
+      "clinicalPearl": "New AV block in aortic-valve endocarditis is a warning sign for periannular abscess until evaluated.",
+      "references": [
+        {
+          "title": "2023 ESC Guidelines for the Management of Endocarditis",
+          "organization": "European Society of Cardiology",
+          "year": 2023,
+          "url": "https://doi.org/10.1093/eurheartj/ehad193"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Endocarditis with progressive AV conduction delay and suspected abscess",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute cardiovascular deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0075",
+      "number": 75,
+      "title": "Hypertensive emergency with acute aortic syndrome concern",
+      "stem": "A patient presents with abrupt tearing chest pain, marked hypertension, and a new inter-arm blood-pressure difference. Acute aortic syndrome is suspected. Which nursing priority is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rapidly lower blood pressure to a normal range using an unmonitored oral agent"
+        },
+        {
+          "id": "B",
+          "text": "Treat the presentation as uncomplicated essential hypertension"
+        },
+        {
+          "id": "C",
+          "text": "Encourage ambulation to reduce anxiety"
+        },
+        {
+          "id": "D",
+          "text": "Initiate emergency escalation, continuous monitoring, and prepare for urgent imaging and titratable anti-impulse therapy per team orders"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Acute aortic syndrome is a time-critical emergency. The patient requires immediate escalation, continuous hemodynamic and perfusion monitoring, urgent diagnostic imaging, and carefully titrated anti-impulse therapy under clinician direction. Abrupt, unmonitored normalization can compromise organ perfusion; treatment targets and agents depend on the clinical context.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Unmonitored oral therapy is too slow and may produce an uncontrolled pressure drop in a suspected aortic emergency."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "The abrupt pain and pulse/BP differential suggest an acute vascular emergency rather than uncomplicated chronic hypertension."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Ambulation is unsafe in a potentially unstable acute aortic syndrome."
+          }
+        ]
+      },
+      "clinicalPearl": "Suspected acute aortic syndrome requires monitored, titratable anti-impulse management—not casual rapid BP normalization.",
+      "references": [
+        {
+          "title": "2024 ESC Guidelines for the Management of Elevated Blood Pressure and Hypertension",
+          "organization": "European Society of Cardiology",
+          "year": 2024,
+          "url": "https://doi.org/10.1093/eurheartj/ehae178"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Acute aortic syndrome with severe hypertension and pulse/BP differential",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute cardiovascular deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0076",
+      "number": 76,
+      "title": "Cardiogenic shock with worsening end-organ perfusion",
+      "stem": "A patient with acute MI is receiving vasoactive support. Mean arterial pressure has increased, but urine output falls, lactate rises, and mentation worsens. What is the best interpretation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The higher pressure proves shock has resolved"
+        },
+        {
+          "id": "B",
+          "text": "The patient has persistent or worsening tissue hypoperfusion despite an improved pressure; urgently reassess cardiac output, cause, and support strategy"
+        },
+        {
+          "id": "C",
+          "text": "The lactate rise is expected and can be ignored after vasopressor initiation"
+        },
+        {
+          "id": "D",
+          "text": "Stop all monitoring because the target MAP has been reached"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Blood pressure is only one component of perfusion. Worsening oliguria, rising lactate, and altered mentation indicate persistent or worsening end-organ hypoperfusion despite a higher MAP. Reassess the patient, hemodynamics, rhythm, volume status, mechanical complications, and adequacy/risks of current support; escalate for advanced shock-team evaluation as appropriate.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "A higher MAP alone does not demonstrate adequate cardiac output or tissue oxygen delivery."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Lactate trends must be interpreted clinically; a rising value with oliguria and altered mentation is concerning, not dismissible."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Monitoring and reassessment are essential in evolving cardiogenic shock."
+          }
+        ]
+      },
+      "clinicalPearl": "Treat the perfusion picture, not the pressure number: trend mentation, urine output, lactate, skin perfusion, and hemodynamics.",
+      "references": [
+        {
+          "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+          "organization": "AHA/ACC/HFSA",
+          "year": 2022,
+          "url": "https://doi.org/10.1161/CIR.0000000000001063"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Cardiogenic shock with discordant MAP and tissue-perfusion markers",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute cardiovascular deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0077",
+      "number": 77,
+      "title": "Pacemaker failure to sense with inappropriate pacing",
+      "stem": "A patient with a permanent pacemaker reports palpitations. Telemetry shows pacing spikes occurring inappropriately during intrinsic QRS complexes, with intermittent competitive pacing. Which device problem should the nurse suspect?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Failure to sense intrinsic cardiac activity"
+        },
+        {
+          "id": "B",
+          "text": "Failure to capture"
+        },
+        {
+          "id": "C",
+          "text": "Normal demand pacing with appropriate inhibition"
+        },
+        {
+          "id": "D",
+          "text": "Battery depletion causing only a low pacing rate"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Failure to sense occurs when the pacemaker does not appropriately detect intrinsic cardiac depolarization and therefore fails to inhibit pacing when it should. Pacing spikes may appear inappropriately despite intrinsic beats. Assess hemodynamic stability, obtain/maintain rhythm documentation, notify the device/cardiology team promptly, and prepare for interrogation; unstable patients require immediate emergency management.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Failure to capture is suggested by a pacing spike not followed by the expected depolarization, not by inappropriate spikes over intrinsic beats."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Appropriate demand pacing should sense intrinsic activity and inhibit unnecessary pacing output."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Battery depletion more typically causes device alerts or loss/alteration of pacing, not this characteristic sensing failure."
+          }
+        ]
+      },
+      "clinicalPearl": "Failure to sense means the device misses intrinsic beats and may pace when pacing should have been inhibited.",
+      "references": [
+        {
+          "title": "2020 American Heart Association Guidelines for CPR and Emergency Cardiovascular Care",
+          "organization": "American Heart Association",
+          "year": 2020,
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Pacemaker malfunction: failure to sense intrinsic depolarization",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute cardiovascular deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0078",
+      "number": 78,
+      "title": "Heart transplant recipient with new bradyarrhythmia",
+      "stem": "A recent heart-transplant recipient develops new symptomatic bradycardia and hypotension. Which response is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assume the rhythm is benign because transplanted hearts are denervated"
+        },
+        {
+          "id": "B",
+          "text": "Treat with routine outpatient follow-up because transplant recipients cannot develop conduction disease"
+        },
+        {
+          "id": "C",
+          "text": "Escalate immediately, assess perfusion and reversible causes, and contact the transplant team for urgent evaluation and transplant-specific management"
+        },
+        {
+          "id": "D",
+          "text": "Delay intervention until the next scheduled endomyocardial biopsy"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Symptomatic bradycardia with hypotension is hemodynamically significant regardless of transplant status. Transplant recipients may develop sinus-node or AV conduction dysfunction, and denervation changes physiologic responses and medication considerations. Stabilize and monitor the patient, assess reversible causes, and urgently involve the transplant team for individualized management.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Denervation does not make symptomatic bradycardia benign or remove the need to assess perfusion."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Transplant recipients can develop clinically important conduction abnormalities and require urgent assessment when unstable."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "A scheduled biopsy is not a reason to delay emergency evaluation of hypotension and symptomatic bradycardia."
+          }
+        ]
+      },
+      "clinicalPearl": "Do not dismiss dysrhythmia after transplant: assess hemodynamic impact and involve the transplant team early.",
+      "references": [
+        {
+          "title": "2023 ISHLT Guidelines for the Care of Heart Transplant Recipients",
+          "organization": "International Society for Heart and Lung Transplantation",
+          "year": 2023,
+          "url": "https://www.ishlt.org/education-and-publications/standards-guidelines-detail/ishlt-guidelines-for-the-care-of-heart-transplant-recipients"
+        },
+        {
+          "title": "2020 American Heart Association Guidelines for CPR and Emergency Cardiovascular Care",
+          "organization": "American Heart Association",
+          "year": 2020,
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Heart transplant recipient with symptomatic bradycardia and hypotension",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute cardiovascular deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    }
+  ]
+}
