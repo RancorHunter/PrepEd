@@ -4,7 +4,7 @@ import { chromium } from "playwright";
 const baseURL = process.env.PREPED_URL || "http://127.0.0.1:4173";
 const sdk = `let user = null;
 const readUser = () => localStorage.getItem("preped:e2e-auth") === "1"
-  ? { id: "e2e-user", app_metadata: { username: "e2e_learner" }, user_metadata: { username: "e2e_learner" } }
+  ? { id: "e2e-user", app_metadata: { username: localStorage.getItem("preped:e2e-username") || "e2e_learner" }, user_metadata: { username: localStorage.getItem("preped:e2e-username") || "e2e_learner" } }
   : null;
 export function createClient() {
   user = readUser();
@@ -18,10 +18,11 @@ export function createClient() {
       const username = email.split("@")[0];
       user = { id: "test-user", app_metadata: { username }, user_metadata: { username } };
       localStorage.setItem("preped:e2e-auth", "1");
+      localStorage.setItem("preped:e2e-username", username);
       listener?.("SIGNED_IN", session());
       return { data: { user, session: session() }, error: null };
     },
-    async signOut() { user = null; localStorage.removeItem("preped:e2e-auth"); listener?.("SIGNED_OUT", null); return { error: null }; }
+    async signOut() { user = null; localStorage.removeItem("preped:e2e-auth"); localStorage.removeItem("preped:e2e-username"); listener?.("SIGNED_OUT", null); return { error: null }; }
   };
   const from = () => ({ select() { return this; }, eq() { return this; }, async maybeSingle() { return { data: null, error: null }; }, async upsert() { return { error: null }; } });
   return { auth, from };
