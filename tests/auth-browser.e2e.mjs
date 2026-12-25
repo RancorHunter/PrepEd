@@ -35,6 +35,10 @@ let registration = null;
 try {
   await context.route("https://esm.sh/@supabase/supabase-js@2.89.0", route => route.fulfill({ status: 200, contentType: "application/javascript", headers: { "Access-Control-Allow-Origin": "*" }, body: sdk }));
   await context.route("**/functions/v1/username-register", async route => {
+    if (route.request().method() === "OPTIONS") {
+      await route.fulfill({ status: 200, headers: { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Methods": "POST, OPTIONS", "Access-Control-Allow-Headers": "apikey, content-type" } });
+      return;
+    }
     registration = route.request().postDataJSON();
     await route.fulfill({ status: 201, contentType: "application/json", headers: { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Headers": "apikey, content-type" }, body: JSON.stringify({ created: true }) });
   });
