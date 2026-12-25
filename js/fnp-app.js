@@ -197,7 +197,7 @@ function startMode(mode) {
 }
 function renderQuestion(){
   const item=state.session[state.index]; if(!item)return;
-  const question=item.question; state.selected=state.responses[question.questionId]??null; state.submitted=Object.hasOwn(state.responses,question.questionId);
+  const question=item.question; state.selected=state.responses[question.questionId]??null; state.submitted=state.reviewMode||Object.hasOwn(state.responses,question.questionId);
   $("modePill").textContent=state.mode+(item.scoring==="simulated-pretest"?" · SIMULATED PRETEST":"");
   $("qMeta").textContent=question.taxonomy.subjectId+" · "+question.taxonomy.subtopic+" · "+question.taxonomy.difficulty;
   $("position").textContent=(state.index+1)+" / "+state.session.length;
@@ -224,7 +224,7 @@ function renderQuestion(){
 function renderFeedback(question,selected){
   const box=$("feedback");box.replaceChildren();
   const correct=selected===question.correctOptionId;
-  const heading=document.createElement("h3");heading.textContent=correct?"Correct":"Not quite — review the answer";box.append(heading);
+  const heading=document.createElement("h3");heading.textContent=correct?"Correct":selected?"Not quite — review the answer":"Not answered — review the answer";box.append(heading);
   const correctText=question.options.find(x=>x.id===question.correctOptionId)?.text||"";
   const rationale=document.createElement("p");rationale.textContent="Correct answer ("+(state.optionDisplay.get(question.correctOptionId)||question.correctOptionId)+"): "+correctText+". "+question.rationale.correctAnswer;box.append(rationale);
   const list=document.createElement("ul");
