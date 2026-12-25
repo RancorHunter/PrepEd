@@ -16,6 +16,76 @@ export function allocateDomainQuotas(domains, total) {
   return Object.fromEntries(shares.map(({ id, count }) => [id, count]));
 }
 
+/**
+ * Build a fixed-length Barkley practice exam using the question bank's
+ * actual subject distribution. Largest-remainder allocation guarantees an
+ * exact total while keeping each subject as close as possible to its share.
+ */
+export function buildProportionalMockExam(questions, subjects, {
+  totalItems = 100,
+  random = Math.random
+} = {}) {
+  if (!Array.isArray(questions) || !Array.isArray(subjects) || !subjects.length ||
+      !Number.isInteger(totalItems) || totalItems < subjects.length) {
+    throw new Error("Invalid questions, subjects, or mock-exam length");
+  }
+  const subjectIds = new Set(subjects.map(subject => subject.id));
+  if (subjectIds.size !== subjects.length || subjects.some(subject => !subject.id)) {
+    throw new Error("Mock-exam subjects must have unique IDs");
+  }
+  const seen = new Set();
+  const pools = new Map(subjects.map(subject => [subject.id, []]));
+  for (const question of questions) {
+    const id = question.questionId;
+    const subjectId = question.taxonomy?.subjectId;
+    if (!id || seen.has(id)) throw new Error("Question bank contains a missing or duplicate question ID");
+    seen.add(id);
+    if (!subjectIds.has(subjectId)) throw new Error("Question " + id + " has an unrecognized subject: " + subjectId);
+    pools.get(subjectId).push(question);
+  }
+  const counts = subjects.map(subject => ({
+    id: subject.id,
+    label: subject.label || subject.id,
+    count: pools.get(subject.id).length
+  }));
+  if (counts.some(subject => subject.count === 0)) {
+    throw new Error("Every Barkley subject must have eligible questions to be represented");
+  }
+  const bankTotal = questions.length;
+  if (bankTotal < totalItems) throw new Error("The eligible Barkley bank contains fewer than " + totalItems + " questions");
+  const allocation = counts.map((subject, index) => {
+    const exact = totalItems * subject.count / bankTotal;
+    const count = Math.floor(exact);
+    return { ...subject, index, exact, allocated: count, remainder: exact - count };
+  });
+  let remaining = totalItems - allocation.reduce((sum, item) => sum + item.allocated, 0);
+  [...allocation].sort((a, b) => b.remainder - a.remainder || a.index - b.index)
+    .slice(0, remaining).forEach(item => { allocation[item.index].allocated += 1; });
+  if (allocation.some(item => item.allocated < 1)) {
+    throw new Error("The 100-question allocation cannot represent every Barkley subject");
+  }
+  const selected = [];
+  for (const subject of allocation) {
+    selected.push(...shuffle(pools.get(subject.id), random).slice(0, subject.allocated)
+      .map(question => ({ question, scoring: "scored" })));
+  }
+  const items = shuffle(selected, random).map((item, index) => ({ ...item, position: index + 1 }));
+  return {
+    certificationId: "barkley-prep",
+    totalItems,
+    durationMinutes: null,
+    scoredItems: totalItems,
+    simulatedPretestItems: 0,
+    items,
+    subjectDistribution: allocation.map(({ id, label, count, allocated }) => ({
+      id, label, bankCount: count,
+      percentage: Math.round(count / bankTotal * 10000) / 100,
+      mockCount: allocated
+    })),
+    notice: "100-question proportional Barkley practice exam. Subject weights reflect the current eligible question bank."
+  };
+}
+
 function allocateAANPCBMarginals(eligible, blueprint, domainQuotas, ageQuotas, random) {
   const domainIds = blueprint.domains.map(domain => domain.id);
   const ageIds = blueprint.ageDistribution.map(age => age.id);
