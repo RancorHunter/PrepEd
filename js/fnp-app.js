@@ -72,7 +72,9 @@ function populateSubjectBrowser(){
     row.setAttribute("aria-label","Open "+category.label+" subject");
     row.title="View study options for "+category.label;
     const name=document.createElement("span");name.textContent=category.label;
-    row.append(name);
+    const progress=document.createElement("b");progress.className="subject-progress";progress.dataset.subjectProgress=category.id;
+    progress.textContent="0/0";
+    row.append(name,progress);
     row.addEventListener("click",()=>showSubjectDetail(category));
     container.append(row);
     const option=document.createElement("option");option.value=category.id;option.textContent=category.label;subject.append(option);
@@ -261,9 +263,29 @@ function finishSession(timeExpired=false){
   $("reviewMissed").hidden=!getProgressSummary({examId:state.examId}).missedQuestionIds.length;
   renderProgress();updateMetrics();$("results").scrollIntoView({behavior:"smooth",block:"start"});
 }
+function renderSubjectProgress(){
+  const summary=getProgressSummary({examId:state.examId});
+  const categories=state.examId==="cmc"
+    ? (state.blueprints.cmc?.domains||[]).map(domain=>({id:domain.id,label:domain.label}))
+    : state.examId==="barkley-prep" ? barkleySubjectCategories() : (state.metadata?.categories||[]);
+  for(const category of categories){
+    const row=$("categories").querySelector('[data-subject-id="'+category.id+'"]');
+    if(!row)continue;
+    const available=pool({subjectIds:[category.id]});
+    const availableIds=new Set(available.map(question=>question.questionId));
+    const completedIds=new Set(summary.bySubject[category.id]?.completedQuestionIds||[]);
+    let completed=0;
+    for(const id of completedIds)if(availableIds.has(id))completed++;
+    const counter=row.querySelector("[data-subject-progress]");
+    if(counter)counter.textContent=completed+"/"+available.length;
+    row.setAttribute("aria-label",category.label+" "+completed+" of "+available.length+" questions completed");
+    row.title=category.label+" · "+completed+"/"+available.length+" questions completed";
+  }
+}
 function updateMetrics(){
   const summary=getProgressSummary({examId:state.examId});$("attemptCount").textContent=String(summary.attempts);$("accuracy").textContent=summary.attempts?summary.accuracyPercent+"%":"—";$("missedCount").textContent=String(summary.missedQuestionIds.length);
   $("bankCount").textContent=String(pool().length);
+  renderSubjectProgress();
 }
 function renderProgress(){
   const summary=getProgressSummary({examId:state.examId}),bookmarks=getBookmarkedQuestionIds(state.examId),history=getExamHistory(state.examId);
