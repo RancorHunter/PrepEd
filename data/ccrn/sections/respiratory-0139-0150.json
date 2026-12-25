@@ -1,0 +1,792 @@
+{
+  "sectionId": "respiratory",
+  "sectionLabel": "Respiratory",
+  "targetQuestions": 72,
+  "completedQuestions": 72,
+  "questionRange": {
+    "first": 139,
+    "last": 150
+  },
+  "questions": [
+    {
+      "questionId": "CCRN-ADULT-0139",
+      "number": 139,
+      "title": "ARDS after initial septic shock resuscitation: fluid strategy",
+      "stem": "A patient with sepsis-associated ARDS has received initial resuscitation. Perfusion has stabilized, but the patient remains markedly fluid positive with worsening oxygenation and bilateral pulmonary edema. Which strategy should the team consider?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A conservative fluid strategy after shock stabilization, with ongoing perfusion and renal monitoring"
+        },
+        {
+          "id": "B",
+          "text": "Routine additional large-volume boluses despite adequate perfusion"
+        },
+        {
+          "id": "C",
+          "text": "Withhold all nutrition and medications to reduce fluid intake"
+        },
+        {
+          "id": "D",
+          "text": "Give colloid solely to normalize serum albumin"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "After shock is stabilized, a conservative fluid strategy in ARDS can improve oxygenation and ventilator-free days by limiting avoidable fluid accumulation. Continue to monitor perfusion, renal function, electrolytes, and hemodynamic tolerance; do not apply fluid restriction indiscriminately during ongoing shock.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Additional large boluses without evidence of hypoperfusion can worsen pulmonary edema and oxygenation."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Withholding nutrition and necessary medications is not an evidence-based fluid strategy."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Albumin concentration alone is not an indication for colloid administration and does not establish a need to normalize the laboratory value."
+          }
+        ]
+      },
+      "clinicalPearl": "Once shock is controlled, avoid unnecessary positive fluid balance in ARDS while monitoring organ perfusion.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1164/rccm.202311-2011ST",
+          "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
+          "organization": "American Thoracic Society",
+          "year": 2024
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "ARDS after initial septic shock resuscitation: fluid strategy",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0140",
+      "number": 140,
+      "title": "Ventilator-associated pneumonia prevention bundle adherence",
+      "stem": "A mechanically ventilated patient is stable. The nurse reviews the unit's VAP-prevention practices. Which intervention is an evidence-based component of prevention?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Routine scheduled ventilator circuit changes every shift"
+        },
+        {
+          "id": "B",
+          "text": "Routine prophylactic systemic antibiotics for all ventilated patients"
+        },
+        {
+          "id": "C",
+          "text": "Keeping the head of bed flat unless feeding is in progress"
+        },
+        {
+          "id": "D",
+          "text": "Regular assessment for readiness to liberate from ventilation, with minimizing unnecessary sedation and appropriate oral care"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "VAP prevention is multifactorial. Avoid unnecessary intubation and shorten ventilation duration through daily assessment of readiness to wean, use appropriate sedation strategies, provide oral care, and follow institutional infection-prevention bundles. Routine circuit changes and prophylactic systemic antibiotics are not recommended as blanket measures.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Routine circuit changes can increase circuit manipulation and are not recommended at fixed short intervals absent a clinical indication."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Routine systemic antibiotics for all ventilated patients promote antimicrobial resistance and are not a standard VAP-prevention measure."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Flat positioning increases aspiration risk; head-of-bed elevation is commonly used when not contraindicated."
+          }
+        ]
+      },
+      "clinicalPearl": "The most effective VAP prevention includes reducing ventilation duration and following evidence-based infection-prevention practices.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1093/cid/ciw353",
+          "title": "Management of Adults With Hospital-acquired and Ventilator-associated Pneumonia: 2016 Clinical Practice Guidelines",
+          "organization": "IDSA/ATS",
+          "year": 2016
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Ventilator-associated pneumonia prevention bundle adherence",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0141",
+      "number": 141,
+      "title": "Pleural infection with loculated empyema",
+      "stem": "A patient with pneumonia remains febrile despite antibiotics. Imaging shows a loculated pleural collection, and pleural fluid is purulent. What is the priority treatment principle?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Continue the same antibiotics without drainage because pus is expected"
+        },
+        {
+          "id": "B",
+          "text": "Provide appropriate antimicrobial therapy and prompt pleural source control, commonly with drainage and specialist evaluation"
+        },
+        {
+          "id": "C",
+          "text": "Use diuretics as the primary treatment"
+        },
+        {
+          "id": "D",
+          "text": "Delay intervention until the patient develops shock"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Frank pus in the pleural space indicates empyema, which generally requires antimicrobial therapy plus drainage for source control. Loculations may require image-guided catheter placement, intrapleural therapy, or surgical evaluation depending on response and anatomy.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Antibiotics alone often fail to achieve source control in established empyema; purulent pleural fluid requires drainage assessment."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Diuresis does not drain infected pleural material or provide source control."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Waiting for shock allows a serious infection to progress and is not appropriate."
+          }
+        ]
+      },
+      "clinicalPearl": "Empyema requires antibiotics and pleural source control; loculations may need advanced drainage strategies.",
+      "references": [
+        {
+          "url": "https://www.brit-thoracic.org.uk/clinical-resources/guidelines/pleural-disease-full-guideline/",
+          "title": "British Thoracic Society Guideline for Pleural Disease",
+          "organization": "British Thoracic Society",
+          "year": 2023
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Pleural infection with loculated empyema",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0142",
+      "number": 142,
+      "title": "Ventilator high-pressure alarm with patient biting the endotracheal tube",
+      "stem": "A ventilated patient becomes agitated and bites the endotracheal tube. The high-pressure alarm sounds, and delivered tidal volume falls. What is the nurse's priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Silence the alarm and leave the bedside"
+        },
+        {
+          "id": "B",
+          "text": "Increase the ventilator pressure limit without assessment"
+        },
+        {
+          "id": "C",
+          "text": "Assess the patient and airway, relieve tube obstruction safely, and call for respiratory support while ensuring adequate ventilation"
+        },
+        {
+          "id": "D",
+          "text": "Disconnect the ventilator and leave the patient without support"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "A high-pressure alarm with biting and reduced delivered volume suggests an acute airway obstruction. Assess the patient immediately, call for assistance, address biting and tube patency using appropriate measures, and provide manual ventilation if effective ventilation cannot be restored promptly.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Alarms indicate a potentially serious loss of ventilation and should not simply be silenced."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Increasing the pressure limit may conceal the problem and does not relieve the physical obstruction."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Leaving the patient disconnected without providing ventilation creates immediate risk of hypoxemia."
+          }
+        ]
+      },
+      "clinicalPearl": "Respond to ventilator alarms by assessing the patient and restoring effective ventilation, not by silencing or bypassing alarms.",
+      "references": [
+        {
+          "url": "https://www.aarc.org/resources/clinical-resources/",
+          "title": "Clinical Resources: Patient-Ventilator Assessment and Management",
+          "organization": "American Association for Respiratory Care",
+          "year": 2024
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Ventilator high-pressure alarm with patient biting the endotracheal tube",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0143",
+      "number": 143,
+      "title": "COPD exacerbation with acute respiratory acidosis and NIV indication",
+      "stem": "A patient with COPD exacerbation remains tachypneic after initial bronchodilator and medical therapy. ABG shows pH 7.28 and PaCO2 68 mm Hg. The patient is awake, cooperative, and hemodynamically stable. Which intervention should the nurse anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Noninvasive ventilation with close reassessment of gas exchange, work of breathing, and tolerance"
+        },
+        {
+          "id": "B",
+          "text": "Immediate discharge because the patient is awake"
+        },
+        {
+          "id": "C",
+          "text": "Routine sedation before initiating NIV"
+        },
+        {
+          "id": "D",
+          "text": "Withhold ventilatory support until pH falls below 7.10"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Acute hypercapnic respiratory acidosis in a cooperative patient with COPD is a common indication for bilevel NIV, provided there are no contraindications. Reassess early for improvement; worsening acidosis, altered mental status, secretion burden, or instability should prompt escalation.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "The patient has significant acute respiratory acidosis and requires ongoing treatment and monitoring, not discharge."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Sedation can impair airway protection and ventilatory drive; it is not routinely given to facilitate NIV."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Waiting for profound acidemia risks delayed treatment and respiratory deterioration."
+          }
+        ]
+      },
+      "clinicalPearl": "In acute COPD exacerbation with hypercapnic acidosis, initiate NIV when appropriate and reassess promptly for failure.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1164/rccm.201703-0548ST",
+          "title": "Official ERS/ATS Clinical Practice Guidelines: Noninvasive Ventilation for Acute Respiratory Failure",
+          "organization": "ERS/ATS",
+          "year": 2017
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "COPD exacerbation with acute respiratory acidosis and NIV indication",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0144",
+      "number": 144,
+      "title": "Acute respiratory failure with suspected pulmonary edema and frothy sputum",
+      "stem": "A patient with acute decompensated heart failure develops severe dyspnea, pink frothy sputum, diffuse crackles, and hypoxemia. Blood pressure is markedly elevated. Which intervention is most appropriate to anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Large-volume fluid resuscitation"
+        },
+        {
+          "id": "B",
+          "text": "Routine antibiotics before any assessment"
+        },
+        {
+          "id": "C",
+          "text": "Place the patient flat and delay oxygen support"
+        },
+        {
+          "id": "D",
+          "text": "Rapid respiratory support and treatment of hypertensive cardiogenic pulmonary edema, with close hemodynamic monitoring"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "The presentation is consistent with acute cardiogenic pulmonary edema. Support oxygenation and ventilation, consider noninvasive positive-pressure support when appropriate, and treat the precipitating hemodynamic problem, including hypertensive afterload excess, while monitoring closely for deterioration.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Fluid loading can worsen pulmonary congestion in hypertensive cardiogenic edema unless there is a separate indication for volume."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Antibiotics do not treat cardiogenic pulmonary edema and should be based on evidence of infection."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Flat positioning and delayed oxygenation worsen respiratory distress and do not address the emergency."
+          }
+        ]
+      },
+      "clinicalPearl": "Acute hypertensive cardiogenic pulmonary edema requires rapid oxygenation/ventilatory support and cause-directed hemodynamic treatment.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1161/CIR.0000000000001063",
+          "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+          "organization": "AHA/ACC/HFSA",
+          "year": 2022
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Acute respiratory failure with suspected pulmonary edema and frothy sputum",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0145",
+      "number": 145,
+      "title": "Acute pulmonary embolism with worsening hypoxemia but preserved blood pressure",
+      "stem": "A patient with confirmed pulmonary embolism is normotensive but has increasing oxygen needs and evidence of RV strain. Which action is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Discharge the patient because blood pressure is normal"
+        },
+        {
+          "id": "B",
+          "text": "Continue risk stratification and close monitoring while initiating indicated anticoagulation; escalate if hemodynamic deterioration occurs"
+        },
+        {
+          "id": "C",
+          "text": "Administer systemic thrombolysis routinely to every patient with RV strain"
+        },
+        {
+          "id": "D",
+          "text": "Encourage vigorous ambulation during worsening hypoxemia"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "A normotensive patient with RV strain may be at increased risk and requires risk stratification, appropriate anticoagulation, and close monitoring. Routine systemic thrombolysis is not recommended for all intermediate-risk patients because bleeding risk may outweigh benefit; rescue reperfusion is considered if hemodynamic deterioration occurs.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Normal blood pressure does not eliminate risk when RV strain and worsening oxygenation are present."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "This describes appropriate monitoring and treatment for a patient who is not currently in shock."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Routine thrombolysis in all normotensive patients with RV strain exposes many patients to major bleeding without established net benefit."
+          }
+        ]
+      },
+      "clinicalPearl": "For normotensive PE with RV strain, anticoagulate and monitor closely; reserve rescue reperfusion for deterioration.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1093/eurheartj/ehz405",
+          "title": "2019 ESC Guidelines for the Diagnosis and Management of Acute Pulmonary Embolism",
+          "organization": "European Society of Cardiology",
+          "year": 2019
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Acute pulmonary embolism with worsening hypoxemia but preserved blood pressure",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0146",
+      "number": 146,
+      "title": "ARDS with refractory hypoxemia and prone-positioning readiness",
+      "stem": "A patient with severe ARDS is being prepared for prone positioning. Which safety action is most important before turning?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Remove the endotracheal tube to prevent pressure injury"
+        },
+        {
+          "id": "B",
+          "text": "Disconnect all invasive lines and drains"
+        },
+        {
+          "id": "C",
+          "text": "Coordinate a trained team, secure the airway and lines, protect pressure points, and verify emergency equipment and monitoring"
+        },
+        {
+          "id": "D",
+          "text": "Turn the patient rapidly without a pre-turn checklist"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Proning requires coordinated team preparation to prevent accidental extubation, line or drain displacement, pressure injury, and hemodynamic compromise. Secure the airway and devices, assign roles, protect pressure points, maintain monitoring, and use a standardized checklist.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Removing a secure endotracheal tube would create a dangerous loss of airway in a patient with severe respiratory failure."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Lines and drains must be secured and managed, not indiscriminately disconnected."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "An unplanned rapid turn increases risk of airway/device displacement and injury."
+          }
+        ]
+      },
+      "clinicalPearl": "Safe proning depends on team coordination, airway/device security, pressure protection, and continuous monitoring.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1164/rccm.202311-2011ST",
+          "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
+          "organization": "American Thoracic Society",
+          "year": 2024
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "ARDS with refractory hypoxemia and prone-positioning readiness",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0147",
+      "number": 147,
+      "title": "Acute respiratory failure after extubation with stridor",
+      "stem": "A patient develops inspiratory stridor, suprasternal retractions, and worsening hypoxemia shortly after extubation. What is the priority response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Offer oral fluids and reassess in one hour"
+        },
+        {
+          "id": "B",
+          "text": "Assume anxiety and administer an anxiolytic without airway assessment"
+        },
+        {
+          "id": "C",
+          "text": "Encourage coughing and ambulation"
+        },
+        {
+          "id": "D",
+          "text": "Recognize possible upper-airway obstruction, summon immediate airway support, provide oxygen, and prepare for urgent intervention"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Stridor and increased work of breathing after extubation suggest upper-airway obstruction, such as laryngeal edema. This is an airway emergency. Call for immediate help, support oxygenation, assess severity, and prepare for appropriate airway intervention; do not delay while treating presumed anxiety.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Oral intake is unsafe during acute respiratory distress and delays airway management."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Anxiolysis can worsen respiratory compromise and does not treat mechanical upper-airway obstruction."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Ambulation and coughing do not resolve acute upper-airway obstruction and may worsen distress."
+          }
+        ]
+      },
+      "clinicalPearl": "Post-extubation stridor with distress is an airway emergency requiring immediate escalation, not watchful waiting.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1007/s00134-017-4911-5",
+          "title": "ATS/CHEST Clinical Practice Guideline: Liberation from Mechanical Ventilation in Critically Ill Adults",
+          "organization": "ATS/CHEST",
+          "year": 2017
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Acute respiratory failure after extubation with stridor",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0148",
+      "number": 148,
+      "title": "Ventilated patient with auto-PEEP and hemodynamic compromise",
+      "stem": "A mechanically ventilated patient with severe obstructive lung disease has expiratory flow that does not return to baseline before the next breath. Blood pressure falls and intrinsic PEEP is elevated. Which intervention should the nurse anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Increase expiratory time by reducing respiratory rate and addressing airflow obstruction; assess for dynamic hyperinflation"
+        },
+        {
+          "id": "B",
+          "text": "Increase respiratory rate to shorten total ventilation time"
+        },
+        {
+          "id": "C",
+          "text": "Increase tidal volume to improve oxygenation"
+        },
+        {
+          "id": "D",
+          "text": "Add external PEEP without assessing intrinsic PEEP or hemodynamics"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Incomplete exhalation causes dynamic hyperinflation and auto-PEEP, which can impair venous return and cause hypotension. Lengthen expiratory time, reduce minute ventilation as appropriate, treat bronchospasm, and monitor hemodynamics. Ventilator adjustments must be individualized with the respiratory/critical-care team.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "A higher rate shortens expiratory time and worsens air trapping and auto-PEEP."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Higher tidal volume increases the volume that must be exhaled and may worsen dynamic hyperinflation."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "External PEEP requires careful assessment and titration; indiscriminate increases can worsen hyperinflation and hemodynamic compromise."
+          }
+        ]
+      },
+      "clinicalPearl": "Auto-PEEP with hypotension requires longer expiratory time and treatment of obstruction to reduce dynamic hyperinflation.",
+      "references": [
+        {
+          "url": "https://goldcopd.org/2025-gold-report/",
+          "title": "Global Strategy for the Diagnosis, Management, and Prevention of Chronic Obstructive Pulmonary Disease",
+          "organization": "Global Initiative for Chronic Obstructive Lung Disease",
+          "year": 2025
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Ventilated patient with auto-PEEP and hemodynamic compromise",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0149",
+      "number": 149,
+      "title": "Pneumonia with worsening oxygenation and sepsis-associated respiratory failure",
+      "stem": "A patient admitted with severe pneumonia develops increasing oxygen requirements, confusion, and hypotension. What is the best immediate nursing priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Focus on completing routine documentation before escalation"
+        },
+        {
+          "id": "B",
+          "text": "Activate the sepsis/rapid-response pathway, support oxygenation and perfusion, and facilitate prompt cultures and antimicrobials without avoidable delay"
+        },
+        {
+          "id": "C",
+          "text": "Wait for chest CT to confirm the extent of pneumonia"
+        },
+        {
+          "id": "D",
+          "text": "Restrict all fluids regardless of perfusion status"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "The patient has signs of evolving sepsis with respiratory failure and shock. Escalate immediately, support airway/breathing/circulation, obtain cultures when feasible without delaying prompt antimicrobials, and initiate hemodynamic assessment and treatment with frequent reassessment.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Documentation must not delay emergency escalation and stabilization."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "This is the appropriate time-critical response to suspected sepsis with respiratory and circulatory deterioration."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "CT is not required before treating suspected sepsis and may delay stabilization and antimicrobials."
+          }
+        ]
+      },
+      "clinicalPearl": "When pneumonia progresses to sepsis and respiratory failure, escalate immediately and do not delay antimicrobials for imaging.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1007/s00134-021-06506-y",
+          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021",
+          "organization": "SCCM/ESICM",
+          "year": 2021
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Pneumonia with worsening oxygenation and sepsis-associated respiratory failure",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0150",
+      "number": 150,
+      "title": "Acute hypoxemia from suspected pulmonary shunt",
+      "stem": "A patient with extensive bilateral alveolar consolidation remains severely hypoxemic despite supplemental oxygen. Which physiologic explanation best accounts for limited response to increased FiO2?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Increased dead-space ventilation alone"
+        },
+        {
+          "id": "B",
+          "text": "A reduced metabolic rate causing low oxygen demand"
+        },
+        {
+          "id": "C",
+          "text": "Blood traversing nonventilated but perfused alveoli creates an intrapulmonary shunt"
+        },
+        {
+          "id": "D",
+          "text": "Excessive hemoglobin concentration prevents oxygen diffusion"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "With a true intrapulmonary shunt, blood passes through perfused alveoli that are not ventilated, so increasing inspired oxygen has limited ability to correct hypoxemia. Treat the underlying alveolar process and use appropriate ventilatory strategies to recruit and support lung units while avoiding injurious pressures.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Dead space is ventilation without perfusion and does not explain the classic refractory hypoxemia pattern of shunt."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Metabolic rate does not explain severe oxygenation failure in the presence of bilateral consolidation."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Hemoglobin concentration does not create an intrapulmonary shunt or explain poor response to supplemental oxygen."
+          }
+        ]
+      },
+      "clinicalPearl": "Shunt physiology causes hypoxemia that responds poorly to oxygen because perfused blood bypasses ventilated alveoli.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1164/rccm.202311-2011ST",
+          "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
+          "organization": "American Thoracic Society",
+          "year": 2024
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Acute hypoxemia from suspected pulmonary shunt",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    }
+  ]
+}
