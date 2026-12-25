@@ -1,3 +1,9 @@
+> **Current-state correction — 2026-12-25:** The dated inventory, branch, commit, and question totals in the historical tracker below are superseded. The authoritative production branch is `Unified-PrepEd-release`, currently deployed at `849b27aba8a8b02d851b24ba316ae6ccc70518c0`. Current bank totals are FNP 1,093 (shared by FNP-C/FNP-BC), AACN CMC 1,030, and Barkley 553 — 2,676 unique question records across the three banks. Current item-level registers cover all records: FNP 1,093 (1,080 approved, 13 corrected), CMC 1,030 approved, and Barkley 553 (550 corrected/verified, 3 verified without changes); each register reports zero further-review items. Current FNP and CMC reference audits report zero pending currency-review items. See [the current production-readiness baseline](production-readiness-current.md) and the authoritative registers under `data/audits/`.
+>
+> The remainder of this file is retained as historical audit provenance and must not be read as the current production inventory or branch status.
+>
+> ---
+>
 # Four-certification individual content audit — authoritative closeout tracker
 
 **Last reconciled:** 2026-12-24  
