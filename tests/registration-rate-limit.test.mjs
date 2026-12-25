@@ -4,7 +4,7 @@ import { readFile } from "node:fs/promises";
 
 test("username registration uses an atomic persistent database limiter, not per-instance memory", async () => {
   const edge = await readFile(new URL("../supabase/functions/username-register/index.ts", import.meta.url), "utf8");
-  const migration = await readFile(new URL("../supabase/migrations/20261225190000_registration_rate_limit.sql", import.meta.url), "utf8");
+  const migration = await readFile(new URL("../supabase/migrations/20261225055558_registration_rate_limit.sql", import.meta.url), "utf8");
 
   assert.match(edge, /admin\.rpc\(\s*"consume_registration_attempt"/);
   assert.match(edge, /p_max_attempts:\s*5/);
