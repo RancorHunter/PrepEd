@@ -1,0 +1,67 @@
+import assert from "node:assert/strict";
+import { chromium } from "playwright";
+
+const baseURL = process.env.PREPED_URL || "http://127.0.0.1:4173";
+const sdk = `let user = null;
+const readUser = () => localStorage.getItem("preped:e2e-auth") === "1"
+  ? { id: "e2e-user", app_metadata: { username: "e2e_learner" }, user_metadata: { username: "e2e_learner" } }
+  : null;
+export function createClient() {
+  user = readUser();
+  let listener = null;
+  const session = () => user ? { access_token: "test-access", refresh_token: "test-refresh", user } : null;
+  const auth = {
+    onAuthStateChange(fn) { listener = fn; return { data: { subscription: { unsubscribe() {} } } }; },
+    async getSession() { user = readUser(); return { data: { session: session() }, error: null }; },
+    async signInWithPassword({ email, password }) {
+      if (password === "wrong-password") return { data: { user: null, session: null }, error: { message: "Invalid login credentials" } };
+      const username = email.split("@")[0];
+      user = { id: "test-user", app_metadata: { username }, user_metadata: { username } };
+      localStorage.setItem("preped:e2e-auth", "1");
+      listener?.("SIGNED_IN", session());
+      return { data: { user, session: session() }, error: null };
+    },
+    async signOut() { user = null; localStorage.removeItem("preped:e2e-auth"); listener?.("SIGNED_OUT", null); return { error: null }; }
+  };
+  const from = () => ({ select() { return this; }, eq() { return this; }, async maybeSingle() { return { data: null, error: null }; }, async upsert() { return { error: null }; } });
+  return { auth, from };
+}`;
+const browser = await chromium.launch({ headless: true });
+const context = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+const page = await context.newPage();
+const errors = [];
+page.on("pageerror", error => errors.push(error.message));
+let registration = null;
+try {
+  await context.route("https://esm.sh/@supabase/supabase-js@2.89.0", route => route.fulfill({ status: 200, contentType: "application/javascript", body: sdk }));
+  await context.route("**/functions/v1/username-register", async route => {
+    registration = route.request().postDataJSON();
+    await route.fulfill({ status: 201, contentType: "application/json", body: JSON.stringify({ created: true }) });
+  });
+  await page.goto(baseURL + "/fnp.html", { waitUntil: "networkidle" });
+  await page.locator("#authDialog[open]").waitFor();
+  assert.equal(await page.locator("#learnerApp").isHidden(), true, "learner features are blocked before authentication");
+  assert.equal(await page.locator("#authGate").isVisible(), true, "unauthenticated visitors see the account gate");
+  assert.equal(await page.locator("#authEmail").count(), 0, "email is not required");
+  await page.locator("#authModeToggle").click();
+  assert.equal(await page.locator("#authTitle").textContent(), "Create your PrepEd account");
+  await page.locator("#authUsername").fill("  Test_Learner  ");
+  await page.locator("#authPassword").fill("valid-password-for-test");
+  await page.locator("#authSubmit").click();
+  await page.waitForFunction(() => !document.querySelector("#learnerApp")?.hidden);
+  assert.deepEqual(registration, { username: "test_learner", password: "valid-password-for-test" });
+  assert.equal(await page.locator("#accountOpen").textContent(), "test_learner");
+  await page.reload({ waitUntil: "networkidle" });
+  await page.waitForFunction(() => !document.querySelector("#learnerApp")?.hidden);
+  assert.equal(await page.locator("#accountOpen").textContent(), "test_learner", "session restores after reload");
+  await page.locator("#accountOpen").click();
+  await page.locator("#signOut").click();
+  await page.waitForFunction(() => document.querySelector("#learnerApp")?.hidden);
+  assert.equal(await page.locator("#authGate").isVisible(), true, "logout returns to the protected gate");
+  assert.equal(await page.locator("#authDialog[open]").count(), 1);
+  assert.deepEqual(errors, [], "authentication screens have no browser runtime errors");
+  process.stdout.write("Username-auth browser checks passed (Supabase network calls mocked).\\n");
+} finally {
+  await context.close();
+  await browser.close();
+}
