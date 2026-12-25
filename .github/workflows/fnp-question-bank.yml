@@ -97,7 +97,7 @@ jobs:
           PREPED_URL: http://127.0.0.1:4173
         run: npm run test:preview-smoke
       - name: Run production-hosted acceptance smoke tests
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' || github.event_name == 'push'
         env:
           PREPED_URL: https://preped.onrender.com
         run: |
