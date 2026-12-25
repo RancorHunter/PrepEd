@@ -91,7 +91,7 @@ export async function initializeUsernameAuth({
   const message=byId("authMessage"),submitButton=byId("authSubmit"),modeButton=byId("authModeToggle");
   const signedControls=byId("signedInControls"),signedUsername=byId("signedInUsername");
   const closeButton=byId("authClose"),signOutButton=byId("signOut");
-  const learnerApp=byId("learnerApp"),authGate=byId("authGate"),gateOpen=byId("authGateOpen");
+  const learnerApp=byId("learnerApp"),authGate=byId("authGate"),gateOpen=byId("authGateOpen"),headerControls=byId("learnerHeaderControls");
   const title=byId("authTitle"),description=byId("authDescription");
   let client=null,user=null,syncTimer=null,syncInFlight=false,syncPending=false,mode="signin";
 
@@ -119,6 +119,7 @@ export async function initializeUsernameAuth({
     if(submitButton)submitButton.hidden=Boolean(user);
     if(modeButton)modeButton.hidden=Boolean(user);
     if(learnerApp)learnerApp.hidden=!user;
+    if(headerControls)headerControls.hidden=!user;
     if(authGate)authGate.hidden=Boolean(user);
     const syncNote=byId("progressSyncNote");
     if(syncNote)syncNote.textContent=user?"Signed in · checking cloud progress…":"Sign in to access the learner application and sync progress across devices.";
