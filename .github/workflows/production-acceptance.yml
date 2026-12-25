@@ -1,0 +1,62 @@
+name: PrepEd production acceptance
+
+on:
+  workflow_run:
+    workflows:
+      - PrepEd question-bank validation
+    types:
+      - completed
+    branches:
+      - Unified-PrepEd-release
+
+permissions:
+  contents: read
+
+concurrency:
+  group: preped-production-acceptance
+  cancel-in-progress: false
+
+jobs:
+  production-browser-acceptance:
+    if: ${{ github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      PREPED_URL: https://preped.onrender.com
+    steps:
+      - name: Check out the exact validated release commit
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install locked dependencies
+        run: npm ci
+      - name: Install Chromium
+        run: node node_modules/playwright/cli.js install --with-deps chromium
+      - name: Wait for Render to publish the validated release
+        run: |
+          for i in $(seq 1 36); do
+            if curl -fsS --max-time 10 "$PREPED_URL/fnp.html" -o /tmp/preped-live.html &&
+              grep -q -- '--focus:#286b96' /tmp/preped-live.html; then
+              echo "The validated release UI is live."
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "The validated release UI was not observed on production within six minutes."
+          exit 1
+      - name: Verify production security response headers
+        run: |
+          headers="$(curl -fsSI --max-time 15 "$PREPED_URL/fnp.html" | tr -d '\r')"
+          printf '%s\n' "$headers"
+          for header in content-security-policy strict-transport-security x-content-type-options x-frame-options referrer-policy permissions-policy; do
+            if ! printf '%s\n' "$headers" | grep -Eiq "^$header:"; then
+              echo "Missing production response header: $header"
+              exit 1
+            fi
+          done
+      - name: Run production-hosted certification, study-flow, keyboard, and mobile smoke tests
+        run: npm run test:preview-smoke
