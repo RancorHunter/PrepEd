@@ -558,14 +558,14 @@ try{
   assert.equal(await barkleyReopened.locator("#progressDetails").textContent(),barkleyBeforeReopen.details);
   // Starting a fresh Barkley mock after completion must create a new exam and persist it.
   await barkleyReopened.locator('[data-mode="mock"]').click();
-  await barkleyReopened.waitForFunction(()=>document.querySelector("#position")?.textContent==="1 / 553");
+  await barkleyReopened.waitForFunction(()=>document.querySelector("#position")?.textContent==="1 / 100");
   const restartedAt=await barkleyReopened.evaluate(()=>JSON.parse(localStorage.getItem("preped:fnp:v1:activeSession:barkley-prep")).startedAt);
   await barkleyReopened.close();
   const restartedBarkley=await context.newPage();
   await restartedBarkley.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
   await restartedBarkley.locator("#questionArea.active").waitFor();
   assert.equal(await restartedBarkley.locator("#examSelect").inputValue(),"barkley-prep");
-  assert.equal(await restartedBarkley.locator("#position").textContent(),"1 / 553","a restarted Barkley mock remains recoverable after reopening");
+  assert.equal(await restartedBarkley.locator("#position").textContent(),"1 / 100","a restarted Barkley mock remains recoverable after reopening");
   assert.equal(await restartedBarkley.evaluate(()=>JSON.parse(localStorage.getItem("preped:fnp:v1:activeSession:barkley-prep")).startedAt),restartedAt);
   await restartedBarkley.close();
 
