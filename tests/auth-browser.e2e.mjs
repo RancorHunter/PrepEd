@@ -33,10 +33,10 @@ const errors = [];
 page.on("pageerror", error => errors.push(error.message));
 let registration = null;
 try {
-  await context.route("https://esm.sh/@supabase/supabase-js@2.89.0", route => route.fulfill({ status: 200, contentType: "application/javascript", body: sdk }));
+  await context.route("https://esm.sh/@supabase/supabase-js@2.89.0", route => route.fulfill({ status: 200, contentType: "application/javascript", headers: { "Access-Control-Allow-Origin": "*" }, body: sdk }));
   await context.route("**/functions/v1/username-register", async route => {
     registration = route.request().postDataJSON();
-    await route.fulfill({ status: 201, contentType: "application/json", body: JSON.stringify({ created: true }) });
+    await route.fulfill({ status: 201, contentType: "application/json", headers: { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Headers": "apikey, content-type" }, body: JSON.stringify({ created: true }) });
   });
   await page.goto(baseURL + "/fnp.html", { waitUntil: "networkidle" });
   await page.locator("#authDialog[open]").waitFor();
