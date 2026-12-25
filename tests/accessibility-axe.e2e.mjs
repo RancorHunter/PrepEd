@@ -104,7 +104,7 @@ try {
   for (let index = 0; index < 10; index++) {
     await page.locator("#options .option").first().click();
     await page.locator("#submit").click();
-    if (index < 9) await page.locator("#next").click();
+    await page.locator("#next").click();
   }
   await page.locator("#results.show").waitFor({ timeout: 15000 });
   await audit(page, "Session results view");
