@@ -1,11 +1,12 @@
 import { readStored, writeStored } from "./storage.js";
 
-const CERTIFICATION_IDS = new Set(["aanpcb-fnp-c", "ancc-fnp-bc", "cmc", "barkley-prep"]);
+const CERTIFICATION_IDS = new Set(["aanpcb-fnp-c", "ancc-fnp-bc", "cmc", "barkley-prep", "ccrn-adult-direct-care"]);
 const MAPPING_KEYS = {
   "aanpcb-fnp-c": "aanpcbFnpC",
   "ancc-fnp-bc": "anccFnpBc",
   cmc: "cmc",
-  "barkley-prep": "barkleyPrep"
+  "barkley-prep": "barkleyPrep",
+  "ccrn-adult-direct-care": "ccrnAdultDirectCare"
 };
 
 function requireCertification(examId) {
