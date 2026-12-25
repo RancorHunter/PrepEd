@@ -1,25 +1,23 @@
-# PrepEd — Unified Certification and Prep Application
+# PrepEd — Unified Certification and Exam Preparation Application
 
-PrepEd uses one shared application and one shared set of study modes. The **Certification** dropdown is the entry point for four separate study products:
+PrepEd is a static HTML/CSS/JavaScript study application with a shared learner experience and certification-specific question banks, blueprints, subject organization, and progress.
 
-| Dropdown option | Question bank | Configuration |
+## Active study products
+
+| Certification / product | Question bank | Configuration |
 |---|---:|---|
-| AANPCB FNP-C | 1,087 authored and available | AANPCB blueprint, mappings, and learner progress |
-| ANCC FNP-BC | 1,087 shared FNP questions (1,087 available) | Separate ANCC blueprint, mappings, and learner progress |
-| Barkley Prep | 550 questions | Its own subject organization, question bank, and learner progress |
-| AACN CMC | 1,026 questions | AACN CMC blueprint, exam configuration, and learner progress |
+| AANPCB FNP-C | 1,093 | AANPCB blueprint, eligibility mapping, and learner progress |
+| ANCC FNP-BC | 1,093 shared FNP questions | Separate ANCC blueprint, eligibility mapping, and learner progress |
+| AACN CMC | 1,030 | AACN CMC blueprint, exam configuration, and learner progress |
+| Barkley Prep | 553 | Separate Barkley question bank, subjects, and learner progress |
 
-Barkley Prep is its own prep option. It is not another name for AANPCB FNP-C, ANCC FNP-BC, or AACN CMC. AACN CMC is a separate cardiac-medicine product. The FNP options share their underlying bank but retain independent blueprint eligibility, exam weighting, and learner records. The inherited 36-card focused-test catalog from the reverse-engineered shell has been removed because it was placeholder content, not 36 supported certification exams. The long-term goal of expanding to 36 certifications is a future product roadmap, not a claim about current support.
+The FNP-C and FNP-BC products share `data/fnp/questions.json` but retain independent exam mappings and progress namespaces. CMC and Barkley are separate banks.
 
-## FNP master question bank
+**CMC exam-status note:** AACN reported that CMC exam administration remains suspended as of its December 10, 2026 certification-administration FAQ. PrepEd's CMC study bank remains available as a study resource; learners should check [AACN's current exam-administration FAQ](https://www.aacn.org/newsroom/certification-exam-administration-faq-2026) for scheduling status.
 
-The canonical FNP bank is data/fnp/questions.json (1,087 unique records). The 13 subject JSON files are synchronized category shards retained for subject-level review and validation. Edit the master file, then run npm run sync:fnp-shards followed by npm run check; the validator rejects any master/shard mismatch.
+## Shared study modes
 
-The current FNP bank includes original item `FNP-GPP-1087`, which addresses responsible verification of AI-generated clinical documentation, a current ANCC Implementation objective and an AANPCB assessment/safety objective.
-
-## Shared Study Modes
-
-Every dropdown option uses the same nine Study Modes:
+The four products currently use these nine study modes:
 
 1. Question of the Day
 2. Quick 10
@@ -31,42 +29,61 @@ Every dropdown option uses the same nine Study Modes:
 8. Mock Exam
 9. Concept Quiz
 
-The modes and interface are shared. The selected product supplies its own questions, answer keys, explanations, clinical pearls, references, subject organization, exam settings where applicable, and progress namespace. Bookmarks remain available as a separate review utility.
+Bookmarks and subject-level progress are additional learner utilities. Subject counters show completed distinct questions over eligible questions, for example `20/23`. Incorrectly answered questions count as completed; repeating the same question does not increase the completed count.
 
-## Subject-first learner navigation
+The previously discussed 36-option catalog remains a roadmap item, not a current feature claim. The inherited 36-card placeholder catalog was removed. Do not reintroduce placeholder entries or count the nine study modes as 36; each future option must have a real question pool, distinct purpose, configuration, and test coverage.
 
-The former FNP Content Plan panel and its target/actual count rows are not part of the learner interface. The four certification options use one subject browser that adapts to the selected bank. Subject rows are accessible buttons; selecting one opens a separate detail screen with its available-question count and a **Start subject questions** action. Questions do not begin until that action is selected. Returning to the subject list preserves the subject's saved session and question position. The old 36-card focused-test placeholder catalog is also removed.
+## Question-bank architecture
 
-## Barkley Prep bank
+### FNP-C / FNP-BC
 
-- 550 numbered questions, BARKLEY-0001 through BARKLEY-0550.
-- Stored in data/barkley/batches/ in 12 batches.
-- Each record includes four options, the correct answer, a rationale, explanations for the three distractors, a clinical pearl, references, and a subject classification.
-- The original 1-541.docx remains an unchanged source artifact in the user's Library; nine supplemental questions (542–550) were added to the structured bank.
-- The standardized learner-facing Word copy uses a real Heading 2 for every question so Word's Navigation Pane lists all 541 original source questions and topics; the nine supplemental questions need to be incorporated in a refreshed learner-facing export.
-- Questions currently retain draft status. This is not a claim of independent clinician approval.
+- Canonical master: `data/fnp/questions.json` (1,093 unique records).
+- Thirteen category JSON files under `data/fnp/questions/` are generated shards.
+- Every question has separate AANPCB and ANCC mapping.
+- Edit the master file, then run `npm run sync:fnp-shards` and `npm run check`.
 
-## AACN CMC bank
+### AACN CMC
 
-AACN CMC remains separate in content/cmc/ with question IDs CMC-0001 through CMC-1026, its own AACN blueprint (effective November 19, 2026), exam settings, and progress namespace. The CMC branch and question bank are not Barkley Prep.
+- 1,030 primary questions in `content/cmc/batches/`.
+- Separate AACN blueprint, question adapter, exam settings, and progress namespace.
+- Blueprint effective date and official exam weights are maintained in `data/cmc/blueprint.json`.
 
-## Validation and development
+### Barkley Prep
 
-- npm run check runs syntax checks, question validation, Node tests, overlap checks, and the static build.
-- npm run test:browser runs browser-based certification and study-flow checks.
-- PrepEd learner access is gated behind username/password authentication. Registration uses a server-side Supabase Edge Function to create confirmed Auth users with a deterministic internal alias at the reserved `.invalid` domain; learners never enter or receive email addresses. The function uses Supabase's server-provided service-role environment variable, never browser code. Sessions persist across reloads, logout returns the browser to the protected gate, and cloud progress sync is scoped to `auth.uid()` with row-level security. The `username-register` Edge Function must be deployed to the PrepEd Supabase project before real registration is enabled. Existing RLS policies were audited and already restrict SELECT/INSERT/UPDATE to the authenticated owner. Because no email address or phone number is collected, forgotten passwords require an administrator-assisted reset; there is no email-based recovery flow.
+- 553 questions in `data/barkley/batches/`.
+- Separate subject organization, exam behavior, and progress namespace.
+- Content audit register: `data/barkley/clinical-review/audit-register.json`.
 
-The current Barkley separation work is on feat/barkley-prep-foundation. It has not been merged into main.
+Question records use four answer choices, a correct answer, a rationale, explanations for incorrect choices, a clinical pearl, references, and subject classification. Editorial review status is not a substitute for independent clinical sign-off.
 
-## Quality assurance and maintenance
+## Authentication and learner data
 
-Run the complete local validation suite before merging or deploying:
+- Username/password authentication is provided through the Supabase `username-register` Edge Function.
+- The username-only flow does not collect learner email addresses; internal aliases use the reserved `users.preped.invalid` domain.
+- The browser client uses the Supabase publishable key. The service-role credential is restricted to the server-side Edge Function.
+- Signed-in progress sync is stored in `public.user_progress` and protected by owner-scoped row-level security policies.
+- Local browser progress remains available.
+- Because no email address is collected, password recovery is administrator-assisted rather than email-based.
 
-- `npm run sync:fnp-shards` — rebuilds the 13 FNP category shards and metadata counts from the canonical master JSON.
-- `npm run check` — validates FNP master/shard parity, CMC question banks, certification/domain mappings, reference inventories, the structured clinical-review inventory, duplicate/near-duplicate screens, unit tests, and the static build.
-- `npm run test:browser` — runs the full Playwright learner-workflow regression suite across FNP, CMC, and Barkley Prep.
-- `npm run test:preview-smoke` — checks the hosted integration preview, certification selectors, removal of the obsolete FNP Content Plan panel and target/actual ratios, clickable subjects across all four certifications, subject-detail screens, explicit Start actions, question loading, answer feedback, and mobile layout.
-- `npm run build:clinical-review-inventory` — regenerates `data/clinical-review-inventory.json` after review-status changes.
-- `npm run audit:cmc-overlap` — generates the CMC objective-overlap report.
+## Production
 
-The GitHub Actions validation workflow runs on relevant pushes and pull requests, supports manual dispatch, and includes a weekly scheduled run once the workflow is present on the repository's default branch. The hosted integration preview receives a lightweight smoke test on pushes and daily. Audit reports are retained as workflow artifacts.
+- Repository: [RancorHunter/PrepEd](https://github.com/RancorHunter/PrepEd)
+- Production branch: `Unified-PrepEd-release`
+- Production URL: https://preped.onrender.com/fnp.html
+- Render deploys the production branch after required checks pass.
+- Current deployment baseline and verified repository protections: [Production readiness status](docs/production-readiness-current.md).
+
+## Validation and maintenance
+
+Run the complete validation suite before proposing changes for release:
+
+- `npm run sync:fnp-shards` — regenerate the FNP category shards and metadata.
+- `npm run check` — syntax, question-bank, reference, blueprint, review-inventory, overlap, unit-test, and static-build checks.
+- `npm run test:browser` — Chromium learner-workflow regression.
+- `npm run test:preview-smoke` — cross-certification preview smoke tests.
+- `npm run test:accessibility` — accessibility regression.
+- `npm run test:auth-live` — live username-registration smoke harness; use only its safe test flow.
+- `npm run audit:cmc-overlap` — CMC objective-overlap audit.
+- `npm run audit:clinical-review` — structured clinical-review inventory.
+
+The production branch is protected by an active repository ruleset requiring the GitHub Actions `validate` check and up-to-date pull-request code. Do not weaken or modify that ruleset as part of routine development.
