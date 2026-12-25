@@ -16,7 +16,7 @@ export function createClient() {
     async signInWithPassword({ email, password }) {
       if (password === "wrong-password") return { data: { user: null, session: null }, error: { message: "Invalid login credentials" } };
       const username = email.split("@")[0];
-      user = { id: "test-user", app_metadata: { username }, user_metadata: { username } };
+      user = { id: "e2e-user", app_metadata: { username }, user_metadata: { username } };
       localStorage.setItem("preped:e2e-auth", "1");
       localStorage.setItem("preped:e2e-username", username);
       listener?.("SIGNED_IN", session());
