@@ -11,9 +11,13 @@ async function exposeLearnerForUnauthenticatedRegression(target){
     const gate=document.querySelector("#authGate");
     const app=document.querySelector("#learnerApp");
     const controls=document.querySelector("#learnerHeaderControls");
+    const dialog=document.querySelector("#authDialog");
     if(gate)gate.hidden=true;
     if(app)app.hidden=false;
     if(controls)controls.hidden=false;
+    // Regression pages deliberately exercise learner UI without a live auth session.
+    // Close the initial sign-in modal too, otherwise its backdrop intercepts clicks.
+    if(dialog?.open)dialog.close();
   });
 }
 const browser=await chromium.launch({headless:true});
