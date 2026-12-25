@@ -54,7 +54,7 @@ AACN CMC remains separate in content/cmc/ with question IDs CMC-0001 through CMC
 
 - npm run check runs syntax checks, question validation, Node tests, overlap checks, and the static build.
 - npm run test:browser runs browser-based certification and study-flow checks.
-- Anonymous learner progress is stored locally in certification-specific browser-storage namespaces. Passwordless email magic-link authentication and Supabase cloud-progress sync are implemented for signed-in learners. Production email delivery remains pending Site URL, redirect allow-list, and SMTP configuration.
+- PrepEd learner access is gated behind username/password authentication. Registration uses a server-side Supabase Edge Function to create confirmed Auth users with a deterministic internal alias at the reserved `.invalid` domain; learners never enter or receive email addresses. The function uses Supabase's server-provided service-role environment variable, never browser code. Sessions persist across reloads, logout returns the browser to the protected gate, and cloud progress sync is scoped to `auth.uid()` with row-level security. The `username-register` Edge Function must be deployed to the PrepEd Supabase project before real registration is enabled. Existing RLS policies were audited and already restrict SELECT/INSERT/UPDATE to the authenticated owner.
 
 The current Barkley separation work is on feat/barkley-prep-foundation. It has not been merged into main.
 
