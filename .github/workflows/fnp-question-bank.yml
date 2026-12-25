@@ -85,6 +85,20 @@ jobs:
         env:
           PREPED_URL: http://127.0.0.1:4173
         run: npm run test:preview-smoke
+      - name: Run production-hosted acceptance smoke tests
+        if: github.event_name == 'pull_request'
+        env:
+          PREPED_URL: https://preped.onrender.com
+        run: |
+          for i in $(seq 1 36); do
+            if curl -fsS --max-time 10 "$PREPED_URL/fnp.html" >/dev/null; then
+              npm run test:preview-smoke
+              exit $?
+            fi
+            sleep 10
+          done
+          echo "Production application did not respond: $PREPED_URL"
+          exit 1
       - name: Wait for the live production application
         if: github.event_name == 'workflow_dispatch' || github.event_name == 'schedule'
         env:

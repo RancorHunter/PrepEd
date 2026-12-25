@@ -48,7 +48,7 @@ html[data-theme="dark"] .theme-toggle{background:#354452;color:#a9cde5;border-co
   --ink:#202832;--muted:#526170;--line:#cbd8e2;--paper:#eaf2f8;
   --surface:#ffffff;--surface-alt:#f4f8fb;--accent:#526170;
   --accent-strong:#202832;--ice:#a9cde5;--soft:#eaf2f8;
-  --focus:#6ea8cf;--success-bg:#eaf4ee;--success-border:#9fc8ae;--success-ink:#245b3c;
+  --focus:#286b96;--success-bg:#eaf4ee;--success-border:#9fc8ae;--success-ink:#245b3c;
   --danger-bg:#f8ece9;--danger-border:#d9aaa0;--danger-ink:#873d32;
   --warning-bg:#f3f0e6;--warning-border:#d8c99c;--warning-ink:#66552a;
 }
@@ -80,9 +80,10 @@ button{color:var(--ink)}
 .muted,.metric span,.mode span,.qmeta,.footnote,.brand small{color:var(--muted)}
 a{color:var(--accent-strong)}
 button:disabled,input:disabled,select:disabled{opacity:.62;cursor:not-allowed}
-button:focus-visible,a:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 html[data-theme="dark"]{
   color-scheme:dark;
+  --focus:#a9cde5;
   --ink:#eaf2f8;--muted:#b8c6d2;--line:#526170;--paper:#202832;
   --surface:#303b47;--surface-alt:#354452;--accent:#a9cde5;
   --accent-strong:#a9cde5;--ice:#a9cde5;--soft:#354452;
