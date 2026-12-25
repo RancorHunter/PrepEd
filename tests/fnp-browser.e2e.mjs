@@ -227,8 +227,12 @@ try{
   assert.equal(JSON.parse(savedSection.scope),"section:cardiovascular","the active subject pointer is saved");
   assert.ok(savedSection.session,"the unfinished subject session is saved before reload");
   await page.reload({waitUntil:"networkidle"});
-  await page.locator("#questionArea.active").waitFor({timeout:30000});
-  assert.equal(await page.locator("#position").textContent(),"2 / 129","a real browser reload restores the active section and exact question position");
+  await waitForLoadedBank(page,1093);
+  assert.equal(await page.locator("#questionArea.active").count(),0,"refresh returns to the main study page instead of reopening the prior section");
+  assert.ok(await page.evaluate(()=>localStorage.getItem("preped:fnp:v1:activeSession:aanpcb-fnp-c:section:cardiovascular")),"the interrupted section remains saved after refresh");
+  await page.locator("#categories .cat").first().click();
+  await page.locator("#startSubject").click();
+  assert.equal(await page.locator("#position").textContent(),"2 / 129","the learner can explicitly resume the saved section from its subject page");
   await page.locator("#exitSession").click();
   await page.locator("#backToSubjects").click();
   // Quick 10: intentionally miss one item, bookmark it, and verify complete feedback.
@@ -264,9 +268,13 @@ try{
   await page.locator("#next").click();
   assert.equal(await page.locator("#position").textContent(),"2 / 10");
   await page.reload({waitUntil:"networkidle"});
-  await page.locator("#questionArea.active").waitFor();
-  assert.equal(await page.locator("#position").textContent(),"2 / 10","interrupted session resumes at its saved question");
-  assert.match(await page.locator("#modePill").textContent(),/Quick 10/,"interrupted session restores its study mode");
+  await waitForLoadedBank(page,1093);
+  assert.equal(await page.locator("#questionArea.active").count(),0,"refresh leaves the learner on the main page");
+  assert.ok(await page.evaluate(()=>localStorage.getItem("preped:fnp:v1:activeSession:aanpcb-fnp-c")),"the interrupted Quick 10 state remains saved without forcing the learner back into it");
+  await page.locator('[data-mode="quick"]').click();
+  assert.equal(await page.locator("#position").textContent(),"1 / 10","starting Quick 10 from home starts a fresh session");
+  await answerCurrent(page,answerIndex);
+  await page.locator("#next").click();
   await completeRemainingSession(page,answerIndex,{keepMissedId:originalMissedId});
   await resetSession(page);
 
@@ -520,11 +528,6 @@ try{
   await answerCurrent(barkleyPage,barkleyAnswerIndex,{wrong:true});
   await barkleyPage.locator("#next").click();
   assert.equal(await barkleyPage.locator("#position").textContent(),"2 / 100");
-  await barkleyPage.reload({waitUntil:"networkidle"});
-  await barkleyPage.locator("#questionArea.active").waitFor();
-  assert.equal(await barkleyPage.locator("#position").textContent(),"2 / 100","interrupted Barkley mock exam restores its exact position");
-  assert.match(await barkleyPage.locator("#modePill").textContent(),/Mock Exam/);
-  assert.equal(await barkleyPage.locator("#timer").textContent(),"","restored Barkley exam remains untimed");
   await completeRemainingSession(barkleyPage,barkleyAnswerIndex);
   assert.match(await barkleyPage.locator("#resultSummary").textContent(),/^99 correct · 1 incorrect or unanswered · 99% across 100 scored questions/);
   const finalBarkley=await barkleyPage.evaluate(()=>({
@@ -563,10 +566,10 @@ try{
   await barkleyReopened.close();
   const restartedBarkley=await context.newPage();
   await restartedBarkley.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
-  await restartedBarkley.locator("#questionArea.active").waitFor();
+  await restartedBarkley.waitForFunction(()=>document.querySelector("#bankCount")?.textContent==="553");
   assert.equal(await restartedBarkley.locator("#examSelect").inputValue(),"barkley-prep");
-  assert.equal(await restartedBarkley.locator("#position").textContent(),"1 / 100","a restarted Barkley mock remains recoverable after reopening");
-  assert.equal(await restartedBarkley.evaluate(()=>JSON.parse(localStorage.getItem("preped:fnp:v1:activeSession:barkley-prep")).startedAt),restartedAt);
+  assert.equal(await restartedBarkley.locator("#questionArea.active").count(),0,"reopening the app starts on the main page, not inside the prior mock exam");
+  assert.equal(await restartedBarkley.evaluate(()=>JSON.parse(localStorage.getItem("preped:fnp:v1:activeSession:barkley-prep")).startedAt),restartedAt,"the interrupted mock data remains saved locally");
   await restartedBarkley.close();
 
   // Mobile layout remains usable without horizontal overflow.
@@ -596,11 +599,10 @@ try{
   persistentPage=persistentContext.pages()[0]||await persistentContext.newPage();
   await persistentPage.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
   await exposeLearnerForUnauthenticatedRegression(persistentPage);
-  await persistentPage.locator("#questionArea.active").waitFor();
-  assert.equal(await persistentPage.locator("#position").textContent(),"1 / 10","active session survives a full Chromium process restart");
-  assert.match(await persistentPage.locator("#modePill").textContent(),/Quick 10/,"study mode survives a full Chromium process restart");
+  await persistentPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent!=="");
+  assert.equal(await persistentPage.locator("#questionArea.active").count(),0,"a full browser restart opens the main study page");
+  assert.ok(await persistentPage.evaluate(()=>localStorage.getItem("preped:fnp:v1:activeSession:aanpcb-fnp-c")),"the interrupted Quick 10 remains saved across browser restart");
   assert.ok(Number(await persistentPage.locator("#attemptCount").textContent())>0,"completed-answer progress survives a full Chromium process restart");
-  await persistentPage.locator("#exitSession").click();
   const persistentSections=persistentPage.locator("#categories .cat");
   await persistentSections.first().click();
   await persistentPage.locator("#startSubject").click();
@@ -611,9 +613,11 @@ try{
   persistentPage=persistentContext.pages()[0]||await persistentContext.newPage();
   await persistentPage.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
   await exposeLearnerForUnauthenticatedRegression(persistentPage);
-  await persistentPage.locator("#questionArea.active").waitFor();
-  assert.equal(await persistentPage.locator("#position").textContent(),"2 / 129","FNP section session survives closing and reopening the browser");
-  assert.match(await persistentPage.locator("#modePill").textContent(),/Section Review/,"the restored session remains in the selected FNP section");
+  await persistentPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent!=="");
+  assert.equal(await persistentPage.locator("#questionArea.active").count(),0,"reopening after a section review returns to the main page");
+  await persistentPage.locator("#categories .cat").first().click();
+  await persistentPage.locator("#startSubject").click();
+  assert.equal(await persistentPage.locator("#position").textContent(),"2 / 129","the learner can explicitly resume the saved section after reopening");
   await persistentContext.close();
   await rm(profilePath,{recursive:true,force:true});
 
