@@ -52,7 +52,7 @@ The current application has nine shared study modes:
 
 Subject-level completion counters are implemented in the current production code. They display completed distinct question IDs over the eligible question total, including incorrect attempts as completed questions. Progress is certification-scoped. Browser regression checks validate the FNP subject counters and denominator totals.
 
-The previously identified 36-option catalog goal is **not complete**. The inherited 36-card placeholder catalog was removed because its entries did not represent verified, working exam options. Do not restore placeholder cards or count the nine study modes as 36. Any expansion must consist of real, distinct, tested exam or quiz options with defined question pools, settings, and expected behavior.
+The long-term product target is **36 distinct nursing certification/exam products**, not 36 study modes. The current application supports four product views; 32 additional products are not yet implemented. The inherited 36-card placeholder catalog was removed because it did not contain validated banks and blueprints. Add future products only when each has an official blueprint, original question bank, eligibility mapping, exam settings, separate progress namespace, and regression tests. The nine study modes are shared across the four current products.
 
 ## Authentication, database, and storage
 
