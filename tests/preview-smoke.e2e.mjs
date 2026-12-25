@@ -52,7 +52,7 @@ async function verifySubjectNavigation(certification, expectedCount) {
   assert.ok(subjectCount > 0, certification + " exposes subject buttons");
   const subjectFractions = await subjects.locator(".subject-progress").allTextContents();
   assert.equal(subjectFractions.length, subjectCount, certification + " displays one completion counter for every subject");
-  assert.ok(subjectFractions.every(value => /^\\d+\\/\\d+$/.test(value)), certification + " subject counters use completed/available fractions");
+  assert.ok(subjectFractions.every(value => /^\d+\/\d+$/.test(value)), certification + " subject counters use completed/available fractions");
   assert.equal(
     subjectFractions.reduce((sum, value) => sum + Number(value.split("/")[1]), 0),
     expectedCount,
