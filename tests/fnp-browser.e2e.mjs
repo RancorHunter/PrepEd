@@ -188,7 +188,7 @@ try{
   assert.equal(await sections.count(),13,"all 13 FNP subjects are available in the subject browser");
   const subjectFractions=await sections.locator(".subject-progress").allTextContents();
   assert.equal(subjectFractions.length,13,"every FNP subject displays completed/available progress");
-  assert.ok(subjectFractions.every(value=>/^\\d+\\/\\d+$/.test(value)),"subject progress uses numeric completed/available fractions");
+  assert.ok(subjectFractions.every(value=>/^\d+\/\d+$/.test(value)),"subject progress uses numeric completed/available fractions");
   assert.equal(subjectFractions.reduce((sum,value)=>sum+Number(value.split("/")[1]),0),1093,"FNP subject denominators equal the 1,093-question released bank");
   assert.equal(await page.locator("h2").filter({hasText:/content plan/i}).count(),0,"the content plan section is removed");
   assert.equal(await sections.first().evaluate(node=>node.tagName),"BUTTON","subject rows are accessible buttons");
