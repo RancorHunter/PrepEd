@@ -326,4 +326,9 @@ $("newSession").addEventListener("click",()=>{clearActiveSession();stopTimer();s
 window.addEventListener("beforeunload",()=>{saveActiveSession();if(state.timerId){clearInterval(state.timerId);state.timerId=null;}});
 async function initialize(){await loadBank();}
 initialize();
-initializeUsernameAuth({onUserChange:user=>{if(user)returnToHome();}}).catch(error=>{const message=$("authMessage");if(message)message.textContent="PrepEd account sign-in could not initialize: "+error.message;});
+let activeAuthUserId=null;
+initializeUsernameAuth({onUserChange:user=>{
+  const nextUserId=user?.id||null;
+  if(nextUserId&&nextUserId!==activeAuthUserId)returnToHome();
+  activeAuthUserId=nextUserId;
+}}).catch(error=>{const message=$("authMessage");if(message)message.textContent="PrepEd account sign-in could not initialize: "+error.message;});
