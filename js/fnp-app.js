@@ -1,6 +1,6 @@
 import { filterQuestions, shuffle, scoreAttempt, mappingKeyForCertification } from "./question-engine.js";
 import { getCertification, listCertifications } from "./certification-registry.js";
-import { buildMockExam, scoreMockExam } from "./exam-engine.js";
+import { buildMockExam, buildProportionalMockExam, scoreMockExam } from "./exam-engine.js";
 import { getBookmarkedQuestionIds, getProgressSummary, recordAttempt, setBookmarked, recordSessionResult, getExamHistory } from "./progress.js";
 import { readStored, writeStored, removeStored } from "./storage.js";
 import { getBarkleySubjectCategories } from "./barkley-subjects.js";
@@ -178,7 +178,7 @@ function startMode(mode) {
     start("Level Up · "+(found.length?target:"mixed practice"),q(shuffle(progressionPool).slice(0,10)));return;
   }
   if(mode==="mock"){
-    if(state.examId==="barkley-prep"){const items=q(shuffle(available));const mock={certificationId:state.examId,totalItems:items.length,durationMinutes:null,scoredItems:items.length,simulatedPretestItems:0,items,notice:"Full-bank practice exam; no official blueprint or time limit is assigned."};start("Mock Exam · Full 553-question bank",items,mock,false);return;}
+    if(state.examId==="barkley-prep"){try{const mock=buildProportionalMockExam(available,barkleySubjectCategories(),{totalItems:100});start("Mock Exam · 100 Questions",mock.items,mock,false);}catch(error){notice(error.message,"error");}return;}
     try{const mock=buildMockExam(state.questions,state.blueprints[state.examId],{examId:state.examId,reviewStatuses:statusesFor(state.examId)});start("Mock Exam",mock.items,mock,true);}
     catch(error){notice(error.message+(error.shortages?" · "+JSON.stringify(error.shortages):error.shortage?" · "+JSON.stringify(error.shortage):""),"error");}
     return;
