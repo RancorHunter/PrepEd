@@ -34,7 +34,7 @@ jobs:
         run: npm run check
 
       - name: Verify live Supabase username registration and password auth without creating accounts
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' || github.event_name == 'push'
         run: npm run test:auth-live
       - name: Generate FNP objective-overlap audit artifact
         if: always()
