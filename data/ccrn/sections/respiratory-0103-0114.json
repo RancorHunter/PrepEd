@@ -1,0 +1,810 @@
+{
+  "sectionId": "respiratory",
+  "sectionLabel": "Respiratory",
+  "targetQuestions": 72,
+  "completedQuestions": 36,
+  "questionRange": {
+    "first": 103,
+    "last": 114
+  },
+  "questions": [
+    {
+      "questionId": "CCRN-ADULT-0103",
+      "number": 103,
+      "title": "COPD exacerbation with worsening hypercapnic encephalopathy",
+      "stem": "A patient with COPD exacerbation receiving noninvasive ventilation becomes increasingly somnolent, cannot clear secretions, and has a worsening respiratory acidosis on repeat blood gas. What is the priority interpretation and action?",
+      "options": [
+        {
+          "id": "A",
+          "text": "NIV is succeeding because the patient is quieter; continue unchanged"
+        },
+        {
+          "id": "B",
+          "text": "The patient may be failing NIV and losing airway protection; urgently escalate for invasive airway evaluation and support"
+        },
+        {
+          "id": "C",
+          "text": "Decrease monitoring to reduce agitation"
+        },
+        {
+          "id": "D",
+          "text": "Remove the mask and offer oral fluids"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Worsening acidosis, somnolence, and inability to clear secretions indicate failure of noninvasive support and impaired airway protection. Escalate immediately for expert airway assessment and likely invasive ventilation if consistent with goals of care; do not delay while attempting prolonged NIV in a deteriorating patient.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "A quieter patient who is somnolent may be tiring or developing encephalopathy rather than improving."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "The worsening gas exchange and loss of airway protection are clear signs to escalate beyond NIV."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Monitoring should intensify when respiratory status deteriorates."
+          }
+        ]
+      },
+      "clinicalPearl": "NIV failure signs include worsening acidosis, altered mental status, secretion burden, and inability to protect the airway.",
+      "references": [
+        {
+          "title": "Global Strategy for the Diagnosis, Management, and Prevention of Chronic Obstructive Pulmonary Disease",
+          "organization": "Global Initiative for Chronic Obstructive Lung Disease",
+          "year": 2025,
+          "url": "https://goldcopd.org/2025-gold-report/"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "COPD exacerbation with NIV failure and loss of airway protection",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0104",
+      "number": 104,
+      "title": "COPD exacerbation with metabolic alkalosis and ventilator weaning",
+      "stem": "A patient with severe COPD has been mechanically ventilated for several days. The patient has persistent hypoventilation during spontaneous breathing trials and a marked metabolic alkalosis after aggressive diuresis. Which issue should the team consider?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Metabolic alkalosis may suppress ventilatory drive and contribute to difficulty weaning; assess causes and correct contributors carefully"
+        },
+        {
+          "id": "B",
+          "text": "Metabolic alkalosis always improves respiratory muscle function"
+        },
+        {
+          "id": "C",
+          "text": "Increase sedatives to normalize respiratory rate"
+        },
+        {
+          "id": "D",
+          "text": "Administer bicarbonate to correct the alkalosis"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Metabolic alkalosis can reduce ventilatory drive and contribute to hypercapnia or difficulty liberating selected patients from mechanical ventilation. Review diuretic exposure, volume and chloride status, potassium, renal function, and other causes; correct contributors with individualized management rather than reflexive therapy.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "This correctly links alkalosis with reduced ventilatory drive and recommends cause-directed assessment."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Alkalemia can impair rather than improve respiratory drive and may worsen weaning difficulty."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Additional sedation may worsen hypoventilation and obscure readiness."
+          }
+        ]
+      },
+      "clinicalPearl": "In ventilated COPD, unexplained weaning difficulty warrants review of acid-base status, potassium, chloride, and diuretic effects.",
+      "references": [
+        {
+          "title": "Global Strategy for the Diagnosis, Management, and Prevention of Chronic Obstructive Pulmonary Disease",
+          "organization": "Global Initiative for Chronic Obstructive Lung Disease",
+          "year": 2025,
+          "url": "https://goldcopd.org/2025-gold-report/"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "COPD mechanical ventilation and metabolic alkalosis",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0105",
+      "number": 105,
+      "title": "Asthma exacerbation with dynamic hyperinflation",
+      "stem": "A patient with life-threatening asthma is intubated. The ventilator shows high peak pressures, prolonged expiration, and incomplete expiratory flow before the next breath. Blood pressure begins to fall. Which ventilator adjustment is most appropriate to reduce air trapping?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Increase respiratory rate to improve minute ventilation"
+        },
+        {
+          "id": "B",
+          "text": "Use a higher tidal volume to recruit alveoli"
+        },
+        {
+          "id": "C",
+          "text": "Allow a longer expiratory time by reducing respiratory rate and adjusting inspiratory flow/ventilator settings while treating bronchospasm"
+        },
+        {
+          "id": "D",
+          "text": "Increase PEEP substantially without assessing intrinsic PEEP"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Severe airflow obstruction causes prolonged exhalation and dynamic hyperinflation. Reduce minute ventilation as needed, lengthen expiratory time, use an appropriate low respiratory rate and inspiratory flow strategy, and treat bronchospasm. Monitor for auto-PEEP and hemodynamic compromise; permissive hypercapnia may be accepted when clinically appropriate.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "A higher rate shortens expiratory time and worsens gas trapping."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Higher tidal volume increases the volume requiring exhalation and can worsen hyperinflation."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "This strategy lengthens expiration and reduces dynamic hyperinflation while addressing the obstruction."
+          }
+        ]
+      },
+      "clinicalPearl": "In intubated status asthmaticus, prioritize long expiratory time and avoid breath stacking.",
+      "references": [
+        {
+          "title": "Global Strategy for the Diagnosis, Management, and Prevention of Chronic Obstructive Pulmonary Disease",
+          "organization": "Global Initiative for Chronic Obstructive Lung Disease",
+          "year": 2025,
+          "url": "https://goldcopd.org/2025-gold-report/"
+        },
+        {
+          "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
+          "organization": "American Thoracic Society",
+          "year": 2024,
+          "url": "https://doi.org/10.1164/rccm.202311-2011ST"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Status asthmaticus and ventilator dynamic hyperinflation",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0106",
+      "number": 106,
+      "title": "Pulmonary embolism with acute right ventricular failure",
+      "stem": "A patient with confirmed pulmonary embolism has worsening hypotension, elevated jugular venous pressure, and a dilated right ventricle. Which hemodynamic principle should guide immediate supportive care?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Avoid indiscriminate large fluid boluses; support perfusion and urgently coordinate reperfusion decisions because excessive RV volume can worsen function"
+        },
+        {
+          "id": "B",
+          "text": "Give repeated large-volume boluses until jugular venous pressure normalizes"
+        },
+        {
+          "id": "C",
+          "text": "Use aggressive diuresis as the only treatment for obstructive shock"
+        },
+        {
+          "id": "D",
+          "text": "Delay escalation until oxygen saturation falls below 80%"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Acute PE can cause RV pressure overload and failure. Excessive fluid loading may further distend the RV, worsen septal shift, and reduce LV filling. Support oxygenation and perfusion, use cautious individualized volume only when appropriate, and urgently coordinate definitive reperfusion assessment in high-risk PE.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "This is appropriate: avoid routine large fluid loads and prioritize perfusion and definitive management."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "A high JVP with RV dilation suggests congestion; repeated fluid loading can worsen RV failure."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Diuresis alone does not remove the obstructing embolus and may worsen preload-dependent shock."
+          }
+        ]
+      },
+      "clinicalPearl": "In PE-related RV failure, avoid reflexive volume loading; excessive RV distention can reduce LV filling and cardiac output.",
+      "references": [
+        {
+          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021",
+          "organization": "SCCM/ESICM",
+          "year": 2021,
+          "url": "https://doi.org/10.1007/s00134-021-06506-y"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Pulmonary embolism with acute RV pressure overload and shock",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0107",
+      "number": 107,
+      "title": "Acute respiratory failure with suspected mucus plugging",
+      "stem": "A postoperative patient with weak cough develops sudden hypoxemia, unilateral diminished breath sounds, and lobar collapse on bedside imaging. The patient has thick secretions and is unable to expectorate. Which intervention should the nurse anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Routine fluid restriction and no airway intervention"
+        },
+        {
+          "id": "B",
+          "text": "Prompt airway clearance measures and evaluation for therapeutic bronchoscopy if obstruction persists or is severe"
+        },
+        {
+          "id": "C",
+          "text": "Administer an antitussive to suppress coughing"
+        },
+        {
+          "id": "D",
+          "text": "Place the patient supine and avoid suctioning"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "A mucus plug can obstruct a bronchus and cause atelectasis with acute hypoxemia. Assess airway patency and secretion burden, provide humidification and appropriate suction/airway-clearance measures, optimize positioning and mobilization as tolerated, and coordinate bronchoscopy when significant obstruction does not resolve or urgent clearance is needed.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Fluid restriction alone does not clear an obstructing mucus plug and may worsen secretion tenacity if dehydration is present."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "This addresses airway clearance and escalates to bronchoscopy when clinically indicated."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Suppressing cough can impair secretion clearance in a patient with retained secretions."
+          }
+        ]
+      },
+      "clinicalPearl": "Sudden hypoxemia with lobar collapse and retained secretions should raise concern for mucus plugging and airway obstruction.",
+      "references": [
+        {
+          "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
+          "organization": "American Thoracic Society",
+          "year": 2024,
+          "url": "https://doi.org/10.1164/rccm.202311-2011ST"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Mucus plugging with lobar atelectasis and hypoxemia",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0108",
+      "number": 108,
+      "title": "Tracheostomy obstruction from inner cannula plugging",
+      "stem": "A patient with a tracheostomy becomes acutely distressed. Air movement through the tracheostomy is poor, suction catheter passage is obstructed, and oxygen saturation is falling. What is the immediate priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Remove the speaking valve and wait for spontaneous improvement"
+        },
+        {
+          "id": "B",
+          "text": "Attempt oral feeding to stimulate cough"
+        },
+        {
+          "id": "C",
+          "text": "Activate emergency airway response and follow tracheostomy emergency protocol, including removal/assessment of a removable inner cannula and oxygenation through the appropriate route"
+        },
+        {
+          "id": "D",
+          "text": "Deflate the cuff and leave the patient unattended"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Acute tracheostomy obstruction is an airway emergency. Call for help, apply oxygen, assess whether the upper airway is patent, and follow the established tracheostomy emergency algorithm. A removable inner cannula may be obstructed and should be removed/cleaned or replaced per protocol; if the tube remains obstructed or displaced, trained clinicians must restore a patent airway promptly.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Removing a speaking valve alone may not relieve an obstructed inner cannula or tube and must not delay emergency response."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Oral feeding is unsafe during acute respiratory distress and does not resolve mechanical obstruction."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "This prioritizes emergency help, oxygenation, and a structured response to likely inner-cannula obstruction."
+          }
+        ]
+      },
+      "clinicalPearl": "With acute tracheostomy distress, call for help and rapidly assess tube patency; a blocked inner cannula is a reversible cause.",
+      "references": [
+        {
+          "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
+          "organization": "American Thoracic Society",
+          "year": 2024,
+          "url": "https://doi.org/10.1164/rccm.202311-2011ST"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Tracheostomy emergency and inner-cannula obstruction",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0109",
+      "number": 109,
+      "title": "Chest tube air leak with worsening subcutaneous emphysema",
+      "stem": "A patient with a chest tube for pneumothorax develops increasing subcutaneous emphysema and continuous bubbling in the water-seal chamber. Which action is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Clamp the chest tube routinely and leave it clamped"
+        },
+        {
+          "id": "B",
+          "text": "Assess the drainage system and connections, assess the patient, and promptly notify the responsible clinician of a persistent or worsening air leak"
+        },
+        {
+          "id": "C",
+          "text": "Strip the tubing forcefully to remove all air"
+        },
+        {
+          "id": "D",
+          "text": "Raise the drainage unit above chest level"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Continuous bubbling in the water-seal chamber may indicate an ongoing air leak from the patient or system. Increasing subcutaneous emphysema suggests air is tracking into tissue and warrants prompt assessment of the patient, tubing, connections, insertion site, and drainage system, with escalation. Do not routinely clamp or strip a chest tube because this can create dangerous pressure or harm.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Routine clamping can trap air and precipitate tension physiology; it is not a default response."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "This is the safe assessment and escalation approach for a persistent leak and worsening emphysema."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Forceful stripping can generate excessive negative pressure and injure tissue; it is not routine practice."
+          }
+        ]
+      },
+      "clinicalPearl": "Continuous water-seal bubbling plus increasing subcutaneous emphysema warrants system and patient assessment; do not routinely clamp or strip.",
+      "references": [
+        {
+          "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
+          "organization": "American Thoracic Society",
+          "year": 2024,
+          "url": "https://doi.org/10.1164/rccm.202311-2011ST"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Chest tube persistent air leak and subcutaneous emphysema",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0110",
+      "number": 110,
+      "title": "Acute respiratory failure with pleural effusion and thoracentesis risk",
+      "stem": "A patient with a large pleural effusion is scheduled for therapeutic thoracentesis. Which postprocedure assessment is most important for early recognition of a serious complication?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assess respiratory status, oxygenation, breath sounds, and symptoms of pneumothorax or re-expansion pulmonary edema"
+        },
+        {
+          "id": "B",
+          "text": "Encourage immediate vigorous coughing without reassessment"
+        },
+        {
+          "id": "C",
+          "text": "Assume new dyspnea is expected and wait until the next scheduled vital signs"
+        },
+        {
+          "id": "D",
+          "text": "Place the patient in Trendelenburg and discontinue oxygen"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "After thoracentesis, monitor for pneumothorax, bleeding, and re-expansion pulmonary edema, particularly if a large volume is removed or symptoms develop. Reassess respiratory effort, oxygenation, breath sounds, hemodynamics, and chest discomfort; escalate new or worsening dyspnea promptly.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "This focuses on the principal acute respiratory complications and early clinical recognition."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Forceful coughing is not the priority and may worsen discomfort; reassess first."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "New dyspnea after thoracentesis can signal a complication and should not be ignored."
+          }
+        ]
+      },
+      "clinicalPearl": "New dyspnea or hypoxemia after thoracentesis requires prompt assessment for pneumothorax or re-expansion edema.",
+      "references": [
+        {
+          "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
+          "organization": "American Thoracic Society",
+          "year": 2024,
+          "url": "https://doi.org/10.1164/rccm.202311-2011ST"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Thoracentesis complications and postprocedure monitoring",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0111",
+      "number": 111,
+      "title": "Acute respiratory failure with suspected pulmonary hemorrhage",
+      "stem": "A patient with vasculitis develops rapidly worsening hypoxemia, diffuse bilateral opacities, falling hemoglobin, and blood-tinged endotracheal secretions. Which diagnosis should the nurse prioritize in the differential?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Uncomplicated chronic bronchitis"
+        },
+        {
+          "id": "B",
+          "text": "Diffuse alveolar hemorrhage"
+        },
+        {
+          "id": "C",
+          "text": "Isolated pleural effusion"
+        },
+        {
+          "id": "D",
+          "text": "Stable chronic pulmonary fibrosis"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "The combination of acute hypoxemic respiratory failure, diffuse infiltrates, falling hemoglobin, and bloody airway secretions in a patient with vasculitis raises concern for diffuse alveolar hemorrhage. This is life-threatening; rapidly escalate, support oxygenation and ventilation, trend hemoglobin/coagulation, and coordinate diagnostic and immunologic treatment with the multidisciplinary team.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Chronic bronchitis does not explain the acute diffuse infiltrates and falling hemoglobin."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "This diagnosis accounts for the acute pulmonary and hematologic findings in the clinical context."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "A pleural effusion does not explain diffuse alveolar opacities and bloody airway secretions."
+          }
+        ]
+      },
+      "clinicalPearl": "In vasculitis, acute hypoxemia plus diffuse infiltrates, hemoglobin decline, and bloody secretions suggests diffuse alveolar hemorrhage.",
+      "references": [
+        {
+          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021",
+          "organization": "SCCM/ESICM",
+          "year": 2021,
+          "url": "https://doi.org/10.1007/s00134-021-06506-y"
+        },
+        {
+          "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
+          "organization": "American Thoracic Society",
+          "year": 2024,
+          "url": "https://doi.org/10.1164/rccm.202311-2011ST"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Diffuse alveolar hemorrhage causing acute hypoxemic respiratory failure",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0112",
+      "number": 112,
+      "title": "Sepsis-associated ARDS and timing of antibiotics",
+      "stem": "A patient with septic shock and rapidly worsening bilateral pulmonary infiltrates is being evaluated for ARDS. The suspected infection source is pneumonia. Which action should not be delayed while the diagnostic workup proceeds?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Timely empiric antimicrobial therapy and source evaluation, with cultures obtained first when feasible without causing meaningful delay"
+        },
+        {
+          "id": "B",
+          "text": "Waiting for formal ARDS criteria to be documented before treating infection"
+        },
+        {
+          "id": "C",
+          "text": "Withholding antibiotics until bronchoscopy is completed in every case"
+        },
+        {
+          "id": "D",
+          "text": "Giving prophylactic antibiotics only after the patient is extubated"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "ARDS may arise from sepsis and pneumonia, but treatment of the underlying infection and septic shock must proceed promptly. Obtain cultures when feasible before antimicrobials, but do not delay urgent empiric treatment for diagnostic procedures or formal syndrome classification. Reassess therapy as data return.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "This balances appropriate cultures with prompt treatment of a time-critical infection."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Treatment of sepsis should not wait for formal ARDS classification."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Bronchoscopy is not universally required before starting urgent antimicrobials."
+          }
+        ]
+      },
+      "clinicalPearl": "Treat suspected septic shock promptly; diagnostic classification of ARDS must not delay antimicrobials.",
+      "references": [
+        {
+          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021",
+          "organization": "SCCM/ESICM",
+          "year": 2021,
+          "url": "https://doi.org/10.1007/s00134-021-06506-y"
+        },
+        {
+          "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
+          "organization": "American Thoracic Society",
+          "year": 2024,
+          "url": "https://doi.org/10.1164/rccm.202311-2011ST"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Septic shock with suspected pneumonia-associated ARDS",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0113",
+      "number": 113,
+      "title": "Acute respiratory failure with prone positioning and hemodynamic intolerance",
+      "stem": "During prone positioning for severe ARDS, a patient develops a sustained fall in blood pressure, new arrhythmia, and worsening oxygenation. What is the nurse's best immediate response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Continue the planned prone session without interruption because oxygenation is the only endpoint"
+        },
+        {
+          "id": "B",
+          "text": "Immediately assess airway, lines, ventilation, and hemodynamic status; summon the team and coordinate urgent repositioning if instability persists"
+        },
+        {
+          "id": "C",
+          "text": "Increase sedation and defer hemodynamic assessment"
+        },
+        {
+          "id": "D",
+          "text": "Remove all monitoring equipment to facilitate turning"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Prone positioning can improve oxygenation but must be continuously balanced against patient safety. New hypotension, arrhythmia, or worsening gas exchange requires immediate assessment for tube/line displacement, ventilator or hemodynamic changes, and other acute causes. Call the team and coordinate return to a safer position if instability persists or the airway is threatened.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Proning is not continued blindly when serious hemodynamic or respiratory instability occurs."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "This prioritizes rapid assessment and team-based intervention, including repositioning when needed."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Sedation does not correct hypotension or arrhythmia and may worsen instability."
+          }
+        ]
+      },
+      "clinicalPearl": "Prone positioning is beneficial only while safely tolerated; hemodynamic deterioration requires immediate reassessment and possible supination.",
+      "references": [
+        {
+          "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
+          "organization": "American Thoracic Society",
+          "year": 2024,
+          "url": "https://doi.org/10.1164/rccm.202311-2011ST"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Prone positioning complication: hemodynamic intolerance",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0114",
+      "number": 114,
+      "title": "Acute hypoxemia with methemoglobinemia pattern",
+      "stem": "A patient receiving an oxidizing medication develops cyanosis and headache. Pulse oximetry remains near 85% despite supplemental oxygen, while arterial blood gas shows a relatively normal PaO2. Which diagnostic test should the nurse anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Repeat pulse oximetry using a different finger only"
+        },
+        {
+          "id": "B",
+          "text": "Chest radiograph as the sole definitive test"
+        },
+        {
+          "id": "C",
+          "text": "Co-oximetry to measure methemoglobin level"
+        },
+        {
+          "id": "D",
+          "text": "Bronchoscopy to assess for airway obstruction"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "A saturation gap—low pulse-oximeter reading despite a relatively preserved PaO2—after exposure to an oxidizing drug raises concern for methemoglobinemia. Co-oximetry directly measures dyshemoglobins and confirms the diagnosis. Escalate promptly and anticipate treatment based on severity, symptoms, and cause.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Changing the probe site may verify signal quality but does not diagnose a dyshemoglobin when the saturation gap persists."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "A chest radiograph does not measure methemoglobin and cannot confirm this diagnosis."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Co-oximetry directly quantifies methemoglobin and is the appropriate confirmatory test."
+          }
+        ]
+      },
+      "clinicalPearl": "A low SpO2 with relatively normal PaO2 suggests a saturation gap; confirm suspected methemoglobinemia with co-oximetry.",
+      "references": [
+        {
+          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021",
+          "organization": "SCCM/ESICM",
+          "year": 2021,
+          "url": "https://doi.org/10.1007/s00134-021-06506-y"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Methemoglobinemia and saturation gap in acute hypoxemia",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    }
+  ]
+}
