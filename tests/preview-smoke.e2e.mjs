@@ -50,6 +50,14 @@ async function verifySubjectNavigation(certification, expectedCount) {
   const subjects = page.locator("#categories .cat");
   const subjectCount = await subjects.count();
   assert.ok(subjectCount > 0, certification + " exposes subject buttons");
+  const subjectFractions = await subjects.locator(".subject-progress").allTextContents();
+  assert.equal(subjectFractions.length, subjectCount, certification + " displays one completion counter for every subject");
+  assert.ok(subjectFractions.every(value => /^\d+\/\d+$/.test(value)), certification + " subject counters use completed/available fractions");
+  assert.equal(
+    subjectFractions.reduce((sum, value) => sum + Number(value.split("/")[1]), 0),
+    expectedCount,
+    certification + " subject denominators reconcile to the full eligible question bank"
+  );
   const first = subjects.first();
   assert.equal(await first.evaluate(element => element.tagName), "BUTTON", certification + " subject is a real button");
   for (let index = 0; index < subjectCount; index++) {

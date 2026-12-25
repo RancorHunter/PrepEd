@@ -1,3 +1,7 @@
+> **Historical status snapshot:** This document's original status date and production branch/commit/counts are superseded. As of 2026-12-25, production is `Unified-PrepEd-release` at `849b27aba8a8b02d851b24ba316ae6ccc70518c0`, deployed live on Render. Current inventories are FNP 1,093, AACN CMC 1,030, and Barkley 553. The active repository ruleset protects the release branch and requires the `validate` GitHub Actions check with strict up-to-date enforcement. Current verified facts and remaining acceptance items are maintained in [production-readiness-current.md](production-readiness-current.md). Retain the dated material below as historical provenance; do not use it as the current release status.
+>
+> ---
+>
 # PrepEd — Current Project Status
 
 **Status date:** 2026-12-23  
