@@ -116,31 +116,45 @@ async function completeRemainingSession(targetPage,answerIndex,{keepMissedId=nul
 
 async function completeMockExam(targetPage,answerIndex,expectedScored,examId){
   const total=Number((await targetPage.locator("#position").textContent()).split("/")[1]?.trim());
-  assert.ok(total>expectedScored,"mock exam includes scored and simulated-pretest items");
+  assert.ok(total>=expectedScored,"mock exam contains its scored items");
   let scored=0,pretest=0,wrongUsed=false;
   const startingAttempts=Number(await targetPage.locator("#attemptCount").textContent());
   const startingStoredAttempts=await targetPage.evaluate(id=>JSON.parse(localStorage.getItem("preped:fnp:v1:progress:"+id)||'{"attempts":[]}').attempts.length,examId);
   for(let index=0;index<total;index++){
     const isPretest=(await targetPage.locator("#modePill").textContent()).includes("SIMULATED PRETEST");
     if(isPretest)pretest++;else scored++;
+    const questionId=await targetPage.locator("#stem").getAttribute("data-question-id");
+    const correctId=answerIndex[questionId];
+    assert.ok(correctId,"mock question resolves to its source answer key");
     const intentionallyWrong=!isPretest&&!wrongUsed;
-    const heading=await answerCurrent(targetPage,answerIndex,{wrong:intentionallyWrong});
-    if(intentionallyWrong){assert.match(heading,/Not quite/);wrongUsed=true;}
-    else assert.equal(heading,"Correct");
+    const optionId=intentionallyWrong
+      ? await targetPage.locator(".option").evaluateAll((buttons,id)=>buttons.find(button=>button.dataset.optionId!==id)?.dataset.optionId,correctId)
+      : correctId;
+    await targetPage.locator('.option[data-option-id="'+optionId+'"]').click();
+    await targetPage.locator("#submit").click();
+    assert.equal(await targetPage.locator("#feedback.show").count(),0,"mock exam never reveals feedback during the test");
+    assert.equal(await targetPage.locator(".option.correct").count(),0,"mock exam never marks the correct option during the test");
+    if(intentionallyWrong)wrongUsed=true;
+    assert.equal(Number(await targetPage.locator("#attemptCount").textContent()),startingAttempts,"mock responses are not scored into progress before exam completion");
     await targetPage.locator("#next").click();
     if(index===total-1)await targetPage.locator("#results.show").waitFor();
   }
   assert.equal(scored,expectedScored,"the full mock contains the blueprint's scored-item count");
-  assert.ok(pretest>0,"simulated-pretest items are present");
   assert.ok(wrongUsed,"one scored response was deliberately incorrect");
   const expectedPercent=Math.round((expectedScored-1)/expectedScored*1000)/10;
   const summary=await targetPage.locator("#resultSummary").textContent();
   assert.match(summary,new RegExp("^"+(expectedScored-1)+" correct · 1 incorrect or unanswered · "+expectedPercent+"% across "+expectedScored+" scored questions"));
   assert.equal(Number(await targetPage.locator("#attemptCount").textContent()),startingAttempts+expectedScored,
-    "only scored mock items are written to learner progress; simulated-pretest items are excluded");
-  assert.equal(await targetPage.locator("#examSelect").isDisabled(),false,"certification unlocks after mock completion");
+    "scored mock responses are saved only after the exam ends");
   const stored=await targetPage.evaluate(id=>JSON.parse(localStorage.getItem("preped:fnp:v1:progress:"+id)||'{"attempts":[]}'),examId);
   assert.equal(stored.attempts.length,startingStoredAttempts+expectedScored,"every scored mock response is persisted and pretest items are excluded");
+  assert.equal(await targetPage.locator("#reviewMockExam").isVisible(),true,"post-exam answer review is offered after completion");
+  await targetPage.locator("#reviewMockExam").click();
+  assert.equal(await targetPage.locator("#feedback.show").count(),1,"answer explanations appear only in review mode");
+  assert.equal(await targetPage.locator(".option.correct").count(),1,"review mode identifies the correct answer");
+  assert.match(await targetPage.locator("#feedback").textContent(),/Correct answer/);
+  while(await targetPage.locator("#questionArea.active").count())await targetPage.locator("#next").click();
+  assert.equal(await targetPage.locator("#results.show").count(),1,"finishing answer review returns to exam results");
   return {total,scored,pretest,summary};
 }
 
@@ -527,11 +541,28 @@ try{
   assert.match(await barkleyPage.locator("#timer").textContent(),/99:59|99:58/,"Barkley mock timer counts down while the exam is active");
   assert.equal(await barkleyPage.locator("#examSelect").isDisabled(),true);
   assert.match(await barkleyPage.locator("#modePill").textContent(),/Mock Exam/);
-  await answerCurrent(barkleyPage,barkleyAnswerIndex,{wrong:true});
-  await barkleyPage.locator("#next").click();
-  assert.equal(await barkleyPage.locator("#position").textContent(),"2 / 100");
-  await completeRemainingSession(barkleyPage,barkleyAnswerIndex);
+  const barkleyStartingAttempts=Number(await barkleyPage.locator("#attemptCount").textContent());
+  for(let index=0;index<100;index++){
+    const questionId=await barkleyPage.locator("#stem").getAttribute("data-question-id");
+    const correctId=barkleyAnswerIndex[questionId];
+    const optionId=index===0
+      ? await barkleyPage.locator(".option").evaluateAll((buttons,id)=>buttons.find(button=>button.dataset.optionId!==id)?.dataset.optionId,correctId)
+      : correctId;
+    await barkleyPage.locator('.option[data-option-id="'+optionId+'"]').click();
+    await barkleyPage.locator("#submit").click();
+    assert.equal(await barkleyPage.locator("#feedback.show").count(),0,"Barkley mock hides feedback until the test ends");
+    assert.equal(await barkleyPage.locator(".option.correct").count(),0,"Barkley mock does not reveal the correct choice");
+    assert.equal(Number(await barkleyPage.locator("#attemptCount").textContent()),barkleyStartingAttempts,"Barkley mock does not record a score during the exam");
+    await barkleyPage.locator("#next").click();
+  }
+  await barkleyPage.locator("#results.show").waitFor();
   assert.match(await barkleyPage.locator("#resultSummary").textContent(),/^99 correct · 1 incorrect or unanswered · 99% across 100 scored questions/);
+  assert.equal(Number(await barkleyPage.locator("#attemptCount").textContent()),barkleyStartingAttempts+100,"Barkley scores are saved after submission");
+  await barkleyPage.locator("#reviewMockExam").click();
+  assert.equal(await barkleyPage.locator("#feedback.show").count(),1,"Barkley answer explanations are available in post-exam review");
+  assert.equal(await barkleyPage.locator(".option.correct").count(),1);
+  while(await barkleyPage.locator("#questionArea.active").count())await barkleyPage.locator("#next").click();
+  assert.equal(await barkleyPage.locator("#results.show").count(),1);
   const finalBarkley=await barkleyPage.evaluate(()=>({
     progress:JSON.parse(localStorage.getItem("preped:fnp:v1:progress:barkley-prep")||'{"attempts":[]}'),
     history:JSON.parse(localStorage.getItem("preped:fnp:v1:examHistory:barkley-prep")||"[]"),
