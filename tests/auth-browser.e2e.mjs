@@ -41,6 +41,7 @@ try {
   await page.goto(baseURL + "/fnp.html", { waitUntil: "networkidle" });
   await page.locator("#authDialog[open]").waitFor();
   assert.equal(await page.locator("#learnerApp").isHidden(), true, "learner features are blocked before authentication");
+  assert.equal(await page.locator("#learnerHeaderControls").isHidden(), true, "certification navigation is protected before authentication");
   assert.equal(await page.locator("#authGate").isVisible(), true, "unauthenticated visitors see the account gate");
   assert.equal(await page.locator("#authEmail").count(), 0, "email is not required");
   await page.locator("#authModeToggle").click();
@@ -51,6 +52,7 @@ try {
   await page.waitForFunction(() => !document.querySelector("#learnerApp")?.hidden);
   assert.deepEqual(registration, { username: "test_learner", password: "valid-password-for-test" });
   assert.equal(await page.locator("#accountOpen").textContent(), "test_learner");
+  assert.equal(await page.locator("#learnerHeaderControls").isVisible(), true, "certification navigation unlocks after authentication");
   await page.reload({ waitUntil: "networkidle" });
   await page.waitForFunction(() => !document.querySelector("#learnerApp")?.hidden);
   assert.equal(await page.locator("#accountOpen").textContent(), "test_learner", "session restores after reload");
