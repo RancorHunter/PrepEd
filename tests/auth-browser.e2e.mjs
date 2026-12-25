@@ -43,6 +43,10 @@ try {
     registration = route.request().postDataJSON();
     await route.fulfill({ status: 201, contentType: "application/json", headers: { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Headers": "apikey, content-type" }, body: JSON.stringify({ created: true }) });
   });
+  await page.goto(baseURL + "/fnp.html#access_token=fake-access&refresh_token=fake-refresh&type=magiclink", { waitUntil: "networkidle" });
+  await page.locator("#authDialog[open]").waitFor();
+  await page.locator("#authMessage").filter({ hasText: "old email sign-in link" }).waitFor();
+  assert.equal(new URL(page.url()).hash, "", "legacy magic-link credentials are removed from the browser URL");
   await page.goto(baseURL + "/fnp.html", { waitUntil: "networkidle" });
   await page.locator("#authDialog[open]").waitFor();
   assert.equal(await page.locator("#learnerApp").isHidden(), true, "learner features are blocked before authentication");
