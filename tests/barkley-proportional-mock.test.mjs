@@ -61,5 +61,13 @@ test("Barkley mock selections and order can vary between exam starts", () => {
 test("Barkley proportional allocator rejects duplicate IDs, missing subjects, and unrepresentable sections", () => {
   assert.throws(() => buildProportionalMockExam([questions[0], questions[0]], subjects), /duplicate question ID/);
   assert.throws(() => buildProportionalMockExam([{ ...questions[0], taxonomy: { subjectId: "unknown" } }], subjects), /unrecognized subject/);
-  assert.throws(() => buildProportionalMockExam(questions, subjects, { totalItems: 15 }), /must be represented/);
+  const skewed = Array.from({ length: 100 }, (_, index) => ({
+    ...questions[0],
+    questionId: "SKEW-" + index,
+    taxonomy: { subjectId: index === 0 ? "cardiovascular" : "dermatology" }
+  }));
+  assert.throws(() => buildProportionalMockExam(skewed, [
+    { id: "cardiovascular", label: "Cardiovascular" },
+    { id: "dermatology", label: "Dermatology" }
+  ], { totalItems: 2 }), /cannot represent every Barkley subject/);
 });
