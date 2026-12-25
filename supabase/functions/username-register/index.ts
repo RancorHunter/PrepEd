@@ -50,7 +50,9 @@ Deno.serve(async (request: Request) => {
     }
 
     const supabaseUrl = Deno.env.get("SUPABASE_URL");
-    const serviceRoleKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY");
+    const secretKeysRaw = Deno.env.get("SUPABASE_SECRET_KEYS");
+    const secretKeys = secretKeysRaw ? JSON.parse(secretKeysRaw) : null;
+    const serviceRoleKey = secretKeys?.default || Deno.env.get("SUPABASE_SERVICE_ROLE_KEY");
     if (!supabaseUrl || !serviceRoleKey) throw new Error("The secure account service is not configured.");
 
     const admin = createClient(supabaseUrl, serviceRoleKey, {
