@@ -1,0 +1,816 @@
+{
+  "sectionId": "cardiovascular",
+  "sectionLabel": "Cardiovascular",
+  "targetQuestions": 78,
+  "completedQuestions": 12,
+  "questionRange": {
+    "first": 1,
+    "last": 12
+  },
+  "questions": [
+    {
+      "questionId": "CCRN-ADULT-0001",
+      "number": 1,
+      "title": "Acute coronary syndrome with persistent ischemia",
+      "stem": "A 64-year-old adult in the ICU reports new crushing substernal pressure with diaphoresis. The monitor shows new horizontal ST depression in leads V4–V6, blood pressure is 108/66 mm Hg, and oxygen saturation is 95% on room air. The patient has no aspirin allergy or active bleeding. Which nursing action has the highest immediate priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Obtain a 12-lead ECG promptly and activate the acute coronary syndrome response"
+        },
+        {
+          "id": "B",
+          "text": "Administer oxygen at 4 L/min by nasal cannula"
+        },
+        {
+          "id": "C",
+          "text": "Wait for the next scheduled troponin measurement before escalating"
+        },
+        {
+          "id": "D",
+          "text": "Assist the patient to ambulate to reduce anxiety"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Persistent ischemic symptoms with new dynamic ST-segment changes require immediate ECG assessment, rapid escalation, and evaluation for time-sensitive coronary reperfusion. The patient is not hypoxemic, so routine supplemental oxygen is not the priority. Aspirin should be given promptly when indicated and not contraindicated, but the immediate nursing priority among these choices is rapid diagnostic confirmation and activation of the ACS pathway.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Routine oxygen is not indicated solely for ACS when oxygenation is adequate; unnecessary hyperoxia should be avoided."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Waiting for a scheduled biomarker delays escalation in a patient with active ischemic symptoms and dynamic ECG changes."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Ambulation increases myocardial oxygen demand and is unsafe during suspected ongoing myocardial ischemia."
+          }
+        ]
+      },
+      "clinicalPearl": "Do not delay escalation for troponin results when symptoms and ECG findings indicate ongoing ischemia; obtain a prompt 12-lead ECG and activate the ACS pathway.",
+      "references": [
+        {
+          "title": "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes",
+          "organization": "American College of Cardiology/American Heart Association",
+          "year": 2025,
+          "url": "https://doi.org/10.1016/j.jacc.2024.11.009"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Acute coronary syndromes",
+        "difficulty": "moderate",
+        "clinicalJudgment": "Recognize ischemic cues and prioritize time-sensitive escalation"
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular"
+        }
+      },
+      "reviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0002",
+      "number": 2,
+      "title": "STEMI with right ventricular involvement",
+      "stem": "A patient with an inferior ST-elevation myocardial infarction becomes hypotensive after receiving sublingual nitroglycerin. The patient has jugular venous distention, clear lung sounds, and ST elevation in leads II, III, and aVF. Which interpretation should guide the nurse's immediate response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Right ventricular infarction with preload dependence"
+        },
+        {
+          "id": "B",
+          "text": "Acute left ventricular failure with pulmonary congestion"
+        },
+        {
+          "id": "C",
+          "text": "Isolated vagal bradycardia unrelated to the infarction"
+        },
+        {
+          "id": "D",
+          "text": "Medication-induced hypovolemia from osmotic diuresis"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Inferior MI accompanied by hypotension, jugular venous distention, and clear lungs strongly suggests right ventricular involvement. The right ventricle may be preload dependent; nitrates can reduce venous return and precipitate marked hypotension. The nurse should stop further nitrate administration, promptly notify the treating team, assess perfusion, and anticipate hemodynamically guided fluid administration and reperfusion care.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Acute left ventricular failure commonly produces pulmonary crackles or other evidence of pulmonary congestion, which are absent here."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "A vagal response may cause bradycardia but does not adequately explain the combination of JVD, clear lungs, and inferior STEMI."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Osmotic diuresis is not suggested by the acute presentation and would not explain the characteristic right-sided infarction findings."
+          }
+        ]
+      },
+      "clinicalPearl": "In inferior MI with hypotension, JVD, and clear lungs, consider right ventricular infarction; avoid preload-reducing nitrates until the hemodynamic situation is clarified.",
+      "references": [
+        {
+          "title": "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes",
+          "organization": "American College of Cardiology/American Heart Association",
+          "year": 2025,
+          "url": "https://doi.org/10.1016/j.jacc.2024.11.009"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Acute coronary syndromes and right ventricular infarction",
+        "difficulty": "hard",
+        "clinicalJudgment": "Interpret hemodynamic cues and anticipate treatment-related deterioration"
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular"
+        }
+      },
+      "reviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0003",
+      "number": 3,
+      "title": "Cardiogenic shock after acute myocardial infarction",
+      "stem": "A patient with a large anterior MI is cool and diaphoretic, has a mean arterial pressure of 54 mm Hg, urine output of 10 mL/hr, rising lactate, and new confusion. The lungs are congested. Which action is the most appropriate priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Escalate immediately for cardiogenic shock management and urgent evaluation for revascularization and circulatory support"
+        },
+        {
+          "id": "B",
+          "text": "Administer a rapid 2-L crystalloid bolus without reassessment"
+        },
+        {
+          "id": "C",
+          "text": "Place the patient supine with legs elevated and reassess in one hour"
+        },
+        {
+          "id": "D",
+          "text": "Delay intervention until a repeat ejection fraction is obtained"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Hypotension with cool extremities, oliguria, altered mentation, elevated lactate, and pulmonary congestion indicates tissue hypoperfusion with elevated filling pressures, consistent with cardiogenic shock. This is a time-critical emergency requiring immediate multidisciplinary escalation, assessment of the shock phenotype, urgent treatment of the cause (including revascularization when MI-related), and consideration of vasoactive and mechanical circulatory support.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "A large unmonitored fluid bolus can worsen pulmonary congestion in pump failure; any fluid challenge must be individualized to the hemodynamic phenotype and reassessed."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Positioning alone does not treat cardiogenic shock, and waiting an hour risks progressive end-organ injury."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Treatment should not be delayed for repeat ejection-fraction measurement when clinical findings already establish hemodynamic instability."
+          }
+        ]
+      },
+      "clinicalPearl": "Cardiogenic shock is a clinical perfusion emergency; trend mental status, urine output, lactate, skin perfusion, and hemodynamics while urgently escalating definitive treatment.",
+      "references": [
+        {
+          "title": "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes",
+          "organization": "American College of Cardiology/American Heart Association",
+          "year": 2025,
+          "url": "https://doi.org/10.1016/j.jacc.2024.11.009"
+        },
+        {
+          "title": "Contemporary Management of Cardiogenic Shock: A Scientific Statement From the American Heart Association",
+          "organization": "American Heart Association",
+          "year": 2017,
+          "url": "https://doi.org/10.1161/CIR.0000000000000525"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Cardiogenic shock",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize shock and prioritize definitive escalation"
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular"
+        }
+      },
+      "reviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0004",
+      "number": 4,
+      "title": "Unstable monomorphic ventricular tachycardia with a pulse",
+      "stem": "A patient develops a regular wide-complex tachycardia at 190 beats/min. A pulse is present, but the patient is confused, diaphoretic, and has a blood pressure of 72/40 mm Hg. What intervention should the nurse anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Immediate synchronized cardioversion"
+        },
+        {
+          "id": "B",
+          "text": "Defibrillation after waiting for loss of pulse"
+        },
+        {
+          "id": "C",
+          "text": "Adenosine followed by observation for 30 minutes"
+        },
+        {
+          "id": "D",
+          "text": "Vagal maneuvers as the sole initial intervention"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Tachycardia with a pulse plus hypotension and altered mental status is unstable tachycardia. Synchronized cardioversion is indicated, with sedation when feasible without delaying treatment. The team should confirm synchronization markers and be prepared to manage deterioration to pulseless VT/VF.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Unsynchronized defibrillation is used for pulseless VT/VF or selected polymorphic VT; this patient has a pulse and a rhythm suitable for synchronization."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Adenosine is not an appropriate delay in an unstable patient with wide-complex tachycardia and shock signs."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Vagal maneuvers are not definitive treatment for hemodynamically unstable wide-complex tachycardia."
+          }
+        ]
+      },
+      "clinicalPearl": "Treat the patient's hemodynamic stability, not the monitor appearance alone: unstable tachycardia with a pulse generally requires synchronized cardioversion.",
+      "references": [
+        {
+          "title": "2020 AHA Guidelines for CPR and ECC: Adult Advanced Cardiovascular Life Support",
+          "organization": "American Heart Association",
+          "year": 2020,
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines"
+        },
+        {
+          "title": "2023 AHA Focused Update on Adult Advanced Cardiovascular Life Support",
+          "organization": "American Heart Association",
+          "year": 2023,
+          "url": "https://doi.org/10.1161/CIR.0000000000001194"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Dysrhythmias and emergency cardioversion",
+        "difficulty": "moderate",
+        "clinicalJudgment": "Prioritize intervention based on perfusion and instability"
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular"
+        }
+      },
+      "reviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0005",
+      "number": 5,
+      "title": "Pulseless ventricular fibrillation response",
+      "stem": "A monitored ICU patient suddenly becomes unresponsive. The nurse cannot palpate a pulse, and the monitor shows ventricular fibrillation. The defibrillator is at the bedside. Which action should occur immediately?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Deliver an unsynchronized shock and resume high-quality CPR immediately"
+        },
+        {
+          "id": "B",
+          "text": "Synchronize the defibrillator and deliver a cardioversion shock"
+        },
+        {
+          "id": "C",
+          "text": "Administer atropine before beginning compressions"
+        },
+        {
+          "id": "D",
+          "text": "Obtain a 12-lead ECG before treating the rhythm"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Pulseless ventricular fibrillation is a shockable cardiac-arrest rhythm. Prompt unsynchronized defibrillation is required, followed immediately by resumption of high-quality CPR with minimal interruption. The team should continue the ACLS algorithm, including rhythm checks and indicated medications.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Synchronization is used for selected tachyarrhythmias with a pulse; it is not used for VF because there are no organized R waves to synchronize with."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Atropine is not recommended for VF and must not delay CPR or defibrillation."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "A 12-lead ECG is unnecessary before treatment of recognized pulseless VF and would dangerously delay defibrillation."
+          }
+        ]
+      },
+      "clinicalPearl": "For VF/pulseless VT, minimize peri-shock pauses: shock promptly, then resume compressions without waiting for an immediate post-shock rhythm check.",
+      "references": [
+        {
+          "title": "2020 AHA Guidelines for CPR and ECC: Adult Advanced Cardiovascular Life Support",
+          "organization": "American Heart Association",
+          "year": 2020,
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines"
+        },
+        {
+          "title": "2023 AHA Focused Update on Adult Advanced Cardiovascular Life Support",
+          "organization": "American Heart Association",
+          "year": 2023,
+          "url": "https://doi.org/10.1161/CIR.0000000000001194"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Cardiac arrest and ventricular fibrillation",
+        "difficulty": "moderate",
+        "clinicalJudgment": "Recognize a shockable arrest rhythm and initiate immediate treatment"
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular"
+        }
+      },
+      "reviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0006",
+      "number": 6,
+      "title": "Symptomatic complete heart block",
+      "stem": "A patient with an inferior MI develops a ventricular rate of 32 beats/min, complete AV dissociation, blood pressure of 78/44 mm Hg, and near-syncope. Atropine has not improved the rate or perfusion. Which intervention should the nurse prepare for next?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Transcutaneous pacing while arranging expert evaluation for temporary transvenous pacing"
+        },
+        {
+          "id": "B",
+          "text": "Observation because complete heart block is expected after inferior MI"
+        },
+        {
+          "id": "C",
+          "text": "Adenosine to interrupt AV nodal conduction"
+        },
+        {
+          "id": "D",
+          "text": "A beta blocker to reduce myocardial oxygen demand"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "This is symptomatic high-grade conduction disease with hemodynamic compromise. When atropine is ineffective, prompt transcutaneous pacing is an appropriate bridge while preparing for expert management and possible temporary transvenous pacing. Analgesia/sedation may be needed for pacing discomfort but must not delay stabilization.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Although AV block can accompany inferior MI, hypotension and near-syncope indicate instability and require intervention rather than observation."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Adenosine further blocks AV nodal conduction and may worsen bradycardia or block."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Beta blockade can worsen severe bradycardia and hypotension and is contraindicated in this unstable presentation."
+          }
+        ]
+      },
+      "clinicalPearl": "Treat symptomatic bradycardia with poor perfusion urgently; if atropine is ineffective, prepare pacing and escalate rather than waiting for spontaneous resolution.",
+      "references": [
+        {
+          "title": "2020 AHA Guidelines for CPR and ECC: Adult Advanced Cardiovascular Life Support",
+          "organization": "American Heart Association",
+          "year": 2020,
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines"
+        },
+        {
+          "title": "2023 AHA Focused Update on Adult Advanced Cardiovascular Life Support",
+          "organization": "American Heart Association",
+          "year": 2023,
+          "url": "https://doi.org/10.1161/CIR.0000000000001194"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Bradyarrhythmias and conduction disorders",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize hemodynamic compromise and escalate pacing support"
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular"
+        }
+      },
+      "reviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0007",
+      "number": 7,
+      "title": "Acute decompensated heart failure with pulmonary edema",
+      "stem": "A patient with known HFrEF develops severe dyspnea, diffuse crackles, pink frothy sputum, oxygen saturation of 82%, and blood pressure of 184/106 mm Hg. The patient is awake and following commands. Which initial intervention is most appropriate while urgent treatment is mobilized?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Apply noninvasive positive-pressure ventilation and rapidly reassess respiratory and hemodynamic response"
+        },
+        {
+          "id": "B",
+          "text": "Administer a rapid isotonic fluid bolus to improve cardiac output"
+        },
+        {
+          "id": "C",
+          "text": "Place the patient flat and encourage oral fluids"
+        },
+        {
+          "id": "D",
+          "text": "Delay respiratory support until a chest radiograph confirms edema"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "The presentation is acute cardiogenic pulmonary edema with severe hypoxemia and marked hypertension. In an awake, cooperative patient who can protect the airway, noninvasive positive-pressure ventilation can improve oxygenation and reduce work of breathing while definitive therapy, including appropriately selected vasodilator and diuretic treatment, is initiated. Continuous reassessment is essential because positive pressure can reduce preload and blood pressure.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "A fluid bolus can worsen pulmonary congestion in a patient with clear evidence of volume-overloaded heart failure."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Supine positioning and oral fluids can worsen respiratory distress and aspiration risk."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Severe hypoxemia requires immediate stabilization; treatment should not wait for confirmatory imaging when the clinical syndrome is evident."
+          }
+        ]
+      },
+      "clinicalPearl": "In acute pulmonary edema, stabilize oxygenation and work of breathing immediately; use noninvasive ventilation when appropriate and monitor closely for hypotension or fatigue.",
+      "references": [
+        {
+          "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+          "organization": "American Heart Association/American College of Cardiology/Heart Failure Society of America",
+          "year": 2022,
+          "url": "https://doi.org/10.1016/j.jacc.2021.12.012"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Heart failure and cardiogenic pulmonary edema",
+        "difficulty": "moderate",
+        "clinicalJudgment": "Recognize respiratory failure from cardiac congestion and initiate stabilization"
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular"
+        }
+      },
+      "reviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0008",
+      "number": 8,
+      "title": "Cardiac tamponade after cardiac surgery",
+      "stem": "Four hours after cardiac surgery, a patient becomes increasingly hypotensive and tachycardic. Central venous pressure rises, chest tube drainage abruptly decreases, and the patient has cool extremities. Which complication should the nurse suspect first?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Postoperative cardiac tamponade from retained pericardial blood"
+        },
+        {
+          "id": "B",
+          "text": "Uncomplicated postoperative pain response"
+        },
+        {
+          "id": "C",
+          "text": "Isolated hypovolemia from excessive chest tube drainage"
+        },
+        {
+          "id": "D",
+          "text": "Expected transient elevation in central venous pressure"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "The combination of deteriorating perfusion, rising venous pressure, tachycardia, and unexpectedly reduced chest drainage after cardiac surgery raises concern for retained blood and tamponade. Drain obstruction or clot can conceal ongoing bleeding. This is an emergency: notify the surgical team immediately, assess drains and hemodynamics, and prepare for urgent imaging or surgical re-exploration as directed.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Pain may increase heart rate and blood pressure but does not explain rising venous pressure with worsening shock and abrupt loss of drainage."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Excessive drainage can cause hypovolemia, but the drainage has abruptly decreased while venous pressure rises, favoring obstructive physiology."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "A rising CVP in a deteriorating postoperative patient is not an expected finding to dismiss, particularly with abrupt reduction in chest drainage."
+          }
+        ]
+      },
+      "clinicalPearl": "After cardiac surgery, sudden reduction in chest-tube output with worsening perfusion and rising filling pressures can signal tamponade from an obstructed drain—not resolution of bleeding.",
+      "references": [
+        {
+          "title": "2021 ACC/AHA/SCAI Guideline for Coronary Artery Revascularization",
+          "organization": "American College of Cardiology/American Heart Association",
+          "year": 2021,
+          "url": "https://doi.org/10.1161/CIR.0000000000001038"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Cardiac surgery and postoperative tamponade",
+        "difficulty": "hard",
+        "clinicalJudgment": "Identify obstructive shock cues and rapidly escalate postoperative deterioration"
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular"
+        }
+      },
+      "reviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0009",
+      "number": 9,
+      "title": "Acute aortic dissection and hemodynamic control",
+      "stem": "A patient reports sudden tearing chest pain radiating between the shoulder blades. Blood pressure is 218/112 mm Hg in the right arm and 176/94 mm Hg in the left; a new diastolic murmur is heard. The patient is alert and has palpable pulses. Which action is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Activate emergency evaluation for acute aortic syndrome and anticipate rapid anti-impulse therapy"
+        },
+        {
+          "id": "B",
+          "text": "Administer a thrombolytic because the pain may represent myocardial infarction"
+        },
+        {
+          "id": "C",
+          "text": "Encourage the patient to cough and perform Valsalva maneuvers"
+        },
+        {
+          "id": "D",
+          "text": "Lower the blood pressure rapidly with an unmonitored oral medication"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Abrupt tearing pain, inter-arm blood pressure difference, and a new aortic regurgitation murmur are high-risk findings for acute aortic dissection. The nurse should activate emergency evaluation, maintain continuous monitoring and IV access, and anticipate urgent imaging and anti-impulse therapy (typically IV beta blockade first when not contraindicated, with additional vasodilator therapy if needed after heart-rate control). Thrombolysis can be catastrophic in dissection.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Thrombolytic therapy is dangerous when acute aortic dissection is suspected because it can worsen life-threatening hemorrhage."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Coughing and Valsalva do not treat dissection and can cause undesirable hemodynamic stress."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Unmonitored oral therapy is too slow and uncontrolled for a suspected acute aortic syndrome requiring titratable IV treatment and close monitoring."
+          }
+        ]
+      },
+      "clinicalPearl": "Suspect dissection when abrupt severe chest/back pain is accompanied by pulse or blood-pressure asymmetry, neurologic findings, or a new aortic regurgitation murmur; avoid reflex thrombolysis.",
+      "references": [
+        {
+          "title": "2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease",
+          "organization": "American College of Cardiology/American Heart Association",
+          "year": 2022,
+          "url": "https://doi.org/10.1161/CIR.0000000000001106"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Aortic dissection and hypertensive emergencies",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize a life-threatening vascular emergency and avoid harmful empiric therapy"
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular"
+        }
+      },
+      "reviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0010",
+      "number": 10,
+      "title": "Atrial fibrillation with rapid ventricular response and instability",
+      "stem": "A patient with chronic atrial fibrillation develops a ventricular rate of 168 beats/min, blood pressure of 76/42 mm Hg, acute chest discomfort, and worsening confusion. Which treatment should the nurse anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Immediate synchronized cardioversion for hemodynamic instability"
+        },
+        {
+          "id": "B",
+          "text": "Routine oral rate-control medication and reassessment in two hours"
+        },
+        {
+          "id": "C",
+          "text": "A vagal maneuver followed by discharge from telemetry"
+        },
+        {
+          "id": "D",
+          "text": "Anticoagulation alone as the immediate treatment for the hypotension"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Atrial fibrillation with rapid ventricular response accompanied by hypotension, ischemic chest discomfort, and altered mentation is hemodynamically unstable. Synchronized cardioversion is indicated when the arrhythmia is causing instability. Anticoagulation and longer-term rhythm/rate strategy remain important but must not delay stabilization.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Oral rate control is too slow for an unstable patient and may worsen hypotension depending on the agent."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Vagal maneuvers are not definitive treatment for unstable atrial fibrillation and discharge is unsafe."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Anticoagulation reduces thromboembolic risk but does not immediately correct unstable tachycardia or restore perfusion."
+          }
+        ]
+      },
+      "clinicalPearl": "When AF with rapid ventricular response is causing shock, ischemia, or acute altered mentation, stabilize with synchronized cardioversion rather than delaying for routine rate control.",
+      "references": [
+        {
+          "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
+          "organization": "American College of Cardiology/American Heart Association",
+          "year": 2023,
+          "url": "https://doi.org/10.1161/CIR.0000000000001193"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Atrial fibrillation and unstable tachyarrhythmias",
+        "difficulty": "moderate",
+        "clinicalJudgment": "Differentiate stable from unstable dysrhythmia and prioritize cardioversion"
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular"
+        }
+      },
+      "reviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0011",
+      "number": 11,
+      "title": "Hypertensive emergency with acute end-organ injury",
+      "stem": "A patient with severe hypertension has a blood pressure of 232/128 mm Hg, acute confusion, and new focal neurologic deficits. Intracranial imaging is being arranged. Which nursing principle should guide blood-pressure management?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Use a titratable IV agent with close monitoring and avoid an uncontrolled abrupt reduction"
+        },
+        {
+          "id": "B",
+          "text": "Normalize the blood pressure to 120/80 mm Hg within five minutes"
+        },
+        {
+          "id": "C",
+          "text": "Administer a long-acting oral antihypertensive and defer reassessment"
+        },
+        {
+          "id": "D",
+          "text": "Withhold all treatment until the patient becomes asymptomatic"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Severe hypertension with acute neurologic dysfunction is a hypertensive emergency, but the appropriate target and rate of reduction depend on the underlying neurologic diagnosis and cerebral perfusion needs. A titratable IV agent and frequent neurologic/hemodynamic reassessment allow controlled treatment while urgent imaging clarifies whether ischemic stroke, hemorrhage, or another process is present.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Rapid normalization can reduce cerebral perfusion and worsen ischemic injury; blood pressure should be lowered according to the specific emergency and guideline-directed thresholds."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "A long-acting oral medication is not readily titratable and is inappropriate as the sole response to an acute neurologic emergency."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "End-organ injury is already suspected; withholding all treatment without urgent evaluation and monitoring is unsafe."
+          }
+        ]
+      },
+      "clinicalPearl": "In hypertensive emergencies, treat the end-organ syndrome—not the blood-pressure number alone—and use controlled, titratable therapy with frequent reassessment.",
+      "references": [
+        {
+          "title": "2024 AHA Scientific Statement: The Management of Elevated Blood Pressure in the Acute Care Setting",
+          "organization": "American Heart Association",
+          "year": 2024,
+          "url": "https://www.ahajournals.org/"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Hypertensive emergencies",
+        "difficulty": "hard",
+        "clinicalJudgment": "Balance end-organ protection with preservation of cerebral perfusion"
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular"
+        }
+      },
+      "reviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0012",
+      "number": 12,
+      "title": "Pulmonary artery catheter interpretation in left ventricular failure",
+      "stem": "A patient with acute left ventricular failure has a pulmonary artery catheter. The measured cardiac index is 1.7 L/min/m², pulmonary artery wedge pressure is 26 mm Hg, and systemic vascular resistance is elevated. Which hemodynamic profile is most consistent with these findings?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Low cardiac output with elevated left-sided filling pressure and compensatory vasoconstriction"
+        },
+        {
+          "id": "B",
+          "text": "High-output state with low preload and systemic vasodilation"
+        },
+        {
+          "id": "C",
+          "text": "Isolated right ventricular failure with low pulmonary artery wedge pressure"
+        },
+        {
+          "id": "D",
+          "text": "Normal cardiac output with low systemic vascular resistance"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "A low cardiac index indicates reduced forward flow. An elevated wedge pressure indicates increased left-sided filling pressure, and elevated SVR is a common compensatory response to reduced cardiac output. In the clinical context of LV failure, this is a low-output, congested profile and supports urgent assessment for cardiogenic shock and targeted treatment.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "A high-output, vasodilated state would generally have increased cardiac output and reduced SVR, not the values presented."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Isolated RV failure often produces elevated right-sided pressures; a low wedge pressure would be more typical when left-sided filling pressure is not elevated."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "The cardiac index is clearly reduced and SVR is elevated, so the profile is not normal-output or vasodilated."
+          }
+        ]
+      },
+      "clinicalPearl": "Interpret invasive hemodynamics as a pattern: low CI plus high wedge pressure and high SVR suggests congested low-output left ventricular failure.",
+      "references": [
+        {
+          "title": "Contemporary Management of Cardiogenic Shock: A Scientific Statement From the American Heart Association",
+          "organization": "American Heart Association",
+          "year": 2017,
+          "url": "https://doi.org/10.1161/CIR.0000000000000525"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Hemodynamic monitoring and cardiogenic shock",
+        "difficulty": "hard",
+        "clinicalJudgment": "Synthesize invasive hemodynamic data into a physiologic profile"
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular"
+        }
+      },
+      "reviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    }
+  ]
+}
