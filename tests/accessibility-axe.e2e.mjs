@@ -90,6 +90,22 @@ try {
 
   await page.setViewportSize({ width: 390, height: 844 });
   await audit(page, "Mobile active question view");
+  await page.setViewportSize({ width: 1365, height: 900 });
+
+  // Complete the short session and audit its results screen.
+  for (let index = 0; index < 10; index++) {
+    await page.locator("#options .option").first().click();
+    await page.locator("#submit").click();
+    if (index < 9) await page.locator("#next").click();
+  }
+  await page.locator("#results.show").waitFor({ timeout: 15000 });
+  await audit(page, "Session results view");
+
+  // Open a subject detail view and verify its page-level heading.
+  await page.locator("#newSession").click();
+  await page.locator("#categories button").first().click();
+  await page.locator("#subjectDetail:not([hidden])").waitFor({ timeout: 10000 });
+  await audit(page, "Subject detail view");
 
   assert.deepEqual(pageErrors, [], "the audited learner pages should not throw browser runtime errors");
   await learnerContext.close();
