@@ -154,7 +154,7 @@ function start(mode, questions, mock=null, timed=false, sessionScope="default") 
   if(!questions.length){notice("No eligible questions were found for this mode. Try another mode or check the selected certification and review status.","error");return;}
   stopTimer(); homeElements().forEach(id=>$(id)?.classList.add("view-hidden")); $("subjectDetail").hidden=true; examSelect.disabled=true; state.mode=mode; state.sessionScope=sessionScope; state.session=questions; state.mock=mock; state.index=0; state.startedAt=new Date().toISOString(); state.responses={}; state.selected=null; state.submitted=false; state.optionOrder={};
   $("results").classList.remove("show"); $("questionArea").classList.add("active"); $("exitSession").hidden=false;$("exitSession").textContent=sessionScope.startsWith("section:")?"← Back to subject":"← Back to study"; renderQuestion();
-  if(timed) startTimer(mock?state.blueprints[state.examId].exam.durationMinutes*60:15*60);
+  if(timed) startTimer(mock ? Number(mock.durationMinutes || state.blueprints[state.examId]?.exam?.durationMinutes || 15) * 60 : 15 * 60);
   saveActiveSession();
   $("questionArea").scrollIntoView({behavior:"smooth",block:"start"});
 }
@@ -181,7 +181,7 @@ function startMode(mode) {
     start("Level Up · "+(found.length?target:"mixed practice"),q(shuffle(progressionPool).slice(0,10)));return;
   }
   if(mode==="mock"){
-    if(state.examId==="barkley-prep"){try{const mock=buildProportionalMockExam(available,barkleySubjectCategories(),{totalItems:100});start("Mock Exam · 100 Questions",mock.items,mock,false);}catch(error){notice(error.message,"error");}return;}
+    if(state.examId==="barkley-prep"){try{const mock=buildProportionalMockExam(available,barkleySubjectCategories(),{totalItems:100});start("Mock Exam · 100 Questions",mock.items,mock,true);}catch(error){notice(error.message,"error");}return;}
     try{const mock=buildMockExam(state.questions,state.blueprints[state.examId],{examId:state.examId,reviewStatuses:statusesFor(state.examId)});start("Mock Exam",mock.items,mock,true);}
     catch(error){notice(error.message+(error.shortages?" · "+JSON.stringify(error.shortages):error.shortage?" · "+JSON.stringify(error.shortage):""),"error");}
     return;

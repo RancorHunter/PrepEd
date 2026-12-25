@@ -73,7 +73,7 @@ export function buildProportionalMockExam(questions, subjects, {
   return {
     certificationId: "barkley-prep",
     totalItems,
-    durationMinutes: null,
+    durationMinutes: 100,
     scoredItems: totalItems,
     simulatedPretestItems: 0,
     items,
