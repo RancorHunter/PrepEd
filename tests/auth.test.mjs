@@ -1,5 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
 import { mergeProgress, mergeProgressForUser } from "../js/auth.js";
 import { clearStoredState, SYNC_META_KEY } from "../js/storage.js";
 
@@ -109,4 +110,31 @@ test("cloud sync propagates deleted sessions and per-question bookmark removals"
   const merged=mergeProgress(local,cloud);
   assert.equal(Object.hasOwn(merged,sessionKey),false,"a newer local deletion prevents a cleared session from reappearing");
   assert.deepEqual(merged[bookmarkKey],["FNP-CV-0002"],"a newer unbookmark action overrides the stale cloud bookmark");
+});
+
+test("username authentication normalizes usernames and creates deterministic internal Auth identifiers", async()=>{
+  const {normalizeUsername,usernameToAuthEmail}=await import("../js/auth.js");
+  assert.equal(normalizeUsername("  PrepEd_Student  "),"preped_student");
+  assert.equal(usernameToAuthEmail("PrepEd_Student"),"preped_student@users.preped.invalid");
+  assert.throws(()=>normalizeUsername("ab"),/3–24/);
+  assert.throws(()=>normalizeUsername("has spaces"),/3–24/);
+  assert.throws(()=>normalizeUsername("@invalid"),/3–24/);
+  assert.throws(()=>normalizeUsername("a".repeat(25)),/3–24/);
+});
+
+test("account switching uses only the destination account cloud snapshot",()=>{
+  const local={"preped:fnp:v1:progress:aanpcb-fnp-c":{attempts:[{questionId:"FNP-CV-0001"}]}};
+  const cloud={"preped:fnp:v1:progress:aanpcb-fnp-c":{attempts:[{questionId:"FNP-CV-0002"}]}};
+  assert.deepEqual(mergeProgressForUser(local,cloud,{previousUserId:"learner-a",userId:"learner-b"}),cloud);
+});
+
+test("username registration keeps Supabase secret credentials server-side and exposes only the public registration endpoint",async()=>{
+  const edge=await readFile(new URL("../supabase/functions/username-register/index.ts",import.meta.url),"utf8");
+  const browserAuth=await readFile(new URL("../js/auth.js",import.meta.url),"utf8");
+  const config=await readFile(new URL("../supabase/config.toml",import.meta.url),"utf8");
+  assert.match(edge,/auth\.admin\.createUser/);
+  assert.match(edge,/email_confirm:\s*true/);
+  assert.match(edge,/SUPABASE_SECRET_KEYS/);
+  assert.match(config,/\[functions\.username-register\][\s\S]*verify_jwt\s*=\s*false/);
+  assert.doesNotMatch(browserAuth,/SUPABASE_SECRET_KEYS|SUPABASE_SERVICE_ROLE_KEY|service_role/i);
 });

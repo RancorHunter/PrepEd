@@ -1,0 +1,14 @@
+project_id = "ljawmtymhkdqgbkudzmi"
+
+[auth]
+site_url = "https://preped.onrender.com"
+additional_redirect_urls = [
+  "https://preped.onrender.com/**",
+  "http://localhost:3000/**",
+  "http://127.0.0.1:3000/**",
+  "http://localhost:4173/**",
+  "http://127.0.0.1:4173/**"
+]
+
+[functions.username-register]
+verify_jwt = false

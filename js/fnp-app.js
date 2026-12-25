@@ -4,7 +4,7 @@ import { buildMockExam, scoreMockExam } from "./exam-engine.js";
 import { getBookmarkedQuestionIds, getProgressSummary, recordAttempt, setBookmarked, recordSessionResult, getExamHistory } from "./progress.js";
 import { readStored, writeStored, removeStored } from "./storage.js";
 import { getBarkleySubjectCategories } from "./barkley-subjects.js";
-import { initializeEmailAuth } from "./auth.js";
+import { initializeUsernameAuth } from "./auth.js";
 
 const $ = id => document.getElementById(id);
 const examSelect = $("examSelect");
@@ -268,7 +268,7 @@ function updateMetrics(){
 function renderProgress(){
   const summary=getProgressSummary({examId:state.examId}),bookmarks=getBookmarkedQuestionIds(state.examId),history=getExamHistory(state.examId);
   const latest=history.slice(-3).reverse().map(item=>item.mode+" "+item.percent+"%").join(" · ");
-  $("progressSyncNote").textContent="Progress is saved on this device. Sign in with email to sync it across devices.";
+  $("progressSyncNote").textContent="Progress is saved on this device. Sign in to your PrepEd account to sync it across devices.";
   $("progressDetails").textContent=summary.attempts+" attempts · "+summary.correct+" correct · "+summary.incorrect+" incorrect · "+bookmarks.length+" bookmarked · "+history.length+" completed sessions"+(latest?" · Recent: "+latest:"")+".";
 
 }
@@ -302,4 +302,4 @@ $("newSession").addEventListener("click",()=>{clearActiveSession();stopTimer();s
 window.addEventListener("beforeunload",()=>{saveActiveSession();if(state.timerId){clearInterval(state.timerId);state.timerId=null;}});
 async function initialize(){await loadBank();if(!loadError)restoreMostRecentActiveSession();}
 initialize();
-initializeEmailAuth().catch(error=>{const message=$("authMessage");if(message)message.textContent="Email sign-in could not initialize: "+error.message;});
+initializeUsernameAuth().catch(error=>{const message=$("authMessage");if(message)message.textContent="PrepEd account sign-in could not initialize: "+error.message;});

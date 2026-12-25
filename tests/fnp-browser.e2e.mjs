@@ -6,8 +6,20 @@ const baseURL=process.env.PREPED_URL||"http://127.0.0.1:4173";
 async function waitForLoadedBank(target, expectedCount=1093) {
   await target.waitForFunction(expected => document.querySelector("#bankCount")?.textContent?.trim() === String(expected), expectedCount);
 }
+async function exposeLearnerForUnauthenticatedRegression(target){
+  await target.evaluate(()=>{
+    const gate=document.querySelector("#authGate");
+    const app=document.querySelector("#learnerApp");
+    const controls=document.querySelector("#learnerHeaderControls");
+    if(gate)gate.hidden=true;
+    if(app)app.hidden=false;
+    if(controls)controls.hidden=false;
+  });
+}
 const browser=await chromium.launch({headless:true});
 const context=await browser.newContext({viewport:{width:1365,height:900}});
+await context.route("https://esm.sh/@supabase/supabase-js@2.89.0",route=>route.fulfill({status:200,contentType:"application/javascript",headers:{"Access-Control-Allow-Origin":"*"},body:"let user=null;const readUser=()=>localStorage.getItem(\"preped:e2e-auth\")===\"1\"?{id:\"e2e-user\",app_metadata:{username:\"e2e_learner\"},user_metadata:{username:\"e2e_learner\"}}:null;export function createClient(){user=readUser();let listener=null;const session=()=>user?{access_token:\"test-access\",refresh_token:\"test-refresh\",user}:null;const auth={onAuthStateChange(fn){listener=fn;return{data:{subscription:{unsubscribe(){}}}}},async getSession(){user=readUser();return{data:{session:session()},error:null}},async signInWithPassword({email,password}){if(password===\"wrong-password\")return{data:{user:null,session:null},error:{message:\"Invalid login credentials\"}};const username=email.split(\"@\")[0];user={id:\"test-user\",app_metadata:{username},user_metadata:{username}};localStorage.setItem(\"preped:e2e-auth\",\"1\");listener?.(\"SIGNED_IN\",session());return{data:{user,session:session()},error:null}},async signOut(){user=null;localStorage.removeItem(\"preped:e2e-auth\");listener?.(\"SIGNED_OUT\",null);return{error:null}}};const from=()=>({select(){return this},eq(){return this},async maybeSingle(){return{data:null,error:null}},async upsert(){return{error:null}}});return{auth,from}}"}));
+await context.addInitScript(()=>localStorage.setItem("preped:e2e-auth","1"));
 const page=await context.newPage();
 const pageErrors=[];
 page.on("pageerror",error=>pageErrors.push(error.message));
@@ -141,11 +153,12 @@ try{
   await page.locator("#categories .cat").first().click();
   assert.equal(await page.locator("#subjectDetail").isVisible(),true,"switching back to AANPCB works without a reload");
   await page.locator("#backToSubjects").click();
+  assert.equal(await page.locator("#authGate").isHidden(),true,"an authenticated learner can access the learner application");
   await page.locator("#accountOpen").click();
-  assert.equal(await page.locator("#authDialog").isVisible(),true,"email sign-in opens the account dialog");
-  assert.equal(await page.locator("#sendMagicLink").isDisabled(),false,"email magic-link sign-in is enabled when the Supabase public project configuration exists");
-  assert.match(await page.locator("#authDialog p").first().textContent(),/no password needed/i,"account creation uses passwordless email links");
-  assert.doesNotMatch(await page.locator("#authMessage").textContent(),/backend must be configured/i,"configured sign-in does not show the old unconfigured-backend message");
+  assert.equal(await page.locator("#authDialog").isVisible(),true,"the account menu opens the authentication dialog");
+  assert.equal(await page.locator("#signedInUsername").textContent(),"Signed in as e2e_learner","the account menu shows the username, not an email address");
+  assert.equal(await page.locator("#authFields").isHidden(),true,"credential fields are hidden while signed in");
+  assert.equal(await page.locator("#signOut").isVisible(),true,"the account menu offers logout");
   await page.locator("#authClose").click();
   const actual=Number(await page.locator("#bankCount").textContent());
   const expected=await page.evaluate(async()=>{
@@ -563,6 +576,7 @@ try{
   await mobile.setViewportSize({width:390,height:844});
   await mobile.goto(baseURL+"/fnp.html?preview=drafts&certification=aanpcb-fnp-c",{waitUntil:"networkidle"});
   await waitForLoadedBank(mobile,1093);
+  await exposeLearnerForUnauthenticatedRegression(mobile);
   await mobile.locator('[data-mode="quick"]').click();
   const dimensions=await mobile.evaluate(()=>({
     viewport:document.documentElement.clientWidth,
@@ -576,12 +590,14 @@ try{
   let persistentPage=await persistentContext.newPage();
   await persistentPage.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
   await persistentPage.waitForFunction(()=>document.querySelector("#bankCount")?.textContent!=="");
+  await exposeLearnerForUnauthenticatedRegression(persistentPage);
   await persistentPage.locator('[data-mode="quick"]').click();
   await answerCurrent(persistentPage,answerIndex);
   await persistentContext.close();
   persistentContext=await chromium.launchPersistentContext(profilePath,{headless:true,viewport:{width:1365,height:900}});
   persistentPage=persistentContext.pages()[0]||await persistentContext.newPage();
   await persistentPage.goto(baseURL+"/fnp.html?preview=drafts",{waitUntil:"networkidle"});
+  await exposeLearnerForUnauthenticatedRegression(persistentPage);
   await persistentPage.locator("#questionArea.active").waitFor();
   assert.equal(await persistentPage.locator("#position").textContent(),"1 / 10","active session survives a full Chromium process restart");
   assert.match(await persistentPage.locator("#modePill").textContent(),/Quick 10/,"study mode survives a full Chromium process restart");
