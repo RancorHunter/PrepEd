@@ -1,0 +1,792 @@
+{
+  "sectionId": "endocrine-hematology-gi-renal-integumentary",
+  "sectionLabel": "Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary",
+  "targetQuestions": 126,
+  "completedQuestions": 36,
+  "questionRange": {
+    "first": 175,
+    "last": 186
+  },
+  "questions": [
+    {
+      "questionId": "CCRN-ADULT-0175",
+      "number": 175,
+      "title": "Adrenal insufficiency during vasopressor-dependent septic shock",
+      "stem": "A patient with septic shock remains hypotensive despite initial fluid resuscitation and norepinephrine. The patient has no known chronic steroid use. Which adjunct should the nurse anticipate when shock remains vasopressor-dependent?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Discontinue norepinephrine and observe"
+        },
+        {
+          "id": "B",
+          "text": "IV hydrocortisone as adjunctive therapy for ongoing vasopressor requirement"
+        },
+        {
+          "id": "C",
+          "text": "High-dose fludrocortisone alone as immediate rescue"
+        },
+        {
+          "id": "D",
+          "text": "Routine IV levothyroxine"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "For adults with septic shock who have an ongoing vasopressor requirement despite adequate resuscitation, IV corticosteroid therapy may be used to accelerate shock resolution. Hydrocortisone is commonly administered as an adjunct; it does not replace source control, antimicrobials, or hemodynamic reassessment.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Stopping vasopressor support in persistent shock risks worsening tissue hypoperfusion."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Fludrocortisone alone is not the standard acute adjunct for vasopressor-dependent septic shock; hydrocortisone is the commonly used regimen."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Thyroid hormone is not indicated without evidence of a specific thyroid emergency and does not treat septic vasoplegia."
+          }
+        ]
+      },
+      "clinicalPearl": "Consider IV hydrocortisone when septic shock continues to require vasopressors despite resuscitation.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1007/s00134-021-06506-y",
+          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021",
+          "organization": "SCCM/ESICM",
+          "year": 2021
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "Adrenal insufficiency during vasopressor-dependent septic shock",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0176",
+      "number": 176,
+      "title": "Severe hypercalcemia with altered mental status",
+      "stem": "A patient with metastatic cancer is lethargic, constipated, and volume depleted. Total calcium is 14.6 mg/dL with a suppressed parathyroid hormone level. Which initial intervention is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Begin isotonic IV fluid repletion with cardiac and volume-status monitoring"
+        },
+        {
+          "id": "B",
+          "text": "Restrict fluids to prevent calcium dilution"
+        },
+        {
+          "id": "C",
+          "text": "Administer calcium-containing antacid"
+        },
+        {
+          "id": "D",
+          "text": "Encourage prolonged bed rest without treatment"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Severe symptomatic hypercalcemia requires urgent treatment. Isotonic IV fluids restore volume and promote renal calcium excretion; monitor carefully for fluid overload, especially in patients with cardiac or renal dysfunction. Additional therapy, often an IV bisphosphonate or denosumab and sometimes calcitonin, is selected according to cause and severity.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Volume depletion worsens renal calcium retention; fluid restriction is inappropriate unless a separate contraindication requires modification."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Additional calcium intake can worsen hypercalcemia."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Immobilization can contribute to hypercalcemia and does not treat the acute metabolic emergency."
+          }
+        ]
+      },
+      "clinicalPearl": "For severe hypercalcemia, restore intravascular volume first while monitoring for fluid overload.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1210/clinem/dgaa048",
+          "title": "Treatment of Hypercalcemia of Malignancy in Adults: An Endocrine Society Clinical Practice Guideline",
+          "organization": "Endocrine Society",
+          "year": 2023
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "Severe hypercalcemia with altered mental status",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0177",
+      "number": 177,
+      "title": "Tumor lysis syndrome with evolving electrolyte abnormalities",
+      "stem": "A patient with bulky lymphoma develops oliguria after chemotherapy. Laboratory results show potassium 6.1 mEq/L, phosphate 7.2 mg/dL, uric acid 12 mg/dL, and falling calcium. Which complication is the greatest immediate threat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hypochloremic metabolic alkalosis"
+        },
+        {
+          "id": "B",
+          "text": "Isolated iron-deficiency anemia"
+        },
+        {
+          "id": "C",
+          "text": "Chronic vitamin D deficiency"
+        },
+        {
+          "id": "D",
+          "text": "Life-threatening dysrhythmia from hyperkalemia"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Tumor lysis syndrome releases intracellular potassium and phosphate and generates uric acid, potentially causing AKI, hypocalcemia, seizures, and lethal dysrhythmias. Hyperkalemia with oliguria is an immediate cardiac threat; initiate emergency hyperkalemia management, continuous ECG monitoring, and urgent oncology/nephrology coordination.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "The presented abnormalities are characteristic of tumor lysis syndrome and do not indicate isolated hypochloremic alkalosis."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Iron deficiency does not explain the acute electrolyte pattern or immediate instability."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Vitamin D deficiency is not the acute threat; severe hyperkalemia can cause sudden fatal dysrhythmia."
+          }
+        ]
+      },
+      "clinicalPearl": "In tumor lysis syndrome, treat hyperkalemia as an immediate threat while addressing uric acid, phosphate, calcium, and renal complications.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1200/JCO.2010.31.8792",
+          "title": "The Tumor Lysis Syndrome",
+          "organization": "New England Journal of Medicine",
+          "year": 2011
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "Tumor lysis syndrome with evolving electrolyte abnormalities",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0178",
+      "number": 178,
+      "title": "Acute hemolytic transfusion reaction with intravascular hemolysis",
+      "stem": "Minutes after a red-cell transfusion begins, a patient develops fever, flank pain, hypotension, and dark urine. What should the nurse do first?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Slow the transfusion and administer an antipyretic"
+        },
+        {
+          "id": "B",
+          "text": "Complete the unit while obtaining a repeat hemoglobin"
+        },
+        {
+          "id": "C",
+          "text": "Stop the transfusion immediately, maintain IV access with normal saline using new tubing, and notify the provider and blood bank"
+        },
+        {
+          "id": "D",
+          "text": "Administer a diuretic and restart the same unit"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "This is an acute hemolytic transfusion reaction until proven otherwise. Stop the transfusion immediately, keep IV access open with normal saline through new tubing, assess and support airway/breathing/circulation, notify the provider and transfusion service, and follow the reaction workup protocol. Do not restart the implicated unit.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Slowing the transfusion still exposes the patient to the suspected incompatible product; stop it immediately."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Continuing the unit can intensify intravascular hemolysis and shock."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "A diuretic does not make it safe to restart a potentially incompatible blood product."
+          }
+        ]
+      },
+      "clinicalPearl": "Suspected acute hemolytic reaction: stop the blood product immediately and never restart that unit.",
+      "references": [
+        {
+          "url": "https://www.aabb.org/regulatory-and-advocacy/regulatory-affairs/standards",
+          "title": "Circular of Information for the Use of Human Blood and Blood Components",
+          "organization": "AABB",
+          "year": 2024
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "Acute hemolytic transfusion reaction with intravascular hemolysis",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0179",
+      "number": 179,
+      "title": "Thrombotic thrombocytopenic purpura with neurologic changes",
+      "stem": "A patient presents with confusion, petechiae, thrombocytopenia, hemolytic anemia with schistocytes, elevated LDH, and normal coagulation studies. Which treatment should the nurse anticipate urgently?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Platelet transfusion as routine first-line therapy"
+        },
+        {
+          "id": "B",
+          "text": "Urgent therapeutic plasma exchange and corticosteroid-based treatment while hematology directs care"
+        },
+        {
+          "id": "C",
+          "text": "Observation until ADAMTS13 results return"
+        },
+        {
+          "id": "D",
+          "text": "Vitamin K administration"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "The combination suggests thrombotic thrombocytopenic purpura (TTP), a hematologic emergency. Start urgent plasma exchange and immunosuppressive treatment based on clinical suspicion; do not wait for ADAMTS13 confirmation. Caplacizumab and rituximab may be added under specialist direction. Avoid routine platelet transfusion unless life-threatening bleeding or another compelling indication exists.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Platelets may fuel microvascular thrombosis and are generally avoided in TTP unless there is life-threatening bleeding or another compelling indication."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Waiting for confirmatory testing can be fatal; treatment is initiated urgently when TTP is strongly suspected."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Vitamin K treats vitamin K deficiency, not the ADAMTS13-mediated microangiopathy of TTP."
+          }
+        ]
+      },
+      "clinicalPearl": "Suspected TTP requires urgent plasma exchange; do not wait for ADAMTS13 confirmation.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1182/bloodadvances.2019000812",
+          "title": "ISTH Guidelines for the Diagnosis of Thrombotic Thrombocytopenic Purpura",
+          "organization": "International Society on Thrombosis and Haemostasis",
+          "year": 2020
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "Thrombotic thrombocytopenic purpura with neurologic changes",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0180",
+      "number": 180,
+      "title": "Acute sickle cell chest syndrome with hypoxemia",
+      "stem": "A patient hospitalized for vaso-occlusive pain develops fever, chest pain, new pulmonary infiltrate, and oxygen saturation of 86%. Which action is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Treat as uncomplicated pain crisis and avoid oxygen"
+        },
+        {
+          "id": "B",
+          "text": "Encourage vigorous incentive spirometry only and defer escalation"
+        },
+        {
+          "id": "C",
+          "text": "Administer high-dose opioids and suppress respiratory assessment"
+        },
+        {
+          "id": "D",
+          "text": "Escalate care for acute chest syndrome with oxygen, antibiotics, incentive spirometry, analgesia, and evaluation for transfusion"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "New pulmonary infiltrate with fever, chest symptoms, and hypoxemia in sickle cell disease is acute chest syndrome. Provide oxygen and supportive care, evaluate and treat infection with appropriate antibiotics, use incentive spirometry, provide careful analgesia while monitoring ventilation, and assess severity for simple or exchange transfusion with hematology.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Acute chest syndrome is potentially life-threatening and requires treatment beyond routine pain-crisis management."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Incentive spirometry is useful but cannot replace oxygenation, infection evaluation, close monitoring, and escalation for hypoxemia."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Analgesia is important, but excessive sedation and inadequate respiratory monitoring can worsen hypoventilation and pulmonary complications."
+          }
+        ]
+      },
+      "clinicalPearl": "In sickle cell disease, new infiltrate plus respiratory symptoms or fever should trigger acute chest syndrome management.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1182/bloodadvances.2019001142",
+          "title": "American Society of Hematology 2020 Guidelines for Sickle Cell Disease: Management of Acute and Chronic Pain",
+          "organization": "ASH",
+          "year": 2020
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "Acute sickle cell chest syndrome with hypoxemia",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0181",
+      "number": 181,
+      "title": "Acute gastrointestinal perforation with septic peritonitis",
+      "stem": "A patient with sudden severe abdominal pain develops a rigid abdomen, rebound tenderness, fever, and hypotension. Upright imaging shows free intraperitoneal air. Which response is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Immediate surgical consultation and sepsis resuscitation with broad-spectrum antibiotics"
+        },
+        {
+          "id": "B",
+          "text": "Administer laxatives and reassess bowel sounds"
+        },
+        {
+          "id": "C",
+          "text": "Begin enteral feeding to maintain nutrition"
+        },
+        {
+          "id": "D",
+          "text": "Observe until the white blood cell count rises further"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Peritonitis with free intraperitoneal air strongly suggests hollow-viscus perforation. This is a surgical emergency requiring immediate surgical consultation, NPO status, resuscitation, broad-spectrum antimicrobial therapy, and prompt source control. Do not delay escalation for additional laboratory changes.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Laxatives are contraindicated in suspected perforation and would delay definitive treatment."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Enteral feeding is inappropriate before urgent evaluation and source control in suspected perforation."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "The clinical findings already establish an emergency; waiting for leukocytosis to worsen is unsafe."
+          }
+        ]
+      },
+      "clinicalPearl": "Rigid abdomen and free intraperitoneal air require urgent surgical source-control evaluation.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1097/TA.0000000000002411",
+          "title": "The Management of Intra-abdominal Infections from the Surgical Infection Society",
+          "organization": "Surgical Infection Society",
+          "year": 2017
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "Acute gastrointestinal perforation with septic peritonitis",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0182",
+      "number": 182,
+      "title": "Fulminant Clostridioides difficile infection with toxic megacolon",
+      "stem": "A hospitalized patient with recent antibiotic exposure develops profuse diarrhea, fever, abdominal distention, hypotension, and radiographic colonic dilation. Which action is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Administer antimotility medication to reduce stool volume"
+        },
+        {
+          "id": "B",
+          "text": "Continue the inciting antibiotic and observe"
+        },
+        {
+          "id": "C",
+          "text": "Initiate contact precautions, urgent treatment for fulminant C. difficile, and early surgical consultation for toxic megacolon"
+        },
+        {
+          "id": "D",
+          "text": "Give bowel preparation for elective colonoscopy"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Hypotension and colonic dilation suggest fulminant C. difficile infection with possible toxic megacolon. Initiate contact precautions, stop the inciting antibiotic when possible, begin guideline-directed therapy (typically high-dose oral/NG vancomycin plus IV metronidazole; rectal vancomycin may be needed with ileus), provide resuscitation, and obtain early surgical consultation.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Antimotility drugs can worsen ileus and toxic megacolon and should be avoided in this setting."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Continuing an unnecessary inciting antibiotic can worsen C. difficile disease; observation is unsafe in fulminant infection."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Bowel preparation and elective colonoscopy are inappropriate in suspected toxic megacolon because of perforation risk."
+          }
+        ]
+      },
+      "clinicalPearl": "Fulminant C. difficile with hypotension or megacolon requires immediate therapy, isolation, and early surgical involvement.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1093/cid/ciab549",
+          "title": "IDSA/SHEA 2021 Focused Update Guidelines on Management of Clostridioides difficile Infection in Adults",
+          "organization": "IDSA/SHEA",
+          "year": 2021
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "Fulminant Clostridioides difficile infection with toxic megacolon",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0183",
+      "number": 183,
+      "title": "Acute cholangitis with septic shock",
+      "stem": "A patient with known gallstones presents with fever, jaundice, right upper-quadrant pain, hypotension, and confusion. Which intervention is essential in addition to resuscitation and antibiotics?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Delay biliary intervention until bilirubin normalizes"
+        },
+        {
+          "id": "B",
+          "text": "Urgent biliary decompression, commonly by ERCP, for source control"
+        },
+        {
+          "id": "C",
+          "text": "Administer antidiarrheal therapy"
+        },
+        {
+          "id": "D",
+          "text": "Restrict all fluids because of jaundice"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "The presentation is severe acute cholangitis with sepsis and organ dysfunction. Resuscitation and prompt broad-spectrum antibiotics are necessary, but biliary drainage is essential source control. Urgent ERCP is generally preferred when feasible; coordinate with gastroenterology and surgery if endoscopic drainage is unavailable or unsuccessful.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Waiting for bilirubin normalization delays source control and can allow septic shock to progress."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Antidiarrheal therapy does not address infected biliary obstruction."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Jaundice is not an indication for blanket fluid restriction in a hypotensive patient."
+          }
+        ]
+      },
+      "clinicalPearl": "Severe cholangitis requires antibiotics plus urgent biliary decompression; antibiotics alone do not relieve obstruction.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1002/jhbp.512",
+          "title": "Tokyo Guidelines 2018: Initial Management of Acute Biliary Infection and Flowchart for Acute Cholangitis",
+          "organization": "Tokyo Guidelines",
+          "year": 2018
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "Acute cholangitis with septic shock",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0184",
+      "number": 184,
+      "title": "Acute urinary obstruction with post-obstructive diuresis",
+      "stem": "A patient with bilateral ureteral obstruction undergoes decompression. Urine output rises to 700 mL/hr for several consecutive hours, and the patient becomes dizzy with falling blood pressure. Which action is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Clamp the urinary catheter to stop all urine loss"
+        },
+        {
+          "id": "B",
+          "text": "Administer a loop diuretic to increase output further"
+        },
+        {
+          "id": "C",
+          "text": "Restrict intake and wait for output to normalize"
+        },
+        {
+          "id": "D",
+          "text": "Closely replace fluid and electrolyte losses according to hemodynamic status and serial measurements"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Marked polyuria after relief of obstruction can represent post-obstructive diuresis, causing intravascular depletion and electrolyte losses. Monitor output, blood pressure, weight, and electrolytes frequently, and replace fluids in a controlled manner based on volume status and ongoing losses. Avoid both unmonitored replacement and excessive restriction.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Clamping the catheter can recreate obstruction and is not the appropriate response to post-obstructive diuresis."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "A loop diuretic can worsen volume and electrolyte depletion and is not used to intensify this diuresis."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "The patient is already symptomatic with hypotension; fluid restriction risks worsening hypovolemia."
+          }
+        ]
+      },
+      "clinicalPearl": "After relief of obstruction, monitor for post-obstructive diuresis and replace losses with frequent reassessment.",
+      "references": [
+        {
+          "url": "https://kdigo.org/guidelines/acute-kidney-injury/",
+          "title": "KDIGO Clinical Practice Guideline for Acute Kidney Injury",
+          "organization": "KDIGO",
+          "year": 2012
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "Acute urinary obstruction with post-obstructive diuresis",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0185",
+      "number": 185,
+      "title": "Acute kidney injury with uremic pericarditis",
+      "stem": "A patient with severe AKI develops pleuritic chest pain, a pericardial friction rub, and diffuse ST-segment changes. The patient also has nausea and confusion. Which treatment should the nurse anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Urgent nephrology evaluation for renal replacement therapy because uremic pericarditis is a dialysis indication"
+        },
+        {
+          "id": "B",
+          "text": "High-dose NSAIDs as sole therapy despite severe AKI"
+        },
+        {
+          "id": "C",
+          "text": "Discharge with outpatient follow-up"
+        },
+        {
+          "id": "D",
+          "text": "Increase dietary protein and repeat BUN in one week"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Uremic pericarditis is a serious complication of kidney failure and is a standard indication for urgent renal replacement therapy. Notify nephrology promptly, monitor for effusion and tamponade, and manage other emergent electrolyte, volume, and uremic complications.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "NSAIDs can worsen renal injury and do not correct the uremic cause of pericarditis."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Uremic pericarditis with systemic symptoms requires urgent inpatient management, not discharge."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Dietary changes do not rapidly clear uremic toxins or treat pericardial inflammation."
+          }
+        ]
+      },
+      "clinicalPearl": "Uremic pericarditis is an urgent dialysis indication; monitor for progression to pericardial effusion and tamponade.",
+      "references": [
+        {
+          "url": "https://kdigo.org/guidelines/acute-kidney-injury/",
+          "title": "KDIGO Clinical Practice Guideline for Acute Kidney Injury",
+          "organization": "KDIGO",
+          "year": 2012
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "Acute kidney injury with uremic pericarditis",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0186",
+      "number": 186,
+      "title": "Severe hypomagnesemia with torsades de pointes",
+      "stem": "A patient receiving a QT-prolonging medication develops polymorphic ventricular tachycardia. The rhythm terminates spontaneously, but QTc remains markedly prolonged. Magnesium is 1.0 mg/dL. Which intervention should the nurse anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Administer IV calcium gluconate as the only treatment"
+        },
+        {
+          "id": "B",
+          "text": "Give a QT-prolonging antiarrhythmic to suppress ectopy"
+        },
+        {
+          "id": "C",
+          "text": "Administer IV magnesium, correct contributing electrolytes, and discontinue offending QT-prolonging agents"
+        },
+        {
+          "id": "D",
+          "text": "Encourage ambulation to increase heart rate"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Torsades de pointes associated with prolonged QT and severe hypomagnesemia requires IV magnesium even if the measured magnesium is the only obvious electrolyte abnormality. Correct potassium and magnesium, stop QT-prolonging medications, and treat recurrent unstable or pulseless episodes according to resuscitation protocols. Avoid medications that further prolong QT.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Calcium does not correct magnesium deficiency or serve as the primary therapy for torsades."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Many antiarrhythmics prolong QT and may worsen torsades; drug selection requires careful avoidance of QT-prolonging agents."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Ambulation is unsafe in a patient at risk for recurrent ventricular dysrhythmia and does not correct the cause."
+          }
+        ]
+      },
+      "clinicalPearl": "Torsades with prolonged QT: give IV magnesium, correct electrolytes, and remove QT-prolonging triggers.",
+      "references": [
+        {
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines",
+          "title": "2020 American Heart Association Guidelines for CPR and ECC",
+          "organization": "American Heart Association",
+          "year": 2020
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "Severe hypomagnesemia with torsades de pointes",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    }
+  ]
+}
