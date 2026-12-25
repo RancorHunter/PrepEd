@@ -726,51 +726,57 @@
     {
       "questionId": "CCRN-ADULT-0126",
       "number": 126,
-      "title": "Acute respiratory distress with suspected transfusion-related lung injury",
-      "stem": "A patient receiving a plasma-containing blood product develops acute hypoxemia, bilateral pulmonary opacities, and hypotension during the transfusion. There is no clear evidence of left atrial hypertension. What is the priority response?",
+      "title": "Transfusion-associated circulatory overload with acute pulmonary edema",
+      "stem": "A patient with chronic heart failure receives two units of red blood cells over a short interval. During the second unit, the patient develops acute dyspnea, hypertension, jugular venous distention, bilateral crackles, and a positive fluid balance. Which complication is most likely, and what action is appropriate?",
       "options": [
         {
           "id": "A",
-          "text": "Slow the transfusion and observe for 30 minutes"
+          "text": "Transfusion-related acute lung injury; continue the transfusion and observe"
         },
         {
           "id": "B",
-          "text": "Administer a diuretic and continue the transfusion"
+          "text": "Anaphylaxis; administer oral antihistamine and complete the unit"
         },
         {
           "id": "C",
-          "text": "Document the reaction after the product finishes"
+          "text": "Transfusion-associated circulatory overload; stop the transfusion, sit the patient upright, provide oxygen, notify the team/transfusion service, and anticipate diuresis if appropriate"
         },
         {
           "id": "D",
-          "text": "Stop the transfusion immediately, maintain IV access with appropriate tubing/solution, support oxygenation, and notify the transfusion service and provider"
+          "text": "Febrile nonhemolytic reaction; slow the transfusion and reassess later"
         }
       ],
-      "correctOptionId": "D",
+      "correctOptionId": "C",
       "rationale": {
-        "correctAnswer": "Acute hypoxemia and bilateral pulmonary edema during or shortly after transfusion without evidence of hydrostatic overload raise concern for transfusion-related acute lung injury. Stop the transfusion, maintain access per protocol, provide supportive respiratory and hemodynamic care, and notify the provider and transfusion service for investigation. Do not restart the implicated product.",
+        "correctAnswer": "The combination of acute respiratory distress, hypertension, jugular venous distention, pulmonary crackles, and positive fluid balance during transfusion strongly supports TACO, a hydrostatic pulmonary edema syndrome. Stop the transfusion, maintain IV access per protocol, position upright, provide oxygen and respiratory support, notify the provider and transfusion service, and anticipate diuretics when not contraindicated. Distinguish TACO from TRALI using the full clinical picture; both require immediate transfusion cessation and evaluation.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "A suspected serious transfusion reaction requires stopping the product immediately rather than merely slowing it."
+            "whyIncorrect": "TRALI is noncardiogenic pulmonary edema and is less consistent with marked hypertension, JVD, and positive fluid balance. The transfusion must be stopped for either suspected reaction."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Diuresis may be inappropriate in TRALI, particularly with hypotension, and the implicated product must be stopped."
+            "whyIncorrect": "Anaphylaxis typically presents with features such as urticaria, angioedema, bronchospasm, or hypotension; oral antihistamine and continuing the transfusion are unsafe."
           },
           {
-            "optionId": "C",
-            "whyIncorrect": "Waiting until the product finishes risks worsening a life-threatening reaction."
+            "optionId": "D",
+            "whyIncorrect": "A febrile nonhemolytic reaction does not explain the clear signs of hydrostatic volume overload and acute pulmonary edema; slowing rather than stopping the transfusion is inappropriate."
           }
         ]
       },
-      "clinicalPearl": "Suspected TRALI requires stopping the transfusion and prompt supportive management; distinguish it from TACO clinically.",
+      "clinicalPearl": "TACO is hydrostatic pulmonary edema associated with transfusion; stop the product, support oxygenation, and consider diuresis when appropriate.",
       "references": [
         {
-          "url": "https://doi.org/10.1111/trf.15311",
-          "title": "A consensus redefinition of transfusion-related acute lung injury",
-          "organization": "Transfusion",
-          "year": 2019
+          "url": "https://www.aabb.org/programs/publications/bulletins/Docs/ab15-02.pdf",
+          "title": "Association Bulletin #15-02: Transfusion-Associated Circulatory Overload (Updated February 2023)",
+          "organization": "AABB",
+          "year": 2023
+        },
+        {
+          "url": "https://www.cdc.gov/nhsn/pdfs/biovigilance/BV-HV-protocol-current.pdf",
+          "title": "NHSN Biovigilance Component: Hemovigilance Module Protocol v3.0",
+          "organization": "Centers for Disease Control and Prevention",
+          "year": 2025
         }
       ],
       "taxonomy": {
