@@ -96,6 +96,11 @@ export async function initializeUsernameAuth({
   let client=null,user=null,syncTimer=null,syncInFlight=false,syncPending=false,mode="signin";
 
   const setMessage=(value,kind="")=>{if(message){message.textContent=value;message.className=kind;}};
+  const legacyAuthFragment=/(?:^|[&#])type=magiclink(?:&|$)/i.test(windowRef.location?.hash||"") || /(?:^|[&#])(?:access_token|refresh_token)=/i.test(windowRef.location?.hash||"");
+  if(legacyAuthFragment){
+    windowRef.history?.replaceState(null,documentRef.title,windowRef.location.pathname+windowRef.location.search);
+    setMessage("This is an old email sign-in link and cannot sign you in to the new username/password system. Open PrepEd and sign in with your username and password instead.","error");
+  }
   const openDialog=()=>{
     if(typeof dialog?.showModal==="function"&&!dialog.open)dialog.showModal();
     if(!config?.url||!config?.publishableKey)setMessage("Account sign-in is not connected. The Supabase project configuration is missing.");
