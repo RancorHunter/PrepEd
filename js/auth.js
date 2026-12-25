@@ -2,6 +2,19 @@ import { SUPABASE_CONFIG } from "./supabase-config.js";
 import { clearStoredState, exportStoredState, importStoredState, SYNC_META_KEY } from "./storage.js";
 
 const CLOUD_USER_MARKER="preped:cloud-user-id";
+const AUTH_EMAIL_DOMAIN="users.preped.invalid";
+
+export function normalizeUsername(value){
+  const username=String(value??"").trim().toLowerCase();
+  if(!/^[a-z0-9][a-z0-9_]{2,23}$/.test(username)){
+    throw new Error("Choose a username with 3–24 letters, numbers, or underscores. It must start with a letter or number.");
+  }
+  return username;
+}
+
+export function usernameToAuthEmail(value){
+  return normalizeUsername(value)+"@"+AUTH_EMAIL_DOMAIN;
+}
 
 export function mergeProgress(localState, cloudState) {
   const merged={...(cloudState||{}),...(localState||{})};
@@ -60,50 +73,73 @@ export function mergeProgressForUser(localState,cloudState,{previousUserId=null,
   return mergeProgress(localState,cloudState);
 }
 
-export async function initializeEmailAuth({
+function usernameFromUser(user){
+  return user?.app_metadata?.username||user?.user_metadata?.username||"Learner";
+}
+
+export async function initializeUsernameAuth({
   documentRef=globalThis.document,
   windowRef=globalThis.window,
   config=SUPABASE_CONFIG,
+  fetchRef=globalThis.fetch,
+  createClientRef=null,
   onUserChange=()=>{}
 }={}){
-  const openButton=documentRef.getElementById("accountOpen");
-  const dialog=documentRef.getElementById("authDialog");
-  const form=documentRef.getElementById("authForm");
-  const emailInput=documentRef.getElementById("authEmail");
-  const message=documentRef.getElementById("authMessage");
-  const sendButton=documentRef.getElementById("sendMagicLink");
-  const signedControls=documentRef.getElementById("signedInControls");
-  const signedEmail=documentRef.getElementById("signedInEmail");
-  const closeButton=documentRef.getElementById("authClose");
-  const signOutButton=documentRef.getElementById("signOut");
-  let client=null,user=null,syncTimer=null,syncInFlight=false,syncPending=false;
+  const byId=id=>documentRef.getElementById(id);
+  const openButton=byId("accountOpen"),dialog=byId("authDialog"),form=byId("authForm");
+  const usernameInput=byId("authUsername"),passwordInput=byId("authPassword");
+  const message=byId("authMessage"),submitButton=byId("authSubmit"),modeButton=byId("authModeToggle");
+  const signedControls=byId("signedInControls"),signedUsername=byId("signedInUsername");
+  const closeButton=byId("authClose"),signOutButton=byId("signOut");
+  const learnerApp=byId("learnerApp"),authGate=byId("authGate"),gateOpen=byId("authGateOpen");
+  const title=byId("authTitle"),description=byId("authDescription");
+  let client=null,user=null,syncTimer=null,syncInFlight=false,syncPending=false,mode="signin";
 
-  const setMessage=(value,kind="")=>{message.textContent=value;message.className=kind;};
+  const setMessage=(value,kind="")=>{if(message){message.textContent=value;message.className=kind;}};
+  const openDialog=()=>{
+    if(typeof dialog?.showModal==="function"&&!dialog.open)dialog.showModal();
+    if(!config?.url||!config?.publishableKey)setMessage("Account sign-in is not connected. The Supabase project configuration is missing.");
+  };
+  const setMode=next=>{
+    mode=next==="signup"?"signup":"signin";
+    if(title)title.textContent=mode==="signup"?"Create your PrepEd account":"Welcome back";
+    if(description)description.textContent=mode==="signup"?"Choose a username and password. No email address is needed.":"Sign in with your PrepEd username and password.";
+    if(submitButton)submitButton.textContent=mode==="signup"?"Create account":"Sign in";
+    if(modeButton)modeButton.textContent=mode==="signup"?"Already have an account? Sign in":"New to PrepEd? Create an account";
+    if(passwordInput)passwordInput.autocomplete=mode==="signup"?"new-password":"current-password";
+    setMessage("");
+  };
   const showUser=nextUser=>{
     user=nextUser||null;
-    openButton.textContent=user?user.email:"Sign in with email";
-    signedControls.hidden=!user;
-    sendButton.hidden=Boolean(user);
-    emailInput.closest("label").hidden=Boolean(user);
-    signedEmail.textContent=user?"Signed in as "+user.email:"";
-    const syncNote=documentRef.getElementById("progressSyncNote");
-    if(syncNote)syncNote.textContent=user?"Signed in · checking cloud progress…":"Progress is saved on this device. Sign in with email to sync it across devices.";
+    const username=usernameFromUser(user);
+    if(openButton)openButton.textContent=user?username:"Sign in";
+    if(signedControls)signedControls.hidden=!user;
+    if(signedUsername)signedUsername.textContent=user?"Signed in as "+username:"";
+    if(byId("authFields"))byId("authFields").hidden=Boolean(user);
+    if(submitButton)submitButton.hidden=Boolean(user);
+    if(modeButton)modeButton.hidden=Boolean(user);
+    if(learnerApp)learnerApp.hidden=!user;
+    if(authGate)authGate.hidden=Boolean(user);
+    const syncNote=byId("progressSyncNote");
+    if(syncNote)syncNote.textContent=user?"Signed in · checking cloud progress…":"Sign in to access the learner application and sync progress across devices.";
     onUserChange(user);
   };
-  openButton.addEventListener("click",()=>{
-    if(typeof dialog.showModal==="function")dialog.showModal();
-    if(!config?.url||!config?.publishableKey)setMessage("Email sign-in is not connected yet. The secure backend must be configured before accounts can be created.");
-  });
-  closeButton.addEventListener("click",()=>dialog.close());
+
+  openButton?.addEventListener("click",openDialog);
+  gateOpen?.addEventListener("click",openDialog);
+  closeButton?.addEventListener("click",()=>dialog?.close());
+  modeButton?.addEventListener("click",()=>setMode(mode==="signup"?"signin":"signup"));
+
   if(!config?.url||!config?.publishableKey){
-    sendButton.disabled=true;
-    form.addEventListener("submit",event=>{event.preventDefault();setMessage("Email sign-in is not configured yet.");});
+    setMessage("Account sign-in is not configured. Contact the PrepEd administrator.");
+    openButton&&(openButton.disabled=true);
+    gateOpen&&(gateOpen.disabled=true);
     return {configured:false,getUser:()=>null};
   }
 
-  const {createClient}=await import("https://esm.sh/@supabase/supabase-js@2.89.0");
+  const {createClient}=createClientRef?{createClient:createClientRef}:await import("https://esm.sh/@supabase/supabase-js@2.89.0");
   client=createClient(config.url,config.publishableKey,{
-    auth:{autoRefreshToken:true,persistSession:true,detectSessionInUrl:true,flowType:"implicit"}
+    auth:{autoRefreshToken:true,persistSession:true,detectSessionInUrl:false,flowType:"pkce"}
   });
 
   async function syncProgress(){
@@ -129,12 +165,12 @@ export async function initializeEmailAuth({
       if(user?.id!==syncUser.id)return;
       storageRef.setItem(CLOUD_USER_MARKER,syncUser.id);
       if(accountChanged){windowRef.location.reload();return;}
-      const syncNote=documentRef.getElementById("progressSyncNote");
+      const syncNote=byId("progressSyncNote");
       if(syncNote)syncNote.textContent="Signed in · progress is syncing across devices.";
-      setMessage("Your progress is synced to your email account.","good");
+      setMessage("Your progress is synced to your PrepEd account.","good");
     }catch(error){
       if(user?.id===syncUser.id){
-        const syncNote=documentRef.getElementById("progressSyncNote");
+        const syncNote=byId("progressSyncNote");
         if(syncNote)syncNote.textContent="Signed in, but progress sync needs attention.";
         setMessage("Progress sync error: "+error.message,"error");
       }
@@ -158,27 +194,55 @@ export async function initializeEmailAuth({
   windowRef.addEventListener("storage",event=>{
     if(event.key?.startsWith("preped:fnp:v1:"))scheduleSync();
   });
-  form.addEventListener("submit",async event=>{
+
+  form?.addEventListener("submit",async event=>{
     event.preventDefault();
-    const email=emailInput.value.trim();
-    if(!email)return;
-    sendButton.disabled=true;setMessage("Sending your secure sign-in link…");
+    if(user)return;
+    let username;
+    try{username=normalizeUsername(usernameInput?.value);}
+    catch(error){setMessage(error.message,"error");return;}
+    const password=String(passwordInput?.value||"");
+    if(password.length<10||new TextEncoder().encode(password).length>72){
+      setMessage("Use a password between 10 and 72 bytes.","error");return;
+    }
+    submitButton.disabled=true;
+    setMessage(mode==="signup"?"Creating your account…":"Signing in…");
     try{
-      const {error}=await client.auth.signInWithOtp({
-        email,
-        options:{emailRedirectTo:windowRef.location.origin+windowRef.location.pathname,shouldCreateUser:true}
-      });
+      const email=usernameToAuthEmail(username);
+      if(mode==="signup"){
+        const response=await fetchRef(config.url+"/functions/v1/username-register",{
+          method:"POST",
+          headers:{"Content-Type":"application/json","apikey":config.publishableKey},
+          body:JSON.stringify({username,password})
+        });
+        const payload=await response.json().catch(()=>({}));
+        if(!response.ok)throw new Error(payload.error||"Unable to create this account.");
+      }
+      const {data,error}=await client.auth.signInWithPassword({email,password});
       if(error)throw error;
-      setMessage("Check your email. Open the one-time sign-in link to return to PrepEd.");
-    }catch(error){setMessage("Unable to send sign-in email: "+error.message,"error");}
-    finally{sendButton.disabled=false;}
+      if(!data?.session||!data?.user)throw new Error("Sign-in completed without an authenticated session. Please try again.");
+      showUser(data.user);
+      dialog?.close();
+      if(passwordInput)passwordInput.value="";
+      setMessage("Welcome to PrepEd.","good");
+      scheduleSync();
+    }catch(error){
+      setMessage(error.message||"Unable to authenticate. Check your username and password.","error");
+    }finally{submitButton.disabled=false;}
   });
-  signOutButton.addEventListener("click",async()=>{
+
+  signOutButton?.addEventListener("click",async()=>{
     clearTimeout(syncTimer);syncPending=false;
-    const {error}=await client.auth.signOut();
-    if(error)setMessage("Unable to sign out: "+error.message,"error");
-    else{showUser(null);setMessage("You have been signed out.");}
+    signOutButton.disabled=true;
+    try{
+      const {error}=await client.auth.signOut();
+      if(error)throw error;
+      showUser(null);setMode("signin");setMessage("You have been signed out.");
+      if(typeof dialog?.showModal==="function"&&!dialog.open)dialog.showModal();
+    }catch(error){setMessage("Unable to sign out: "+error.message,"error");}
+    finally{signOutButton.disabled=false;}
   });
+
   client.auth.onAuthStateChange((_event,session)=>{
     const nextUser=session?.user||null;
     const previousId=user?.id||null;
@@ -190,5 +254,6 @@ export async function initializeEmailAuth({
   if(error)setMessage("Unable to restore sign-in session: "+error.message,"error");
   showUser(data?.session?.user||null);
   if(data?.session?.user)await syncProgress();
+  else openDialog();
   return {configured:true,client,getUser:()=>user,syncProgress};
 }
