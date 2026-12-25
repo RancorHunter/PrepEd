@@ -1,0 +1,98 @@
+import assert from "node:assert/strict";
+import { chromium } from "playwright";
+import { createRequire } from "node:module";
+
+const require = createRequire(import.meta.url);
+const axe = require("axe-core");
+const baseURL = process.env.PREPED_URL || "http://127.0.0.1:4173";
+const browser = await chromium.launch({ headless: true });
+
+const sdk = `let user = null;
+const readUser = () => localStorage.getItem("preped:e2e-auth") === "1"
+  ? { id: "e2e-user", app_metadata: { username: "e2e_learner" }, user_metadata: { username: "e2e_learner" } }
+  : null;
+export function createClient() {
+  user = readUser();
+  let listener = null;
+  const session = () => user ? { access_token: "test-access", refresh_token: "test-refresh", user } : null;
+  const auth = {
+    onAuthStateChange(fn) {
+      listener = fn;
+      queueMicrotask(() => listener?.("INITIAL_SESSION", session()));
+      return { data: { subscription: { unsubscribe() {} } } };
+    },
+    async getSession() { user = readUser(); return { data: { session: session() }, error: null }; },
+    async signOut() { user = null; return { error: null }; }
+  };
+  const from = () => ({ select() { return this; }, eq() { return this; }, async maybeSingle() { return { data: null, error: null }; }, async upsert() { return { error: null }; } });
+  return { auth, from };
+}`;
+
+async function routeSupabase(context) {
+  await context.route("https://esm.sh/@supabase/supabase-js@2.89.0", route =>
+    route.fulfill({
+      status: 200,
+      contentType: "application/javascript",
+      headers: { "Access-Control-Allow-Origin": "*" },
+      body: sdk
+    })
+  );
+}
+
+async function audit(page, label) {
+  await page.addScriptTag({ content: axe.source });
+  const result = await page.evaluate(async () => axe.run(document, {
+    runOnly: {
+      type: "tag",
+      values: ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "best-practice"]
+    }
+  }));
+  const violations = result.violations.map(item => ({
+    id: item.id,
+    impact: item.impact,
+    description: item.description,
+    nodes: item.nodes.map(node => ({
+      target: node.target,
+      summary: node.failureSummary
+    }))
+  }));
+  if (violations.length) {
+    console.error(JSON.stringify({ label, violations }, null, 2));
+  }
+  assert.equal(violations.length, 0, label + " must have no axe WCAG 2.1 AA violations");
+  console.log(label + ": " + result.passes.length + " rules passed; 0 violations.");
+}
+
+try {
+  // Unauthenticated sign-in gate and account dialog.
+  const guestContext = await browser.newContext({ viewport: { width: 1365, height: 900 } });
+  await routeSupabase(guestContext);
+  const guestPage = await guestContext.newPage();
+  await guestPage.goto(baseURL + "/fnp.html", { waitUntil: "networkidle" });
+  await guestPage.locator("#authDialog[open]").waitFor({ timeout: 15000 });
+  await audit(guestPage, "Unauthenticated account gate");
+  await guestContext.close();
+
+  // Authenticated learner home and active question view.
+  const learnerContext = await browser.newContext({ viewport: { width: 1365, height: 900 } });
+  await routeSupabase(learnerContext);
+  await learnerContext.addInitScript(() => localStorage.setItem("preped:e2e-auth", "1"));
+  const page = await learnerContext.newPage();
+  const pageErrors = [];
+  page.on("pageerror", error => pageErrors.push(error.message));
+  await page.goto(baseURL + "/fnp.html?certification=aanpcb-fnp-c", { waitUntil: "networkidle" });
+  await page.waitForFunction(() => document.querySelector("#bankCount")?.textContent?.trim() === "1093", null, { timeout: 30000 });
+  await audit(page, "Authenticated learner home");
+
+  await page.locator('[data-mode="quick"]').click();
+  await page.locator("#position").waitFor({ timeout: 10000 });
+  await audit(page, "Active question view");
+
+  await page.setViewportSize({ width: 390, height: 844 });
+  await audit(page, "Mobile active question view");
+
+  assert.deepEqual(pageErrors, [], "the audited learner pages should not throw browser runtime errors");
+  await learnerContext.close();
+} finally {
+  await browser.close();
+}
