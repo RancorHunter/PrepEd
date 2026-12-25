@@ -89,7 +89,20 @@ async function verifyQuickQuestion(certification, expectedCount) {
 }
 
 try {
-  await page.goto(baseUrl + "/fnp.html?certification=aanpcb-fnp-c", { waitUntil: "domcontentloaded" });
+  const initialResponse = await page.goto(baseUrl + "/fnp.html?certification=aanpcb-fnp-c", { waitUntil: "domcontentloaded" });
+  if (baseUrl === "https://preped.onrender.com") {
+    const liveMarkup = await page.locator("html").evaluate(element => element.outerHTML);
+    if (liveMarkup.includes("--focus:#286b96")) {
+      const headers = initialResponse?.headers() || {};
+      const csp = headers["content-security-policy"] || "";
+      assert.ok(csp, "the new production release serves its Content Security Policy header");
+      assert.match(csp, /script-src 'self'[^;]*'sha256-[^']+'/);
+      assert.doesNotMatch(csp, /script-src[^;]*'unsafe-inline'/);
+      for (const name of ["strict-transport-security", "x-content-type-options", "x-frame-options", "referrer-policy", "permissions-policy"]) {
+        assert.ok(headers[name], "production response includes " + name);
+      }
+    }
+  }
   await waitForBankCount(1093);
   assert.deepEqual(await subjectNames(), expectedFnp, "AANPCB displays its complete subject list without the content-plan panel");
   assert.equal(await page.locator("h2").filter({hasText:/content plan/i}).count(), 0);
