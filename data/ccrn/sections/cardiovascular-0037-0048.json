@@ -1,0 +1,834 @@
+{
+  "sectionId": "cardiovascular",
+  "sectionLabel": "Cardiovascular",
+  "targetQuestions": 78,
+  "completedQuestions": 12,
+  "questionRange": {
+    "first": 37,
+    "last": 48
+  },
+  "questions": [
+    {
+      "questionId": "CCRN-ADULT-0037",
+      "number": 37,
+      "title": "Ventricular septal rupture after acute myocardial infarction",
+      "stem": "A patient develops sudden hypotension, a harsh new holosystolic murmur at the lower left sternal border, and a palpable thrill several days after an acute MI. Oxygenation and perfusion rapidly deteriorate. Which complication is most likely?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Papillary muscle rupture causing isolated mitral regurgitation"
+        },
+        {
+          "id": "B",
+          "text": "Uncomplicated post-MI pericarditis"
+        },
+        {
+          "id": "C",
+          "text": "Chronic left ventricular aneurysm"
+        },
+        {
+          "id": "D",
+          "text": "Post-infarction ventricular septal rupture"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "A new harsh holosystolic murmur with a thrill and abrupt shock after MI suggests an acquired ventricular septal defect from septal rupture. The left-to-right shunt can cause acute RV volume overload, pulmonary overcirculation, and cardiogenic shock. Immediate escalation, echocardiographic assessment, and a multidisciplinary cardiac-surgical team are essential.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Papillary muscle rupture typically produces acute mitral regurgitation with an apical systolic murmur and pulmonary edema; it does not create a septal thrill at the lower sternal border."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Pericarditis causes inflammatory chest pain and possibly a rub, not a new shunt murmur with shock."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "A chronic aneurysm does not explain abrupt hemodynamic collapse and a new harsh murmur."
+          }
+        ]
+      },
+      "clinicalPearl": "A new murmur plus shock after MI is a mechanical complication until proven otherwise; distinguish VSD from acute MR by examination and urgent imaging.",
+      "references": [
+        {
+          "title": "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes",
+          "organization": "ACC/AHA",
+          "year": 2025,
+          "url": "https://doi.org/10.1161/CIR.0000000000001309"
+        },
+        {
+          "title": "2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease",
+          "organization": "ACC/AHA",
+          "year": 2020,
+          "url": "https://doi.org/10.1161/CIR.0000000000000923"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Acute MI mechanical complications",
+        "difficulty": "hard",
+        "clinicalJudgment": "hard"
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular"
+        }
+      },
+      "reviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0038",
+      "number": 38,
+      "title": "Acute aortic regurgitation from ascending aortic dissection",
+      "stem": "A patient with abrupt tearing chest and interscapular pain becomes hypotensive. A new early diastolic murmur is heard, and bedside echocardiography shows a dilated aortic root with severe regurgitation. Which action is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Treat as uncomplicated acute coronary syndrome and begin routine anticoagulation before clarifying the diagnosis"
+        },
+        {
+          "id": "B",
+          "text": "Activate emergency aortic-surgery evaluation while supporting perfusion and avoiding delays for nonessential testing"
+        },
+        {
+          "id": "C",
+          "text": "Obtain a routine outpatient echocardiogram"
+        },
+        {
+          "id": "D",
+          "text": "Administer a large fluid bolus as definitive treatment"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Ascending aortic dissection can involve the aortic valve/root, causing acute severe aortic regurgitation, coronary malperfusion, tamponade, or rupture. This is a time-critical surgical emergency. Immediate specialist activation and rapid definitive imaging/management are required; treatment choices must account for dissection and hemodynamic instability.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Routine anticoagulation can be dangerous in acute aortic dissection and should not be started reflexively before the diagnosis and plan are clarified."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Outpatient evaluation is inappropriate in a potentially fatal acute aortic syndrome."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Fluids may be used judiciously as a bridge in selected hypotensive patients but do not treat the dissection or valve catastrophe."
+          }
+        ]
+      },
+      "clinicalPearl": "A new diastolic murmur with abrupt tearing pain and shock should raise concern for proximal dissection with acute aortic regurgitation.",
+      "references": [
+        {
+          "title": "2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease",
+          "organization": "ACC/AHA",
+          "year": 2020,
+          "url": "https://doi.org/10.1161/CIR.0000000000000923"
+        },
+        {
+          "title": "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes",
+          "organization": "ACC/AHA",
+          "year": 2025,
+          "url": "https://doi.org/10.1161/CIR.0000000000001309"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Aortic emergencies",
+        "difficulty": "hard",
+        "clinicalJudgment": "hard"
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular"
+        }
+      },
+      "reviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0039",
+      "number": 39,
+      "title": "Atrial fibrillation with pre-excitation",
+      "stem": "A patient with known Wolff-Parkinson-White syndrome develops an irregular, very rapid wide-complex tachycardia. Blood pressure is falling and the patient is becoming confused. Which intervention should the nurse anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Immediate synchronized cardioversion for hemodynamic instability"
+        },
+        {
+          "id": "B",
+          "text": "Adenosine followed by AV-nodal blocker therapy"
+        },
+        {
+          "id": "C",
+          "text": "Verapamil to slow conduction through the AV node"
+        },
+        {
+          "id": "D",
+          "text": "Observation until a 12-lead ECG can be obtained"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "An unstable tachyarrhythmia with a pulse requires immediate synchronized cardioversion when feasible. In pre-excited atrial fibrillation, AV-nodal blocking agents can preferentially promote conduction over the accessory pathway and precipitate ventricular fibrillation. Do not delay stabilization for a perfect diagnostic tracing.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Adenosine and AV-nodal blockers are hazardous in pre-excited AF and may accelerate accessory-pathway conduction."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Verapamil is an AV-nodal blocker and is contraindicated in pre-excited AF."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Confusion and falling blood pressure indicate instability; observation delays definitive treatment."
+          }
+        ]
+      },
+      "clinicalPearl": "Irregular wide-complex tachycardia in WPW is a high-risk rhythm; avoid AV-nodal blockers and cardiovert if unstable.",
+      "references": [
+        {
+          "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
+          "organization": "ACC/AHA/ACCP/HRS",
+          "year": 2023,
+          "url": "https://doi.org/10.1161/CIR.0000000000001193"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Complex dysrhythmias",
+        "difficulty": "hard",
+        "clinicalJudgment": "hard"
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular"
+        }
+      },
+      "reviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0040",
+      "number": 40,
+      "title": "Atrial fibrillation with rapid ventricular response and shock",
+      "stem": "A patient with persistent atrial fibrillation develops a ventricular rate of 180/min, chest pressure, cool extremities, and a blood pressure of 76/42 mm Hg. The patient is awake but increasingly restless. What is the priority intervention?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Give oral rate-control medication and reassess in one hour"
+        },
+        {
+          "id": "B",
+          "text": "Attempt vagal maneuvers as definitive treatment"
+        },
+        {
+          "id": "C",
+          "text": "Prepare for immediate synchronized cardioversion because the tachyarrhythmia is causing hemodynamic instability"
+        },
+        {
+          "id": "D",
+          "text": "Delay intervention until anticoagulation has been therapeutic for several weeks"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Hypotension, ischemic symptoms, and impaired perfusion indicate unstable AF with rapid ventricular response. Immediate synchronized cardioversion is indicated when the arrhythmia is causing instability. Anticoagulation considerations remain important but must not delay emergency stabilization.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Oral medication has an inadequate onset for shock and delays definitive treatment."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Vagal maneuvers are not reliable definitive therapy for AF and are inappropriate as a delay in an unstable patient."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "The need for emergency cardioversion is driven by instability; anticoagulation and thromboembolic-risk management are addressed concurrently as clinically appropriate."
+          }
+        ]
+      },
+      "clinicalPearl": "Treat the unstable patient, not the monitor number: AF with shock or ischemia requires urgent synchronized cardioversion.",
+      "references": [
+        {
+          "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
+          "organization": "ACC/AHA/ACCP/HRS",
+          "year": 2023,
+          "url": "https://doi.org/10.1161/CIR.0000000000001193"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Atrial fibrillation",
+        "difficulty": "hard",
+        "clinicalJudgment": "hard"
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular"
+        }
+      },
+      "reviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0041",
+      "number": 41,
+      "title": "Symptomatic complete heart block after inferior myocardial infarction",
+      "stem": "A patient with an inferior STEMI develops complete AV block, a ventricular escape rate of 28/min, hypotension, and altered mentation. Atropine has not improved perfusion. Which action should the nurse anticipate next?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Discharge planning because inferior-MI heart block is always benign"
+        },
+        {
+          "id": "B",
+          "text": "Immediate transcutaneous pacing while arranging definitive pacing and reperfusion management"
+        },
+        {
+          "id": "C",
+          "text": "Administer repeated doses of a beta blocker"
+        },
+        {
+          "id": "D",
+          "text": "Wait for spontaneous resolution without continuous monitoring"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Complete heart block with a slow escape rhythm and hemodynamic compromise requires immediate support. When atropine is ineffective, transcutaneous pacing is an appropriate bridge while preparing transvenous pacing if needed and addressing the ischemic cause. Continuous monitoring and urgent cardiology involvement are essential.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Although some inferior-MI conduction disturbances resolve, this patient is unstable and requires immediate treatment."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Beta blockade can worsen bradycardia and AV conduction."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Waiting risks progression to profound shock or cardiac arrest."
+          }
+        ]
+      },
+      "clinicalPearl": "Atropine failure in unstable high-grade block should prompt pacing readiness; treat the ischemic trigger as well.",
+      "references": [
+        {
+          "title": "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes",
+          "organization": "ACC/AHA",
+          "year": 2025,
+          "url": "https://doi.org/10.1161/CIR.0000000000001309"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Bradyarrhythmias and conduction disorders",
+        "difficulty": "hard",
+        "clinicalJudgment": "hard"
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular"
+        }
+      },
+      "reviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0042",
+      "number": 42,
+      "title": "Electrical storm in a patient with structural heart disease",
+      "stem": "A patient with ischemic cardiomyopathy experiences repeated episodes of sustained ventricular tachycardia requiring ICD therapies over a short period. The patient is currently perfusing but is frightened and diaphoretic. Which approach is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Disable the ICD permanently and discharge the patient"
+        },
+        {
+          "id": "B",
+          "text": "Treat each shock as an isolated event without evaluating the underlying cause"
+        },
+        {
+          "id": "C",
+          "text": "Encourage exertion to determine whether the rhythm recurs"
+        },
+        {
+          "id": "D",
+          "text": "Urgently escalate for electrical-storm management: correct triggers, assess ischemia and electrolytes, and coordinate antiarrhythmic, sedation, and device evaluation"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Clusters of recurrent ventricular arrhythmias and ICD therapies constitute electrical storm and require urgent multidisciplinary management. Assess reversible triggers such as ischemia, electrolyte abnormalities, decompensated heart failure, and medication effects; provide appropriate antiarrhythmic therapy, sympathetic reduction/sedation when indicated, and device interrogation or reprogramming by qualified clinicians.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Permanent ICD deactivation removes potentially lifesaving therapy and is not a routine response; device changes require individualized specialist decisions."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Repeated episodes signal a shared substrate or trigger and demand systematic evaluation."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Exertion may worsen ischemia and arrhythmia and is unsafe during an electrical storm."
+          }
+        ]
+      },
+      "clinicalPearl": "Multiple ventricular arrhythmias or ICD shocks in a short interval are an emergency pattern, not separate routine events.",
+      "references": [
+        {
+          "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+          "organization": "AHA/ACC/HFSA",
+          "year": 2022,
+          "url": "https://doi.org/10.1161/CIR.0000000000001063"
+        },
+        {
+          "title": "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes",
+          "organization": "ACC/AHA",
+          "year": 2025,
+          "url": "https://doi.org/10.1161/CIR.0000000000001309"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Ventricular dysrhythmias and device therapy",
+        "difficulty": "hard",
+        "clinicalJudgment": "hard"
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular"
+        }
+      },
+      "reviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0043",
+      "number": 43,
+      "title": "Acute decompensated heart failure with cardiogenic shock",
+      "stem": "A patient with severe LV systolic dysfunction presents with pulmonary edema, cool mottled extremities, oliguria, lactate elevation, and hypotension. Which assessment finding most strongly supports cardiogenic shock rather than isolated fluid overload?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Evidence of systemic hypoperfusion, including cool extremities, oliguria, and elevated lactate"
+        },
+        {
+          "id": "B",
+          "text": "Bilateral crackles alone"
+        },
+        {
+          "id": "C",
+          "text": "Peripheral edema present for several months"
+        },
+        {
+          "id": "D",
+          "text": "A history of hypertension"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Cardiogenic shock is characterized by inadequate cardiac output with end-organ hypoperfusion. Pulmonary congestion may coexist, but cool extremities, oliguria, altered mentation, rising lactate, and hypotension indicate impaired systemic perfusion and require urgent shock-directed evaluation and support.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Crackles identify pulmonary congestion but do not independently establish systemic hypoperfusion or shock."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Chronic peripheral edema may reflect longstanding congestion without acute circulatory collapse."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Hypertension is a risk factor for heart disease but is not evidence of current shock."
+          }
+        ]
+      },
+      "clinicalPearl": "Differentiate congestion from shock: assess perfusion and end-organ function, not lung sounds alone.",
+      "references": [
+        {
+          "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+          "organization": "AHA/ACC/HFSA",
+          "year": 2022,
+          "url": "https://doi.org/10.1161/CIR.0000000000001063"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Heart failure and cardiogenic shock",
+        "difficulty": "moderate",
+        "clinicalJudgment": "hard"
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular"
+        }
+      },
+      "reviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0044",
+      "number": 44,
+      "title": "Invasive hemodynamic pattern in left ventricular failure",
+      "stem": "A patient with acute LV failure has a pulmonary artery catheter. Measurements show elevated pulmonary artery occlusion pressure, reduced cardiac index, and elevated systemic vascular resistance. Which interpretation best fits this pattern?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Distributive shock with low systemic vascular resistance and high cardiac output"
+        },
+        {
+          "id": "B",
+          "text": "Isolated hypovolemia with low filling pressures"
+        },
+        {
+          "id": "C",
+          "text": "Left-sided pump failure with reduced forward flow and compensatory systemic vasoconstriction"
+        },
+        {
+          "id": "D",
+          "text": "Pure obstructive shock from tension pneumothorax"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Elevated PAOP suggests increased left-sided filling pressure, while reduced cardiac index indicates impaired forward flow. Elevated SVR is a common compensatory response to low cardiac output. Interpret catheter values with the clinical examination, waveform quality, ventilation conditions, and trends rather than as isolated numbers.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Distributive shock classically produces reduced SVR and often increased cardiac output early in the course."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Hypovolemia generally lowers filling pressures rather than producing elevated PAOP."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Tension pneumothorax can cause obstructive shock, but this hemodynamic pattern with elevated PAOP is more consistent with LV pump failure."
+          }
+        ]
+      },
+      "clinicalPearl": "A high wedge pressure with low cardiac index and high SVR supports LV pump failure; always correlate with the full clinical picture.",
+      "references": [
+        {
+          "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+          "organization": "AHA/ACC/HFSA",
+          "year": 2022,
+          "url": "https://doi.org/10.1161/CIR.0000000000001063"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Hemodynamic monitoring",
+        "difficulty": "hard",
+        "clinicalJudgment": "hard"
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular"
+        }
+      },
+      "reviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0045",
+      "number": 45,
+      "title": "Dynamic LV outflow tract obstruction in hypertrophic cardiomyopathy",
+      "stem": "A patient with hypertrophic obstructive cardiomyopathy becomes hypotensive after receiving a potent vasodilator and developing tachycardia. A new systolic murmur becomes louder with standing. Which physiologic response is most appropriate to anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Give additional potent vasodilator to reduce ventricular afterload"
+        },
+        {
+          "id": "B",
+          "text": "Use aggressive diuresis despite signs of underfilling"
+        },
+        {
+          "id": "C",
+          "text": "Administer an inotrope to increase contractility"
+        },
+        {
+          "id": "D",
+          "text": "Avoid further reductions in preload and afterload, control excessive contractility/rate as directed, and restore preload cautiously if clinically indicated"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Dynamic LV outflow tract obstruction worsens when preload or afterload falls and contractility or heart rate rises. Management is individualized but commonly involves maintaining preload and afterload, reducing excessive contractility and tachycardia with appropriate therapy, and avoiding inotropes or vasodilators that intensify obstruction.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Further vasodilation can lower afterload and worsen dynamic obstruction."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Aggressive diuresis reduces preload and may increase obstruction and hypotension."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Positive inotropy increases contractility and can intensify the LV outflow gradient."
+          }
+        ]
+      },
+      "clinicalPearl": "In obstructive HCM, hypotension after vasodilation or volume loss may reflect worsened dynamic obstruction; avoid reflexive inotropy.",
+      "references": [
+        {
+          "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+          "organization": "AHA/ACC/HFSA",
+          "year": 2022,
+          "url": "https://doi.org/10.1161/CIR.0000000000001063"
+        },
+        {
+          "title": "2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease",
+          "organization": "ACC/AHA",
+          "year": 2020,
+          "url": "https://doi.org/10.1161/CIR.0000000000000923"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Cardiomyopathies and hemodynamics",
+        "difficulty": "hard",
+        "clinicalJudgment": "hard"
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular"
+        }
+      },
+      "reviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0046",
+      "number": 46,
+      "title": "Acute myocarditis with malignant ventricular dysrhythmia",
+      "stem": "A previously healthy adult is admitted after a viral-like illness with chest discomfort, elevated troponin, new LV dysfunction, and recurrent ventricular tachycardia. Coronary evaluation shows no obstructive disease. Which concern should guide nursing surveillance?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A normal coronary angiogram excludes clinically significant cardiac disease"
+        },
+        {
+          "id": "B",
+          "text": "Fulminant myocarditis can cause rapidly progressive pump failure and life-threatening dysrhythmias"
+        },
+        {
+          "id": "C",
+          "text": "The troponin elevation is necessarily noncardiac"
+        },
+        {
+          "id": "D",
+          "text": "Ventricular tachycardia is expected and requires no escalation if it terminates"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Myocarditis can present with myocardial injury, new ventricular dysfunction, conduction abnormalities, and ventricular arrhythmias. Some patients deteriorate rapidly into cardiogenic shock or malignant dysrhythmias. Continuous rhythm and perfusion monitoring with prompt escalation is essential; further diagnostic and treatment decisions are specialist-directed.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "A nonobstructive coronary angiogram does not exclude myocarditis or other myocardial disease."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Troponin elevation with new LV dysfunction and ventricular arrhythmias supports myocardial injury and warrants investigation."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Self-terminating VT can recur or deteriorate and should not be dismissed in suspected myocarditis."
+          }
+        ]
+      },
+      "clinicalPearl": "Myocarditis is not benign because the patient is young or the coronary arteries are unobstructed; watch closely for shock and arrhythmia.",
+      "references": [
+        {
+          "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+          "organization": "AHA/ACC/HFSA",
+          "year": 2022,
+          "url": "https://doi.org/10.1161/CIR.0000000000001063"
+        },
+        {
+          "title": "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes",
+          "organization": "ACC/AHA",
+          "year": 2025,
+          "url": "https://doi.org/10.1161/CIR.0000000000001309"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Inflammatory myocardial disease",
+        "difficulty": "hard",
+        "clinicalJudgment": "hard"
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular"
+        }
+      },
+      "reviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0047",
+      "number": 47,
+      "title": "Acute pericarditis versus myocardial ischemia",
+      "stem": "A patient reports sharp pleuritic chest pain that worsens when supine and improves when leaning forward. A friction rub is heard, and the ECG shows diffuse concave ST elevation with PR depression. Which interpretation is most consistent with these findings?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Acute pericarditis, while assessing for myocardial involvement and hemodynamic complications"
+        },
+        {
+          "id": "B",
+          "text": "A focal transmural STEMI in a single coronary distribution is established"
+        },
+        {
+          "id": "C",
+          "text": "Pulmonary embolism is confirmed by the ECG pattern"
+        },
+        {
+          "id": "D",
+          "text": "The findings are diagnostic of cardiac tamponade"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Positional pleuritic pain, a pericardial friction rub, and diffuse ST elevation with PR depression are characteristic of acute pericarditis. Evaluate for myocardial involvement, effusion, and tamponade based on symptoms, biomarkers, and imaging; the ECG pattern alone does not establish those complications.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "A focal STEMI usually produces regional changes in a coronary distribution; clinical context and serial evaluation remain important."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "The described constellation supports pericarditis and does not confirm PE."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Tamponade is a hemodynamic diagnosis; an effusion with impaired filling and clinical compromise must be assessed."
+          }
+        ]
+      },
+      "clinicalPearl": "Pericarditis produces positional pleuritic pain and diffuse ECG changes; assess separately for effusion, myocarditis, and tamponade.",
+      "references": [
+        {
+          "title": "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes",
+          "organization": "ACC/AHA",
+          "year": 2025,
+          "url": "https://doi.org/10.1161/CIR.0000000000001309"
+        },
+        {
+          "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+          "organization": "AHA/ACC/HFSA",
+          "year": 2022,
+          "url": "https://doi.org/10.1161/CIR.0000000000001063"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Pericardial and inflammatory cardiac disorders",
+        "difficulty": "moderate",
+        "clinicalJudgment": "hard"
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular"
+        }
+      },
+      "reviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0048",
+      "number": 48,
+      "title": "Acute heart failure with atrial fibrillation and anticoagulation safety",
+      "stem": "A patient with acute decompensated heart failure and persistent atrial fibrillation is receiving an IV anticoagulant. The patient develops sudden severe headache, vomiting, and a new unilateral weakness. What is the priority response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Continue anticoagulation because AF-related stroke risk always outweighs bleeding concerns"
+        },
+        {
+          "id": "B",
+          "text": "Administer an additional anticoagulant bolus"
+        },
+        {
+          "id": "C",
+          "text": "Treat as possible intracranial hemorrhage: activate emergency evaluation, stop the anticoagulant infusion per protocol, and urgently notify the treating team"
+        },
+        {
+          "id": "D",
+          "text": "Wait for the next scheduled neurologic assessment"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Sudden severe headache, vomiting, and focal neurologic deficit during anticoagulation may indicate intracranial hemorrhage or acute stroke. This is an emergency requiring immediate neurologic assessment and urgent imaging. The infusion should be stopped according to emergency protocol while the team evaluates bleeding and reversal needs; anticoagulation decisions are reassessed based on the diagnosis.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Anticoagulation does not take precedence over evaluation of a possible life-threatening intracranial bleed."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "An additional bolus could worsen hemorrhage."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Waiting risks delayed recognition and treatment of a time-sensitive neurologic emergency."
+          }
+        ]
+      },
+      "clinicalPearl": "New focal deficits during anticoagulation require immediate evaluation for intracranial bleeding or ischemic stroke; do not assume either without imaging.",
+      "references": [
+        {
+          "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
+          "organization": "ACC/AHA/ACCP/HRS",
+          "year": 2023,
+          "url": "https://doi.org/10.1161/CIR.0000000000001193"
+        },
+        {
+          "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+          "organization": "AHA/ACC/HFSA",
+          "year": 2022,
+          "url": "https://doi.org/10.1161/CIR.0000000000001063"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Cardiovascular complications and anticoagulation",
+        "difficulty": "hard",
+        "clinicalJudgment": "hard"
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular"
+        }
+      },
+      "reviewStatus": "evidence_based_verified",
+      "authoringStatus": "complete_draft"
+    }
+  ]
+}
