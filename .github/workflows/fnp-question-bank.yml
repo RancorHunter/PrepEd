@@ -86,7 +86,7 @@ jobs:
           PREPED_URL: http://127.0.0.1:4173
         run: npm run test:accessibility
       - name: Run automated WCAG 2.1 AA audit against production
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' || github.event_name == 'push'
         env:
           PREPED_URL: https://preped.onrender.com
         run: npm run test:accessibility
@@ -111,7 +111,7 @@ jobs:
           echo "Production application did not respond: $PREPED_URL"
           exit 1
       - name: Wait for the live production application
-        if: github.event_name == 'workflow_dispatch' || github.event_name == 'schedule'
+        if: github.event_name == 'workflow_dispatch' || github.event_name == 'schedule' || github.event_name == 'push'
         env:
           PREPED_URL: https://preped.onrender.com
         run: |
