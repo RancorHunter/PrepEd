@@ -16,11 +16,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Begin IV insulin immediately to stop ketogenesis"
+          "text": "Replace potassium and delay insulin until potassium is safely corrected"
         },
         {
           "id": "B",
-          "text": "Replace potassium and delay insulin until potassium is safely corrected"
+          "text": "Begin IV insulin immediately to stop ketogenesis"
         },
         {
           "id": "C",
@@ -31,12 +31,12 @@
           "text": "Restrict IV fluids until the potassium normalizes"
         }
       ],
-      "correctOptionId": "B",
+      "correctOptionId": "A",
       "rationale": {
         "correctAnswer": "Insulin shifts potassium intracellularly and can precipitate life-threatening arrhythmias when the presenting potassium is markedly low. In DKA, if potassium is below 3.5 mEq/L, replace potassium and delay insulin until it rises above the safe threshold. Continue careful fluid resuscitation and frequent electrolyte monitoring.",
         "distractors": [
           {
-            "optionId": "A",
+            "optionId": "B",
             "whyIncorrect": "Starting insulin at potassium 2.8 mEq/L can worsen hypokalemia and provoke malignant dysrhythmias."
           },
           {
@@ -83,11 +83,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Begin carefully monitored isotonic crystalloid resuscitation and assess hemodynamic response"
+          "text": "Administer a large insulin bolus before addressing volume depletion"
         },
         {
           "id": "B",
-          "text": "Administer a large insulin bolus before addressing volume depletion"
+          "text": "Begin carefully monitored isotonic crystalloid resuscitation and assess hemodynamic response"
         },
         {
           "id": "C",
@@ -98,12 +98,12 @@
           "text": "Restrict fluids because hyperglycemia causes intracellular water shifts"
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "B",
       "rationale": {
         "correctAnswer": "HHS causes profound free-water loss and intravascular volume depletion. Initial management prioritizes isotonic crystalloid resuscitation with frequent reassessment of hemodynamics, corrected sodium, osmolality, glucose, and renal function. Insulin is introduced after initial fluid and potassium assessment, avoiding overly rapid osmotic shifts.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "A large insulin bolus before volume and potassium assessment can cause abrupt osmotic changes and worsen hypokalemia."
           },
           {
@@ -154,18 +154,18 @@
         },
         {
           "id": "B",
-          "text": "A rapid large-volume normal saline infusion without reassessment"
+          "text": "Prompt administration of controlled hypertonic saline boluses with frequent neurologic and sodium reassessment"
         },
         {
           "id": "C",
-          "text": "Fluid restriction alone and repeat sodium in six hours"
+          "text": "A rapid large-volume normal saline infusion without reassessment"
         },
         {
           "id": "D",
-          "text": "Prompt administration of controlled hypertonic saline boluses with frequent neurologic and sodium reassessment"
+          "text": "Fluid restriction alone and repeat sodium in six hours"
         }
       ],
-      "correctOptionId": "D",
+      "correctOptionId": "B",
       "rationale": {
         "correctAnswer": "Severe symptomatic hyponatremia with seizure is a neurologic emergency. Hypertonic 3% saline boluses are used to produce an initial modest sodium rise that reduces cerebral edema, with frequent sodium checks and careful limits on correction to prevent osmotic demyelination. Treat the cause and monitor closely.",
         "distractors": [
@@ -174,11 +174,11 @@
             "whyIncorrect": "Free water worsens hyponatremia and cerebral edema."
           },
           {
-            "optionId": "B",
+            "optionId": "C",
             "whyIncorrect": "Uncontrolled isotonic fluid is not the targeted emergency therapy for severe symptomatic hyponatremia and may be ineffective depending on etiology."
           },
           {
-            "optionId": "C",
+            "optionId": "D",
             "whyIncorrect": "Fluid restriction alone is too slow for a patient actively seizing from severe hyponatremia."
           }
         ]
@@ -359,14 +359,14 @@
         },
         {
           "id": "C",
-          "text": "Give levothyroxine to restore thyroid hormone balance"
+          "text": "Initiate multimodal thyroid-storm therapy: beta blockade when tolerated, thionamide, iodine after thionamide, glucocorticoid, and supportive cooling/treatment of trigger"
         },
         {
           "id": "D",
-          "text": "Initiate multimodal thyroid-storm therapy: beta blockade when tolerated, thionamide, iodine after thionamide, glucocorticoid, and supportive cooling/treatment of trigger"
+          "text": "Give levothyroxine to restore thyroid hormone balance"
         }
       ],
-      "correctOptionId": "D",
+      "correctOptionId": "C",
       "rationale": {
         "correctAnswer": "Thyroid storm is a life-threatening endocrine emergency requiring rapid multimodal therapy and ICU-level support. A thionamide is given before iodine to block new hormone synthesis; iodine is administered after the thionamide. Beta blockade must be individualized because severe decompensated heart failure can make it hazardous. Give glucocorticoids, supportive care, and treat the trigger.",
         "distractors": [
@@ -379,7 +379,7 @@
             "whyIncorrect": "Aspirin can increase free thyroid hormone by displacing it from binding proteins and is generally avoided; observation is unsafe."
           },
           {
-            "optionId": "C",
+            "optionId": "D",
             "whyIncorrect": "Levothyroxine would worsen thyrotoxicosis."
           }
         ]
@@ -552,31 +552,31 @@
       "options": [
         {
           "id": "A",
-          "text": "Obtain blood cultures promptly when feasible and administer empiric broad-spectrum antipseudomonal antibiotics without avoidable delay"
-        },
-        {
-          "id": "B",
           "text": "Wait for the ANC to recover before treating the fever"
         },
         {
-          "id": "C",
+          "id": "B",
           "text": "Administer acetaminophen and reassess in four hours"
+        },
+        {
+          "id": "C",
+          "text": "Obtain blood cultures promptly when feasible and administer empiric broad-spectrum antipseudomonal antibiotics without avoidable delay"
         },
         {
           "id": "D",
           "text": "Obtain a chest CT before starting antimicrobial therapy"
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "C",
       "rationale": {
         "correctAnswer": "Febrile neutropenia with hypotension is a medical emergency. Obtain blood cultures rapidly, including peripheral and central-line cultures when indicated, but do not delay empiric antipseudomonal antibiotics. Initiate sepsis assessment and hemodynamic support and investigate the source in parallel.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Waiting for neutrophil recovery leaves a potentially life-threatening infection untreated."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "Antipyretics do not treat sepsis and reassessment in hours is an unsafe delay."
           },
           {
@@ -627,14 +627,14 @@
         },
         {
           "id": "C",
-          "text": "Give a diuretic to reduce portal pressure"
+          "text": "Establish large-bore IV access, initiate hemodynamic resuscitation, obtain type and crossmatch, and arrange urgent evaluation"
         },
         {
           "id": "D",
-          "text": "Establish large-bore IV access, initiate hemodynamic resuscitation, obtain type and crossmatch, and arrange urgent evaluation"
+          "text": "Give a diuretic to reduce portal pressure"
         }
       ],
-      "correctOptionId": "D",
+      "correctOptionId": "C",
       "rationale": {
         "correctAnswer": "Hemodynamic instability from upper GI bleeding requires immediate resuscitation and stabilization before endoscopy. Establish large-bore access, monitor closely, obtain CBC/coagulation studies/type and crossmatch, provide blood products based on clinical status and thresholds, and coordinate urgent endoscopic management after stabilization.",
         "distractors": [
@@ -647,7 +647,7 @@
             "whyIncorrect": "Endoscopy is urgent but resuscitation and stabilization take priority to reduce procedural risk."
           },
           {
-            "optionId": "C",
+            "optionId": "D",
             "whyIncorrect": "Diuretics worsen intravascular depletion and do not treat acute hemorrhage."
           }
         ]
@@ -690,18 +690,18 @@
         },
         {
           "id": "B",
-          "text": "Provide goal-directed isotonic crystalloid resuscitation with frequent reassessment, avoiding both under-resuscitation and fluid overload"
+          "text": "Administer prophylactic antibiotics to every patient with pancreatitis"
         },
         {
           "id": "C",
-          "text": "Administer prophylactic antibiotics to every patient with pancreatitis"
+          "text": "Provide goal-directed isotonic crystalloid resuscitation with frequent reassessment, avoiding both under-resuscitation and fluid overload"
         },
         {
           "id": "D",
           "text": "Keep the patient NPO until lipase normalizes in all cases"
         }
       ],
-      "correctOptionId": "B",
+      "correctOptionId": "C",
       "rationale": {
         "correctAnswer": "Acute pancreatitis can cause major third spacing and intravascular depletion. Use moderately aggressive, goal-directed isotonic crystalloid resuscitation with frequent reassessment of perfusion, BUN, hematocrit, urine output, and signs of overload. Avoid indiscriminate aggressive fluids, and do not use prophylactic antibiotics for sterile pancreatitis.",
         "distractors": [
@@ -710,7 +710,7 @@
             "whyIncorrect": "Intravascular depletion can worsen pancreatic and systemic perfusion; appropriate fluid resuscitation is important."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "This is the correct approach: goal-directed fluids with reassessment and avoidance of overload."
           },
           {
@@ -757,18 +757,18 @@
         },
         {
           "id": "B",
-          "text": "Give a loop diuretic and wait for repeat ECG before treating"
+          "text": "Administer IV calcium to stabilize the cardiac membrane, followed by therapies to shift and remove potassium"
         },
         {
           "id": "C",
-          "text": "Administer IV calcium to stabilize the cardiac membrane, followed by therapies to shift and remove potassium"
+          "text": "Give a loop diuretic and wait for repeat ECG before treating"
         },
         {
           "id": "D",
           "text": "Restrict dietary potassium and recheck the level tomorrow"
         }
       ],
-      "correctOptionId": "C",
+      "correctOptionId": "B",
       "rationale": {
         "correctAnswer": "Severe hyperkalemia with ECG changes is an immediate arrhythmia risk. IV calcium stabilizes the myocardial membrane but does not lower serum potassium. Follow with insulin/dextrose and other shifting therapies as appropriate, then definitive potassium removal, including urgent dialysis when indicated in oliguric AKI.",
         "distractors": [
@@ -777,7 +777,7 @@
             "whyIncorrect": "Potassium supplementation would worsen a life-threatening elevation."
           },
           {
-            "optionId": "B",
+            "optionId": "C",
             "whyIncorrect": "A loop diuretic may not work in oliguric AKI and should not delay membrane stabilization when ECG changes are present."
           },
           {
