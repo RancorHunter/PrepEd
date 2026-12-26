@@ -12,9 +12,9 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **30 / 600**
-- Pending evidence review: **570 / 600**
-- Stem or answer-key changes in this pass: **0**; six incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–30).
+- Evidence-reviewed: **40 / 600**
+- Pending evidence review: **560 / 600**
+- Stem or answer-key changes in this pass: **0**; sixteen incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–40).
 - Reference claim-fit improvements in this pass: **6 additions** (questions 4–7, 10, and 17); 2026 PE and stroke guideline citations verified.
 - All questions remain draft; this tracker is not release approval.
 
@@ -52,16 +52,16 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0028 | Evidence-reviewed — 2022 ESC/ERS pulmonary-hypertension guidance supports correcting hypoxemia, hypercapnia, acidosis, pain, and provoking stimuli during acute RV decompensation. Clinical-judgment metadata corrected in this commit. |
 | CCRN-ADULT-0029 | Evidence-reviewed — 2023 ISHLT heart-transplant recipient guidance supports prompt transplant-team assessment for new graft dysfunction and possible rejection. Clinical-judgment metadata corrected in this commit. |
 | CCRN-ADULT-0030 | Evidence-reviewed — 2023 ISHLT transplant guidance supports recognizing altered autonomic drug response after denervation and preparing pacing/specialist-directed therapy for unstable bradycardia. Clinical-judgment metadata corrected in this commit. |
-| CCRN-ADULT-0031 | Pending evidence review |
-| CCRN-ADULT-0032 | Pending evidence review |
-| CCRN-ADULT-0033 | Pending evidence review |
-| CCRN-ADULT-0034 | Pending evidence review |
-| CCRN-ADULT-0035 | Pending evidence review |
-| CCRN-ADULT-0036 | Pending evidence review |
-| CCRN-ADULT-0037 | Pending evidence review |
-| CCRN-ADULT-0038 | Pending evidence review |
-| CCRN-ADULT-0039 | Pending evidence review |
-| CCRN-ADULT-0040 | Pending evidence review |
+| CCRN-ADULT-0031 | Evidence-reviewed — 2025 ESC myocarditis/pericarditis guideline supports recognition of tamponade physiology and urgent drainage assessment before profound hypotension. Clinical-judgment metadata corrected in this commit. |
+| CCRN-ADULT-0032 | Evidence-reviewed — 2025 ESC/EACTS valvular guideline supports urgent specialist management of obstructive mechanical prosthetic-valve thrombosis. Clinical-judgment metadata corrected in this commit. |
+| CCRN-ADULT-0033 | Evidence-reviewed — 2023 ESC endocarditis guideline supports new AV block/conduction delay as a marker of periannular extension or abscess. Clinical-judgment metadata corrected in this commit. |
+| CCRN-ADULT-0034 | Evidence-reviewed — perioperative ischemic ECG changes and hemodynamic decline after CABG require urgent evaluation for graft failure or another surgical complication; existing revascularization guidance supports urgent specialist assessment. Clinical-judgment metadata corrected in this commit. |
+| CCRN-ADULT-0035 | Evidence-reviewed — 2025 AHA adult ALS guidance and KDIGO acute hyperkalemia consensus support immediate IV calcium for severe hyperkalemia with toxic ECG changes, alongside potassium-shifting/removal treatment. Clinical-judgment metadata corrected in this commit. |
+| CCRN-ADULT-0036 | Evidence-reviewed — 2025 AHA adult ALS guidance supports IV magnesium and correction of precipitating factors for torsades; sustained unstable polymorphic VT requires unsynchronized shock. Clinical-judgment metadata corrected in this commit. |
+| CCRN-ADULT-0037 | Evidence-reviewed — 2025 ACC/AHA ACS guidance supports urgent surgical escalation for post-MI free-wall rupture with hemopericardium and tamponade. Clinical-judgment metadata corrected in this commit. |
+| CCRN-ADULT-0038 | Evidence-reviewed — 2022 ACC/AHA aortic disease guideline supports emergency surgical evaluation for acute ascending dissection with valve/root involvement; avoid reflex anticoagulation before diagnosis. Clinical-judgment metadata corrected in this commit. |
+| CCRN-ADULT-0039 | Evidence-reviewed — 2023 ACC/AHA AF guideline supports synchronized cardioversion for instability and avoidance of AV-nodal blockers in pre-excited AF. Clinical-judgment metadata corrected in this commit. |
+| CCRN-ADULT-0040 | Evidence-reviewed — 2023 ACC/AHA AF guideline supports immediate synchronized cardioversion when AF is causing hemodynamic instability. Clinical-judgment metadata corrected in this commit. |
 | CCRN-ADULT-0041 | Pending evidence review |
 | CCRN-ADULT-0042 | Pending evidence review |
 | CCRN-ADULT-0043 | Pending evidence review |
