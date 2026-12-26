@@ -38,7 +38,7 @@ Subject counts are documented in `docs/barkley-subject-classification-audit.md`.
 ## Reference-currency review
 
 Current source inventory:
-- Reference instances: **760**.
+- Reference instances: **761**.
 - Pre-2022 reference instances: **129**.
 - Distinct pre-2022 source locators: **107**.
 - Questions touched by pre-2022 references: **117**.
@@ -57,7 +57,7 @@ The complete source-locator-to-question inventory and dispositions are in [`docs
 - Polycythemia vera: 2016 WHO classification replaced by 2022 WHO fifth edition and 2022 ICC.
 - Bupropion, mirtazapine, and terbinafine: older FDA label PDFs replaced with current DailyMed labeling; olanzapine metabolic monitoring now pairs the 2004 foundational consensus with 2025 UW monitoring guidance and the 2026 FDA olanzapine label.
 - Hemophilia A: duplicate/misattributed National Hemophilia Foundation citation removed; WFH source retained.
-- Current publisher checks also confirmed the relevant ATA thyroid guidelines remain listed; IDSA SSTI guidance remains listed for the tested recommendations; AAP child-passenger and child-abuse policies have recent reaffirmations; current 2025 USPSTF IPV screening guidance is included; and GINA 2026 is already paired with the NHLBI 2020 focused update.
+- The AAP 2011 simple-febrile-seizure guideline is treated as legacy and paired with a 2024 systematic review. Current publisher checks also confirmed the relevant ATA thyroid guidelines remain listed; IDSA SSTI guidance remains listed for the tested recommendations; AAP child-passenger and child-abuse policies have recent reaffirmations; current 2025 USPSTF IPV screening guidance is included; and GINA 2026 is already paired with the NHLBI 2020 focused update.
 
 ### Remaining source-currentness watchlist
 
