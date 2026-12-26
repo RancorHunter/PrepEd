@@ -1,0 +1,102 @@
+# Barkley Prep — Release Readiness Report
+
+**Assessment date:** 2026-12-26  
+**Repository:** `RancorHunter/PrepEd`  
+**Development branch:** `audit/barkley-subject-classification`  
+**Pull request:** [#22](https://github.com/RancorHunter/PrepEd/pull/22)  
+**Current branch head at report creation:** `1b63457c20da04187eb4d69f83cb6d0a7d9afec2`  
+**Question bank:** `data/barkley/batches/batch-01.json` through `batch-13.json`  
+**Audit register:** `data/barkley/clinical-review/audit-register.json`
+
+## Decision
+
+**Release status: HOLD — not release-approved.** The 553-question clinical/editorial audit and subject classification are complete, and all identified pre-2022 reference instances have a documented disposition. The latest completed integrated CI run passed on an earlier commit, but the current branch head contains later evidence/reference and documentation changes and has not received a new full CI run. Several older references are explicitly retained as foundational/last-published sources and remain on the source-currentness watchlist. Do not release until the newest-head CI and remaining source-currentness checks are closed.
+
+No merge, deployment, or protected-branch modification was performed. PR #22 remains draft and unmerged.
+
+## Question-bank integrity
+
+- Questions: **553**.
+- IDs: **553 unique sequential IDs**, `BARKLEY-0001` through `BARKLEY-0553`.
+- Batch count: **13**.
+- Latest direct branch-head structural audit performed during this work:
+  - Structural errors: **0**.
+  - Duplicate IDs: **0**.
+  - Duplicate normalized stems: **0**.
+  - Duplicate options within a question: **0**.
+  - Missing audit records: **0**.
+  - Unresolved audit-register findings: **0**.
+- Audit register: **553/553** question records; **550 corrected and verified**, **3 verified without changes**.
+- Taxonomy subjects: **15**.
+
+## Clinical content and blueprint alignment
+
+All 553 questions have individual audit-register entries. The review covers the intended clinical objective, answer key, distractor explanations, rationale, clinical pearl, references, subject classification, and Barkley exam mapping. The audit resolved 65 documented content/classification corrections and cross-record alignment defects. Exact duplicate stems were reduced to zero; high-similarity candidate pairs were manually reviewed and retained only where they tested distinct objectives.
+
+Subject counts are documented in `docs/barkley-subject-classification-audit.md`. The final branch-head structural audit confirms every question has a valid subject taxonomy and eligible Barkley exam mapping. No valid question was removed to force a category count.
+
+## Reference-currency review
+
+Current source inventory:
+- Reference instances: **758**.
+- Pre-2022 reference instances: **129**.
+- Distinct pre-2022 source locators: **107**.
+- Questions touched by pre-2022 references: **117**.
+- References with no parseable year: **393**.
+
+The complete source-locator-to-question inventory and dispositions are in [`docs/barkley-reference-currency-review-2026-12-26.md`](docs/barkley-reference-currency-review-2026-12-26.md).
+
+### Material corrections/replacements
+
+- CAP: 2026 ATS guideline paired with the 2019 ATS/IDSA regimen source for claims that remain applicable.
+- Preeclampsia: 2025 ACOG interim update added; protein-to-creatinine threshold of 0.30 retained.
+- Infective endocarditis: 2015 AHA statement replaced by the 2026 AHA scientific statement.
+- TTP: 2020 ISTH diagnostic source retained; 2020 treatment source replaced by the 2025 focused management update.
+- Febrile neutropenia: incorrect IDSA DOI corrected; 2010 IDSA guideline explicitly marked archived/foundational and the 2018 ASCO/IDSA outpatient guideline retained for triage timing.
+- Hypertriglyceridemia: 2021 ACC consensus replaced by 2026 ACC/AHA multisociety dyslipidemia guideline.
+- Polycythemia vera: 2016 WHO classification replaced by 2022 WHO fifth edition and 2022 ICC.
+- Bupropion, mirtazapine, and terbinafine: older FDA label PDFs replaced with current DailyMed labeling.
+- Hemophilia A: duplicate/misattributed National Hemophilia Foundation citation removed; WFH source retained.
+- Current publisher checks also confirmed the relevant ATA thyroid guidelines remain listed; IDSA SSTI guidance remains listed for the tested recommendations; AAP child-passenger and child-abuse policies have recent reaffirmations; current 2025 USPSTF IPV screening guidance is included; and GINA 2026 is already paired with the NHLBI 2020 focused update.
+
+### Remaining source-currentness watchlist
+
+Some older citations remain the last located specialty guidance or foundational material rather than a newly issued guideline. Examples requiring continued source-page monitoring before production release include the AAP 2011 simple febrile-seizure guideline (no explicit reaffirmation located in this pass), AAN 2011 essential-tremor treatment guideline, older ACOG obstetric bulletins, and the 2004 antipsychotic metabolic-monitoring consensus. These are documented as retained for narrow claims or watchlist items, not presented as newly issued guidance.
+
+The 393 undated references are not classified as current simply because a year is absent. Their source identity and claim fit are included in the question-level content review, but the date-based screen cannot assess their currency without a publication date.
+
+## Integrated CI and validation
+
+Latest completed integrated GitHub Actions run: [run 51956837729](https://github.com/RancorHunter/PrepEd/actions/runs/51956837729)
+
+- Run head: `4be4095081c7d852b594f1515e8536d2f9925cb3`.
+- Workflow result: **success**.
+- Validation job steps: **22 succeeded, 0 failed, 2 skipped**.
+- Passed checks included question-bank/reference/inventory/unit validation, subject/taxonomy checks, cross-certification isolation, local and production accessibility audits, browser regression, cross-certification/storage-failure browser smoke tests, and production-hosted acceptance smoke tests.
+- Skipped steps: **Wait for the live production application** and **Run production-hosted browser smoke tests**. They are not counted as passes.
+
+### Current-head verification
+
+A separate current-branch data validation was run after the latest question/reference changes:
+- 553 questions and 553 unique sequential IDs.
+- 0 structural errors.
+- 0 duplicate normalized stems.
+- 0 duplicate options.
+- 553 matching audit records.
+- 0 unresolved findings.
+- 15 distinct taxonomy subjects.
+
+This is a direct data validation, **not a substitute for GitHub integrated CI**. The latest branch head at report creation is `1b63457c20da04187eb4d69f83cb6d0a7d9afec2`, later than the successful CI head. GitHub Actions did not create a new run for the latest commits. The available GitHub connection provides workflow-run reads and failed-job reruns, but no workflow-dispatch action; local GitHub cloning was also blocked by unavailable outbound DNS/network access. A full integrated CI run on the exact current head remains outstanding.
+
+## Release blockers
+
+1. Run and inspect the complete integrated CI suite against the exact current branch head.
+2. Close the remaining source-currentness watchlist, especially older AAP/AAN/ACOG and antipsychotic-monitoring references, or explicitly retain them with verified publisher status and claim-specific rationale.
+3. Review undated references where the source identity or currentness cannot be established from the existing question-level audit.
+4. Obtain the product owner's release decision after the current-head validation gate passes.
+
+## Repository state
+
+- PR #22 remains **open, draft, and unmerged**.
+- No deployment was performed.
+- Protected branches and FNP/CMC data were not modified.
