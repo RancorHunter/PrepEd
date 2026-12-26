@@ -12,9 +12,9 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **200 / 600**
-- Pending evidence review: **400 / 600**
-- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–200 clinical metadata refined.
+- Evidence-reviewed: **210 / 600**
+- Pending evidence review: **390 / 600**
+- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–210 clinical metadata refined.
 - Reference claim-fit improvements in this pass: **6 additions** (questions 4–7, 10, and 17); 2026 PE and stroke guideline citations verified.
 - All questions remain draft; this tracker is not release approval.
 
@@ -222,11 +222,11 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0198 | Pending evidence review |
 | CCRN-ADULT-0199 | Pending evidence review |
 | CCRN-ADULT-0200 | Evidence-reviewed — revised from a near-duplicate thyroid-storm item to acute symptomatic post-thyroidectomy hypocalcemia. 2022 International Workshop and 2025 best-practice hypoparathyroidism guidance support IV calcium for stridor/tetany/QT prolongation with cardiac monitoring. |
-| CCRN-ADULT-0201 | Pending evidence review |
-| CCRN-ADULT-0202 | Pending evidence review |
-| CCRN-ADULT-0203 | Pending evidence review |
+| CCRN-ADULT-0201 | Evidence-reviewed — 2022 Society for Endocrinology emergency guidance and 2024 hyponatremia treatment standard added to replace the 2014-only reference; controlled hypertonic saline is appropriate for moderate/severe neurologic symptoms. |
+| CCRN-ADULT-0202 | Evidence-reviewed — revised from a duplicate central-DI scenario to hypovolemic hypernatremia from GI water loss. 2023 adult hypernatremia review supports isotonic resuscitation first in shock, then controlled free-water replacement. |
+| CCRN-ADULT-0203 | Evidence-reviewed — revised from a duplicate tumor-lysis scenario to symptomatic hyperviscosity in Waldenström macroglobulinemia. 2023 ASFA and 2022 BSH guidance support urgent plasma exchange without waiting for a viscosity threshold. |
 | CCRN-ADULT-0204 | Pending evidence review |
-| CCRN-ADULT-0205 | Pending evidence review |
+| CCRN-ADULT-0205 | Evidence-reviewed — revised from a duplicate TRALI scenario to septic transfusion reaction from bacterial contamination. AABB and CDC hemovigilance guidance support immediate cessation, patient/product cultures, transfusion-service notification, and sepsis treatment. |
 | CCRN-ADULT-0206 | Pending evidence review |
 | CCRN-ADULT-0207 | Pending evidence review |
 | CCRN-ADULT-0208 | Pending evidence review |

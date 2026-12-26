@@ -13871,18 +13871,24 @@
       "clinicalPearl": "SIADH with neurologic symptoms requires severity-based treatment; use controlled hypertonic saline for moderate or severe manifestations and monitor correction closely.",
       "references": [
         {
-          "url": "https://doi.org/10.1530/EJE-13-1020",
-          "title": "Clinical Practice Guideline on Diagnosis and Treatment of Hyponatraemia",
-          "organization": "European Society of Endocrinology/ESICM/ERA-EDTA",
-          "year": 2014
+          "title": "Emergency management of severe and moderately severely symptomatic hyponatraemia in adult patients",
+          "organization": "Society for Endocrinology",
+          "year": 2022,
+          "url": "https://www.endocrinology.org/media/xhrhxhxm/emergency-management-of-severe-and-moderately-severely-symptomatic-hyponatraemia-in-adult-patients-2022.pdf"
+        },
+        {
+          "title": "Hyponatraemia—treatment standard 2024",
+          "organization": "Nephrology Dialysis Transplantation",
+          "year": 2024,
+          "url": "https://doi.org/10.1093/ndt/gfae162"
         }
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
         "subtopic": "SIADH with symptomatic hypotonic hyponatremia",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Recognize SIADH with symptomatic hypotonic hyponatremia and prioritize immediate evidence-based critical-care nursing assessment and intervention."
+        "clinicalJudgment": "Interpret serum/urine osmolality and neurologic findings to identify symptomatic SIADH and prioritize controlled sodium correction.",
+        "learningObjective": "Recognize SIADH from hypotonic hyponatremia with inappropriately concentrated urine and new neurologic symptoms; use controlled hypertonic saline for moderate/severe manifestations and monitor correction closely."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -13897,59 +13903,59 @@
     {
       "questionId": "CCRN-ADULT-0202",
       "number": 202,
-      "title": "Central diabetes insipidus with severe hypernatremia",
-      "stem": "Following pituitary surgery, a patient has urine output of 700 mL/hr, intense thirst, serum sodium 160 mEq/L, and very dilute urine. Which intervention should the nurse anticipate?",
+      "title": "Severe hypernatremia from gastrointestinal water loss and hypovolemia",
+      "stem": "An older adult with several days of high-output diarrhea and poor access to water is lethargic and hypotensive. Serum sodium is 160 mEq/L, mucous membranes are dry, and urine is concentrated without polyuria. Which initial fluid strategy is most appropriate?",
       "options": [
         {
           "id": "A",
-          "text": "Administer desmopressin as prescribed and replace free-water deficit with carefully monitored fluid therapy"
+          "text": "Restore intravascular volume first with isotonic crystalloid, then replace the free-water deficit in a controlled manner with frequent sodium monitoring"
         },
         {
           "id": "B",
-          "text": "Restrict all fluids until urine output decreases"
+          "text": "Give hypertonic saline to rapidly raise serum sodium"
         },
         {
           "id": "C",
-          "text": "Administer a loop diuretic to reduce urine volume"
+          "text": "Restrict all fluids until the sodium falls spontaneously"
         },
         {
           "id": "D",
-          "text": "Give hypertonic saline to lower serum sodium"
+          "text": "Administer desmopressin as the only treatment despite concentrated urine and no polyuria"
         }
       ],
       "correctOptionId": "A",
       "rationale": {
-        "correctAnswer": "Central diabetes insipidus causes deficient antidiuretic hormone activity, producing large volumes of dilute urine and worsening hypernatremia. Replace free water and administer desmopressin as prescribed while monitoring sodium and volume status.",
+        "correctAnswer": "This is hypovolemic hypernatremia from gastrointestinal water loss and inadequate intake. In hypotension or shock, restore circulating volume first with isotonic crystalloid regardless of the sodium level. Once perfusion is restored, replace the free-water deficit and ongoing losses in a controlled, frequently reassessed manner.",
         "distractors": [
           {
             "optionId": "B",
-            "whyIncorrect": "Fluid restriction worsens dehydration and hypernatremia in a patient losing large volumes of electrolyte-free water."
+            "whyIncorrect": "Hypertonic saline further raises sodium and worsens hypertonicity."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "A loop diuretic can worsen water loss and does not correct central ADH deficiency."
+            "whyIncorrect": "Fluid restriction worsens hypovolemia and hypernatremia; the patient has a major free-water deficit."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Hypertonic saline raises sodium further and is contraindicated for hypernatremia treatment."
+            "whyIncorrect": "The concentrated urine and absence of polyuria argue against central DI; desmopressin does not treat gastrointestinal free-water loss."
           }
         ]
       },
       "clinicalPearl": "After pituitary surgery, hypotonic polyuria with rising sodium suggests central DI; replace water and treat the ADH deficit.",
       "references": [
         {
-          "url": "https://doi.org/10.1210/jc.2018-00042",
-          "title": "Diagnosis and Management of Central Diabetes Insipidus in Adults",
-          "organization": "Society for Endocrinology",
-          "year": 2018
+          "title": "Evaluation and management of hypernatremia in adults: clinical perspectives",
+          "organization": "Korean Journal of Internal Medicine",
+          "year": 2023,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10175862/"
         }
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "Central DI with postoperative hypernatremia",
+        "subtopic": "Hypovolemic hypernatremia from gastrointestinal water loss",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Recognize Central DI with postoperative hypernatremia and prioritize immediate evidence-based critical-care nursing assessment and intervention."
+        "clinicalJudgment": "Differentiate extrarenal water loss from diabetes insipidus and prioritize circulation restoration before free-water correction.",
+        "learningObjective": "Recognize hypovolemic hypernatremia from gastrointestinal water loss and initiate isotonic volume resuscitation before controlled free-water replacement and serial sodium monitoring."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -13959,64 +13965,71 @@
         }
       },
       "reviewStatus": "draft_needs_evidence_based_verification",
-      "authoringStatus": "complete_draft"
+      "authoringStatus": "complete_draft",
+      "pearl": "In hypernatremia with shock, restore intravascular volume with isotonic crystalloid first; then replace free water and ongoing losses with serial sodium monitoring."
     },
     {
       "questionId": "CCRN-ADULT-0203",
       "number": 203,
-      "title": "Tumor lysis syndrome with evolving acute kidney injury",
-      "stem": "A patient with bulky lymphoma develops rising uric acid, potassium 6.2 mEq/L, phosphate 7.1 mg/dL, low calcium, and increasing creatinine after chemotherapy. Which action is the priority?",
+      "title": "Waldenström macroglobulinemia with symptomatic hyperviscosity syndrome",
+      "stem": "A patient with known Waldenström macroglobulinemia develops blurred vision, severe headache, dizziness, and recurrent epistaxis. Fundoscopy shows retinal venous engorgement, and serum IgM is markedly elevated. Which intervention should be anticipated urgently?",
       "options": [
         {
           "id": "A",
-          "text": "Replace calcium routinely to normalize the laboratory value despite absence of symptoms"
+          "text": "Administer red blood cell transfusion to increase oxygen-carrying capacity before further evaluation"
         },
         {
           "id": "B",
-          "text": "Initiate urgent tumor-lysis management with cardiac monitoring, treatment of hyperkalemia, and urate-lowering therapy as prescribed"
+          "text": "Arrange urgent therapeutic plasma exchange without waiting for additional viscosity testing, then coordinate definitive hematologic therapy"
         },
         {
           "id": "C",
-          "text": "Administer potassium-containing fluids to prevent arrhythmias"
+          "text": "Begin anticoagulation as the sole treatment for increased serum viscosity"
         },
         {
           "id": "D",
-          "text": "Delay intervention until the next scheduled chemistry panel"
+          "text": "Delay treatment until serum viscosity reaches a predetermined laboratory threshold"
         }
       ],
       "correctOptionId": "B",
       "rationale": {
-        "correctAnswer": "Tumor lysis syndrome can cause rapidly evolving hyperkalemia, hyperphosphatemia, hypocalcemia, hyperuricemia, and AKI. Treat immediately life-threatening electrolyte abnormalities, maintain appropriate hydration, and involve oncology and nephrology early.",
+        "correctAnswer": "Symptomatic hyperviscosity is a hematologic emergency. Neurologic symptoms, visual changes, and mucosal bleeding with retinal venous engorgement support the diagnosis. Therapeutic plasma exchange rapidly removes intravascular paraprotein and should not be delayed for a viscosity result when the clinical syndrome is clear; definitive systemic therapy is then required to control the underlying clone.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Routine calcium replacement in asymptomatic tumor-lysis hypocalcemia can increase calcium-phosphate deposition; treat symptomatic hypocalcemia or specific emergencies."
+            "whyIncorrect": "Red-cell transfusion can further increase viscosity and should generally be avoided before plasma exchange unless there is a compelling life-threatening anemia indication."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Potassium supplementation worsens hyperkalemia and may precipitate fatal dysrhythmia."
+            "whyIncorrect": "Anticoagulation does not remove paraprotein or correct serum hyperviscosity and may worsen mucosal bleeding."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "The electrolyte abnormalities are already dangerous and require immediate treatment, not delayed reassessment."
+            "whyIncorrect": "Clinical symptoms and examination findings drive urgent treatment; waiting for a numerical threshold risks neurologic or visual injury."
           }
         ]
       },
       "clinicalPearl": "Tumor lysis syndrome can rapidly cause fatal hyperkalemia and AKI; treat the potassium emergency and monitor continuously.",
       "references": [
         {
-          "title": "British Society for Haematology Updated Guidelines for the Diagnosis and Management of Tumour Lysis Syndrome in Adults and Children With Haematological Malignancies: A Focus on Patient Safety",
+          "title": "Guidelines on the Use of Therapeutic Apheresis in Clinical Practice: The Ninth Special Issue",
+          "organization": "American Society for Apheresis",
+          "year": 2023,
+          "url": "https://doi.org/10.1002/jca.22043"
+        },
+        {
+          "title": "Guidelines on the diagnosis and management of Waldenström macroglobulinaemia: A British Society for Haematology guideline",
           "organization": "British Society for Haematology",
-          "year": 2025,
-          "url": "https://doi.org/10.1111/bjh.70092"
+          "year": 2022,
+          "url": "https://doi.org/10.1111/bjh.18300"
         }
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "Tumor lysis syndrome with hyperkalemia and AKI",
+        "subtopic": "Symptomatic hyperviscosity syndrome in Waldenström macroglobulinemia",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Recognize Tumor lysis syndrome with hyperkalemia and AKI and prioritize immediate evidence-based critical-care nursing assessment and intervention."
+        "clinicalJudgment": "Recognize a time-critical paraprotein-mediated emergency and prioritize plasma exchange rather than waiting for confirmatory viscosity testing.",
+        "learningObjective": "Recognize symptomatic hyperviscosity from neurologic, visual, and mucosal-bleeding findings in a paraproteinemia and arrange urgent therapeutic plasma exchange followed by definitive clone-directed therapy."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -14026,7 +14039,8 @@
         }
       },
       "reviewStatus": "draft_needs_evidence_based_verification",
-      "authoringStatus": "complete_draft"
+      "authoringStatus": "complete_draft",
+      "pearl": "Symptomatic hyperviscosity is an emergency: initiate plasma exchange based on clinical findings and do not wait for the serum-viscosity result."
     },
     {
       "questionId": "CCRN-ADULT-0204",
@@ -14098,59 +14112,65 @@
     {
       "questionId": "CCRN-ADULT-0205",
       "number": 205,
-      "title": "Transfusion-related acute lung injury after plasma",
-      "stem": "A patient develops acute hypoxemia and bilateral pulmonary infiltrates within several hours of plasma transfusion. There is no evidence of left atrial hypertension or fluid overload. Which interpretation and response are most appropriate?",
+      "title": "Septic transfusion reaction from bacterial contamination",
+      "stem": "During a platelet transfusion, a critically ill patient develops abrupt rigors, temperature 40.1°C, vomiting, and hypotension. The transfusion is still running. Which response is most appropriate?",
       "options": [
         {
           "id": "A",
-          "text": "Diagnose TACO and administer repeated diuretics without further assessment"
+          "text": "Slow the transfusion and administer acetaminophen while observing"
         },
         {
           "id": "B",
-          "text": "Suspect TRALI, stop the transfusion, provide supportive oxygenation, and report the reaction to the transfusion service"
+          "text": "Stop the transfusion, maintain IV access with new tubing and saline per protocol, notify the transfusion service, culture the patient and product, and initiate urgent sepsis treatment"
         },
         {
           "id": "C",
-          "text": "Continue the transfusion because pulmonary symptoms are expected"
+          "text": "Continue the platelet transfusion because fever is expected during component administration"
         },
         {
           "id": "D",
-          "text": "Treat as anaphylaxis with epinephrine as the only intervention despite no allergic features"
+          "text": "Administer a diuretic and assume transfusion-associated circulatory overload"
         }
       ],
       "correctOptionId": "B",
       "rationale": {
-        "correctAnswer": "TRALI is acute hypoxemic pulmonary edema temporally associated with transfusion without evidence that hydrostatic overload is the primary cause. Stop the transfusion, provide oxygen and supportive ventilation, and report the reaction for investigation.",
+        "correctAnswer": "Abrupt high fever, rigors, vomiting, and hypotension during platelet transfusion raise concern for bacterial contamination and septic transfusion reaction. Stop the product, maintain access with new tubing and compatible fluid per protocol, notify the transfusion service, obtain patient and component cultures, and initiate prompt broad-spectrum antimicrobials and hemodynamic support.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "TACO is hydrostatic pulmonary edema associated with circulatory overload; the scenario specifically lacks evidence of elevated filling pressures or volume overload, and repeated diuresis may worsen instability."
+            "whyIncorrect": "Slowing rather than stopping the transfusion allows continued exposure to a potentially contaminated product and delays urgent investigation."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Continuing transfusion can worsen a suspected serious transfusion reaction and is unsafe."
+            "whyIncorrect": "High fever, rigors, and hypotension are not expected benign effects; continuing the component is unsafe."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "There are no described features of anaphylaxis, and epinephrine alone does not address the likely transfusion-associated lung injury."
+            "whyIncorrect": "The presentation is dominated by fever and rigors suggesting sepsis, not hydrostatic pulmonary edema from circulatory overload; diuresis could worsen shock."
           }
         ]
       },
       "clinicalPearl": "New hypoxemia with bilateral edema after transfusion requires stopping the product and distinguishing TRALI from TACO.",
       "references": [
         {
-          "url": "https://doi.org/10.1111/trf.15311",
-          "title": "A consensus redefinition of transfusion-related acute lung injury",
-          "organization": "International Society of Blood Transfusion/Transfusion",
-          "year": 2019
+          "title": "Circular of Information for the Use of Human Blood and Blood Components",
+          "organization": "AABB",
+          "year": 2024,
+          "url": "https://www.aabb.org/news-resources/resources/transfusion-reaction"
+        },
+        {
+          "title": "National Healthcare Safety Network Biovigilance Component: Hemovigilance Module Surveillance Protocol",
+          "organization": "Centers for Disease Control and Prevention",
+          "year": 2025,
+          "url": "https://www.cdc.gov/nhsn/pdfs/biovigilance/blood-safety/blood-safety-component-criteria.pdf"
         }
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "TRALI versus TACO after transfusion",
+        "subtopic": "Bacterial contamination of platelet component with septic transfusion reaction",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Recognize TRALI versus TACO after transfusion and prioritize immediate evidence-based critical-care nursing assessment and intervention."
+        "clinicalJudgment": "Differentiate septic transfusion reaction from other transfusion complications and prioritize stopping exposure and urgent sepsis management.",
+        "learningObjective": "Recognize bacterial contamination of a blood component from abrupt fever, rigors, and shock during transfusion and initiate immediate cessation, culture, transfusion-service notification, and sepsis treatment."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -14160,7 +14180,8 @@
         }
       },
       "reviewStatus": "draft_needs_evidence_based_verification",
-      "authoringStatus": "complete_draft"
+      "authoringStatus": "complete_draft",
+      "pearl": "Suspected bacterial contamination of a blood component requires immediate cessation, cultures of the patient and product, transfusion-service notification, and sepsis treatment."
     },
     {
       "questionId": "CCRN-ADULT-0206",
