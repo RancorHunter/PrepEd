@@ -241,3 +241,23 @@ Latest source inventory: **553 questions; 775 reference instances; 155 pre-2022 
 - **BARKLEY-0419:** replaced the older warfarin label with current DailyMed SPL updated 9 November 2026; added NCCIH and NIH ODS sources for supplement bleeding-risk nuance.
 
 Latest source inventory: **553 questions; 778 reference instances; 158 pre-2022 instances across 128 locators (149 unique citation strings); 290 undated instances across 259 locators**. The clinical-review and undated-source registers were synchronized. Release remains **HOLD** pending newest-head CI and remaining source/clinical quality work.
+
+
+## Newest-head integrated CI — second publisher/clinical correction tranche
+
+The latest content-and-audit head before this report-only update was `bebd2b82d77424cb0ad9fae622f531254e9fce27`. [GitHub Actions run 52020045920](https://github.com/RancorHunter/PrepEd/actions/runs/52020045920) completed successfully on that exact head.
+
+- Unit suite: **188 passed, 0 failed, 0 skipped**.
+- Workflow steps: **22 succeeded, 0 failed, 2 skipped**.
+- Question-bank/reference/review-inventory validation and the Barkley source/audit checks passed.
+- Live Supabase username-registration/password-auth verification passed.
+- FNP and CMC objective-overlap audit artifacts and the clinical-review inventory uploaded successfully.
+- Both WCAG 2.1 AA audits passed with 0 violations across the six audited views (including mobile active-question view).
+- Real-browser regression tests passed.
+- Cross-certification browser and storage-failure smoke tests passed.
+- Production-hosted acceptance smoke checks passed for FNP, CMC, Barkley, and mobile layout.
+- The two skipped steps were the live-production wait and production-hosted browser smoke; no live-production browser acceptance is claimed.
+
+An earlier run (52019294611) failed only because the newly added answer-key exception test expected a wording variant that did not exactly match the audit-register finding. The assertion was corrected to verify the exact documented AHA basis; the final newest-head run above then passed all 188 tests. The original source key A, corrected key C, and the clinical-review audit evidence are all asserted by the test. This is the only documented source-answer-key exception among questions 1–541.
+
+The latest source inventory remains **553 questions; 778 reference instances; 158 pre-2022 instances across 128 locators (149 unique citation strings); 290 undated instances across 259 locators**. Release remains **HOLD** because the 290 undated instances still need source-by-source publisher/currentness review and the full-bank clinical semantic audit is not complete. No merge or deployment has been performed.
