@@ -419,8 +419,8 @@
     {
       "questionId": "CCRN-ADULT-0109",
       "number": 109,
-      "title": "Chest tube air leak with worsening subcutaneous emphysema",
-      "stem": "A patient with a chest tube for pneumothorax develops increasing subcutaneous emphysema and continuous bubbling in the water-seal chamber. Which action is most appropriate?",
+      "title": "Persistent air leak after thoracic surgery",
+      "stem": "A patient is recovering in the ICU after a right upper lobectomy. The chest drainage system shows continuous bubbling in the water-seal chamber, and subcutaneous emphysema is increasing near the operative site. Which action is most appropriate?",
       "options": [
         {
           "id": "A",
@@ -428,7 +428,7 @@
         },
         {
           "id": "B",
-          "text": "Assess the drainage system and connections, assess the patient, and promptly notify the responsible clinician of a persistent or worsening air leak"
+          "text": "Assess the patient, insertion site, tubing, and drainage-system connections, then promptly escalate the persistent or worsening air leak to the thoracic surgery team"
         },
         {
           "id": "C",
@@ -441,37 +441,43 @@
       ],
       "correctOptionId": "B",
       "rationale": {
-        "correctAnswer": "Continuous bubbling in the water-seal chamber may indicate an ongoing air leak from the patient or system. Increasing subcutaneous emphysema suggests air is tracking into tissue and warrants prompt assessment of the patient, tubing, connections, insertion site, and drainage system, with escalation. Do not routinely clamp or strip a chest tube because this can create dangerous pressure or harm.",
+        "correctAnswer": "After pulmonary resection, a persistent air leak may arise from the lung parenchyma, bronchial stump, or drainage system. Increasing subcutaneous emphysema requires prompt assessment of respiratory status, the operative site, tubing, and system integrity, followed by communication with the thoracic surgery team. Management decisions such as suction, digital drainage, pleurodesis, or reoperation are individualized by the surgical team.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Routine clamping can trap air and precipitate tension physiology; it is not a default response."
+            "whyIncorrect": "Routine clamping can trap pleural air and precipitate tension physiology; it is not a default response to a postoperative air leak."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Forceful stripping can generate excessive negative pressure, damage tissue, and is not routine chest-tube management."
+            "whyIncorrect": "Forceful stripping can generate excessive negative pressure and tissue injury; it is not routine chest-drain management."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Raising the drainage unit above chest level can permit fluid to flow back toward the pleural space and impair drainage; keep the system below chest level."
+            "whyIncorrect": "The drainage unit should remain below chest level to support drainage and prevent backflow."
           }
         ]
       },
-      "clinicalPearl": "Continuous water-seal bubbling plus increasing subcutaneous emphysema warrants system and patient assessment; do not routinely clamp or strip.",
+      "clinicalPearl": "After lobectomy, trend air-leak characteristics and subcutaneous emphysema, verify system integrity, and involve the thoracic surgery team rather than independently clamping or stripping the drain.",
       "references": [
         {
-          "title": "British Thoracic Society Guideline for Pleural Disease",
+          "title": "The Society of Thoracic Surgeons Expert Consensus Document on the Management of Pleural Drains After Pulmonary Lobectomy",
+          "organization": "The Society of Thoracic Surgeons",
+          "year": 2024,
+          "url": "https://www.annalsthoracicsurgery.org/article/S0003-4975(24)00342-4/fulltext"
+        },
+        {
+          "title": "British Thoracic Society Clinical Statement on Pleural Procedures",
           "organization": "British Thoracic Society",
           "year": 2023,
-          "url": "https://doi.org/10.1136/thorax-2022-219784"
+          "url": "https://thorax.bmj.com/content/78/Suppl_3/s43"
         }
       ],
       "taxonomy": {
         "subjectId": "respiratory",
-        "subtopic": "Chest tube persistent air leak and subcutaneous emphysema",
+        "subtopic": "Thoracic surgery and postoperative air-leak management after lobectomy",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration.",
-        "learningObjective": "Manage Chest tube air leak with worsening subcutaneous emphysema by assessing respiratory status, drainage-system integrity, air leak, and postprocedure complications; maintain the prescribed drainage system and escalate tension physiology or worsening hypoxemia."
+        "clinicalJudgment": "Recognize postoperative thoracic complications, assess drainage-system integrity, and escalate a persistent air leak.",
+        "learningObjective": "Manage a persistent air leak after thoracic surgery by assessing respiratory status, operative-site findings, and chest-drain integrity while escalating worsening emphysema or respiratory compromise."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
