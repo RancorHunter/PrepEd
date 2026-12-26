@@ -12,9 +12,9 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **150 / 600**
-- Pending evidence review: **450 / 600**
-- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–150 clinical metadata refined.
+- Evidence-reviewed: **160 / 600**
+- Pending evidence review: **440 / 600**
+- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–160 clinical metadata refined.
 - Reference claim-fit improvements in this pass: **6 additions** (questions 4–7, 10, and 17); 2026 PE and stroke guideline citations verified.
 - All questions remain draft; this tracker is not release approval.
 
@@ -172,16 +172,16 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0148 | Evidence-reviewed — 2026 GOLD report supports ventilator strategies that reduce dynamic hyperinflation and allow adequate expiratory time in severe obstructive disease. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0149 | Evidence-reviewed — 2026 Surviving Sepsis Campaign guideline added to replace the 2021 reference; the duplicated/mismatched distractor explanation was corrected to address inappropriate blanket fluid restriction. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0150 | Evidence-reviewed — 2024 ATS ARDS guideline supports lung-protective strategies; shunt physiology appropriately explains refractory hypoxemia with limited response to FiO2 alone. Clinical objective and clinical-judgment metadata made question-specific. |
-| CCRN-ADULT-0151 | Pending evidence review |
-| CCRN-ADULT-0152 | Pending evidence review |
-| CCRN-ADULT-0153 | Pending evidence review |
-| CCRN-ADULT-0154 | Pending evidence review |
-| CCRN-ADULT-0155 | Pending evidence review |
-| CCRN-ADULT-0156 | Pending evidence review |
-| CCRN-ADULT-0157 | Pending evidence review |
-| CCRN-ADULT-0158 | Pending evidence review |
-| CCRN-ADULT-0159 | Pending evidence review |
-| CCRN-ADULT-0160 | Pending evidence review |
+| CCRN-ADULT-0151 | Evidence-reviewed — 2024 adult hyperglycemic-crisis consensus supports replacing potassium and delaying insulin when K is <3.5 mmol/L; the stem and rationale use the updated threshold. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0152 | Evidence-reviewed — 2024 adult hyperglycemic-crisis consensus supports isotonic fluid resuscitation first in HHS, with cautious sequencing of insulin and correction of osmolality/electrolytes. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0153 | Evidence-reviewed — 2022 Society for Endocrinology emergency guidance and 2024 hyponatremia treatment standard support controlled 3% saline boluses for severe symptoms with close sodium monitoring; replaced the 2014-only citation. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0154 | Evidence-reviewed — Society for Endocrinology inpatient cranial-DI guidance supports recognition from polyuria, hypernatremia, and dilute urine after pituitary surgery and careful desmopressin/fluid management. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0155 | Evidence-reviewed — Society for Endocrinology adult adrenal-crisis guidance supports immediate parenteral hydrocortisone and isotonic fluids without waiting for confirmatory testing. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0156 | Evidence-reviewed — 2016 Japan Thyroid Association/Japan Endocrine Society thyroid-storm guidance supports thionamide before iodine and individualized beta blockade, especially with decompensated heart failure. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0157 | Evidence-reviewed — 2025 ISTH SSC update replaces the 2009 BSH diagnostic reference with current DIC definition/scoring; 2026 Merck Manual supports current bleeding-focused component therapy and treatment of the underlying cause. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0158 | Evidence-reviewed — 2018 ASH HIT guideline remains the current cited US guideline; the platelet fall/timing/new thrombosis support immediate heparin cessation and non-heparin anticoagulation. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0159 | Evidence-reviewed — 2018 ASCO/IDSA adult febrile-neutropenia guideline remains the cited US guidance; hypotension makes this a time-critical empiric-antibiotic and sepsis-resuscitation emergency. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0160 | Evidence-reviewed — 2021 ACG upper-GI-bleeding guideline supports initial hemodynamic resuscitation and stabilization before endoscopy in an unstable patient. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0161 | Pending evidence review |
 | CCRN-ADULT-0162 | Pending evidence review |
 | CCRN-ADULT-0163 | Pending evidence review |
