@@ -12,9 +12,9 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **170 / 600**
-- Pending evidence review: **430 / 600**
-- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–170 clinical metadata refined.
+- Evidence-reviewed: **180 / 600**
+- Pending evidence review: **420 / 600**
+- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–180 clinical metadata refined.
 - Reference claim-fit improvements in this pass: **6 additions** (questions 4–7, 10, and 17); 2026 PE and stroke guideline citations verified.
 - All questions remain draft; this tracker is not release approval.
 
@@ -192,16 +192,16 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0168 | Evidence-reviewed — 2025 multidisciplinary ICU renal-replacement guideline supports reviewing anticoagulation and switching to regional citrate when systemic heparin shortens filter life; added current guidance. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0169 | Evidence-reviewed — 2026 ICU RRT guideline supports phosphate-containing replacement fluids to prevent/treat CRRT-related hypophosphatemia; added current reference. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0170 | Evidence-reviewed — 2022 AAST rhabdomyolysis consensus supports individualized early crystalloid, electrolyte monitoring, and RRT only for standard clinical indications. Clinical objective and clinical-judgment metadata made question-specific. |
-| CCRN-ADULT-0171 | Pending evidence review |
-| CCRN-ADULT-0172 | Pending evidence review |
-| CCRN-ADULT-0173 | Pending evidence review |
-| CCRN-ADULT-0174 | Pending evidence review |
-| CCRN-ADULT-0175 | Pending evidence review |
-| CCRN-ADULT-0176 | Pending evidence review |
-| CCRN-ADULT-0177 | Pending evidence review |
-| CCRN-ADULT-0178 | Pending evidence review |
-| CCRN-ADULT-0179 | Pending evidence review |
-| CCRN-ADULT-0180 | Pending evidence review |
+| CCRN-ADULT-0171 | Evidence-reviewed — 2021 ACG upper-GI-bleeding guideline supports resuscitation/endoscopy; added 2020 ACC anticoagulant-bleeding pathway for 4F-PCC plus IV vitamin K in life-threatening warfarin-associated bleeding. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0172 | Evidence-reviewed — 2022 AASLD acute-liver-failure guidance and 2025 AASLD clinical review support frequent neurologic/glucose monitoring, prompt correction of hypoglycemia, and early transplant-center coordination. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0173 | Evidence-reviewed — 2024 ACG acute-pancreatitis guideline supports antibiotics for suspected infected necrosis and a step-up approach with drainage before necrosectomy when feasible. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0174 | Evidence-reviewed — KDIGO AKI guideline supports avoiding nephrotoxins and adjusting renally cleared medication doses to kidney function; dose decisions require drug-specific review and trend monitoring. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0175 | Evidence-reviewed — 2026 Surviving Sepsis Campaign guideline added to replace the 2021-only source; adjunctive IV corticosteroids are appropriate for ongoing vasopressor-dependent septic shock. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0176 | Evidence-reviewed — 2023 Endocrine Society hypercalcemia-of-malignancy guideline supports isotonic fluid repletion with monitoring and cause-directed antiresorptive treatment. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0177 | Evidence-reviewed — 2025 BSH tumor-lysis guideline supports urgent recognition and management of hyperkalemia, phosphate/urate abnormalities, hypocalcemia, and AKI. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0178 | Evidence-reviewed — 2024 AABB Circular of Information and 2025 CDC hemovigilance protocol support immediate cessation and investigation of suspected acute hemolytic transfusion reaction. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0179 | Evidence-reviewed — 2020 ISTH TTP guideline supports urgent plasma exchange and treatment based on clinical probability without waiting for ADAMTS13 confirmation. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0180 | Evidence-reviewed — 2024 CHEST critical-care transfusion guideline and 2023 AABB international guideline support a restrictive threshold near 7 g/dL for most stable critically ill adults, with clinical exceptions. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0181 | Pending evidence review |
 | CCRN-ADULT-0182 | Pending evidence review |
 | CCRN-ADULT-0183 | Pending evidence review |
