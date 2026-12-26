@@ -24,7 +24,7 @@ try {
   assert.equal(await page.locator("#examSelect").isDisabled(), false);
   await page.locator('[data-mode="mock"]').click();
   await page.waitForFunction(() => document.querySelector("#position")?.textContent?.trim() === "1 / 150");
-  assert.match(await page.locator("#timer").textContent(), /^(180:00|179:59)$/);
+  assert.match(await page.locator("#timer").textContent(), /Time (180:00|179:59)/);
   assert.equal(await page.locator("#examSelect").isDisabled(), true);
 
   const seen = new Set();
