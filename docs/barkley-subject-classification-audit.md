@@ -86,7 +86,9 @@ This pass found subject-classification errors and cross-record metadata contamin
 | BARKLEY-0479 | Truncated dizziness history prompt | Structured symptom history for dizziness | Completed topic/subtopic and learning objective. |
 | BARKLEY-0495 | Truncated scarlet-fever definition | Scarlet fever: group A streptococcal toxin-mediated illness | Completed topic/subtopic and learning objective. |
 
-For all 64 corrected records, question IDs and source records were preserved. Taxonomy and Barkley exam mappings were synchronized. Corresponding clinical-review register entries were reconciled. Unrelated clinical pearls on BARKLEY-0454 and BARKLEY-0457 were replaced.
+| BARKLEY-0301 | Pediatrics / Development; object-permanence stem with unrelated hepatitis B pearl | Pediatrics / Development; object permanence | Replaced unrelated perinatal hepatitis B pearl with object-permanence developmental teaching. |
+
+For all 65 corrected records, question IDs and source records were preserved. Taxonomy and Barkley exam mappings were synchronized. Corresponding clinical-review register entries were reconciled. Unrelated clinical pearls on BARKLEY-0454 and BARKLEY-0457 were replaced.
 
 ## Reconciled inventory
 
@@ -132,4 +134,4 @@ Percentages are calculated from 553 questions and rounded to two decimal places.
 
 ## Remaining limitation
 
-The 64 documented item and metadata corrections do not establish complete semantic validation of all 553 questions. The existing audit register's evidence-review status must not be interpreted as a new independent specialist sign-off. Full CI and browser regression must pass after the latest corrections before PR #22 is considered ready.
+The 65 documented item and metadata corrections do not establish complete semantic validation of all 553 questions. The existing audit register's evidence-review status must not be interpreted as a new independent specialist sign-off. Full CI and browser regression must pass after the latest corrections before PR #22 is considered ready.
