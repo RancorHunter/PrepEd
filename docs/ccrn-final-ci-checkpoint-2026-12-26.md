@@ -27,7 +27,7 @@
 - Real-browser regression, cross-certification/storage-failure smoke tests, and production-hosted acceptance smoke tests passed.
 - Skipped: live-production wait and production-hosted browser smoke test. They are not counted as passed.
 
-This checkpoint file is documentation-only. A new integrated PR workflow is expected on the checkpoint commit; inspect that run before considering this final documentation commit validated.
+This checkpoint file is documentation-only. [Run 51959437517](https://github.com/RancorHunter/PrepEd/actions/runs/51959437517) completed successfully on this checkpoint commit. Validation job: **22 succeeded, 0 failed, 2 skipped**; unit suite: **197 passed, 0 failed**; CCRN topic audit: **120/120 adequately covered**. Both live-production wait and production-hosted browser smoke steps were skipped, not passed. The local and production-targeted accessibility audits reported zero violations across six views; browser regression, cross-certification/storage-failure smoke, and production-hosted acceptance smoke passed.
 
 ## Release decision
 
