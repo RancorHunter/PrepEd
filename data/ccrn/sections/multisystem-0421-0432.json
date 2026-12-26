@@ -16,35 +16,35 @@
       "options": [
         {
           "id": "A",
-          "text": "Treat the underlying cause urgently and support bleeding or thrombosis according to clinical status and laboratory trends."
-        },
-        {
-          "id": "B",
           "text": "Administer prophylactic anticoagulation at full therapeutic dose to every patient."
         },
         {
-          "id": "C",
+          "id": "B",
           "text": "Correct the D-dimer value with plasma exchange."
         },
         {
-          "id": "D",
+          "id": "C",
           "text": "Withhold source control until coagulation tests normalize."
+        },
+        {
+          "id": "D",
+          "text": "Treat the underlying cause urgently and support bleeding or thrombosis according to clinical status and laboratory trends."
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "D",
       "rationale": {
         "correctAnswer": "DIC management prioritizes treatment of the precipitating condition; blood components are guided by bleeding, procedures, and laboratory findings.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Therapeutic anticoagulation is not automatic and may worsen active bleeding."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "D-dimer is a marker of fibrin turnover, not a target for plasma exchange."
           },
           {
-            "optionId": "D",
+            "optionId": "C",
             "whyIncorrect": "Source control is urgent and should proceed alongside hemostatic support."
           }
         ]
@@ -87,18 +87,18 @@
         },
         {
           "id": "B",
-          "text": "Activate an emergency PE response and anticipate urgent reperfusion assessment while supporting oxygenation and circulation."
+          "text": "Place the patient in Trendelenburg and observe."
         },
         {
           "id": "C",
-          "text": "Place the patient in Trendelenburg and observe."
+          "text": "Activate an emergency PE response and anticipate urgent reperfusion assessment while supporting oxygenation and circulation."
         },
         {
           "id": "D",
           "text": "Delay treatment until a stable patient can undergo CT pulmonary angiography."
         }
       ],
-      "correctOptionId": "B",
+      "correctOptionId": "C",
       "rationale": {
         "correctAnswer": "High-risk PE with obstructive shock requires immediate multidisciplinary evaluation for reperfusion; imaging should not delay treatment when instability precludes transport.",
         "distractors": [
@@ -107,7 +107,7 @@
             "whyIncorrect": "Excessive fluid loading can worsen right ventricular dilation and output."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "Trendelenburg does not treat obstruction and can impair respiratory mechanics."
           },
           {
@@ -150,31 +150,31 @@
       "options": [
         {
           "id": "A",
-          "text": "Give an antihistamine instead of further epinephrine."
+          "text": "Repeat IM epinephrine at the recommended interval, support airway and circulation, and escalate emergency care."
         },
         {
           "id": "B",
-          "text": "Wait 30 minutes because epinephrine has a prolonged onset."
+          "text": "Give an antihistamine instead of further epinephrine."
         },
         {
           "id": "C",
-          "text": "Repeat IM epinephrine at the recommended interval, support airway and circulation, and escalate emergency care."
+          "text": "Wait 30 minutes because epinephrine has a prolonged onset."
         },
         {
           "id": "D",
           "text": "Administer a beta blocker to reduce tachycardia."
         }
       ],
-      "correctOptionId": "C",
+      "correctOptionId": "A",
       "rationale": {
         "correctAnswer": "Repeat IM epinephrine is first-line for ongoing anaphylaxis; airway and circulatory support are essential.",
         "distractors": [
           {
-            "optionId": "A",
+            "optionId": "B",
             "whyIncorrect": "Antihistamines do not reverse airway obstruction or shock and are adjunctive only."
           },
           {
-            "optionId": "B",
+            "optionId": "C",
             "whyIncorrect": "Persistent anaphylaxis requires timely repeat epinephrine and resuscitative support."
           },
           {
@@ -225,14 +225,14 @@
         },
         {
           "id": "C",
-          "text": "Increase vasopressors to maximal doses without evaluating fluid responsiveness or source control."
+          "text": "Urgently reassess perfusion, source control, oxygen delivery, and shock treatment; bicarbonate is not a substitute for correcting the cause."
         },
         {
           "id": "D",
-          "text": "Urgently reassess perfusion, source control, oxygen delivery, and shock treatment; bicarbonate is not a substitute for correcting the cause."
+          "text": "Increase vasopressors to maximal doses without evaluating fluid responsiveness or source control."
         }
       ],
-      "correctOptionId": "D",
+      "correctOptionId": "C",
       "rationale": {
         "correctAnswer": "Lactate-associated acidosis requires treatment of the cause; bicarbonate has limited indications and does not replace resuscitation.",
         "distractors": [
@@ -245,7 +245,7 @@
             "whyIncorrect": "Acidemia is a manifestation; management must address the underlying shock and perfusion deficit."
           },
           {
-            "optionId": "C",
+            "optionId": "D",
             "whyIncorrect": "Vasopressor escalation without reassessment can be ineffective or harmful."
           }
         ]
@@ -284,35 +284,35 @@
       "options": [
         {
           "id": "A",
-          "text": "Treat the life-threatening hyperkalemia with cardiac membrane stabilization and potassium-lowering measures while stopping the causative exposure."
-        },
-        {
-          "id": "B",
           "text": "Administer potassium replacement to prevent further hemolysis."
         },
         {
-          "id": "C",
+          "id": "B",
           "text": "Wait for hemolysis studies before responding to ECG changes."
         },
         {
-          "id": "D",
+          "id": "C",
           "text": "Give calcium only after potassium normalizes."
+        },
+        {
+          "id": "D",
+          "text": "Treat the life-threatening hyperkalemia with cardiac membrane stabilization and potassium-lowering measures while stopping the causative exposure."
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "D",
       "rationale": {
         "correctAnswer": "ECG changes with acute hyperkalemia require immediate stabilization and potassium management; diagnostic workup proceeds concurrently.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Potassium administration worsens hyperkalemia."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "Treatment cannot wait for confirmatory hemolysis studies when ECG toxicity is present."
           },
           {
-            "optionId": "D",
+            "optionId": "C",
             "whyIncorrect": "IV calcium is used promptly to stabilize the myocardium before potassium normalizes."
           }
         ]
@@ -351,11 +351,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Apply oxygen and allow the patient to sleep."
+          "text": "Support ventilation, stimulate the patient, and administer titrated naloxone per protocol while monitoring for recurrence."
         },
         {
           "id": "B",
-          "text": "Support ventilation, stimulate the patient, and administer titrated naloxone per protocol while monitoring for recurrence."
+          "text": "Apply oxygen and allow the patient to sleep."
         },
         {
           "id": "C",
@@ -366,12 +366,12 @@
           "text": "Wait for arterial blood gas results before intervening."
         }
       ],
-      "correctOptionId": "B",
+      "correctOptionId": "A",
       "rationale": {
         "correctAnswer": "Airway and ventilatory support plus appropriately titrated naloxone address opioid toxicity; continued monitoring is needed because naloxone may wear off first.",
         "distractors": [
           {
-            "optionId": "A",
+            "optionId": "B",
             "whyIncorrect": "Oxygen alone does not correct opioid-induced hypoventilation and hypercapnia."
           },
           {
@@ -422,18 +422,18 @@
         },
         {
           "id": "B",
-          "text": "Wait for confirmatory gas chromatography before initiating treatment."
+          "text": "Initiate fomepizole promptly when toxic alcohol poisoning is strongly suspected and consult toxicology/nephrology for possible dialysis."
         },
         {
           "id": "C",
-          "text": "Initiate fomepizole promptly when toxic alcohol poisoning is strongly suspected and consult toxicology/nephrology for possible dialysis."
+          "text": "Wait for confirmatory gas chromatography before initiating treatment."
         },
         {
           "id": "D",
           "text": "Correct the anion gap with bicarbonate alone and discharge if pH improves."
         }
       ],
-      "correctOptionId": "C",
+      "correctOptionId": "B",
       "rationale": {
         "correctAnswer": "Fomepizole inhibits alcohol dehydrogenase; severe poisoning may require hemodialysis and expert consultation.",
         "distractors": [
@@ -442,7 +442,7 @@
             "whyIncorrect": "Oral ethanol is not a safe or controlled treatment strategy."
           },
           {
-            "optionId": "B",
+            "optionId": "C",
             "whyIncorrect": "Treatment should not be delayed when clinical suspicion is high because toxic metabolites cause serious injury."
           },
           {
@@ -493,14 +493,14 @@
         },
         {
           "id": "C",
-          "text": "Administer an acidic IV solution to increase renal salicylate excretion."
+          "text": "Urgently involve toxicology, alkalinize serum and urine with IV sodium bicarbonate when indicated, and monitor potassium and acid-base status."
         },
         {
           "id": "D",
-          "text": "Urgently involve toxicology, alkalinize serum and urine with IV sodium bicarbonate when indicated, and monitor potassium and acid-base status."
+          "text": "Administer an acidic IV solution to increase renal salicylate excretion."
         }
       ],
-      "correctOptionId": "D",
+      "correctOptionId": "C",
       "rationale": {
         "correctAnswer": "Alkalinization increases renal salicylate excretion and reduces CNS distribution; potassium must be monitored and corrected.",
         "distractors": [
@@ -513,7 +513,7 @@
             "whyIncorrect": "Intubation can be hazardous unless necessary and requires preservation of high minute ventilation to avoid worsening toxicity."
           },
           {
-            "optionId": "C",
+            "optionId": "D",
             "whyIncorrect": "Acidification reduces renal salicylate elimination and increases tissue penetration."
           }
         ]
@@ -552,11 +552,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Determine acuity and volume status, then correct water deficit with a controlled plan and frequent sodium/neurologic monitoring."
+          "text": "Rapidly normalize sodium within one hour in all cases."
         },
         {
           "id": "B",
-          "text": "Rapidly normalize sodium within one hour in all cases."
+          "text": "Determine acuity and volume status, then correct water deficit with a controlled plan and frequent sodium/neurologic monitoring."
         },
         {
           "id": "C",
@@ -567,12 +567,12 @@
           "text": "Use hypertonic saline as the routine initial fluid."
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "B",
       "rationale": {
         "correctAnswer": "Correction strategy depends on acuity and cause; controlled correction and frequent monitoring reduce risk of cerebral edema.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Rapid correction of chronic hypernatremia can cause cerebral edema."
           },
           {
@@ -623,18 +623,18 @@
         },
         {
           "id": "B",
-          "text": "Prompt calcium assessment and replacement as prescribed, with ECG and airway monitoring for progression to tetany or laryngospasm."
+          "text": "Administer IV phosphate."
         },
         {
           "id": "C",
-          "text": "Administer IV phosphate."
+          "text": "Prompt calcium assessment and replacement as prescribed, with ECG and airway monitoring for progression to tetany or laryngospasm."
         },
         {
           "id": "D",
           "text": "Encourage hyperventilation to relieve tingling."
         }
       ],
-      "correctOptionId": "B",
+      "correctOptionId": "C",
       "rationale": {
         "correctAnswer": "Post-thyroidectomy hypoparathyroidism can cause symptomatic hypocalcemia; monitor for tetany, laryngospasm, and dysrhythmia.",
         "distractors": [
@@ -643,7 +643,7 @@
             "whyIncorrect": "Paresthesias with QT prolongation may indicate clinically significant hypocalcemia and require prompt evaluation."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "Phosphate administration can further lower calcium."
           },
           {
@@ -690,18 +690,18 @@
         },
         {
           "id": "B",
-          "text": "Avoid all invasive procedures regardless of urgency."
+          "text": "Assess procedural bleeding risk and use ultrasound guidance; do not give plasma solely to normalize INR in the absence of bleeding or a specific indication."
         },
         {
           "id": "C",
-          "text": "Assess procedural bleeding risk and use ultrasound guidance; do not give plasma solely to normalize INR in the absence of bleeding or a specific indication."
+          "text": "Avoid all invasive procedures regardless of urgency."
         },
         {
           "id": "D",
           "text": "Give prophylactic platelets regardless of platelet count."
         }
       ],
-      "correctOptionId": "C",
+      "correctOptionId": "B",
       "rationale": {
         "correctAnswer": "INR does not fully represent hemostasis in liver failure; avoid reflexive correction and individualize based on bleeding/procedure risk.",
         "distractors": [
@@ -710,7 +710,7 @@
             "whyIncorrect": "Routine plasma transfusion to normalize INR may cause volume overload and is not generally indicated without bleeding or a defined procedural need."
           },
           {
-            "optionId": "B",
+            "optionId": "C",
             "whyIncorrect": "Urgent necessary procedures may be performed with risk mitigation and appropriate technique."
           },
           {
