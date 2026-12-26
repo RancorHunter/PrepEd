@@ -18156,59 +18156,65 @@
     {
       "questionId": "CCRN-ADULT-0264",
       "number": 264,
-      "title": "Uremic encephalopathy requiring urgent renal replacement therapy",
-      "stem": "A patient with advanced kidney failure develops progressive confusion, asterixis, and myoclonus. Glucose, oxygenation, and head CT do not reveal another cause. Which intervention should the team anticipate?",
+      "title": "Stage 5 chronic kidney disease with volume overload after missed dialysis",
+      "stem": "A patient with stage 5 chronic kidney disease who receives maintenance hemodialysis misses two sessions because of transportation problems. The patient is admitted to the ICU with orthopnea, diffuse crackles, blood pressure of 198/104 mm Hg, oxygen saturation of 86%, and pulmonary edema on chest imaging. The arteriovenous fistula has a palpable thrill and audible bruit. Which nursing plan is most appropriate?",
       "options": [
         {
           "id": "A",
-          "text": "Treat presumed ICU delirium with antipsychotic medication and defer renal consultation."
+          "text": "Support oxygenation, protect the fistula arm, and urgently notify nephrology for dialysis/ultrafiltration while monitoring ECG, potassium, and respiratory status."
         },
         {
           "id": "B",
-          "text": "Urgently initiate renal replacement therapy after nephrology evaluation because uremic encephalopathy is a dialysis indication."
+          "text": "Give a large isotonic crystalloid bolus to restore renal perfusion before addressing the pulmonary edema."
         },
         {
           "id": "C",
-          "text": "Restrict protein intake acutely and reassess cognition in 48 hours before escalating."
+          "text": "Use the fistula arm for blood-pressure measurement and peripheral IV access to avoid delaying treatment."
         },
         {
           "id": "D",
-          "text": "Administer a loop diuretic as definitive treatment for retained uremic neurotoxins."
+          "text": "Delay dialysis planning until serum creatinine returns to baseline after diuretic therapy."
         }
       ],
-      "correctOptionId": "B",
+      "correctOptionId": "A",
       "rationale": {
-        "correctAnswer": "Progressive encephalopathy with advanced renal failure is consistent with uremic encephalopathy after other urgent causes are assessed. It is an indication for prompt renal replacement therapy; monitor neurologic status and watch for dialysis disequilibrium during treatment.",
+        "correctAnswer": "Missed maintenance dialysis in stage 5 CKD can cause clinically significant sodium and water retention, pulmonary edema, hypertension, and electrolyte abnormalities. Stabilize oxygenation and work of breathing, assess hemodynamics and ECG/electrolytes, protect the functioning access by avoiding blood pressure cuffs, venipuncture, and IV placement in the fistula arm, and urgently coordinate nephrology-directed dialysis or ultrafiltration. Explore the transportation barrier with the interdisciplinary team before discharge rather than treating recurrent missed treatments as simple unwillingness.",
         "distractors": [
           {
-            "optionId": "A",
-            "whyIncorrect": "Attributing progressive encephalopathy to delirium without addressing severe uremia delays treatment of a reversible metabolic cause."
+            "optionId": "B",
+            "whyIncorrect": "A large fluid bolus would worsen pulmonary edema and hypertension in a patient with clear volume overload; fluid therapy must be individualized to perfusion and volume status."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Dietary modification does not rapidly clear retained uremic solutes and should not delay renal replacement therapy when encephalopathy is present."
+            "whyIncorrect": "Blood pressure cuffs, venipuncture, and peripheral IV placement should be avoided in the arm with a functioning dialysis fistula to preserve access patency."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Loop diuretics do not remove retained uremic neurotoxins and are not definitive therapy for uremic encephalopathy."
+            "whyIncorrect": "Creatinine does not need to return to a prior baseline before dialysis; symptomatic pulmonary edema after missed treatments requires prompt assessment for urgent renal replacement therapy."
           }
         ]
       },
-      "clinicalPearl": "Uremic encephalopathy is a clinical diagnosis of exclusion and an indication for prompt renal replacement therapy.",
+      "clinicalPearl": "In advanced CKD, missed dialysis can rapidly cause pulmonary edema and electrolyte complications; protect the access arm and coordinate urgent dialysis while addressing practical barriers to treatment.",
       "references": [
         {
-          "title": "Uremic Encephalopathy",
-          "organization": "StatPearls/NCBI Bookshelf",
+          "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+          "organization": "Kidney Disease: Improving Global Outcomes",
           "year": 2024,
-          "url": "https://www.ncbi.nlm.nih.gov/books/NBK564327/"
+          "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
+        },
+        {
+          "title": "KDOQI Clinical Practice Guideline for Vascular Access: 2019 Update",
+          "organization": "National Kidney Foundation",
+          "year": 2019,
+          "url": "https://www.ajkd.org/article/S0272-6386(19)31137-0/fulltext"
         }
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "Uremic encephalopathy and urgent dialysis indication",
-        "difficulty": "moderate",
-        "clinicalJudgment": "Recognize a dialysis-responsive uremic complication and monitor for hemodynamic deterioration.",
-        "learningObjective": "Recognize uremic encephalopathy as an urgent indication for renal replacement therapy and monitor neurologic response and treatment complications."
+        "subtopic": "Stage 5 chronic kidney disease, maintenance hemodialysis, and volume overload",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize acute complications of advanced CKD after missed hemodialysis, protect vascular access, stabilize respiratory status, and coordinate urgent renal replacement therapy.",
+        "learningObjective": "Recognize pulmonary edema and electrolyte risk after missed maintenance hemodialysis in stage 5 CKD, protect the arteriovenous access, and coordinate urgent nephrology-directed treatment while identifying barriers to ongoing care."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -27042,65 +27048,65 @@
     {
       "questionId": "CCRN-ADULT-0396",
       "number": 396,
-      "title": "Palliative care, refractory dyspnea, and failure to thrive",
-      "stem": "A patient with advanced chronic illness is admitted with progressive functional decline, marked unintentional weight loss, poor oral intake, and failure to thrive. After evaluation of potentially reversible causes, the patient chooses comfort-focused treatment and reports severe dyspnea. Which nursing action best aligns with the patient's goals?",
+      "title": "Failure to thrive: assess nutritional decline and align an individualized care plan",
+      "stem": "An adult with advanced chronic illness is admitted to the ICU after progressive functional decline. Family reports an unintentional 12% weight loss over 3 months and intake below half of usual for 2 weeks. The patient has visible muscle wasting and new difficulty swallowing but is hemodynamically stable. The patient wishes to continue disease-directed treatment while avoiding burdensome interventions. Which nursing action is most appropriate?",
       "options": [
         {
           "id": "A",
-          "text": "Assess distress, use prescribed opioid therapy and nonpharmacologic measures, and coordinate symptom-focused support with the patient and family"
+          "text": "Document the weight and intake trajectory, complete a structured nutrition and functional assessment, evaluate reversible contributors and swallowing safety, and coordinate an individualized plan with the patient and dietitian."
         },
         {
           "id": "B",
-          "text": "Withhold opioids because they are used only for pain"
+          "text": "Use the serum albumin level alone to diagnose malnutrition and immediately begin total parenteral nutrition."
         },
         {
           "id": "C",
-          "text": "Insist on invasive ventilation and artificial nutrition regardless of the patient's stated goals"
+          "text": "Attribute the decline to advanced illness and defer further assessment because weight loss is expected."
         },
         {
           "id": "D",
-          "text": "Avoid discussing symptom relief until oxygen saturation is normal"
+          "text": "Begin unrestricted oral feeding without assessing aspiration risk, refeeding risk, or the patient's goals."
         }
       ],
       "correctOptionId": "A",
       "rationale": {
-        "correctAnswer": "Failure to thrive in advanced illness requires assessment of contributing and potentially reversible factors, functional needs, nutrition-related concerns, and the patient's priorities. When a capable patient chooses comfort-focused care, refractory dyspnea should be treated with individualized symptom-directed measures, including appropriately titrated opioids when prescribed, positioning, airflow, and family support. Interventions should reflect informed goals rather than being imposed automatically.",
+        "correctAnswer": "Failure to thrive is a clinical description of progressive nutritional and functional decline, not a reason to stop looking for treatable contributors. Assess the amount and timing of weight loss, intake, muscle loss, function, symptoms, swallowing, medication effects, mood, malabsorption, inflammation, and practical access to food. Use an appropriate nutrition-risk screen and arrange comprehensive assessment by a dietitian or qualified clinician; critical-illness guidance supports early evaluation of malnutrition risk. Albumin alone does not diagnose malnutrition because it is strongly affected by inflammation and illness. Select oral, enteral, or parenteral support only after assessing safety, gastrointestinal function, refeeding risk, likely benefit, and the patient's informed goals.",
         "distractors": [
           {
             "optionId": "B",
-            "whyIncorrect": "Opioids can relieve refractory dyspnea when carefully titrated to comfort; they are not limited to pain treatment."
+            "whyIncorrect": "Serum albumin is influenced by inflammation and illness and should not be used alone to diagnose malnutrition; parenteral nutrition is not an automatic first response."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Invasive ventilation or artificial nutrition should not be imposed contrary to the patient's informed goals and preferences."
+            "whyIncorrect": "Progressive weight and functional loss require assessment for reversible causes and nutrition risk even in advanced illness; deferring evaluation can miss treatable problems."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Dyspnea is subjective; symptom management should not depend solely on achieving a normal oxygen saturation."
+            "whyIncorrect": "Unrestricted oral intake may be unsafe when dysphagia is present and can overlook refeeding risk, gastrointestinal limitations, and the patient's preferences."
           }
         ]
       },
-      "clinicalPearl": "In advanced illness with failure to thrive, assess reversible contributors and align nutrition, respiratory support, and symptom management with the patient's informed goals.",
+      "clinicalPearl": "For failure to thrive in critical illness, assess weight and intake trends, muscle and functional loss, swallowing, and reversible causes; do not diagnose malnutrition from albumin alone or impose nutrition support without considering safety and patient goals.",
       "references": [
+        {
+          "title": "Recognizing malnutrition in adults with critical illness: Guidance statements from the Global Leadership Initiative on Malnutrition",
+          "organization": "American Society for Parenteral and Enteral Nutrition / Global Leadership Initiative on Malnutrition",
+          "year": 2025,
+          "url": "https://doi.org/10.1002/jpen.2748"
+        },
         {
           "title": "Clinical Practice Guideline for Quality Palliative Care, Fourth Edition",
           "organization": "National Coalition for Hospice and Palliative Care",
           "year": 2018,
           "url": "https://www.nationalcoalitionhpc.org/ncp-guidelines-2018/"
-        },
-        {
-          "title": "Adult Failure to Thrive: Clinical Assessment and Management",
-          "organization": "American Academy of Family Physicians",
-          "year": 2021,
-          "url": "https://www.aafp.org/"
         }
       ],
       "taxonomy": {
         "subjectId": "multisystem",
-        "subtopic": "Failure to thrive in advanced illness and palliative symptom management",
+        "subtopic": "Failure to thrive and nutritional/functional decline in advanced illness",
         "difficulty": "hard",
-        "clinicalJudgment": "Assess multisystem decline and potentially reversible contributors while aligning symptom management with informed patient goals.",
-        "learningObjective": "Recognize failure to thrive in advanced illness, assess reversible contributors and functional decline, and coordinate palliative interventions consistent with the patient's goals."
+        "clinicalJudgment": "Assess progressive nutritional and functional decline, identify reversible contributors and safety risks, and coordinate individualized support consistent with the patient's goals.",
+        "learningObjective": "Recognize failure to thrive in a critically ill adult, assess weight and intake trends, muscle and functional loss, swallowing safety and reversible contributors, and coordinate an individualized nutrition plan that respects the patient's goals."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -36604,59 +36610,65 @@
     {
       "questionId": "CCRN-ADULT-0538",
       "number": 538,
-      "title": "Supporting a patient who declines a recommended intervention",
-      "stem": "A patient with decision-making capacity refuses a recommended invasive procedure after receiving an explanation of its risks and benefits. The family demands that the nurse obtain consent anyway. What should the nurse do?",
+      "title": "Medication nonadherence: identify barriers and develop a shared plan",
+      "stem": "A patient with chronic heart failure is readmitted with worsening congestion. During medication reconciliation, the patient says they miss several doses each week because the copay is difficult to afford, the diuretic interferes with work, and they are unsure which medicines are essential. Which nursing response is most appropriate?",
       "options": [
         {
           "id": "A",
-          "text": "Respect the patient's informed refusal, assess understanding and voluntariness, notify the responsible clinician, and document the discussion and patient's decision."
+          "text": "Ask nonjudgmentally how the patient actually takes each medicine, identify practical and perceptual barriers, and collaborate with the patient, prescriber, and pharmacist on a feasible plan."
         },
         {
           "id": "B",
-          "text": "Ask the family to sign consent over the patient's objection."
+          "text": "Document the patient as noncompliant and warn that another admission will be their own fault."
         },
         {
           "id": "C",
-          "text": "Threaten to withhold other care unless the patient agrees."
+          "text": "Tell the patient to double the next dose whenever a scheduled dose is missed."
         },
         {
           "id": "D",
-          "text": "Proceed because the procedure is recommended by the treatment team."
+          "text": "Ask the family to supervise every dose without first obtaining the patient's agreement or exploring the barriers."
         }
       ],
       "correctOptionId": "A",
       "rationale": {
-        "correctAnswer": "Respect the patient's informed refusal, assess understanding and voluntariness, notify the responsible clinician, and document the discussion and patient's decision.",
+        "correctAnswer": "Medication nonadherence is often related to multiple patient-, treatment-, clinician-, and system-level factors, including cost, adverse effects, regimen complexity, understanding, beliefs, access, and competing daily responsibilities. Use open, nonjudgmental questions to establish what the patient is actually taking and why. Reconcile the medication list, assess understanding and treatment burden, and work with the patient, prescriber, pharmacist, and case-management team to consider affordable alternatives, regimen simplification, education, reminders, or follow-up. Do not independently change doses or blame the patient; shared decision-making and a feasible plan are more likely to support sustained treatment.",
         "distractors": [
           {
             "optionId": "B",
-            "whyIncorrect": "A capable patient's decision is not replaced by family preference merely because relatives disagree."
+            "whyIncorrect": "Blaming or labeling the patient discourages disclosure and fails to identify modifiable barriers such as cost, side effects, or regimen complexity."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Coercion undermines voluntary informed decision-making and professional trust."
+            "whyIncorrect": "Doubling a later dose can cause harm and is not a general response to a missed medication; follow drug-specific instructions from the prescriber or pharmacist."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "A recommendation does not authorize treatment without valid consent except under applicable emergency exceptions."
+            "whyIncorrect": "Family involvement should reflect the patient's preferences and consent; imposing surveillance without assessing barriers undermines autonomy and may not solve the cause of missed doses."
           }
         ]
       },
-      "clinicalPearl": "A capable patient's informed refusal must be respected; clarify understanding and communicate the decision to the team.",
+      "clinicalPearl": "Address medication nonadherence without blame: establish what the patient takes, identify patient-specific barriers, and create a practical shared plan with the interprofessional team.",
       "references": [
         {
-          "title": "Informed Consent",
-          "organization": "AMA Code of Medical Ethics",
+          "title": "2024 ACC Expert Consensus Decision Pathway for Treatment of Heart Failure With Reduced Ejection Fraction",
+          "organization": "American College of Cardiology",
           "year": 2024,
-          "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/informed-consent"
+          "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2023.12.024"
+        },
+        {
+          "title": "Pharmacy-Based Interventions to Improve Medication Adherence",
+          "organization": "Centers for Disease Control and Prevention",
+          "year": 2024,
+          "url": "https://www.cdc.gov/cardiovascular-resources/php/medication-adherence/"
         }
       ],
       "taxonomy": {
         "subjectId": "professional-caring-ethical-practice",
-        "subtopic": "Informed consent and refusal",
+        "subtopic": "Medication nonadherence: assessment of barriers and shared decision-making",
         "difficulty": "moderate",
-        "clinicalJudgment": "Informed consent and refusal: identify the professional or systems concern, prioritize a safe response, and evaluate follow-through.",
-        "learningObjective": "Protect informed patient choice in Supporting a patient who declines a recommended intervention by clarifying the patient's goals and decision-making authority, supporting voluntary decisions, and escalating unresolved conflicts through the appropriate clinical and ethics pathways."
+        "clinicalJudgment": "Identify modifiable patient-, treatment-, and system-level barriers to medication adherence and advocate for an individualized, feasible plan without blame.",
+        "learningObjective": "Assess medication nonadherence using nonjudgmental communication, identify practical and perceptual barriers, and collaborate with the patient and interprofessional team on an affordable and sustainable treatment plan."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -36939,59 +36951,65 @@
     {
       "questionId": "CCRN-ADULT-0543",
       "number": 543,
-      "title": "Managing a disruptive behavior that threatens team safety",
-      "stem": "During an emergency, a clinician repeatedly shouts insults and blocks another team member from reporting a medication discrepancy. What is the nurse's priority response?",
+      "title": "Responding to escalating patient aggression and violence in the ICU",
+      "stem": "An adult ICU patient with acute confusion becomes increasingly agitated, paces, clenches both fists, throws a bedside object, and threatens to strike the nurse. The patient is near the doorway, and no staff member is injured. What is the nurse's immediate priority?",
       "options": [
         {
           "id": "A",
-          "text": "Remain silent because challenging a senior clinician is unprofessional."
+          "text": "Maintain a safe distance and clear exit, summon the trained response team/security per policy, and use one calm communicator for de-escalation only while it remains safe."
         },
         {
           "id": "B",
-          "text": "Argue about the clinician's behavior while the medication discrepancy remains unresolved."
+          "text": "Approach alone, stand between the patient and the doorway, and use physical touch to gain attention."
         },
         {
           "id": "C",
-          "text": "Use clear, assertive communication to address the immediate safety concern, ensure the discrepancy is heard and resolved, and report the disruptive behavior through established channels."
+          "text": "Argue with the patient and threaten immediate restraint to establish authority."
         },
         {
           "id": "D",
-          "text": "Wait until the end of the month to mention the incident informally."
+          "text": "Apply physical restraints without assistance or assessment because agitation always requires restraint."
         }
       ],
-      "correctOptionId": "C",
+      "correctOptionId": "A",
       "rationale": {
-        "correctAnswer": "Use clear, assertive communication to address the immediate safety concern, ensure the discrepancy is heard and resolved, and report the disruptive behavior through established channels.",
+        "correctAnswer": "Escalating threats, clenched fists, throwing objects, and attempts to strike indicate an immediate risk of violence. Protect the patient, staff, and others first: maintain a safe distance and unobstructed exit, avoid approaching alone or cornering the patient, remove potential hazards only if this can be done safely, and activate the unit's trained response/security process. If safe, designate one calm communicator, reduce stimulation, use concise nonconfrontational language, and offer choices. Once immediate danger is controlled, assess and treat reversible causes such as hypoxia, pain, delirium, medication effects, or withdrawal. Restraint or rapid tranquilization is not automatic; use the least restrictive intervention permitted by policy and law, with trained personnel and required monitoring when necessary.",
         "distractors": [
           {
-            "optionId": "A",
-            "whyIncorrect": "Silence allows the medication discrepancy to remain unresolved and permits intimidating behavior to suppress a critical safety report."
+            "optionId": "B",
+            "whyIncorrect": "Approaching alone, blocking the patient's exit, or using unexpected touch can increase danger and escalate aggression."
           },
           {
-            "optionId": "B",
-            "whyIncorrect": "Arguing about conduct while the discrepancy remains unresolved delays the immediate patient-protection action."
+            "optionId": "C",
+            "whyIncorrect": "Confrontation, threats, and arguments can intensify agitation; communication should be calm, concise, respectful, and focused on safety."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "An informal report weeks later does not protect the patient now or use the required process to address disruptive conduct."
+            "whyIncorrect": "Restraint is not indicated automatically for all agitation; it requires individualized assessment, policy/legal safeguards, trained staff, and monitoring when less restrictive measures are insufficient or immediate danger persists."
           }
         ]
       },
-      "clinicalPearl": "Address the immediate safety concern in real time and report disruptive conduct through policy.",
+      "clinicalPearl": "With escalating ICU aggression, protect distance and exit access, call the trained response, use calm de-escalation only when safe, and assess reversible medical causes after immediate danger is controlled.",
       "references": [
         {
-          "title": "Code of Ethics for Nurses",
-          "organization": "American Nurses Association",
-          "year": 2025,
-          "url": "https://www.nursingworld.org/coe-view-only"
+          "title": "Clinical practice guideline for nonpharmacological prevention and management of patient agitation in the adult intensive care unit (CALM ICU)",
+          "organization": "Australian College of Critical Care Nurses / Australian Critical Care",
+          "year": 2026,
+          "url": "https://doi.org/10.1016/j.aucc.2025.101466"
+        },
+        {
+          "title": "SHM Workplace Violence Resource",
+          "organization": "Society of Hospital Medicine",
+          "year": 2024,
+          "url": "https://www.hospitalmedicine.org/wp-content/uploads/2024/10/Workplace-Violence-Resource_2024.pdf"
         }
       ],
       "taxonomy": {
         "subjectId": "professional-caring-ethical-practice",
-        "subtopic": "Managing a disruptive behavior that threatens team safety",
-        "difficulty": "moderate",
-        "clinicalJudgment": "Managing a disruptive behavior that threatens team safety: identify the professional or systems concern, prioritize a safe response, and evaluate follow-through.",
-        "learningObjective": "Promote safety in Managing a disruptive behavior that threatens team safety by assessing immediate risk, taking actions within RN scope and competence, communicating through the chain of command, and documenting escalation and follow-up."
+        "subtopic": "Patient aggression and violence in the ICU",
+        "difficulty": "hard",
+        "clinicalJudgment": "Prioritize immediate patient and staff safety during escalating aggression, use safe team-based de-escalation, and assess reversible causes once immediate danger is controlled.",
+        "learningObjective": "Recognize escalating patient aggression and violence in critical care, maintain a safe distance and exit, activate the trained response, and use person-centered de-escalation when safe."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
