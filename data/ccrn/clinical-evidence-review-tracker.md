@@ -12,8 +12,8 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **528 / 600**
-- Pending evidence review: **72 / 600**
+- Evidence-reviewed: **552 / 600**
+- Pending evidence review: **48 / 600**
 - Stem or answer-key changes in this pass: **0**; question-specific clinical-judgment and learning-objective metadata refined for questions 261–276 and 386–395, 397–408; question 388 terminology modernized to current high-risk PE classification.
 - Reference improvements in this pass: updated questions 409, 419, 424, and 432 to 2026 Surviving Sepsis Campaign guidance; updated 413 to the 2019 consensus TRALI definition; refreshed 420 to SCCM 2025 heat-stroke guidance; added KDIGO 2026 AKI/AKD public-review draft context to 418; corrected methanol/salicylate reference destinations for 427 and 428. Question 429 rationale was refined to avoid overstating a universal adult hypernatremia correction rate.
 - All questions remain draft; this tracker is not release approval.
@@ -550,30 +550,30 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0526 | Evidence-reviewed — AACN 2022 moral-distress position supports peer support, debriefing, and ethics/leadership resources. |
 | CCRN-ADULT-0527 | Evidence-reviewed — FDA 2024 medical-device reporting guidance supports removing defective equipment from service and preserving/reporting relevant device information. |
 | CCRN-ADULT-0528 | Evidence-reviewed — AHRQ TeamSTEPPS/QI resources support structured handoff, frontline engagement, piloting, and measurement of outcome/process/balancing measures. |
-| CCRN-ADULT-0529 | Pending evidence review |
-| CCRN-ADULT-0530 | Pending evidence review |
-| CCRN-ADULT-0531 | Pending evidence review |
-| CCRN-ADULT-0532 | Pending evidence review |
-| CCRN-ADULT-0533 | Pending evidence review |
-| CCRN-ADULT-0534 | Pending evidence review |
-| CCRN-ADULT-0535 | Pending evidence review |
-| CCRN-ADULT-0536 | Pending evidence review |
-| CCRN-ADULT-0537 | Pending evidence review |
-| CCRN-ADULT-0538 | Pending evidence review |
-| CCRN-ADULT-0539 | Pending evidence review |
-| CCRN-ADULT-0540 | Pending evidence review |
-| CCRN-ADULT-0541 | Pending evidence review |
-| CCRN-ADULT-0542 | Pending evidence review |
-| CCRN-ADULT-0543 | Pending evidence review |
-| CCRN-ADULT-0544 | Pending evidence review |
-| CCRN-ADULT-0545 | Pending evidence review |
-| CCRN-ADULT-0546 | Pending evidence review |
-| CCRN-ADULT-0547 | Pending evidence review |
-| CCRN-ADULT-0548 | Pending evidence review |
-| CCRN-ADULT-0549 | Pending evidence review |
-| CCRN-ADULT-0550 | Pending evidence review |
-| CCRN-ADULT-0551 | Pending evidence review |
-| CCRN-ADULT-0552 | Pending evidence review |
+| CCRN-ADULT-0529 | Evidence-reviewed — AHRQ TeamSTEPPS 3.0 supports read-back/closed-loop communication for verbal orders; WHO 2017 Medication Without Harm remains a foundational global safety initiative but was not the most direct source. |
+| CCRN-ADULT-0530 | Evidence-reviewed — ANA 2025 Code of Ethics supports truthful, patient-centered communication; a capable patient's information preferences should guide disclosure while family concerns are explored. |
+| CCRN-ADULT-0531 | Evidence-reviewed — HHS HIPAA Security Rule supports administrative/technical safeguards for PHI; approved secure image capture and consent requirements protect patient privacy. |
+| CCRN-ADULT-0532 | Evidence-reviewed — ANA 2024 staffing guidance supports reassessment and escalation when patient acuity changes after assignment acceptance; item revised to distinguish mid-shift escalation from pre-assignment objection. |
+| CCRN-ADULT-0533 | Evidence-reviewed — ANA 2025 Code of Ethics supports disclosure of actual/perceived conflicts and impartial clinical judgment; item revised from personal gift acceptance to paid committee honorarium and recusal. |
+| CCRN-ADULT-0534 | Evidence-reviewed — AHRQ evidence resources support focused clinical questions and critical appraisal before changing infection-prevention policy; vendor/social-media claims are insufficient alone. |
+| CCRN-ADULT-0535 | Evidence-reviewed — NIA 2024 elder-abuse guidance supports immediate safety assessment, objective documentation, and appropriate reporting; mandatory reporting requirements depend on jurisdiction. |
+| CCRN-ADULT-0536 | Evidence-reviewed — HHS CLAS standards support qualified interpreter use for high-stakes goals-of-care discussion; 2013 citation replaced with current resource. |
+| CCRN-ADULT-0537 | Evidence-reviewed — DEA diversion guidance supports securing controlled substances, preserving discrepancies, prompt supervisor notification, and objective documentation. |
+| CCRN-ADULT-0538 | Evidence-reviewed — 2024 ACC heart-failure pathway and CDC medication-adherence resources support nonjudgmental assessment of cost, adverse-effect, regimen, and access barriers. |
+| CCRN-ADULT-0539 | Evidence-reviewed — AHRQ CANDOR framework supports timely, compassionate communication after serious safety events, patient/family support, and system learning. |
+| CCRN-ADULT-0540 | Evidence-reviewed — IHI Model for Improvement supports outcome and balancing measures; reduced falls should not come at the cost of unsafe immobility or missed rehabilitation. |
+| CCRN-ADULT-0541 | Evidence-reviewed — ANA 2025 Code of Ethics supports accurate records and refusal to falsify documentation; corrections must preserve auditability. |
+| CCRN-ADULT-0542 | Evidence-reviewed — AMA/ANA ethics guidance supports a capable patient's autonomy despite family disagreement; clarify patient preference and capacity. |
+| CCRN-ADULT-0543 | Evidence-reviewed — 2026 CALM ICU guideline and 2024 SHM workplace-violence resource support safe distance, trained team response, and person-centered de-escalation. |
+| CCRN-ADULT-0544 | Evidence-reviewed — ANA 2025 Code of Ethics supports respect for patient values and spiritual needs without imposing the nurse's beliefs. |
+| CCRN-ADULT-0545 | Evidence-reviewed — HRSA/organ-donation resources support timely OPO referral according to triggers and separation of referral from treatment-withdrawal decisions. |
+| CCRN-ADULT-0546 | Evidence-reviewed — ANA 2025 Code of Ethics supports accurate documentation, accountability, and correction through approved processes rather than shared logins or silent edits. |
+| CCRN-ADULT-0547 | Evidence-reviewed — AHRQ Health Literacy Universal Precautions Toolkit supports teach-back and plain-language discharge education; nodding alone does not demonstrate understanding. |
+| CCRN-ADULT-0548 | Evidence-reviewed — 2026 AHA/ASA stroke-rehabilitation guideline supports supported communication and preserving patient participation despite expressive aphasia. |
+| CCRN-ADULT-0549 | Evidence-reviewed — ANA 2025 Code of Ethics supports immediate chain-of-command escalation when treatment delay creates worsening patient risk. |
+| CCRN-ADULT-0550 | Evidence-reviewed — ANA 2025 Code of Ethics supports professional boundaries and use of approved clinical channels after the therapeutic relationship ends. |
+| CCRN-ADULT-0551 | Evidence-reviewed — HHS Section 1557 nondiscrimination requirements and ANA 2025 ethics support equitable assessment, listening, documentation, and appropriate complaint escalation. |
+| CCRN-ADULT-0552 | Evidence-reviewed — Joint Commission 2025 alarm-safety goals support monitoring clinically significant alarms; balancing measures must capture delayed recognition and missed events. |
 | CCRN-ADULT-0553 | Pending evidence review |
 | CCRN-ADULT-0554 | Pending evidence review |
 | CCRN-ADULT-0555 | Pending evidence review |
