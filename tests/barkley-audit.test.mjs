@@ -186,7 +186,7 @@ test("Barkley developmental and infant-thrush rationales are not contaminated by
   const initiative = all.find(q => q.questionId === "BARKLEY-0307");
   assert.match(initiative.rationale.correctAnswer, /initiative versus guilt/i);
   assert.doesNotMatch(initiative.rationale.correctAnswer, /endocarditis/i);
-  assert.match(initiative.clinicalPearl, /preschool/i);
+  assert.match(initiative.clinicalPearl, /imaginative play/i);
   const thrush = all.find(q => q.questionId === "BARKLEY-0504");
   assert.match(thrush.rationale.correctAnswer, /oral candidiasis/i);
   assert.doesNotMatch(thrush.rationale.correctAnswer, /POLST|Medicare/i);
