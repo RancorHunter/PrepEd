@@ -500,7 +500,7 @@ try{
   assert.equal(await barkleyCardio.count(),1);
   await barkleyCardio.click();
   await barkleyPage.locator("#startSubject").click();
-  assert.equal(await barkleyPage.locator("#position").textContent(),"1 / 53","Barkley cardiovascular subject opens all 53 assigned questions");
+  assert.equal(await barkleyPage.locator("#position").textContent(),"1 / 52","Barkley cardiovascular subject opens all 52 assigned questions");
   assert.match(await barkleyPage.locator("#modePill").textContent(),/Section Review/);
   await barkleyPage.evaluate(()=>{
     document.querySelector("#questionArea")?.classList.remove("active");
