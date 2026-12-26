@@ -62,8 +62,8 @@
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "malignant cerebral edema after ischemic stroke",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize neurologic deterioration and initiate urgent escalation.",
-        "learningObjective": "Evaluate Acute ischemic stroke with worsening cerebral edema by trending focused neurologic findings and time-critical treatment risks; escalate new deficits or signs of rising intracranial pressure and protect airway and cerebral perfusion."
+        "clinicalJudgment": "Escalate acute ischemic stroke with worsening cerebral edema",
+        "learningObjective": "Recognize declining consciousness and new pupillary asymmetry after a large infarct as possible cerebral edema/herniation and urgently activate stroke/neurosurgical escalation."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -135,8 +135,8 @@
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "Acute hydrocephalus after neurosurgery and external ventricular drain management",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize acute hydrocephalus and rising ICP, protect cerebral perfusion, maintain prescribed EVD settings, and escalate neurologic deterioration.",
-        "learningObjective": "Recognize neurologic deterioration from acute hydrocephalus after neurosurgery, respond to sustained ICP elevation, and maintain EVD leveling and drainage according to prescribed orders."
+        "clinicalJudgment": "Maintain prescribed EVD settings during acute ICP elevation",
+        "learningObjective": "Stop the provoking suction stimulus, restore oxygenation, verify EVD leveling at the prescribed reference point without independently changing drainage settings, and urgently escalate sustained ICP elevation with neurologic decline."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -151,45 +151,45 @@
     {
       "questionId": "CCRN-ADULT-0291",
       "number": 291,
-      "title": "Convulsive status epilepticus after initial benzodiazepine",
-      "stem": "An adult continues generalized convulsions despite an appropriately dosed IV lorazepam dose. Airway support and oxygenation are being maintained. Which medication strategy is indicated next?",
+      "title": "Refractory convulsive status epilepticus after second-line therapy",
+      "stem": "An adult continues generalized convulsions despite an appropriately dosed IV lorazepam dose and a full IV levetiracetam loading dose. Airway support is being initiated. What is the next priority?",
       "options": [
         {
           "id": "A",
-          "text": "Wait 30 minutes to determine whether the seizure stops spontaneously."
+          "text": "Wait 30 minutes for levetiracetam to take effect before reassessing."
         },
         {
           "id": "B",
-          "text": "Withhold further treatment until an EEG confirms status epilepticus."
+          "text": "Administer oral antiseizure medication while convulsions continue."
         },
         {
           "id": "C",
-          "text": "Give oral carbamazepine while the patient is convulsing."
+          "text": "Give a neuromuscular blocker alone to stop visible movement and end treatment."
         },
         {
           "id": "D",
-          "text": "Administer an evidence-supported second-line IV antiseizure medication such as levetiracetam, fosphenytoin, or valproate."
+          "text": "Activate the refractory-status pathway, secure the airway as needed, and initiate continuous IV anesthetic therapy with continuous EEG and hemodynamic monitoring."
         }
       ],
       "correctOptionId": "D",
       "rationale": {
-        "correctAnswer": "Administer an evidence-supported second-line IV antiseizure medication such as levetiracetam, fosphenytoin, or valproate. Ongoing convulsive status epilepticus after adequate benzodiazepine treatment requires prompt second-line IV antiseizure therapy while airway, respiratory, and hemodynamic support continue.",
+        "correctAnswer": "Persistent convulsive status despite an adequate benzodiazepine and a second-line IV antiseizure agent is refractory status epilepticus. Escalate to ICU-level care, airway protection, continuous anesthetic infusion (such as midazolam or propofol under specialist direction), continuous EEG, and close hemodynamic monitoring.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Ongoing convulsive status epilepticus is time critical; waiting allows continued neuronal injury and systemic complications."
+            "whyIncorrect": "Waiting while convulsions continue risks ongoing neuronal injury and systemic complications; refractory status requires immediate escalation."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Treatment of ongoing convulsive status epilepticus is clinical and must not wait for EEG confirmation; EEG is important if nonconvulsive status is suspected after convulsions stop."
+            "whyIncorrect": "Oral medication is unsafe and unreliable during active convulsions and does not provide the rapid control required."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Oral medication is inappropriate during active convulsions because airway protection and reliable drug delivery are compromised; use an IV second-line antiseizure agent."
+            "whyIncorrect": "Neuromuscular blockade can hide motor seizure activity but does not stop cerebral seizure activity; it must be paired with appropriate anesthetic and EEG-guided seizure treatment."
           }
         ]
       },
-      "clinicalPearl": "Treat convulsive status rapidly: benzodiazepine first, then a prompt IV second-line antiseizure agent if seizures continue.",
+      "clinicalPearl": "After adequate benzodiazepine and second-line IV antiseizure therapy fail, treat as refractory status: secure airway, initiate continuous anesthetic therapy under specialist direction, and use continuous EEG. Paralysis alone can mask ongoing seizures.",
       "references": [
         {
           "title": "Emergency Neurological Life Support (ENLS): Status Epilepticus Protocol, Version 6.0",
@@ -202,8 +202,8 @@
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "refractory convulsive status after benzodiazepine",
         "difficulty": "hard",
-        "clinicalJudgment": "Select timely second-line treatment for persistent status epilepticus.",
-        "learningObjective": "Manage Convulsive status epilepticus after initial benzodiazepine by protecting ventilation and circulation, escalating time-sensitive antiseizure treatment, and reassessing seizure cessation and neurologic recovery."
+        "clinicalJudgment": "Manage refractory convulsive status epilepticus after second-line therapy",
+        "learningObjective": "Recognize ongoing convulsions despite adequate benzodiazepine and second-line IV antiseizure therapy as refractory status epilepticus and escalate to airway protection, continuous anesthetic infusion, continuous EEG, and hemodynamic monitoring."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -218,45 +218,45 @@
     {
       "questionId": "CCRN-ADULT-0292",
       "number": 292,
-      "title": "Myasthenic crisis with declining respiratory mechanics",
-      "stem": "A patient with myasthenia gravis develops a weak cough, pooling secretions, and rapidly declining vital capacity. Oxygen saturation remains 95% on supplemental oxygen. Which interpretation should guide care?",
+      "title": "Myasthenic crisis: extubation readiness after treatment",
+      "stem": "A patient intubated for myasthenic crisis has improved after immunotherapy. Vital capacity is now 24 mL/kg, cough strength has improved, secretions are manageable, bulbar function is recovering, and the patient passes a spontaneous breathing trial. Which action is most appropriate?",
       "options": [
         {
           "id": "A",
-          "text": "A normal oxygen saturation excludes impending ventilatory failure."
+          "text": "Extubate immediately based only on the vital-capacity value."
         },
         {
           "id": "B",
-          "text": "Supplemental oxygen alone is sufficient until hypercapnia develops."
+          "text": "Continue invasive ventilation until all muscle strength has returned to normal."
         },
         {
           "id": "C",
-          "text": "The findings indicate isolated anxiety and require reassurance only."
+          "text": "Complete a comprehensive extubation-readiness assessment, including airway protection, cough, bulbar function, secretion burden, respiratory mechanics, and trajectory, then plan monitored extubation if criteria remain favorable."
         },
         {
           "id": "D",
-          "text": "The patient is at risk for neuromuscular ventilatory failure and needs urgent airway evaluation."
+          "text": "Remove the endotracheal tube and provide supplemental oxygen without a spontaneous breathing trial or airway assessment."
         }
       ],
-      "correctOptionId": "D",
+      "correctOptionId": "C",
       "rationale": {
-        "correctAnswer": "The patient is at risk for neuromuscular ventilatory failure and needs urgent airway evaluation. Myasthenic crisis can cause progressive respiratory muscle weakness and ineffective airway clearance before oxygen saturation falls. Serial vital capacity and inspiratory force, work of breathing, cough strength, secretion handling, and trajectory guide urgent airway planning. Do not wait for hypoxemia or late hypercapnia before escalating.",
+        "correctAnswer": "Extubation after myasthenic crisis requires more than a single FVC threshold or a passed breathing trial. Assess cough strength, secretion clearance, bulbar function, airway protection, respiratory mechanics, gas exchange, and the trajectory of neuromuscular recovery. If these remain favorable, coordinate a planned extubation with close monitoring and a clear reintubation plan.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Oxygen saturation may remain normal until late in neuromuscular respiratory failure; serial respiratory mechanics and bulbar function are essential."
+            "whyIncorrect": "A single FVC value does not establish airway protection or secretion clearance; bulbar function and cough must also be assessed."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Supplemental oxygen does not correct inadequate ventilation or protect the airway; waiting for hypercapnia delays necessary support."
+            "whyIncorrect": "Waiting for complete normalization of strength can prolong unnecessary ventilation; use clinical recovery and a structured readiness assessment."
           },
           {
-            "optionId": "C",
-            "whyIncorrect": "Weak cough, pooling secretions, and declining vital capacity are objective signs of respiratory muscle weakness, not isolated anxiety."
+            "optionId": "D",
+            "whyIncorrect": "Extubation without a spontaneous breathing trial and airway-protection assessment risks failure and emergency reintubation."
           }
         ]
       },
-      "clinicalPearl": "In neuromuscular weakness, assess ventilation and airway protection—not oxygen saturation alone.",
+      "clinicalPearl": "In myasthenic crisis, extubation readiness depends on cough, bulbar function, secretion handling, respiratory mechanics, SBT, and recovery trajectory—not FVC alone.",
       "references": [
         {
           "title": "International Consensus Guidance for Management of Myasthenia Gravis",
@@ -269,8 +269,8 @@
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "myasthenic crisis and respiratory failure",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize impending ventilatory failure despite preserved oxygen saturation.",
-        "learningObjective": "Assess Myasthenic crisis with declining respiratory mechanics for evolving motor, bulbar, respiratory, and autonomic compromise; prioritize airway and hemodynamic support and urgent escalation of new deficits."
+        "clinicalJudgment": "Assess extubation readiness after treatment of myasthenic crisis",
+        "learningObjective": "Assess respiratory mechanics, cough strength, bulbar function, secretion burden, spontaneous breathing trial, and clinical trajectory before planned extubation after myasthenic crisis; do not rely on FVC alone."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -336,8 +336,8 @@
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "Guillain-Barré syndrome with bulbar dysfunction and respiratory muscle failure",
         "difficulty": "hard",
-        "clinicalJudgment": "Integrate bulbar weakness, secretion management, cough strength, and serial vital capacity to anticipate ventilatory failure.",
-        "learningObjective": "Recognize impending respiratory failure in Guillain-Barré syndrome and prioritize early airway protection based on bulbar function and respiratory mechanics."
+        "clinicalJudgment": "Anticipate ventilatory failure in Guillain-Barré syndrome with bulbar weakness",
+        "learningObjective": "Use declining vital capacity, weak cough, dysphagia, and secretion pooling to anticipate neuromuscular ventilatory failure and prepare early controlled airway protection."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -403,8 +403,8 @@
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "delayed cerebral ischemia after aneurysmal SAH",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize a new focal deficit as possible delayed cerebral ischemia.",
-        "learningObjective": "Evaluate Subarachnoid hemorrhage with delayed cerebral ischemia risk by trending focused neurologic findings and time-critical treatment risks; escalate new deficits or signs of rising intracranial pressure and protect airway and cerebral perfusion."
+        "clinicalJudgment": "Recognize delayed cerebral ischemia after aneurysmal subarachnoid hemorrhage",
+        "learningObjective": "Treat a new focal deficit after aneurysmal SAH as possible delayed cerebral ischemia and urgently escalate focused neurologic assessment and evaluation while continuing prescribed nimodipine."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -460,18 +460,24 @@
       "clinicalPearl": "Back pain plus progressive weakness or sphincter dysfunction is a spinal compression emergency.",
       "references": [
         {
-          "title": "Spinal Epidural Abscess: A Review with Special Emphasis on Earlier Diagnosis",
-          "organization": "BioMed Research International",
-          "year": 2016,
-          "url": "https://doi.org/10.1155/2016/1614328"
+          "title": "Spinal Epidural Abscess",
+          "organization": "New England Journal of Medicine",
+          "year": 2026,
+          "url": "https://doi.org/10.1056/NEJMra2412728"
+        },
+        {
+          "title": "ASRA Pain Medicine Consensus Practice Infection Control Guidelines for Regional Anesthesia and Pain Medicine",
+          "organization": "American Society of Regional Anesthesia and Pain Medicine",
+          "year": 2025,
+          "url": "https://rapm.bmj.com/content/early/2025/03/31/rapm-2024-105651"
         }
       ],
       "taxonomy": {
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "spinal epidural abscess with cord compression",
         "difficulty": "hard",
-        "clinicalJudgment": "Identify red-flag neurologic deficits requiring emergency imaging and consultation.",
-        "learningObjective": "Assess Spinal epidural abscess with acute neurologic change for evolving motor, bulbar, respiratory, and autonomic compromise; prioritize airway and hemodynamic support and urgent escalation of new deficits."
+        "clinicalJudgment": "Escalate spinal epidural abscess with neurologic deficits",
+        "learningObjective": "Recognize progressive back pain, bilateral weakness, and urinary retention as possible spinal epidural abscess with cord/cauda equina compression and arrange urgent MRI and spine/neurosurgical consultation."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -537,8 +543,8 @@
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "Compartment pressure interpretation and delta pressure",
         "difficulty": "hard",
-        "clinicalJudgment": "Use diastolic pressure and compartment pressure together, while integrating pain and passive-stretch findings, to avoid delaying fasciotomy.",
-        "learningObjective": "Calculate compartment delta pressure and recognize when pressure measurements and clinical findings require urgent surgical decompression."
+        "clinicalJudgment": "Use compartment delta pressure to identify urgent decompression need",
+        "learningObjective": "Calculate delta pressure as diastolic BP minus compartment pressure and integrate a value at or below approximately 30 mmHg with clinical findings to trigger urgent surgical evaluation."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -604,8 +610,8 @@
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "rhabdomyolysis-associated hyperkalemia",
         "difficulty": "hard",
-        "clinicalJudgment": "Prioritize an immediately lethal electrolyte complication over diagnostic markers.",
-        "learningObjective": "Assess Rhabdomyolysis with evolving acute kidney injury for progressive pain, neurovascular compromise, muscle injury, and electrolyte or renal complications; escalate suspected compartment syndrome or systemic deterioration immediately."
+        "clinicalJudgment": "Prioritize ECG-toxic hyperkalemia in rhabdomyolysis",
+        "learningObjective": "Recognize hyperkalemia with ECG changes as the immediate lethal complication of rhabdomyolysis-associated AKI and prioritize emergency potassium stabilization and removal."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -661,18 +667,18 @@
       "clinicalPearl": "Protect spinal alignment during every transfer and procedure until the cervical spine is appropriately cleared.",
       "references": [
         {
-          "title": "Spinal Motion Restriction in the Trauma Patient – A Joint Position Statement",
-          "organization": "American College of Surgeons Committee on Trauma and partner organizations",
-          "year": 2018,
-          "url": "https://www.facs.org/quality-programs/trauma/education/spinal-motion-restriction/"
+          "title": "ACS Trauma Quality Programs: Best Practices Guidelines—Spine Injury",
+          "organization": "American College of Surgeons",
+          "year": 2022,
+          "url": "https://www.facs.org/media/3iknlu30/acs-tqip-best-practices-spine-injury-guidelines.pdf"
         }
       ],
       "taxonomy": {
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "spinal motion restriction during ICU transfer",
         "difficulty": "hard",
-        "clinicalJudgment": "Apply spinal precautions to prevent secondary injury during care transitions.",
-        "learningObjective": "Assess Acute spinal cord injury and prevention of secondary injury for evolving motor, bulbar, respiratory, and autonomic compromise; prioritize airway and hemodynamic support and urgent escalation of new deficits."
+        "clinicalJudgment": "Maintain spinal motion restriction during transfer of suspected unstable injury",
+        "learningObjective": "Use coordinated team movement and neutral spinal alignment during transfers to reduce unwanted motion while maintaining airway and trauma-care priorities."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -738,8 +744,8 @@
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "ICU delirium assessment and nonpharmacologic management",
         "difficulty": "hard",
-        "clinicalJudgment": "Differentiate acute delirium and select cause-focused, least-restrictive interventions.",
-        "learningObjective": "Differentiate Delirium with acute agitation in critical illness from baseline cognition and reversible physiologic causes; assess oxygenation, medication exposure, and safety, then address precipitants and reassess mental status."
+        "clinicalJudgment": "Manage acute delirium with cause-focused and least-restrictive interventions",
+        "learningObjective": "Recognize acute fluctuating inattention and disorganized thinking as delirium, assess reversible contributors, use reorientation/sensory aids and individualized safety measures, and reassess cognition."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -805,8 +811,8 @@
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "severe alcohol withdrawal and delirium tremens prevention",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize severe withdrawal and initiate evidence-based treatment and monitoring.",
-        "learningObjective": "Recognize progression of Alcohol withdrawal with escalating autonomic symptoms, use a validated symptom assessment when appropriate, institute seizure and injury precautions, and escalate protocol-directed treatment while monitoring response."
+        "clinicalJudgment": "Treat severe alcohol withdrawal and prevent seizures and delirium tremens",
+        "learningObjective": "Recognize severe alcohol withdrawal with autonomic hyperactivity and hallucinations and initiate protocol-based benzodiazepines, prompt thiamine, seizure precautions, and cardiorespiratory monitoring."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {

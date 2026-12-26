@@ -12,8 +12,8 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **372 / 600**
-- Pending evidence review: **228 / 600**
+- Evidence-reviewed: **396 / 600**
+- Pending evidence review: **204 / 600**
 - Stem or answer-key changes in this pass: **0**; question-specific clinical-judgment and learning-objective metadata refined for questions 261–276 and 386–395, 397–408; question 388 terminology modernized to current high-risk PE classification.
 - Reference improvements in this pass: updated questions 409, 419, 424, and 432 to 2026 Surviving Sepsis Campaign guidance; updated 413 to the 2019 consensus TRALI definition; refreshed 420 to SCCM 2025 heat-stroke guidance; added KDIGO 2026 AKI/AKD public-review draft context to 418; corrected methanol/salicylate reference destinations for 427 and 428. Question 429 rationale was refined to avoid overstating a universal adult hypernatremia correction rate.
 - All questions remain draft; this tracker is not release approval.
@@ -298,30 +298,30 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0274 | Evidence-reviewed — 2018 ASH HIT guideline supports avoiding heparin in acute HIT and specialist-directed non-heparin anticoagulation for urgent cardiac surgery; bivalirudin is a reasonable example, with procedure-specific planning. |
 | CCRN-ADULT-0275 | Evidence-reviewed — 2025 EAU Urological Infections guideline supports urgent drainage/source control for sepsis with an obstructed collecting system in addition to antimicrobials and resuscitation. |
 | CCRN-ADULT-0276 | Evidence-reviewed — ADA Standards of Care in Diabetes—2026 explicitly recommends IV dextrose when enteral nutrition is interrupted during active insulin effect; immediate hypoglycemia treatment and insulin/monitoring adjustment are appropriate. |
-| CCRN-ADULT-0277 | Pending evidence review |
-| CCRN-ADULT-0278 | Pending evidence review |
-| CCRN-ADULT-0279 | Pending evidence review |
-| CCRN-ADULT-0280 | Pending evidence review |
-| CCRN-ADULT-0281 | Pending evidence review |
-| CCRN-ADULT-0282 | Pending evidence review |
-| CCRN-ADULT-0283 | Pending evidence review |
-| CCRN-ADULT-0284 | Pending evidence review |
-| CCRN-ADULT-0285 | Pending evidence review |
-| CCRN-ADULT-0286 | Pending evidence review |
-| CCRN-ADULT-0287 | Pending evidence review |
-| CCRN-ADULT-0288 | Pending evidence review |
-| CCRN-ADULT-0289 | Pending evidence review |
-| CCRN-ADULT-0290 | Pending evidence review |
-| CCRN-ADULT-0291 | Pending evidence review |
-| CCRN-ADULT-0292 | Pending evidence review |
-| CCRN-ADULT-0293 | Pending evidence review |
-| CCRN-ADULT-0294 | Pending evidence review |
-| CCRN-ADULT-0295 | Pending evidence review |
-| CCRN-ADULT-0296 | Pending evidence review |
-| CCRN-ADULT-0297 | Pending evidence review |
-| CCRN-ADULT-0298 | Pending evidence review |
-| CCRN-ADULT-0299 | Pending evidence review |
-| CCRN-ADULT-0300 | Pending evidence review |
+| CCRN-ADULT-0277 | Evidence-reviewed — 2022 ACS Spine Injury Best Practices supports assessment and hemodynamic management of acute spinal cord injury; loss of sympathetic tone explains vasodilation and relative bradycardia, while hemorrhage must still be excluded. |
+| CCRN-ADULT-0278 | Evidence-reviewed — Consortium for Spinal Cord Medicine 2021 autonomic-dysreflexia guidance supports upright positioning, loosening constriction, and prompt bladder/bowel trigger assessment with frequent BP monitoring. |
+| CCRN-ADULT-0279 | Evidence-reviewed — 2026 AHA/ASA acute ischemic stroke guideline supports urgent thrombectomy evaluation for eligible large-vessel occlusion and assessment of IV thrombolysis without avoidable delay. |
+| CCRN-ADULT-0280 | Evidence-reviewed — 2022 AHA/ASA spontaneous ICH guideline supports rapid warfarin reversal with four-factor PCC and IV vitamin K. |
+| CCRN-ADULT-0281 | Evidence-reviewed — 2024 Neurocritical Care Society ENLS status-epilepticus protocol supports IV second-line antiseizure loading after adequate benzodiazepine treatment. |
+| CCRN-ADULT-0282 | Evidence-reviewed — 2021 International Consensus Guidance for Myasthenia Gravis supports close respiratory/bulbar surveillance and early airway planning; preserved oxygen saturation does not exclude impending ventilatory failure. |
+| CCRN-ADULT-0283 | Evidence-reviewed — 2023 EAN/PNS Guillain-Barré guideline supports monitoring for autonomic instability and respiratory deterioration. |
+| CCRN-ADULT-0284 | Evidence-reviewed — Brain Trauma Foundation fourth-edition severe-TBI guideline remains the current finalized guideline cited; elevated ICP plus pupil change and declining consciousness require emergency herniation response. |
+| CCRN-ADULT-0285 | Evidence-reviewed — 2023 AHA/ASA aneurysmal SAH guideline supports urgent reassessment for sudden neurologic deterioration, including rebleeding, hydrocephalus, seizure, or increased ICP. |
+| CCRN-ADULT-0286 | Evidence-reviewed — 2025 ASRA antithrombotic neuraxial guidance supports urgent evaluation of progressive neurologic deficit after neuraxial intervention; urgent MRI and neurosurgical consultation are appropriate for suspected compressive hematoma. |
+| CCRN-ADULT-0287 | Evidence-reviewed — 2025 AAOS acute compartment syndrome guideline supports urgent surgical evaluation for compatible clinical findings; palpable distal pulses do not exclude early compartment syndrome. |
+| CCRN-ADULT-0288 | Evidence-reviewed — 2022 AAST rhabdomyolysis consensus supports monitoring renal/electrolyte complications while escalating a tense limb with passive-stretch pain for possible compartment syndrome. |
+| CCRN-ADULT-0289 | Evidence-reviewed — 2026 AHA/ASA stroke guideline supports urgent escalation for declining consciousness and pupillary asymmetry after large infarct as possible cerebral edema/herniation. |
+| CCRN-ADULT-0290 | Evidence-reviewed — 2026 SBNS/BANN EVD standard and 2026 AHA/ASA ICH guideline support prescribed EVD leveling, avoidance of unauthorized drainage changes, restoration of oxygenation, and urgent escalation for sustained ICP rise with neurologic decline. |
+| CCRN-ADULT-0291 | Evidence-reviewed — ENLS 2024 supports escalation to anesthetic infusion, airway protection, continuous EEG, and hemodynamic monitoring for refractory status after benzodiazepine plus second-line antiseizure treatment; item revised to remove duplication with 0281. |
+| CCRN-ADULT-0292 | Evidence-reviewed — myasthenia consensus guidance supports extubation decisions based on cough, bulbar function, secretion clearance, respiratory mechanics, SBT, and recovery trajectory; item revised to test extubation readiness rather than repeat crisis recognition from 0282. |
+| CCRN-ADULT-0293 | Evidence-reviewed — 2023 EAN/PNS Guillain-Barré guideline supports early airway planning for bulbar weakness, secretion pooling, and declining vital capacity. |
+| CCRN-ADULT-0294 | Evidence-reviewed — 2023 AHA/ASA aneurysmal SAH guideline supports prompt evaluation of a new focal deficit for delayed cerebral ischemia despite nimodipine. |
+| CCRN-ADULT-0295 | Evidence-reviewed — 2026 NEJM review and 2025 ASRA infection-control consensus support urgent MRI and spine/neurosurgical plus infectious-disease consultation for spinal epidural abscess with neurologic deficits; prior 2016 review replaced. |
+| CCRN-ADULT-0296 | Evidence-reviewed — 2025 AAOS acute compartment syndrome guideline supports integrating delta pressure (diastolic minus compartment pressure) with clinical findings; threshold near 30 mmHg supports urgent evaluation. |
+| CCRN-ADULT-0297 | Evidence-reviewed — 2022 EAST rhabdomyolysis guideline supports treating ECG-toxic hyperkalemia as the immediate lethal complication while managing muscle injury and AKI. |
+| CCRN-ADULT-0298 | Evidence-reviewed — 2022 ACS Spine Injury Best Practices supports spinal motion restriction, coordinated transfers, and neutral alignment; 2018 joint position statement replaced with current trauma guidance. |
+| CCRN-ADULT-0299 | Evidence-reviewed — 2025 SCCM focused PADIS update supports assessment of reversible delirium contributors and individualized nonpharmacologic, least-restrictive interventions. |
+| CCRN-ADULT-0300 | Evidence-reviewed — 2020 ASAM alcohol-withdrawal guideline supports benzodiazepines, thiamine, seizure precautions, and cardiorespiratory monitoring for severe withdrawal. |
 | CCRN-ADULT-0301 | Pending evidence review |
 | CCRN-ADULT-0302 | Pending evidence review |
 | CCRN-ADULT-0303 | Pending evidence review |
