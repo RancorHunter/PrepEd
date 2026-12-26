@@ -56,6 +56,12 @@
           "organization": "American Association for Respiratory Care",
           "year": 2022,
           "url": "https://doi.org/10.4187/respcare.09294"
+        },
+        {
+          "title": "Noninvasive Respiratory Support for Adult Patients With Acute Respiratory Failure: An Official American Thoracic Society Clinical Practice Guideline",
+          "organization": "American Thoracic Society",
+          "year": 2026,
+          "url": "https://doi.org/10.1093/ajrccm/aamag302"
         }
       ],
       "taxonomy": {
@@ -145,45 +151,45 @@
     {
       "questionId": "CCRN-ADULT-0117",
       "number": 117,
-      "title": "Acute pulmonary embolism with syncope and obstructive shock",
-      "stem": "A patient with acute pulmonary embolism becomes hypotensive, confused, and cool to touch. Echocardiography shows acute right ventricular dilation and dysfunction. There is no known contraindication to reperfusion therapy. Which response is most appropriate?",
+      "title": "Intermediate-high-risk pulmonary embolism without hemodynamic instability",
+      "stem": "A patient with confirmed acute pulmonary embolism is normotensive but has right-ventricular dysfunction on echocardiography and elevated cardiac troponin. The patient is receiving therapeutic anticoagulation and has no evidence of shock. Which management approach is most appropriate?",
       "options": [
         {
           "id": "A",
-          "text": "Activate an emergency multidisciplinary response for high-risk PE and urgently evaluate systemic thrombolysis or an alternative reperfusion strategy"
+          "text": "Administer systemic thrombolysis routinely because any RV dysfunction requires reperfusion"
         },
         {
           "id": "B",
-          "text": "Begin ambulation to reduce venous stasis"
+          "text": "Continue therapeutic anticoagulation in a monitored setting with close reassessment; reserve rescue reperfusion for hemodynamic deterioration"
         },
         {
           "id": "C",
-          "text": "Give repeated large crystalloid boluses until the blood pressure normalizes"
+          "text": "Discharge the patient because blood pressure is normal"
         },
         {
           "id": "D",
-          "text": "Delay treatment until a repeat CT pulmonary angiogram is obtained"
+          "text": "Withhold anticoagulation until the troponin normalizes"
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "B",
       "rationale": {
-        "correctAnswer": "Persistent hypotension and RV dysfunction indicate high-risk PE with obstructive shock. This is a time-critical emergency requiring immediate team activation and urgent reperfusion assessment. Systemic thrombolysis is considered when appropriate; catheter-based or surgical options may be needed depending on contraindications, resources, and patient factors.",
+        "correctAnswer": "A normotensive patient with RV dysfunction and elevated cardiac biomarkers is at increased risk and requires risk-stratified monitoring and therapeutic anticoagulation. Routine systemic thrombolysis is not recommended for all intermediate-high-risk patients because major bleeding risk may outweigh benefit. Escalate promptly if hemodynamic deterioration occurs; rescue reperfusion may then be considered.",
         "distractors": [
           {
-            "optionId": "B",
-            "whyIncorrect": "High-risk PE with shock requires urgent reperfusion evaluation; ambulation is unsafe during hemodynamic collapse."
+            "optionId": "A",
+            "whyIncorrect": "RV dysfunction alone in a normotensive patient does not justify routine systemic thrombolysis; bleeding risk must be weighed against the absence of hemodynamic instability."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Large fluid loads can worsen RV dilation and septal shift, reducing LV filling and cardiac output."
+            "whyIncorrect": "RV dysfunction and elevated troponin indicate increased risk even when blood pressure is preserved; monitored care and reassessment are required."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Repeat imaging should not delay treatment when PE and obstructive shock are already established."
+            "whyIncorrect": "Therapeutic anticoagulation is indicated unless contraindicated; troponin normalization is not a prerequisite."
           }
         ]
       },
-      "clinicalPearl": "In PE-related shock, prioritize rapid reperfusion evaluation and avoid indiscriminate volume loading.",
+      "clinicalPearl": "Intermediate-high-risk PE with RV dysfunction but preserved blood pressure requires anticoagulation and close monitoring; reserve rescue reperfusion for deterioration.",
       "references": [
         {
           "title": "2026 AHA/ACC Multisociety Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults",
@@ -194,10 +200,10 @@
       ],
       "taxonomy": {
         "subjectId": "respiratory",
-        "subtopic": "Acute pulmonary embolism with syncope and obstructive shock",
+        "subtopic": "Intermediate-high-risk pulmonary embolism",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize obstructive shock from PE and prioritize immediate multidisciplinary reperfusion evaluation and hemodynamic support.",
-        "learningObjective": "Recognize high-risk PE with obstructive shock and RV dysfunction and coordinate urgent reperfusion assessment while supporting systemic perfusion."
+        "clinicalJudgment": "Differentiate intermediate-high-risk PE from high-risk PE and avoid routine thrombolysis in a normotensive patient",
+        "learningObjective": "Manage normotensive PE with RV dysfunction and elevated biomarkers using therapeutic anticoagulation, close monitored reassessment, and rescue reperfusion only if hemodynamic deterioration occurs."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -257,6 +263,12 @@
           "title": "Official ERS/ATS Clinical Practice Guidelines: Noninvasive Ventilation for Acute Respiratory Failure",
           "organization": "ERS/ATS",
           "year": 2017
+        },
+        {
+          "title": "Noninvasive Respiratory Support for Adult Patients With Acute Respiratory Failure: An Official American Thoracic Society Clinical Practice Guideline",
+          "organization": "American Thoracic Society",
+          "year": 2026,
+          "url": "https://doi.org/10.1093/ajrccm/aamag302"
         }
       ],
       "taxonomy": {
@@ -279,48 +291,48 @@
     {
       "questionId": "CCRN-ADULT-0119",
       "number": 119,
-      "title": "Chest tube drainage system with continuous bubbling",
-      "stem": "A patient with a chest tube for pneumothorax has continuous bubbling in the water-seal chamber. The patient is stable, and the lung remains partially expanded. What should the nurse do first?",
+      "title": "Chest-tube obstruction with loss of tidaling and clinical deterioration",
+      "stem": "A patient with a chest tube for pneumothorax develops sudden dyspnea and falling oxygen saturation. The water-seal chamber has stopped tidaling, and the tubing is visibly compressed beneath the patient. What is the priority action?",
       "options": [
         {
           "id": "A",
-          "text": "Assess the patient and system connections for an air leak, tracing the tubing from the patient toward the drainage unit"
+          "text": "Relieve the tubing compression, reassess the patient and drainage system, and urgently escalate persistent respiratory compromise"
         },
         {
           "id": "B",
-          "text": "Clamp the chest tube routinely for several minutes"
+          "text": "Clamp the chest tube and leave it clamped until the next radiograph"
         },
         {
           "id": "C",
-          "text": "Strip the tubing forcefully to remove presumed clots"
+          "text": "Strip or milk the tubing forcefully to restore flow"
         },
         {
           "id": "D",
-          "text": "Raise the drainage unit above chest level"
+          "text": "Disconnect the drainage system and leave the tube open to room air"
         }
       ],
       "correctOptionId": "A",
       "rationale": {
-        "correctAnswer": "Continuous bubbling in the water-seal chamber suggests an ongoing air leak. Assess the patient first, then inspect the insertion site, connections, and tubing systematically to identify the source. Do not routinely clamp or strip the tube; maintain the drainage unit below chest level.",
+        "correctAnswer": "Loss of tidaling with sudden respiratory deterioration and visible tubing compression suggests impaired drainage from kinking or obstruction. Immediately relieve the external compression, assess respiratory and hemodynamic status, inspect the system for additional obstruction, and notify the treating team. Do not routinely clamp or strip the tube; if tension physiology is suspected, activate emergency escalation.",
         "distractors": [
           {
             "optionId": "B",
-            "whyIncorrect": "Routine clamping can trap air and precipitate tension pneumothorax when an air leak is present."
+            "whyIncorrect": "Clamping an obstructed chest tube can trap pleural air and precipitate or worsen tension pneumothorax."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Forceful stripping can generate excessive negative pressure and injure tissue; it is not routine management."
+            "whyIncorrect": "Forceful stripping or milking can generate excessive negative pressure and is not routine chest-tube troubleshooting."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "The drainage unit must remain below chest level to reduce risk of backflow and support drainage."
+            "whyIncorrect": "Disconnecting the system without a prescribed emergency maneuver risks loss of the closed drainage system and further air entry."
           }
         ]
       },
-      "clinicalPearl": "Continuous water-seal bubbling calls for leak assessment; avoid routine clamping or forceful stripping.",
+      "clinicalPearl": "Loss of tidaling with deterioration requires immediate patient assessment and inspection for kinks or obstruction; do not routinely clamp or strip a chest tube.",
       "references": [
         {
-          "url": "https://doi.org/10.1183/13993003.00345-2023",
+          "url": "https://www.brit-thoracic.org.uk/clinical-resources/guidelines/pleural-disease-full-guideline/",
           "title": "British Thoracic Society Guideline for Pleural Disease",
           "organization": "British Thoracic Society",
           "year": 2023
@@ -328,10 +340,10 @@
       ],
       "taxonomy": {
         "subjectId": "respiratory",
-        "subtopic": "Chest tube drainage system with continuous bubbling",
+        "subtopic": "Chest-tube obstruction and impaired drainage",
         "difficulty": "hard",
-        "clinicalJudgment": "Identify an ongoing pleural air leak and prioritize patient-first assessment and drainage-system troubleshooting without routine clamping or stripping.",
-        "learningObjective": "Recognize continuous bubbling in the chest-drain water-seal chamber as an ongoing air leak and systematically inspect the patient, insertion site, tubing, and drainage-system connections."
+        "clinicalJudgment": "Recognize loss of chest-tube function and correct external obstruction without creating tension physiology",
+        "learningObjective": "Recognize chest-tube obstruction from absent tidaling with respiratory deterioration, relieve external kinking, reassess the patient, and avoid routine clamping or stripping."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -553,59 +565,59 @@
     {
       "questionId": "CCRN-ADULT-0123",
       "number": 123,
-      "title": "Extubation readiness with persistent secretion burden",
-      "stem": "A patient passes a spontaneous breathing trial and is awake with adequate gas exchange. However, the patient has a weak cough, copious secretions, and requires frequent endotracheal suctioning. Which factor is most important before extubation?",
+      "title": "Failed cuff-leak test in a patient at high risk for post-extubation stridor",
+      "stem": "A patient has passed a spontaneous breathing trial but has several risk factors for post-extubation laryngeal edema, including prolonged intubation and traumatic airway instrumentation. After cuff deflation, no cuff leak is detected. Which action should the nurse anticipate before planned extubation?",
       "options": [
         {
           "id": "A",
-          "text": "Passing the SBT alone confirms extubation readiness"
+          "text": "Administer systemic corticosteroid therapy as prescribed with sufficient lead time before extubation, then reassess airway readiness"
         },
         {
           "id": "B",
-          "text": "Airway protection and secretion clearance must be assessed; high secretion burden and weak cough increase extubation-failure risk"
+          "text": "Extubate immediately because a successful spontaneous breathing trial excludes upper-airway obstruction"
         },
         {
           "id": "C",
-          "text": "A normal temperature guarantees airway protection"
+          "text": "Repeat the spontaneous breathing trial until a cuff leak appears"
         },
         {
           "id": "D",
-          "text": "Extubation should proceed before the next suctioning episode"
+          "text": "Perform routine tracheostomy without further assessment"
         }
       ],
-      "correctOptionId": "B",
+      "correctOptionId": "A",
       "rationale": {
-        "correctAnswer": "Successful spontaneous breathing demonstrates ventilatory capacity but does not by itself establish the ability to maintain airway patency and clear secretions. Assess cough strength, secretion volume, mental status, airway protection, and other patient-specific risks before extubation.",
+        "correctAnswer": "A cuff-leak test is most useful in patients considered at high risk for post-extubation stridor, not as a universal test for every patient. In a high-risk patient with a failed cuff-leak test, ATS/CHEST guidance supports systemic corticosteroids at least 4 hours before extubation. Continue clinical reassessment and ensure an airway rescue plan is available.",
         "distractors": [
           {
-            "optionId": "A",
-            "whyIncorrect": "A successful SBT demonstrates breathing capacity but does not prove the patient can protect the airway or clear secretions."
+            "optionId": "B",
+            "whyIncorrect": "A successful spontaneous breathing trial assesses ventilatory readiness but does not exclude laryngeal edema or upper-airway obstruction."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Temperature does not establish cough strength, secretion clearance, or airway protection."
+            "whyIncorrect": "A spontaneous breathing trial does not correct laryngeal edema; repeat SBTs do not substitute for airway-risk management."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Avoiding extubation only until the next suctioning episode does not correct persistent weak cough and copious secretions."
+            "whyIncorrect": "A failed cuff-leak test alone does not mandate tracheostomy; use risk-directed treatment and reassessment."
           }
         ]
       },
-      "clinicalPearl": "A patient may pass an SBT yet fail extubation because of weak cough or excessive secretions.",
+      "clinicalPearl": "Use cuff-leak testing selectively in patients at high risk for post-extubation stridor; consider systemic corticosteroids at least 4 hours before extubation after a failed test.",
       "references": [
         {
-          "url": "https://doi.org/10.4187/respcare.11735",
-          "title": "AARC Clinical Practice Guideline: Spontaneous Breathing Trials for Liberation From Adult Mechanical Ventilation",
-          "organization": "American Association for Respiratory Care",
-          "year": 2024
+          "url": "https://doi.org/10.1007/s00134-017-4911-5",
+          "title": "ATS/CHEST Clinical Practice Guideline: Liberation from Mechanical Ventilation in Critically Ill Adults",
+          "organization": "American Thoracic Society / American College of Chest Physicians",
+          "year": 2017
         }
       ],
       "taxonomy": {
         "subjectId": "respiratory",
-        "subtopic": "Extubation readiness with persistent secretion burden",
+        "subtopic": "Cuff-leak testing and post-extubation laryngeal edema",
         "difficulty": "hard",
-        "clinicalJudgment": "Integrate respiratory mechanics with cough, secretions, mentation, and airway protection to determine extubation readiness.",
-        "learningObjective": "Assess extubation readiness beyond SBT success by evaluating cough strength, secretion burden, mental status, and ability to protect the airway."
+        "clinicalJudgment": "Use airway-risk assessment to prevent post-extubation upper-airway obstruction",
+        "learningObjective": "Apply selective cuff-leak testing in high-risk patients and anticipate systemic corticosteroids at least 4 hours before extubation after a failed test."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -687,45 +699,45 @@
     {
       "questionId": "CCRN-ADULT-0125",
       "number": 125,
-      "title": "Acute respiratory failure after thoracentesis",
-      "stem": "A patient undergoes therapeutic thoracentesis for a large pleural effusion. Shortly afterward, the patient develops sudden dyspnea, pleuritic chest pain, and unilateral diminished breath sounds. What complication should the nurse suspect first?",
+      "title": "Re-expansion pulmonary edema after therapeutic thoracentesis",
+      "stem": "A patient undergoes rapid drainage of a large pleural effusion. Within an hour, the patient develops new cough, severe dyspnea, hypoxemia, and new ipsilateral alveolar opacities. Breath sounds remain present, and there is no sudden unilateral loss of air entry. Which complication should the nurse suspect?",
       "options": [
         {
           "id": "A",
-          "text": "Expected transient discomfort that requires no reassessment"
+          "text": "Tension pneumothorax"
         },
         {
           "id": "B",
-          "text": "Pulmonary embolism as the only plausible complication"
+          "text": "Pulmonary embolism"
         },
         {
           "id": "C",
-          "text": "Fluid overload caused by removal of pleural fluid"
+          "text": "Bacterial pleural infection"
         },
         {
           "id": "D",
-          "text": "Iatrogenic pneumothorax requiring immediate assessment and escalation"
+          "text": "Re-expansion pulmonary edema"
         }
       ],
       "correctOptionId": "D",
       "rationale": {
-        "correctAnswer": "Sudden dyspnea, pleuritic pain, and unilateral diminished breath sounds after thoracentesis raise concern for pneumothorax. Assess oxygenation and hemodynamics, notify the team promptly, and anticipate bedside imaging or ultrasound and treatment based on size and clinical stability.",
+        "correctAnswer": "Re-expansion pulmonary edema is an uncommon complication that can occur after rapid re-expansion of a chronically collapsed lung following pleural drainage. It presents with cough, dyspnea, hypoxemia, and new alveolar infiltrates in the re-expanded lung. Stop further drainage, provide oxygen and supportive respiratory care, notify the treating team, and monitor closely for deterioration.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Sudden post-procedure dyspnea with unilateral reduced breath sounds is not assumed to be benign and requires urgent assessment."
+            "whyIncorrect": "Tension pneumothorax more typically causes sudden unilateral absent or markedly diminished breath sounds and obstructive hemodynamic compromise; the described radiographic pattern and preserved air entry favor re-expansion edema."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "PE is possible in an acutely ill patient but does not best explain the immediate unilateral findings after pleural instrumentation."
+            "whyIncorrect": "PE remains a differential diagnosis but does not best explain the immediate temporal relationship to rapid pleural drainage and new ipsilateral alveolar opacities."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Pleural fluid removal does not cause intravascular fluid overload; the findings suggest an acute pleural complication."
+            "whyIncorrect": "Pleural infection generally evolves with infectious findings and does not usually cause acute alveolar edema within an hour of drainage."
           }
         ]
       },
-      "clinicalPearl": "After thoracentesis, new dyspnea and unilateral reduced breath sounds warrant prompt evaluation for pneumothorax.",
+      "clinicalPearl": "After rapid drainage of a large pleural effusion, new hypoxemia and ipsilateral alveolar opacities should raise concern for re-expansion pulmonary edema.",
       "references": [
         {
           "url": "https://www.brit-thoracic.org.uk/clinical-resources/guidelines/pleural-disease-full-guideline/",
@@ -736,10 +748,10 @@
       ],
       "taxonomy": {
         "subjectId": "respiratory",
-        "subtopic": "Acute respiratory failure after thoracentesis",
+        "subtopic": "Re-expansion pulmonary edema after pleural drainage",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize acute postprocedural pneumothorax and prioritize respiratory/hemodynamic assessment and timely escalation.",
-        "learningObjective": "Recognize iatrogenic pneumothorax after thoracentesis from sudden dyspnea, pleuritic pain, and unilateral reduced breath sounds and escalate for urgent evaluation."
+        "clinicalJudgment": "Recognize acute post-drainage lung injury and distinguish it from pneumothorax or infection",
+        "learningObjective": "Recognize re-expansion pulmonary edema from acute hypoxemia, cough, and ipsilateral alveolar opacities after rapid pleural drainage and initiate supportive escalation."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
