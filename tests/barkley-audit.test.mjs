@@ -32,3 +32,25 @@ test("Barkley questions 1–541 preserve the original source answer key", () => 
   for (let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
   for(const q of all.filter(q=>q.number<=541)) assert.equal(q.correctOptionId,sourceAnswerKey[q.number-1],q.questionId+" source answer key");
 });
+
+test("Barkley subject classifications follow the primary clinical learning objective", () => {
+  const all = [];
+  for (let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const expected = {
+    "BARKLEY-0054": "respiratory-infectious",
+    "BARKLEY-0058": "respiratory-infectious",
+    "BARKLEY-0353": "respiratory-infectious",
+    "BARKLEY-0362": "endocrine-metabolic"
+  };
+  for (const [id, subjectId] of Object.entries(expected)) {
+    const q = all.find(item => item.questionId === id);
+    assert.ok(q, `missing ${id}`);
+    assert.equal(q.taxonomy.subjectId, subjectId, id);
+  }
+});
+
+test("Barkley normalizer rejects question IDs belonging to other certification banks", async () => {
+  const { normalizeBarkleyQuestion } = await import("../js/barkley-question-adapter.js");
+  assert.throws(() => normalizeBarkleyQuestion({ questionId: "CCRN-ADULT-0001", number: 1 }), /Invalid Barkley Prep question ID/);
+  assert.throws(() => normalizeBarkleyQuestion({ questionId: "CMC-0001", number: 1 }), /Invalid Barkley Prep question ID/);
+});
