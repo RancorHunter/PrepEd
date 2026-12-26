@@ -62,8 +62,8 @@
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "Extended-window endovascular thrombectomy for large-vessel occlusion",
         "difficulty": "hard",
-        "clinicalJudgment": "Integrate last-known-well time, vascular imaging, infarct core, and salvageable tissue to prioritize extended-window reperfusion assessment.",
-        "learningObjective": "Recognize imaging-selected eligibility for endovascular thrombectomy beyond 6 hours and expedite multidisciplinary stroke evaluation."
+        "clinicalJudgment": "Assess imaging-selected thrombectomy eligibility in the extended stroke window",
+        "learningObjective": "Integrate last-known-well time, vascular imaging, infarct core, and salvageable tissue to expedite multidisciplinary thrombectomy assessment beyond the early time window when eligible."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -129,8 +129,8 @@
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "nonconvulsive status epilepticus after convulsions",
         "difficulty": "hard",
-        "clinicalJudgment": "Nonconvulsive status epilepticus after convulsions: recognize deterioration, prioritize safe assessment, and select an evidence-informed critical-care response.",
-        "learningObjective": "Differentiate ongoing nonconvulsive seizure activity from postictal, sedative, or metabolic encephalopathy in a persistently unresponsive patient and escalate for continuous EEG."
+        "clinicalJudgment": "Recognize nonconvulsive status epilepticus in persistent unresponsiveness",
+        "learningObjective": "Differentiate ongoing electrographic seizure from postictal, sedative, or metabolic encephalopathy and escalate for urgent/continuous EEG with airway and hemodynamic monitoring."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -196,8 +196,8 @@
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "Neurogenic shock: MAP augmentation after acute spinal cord injury",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize neurogenic shock, exclude hemorrhage, and apply current MAP augmentation guidance with individualized vasopressor support.",
-        "learningObjective": "Prioritize hemodynamic support to optimize spinal cord perfusion after acute cervical spinal cord injury while assessing competing causes of hypotension."
+        "clinicalJudgment": "Augment spinal-cord perfusion after acute cervical injury",
+        "learningObjective": "After excluding hemorrhage, recognize neurogenic shock and implement individualized protocolized MAP augmentation and vasopressor support to reduce secondary spinal cord ischemia."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -263,8 +263,8 @@
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "traumatic brain injury and cerebral perfusion pressure",
         "difficulty": "hard",
-        "clinicalJudgment": "Traumatic brain injury and cerebral perfusion pressure: recognize deterioration, prioritize safe assessment, and select an evidence-informed critical-care response.",
-        "learningObjective": "Evaluate Traumatic brain injury and cerebral perfusion pressure by trending focused neurologic findings and time-critical treatment risks; escalate new deficits or signs of rising intracranial pressure and protect airway and cerebral perfusion."
+        "clinicalJudgment": "Calculate cerebral perfusion pressure in severe traumatic brain injury",
+        "learningObjective": "Calculate CPP as MAP minus ICP, recognize inadequate CPP, and escalate interventions to address elevated ICP and systemic perfusion according to neurocritical-care orders."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -330,8 +330,8 @@
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "Neurological storming (paroxysmal sympathetic hyperactivity) after TBI",
         "difficulty": "hard",
-        "clinicalJudgment": "Differentiate stimulus-associated sympathetic storms from sepsis, seizures, pain, and other causes of episodic autonomic instability.",
-        "learningObjective": "Recognize paroxysmal sympathetic hyperactivity after severe TBI and prioritize trigger reduction, differential assessment, and coordinated symptom management."
+        "clinicalJudgment": "Recognize stimulus-associated paroxysmal sympathetic hyperactivity after TBI",
+        "learningObjective": "Identify recurrent stimulus-associated tachycardia, hypertension, tachypnea, diaphoresis, and posturing as possible PSH; reduce triggers, assess mimics, and coordinate structured symptom management."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -346,45 +346,45 @@
     {
       "questionId": "CCRN-ADULT-0366",
       "number": 366,
-      "title": "Alcohol withdrawal with autonomic hyperactivity",
-      "stem": "A patient with heavy daily alcohol use becomes tremulous, diaphoretic, hypertensive, and agitated 18 hours after admission. What is the best response?",
+      "title": "Benzodiazepine-refractory alcohol withdrawal",
+      "stem": "A patient with severe alcohol withdrawal remains markedly agitated, tachycardic, and hypertensive despite repeated protocol-directed IV benzodiazepines. The patient is in the ICU with continuous respiratory monitoring. Which intervention should the nurse anticipate?",
       "options": [
         {
           "id": "A",
-          "text": "Use physical restraints as the primary treatment."
+          "text": "Use a beta blocker alone to suppress the autonomic signs."
         },
         {
           "id": "B",
-          "text": "Administer a beta blocker alone to normalize heart rate."
+          "text": "Stop benzodiazepines and wait for the symptoms to resolve."
         },
         {
           "id": "C",
-          "text": "Wait for hallucinations before escalating care."
+          "text": "Consider protocol-directed adjunctive phenobarbital with close respiratory and hemodynamic monitoring."
         },
         {
           "id": "D",
-          "text": "Recognize possible withdrawal, assess severity with an appropriate protocol, and promptly notify the team for symptom-triggered therapy."
+          "text": "Transfer the patient to an unmonitored setting to reduce stimulation."
         }
       ],
-      "correctOptionId": "D",
+      "correctOptionId": "C",
       "rationale": {
-        "correctAnswer": "Withdrawal can progress to seizures and delirium; structured assessment and timely treatment reduce complications.",
+        "correctAnswer": "Severe withdrawal that persists despite benzodiazepines may require ICU-level adjunctive phenobarbital under an experienced clinician's protocol. Monitor for respiratory depression, oversedation, hypotension, and concurrent illness. Beta blockers may mask autonomic signs but do not treat the underlying withdrawal physiology or prevent seizures.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Restraints do not treat withdrawal physiology and may increase injury and agitation."
+            "whyIncorrect": "Beta blockers can blunt heart rate and blood pressure but do not treat CNS hyperexcitability or prevent withdrawal seizures and delirium."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Beta blockade can mask autonomic signs without preventing withdrawal seizures or delirium."
+            "whyIncorrect": "Abruptly withholding effective therapy in ongoing severe withdrawal risks seizure and delirium progression."
           },
           {
-            "optionId": "C",
-            "whyIncorrect": "Treatment should begin based on evolving signs rather than waiting for severe complications."
+            "optionId": "D",
+            "whyIncorrect": "Severe refractory withdrawal requires close monitored care, not transfer to an unmonitored environment."
           }
         ]
       },
-      "clinicalPearl": "Withdrawal can progress to seizures and delirium; structured assessment and timely treatment reduce complications.",
+      "clinicalPearl": "For severe alcohol withdrawal refractory to benzodiazepines, phenobarbital may be used as an adjunct under an ICU protocol with close respiratory and hemodynamic monitoring.",
       "references": [
         {
           "title": "The ASAM Clinical Practice Guideline on Alcohol Withdrawal Management",
@@ -397,8 +397,8 @@
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "alcohol withdrawal with autonomic hyperactivity",
         "difficulty": "hard",
-        "clinicalJudgment": "Alcohol withdrawal with autonomic hyperactivity: recognize deterioration, prioritize safe assessment, and select an evidence-informed critical-care response.",
-        "learningObjective": "Recognize progression of Alcohol withdrawal with autonomic hyperactivity, use a validated symptom assessment when appropriate, institute seizure and injury precautions, and escalate protocol-directed treatment while monitoring response."
+        "clinicalJudgment": "Escalate benzodiazepine-refractory alcohol withdrawal",
+        "learningObjective": "Recognize severe alcohol withdrawal persisting despite adequate benzodiazepines and anticipate ICU-level adjunctive phenobarbital under protocol with close respiratory and hemodynamic monitoring."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -413,59 +413,59 @@
     {
       "questionId": "CCRN-ADULT-0367",
       "number": 367,
-      "title": "Delirium assessment in an intubated patient",
-      "stem": "A mechanically ventilated patient is awake enough to make eye contact but cannot speak because of the endotracheal tube. Attention fluctuates. Which approach is appropriate?",
+      "title": "Delirium assessment when the patient is deeply sedated",
+      "stem": "A mechanically ventilated patient is deeply sedated with a Richmond Agitation-Sedation Scale score of -4 and does not respond to voice. The team asks for a CAM-ICU result. What should the nurse do?",
       "options": [
         {
           "id": "A",
-          "text": "Record unable to assess because verbal responses are impossible."
+          "text": "Record a positive CAM-ICU because the patient is unresponsive."
         },
         {
           "id": "B",
-          "text": "Diagnose delirium solely because the patient is intubated."
+          "text": "Document unable to assess because arousal is too low, review sedation goals, and reassess when the patient is sufficiently arousable."
         },
         {
           "id": "C",
-          "text": "Administer a benzodiazepine to facilitate assessment."
+          "text": "Administer a benzodiazepine to improve participation."
         },
         {
           "id": "D",
-          "text": "Use CAM-ICU or ICDSC after assessing level of arousal."
+          "text": "Record a negative CAM-ICU and conclude delirium is absent."
         }
       ],
-      "correctOptionId": "D",
+      "correctOptionId": "B",
       "rationale": {
-        "correctAnswer": "These validated ICU tools do not require spoken responses; assess arousal first and interpret results in context.",
+        "correctAnswer": "Delirium instruments require sufficient arousal to assess attention and cognition. At RASS -4, the patient is too deeply sedated for a valid CAM-ICU assessment. Document unable to assess, review whether sedation can be safely reduced, and reassess when arousal permits.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Validated ICU delirium tools can assess nonverbal patients when arousal is adequate."
-          },
-          {
-            "optionId": "B",
-            "whyIncorrect": "Intubation does not itself establish delirium."
+            "whyIncorrect": "Unresponsiveness from deep sedation does not establish delirium; the assessment is not valid at this arousal level."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Sedation may confound assessment and benzodiazepines can worsen delirium risk."
+            "whyIncorrect": "Additional benzodiazepine would deepen sedation and further prevent valid assessment."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "A negative result cannot be assigned when the patient cannot participate; document unable to assess."
           }
         ]
       },
-      "clinicalPearl": "These validated ICU tools do not require spoken responses; assess arousal first and interpret results in context.",
+      "clinicalPearl": "Assess arousal before CAM-ICU/ICDSC. Deeply sedated or unarousable patients should be documented as unable to assess, then reassessed when arousal permits.",
       "references": [
         {
-          "title": "Clinical practice guidelines for pain, agitation/sedation, delirium, immobility, and sleep disruption in adult ICU patients",
-          "organization": "SCCM",
-          "year": 2018,
-          "url": "https://doi.org/10.1097/CCM.0000000000003299"
+          "title": "A Focused Update to the Clinical Practice Guidelines for the Prevention and Management of Pain, Anxiety, Agitation/Sedation, Delirium, Immobility, and Sleep Disruption in Adult Patients in the ICU",
+          "organization": "Society of Critical Care Medicine",
+          "year": 2025,
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/focused-update-padis-guideline"
         }
       ],
       "taxonomy": {
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "delirium assessment in an intubated patient",
         "difficulty": "hard",
-        "clinicalJudgment": "Delirium assessment in an intubated patient: recognize deterioration, prioritize safe assessment, and select an evidence-informed critical-care response.",
-        "learningObjective": "Differentiate Delirium assessment in an intubated patient from baseline cognition and reversible physiologic causes; assess oxygenation, medication exposure, and safety, then address precipitants and reassess mental status."
+        "clinicalJudgment": "Document delirium as unable to assess during deep sedation",
+        "learningObjective": "Recognize that CAM-ICU/ICDSC cannot be interpreted at very low arousal; document unable-to-assess, review sedation goals, and reassess when the patient can participate."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -521,18 +521,18 @@
       "clinicalPearl": "Direct disclosure requires immediate safety-focused assessment, observation appropriate to risk, and timely escalation.",
       "references": [
         {
-          "title": "Suicide prevention resources for health care settings",
+          "title": "National Performance Goal #8: Reducing the Risk for Suicide",
           "organization": "The Joint Commission",
-          "year": 2024,
-          "url": "https://www.jointcommission.org/resources/patient-safety-topics/suicide-prevention/"
+          "year": 2025,
+          "url": "https://www.jointcommission.org/en-us/standards/national-performance-goals/reducing-the-risk-for-suicide"
         }
       ],
       "taxonomy": {
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "suicide risk disclosure during critical illness",
         "difficulty": "hard",
-        "clinicalJudgment": "Suicide risk disclosure during critical illness: recognize deterioration, prioritize safe assessment, and select an evidence-informed critical-care response.",
-        "learningObjective": "Respond to Suicide risk disclosure during critical illness with immediate safety assessment, therapeutic communication, respect for patient autonomy, and timely interdisciplinary or ethics escalation as indicated."
+        "clinicalJudgment": "Respond safely to suicide-risk disclosure during critical illness",
+        "learningObjective": "Treat suicidal statements as urgent safety concerns, do not promise secrecy, maintain appropriate observation, directly assess risk, and promptly activate institutional safety and behavioral-health processes."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -547,59 +547,59 @@
     {
       "questionId": "CCRN-ADULT-0369",
       "number": 369,
-      "title": "Post-intensive care syndrome and recovery",
-      "stem": "A survivor of prolonged ventilation reports nightmares, anxiety, and difficulty concentrating. The family asks if these symptoms are simply aging. What response is most appropriate?",
+      "title": "Post-intensive care syndrome in family caregivers",
+      "stem": "A family member of an ICU survivor reports persistent anxiety, nightmares about the resuscitation, poor sleep, and difficulty returning to work. Which nursing response is most appropriate?",
       "options": [
         {
           "id": "A",
-          "text": "Reassure the family symptoms always resolve without follow-up."
+          "text": "Explain that only the patient can develop post-intensive care syndrome."
         },
         {
           "id": "B",
-          "text": "Explain that these symptoms may follow critical illness, assess functional and psychological needs, and support follow-up and rehabilitation."
+          "text": "Tell the family member these reactions are expected and do not require follow-up."
         },
         {
           "id": "C",
-          "text": "Recommend avoiding discussion of the ICU stay."
+          "text": "Recognize possible PICS-F, validate the distress, assess immediate safety and support needs, and connect the family member with appropriate screening and follow-up resources."
         },
         {
           "id": "D",
-          "text": "Attribute all symptoms to medication-seeking behavior."
+          "text": "Discourage discussion of the ICU experience to prevent reinforcement of symptoms."
         }
       ],
-      "correctOptionId": "B",
+      "correctOptionId": "C",
       "rationale": {
-        "correctAnswer": "Post-intensive care syndrome can involve physical, cognitive, and mental health impairments; screening and coordinated recovery support are appropriate.",
+        "correctAnswer": "Family members and caregivers can experience post-intensive care syndrome-family (PICS-F), including anxiety, depression, traumatic stress, sleep disturbance, and caregiver burden. Validate the experience, assess safety and practical needs, provide clear information, and connect the family member with available psychosocial and follow-up resources.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Persistent impairments warrant assessment and support."
+            "whyIncorrect": "PICS-F describes psychological and other burdens experienced by family members and caregivers, not only the patient."
           },
           {
-            "optionId": "C",
-            "whyIncorrect": "Avoidance can impede recognition of distress and access to recovery resources."
+            "optionId": "B",
+            "whyIncorrect": "Persistent symptoms and impaired function warrant assessment and support rather than dismissal."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Symptoms require respectful multidimensional assessment rather than stigmatizing assumptions."
+            "whyIncorrect": "Avoiding all discussion can prevent support and appropriate referral; communication should be compassionate and patient-/family-led."
           }
         ]
       },
-      "clinicalPearl": "Post-intensive care syndrome can involve physical, cognitive, and mental health impairments; screening and coordinated recovery support are appropriate.",
+      "clinicalPearl": "PICS affects families as well as survivors. Screen for anxiety, depression, traumatic stress, sleep disruption, and caregiver burden, and offer appropriate support and follow-up.",
       "references": [
         {
-          "title": "Post-intensive care syndrome clinical resources",
-          "organization": "SCCM",
-          "year": 2023,
-          "url": "https://www.sccm.org/clinical-resources/post-intensive-care-syndrome"
+          "title": "Post-intensive Care Syndrome (PICS): an AAST Critical Care Committee Consensus Guideline",
+          "organization": "American Association for the Surgery of Trauma",
+          "year": 2026,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13052813/"
         }
       ],
       "taxonomy": {
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "post-intensive care syndrome and recovery",
         "difficulty": "hard",
-        "clinicalJudgment": "Post-intensive care syndrome and recovery: recognize deterioration, prioritize safe assessment, and select an evidence-informed critical-care response.",
-        "learningObjective": "Screen ICU survivors for physical, cognitive, and psychological sequelae and coordinate multidisciplinary rehabilitation and longitudinal follow-up."
+        "clinicalJudgment": "Recognize post-intensive-care syndrome in family caregivers",
+        "learningObjective": "Recognize anxiety, depression, traumatic stress, and caregiver burden in family members as possible PICS-F; validate distress and coordinate screening, communication, and appropriate follow-up resources."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -614,59 +614,59 @@
     {
       "questionId": "CCRN-ADULT-0370",
       "number": 370,
-      "title": "Acute stroke with dysphagia and aspiration risk",
-      "stem": "A patient with acute stroke has facial weakness, drooling, and a wet voice after attempting water. What should the nurse do next?",
+      "title": "Instrumental swallowing assessment after failed stroke screen",
+      "stem": "A patient with acute stroke fails a validated bedside swallow screen because of coughing and a wet voice. The patient remains NPO. Which next step is most appropriate?",
       "options": [
         {
           "id": "A",
-          "text": "Continue oral fluids using a straw."
+          "text": "Allow thickened liquids because the patient is alert."
         },
         {
           "id": "B",
-          "text": "Place the patient supine and offer thickened liquids without assessment."
+          "text": "Crush medications in puree without further assessment."
         },
         {
           "id": "C",
-          "text": "Keep the patient NPO and promptly arrange a validated swallow screen or specialist assessment per protocol."
+          "text": "Arrange a trained speech-language pathology assessment and instrumental evaluation such as FEES or videofluoroscopy when indicated, while maintaining a safe nonoral route."
         },
         {
           "id": "D",
-          "text": "Give oral medication with applesauce."
+          "text": "Repeat an informal water trial every hour until the patient passes."
         }
       ],
       "correctOptionId": "C",
       "rationale": {
-        "correctAnswer": "Wet voice and drooling suggest impaired swallowing; withhold oral intake until safety is assessed.",
+        "correctAnswer": "A failed bedside screen requires continued NPO status and further assessment to define swallowing physiology and aspiration risk. A trained clinician may recommend FEES or videofluoroscopic swallowing study to guide the safest diet and medication route; maintain oral hygiene and an appropriate alternative route meanwhile.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "A straw does not make swallowing safe and may increase aspiration risk."
+            "whyIncorrect": "Alertness and thickened liquids do not establish safe swallowing after a failed screen; instrumental or specialist assessment may be needed."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Changing consistency without evaluation is not a safe substitute for screening."
+            "whyIncorrect": "Crushed medications in puree can still be aspirated and may alter medication delivery; route and formulation require assessment."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Oral medication should wait until swallowing safety and route are established."
+            "whyIncorrect": "Repeated informal water trials risk aspiration and do not replace a validated assessment."
           }
         ]
       },
-      "clinicalPearl": "Wet voice and drooling suggest impaired swallowing; withhold oral intake until safety is assessed.",
+      "clinicalPearl": "After a failed stroke swallow screen, maintain NPO status and obtain trained/instrumental evaluation as indicated before oral food, liquids, or medications.",
       "references": [
         {
-          "title": "Guideline for the early management of patients with acute ischemic stroke",
-          "organization": "AHA/ASA",
-          "year": 2019,
-          "url": "https://doi.org/10.1161/STR.0000000000000211"
+          "title": "2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke",
+          "organization": "American Heart Association and American Stroke Association",
+          "year": 2026,
+          "url": "https://doi.org/10.1161/STR.0000000000000513"
         }
       ],
       "taxonomy": {
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "acute stroke with dysphagia and aspiration risk",
         "difficulty": "hard",
-        "clinicalJudgment": "Acute stroke with dysphagia and aspiration risk: recognize deterioration, prioritize safe assessment, and select an evidence-informed critical-care response.",
-        "learningObjective": "Evaluate Acute stroke with dysphagia and aspiration risk by trending focused neurologic findings and time-critical treatment risks; escalate new deficits or signs of rising intracranial pressure and protect airway and cerebral perfusion."
+        "clinicalJudgment": "Arrange instrumental swallowing assessment after failed stroke screen",
+        "learningObjective": "After a failed bedside swallow screen, maintain NPO status and arrange trained specialist/instrumental evaluation such as FEES or videofluoroscopy to define aspiration risk and a safe nutrition/medication route."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -681,59 +681,59 @@
     {
       "questionId": "CCRN-ADULT-0371",
       "number": 371,
-      "title": "Guillain-Barré syndrome with respiratory decline",
-      "stem": "A patient with GBS develops a weak cough, difficulty counting on one breath, and rapidly declining forced vital capacity. SpO2 is 97% on oxygen. What is the priority?",
+      "title": "Impending respiratory failure in Guillain-Barré syndrome: numeric thresholds",
+      "stem": "A patient with Guillain-Barré syndrome has a rapidly falling forced vital capacity of 12 mL/kg, a negative inspiratory force of -18 cm H2O, weak cough, and worsening bulbar function. SpO2 remains 97% on oxygen. What should the nurse anticipate?",
       "options": [
         {
           "id": "A",
-          "text": "Urgently assess respiratory mechanics and airway protection, notify the critical-care team, and prepare for ventilatory support."
-        },
-        {
-          "id": "B",
           "text": "Continue pulse oximetry alone because oxygenation is preserved."
         },
         {
+          "id": "B",
+          "text": "Wait for cyanosis before escalating."
+        },
+        {
           "id": "C",
-          "text": "Wait for cyanosis before escalating care."
+          "text": "Prepare for controlled intubation and ventilatory support before emergency decompensation."
         },
         {
           "id": "D",
-          "text": "Encourage oral fluids and ambulation despite weak cough and declining vital capacity."
+          "text": "Encourage oral fluids and ambulation to improve respiratory strength."
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "C",
       "rationale": {
-        "correctAnswer": "A weak cough, difficulty counting on one breath, and rapidly declining forced vital capacity indicate impending neuromuscular respiratory failure in Guillain-Barré syndrome. Urgently assess respiratory mechanics and airway protection, notify the critical-care team, and prepare for controlled ventilatory support before hypoxemia develops.",
+        "correctAnswer": "FVC near 12 mL/kg, weak inspiratory force, weak cough, and bulbar dysfunction indicate impending neuromuscular respiratory failure. Oxygen saturation may remain normal until late. Prepare for controlled airway protection and ventilatory support with the critical-care team before sudden decompensation.",
         "distractors": [
           {
-            "optionId": "B",
-            "whyIncorrect": "Pulse oximetry may remain normal until late in neuromuscular respiratory failure; serial vital capacity, inspiratory force, cough, and bulbar function are more informative."
+            "optionId": "A",
+            "whyIncorrect": "Pulse oximetry may remain normal until late; serial respiratory mechanics and bulbar function are critical."
           },
           {
-            "optionId": "C",
-            "whyIncorrect": "Cyanosis is a late sign of severe hypoxemia. Waiting risks emergency airway intervention after respiratory decompensation."
+            "optionId": "B",
+            "whyIncorrect": "Cyanosis is a late sign and waiting risks emergency airway intervention."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Oral intake can increase aspiration risk with weak cough and bulbar dysfunction, while ambulation can worsen fatigue. Prioritize airway protection and respiratory assessment."
+            "whyIncorrect": "Oral fluids increase aspiration risk with bulbar weakness, and ambulation can worsen fatigue."
           }
         ]
       },
-      "clinicalPearl": "This does not address rapidly progressing respiratory muscle weakness and may increase aspiration or fatigue risk.",
+      "clinicalPearl": "In GBS, rapidly falling FVC, weak cough, bulbar dysfunction, and declining inspiratory force warrant early controlled airway planning even when SpO2 is normal.",
       "references": [
         {
-          "title": "Diagnosis and management of Guillain–Barré syndrome in ten steps",
-          "organization": "Nature Reviews Neurology",
-          "year": 2019,
-          "url": "https://doi.org/10.1038/s41582-019-0250-9"
+          "title": "European Academy of Neurology/Peripheral Nerve Society Guideline on Diagnosis and Treatment of Guillain–Barré Syndrome",
+          "organization": "EAN/PNS",
+          "year": 2023,
+          "url": "https://doi.org/10.1111/ene.16073"
         }
       ],
       "taxonomy": {
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "guillain-barré syndrome with respiratory decline",
         "difficulty": "hard",
-        "clinicalJudgment": "Guillain-Barré syndrome with respiratory decline: recognize deterioration, prioritize safe assessment, and select an evidence-informed critical-care response.",
-        "learningObjective": "Assess Guillain-Barré syndrome with respiratory decline for evolving motor, bulbar, respiratory, and autonomic compromise; prioritize airway and hemodynamic support and urgent escalation of new deficits."
+        "clinicalJudgment": "Recognize objective thresholds of impending neuromuscular respiratory failure in GBS",
+        "learningObjective": "Interpret rapidly falling FVC, weak cough, and negative inspiratory force around -18 cm H2O as impending respiratory failure and prepare controlled intubation before hypoxemia or emergency decompensation."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -748,59 +748,59 @@
     {
       "questionId": "CCRN-ADULT-0372",
       "number": 372,
-      "title": "Post-stroke unilateral neglect and safety",
-      "stem": "A patient with right hemispheric stroke leaves the left arm unsupported and collides with objects on the left. Which intervention best promotes safety and rehabilitation?",
+      "title": "Differentiate poststroke neglect from visual-field loss",
+      "stem": "A patient with a right hemispheric stroke detects left-sided touch when each side is tested separately but fails to report left-sided touch during simultaneous bilateral stimulation. Which finding is most consistent with this pattern?",
       "options": [
         {
           "id": "A",
-          "text": "Assume the patient is intentionally ignoring instructions."
+          "text": "Left-sided sensory extinction associated with hemispatial neglect."
         },
         {
           "id": "B",
-          "text": "Place all items on the unaffected side and never cue scanning."
+          "text": "Complete bilateral sensory loss."
         },
         {
           "id": "C",
-          "text": "Use structured visual scanning and cue attention to the affected side while protecting the limb during mobility and care."
+          "text": "A primary peripheral neuropathy affecting both hands."
         },
         {
           "id": "D",
-          "text": "Restrain the unaffected arm to force use of the neglected side."
+          "text": "A normal sensory examination."
         }
       ],
-      "correctOptionId": "C",
+      "correctOptionId": "A",
       "rationale": {
-        "correctAnswer": "External cues, scanning strategies, and protection of the neglected limb support safety and rehabilitation.",
+        "correctAnswer": "Detection of each stimulus alone with failure to report the contralateral stimulus during simultaneous bilateral stimulation is sensory extinction, a sign of hemispatial neglect. This differs from a primary sensory loss and should guide targeted visual-spatial assessment, cueing, limb protection, and supervised mobility.",
         "distractors": [
           {
-            "optionId": "A",
-            "whyIncorrect": "Unilateral neglect is a neurologic impairment, not deliberate noncompliance."
+            "optionId": "B",
+            "whyIncorrect": "The patient detects both stimuli when tested separately, so complete sensory loss is not present."
           },
           {
-            "optionId": "B",
-            "whyIncorrect": "Avoiding affected-side engagement can limit rehabilitation; use individualized safety supports and scanning cues."
+            "optionId": "C",
+            "whyIncorrect": "A peripheral neuropathy would not typically produce extinction only during simultaneous bilateral stimulation."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Restraint is unsafe and is not an appropriate neglect intervention."
+            "whyIncorrect": "Failure to attend to the left stimulus during bilateral stimulation is an abnormal finding, not a normal examination."
           }
         ]
       },
-      "clinicalPearl": "External cues, scanning strategies, and protection of the neglected limb support safety and rehabilitation.",
+      "clinicalPearl": "Sensory extinction on double-simultaneous stimulation supports hemispatial neglect; distinguish it from primary sensory loss and visual-field deficits.",
       "references": [
         {
-          "title": "Guidelines for Adult Stroke Rehabilitation and Recovery",
-          "organization": "AHA/ASA",
-          "year": 2016,
-          "url": "https://doi.org/10.1161/STR.0000000000000098"
+          "title": "2026 Guideline for Adult Stroke Rehabilitation and Recovery",
+          "organization": "American Heart Association and American Stroke Association",
+          "year": 2026,
+          "url": "https://doi.org/10.1161/STR.0000000000000536"
         }
       ],
       "taxonomy": {
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "post-stroke unilateral neglect and safety",
         "difficulty": "hard",
-        "clinicalJudgment": "Post-stroke unilateral neglect and safety: recognize deterioration, prioritize safe assessment, and select an evidence-informed critical-care response.",
-        "learningObjective": "Evaluate Post-stroke unilateral neglect and safety by trending focused neurologic findings and time-critical treatment risks; escalate new deficits or signs of rising intracranial pressure and protect airway and cerebral perfusion."
+        "clinicalJudgment": "Differentiate poststroke neglect from visual-field loss with focused assessment",
+        "learningObjective": "Use focused visual-perceptual testing, including double-simultaneous stimulation for extinction, to identify neglect and distinguish it from isolated visual-field loss before tailoring scanning and safety interventions."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {

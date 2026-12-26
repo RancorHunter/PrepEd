@@ -12,8 +12,8 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **444 / 600**
-- Pending evidence review: **156 / 600**
+- Evidence-reviewed: **468 / 600**
+- Pending evidence review: **132 / 600**
 - Stem or answer-key changes in this pass: **0**; question-specific clinical-judgment and learning-objective metadata refined for questions 261–276 and 386–395, 397–408; question 388 terminology modernized to current high-risk PE classification.
 - Reference improvements in this pass: updated questions 409, 419, 424, and 432 to 2026 Surviving Sepsis Campaign guidance; updated 413 to the 2019 consensus TRALI definition; refreshed 420 to SCCM 2025 heat-stroke guidance; added KDIGO 2026 AKI/AKD public-review draft context to 418; corrected methanol/salicylate reference destinations for 427 and 428. Question 429 rationale was refined to avoid overstating a universal adult hypernatremia correction rate.
 - All questions remain draft; this tracker is not release approval.
@@ -370,30 +370,30 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0346 | Evidence-reviewed — 2026 AHA/ASA stroke rehabilitation guideline supports assessment and treatment of spatial neglect, including visual scanning/cueing and individualized safety strategies. |
 | CCRN-ADULT-0347 | Evidence-reviewed — 2024 AO Spine/Praxis acute SCI guideline supports urgent correction of hypotension and protocol-directed hemodynamic management to reduce secondary cord injury. |
 | CCRN-ADULT-0348 | Evidence-reviewed — CDC 2024 isolation-precaution guidance supports immediate droplet plus standard precautions for suspected meningococcal disease without waiting for culture confirmation. |
-| CCRN-ADULT-0349 | Pending evidence review |
-| CCRN-ADULT-0350 | Pending evidence review |
-| CCRN-ADULT-0351 | Pending evidence review |
-| CCRN-ADULT-0352 | Pending evidence review |
-| CCRN-ADULT-0353 | Pending evidence review |
-| CCRN-ADULT-0354 | Pending evidence review |
-| CCRN-ADULT-0355 | Pending evidence review |
-| CCRN-ADULT-0356 | Pending evidence review |
-| CCRN-ADULT-0357 | Pending evidence review |
-| CCRN-ADULT-0358 | Pending evidence review |
-| CCRN-ADULT-0359 | Pending evidence review |
-| CCRN-ADULT-0360 | Pending evidence review |
-| CCRN-ADULT-0361 | Pending evidence review |
-| CCRN-ADULT-0362 | Pending evidence review |
-| CCRN-ADULT-0363 | Pending evidence review |
-| CCRN-ADULT-0364 | Pending evidence review |
-| CCRN-ADULT-0365 | Pending evidence review |
-| CCRN-ADULT-0366 | Pending evidence review |
-| CCRN-ADULT-0367 | Pending evidence review |
-| CCRN-ADULT-0368 | Pending evidence review |
-| CCRN-ADULT-0369 | Pending evidence review |
-| CCRN-ADULT-0370 | Pending evidence review |
-| CCRN-ADULT-0371 | Pending evidence review |
-| CCRN-ADULT-0372 | Pending evidence review |
+| CCRN-ADULT-0349 | Evidence-reviewed — 2021 myasthenia consensus supports individualized pyridostigmine adjustment during intubated crisis because increased secretions can complicate airway management; item revised to test medication management rather than repeat airway recognition. |
+| CCRN-ADULT-0350 | Evidence-reviewed — 2023 AAN/AAP/CNS/SCCM consensus guideline requires known permanent brain injury, physiologic prerequisites, and exclusion of sedative/hypothermia/metabolic confounders before death-by-neurologic-criteria determination. |
+| CCRN-ADULT-0351 | Evidence-reviewed — 2026 NEJM spinal epidural abscess review supports urgent MRI, empiric IV antibiotics, and surgical evaluation for cord compression with neurologic deficits; item revised to test treatment after confirmation. |
+| CCRN-ADULT-0352 | Evidence-reviewed — 2025 AAOS acute compartment syndrome guideline supports integrating delta pressure of 25 mmHg with symptoms for urgent decompression evaluation. |
+| CCRN-ADULT-0353 | Evidence-reviewed — 2022 AAST rhabdomyolysis consensus supports individualized isotonic fluids and serial renal/electrolyte monitoring while avoiding routine potassium supplementation. |
+| CCRN-ADULT-0354 | Evidence-reviewed — SCCM 2025 focused PADIS update supports cause-directed assessment and least-restrictive management of postoperative delirium. |
+| CCRN-ADULT-0355 | Evidence-reviewed — SCCM 2025 focused PADIS update supports sleep promotion, circadian cues, daytime activity, and reduced nighttime disruption. |
+| CCRN-ADULT-0356 | Evidence-reviewed — 2020 ASAM alcohol-withdrawal guideline supports early symptom-based benzodiazepine treatment and seizure precautions rather than waiting for seizure. |
+| CCRN-ADULT-0357 | Evidence-reviewed — SCCM 2025 focused PADIS update supports validated delirium assessment only when arousal permits; deeply sedated patients are unable to assess. |
+| CCRN-ADULT-0358 | Evidence-reviewed — 2021 myasthenia consensus supports medication review for agents that exacerbate weakness and urgent bulbar/respiratory assessment. |
+| CCRN-ADULT-0359 | Evidence-reviewed — 2026 AHA/ASA stroke-rehabilitation guideline supports communication assessment and patient participation; expressive aphasia does not by itself establish incapacity. |
+| CCRN-ADULT-0360 | Evidence-reviewed — ANA 2025 Code of Ethics supports advocacy, patient-centered values, and appropriate ethical escalation. |
+| CCRN-ADULT-0361 | Evidence-reviewed — 2026 AHA/ASA acute ischemic stroke guideline supports imaging-selected thrombectomy evaluation in the extended window. |
+| CCRN-ADULT-0362 | Evidence-reviewed — ACNS continuous EEG consensus supports EEG assessment for possible nonconvulsive status in persistent unresponsiveness; source remains the current cited consensus. |
+| CCRN-ADULT-0363 | Evidence-reviewed — 2024 AO Spine/Praxis hemodynamic guideline suggests MAP augmentation with individualized vasopressor choice and duration; evidence quality is very low and rationale appropriately qualifies targets. |
+| CCRN-ADULT-0364 | Evidence-reviewed — Brain Trauma Foundation guideline supports CPP calculation as MAP minus ICP and recognizes 44 mmHg as inadequate for many severe-TBI patients. |
+| CCRN-ADULT-0365 | Evidence-reviewed — 2014 PSH consensus definition remains the cited standard; stimulus-associated recurrent autonomic episodes require trigger reduction and assessment for mimics. |
+| CCRN-ADULT-0366 | Evidence-reviewed — 2020 ASAM alcohol-withdrawal guideline supports phenobarbital as an adjunct in severe/refractory withdrawal only with experienced protocol and close monitoring; item revised to distinguish refractory escalation. |
+| CCRN-ADULT-0367 | Evidence-reviewed — SCCM 2025 focused PADIS update supports documenting unable-to-assess at RASS -4 and reassessing when arousal permits; item revised to test assessment validity rather than repeat CAM-ICU selection. |
+| CCRN-ADULT-0368 | Evidence-reviewed — 2025 Joint Commission suicide-risk standards support immediate safety response and no promise of secrecy after a self-harm disclosure. |
+| CCRN-ADULT-0369 | Evidence-reviewed — 2026 AAST PICS consensus recognizes family/caregiver psychological and social burden; item revised to focus on PICS-F rather than patient PICS. |
+| CCRN-ADULT-0370 | Evidence-reviewed — 2026 AHA/ASA acute stroke guideline supports NPO after failed bedside screen and trained/instrumental swallowing evaluation as indicated; item revised to test next step after failure. |
+| CCRN-ADULT-0371 | Evidence-reviewed — 2023 EAN/PNS GBS guideline supports early airway intervention when respiratory mechanics and bulbar function indicate impending failure; item revised to test numeric thresholds and controlled intubation. |
+| CCRN-ADULT-0372 | Evidence-reviewed — 2026 AHA/ASA stroke rehabilitation guideline supports focused assessment of perceptual deficits; item revised to test sensory extinction as a sign of hemispatial neglect. |
 | CCRN-ADULT-0373 | Pending evidence review |
 | CCRN-ADULT-0374 | Pending evidence review |
 | CCRN-ADULT-0375 | Pending evidence review |
