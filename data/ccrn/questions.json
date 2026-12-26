@@ -12562,10 +12562,16 @@
       "clinicalPearl": "Fulminant C. difficile with hypotension or megacolon requires immediate therapy, isolation, and early surgical involvement.",
       "references": [
         {
-          "url": "https://doi.org/10.1093/cid/ciab549",
-          "title": "IDSA/SHEA 2021 Focused Update Guidelines on Management of Clostridioides difficile Infection in Adults",
-          "organization": "IDSA/SHEA",
-          "year": 2021
+          "title": "SHEA/IDSA 2017 Clinical Practice Guideline Update for Clostridium difficile Infection in Adults and Children",
+          "organization": "SHEA/IDSA",
+          "year": 2017,
+          "url": "https://www.idsociety.org/practice-guideline/clostridium-difficile/"
+        },
+        {
+          "title": "AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults: Expert Review",
+          "organization": "American Gastroenterological Association",
+          "year": 2026,
+          "url": "https://www.cghjournal.org/article/S1542-3565(26)00358-7/fulltext"
         }
       ],
       "taxonomy": {
@@ -12856,59 +12862,59 @@
     {
       "questionId": "CCRN-ADULT-0187",
       "number": 187,
-      "title": "Diabetic ketoacidosis with refractory hypokalemia",
-      "stem": "A patient with DKA has received initial fluids. Glucose is 510 mg/dL, pH 7.12, potassium 2.8 mEq/L, and the insulin infusion has been ordered. Which action should the nurse take first?",
+      "title": "DKA with falling glucose before ketoacidosis resolves",
+      "stem": "A patient with DKA is receiving IV fluids and insulin. Glucose has fallen to 180 mg/dL, but the anion gap remains 17, bicarbonate is 14 mEq/L, and serum ketones remain elevated. Potassium is 4.1 mEq/L. Which action should the nurse anticipate?",
       "options": [
         {
           "id": "A",
-          "text": "Begin the insulin infusion at the prescribed rate"
+          "text": "Stop the insulin infusion because the glucose is now below 200 mg/dL"
         },
         {
           "id": "B",
-          "text": "Administer IV sodium bicarbonate routinely"
+          "text": "Increase the insulin infusion without adding dextrose to accelerate gap closure"
         },
         {
           "id": "C",
-          "text": "Hold insulin temporarily and replace potassium with continuous ECG monitoring"
+          "text": "Add dextrose to the IV fluids and continue insulin with potassium and metabolic monitoring until ketoacidosis resolves"
         },
         {
           "id": "D",
-          "text": "Restrict potassium because acidosis causes extracellular potassium shift"
+          "text": "Transition immediately to subcutaneous insulin because the glucose is below 200 mg/dL"
         }
       ],
       "correctOptionId": "C",
       "rationale": {
-        "correctAnswer": "When potassium is below 3.5 mmol/L, insulin should be withheld while potassium is replaced because insulin drives potassium intracellularly and can precipitate life-threatening dysrhythmias. Recheck potassium frequently and begin insulin when the level is safe under the treatment protocol.",
+        "correctAnswer": "When glucose falls to approximately 200–250 mg/dL before ketoacidosis resolves, add dextrose-containing fluid and continue IV insulin to suppress ketogenesis until the anion gap/ketosis and acidosis resolve. Continue potassium monitoring and adjust therapy to prevent hypoglycemia and hypokalemia.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Starting insulin while potassium is 2.8 mEq/L drives potassium into cells and can precipitate fatal dysrhythmias; replace potassium first."
+            "whyIncorrect": "Stopping insulin before ketoacidosis resolves can allow ketogenesis and acidosis to persist or recur; dextrose permits continued insulin safely."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Routine bicarbonate is not recommended in DKA and can worsen hypokalemia; it is reserved for selected cases of extreme acidemia under protocol."
+            "whyIncorrect": "Increasing insulin without dextrose increases hypoglycemia risk; the goal is to continue appropriate insulin while adding glucose as serum glucose falls."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Potassium is already severely depleted at 2.8 mEq/L; restrict neither replacement nor monitoring because the total-body deficit is substantial."
+            "whyIncorrect": "Transition to subcutaneous insulin should wait until DKA has resolved and appropriate overlap is arranged; glucose below 200 alone is not sufficient."
           }
         ]
       },
       "clinicalPearl": "In DKA, withhold insulin when potassium is below 3.5 mmol/L; replace potassium first and monitor the ECG.",
       "references": [
         {
-          "url": "https://doi.org/10.2337/dci23-0032",
           "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report",
           "organization": "ADA/EASD/JBDS/AACE/DTS",
-          "year": 2024
+          "year": 2024,
+          "url": "https://doi.org/10.2337/dci24-0032"
         }
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "DKA with severe hypokalemia",
+        "subtopic": "DKA with falling glucose before ketoacidosis resolves",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Manage Diabetic ketoacidosis with refractory hypokalemia by trending glucose, potassium, acid-base status, and neurologic or volume status; sequence insulin and electrolyte therapy safely and reassess for treatment complications."
+        "clinicalJudgment": "Interpret falling glucose with persistent anion-gap acidosis and prioritize dextrose-supported insulin until DKA resolution.",
+        "learningObjective": "Continue IV insulin with dextrose when glucose falls before ketoacidosis resolves, maintaining suppression of ketogenesis while monitoring potassium, anion gap, bicarbonate, and glucose."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -12918,64 +12924,65 @@
         }
       },
       "reviewStatus": "draft_needs_evidence_based_verification",
-      "authoringStatus": "complete_draft"
+      "authoringStatus": "complete_draft",
+      "pearl": "In DKA, glucose often normalizes before ketones and acidosis resolve; add dextrose and continue IV insulin until the crisis resolves."
     },
     {
       "questionId": "CCRN-ADULT-0188",
       "number": 188,
-      "title": "Acute upper GI hemorrhage with ongoing shock",
-      "stem": "A patient with hematemesis remains hypotensive after initial crystalloid. The patient is pale, tachycardic, and increasingly confused. Which action has the highest immediate priority?",
+      "title": "Massive transfusion with citrate-induced hypocalcemia",
+      "stem": "A patient with hemorrhagic shock from an upper-GI bleed is receiving a massive transfusion protocol. After several units of red cells and plasma, the patient remains hypotensive, QTc is prolonged, and ionized calcium is 0.78 mmol/L. Which intervention should the nurse anticipate?",
       "options": [
         {
           "id": "A",
-          "text": "Administer oral proton-pump inhibitor and observe"
+          "text": "Stop all blood products permanently and observe"
         },
         {
           "id": "B",
-          "text": "Give a diuretic to prevent transfusion-associated overload"
+          "text": "Administer a loop diuretic to remove citrate"
         },
         {
           "id": "C",
-          "text": "Delay escalation until the hemoglobin result falls"
+          "text": "Wait for total serum calcium because ionized calcium is unreliable during transfusion"
         },
         {
           "id": "D",
-          "text": "Secure large-bore access and initiate blood-product resuscitation while activating urgent hemorrhage management"
+          "text": "Administer IV calcium replacement according to the massive-transfusion protocol, verify access safety, and recheck ionized calcium"
         }
       ],
       "correctOptionId": "D",
       "rationale": {
-        "correctAnswer": "Persistent shock with active hematemesis indicates life-threatening hemorrhage. Establish reliable large-bore access, activate the institutional massive hemorrhage pathway when indicated, obtain type and crossmatch, resuscitate with blood products guided by clinical status, and coordinate urgent endoscopic source control after stabilization.",
+        "correctAnswer": "Citrate in stored blood products chelates ionized calcium. Severe hypocalcemia can impair myocardial contractility, vascular tone, and coagulation and can contribute to QT prolongation and dysrhythmias. Monitor ionized calcium during massive transfusion and replace calcium promptly according to protocol, using an appropriate formulation and secure access while continuing hemorrhage resuscitation.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "An oral proton-pump inhibitor alone does not resuscitate hemorrhagic shock or control active bleeding; secure access and initiate blood-product resuscitation."
+            "whyIncorrect": "The patient still requires hemorrhage resuscitation; correct the transfusion-associated complication rather than permanently stopping necessary blood products without cause."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Prophylactic diuresis during active hemorrhagic shock can worsen intravascular depletion; manage volume and transfusion risk with close reassessment."
+            "whyIncorrect": "A loop diuretic does not reverse citrate chelation and may worsen hypotension and intravascular depletion."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Hemoglobin can initially remain near baseline during acute blood loss; shock physiology requires immediate resuscitation without waiting for a laboratory decline."
+            "whyIncorrect": "Ionized calcium is the clinically relevant fraction and should be monitored during massive transfusion; total calcium may not reflect the acute physiologic deficit."
           }
         ]
       },
       "clinicalPearl": "Treat the physiology of hemorrhagic shock; do not wait for hemoglobin to catch up with acute blood loss.",
       "references": [
         {
-          "url": "https://doi.org/10.1053/j.gastro.2021.10.035",
-          "title": "ACG Clinical Guideline: Upper Gastrointestinal and Ulcer Bleeding",
-          "organization": "American College of Gastroenterology",
-          "year": 2021
+          "title": "The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition",
+          "organization": "European Society of Intensive Care Medicine/European Society of Anaesthesiology and Intensive Care",
+          "year": 2023,
+          "url": "https://doi.org/10.1186/s13054-023-04327-7"
         }
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "Hemorrhagic shock from acute upper GI bleeding",
+        "subtopic": "Citrate-induced hypocalcemia during massive transfusion",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Prioritize Acute upper GI hemorrhage with ongoing shock by assessing airway, perfusion, bleeding severity, and evolving abdominal findings; initiate time-critical resuscitation and escalation, and prepare for definitive source control."
+        "clinicalJudgment": "Identify transfusion-associated ionized hypocalcemia and prioritize calcium replacement while maintaining hemorrhage resuscitation.",
+        "learningObjective": "Recognize citrate-associated hypocalcemia during massive transfusion from low ionized calcium, hypotension, and QT prolongation and anticipate protocol-directed IV calcium replacement with repeat ionized-calcium monitoring."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -12985,7 +12992,8 @@
         }
       },
       "reviewStatus": "draft_needs_evidence_based_verification",
-      "authoringStatus": "complete_draft"
+      "authoringStatus": "complete_draft",
+      "pearl": "During massive transfusion, monitor ionized calcium and correct citrate-associated hypocalcemia to protect cardiac function and coagulation."
     },
     {
       "questionId": "CCRN-ADULT-0189",
@@ -13057,65 +13065,59 @@
     {
       "questionId": "CCRN-ADULT-0190",
       "number": 190,
-      "title": "Neutropenic sepsis after chemotherapy",
-      "stem": "A patient receiving induction chemotherapy has an oral temperature of 38.6°C, ANC 180/µL, rigors, and blood pressure 86/48 mm Hg. Which intervention should not be delayed?",
+      "title": "Neutropenic enterocolitis (typhlitis) after chemotherapy",
+      "stem": "A patient with acute leukemia develops profound neutropenia, fever, right-lower-quadrant pain, and diarrhea after induction chemotherapy. CT shows cecal wall thickening and surrounding fat stranding without free air or peritonitis. Which management is most appropriate?",
       "options": [
         {
           "id": "A",
-          "text": "Wait for culture results before starting antibiotics"
+          "text": "Perform urgent colonoscopy to confirm the diagnosis"
         },
         {
           "id": "B",
-          "text": "Give rectal acetaminophen and perform a rectal temperature"
+          "text": "Administer antimotility medication and continue enteral feeding"
         },
         {
           "id": "C",
-          "text": "Place the patient in a shared room to facilitate observation"
+          "text": "Proceed directly to laparotomy despite the absence of perforation or ischemia"
         },
         {
           "id": "D",
-          "text": "Obtain cultures promptly if this does not delay treatment, then administer empiric broad-spectrum IV antibiotics"
+          "text": "Initiate bowel rest, IV fluids, and broad-spectrum antibiotics with anaerobic coverage; involve surgery early and reserve operation for perforation, ischemia, or deterioration"
         }
       ],
       "correctOptionId": "D",
       "rationale": {
-        "correctAnswer": "Fever with profound neutropenia and hypotension is a medical emergency. Obtain blood cultures rapidly, including from central access when present, but do not delay empiric antipseudomonal IV antibiotics; initiate sepsis resuscitation and evaluate for source control.",
+        "correctAnswer": "The presentation is consistent with neutropenic enterocolitis. Initial management is generally nonoperative: bowel rest, IV fluids, broad-spectrum antibiotics covering enteric gram-negative and anaerobic organisms, and close reassessment. Early surgical consultation is appropriate; surgery is reserved for perforation, ischemia, uncontrolled bleeding, or clinical deterioration.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Waiting for culture results delays time-critical antipseudomonal therapy in febrile neutropenia with shock; obtain cultures rapidly but do not delay antibiotics."
+            "whyIncorrect": "Colonoscopy increases perforation and hemorrhage risk in neutropenic enterocolitis and is not the preferred diagnostic test; CT is appropriate."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Rectal temperatures and rectal procedures can injure mucosa and increase infection or bleeding risk in profound neutropenia; use a safer route."
+            "whyIncorrect": "Antimotility drugs and enteral feeding can worsen ileus or bowel injury and do not treat the underlying infection."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "A shared room increases exposure risk and does not improve observation; use appropriate protective and transmission-based precautions."
+            "whyIncorrect": "Routine immediate laparotomy is not indicated without perforation, ischemia, or uncontrolled deterioration; initial management is usually conservative with close monitoring."
           }
         ]
       },
       "clinicalPearl": "In febrile neutropenia with instability, cultures are important but antibiotics are time critical.",
       "references": [
         {
-          "url": "https://doi.org/10.1200/JCO.18.00374",
-          "title": "Outpatient Management of Fever and Neutropenia in Adults Treated for Malignancy: ASCO/IDSA Guideline Update",
-          "organization": "ASCO/IDSA",
-          "year": 2018
-        },
-        {
-          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021",
-          "organization": "Society of Critical Care Medicine/European Society of Intensive Care Medicine",
+          "title": "Acute abdomen in the immunocompromised patient: WSES, SIS-E, WSIS, AAST, and GAIS guidelines",
+          "organization": "World Society of Emergency Surgery and partner societies",
           "year": 2021,
-          "url": "https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-guidelines-2021"
+          "url": "https://doi.org/10.1186/s13017-021-00380-1"
         }
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "Neutropenic sepsis and time-critical antibiotics",
+        "subtopic": "Neutropenic enterocolitis with cecal wall thickening",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Manage Neutropenic sepsis after chemotherapy with rapid infection assessment, timely cultures when they do not delay therapy, prompt prescribed antimicrobials, source-control escalation, and close monitoring for shock and organ dysfunction."
+        "clinicalJudgment": "Differentiate neutropenic enterocolitis from uncomplicated febrile neutropenia and prioritize bowel rest, appropriate antimicrobial coverage, and complication surveillance.",
+        "learningObjective": "Recognize neutropenic enterocolitis from fever, profound neutropenia, abdominal pain, diarrhea, and cecal wall thickening; initiate bowel rest and broad-spectrum antibiotics with anaerobic coverage and escalate surgical evaluation for complications."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -13125,7 +13127,8 @@
         }
       },
       "reviewStatus": "draft_needs_evidence_based_verification",
-      "authoringStatus": "complete_draft"
+      "authoringStatus": "complete_draft",
+      "pearl": "Neutropenic enterocolitis is usually treated initially with bowel rest, fluids, and broad-spectrum antibiotics; operate for perforation, ischemia, or deterioration."
     },
     {
       "questionId": "CCRN-ADULT-0191",

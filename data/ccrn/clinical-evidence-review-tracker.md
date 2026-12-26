@@ -12,9 +12,9 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **180 / 600**
-- Pending evidence review: **420 / 600**
-- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–180 clinical metadata refined.
+- Evidence-reviewed: **190 / 600**
+- Pending evidence review: **410 / 600**
+- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–190 clinical metadata refined.
 - Reference claim-fit improvements in this pass: **6 additions** (questions 4–7, 10, and 17); 2026 PE and stroke guideline citations verified.
 - All questions remain draft; this tracker is not release approval.
 
@@ -203,15 +203,15 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0179 | Evidence-reviewed — 2020 ISTH TTP guideline supports urgent plasma exchange and treatment based on clinical probability without waiting for ADAMTS13 confirmation. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0180 | Evidence-reviewed — 2024 CHEST critical-care transfusion guideline and 2023 AABB international guideline support a restrictive threshold near 7 g/dL for most stable critically ill adults, with clinical exceptions. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0181 | Pending evidence review |
-| CCRN-ADULT-0182 | Pending evidence review |
+| CCRN-ADULT-0182 | Evidence-reviewed — 2017 IDSA/SHEA fulminant-CDI guidance supports high-dose oral/enteral vancomycin plus IV metronidazole and rectal vancomycin when ileus is present; added 2026 AGA practice update for current multidisciplinary management. |
 | CCRN-ADULT-0183 | Pending evidence review |
 | CCRN-ADULT-0184 | Pending evidence review |
 | CCRN-ADULT-0185 | Pending evidence review |
 | CCRN-ADULT-0186 | Pending evidence review |
-| CCRN-ADULT-0187 | Pending evidence review |
-| CCRN-ADULT-0188 | Pending evidence review |
+| CCRN-ADULT-0187 | Evidence-reviewed — revised from a near-duplicate of question 0151 to test a distinct DKA phase: glucose falls before ketoacidosis resolves. 2024 adult hyperglycemic-crisis consensus supports adding dextrose while continuing insulin until DKA resolution. |
+| CCRN-ADULT-0188 | Evidence-reviewed — revised from a near-duplicate of question 0160 to test citrate-induced hypocalcemia during massive transfusion. 2023 European major-bleeding guideline supports ionized-calcium monitoring and calcium replacement. |
 | CCRN-ADULT-0189 | Pending evidence review |
-| CCRN-ADULT-0190 | Pending evidence review |
+| CCRN-ADULT-0190 | Evidence-reviewed — revised from a near-duplicate of question 0159 to test neutropenic enterocolitis. 2021 WSES acute-abdomen-in-immunocompromised guideline supports bowel rest and broad-spectrum antibiotics, with surgery reserved for perforation/ischemia. |
 | CCRN-ADULT-0191 | Pending evidence review |
 | CCRN-ADULT-0192 | Pending evidence review |
 | CCRN-ADULT-0193 | Pending evidence review |
