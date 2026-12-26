@@ -67,12 +67,14 @@ The 393 undated references are not classified as current simply because a year i
 
 ## Integrated CI and validation
 
-Latest completed integrated GitHub Actions run: [run 51956837729](https://github.com/RancorHunter/PrepEd/actions/runs/51956837729)
+Latest completed integrated GitHub Actions run: [run 51959601726](https://github.com/RancorHunter/PrepEd/actions/runs/51959601726)
 
-- Run head: `4be4095081c7d852b594f1515e8536d2f9925cb3`.
+- Run head: `8be3439aaabaa776e4cf73bf4846fefb8fb7603f` (final checkpoint commit).
 - Workflow result: **success**.
 - Validation job steps: **22 succeeded, 0 failed, 2 skipped**.
-- Passed checks included question-bank/reference/inventory/unit validation, subject/taxonomy checks, cross-certification isolation, local and production accessibility audits, browser regression, cross-certification/storage-failure browser smoke tests, and production-hosted acceptance smoke tests.
+- Unit suite: **188 passed, 0 failed**.
+- Accessibility: six views reported **0 violations** in both local and production-targeted axe audits.
+- Passed checks included question-bank/reference/inventory/unit validation, subject/taxonomy checks, cross-certification isolation, local and production-targeted accessibility audits, real-browser regression, and cross-certification/storage-failure browser smoke tests. Local hosted-preview smoke checks passed for FNP, CMC, Barkley, and mobile layout. The live-production wait and production-hosted browser smoke steps were skipped; no production-hosted browser acceptance pass is claimed.
 - Skipped steps: **Wait for the live production application** and **Run production-hosted browser smoke tests**. They are not counted as passes.
 
 ### Current-head verification
@@ -86,11 +88,11 @@ A separate current-branch data validation was run after the latest question/refe
 - 0 unresolved findings.
 - 15 distinct taxonomy subjects.
 
-This is a direct data validation, **not a substitute for GitHub integrated CI**. The latest branch head at report creation is `1b63457c20da04187eb4d69f83cb6d0a7d9afec2`, later than the successful CI head. GitHub Actions did not create a new run for the latest commits. The available GitHub connection provides workflow-run reads and failed-job reruns, but no workflow-dispatch action; local GitHub cloning was also blocked by unavailable outbound DNS/network access. A full integrated CI run on the exact current head remains outstanding.
+This is a direct data validation, **not a substitute for GitHub integrated CI**. Run 51959601726 completed successfully on the final checkpoint commit `8be3439aaabaa776e4cf73bf4846fefb8fb7603f`. It validated the exact newest Barkley source/question content at that checkpoint. This report amendment is documentation-only; no question, answer, taxonomy, reference, or application-code changes followed the successful checkpoint run.
 
 ## Release blockers
 
-1. Run and inspect the complete integrated CI suite against the exact current branch head.
+1. The final checkpoint commit passed integrated CI. The subsequent report-only amendment does not change question-bank or application content.
 2. Close the remaining source-currentness watchlist, especially older AAP/AAN/ACOG and antipsychotic-monitoring references, or explicitly retain them with verified publisher status and claim-specific rationale.
 3. Review undated references where the source identity or currentness cannot be established from the existing question-level audit.
 4. Obtain the product owner's release decision after the current-head validation gate passes.
@@ -100,3 +102,6 @@ This is a direct data validation, **not a substitute for GitHub integrated CI**.
 - PR #22 remains **open, draft, and unmerged**.
 - No deployment was performed.
 - Protected branches and FNP/CMC data were not modified.
+
+
+**Verification note:** This report-only amendment records run 51959601726 on checkpoint commit `8be3439aaabaa776e4cf73bf4846fefb8fb7603f`. No question-bank, audit-register, taxonomy, or application-code changes followed that passing run.
