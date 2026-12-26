@@ -18,6 +18,9 @@ test("integrated CCRN runtime bank contains 600 sequential draft questions", asy
   assert.equal(bank[0].questionId, "CCRN-ADULT-0001");
   assert.equal(bank[599].questionId, "CCRN-ADULT-0600");
   assert.ok(bank.every(question => question.reviewStatus === "draft_needs_evidence_based_verification"));
+  const cardiovascular = bank.filter(question => question.taxonomy.subjectId === "cardiovascular");
+  assert.equal(cardiovascular.length, 78);
+  assert.ok(cardiovascular.every(question => !/^Recognize cardiovascular deterioration and prioritize evidence-based nursing assessment and intervention/i.test(question.taxonomy.learningObjective)), "cardiovascular learning objectives must be item-specific");
   const pulmonaryEdema = bank.find(question => question.questionId === "CCRN-ADULT-0075");
   assert.equal(pulmonaryEdema.taxonomy.subtopic, "Hypertensive emergency with acute pulmonary edema");
   assert.match(pulmonaryEdema.taxonomy.learningObjective, /acute pulmonary edema.*hypertensive target-organ injury/i);
