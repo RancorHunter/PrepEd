@@ -106,3 +106,25 @@ test("Barkley metadata repairs align topics and subtopics with the clinical obje
   assert.match(uti.clinicalPearl, /ultrasonography/i);
   assert.doesNotMatch(uti.clinicalPearl, /rubella/i);
 });
+
+test("Barkley descriptive topics and subject assignments match additional learning objectives", () => {
+  const all = [];
+  for (let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const expected = {
+    "BARKLEY-0326": ["MenACWY", "preventive-health"],
+    "BARKLEY-0412": ["Pneumocystis", "respiratory-infectious"],
+    "BARKLEY-0418": ["St. John's wort", "womens-health-pregnancy"],
+    "BARKLEY-0420": ["warfarin", "hematology-immunology"],
+    "BARKLEY-0517": ["ICD-10-CM", "professional-role-evidence"],
+    "BARKLEY-0518": ["CPT", "professional-role-evidence"]
+  };
+  for (const [id, [term, subjectId]] of Object.entries(expected)) {
+    const q = all.find(item => item.questionId === id);
+    assert.ok(q, `missing ${id}`);
+    assert.match(q.topic, new RegExp(term, "i"));
+    assert.match(q.taxonomy.subtopic, new RegExp(term, "i"));
+    assert.ok(q.taxonomy.learningObjective?.trim(), `${id} has an explicit learning objective`);
+    assert.equal(q.taxonomy.subjectId, subjectId);
+    assert.equal(q.examMappings.barkleyPrep.contentDomain, subjectId);
+  }
+});
