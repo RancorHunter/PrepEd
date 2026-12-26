@@ -248,3 +248,17 @@ test("Barkley object-permanence clinical pearl matches the developmental questio
   assert.match(q.clinicalPearl, /object permanence/i);
   assert.doesNotMatch(q.clinicalPearl, /hepatitis B|HBsAg|HBIG/i);
 });
+
+test("Barkley bank loader rejects CCRN Adult and CMC payloads", async () => {
+  const { loadBarkleyQuestionBank } = await import("../js/barkley-question-adapter.js");
+  for (const questionId of ["CCRN-ADULT-0001", "CMC-0001"]) {
+    const fetchImpl = async url => ({
+      ok: true,
+      json: async () => url.endsWith("batch-01.json") ? [{ questionId, number: 1 }] : []
+    });
+    await assert.rejects(
+      loadBarkleyQuestionBank({ fetchImpl }),
+      /Invalid Barkley Prep question ID/
+    );
+  }
+});
