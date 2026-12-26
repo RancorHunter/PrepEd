@@ -1,0 +1,166 @@
+# Barkley Prep — Reference-Currency Review and Disposition Register
+
+**Assessment date:** 2026-12-26  
+**Repository:** `RancorHunter/PrepEd`  
+**Branch:** `audit/barkley-subject-classification`  
+**Pull request:** [#22](https://github.com/RancorHunter/PrepEd/pull/22)  
+**Question bank:** `data/barkley/batches/batch-01.json` through `batch-13.json`
+
+## Scope and accounting
+
+The current branch contains **553 questions** and **758 reference instances**. A repeat date-string scan identifies **129 pre-2022 reference instances**, mapped to **107 distinct URL/source locators** and 117 questions. There are **393 reference strings without a parseable year**; they are not counted as old merely because the year is absent.
+
+The earlier 131-instance count has been reconciled against the current bank. The latest scan yields **129**, after replacing or removing several obsolete/incorrect source citations. The list below accounts for every remaining pre-2022 instance by source locator and question ID.
+
+**Disposition key**
+- *Updated/paired in this audit*: a current replacement or complementary guideline was added, an incorrect DOI/attribution was corrected, or an obsolete label/classification was replaced.
+- *Retained for claim-specific use*: the source remains useful for the narrow learning objective, is a foundational diagnostic/definition source, or no superseding final guideline was identified in the current source review. Retention does not mean publication date alone establishes currentness.
+- The underlying 553-question content audit records question-level source/claim fit. Direct publisher rechecks are described below; this register does not falsely claim that every locator was newly opened in this final pass.
+
+## Material source corrections and current replacements
+
+- **BARKLEY-0057/0058 — community-acquired pneumonia:** paired the 2019 ATS/IDSA empiric-regimen source with the focused 2026 ATS guideline; preserved the 2019 regimen source only for recommendations still applicable to the exact regimen choices.
+- **BARKLEY-0136 — preeclampsia:** added the 2025 ACOG interim update; the urine protein-to-creatinine threshold of 0.30 remains appropriate.
+- **BARKLEY-0205/0206 — bupropion/mirtazapine:** replaced 2017/2010 FDA label PDFs with current DailyMed prescribing information; contraindication/adverse-effect statements remain supported.
+- **BARKLEY-0347 — infective endocarditis:** replaced the superseded 2015 AHA statement with the 2026 AHA scientific statement (DOI 10.1161/CIR.0000000000001466).
+- **BARKLEY-0468 — severe hypertriglyceridemia:** replaced the 2021 ACC expert-consensus source with the 2026 ACC/AHA multisociety dyslipidemia guideline (DOI 10.1161/CIR.0000000000001423).
+- **BARKLEY-0486 — polycythemia vera:** replaced the superseded 2016 WHO classification with the 2022 WHO fifth edition and 2022 International Consensus Classification.
+- **BARKLEY-0493 — oral terbinafine:** replaced the 2012 FDA label PDF with current DailyMed labeling updated August 2026.
+- **BARKLEY-0542 — hemophilia A:** removed a duplicate/misattributed NHF citation that reused the WFH DOI; retained the verified WFH third-edition guideline.
+- **BARKLEY-0543 — TTP:** retained the 2020 ISTH diagnostic guideline and replaced the treatment citation with the 2025 focused update (DOI 10.1016/j.jtha.2025.06.002).
+- **BARKLEY-0546 — febrile neutropenia:** corrected the IDSA 2010 guideline DOI to 10.1093/cid/cir073 and marked it archived/foundational; retained the separate 2018 ASCO/IDSA outpatient guideline for triage and first-dose timing.
+- **BARKLEY-0511/0512 — intimate partner violence:** current USPSTF June 2025 recommendation is already included alongside the ACOG clinical source.
+- **BARKLEY-0459 — asthma:** current GINA 2026 strategy source is included alongside the NHLBI 2020 focused update.
+- **BARKLEY-0082–0085 — thyroid:** the official ATA index continues to list the 2014 hypothyroidism and 2016 hyperthyroidism disease-specific guidelines; retain for the narrow adult thyroid claims.
+- **BARKLEY-0241/0242/0277 — skin/soft-tissue infection:** IDSA continues to list the 2014 guideline as current for the tested impetigo/abscess/bite-wound recommendations.
+- **BARKLEY-0443/0444 — child passenger safety:** AAP 2018 policy statement reaffirmed February 2025.
+- **BARKLEY-0336/0337 — suspected child physical abuse:** AAP 2015 clinical report reaffirmed March 2026.
+- **BARKLEY-0339/0502 — pediatric visual-system assessment:** AAP 2016 clinical report reaffirmed February 2022.
+
+## Retained-source watchlist
+
+The following legacy sources remain tied to narrow definitions, classification criteria, foundational research, or the last published relevant specialty guideline. They should not be treated as current treatment pathways solely because they remain cited:
+- AAP simple febrile-seizure neurodiagnostic guideline (2011): still listed in the AAP guideline collection, but the AAP states clinical practice guidelines expire after five years unless reaffirmed, revised, or retired. No explicit reaffirmation was located in this pass; retain only for the narrow definition/evaluation objective and recheck before release.
+- AAN essential-tremor treatment guideline (2011): last AAN evidence-based treatment guideline located in this pass; monitor for replacement and avoid implying it is a newly issued guideline.
+- ACOG due-date, ectopic-pregnancy, early-pregnancy-loss, placenta-previa, and obstetric-hemorrhage documents: retain only for the precise claims in the associated questions; publisher-level replacement status should be checked before a production release.
+- 2004 antipsychotic metabolic-monitoring consensus: retain as historical background only; use current clinical monitoring standards and update this citation if a more current authoritative monitoring guideline is identified.
+- KDIGO 2012 AKI, AHA/ACC valvular 2020, ACR/EULAR classification, AAP visual-system, AAP child passenger, AAP child-abuse, IDSA SSTI, AAP ADHD, AASM insomnia, ASAM alcohol-withdrawal, and other specialty sources: retained only where the question's specific claim remains supported; monitor official publisher updates.
+
+## Complete locator-to-question inventory
+
+| Pre-2022 instances | Question IDs | Disposition | Source locator |
+|---:|---|---|---|
+| 1 | BARKLEY-0258 | Retained for claim-specific use | https://aao-hnsfjournals.onlinelibrary.wiley.com/doi/10.1177/0194599819859885 |
+| 1 | BARKLEY-0480 | Retained for claim-specific use | https://aao-hnsfjournals.onlinelibrary.wiley.com/doi/10.1177/0194599820909438 |
+| 1 | BARKLEY-0199 | Retained for claim-specific use | https://aao-hnsfjournals.onlinelibrary.wiley.com/doi/full/10.1177/0194599816689667 |
+| 1 | BARKLEY-0477 | Retained for claim-specific use | https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/art.41247 |
+| 1 | BARKLEY-0188 | Retained for claim-specific use | https://acrjournals.onlinelibrary.wiley.com/doi/full/10.1002/art.41774 |
+| 1 | BARKLEY-0228 | Retained for claim-specific use | https://ard.bmj.com/content/71/4/484 |
+| 1 | BARKLEY-0222 | Retained for claim-specific use | https://ard.bmj.com/content/78/1/16 |
+| 1 | BARKLEY-0374 | Retained for claim-specific use | https://asccp.org/wp-content/uploads/2025/09/2019_ASCCP_Risk_Based_Management_Consensus.3.pdf |
+| 1 | BARKLEY-0483 | Retained for claim-specific use | https://ashpublications.org/bloodadvances/article/3/23/3829/429213/ |
+| 1 | BARKLEY-0484 | Retained for claim-specific use | https://ashpublications.org/bloodadvances/article/5/1/280/474888/ |
+| 1 | BARKLEY-0528 | Retained for claim-specific use | https://cancercontrol.cancer.gov/sites/default/files/2020-06/theory.pdf |
+| 1 | BARKLEY-0213 | Retained for claim-specific use | https://diabetesjournals.org/care/article/27/2/596/23847/Consensus-Development-Conference-on-Antipsychotic |
+| 1 | BARKLEY-0543 | Updated/paired in this audit | https://doi.org/10.1016/j.jtha.2025.06.002 |
+| 1 | BARKLEY-0309 | Retained for claim-specific use | https://doi.org/10.1016/j.jvs.2014.04.049 |
+| 2 | BARKLEY-0550 | Retained for claim-specific use | https://doi.org/10.1053/j.gastro.2020.06.046 |
+| 1 | BARKLEY-0546 | Updated/paired in this audit | https://doi.org/10.1093/cid/cir073 |
+| 1 | BARKLEY-0380 | Retained for claim-specific use | https://doi.org/10.1097/AOG.0000000000002899 |
+| 1 | BARKLEY-0542 | Updated/paired in this audit | https://doi.org/10.1111/hae.14046 |
+| 1 | BARKLEY-0281 | Retained for claim-specific use | https://doi.org/10.1111/j.1532-5415.2005.53221.x |
+| 1 | BARKLEY-0543 | Updated/paired in this audit | https://doi.org/10.1111/jth.15006 |
+| 1 | BARKLEY-0355 | Retained for claim-specific use | https://doi.org/10.1148/radiol.2017161659 |
+| 1 | BARKLEY-0346 | Retained for claim-specific use | https://doi.org/10.1161/CIR.0000000000000205 |
+| 1 | BARKLEY-0348 | Retained for claim-specific use | https://doi.org/10.1161/CIR.0000000000000499 |
+| 2 | BARKLEY-0350, BARKLEY-0352 | Retained for claim-specific use | https://doi.org/10.1161/CIR.0000000000000923 |
+| 1 | BARKLEY-0356 | Retained for claim-specific use | https://doi.org/10.1164/rccm.202002-0251ST |
+| 1 | BARKLEY-0503 | Retained for claim-specific use | https://doi.org/10.1177/0194599819890327 |
+| 1 | BARKLEY-0545 | Retained for claim-specific use | https://doi.org/10.1182/bloodadvances.2018024489 |
+| 1 | BARKLEY-0546 | Updated/paired in this audit | https://doi.org/10.1200/JCO.2017.77.6211 |
+| 1 | BARKLEY-0360 | Retained for claim-specific use | https://doi.org/10.1210/jc.2014-2700 |
+| 2 | BARKLEY-0265, BARKLEY-0266 | Retained for claim-specific use | https://els-jbs-prod-cdn.jbs.elsevierhealth.com/article/S0016-5085%2820%2934847-2/fulltext |
+| 1 | BARKLEY-0192 | Retained for claim-specific use | https://headachejournal.onlinelibrary.wiley.com/doi/10.1111/head.12866 |
+| 1 | BARKLEY-0189 | Retained for claim-specific use | https://headachejournal.onlinelibrary.wiley.com/doi/10.1111/head.14153 |
+| 1 | BARKLEY-0336 | Retained for claim-specific use | https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2778155 |
+| 3 | BARKLEY-0082, BARKLEY-0083, BARKLEY-0084 | Retained for claim-specific use | https://journals.sagepub.com/doi/10.1089/thy.2014.0028 |
+| 1 | BARKLEY-0085 | Retained for claim-specific use | https://journals.sagepub.com/doi/10.1089/thy.2016.0229 |
+| 1 | BARKLEY-0029 | Retained for claim-specific use | https://kdigo.org/wp-content/uploads/2017/02/KDIGO-2024-CKD-Guideline-Executive-Summary.pdf |
+| 1 | BARKLEY-0368 | Retained for claim-specific use | https://kdigo.org/wp-content/uploads/2019/01/KDIGO-2012-AKI-Guideline-English.pdf |
+| 2 | BARKLEY-0475, BARKLEY-0476 | Retained for claim-specific use | https://kdigo.org/wp-content/uploads/2021/10/KDIGO-2021-Guideline-for-the-Management-of-Glomerular-Diseases.pdf |
+| 1 | BARKLEY-0386 | Retained for claim-specific use | https://onlinelibrary.wiley.com/doi/10.1016/j.pmrj.2008.11.010 |
+| 1 | BARKLEY-0478 | Retained for claim-specific use | https://onlinelibrary.wiley.com/doi/10.1111/ene.13950 |
+| 1 | BARKLEY-0197 | Retained for claim-specific use | https://pmc.ncbi.nlm.nih.gov/articles/PMC3208950/ |
+| 1 | BARKLEY-0382 | Retained for claim-specific use | https://pmc.ncbi.nlm.nih.gov/articles/PMC4527147/ |
+| 1 | BARKLEY-0396 | Retained for claim-specific use | https://pmc.ncbi.nlm.nih.gov/articles/PMC6827566/ |
+| 1 | BARKLEY-0373 | Retained for claim-specific use | https://pmc.ncbi.nlm.nih.gov/articles/PMC7147428/ |
+| 1 | BARKLEY-0395 | Retained for claim-specific use | https://pmc.ncbi.nlm.nih.gov/articles/PMC7365361/ |
+| 1 | BARKLEY-0214 | Retained for claim-specific use | https://pmc.ncbi.nlm.nih.gov/articles/PMC7853203/ |
+| 1 | BARKLEY-0387 | Retained for claim-specific use | https://pmc.ncbi.nlm.nih.gov/articles/PMC7884987/ |
+| 1 | BARKLEY-0494 | Retained for claim-specific use | https://pmc.ncbi.nlm.nih.gov/articles/PMC9131892/ |
+| 1 | BARKLEY-0223 | Retained for claim-specific use | https://pmc.ncbi.nlm.nih.gov/articles/PMC9273041/ |
+| 1 | BARKLEY-0348 | Retained for claim-specific use | https://publications.aap.org/pediatrics/article-lookup/doi/10.1542/peds.2021-052044 |
+| 1 | BARKLEY-0438 | Retained for claim-specific use | https://publications.aap.org/pediatrics/article/127/2/389/65189/Neurodiagnostic-Evaluation-of-the-Child-With-a |
+| 2 | BARKLEY-0336, BARKLEY-0337 | Retained for claim-specific use | https://publications.aap.org/pediatrics/article/135/5/e1337/33747/The-Evaluation-of-Suspected-Child-Physical-Abuse |
+| 2 | BARKLEY-0339, BARKLEY-0502 | Retained for claim-specific use | https://publications.aap.org/pediatrics/article/137/1/e20153597/52806/Procedures-for-the-Evaluation-of-the-Visual-System |
+| 2 | BARKLEY-0443, BARKLEY-0444 | Retained for claim-specific use | https://publications.aap.org/pediatrics/article/142/5/e20182460/38530/Child-Passenger-Safety |
+| 2 | BARKLEY-0215, BARKLEY-0216 | Retained for claim-specific use | https://publications.aap.org/pediatrics/article/144/4/e20192528/81590 |
+| 1 | BARKLEY-0538 | Retained for claim-specific use | https://pubmed.ncbi.nlm.nih.gov/10073197/ |
+| 1 | BARKLEY-0392 | Retained for claim-specific use | https://pubmed.ncbi.nlm.nih.gov/10582927/ |
+| 1 | BARKLEY-0281 | Retained for claim-specific use | https://pubmed.ncbi.nlm.nih.gov/12657057/ |
+| 1 | BARKLEY-0529 | Retained for claim-specific use | https://pubmed.ncbi.nlm.nih.gov/15231005/ |
+| 1 | BARKLEY-0211 | Retained for claim-specific use | https://pubmed.ncbi.nlm.nih.gov/16717171/ |
+| 1 | BARKLEY-0224 | Retained for claim-specific use | https://pubmed.ncbi.nlm.nih.gov/20872595/ |
+| 1 | BARKLEY-0196 | Retained for claim-specific use | https://pubmed.ncbi.nlm.nih.gov/26474316/ |
+| 1 | BARKLEY-0340 | Retained for claim-specific use | https://pubmed.ncbi.nlm.nih.gov/32278657/ |
+| 1 | BARKLEY-0376 | Retained for claim-specific use | https://pubmed.ncbi.nlm.nih.gov/34011888/ |
+| 2 | BARKLEY-0226, BARKLEY-0227 | Retained for claim-specific use | https://rheumatology.org/api/asset/blt04d52e3b6ff5112f |
+| 1 | BARKLEY-0370 | Retained for claim-specific use | https://uspstf.ahrq.gov/uspstf/recommendation/prostate-cancer-screening |
+| 1 | BARKLEY-0264 | Retained for claim-specific use | https://www.aaaai.org/Aaaai/media/MediaLibrary/PDF%20Documents/Practice%20and%20Parameters/Rhinitis-2020-A-practice-parameter-update.pdf |
+| 1 | BARKLEY-0261 | Retained for claim-specific use | https://www.aafp.org/afp/2017/0415/p501 |
+| 1 | BARKLEY-0398 | Retained for claim-specific use | https://www.aafp.org/afp/2019/0615/p744 |
+| 1 | BARKLEY-0257 | Retained for claim-specific use | https://www.aafp.org/afp/2019/0715/p98 |
+| 1 | BARKLEY-0386 | Retained for claim-specific use | https://www.aafp.org/afp/2020/1215/p732 |
+| 1 | BARKLEY-0490 | Retained for claim-specific use | https://www.aafp.org/afp/2021/0115/p81 |
+| 1 | BARKLEY-0487 | Retained for claim-specific use | https://www.aaos.org/quality/quality-programs/hip-fractures-in-older-adults/ |
+| 1 | BARKLEY-0351 | Retained for claim-specific use | https://www.acc.org/Guidelines/Hubs/Valvular-Heart-Disease |
+| 2 | BARKLEY-0511, BARKLEY-0512 | Retained for claim-specific use | https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2012/02/intimate-partner-violence |
+| 1 | BARKLEY-0129 | Retained for claim-specific use | https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2017/05/methods-for-estimating-the-due-date |
+| 1 | BARKLEY-0507 | Retained for claim-specific use | https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/01/prepregnancy-counseling |
+| 1 | BARKLEY-0540 | Retained for claim-specific use | https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2021/02/health-care-for-transgender-and-gender-diverse-individuals |
+| 2 | BARKLEY-0138 | Retained for claim-specific use | https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2017/09/obstetric-hemorrhage |
+| 1 | BARKLEY-0140 | Retained for claim-specific use | https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2018/03/tubal-ectopic-pregnancy |
+| 1 | BARKLEY-0139 | Retained for claim-specific use | https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2018/10/placenta-previa |
+| 2 | BARKLEY-0136 | Updated/paired in this audit | https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2019/01/gestational-hypertension-and-preeclampsia |
+| 1 | BARKLEY-0042 | Retained for claim-specific use | https://www.ahajournals.org/doi/10.1161/CIR.0000000000000617 |
+| 1 | BARKLEY-0045 | Retained for claim-specific use | https://www.ahajournals.org/doi/10.1161/CIR.0000000000001423 |
+| 3 | BARKLEY-0034, BARKLEY-0035, BARKLEY-0037 | Retained for claim-specific use | https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000000923 |
+| 1 | BARKLEY-0218 | Retained for claim-specific use | https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf |
+| 1 | BARKLEY-0369 | Retained for claim-specific use | https://www.auajournals.org/doi/full/10.1016/j.juro.2018.05.004 |
+| 1 | BARKLEY-0323 | Retained for claim-specific use | https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5802a1.htm |
+| 2 | BARKLEY-0549 | Retained for claim-specific use | https://www.hematology.org/education/clinicians/guidelines-and-quality-care/clinical-practice-guidelines/sickle-cell-disease-guidelines |
+| 1 | BARKLEY-0106 | Retained for claim-specific use | https://www.idsociety.org/practice-guideline/clostridioides-difficile-2021-focused-update/ |
+| 2 | BARKLEY-0057, BARKLEY-0058 | Updated/paired in this audit | https://www.idsociety.org/practice-guideline/community-acquired-pneumonia-cap-in-adults |
+| 1 | BARKLEY-0276 | Retained for claim-specific use | https://www.idsociety.org/practice-guideline/lyme-disease/ |
+| 3 | BARKLEY-0241, BARKLEY-0242, BARKLEY-0277 | Retained for claim-specific use | https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/ |
+| 1 | BARKLEY-0036 | Retained for claim-specific use | https://www.jacc.org/doi/full/10.1016/j.jacc.2024.02.014 |
+| 1 | BARKLEY-0397 | Retained for claim-specific use | https://www.ncbi.nlm.nih.gov/books/NBK279092/table/fibromyalgia.T.2016_revisions_to_the_201/ |
+| 2 | BARKLEY-0032, BARKLEY-0033 | Retained for claim-specific use | https://www.ncbi.nlm.nih.gov/books/NBK541010/ |
+| 1 | BARKLEY-0459 | Retained for claim-specific use | https://www.nhlbi.nih.gov/health-topics/asthma-management-guidelines-2020-updates |
+| 1 | BARKLEY-0409 | Retained for claim-specific use | https://www.nhlbi.nih.gov/health-topics/evidence-based-management-sickle-cell-disease |
+| 1 | BARKLEY-0044 | Retained for claim-specific use | https://www.nice.org.uk/guidance/ng158 |
+| 1 | BARKLEY-0006 | Retained for claim-specific use | https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/abdominal-aortic-aneurysm-screening |
+| 1 | BARKLEY-0001 | Retained for claim-specific use | https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening |
+| 1 | BARKLEY-0009 | Retained for claim-specific use | https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hepatitis-c-screening |
+| 1 | BARKLEY-0008 | Retained for claim-specific use | https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/human-immunodeficiency-virus-hiv-infection-screening |
+| 1 | BARKLEY-0002 | Retained for claim-specific use | https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/lung-cancer-screening |
+| 1 | BARKLEY-0010 | Retained for claim-specific use | https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-for-prediabetes-and-type-2-diabetes |
+| 1 | BARKLEY-0269 | Retained for claim-specific use | https://www.worldallergyorganizationjournal.org/article/S1939-4551%2820%2930375-6/fulltext |
+| 2 | BARKLEY-0057, BARKLEY-0058 | Updated/paired in this audit | Jones BE, Ramirez JA, Oren E, et al. Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline. Am J Respir Crit Care Med. 2026;212(1):24–44. doi:10.1164/rccm.202507-1692ST. The update addresses lung ultrasound, antibiotic decisions with positive respiratory-virus testing, and treatment duration; the 2019 ATS/IDSA empiric regimen recommendations remain the source for the regimen choices tested here. |
+
+## Audit limitations and release gate
+
+- The 553-question audit register has **553/553 records**, with **550 corrected-and-verified** and **3 verified without changes**; no unresolved ledger findings remain.
+- This date-based review accounts for every pre-2022 reference instance in the current bank. Some older sources are directly rechecked against publisher pages or current guidance; other retained sources inherit the source/claim-fit assessment from the completed question-level audit. This document does not claim a fresh direct publisher-page fetch for every retained locator.
+- **Release status remains HOLD** until the newest branch head receives integrated CI. The latest completed full run is [51956837729](https://github.com/RancorHunter/PrepEd/actions/runs/51956837729), on commit `4be4095081c7d852b594f1515e8536d2f9925cb3`, not the current head. Its validation job had 22 successful steps, 0 failed, and 2 skipped (live-production wait and production-hosted browser smoke). A fresh run on the current head is still required.
+- The undated references require source identity/claim-fit checks but cannot be classified by this date screen. The release report records this limitation rather than inventing publication dates.
