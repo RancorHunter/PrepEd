@@ -45,20 +45,20 @@ Coverage is assigned by clinical meaning, not exact phrase matching. IDs identif
 | Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Hyperosmolar hyperglycemic state (HHS) | `CCRN-ADULT-0152`, `CCRN-ADULT-0223` | Covered |
 | Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Syndrome of inappropriate antidiuretic hormone secretion (SIADH) | `CCRN-ADULT-0201`, `CCRN-ADULT-0153` | Covered |
 | Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Thyroid disorders | `CCRN-ADULT-0156`, `CCRN-ADULT-0199`, `CCRN-ADULT-0200`, `CCRN-ADULT-0254`, `CCRN-ADULT-0255`, `CCRN-ADULT-0430`, `CCRN-ADULT-0478` | Covered |
-| Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Anemia | `CCRN-ADULT-0180`, `CCRN-ADULT-0240`, `CCRN-ADULT-0258`, `CCRN-ADULT-0204` | Partial / related coverage |
+| Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Anemia | `CCRN-ADULT-0180`, `CCRN-ADULT-0240`, `CCRN-ADULT-0258`, `CCRN-ADULT-0204` | Covered (dedicated critical-care transfusion threshold) |
 | Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Autoimmune disorders (lupus, myasthenia gravis, Guillain-Barré syndrome) | `CCRN-ADULT-0282`, `CCRN-ADULT-0283`, `CCRN-ADULT-0292`, `CCRN-ADULT-0293`, `CCRN-ADULT-0307`, `CCRN-ADULT-0329`, `CCRN-ADULT-0349`, `CCRN-ADULT-0371`, `CCRN-ADULT-0377`, `CCRN-ADULT-0378` | Covered |
 | Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Coagulopathies (ITP, DIC, HIT) | `CCRN-ADULT-0157`, `CCRN-ADULT-0158`, `CCRN-ADULT-0192`, `CCRN-ADULT-0225`, `CCRN-ADULT-0226`, `CCRN-ADULT-0239`, `CCRN-ADULT-0266` | Covered |
 | Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Myelosuppression (thrombocytopenia, neutropenia) | `CCRN-ADULT-0159`, `CCRN-ADULT-0190`, `CCRN-ADULT-0213`, `CCRN-ADULT-0256`, `CCRN-ADULT-0257` | Covered |
 | Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Oncologic complications (tumor lysis syndrome, neutropenia) | `CCRN-ADULT-0159`, `CCRN-ADULT-0177`, `CCRN-ADULT-0190`, `CCRN-ADULT-0203`, `CCRN-ADULT-0213`, `CCRN-ADULT-0237`, `CCRN-ADULT-0256`, `CCRN-ADULT-0257` | Covered |
 | Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Transfusion reactions (TRALI, TACO) | `CCRN-ADULT-0178`, `CCRN-ADULT-0204`, `CCRN-ADULT-0205`, `CCRN-ADULT-0234`, `CCRN-ADULT-0238`, `CCRN-ADULT-0268`, `CCRN-ADULT-0270`, `CCRN-ADULT-0401`, `CCRN-ADULT-0413`, `CCRN-ADULT-0425`, `CCRN-ADULT-0473` | Covered |
-| Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Abdominal compartment syndrome | `CCRN-ADULT-0206`, `CCRN-ADULT-0248`, `CCRN-ADULT-0404`, `CCRN-ADULT-0447`, `CCRN-ADULT-0469` | Covered |
+| Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Abdominal compartment syndrome | `CCRN-ADULT-0248`, `CCRN-ADULT-0404`, `CCRN-ADULT-0447`, `CCRN-ADULT-0469` | Covered |
 | Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Acute abdominal trauma | `CCRN-ADULT-0181` | Covered |
 | Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Acute GI hemorrhage | `CCRN-ADULT-0160`, `CCRN-ADULT-0163`, `CCRN-ADULT-0171`, `CCRN-ADULT-0188`, `CCRN-ADULT-0214`, `CCRN-ADULT-0227`, `CCRN-ADULT-0229`, `CCRN-ADULT-0249`, `CCRN-ADULT-0261` | Covered |
-| Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Bowel infarction, obstruction, perforation (mesenteric ischemia, adhesions) | `CCRN-ADULT-0165`, `CCRN-ADULT-0181`, `CCRN-ADULT-0206`, `CCRN-ADULT-0215`, `CCRN-ADULT-0242` | Covered |
-| Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | GI surgeries | `CCRN-ADULT-0206` | Partial / related coverage |
+| Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Bowel infarction, obstruction, perforation (mesenteric ischemia, adhesions) | `CCRN-ADULT-0165`, `CCRN-ADULT-0181`, `CCRN-ADULT-0215`, `CCRN-ADULT-0242` | Covered |
+| Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | GI surgeries | `CCRN-ADULT-0206` | Covered (postoperative colorectal anastomotic leak) |
 | Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Hepatic failure/coma (portal hypertension, cirrhosis, varices, fulminant hepatitis) | `CCRN-ADULT-0163`, `CCRN-ADULT-0164`, `CCRN-ADULT-0172`, `CCRN-ADULT-0189`, `CCRN-ADULT-0198`, `CCRN-ADULT-0216`, `CCRN-ADULT-0227`, `CCRN-ADULT-0243`, `CCRN-ADULT-0249`, `CCRN-ADULT-0250`, `CCRN-ADULT-0251`, `CCRN-ADULT-0273`, `CCRN-ADULT-0403`, `CCRN-ADULT-0415`, `CCRN-ADULT-0431`, `CCRN-ADULT-0458`, `CCRN-ADULT-0479` | Covered |
 | Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Liver disease | `CCRN-ADULT-0163`, `CCRN-ADULT-0164`, `CCRN-ADULT-0183`, `CCRN-ADULT-0198`, `CCRN-ADULT-0243`, `CCRN-ADULT-0250`, `CCRN-ADULT-0251` | Covered |
-| Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Malnutrition and malabsorption | `CCRN-ADULT-0265`, `CCRN-ADULT-0276` | Partial / related coverage |
+| Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Malnutrition and malabsorption | `CCRN-ADULT-0265` | Covered (short-bowel syndrome and intestinal failure) |
 | Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Pancreatitis | `CCRN-ADULT-0161`, `CCRN-ADULT-0173`, `CCRN-ADULT-0193`, `CCRN-ADULT-0228`, `CCRN-ADULT-0260`, `CCRN-ADULT-0262`, `CCRN-ADULT-0248`, `CCRN-ADULT-0404`, `CCRN-ADULT-0416`, `CCRN-ADULT-0462` | Covered |
 | Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Peritonitis | `CCRN-ADULT-0181`, `CCRN-ADULT-0198`, `CCRN-ADULT-0242`, `CCRN-ADULT-0251` | Covered |
 | Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Acute kidney injury (AKI), acute tubular necrosis (ATN) | `CCRN-ADULT-0162`, `CCRN-ADULT-0166`, `CCRN-ADULT-0167`, `CCRN-ADULT-0170`, `CCRN-ADULT-0174`, `CCRN-ADULT-0196`, `CCRN-ADULT-0203`, `CCRN-ADULT-0218`, `CCRN-ADULT-0222`, `CCRN-ADULT-0231`, `CCRN-ADULT-0245`, `CCRN-ADULT-0259`, `CCRN-ADULT-0263`, `CCRN-ADULT-0271` | Covered |
@@ -68,8 +68,8 @@ Coverage is assigned by clinical meaning, not exact phrase matching. IDs identif
 | Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | IV infiltration | `CCRN-ADULT-0269` | Covered |
 | Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Necrotizing fasciitis | `CCRN-ADULT-0219`, `CCRN-ADULT-0246` | Covered |
 | Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Pressure injury | `CCRN-ADULT-0197`, `CCRN-ADULT-0233` | Covered |
-| Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Skin failure (perfusion injuries) | `CCRN-ADULT-0197`, `CCRN-ADULT-0233`, `CCRN-ADULT-0247`, `CCRN-ADULT-0269` | Partial / related coverage |
-| Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Wounds | `CCRN-ADULT-0197`, `CCRN-ADULT-0233`, `CCRN-ADULT-0247`, `CCRN-ADULT-0269` | Partial / related coverage |
+| Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Skin failure (perfusion injuries) | `CCRN-ADULT-0197`, `CCRN-ADULT-0233`, `CCRN-ADULT-0269` | Partial / related coverage (perfusion-risk assessment; no unsupported definitive skin-failure diagnosis) |
+| Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Wounds | `CCRN-ADULT-0197`, `CCRN-ADULT-0233`, `CCRN-ADULT-0247`, `CCRN-ADULT-0269` | Covered (includes postoperative wound dehiscence/evisceration) |
 | Musculoskeletal, Neurological, Behavioral/Psychosocial | Compartment syndrome | `CCRN-ADULT-0287`, `CCRN-ADULT-0296`, `CCRN-ADULT-0308`, `CCRN-ADULT-0352` | Covered |
 | Musculoskeletal, Neurological, Behavioral/Psychosocial | Fractures | `CCRN-ADULT-0379` | Covered |
 | Musculoskeletal, Neurological, Behavioral/Psychosocial | Muscular deconditioning | `CCRN-ADULT-0309` | Covered |
@@ -108,17 +108,17 @@ Coverage is assigned by clinical meaning, not exact phrase matching. IDs identif
 | Multisystem | Failure to thrive | `CCRN-ADULT-0396` | Covered |
 | Multisystem | Fluid and electrolyte imbalances | `CCRN-ADULT-0392`, `CCRN-ADULT-0401`, `CCRN-ADULT-0405`, `CCRN-ADULT-0429`, `CCRN-ADULT-0430`, `CCRN-ADULT-0477`, `CCRN-ADULT-0478` | Covered |
 | Multisystem | Healthcare-associated infections | `CCRN-ADULT-0400`, `CCRN-ADULT-0453` | Covered |
-| Multisystem | Infectious diseases | `CCRN-ADULT-0385`, `CCRN-ADULT-0386`, `CCRN-ADULT-0432`, `CCRN-ADULT-0451` | Covered |
+| Multisystem | Infectious diseases | `CCRN-ADULT-0386`, `CCRN-ADULT-0432`, `CCRN-ADULT-0451` | Covered |
 | Multisystem | Life-threatening maternal/fetal complications (eclampsia, HELLP, transfusion, placental abruption, placenta previa) | `CCRN-ADULT-0448` | Covered |
 | Multisystem | Multi-organ dysfunction syndrome (MODS) | `CCRN-ADULT-0446` | Covered |
 | Multisystem | Obesity related complications | `CCRN-ADULT-0410` | Covered |
 | Multisystem | Pain | `CCRN-ADULT-0455` | Covered |
 | Multisystem | Rhabdomyolysis | `CCRN-ADULT-0417`, `CCRN-ADULT-0420` | Covered |
-| Multisystem | Sepsis | `CCRN-ADULT-0385`, `CCRN-ADULT-0386`, `CCRN-ADULT-0432`, `CCRN-ADULT-0433`, `CCRN-ADULT-0451`, `CCRN-ADULT-0464` | Covered |
-| Multisystem | Shock states (distributive, obstructive) | `CCRN-ADULT-0385`, `CCRN-ADULT-0387`, `CCRN-ADULT-0388`, `CCRN-ADULT-0409`, `CCRN-ADULT-0433`, `CCRN-ADULT-0435`, `CCRN-ADULT-0436` | Covered |
+| Multisystem | Sepsis | `CCRN-ADULT-0386`, `CCRN-ADULT-0432`, `CCRN-ADULT-0433`, `CCRN-ADULT-0451`, `CCRN-ADULT-0464` | Covered |
+| Multisystem | Shock states (distributive, obstructive) | `CCRN-ADULT-0387`, `CCRN-ADULT-0388`, `CCRN-ADULT-0409`, `CCRN-ADULT-0433`, `CCRN-ADULT-0435`, `CCRN-ADULT-0436` | Covered |
 | Multisystem | Sleep disruption (including sensory overload) | `CCRN-ADULT-0312`, `CCRN-ADULT-0334`, `CCRN-ADULT-0355` | Covered |
 | Multisystem | Submersion injuries (near-drowning) | `CCRN-ADULT-0449` | Covered |
-| Multisystem | Systemic inflammatory response syndrome (SIRS) | `CCRN-ADULT-0210`, `CCRN-ADULT-0385`, `CCRN-ADULT-0386` | Partial / related coverage |
+| Multisystem | Systemic inflammatory response syndrome (SIRS) | `CCRN-ADULT-0210`, `CCRN-ADULT-0385`, `CCRN-ADULT-0386` | Covered (dedicated noninfectious SIRS scenario in acute pancreatitis) |
 | Multisystem | Thermoregulation | `CCRN-ADULT-0390`, `CCRN-ADULT-0391`, `CCRN-ADULT-0402`, `CCRN-ADULT-0408`, `CCRN-ADULT-0456`, `CCRN-ADULT-0459` | Covered |
 | Multisystem | Toxic ingestion/inhalations/exposure | `CCRN-ADULT-0394`, `CCRN-ADULT-0427`, `CCRN-ADULT-0428`, `CCRN-ADULT-0465`, `CCRN-ADULT-0466`, `CCRN-ADULT-0475`, `CCRN-ADULT-0476`, `CCRN-ADULT-0480` | Covered |
 | Professional Caring and Ethical Practice | Advocacy/Moral Agency | `CCRN-ADULT-0481`, `CCRN-ADULT-0482`, `CCRN-ADULT-0490`, `CCRN-ADULT-0500`, `CCRN-ADULT-0514`, `CCRN-ADULT-0525`, `CCRN-ADULT-0526`, `CCRN-ADULT-0532`, `CCRN-ADULT-0538`, `CCRN-ADULT-0542`, `CCRN-ADULT-0548`, `CCRN-ADULT-0565` | Covered |
@@ -133,6 +133,12 @@ Coverage is assigned by clinical meaning, not exact phrase matching. IDs identif
 
 The following existing IDs were revised in both their source-section shard and runtime bank. The six-domain allocations and 600-question total were not changed.
 - `CCRN-ADULT-0054`: changed to blunt cardiac trauma with suspected traumatic tamponade; preserves tamponade recognition.
+- `CCRN-ADULT-0180`: replaced a duplicate sickle-cell acute-chest scenario with a dedicated anemia/transfusion-threshold question for a stable critically ill adult; distinguishes the usual restrictive threshold from active bleeding and acute coronary syndrome.
+- `CCRN-ADULT-0206`: replaced a generic bowel-obstruction scenario with postoperative colorectal anastomotic-leak recognition and escalation.
+- `CCRN-ADULT-0265`: replaced a refeeding-hypophosphatemia variant with short-bowel syndrome, high-output ileostomy, malabsorption, and individualized intestinal-failure support.
+- `CCRN-ADULT-0197`: reframed pressure-injury prevention into perfusion-related skin/tissue injury assessment during shock; avoids diagnosing acute skin failure from vasopressor exposure or mottling alone because validated diagnostic criteria are lacking.
+- `CCRN-ADULT-0247`: replaced a second burn/perfusion scenario with postoperative abdominal wound dehiscence and evisceration emergency management.
+- `CCRN-ADULT-0385`: replaced a repeated septic-shock vasopressor question with noninfectious SIRS in acute pancreatitis, emphasizing persistent SIRS and organ-failure surveillance without assuming infection or prescribing prophylactic antibiotics.
 - `CCRN-ADULT-0109`: changed to persistent air leak after lobectomy; preserves chest-drain assessment and escalation.
 - `CCRN-ADULT-0120`: adds blunt thoracic trauma and traumatic hemopneumothorax context to the chest-tube dislodgement emergency.
 - `CCRN-ADULT-0210`: changed from a third necrotizing-infection variant to severe cellulitis with systemic signs and red-flag differentiation; necrotizing infection remains covered by `0219` and `0246`.
@@ -147,7 +153,7 @@ The following existing IDs were revised in both their source-section shard and r
 
 ## Coverage conclusion
 
-The revised crosswalk maps all 120 official blueprint topics to at least one question ID. Some topics are supported by integrated or cross-domain scenarios; the `Partial / related coverage` labels identify areas where additional depth could still improve the bank.
+The revised crosswalk maps all 120 official blueprint topics to at least one question ID. The remaining `Partial / related coverage` label identifies skin failure/perfusion injury as an area where diagnostic uncertainty warrants careful assessment rather than unsupported labeling.
 
 ## Important limitations
 
