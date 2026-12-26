@@ -279,59 +279,59 @@
     {
       "questionId": "CCRN-ADULT-0461",
       "number": 461,
-      "title": "Massive transfusion and citrate-associated hypocalcemia",
-      "stem": "During massive transfusion, a patient develops hypotension, prolonged QT interval, and a low ionized calcium level. Which intervention should be anticipated?",
+      "title": "Massive transfusion with severe hypofibrinogenemia",
+      "stem": "A patient with traumatic hemorrhagic shock continues to bleed during massive transfusion. Fibrinogen is 82 mg/dL and viscoelastic testing shows a functional fibrinogen deficit. Which intervention should the nurse anticipate?",
       "options": [
         {
           "id": "A",
-          "text": "Stop all blood products permanently because citrate exposure is irreversible."
+          "text": "Administer additional red blood cells alone because oxygen-carrying capacity is the only priority."
         },
         {
           "id": "B",
-          "text": "Replace calcium according to protocol and serial ionized calcium measurements while continuing hemorrhage control and balanced resuscitation."
+          "text": "Give vitamin K as the primary treatment for the low fibrinogen level."
         },
         {
           "id": "C",
-          "text": "Administer sodium bicarbonate as the specific antidote to citrate."
+          "text": "Administer cryoprecipitate or fibrinogen concentrate according to the hemorrhage protocol and repeat laboratory or viscoelastic assessment."
         },
         {
           "id": "D",
-          "text": "Treat with potassium because citrate causes hyperkalemia."
+          "text": "Give large-volume crystalloid to dilute the abnormal coagulation results."
         }
       ],
-      "correctOptionId": "B",
+      "correctOptionId": "C",
       "rationale": {
-        "correctAnswer": "Citrate binds ionized calcium. Clinically important hypocalcemia can impair myocardial contractility and coagulation; calcium replacement guided by ionized levels is part of massive transfusion management.",
+        "correctAnswer": "Major bleeding accompanied by severe hypofibrinogenemia requires targeted fibrinogen replacement with cryoprecipitate or fibrinogen concentrate, guided by Clauss fibrinogen and/or viscoelastic testing. Continue hemorrhage control and balanced resuscitation while reassessing the response.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Stop all blood products permanently because citrate exposure is irreversible. This does not address the priority pathophysiology in the scenario and may delay definitive stabilization."
+            "whyIncorrect": "Red cells restore oxygen-carrying capacity but do not replace fibrinogen; continued bleeding requires correction of the identified coagulation deficit."
           },
           {
-            "optionId": "C",
-            "whyIncorrect": "Administer sodium bicarbonate as the specific antidote to citrate. This does not address the priority pathophysiology in the scenario and may delay definitive stabilization."
+            "optionId": "B",
+            "whyIncorrect": "Vitamin K supports synthesis of vitamin K-dependent clotting factors but does not acutely replace depleted fibrinogen."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Treat with potassium because citrate causes hyperkalemia. This does not address the priority pathophysiology in the scenario and may delay definitive stabilization."
+            "whyIncorrect": "Crystalloid does not correct fibrinogen deficiency and can worsen dilutional coagulopathy during ongoing hemorrhage."
           }
         ]
       },
-      "clinicalPearl": "Monitor ionized calcium during large-volume transfusion and replace when clinically low.",
+      "clinicalPearl": "In major bleeding, fibrinogen at or below 1.5 g/L or a functional deficit on viscoelastic testing supports replacement with cryoprecipitate or fibrinogen concentrate.",
       "references": [
         {
-          "title": "European guideline on management of major bleeding and coagulopathy following trauma",
-          "organization": "European Society of Anaesthesiology and Intensive Care",
+          "title": "The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition",
+          "organization": "European trauma guideline collaborators",
           "year": 2023,
           "url": "https://doi.org/10.1186/s13054-023-04327-7"
         }
       ],
       "taxonomy": {
         "subjectId": "multisystem",
-        "subtopic": "Massive transfusion hypocalcemia",
+        "subtopic": "Massive transfusion-associated hypofibrinogenemia and fibrinogen replacement",
         "difficulty": "hard",
-        "clinicalJudgment": "Massive transfusion hypocalcemia: recognize deterioration, prioritize stabilization, and evaluate response to intervention.",
-        "learningObjective": "Recognize deterioration and prioritize evidence-based nursing interventions for Massive transfusion hypocalcemia in adult critical care."
+        "clinicalJudgment": "Interpret fibrinogen and viscoelastic findings during hemorrhage and select targeted component therapy.",
+        "learningObjective": "Recognize clinically significant hypofibrinogenemia during major hemorrhage and prioritize goal-directed fibrinogen replacement."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
