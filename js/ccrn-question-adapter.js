@@ -8,6 +8,15 @@ const DOMAIN_IDS = Object.freeze([
   "professional-caring-ethical-practice"
 ]);
 
+const DOMAIN_LABEL_TO_ID = Object.freeze({
+  "Cardiovascular": "cardiovascular",
+  "Respiratory": "respiratory",
+  "Endocrine, Hematology, Gastrointestinal, Renal/Genitourinary, and Integumentary": "endocrine-hematology-gi-renal-integumentary",
+  "Musculoskeletal, Neurological, and Behavioral/Psychosocial": "musculoskeletal-neurological-behavioral",
+  "Multisystem": "multisystem",
+  "Professional Caring and Ethical Practice": "professional-caring-ethical-practice"
+});
+
 export function normalizeCcrnQuestion(source) {
   if (!source || !/^CCRN-ADULT-[0-9]{4}$/.test(source.questionId || "")) throw new Error("Invalid CCRN Adult question ID");
   const number = Number(source.questionId.slice(-4));
@@ -36,8 +45,10 @@ export function normalizeCcrnQuestion(source) {
     throw new Error("CCRN Adult question " + source.questionId + " is not clinically verified");
   }
   if (source.authoringStatus !== "complete_draft") throw new Error("CCRN Adult question " + source.questionId + " is incomplete");
+  const mappedDomain = source.examMappings?.ccrnAdultDirectCare?.domain;
+  const normalizedDomain = DOMAIN_LABEL_TO_ID[mappedDomain] || mappedDomain;
   if (source.examMappings?.ccrnAdultDirectCare?.eligible !== true ||
-      source.examMappings?.ccrnAdultDirectCare?.domain !== subjectId) throw new Error("CCRN Adult exam mapping mismatch: " + source.questionId);
+      normalizedDomain !== subjectId) throw new Error("CCRN Adult exam mapping mismatch: " + source.questionId);
   return {
     ...source,
     examMappings: { ...source.examMappings, ccrnAdultDirectCare: { eligible: true, contentDomain: subjectId } },
