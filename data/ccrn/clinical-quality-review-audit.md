@@ -85,3 +85,15 @@ All cardiovascular revisions are now synchronized between their authoritative se
 ## Cardiovascular duplicate-resolution completion
 
 The intra-cardiovascular overlap review is complete. Near-duplicate scenarios were differentiated while retaining the question count and answer-key distribution: unstable AF vs elective cardioversion planning, RV infarction vs posterior MI, temporary capture failure vs permanent pacemaker output failure vs failure to sense, acute MR vs post-TAVR coronary obstruction, VF vs asystole, endocarditis abscess vs blood-culture collection, transplant rejection vs allograft vasculopathy, tamponade vs postpericardiotomy syndrome, and postoperative AF instability vs post-bypass vasoplegia. Related clinical concepts remain intentionally represented with distinct contexts and learning objectives; no unresolved redundant pair remains within this 78-item domain review.
+
+
+## Older cardiovascular references retained after currency review
+
+Four pre-2022 source records remain in this 78-question phase. They are not treated as automatically obsolete:
+
+- 2021 ESC acute/chronic heart-failure guideline: retained as complementary guidance alongside the 2022 AHA/ACC/HFSA guideline.
+- 2020 KDIGO acute-hyperkalemia conference review: citation metadata corrected and source retained; no superseding KDIGO emergency-hyperkalemia consensus was identified in this review.
+- 2012 EAST blunt-cardiac-injury screening guideline: retained as foundational screening guidance, supplemented by the 2024 BCI review and 2025 WSES-AAST thoracic-trauma guideline.
+- 2020 SCAI transradial access consensus: retained as the specific professional-society source for radial-access complications; no superseding specific consensus was identified in this review.
+
+All four retained older sources have a question-level currency note in the ledger. Their presence is intentional and does not indicate an unresolved citation.
