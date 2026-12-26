@@ -93,3 +93,27 @@ The final checkpoint commit was validated by run 51959437517 with 197 passing te
 
 
 **Verification note:** This documentation-only update records run 51959437517 on checkpoint commit `9c63c49e12292ea4c55afa887b2eb9baa7f38622`. No application code, question bank, or blueprint changes followed that passing run.
+
+
+## Reopened gate verification — 2026-12-26
+
+**Verified branch head:** `d5efeeed7b1ac07138168163e9ba7b384f391ebe`  
+**Latest integrated CI:** [run 51960079226](https://github.com/RancorHunter/PrepEd/actions/runs/51960079226) — workflow success on this exact head.
+
+- Unit/integration test output: **197 passed, 0 failed, 0 skipped**.
+- Validation job steps: **22 succeeded, 0 failed, 2 skipped**.
+- The two skipped steps are explained by workflow event conditions, not a failed production URL check: `Wait for the live production application` and `Run production-hosted browser smoke tests` are conditioned on `workflow_dispatch`, `schedule`, or `push`; this run was a `pull_request` event.
+- A separate production-hosted acceptance step *did* run on this pull-request event. It used `PREPED_URL=https://preped.onrender.com`, successfully fetched `/fnp.html`, and passed Playwright smoke checks for AANPCB FNP-C, ANCC FNP-BC, CMC, Barkley, and responsive/mobile behavior. The production script reported successful question loading and answer feedback for each tested certification.
+- Local real-browser regression included the CCRN-specific browser suite on the development branch. CCRN remains draft-only and is not present in the currently deployed production product, so no claim is made that CCRN was tested on production.
+- Local and production-targeted accessibility audits passed with zero violations across the six audited views. Cross-certification/storage-failure tests and local hosted-preview tests passed.
+- Root cause of the two skips: workflow trigger gating. No environment-variable or URL failure was demonstrated. The PR event instead runs the dedicated production-hosted acceptance smoke step above.
+
+### Draft-control finding
+
+The 600 questions remain `draft_needs_evidence_based_verification`. The loader's default eligible statuses are `evidence_based_verified` and `release_approved`; it rejects drafts by design. The branch has 600 completed editorial/evidence-review ledger outcomes and 120/120 blueprint topics adequately covered, but the repository does not contain an attributable independent clinical release-approval attestation or a documented reviewer authorization to transition all items into the eligible status. The code permits status values, but that is not an approval workflow. No status was changed and no safeguard was bypassed. The appropriate next gate is an authorized clinical reviewer/owner sign-off recorded per the repository's release policy; no specific AACN approval requirement is established by the repository evidence.
+
+### Current AACN administration status
+
+Official AACN FAQ checked December 26, 2026: CCRN Adult exam administration remains suspended until further notice. AACN's December 10, 2026 FAQ anticipates possible resumption toward the end of Q1 2027, explicitly subject to change. The FAQ states affected exams were compromised and testing will resume only after AACN/PSI complete the necessary exam-development and program updates. This is external exam availability, separate from PrepEd technical readiness. See [AACN Certification Exam Administration FAQ](https://www.aacn.org/newsroom/certification-exam-administration-faq-2026).
+
+**Decision remains HOLD.** The question bank has passed technical validation, but no independent release approval is recorded and the official examination remains suspended.
