@@ -413,7 +413,7 @@
     {
       "questionId": "CCRN-ADULT-0254",
       "number": 254,
-      "title": "Thyroid storm with atrial fibrillation and shock",
+      "title": "Thyroid storm with cardiovascular collapse risk during beta blockade",
       "stem": "A patient with thyroid storm has a temperature of 40°C, atrial fibrillation with rapid ventricular response, agitation, and hypotension. Which principle should guide beta-blocker use?",
       "options": [
         {
@@ -451,7 +451,7 @@
           }
         ]
       },
-      "clinicalPearl": "In thyroid storm with shock or heart failure, beta blockade requires individualized, closely monitored use rather than automatic aggressive dosing.",
+      "clinicalPearl": "In thyroid storm, beta blockade can rapidly improve adrenergic symptoms but may precipitate collapse when cardiac output is critically dependent on sympathetic drive.",
       "references": [
         {
           "title": "2016 Guidelines for the Management of Thyroid Storm",
@@ -462,10 +462,10 @@
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "thyroid storm and cardiovascular instability",
+        "subtopic": "Thyroid storm and beta-blocker risk in decompensated cardiac function",
         "difficulty": "hard",
-        "clinicalJudgment": "Balance control of adrenergic toxicity against risk of hemodynamic deterioration.",
-        "learningObjective": "Prioritize assessment and evidence-based nursing interventions for thyroid storm and cardiovascular instability in an adult critical-care setting."
+        "clinicalJudgment": "Balance rate control against impaired cardiac output in thyroid storm with hypotension or suspected decompensated heart failure.",
+        "learningObjective": "Evaluate hemodynamic status before beta blockade in thyroid storm and recognize the risk of cardiovascular collapse in decompensated heart failure."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -547,59 +547,59 @@
     {
       "questionId": "CCRN-ADULT-0256",
       "number": 256,
-      "title": "Heparin-induced thrombocytopenia with new thrombosis",
-      "stem": "A patient receiving unfractionated heparin has a platelet count decline from 240,000 to 92,000/µL and develops a new proximal DVT. The 4Ts score is high. What is the immediate management?",
+      "title": "Neutropenic enterocolitis with sepsis after chemotherapy",
+      "stem": "A patient receiving induction chemotherapy has an absolute neutrophil count of 80/µL, fever, right lower-quadrant pain, abdominal distention, and CT evidence of cecal wall thickening. Which plan is most appropriate?",
       "options": [
         {
           "id": "A",
-          "text": "Continue heparin until the PF4 assay returns"
+          "text": "Perform immediate colonoscopy to confirm mucosal ulceration before starting treatment."
         },
         {
           "id": "B",
-          "text": "Transfuse platelets routinely and continue heparin"
+          "text": "Give antimotility medication and advance oral intake to reduce diarrhea-related fluid loss."
         },
         {
           "id": "C",
-          "text": "Stop all heparin and begin a non-heparin anticoagulant while confirmatory testing proceeds"
+          "text": "Institute bowel rest, prompt broad-spectrum IV antimicrobial therapy, hemodynamic support, and urgent oncology/surgical consultation."
         },
         {
           "id": "D",
-          "text": "Start warfarin monotherapy immediately"
+          "text": "Use corticosteroids alone because the bowel inflammation is caused by neutropenia."
         }
       ],
       "correctOptionId": "C",
       "rationale": {
-        "correctAnswer": "A high-probability HIT presentation with thrombosis requires immediate cessation of all heparin sources and initiation of a non-heparin anticoagulant, unless contraindicated. Do not wait for confirmatory testing. Warfarin should not be started before platelet recovery and appropriate overlap when indicated.",
+        "correctAnswer": "The presentation is consistent with neutropenic enterocolitis (typhlitis), a potentially life-threatening infection/inflammatory complication. Provide bowel rest, prompt broad-spectrum IV antimicrobials covering gram-negative and anaerobic organisms, fluid and hemodynamic support, and early multidisciplinary consultation; surgery is considered for perforation, uncontrolled bleeding, or deterioration.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Continuing heparin exposes the patient to ongoing antibody-mediated platelet activation and thrombosis."
+            "whyIncorrect": "Endoscopy can increase perforation risk in severely inflamed, neutropenic bowel and must not delay empiric treatment."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Routine platelet transfusion is generally avoided in HIT unless there is significant bleeding or a compelling procedural indication."
+            "whyIncorrect": "Antimotility agents and oral feeding may worsen bowel distention or mask deterioration; bowel rest and supportive care are appropriate initially."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Warfarin monotherapy in acute HIT can cause severe complications, including venous limb gangrene; it is deferred until platelet recovery."
+            "whyIncorrect": "Corticosteroids alone do not treat the infectious risk and can worsen immunosuppression; broad-spectrum antimicrobials and supportive care are required."
           }
         ]
       },
-      "clinicalPearl": "With high-probability HIT and thrombosis, stop every heparin exposure and initiate non-heparin anticoagulation before confirmatory results return.",
+      "clinicalPearl": "In a profoundly neutropenic patient, fever with abdominal pain and bowel-wall thickening should raise concern for typhlitis; avoid unnecessary endoscopy and start broad-spectrum therapy promptly.",
       "references": [
         {
-          "title": "American Society of Hematology 2018 Guidelines for Management of Venous Thromboembolism: Heparin-Induced Thrombocytopenia",
-          "organization": "American Society of Hematology",
+          "title": "Management of Adults With Fever and Neutropenia: ASCO and IDSA Clinical Practice Guideline",
+          "organization": "ASCO/IDSA",
           "year": 2018,
-          "url": "https://doi.org/10.1182/bloodadvances.2018024489"
+          "url": "https://doi.org/10.1200/JCO.18.00374"
         }
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "heparin-induced thrombocytopenia with thrombosis",
+        "subtopic": "Neutropenic enterocolitis (typhlitis) with sepsis",
         "difficulty": "hard",
         "clinicalJudgment": "Use pretest probability and clinical thrombosis to initiate immediate safe anticoagulation.",
-        "learningObjective": "Prioritize assessment and evidence-based nursing interventions for heparin-induced thrombocytopenia with thrombosis in an adult critical-care setting."
+        "learningObjective": "Recognize neutropenic enterocolitis and prioritize bowel rest, empiric broad-spectrum antimicrobial therapy, resuscitation, and early multidisciplinary escalation."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
