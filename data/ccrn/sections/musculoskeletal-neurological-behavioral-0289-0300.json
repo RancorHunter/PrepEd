@@ -78,8 +78,8 @@
     {
       "questionId": "CCRN-ADULT-0290",
       "number": 290,
-      "title": "Intracranial pressure elevation during suctioning",
-      "stem": "A patient with severe traumatic brain injury has an intracranial pressure (ICP) of 16 mm Hg at baseline. During endotracheal suctioning, ICP rises to 29 mm Hg and remains elevated. What is the best immediate response?",
+      "title": "Hydrocephalus after neurosurgery: EVD and intracranial pressure response",
+      "stem": "A patient is in the ICU after neurosurgical treatment of an intraventricular hemorrhage complicated by acute hydrocephalus. An external ventricular drain (EVD) is in place. During endotracheal suctioning, ICP rises from 15 to 28 mm Hg and remains elevated; the patient becomes less responsive. What is the best immediate nursing response?",
       "options": [
         {
           "id": "A",
@@ -87,20 +87,20 @@
         },
         {
           "id": "B",
-          "text": "Stop the provoking stimulus, restore oxygenation, and reassess ICP and cerebral perfusion"
+          "text": "Stop suctioning, restore oxygenation, verify that the EVD remains at its prescribed reference level without independently changing the drainage setting, and urgently notify the neurosurgical team"
         },
         {
           "id": "C",
-          "text": "Place the patient in Trendelenburg position"
+          "text": "Lower the EVD collection system below the prescribed level to drain cerebrospinal fluid rapidly"
         },
         {
           "id": "D",
-          "text": "Increase ventilator rate substantially without assessing blood gases"
+          "text": "Place the patient in Trendelenburg position"
         }
       ],
       "correctOptionId": "B",
       "rationale": {
-        "correctAnswer": "Airway suctioning can transiently increase ICP through coughing, hypoxemia, and sympathetic stimulation. Stop the procedure when ICP elevation is sustained, ensure oxygenation and ventilator synchrony, allow recovery, and reassess neurologic and hemodynamic status. Further suctioning should be limited to clinical need and performed with appropriate preoxygenation and technique.",
+        "correctAnswer": "Acute hydrocephalus after intracranial hemorrhage or neurosurgery can cause raised ICP and declining consciousness. Suctioning may further increase ICP through coughing, hypoxemia, and sympathetic stimulation. Stop the provoking stimulus, restore oxygenation, assess neurologic and hemodynamic status, and confirm that the EVD has not been inadvertently displaced and remains leveled according to the prescribed reference point. Do not independently lower or alter the EVD because uncontrolled CSF drainage can cause harm. Sustained ICP elevation with neurologic decline requires urgent neurosurgical escalation.",
         "distractors": [
           {
             "optionId": "A",
@@ -108,29 +108,35 @@
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Trendelenburg positioning impairs venous drainage from the head and can increase ICP."
+            "whyIncorrect": "Changing EVD height or drainage settings without an order can cause excessive or inadequate CSF drainage and serious pressure shifts."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Aggressive hyperventilation can cause cerebral vasoconstriction and ischemia; it is not a routine response."
+            "whyIncorrect": "Trendelenburg positioning impairs cerebral venous drainage and can further increase ICP."
           }
         ]
       },
-      "clinicalPearl": "Minimize avoidable stimulation and prevent hypoxemia, coughing, and impaired venous drainage in patients with elevated ICP.",
+      "clinicalPearl": "In acute hydrocephalus with an EVD, maintain the prescribed leveling and drainage orders; never independently alter the system to treat a rising ICP.",
       "references": [
         {
-          "title": "Guidelines for the Management of Severe Traumatic Brain Injury, Fourth Edition",
-          "organization": "Brain Trauma Foundation",
-          "year": 2016,
-          "url": "https://braintrauma.org/coma/guidelines"
+          "title": "Standard of Practice for the Management of External Ventricular Drains in Adults with Neurological Disorders",
+          "organization": "Society of British Neurological Surgeons and British Association of Neuroscience Nurses",
+          "year": 2026,
+          "url": "https://www.sbns.org.uk/asset/1ECA3A87-098A-4F62-9E961716195F357D/"
+        },
+        {
+          "title": "2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage",
+          "organization": "American Heart Association/American Stroke Association",
+          "year": 2026,
+          "url": "https://www.ahajournals.org/doi/full/10.1161/STR.0000000000000541"
         }
       ],
       "taxonomy": {
         "subjectId": "musculoskeletal-neurological-behavioral",
-        "subtopic": "ICP management and airway suctioning",
+        "subtopic": "Acute hydrocephalus after neurosurgery and external ventricular drain management",
         "difficulty": "hard",
-        "clinicalJudgment": "Interpret a procedure-related ICP rise and prevent secondary brain injury.",
-        "learningObjective": "Evaluate Intracranial pressure elevation during suctioning by trending focused neurologic findings and time-critical treatment risks; escalate new deficits or signs of rising intracranial pressure and protect airway and cerebral perfusion."
+        "clinicalJudgment": "Recognize acute hydrocephalus and rising ICP, protect cerebral perfusion, maintain prescribed EVD settings, and escalate neurologic deterioration.",
+        "learningObjective": "Recognize neurologic deterioration from acute hydrocephalus after neurosurgery, respond to sustained ICP elevation, and maintain EVD leveling and drainage according to prescribed orders."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
