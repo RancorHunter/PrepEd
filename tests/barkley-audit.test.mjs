@@ -26,11 +26,31 @@ test("Barkley audit register individually verifies every active question with co
 });
 
 
-test("Barkley questions 1–541 preserve the original source answer key", () => {
+test("Barkley questions 1–541 preserve source answer keys except explicitly evidence-documented corrections", () => {
   const sourceAnswerKey = "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABCAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAABCABDCADBCDBACBADBCDBACDCDABDABBCDBCADBCACBCBACDBABCADBCADBACBACBDACADBCABDCABCBDCABCBDABCABCAABCBABBCADBCDACBCADBCABDCDABCDBACABCACACBACDBACBABCDABCBBACDCABDCBDACBACDBCACBCADBACBDACBDACBDABCDABCCABCDBBCDCBACBCBBACABBBBBBBBABCBCBBABBBBBCBCBBBABBABCBCBABABBABABBBAABCBAABBBBBAAACABAABABAAABAAACAAAAABBBBBBBBBACBBBBBBBABABABBBABBCCBBBABCBBCBBCBBCBBBACBBBABBBBAAABBBAABDAABBBBAAAAABBBBAAAAAAAAAAAAAAAABABBCBCBBBBBBBABBBBBBACDBCBBBBABCBBBABABBBC"; // Reconciled from Library source 1-541.docx.
+  const auditedCorrections = {
+    "BARKLEY-0013": {
+      sourceAnswer: "A",
+      correctedAnswer: "C",
+      basis: "The AHA 2024 cardiac-rehabilitation update explicitly classifies cardiac rehabilitation as a medically supervised secondary-prevention program; the previous key classified it as tertiary prevention."
+    }
+  };
   const all=[];
   for (let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
-  for(const q of all.filter(q=>q.number<=541)) assert.equal(q.correctOptionId,sourceAnswerKey[q.number-1],q.questionId+" source answer key");
+  const audit=JSON.parse(fs.readFileSync(path.join(root,"data/barkley/clinical-review/audit-register.json"),"utf8"));
+  const reviews=new Map(audit.questions.map(q=>[q.questionId,q]));
+  for(const q of all.filter(q=>q.number<=541)){
+    const exception=auditedCorrections[q.questionId];
+    if(exception){
+      assert.equal(sourceAnswerKey[q.number-1],exception.sourceAnswer,q.questionId+" original source key");
+      assert.equal(q.correctOptionId,exception.correctedAnswer,q.questionId+" evidence-corrected key");
+      assert.equal(reviews.get(q.questionId)?.originalAnswerKey,exception.sourceAnswer,q.questionId+" audit original key");
+      assert.equal(reviews.get(q.questionId)?.correctedAnswerKey,exception.correctedAnswer,q.questionId+" audit corrected key");
+      assert.ok(reviews.get(q.questionId)?.findings.includes(exception.basis),q.questionId+" audit correction basis");
+    } else {
+      assert.equal(q.correctOptionId,sourceAnswerKey[q.number-1],q.questionId+" source answer key");
+    }
+  }
 });
 
 test("Barkley subject classifications follow the primary clinical learning objective", () => {
