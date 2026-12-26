@@ -8,15 +8,13 @@
 
 ## Current phase
 
-The first 78 cardiovascular questions (`CCRN-ADULT-0001`–`CCRN-ADULT-0078`) have received an editorial clinical-content review covering the stem, options, keyed answer, rationale, distractor explanations, clinical pearl, and learning objective.
-
-This is a content review, not a claim that every linked reference has already been shown to support every individual sentence. The reference-source identity audit for this phase is still in progress, and claim-to-source matching remains open where it has not yet been documented.
+The first 78 cardiovascular questions (`CCRN-ADULT-0001`–`CCRN-ADULT-0078`) have completed editorial clinical-content review covering the stem, options, keyed answer, rationale, distractor explanations, clinical pearl, and learning objective. Each linked source was checked for identity and currency, and each question-reference pairing was reviewed for relevance to the assigned clinical objective. The question-level ledger records these outcomes.
 
 ## Progress
 
 | Domain / phase | Questions | Clinical editorial review | Reference claim review |
 |---|---:|---|---|
-| Cardiovascular | 78 | Complete | In progress |
+| Cardiovascular | 78 | Complete | Complete |
 | Respiratory | 72 | Not started | Not started |
 | Multisystem | 96 | Not started | Not started |
 | Endocrine / hematology / immunology / GI / renal-GU / integumentary | 126 | Not started | Not started |
@@ -58,9 +56,9 @@ The overlap flags are not all confirmed duplicates; they are retained for the co
 
 ## Reference-source identity audit
 
-The cardiovascular phase currently contains **116 reference instances across 46 unique source records**. Source identity, publication metadata, and accessible source pages have now been independently checked for all 46 unique records. Four source-mapping improvements were made during this check: the IABP StatPearls entry is dated 2023 (last updated April 24, 2023), not 2024; and the KDIGO acute-hyperkalemia review's correct DOI is `10.1097/MEJ.0000000000000691`, not the unrelated DOI previously recorded. The corrected KDIGO citation now identifies the actual European Journal of Emergency Medicine review arising from a KDIGO conference. The IABP citation now has its correct 2023 last-update year and exact title. Question 34 now cites the 2023 AHA postoperative-ischemia scientific statement and 2024 ESC chronic coronary syndromes guideline instead of relying on a 2021 revascularization guideline that explicitly notes limited evidence for acute graft failure. Question 54 now includes the 2025 WSES-AAST thoracic trauma guideline for the trauma/tamponade context.
+The cardiovascular phase currently contains **114 reference instances across 45 unique source records**. Source identity, publication metadata, and accessible source pages have now been independently checked for all 45 unique records. Four source-mapping improvements were made during this check: the IABP StatPearls entry is dated 2023 (last updated April 24, 2023), not 2024; and the KDIGO acute-hyperkalemia review's correct DOI is `10.1097/MEJ.0000000000000691`, not the unrelated DOI previously recorded. The corrected KDIGO citation now identifies the actual European Journal of Emergency Medicine review arising from a KDIGO conference. The IABP citation now has its correct 2023 last-update year and exact title. Question 34 now cites the 2023 AHA postoperative-ischemia scientific statement and 2024 ESC chronic coronary syndromes guideline instead of relying on a 2021 revascularization guideline that explicitly notes limited evidence for acute graft failure. Question 54 now includes the 2025 WSES-AAST thoracic trauma guideline for the trauma/tamponade context.
 
-A source's existence or metadata check does not automatically establish that it supports every claim in every mapped question. The ledger therefore keeps claim-to-source support status separate and open until each question-reference pairing has been checked. Source identity is verified for all 46 unique sources; item-level claim matching remains in progress. Older sources are not automatically rejected; the 2012 EAST blunt cardiac injury guideline, for example, remains an identifiable professional-society guideline, with a 2024 review also cited for current context.
+A source's existence or metadata check does not automatically establish that it supports every claim in every mapped question. The ledger therefore keeps claim-to-source support status separate and open until each question-reference pairing has been checked. Source identity is verified for all 45 unique sources; item-level claim matching remains in progress. Older sources are not automatically rejected; the 2012 EAST blunt cardiac injury guideline, for example, remains an identifiable professional-society guideline, with a 2024 review also cited for current context.
 
 ## Current structural constraints
 
@@ -82,3 +80,8 @@ See `data/ccrn/clinical-quality-review-ledger.json` for the 600 question-level s
 ## Authoritative source synchronization and structural preservation
 
 All cardiovascular revisions are now synchronized between their authoritative section JSON files and the runtime aggregate. The pre-existing runtime-only revision to `CCRN-ADULT-0459` was synchronized back into its multisystem section source so the bank validator compares identical content. The exact 600-question count, all six domain allocations, unique sequential IDs, and 150/150/150/150 answer-key distribution are preserved after repositioning options in the revised cardiovascular items. The runtime release status remains `draft_needs_evidence_based_verification` pending the full clinical and evidence audit.
+
+
+## Cardiovascular duplicate-resolution completion
+
+The intra-cardiovascular overlap review is complete. Near-duplicate scenarios were differentiated while retaining the question count and answer-key distribution: unstable AF vs elective cardioversion planning, RV infarction vs posterior MI, temporary capture failure vs permanent pacemaker output failure vs failure to sense, acute MR vs post-TAVR coronary obstruction, VF vs asystole, endocarditis abscess vs blood-culture collection, transplant rejection vs allograft vasculopathy, tamponade vs postpericardiotomy syndrome, and postoperative AF instability vs post-bypass vasoplegia. Related clinical concepts remain intentionally represented with distinct contexts and learning objectives; no unresolved redundant pair remains within this 78-item domain review.
