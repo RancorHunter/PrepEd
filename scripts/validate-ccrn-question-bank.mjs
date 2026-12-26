@@ -9,6 +9,7 @@ const expected = blueprint.bankTarget.total;
 const files = fs.readdirSync(sectionDir).filter(name => name.endsWith(".json")).sort();
 const questions = [];
 const errors = [];
+const olderReferenceCount = { before2022: 0, before2020: 0 };
 const seenIds = new Set();
 const seenNumbers = new Set();
 const seenTitles = new Map();
@@ -71,7 +72,9 @@ for (const filename of files) {
       for (const item of distractors) {
         if (!["A", "B", "C", "D"].includes(item.optionId) || item.optionId === q.correctOptionId) fail(q, "distractor mapping includes invalid/correct option");
         if (!q.options?.some(option => option.id === item.optionId)) fail(q, `distractor ${item.optionId} has no matching option`);
-        if (!nonempty(item.whyIncorrect) || item.whyIncorrect.length < 20) fail(q, `distractor ${item.optionId} explanation is too short`);
+        if (!nonempty(item.whyIncorrect) || item.whyIncorrect.length < 35) fail(q, `distractor ${item.optionId} explanation is too short`);
+        const distractorOption = q.options?.find(option => option.id === item.optionId);
+        if (distractorOption && item.whyIncorrect.trim() === distractorOption.text.trim()) fail(q, `distractor ${item.optionId} explanation merely repeats the option without explaining why it is incorrect`);
       }
       if (["A", "B", "C", "D"].some(id => id !== q.correctOptionId && !distractorIds.includes(id))) fail(q, "one or more wrong options lack an explanation");
     }
@@ -84,6 +87,8 @@ for (const filename of files) {
         if (!nonempty(reference.title) || !nonempty(reference.organization)) fail(q, "reference title/organization missing");
         if (typeof reference.url === "string" && /\s/.test(reference.url)) fail(q, "reference URL contains whitespace");
         if (!Number.isInteger(reference.year) || reference.year < 1900) fail(q, "reference year is invalid");
+        if (Number.isInteger(reference.year) && reference.year < 2022) olderReferenceCount.before2022 += 1;
+        if (Number.isInteger(reference.year) && reference.year < 2020) olderReferenceCount.before2020 += 1;
         try {
           const url = new URL(reference.url);
           if (!["http:", "https:"].includes(url.protocol)) fail(q, "reference URL must use HTTP(S)");
@@ -130,6 +135,27 @@ for (let i = 0; i < stemSets.length; i++) {
 }
 
 if (questions.length !== expected) errors.push(`expected ${expected} questions, found ${questions.length}`);
+
+const runtimePath = path.join(root, "data", "ccrn", "questions.json");
+let runtime;
+try {
+  runtime = JSON.parse(fs.readFileSync(runtimePath, "utf8"));
+  const runtimeQuestions = Array.isArray(runtime) ? runtime : runtime.questions;
+  if (!Array.isArray(runtimeQuestions)) {
+    errors.push("runtime questions.json is missing its question array");
+  } else {
+    const runtimeById = new Map(runtimeQuestions.map(question => [question.questionId, question]));
+    if (runtimeQuestions.length !== questions.length) errors.push(`runtime bank has ${runtimeQuestions.length} questions; section files have ${questions.length}`);
+    for (const question of questions) {
+      const loaded = runtimeById.get(question.questionId);
+      if (!loaded) errors.push(`${question.questionId}: missing from runtime questions.json`);
+      else if (JSON.stringify(loaded) !== JSON.stringify(question)) errors.push(`${question.questionId}: runtime question is stale versus section source`);
+    }
+  }
+} catch (error) {
+  errors.push(`runtime questions.json could not be read: ${error.message}`);
+}
+
 for (let number = 1; number <= expected; number++) {
   if (!seenNumbers.has(number)) errors.push(`missing question number ${number}`);
 }
@@ -147,6 +173,7 @@ console.log(JSON.stringify({
   uniqueNumbers: seenNumbers.size,
   domainCounts,
   answerCounts,
+  olderReferenceCount,
   errors: errors.length,
   errorDetails: errors.slice(0, 100)
 }, null, 2));
