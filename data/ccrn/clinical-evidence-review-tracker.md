@@ -12,8 +12,8 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **468 / 600**
-- Pending evidence review: **132 / 600**
+- Evidence-reviewed: **480 / 600**
+- Pending evidence review: **120 / 600**
 - Stem or answer-key changes in this pass: **0**; question-specific clinical-judgment and learning-objective metadata refined for questions 261–276 and 386–395, 397–408; question 388 terminology modernized to current high-risk PE classification.
 - Reference improvements in this pass: updated questions 409, 419, 424, and 432 to 2026 Surviving Sepsis Campaign guidance; updated 413 to the 2019 consensus TRALI definition; refreshed 420 to SCCM 2025 heat-stroke guidance; added KDIGO 2026 AKI/AKD public-review draft context to 418; corrected methanol/salicylate reference destinations for 427 and 428. Question 429 rationale was refined to avoid overstating a universal adult hypernatremia correction rate.
 - All questions remain draft; this tracker is not release approval.
@@ -394,18 +394,18 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0370 | Evidence-reviewed — 2026 AHA/ASA acute stroke guideline supports NPO after failed bedside screen and trained/instrumental swallowing evaluation as indicated; item revised to test next step after failure. |
 | CCRN-ADULT-0371 | Evidence-reviewed — 2023 EAN/PNS GBS guideline supports early airway intervention when respiratory mechanics and bulbar function indicate impending failure; item revised to test numeric thresholds and controlled intubation. |
 | CCRN-ADULT-0372 | Evidence-reviewed — 2026 AHA/ASA stroke rehabilitation guideline supports focused assessment of perceptual deficits; item revised to test sensory extinction as a sign of hemispatial neglect. |
-| CCRN-ADULT-0373 | Pending evidence review |
-| CCRN-ADULT-0374 | Pending evidence review |
-| CCRN-ADULT-0375 | Pending evidence review |
-| CCRN-ADULT-0376 | Pending evidence review |
-| CCRN-ADULT-0377 | Pending evidence review |
-| CCRN-ADULT-0378 | Pending evidence review |
-| CCRN-ADULT-0379 | Pending evidence review |
-| CCRN-ADULT-0380 | Pending evidence review |
-| CCRN-ADULT-0381 | Pending evidence review |
-| CCRN-ADULT-0382 | Pending evidence review |
-| CCRN-ADULT-0383 | Pending evidence review |
-| CCRN-ADULT-0384 | Pending evidence review |
+| CCRN-ADULT-0373 | Evidence-reviewed — 2026 AHA/ASA acute ischemic stroke guideline supports urgent imaging and emergency management for suspected symptomatic intracranial hemorrhage during thrombolysis; the 2019 source was superseded. |
+| CCRN-ADULT-0374 | Evidence-reviewed — 2022 AHA/ASA ICH guideline plus 2025 FDA safety communication confirm andexanet alfa is no longer available in the U.S.; four-factor PCC under institutional protocol is an appropriate current alternative. |
+| CCRN-ADULT-0375 | Evidence-reviewed — ENLS 2024 supports prompt benzodiazepine as first-line therapy for ongoing convulsive status with concurrent airway and cardiorespiratory support. |
+| CCRN-ADULT-0376 | Evidence-reviewed — 2021 autonomic-dysreflexia guidance supports short-acting antihypertensive therapy per protocol when severe hypertension persists after trigger removal; item revised to test escalation beyond initial positioning. |
+| CCRN-ADULT-0377 | Evidence-reviewed — 2021 myasthenia consensus supports rapid immunotherapy with IVIG or plasma exchange for crisis in addition to respiratory support; item revised to distinguish crisis treatment from airway recognition. |
+| CCRN-ADULT-0378 | Evidence-reviewed — 2023 EAN/PNS GBS guideline supports continuous monitoring for dysautonomia; item revised to test emergency readiness for profound bradycardia/pauses. |
+| CCRN-ADULT-0379 | Evidence-reviewed — 2024 trauma review supports delayed hypoxemia, neurologic change, and petechiae as the characteristic multisystem pattern of fat embolism syndrome after long-bone fracture. |
+| CCRN-ADULT-0380 | Evidence-reviewed — Brain Trauma Foundation severe-TBI guidance supports immediate herniation response, preservation of cerebral perfusion, and prescribed hyperosmolar therapy; item revised to test treatment while definitive evaluation proceeds. |
+| CCRN-ADULT-0381 | Evidence-reviewed — SCCM 2025 focused PADIS update supports arousal, medication, oxygenation, and ventilation assessment before attributing altered mental status to delirium. |
+| CCRN-ADULT-0382 | Evidence-reviewed — SCCM 2025 focused PADIS update supports identifying and treating hypoxemia before suppressing agitation with sedatives or restraints. |
+| CCRN-ADULT-0383 | Evidence-reviewed — 2026 AHA/ASA stroke rehabilitation guideline supports supported communication and decision-specific capacity assessment in aphasia. |
+| CCRN-ADULT-0384 | Evidence-reviewed — 2025 ASAM benzodiazepine tapering guideline supports supervised individualized withdrawal management and avoidance of abrupt cessation after long-term use. |
 | CCRN-ADULT-0385 | Evidence-reviewed — 2025 International Association of Pancreatology acute-pancreatitis guidance supports recognizing sterile SIRS, avoiding prophylactic antibiotics for sterile inflammation, and monitoring persistent SIRS for organ failure risk; Sepsis-3 distinction retained. |
 | CCRN-ADULT-0386 | Evidence-reviewed — 2026 Surviving Sepsis Campaign explicitly recommends blood cultures as soon as possible and ideally before antimicrobials, with immediate treatment and antibiotics ideally within 1 hour for septic shock; the stem appropriately avoids meaningful treatment delay. |
 | CCRN-ADULT-0387 | Evidence-reviewed — World Allergy Organization 2020 guidance supports IM epinephrine as first-line therapy for anaphylaxis with airway and circulatory support; antihistamines and bronchodilators are adjuncts, not substitutes. |
