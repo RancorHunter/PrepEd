@@ -12,10 +12,10 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **300 / 600**
-- Pending evidence review: **300 / 600**
+- Evidence-reviewed: **324 / 600**
+- Pending evidence review: **276 / 600**
 - Stem or answer-key changes in this pass: **0**; question-specific clinical-judgment and learning-objective metadata refined for questions 261–276 and 386–395, 397–408; question 388 terminology modernized to current high-risk PE classification.
-- Reference improvements in this pass: updated question 267 to the 2026 ASH critical-bleeding ITP guideline; 269 to 2025 vascular-access guidance; 270 to the AABB TACO bulletin revised March 2026; 276 to ADA Standards of Care—2026; added KDIGO 2026 AKI/AKD draft context to 263 and 395; corrected question 268's AABB resource title and added KDIGO hyperkalemia evidence; refreshed questions 386, 388, 389, 391, 392, 394, 398, 406, and 407 to current 2024–2026 guidance.
+- Reference improvements in this pass: updated questions 409, 419, 424, and 432 to 2026 Surviving Sepsis Campaign guidance; updated 413 to the 2019 consensus TRALI definition; refreshed 420 to SCCM 2025 heat-stroke guidance; added KDIGO 2026 AKI/AKD public-review draft context to 418; corrected methanol/salicylate reference destinations for 427 and 428. Question 429 rationale was refined to avoid overstating a universal adult hypernatremia correction rate.
 - All questions remain draft; this tracker is not release approval.
 
 ## Item-level status
@@ -430,30 +430,30 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0406 | Evidence-reviewed — 2025 British Society for Haematology TLS guideline supersedes the 2015 review and supports risk-adapted hydration, urate-lowering therapy, serial electrolyte/renal monitoring, and escalation for complications. |
 | CCRN-ADULT-0407 | Evidence-reviewed — 2024 NICE NG243 adrenal-insufficiency guideline supports immediate IV/IM hydrocortisone and isotonic saline for suspected adrenal crisis without waiting for confirmatory testing. |
 | CCRN-ADULT-0408 | Evidence-reviewed — Wilderness Medical Society 2019 accidental-hypothermia guidance remains the cited current specialist guidance for gentle handling, controlled rewarming, insulation, and continuous ECG monitoring. |
-| CCRN-ADULT-0409 | Pending evidence review |
-| CCRN-ADULT-0410 | Pending evidence review |
-| CCRN-ADULT-0411 | Pending evidence review |
-| CCRN-ADULT-0412 | Pending evidence review |
-| CCRN-ADULT-0413 | Pending evidence review |
-| CCRN-ADULT-0414 | Pending evidence review |
-| CCRN-ADULT-0415 | Pending evidence review |
-| CCRN-ADULT-0416 | Pending evidence review |
-| CCRN-ADULT-0417 | Pending evidence review |
-| CCRN-ADULT-0418 | Pending evidence review |
-| CCRN-ADULT-0419 | Pending evidence review |
-| CCRN-ADULT-0420 | Pending evidence review |
-| CCRN-ADULT-0421 | Pending evidence review |
-| CCRN-ADULT-0422 | Pending evidence review |
-| CCRN-ADULT-0423 | Pending evidence review |
-| CCRN-ADULT-0424 | Pending evidence review |
-| CCRN-ADULT-0425 | Pending evidence review |
-| CCRN-ADULT-0426 | Pending evidence review |
-| CCRN-ADULT-0427 | Pending evidence review |
-| CCRN-ADULT-0428 | Pending evidence review |
-| CCRN-ADULT-0429 | Pending evidence review |
-| CCRN-ADULT-0430 | Pending evidence review |
-| CCRN-ADULT-0431 | Pending evidence review |
-| CCRN-ADULT-0432 | Pending evidence review |
+| CCRN-ADULT-0409 | Evidence-reviewed — 2026 Surviving Sepsis Campaign guidance supports hemodynamic reassessment and individualized inotropic support when cardiac dysfunction contributes to persistent hypoperfusion; avoid treating EF alone. |
+| CCRN-ADULT-0410 | Evidence-reviewed — ATS 2019 OHS guideline supports NIV for hospitalized patients with respiratory failure and suspected OHS; ERS/ATS NIV guidance supports a monitored NIV trial for acute hypercapnic respiratory acidosis with airway-protection and escalation safeguards. |
+| CCRN-ADULT-0411 | Evidence-reviewed — 2023 BTS pleural-disease guidance and emergency tension-pneumothorax principles support immediate clinical escalation and decompression assessment in unstable patients; do not delay for imaging. |
+| CCRN-ADULT-0412 | Evidence-reviewed — ERS/ATS NIV guidance supports noninvasive positive-pressure ventilation in appropriate acute cardiogenic pulmonary edema with close monitoring and escalation if airway protection or response fails. |
+| CCRN-ADULT-0413 | Evidence-reviewed — 2019 international consensus redefinition supports TRALI as acute post-transfusion hypoxemia and bilateral pulmonary edema within 6 hours; all post-transfusion pulmonary edema should be reported for transfusion-service classification. |
+| CCRN-ADULT-0414 | Evidence-reviewed — Canadian Blood Services transfusion-reaction guidance supports delayed hemolytic reaction after days to weeks with falling hemoglobin, biochemical hemolysis, and positive DAT; transfusion-service investigation and antigen-negative units when indicated are appropriate. |
+| CCRN-ADULT-0415 | Evidence-reviewed — 2022 AASLD acute-liver-failure guidance supports urgent specialist management and prevention of secondary neurologic injury in progressive encephalopathy/cerebral-edema risk; do not delay for ammonia results. |
+| CCRN-ADULT-0416 | Evidence-reviewed — 2024 ACG acute-pancreatitis guideline supports goal-directed fluid resuscitation with frequent reassessment and avoidance of fluid overload; the stem correctly requires balancing perfusion against respiratory deterioration. |
+| CCRN-ADULT-0417 | Evidence-reviewed — 2022 AAST rhabdomyolysis consensus supports early individualized crystalloid therapy and monitoring for renal injury, hyperkalemia, and fluid overload. |
+| CCRN-ADULT-0418 | Evidence-reviewed — KDIGO AKI guidance supports medication reconciliation, nephrotoxin stewardship, and renal dose adjustment; KDIGO 2026 AKI/AKD recommendations remain a public-review draft, not a finalized guideline. |
+| CCRN-ADULT-0419 | Evidence-reviewed — 2026 Surviving Sepsis Campaign guidance supports protocol-directed IV corticosteroids for ongoing vasopressor-dependent septic shock; chronic steroid exposure increases concern for adrenal suppression, and treatment should not wait for cosyntropin testing when crisis is suspected. |
+| CCRN-ADULT-0420 | Evidence-reviewed — 2025 SCCM heat-stroke guideline supports immediate active cooling as the priority; 2024 Wilderness Medical Society heat-illness guidance supports rapid whole-body cooling and concurrent assessment of rhabdomyolysis/organ injury. |
+| CCRN-ADULT-0421 | Evidence-reviewed — 2021 Blood DIC review supports cause-directed treatment and targeted components for active bleeding/procedures; this item tests a more severe bleeding phenotype than the earlier general DIC items and is retained pending full-bank near-duplicate comparison. |
+| CCRN-ADULT-0422 | Evidence-reviewed — 2026 AHA/ACC acute PE guideline supports therapeutic anticoagulation and close monitoring for hemodynamically stable patients with RV dysfunction/biomarker elevation; routine systemic thrombolysis is not indicated solely for RV strain. |
+| CCRN-ADULT-0423 | Evidence-reviewed — World Allergy Organization 2020 guidance supports repeat IM epinephrine for persistent anaphylaxis with concurrent airway and circulatory support; antihistamines remain adjunctive. |
+| CCRN-ADULT-0424 | Evidence-reviewed — 2026 Surviving Sepsis Campaign guidance supports cause-directed shock treatment and perfusion reassessment; bicarbonate is not a substitute for source control and restoration of oxygen delivery. |
+| CCRN-ADULT-0425 | Evidence-reviewed — KDIGO acute-hyperkalemia consensus supports immediate IV calcium for ECG toxicity and potassium-shifting/removal therapy during acute hemolysis. |
+| CCRN-ADULT-0426 | Evidence-reviewed — AHA opioid-overdose guidance supports airway/ventilatory support and naloxone with monitoring for recurrent respiratory depression because naloxone may have a shorter duration than the opioid. |
+| CCRN-ADULT-0427 | Evidence-reviewed — EXTRIP methanol recommendations support dialysis for severe poisoning; the question's fomepizole-first and toxicology consultation approach is appropriate for suspected methanol ingestion. |
+| CCRN-ADULT-0428 | Evidence-reviewed — ACMT salicylate-toxicity guidance supports IV sodium bicarbonate for serum/urine alkalinization, potassium correction, serial acid-base monitoring, and avoiding suppression of compensatory hyperventilation. |
+| CCRN-ADULT-0429 | Evidence-reviewed — 2023 adult hypernatremia clinical review supports acuity- and volume-guided correction; rationale was refined to reflect uncertainty in adult correction-rate evidence and emphasize frequent monitoring. |
+| CCRN-ADULT-0430 | Evidence-reviewed — ATA postoperative hypoparathyroidism guidance supports prompt calcium evaluation and replacement for symptomatic hypocalcemia with QT prolongation, with monitoring for tetany and laryngospasm. |
+| CCRN-ADULT-0431 | Evidence-reviewed — AASLD acute-liver-failure guidance supports avoiding reflexive plasma transfusion solely to normalize INR in the absence of bleeding or a specific procedural indication; ultrasound guidance and individualized risk assessment are appropriate. |
+| CCRN-ADULT-0432 | Evidence-reviewed — 2026 Surviving Sepsis Campaign guidance supports rapid identification and early source control of anatomic infection sources; obstructed infected urinary systems require urgent drainage in addition to antimicrobials and resuscitation. |
 | CCRN-ADULT-0433 | Pending evidence review |
 | CCRN-ADULT-0434 | Pending evidence review |
 | CCRN-ADULT-0435 | Pending evidence review |
