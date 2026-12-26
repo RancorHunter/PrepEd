@@ -38,11 +38,11 @@ Subject counts are documented in `docs/barkley-subject-classification-audit.md`.
 ## Reference-currency review
 
 Current source inventory:
-- Reference instances: **761**.
-- Pre-2022 reference instances: **129**.
-- Distinct pre-2022 source locators: **107**.
+- Reference instances: **760**.
+- Pre-2022 reference instances: **124**.
+- Distinct pre-2022 source locators: **104**.
 - Questions touched by pre-2022 references: **117**.
-- References with no parseable year: **393**.
+- References with no parseable year: **381**.
 
 The complete source-locator-to-question inventory and dispositions are in [`docs/barkley-reference-currency-review-2026-12-26.md`](docs/barkley-reference-currency-review-2026-12-26.md).
 
@@ -144,3 +144,8 @@ These are source/question-content changes after run 51960247310. The latest-head
 Additional publisher verification identified a superseding edition for BARKLEY-0102: the Rome Foundation now publishes Rome V criteria and lists Rome IV separately as the prior edition. The IBS item was updated to Rome V and its question-level audit entry was synchronized. Publisher dates were added to the CDC 2023 hepatitis B MMWR citations (BARKLEY-0107–0109) and the CDC folic-acid page (BARKLEY-0130, 0507). The AUA Acute Scrotum curriculum's publisher search result identifies a December 2021 amendment; the direct PDF and several AUA/ACOG/NCBI pages could not be opened in the source viewer and remain unverified rather than being treated as current.
 
 Latest reconciled bank accounting after these corrections: **760 references; 124 pre-2022 instances across 104 locators; 381 undated instances across 332 locators**. Full findings and per-source dispositions are recorded in `docs/barkley-reference-currency-review-2026-12-26.md`; the 381 undated instances are enumerated in `docs/barkley-undated-reference-instance-register-2026-12-26.json`.
+
+
+## Final source-audit reconciliation before newest-head CI
+
+The publisher-verification tranche updated question references and audit-register evidence for BARKLEY-0018, 0102, 0107–0109, 0116–0117, 0130, and 0507. It also documented direct publisher-page findings and unresolved access/currentness checks for the remaining sampled AUA, ACOG, NICE, and NCBI sources. All 13 question batches were rescanned after the changes. The exact reconciled totals are **553 questions, 760 reference instances, 124 pre-2022 instances across 104 locators, and 381 undated instances across 332 locators**. No merge, deployment, production branch, or unrelated certification bank was changed.
