@@ -185,3 +185,11 @@ The source register now records these replacements at question level. The 2016 W
 
 - **Bupropion (`BARKLEY-0205`):** Replaced the 2017 FDA label PDF with current DailyMed bupropion XL labeling. The current label continues to contraindicate bupropion in patients with current or prior bulimia nervosa or anorexia nervosa because of seizure risk.
 - **Mirtazapine (`BARKLEY-0206`):** Replaced the 2010 FDA label PDF with current DailyMed labeling revised September 2026. Current labeling continues to identify somnolence and increased appetite/weight gain as common adverse reactions, supporting the question's treatment-selection rationale.
+
+## Final reference-currency inventory checkpoint — 2026-12-26
+
+The latest source-batch reconciliation now records **758 reference instances**, including **129 pre-2022 instances across 107 source locators**, associated with 117 questions. There are **393 references without a parseable year**. The 129 old instances are enumerated by source locator and question ID in `docs/barkley-reference-currency-review-2026-12-26.md`; that report distinguishes current replacements, claim-specific retained sources, and source-currentness watchlist items. It explicitly distinguishes existing question-level source/claim review from direct publisher-page rechecks.
+
+The latest documented corrections include the 2026 AHA endocarditis statement, 2025 ISTH TTP management update, corrected/archived IDSA febrile-neutropenia citation, 2026 ACC/AHA dyslipidemia guideline, 2022 WHO/ICC polycythemia vera classifications, and current 2026 DailyMed labels for bupropion, mirtazapine, and terbinafine. These citation-only changes did not alter question stems, answer keys, or taxonomy.
+
+**Current integrated-CI limitation:** the most recent full CI run remains run 51956837729 on commit `4be4095081c7d852b594f1515e8536d2f9925cb3`. It passed the validation job with 22 successful steps and 0 failures; the live-production wait and production-hosted browser smoke steps were skipped. Subsequent evidence/reference and documentation commits require a new full CI run on the current branch head before release approval.
