@@ -16,11 +16,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Dismiss the ECG because ST elevation is absent from the standard 12 leads"
+          "text": "Obtain posterior leads V7–V9 promptly and escalate for possible posterior STEMI and reperfusion evaluation"
         },
         {
           "id": "B",
-          "text": "Obtain posterior leads V7–V9 promptly and escalate for possible posterior STEMI and reperfusion evaluation"
+          "text": "Dismiss the ECG because ST elevation is absent from the standard 12 leads"
         },
         {
           "id": "C",
@@ -31,12 +31,12 @@
           "text": "Wait for the next scheduled troponin result before repeating the ECG"
         }
       ],
-      "correctOptionId": "B",
+      "correctOptionId": "A",
       "rationale": {
         "correctAnswer": "Posterior infarction may be electrically concealed on a standard 12-lead ECG. Horizontal ST depression in V1–V3 with relatively tall R waves and upright T waves can represent reciprocal changes from posterior injury. Obtain posterior leads V7–V9 promptly, compare serial ECGs, and activate the appropriate acute coronary/reperfusion pathway when posterior ST elevation or other evidence confirms the diagnosis.",
         "distractors": [
           {
-            "optionId": "A",
+            "optionId": "B",
             "whyIncorrect": "A standard 12-lead ECG can miss posterior injury; reciprocal anterior ST depression should prompt posterior-lead assessment when the clinical presentation is consistent."
           },
           {
@@ -710,31 +710,31 @@
       "options": [
         {
           "id": "A",
-          "text": "Failure to capture, because pacing spikes are not followed by QRS complexes"
+          "text": "Failure to pace (failure to output), requiring immediate assessment of perfusion, device status, and backup pacing readiness"
         },
         {
           "id": "B",
-          "text": "Failure to sense, because the device is pacing during intrinsic QRS complexes"
+          "text": "Failure to capture, because pacing spikes are not followed by QRS complexes"
         },
         {
           "id": "C",
-          "text": "Failure to pace (failure to output), requiring immediate assessment of perfusion, device status, and backup pacing readiness"
+          "text": "Failure to sense, because the device is pacing during intrinsic QRS complexes"
         },
         {
           "id": "D",
           "text": "Normal demand pacing, because the patient's intrinsic rate is below the programmed lower rate"
         }
       ],
-      "correctOptionId": "C",
+      "correctOptionId": "A",
       "rationale": {
         "correctAnswer": "Failure to pace occurs when the pacemaker does not deliver an expected pacing stimulus. In a pacemaker-dependent patient with symptomatic bradycardia and hypotension, immediately assess pulse and perfusion, check accessible connections and device indicators without delaying escalation, notify the device/cardiology team, and prepare external pacing and emergency support. Causes may include generator or battery failure, lead problems, programming issues, or oversensing that inhibits output.",
         "distractors": [
           {
-            "optionId": "A",
+            "optionId": "B",
             "whyIncorrect": "Failure to capture is identified by pacing spikes that are not followed by the expected depolarization; this tracing has no pacing spikes."
           },
           {
-            "optionId": "B",
+            "optionId": "C",
             "whyIncorrect": "Failure to sense produces inappropriate pacing despite intrinsic depolarization; the described tracing instead shows absent expected output."
           },
           {
