@@ -12,10 +12,10 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **276 / 600**
-- Pending evidence review: **324 / 600**
-- Stem or answer-key changes in this pass: **0**; question-specific clinical-judgment and learning-objective metadata refined for questions 261–276; option ordering normalized for question 269 without changing its answer key.
-- Reference improvements in this pass: updated question 267 to the 2026 ASH critical-bleeding ITP guideline; updated question 269 to the 2025 Association of Anaesthetists vascular-access guideline; updated question 270 to the AABB TACO bulletin revised March 2026; updated question 276 to ADA Standards of Care—2026; added the clearly labeled KDIGO 2026 AKI/AKD public-review draft to question 263; corrected the AABB reference title and added KDIGO hyperkalemia evidence for question 268.
+- Evidence-reviewed: **300 / 600**
+- Pending evidence review: **300 / 600**
+- Stem or answer-key changes in this pass: **0**; question-specific clinical-judgment and learning-objective metadata refined for questions 261–276 and 386–395, 397–408; question 388 terminology modernized to current high-risk PE classification.
+- Reference improvements in this pass: updated question 267 to the 2026 ASH critical-bleeding ITP guideline; 269 to 2025 vascular-access guidance; 270 to the AABB TACO bulletin revised March 2026; 276 to ADA Standards of Care—2026; added KDIGO 2026 AKI/AKD draft context to 263 and 395; corrected question 268's AABB resource title and added KDIGO hyperkalemia evidence; refreshed questions 386, 388, 389, 391, 392, 394, 398, 406, and 407 to current 2024–2026 guidance.
 - All questions remain draft; this tracker is not release approval.
 
 ## Item-level status
@@ -406,30 +406,30 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0382 | Pending evidence review |
 | CCRN-ADULT-0383 | Pending evidence review |
 | CCRN-ADULT-0384 | Pending evidence review |
-| CCRN-ADULT-0385 | Pending evidence review |
-| CCRN-ADULT-0386 | Pending evidence review |
-| CCRN-ADULT-0387 | Pending evidence review |
-| CCRN-ADULT-0388 | Pending evidence review |
-| CCRN-ADULT-0389 | Pending evidence review |
-| CCRN-ADULT-0390 | Pending evidence review |
-| CCRN-ADULT-0391 | Pending evidence review |
-| CCRN-ADULT-0392 | Pending evidence review |
-| CCRN-ADULT-0393 | Pending evidence review |
-| CCRN-ADULT-0394 | Pending evidence review |
-| CCRN-ADULT-0395 | Pending evidence review |
-| CCRN-ADULT-0396 | Pending evidence review |
-| CCRN-ADULT-0397 | Pending evidence review |
-| CCRN-ADULT-0398 | Pending evidence review |
-| CCRN-ADULT-0399 | Pending evidence review |
-| CCRN-ADULT-0400 | Pending evidence review |
-| CCRN-ADULT-0401 | Pending evidence review |
-| CCRN-ADULT-0402 | Pending evidence review |
-| CCRN-ADULT-0403 | Pending evidence review |
-| CCRN-ADULT-0404 | Pending evidence review |
-| CCRN-ADULT-0405 | Pending evidence review |
-| CCRN-ADULT-0406 | Pending evidence review |
-| CCRN-ADULT-0407 | Pending evidence review |
-| CCRN-ADULT-0408 | Pending evidence review |
+| CCRN-ADULT-0385 | Evidence-reviewed — 2025 International Association of Pancreatology acute-pancreatitis guidance supports recognizing sterile SIRS, avoiding prophylactic antibiotics for sterile inflammation, and monitoring persistent SIRS for organ failure risk; Sepsis-3 distinction retained. |
+| CCRN-ADULT-0386 | Evidence-reviewed — 2026 Surviving Sepsis Campaign explicitly recommends blood cultures as soon as possible and ideally before antimicrobials, with immediate treatment and antibiotics ideally within 1 hour for septic shock; the stem appropriately avoids meaningful treatment delay. |
+| CCRN-ADULT-0387 | Evidence-reviewed — World Allergy Organization 2020 guidance supports IM epinephrine as first-line therapy for anaphylaxis with airway and circulatory support; antihistamines and bronchodilators are adjuncts, not substitutes. |
+| CCRN-ADULT-0388 | Evidence-reviewed — 2026 AHA/ACC acute PE guideline supports risk-stratified escalation and multidisciplinary management for cardiopulmonary failure; terminology updated from 'massive' to high-risk PE with cardiopulmonary failure. |
+| CCRN-ADULT-0389 | Evidence-reviewed — Joint Trauma System 2025 Burn Care CPG supports early airway assessment and securing a definitive airway when inhalation injury and evolving edema are suspected; waiting for stridor is unsafe. |
+| CCRN-ADULT-0390 | Evidence-reviewed — MHAUS crisis guidance supports stopping triggering agents, activating the response, and prompt dantrolene for the characteristic hypermetabolic presentation. |
+| CCRN-ADULT-0391 | Evidence-reviewed — 2025 SCCM heat-stroke guideline recommends active cooling over passive measures and prioritizing methods that rapidly reach target temperature; antipyretics do not treat the hyperthermic emergency. |
+| CCRN-ADULT-0392 | Evidence-reviewed — 2024 Hyponatraemia treatment standard supports prompt 3% hypertonic saline bolus for severe symptomatic hyponatremia with frequent biochemical monitoring and avoidance of rapid normalization. |
+| CCRN-ADULT-0393 | Evidence-reviewed — ISTH DIC guidance supports recognizing consumptive coagulopathy, treating the underlying trigger, and individualizing blood-component therapy to bleeding and procedural context. |
+| CCRN-ADULT-0394 | Evidence-reviewed — EXTRIP methanol recommendations support hemodialysis for severe poisoning with coma, seizures, visual deficits, severe acidosis, or other specified criteria; Ontario Poison Centre 2025 protocol supports fomepizole and toxicology-directed dialysis assessment. |
+| CCRN-ADULT-0395 | Evidence-reviewed — KDIGO AKI guidance supports CRRT rather than intermittent RRT in hemodynamically unstable patients when appropriate; 2026 KDIGO AKI/AKD update remains a public-review draft and is labeled as such. |
+| CCRN-ADULT-0396 | Evidence-reviewed — 2025 GLIM/ASPEN critical-illness malnutrition guidance supports structured assessment of weight loss, intake, muscle loss, and function; National Consensus Project palliative-care guidance supports concurrent palliative care aligned with patient goals. |
+| CCRN-ADULT-0397 | Evidence-reviewed — 2023 ESICM ARDS guidance supports prone positioning in severe ARDS; nursing implementation requires coordinated airway, line, pressure-injury, and hemodynamic safeguards. |
+| CCRN-ADULT-0398 | Evidence-reviewed — 2024 ATS ARDS guideline confirms the retained recommendation for lung-protective tidal volumes and plateau pressure below 30 cm H2O; a current guideline was added alongside the foundational trial. |
+| CCRN-ADULT-0399 | Evidence-reviewed — 2020 Critical Care review supports recognition of dynamic hyperinflation from incomplete exhalation and its hemodynamic effect through reduced venous return. |
+| CCRN-ADULT-0400 | Evidence-reviewed — 2022 SHEA/IDSA/APIC VAP prevention update supports appropriate head-of-bed elevation and oral care and discourages unnecessary routine ventilator-circuit changes. |
+| CCRN-ADULT-0401 | Evidence-reviewed — 2023 European major-bleeding guideline supports monitoring and correcting clinically significant citrate-associated hypocalcemia during massive transfusion while continuing indicated hemorrhage resuscitation. |
+| CCRN-ADULT-0402 | Evidence-reviewed — 2023 European major-bleeding guideline supports active patient warming and warmed resuscitation fluids to prevent hypothermia and coagulopathy during massive transfusion. |
+| CCRN-ADULT-0403 | Evidence-reviewed — AASLD acute-liver-failure guidance supports prompt treatment and close monitoring of hypoglycemia; encephalopathy and coagulopathy warrant urgent specialist escalation. |
+| CCRN-ADULT-0404 | Evidence-reviewed — WSACS consensus definitions and guidance support measuring intra-abdominal pressure when clinical findings suggest abdominal compartment syndrome; the 2013 consensus remains the cited foundational international standard. |
+| CCRN-ADULT-0405 | Evidence-reviewed — KDIGO acute-hyperkalemia consensus supports immediate IV calcium for ECG toxicity followed by potassium-shifting and definitive removal measures. |
+| CCRN-ADULT-0406 | Evidence-reviewed — 2025 British Society for Haematology TLS guideline supersedes the 2015 review and supports risk-adapted hydration, urate-lowering therapy, serial electrolyte/renal monitoring, and escalation for complications. |
+| CCRN-ADULT-0407 | Evidence-reviewed — 2024 NICE NG243 adrenal-insufficiency guideline supports immediate IV/IM hydrocortisone and isotonic saline for suspected adrenal crisis without waiting for confirmatory testing. |
+| CCRN-ADULT-0408 | Evidence-reviewed — Wilderness Medical Society 2019 accidental-hypothermia guidance remains the cited current specialist guidance for gentle handling, controlled rewarming, insulation, and continuous ECG monitoring. |
 | CCRN-ADULT-0409 | Pending evidence review |
 | CCRN-ADULT-0410 | Pending evidence review |
 | CCRN-ADULT-0411 | Pending evidence review |
