@@ -22,7 +22,7 @@ test("integrated CCRN runtime bank contains 600 sequential draft questions", asy
   assert.equal(pulmonaryEdema.taxonomy.subtopic, "Hypertensive emergency with acute pulmonary edema");
   assert.match(pulmonaryEdema.taxonomy.learningObjective, /acute pulmonary edema.*hypertensive target-organ injury/i);
   const stableAvBlock = bank.find(question => question.questionId === "CCRN-ADULT-0041");
-  assert.match(stableAvBlock.clinicalPearl, /perfusion.*continuous ECG.*pacing capability/i);
+  assert.match(stableAvBlock.clinicalPearl, /perfusing patient.*continuous ECG.*pacing capability/i);
   assert.match(stableAvBlock.taxonomy.learningObjective, /perfusing 2:1 AV block/i);
   for (const id of ["CCRN-ADULT-0003", "CCRN-ADULT-0012"]) {
     const question = bank.find(item => item.questionId === id);
