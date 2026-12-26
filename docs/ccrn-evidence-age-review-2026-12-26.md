@@ -74,3 +74,105 @@ Official status sources: https://kdigo.org/guidelines/acute-kidney-injury/ and h
 ## Publisher-status verification update — 2026-12-26
 
 A final count reconciliation against the current runtime bank found 15 KDIGO 2012 AKI references (including `CCRN-ADULT-0418`), four ATS/IDSA 2016 HAP/VAP references (including `CCRN-ADULT-0116`), and five Brain Trauma Foundation fourth-edition references (including `CCRN-ADULT-0284` and `CCRN-ADULT-0304`). The remaining older reference instances total 114. The official IDSA page labels the 2016 HAP/VAP guideline CURRENT; its historical introduction describing the creation of the 2016 update was not interpreted as a new update announcement. BTF still hosts the fourth edition and has separately described a planned fifth edition/living-guideline transition.
+
+
+## Complete older-source inventory reconciliation — 2026-12-26
+
+The ledger was reconciled against the 600-question runtime bank at the reference-instance level. The result is **138 pre-2022 reference instances across 78 unique reference URLs**. The earlier “101 distinct older source records” figure counts distinct metadata identities (organization/title/year/URL combinations); 78 is the distinct-URL count. These are different groupings, not conflicting totals. All 138 older instances now have an explicit verification-basis field; seven previously missing basis labels were reconciled to the existing question-level tracker where the ledger already identified both source identity and claim support as verified there.
+
+- Older instances with verified source identity, claim support, and a currency disposition: **138/138**.
+- Unique older URLs with a documented retained-after-currency-review disposition: **78/78**.
+- Older reference instances lacking a verification-basis label after reconciliation: **0**.
+- Disposition: retain where the reference remains applicable to the precise tested claim, preserve historical foundational trials/definitions where appropriate, and pair with newer guidance when newer recommendations have materially changed. This is not a claim that each URL was newly opened during this pass: the basis column distinguishes prior individual source audits, question-level tracker review, and direct source lookup.
+
+| Year | Source title | Currency disposition | Verification basis | Questions |
+|---:|---|---|---|---|
+| 2006 | Comparison of Two Fluid-Management Strategies in Acute Lung Injury | retained_after_currency_review | prior_individual_source_audit | CCRN-ADULT-0092 |
+| 2009 | Clinical Practice Guidelines for the Diagnosis and Management of Intravascular Catheter-Related Infection | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0209 |
+| 2010 | ANA Principles for Nursing Documentation | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0504 |
+| 2012 | ANA Principles for Delegation | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0497, CCRN-ADULT-0598 |
+| 2012 | Blunt Cardiac Injury, Screening for: Practice Management Guideline | retained_after_currency_review | prior_individual_source_audit | CCRN-ADULT-0054 |
+| 2012 | KDIGO Clinical Practice Guideline for Acute Kidney Injury | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0166, CCRN-ADULT-0167, CCRN-ADULT-0168, CCRN-ADULT-0169, CCRN-ADULT-0174, CCRN-ADULT-0184, CCRN-ADULT-0185, CCRN-ADULT-0218, CCRN-ADULT-0230, CCRN-ADULT-0231, CCRN-ADULT-0245, CCRN-ADULT-0263, CCRN-ADULT-0395, CCRN-ADULT-0418, CCRN-ADULT-0463 |
+| 2013 | Intra-abdominal hypertension and the abdominal compartment syndrome: updated consensus definitions and clinical practice guidelines from the World Society of the Abdominal Compartment Syndrome | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0215, CCRN-ADULT-0248, CCRN-ADULT-0404, CCRN-ADULT-0469 |
+| 2013 | Surgical Wounds: Incision and Surgical Dehiscence Guideline | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0247 |
+| 2014 | Consensus Statement on the Definition and Diagnostic Criteria of Paroxysmal Sympathetic Hyperactivity | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0365 |
+| 2014 | Guidelines for the Treatment of Hypothyroidism | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0255 |
+| 2014 | Guidelines for the Treatment of Hypothyroidism: Prepared by the American Thyroid Association Task Force on Thyroid Hormone Replacement | retained_after_currency_review | direct_source_lookup_2026-12-26 | CCRN-ADULT-0199 |
+| 2014 | IDSA Practice Guidelines for Skin and Soft Tissue Infections | retained_after_currency_review | direct_source_lookup_2026-12-26 | CCRN-ADULT-0219, CCRN-ADULT-0246 |
+| 2014 | Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update | retained_after_currency_review | direct_source_lookup_2026-12-26 | CCRN-ADULT-0210 |
+| 2014 | SAMHSA's Concept of Trauma and Guidance for a Trauma-Informed Approach | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0317 |
+| 2015 | ACMT guidance: Management priorities in salicylate toxicity | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0466, CCRN-ADULT-0476 |
+| 2015 | Consensus Statement on Continuous EEG in Critically Ill Adults and Children, Part I: Indications | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0330, CCRN-ADULT-0362 |
+| 2015 | EXTRIP Workgroup recommendations: Methanol poisoning | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0465 |
+| 2015 | EXTRIP Workgroup: Methanol | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0394 |
+| 2015 | Health Literacy Universal Precautions Toolkit, 2nd Edition | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0320, CCRN-ADULT-0486, CCRN-ADULT-0523, CCRN-ADULT-0547 |
+| 2015 | Management Priorities in Salicylate Toxicity | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0428 |
+| 2016 | 2016 Guidelines for the Management of Thyroid Storm | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0254 |
+| 2016 | Diagnosis and Treatment of Primary Adrenal Insufficiency: An Endocrine Society Clinical Practice Guideline | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0194 |
+| 2016 | Emergency Management of Acute Adrenal Insufficiency (Adrenal Crisis) in Adult Patients | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0155, CCRN-ADULT-0235 |
+| 2016 | Guidelines for the Management of Severe Traumatic Brain Injury, Fourth Edition | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0304 |
+| 2016 | Management of Adults With Hospital-acquired and Ventilator-associated Pneumonia: 2016 Clinical Practice Guidelines | retained_after_currency_review | prior_individual_source_audit | CCRN-ADULT-0086, CCRN-ADULT-0094, CCRN-ADULT-0116, CCRN-ADULT-0140 |
+| 2016 | Practice Guidelines for the Diagnosis and Management of Aspergillosis: 2016 Update by the Infectious Diseases Society of America | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0213 |
+| 2016 | Society for Endocrinology Endocrine Emergency Guidance: Emergency Management of Pituitary Apoplexy | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0333 |
+| 2016 | The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3) | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0385 |
+| 2017 | ATS/CHEST Clinical Practice Guideline: Liberation from Mechanical Ventilation in Critically Ill Adults | retained_after_currency_review | prior_individual_source_audit | CCRN-ADULT-0123, CCRN-ADULT-0147 |
+| 2017 | Guidelines for the Management of Severe Traumatic Brain Injury, Fourth Edition | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0284, CCRN-ADULT-0339, CCRN-ADULT-0364, CCRN-ADULT-0380 |
+| 2017 | Official ERS/ATS Clinical Practice Guidelines: Noninvasive Ventilation for Acute Respiratory Failure | retained_after_currency_review | prior_individual_source_audit | CCRN-ADULT-0100, CCRN-ADULT-0118 |
+| 2017 | Official ERS/ATS Clinical Practice Guidelines: Noninvasive Ventilation for Acute Respiratory Failure | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0410 |
+| 2017 | SHEA/IDSA 2017 Clinical Practice Guideline Update for Clostridium difficile Infection in Adults and Children | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0182, CCRN-ADULT-0241 |
+| 2018 | American Society of Hematology 2018 Guidelines for Management of Venous Thromboembolism: Heparin-Induced Thrombocytopenia | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0158, CCRN-ADULT-0225, CCRN-ADULT-0274 |
+| 2018 | American Thyroid Association statement on postoperative hypoparathyroidism | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0478 |
+| 2018 | Clinical Practice Guideline for Quality Palliative Care, Fourth Edition | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0396 |
+| 2018 | National Consensus Project Clinical Practice Guidelines for Quality Palliative Care, 4th edition | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0495 |
+| 2018 | Society for Endocrinology Clinical Guidance: Inpatient Management of Cranial Diabetes Insipidus | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0154, CCRN-ADULT-0253 |
+| 2018 | Tokyo Guidelines 2018: Initial Management of Acute Biliary Infection and Flowchart for Acute Cholangitis | retained_after_currency_review | direct_source_lookup_2026-12-26 | CCRN-ADULT-0183 |
+| 2019 | A Consensus Redefinition of Transfusion-Related Acute Lung Injury | retained_after_currency_review | prior_individual_source_audit | CCRN-ADULT-0102 |
+| 2019 | Diagnosis and Management of Adults with Community-acquired Pneumonia: An Official Clinical Practice Guideline of the American Thoracic Society and Infectious Diseases Society of America | retained_after_currency_review | prior_individual_source_audit | CCRN-ADULT-0095 |
+| 2019 | Diagnosis and Management of Guillain–Barré Syndrome in Ten Steps | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0378 |
+| 2019 | Evaluation and Management of Obesity Hypoventilation Syndrome: An Official American Thoracic Society Clinical Practice Guideline | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0410 |
+| 2019 | KDOQI Clinical Practice Guideline for Vascular Access: 2019 Update | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0264 |
+| 2019 | Management of acute promyelocytic leukemia: updated recommendations from an expert panel of the European LeukemiaNet | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0226 |
+| 2019 | Revised International Surveillance Case Definition of Transfusion-Associated Circulatory Overload: A Classification Agreement Validation Study | retained_after_currency_review | direct_source_lookup_2026-12-26 | CCRN-ADULT-0234 |
+| 2019 | Wilderness Medical Society accidental hypothermia guideline update | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0408, CCRN-ADULT-0459 |
+| 2020 | 2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0171 |
+| 2020 | Acute Hyperkalemia in the Emergency Department: A Summary from a KDIGO Conference | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0196, CCRN-ADULT-0268, CCRN-ADULT-0271, CCRN-ADULT-0473 |
+| 2020 | Acute hyperkalemia in the emergency department: a summary from a Kidney Disease: Improving Global Outcomes conference | retained_after_currency_review | prior_individual_source_audit | CCRN-ADULT-0035 |
+| 2020 | American Society of Hematology 2020 guidelines for sickle cell disease: transfusion support | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0191, CCRN-ADULT-0240 |
+| 2020 | ASPEN Consensus Recommendations for Refeeding Syndrome | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0220 |
+| 2020 | International Consensus Guidance for Management of Myasthenia Gravis | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0282, CCRN-ADULT-0358 |
+| 2020 | International Recommendations on the Diagnosis and Treatment of Acquired Hemophilia A | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0258 |
+| 2020 | ISTH Guidelines for the Diagnosis of Thrombotic Thrombocytopenic Purpura | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0179, CCRN-ADULT-0192, CCRN-ADULT-0239 |
+| 2020 | KDIGO Controversies Conference: Acute hyperkalemia | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0405, CCRN-ADULT-0425 |
+| 2020 | Management of opioid analgesic overdose | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0426, CCRN-ADULT-0474 |
+| 2020 | Mechanical ventilation in obstructive lung disease | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0399 |
+| 2020 | Regional Citrate Anticoagulation in Continuous Renal Replacement Therapy: A Systematic Review and Meta-analysis | retained_after_currency_review | direct_source_lookup_2026-12-26 | CCRN-ADULT-0208 |
+| 2020 | SCAI Expert Consensus Statement Update on Best Practices for Transradial Angiography and Intervention | retained_after_currency_review | prior_individual_source_audit | CCRN-ADULT-0062 |
+| 2020 | The ASAM Clinical Practice Guideline on Alcohol Withdrawal Management | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0300, CCRN-ADULT-0316, CCRN-ADULT-0342, CCRN-ADULT-0366 |
+| 2020 | The ASAM Clinical Practice Guideline on Alcohol Withdrawal Management | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0356 |
+| 2020 | World Allergy Organization anaphylaxis guidance 2020 | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0423, CCRN-ADULT-0454, CCRN-ADULT-0471 |
+| 2021 | 2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure | retained_after_currency_review | prior_individual_source_audit | CCRN-ADULT-0007 |
+| 2021 | AACN Standards for Establishing and Sustaining Healthy Work Environments | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0515, CCRN-ADULT-0564 |
+| 2021 | ACG Clinical Guideline: Upper Gastrointestinal and Ulcer Bleeding | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0160, CCRN-ADULT-0171, CCRN-ADULT-0261 |
+| 2021 | ACG Clinical Guideline: Upper Gastrointestinal and Ulcer Bleeding | retained_after_currency_review | direct_source_lookup_2026-12-26 | CCRN-ADULT-0214 |
+| 2021 | Acute abdomen in the immunocompromised patient: WSES, SIS-E, WSIS, AAST, and GAIS guidelines | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0190 |
+| 2021 | Autonomic Dysreflexia: Clinical Practice Guideline | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0278, CCRN-ADULT-0327 |
+| 2021 | Care of Adult Patients in Acute Care Facilities With a Tracheostomy: Clinical Practice Guide | retained_after_currency_review | prior_individual_source_audit | CCRN-ADULT-0108 |
+| 2021 | Diagnosis, Evaluation, and Management of Ascites, Spontaneous Bacterial Peritonitis and Hepatorenal Syndrome: 2021 Practice Guidance | retained_after_currency_review | direct_source_lookup_2026-12-26 | CCRN-ADULT-0198, CCRN-ADULT-0251 |
+| 2021 | Disseminated Intravascular Coagulation: An Update on Pathogenesis, Diagnosis, and Treatment | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0266, CCRN-ADULT-0421, CCRN-ADULT-0460 |
+| 2021 | ELSO General Guidelines for All ECLS Cases | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0467 |
+| 2021 | ELSO Guidelines for Adult and Pediatric Extracorporeal Membrane Oxygenation Circuits | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0445 |
+| 2021 | Evaluation and Management of Autonomic Dysreflexia and Other Autonomic Dysfunctions | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0376 |
+| 2021 | Extracorporeal Cardiopulmonary Resuscitation in Adults: Interim Guideline Consensus Statement From the Extracorporeal Life Support Organization | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0444 |
+| 2021 | International Consensus Guidance for Management of Myasthenia Gravis: 2021 Update | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0282, CCRN-ADULT-0292, CCRN-ADULT-0329, CCRN-ADULT-0349, CCRN-ADULT-0377 |
+| 2021 | Recommendations for Diagnosis and Treatment of Methemoglobinemia | retained_after_currency_review | prior_individual_source_audit | CCRN-ADULT-0114 |
+
+### Current update watchlist
+
+- **KDIGO AKI/AKD:** 15 item citations remain linked to the published 2012 AKI guideline. KDIGO's public-review AKI/AKD document is a draft titled the 2027 guideline, dated March 2026. It is not a final guideline and was not substituted for the published 2012 standard. Reconcile these items when the final guideline is published.
+- **HAP/VAP:** Four citations remain linked to the IDSA-designated current 2016 HAP/VAP guideline. Track the planned 2027 Q4 update; the 2022 prevention bundle is not a treatment-guideline replacement.
+- **Severe TBI:** Five reference instances retain the currently hosted Brain Trauma Foundation fourth edition while the living-guideline/fifth-edition work remains a watch item.
+- **CAP:** The 2019 ATS/IDSA source remains for recommendations not covered by the focused 2026 ATS update; the 2026 source was added where it directly informs the item.
+- **IDSA catheter-related infection:** The 2009 guideline remains a historical/current source while the update process is monitored; do not infer an updated final guideline from draft activity.
+- **ATA thyroid guidance:** The official ATA index continues to list the 2014 hypothyroidism and 2016 hyperthyroidism guidelines; retain for the specific adult thyroid claims while checking the ATA index periodically.
+
+The ledger remains synchronized to the 600-item bank. This inventory closes the accounting gap for older CCRN references, but it does not turn draft question status into learner-release approval. The bank remains draft pending final integrated validation and owner release decision.
