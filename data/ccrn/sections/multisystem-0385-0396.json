@@ -83,11 +83,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Delay antibiotics until culture results are finalized."
+          "text": "Obtain cultures promptly before antibiotics if this causes no substantial delay, then administer antibiotics immediately."
         },
         {
           "id": "B",
-          "text": "Obtain cultures promptly before antibiotics if this causes no substantial delay, then administer antibiotics immediately."
+          "text": "Delay antibiotics until culture results are finalized."
         },
         {
           "id": "C",
@@ -98,12 +98,12 @@
           "text": "Collect cultures only after the first antibiotic dose."
         }
       ],
-      "correctOptionId": "B",
+      "correctOptionId": "A",
       "rationale": {
         "correctAnswer": "Cultures should be obtained before antibiotics when feasible, but treatment must not be meaningfully delayed in shock.",
         "distractors": [
           {
-            "optionId": "A",
+            "optionId": "B",
             "whyIncorrect": "Waiting for final results can dangerously delay antimicrobial treatment."
           },
           {
@@ -221,18 +221,18 @@
         },
         {
           "id": "B",
-          "text": "Give a large fluid bolus without reassessing right ventricular function."
+          "text": "Activate the emergency PE response and anticipate urgent reperfusion assessment while supporting oxygenation and hemodynamics."
         },
         {
           "id": "C",
-          "text": "Wait for CT pulmonary angiography before activating the response."
+          "text": "Give a large fluid bolus without reassessing right ventricular function."
         },
         {
           "id": "D",
-          "text": "Activate the emergency PE response and anticipate urgent reperfusion assessment while supporting oxygenation and hemodynamics."
+          "text": "Wait for CT pulmonary angiography before activating the response."
         }
       ],
-      "correctOptionId": "D",
+      "correctOptionId": "B",
       "rationale": {
         "correctAnswer": "High-risk PE with shock requires immediate multidisciplinary evaluation for reperfusion options.",
         "distractors": [
@@ -241,11 +241,11 @@
             "whyIncorrect": "Ambulation is unsafe in hemodynamic instability and does not treat acute obstructive shock."
           },
           {
-            "optionId": "B",
+            "optionId": "C",
             "whyIncorrect": "Excessive fluid can worsen RV dilation and output; support must be individualized."
           },
           {
-            "optionId": "C",
+            "optionId": "D",
             "whyIncorrect": "In an unstable patient, bedside findings and clinical context may justify urgent action without delaying for transport imaging."
           }
         ]
@@ -288,18 +288,18 @@
         },
         {
           "id": "B",
-          "text": "Administer oral fluids to soothe the throat."
+          "text": "Urgently assess and secure the airway early with experienced support."
         },
         {
           "id": "C",
-          "text": "Urgently assess and secure the airway early with experienced support."
+          "text": "Administer oral fluids to soothe the throat."
         },
         {
           "id": "D",
           "text": "Apply topical burn cream before airway assessment."
         }
       ],
-      "correctOptionId": "C",
+      "correctOptionId": "B",
       "rationale": {
         "correctAnswer": "Enclosed-space exposure, soot, hoarseness, and facial burns suggest inhalation injury with evolving edema; early airway planning is critical.",
         "distractors": [
@@ -308,7 +308,7 @@
             "whyIncorrect": "Stridor is a late sign; progressive airway edema can make later intubation difficult."
           },
           {
-            "optionId": "B",
+            "optionId": "C",
             "whyIncorrect": "Oral intake is unsafe with evolving airway compromise and possible need for intubation."
           },
           {
@@ -418,11 +418,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Give an antipyretic and reassess in one hour."
+          "text": "Begin rapid active cooling while supporting airway, circulation, and continuous temperature monitoring."
         },
         {
           "id": "B",
-          "text": "Begin rapid active cooling while supporting airway, circulation, and continuous temperature monitoring."
+          "text": "Give an antipyretic and reassess in one hour."
         },
         {
           "id": "C",
@@ -433,12 +433,12 @@
           "text": "Wait for laboratory confirmation of rhabdomyolysis before cooling."
         }
       ],
-      "correctOptionId": "B",
+      "correctOptionId": "A",
       "rationale": {
         "correctAnswer": "Exertional heat stroke is a time-critical emergency; rapid cooling reduces duration of severe hyperthermia and organ injury.",
         "distractors": [
           {
-            "optionId": "A",
+            "optionId": "B",
             "whyIncorrect": "Antipyretics do not correct thermoregulatory failure in heat stroke and delay effective cooling."
           },
           {
@@ -489,18 +489,18 @@
         },
         {
           "id": "B",
-          "text": "Infuse hypotonic fluid to protect the brain."
+          "text": "Administer prescribed hypertonic 3% saline bolus with close sodium and neurologic monitoring."
         },
         {
           "id": "C",
-          "text": "Correct sodium to normal within one hour."
+          "text": "Infuse hypotonic fluid to protect the brain."
         },
         {
           "id": "D",
-          "text": "Administer prescribed hypertonic 3% saline bolus with close sodium and neurologic monitoring."
+          "text": "Correct sodium to normal within one hour."
         }
       ],
-      "correctOptionId": "D",
+      "correctOptionId": "B",
       "rationale": {
         "correctAnswer": "Severe symptomatic hyponatremia with seizure requires prompt controlled hypertonic saline to reduce cerebral edema.",
         "distractors": [
@@ -509,11 +509,11 @@
             "whyIncorrect": "Fluid restriction alone is too slow for a life-threatening neurologic manifestation."
           },
           {
-            "optionId": "B",
+            "optionId": "C",
             "whyIncorrect": "Hypotonic fluid worsens hyponatremia and cerebral edema."
           },
           {
-            "optionId": "C",
+            "optionId": "D",
             "whyIncorrect": "Overly rapid correction risks osmotic demyelination; initial treatment targets a controlled early rise."
           }
         ]
@@ -552,35 +552,35 @@
       "options": [
         {
           "id": "A",
-          "text": "Suspect DIC, urgently communicate findings, treat the underlying cause, and anticipate targeted component support for bleeding or procedures."
-        },
-        {
-          "id": "B",
           "text": "Assume isolated dilutional thrombocytopenia and continue invasive procedures."
         },
         {
-          "id": "C",
+          "id": "B",
           "text": "Administer prophylactic anticoagulation without assessing bleeding."
         },
         {
-          "id": "D",
+          "id": "C",
           "text": "Give vitamin K as the only treatment."
+        },
+        {
+          "id": "D",
+          "text": "Suspect DIC, urgently communicate findings, treat the underlying cause, and anticipate targeted component support for bleeding or procedures."
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "D",
       "rationale": {
         "correctAnswer": "DIC causes systemic coagulation activation with consumption of platelets and factors; treat the trigger and guide component therapy by bleeding and clinical context.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "The combined coagulation abnormalities and bleeding suggest consumptive coagulopathy, increasing procedural risk."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "Anticoagulation decisions in DIC require individualized assessment; active bleeding changes priorities."
           },
           {
-            "optionId": "D",
+            "optionId": "C",
             "whyIncorrect": "Vitamin K alone does not correct the systemic consumptive process or treat sepsis."
           }
         ]
@@ -694,14 +694,14 @@
         },
         {
           "id": "C",
-          "text": "Continuous renal replacement therapy, allowing slower fluid and solute shifts in an unstable patient."
+          "text": "Administer potassium empirically before selecting a modality."
         },
         {
           "id": "D",
-          "text": "Administer potassium empirically before selecting a modality."
+          "text": "Continuous renal replacement therapy, allowing slower fluid and solute shifts in an unstable patient."
         }
       ],
-      "correctOptionId": "C",
+      "correctOptionId": "D",
       "rationale": {
         "correctAnswer": "CRRT permits gradual fluid removal and solute control and is often better tolerated with significant hemodynamic instability.",
         "distractors": [
@@ -714,7 +714,7 @@
             "whyIncorrect": "Ongoing life-threatening electrolyte, acid-base, or volume problems may still require renal support."
           },
           {
-            "optionId": "D",
+            "optionId": "C",
             "whyIncorrect": "Electrolyte replacement must be guided by measured levels and the selected therapy."
           }
         ]
@@ -753,35 +753,35 @@
       "options": [
         {
           "id": "A",
-          "text": "Withhold opioids because they are used only for pain."
+          "text": "Assess distress, use prescribed opioid therapy and nonpharmacologic measures, and communicate response with patient and family."
         },
         {
           "id": "B",
-          "text": "Insist on invasive ventilation regardless of stated goals."
+          "text": "Withhold opioids because they are used only for pain."
         },
         {
           "id": "C",
-          "text": "Avoid discussing symptom relief until oxygen saturation is normal."
+          "text": "Insist on invasive ventilation regardless of stated goals."
         },
         {
           "id": "D",
-          "text": "Assess distress, use prescribed opioid therapy and nonpharmacologic measures, and communicate response with patient and family."
+          "text": "Avoid discussing symptom relief until oxygen saturation is normal."
         }
       ],
-      "correctOptionId": "D",
+      "correctOptionId": "A",
       "rationale": {
         "correctAnswer": "Symptom-directed care and shared decision-making align interventions with patient goals. ",
         "distractors": [
           {
-            "optionId": "A",
+            "optionId": "B",
             "whyIncorrect": "Opioids can relieve refractory dyspnea when carefully titrated to comfort; positioning, airflow, and support may help."
           },
           {
-            "optionId": "B",
+            "optionId": "C",
             "whyIncorrect": "Treatment should reflect informed patient preferences and agreed goals of care."
           },
           {
-            "optionId": "C",
+            "optionId": "D",
             "whyIncorrect": "Dyspnea is subjective; symptom management should not depend solely on oxygen saturation."
           }
         ]
