@@ -212,49 +212,49 @@
     {
       "questionId": "CCRN-ADULT-0040",
       "number": 40,
-      "title": "Atrial fibrillation with rapid ventricular response and shock",
-      "stem": "A patient with persistent atrial fibrillation develops a ventricular rate of 180/min, chest pressure, cool extremities, and a blood pressure of 76/42 mm Hg. The patient is awake but increasingly restless. What is the priority intervention?",
+      "title": "Elective cardioversion planning for atrial fibrillation of uncertain duration",
+      "stem": "A hemodynamically stable patient has persistent atrial fibrillation of uncertain duration, likely more than 48 hours. The cardiology team is considering elective cardioversion. The patient has not been receiving therapeutic anticoagulation. Which plan best reduces pericardioversion thromboembolic risk?",
       "options": [
         {
           "id": "A",
-          "text": "Prepare for immediate synchronized cardioversion because the tachyarrhythmia is causing hemodynamic instability"
+          "text": "Proceed with cardioversion immediately because the patient is currently stable"
         },
         {
           "id": "B",
-          "text": "Give oral rate-control medication and reassess in one hour"
+          "text": "Administer aspirin alone and proceed without further assessment"
         },
         {
           "id": "C",
-          "text": "Attempt vagal maneuvers as definitive treatment"
+          "text": "Establish therapeutic anticoagulation for at least 3 weeks or use imaging to exclude intracardiac thrombus before elective cardioversion, then continue anticoagulation for at least 4 weeks afterward"
         },
         {
           "id": "D",
-          "text": "Delay intervention until anticoagulation has been therapeutic for several weeks"
+          "text": "Defer all anticoagulation until 30 days after cardioversion"
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "C",
       "rationale": {
-        "correctAnswer": "Hypotension, ischemic symptoms, and impaired perfusion indicate unstable AF with rapid ventricular response. Immediate synchronized cardioversion is indicated when the arrhythmia is causing instability. Anticoagulation considerations remain important but must not delay emergency stabilization.",
+        "correctAnswer": "For atrial fibrillation lasting at least 48 hours or of uncertain duration, elective cardioversion should be preceded by at least 3 weeks of uninterrupted therapeutic anticoagulation or imaging to exclude intracardiac thrombus. Therapeutic anticoagulation should be established before cardioversion and continued for at least 4 weeks afterward. This applies to electrical and pharmacologic cardioversion. If the patient becomes hemodynamically unstable because of AF, emergency cardioversion should not be delayed for this elective pathway; anticoagulation is addressed concurrently as appropriate.",
         "distractors": [
           {
-            "optionId": "B",
-            "whyIncorrect": "Oral medication has an inadequate onset for shock and delays definitive treatment."
+            "optionId": "A",
+            "whyIncorrect": "Hemodynamic stability permits a deliberate thromboembolism-prevention strategy; immediate elective cardioversion without anticoagulation or thrombus-excluding imaging is unsafe when AF duration is at least 48 hours or uncertain."
           },
           {
-            "optionId": "C",
-            "whyIncorrect": "Vagal maneuvers are not reliable definitive therapy for AF and are inappropriate as a delay in an unstable patient."
+            "optionId": "B",
+            "whyIncorrect": "Aspirin is not an adequate substitute for therapeutic anticoagulation or imaging to exclude atrial thrombus before elective cardioversion."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "The need for emergency cardioversion is driven by instability; anticoagulation and thromboembolic-risk management are addressed concurrently as clinically appropriate."
+            "whyIncorrect": "Anticoagulation must be established before cardioversion and continued afterward; waiting until after the procedure leaves the patient exposed to pericardioversion thromboembolism."
           }
         ]
       },
-      "clinicalPearl": "Treat the unstable patient, not the monitor number: AF with shock or ischemia requires urgent synchronized cardioversion.",
+      "clinicalPearl": "For AF lasting at least 48 hours or of uncertain duration, use 3 weeks of therapeutic anticoagulation or imaging to exclude intracardiac thrombus before elective cardioversion; continue anticoagulation for at least 4 weeks afterward.",
       "references": [
         {
           "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
-          "organization": "ACC/AHA/ACCP/HRS",
+          "organization": "American College of Cardiology/American Heart Association/ACCP/Heart Rhythm Society",
           "year": 2023,
           "url": "https://doi.org/10.1161/CIR.0000000000001193"
         }
@@ -263,8 +263,8 @@
         "subjectId": "cardiovascular",
         "subtopic": "Atrial fibrillation",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize atrial fibrillation causing hemodynamic instability and prioritize synchronized cardioversion.",
-        "learningObjective": "Identify atrial fibrillation with rapid ventricular response as the cause of shock and prepare for immediate synchronized cardioversion."
+        "clinicalJudgment": "Apply thromboembolism prevention to elective rhythm conversion",
+        "learningObjective": "Select guideline-directed anticoagulation or imaging before elective cardioversion for stable atrial fibrillation lasting at least 48 hours or of uncertain duration, and continue anticoagulation afterward."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
