@@ -1,0 +1,792 @@
+{
+  "sectionId": "musculoskeletal-neurological-behavioral",
+  "sectionLabel": "Musculoskeletal, Neurological, and Behavioral/Psychosocial",
+  "targetQuestions": 108,
+  "completedQuestions": 36,
+  "questionRange": {
+    "start": 301,
+    "end": 312
+  },
+  "questions": [
+    {
+      "questionId": "CCRN-ADULT-0301",
+      "number": 301,
+      "title": "Bacterial meningitis with acute neurologic deterioration",
+      "stem": "An adult being treated for suspected bacterial meningitis becomes difficult to arouse and develops a new unequal pupil size. What is the priority response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Escalate immediately for airway and neurologic stabilization and urgent evaluation for intracranial complications"
+        },
+        {
+          "id": "B",
+          "text": "Proceed with a routine lumbar puncture before reassessing the patient"
+        },
+        {
+          "id": "C",
+          "text": "Place the patient flat and encourage coughing"
+        },
+        {
+          "id": "D",
+          "text": "Delay antimicrobial treatment until alertness improves"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "A declining level of consciousness and new pupillary asymmetry may indicate raised intracranial pressure or impending herniation. Stabilize airway and circulation, urgently notify the treating team, and obtain appropriate emergency evaluation. Diagnostic procedures such as lumbar puncture may be unsafe when mass effect is suspected, and time-critical antimicrobial therapy should not be unnecessarily delayed.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Lumbar puncture may be unsafe when findings suggest mass effect or raised intracranial pressure; urgent stabilization and assessment come first."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Flat positioning and coughing can impair cerebral venous drainage or increase intracranial pressure."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Suspected bacterial meningitis requires timely antimicrobial therapy; waiting for improved alertness is unsafe."
+          }
+        ]
+      },
+      "clinicalPearl": "New pupillary asymmetry or declining consciousness in meningitis is a neurologic emergency.",
+      "references": [
+        {
+          "title": "Clinical Practice Guidelines for the Management of Bacterial Meningitis",
+          "organization": "Infectious Diseases Society of America",
+          "year": 2017,
+          "url": "https://doi.org/10.1093/cid/ciw861"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "bacterial meningitis with possible raised intracranial pressure",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize neurologic deterioration and prioritize stabilization and urgent escalation."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0302",
+      "number": 302,
+      "title": "Acute stroke and time-critical reperfusion assessment",
+      "stem": "A patient arrives with disabling focal neurologic deficits and may be within a reperfusion-treatment window. Which action best supports timely treatment evaluation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wait to see whether the deficits resolve spontaneously"
+        },
+        {
+          "id": "B",
+          "text": "Rapidly establish last-known-well time, check point-of-care glucose, obtain emergent brain imaging, and activate the stroke team"
+        },
+        {
+          "id": "C",
+          "text": "Administer aspirin before intracranial imaging"
+        },
+        {
+          "id": "D",
+          "text": "Rapidly lower blood pressure to a normal value in every patient"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Acute stroke evaluation depends on rapid determination of last-known-well, glucose assessment, emergent brain imaging, and stroke-team activation. Imaging distinguishes ischemic from hemorrhagic stroke and supports timely assessment for reperfusion eligibility. Avoid interventions that delay imaging or reduce cerebral perfusion without a specific indication.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Waiting for spontaneous resolution wastes time and may forfeit eligibility for time-sensitive treatment."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Antiplatelet therapy is generally withheld until intracranial hemorrhage is excluded and reperfusion eligibility is determined."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Rapid blood-pressure reduction is not appropriate for every acute ischemic stroke patient and may impair cerebral perfusion."
+          }
+        ]
+      },
+      "clinicalPearl": "Record last-known-well and activate the stroke pathway immediately; time-sensitive imaging guides treatment.",
+      "references": [
+        {
+          "title": "Guidelines for the Early Management of Patients With Acute Ischemic Stroke",
+          "organization": "American Heart Association/American Stroke Association",
+          "year": 2019,
+          "url": "https://doi.org/10.1161/STR.0000000000000211"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "acute ischemic stroke workflow",
+        "difficulty": "hard",
+        "clinicalJudgment": "Prioritize time-critical stroke assessment while avoiding delays and unnecessary perfusion reduction."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0303",
+      "number": 303,
+      "title": "Convulsive seizure with airway compromise",
+      "stem": "A patient has ongoing generalized convulsions, copious oral secretions, and falling oxygen saturation. What should the nurse prioritize while emergency seizure treatment is prepared?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Insert a tongue blade to prevent biting"
+        },
+        {
+          "id": "B",
+          "text": "Forcefully restrain all extremities"
+        },
+        {
+          "id": "C",
+          "text": "Protect from injury, support airway positioning when feasible, provide oxygen and suction, and summon emergency support"
+        },
+        {
+          "id": "D",
+          "text": "Give oral fluids to prevent dehydration"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "During active convulsions, protect the patient from injury, support oxygenation and airway patency, and suction secretions when needed. Prepare for rapid pharmacologic seizure treatment and escalation. Never place objects in the mouth or forcibly restrain the patient; both actions can cause harm.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Objects should never be placed in the mouth during a seizure because they can cause oral injury or airway obstruction."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Forceful restraint can cause musculoskeletal injury and does not stop seizure activity."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Oral intake is unsafe during active convulsions because of aspiration risk."
+          }
+        ]
+      },
+      "clinicalPearl": "Protect airway and prevent injury during a seizure; do not place anything in the patient's mouth.",
+      "references": [
+        {
+          "title": "Seizure First Aid",
+          "organization": "Epilepsy Foundation",
+          "year": 2024,
+          "url": "https://www.epilepsy.com/recognition/seizure-first-aid"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "seizure first aid and airway protection",
+        "difficulty": "hard",
+        "clinicalJudgment": "Prioritize airway support and injury prevention during active convulsions."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0304",
+      "number": 304,
+      "title": "Severe traumatic brain injury with hypotension",
+      "stem": "A patient with severe traumatic brain injury has a systolic blood pressure of 82 mm Hg after transfer from the scene. Which principle is most important?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Accept hypotension to reduce cerebral edema"
+        },
+        {
+          "id": "B",
+          "text": "Use prophylactic hyperventilation to compensate for low blood pressure"
+        },
+        {
+          "id": "C",
+          "text": "Delay hemodynamic intervention until intracranial pressure monitoring is placed"
+        },
+        {
+          "id": "D",
+          "text": "Promptly identify and treat the cause of hypotension while maintaining adequate cerebral perfusion"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Hypotension after severe traumatic brain injury is associated with secondary brain injury and worse outcomes. Promptly identify causes such as hemorrhage and restore adequate systemic perfusion while avoiding hypoxia. Hemodynamic resuscitation must not wait for placement of an intracranial pressure monitor.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Hypotension lowers cerebral perfusion pressure and can worsen ischemic secondary injury."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Prophylactic hyperventilation can reduce cerebral blood flow and is not a substitute for restoring systemic perfusion."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Hemodynamic stabilization is urgent and should not be delayed until an invasive monitor is placed."
+          }
+        ]
+      },
+      "clinicalPearl": "Prevent hypotension and hypoxia after severe TBI to reduce secondary brain injury.",
+      "references": [
+        {
+          "title": "Guidelines for the Management of Severe Traumatic Brain Injury, Fourth Edition",
+          "organization": "Brain Trauma Foundation",
+          "year": 2016,
+          "url": "https://braintrauma.org/coma/guidelines"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "prevention of secondary brain injury after TBI",
+        "difficulty": "hard",
+        "clinicalJudgment": "Identify hypotension as a modifiable cause of secondary cerebral injury."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0305",
+      "number": 305,
+      "title": "Acute delirium after a medication change",
+      "stem": "An ICU patient develops acute agitation, tremor, and visual hallucinations after a recent medication change. Which action is most appropriate initially?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assume ICU delirium and make no medication changes"
+        },
+        {
+          "id": "B",
+          "text": "Reconcile medications and assess for toxicity, withdrawal, and metabolic or infectious causes"
+        },
+        {
+          "id": "C",
+          "text": "Start long-term antipsychotic therapy without evaluation"
+        },
+        {
+          "id": "D",
+          "text": "Use deep sedation to prevent further assessment"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Acute mental-status change requires evaluation for reversible causes, including newly started or stopped medications, withdrawal syndromes, metabolic derangements, infection, hypoxemia, and pain. Medication reconciliation and targeted assessment guide treatment. Sedating the patient without evaluating the cause may obscure deterioration and worsen delirium.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Delirium is a syndrome rather than a complete explanation; medication-related and other reversible causes must be assessed."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Long-term antipsychotic treatment is not a default response and does not address underlying causes."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Deep sedation can obscure assessment and contribute to delirium; it is not an initial diagnostic strategy."
+          }
+        ]
+      },
+      "clinicalPearl": "For acute agitation and confusion, look for medication effects, withdrawal, and other reversible causes.",
+      "references": [
+        {
+          "title": "Clinical Practice Guidelines for the Prevention and Management of Pain, Agitation/Sedation, Delirium, Immobility, and Sleep Disruption in Adult Patients in the ICU",
+          "organization": "Society of Critical Care Medicine",
+          "year": 2018,
+          "url": "https://doi.org/10.1097/CCM.0000000000003299"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "medication-associated delirium and withdrawal",
+        "difficulty": "hard",
+        "clinicalJudgment": "Investigate medication changes and reversible causes before treating agitation symptomatically."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0306",
+      "number": 306,
+      "title": "Spinal cord injury with new abdominal distention",
+      "stem": "A patient with a high thoracic spinal cord injury develops new abdominal distention, absent bowel sounds, and increasing discomfort. Which assessment is most important?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assess bowel and bladder function and evaluate for ileus, urinary retention, and other acute abdominal causes"
+        },
+        {
+          "id": "B",
+          "text": "Assume the symptoms are expected and defer assessment"
+        },
+        {
+          "id": "C",
+          "text": "Encourage unrestricted oral intake"
+        },
+        {
+          "id": "D",
+          "text": "Administer an antidiarrheal medication"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Spinal cord injury can impair autonomic bowel and bladder function, but new abdominal distention and absent bowel sounds require assessment for ileus, constipation, urinary retention, obstruction, and other acute pathology. Review medications, assess abdominal findings and bladder status, and escalate concerning changes rather than attributing them to the baseline injury.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "New abdominal symptoms require assessment and should not be dismissed as an expected consequence of spinal cord injury."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Unrestricted oral intake may be inappropriate when ileus or obstruction is possible."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "An antidiarrheal does not address distention or absent bowel sounds and may worsen some causes."
+          }
+        ]
+      },
+      "clinicalPearl": "New abdominal findings after spinal cord injury warrant bowel, bladder, medication, and acute pathology assessment.",
+      "references": [
+        {
+          "title": "Spinal Cord Injury",
+          "organization": "StatPearls",
+          "year": 2024,
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK560721/"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "autonomic bowel and bladder complications after spinal cord injury",
+        "difficulty": "hard",
+        "clinicalJudgment": "Assess autonomic complications without overlooking new abdominal pathology."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0307",
+      "number": 307,
+      "title": "Guillain-Barré syndrome with bulbar weakness",
+      "stem": "A patient with Guillain-Barré syndrome develops a nasal voice, difficulty swallowing, weak cough, and pooling secretions. What is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Offer thin liquids to test swallowing"
+        },
+        {
+          "id": "B",
+          "text": "Wait until oxygen saturation falls below 90%"
+        },
+        {
+          "id": "C",
+          "text": "Place the patient flat to reduce aspiration"
+        },
+        {
+          "id": "D",
+          "text": "Request urgent airway and respiratory evaluation because bulbar dysfunction threatens airway protection"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Bulbar weakness impairs swallowing and cough, increasing aspiration risk and signaling possible progression of neuromuscular respiratory failure. Prompt airway assessment, aspiration precautions, and serial respiratory mechanics are required. Hypoxemia is a late sign; early airway planning may be safer than emergency intervention after decompensation.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Oral liquids are unsafe when dysphagia and poor airway protection are suspected."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Hypoxemia is a late sign and should not be awaited in progressive neuromuscular failure."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Flat positioning can increase aspiration risk and does not correct bulbar weakness."
+          }
+        ]
+      },
+      "clinicalPearl": "Escalate for bulbar weakness before hypoxemia or overt respiratory arrest develops.",
+      "references": [
+        {
+          "title": "Diagnosis and management of Guillain–Barré syndrome in ten steps",
+          "organization": "Nature Reviews Neurology",
+          "year": 2019,
+          "url": "https://doi.org/10.1038/s41582-019-0250-9"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "GBS bulbar dysfunction and airway protection",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize threatened airway protection and impending neuromuscular respiratory failure."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0308",
+      "number": 308,
+      "title": "Reperfusion-associated acute compartment syndrome",
+      "stem": "A patient undergoes revascularization after acute limb ischemia and then develops increasing calf pain, tense swelling, and pain with passive stretch. What is the best response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Document expected postoperative pain and reassess in four hours"
+        },
+        {
+          "id": "B",
+          "text": "Apply a tight compression wrap"
+        },
+        {
+          "id": "C",
+          "text": "Treat as possible acute compartment syndrome and obtain immediate surgical assessment"
+        },
+        {
+          "id": "D",
+          "text": "Elevate the limb well above the level of the heart"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Reperfusion can cause tissue edema and acute compartment syndrome. New disproportionate pain, tense compartments, and pain with passive stretch warrant immediate surgical assessment. Distal pulses may remain present and should not reassure the team; constrictive dressings should be addressed and the limb maintained near heart level while escalating.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Waiting several hours risks irreversible muscle and nerve injury."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "External compression can worsen compartment pressure."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Excessive elevation may reduce perfusion pressure and does not treat rising compartment pressure."
+          }
+        ]
+      },
+      "clinicalPearl": "New pain and tense swelling after revascularization require urgent evaluation for compartment syndrome.",
+      "references": [
+        {
+          "title": "Management of Acute Compartment Syndrome Clinical Practice Guideline",
+          "organization": "American Academy of Orthopaedic Surgeons",
+          "year": 2025,
+          "url": "https://www.aaos.org/acs-cpg"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "reperfusion-associated compartment syndrome",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize compartment syndrome after reperfusion and initiate urgent surgical escalation."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0309",
+      "number": 309,
+      "title": "ICU-acquired weakness and difficult ventilator liberation",
+      "stem": "A patient recovering from prolonged sepsis and mechanical ventilation has symmetric limb weakness and difficulty weaning from the ventilator. Which interpretation is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Consider ICU-acquired weakness, including critical illness polyneuropathy or myopathy, while evaluating other reversible causes"
+        },
+        {
+          "id": "B",
+          "text": "Assume the weakness is intentional noncooperation"
+        },
+        {
+          "id": "C",
+          "text": "Diagnose a new stroke without neurologic assessment"
+        },
+        {
+          "id": "D",
+          "text": "Stop mobilization permanently"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Critical illness polyneuropathy and myopathy can follow severe sepsis and prolonged critical illness, causing diffuse weakness and difficulty weaning. Assess strength and neurologic pattern, review sedation and metabolic factors, evaluate competing diagnoses, and support early rehabilitation when safe. Do not attribute weakness to behavior without assessment.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Weakness after critical illness should not be attributed to behavior without clinical evaluation."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Stroke remains a differential for focal deficits, but symmetric diffuse weakness warrants a broader assessment."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Rehabilitation and mobilization are individualized and generally resumed as clinically safe."
+          }
+        ]
+      },
+      "clinicalPearl": "Consider diffuse ICU-acquired neuromuscular weakness when ventilator liberation is unexpectedly difficult.",
+      "references": [
+        {
+          "title": "ICU-acquired weakness",
+          "organization": "Intensive Care Medicine",
+          "year": 2014,
+          "url": "https://doi.org/10.1007/s00134-014-3354-4"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "critical illness polyneuropathy and myopathy",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize ICU-acquired weakness while evaluating other causes of impaired strength."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0310",
+      "number": 310,
+      "title": "Suspected opioid withdrawal after abrupt interruption",
+      "stem": "A mechanically ventilated patient with chronic opioid exposure develops agitation, yawning, diaphoresis, diarrhea, and mydriasis after an abrupt interruption of opioid therapy. What is the most appropriate response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Escalate benzodiazepines alone without assessing the cause"
+        },
+        {
+          "id": "B",
+          "text": "Assume infection is excluded because diarrhea is present"
+        },
+        {
+          "id": "C",
+          "text": "Abruptly discontinue all analgesics"
+        },
+        {
+          "id": "D",
+          "text": "Assess for opioid withdrawal and coordinate a monitored, individualized analgesia and withdrawal-management plan"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "The symptom cluster is consistent with opioid withdrawal after abrupt interruption of chronic exposure. Assess timing and medication history, evaluate other causes, and coordinate an individualized monitored plan that may include opioid replacement or tapering and multimodal symptom management. Continue evaluating for concurrent infection or other critical illness.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Benzodiazepines alone do not treat opioid withdrawal and may add respiratory-depression risk."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Withdrawal symptoms do not exclude infection or other causes of acute deterioration."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Further abrupt discontinuation may worsen withdrawal and uncontrolled pain."
+          }
+        ]
+      },
+      "clinicalPearl": "Review chronic opioid exposure and medication interruptions when autonomic and gastrointestinal symptoms develop.",
+      "references": [
+        {
+          "title": "Medications for Substance Use Disorders",
+          "organization": "Substance Abuse and Mental Health Services Administration",
+          "year": 2024,
+          "url": "https://www.samhsa.gov/substance-use/treatment"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "opioid withdrawal in the ICU",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize possible medication withdrawal and coordinate monitored cause-directed treatment."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0311",
+      "number": 311,
+      "title": "Cervical spinal cord injury with declining respiratory mechanics",
+      "stem": "A patient with a cervical spinal cord injury has a progressively weaker cough and declining forced vital capacity. Which intervention should be anticipated?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wait for cyanosis before escalation"
+        },
+        {
+          "id": "B",
+          "text": "Trend respiratory mechanics and initiate early airway planning with the critical-care team"
+        },
+        {
+          "id": "C",
+          "text": "Use incentive spirometry as the only respiratory intervention"
+        },
+        {
+          "id": "D",
+          "text": "Encourage oral fluids despite a weak cough"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Cervical spinal cord injury can impair diaphragmatic and accessory respiratory muscle function, leading to ineffective cough, secretion retention, and ventilatory failure. Trend respiratory mechanics and work of breathing, support secretion clearance, and plan airway intervention before decompensation. Cyanosis and severe hypoxemia are late findings.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Cyanosis is a late sign of hypoxemia and must not be awaited."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Incentive spirometry alone cannot correct progressive neuromuscular ventilatory failure or ineffective airway protection."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Oral fluids may increase aspiration risk when cough and airway protection are impaired."
+          }
+        ]
+      },
+      "clinicalPearl": "Trend respiratory function and plan airway support before late signs of failure.",
+      "references": [
+        {
+          "title": "Spinal Cord Injury",
+          "organization": "StatPearls",
+          "year": 2024,
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK560721/"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "respiratory compromise after cervical spinal cord injury",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize progressive respiratory muscle weakness and plan airway support early."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0312",
+      "number": 312,
+      "title": "Multicomponent ICU delirium prevention",
+      "stem": "A mechanically ventilated ICU patient is at high risk for delirium but is currently calm and oriented when awakened. Which nursing plan best supports prevention?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cluster all care overnight and keep lights on continuously"
+        },
+        {
+          "id": "B",
+          "text": "Maintain continuous deep sedation to prevent agitation"
+        },
+        {
+          "id": "C",
+          "text": "Provide reorientation, daytime mobility as tolerated, sleep promotion, sensory aids, and minimization of avoidable sedation"
+        },
+        {
+          "id": "D",
+          "text": "Avoid family engagement because it increases stimulation"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Multicomponent nonpharmacologic strategies reduce delirium risk and support recovery. Measures include orientation, mobility when safe, sleep-wake normalization, hearing and vision aids, pain control, and minimizing unnecessary sedatives. Family engagement and familiar cues can support orientation when consistent with patient preference and clinical circumstances.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Continuous light and clustered overnight interruptions disrupt circadian rhythm and sleep."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Deep sedation can contribute to delirium and delays mobility and assessment."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Appropriate family engagement and familiar cues can support orientation rather than inherently worsening delirium."
+          }
+        ]
+      },
+      "clinicalPearl": "Use a multicomponent approach that protects sleep, mobility, orientation, and sensory input.",
+      "references": [
+        {
+          "title": "Clinical Practice Guidelines for the Prevention and Management of Pain, Agitation/Sedation, Delirium, Immobility, and Sleep Disruption in Adult Patients in the ICU",
+          "organization": "Society of Critical Care Medicine",
+          "year": 2018,
+          "url": "https://doi.org/10.1097/CCM.0000000000003299"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "ICU delirium prevention bundle",
+        "difficulty": "hard",
+        "clinicalJudgment": "Select nonpharmacologic interventions that reduce modifiable delirium risks."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    }
+  ]
+}
