@@ -180,3 +180,8 @@ A repeat source-string scan across all 13 batches found 759 reference instances.
 - **Oral terbinafine (`BARKLEY-0493`):** Replaced the 2012 FDA label PDF with current DailyMed prescribing information updated August 4, 2026. The current label retains the contraindication for chronic/active liver disease and recommends pretreatment transaminases; the question's best next step remains laboratory confirmation of fungal infection before systemic treatment.
 
 The source register now records these replacements at question level. The 2016 WHO classification and 2012 terbinafine label are treated as superseded/outdated references, not as current primary sources.
+
+## Current medication-label replacements — 2026-12-26
+
+- **Bupropion (`BARKLEY-0205`):** Replaced the 2017 FDA label PDF with current DailyMed bupropion XL labeling. The current label continues to contraindicate bupropion in patients with current or prior bulimia nervosa or anorexia nervosa because of seizure risk.
+- **Mirtazapine (`BARKLEY-0206`):** Replaced the 2010 FDA label PDF with current DailyMed labeling revised September 2026. Current labeling continues to identify somnolence and increased appetite/weight gain as common adverse reactions, supporting the question's treatment-selection rationale.
