@@ -34,7 +34,7 @@ The 2012 guideline is cited in 14 reference instances across these questions:
 - CCRN-ADULT-0395
 - CCRN-ADULT-0463
 
-The official KDIGO AKI/AKD page states that a 2026 guideline draft was made available for public review and that the Work Group is preparing it for publication. It describes substantive updates to AKI/AKD definitions, risk stratification, biomarkers, fluid/hemodynamic management, nephrotoxin stewardship, kidney replacement therapy, and follow-up. Because the official page still describes the 2026 document as a draft in preparation for publication, this review does **not** silently replace the 2012 published guideline citation with draft recommendations. These 14 items are flagged for re-check against the final 2026 publication before release. Until then, the 2012 guideline remains a valid historical foundational source, but not sufficient by itself to claim coverage of new 2026 recommendations.
+The official KDIGO AKI/AKD page confirms that a draft guideline was made available for public review and the Work Group is preparing the final publication. The public-review PDF cover identifies the document as the **KDIGO 2027 Clinical Practice Guideline for AKI and AKD**, with a March 2026 draft date; it is not a finalized guideline. The official KDIGO guideline suite continues to list the published 2012 AKI guideline alongside the draft update. It describes substantive updates to AKI/AKD definitions, risk stratification, biomarkers, fluid/hemodynamic management, nephrotoxin stewardship, kidney replacement therapy, and follow-up. Because the official document is still a public-review draft (titled the 2027 guideline, dated March 2026), this review does **not** silently replace the 2012 published guideline citation with draft recommendations. These 14 items are flagged for re-check against the final 2027 guideline publication before release. Until then, the 2012 guideline remains a valid historical foundational source, but not sufficient by itself to claim coverage of new 2026 recommendations.
 
 Official source: https://kdigo.org/guidelines/acute-kidney-injury/
 
@@ -61,3 +61,10 @@ Official source: https://braintrauma.org/coma/guidelines/severe-tbi
 ## Limitation
 
 This pass verifies source-age counts and publisher-maintained guideline status for selected high-frequency sources. It does not establish that every cited source supports the exact clinical claim in each question. The bank remains in draft status pending item-level verification, especially for the 82 reference instances dated before 2020.
+
+
+## Date/title clarification — 2026-12-26
+
+The earlier wording called the public-review draft the “2026 guideline.” The public-review PDF itself is titled **KDIGO 2027 Clinical Practice Guideline for Acute Kidney Injury (AKI) and Acute Kidney Disease (AKD)** and bears a March 2026 draft date. It remains a draft, not a published final guideline. Do not treat draft recommendations as finalized standards or silently substitute them for the published 2012 KDIGO AKI guideline. Reassess all 14 references when KDIGO publishes the final version.
+
+Official status sources: https://kdigo.org/guidelines/acute-kidney-injury/ and https://kdigo.org/wp-content/uploads/2026/03/KDIGO-2026-AKI-AKD-Guideline-Public-Review-Draft-Mar-2026.pdf
