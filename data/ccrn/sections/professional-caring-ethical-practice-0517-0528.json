@@ -16,11 +16,11 @@
       "options": [
         {
           "id": "A",
-          "text": "A completed handoff does not transfer away the receiving nurse's duty to address an immediate safety threat."
+          "text": "Pause the unsafe transfer of responsibility, verify the medication and order with the appropriate clinician, stabilize and monitor the patient, and use the chain of command if the discrepancy is unresolved."
         },
         {
           "id": "B",
-          "text": "Pause the unsafe transfer of responsibility, verify the medication and order with the appropriate clinician, stabilize and monitor the patient, and use the chain of command if the discrepancy is unresolved."
+          "text": "A completed handoff does not transfer away the receiving nurse's duty to address an immediate safety threat."
         },
         {
           "id": "C",
@@ -31,12 +31,12 @@
           "text": "Silently change the pump to the concentration the receiving nurse believes was intended; changing a high-alert infusion without an authorized verified order introduces another hazard."
         }
       ],
-      "correctOptionId": "B",
+      "correctOptionId": "A",
       "rationale": {
         "correctAnswer": "Pause the unsafe transfer of responsibility, verify the medication and order with the appropriate clinician, stabilize and monitor the patient, and use the chain of command if the discrepancy is unresolved.",
         "distractors": [
           {
-            "optionId": "A",
+            "optionId": "B",
             "whyIncorrect": "A completed handoff does not transfer away the receiving nurse's duty to address an immediate safety threat. Verify the order and infusion against the actual product and pump, protect the patient, and escalate promptly rather than accepting an unexplained discrepancy."
           },
           {
@@ -87,18 +87,18 @@
         },
         {
           "id": "B",
-          "text": "Continue giving general verbal instructions to the room; undirected requests make ownership and completion uncertain."
+          "text": "Use a directed request with the recipient's name, have the recipient repeat the medication and dose, and require the team leader to confirm the read-back before administration."
         },
         {
           "id": "C",
-          "text": "Ask a second nurse to independently guess which medication was intended; parallel guessing does not clarify the original order."
+          "text": "Continue giving general verbal instructions to the room; undirected requests make ownership and completion uncertain."
         },
         {
           "id": "D",
-          "text": "Use a directed request with the recipient's name, have the recipient repeat the medication and dose, and require the team leader to confirm the read-back before administration."
+          "text": "Ask a second nurse to independently guess which medication was intended; parallel guessing does not clarify the original order."
         }
       ],
-      "correctOptionId": "D",
+      "correctOptionId": "B",
       "rationale": {
         "correctAnswer": "Use a directed request with the recipient's name, have the recipient repeat the medication and dose, and require the team leader to confirm the read-back before administration.",
         "distractors": [
@@ -107,11 +107,11 @@
             "whyIncorrect": "Closed-loop communication assigns a clear receiver, repeats critical information, and confirms that the message was understood and completed. This is particularly important when interruptions and competing voices are present."
           },
           {
-            "optionId": "B",
+            "optionId": "C",
             "whyIncorrect": "Continue giving general verbal instructions to the room; undirected requests make ownership and completion uncertain."
           },
           {
-            "optionId": "C",
+            "optionId": "D",
             "whyIncorrect": "Ask a second nurse to independently guess which medication was intended; parallel guessing does not clarify the original order."
           }
         ]
@@ -150,35 +150,35 @@
       "options": [
         {
           "id": "A",
-          "text": "Immediately protect patients, remove the colleague from direct care through the established process, notify the appropriate supervisor, and document objective observations."
-        },
-        {
-          "id": "B",
           "text": "Observable impairment and unsafe performance require prompt patient protection and reporting through policy."
         },
         {
-          "id": "C",
+          "id": "B",
           "text": "Allow the colleague to continue with a reduced assignment; the observed impairment still places patients at risk."
         },
         {
-          "id": "D",
+          "id": "C",
           "text": "Confront the colleague publicly and demand an explanation before taking safety action; public confrontation may delay protection and is not a substitute for reporting."
+        },
+        {
+          "id": "D",
+          "text": "Immediately protect patients, remove the colleague from direct care through the established process, notify the appropriate supervisor, and document objective observations."
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "D",
       "rationale": {
         "correctAnswer": "Immediately protect patients, remove the colleague from direct care through the established process, notify the appropriate supervisor, and document objective observations.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Observable impairment and unsafe performance require prompt patient protection and reporting through policy. Documentation should describe objective behaviors rather than speculate about a diagnosis or motive."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "Allow the colleague to continue with a reduced assignment; the observed impairment still places patients at risk."
           },
           {
-            "optionId": "D",
+            "optionId": "C",
             "whyIncorrect": "Confront the colleague publicly and demand an explanation before taking safety action; public confrontation may delay protection and is not a substitute for reporting."
           }
         ]
@@ -217,31 +217,31 @@
       "options": [
         {
           "id": "A",
-          "text": "Even confirming that an individual is a patient can disclose protected health information."
+          "text": "Explain that the nurse cannot confirm or disclose patient information and direct the visitor to the facility's authorized information process."
         },
         {
           "id": "B",
-          "text": "Confirm the admission but withhold the diagnosis; admission status itself may be protected information."
+          "text": "Even confirming that an individual is a patient can disclose protected health information."
         },
         {
           "id": "C",
-          "text": "Explain that the nurse cannot confirm or disclose patient information and direct the visitor to the facility's authorized information process."
+          "text": "Confirm the admission but withhold the diagnosis; admission status itself may be protected information."
         },
         {
           "id": "D",
           "text": "Share a brief update because the visitor claims to be a close friend; friendship does not establish authorization."
         }
       ],
-      "correctOptionId": "C",
+      "correctOptionId": "A",
       "rationale": {
         "correctAnswer": "Explain that the nurse cannot confirm or disclose patient information and direct the visitor to the facility's authorized information process.",
         "distractors": [
           {
-            "optionId": "A",
+            "optionId": "B",
             "whyIncorrect": "Even confirming that an individual is a patient can disclose protected health information. The nurse should avoid confirming or denying the relationship and direct the requester to the designated process."
           },
           {
-            "optionId": "B",
+            "optionId": "C",
             "whyIncorrect": "Confirm the admission but withhold the diagnosis; admission status itself may be protected information."
           },
           {
@@ -288,18 +288,18 @@
         },
         {
           "id": "B",
-          "text": "Arrange a qualified medical interpreter, address the patient's questions directly, and verify understanding using an appropriate teach-back process."
-        },
-        {
-          "id": "C",
           "text": "Accept the family member's interpretation because the patient appears comfortable; apparent comfort does not ensure accurate translation or voluntary decision-making."
         },
         {
-          "id": "D",
+          "id": "C",
           "text": "Ask a bilingual staff member with no verified interpreting qualification to summarize the risks; language fluency alone does not establish interpreter competence."
+        },
+        {
+          "id": "D",
+          "text": "Arrange a qualified medical interpreter, address the patient's questions directly, and verify understanding using an appropriate teach-back process."
         }
       ],
-      "correctOptionId": "B",
+      "correctOptionId": "D",
       "rationale": {
         "correctAnswer": "Arrange a qualified medical interpreter, address the patient's questions directly, and verify understanding using an appropriate teach-back process.",
         "distractors": [
@@ -308,11 +308,11 @@
             "whyIncorrect": "Qualified interpretation supports accurate, confidential communication and the patient's own participation. Family members should not be used as the default interpreter for high-stakes consent discussions when qualified services are available."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "Accept the family member's interpretation because the patient appears comfortable; apparent comfort does not ensure accurate translation or voluntary decision-making."
           },
           {
-            "optionId": "D",
+            "optionId": "C",
             "whyIncorrect": "Ask a bilingual staff member with no verified interpreting qualification to summarize the risks; language fluency alone does not establish interpreter competence."
           }
         ]
@@ -351,31 +351,31 @@
       "options": [
         {
           "id": "A",
-          "text": "Immediately assess the patient, notify the responsible clinician using the urgent escalation pathway, and continue monitoring while confirming that the result is acted upon."
-        },
-        {
-          "id": "B",
           "text": "A critical result with new dysrhythmia requires immediate clinical assessment and closed-loop escalation."
         },
         {
-          "id": "C",
+          "id": "B",
           "text": "Send a routine electronic message and wait for the next scheduled rounding period; this delays response to an urgent clinical change."
+        },
+        {
+          "id": "C",
+          "text": "Immediately assess the patient, notify the responsible clinician using the urgent escalation pathway, and continue monitoring while confirming that the result is acted upon."
         },
         {
           "id": "D",
           "text": "Repeat the laboratory test before notifying anyone; confirmation may be useful but must not delay escalation of a critical result with clinical deterioration."
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "C",
       "rationale": {
         "correctAnswer": "Immediately assess the patient, notify the responsible clinician using the urgent escalation pathway, and continue monitoring while confirming that the result is acted upon.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "A critical result with new dysrhythmia requires immediate clinical assessment and closed-loop escalation. The nurse should not assume that an unacknowledged result has been addressed."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "Send a routine electronic message and wait for the next scheduled rounding period; this delays response to an urgent clinical change."
           },
           {
@@ -418,35 +418,35 @@
       "options": [
         {
           "id": "A",
-          "text": "Teach-back of verbal information is not equivalent to psychomotor competence."
+          "text": "Reassess the learner's needs, demonstrate the task in manageable steps, and require a return demonstration before determining readiness."
         },
         {
           "id": "B",
-          "text": "Document successful education because the family member repeated the written instructions; repetition does not establish safe performance."
+          "text": "Teach-back of verbal information is not equivalent to psychomotor competence."
         },
         {
           "id": "C",
-          "text": "Ask the family member to learn the pump independently from the manufacturer website after discharge; this shifts essential training beyond the supervised care period."
+          "text": "Document successful education because the family member repeated the written instructions; repetition does not establish safe performance."
         },
         {
           "id": "D",
-          "text": "Reassess the learner's needs, demonstrate the task in manageable steps, and require a return demonstration before determining readiness."
+          "text": "Ask the family member to learn the pump independently from the manufacturer website after discharge; this shifts essential training beyond the supervised care period."
         }
       ],
-      "correctOptionId": "D",
+      "correctOptionId": "A",
       "rationale": {
         "correctAnswer": "Reassess the learner's needs, demonstrate the task in manageable steps, and require a return demonstration before determining readiness.",
         "distractors": [
           {
-            "optionId": "A",
+            "optionId": "B",
             "whyIncorrect": "Teach-back of verbal information is not equivalent to psychomotor competence. Demonstration followed by return demonstration identifies gaps and allows reinforcement before an unsafe transition."
           },
           {
-            "optionId": "B",
+            "optionId": "C",
             "whyIncorrect": "Document successful education because the family member repeated the written instructions; repetition does not establish safe performance."
           },
           {
-            "optionId": "C",
+            "optionId": "D",
             "whyIncorrect": "Ask the family member to learn the pump independently from the manufacturer website after discharge; this shifts essential training beyond the supervised care period."
           }
         ]
@@ -485,31 +485,31 @@
       "options": [
         {
           "id": "A",
-          "text": "A just-culture approach encourages reporting and examines system design while maintaining accountability for reckless behavior."
+          "text": "Thank the nurse for reporting, assess system contributors such as workflow and identification barriers, and determine a fair response based on behavior and risk."
         },
         {
           "id": "B",
-          "text": "Discipline the nurse automatically because any near miss proves incompetence; automatic punishment suppresses reporting and ignores system factors."
+          "text": "A just-culture approach encourages reporting and examines system design while maintaining accountability for reckless behavior."
         },
         {
           "id": "C",
-          "text": "Thank the nurse for reporting, assess system contributors such as workflow and identification barriers, and determine a fair response based on behavior and risk."
+          "text": "Discipline the nurse automatically because any near miss proves incompetence; automatic punishment suppresses reporting and ignores system factors."
         },
         {
           "id": "D",
           "text": "Ignore the event because the patient was not harmed; near misses can reveal hazards before injury occurs."
         }
       ],
-      "correctOptionId": "C",
+      "correctOptionId": "A",
       "rationale": {
         "correctAnswer": "Thank the nurse for reporting, assess system contributors such as workflow and identification barriers, and determine a fair response based on behavior and risk.",
         "distractors": [
           {
-            "optionId": "A",
+            "optionId": "B",
             "whyIncorrect": "A just-culture approach encourages reporting and examines system design while maintaining accountability for reckless behavior. A near miss is valuable safety information even when no harm occurred."
           },
           {
-            "optionId": "B",
+            "optionId": "C",
             "whyIncorrect": "Discipline the nurse automatically because any near miss proves incompetence; automatic punishment suppresses reporting and ignores system factors."
           },
           {
@@ -556,18 +556,18 @@
         },
         {
           "id": "B",
-          "text": "Use an appropriate behavioral pain assessment, advocate for individualized evidence-based analgesia, and monitor therapeutic response and adverse effects."
-        },
-        {
-          "id": "C",
           "text": "Withhold analgesia until the patient can verbally report a numeric pain score; nonverbal patients require validated behavioral assessment."
         },
         {
-          "id": "D",
+          "id": "C",
           "text": "Administer a fixed high opioid dose without reassessment to avoid undertreatment; individualized dosing and monitoring remain essential."
+        },
+        {
+          "id": "D",
+          "text": "Use an appropriate behavioral pain assessment, advocate for individualized evidence-based analgesia, and monitor therapeutic response and adverse effects."
         }
       ],
-      "correctOptionId": "B",
+      "correctOptionId": "D",
       "rationale": {
         "correctAnswer": "Use an appropriate behavioral pain assessment, advocate for individualized evidence-based analgesia, and monitor therapeutic response and adverse effects.",
         "distractors": [
@@ -576,11 +576,11 @@
             "whyIncorrect": "A patient's substance-use history does not invalidate pain or justify biased undertreatment. Behavioral assessment and individualized multimodal treatment support humane care while monitoring safety."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "Withhold analgesia until the patient can verbally report a numeric pain score; nonverbal patients require validated behavioral assessment."
           },
           {
-            "optionId": "D",
+            "optionId": "C",
             "whyIncorrect": "Administer a fixed high opioid dose without reassessment to avoid undertreatment; individualized dosing and monitoring remain essential."
           }
         ]
@@ -627,14 +627,14 @@
         },
         {
           "id": "C",
-          "text": "Advise the nurse to stop documenting concerns to avoid conflict; suppressing concerns undermines safety and professional accountability."
+          "text": "Acknowledge the distress, seek a confidential debrief or peer support, and use available ethics, leadership, or well-being resources to address the underlying conflict."
         },
         {
           "id": "D",
-          "text": "Acknowledge the distress, seek a confidential debrief or peer support, and use available ethics, leadership, or well-being resources to address the underlying conflict."
+          "text": "Advise the nurse to stop documenting concerns to avoid conflict; suppressing concerns undermines safety and professional accountability."
         }
       ],
-      "correctOptionId": "D",
+      "correctOptionId": "C",
       "rationale": {
         "correctAnswer": "Acknowledge the distress, seek a confidential debrief or peer support, and use available ethics, leadership, or well-being resources to address the underlying conflict.",
         "distractors": [
@@ -647,7 +647,7 @@
             "whyIncorrect": "Tell the nurse to become emotionally detached; detachment does not resolve the ethical conflict or support well-being."
           },
           {
-            "optionId": "C",
+            "optionId": "D",
             "whyIncorrect": "Advise the nurse to stop documenting concerns to avoid conflict; suppressing concerns undermines safety and professional accountability."
           }
         ]
@@ -686,35 +686,35 @@
       "options": [
         {
           "id": "A",
-          "text": "Remove the affected device from service according to policy, use an approved alternative, report the hazard through biomedical engineering and safety channels, and preserve relevant device information."
-        },
-        {
-          "id": "B",
           "text": "A recurring device hazard warrants immediate mitigation and formal reporting even without injury."
         },
         {
-          "id": "C",
+          "id": "B",
           "text": "Continue using the pump with closer observation until a failure causes harm; waiting for injury is not an acceptable safety strategy."
         },
         {
-          "id": "D",
+          "id": "C",
           "text": "Discard the pump without reporting it; this removes one device but prevents investigation of a potentially broader hazard."
+        },
+        {
+          "id": "D",
+          "text": "Remove the affected device from service according to policy, use an approved alternative, report the hazard through biomedical engineering and safety channels, and preserve relevant device information."
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "D",
       "rationale": {
         "correctAnswer": "Remove the affected device from service according to policy, use an approved alternative, report the hazard through biomedical engineering and safety channels, and preserve relevant device information.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "A recurring device hazard warrants immediate mitigation and formal reporting even without injury. Preserving device details supports investigation and prevents additional exposure."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "Continue using the pump with closer observation until a failure causes harm; waiting for injury is not an acceptable safety strategy."
           },
           {
-            "optionId": "D",
+            "optionId": "C",
             "whyIncorrect": "Discard the pump without reporting it; this removes one device but prevents investigation of a potentially broader hazard."
           }
         ]
@@ -753,31 +753,31 @@
       "options": [
         {
           "id": "A",
-          "text": "A structured, tested workflow with outcome and balancing measures addresses the system pattern."
+          "text": "Engage frontline staff to standardize a structured handoff, pilot the change, measure omission rates and balancing outcomes, and refine the process using iterative improvement."
         },
         {
           "id": "B",
-          "text": "Send a reminder email instructing nurses to be more careful; education alone is unlikely to correct a recurring workflow defect."
+          "text": "A structured, tested workflow with outcome and balancing measures addresses the system pattern."
         },
         {
           "id": "C",
-          "text": "Engage frontline staff to standardize a structured handoff, pilot the change, measure omission rates and balancing outcomes, and refine the process using iterative improvement."
+          "text": "Send a reminder email instructing nurses to be more careful; education alone is unlikely to correct a recurring workflow defect."
         },
         {
           "id": "D",
           "text": "Require nurses to memorize a longer checklist without testing it; an untested tool may increase cognitive burden without improving reliability."
         }
       ],
-      "correctOptionId": "C",
+      "correctOptionId": "A",
       "rationale": {
         "correctAnswer": "Engage frontline staff to standardize a structured handoff, pilot the change, measure omission rates and balancing outcomes, and refine the process using iterative improvement.",
         "distractors": [
           {
-            "optionId": "A",
+            "optionId": "B",
             "whyIncorrect": "A structured, tested workflow with outcome and balancing measures addresses the system pattern. Frontline engagement and iterative measurement help determine whether the change improves reliability without creating new delays."
           },
           {
-            "optionId": "B",
+            "optionId": "C",
             "whyIncorrect": "Send a reminder email instructing nurses to be more careful; education alone is unlikely to correct a recurring workflow defect."
           },
           {
