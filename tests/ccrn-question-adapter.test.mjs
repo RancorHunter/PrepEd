@@ -21,3 +21,9 @@ test("draft questions load only when the explicit preview status is requested",a
  await assert.rejects(loadCcrnQuestionBank({fetchImpl,expectedCount:1}),/not eligible/);
  assert.equal((await loadCcrnQuestionBank({fetchImpl,expectedCount:1,reviewStatuses:["draft_needs_evidence_based_verification"]})).length,1);
 });
+
+test("CCRNs draft review status is preview-only and excluded from release",()=>{
+ const config=getCertification("ccrn-adult-direct-care");
+ assert.ok(config.previewStatuses.includes("draft_needs_evidence_based_verification"));
+ assert.ok(!config.releaseStatuses.includes("draft_needs_evidence_based_verification"));
+});
