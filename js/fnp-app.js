@@ -307,7 +307,7 @@ $("examSelect").addEventListener("change",async()=>{
   const config=getCertification(state.examId);
   try{
     if(config.blueprintPath&&!state.blueprints[state.examId])state.blueprints[state.examId]=await jsonFile(config.blueprintPath);
-    if(!state.banks[state.examId]&&config.loadQuestionBank)state.banks[state.examId]=await config.loadQuestionBank();
+    if(!state.banks[state.examId]&&config.loadQuestionBank)state.banks[state.examId]=await config.loadQuestionBank({reviewStatuses:statusesFor(config.id)});
     state.questions=state.banks[state.examId]||[];
     populateSubjectBrowser();updateMetrics();renderProgress();
   }catch(error){loadError=error;notice("The selected certification bank could not be loaded: "+error.message,"error");}
