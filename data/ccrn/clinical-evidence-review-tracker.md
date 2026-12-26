@@ -12,9 +12,9 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **88 / 600**
-- Pending evidence review: **512 / 600**
-- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–88 clinical metadata refined.
+- Evidence-reviewed: **98 / 600**
+- Pending evidence review: **502 / 600**
+- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–98 clinical metadata refined.
 - Reference claim-fit improvements in this pass: **6 additions** (questions 4–7, 10, and 17); 2026 PE and stroke guideline citations verified.
 - All questions remain draft; this tracker is not release approval.
 
@@ -110,16 +110,16 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0086 | Evidence-reviewed — 2016 ATS/IDSA HAP/VAP treatment guideline and 2022 SHEA/IDSA prevention update remain the cited guidance; the stem appropriately treats the findings as suspicion rather than diagnostic proof. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0087 | Evidence-reviewed — 2024 AARC patient-ventilator assessment guideline supports interpreting high peak with unchanged plateau pressure as increased airway resistance and evaluating airway/circuit causes. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0088 | Evidence-reviewed — 2024 AARC patient-ventilator assessment guideline supports waveform assessment for air trapping/auto-PEEP and adjustments to improve expiratory time. Clinical objective and clinical-judgment metadata made question-specific. |
-| CCRN-ADULT-0089 | Pending evidence review |
-| CCRN-ADULT-0090 | Pending evidence review |
-| CCRN-ADULT-0091 | Pending evidence review |
-| CCRN-ADULT-0092 | Pending evidence review |
-| CCRN-ADULT-0093 | Pending evidence review |
-| CCRN-ADULT-0094 | Pending evidence review |
-| CCRN-ADULT-0095 | Pending evidence review |
-| CCRN-ADULT-0096 | Pending evidence review |
-| CCRN-ADULT-0097 | Pending evidence review |
-| CCRN-ADULT-0098 | Pending evidence review |
+| CCRN-ADULT-0089 | Evidence-reviewed — 2023 BTS pleural-disease guideline supports immediate treatment of clinically apparent tension pneumothorax in an unstable patient without delaying for imaging. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0090 | Evidence-reviewed — 2026 MSD Manual professional guidance supports immediate airway protection, suction/oxygenation, and assessment for advanced airway support after aspiration with impaired consciousness. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0091 | Evidence-reviewed — 2024 ATS ARDS guideline supports prone positioning; team coordination and pressure/device/ocular/nerve precautions are essential implementation safeguards. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0092 | Evidence-reviewed — 2024 ATS ARDS guideline and 2021 Surviving Sepsis Campaign support considering conservative fluid management after shock stabilization while preserving perfusion and renal function. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0093 | Evidence-reviewed — 2023 BTS pleural-disease guideline supports urgent evaluation of suspected pneumothorax/air leak in ventilated patients, with treatment urgency determined by stability. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0094 | Evidence-reviewed — 2016 ATS/IDSA HAP/VAP guideline explicitly recommends de-escalation rather than fixed broad-spectrum therapy when microbiology and clinical status permit; 2022 prevention update also retained. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0095 | Evidence-reviewed — 2021 Surviving Sepsis Campaign supports timely cultures without delaying antimicrobials and perfusion-guided resuscitation; added 2025 ATS CAP guideline for current severe pneumonia context (ATS update not endorsed by IDSA on two separate viral-positive nonsevere CAP recommendations). Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0096 | Evidence-reviewed — 2024 ATS ARDS guideline supports lung-protective ventilation and recruitment-aware management; shunt physiology explains limited response to FiO2 alone. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0097 | Evidence-reviewed — 2024 AARC spontaneous-breathing-trial guideline supports protocolized SBTs; airway protection and secretion burden remain separate extubation-readiness considerations. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0098 | Evidence-reviewed — 2024 AARC SBT and 2022 artificial-airway suctioning guidance support evaluating cough, secretion burden, and airway clearance beyond SBT performance. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0099 | Pending evidence review |
 | CCRN-ADULT-0100 | Pending evidence review |
 | CCRN-ADULT-0101 | Pending evidence review |
