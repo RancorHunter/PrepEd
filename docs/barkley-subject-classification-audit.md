@@ -63,7 +63,12 @@ This pass found subject-classification errors and cross-record metadata contamin
 | BARKLEY-0307 | Pediatrics / Development; correct stem/answer but rationale and pearl described infective endocarditis | Pediatrics / Development; Erikson initiative versus guilt | Replaced unrelated endocarditis rationale and pearl with preschool developmental teaching. |
 | BARKLEY-0504 | Pediatrics / Development; correct infant-thrush stem/options but rationale and pearl described POLST | Pediatrics / Development; oral candidiasis | Replaced unrelated POLST/Medicare rationale and pearl with infant oral-candidiasis diagnosis and management teaching. |
 
-For all 43 corrected records, question IDs and source records were preserved. Taxonomy and Barkley exam mappings were synchronized. Corresponding clinical-review register entries were reconciled. Unrelated clinical pearls on BARKLEY-0454 and BARKLEY-0457 were replaced.
+| BARKLEY-0351 | Cardiovascular; unrelated painless-testicular-mass topic/subtopic | Cardiovascular; aortic regurgitation | Corrected unrelated topic/subtopic metadata; stem, answer, rationale, and pearl consistently test aortic regurgitation. |
+| BARKLEY-0302 | Pediatrics / Development; correct Piagetian stem but nitroglycerin option, answer rationale, and pearl | Pediatrics / Development; Piaget preoperational stage | Rebuilt the option set, answer key, rationale, and pearl after detecting cross-record contamination. |
+| BARKLEY-0405 | Dermatology; unrelated hypokalemia/digoxin topic and pinworm clinical pearl | Dermatology; acute urticaria | Corrected unrelated topic/subtopic and replaced the pinworm pearl with urticaria treatment and anaphylaxis safety guidance. |
+| BARKLEY-0408 | Eyes / Ears / Nose / Throat; unrelated positive-predictive-value topic | Eyes / Ears / Nose / Throat; allergic conjunctivitis | Corrected unrelated topic/subtopic and added an explicit ocular learning objective. |
+
+For all 47 corrected records, question IDs and source records were preserved. Taxonomy and Barkley exam mappings were synchronized. Corresponding clinical-review register entries were reconciled. Unrelated clinical pearls on BARKLEY-0454 and BARKLEY-0457 were replaced.
 
 ## Reconciled inventory
 
@@ -109,4 +114,4 @@ Percentages are calculated from 553 questions and rounded to two decimal places.
 
 ## Remaining limitation
 
-The 43 documented item and metadata corrections do not establish complete semantic validation of all 553 questions. The existing audit register's evidence-review status must not be interpreted as a new independent specialist sign-off. Full CI and browser regression must pass after the latest corrections before PR #22 is considered ready.
+The 47 documented item and metadata corrections do not establish complete semantic validation of all 553 questions. The existing audit register's evidence-review status must not be interpreted as a new independent specialist sign-off. Full CI and browser regression must pass after the latest corrections before PR #22 is considered ready.
