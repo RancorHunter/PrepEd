@@ -11,59 +11,59 @@
     {
       "questionId": "CCRN-ADULT-0049",
       "number": 49,
-      "title": "Acute right ventricular infarction and preload dependence",
-      "stem": "A patient with an inferior STEMI becomes hypotensive after sublingual nitroglycerin. The lungs remain clear, jugular venous pressure is elevated, and right-sided ECG leads show ST elevation. Which interpretation best guides the immediate nursing response?",
+      "title": "Posterior myocardial infarction with nondiagnostic standard leads",
+      "stem": "A patient has persistent ischemic chest discomfort. The 12-lead ECG shows horizontal ST depression in V1–V3 with relatively tall R waves and upright T waves, but no diagnostic ST elevation in the standard leads. The patient remains hemodynamically stable. Which action best addresses the possibility of posterior myocardial infarction?",
       "options": [
         {
           "id": "A",
-          "text": "Acute RV infarction with preload-sensitive output; stop further nitrate administration and urgently escalate for hemodynamic assessment"
+          "text": "Dismiss the ECG because ST elevation is absent from the standard 12 leads"
         },
         {
           "id": "B",
-          "text": "Acute LV failure requiring routine aggressive diuresis"
+          "text": "Obtain posterior leads V7–V9 promptly and escalate for possible posterior STEMI and reperfusion evaluation"
         },
         {
           "id": "C",
-          "text": "Distributive shock unrelated to the infarction"
+          "text": "Administer a thrombolytic before obtaining additional ECG information"
         },
         {
           "id": "D",
-          "text": "A benign vagal response that requires no reassessment"
+          "text": "Wait for the next scheduled troponin result before repeating the ECG"
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "B",
       "rationale": {
-        "correctAnswer": "The combination of inferior STEMI, right-sided ST elevation, elevated JVP, clear lungs, and hypotension after preload reduction is characteristic of RV infarction. RV output and LV filling may be highly preload dependent. Avoid further preload-reducing agents such as nitrates in this setting, reassess perfusion, and escalate for individualized fluid and reperfusion management.",
+        "correctAnswer": "Posterior infarction may be electrically concealed on a standard 12-lead ECG. Horizontal ST depression in V1–V3 with relatively tall R waves and upright T waves can represent reciprocal changes from posterior injury. Obtain posterior leads V7–V9 promptly, compare serial ECGs, and activate the appropriate acute coronary/reperfusion pathway when posterior ST elevation or other evidence confirms the diagnosis.",
         "distractors": [
           {
-            "optionId": "B",
-            "whyIncorrect": "The presentation is not typical of isolated LV congestion; the lungs are clear and right-sided findings predominate."
+            "optionId": "A",
+            "whyIncorrect": "A standard 12-lead ECG can miss posterior injury; reciprocal anterior ST depression should prompt posterior-lead assessment when the clinical presentation is consistent."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "The right-sided ECG findings, elevated JVP, clear lungs, and hypotension after nitrate administration point to RV ischemic injury; they are not explained by an unrelated distributive process."
+            "whyIncorrect": "Thrombolytic treatment should not be initiated solely from an incomplete or equivocal tracing without the required diagnostic and contraindication assessment."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "A benign vagal response does not explain the right-sided ST elevation, elevated JVP, and nitrate-associated hypotension; the patient requires ongoing perfusion assessment and urgent management of suspected RV infarction."
+            "whyIncorrect": "Persistent ischemic symptoms and a suspicious ECG require prompt additional leads and escalation rather than waiting for a scheduled biomarker."
           }
         ]
       },
-      "clinicalPearl": "In suspected RV infarction, hypotension with elevated JVP and clear lungs should prompt caution with nitrates and diuretics.",
+      "clinicalPearl": "Posterior MI may present as reciprocal ST depression in V1–V3 with tall R waves; obtain V7–V9 when the clinical picture suggests posterior injury.",
       "references": [
         {
           "title": "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes",
-          "organization": "ACC/AHA",
+          "organization": "American College of Cardiology/American Heart Association",
           "year": 2025,
-          "url": "https://doi.org/10.1161/CIR.0000000000001309"
+          "url": "https://doi.org/10.1016/j.jacc.2024.11.009"
         }
       ],
       "taxonomy": {
         "subjectId": "cardiovascular",
         "subtopic": "Acute right ventricular infarction and preload dependence",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute cardiovascular deterioration.",
-        "learningObjective": "Recognize right-ventricular infarction from inferior STEMI with right-sided ST elevation, elevated JVP, clear lungs, and hypotension after nitrate exposure; avoid further nitrates and escalate for hemodynamic assessment."
+        "clinicalJudgment": "Recognize an ECG pattern that may conceal posterior coronary occlusion",
+        "learningObjective": "Recognize possible posterior myocardial infarction from reciprocal anterior ECG changes and obtain posterior leads promptly to guide reperfusion escalation."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -705,59 +705,59 @@
     {
       "questionId": "CCRN-ADULT-0059",
       "number": 59,
-      "title": "Pacemaker failure to capture with symptomatic bradycardia",
-      "stem": "A patient with a permanent pacemaker becomes dizzy and hypotensive. The monitor shows pacing spikes that are not consistently followed by QRS complexes. Which problem is most likely?",
+      "title": "Permanent pacemaker failure to pace",
+      "stem": "A pacemaker-dependent patient becomes dizzy and hypotensive. Telemetry shows a slow ventricular escape rhythm, but no pacing spikes are present despite the programmed lower rate being above the observed heart rate. Which device malfunction should the nurse suspect?",
       "options": [
         {
           "id": "A",
-          "text": "Failure to sense, characterized by inappropriate pacing despite intrinsic depolarization"
+          "text": "Failure to capture, because pacing spikes are not followed by QRS complexes"
         },
         {
           "id": "B",
-          "text": "Normal pacemaker behavior during sleep"
+          "text": "Failure to sense, because the device is pacing during intrinsic QRS complexes"
         },
         {
           "id": "C",
-          "text": "Atrial fibrillation with controlled ventricular response"
+          "text": "Failure to pace (failure to output), requiring immediate assessment of perfusion, device status, and backup pacing readiness"
         },
         {
           "id": "D",
-          "text": "Failure to capture, requiring immediate assessment of perfusion, device function, and reversible causes"
+          "text": "Normal demand pacing, because the patient's intrinsic rate is below the programmed lower rate"
         }
       ],
-      "correctOptionId": "D",
+      "correctOptionId": "C",
       "rationale": {
-        "correctAnswer": "A pacing spike not followed by the expected depolarization indicates failure to capture. In a symptomatic hypotensive patient, immediately assess perfusion, verify leads and connections when relevant, obtain urgent clinical/device support, and prepare temporary pacing or other stabilization as directed. Electrolyte abnormalities, ischemia, lead displacement, and generator problems are among possible causes.",
+        "correctAnswer": "Failure to pace occurs when the pacemaker does not deliver an expected pacing stimulus. In a pacemaker-dependent patient with symptomatic bradycardia and hypotension, immediately assess pulse and perfusion, check accessible connections and device indicators without delaying escalation, notify the device/cardiology team, and prepare external pacing and emergency support. Causes may include generator or battery failure, lead problems, programming issues, or oversensing that inhibits output.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Failure to sense typically produces pacing spikes at inappropriate times because intrinsic activity is not detected; it does not define absent depolarization after a spike."
+            "whyIncorrect": "Failure to capture is identified by pacing spikes that are not followed by the expected depolarization; this tracing has no pacing spikes."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "This is not normal when pacing is not followed by capture and the patient is symptomatic."
+            "whyIncorrect": "Failure to sense produces inappropriate pacing despite intrinsic depolarization; the described tracing instead shows absent expected output."
           },
           {
-            "optionId": "C",
-            "whyIncorrect": "Atrial fibrillation does not explain pacing spikes without subsequent QRS complexes."
+            "optionId": "D",
+            "whyIncorrect": "Demand pacing should deliver a stimulus when the intrinsic rate falls below the programmed lower rate; absent pacing spikes with symptomatic bradycardia is abnormal."
           }
         ]
       },
-      "clinicalPearl": "Differentiate pacemaker malfunction: failure to capture means a pacing stimulus does not produce depolarization.",
+      "clinicalPearl": "No expected pacing spike in a pacemaker-dependent patient with bradycardia suggests failure to pace; assess perfusion and prepare backup pacing while urgently escalating for device evaluation.",
       "references": [
         {
-          "title": "2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care: Adult Advanced Life Support",
+          "title": "Part 9: Adult Advanced Life Support: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care",
           "organization": "American Heart Association",
           "year": 2025,
-          "url": "https://doi.org/10.1161/CIR.0000000000001376"
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
         }
       ],
       "taxonomy": {
         "subjectId": "cardiovascular",
         "subtopic": "Pacemaker failure to capture with symptomatic bradycardia",
         "difficulty": "hard",
-        "clinicalJudgment": "Differentiate pacemaker failure to capture from other device malfunctions and prioritize perfusion restoration.",
-        "learningObjective": "Identify pacemaker failure to capture from pacing spikes without QRS complexes and hypotension; escalate for perfusion assessment and urgent device evaluation."
+        "clinicalJudgment": "Differentiate pacemaker output failure from sensing and capture problems",
+        "learningObjective": "Recognize failure to pace from absent expected pacing stimuli in a pacemaker-dependent patient and prioritize perfusion assessment, backup pacing readiness, and device evaluation."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
