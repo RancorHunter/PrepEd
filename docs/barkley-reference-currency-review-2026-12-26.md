@@ -372,3 +372,10 @@ The obstetric/menopause source changes in this tranche did not change question w
 ### Inventory reconciliation after AUA/AHA source corrections — December 26, 2026
 
 The current 13-batch bank contains 553 questions and 782 reference instances. A fresh scan finds 278 undated reference instances. Two mislabeled references were corrected: the AUA BPH source now points to the actual 2023 AUA guideline, and the AHA nitrate/PDE5 source now points to the actual 2023 AHA/ACC guideline; the AHA patient-facing page was also added. Undated references remain a date-verification queue, not an automatic finding that the source is obsolete. The question bank still has no wording or answer-key changes in this source-verification tranche.
+
+
+### Additional publisher verification — CDC cervical screening and HPV vaccination (December 26, 2026)
+
+- **BARKLEY-0012 — cervical cancer screening:** the CDC page is explicitly updated February 26, 2025. The reference now records the update date and the claim-specific support: Pap testing begins at 21, and HPV-based screening options are described for ages 30–65. This is CDC public guidance, not a formal USPSTF/ACOG guideline.
+- **BARKLEY-0017 — HPV vaccine schedule:** the CDC provider page is dated July 9, 2024 and confirms two doses for most persons starting before age 15, three doses for those starting at ages 15–26 and immunocompromised persons, and a third dose when the first two doses are less than five months apart.
+- The reference strings and question-level audit records now carry publisher dates and specific supported claims. No question wording or answer keys changed.
