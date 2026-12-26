@@ -172,3 +172,11 @@ The current 13 source batches contain 553 questions and 759 reference instances.
 ### Updated date-screen reconciliation
 
 A repeat source-string scan across all 13 batches found 759 reference instances. **135 instances across 111 URL/source locators contain at least one explicit pre-2022 year**; **126 instances** have a most-recent explicit year before 2022, while 10 mixed-year citations contain both legacy and newer dates. The prior 131-instance count came from a different extraction rule and is not directly interchangeable with these current date-string counts. There are 393 reference strings without a parseable year, so the date screen alone cannot classify their currency. The 2026 AHA endocarditis replacement and the corrected 2025 ISTH TTP treatment update are now recorded in the question-level register; other older citations remain subject to source-specific disposition rather than automatic invalidation.
+
+## Additional current-guideline replacements — 2026-12-26
+
+- **Hypertriglyceridemia (`BARKLEY-0468`):** Replaced the 2021 ACC Expert Consensus citation with the 2026 ACC/AHA multisociety dyslipidemia guideline (DOI `10.1161/CIR.0000000000001423`). The new guideline includes a dedicated hypertriglyceridemia section; acute pancreatitis remains the major complication of concern for the severe triglyceride level in the stem.
+- **Polycythemia vera (`BARKLEY-0486`):** Replaced the superseded 2016 WHO myeloid-neoplasm classification with the 2022 WHO fifth-edition classification and 2022 International Consensus Classification. The item remains a recognition/consideration question; confirmatory evaluation includes JAK2 mutation testing, erythropoietin assessment, and hematology evaluation.
+- **Oral terbinafine (`BARKLEY-0493`):** Replaced the 2012 FDA label PDF with current DailyMed prescribing information updated August 4, 2026. The current label retains the contraindication for chronic/active liver disease and recommends pretreatment transaminases; the question's best next step remains laboratory confirmation of fungal infection before systemic treatment.
+
+The source register now records these replacements at question level. The 2016 WHO classification and 2012 terbinafine label are treated as superseded/outdated references, not as current primary sources.
