@@ -16,7 +16,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Activate the stroke and endovascular evaluation pathway immediately."
+          "text": "Give oral aspirin before the reperfusion plan is established."
         },
         {
           "id": "B",
@@ -28,13 +28,17 @@
         },
         {
           "id": "D",
-          "text": "Give oral aspirin before the reperfusion plan is established."
+          "text": "Activate the stroke and endovascular evaluation pathway immediately."
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "D",
       "rationale": {
         "correctAnswer": "A large-vessel occlusion may remain eligible for thrombectomy in selected patients beyond the early window. Rapid stroke-team activation and imaging-based selection are time critical.",
         "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Antithrombotic timing must follow imaging and the reperfusion plan."
+          },
           {
             "optionId": "B",
             "whyIncorrect": "Delay risks losing access to time-dependent reperfusion therapy."
@@ -42,10 +46,6 @@
           {
             "optionId": "C",
             "whyIncorrect": "Abrupt unindicated reduction can compromise penumbral perfusion."
-          },
-          {
-            "optionId": "D",
-            "whyIncorrect": "Antithrombotic timing must follow imaging and the reperfusion plan."
           }
         ]
       },
@@ -85,7 +85,7 @@
         },
         {
           "id": "B",
-          "text": "Obtain urgent EEG monitoring and notify the treating team."
+          "text": "Offer oral antiseizure medication despite impaired airway protection."
         },
         {
           "id": "C",
@@ -93,10 +93,10 @@
         },
         {
           "id": "D",
-          "text": "Offer oral antiseizure medication despite impaired airway protection."
+          "text": "Obtain urgent EEG monitoring and notify the treating team."
         }
       ],
-      "correctOptionId": "B",
+      "correctOptionId": "D",
       "rationale": {
         "correctAnswer": "Nonconvulsive status may persist after visible convulsions cease; EEG identifies ongoing seizure activity and guides treatment.",
         "distractors": [
@@ -105,12 +105,12 @@
             "whyIncorrect": "Persistent impaired consciousness with subtle motor activity requires evaluation for ongoing electrographic seizures."
           },
           {
-            "optionId": "C",
-            "whyIncorrect": "Repeated stimulation does not diagnose or treat nonconvulsive seizure activity."
+            "optionId": "B",
+            "whyIncorrect": "Oral medication is unsafe when consciousness and swallowing are impaired."
           },
           {
-            "optionId": "D",
-            "whyIncorrect": "Oral medication is unsafe when consciousness and swallowing are impaired."
+            "optionId": "C",
+            "whyIncorrect": "Repeated stimulation does not diagnose or treat nonconvulsive seizure activity."
           }
         ]
       },
@@ -666,7 +666,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Continue pulse oximetry alone because oxygenation is preserved."
+          "text": "Encourage oral fluids and ambulation."
         },
         {
           "id": "B",
@@ -674,24 +674,24 @@
         },
         {
           "id": "C",
-          "text": "Encourage oral fluids and ambulation."
+          "text": "Continue pulse oximetry alone because oxygenation is preserved."
         },
         {
           "id": "D",
           "text": "Wait for cyanosis before escalation."
         }
       ],
-      "correctOptionId": "C",
+      "correctOptionId": "A",
       "rationale": {
         "correctAnswer": "This does not address rapidly progressing respiratory muscle weakness and may increase aspiration or fatigue risk.",
         "distractors": [
           {
-            "optionId": "A",
-            "whyIncorrect": "Saturation can remain normal until late despite worsening ventilatory muscle failure."
-          },
-          {
             "optionId": "B",
             "whyIncorrect": "Declining mechanics and bulbar weakness signal impending failure; early escalation is safer than waiting for hypoxemia."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Saturation can remain normal until late despite worsening ventilatory muscle failure."
           },
           {
             "optionId": "D",
