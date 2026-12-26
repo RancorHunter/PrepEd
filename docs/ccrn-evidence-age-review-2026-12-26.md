@@ -34,7 +34,7 @@ The 2012 guideline is cited in 14 reference instances across these questions:
 - CCRN-ADULT-0395
 - CCRN-ADULT-0463
 
-The official KDIGO AKI/AKD page confirms that a draft guideline was made available for public review and the Work Group is preparing the final publication. The public-review PDF cover identifies the document as the **KDIGO 2027 Clinical Practice Guideline for AKI and AKD**, with a March 2026 draft date; it is not a finalized guideline. The official KDIGO guideline suite continues to list the published 2012 AKI guideline alongside the draft update. It describes substantive updates to AKI/AKD definitions, risk stratification, biomarkers, fluid/hemodynamic management, nephrotoxin stewardship, kidney replacement therapy, and follow-up. Because the official document is still a public-review draft (titled the 2027 guideline, dated March 2026), this review does **not** silently replace the 2012 published guideline citation with draft recommendations. These 14 items are flagged for re-check against the final 2027 guideline publication before release. Until then, the 2012 guideline remains a valid historical foundational source, but not sufficient by itself to claim coverage of new 2026 recommendations.
+The official KDIGO AKI/AKD page confirms that a draft guideline was made available for public review and the Work Group is preparing the final publication. The public-review PDF cover identifies the document as the **KDIGO 2027 Clinical Practice Guideline for AKI and AKD**, with a March 2026 draft date; it is not a finalized guideline. The official KDIGO guideline suite continues to list the published 2012 AKI guideline alongside the draft update. It describes substantive updates to AKI/AKD definitions, risk stratification, biomarkers, fluid/hemodynamic management, nephrotoxin stewardship, kidney replacement therapy, and follow-up. Because the official document is still a public-review draft (titled the 2027 guideline, dated March 2026), this review does **not** silently replace the 2012 published guideline citation with draft recommendations. These 14 items are flagged for re-check against the final 2027 guideline publication before release. Until then, the 2012 guideline remains a valid historical foundational source, but not sufficient by itself to claim coverage of recommendations that appear only in the draft update.
 
 Official source: https://kdigo.org/guidelines/acute-kidney-injury/
 
@@ -53,14 +53,14 @@ Official source: https://braintrauma.org/coma/guidelines/severe-tbi
 ## Disposition
 
 - No citation was changed solely because of its publication year.
-- The 14 KDIGO AKI references are flagged for final-2026-guideline reconciliation.
+- The 14 KDIGO AKI references are flagged for final KDIGO AKI/AKD guideline reconciliation.
 - The three HAP/VAP references are flagged for update monitoring because ATS/IDSA says an update is in development.
 - The three severe-TBI references remain linked to the currently hosted BTF fourth edition, subject to recommendation-level verification.
-- The remaining 118 older reference instances across other sources remain in the broader item-level evidence review queue.
+- The remaining 118 older reference instances across other sources were included in the 600-item question-level claim-fit review recorded in the tracker and ledger. This focused age-screen pass did not independently reopen every source URL; source currency should be rechecked where a publisher announces an update or a newer authoritative guideline appears.
 
 ## Limitation
 
-This pass verifies source-age counts and publisher-maintained guideline status for selected high-frequency sources. It does not establish that every cited source supports the exact clinical claim in each question. The bank remains in draft status pending item-level verification, especially for the 82 reference instances dated before 2020.
+This pass verifies the age inventory and publisher-maintained status for selected high-frequency older sources. The separate question-level tracker and ledger record clinical/editorial and reference claim-fit review for all 600 items. The 82 pre-2020 reference instances are not automatically invalid; they remain visible currency-monitoring flags, and the 14 KDIGO AKI citations require another review when the final KDIGO AKI/AKD guideline is published. The bank remains in draft pending integrated release validation.
 
 
 ## Date/title clarification — 2026-12-26
