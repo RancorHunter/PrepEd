@@ -208,3 +208,34 @@ test("Barkley repaired preoperational, urticaria, and conjunctivitis records hav
   assert.match(conjunctivitis.topic, /allergic conjunctivitis/i);
   assert.match(conjunctivitis.taxonomy.subtopic, /allergic conjunctivitis/i);
 });
+
+test("Barkley truncated topic labels are completed and have explicit learning objectives", () => {
+  const all = [];
+  for (let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const expected = {
+    "BARKLEY-0094": "Confirming Helicobacter pylori eradication",
+    "BARKLEY-0111": "FIB-4 assessment of liver fibrosis risk in MASLD",
+    "BARKLEY-0135": "ACE inhibitors are contraindicated during pregnancy",
+    "BARKLEY-0345": "Infective endocarditis prophylaxis before dental procedures",
+    "BARKLEY-0414": "HPV types 6 and 11 cause most anogenital warts",
+    "BARKLEY-0417": "Nirmatrelvir-ritonavir and CYP3A drug interactions",
+    "BARKLEY-0425": "Hypokalemia increases digoxin toxicity risk",
+    "BARKLEY-0426": "Incidence rate: new cases per person-time",
+    "BARKLEY-0432": "Teach-back communication technique",
+    "BARKLEY-0435": "SOAP documentation: the assessment section",
+    "BARKLEY-0443": "Rear-facing car seat transition criteria",
+    "BARKLEY-0449": "Suspected septic arthritis in a child",
+    "BARKLEY-0471": "RSV vaccination for adults aged 75 years and older",
+    "BARKLEY-0473": "Thiazide-associated hypokalemia",
+    "BARKLEY-0476": "Acute glomerulonephritis: nephritic syndrome",
+    "BARKLEY-0479": "Structured symptom history for dizziness",
+    "BARKLEY-0495": "Scarlet fever: group A streptococcal toxin-mediated illness"
+  };
+  for (const [id, topic] of Object.entries(expected)) {
+    const q = all.find(item => item.questionId === id);
+    assert.ok(q, `missing ${id}`);
+    assert.equal(q.topic, topic);
+    assert.ok(q.taxonomy.subtopic?.trim(), `${id} has a subtopic`);
+    assert.ok(q.taxonomy.learningObjective?.trim(), `${id} has a learning objective`);
+  }
+});
