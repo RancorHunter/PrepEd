@@ -12,9 +12,9 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **78 / 600**
-- Pending evidence review: **522 / 600**
-- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–78 clinical metadata refined.
+- Evidence-reviewed: **88 / 600**
+- Pending evidence review: **512 / 600**
+- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–88 clinical metadata refined.
 - Reference claim-fit improvements in this pass: **6 additions** (questions 4–7, 10, and 17); 2026 PE and stroke guideline citations verified.
 - All questions remain draft; this tracker is not release approval.
 
@@ -100,16 +100,16 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0076 | Evidence-reviewed — 2025 ACC cardiogenic-shock consensus supports interpreting oliguria, rising lactate, and altered mentation as persistent hypoperfusion despite a higher MAP; added current source. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0077 | Evidence-reviewed — 2025 AHA adult ALS guidance supports recognition and escalation of pacemaker malfunction; pacing spikes during intrinsic QRS complexes indicate failure to sense, not failure to capture. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0078 | Evidence-reviewed — 2023 ISHLT heart-transplant recipient and 2025 AHA adult ALS guidance support urgent stabilization and transplant-team involvement for symptomatic post-transplant bradycardia. Clinical objective and clinical-judgment metadata made question-specific. |
-| CCRN-ADULT-0079 | Pending evidence review |
-| CCRN-ADULT-0080 | Pending evidence review |
-| CCRN-ADULT-0081 | Pending evidence review |
-| CCRN-ADULT-0082 | Pending evidence review |
-| CCRN-ADULT-0083 | Pending evidence review |
-| CCRN-ADULT-0084 | Pending evidence review |
-| CCRN-ADULT-0085 | Pending evidence review |
-| CCRN-ADULT-0086 | Pending evidence review |
-| CCRN-ADULT-0087 | Pending evidence review |
-| CCRN-ADULT-0088 | Pending evidence review |
+| CCRN-ADULT-0079 | Evidence-reviewed — 2024 ATS ARDS guideline supports prone positioning in selected severe ARDS; coordinated airway/line/pressure-point precautions are appropriate. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0080 | Evidence-reviewed — 2024 ATS ARDS guideline supports low tidal volume based on predicted body weight and plateau-pressure limitation. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0081 | Evidence-reviewed — 2026 GINA strategy report supports recognizing fatigue, poor air movement, and rising PaCO2 as signs of severe/impending ventilatory failure. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0082 | Evidence-reviewed — 2026 GOLD report supports controlled oxygen in COPD exacerbation with hypercapnia risk, commonly targeting SpO2 88%–92% pending reassessment. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0083 | Evidence-reviewed — 2026 GOLD report supports NIV for appropriate acute hypercapnic respiratory acidosis with monitoring for failure and airway-protection limits. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0084 | Evidence-reviewed — 2026 AHA/ACC multisociety PE guideline supports risk-based escalation, hemodynamic support, and advanced reperfusion assessment in high-risk PE. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0085 | Evidence-reviewed — 2022 CIRSE standards support positioning the bleeding lung down when the source is known to protect the contralateral lung during airway/bleeding management. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0086 | Evidence-reviewed — 2016 ATS/IDSA HAP/VAP treatment guideline and 2022 SHEA/IDSA prevention update remain the cited guidance; the stem appropriately treats the findings as suspicion rather than diagnostic proof. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0087 | Evidence-reviewed — 2024 AARC patient-ventilator assessment guideline supports interpreting high peak with unchanged plateau pressure as increased airway resistance and evaluating airway/circuit causes. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0088 | Evidence-reviewed — 2024 AARC patient-ventilator assessment guideline supports waveform assessment for air trapping/auto-PEEP and adjustments to improve expiratory time. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0089 | Pending evidence review |
 | CCRN-ADULT-0090 | Pending evidence review |
 | CCRN-ADULT-0091 | Pending evidence review |
