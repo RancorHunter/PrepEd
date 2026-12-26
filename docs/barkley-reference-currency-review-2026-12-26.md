@@ -367,3 +367,8 @@ The obstetric/menopause source changes in this tranche did not change question w
 - **BARKLEY-0123 — finasteride and PSA:** the prior AUA-labeled reference duplicated the DailyMed URL and was not an AUA source. Replaced it with the direct AUA 2023 BPH guideline, which documents the approximate 50% PSA reduction from 5-alpha-reductase inhibitors. Retained DailyMed as the separate FDA labeling source for PSA baseline/nadir interpretation.
 - **BARKLEY-0128 — sildenafil and nitrates:** the prior AHA-labeled reference pointed to DailyMed, not an AHA source. Replaced it with the 2023 AHA/ACC chronic coronary disease guideline (DOI 10.1161/CIR.0000000000001168), which classifies concomitant PDE5 inhibitor and nitrate use as harmful because of severe hypotension risk; added the AHA patient guidance page. Retained DailyMed as the FDA drug-label source.
 - No question wording, answer keys, or rationales changed. The source register and question-level audit dispositions were updated.
+
+
+### Inventory reconciliation after AUA/AHA source corrections — December 26, 2026
+
+The current 13-batch bank contains 553 questions and 782 reference instances. A fresh scan finds 278 undated reference instances. Two mislabeled references were corrected: the AUA BPH source now points to the actual 2023 AUA guideline, and the AHA nitrate/PDE5 source now points to the actual 2023 AHA/ACC guideline; the AHA patient-facing page was also added. Undated references remain a date-verification queue, not an automatic finding that the source is obsolete. The question bank still has no wording or answer-key changes in this source-verification tranche.
