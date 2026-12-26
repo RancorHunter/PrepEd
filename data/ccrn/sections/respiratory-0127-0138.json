@@ -157,65 +157,65 @@
     {
       "questionId": "CCRN-ADULT-0129",
       "number": 129,
-      "title": "Assess chest-tube function after emergency decompression of tension pneumothorax",
-      "stem": "A ventilated patient with tension pneumothorax has undergone emergency decompression and chest-tube placement. Blood pressure and oxygenation improve, but the nurse notes new continuous bubbling in the water-seal chamber and increasing subcutaneous emphysema. What is the priority?",
+      "title": "Interpretation of absent chest-tube bubbling after lung re-expansion",
+      "stem": "A patient with a chest tube for pneumothorax is now comfortable, oxygenation is stable, and breath sounds have improved. There is no bubbling in the water-seal chamber and no tidaling in the tubing. Follow-up imaging shows full lung re-expansion, and the tubing is not kinked. What is the most appropriate interpretation and action?",
       "options": [
         {
           "id": "A",
-          "text": "Assess the drainage system and connections for an air leak, maintain the prescribed chest-tube setup, and promptly notify the treating team of possible ongoing air leak."
+          "text": "The lung may have re-expanded with no ongoing air leak; confirm system function and imaging with the treating team and follow the removal plan"
         },
         {
           "id": "B",
-          "text": "Clamp the chest tube routinely to stop bubbling."
+          "text": "The patient has an immediate tension pneumothorax and requires routine clamping"
         },
         {
           "id": "C",
-          "text": "Remove the chest tube because hemodynamics have improved."
+          "text": "The chest tube is definitely obstructed and should be forcefully stripped"
         },
         {
           "id": "D",
-          "text": "Increase ventilator tidal volume to overcome the air leak."
+          "text": "The drainage system should be disconnected to test for an air leak"
         }
       ],
       "correctOptionId": "A",
       "rationale": {
-        "correctAnswer": "After decompression, persistent bubbling and expanding subcutaneous emphysema may indicate an ongoing air leak or system problem. Assess the patient first, inspect connections and tubing without clamping a functioning tube, maintain the prescribed drainage setup, and urgently notify the treating team for reassessment.",
+        "correctAnswer": "In a clinically stable patient with radiographic lung re-expansion and no ongoing bubbling, absence of tidaling may reflect resolution of the pneumothorax and cessation of the air leak. Confirm that the drainage system is patent and that all side holes remain intrapleural, review imaging and the clinical course with the treating team, and follow the prescribed chest-tube removal process. Absence of tidaling in a deteriorating patient would instead raise concern for obstruction.",
         "distractors": [
           {
             "optionId": "B",
-            "whyIncorrect": "Routine clamping can trap air and recreate tension physiology; clamp only under a specific protocol or clinician direction."
+            "whyIncorrect": "The patient is stable and imaging confirms re-expansion; there is no evidence of tension physiology, and routine clamping is not indicated."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Improved hemodynamics do not establish that the air leak has resolved or that the chest tube can be removed."
+            "whyIncorrect": "Obstruction is an important differential when tidaling stops, particularly with clinical deterioration, but the stable patient and re-expanded lung support resolution after system patency is confirmed. Forceful stripping is not routine."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Increasing tidal volume can worsen barotrauma and does not correct a pleural air leak."
+            "whyIncorrect": "Disconnecting the drainage system can introduce air and compromise the closed system; it is not an appropriate test for air leak."
           }
         ]
       },
-      "clinicalPearl": "After emergency chest decompression, reassess the patient and drainage system. Persistent bubbling or expanding subcutaneous emphysema requires evaluation for an ongoing air leak; do not routinely clamp the tube.",
+      "clinicalPearl": "In a stable patient with radiographic re-expansion, cessation of bubbling and tidaling may indicate resolution; confirm system patency and follow the prescribed removal plan rather than clamping or stripping routinely.",
       "references": [
-        {
-          "url": "https://doi.org/10.1136/thorax-2022-219784",
-          "title": "British Thoracic Society Guideline for Pleural Disease",
-          "organization": "British Thoracic Society",
-          "year": 2023
-        },
         {
           "title": "British Thoracic Society Clinical Statement on Pleural Procedures",
           "organization": "British Thoracic Society",
           "year": 2023,
           "url": "https://doi.org/10.1136/thorax-2022-219371"
+        },
+        {
+          "title": "British Thoracic Society Guideline for Pleural Disease",
+          "organization": "British Thoracic Society",
+          "year": 2023,
+          "url": "https://doi.org/10.1136/thorax-2022-219784"
         }
       ],
       "taxonomy": {
         "subjectId": "respiratory",
-        "subtopic": "Ventilated patient with sudden hypotension and unilateral absent breath sounds",
+        "subtopic": "Chest-tube function after pneumothorax resolution",
         "difficulty": "hard",
-        "clinicalJudgment": "Assess ongoing air leak and chest-tube function after tension-pneumothorax decompression",
-        "learningObjective": "After emergency decompression, assess persistent bubbling/subcutaneous emphysema, inspect the drainage system, avoid routine clamping, and escalate possible ongoing air leak."
+        "clinicalJudgment": "Differentiate expected cessation of air leak from obstruction using patient stability and imaging",
+        "learningObjective": "Interpret absent chest-tube bubbling and tidaling in a stable patient with radiographic lung re-expansion as possible resolution after confirming system patency and following the prescribed removal plan."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
