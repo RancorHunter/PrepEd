@@ -12,8 +12,8 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **480 / 600**
-- Pending evidence review: **120 / 600**
+- Evidence-reviewed: **504 / 600**
+- Pending evidence review: **96 / 600**
 - Stem or answer-key changes in this pass: **0**; question-specific clinical-judgment and learning-objective metadata refined for questions 261–276 and 386–395, 397–408; question 388 terminology modernized to current high-risk PE classification.
 - Reference improvements in this pass: updated questions 409, 419, 424, and 432 to 2026 Surviving Sepsis Campaign guidance; updated 413 to the 2019 consensus TRALI definition; refreshed 420 to SCCM 2025 heat-stroke guidance; added KDIGO 2026 AKI/AKD public-review draft context to 418; corrected methanol/salicylate reference destinations for 427 and 428. Question 429 rationale was refined to avoid overstating a universal adult hypernatremia correction rate.
 - All questions remain draft; this tracker is not release approval.
@@ -502,30 +502,30 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0478 | Evidence-reviewed — ATA postoperative hypoparathyroidism guidance supports prompt IV calcium for symptomatic hypocalcemia with tetany and QT prolongation. |
 | CCRN-ADULT-0479 | Evidence-reviewed — 2023 ACG acute-liver-failure guidance supports targeted hemostatic support for active bleeding while avoiding prophylactic plasma solely to normalize INR. |
 | CCRN-ADULT-0480 | Evidence-reviewed — CDC 2024 carbon-monoxide guidance supports immediate 100% oxygen despite normal conventional pulse oximetry and specialist consultation for neurologic/cardiac toxicity. |
-| CCRN-ADULT-0481 | Pending evidence review |
-| CCRN-ADULT-0482 | Pending evidence review |
-| CCRN-ADULT-0483 | Pending evidence review |
-| CCRN-ADULT-0484 | Pending evidence review |
-| CCRN-ADULT-0485 | Pending evidence review |
-| CCRN-ADULT-0486 | Pending evidence review |
-| CCRN-ADULT-0487 | Pending evidence review |
-| CCRN-ADULT-0488 | Pending evidence review |
-| CCRN-ADULT-0489 | Pending evidence review |
-| CCRN-ADULT-0490 | Pending evidence review |
-| CCRN-ADULT-0491 | Pending evidence review |
-| CCRN-ADULT-0492 | Pending evidence review |
-| CCRN-ADULT-0493 | Pending evidence review |
-| CCRN-ADULT-0494 | Pending evidence review |
-| CCRN-ADULT-0495 | Pending evidence review |
-| CCRN-ADULT-0496 | Pending evidence review |
-| CCRN-ADULT-0497 | Pending evidence review |
-| CCRN-ADULT-0498 | Pending evidence review |
-| CCRN-ADULT-0499 | Pending evidence review |
-| CCRN-ADULT-0500 | Pending evidence review |
-| CCRN-ADULT-0501 | Pending evidence review |
-| CCRN-ADULT-0502 | Pending evidence review |
-| CCRN-ADULT-0503 | Pending evidence review |
-| CCRN-ADULT-0504 | Pending evidence review |
+| CCRN-ADULT-0481 | Evidence-reviewed — AMA 2024 informed-consent ethics guidance supports the right of a capable patient to refuse treatment; family preference does not override informed refusal. |
+| CCRN-ADULT-0482 | Evidence-reviewed — AACN 2022 moral-distress position statement supports structured communication, chain-of-command escalation, and ethics/palliative-care resources. |
+| CCRN-ADULT-0483 | Evidence-reviewed — AHRQ TeamSTEPPS 3.0 supports structured handoff, critical information transfer, opportunity for questions, and closed-loop confirmation. |
+| CCRN-ADULT-0484 | Evidence-reviewed — AHRQ 2024 medication-error guidance supports immediate patient assessment/mitigation, factual documentation, clinical notification, and formal safety reporting/disclosure. |
+| CCRN-ADULT-0485 | Evidence-reviewed — AACN evidence-based practice resources support critical appraisal of validity, bias, applicability, and integration with clinical expertise and patient preferences. |
+| CCRN-ADULT-0486 | Evidence-reviewed — AHRQ 2024 Health Literacy Universal Precautions Toolkit supports staged explanations and teach-back for patients/families under stress. |
+| CCRN-ADULT-0487 | Evidence-reviewed — HHS 2024 CLAS standards support qualified language assistance and direct communication with patients with limited English proficiency. |
+| CCRN-ADULT-0488 | Evidence-reviewed — 2025 Joint Commission National Patient Safety Goals support individualized alarm safety and reliable response; alarm silencing without assessment is unsafe. |
+| CCRN-ADULT-0489 | Evidence-reviewed — AHRQ 2023 Just Culture primer supports near-miss reporting, system analysis, and fair accountability. |
+| CCRN-ADULT-0490 | Evidence-reviewed — AHRQ 2024 SHARE approach supports shared decision-making by exploring what matters to the patient, comparing options, and reaching a decision consistent with patient values. |
+| CCRN-ADULT-0491 | Evidence-reviewed — AHRQ 2024 QI Essentials Toolkit supports outcome, process, and balancing measures with time-series evaluation. |
+| CCRN-ADULT-0492 | Evidence-reviewed — HHS HIPAA Privacy Rule supports limiting disclosure to authorized individuals and protecting sensitive information during bedside rounds. |
+| CCRN-ADULT-0493 | Evidence-reviewed — NIA 2024 advance-care-planning guidance supports advance directives as a means to communicate preferences when capacity is lost; verify applicability and follow policy/law. |
+| CCRN-ADULT-0494 | Evidence-reviewed — AMA 2024 ethics guidance supports substituted judgment when patient values are known and best-interest reasoning when they cannot be determined. |
+| CCRN-ADULT-0495 | Evidence-reviewed — National Consensus Project 4th-edition palliative-care guidelines remain the cited comprehensive standard; palliative care is concurrent with disease-directed treatment and distinct from hospice. |
+| CCRN-ADULT-0496 | Evidence-reviewed — ANA 2025 Code of Ethics supports professional boundaries, accountability, and avoidance of conflicts of interest related to gifts. |
+| CCRN-ADULT-0497 | Evidence-reviewed — ANA Principles for Delegation remain the cited official framework; the RN retains assessment, clinical judgment, and follow-up responsibility for delegated tasks. |
+| CCRN-ADULT-0498 | Evidence-reviewed — Joint Commission workplace-violence resources support immediate safety, team response, de-escalation, and least-restrictive authorized interventions. |
+| CCRN-ADULT-0499 | Evidence-reviewed — CMS Patient Rights Conditions of Participation require individualized restraint use, monitoring, reassessment, and discontinuation as soon as safely possible. |
+| CCRN-ADULT-0500 | Evidence-reviewed — AMA 2024 informed-consent ethics guidance supports pausing when the patient does not understand material risks and arranging clarification by the procedural clinician. |
+| CCRN-ADULT-0501 | Evidence-reviewed — HRSA 2024 organ-donation guidance supports timely OPO referral and separation of donation evaluation from withdrawal-of-treatment decisions. |
+| CCRN-ADULT-0502 | Evidence-reviewed — AMA 2024 ethical allocation guidance supports transparent, clinically relevant criteria and safeguards against discrimination. |
+| CCRN-ADULT-0503 | Evidence-reviewed — Administration for Community Living 2024 elder-justice guidance supports immediate safety, objective documentation, and applicable mandatory reporting/safeguarding procedures. |
+| CCRN-ADULT-0504 | Evidence-reviewed — ANA documentation principles remain the cited standard for accurate, factual, dated, and clearly identified late entries; backdating or altering records is prohibited. |
 | CCRN-ADULT-0505 | Pending evidence review |
 | CCRN-ADULT-0506 | Pending evidence review |
 | CCRN-ADULT-0507 | Pending evidence review |
