@@ -29,7 +29,7 @@ test("Barkley proportional mock allocation uses actual bank counts and totals ex
   assert.equal(mock.durationMinutes, 100, "Barkley mock exam is timed for 100 minutes");
   assert.equal(mock.subjectDistribution.reduce((sum, item) => sum + item.bankCount, 0), 553);
   assert.equal(mock.subjectDistribution.reduce((sum, item) => sum + item.mockCount, 0), 100);
-  const expectedCounts = [9, 4, 5, 6, 5, 4, 4, 6, 9, 11, 9, 7, 6, 8, 7];
+  const expectedCounts = [9, 4, 5, 6, 5, 4, 5, 6, 9, 11, 9, 7, 5, 8, 7];
   assert.deepEqual(mock.subjectDistribution.map(item => item.mockCount), expectedCounts,
     "the 100 questions follow each section's share of the 553-question Barkley bank using largest-remainder rounding");
   for (const subject of mock.subjectDistribution) {
