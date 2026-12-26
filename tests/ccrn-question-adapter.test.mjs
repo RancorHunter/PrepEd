@@ -12,3 +12,12 @@ test("registry and question engine recognize CCRN Adult as a separate certificat
 test("normalizes published CCRN blueprint display labels to stable domain IDs",()=>{const q=normalizeCcrnQuestion(item({taxonomy:{subjectId:"professional-caring-ethical-practice",subtopic:"Advocacy",difficulty:"moderate",clinicalJudgment:"Recognize and respond to ethical concerns",learningObjective:"Apply patient-centered advocacy and ethical decision-making."},examMappings:{ccrnAdultDirectCare:{eligible:true,domain:"Professional Caring and Ethical Practice",examPlanCategory:"Professional Caring and Ethical Practice"}}}));assert.equal(q.examMappings.ccrnAdultDirectCare.contentDomain,"professional-caring-ethical-practice");assert.equal(q.examMappings.ccrnAdultDirectCare.domain,"professional-caring-ethical-practice");assert.equal(q.examMappings.ccrnAdultDirectCare.examPlanCategory,"Professional Caring and Ethical Practice");});
 
 test("requires explicit learning objectives and exam-plan mapping",()=>{assert.throws(()=>normalizeCcrnQuestion(item({taxonomy:{subjectId:"cardiovascular",subtopic:"ACS",difficulty:"moderate",clinicalJudgment:"Prioritize care"}})),/incomplete taxonomy/);assert.throws(()=>normalizeCcrnQuestion(item({examMappings:{ccrnAdultDirectCare:{eligible:true,domain:"cardiovascular",examPlanCategory:"Professional Caring and Ethical Practice"}}})),/exam mapping mismatch/);});
+
+test("draft questions load only when the explicit preview status is requested",async()=>{
+ const draft=item({reviewStatus:"draft_needs_evidence_based_verification"});
+ assert.throws(()=>normalizeCcrnQuestion(draft),/not eligible for the current review status/);
+ assert.equal(normalizeCcrnQuestion(draft,{reviewStatuses:["draft_needs_evidence_based_verification"]}).reviewStatus,"draft_needs_evidence_based_verification");
+ const fetchImpl=async()=>({ok:true,json:async()=>({questions:[draft]})});
+ await assert.rejects(loadCcrnQuestionBank({fetchImpl,expectedCount:1}),/not eligible/);
+ assert.equal((await loadCcrnQuestionBank({fetchImpl,expectedCount:1,reviewStatuses:["draft_needs_evidence_based_verification"]})).length,1);
+});
