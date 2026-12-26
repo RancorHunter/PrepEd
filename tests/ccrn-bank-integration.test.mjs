@@ -68,3 +68,15 @@ test("runtime bank exactly matches the 51 authoritative section batches", () => 
     assert.deepEqual(runtimeById.get(sourceQuestion.questionId), sourceQuestion, sourceQuestion.questionId + " differs from runtime bank");
   }
 });
+
+test("renal AKI distractor explanation and RRT clinical pearl remain aligned", () => {
+  const aki = payload.questions.find(q => q.questionId === "CCRN-ADULT-0166");
+  const obstruction = aki.rationale.distractors.find(item => item.optionId === "D");
+  assert.match(obstruction.whyIncorrect, /postrenal obstruction.*ureteral stone/i);
+  assert.doesNotMatch(obstruction.whyIncorrect, /central DI/i);
+  const rrt = payload.questions.find(q => q.questionId === "CCRN-ADULT-0218");
+  assert.match(rrt.clinicalPearl, /refractory pulmonary edema.*persistent hyperkalemia/i);
+  assert.match(rrt.clinicalPearl, /hemodynamic instability/i);
+  assert.doesNotMatch(rrt.clinicalPearl, /suprapubic fullness|bladder volume/i);
+  assert.equal(Object.hasOwn(rrt, "pearl"), false);
+});
