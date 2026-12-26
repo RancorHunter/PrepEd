@@ -345,3 +345,11 @@ A fresh scan of all 13 current batch files confirms **553 questions**, **779 ref
 | BARKLEY-0132 — GBS screening | The primary ACOG Committee Opinion No. 797 is PMID 31977795 (2020; DOI 10.1097/AOG.0000000000003668). The previously linked PMID 31977793 is the Committee Opinion summary, not the full opinion. SMFM's endorsed-partner page confirms screening at 36 0/7–37 6/7 weeks. Harvard CRICO's 2026 obstetric guideline lists CO 797 as reaffirmed in 2025; that is secondary status corroboration. | Replaced the summary PMID with the full ACOG Committee Opinion and added the SMFM page; documented reaffirmation provenance. |
 | BARKLEY-0137 — aspirin for preeclampsia prevention | The previous ACOG-labeled reference duplicated the USPSTF URL and was not an ACOG source. ACOG Committee Opinion No. 743 (2018; DOI 10.1097/AOG.0000000000002708) and the ACOG/SMFM 2021 practice advisory support 81 mg daily after 12 weeks, ideally before 16 weeks, for high-risk patients. | Removed the mislabeled duplicate; added the correct ACOG PubMed record and ACOG/SMFM advisory. No change to question, answer, or clinical pearl. |
 
+
+
+### Additional publisher verification — menopausal hormone therapy (December 26, 2026)
+
+| Question | Publisher-level finding | Action / disposition |
+|---|---|---|
+| BARKLEY-0146 — progestogen with menopausal estrogen therapy | ACOG Clinical Practice Guideline No. 13, published online October 15, 2026 (Obstet Gynecol. 2026;148(5):e345–e369; DOI 10.1097/AOG.0000000000006428), is the current ACOG menopause symptom guideline and explicitly recommends systemic estrogen with a progestogen for individuals with a uterus, or estrogen alone when endometrial protection is not needed. The Menopause Society's 2022 position statement directly states that women with an intact uterus using systemic estrogen should receive adequate progestogen for endometrial protection. | Replaced the undated ACOG FAQ citation with the current 2026 ACOG guideline and expanded the Menopause Society citation. The tested answer and rationale remain correct; no answer-key change. |
+
