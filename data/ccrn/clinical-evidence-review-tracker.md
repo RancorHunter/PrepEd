@@ -12,8 +12,8 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **576 / 600**
-- Pending evidence review: **24 / 600**
+- Evidence-reviewed: **600 / 600**
+- Pending evidence review: **0 / 600**
 - Stem or answer-key changes in this pass: **0**; question-specific clinical-judgment and learning-objective metadata refined for questions 261–276 and 386–395, 397–408; question 388 terminology modernized to current high-risk PE classification.
 - Reference improvements in this pass: updated questions 409, 419, 424, and 432 to 2026 Surviving Sepsis Campaign guidance; updated 413 to the 2019 consensus TRALI definition; refreshed 420 to SCCM 2025 heat-stroke guidance; added KDIGO 2026 AKI/AKD public-review draft context to 418; corrected methanol/salicylate reference destinations for 427 and 428. Question 429 rationale was refined to avoid overstating a universal adult hypernatremia correction rate.
 - All questions remain draft; this tracker is not release approval.
@@ -598,27 +598,27 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0574 | Evidence-reviewed — DOJ Elder Justice Initiative supports safety assessment and reporting; item revised to assess objective indicators when an older patient cannot provide a full disclosure. |
 | CCRN-ADULT-0575 | Evidence-reviewed — HHS CLAS standards support qualified medical interpreters for high-risk consent; emergency stabilization may proceed using approved interim communication while interpreter is arranged. |
 | CCRN-ADULT-0576 | Evidence-reviewed — CDC CAUTI guidance supports daily indication review and prompt removal when no longer clinically needed; fixed-time removal irrespective of indication is unsafe. |
-| CCRN-ADULT-0577 | Pending evidence review |
-| CCRN-ADULT-0578 | Pending evidence review |
-| CCRN-ADULT-0579 | Pending evidence review |
-| CCRN-ADULT-0580 | Pending evidence review |
-| CCRN-ADULT-0581 | Pending evidence review |
-| CCRN-ADULT-0582 | Pending evidence review |
-| CCRN-ADULT-0583 | Pending evidence review |
-| CCRN-ADULT-0584 | Pending evidence review |
-| CCRN-ADULT-0585 | Pending evidence review |
-| CCRN-ADULT-0586 | Pending evidence review |
-| CCRN-ADULT-0587 | Pending evidence review |
-| CCRN-ADULT-0588 | Pending evidence review |
-| CCRN-ADULT-0589 | Pending evidence review |
-| CCRN-ADULT-0590 | Pending evidence review |
-| CCRN-ADULT-0591 | Pending evidence review |
-| CCRN-ADULT-0592 | Pending evidence review |
-| CCRN-ADULT-0593 | Pending evidence review |
-| CCRN-ADULT-0594 | Pending evidence review |
-| CCRN-ADULT-0595 | Pending evidence review |
-| CCRN-ADULT-0596 | Pending evidence review |
-| CCRN-ADULT-0597 | Pending evidence review |
-| CCRN-ADULT-0598 | Pending evidence review |
-| CCRN-ADULT-0599 | Pending evidence review |
-| CCRN-ADULT-0600 | Pending evidence review |
+| CCRN-ADULT-0577 | Evidence-reviewed — AMA 2024 capacity guidance confirms that a healthcare agent's authority is generally contingent on the patient's lack of capacity; the capable patient's current decision controls. |
+| CCRN-ADULT-0578 | Evidence-reviewed — AHRQ patient-safety guidance supports immediate assessment, accurate documentation, disclosure, and formal reporting after a serious medication error. |
+| CCRN-ADULT-0579 | Evidence-reviewed — ANA 2025 Code of Ethics supports professional boundaries and declining expensive personal gifts that create actual or perceived obligations. |
+| CCRN-ADULT-0580 | Evidence-reviewed — ANA 2025 Code of Ethics supports patient autonomy and access to a qualified second opinion. |
+| CCRN-ADULT-0581 | Evidence-reviewed — HIPAA Privacy Rule requires legitimate work-related access; curiosity is not a permitted purpose even for a public figure. |
+| CCRN-ADULT-0582 | Evidence-reviewed — AMA 2024 informed-consent guidance supports a capable patient's informed refusal; family cannot override or wait for sedation to bypass the decision. |
+| CCRN-ADULT-0583 | Evidence-reviewed — ANA 2025 ethics and 2024 staffing guidance support accurate safety documentation and escalation; item revised to focus on pressure to suppress reports rather than repeat assignment objection. |
+| CCRN-ADULT-0584 | Evidence-reviewed — HHS CLAS standards support qualified language assistance and meaningful patient participation in goals-of-care discussions. |
+| CCRN-ADULT-0585 | Evidence-reviewed — HIPAA 2024 privacy guidance supports prompt mitigation and breach assessment; item revised to test response after an image has already been posted. |
+| CCRN-ADULT-0586 | Evidence-reviewed — AHRQ TeamSTEPPS 3.0 supports safety huddles and rapid communication of repeated hazards with interim controls. |
+| CCRN-ADULT-0587 | Evidence-reviewed — HIPAA Privacy Rule supports respecting patient preferences about family presence and information disclosure when the patient has capacity. |
+| CCRN-ADULT-0588 | Evidence-reviewed — CMS 42 CFR 482.13 requires individualized restraint indication, least-restrictive alternatives, monitoring, reassessment, and prompt discontinuation. |
+| CCRN-ADULT-0589 | Evidence-reviewed — AMA 2024 end-of-life ethics supports respecting a capable patient's request to withdraw life-sustaining treatment with symptom-focused care and appropriate team communication. |
+| CCRN-ADULT-0590 | Evidence-reviewed — OPTN 2025 policies establish transparent allocation criteria; bedside clinicians should not substitute social worth, wealth, or personal preference for authorized allocation rules. |
+| CCRN-ADULT-0591 | Evidence-reviewed — ANA 2025 Code of Ethics supports ethics consultation, advocacy, and appropriate escalation when treatment decisions create moral distress. |
+| CCRN-ADULT-0592 | Evidence-reviewed — HHS OHRP 2024 research-subject protections and the Belmont Report support prioritizing safety, following protocol stopping rules, and reporting serious adverse events. |
+| CCRN-ADULT-0593 | Evidence-reviewed — HIPAA 2024 privacy/security guidance supports private physical location and approved secure platforms; encryption alone does not prevent local overhearing. |
+| CCRN-ADULT-0594 | Evidence-reviewed — AMA 2024 informed-consent guidance supports an applicable advance refusal after loss of capacity; item revised to distinguish prior directive from a capable patient's immediate refusal. |
+| CCRN-ADULT-0595 | Evidence-reviewed — HIPAA Privacy Rule protects admission status and return-to-work information from unauthorized employer disclosure. |
+| CCRN-ADULT-0596 | Evidence-reviewed — AHRQ 2024 patient-safety guidance supports human-factors review, system safeguards, and fair accountability after near misses. |
+| CCRN-ADULT-0597 | Evidence-reviewed — HHS CLAS standards support immediate emergency stabilization with safe interim communication while qualified interpretation is arranged; 2013 reference updated. |
+| CCRN-ADULT-0598 | Evidence-reviewed — ANA scope/delegation principles retain RN responsibility for assessment and clinical judgment; assistive personnel may report observations but not make independent clinical decisions. |
+| CCRN-ADULT-0599 | Evidence-reviewed — ANA 2025 ethics and HIPAA safety-disclosure guidance support immediate duty-to-protect escalation through authorized channels and minimum-necessary disclosure. |
+| CCRN-ADULT-0600 | Evidence-reviewed — AHRQ 2024 patient-safety guidance supports systems-focused review of equipment, workload, workflow, human factors, and measurable corrective actions rather than retraining alone. |
