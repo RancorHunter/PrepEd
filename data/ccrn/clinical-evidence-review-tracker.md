@@ -12,9 +12,9 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **160 / 600**
-- Pending evidence review: **440 / 600**
-- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–160 clinical metadata refined.
+- Evidence-reviewed: **170 / 600**
+- Pending evidence review: **430 / 600**
+- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–170 clinical metadata refined.
 - Reference claim-fit improvements in this pass: **6 additions** (questions 4–7, 10, and 17); 2026 PE and stroke guideline citations verified.
 - All questions remain draft; this tracker is not release approval.
 
@@ -182,16 +182,16 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0158 | Evidence-reviewed — 2018 ASH HIT guideline remains the current cited US guideline; the platelet fall/timing/new thrombosis support immediate heparin cessation and non-heparin anticoagulation. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0159 | Evidence-reviewed — 2018 ASCO/IDSA adult febrile-neutropenia guideline remains the cited US guidance; hypotension makes this a time-critical empiric-antibiotic and sepsis-resuscitation emergency. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0160 | Evidence-reviewed — 2021 ACG upper-GI-bleeding guideline supports initial hemodynamic resuscitation and stabilization before endoscopy in an unstable patient. Clinical objective and clinical-judgment metadata made question-specific. |
-| CCRN-ADULT-0161 | Pending evidence review |
-| CCRN-ADULT-0162 | Pending evidence review |
-| CCRN-ADULT-0163 | Pending evidence review |
-| CCRN-ADULT-0164 | Pending evidence review |
-| CCRN-ADULT-0165 | Pending evidence review |
-| CCRN-ADULT-0166 | Pending evidence review |
-| CCRN-ADULT-0167 | Pending evidence review |
-| CCRN-ADULT-0168 | Pending evidence review |
-| CCRN-ADULT-0169 | Pending evidence review |
-| CCRN-ADULT-0170 | Pending evidence review |
+| CCRN-ADULT-0161 | Evidence-reviewed — 2024 ACG acute-pancreatitis guideline supports moderately aggressive, reassessed isotonic crystalloid resuscitation and avoiding indiscriminate fluid loading/prophylactic antibiotics. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0162 | Evidence-reviewed — 2023 UK Kidney Association hyperkalemia guideline explicitly recommends IV calcium for hyperkalemia with ECG changes before shifting/removal therapies; added current reference alongside KDIGO. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0163 | Evidence-reviewed — 2022 Baveno VII consensus supports restrictive transfusion, early vasoactive therapy, antibiotic prophylaxis, and urgent endoscopy for acute variceal bleeding. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0164 | Evidence-reviewed — 2022 EASL hepatic-encephalopathy guideline supports identifying/treating GI bleeding as a precipitant and use of lactulose; replaced the 2014-only citation. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0165 | Evidence-reviewed — 2022 WSES acute mesenteric ischemia guideline supports urgent CTA and early surgical/vascular consultation when pain is out of proportion, before peritonitis. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0166 | Evidence-reviewed — KDIGO AKI guideline supports clinical/urine-sediment assessment; distractor C explanation corrected because it previously described the correct tubular-injury diagnosis instead of explaining why DI was incorrect. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0167 | Evidence-reviewed — KDIGO AKI guideline supports prompt identification and relief of reversible postrenal obstruction, followed by monitoring for post-obstructive diuresis. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0168 | Evidence-reviewed — 2025 multidisciplinary ICU renal-replacement guideline supports reviewing anticoagulation and switching to regional citrate when systemic heparin shortens filter life; added current guidance. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0169 | Evidence-reviewed — 2026 ICU RRT guideline supports phosphate-containing replacement fluids to prevent/treat CRRT-related hypophosphatemia; added current reference. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0170 | Evidence-reviewed — 2022 AAST rhabdomyolysis consensus supports individualized early crystalloid, electrolyte monitoring, and RRT only for standard clinical indications. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0171 | Pending evidence review |
 | CCRN-ADULT-0172 | Pending evidence review |
 | CCRN-ADULT-0173 | Pending evidence review |
