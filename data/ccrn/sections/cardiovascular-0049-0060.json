@@ -346,16 +346,16 @@
     {
       "questionId": "CCRN-ADULT-0054",
       "number": 54,
-      "title": "Cardiac tamponade after invasive cardiac procedure",
-      "stem": "Following a cardiac catheterization procedure, a patient develops progressive hypotension, tachycardia, rising JVP, and narrowing pulse pressure. Heart sounds are difficult to assess, and the patient becomes restless. Which complication should be suspected first?",
+      "title": "Blunt cardiac trauma with suspected pericardial tamponade",
+      "stem": "A patient is admitted to the ICU after a high-speed motor-vehicle collision with blunt anterior chest trauma. The patient becomes progressively hypotensive and tachycardic, with rising jugular venous pressure and narrowing pulse pressure. Breath sounds are equal, and bedside assessment raises concern for pericardial fluid. Which complication requires immediate escalation?",
       "options": [
         {
           "id": "A",
-          "text": "Acute pericardial tamponade from procedural perforation or bleeding"
+          "text": "Traumatic pericardial tamponade causing obstructive shock"
         },
         {
           "id": "B",
-          "text": "Uncomplicated vasovagal episode with expected rapid recovery"
+          "text": "Uncomplicated chest-wall contusion without hemodynamic consequence"
         },
         {
           "id": "C",
@@ -363,29 +363,35 @@
         },
         {
           "id": "D",
-          "text": "Isolated medication-related constipation"
+          "text": "Isolated pain-related sinus tachycardia"
         }
       ],
       "correctOptionId": "A",
       "rationale": {
-        "correctAnswer": "The evolving combination of hypotension, tachycardia, elevated venous pressure, and narrowing pulse pressure after an invasive cardiac procedure raises urgent concern for pericardial tamponade from perforation or bleeding. Escalate immediately, support oxygenation and perfusion, prepare for urgent echocardiography and definitive intervention, and do not wait for the complete classic triad.",
+        "correctAnswer": "Blunt cardiac trauma can cause myocardial injury or pericardial bleeding. Progressive hypotension, tachycardia, elevated venous pressure, and narrowing pulse pressure after significant anterior chest trauma are concerning for traumatic tamponade and obstructive shock. Activate the trauma and cardiac response, support oxygenation and perfusion, and expedite bedside echocardiography and definitive intervention. Do not wait for the complete classic triad.",
         "distractors": [
           {
             "optionId": "B",
-            "whyIncorrect": "A vasovagal episode usually produces transient bradycardia and hypotension and does not explain progressive venous congestion."
+            "whyIncorrect": "A simple chest-wall contusion does not explain progressive obstructive-shock findings and elevated venous pressure."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Chronic right-sided failure does not account for the abrupt post-procedure deterioration."
+            "whyIncorrect": "Chronic right-sided heart failure does not explain abrupt deterioration immediately after blunt trauma."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Constipation cannot explain acute obstructive shock physiology."
+            "whyIncorrect": "Pain may increase heart rate but does not account for progressive hypotension, venous congestion, and narrowing pulse pressure."
           }
         ]
       },
-      "clinicalPearl": "After cardiac procedures, unexplained hypotension with rising venous pressure warrants rapid evaluation for tamponade.",
+      "clinicalPearl": "After significant blunt anterior chest trauma, unexplained hypotension with elevated venous pressure requires urgent evaluation for blunt cardiac injury and traumatic tamponade.",
       "references": [
+        {
+          "title": "Blunt Cardiac Injury, Screening for: Practice Management Guideline",
+          "organization": "Eastern Association for the Surgery of Trauma",
+          "year": 2012,
+          "url": "https://www.east.org/education-resources/practice-management-guidelines/details/blunt-cardiac-injury-screening-for"
+        },
         {
           "title": "2025 ESC Guidelines for the Management of Myocarditis and Pericarditis",
           "organization": "European Society of Cardiology",
@@ -395,10 +401,10 @@
       ],
       "taxonomy": {
         "subjectId": "cardiovascular",
-        "subtopic": "Cardiac tamponade after invasive cardiac procedure",
+        "subtopic": "Blunt cardiac trauma and traumatic pericardial tamponade",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute cardiovascular deterioration.",
-        "learningObjective": "Recognize Cardiac tamponade after invasive cardiac procedure and prioritize evidence-based nursing assessment and intervention in adult critical care."
+        "clinicalJudgment": "Recognize blunt cardiac injury and obstructive-shock cues, prioritize immediate trauma escalation, and coordinate definitive assessment.",
+        "learningObjective": "Recognize traumatic pericardial tamponade after blunt cardiac injury and prioritize rapid escalation, bedside cardiac assessment, and support of perfusion."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
