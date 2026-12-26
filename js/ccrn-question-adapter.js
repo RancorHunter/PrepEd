@@ -57,7 +57,7 @@ export function normalizeCcrnQuestion(source) {
   }
   return {
     ...source,
-    examMappings: { ...source.examMappings, ccrnAdultDirectCare: { eligible: true, contentDomain: subjectId } },
+    examMappings: { ...source.examMappings, ccrnAdultDirectCare: { eligible: true, domain: normalizedDomain, contentDomain: subjectId, examPlanCategory: expectedExamPlanCategory } },
     certificationId: "ccrn-adult-direct-care"
   };
 }
