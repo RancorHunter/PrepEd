@@ -80,3 +80,8 @@ The bank release status remains `draft_needs_evidence_based_verification`. No qu
 ## Durable item-level ledger
 
 See `data/ccrn/clinical-quality-review-ledger.json` for the 600 question-level statuses and reference-source records. The ledger deliberately distinguishes editorial clinical review from source identity verification and claim-level evidence matching.
+
+
+## Authoritative source synchronization and structural preservation
+
+All cardiovascular revisions are now synchronized between their authoritative section JSON files and the runtime aggregate. The pre-existing runtime-only revision to `CCRN-ADULT-0459` was synchronized back into its multisystem section source so the bank validator compares identical content. The exact 600-question count, all six domain allocations, unique sequential IDs, and 150/150/150/150 answer-key distribution are preserved after repositioning options in the revised cardiovascular items. The runtime release status remains `draft_needs_evidence_based_verification` pending the full clinical and evidence audit.
