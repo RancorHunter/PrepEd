@@ -8,7 +8,7 @@
 
 ## Scope and accounting
 
-The current branch contains **553 questions** and **761 reference instances**. A repeat date-string scan identifies **124 pre-2022 reference instances**, mapped to **104 distinct URL/source locators** and 116 questions. There are **388 reference strings without a parseable year**; they are not counted as old merely because the year is absent.
+The current branch contains **553 questions** and **760 reference instances**. A repeat date-string scan identifies **124 pre-2022 reference instances**, mapped to **104 distinct URL/source locators** and 116 questions. There are **381 reference strings without a parseable year**; they are not counted as old merely because the year is absent.
 
 The earlier 131-instance count has been reconciled against the current bank. The latest scan yields **124**, after replacing or removing several obsolete/incorrect source citations. The list below accounts for every remaining pre-2022 instance by source locator and question ID.
 
@@ -59,7 +59,20 @@ The following checks opened the source-owner or publisher page itself (not a sec
 
 The 2025 EAU guideline publisher PDF was directly inspected: it is labeled **Limited Update March 2025** and includes separate cystitis and pyelonephritis diagnostic/treatment sections. Its recommendations support the 5-day nitrofurantoin regimen in BARKLEY-0116. The AAFP publisher page for the 2020 pyelonephritis review directly supports flank pain/tenderness with pyuria as a diagnostic pattern in BARKLEY-0117.
 
-**Reconciled current-bank counts after the source corrections:** 761 reference instances; 124 pre-2022 instances across 104 locators and 120 unique citation strings; 388 undated instances across 334 locators. The undated instance register has been regenerated from all 13 current batch files. The pre-2022 locator table above has also been regenerated from the current bank.
+**Reconciled current-bank counts after the source corrections:** 761 reference instances; 124 pre-2022 instances across 104 locators and 120 unique citation strings; 381 undated instances across 332 locators. The undated instance register has been regenerated from all 13 current batch files. The pre-2022 locator table above has also been regenerated from the current bank.
+
+### Additional publisher checks — Rome Foundation and CDC
+
+| Source / affected questions | Publisher-page finding | Disposition |
+|---|---|---|
+| Rome Foundation Rome IV criteria (BARKLEY-0102) | The Rome Foundation's official site now publishes a dedicated **Rome V Criteria** page and lists Rome IV separately as the prior edition. The Rome V page provides the IBS diagnostic criteria directly. | Replaced Rome IV with Rome V. Updated the answer option, rationale, clinical pearl, and question-level audit entry to the current Rome V threshold: recurrent, noncontinuous abdominal pain or discomfort averaging at least 3 days/month during the last 3 months, with at least two specified bowel associations and symptom onset at least 6 months before diagnosis. |
+| CDC hepatitis B screening MMWR (BARKLEY-0107–0109) | Official CDC MMWR page identifies the report as published **10 March 2023**, volume 72, issue 1, pages 1–25, and notes a published erratum. | Added the publisher-confirmed date and full citation metadata to all three question references and their audit entries. |
+| CDC folic-acid page (BARKLEY-0130, 0507) | Official CDC page displays **18 September 2026** and states the 400 mcg daily recommendation. | Added the publisher-confirmed update date to the question references and audit entries. |
+| AUA Acute Scrotum curriculum (BARKLEY-0125/0126) | AUA's own search-indexed curriculum states it was amended **December 2021** and says it will be periodically updated; the direct PDF could not be opened in the source viewer. | Not treated as verified current guidance. Retain as a dated educational source only pending a direct current AUA page/replacement check. |
+| AUA stone, microhematuria, and BPH sources (BARKLEY-0120–0122) | Direct AUA publisher URLs could not be opened by the source viewer in this pass. | Publisher status remains unverified; no currentness claim is made. |
+| ACOG routine prenatal tests (BARKLEY-0133, 0379) | Direct ACOG FAQ URL could not be opened by the source viewer in this pass. | Publisher date/currentness remains unverified. |
+| NCBI Bookshelf developmental reference (BARKLEY-0301/0302/0304) | The exact NCBI Bookshelf page returned an access challenge rather than publisher content. | Claim-fit review remains in the question-level audit; publisher date/status is not marked verified. |
+| OpenStax lifespan-theories chapter (BARKLEY-0301/0302/0304/0306/0307) | OpenStax's official chapter page directly covers Piaget and Erikson developmental theories and learning objectives. No visible publication/update date was established from the page opened. | Retain for its narrow developmental-theory claims; date/current edition metadata remains to be checked. |
 
 ## Retained-source watchlist
 
@@ -199,3 +212,5 @@ The following table is regenerated from the **current final batch files**, after
 ## Accounting limitation for undated references
 
 The accompanying [undated-reference instance register](barkley-undated-reference-instance-register-2026-12-26.json) records all 393 reference instances without a parseable year, across 336 URL/source locators. Each instance has an explicit interim disposition and exact question linkage. The source dates and current publisher status for all 336 locators have **not** been conclusively established; these records remain pending source-date verification rather than being labelled current.
+
+**Reconciled bank totals after this continuation:** 760 reference instances; 124 pre-2022 instances across 104 source locators and 120 unique citation strings; 381 undated instances across 332 locators. The undated register is regenerated from all 13 current batches. The pre-2022 locator table above is also regenerated from the current bank.
