@@ -6601,12 +6601,6 @@
       "clinicalPearl": "In septic shock, cultures are valuable but must not delay timely antimicrobials and hemodynamic resuscitation.",
       "references": [
         {
-          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021",
-          "organization": "SCCM/ESICM",
-          "year": 2021,
-          "url": "https://doi.org/10.1007/s00134-021-06506-y"
-        },
-        {
           "title": "ATS/IDSA Clinical Practice Guideline for the Diagnosis and Treatment of Adults with Community-acquired Pneumonia",
           "organization": "ATS/IDSA",
           "year": 2019,
@@ -6617,6 +6611,12 @@
           "organization": "American Thoracic Society",
           "year": 2025,
           "url": "https://doi.org/10.1164/rccm.202507-1692ST"
+        },
+        {
+          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+          "organization": "Society of Critical Care Medicine/European Society of Intensive Care Medicine",
+          "year": 2026,
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
         }
       ],
       "taxonomy": {
@@ -7770,10 +7770,10 @@
       "clinicalPearl": "Treat suspected septic shock promptly; diagnostic classification of ARDS must not delay antimicrobials.",
       "references": [
         {
-          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021",
+          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
           "organization": "Society of Critical Care Medicine/European Society of Intensive Care Medicine",
-          "year": 2021,
-          "url": "https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-guidelines-2021"
+          "year": 2026,
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
         }
       ],
       "taxonomy": {
@@ -9607,14 +9607,26 @@
           "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
           "organization": "American Thoracic Society",
           "year": 2024
+        },
+        {
+          "title": "Comparison of Two Fluid-Management Strategies in Acute Lung Injury",
+          "organization": "New England Journal of Medicine",
+          "year": 2006,
+          "url": "https://doi.org/10.1056/NEJMoa062200"
+        },
+        {
+          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+          "organization": "Society of Critical Care Medicine/European Society of Intensive Care Medicine",
+          "year": 2026,
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
         }
       ],
       "taxonomy": {
         "subjectId": "respiratory",
         "subtopic": "ARDS after initial septic shock resuscitation: fluid strategy",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration.",
-        "learningObjective": "Optimize care for ARDS after initial septic shock resuscitation: fluid strategy by interpreting oxygenation and ventilator pressures, maintaining lung-protective targets, and monitoring hemodynamic tolerance and barotrauma; escalate refractory hypoxemia or instability."
+        "clinicalJudgment": "Distinguish post-resuscitation fluid management from active shock resuscitation and avoid unnecessary fluid accumulation while preserving organ perfusion.",
+        "learningObjective": "Apply a conservative fluid strategy in ARDS only after shock and tissue hypoperfusion have stabilized, while monitoring renal function, perfusion, and cumulative fluid balance."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -9686,8 +9698,8 @@
         "subjectId": "respiratory",
         "subtopic": "Ventilator-associated pneumonia prevention bundle adherence",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration.",
-        "learningObjective": "Assess Ventilator-associated pneumonia prevention bundle adherence for infection progression and worsening gas exchange; obtain indicated cultures without delaying antimicrobials, apply prevention measures, and monitor response and sepsis complications."
+        "clinicalJudgment": "Apply infection-prevention and ventilator-liberation practices to reduce VAP risk and duration of mechanical ventilation.",
+        "learningObjective": "Implement VAP prevention by reducing unnecessary ventilation duration, assessing readiness to liberate, minimizing avoidable sedation, providing appropriate oral care, and following infection-prevention practices."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -9753,8 +9765,8 @@
         "subjectId": "respiratory",
         "subtopic": "Pleural infection with loculated empyema",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration.",
-        "learningObjective": "Manage Pleural infection with loculated empyema by assessing respiratory status, drainage-system integrity, air leak, and postprocedure complications; maintain the prescribed drainage system and escalate tension physiology or worsening hypoxemia."
+        "clinicalJudgment": "Recognize pleural infection requiring source control and prioritize timely drainage and antimicrobial coordination.",
+        "learningObjective": "Recognize loculated empyema from purulent pleural fluid and persistent infection and prioritize antimicrobial therapy plus prompt pleural drainage/source control."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -9820,8 +9832,8 @@
         "subjectId": "respiratory",
         "subtopic": "Ventilator high-pressure alarm with patient biting the endotracheal tube",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration.",
-        "learningObjective": "Respond to Ventilator high-pressure alarm with patient biting the endotracheal tube by rapidly assessing the patient before the equipment, restoring a patent airway and effective ventilation, correcting reversible obstruction or disconnection, and escalating persistent hypoxemia."
+        "clinicalJudgment": "Identify a reversible airway obstruction causing a high-pressure alarm and restore ventilation without bypassing safety alarms.",
+        "learningObjective": "Respond to a high-pressure ventilator alarm caused by patient biting by assessing the patient and airway, safely relieving tube obstruction, and restoring effective ventilation."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -9881,14 +9893,20 @@
           "title": "Official ERS/ATS Clinical Practice Guidelines: Noninvasive Ventilation for Acute Respiratory Failure",
           "organization": "ERS/ATS",
           "year": 2017
+        },
+        {
+          "title": "Global Strategy for the Diagnosis, Management, and Prevention of COPD: 2026 Report",
+          "organization": "Global Initiative for Chronic Obstructive Lung Disease",
+          "year": 2026,
+          "url": "https://goldcopd.org/2026-gold-report-and-pocket-guide/"
         }
       ],
       "taxonomy": {
         "subjectId": "respiratory",
         "subtopic": "COPD exacerbation with acute respiratory acidosis and NIV indication",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration.",
-        "learningObjective": "Evaluate COPD exacerbation with acute respiratory acidosis and NIV indication using respiratory effort, mental status, ABG trends, and ventilatory mechanics; optimize prescribed ventilatory support and escalate loss of airway protection or worsening acidosis."
+        "clinicalJudgment": "Identify acute hypercapnic ventilatory failure and select NIV when airway protection and hemodynamic stability permit.",
+        "learningObjective": "Select NIV for COPD exacerbation with acute hypercapnic respiratory acidosis in an awake, cooperative, hemodynamically stable patient and monitor closely for failure."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -9954,8 +9972,8 @@
         "subjectId": "respiratory",
         "subtopic": "Acute respiratory failure with suspected pulmonary edema and frothy sputum",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration.",
-        "learningObjective": "Differentiate and manage Acute respiratory failure with suspected pulmonary edema and frothy sputum by correlating timing, volume status, oxygenation, and hemodynamics; stop a suspected transfusion reaction, notify the team, and support oxygenation while the cause is evaluated."
+        "clinicalJudgment": "Synthesize respiratory and hemodynamic findings to recognize cardiogenic pulmonary edema and prioritize ventilatory and afterload-directed support.",
+        "learningObjective": "Recognize acute hypertensive cardiogenic pulmonary edema and anticipate rapid respiratory support with cause-directed hemodynamic treatment and close monitoring."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -10021,8 +10039,8 @@
         "subjectId": "respiratory",
         "subtopic": "Acute pulmonary embolism with worsening hypoxemia but preserved blood pressure",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration.",
-        "learningObjective": "Assess Acute pulmonary embolism with worsening hypoxemia but preserved blood pressure for hemodynamic instability, RV strain, oxygenation failure, and bleeding contraindications; escalate risk-appropriate reperfusion or anticoagulation decisions and monitor for obstructive shock."
+        "clinicalJudgment": "Differentiate normotensive intermediate-risk PE from high-risk PE and reserve rescue reperfusion for clinical deterioration.",
+        "learningObjective": "Manage normotensive PE with RV strain using risk stratification, indicated anticoagulation, close monitoring, and rescue reperfusion if hemodynamic deterioration develops."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -10088,8 +10106,8 @@
         "subjectId": "respiratory",
         "subtopic": "ARDS with refractory hypoxemia and prone-positioning readiness",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration.",
-        "learningObjective": "Optimize care for ARDS with refractory hypoxemia and prone-positioning readiness by interpreting oxygenation and ventilator pressures, maintaining lung-protective targets, and monitoring hemodynamic tolerance and barotrauma; escalate refractory hypoxemia or instability."
+        "clinicalJudgment": "Anticipate prone-positioning hazards and coordinate a safe turn with continuous airway/device and hemodynamic surveillance.",
+        "learningObjective": "Prepare for safe prone positioning in severe ARDS by coordinating trained staff, securing the airway and lines, protecting pressure points, and maintaining monitoring."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -10155,8 +10173,8 @@
         "subjectId": "respiratory",
         "subtopic": "Acute respiratory failure after extubation with stridor",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration.",
-        "learningObjective": "Evaluate readiness and tolerance for Acute respiratory failure after extubation with stridor using respiratory mechanics, gas exchange, hemodynamics, mentation, cough, and secretion burden; stop an unsuccessful trial and escalate airway-protection concerns."
+        "clinicalJudgment": "Recognize upper-airway obstruction after extubation and prioritize immediate airway escalation over symptomatic treatment of anxiety.",
+        "learningObjective": "Recognize post-extubation stridor as possible acute upper-airway obstruction and activate immediate airway support while maintaining oxygenation."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -10222,8 +10240,8 @@
         "subjectId": "respiratory",
         "subtopic": "Ventilated patient with auto-PEEP and hemodynamic compromise",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration.",
-        "learningObjective": "Manage Ventilated patient with auto-PEEP and hemodynamic compromise by assessing airflow, expiratory time, auto-PEEP, and signs of fatigue; prioritize bronchodilator and ventilatory strategies and rapidly escalate impending respiratory arrest."
+        "clinicalJudgment": "Identify dynamic hyperinflation from ventilator waveforms and prioritize adjustments that improve expiratory time and hemodynamics.",
+        "learningObjective": "Recognize auto-PEEP with hemodynamic compromise in obstructive lung disease and anticipate longer expiratory time, reduced minute ventilation, and treatment of airflow obstruction."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -10272,25 +10290,25 @@
           },
           {
             "optionId": "D",
-            "whyIncorrect": "CT is not required before treating suspected sepsis and may delay stabilization and antimicrobials."
+            "whyIncorrect": "Blanket fluid restriction can worsen hypoperfusion in septic shock; fluid resuscitation should be individualized to perfusion, fluid responsiveness, and evidence of congestion."
           }
         ]
       },
       "clinicalPearl": "When pneumonia progresses to sepsis and respiratory failure, escalate immediately and do not delay antimicrobials for imaging.",
       "references": [
         {
-          "url": "https://doi.org/10.1007/s00134-021-06506-y",
-          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021",
-          "organization": "SCCM/ESICM",
-          "year": 2021
+          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+          "organization": "Society of Critical Care Medicine/European Society of Intensive Care Medicine",
+          "year": 2026,
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
         }
       ],
       "taxonomy": {
         "subjectId": "respiratory",
         "subtopic": "Pneumonia with worsening oxygenation and sepsis-associated respiratory failure",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration.",
-        "learningObjective": "Assess Pneumonia with worsening oxygenation and sepsis-associated respiratory failure for infection progression and worsening gas exchange; obtain indicated cultures without delaying antimicrobials, apply prevention measures, and monitor response and sepsis complications."
+        "clinicalJudgment": "Recognize evolving septic shock with respiratory failure and prioritize rapid stabilization and infection treatment.",
+        "learningObjective": "Recognize pneumonia-associated sepsis with worsening oxygenation, confusion, and hypotension and initiate immediate sepsis/rapid-response escalation, oxygenation, perfusion support, and timely antimicrobials."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -10356,8 +10374,8 @@
         "subjectId": "respiratory",
         "subtopic": "Acute hypoxemia from suspected pulmonary shunt",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration.",
-        "learningObjective": "Interpret oxygenation data in Acute hypoxemia from suspected pulmonary shunt, compare pulse oximetry with arterial oxygen measurements and clinical status, identify the underlying gas-exchange problem, and escalate worsening tissue hypoxia."
+        "clinicalJudgment": "Interpret oxygenation physiology to distinguish shunt from dead-space ventilation and anticipate limited response to supplemental oxygen alone.",
+        "learningObjective": "Recognize intrapulmonary shunt as perfusion of nonventilated alveoli and explain why severe hypoxemia may respond poorly to increased FiO2 alone."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
