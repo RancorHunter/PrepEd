@@ -346,8 +346,8 @@
     {
       "questionId": "CCRN-ADULT-0120",
       "number": 120,
-      "title": "Chest tube dislodgement with acute respiratory deterioration",
-      "stem": "A patient with a chest tube for a large pneumothorax accidentally pulls the tube completely out. The patient becomes acutely dyspneic. What is the immediate nursing action?",
+      "title": "Chest tube dislodgement after blunt thoracic trauma",
+      "stem": "A patient with a traumatic hemopneumothorax after blunt chest injury has a chest tube that is accidentally pulled completely out. The patient becomes acutely dyspneic and oxygen saturation falls. What is the immediate nursing action?",
       "options": [
         {
           "id": "A",
@@ -359,7 +359,7 @@
         },
         {
           "id": "C",
-          "text": "Apply an appropriate sterile occlusive dressing per emergency protocol, assess respiratory status, provide oxygen, and summon urgent clinical assistance"
+          "text": "Apply an appropriate sterile occlusive dressing according to emergency protocol, assess airway and breathing, provide oxygen, and summon urgent clinical assistance"
         },
         {
           "id": "D",
@@ -368,15 +368,15 @@
       ],
       "correctOptionId": "C",
       "rationale": {
-        "correctAnswer": "Complete tube dislodgement with respiratory symptoms requires immediate attention to the pleural opening and the patient's airway and breathing. Apply an appropriate sterile occlusive dressing according to institutional protocol, provide oxygen, rapidly assess for recurrent or tension pneumothorax, and summon the team for definitive management. Never blindly reinsert a contaminated tube.",
+        "correctAnswer": "Complete chest-tube dislodgement in a patient with traumatic pleural injury can rapidly worsen pneumothorax or hemothorax and impair ventilation. Immediately manage the insertion site according to the institution's emergency protocol, support oxygenation, assess for recurrent or tension pneumothorax, and summon the trauma and respiratory teams for definitive management. Never blindly reinsert a contaminated tube.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "A chest tube should not be blindly reinserted through a potentially contaminated tract; definitive replacement requires trained clinicians."
+            "whyIncorrect": "A chest tube should not be blindly reinserted through a potentially contaminated tract; replacement requires trained clinicians."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Leaving the opening unmanaged can permit air entry; urgent dressing and respiratory assessment are required."
+            "whyIncorrect": "Leaving the opening unmanaged and delaying assessment can worsen pleural air entry and respiratory compromise."
           },
           {
             "optionId": "D",
@@ -384,21 +384,27 @@
           }
         ]
       },
-      "clinicalPearl": "After accidental chest-tube removal, manage the site and patient immediately; do not attempt blind reinsertion.",
+      "clinicalPearl": "Following traumatic chest-tube removal, prioritize the patient's airway and breathing, manage the site per emergency protocol, and rapidly assess for recurrent or tension pleural injury.",
       "references": [
         {
-          "url": "https://doi.org/10.1183/13993003.00345-2023",
-          "title": "British Thoracic Society Guideline for Pleural Disease",
+          "title": "British Thoracic Society Clinical Statement on Pleural Procedures",
           "organization": "British Thoracic Society",
-          "year": 2023
+          "year": 2023,
+          "url": "https://thorax.bmj.com/content/78/Suppl_3/s43"
+        },
+        {
+          "title": "Blunt Chest Trauma: Clinical Practice Guidelines",
+          "organization": "Eastern Association for the Surgery of Trauma",
+          "year": 2022,
+          "url": "https://www.east.org/education-resources/practice-management-guidelines"
         }
       ],
       "taxonomy": {
         "subjectId": "respiratory",
-        "subtopic": "Chest tube dislodgement with acute respiratory deterioration",
+        "subtopic": "Thoracic trauma with traumatic hemopneumothorax and chest-drain emergency",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute respiratory deterioration.",
-        "learningObjective": "Manage Chest tube dislodgement with acute respiratory deterioration by assessing respiratory status, drainage-system integrity, air leak, and postprocedure complications; maintain the prescribed drainage system and escalate tension physiology or worsening hypoxemia."
+        "clinicalJudgment": "Recognize respiratory deterioration after thoracic trauma and prioritize immediate airway, breathing, and pleural-site management.",
+        "learningObjective": "Respond to chest-tube dislodgement after blunt thoracic trauma by supporting oxygenation, managing the pleural opening according to emergency protocol, and escalating recurrent or tension pneumothorax."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
