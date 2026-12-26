@@ -8,7 +8,7 @@
 
 ## Scope and accounting
 
-The current branch contains **553 questions** and **773 reference instances**. A repeat date-string scan identifies **149 pre-2022 reference instances**, mapped to **122 distinct URL/source locators** and 140 questions. There are **308 reference strings without a parseable year**; they are not counted as old merely because the year is absent.
+The current branch contains **553 questions** and **772 reference instances**. A repeat date-string scan identifies **153 pre-2022 reference instances**, mapped to **126 distinct URL/source locators** and 144 questions. There are **299 reference strings without a parseable year**; they are not counted as old merely because the year is absent.
 
 The earlier 131-instance count has been reconciled against the current bank. The latest scan yields **124**, after replacing or removing several obsolete/incorrect source citations. The list below accounts for every remaining pre-2022 instance by source locator and question ID.
 
@@ -78,7 +78,7 @@ The 2025 EAU guideline publisher PDF was directly inspected: it is labeled **Lim
 
 **Quality finding:** BARKLEY-0013 was a substantive classification error, not merely a citation-date issue. It is now aligned with the AHA's explicit classification of cardiac rehabilitation as secondary prevention. The 553-question bank and unique sequential IDs were preserved.
 
-**Reconciled current-bank counts after the source corrections:** 767 reference instances; 149 pre-2022 instances across 104 locators and 142 unique citation strings; 308 undated instances across 275 locators. The undated instance register has been regenerated from all 13 current batch files. The pre-2022 locator table above has also been regenerated from the current bank.
+**Reconciled current-bank counts after the source corrections:** 767 reference instances; 153 pre-2022 instances across 104 locators and 146 unique citation strings; 299 undated instances across 266 locators. The undated instance register has been regenerated from all 13 current batch files. The pre-2022 locator table above has also been regenerated from the current bank.
 
 ### Additional publisher checks — Rome Foundation and CDC
 
@@ -147,9 +147,11 @@ The following table is regenerated from the **current final batch files**, after
 | 1 | BARKLEY-0085 | Retained as dated source; claim-specific currency assessed separately | https://journals.sagepub.com/doi/10.1089/thy.2016.0229 |
 | 1 | BARKLEY-0368 | Retained as dated source; claim-specific currency assessed separately | https://kdigo.org/wp-content/uploads/2019/01/KDIGO-2012-AKI-Guideline-English.pdf |
 | 2 | BARKLEY-0475, BARKLEY-0476 | Retained as dated source; claim-specific currency assessed separately | https://kdigo.org/wp-content/uploads/2021/10/KDIGO-2021-Guideline-for-the-Management-of-Glomerular-Diseases.pdf |
+| 1 | BARKLEY-0394 | Retained as dated source; claim-specific currency assessed separately | https://library.samhsa.gov/sites/default/files/buprenorphine-quick-start-guide.pdf |
 | 1 | BARKLEY-0386 | Retained as dated source; claim-specific currency assessed separately | https://onlinelibrary.wiley.com/doi/10.1016/j.pmrj.2008.11.010 |
 | 1 | BARKLEY-0478 | Retained as dated source; claim-specific currency assessed separately | https://onlinelibrary.wiley.com/doi/10.1111/ene.13950 |
 | 2 | BARKLEY-0310, BARKLEY-0311 | Retained as dated source; claim-specific currency assessed separately | https://openstax.org/books/psychology-2e/pages/9-2-lifespan-theories |
+| 1 | BARKLEY-0375 | Retained as dated source; claim-specific currency assessed separately | https://pmc.ncbi.nlm.nih.gov/articles/PMC10952771/ |
 | 1 | BARKLEY-0197 | Retained as dated source; claim-specific currency assessed separately | https://pmc.ncbi.nlm.nih.gov/articles/PMC3208950/ |
 | 1 | BARKLEY-0382 | Retained as dated source; claim-specific currency assessed separately | https://pmc.ncbi.nlm.nih.gov/articles/PMC4527147/ |
 | 1 | BARKLEY-0087 | Retained as dated source; claim-specific currency assessed separately | https://pmc.ncbi.nlm.nih.gov/articles/PMC4739132/ |
@@ -220,9 +222,11 @@ The following table is regenerated from the **current final batch files**, after
 | 2 | BARKLEY-0032, BARKLEY-0033 | Retained as dated source; claim-specific currency assessed separately | https://www.ncbi.nlm.nih.gov/books/NBK541010/ |
 | 1 | BARKLEY-0459 | Retained as dated source; claim-specific currency assessed separately | https://www.nhlbi.nih.gov/health-topics/asthma-management-guidelines-2020-updates |
 | 1 | BARKLEY-0409 | Retained as dated source; claim-specific currency assessed separately | https://www.nhlbi.nih.gov/health-topics/evidence-based-management-sickle-cell-disease |
+| 1 | BARKLEY-0390 | Retained as dated source; claim-specific currency assessed separately | https://www.nice.org.uk/guidance/cg31/chapter/Recommendations |
 | 1 | BARKLEY-0278 | Retained as dated source; claim-specific currency assessed separately | https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer |
 | 1 | BARKLEY-0044 | Retained as dated source; claim-specific currency assessed separately | https://www.nice.org.uk/guidance/ng158 |
 | 1 | BARKLEY-0278 | Retained as dated source; claim-specific currency assessed separately | https://www.nice.org.uk/guidance/ng52/chapter/Recommendations |
+| 1 | BARKLEY-0384 | Retained as dated source; claim-specific currency assessed separately | https://www.nice.org.uk/guidance/ng97 |
 | 1 | BARKLEY-0006 | Retained as dated source; claim-specific currency assessed separately | https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/abdominal-aortic-aneurysm-screening |
 | 1 | BARKLEY-0001 | Retained as dated source; claim-specific currency assessed separately | https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening |
 | 1 | BARKLEY-0009 | Retained as dated source; claim-specific currency assessed separately | https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hepatitis-c-screening |
@@ -248,7 +252,7 @@ The following table is regenerated from the **current final batch files**, after
 
 ## Accounting limitation for undated references
 
-The accompanying [undated-reference instance register](barkley-undated-reference-instance-register-2026-12-26.json) records all 354 reference instances without a parseable year, across 317 URL/source locators. Each instance has an explicit interim disposition and exact question linkage. The source dates and current publisher status for all 275 locators have **not** been conclusively established; these records remain pending source-date verification rather than being labelled current.
+The accompanying [undated-reference instance register](barkley-undated-reference-instance-register-2026-12-26.json) records all 354 reference instances without a parseable year, across 317 URL/source locators. Each instance has an explicit interim disposition and exact question linkage. The source dates and current publisher status for all 266 locators have **not** been conclusively established; these records remain pending source-date verification rather than being labelled current.
 
 ### Additional publisher-level replacements — NICE and AUA (December 26, 2026)
 
@@ -259,7 +263,7 @@ The accompanying [undated-reference instance register](barkley-undated-reference
 | AUA/SUFU Microhematuria guideline (BARKLEY-0121) | AUA's official 2025 amended guideline identifies history of gross hematuria as a high-risk feature and directs further evaluation when gross hematuria develops after a prior evaluation. | Updated the question citation to the 2025 amendment and retained prompt urologic evaluation as the correct next step. |
 | AUA LUTS/BPH guideline (BARKLEY-0122) | AUA released the 2026 three-part LUTS/BPH guideline; Part II addresses medical management and includes alpha-blockers such as tamsulosin. | Replaced the 2023 source with the 2026 Part II medical-management guideline. |
 
-**Reconciled bank totals after this continuation:** 767 reference instances; 149 pre-2022 instances across 104 source locators and 142 unique citation strings; 308 undated instances across 275 locators. The undated register is regenerated from all 13 current batches. The pre-2022 locator table above is also regenerated from the current bank.
+**Reconciled bank totals after this continuation:** 767 reference instances; 153 pre-2022 instances across 104 source locators and 146 unique citation strings; 299 undated instances across 266 locators. The undated register is regenerated from all 13 current batches. The pre-2022 locator table above is also regenerated from the current bank.
 
 
 ### Additional publisher verification — cough, sleep apnea, and peptic-ulcer content (December 26, 2026)
@@ -270,10 +274,13 @@ The accompanying [undated-reference instance register](barkley-undated-reference
 | BARKLEY-0067 | The AASM adult OSA diagnostic-testing guideline was published 1 March 2017 (*J Clin Sleep Med*. 2017;13(3):479–504; DOI 10.5664/jcsm.6506). Its recommendations remain reflected in the current 2026 guideline summary: PSG or technically adequate HSAT in selected uncomplicated adults; a negative/inconclusive HSAT requires PSG. | Added full primary AASM citation and publication metadata; no newer replacement guideline identified in this pass. |
 | BARKLEY-0095 | NIDDK's peptic-ulcer symptom page was last reviewed **September 2022**. It states that ulcer pain may occur when the stomach is empty or at night and may briefly improve after eating, but can worsen with eating in other patients; it does not distinguish gastric from duodenal ulcers. | Corrected false ACG attribution to NIDDK and broadened the question from a specifically duodenal diagnosis to peptic ulcer disease, avoiding unsupported symptom specificity. |
 
-**Latest source-inventory reconciliation after the third continuation tranche:** 553 questions; **767 reference instances**; **149 pre-2022 instances across 108 locators, 142 unique citation strings, and 140 questions**; **308 undated instances across 275 locators**. The full undated register was regenerated from all 13 batch files. The pre-2022 locator table above was regenerated from the current bank.
+**Latest source-inventory reconciliation after the third continuation tranche:** 553 questions; **767 reference instances**; **153 pre-2022 instances across 108 locators, 146 unique citation strings, and 144 questions**; **299 undated instances across 266 locators**. The full undated register was regenerated from all 13 batch files. The pre-2022 locator table above was regenerated from the current bank.
 
 
-Latest bank scan: **553 questions; 768 reference instances; 149 pre-2022 instances across 110 locators (142 unique citation strings, 123 questions); 308 undated instances across 275 locators.** The undated instance register and pre-2022 locator table were regenerated from all 13 current batch files.
+Latest bank scan: **553 questions; 768 reference instances; 153 pre-2022 instances across 110 locators (146 unique citation strings, 123 questions); 299 undated instances across 266 locators.** The undated instance register and pre-2022 locator table were regenerated from all 13 current batch files.
 
 
-Latest full-bank inventory: **553 questions; 773 reference instances; 149 pre-2022 instances across 122 locators (142 unique citation strings, 140 questions); 308 undated instances across 275 locators.** The pre-2022 locator table and undated instance register were regenerated from all 13 batch files.
+Latest full-bank inventory: **553 questions; 773 reference instances; 153 pre-2022 instances across 122 locators (146 unique citation strings, 140 questions); 299 undated instances across 266 locators.** The pre-2022 locator table and undated instance register were regenerated from all 13 batch files.
+
+
+Latest full-bank inventory: **553 questions; 772 reference instances; 153 pre-2022 instances across 126 locators (146 unique citation strings, 144 questions); 299 undated instances across 266 locators.** The pre-2022 locator table and undated instance register were regenerated from all 13 batch files.
