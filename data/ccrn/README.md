@@ -9,11 +9,12 @@ This directory contains PrepEd's independent CCRN Adult Direct Care educational 
 - Answer-key distribution is balanced across A-D (150 correct answers per position); options and distractor explanations are relabeled together so meaning is preserved.
 - Exam configuration: 150 items, 180 minutes; the official exam structure is 125 scored and 25 unscored pretest items. PrepEd's 25 simulated pretest items are randomly selected practice questions, not actual or known AACN pretest items.
 - Each draft includes a learning objective, blueprint domain, exam-plan category, correct-answer rationale, three mapped distractor explanations, clinical pearl, and at least one reference.
+- The current draft inventory contains 654 reference instances across 274 unique URLs; 204 reference instances predate 2022 and are explicitly pending item-level currency and claim-fit review. Older references are not automatically invalid, but must be rechecked before release.
 - Run `npm run validate:ccrn` to check all section files, sequential IDs, section totals, option/distractor mapping, references, taxonomy, learning objectives, exam-plan mapping, and answer-position balance.
 
-**Release status:** The 600-item authored draft bank is complete, but it is **not yet clinically verified or release-approved**. The integrated runtime file `questions.json` contains all 600 items, but every item remains draft. The loader rejects these items in normal release mode; they can be loaded only with the explicit `?preview=drafts` path for internal QA. Draft questions must not be represented as clinically validated.
+**Release status:** The 600-item authored draft bank is complete, but it is **not yet clinically verified or release-approved**. The integrated runtime file `questions.json` contains all 600 items, but every item remains draft. The loader rejects these items in normal release mode; they can be loaded only with the explicit `?preview=drafts` path for internal QA. Structural checks now confirm 600 unique sequential IDs, exact blueprint allocations, 150 answer keys per option letter, 600 unique titles and learning objectives, and no high-similarity duplicate stems. These checks do not substitute for clinical or source verification. Draft questions must not be represented as clinically validated.
 
-**Administration notice:** AACN reported CCRN Adult testing remains suspended as of December 25, 2026. Check AACN's [current exam-administration FAQ](https://www.aacn.org/newsroom/certification-exam-administration-faq-2026) for updates. PrepEd is not affiliated with or endorsed by AACN.
+**Administration notice:** AACN reported CCRN Adult testing remains suspended as of December 26, 2026. Check AACN's [current exam-administration FAQ](https://www.aacn.org/newsroom/certification-exam-administration-faq-2026) for updates. PrepEd is not affiliated with or endorsed by AACN.
 
 ## Release gate
 
