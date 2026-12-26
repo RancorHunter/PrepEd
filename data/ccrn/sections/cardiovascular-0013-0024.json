@@ -1,0 +1,858 @@
+{
+  "sectionId": "cardiovascular",
+  "sectionLabel": "Cardiovascular",
+  "targetQuestions": 78,
+  "completedQuestions": 12,
+  "questionRange": {
+    "first": 13,
+    "last": 24
+  },
+  "questions": [
+    {
+      "questionId": "CCRN-ADULT-0013",
+      "number": 13,
+      "title": "Acute pulmonary edema with noninvasive ventilation failure",
+      "stem": "A patient with acute decompensated heart failure is receiving noninvasive positive-pressure ventilation. Despite coaching and mask adjustment, the patient becomes increasingly somnolent, cannot clear copious secretions, and has a rising PaCO2 with worsening acidemia. What is the nurse's priority action?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Increase mask pressure repeatedly without reassessing the patient"
+        },
+        {
+          "id": "B",
+          "text": "Remove the mask and offer oral fluids to thin secretions"
+        },
+        {
+          "id": "C",
+          "text": "Escalate immediately for airway management and prepare for endotracheal intubation"
+        },
+        {
+          "id": "D",
+          "text": "Continue noninvasive ventilation for another hour before notifying the team"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Worsening consciousness, inability to protect the airway or manage secretions, and progressive hypercapnic acidemia indicate failure of noninvasive support and impending respiratory failure. The nurse should urgently escalate, prepare for controlled intubation, and support oxygenation while avoiding delay. Noninvasive ventilation is appropriate only while the patient can cooperate and protect the airway.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Increasing pressures without reassessment can worsen intolerance and delay definitive airway management in a patient with clear failure signs."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Oral fluids increase aspiration risk in a somnolent patient who cannot reliably protect the airway."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Waiting despite progressive hypercapnia and impaired airway protection risks emergency intubation and further decompensation."
+          }
+        ]
+      },
+      "clinicalPearl": "Noninvasive ventilation failure is a clinical diagnosis; worsening mental status, secretion burden, and gas exchange require prompt escalation rather than prolonged mask trials.",
+      "references": [
+        {
+          "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+          "organization": "AHA/ACC/HFSA",
+          "year": 2022,
+          "url": "https://doi.org/10.1016/j.jacc.2021.12.012"
+        },
+        {
+          "title": "Noninvasive Respiratory Support for Adult Patients With Acute Respiratory Failure: An Official American Thoracic Society Clinical Practice Guideline",
+          "organization": "American Thoracic Society",
+          "year": 2026,
+          "url": "https://doi.org/10.1093/ajrccm/aamag302"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Acute decompensated heart failure and respiratory support",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize failure of noninvasive support and escalate airway management",
+        "learningObjective": "Recognize noninvasive ventilation failure from worsening mentation, secretion burden, and hypercapnic acidosis, and promptly escalate airway and ventilatory support."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0014",
+      "number": 14,
+      "title": "Left ventricular assist device low-flow alarm",
+      "stem": "A patient with a continuous-flow left ventricular assist device reports dizziness. The device displays a low-flow alarm, the patient appears pale, and the Doppler mean arterial pressure is 58 mm Hg. The driveline is intact. Which assessment should the nurse prioritize?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assess for hypovolemia, right ventricular failure, tamponade, and other causes of reduced preload or pump flow"
+        },
+        {
+          "id": "B",
+          "text": "Assume the alarm indicates a depleted battery and silence it"
+        },
+        {
+          "id": "C",
+          "text": "Disconnect the controller to reset the device"
+        },
+        {
+          "id": "D",
+          "text": "Treat the patient as having a normal pulse and obtain a routine automated blood pressure"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Low-flow alarms can reflect inadequate LV filling/preload from hypovolemia, RV failure, tamponade, arrhythmia, or other causes, as well as device-related problems. The patient is symptomatic and hypotensive, so assess perfusion and hemodynamic context, check connections and controller status without interrupting support, and urgently involve the LVAD team. Device-specific troubleshooting should follow the patient's equipment protocol.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "A low-flow alarm is not synonymous with a battery alarm; dismissing it ignores symptomatic low perfusion."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Disconnecting the controller can interrupt life-sustaining pump support and is not an appropriate reset maneuver."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Continuous-flow LVAD patients may have diminished or absent palpable pulses; Doppler pressure and perfusion assessment are generally more useful than assuming a conventional pulse."
+          }
+        ]
+      },
+      "clinicalPearl": "In a symptomatic LVAD patient with low flow, assess the patient first and rapidly evaluate preload, right-heart function, rhythm, tamponade, and device connections; never casually disconnect the controller.",
+      "references": [
+        {
+          "title": "Left Ventricular Assist Devices: A Primer for the General Cardiologist",
+          "organization": "Journal of the American Heart Association",
+          "year": 2023,
+          "url": "https://doi.org/10.1161/JAHA.122.027251"
+        },
+        {
+          "title": "The ISHLT/HFSA Guideline on Acute Mechanical Circulatory Support",
+          "organization": "International Society for Heart and Lung Transplantation/Heart Failure Society of America",
+          "year": 2023,
+          "url": "https://www.ishlt.org/education-and-publications/standards-guidelines-detail/the-ishlt-hfsa-guideline-on-acute-mechanical-circulatory-support"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Mechanical circulatory support and LVAD troubleshooting",
+        "difficulty": "hard",
+        "clinicalJudgment": "Prioritize patient perfusion and distinguish physiologic from device causes of low flow",
+        "learningObjective": "Assess a symptomatic LVAD low-flow alarm for inadequate preload, right-ventricular failure, arrhythmia, tamponade, and device or circuit problems."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0015",
+      "number": 15,
+      "title": "Intra-aortic balloon pump timing error",
+      "stem": "A patient receiving intra-aortic balloon pump support for cardiogenic shock has an arterial waveform showing balloon inflation before the aortic valve closes and deflation after systole begins. The patient remains hypotensive. Which consequence should the nurse recognize?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mistimed inflation and deflation can increase left ventricular workload and impair coronary perfusion"
+        },
+        {
+          "id": "B",
+          "text": "The timing is optimal because inflation should occur during ventricular ejection"
+        },
+        {
+          "id": "C",
+          "text": "Late deflation improves forward flow by increasing aortic impedance"
+        },
+        {
+          "id": "D",
+          "text": "Balloon timing has no meaningful effect on myocardial oxygen demand"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "IABP counterpulsation depends on inflation in diastole after aortic valve closure to augment diastolic pressure/coronary perfusion, followed by deflation just before systole to reduce afterload. Inflation during systole or delayed deflation increases resistance to LV ejection and can worsen myocardial workload and hemodynamics. The nurse should notify the responsible clinician and verify trigger, timing, and waveform according to device protocol.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Inflation during ventricular ejection increases afterload rather than providing appropriate diastolic augmentation."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Late deflation leaves the balloon inflated as systole begins, increasing aortic impedance and LV workload."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Correct timing is central to the hemodynamic benefit of counterpulsation and directly affects afterload and diastolic augmentation."
+          }
+        ]
+      },
+      "clinicalPearl": "IABP inflation belongs in diastole and deflation immediately before systole; assess timing against the ECG and arterial waveform rather than relying on the displayed ratio alone.",
+      "references": [
+        {
+          "title": "Intra-Aortic Balloon Pump",
+          "organization": "StatPearls Publishing",
+          "year": 2023,
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK542233/"
+        },
+        {
+          "title": "Escalating and De-escalating Temporary Mechanical Circulatory Support in Cardiogenic Shock: A Scientific Statement From the American Heart Association",
+          "organization": "American Heart Association",
+          "year": 2022,
+          "url": "https://doi.org/10.1161/CIR.0000000000001076"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Mechanical circulatory support and IABP timing",
+        "difficulty": "hard",
+        "clinicalJudgment": "Interpret device waveforms and recognize harmful counterpulsation timing",
+        "learningObjective": "Identify mistimed intra-aortic balloon pump inflation and deflation and explain how timing errors increase ventricular workload or impair coronary perfusion."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0016",
+      "number": 16,
+      "title": "Temporary pacemaker failure to capture",
+      "stem": "A patient with a temporary ventricular pacemaker becomes light-headed. The monitor shows pacing spikes that are not followed by QRS complexes, and the blood pressure is falling. What should the nurse do first?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Turn the pacemaker output to zero to prevent competition with intrinsic beats"
+        },
+        {
+          "id": "B",
+          "text": "Document the rhythm as expected and reassess in 30 minutes"
+        },
+        {
+          "id": "C",
+          "text": "Assess the patient and immediately troubleshoot the pacing system while preparing backup pacing and emergency support"
+        },
+        {
+          "id": "D",
+          "text": "Administer a rate-slowing medication"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Pacing spikes without subsequent depolarization indicate failure to capture. With symptoms and falling blood pressure, this is an immediate perfusion threat. Assess responsiveness and pulse, verify connections and lead integrity, check settings and capture threshold with qualified support, and prepare backup pacing/resuscitation. Do not delay escalation while troubleshooting.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Turning output to zero removes pacing support and can worsen bradycardia or asystole."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Failure to capture with hemodynamic compromise is not an expected finding and requires immediate action."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Rate-slowing medication can worsen the underlying bradycardia and does not correct loss of electrical capture."
+          }
+        ]
+      },
+      "clinicalPearl": "Pacing spikes without QRS complexes indicate failure to capture; correlate the monitor with the patient's pulse and perfusion, then urgently restore effective pacing.",
+      "references": [
+        {
+          "title": "2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care: Adult Advanced Life Support",
+          "organization": "American Heart Association",
+          "year": 2025,
+          "url": "https://doi.org/10.1161/CIR.0000000000001376"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Temporary pacing and pacemaker malfunction",
+        "difficulty": "moderate",
+        "clinicalJudgment": "Recognize failure to capture and prioritize perfusion support",
+        "learningObjective": "Recognize temporary pacemaker failure to capture, assess effective pulse and perfusion, troubleshoot the pacing system, and prepare backup pacing."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0017",
+      "number": 17,
+      "title": "Digoxin toxicity with dysrhythmia",
+      "stem": "A patient with heart failure and chronic kidney disease who takes digoxin develops nausea, yellow-green visual disturbance, and a ventricular rate of 42 beats/min. The serum potassium is 5.8 mEq/L and the digoxin concentration is elevated. Which action is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Administer the next digoxin dose to improve cardiac output"
+        },
+        {
+          "id": "B",
+          "text": "Give potassium supplementation to prevent dysrhythmias"
+        },
+        {
+          "id": "C",
+          "text": "Treat the bradycardia with an AV-nodal blocking medication"
+        },
+        {
+          "id": "D",
+          "text": "Hold digoxin, notify the provider urgently, and prepare for evaluation for digoxin-specific antibody fragments"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "The combination of gastrointestinal and visual symptoms, bradycardia, hyperkalemia, renal impairment, and elevated digoxin concentration strongly suggests clinically significant digoxin toxicity. Hold further doses, obtain continuous ECG monitoring and urgent clinical evaluation, and anticipate digoxin immune Fab for life-threatening toxicity or significant dysrhythmias/hyperkalemia according to toxicology guidance. Potassium management requires careful assessment because hyperkalemia is already present.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Additional digoxin can worsen toxicity and potentially precipitate lethal conduction disturbances or ventricular dysrhythmias."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "The patient is hyperkalemic; potassium administration would worsen the electrolyte abnormality."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "AV-nodal blockade can exacerbate severe bradycardia and conduction impairment in suspected digoxin toxicity."
+          }
+        ]
+      },
+      "clinicalPearl": "Suspect digoxin toxicity when GI or visual symptoms coexist with bradyarrhythmia, conduction changes, or hyperkalemia—especially with impaired renal clearance.",
+      "references": [
+        {
+          "title": "Digoxin",
+          "organization": "NCBI Bookshelf, StatPearls",
+          "year": 2024,
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK556025/"
+        },
+        {
+          "title": "Digoxin Immune Fab",
+          "organization": "NCBI Bookshelf, StatPearls",
+          "year": 2024,
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK556101/"
+        },
+        {
+          "title": "Expert Consensus on the Diagnosis and Management of Digoxin Toxicity",
+          "organization": "American Journal of Medicine",
+          "year": 2025,
+          "url": "https://doi.org/10.1016/j.amjmed.2024.08.018"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Heart failure pharmacology and digoxin toxicity",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize medication toxicity and prioritize withholding exposure and antidote evaluation",
+        "learningObjective": "Recognize digoxin toxicity in renal impairment from gastrointestinal or visual symptoms and bradyarrhythmia, and escalate for evaluation of digoxin-specific antibody fragments when indicated."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0018",
+      "number": 18,
+      "title": "Acute infective endocarditis with embolic complication",
+      "stem": "A patient with suspected infective endocarditis develops sudden left-sided weakness and aphasia. The patient is febrile, and a new systolic murmur is present. What is the nurse's priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Administer an anticoagulant immediately without brain imaging"
+        },
+        {
+          "id": "B",
+          "text": "Activate the acute stroke response while promptly notifying the treating team of suspected endocarditis and possible septic embolism"
+        },
+        {
+          "id": "C",
+          "text": "Delay neurologic assessment until blood cultures are finalized"
+        },
+        {
+          "id": "D",
+          "text": "Encourage ambulation to assess the severity of weakness"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Acute focal neurologic deficits require immediate stroke evaluation. In suspected endocarditis, an embolic stroke may be septic and can be associated with intracranial hemorrhage or an infectious aneurysm; reperfusion and antithrombotic decisions require urgent imaging and multidisciplinary assessment. The nurse should activate the stroke pathway and communicate the suspected endocarditis clearly.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Empiric anticoagulation before imaging is unsafe and is not routine treatment for septic embolic stroke; hemorrhage must be excluded and management individualized."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Blood culture results are important for antimicrobial treatment but must not delay emergency assessment of a new neurologic deficit."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Ambulation is unsafe during an acute stroke presentation and does not replace time-sensitive neurologic evaluation."
+          }
+        ]
+      },
+      "clinicalPearl": "A new focal deficit in infective endocarditis is an emergency; activate stroke evaluation and flag the possibility of septic embolism before antithrombotic decisions.",
+      "references": [
+        {
+          "title": "2023 ESC Guidelines for the Management of Endocarditis",
+          "organization": "European Society of Cardiology",
+          "year": 2023,
+          "url": "https://doi.org/10.1093/eurheartj/ehad193"
+        },
+        {
+          "title": "2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke",
+          "organization": "American Heart Association/American Stroke Association",
+          "year": 2026,
+          "url": "https://doi.org/10.1161/STR.0000000000000513"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Infective endocarditis and systemic embolization",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize acute neurologic deterioration and coordinate time-critical evaluation",
+        "learningObjective": "Recognize possible septic embolic stroke in infective endocarditis and activate urgent stroke evaluation while communicating the infectious context before antithrombotic decisions."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0019",
+      "number": 19,
+      "title": "Acute pericarditis with concern for tamponade",
+      "stem": "A patient admitted with acute pericarditis reports worsening dyspnea and presyncope. Blood pressure is 86/58 mm Hg, jugular venous pressure is elevated, heart sounds are difficult to hear, and the heart rate is 124 beats/min. Which action should the nurse prioritize?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Administer a diuretic to reduce venous pressure"
+        },
+        {
+          "id": "B",
+          "text": "Encourage oral fluids and reassess after the next shift"
+        },
+        {
+          "id": "C",
+          "text": "Urgently escalate concern for cardiac tamponade and prepare for bedside echocardiography and possible pericardial drainage"
+        },
+        {
+          "id": "D",
+          "text": "Treat the presentation as uncomplicated pericarditis with routine outpatient follow-up"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Hypotension, elevated JVP, tachycardia, and muffled heart sounds in a patient with pericardial disease suggest tamponade with obstructive shock. This requires immediate escalation, urgent echocardiographic assessment, and preparation for definitive pericardial drainage when indicated. Diuresis can further reduce preload and worsen hemodynamics.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Diuresis may reduce preload and worsen cardiac output in tamponade physiology."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Oral fluids and delayed reassessment are inadequate for a patient with signs of obstructive shock."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "The patient is hemodynamically unstable; routine follow-up is unsafe and ignores possible life-threatening tamponade."
+          }
+        ]
+      },
+      "clinicalPearl": "In pericardial disease, hypotension with elevated venous pressure and tachycardia should trigger immediate evaluation for tamponade; do not treat it as uncomplicated inflammation.",
+      "references": [
+        {
+          "title": "2025 ESC Guidelines for the Management of Myocarditis and Pericarditis",
+          "organization": "European Society of Cardiology",
+          "year": 2025,
+          "url": "https://doi.org/10.1093/eurheartj/ehaf192"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Pericardial disease and cardiac tamponade",
+        "difficulty": "moderate",
+        "clinicalJudgment": "Recognize obstructive shock in a patient with pericardial disease",
+        "learningObjective": "Recognize tamponade physiology in a patient with pericarditis and hemodynamic compromise and prepare for urgent echocardiography and possible drainage."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0020",
+      "number": 20,
+      "title": "Acute limb ischemia after vascular intervention",
+      "stem": "A patient several hours after femoral arterial catheterization reports sudden severe pain in the affected leg. The foot is pale and cool, capillary refill is delayed, and pedal Doppler signals are absent. Which nursing action is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Notify the vascular/interventional team immediately and perform focused serial neurovascular assessment"
+        },
+        {
+          "id": "B",
+          "text": "Apply a heating pad to the foot and reassess in two hours"
+        },
+        {
+          "id": "C",
+          "text": "Elevate the leg well above heart level to improve arterial flow"
+        },
+        {
+          "id": "D",
+          "text": "Massage the calf to stimulate circulation"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Sudden pain, pallor, coolness, delayed refill, and absent distal Doppler signals indicate acute limb ischemia, potentially from arterial thrombosis, embolization, or access-site complication. This is a limb-threatening emergency requiring immediate vascular escalation, serial assessment of motor/sensory function and perfusion, and preparation for urgent diagnostic and revascularization measures.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Heat can injure an ischemic limb and delays definitive evaluation of a threatened extremity."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Marked elevation can further reduce arterial perfusion pressure to an ischemic limb; positioning should follow vascular-team direction."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Massage does not restore arterial flow and may cause tissue injury or dislodge thrombus."
+          }
+        ]
+      },
+      "clinicalPearl": "The six Ps—pain, pallor, pulselessness, paresthesia, paralysis, and poikilothermia—signal acute limb ischemia; motor or sensory deficits indicate a threatened limb.",
+      "references": [
+        {
+          "title": "2024 ACC/AHA Guideline for the Management of Lower Extremity Peripheral Artery Disease",
+          "organization": "American College of Cardiology/American Heart Association",
+          "year": 2024,
+          "url": "https://doi.org/10.1161/CIR.0000000000001251"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Peripheral vascular disease and acute limb ischemia",
+        "difficulty": "moderate",
+        "clinicalJudgment": "Recognize threatened limb perfusion and activate urgent vascular care",
+        "learningObjective": "Identify acute limb ischemia after arterial intervention from sudden pain, pallor, coolness, and absent distal signals, and initiate urgent neurovascular escalation."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0021",
+      "number": 21,
+      "title": "Suspected pulmonary embolism with obstructive shock",
+      "stem": "A postoperative patient suddenly develops severe dyspnea, pleuritic chest pain, heart rate of 138 beats/min, and blood pressure of 78/46 mm Hg. Oxygen saturation is 84%, and the right ventricle appears acutely dilated on bedside echocardiography. Which action is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Encourage the patient to walk to improve venous return"
+        },
+        {
+          "id": "B",
+          "text": "Administer a routine oral anticoagulant and reassess tomorrow"
+        },
+        {
+          "id": "C",
+          "text": "Activate emergency evaluation for high-risk pulmonary embolism and prepare for immediate reperfusion assessment"
+        },
+        {
+          "id": "D",
+          "text": "Wait for a D-dimer result before escalating"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Sudden hypoxemia, hypotension, tachycardia, and acute RV dilation suggest high-risk PE causing obstructive shock. This requires immediate escalation, oxygenation and hemodynamic support, and urgent evaluation for reperfusion therapy. The choice of systemic thrombolysis, catheter-based intervention, or surgical embolectomy depends on bleeding risk, contraindications, resources, and the multidisciplinary assessment.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Ambulation is unsafe in a patient with shock and suspected high-risk PE and may worsen oxygen demand."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Oral anticoagulation alone is not an adequate immediate response to hemodynamically unstable high-risk PE."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "D-dimer is not an appropriate gatekeeper in a patient with high clinical probability and shock; it would delay emergency treatment."
+          }
+        ]
+      },
+      "clinicalPearl": "Hypotension with acute RV strain and suspected PE is a high-risk obstructive-shock presentation; do not delay escalation for D-dimer testing.",
+      "references": [
+        {
+          "title": "2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults",
+          "organization": "American Heart Association/American College of Cardiology and partner societies",
+          "year": 2026,
+          "url": "https://doi.org/10.1016/j.jacc.2025.11.005"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Thromboembolism and obstructive shock",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize high-risk PE and prioritize emergency reperfusion evaluation",
+        "learningObjective": "Recognize high-risk pulmonary embolism with obstructive shock from hypotension, hypoxemia, and acute RV strain and escalate for immediate reperfusion assessment."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0022",
+      "number": 22,
+      "title": "Postoperative atrial fibrillation after cardiac surgery",
+      "stem": "On the second day after coronary artery bypass surgery, a patient develops new atrial fibrillation at 142 beats/min. Blood pressure is 118/70 mm Hg, oxygen saturation is 96%, and the patient denies chest pain or dyspnea. Which nursing action is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Perform immediate unsynchronized defibrillation"
+        },
+        {
+          "id": "B",
+          "text": "Ignore the rhythm because postoperative atrial fibrillation is always benign"
+        },
+        {
+          "id": "C",
+          "text": "Administer a thrombolytic to prevent embolic stroke"
+        },
+        {
+          "id": "D",
+          "text": "Assess symptoms and reversible contributors, obtain/confirm a 12-lead ECG, and notify the cardiac surgery team for a rate/rhythm plan"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "The patient is currently hemodynamically stable, so confirm the rhythm, assess for ischemia, hypoxia, electrolyte abnormalities, volume shifts, pain, infection, and other triggers, and promptly notify the treating team. Postoperative AF is common but can cause hemodynamic compromise and stroke risk; management may include rate or rhythm control and individualized anticoagulation decisions based on bleeding risk and duration.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Unsynchronized defibrillation is not indicated for stable atrial fibrillation with a pulse; cardioversion is synchronized and reserved for selected circumstances."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Postoperative AF is not automatically benign; it requires assessment, monitoring, and a treatment plan."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Thrombolysis is not routine prevention for postoperative AF and would create major bleeding risk after surgery."
+          }
+        ]
+      },
+      "clinicalPearl": "Stable postoperative AF requires rhythm confirmation, assessment of triggers, and individualized rate/rhythm and anticoagulation planning—not reflex defibrillation or dismissal.",
+      "references": [
+        {
+          "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
+          "organization": "American College of Cardiology/American Heart Association",
+          "year": 2023,
+          "url": "https://doi.org/10.1161/CIR.0000000000001193"
+        },
+        {
+          "title": "2024 EACTS Guidelines on Perioperative Medication in Adult Cardiac Surgery",
+          "organization": "European Association for Cardio-Thoracic Surgery",
+          "year": 2024,
+          "url": "https://doi.org/10.1093/ejcts/ezae355"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Cardiac surgery and postoperative dysrhythmias",
+        "difficulty": "moderate",
+        "clinicalJudgment": "Distinguish stable postoperative dysrhythmia from instability and investigate reversible triggers",
+        "learningObjective": "Assess stable postoperative atrial fibrillation for reversible triggers and coordinate individualized rate or rhythm control and anticoagulation planning."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0023",
+      "number": 23,
+      "title": "Severe aortic stenosis with exertional syncope",
+      "stem": "A patient with known severe aortic stenosis becomes syncopal while transferring to a chair. After regaining consciousness, the patient is pale and hypotensive, with a harsh systolic murmur radiating to the carotids. Which intervention should the nurse avoid?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Maintaining continuous ECG and hemodynamic monitoring"
+        },
+        {
+          "id": "B",
+          "text": "Promptly notifying the cardiology team and assessing for ongoing ischemia or heart failure"
+        },
+        {
+          "id": "C",
+          "text": "Maintaining safety and preventing further exertion while evaluation proceeds"
+        },
+        {
+          "id": "D",
+          "text": "Administering an empiric vasodilator that may markedly reduce preload or systemic vascular resistance without specialist direction"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Severe aortic stenosis creates a fixed outflow obstruction; patients may be preload and afterload sensitive. An unmonitored vasodilator that abruptly reduces preload or systemic vascular resistance can worsen hypotension and coronary perfusion. The nurse should maintain monitoring, prevent exertion, assess for associated ischemia or pulmonary edema, and urgently involve cardiology for definitive evaluation.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Continuous monitoring is appropriate because severe symptomatic aortic stenosis can cause recurrent syncope, ischemia, and sudden hemodynamic deterioration."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Prompt specialist escalation is appropriate for symptomatic severe aortic stenosis and hypotension."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Preventing further exertion and injury is appropriate while urgent evaluation and stabilization occur."
+          }
+        ]
+      },
+      "clinicalPearl": "Syncope in severe aortic stenosis is a high-risk symptom; avoid abrupt, empiric hemodynamic manipulation and obtain urgent specialist assessment.",
+      "references": [
+        {
+          "title": "2025 ESC/EACTS Guidelines for the Management of Valvular Heart Disease",
+          "organization": "European Society of Cardiology/European Association for Cardio-Thoracic Surgery",
+          "year": 2025,
+          "url": "https://doi.org/10.1093/eurheartj/ehaf194"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Valvular disease and aortic stenosis",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize fixed outflow obstruction and avoid interventions that worsen perfusion",
+        "learningObjective": "Recognize syncope and hypotension as high-risk manifestations of severe aortic stenosis and avoid unmonitored reductions in preload or systemic vascular resistance."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0024",
+      "number": 24,
+      "title": "Ventricular septal rupture after myocardial infarction",
+      "stem": "Three days after an acute MI, a patient develops sudden hypotension, worsening pulmonary edema, and a new harsh holosystolic murmur along the lower left sternal border. Which complication should the nurse suspect?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Uncomplicated post-MI pericardial inflammation"
+        },
+        {
+          "id": "B",
+          "text": "Chronic stable mitral valve prolapse"
+        },
+        {
+          "id": "C",
+          "text": "Post-infarction ventricular septal rupture causing acute left-to-right shunting"
+        },
+        {
+          "id": "D",
+          "text": "Isolated sinus tachycardia from anxiety"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "A new harsh holosystolic murmur with abrupt shock and pulmonary edema several days after MI is concerning for ventricular septal rupture. The resulting left-to-right shunt can cause acute RV volume overload, pulmonary overcirculation, and cardiogenic shock. The nurse should urgently notify the cardiology/cardiothoracic team, obtain rapid echocardiographic evaluation, and prepare for definitive mechanical and surgical management.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Pericarditis may cause a friction rub and pleuritic pain but does not explain a new harsh holosystolic murmur with acute shunt physiology and shock."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Chronic mitral valve prolapse does not explain abrupt deterioration and a new post-MI septal-type murmur."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Anxiety-related sinus tachycardia cannot account for pulmonary edema, hypotension, and a new pathologic murmur."
+          }
+        ]
+      },
+      "clinicalPearl": "Sudden shock plus a new murmur several days after MI suggests a mechanical complication—papillary muscle rupture, ventricular septal rupture, or free-wall rupture—requiring immediate echocardiography and specialist escalation.",
+      "references": [
+        {
+          "title": "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes",
+          "organization": "American College of Cardiology/American Heart Association",
+          "year": 2025,
+          "url": "https://doi.org/10.1016/j.jacc.2024.11.009"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Mechanical complications after myocardial infarction",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize post-MI mechanical complications and activate urgent definitive evaluation",
+        "learningObjective": "Recognize post-infarction ventricular septal rupture from new murmur, pulmonary edema, and shock and escalate for urgent imaging and definitive specialist management."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    }
+  ]
+}

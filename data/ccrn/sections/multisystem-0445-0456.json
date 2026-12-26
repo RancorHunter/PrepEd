@@ -1,0 +1,828 @@
+{
+  "sectionId": "multisystem",
+  "sectionLabel": "Multisystem",
+  "targetQuestions": 96,
+  "completedQuestions": 72,
+  "questionRange": {
+    "start": 445,
+    "end": 456
+  },
+  "questions": [
+    {
+      "questionId": "CCRN-ADULT-0445",
+      "number": 445,
+      "title": "Extracorporeal membrane oxygenation: differential hypoxemia",
+      "stem": "A patient receiving femoral venoarterial ECMO for cardiogenic shock develops a right radial oxygen saturation of 82% while lower-extremity saturation is 98%. The lungs remain severely impaired. Which interpretation and action are most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assume the oxygenator has failed and exchange the circuit immediately without checking gas exchange or circuit function."
+        },
+        {
+          "id": "B",
+          "text": "Increase ECMO pump flow empirically without confirming the source of the upper-body desaturation."
+        },
+        {
+          "id": "C",
+          "text": "Use the lower-extremity saturation as the systemic value because it is higher than the right radial reading."
+        },
+        {
+          "id": "D",
+          "text": "Suspect differential hypoxemia, obtain a right radial arterial blood gas, and urgently coordinate ECMO flow and oxygenation adjustments with the team."
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "This pattern suggests differential hypoxemia (north–south syndrome): native LV ejection is delivering poorly oxygenated blood to the upper body while retrograde ECMO flow oxygenates the lower body. Confirm with right radial blood gas and urgently coordinate circuit, flow, and oxygenation strategy with the ECMO team.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "A failed oxygenator is only one possible cause and is not established by this regional saturation pattern. Immediate circuit exchange without assessment can interrupt support while failing to correct poorly oxygenated native cardiac output."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Empirically increasing pump flow may not correct the mixing point and can alter hemodynamics. Confirm the upper-body arterial oxygenation and collaborate on a targeted ECMO strategy."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Lower-body saturation may reflect retrograde oxygenated circuit flow and does not represent cerebral or coronary oxygen delivery. The right radial measurement is critical in femoral VA ECMO."
+          }
+        ]
+      },
+      "clinicalPearl": "During peripheral VA ECMO, compare right radial arterial oxygenation with circuit and lower-body measurements; differential hypoxemia can threaten cerebral and coronary oxygen delivery.",
+      "references": [
+        {
+          "title": "ELSO Guidelines for Adult and Pediatric Extracorporeal Membrane Oxygenation Circuits",
+          "organization": "Extracorporeal Life Support Organization",
+          "year": 2021,
+          "url": "https://www.elso.org/ecmo-resources/elso-ecmo-guidelines.aspx"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "Differential hypoxemia during peripheral venoarterial ECMO",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize differential hypoxemia during femoral VA ECMO",
+        "learningObjective": "Identify discordant upper- and lower-body oxygenation during femoral VA ECMO as possible differential hypoxemia, obtain right-radial arterial oxygenation assessment, and coordinate targeted circuit and oxygenation adjustments with the ECMO team."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0446",
+      "number": 446,
+      "title": "Multiple organ dysfunction syndrome trajectory",
+      "stem": "A patient with septic shock initially stabilizes but over 24 hours develops worsening oxygenation, rising creatinine, thrombocytopenia, and increasing bilirubin. Which nursing interpretation is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Treat each laboratory abnormality independently and defer escalation until one organ system meets an isolated failure threshold."
+        },
+        {
+          "id": "B",
+          "text": "Attribute the changes to expected dilution after fluids and continue the current plan without reassessment."
+        },
+        {
+          "id": "C",
+          "text": "Recognize progressive multiple organ dysfunction, trend perfusion and organ support needs, and escalate the interdisciplinary sepsis plan."
+        },
+        {
+          "id": "D",
+          "text": "Label the pattern isolated acute liver failure and focus monitoring only on hepatic indices."
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "The evolving dysfunction across pulmonary, renal, hematologic, and hepatic systems is consistent with progressive multiple organ dysfunction. Trend organ-specific measures, perfusion, infection control, and response to treatment; do not interpret each abnormality in isolation.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "MODS is identified by evolving dysfunction across systems; separating each abnormality can obscure a deteriorating global trajectory and delay escalation."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Fluid-related dilution does not explain worsening oxygenation, renal function, platelets, and bilirubin together. The combined trend requires reassessment for progressive organ dysfunction."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "The pulmonary, renal, hematologic, and hepatic changes are multisystem findings, not isolated liver failure. Narrow monitoring would miss other failing organs."
+          }
+        ]
+      },
+      "clinicalPearl": "Multiple organ dysfunction can evolve despite transient blood-pressure improvement; trend perfusion, lactate, urine output, mental status, and organ support needs.",
+      "references": [
+        {
+          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+          "organization": "Society of Critical Care Medicine and European Society of Intensive Care Medicine",
+          "year": 2026,
+          "url": "https://www.survivingsepsis.org/guidelines-and-resources/surviving-sepsis-campaign-adult-guidelines"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "Progressive multiple organ dysfunction in septic shock",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize progressive multiple organ dysfunction after septic shock",
+        "learningObjective": "Integrate worsening pulmonary, renal, hematologic, and hepatic trends as progressive MODS and escalate the interdisciplinary sepsis and organ-support plan rather than treating abnormalities in isolation."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0447",
+      "number": 447,
+      "title": "Severe burn: fluid resuscitation reassessment",
+      "stem": "An adult with a 35% total body surface area burn is receiving crystalloid resuscitation. Urine output is falling, lactate is rising, and new abdominal distention with increased ventilator pressures develops. What is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Increase crystalloid rapidly until urine output normalizes, without reassessing abdominal pressure or ventilation."
+        },
+        {
+          "id": "B",
+          "text": "Administer a loop diuretic to correct oliguria before evaluating intravascular volume or abdominal pressure."
+        },
+        {
+          "id": "C",
+          "text": "Wait for absent distal pulses before reporting the new abdominal distention and ventilatory deterioration."
+        },
+        {
+          "id": "D",
+          "text": "Reassess perfusion and fluid balance, urgently evaluate for intra-abdominal hypertension/compartment syndrome, and notify the burn and surgical teams."
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Reassess perfusion and urgently evaluate for resuscitation-related abdominal compartment syndrome while coordinating burn, critical care, and surgical evaluation. Do not reflexively increase fluid without evaluating the new pressure-related organ dysfunction.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Blindly increasing fluid can worsen edema and intra-abdominal pressure, further impairing renal perfusion and ventilation. Reassess the resuscitation response and evaluate pressure-related organ dysfunction."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "A diuretic does not address the cause of oliguria when perfusion or abdominal pressure is compromised and may worsen effective circulating volume."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Absent pulses are not a required sign of abdominal compartment syndrome. New distention, oliguria, and rising ventilator pressures warrant prompt assessment before further deterioration."
+          }
+        ]
+      },
+      "clinicalPearl": "Postpartum hemorrhage requires rapid cause-directed treatment, blood-product readiness, and escalation; persistent bleeding with a firm uterus should prompt evaluation beyond uterine atony.",
+      "references": [
+        {
+          "title": "American Burn Association Clinical Practice Guidelines on Burn Shock Resuscitation",
+          "organization": "American Burn Association",
+          "year": 2024,
+          "url": "https://doi.org/10.1093/jbcr/irad125"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "Burn shock resuscitation with suspected abdominal compartment syndrome",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize abdominal compartment syndrome during major burn resuscitation",
+        "learningObjective": "Identify oliguria, rising lactate, abdominal distention, and increasing ventilator pressures during burn resuscitation as possible intra-abdominal hypertension/compartment syndrome and urgently escalate pressure and perfusion assessment."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0448",
+      "number": 448,
+      "title": "Maternal critical illness: peripartum hemorrhage",
+      "stem": "A postpartum patient has ongoing heavy vaginal bleeding, tachycardia, hypotension, and a firm uterus despite initial uterotonic treatment. Which action is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Repeat uterotonic medication and observe, assuming uterine atony remains the cause despite a firm uterus."
+        },
+        {
+          "id": "B",
+          "text": "Wait for a repeat hemoglobin result before activating the obstetric hemorrhage response."
+        },
+        {
+          "id": "C",
+          "text": "Assume postpartum bleeding is caused only by uterine atony and do not assess for trauma or retained tissue."
+        },
+        {
+          "id": "D",
+          "text": "Activate the obstetric hemorrhage response, assess for trauma or retained tissue, obtain large-bore access, and prepare blood products as indicated."
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Activate the obstetric hemorrhage response, rapidly assess for causes beyond uterine atony such as genital tract trauma or retained tissue, obtain large-bore access and blood products as indicated, and support perfusion while definitive control is pursued.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "A firm uterus makes persistent atony less likely and should prompt assessment for other causes. Repeating uterotonics alone can delay definitive treatment of trauma or retained tissue."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Hemoglobin may lag behind acute blood loss; hemodynamic instability and ongoing hemorrhage require immediate response rather than waiting for laboratory confirmation."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "The differential includes the four Ts—tone, trauma, tissue, and thrombin. A firm uterus requires assessment for genital tract injury, retained products, and coagulopathy."
+          }
+        ]
+      },
+      "clinicalPearl": "Interpret acid-base disorders by comparing measured PaCO2 with expected respiratory compensation; a superimposed respiratory acidosis may signal fatigue and impending ventilatory failure.",
+      "references": [
+        {
+          "title": "Consolidated Guidelines for the Prevention, Diagnosis and Treatment of Postpartum Haemorrhage",
+          "organization": "World Health Organization",
+          "year": 2025,
+          "url": "https://www.who.int/publications/i/item/9789240115637"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "Postpartum hemorrhage with a firm uterus",
+        "difficulty": "hard",
+        "clinicalJudgment": "Manage postpartum hemorrhage when uterine atony is unlikely",
+        "learningObjective": "Recognize ongoing postpartum hemorrhage with a firm uterus and shock, activate the obstetric hemorrhage response, assess trauma/retained tissue/coagulopathy, obtain large-bore access, and prepare blood products as indicated."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0449",
+      "number": 449,
+      "title": "Submersion injury with hypoxic-ischemic brain injury",
+      "stem": "An adult is rescued after prolonged submersion and receives CPR with return of spontaneous circulation. The patient remains comatose and has bilateral pulmonary opacities. Which post-resuscitation nursing priority best reduces secondary injury while neurologic evaluation proceeds?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Maintain oxygen saturation at 100% indefinitely and allow marked hypocapnia to prevent cerebral edema"
+        },
+        {
+          "id": "B",
+          "text": "Titrate oxygen and ventilation to post-cardiac-arrest targets, support perfusion, initiate protocol-directed temperature control when indicated, and monitor for seizures"
+        },
+        {
+          "id": "C",
+          "text": "Begin neurologic prognostication immediately based on the initial examination"
+        },
+        {
+          "id": "D",
+          "text": "Withhold continuous monitoring because the initial hypoxic insult cannot be modified"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Submersion can cause hypoxemia, cardiac arrest, and hypoxic-ischemic brain injury. After return of spontaneous circulation, care should prevent additional hypoxemia, hyperoxemia, abnormal carbon dioxide levels, hypotension, fever, and unrecognized seizures. Titrate oxygen once reliable measurements are available, target normocapnia and adequate perfusion, use deliberate temperature control for patients who do not follow commands, and defer prognostication until the recommended time and multimodal assessment are completed.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Prolonged hyperoxia and marked hypocapnia can cause harm; post-ROSC oxygen and ventilation should be titrated to guideline targets."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Early examination is confounded by sedation, temperature management, and evolving injury; prognostication requires delayed multimodal assessment."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Ongoing critical-care interventions can reduce secondary injury and detect treatable complications after the initial insult."
+          }
+        ]
+      },
+      "clinicalPearl": "After submersion-related cardiac arrest, prevent secondary hypoxic-ischemic injury with controlled oxygenation, normocapnia, hemodynamic support, temperature control when indicated, seizure evaluation, and delayed multimodal prognostication.",
+      "references": [
+        {
+          "title": "Part 11: Post-Cardiac Arrest Care",
+          "organization": "American Heart Association",
+          "year": 2025,
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care/"
+        },
+        {
+          "title": "Adult Post–Cardiac Arrest Care Algorithm",
+          "organization": "American Heart Association",
+          "year": 2025,
+          "url": "https://www.heart.org/en/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-ACLS-PCAC-250527.pdf"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "Submersion injury with hypoxic-ischemic brain injury and post-cardiac-arrest care",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize hypoxic-ischemic injury after submersion and prevent secondary brain injury during post-ROSC critical care.",
+        "learningObjective": "Prioritize post-cardiac-arrest care after submersion injury by preventing secondary hypoxic-ischemic injury, maintaining oxygenation, ventilation and perfusion targets, and coordinating temperature and seizure management."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0450",
+      "number": 450,
+      "title": "Brain death evaluation and organ donation referral",
+      "stem": "A mechanically ventilated patient has catastrophic neurologic injury and is being evaluated for death by neurologic criteria. The family asks whether organ donation can be discussed. What is the best nursing response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Begin a donation eligibility discussion independently before notifying the designated organ procurement organization."
+        },
+        {
+          "id": "B",
+          "text": "Tell the family donation is impossible until every organ has been declared unsuitable."
+        },
+        {
+          "id": "C",
+          "text": "Continue family support and promptly notify the designated OPO according to policy; allow the OPO to coordinate donation evaluation and discussion."
+        },
+        {
+          "id": "D",
+          "text": "Ask the family to decide immediately about donation before the neurologic evaluation is complete."
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Continue compassionate family support and promptly notify the designated organ procurement organization according to law and institutional policy. The OPO coordinates donation discussions and evaluation; bedside clinicians should not independently promise eligibility or initiate donation after an incomplete determination.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Bedside clinicians should not independently determine donation eligibility or initiate an uncoordinated donation discussion. Prompt referral allows the designated OPO to follow required processes."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Donation eligibility is not determined by the bedside nurse declaring organs unsuitable. The OPO evaluates potential donation and communicates with the family through the authorized process."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Pressuring the family for an immediate decision before the clinical process is complete is inappropriate and undermines informed, supported decision-making."
+          }
+        ]
+      },
+      "clinicalPearl": "Intramuscular epinephrine is first-line for anaphylaxis; persistent airway or circulatory compromise requires repeat dosing and escalation while adjuncts are administered.",
+      "references": [
+        {
+          "title": "Pediatric and Adult Brain Death/Death by Neurologic Criteria Consensus Guideline",
+          "organization": "American Academy of Neurology, American Academy of Pediatrics, Child Neurology Society, and Society of Critical Care Medicine",
+          "year": 2023,
+          "url": "https://doi.org/10.1212/WNL.0000000000207740"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "Organ donation referral during death-by-neurologic-criteria evaluation",
+        "difficulty": "hard",
+        "clinicalJudgment": "Distinguish the clinical determination of death from donation eligibility and route referral through the authorized OPO.",
+        "learningObjective": "Follow the designated organ procurement organization referral process while maintaining clinical independence and compassionate family support."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0451",
+      "number": 451,
+      "title": "Sepsis source control: infected obstructed urinary system",
+      "stem": "A patient with septic shock has fever, flank pain, hydronephrosis, and an obstructing ureteral stone on imaging. Broad-spectrum antibiotics have been started. Which additional intervention is time critical?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wait 48 hours to see whether antibiotics alone resolve the hydronephrosis."
+        },
+        {
+          "id": "B",
+          "text": "Restrict all fluids until the ureteral stone passes spontaneously."
+        },
+        {
+          "id": "C",
+          "text": "Arrange urgent urinary decompression by ureteral stent or percutaneous nephrostomy while continuing sepsis treatment."
+        },
+        {
+          "id": "D",
+          "text": "Continue antibiotics alone and defer urologic consultation until repeat imaging the next day."
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Urgent urinary decompression is needed for source control, using an appropriate procedure such as ureteral stenting or percutaneous nephrostomy. Antibiotics alone may not control infection behind an obstruction.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Antibiotics cannot reliably sterilize an infected collecting system behind a persistent obstruction. Delay in decompression increases the risk of ongoing sepsis and organ injury."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Fluid management should be individualized to perfusion and cardiac/renal status; blanket restriction does not provide source control for an infected obstruction."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Deferring source control leaves the obstructed infected system in place. Urologic decompression is time critical in septic shock."
+          }
+        ]
+      },
+      "clinicalPearl": "For refractory dyspnea in advanced respiratory disease, align symptom treatment with goals of care and titrate interventions to comfort and observed response.",
+      "references": [
+        {
+          "title": "European Association of Urology Guidelines on the Diagnosis and Treatment of Urolithiasis 2025",
+          "organization": "European Association of Urology",
+          "year": 2025,
+          "url": "https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-Guidelines-on-Urolithiasis-2025.pdf"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "Septic shock from an infected obstructed urinary system",
+        "difficulty": "hard",
+        "clinicalJudgment": "Prioritize source control when septic shock coexists with hydronephrosis and an obstructing ureteral stone.",
+        "learningObjective": "Recognize infected urinary obstruction as a source-control emergency and coordinate urgent decompression in addition to antimicrobial therapy."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0452",
+      "number": 452,
+      "title": "Severe acidemia with mixed metabolic and respiratory failure",
+      "stem": "A patient with septic shock has pH 7.08, PaCO2 58 mm Hg, and bicarbonate 17 mEq/L. The patient is tiring on noninvasive support. What is the most appropriate interpretation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "This is an isolated metabolic acidosis with appropriate respiratory compensation."
+        },
+        {
+          "id": "B",
+          "text": "The elevated PaCO2 demonstrates primary respiratory alkalosis."
+        },
+        {
+          "id": "C",
+          "text": "Recognize combined metabolic and respiratory acidosis, urgently reassess airway and ventilation, and treat the underlying shock."
+        },
+        {
+          "id": "D",
+          "text": "Increase the ventilator rate empirically without assessing fatigue, airway protection, or the cause of shock."
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "The low pH with reduced bicarbonate and elevated PaCO2 indicates combined metabolic and respiratory acidosis. Escalate airway and ventilatory assessment while treating shock and the underlying cause; ventilation must be planned to manage the compensatory and superimposed ventilatory failure.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "With metabolic acidosis, compensatory ventilation should lower PaCO2. A PaCO2 of 58 mm Hg is elevated and indicates a superimposed respiratory acidosis."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Respiratory alkalosis lowers PaCO2; this patient has hypercapnia. The elevated PaCO2 contributes to the acidemia rather than explaining compensation."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Changing ventilator settings without assessing respiratory mechanics, fatigue, and the shock cause risks harm. The patient needs urgent airway/ventilation reassessment and cause-directed treatment."
+          }
+        ]
+      },
+      "clinicalPearl": "Do not replace central lines routinely to prevent infection; use evidence-based maintenance bundles and remove lines promptly when no longer needed.",
+      "references": [
+        {
+          "title": "Acid-Base Interpretation: A Practical Approach",
+          "organization": "American Family Physician",
+          "year": 2025,
+          "url": "https://www.aafp.org/afp/2025/0200/acid-base-interpretation"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "Mixed metabolic and respiratory acidosis with ventilatory fatigue",
+        "difficulty": "hard",
+        "clinicalJudgment": "Integrate pH, bicarbonate, and PaCO2 to identify inadequate respiratory compensation with superimposed ventilatory failure.",
+        "learningObjective": "Interpret a mixed metabolic and respiratory acidosis and escalate ventilatory support while treating the underlying shock state."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0453",
+      "number": 453,
+      "title": "Healthcare-associated infection: central line prevention",
+      "stem": "A patient with a central venous catheter has no current indication for central access and is clinically stable. Which action most effectively reduces ongoing catheter-related infection risk?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Replace the catheter over a guidewire routinely every 72 hours."
+        },
+        {
+          "id": "B",
+          "text": "Confirm that alternate access is adequate and promptly remove the unnecessary central venous catheter."
+        },
+        {
+          "id": "C",
+          "text": "Obtain daily blood cultures while leaving the catheter in place."
+        },
+        {
+          "id": "D",
+          "text": "Change the dressing more frequently than recommended instead of reassessing whether the line is needed."
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Promptly remove the unnecessary catheter after confirming that alternate access is not required. Daily assessment of line necessity and removal when no longer essential are core prevention practices.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Routine scheduled replacement does not prevent catheter-related infection and introduces additional manipulation and insertion risk."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Daily surveillance blood cultures are not a substitute for removing an unnecessary catheter and can lead to unnecessary testing and treatment."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Dressing care is important, but it does not eliminate the risk from an unnecessary intravascular device. Daily necessity review and removal are central prevention measures."
+          }
+        ]
+      },
+      "clinicalPearl": "In refractory anaphylaxis, reassess after epinephrine and provide additional epinephrine and hemodynamic support; antihistamines do not reverse shock.",
+      "references": [
+        {
+          "title": "Background Information: Strategies for Prevention of Catheter-Related Infections in Adult and Pediatric Patients",
+          "organization": "Centers for Disease Control and Prevention",
+          "year": 2024,
+          "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infection/prevention-strategies.html"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "Central venous catheter necessity and infection prevention",
+        "difficulty": "hard",
+        "clinicalJudgment": "Prevent central-line infection by removing unnecessary access",
+        "learningObjective": "Confirm that alternate access is adequate and promptly remove a central venous catheter that is no longer clinically indicated rather than using routine replacement or unnecessary surveillance cultures."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0454",
+      "number": 454,
+      "title": "Anaphylaxis refractory to initial intramuscular epinephrine",
+      "stem": "A patient with anaphylaxis remains hypotensive and has persistent bronchospasm after appropriately administered intramuscular epinephrine. The patient is receiving oxygen and IV crystalloid. What is the next priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Repeat intramuscular epinephrine at the recommended interval and escalate resuscitation; consider a titrated IV epinephrine infusion for refractory shock in a monitored setting."
+        },
+        {
+          "id": "B",
+          "text": "Use an IV antihistamine as the primary treatment for persistent hypotension and bronchospasm."
+        },
+        {
+          "id": "C",
+          "text": "Withhold further epinephrine because one dose has already been administered."
+        },
+        {
+          "id": "D",
+          "text": "Give corticosteroids alone and wait for delayed improvement before repeating epinephrine."
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Repeat intramuscular epinephrine at the recommended interval while urgently escalating resuscitation and expert support; in refractory shock, a carefully titrated IV epinephrine infusion may be required in a monitored setting. Antihistamines do not replace epinephrine.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Antihistamines may relieve cutaneous symptoms but do not reverse airway edema or shock and must not replace epinephrine."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Persistent symptoms require reassessment and repeat intramuscular epinephrine at the recommended interval; a single dose may be insufficient."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Corticosteroids have delayed onset and are not first-line resuscitation for acute anaphylaxis. They must not delay repeat epinephrine or hemodynamic support."
+          }
+        ]
+      },
+      "clinicalPearl": "Refractory anaphylactic shock after repeat IM epinephrine and fluids may require a titrated IV epinephrine infusion in a closely monitored setting under experienced direction.",
+      "references": [
+        {
+          "title": "World Allergy Organization Anaphylaxis Guidance 2020",
+          "organization": "World Allergy Organization",
+          "year": 2020,
+          "url": "https://doi.org/10.1016/j.waojou.2020.100472"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "Refractory anaphylaxis after initial intramuscular epinephrine",
+        "difficulty": "hard",
+        "clinicalJudgment": "Prioritize repeat epinephrine and hemodynamic support rather than substituting antihistamines or corticosteroids for first-line treatment.",
+        "learningObjective": "Manage persistent anaphylactic shock with repeat intramuscular epinephrine and escalation to monitored advanced resuscitation when indicated."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0455",
+      "number": 455,
+      "title": "Pain assessment and multimodal analgesia in a nonverbal ICU patient",
+      "stem": "A mechanically ventilated adult recovering from major abdominal surgery cannot self-report pain. During turning, the patient grimaces, guards the abdomen, and develops tachycardia and ventilator dyssynchrony. The Critical-Care Pain Observation Tool (CPOT) score increases from 1 to 6. Which action is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assume the patient has no pain because the patient cannot provide a numeric rating"
+        },
+        {
+          "id": "B",
+          "text": "Administer a sedative as the first response without assessing pain"
+        },
+        {
+          "id": "C",
+          "text": "Treat the findings as probable pain, use the unit's assessment-driven analgesia protocol, consider multimodal measures, and reassess response"
+        },
+        {
+          "id": "D",
+          "text": "Avoid analgesia because opioids always prevent ventilator liberation"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "When a critically ill patient cannot self-report, validated behavioral tools such as CPOT or the Behavioral Pain Scale can support pain assessment. A rising CPOT score with guarding, grimacing, and physiologic changes during movement is consistent with pain. Use an assessment-driven, stepwise analgesia plan, address the provoking cause, consider nonopioid adjuncts when appropriate, and reassess after intervention. Treating pain before adding sedation helps avoid masking an untreated symptom.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Inability to communicate does not exclude pain; behavioral assessment is appropriate when self-report is unavailable."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Sedation does not treat pain and can obscure assessment; assess and treat pain before adding sedative medication when clinically appropriate."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Analgesia should be individualized and titrated; untreated pain can worsen distress and interfere with recovery and ventilator liberation."
+          }
+        ]
+      },
+      "clinicalPearl": "For nonverbal ICU patients, use CPOT or BPS, treat pain with an assessment-driven multimodal plan, and reassess rather than substituting sedation for analgesia.",
+      "references": [
+        {
+          "title": "A Focused Update to the Clinical Practice Guidelines for the Prevention and Management of Pain, Anxiety, Agitation/Sedation, Delirium, Immobility, and Sleep Disruption in Adult Patients in the ICU",
+          "organization": "Society of Critical Care Medicine",
+          "year": 2025,
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/focused-update-padis-guideline"
+        },
+        {
+          "title": "ICU Liberation Bundle: Assess, Prevent, and Manage Pain",
+          "organization": "Society of Critical Care Medicine",
+          "year": 2025,
+          "url": "https://www.sccm.org/clinical-resources/iculiberation-home/abcdef-bundles"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "Pain assessment and multimodal analgesia in critically ill adults",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize pain in a nonverbal critically ill patient, select validated assessment methods, and prioritize analgesia with reassessment.",
+        "learningObjective": "Assess pain in a critically ill adult who cannot self-report using validated behavioral tools and implement an individualized, assessment-driven multimodal analgesia plan."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0456",
+      "number": 456,
+      "title": "Heat stroke with neurologic dysfunction",
+      "stem": "A worker collapses during exertion in extreme heat. Core temperature is 41.2°C, and the patient is confused and ataxic. Which intervention should be prioritized?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Give an antipyretic and wait for the temperature to fall."
+        },
+        {
+          "id": "B",
+          "text": "Use passive cooling alone until laboratory confirmation is available."
+        },
+        {
+          "id": "C",
+          "text": "Delay active cooling until head imaging and a complete laboratory evaluation are finished."
+        },
+        {
+          "id": "D",
+          "text": "Begin immediate rapid active whole-body cooling while supporting airway and circulation and monitoring for complications."
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Initiate immediate rapid active cooling while supporting airway, circulation, and monitoring for complications. Exertional heat stroke is a time-critical hyperthermic emergency; cooling should not be delayed for extensive testing.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Antipyretics do not correct the elevated hypothalamic-independent heat load of heat stroke and delay the intervention most likely to limit injury."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Passive cooling is inadequate for severe exertional heat stroke with CNS dysfunction; rapid active cooling is time critical."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Treatment should not wait for imaging or laboratory confirmation when the clinical presentation is diagnostic. Delay increases the duration of dangerous hyperthermia."
+          }
+        ]
+      },
+      "clinicalPearl": "Antipyretics do not treat heat stroke because the problem is heat accumulation rather than a raised hypothalamic set point; rapid active cooling is essential.",
+      "references": [
+        {
+          "title": "Society of Critical Care Medicine Guideline for the Treatment of Heat Stroke",
+          "organization": "Society of Critical Care Medicine",
+          "year": 2025,
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/guideline-for-the-treatment-of-heat-stroke"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "Exertional heat stroke with central nervous system dysfunction",
+        "difficulty": "hard",
+        "clinicalJudgment": "Treat hyperthermia with altered mental status as heat stroke and prioritize immediate cooling without waiting for confirmatory testing.",
+        "learningObjective": "Recognize exertional heat stroke and initiate rapid active cooling while supporting airway, circulation, and organ monitoring."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    }
+  ]
+}

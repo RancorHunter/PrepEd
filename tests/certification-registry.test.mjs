@@ -22,8 +22,8 @@ const sourceQuestion = {
   authoringStatus: "complete_draft"
 };
 
-test("registry exposes four separate PrepEd dropdown options", () => {
-  assert.deepEqual(Object.keys(CERTIFICATIONS), ["aanpcb-fnp-c", "ancc-fnp-bc", "cmc", "barkley-prep"]);
+test("registry exposes five separate PrepEd dropdown options", () => {
+  assert.deepEqual(Object.keys(CERTIFICATIONS), ["aanpcb-fnp-c", "ancc-fnp-bc", "cmc", "barkley-prep", "ccrn-adult-direct-care"]);
   assert.equal(getCertification("cmc").bankFormat, "cmc-source-batches");
   assert.equal(getCertification("cmc").productId, "aacn-cmc");
   assert.equal(getCertification("cmc").name, "AACN Cardiac Medicine Certification (CMC)");
@@ -32,7 +32,8 @@ test("registry exposes four separate PrepEd dropdown options", () => {
   assert.equal(getCertification("barkley-prep").name, "Barkley Prep");
   assert.equal(getCertification("aanpcb-fnp-c").productId, "preped-fnp");
   assert.equal(getCertification("ancc-fnp-bc").blueprintPath, "./data/fnp/blueprints/ancc-fnp-bc.json");
-  assert.equal(listCertifications().length, 4);
+  assert.equal(getCertification("ccrn-adult-direct-care").productId, "aacn-ccrn-adult");
+  assert.equal(listCertifications().length, 5);
 });
 
 test("CMC adapter preserves IDs, correct answer, rationales, references, and source domain", () => {

@@ -1,0 +1,231 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PrepEd AACN CCRN Adult Direct Care Question",
+  "type": "object",
+  "required": [
+    "questionId",
+    "number",
+    "title",
+    "stem",
+    "options",
+    "correctOptionId",
+    "rationale",
+    "clinicalPearl",
+    "references",
+    "taxonomy",
+    "examMappings",
+    "reviewStatus",
+    "authoringStatus"
+  ],
+  "properties": {
+    "questionId": {
+      "type": "string",
+      "pattern": "^CCRN-ADULT-[0-9]{4}$"
+    },
+    "number": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 600
+    },
+    "title": {
+      "type": "string",
+      "minLength": 8
+    },
+    "stem": {
+      "type": "string",
+      "minLength": 40
+    },
+    "options": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "text"
+        ],
+        "properties": {
+          "id": {
+            "enum": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "correctOptionId": {
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rationale": {
+      "type": "object",
+      "required": [
+        "correctAnswer",
+        "distractors"
+      ],
+      "properties": {
+        "correctAnswer": {
+          "type": "string",
+          "minLength": 40
+        },
+        "distractors": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "object",
+            "required": [
+              "optionId",
+              "whyIncorrect"
+            ],
+            "properties": {
+              "optionId": {
+                "enum": [
+                  "A",
+                  "B",
+                  "C",
+                  "D"
+                ]
+              },
+              "whyIncorrect": {
+                "type": "string",
+                "minLength": 20
+              }
+            }
+          }
+        }
+      }
+    },
+    "clinicalPearl": {
+      "type": "string",
+      "minLength": 20
+    },
+    "references": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "title",
+          "organization",
+          "year",
+          "url"
+        ],
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "organization": {
+            "type": "string"
+          },
+          "year": {
+            "type": "integer",
+            "minimum": 1900
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "doi": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "taxonomy": {
+      "type": "object",
+      "required": [
+        "subjectId",
+        "subtopic",
+        "difficulty",
+        "clinicalJudgment",
+        "learningObjective"
+      ],
+      "properties": {
+        "subjectId": {
+          "enum": [
+            "cardiovascular",
+            "respiratory",
+            "endocrine-hematology-gi-renal-integumentary",
+            "musculoskeletal-neurological-behavioral",
+            "multisystem",
+            "professional-caring-ethical-practice"
+          ]
+        },
+        "subtopic": {
+          "type": "string"
+        },
+        "difficulty": {
+          "enum": [
+            "easy",
+            "moderate",
+            "hard"
+          ]
+        },
+        "clinicalJudgment": {
+          "type": "string"
+        },
+        "learningObjective": {
+          "type": "string",
+          "minLength": 20
+        }
+      }
+    },
+    "examMappings": {
+      "type": "object",
+      "required": [
+        "ccrnAdultDirectCare"
+      ],
+      "properties": {
+        "ccrnAdultDirectCare": {
+          "type": "object",
+          "required": [
+            "eligible",
+            "domain",
+            "examPlanCategory"
+          ],
+          "properties": {
+            "eligible": {
+              "type": "boolean"
+            },
+            "domain": {
+              "type": "string"
+            },
+            "examPlanCategory": {
+              "enum": [
+                "Clinical Judgment",
+                "Professional Caring and Ethical Practice"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "reviewStatus": {
+      "enum": [
+        "draft_needs_evidence_based_verification",
+        "evidence_based_verified",
+        "release_approved"
+      ]
+    },
+    "authoringStatus": {
+      "enum": [
+        "complete_draft",
+        "needs_revision"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,870 @@
+{
+  "sectionId": "respiratory",
+  "sectionLabel": "Respiratory",
+  "targetQuestions": 72,
+  "completedQuestions": 24,
+  "questionRange": {
+    "first": 91,
+    "last": 102
+  },
+  "questions": [
+    {
+      "questionId": "CCRN-ADULT-0091",
+      "number": 91,
+      "title": "ARDS with prone-position pressure injury risk",
+      "stem": "A patient with severe ARDS is undergoing a prolonged prone-positioning session. Which nursing action best reduces preventable complications while preserving the intervention's benefit?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Secure the airway and lines, use a coordinated turning team, protect pressure points, and perform scheduled head/arm repositioning per protocol"
+        },
+        {
+          "id": "B",
+          "text": "Avoid repositioning the head or arms until the session ends"
+        },
+        {
+          "id": "C",
+          "text": "Place all monitoring cables beneath the patient's torso"
+        },
+        {
+          "id": "D",
+          "text": "Discontinue enteral nutrition and all skin assessment for the entire session"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Prone positioning requires meticulous prevention of device displacement, pressure injury, ocular injury, and brachial plexus injury. A trained team should secure the airway and lines, use pressure redistribution, protect eyes and vulnerable structures, and reposition the head and arms at protocol-defined intervals while monitoring oxygenation and hemodynamics.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Leaving the head and arms immobile for the entire session increases pressure and nerve-injury risk."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Cables and devices beneath the patient can create focal pressure injury and should be routed safely."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Skin and device surveillance remain essential; nutrition management is individualized rather than automatically stopped for the entire session."
+          }
+        ]
+      },
+      "clinicalPearl": "Proning is a team procedure: protect the airway, eyes, lines, pressure points, and peripheral nerves.",
+      "references": [
+        {
+          "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
+          "organization": "American Thoracic Society",
+          "year": 2024,
+          "url": "https://doi.org/10.1164/rccm.202311-2011ST"
+        },
+        {
+          "title": "Manual Prone Positioning in Adults: Reducing the Risk of Harm Through Evidence-Based Practices",
+          "organization": "American Association of Critical-Care Nurses",
+          "year": 2023,
+          "url": "https://www.aacn.org/clinical-resources/practice-alerts/manual-prone-positioning-in-adults"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Prone positioning safety and prevention of pressure and device injury",
+        "difficulty": "hard",
+        "clinicalJudgment": "Anticipate prone-positioning complications and coordinate prevention of device, ocular, pressure, and nerve injury.",
+        "learningObjective": "Prevent airway, device, ocular, pressure, and nerve injury during prolonged prone positioning through coordinated team turns and protocolized repositioning."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0092",
+      "number": 92,
+      "title": "ARDS with conservative fluid strategy after shock resolution",
+      "stem": "A patient with ARDS was initially resuscitated for septic shock. The patient is now off vasopressors, has adequate perfusion, and remains markedly fluid positive with worsening pulmonary edema. Which strategy is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Continue routine large-volume fluid boluses to improve oxygenation"
+        },
+        {
+          "id": "B",
+          "text": "Avoid all fluid assessment because ARDS is exclusively a pulmonary disorder"
+        },
+        {
+          "id": "C",
+          "text": "Administer hypotonic fluid rapidly to shift fluid into the vascular space"
+        },
+        {
+          "id": "D",
+          "text": "Consider a conservative fluid strategy after shock stabilization, with close monitoring of perfusion, renal function, and fluid balance"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Once shock is controlled and tissue perfusion is adequate, a conservative fluid strategy can improve lung function and reduce ventilator days in ARDS. This is not fluid deprivation in an unstable patient; continue careful assessment of perfusion, renal function, hemodynamics, and cumulative balance.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Routine large boluses can worsen extravascular lung water after shock has resolved."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "ARDS management includes systemic fluid and perfusion management, not pulmonary care alone."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Hypotonic fluid does not treat pulmonary edema and can create additional electrolyte and osmotic problems."
+          }
+        ]
+      },
+      "clinicalPearl": "Separate the resuscitation phase from the post-shock phase; conservative fluid management is considered after perfusion is stabilized.",
+      "references": [
+        {
+          "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
+          "organization": "American Thoracic Society",
+          "year": 2024,
+          "url": "https://doi.org/10.1164/rccm.202311-2011ST"
+        },
+        {
+          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+          "organization": "Society of Critical Care Medicine/European Society of Intensive Care Medicine",
+          "year": 2026,
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+        },
+        {
+          "title": "Comparison of Two Fluid-Management Strategies in Acute Lung Injury",
+          "organization": "New England Journal of Medicine",
+          "year": 2006,
+          "url": "https://doi.org/10.1056/NEJMoa062200"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "ARDS fluid management after septic shock stabilization",
+        "difficulty": "hard",
+        "clinicalJudgment": "Distinguish active shock resuscitation from post-stabilization fluid management in ARDS.",
+        "learningObjective": "Apply a conservative fluid strategy after shock has resolved in ARDS while monitoring perfusion, renal function, and cumulative fluid balance."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0093",
+      "number": 93,
+      "title": "Ventilator-associated barotrauma with subcutaneous emphysema",
+      "stem": "A ventilated patient develops new crepitus over the neck and upper chest, rising oxygen requirements, and an abrupt change in ventilator pressures. What is the priority response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Document the finding as expected edema and reassess tomorrow"
+        },
+        {
+          "id": "B",
+          "text": "Assess immediately for pneumothorax and other air-leak complications, escalate, and prepare for urgent imaging or intervention according to stability"
+        },
+        {
+          "id": "C",
+          "text": "Increase tidal volume to compensate for the air leak"
+        },
+        {
+          "id": "D",
+          "text": "Remove the endotracheal tube without an airway plan"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "New subcutaneous emphysema in a mechanically ventilated patient can indicate an air leak, including pneumothorax or pneumomediastinum. Rapidly assess respiratory and hemodynamic status, auscultate, inspect ventilator mechanics, notify the critical-care team, and prepare for urgent diagnostic or therapeutic action. In an unstable patient, do not delay emergency treatment for imaging.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Crepitus is not a typical benign manifestation of edema and requires prompt assessment."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Increasing tidal volume can worsen ventilator-associated lung injury and does not treat an air leak."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Unplanned extubation can cause catastrophic loss of airway in a critically ill patient."
+          }
+        ]
+      },
+      "clinicalPearl": "New subcutaneous emphysema during positive-pressure ventilation warrants prompt evaluation for barotrauma and pneumothorax.",
+      "references": [
+        {
+          "title": "British Thoracic Society Guideline for Pleural Disease",
+          "organization": "British Thoracic Society",
+          "year": 2023,
+          "url": "https://doi.org/10.1136/thorax-2022-219784"
+        },
+        {
+          "title": "British Thoracic Society Clinical Statement on Pleural Procedures",
+          "organization": "British Thoracic Society",
+          "year": 2023,
+          "url": "https://doi.org/10.1136/thorax-2022-219371"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Ventilator-associated air leak and subcutaneous emphysema",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize air-leak complications during positive-pressure ventilation and prioritize rapid respiratory/hemodynamic assessment.",
+        "learningObjective": "Recognize ventilator-associated air leak from new subcutaneous emphysema and altered ventilator mechanics; assess for pneumothorax and escalate according to stability."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0094",
+      "number": 94,
+      "title": "Ventilator-associated pneumonia with antimicrobial de-escalation",
+      "stem": "A patient treated empirically for suspected ventilator-associated pneumonia is clinically improving. Cultures identify a susceptible pathogen, and no additional infection is found. Which antimicrobial approach should the nurse anticipate from the team?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Continue all empiric broad-spectrum agents indefinitely despite culture results"
+        },
+        {
+          "id": "B",
+          "text": "Narrow therapy to the most appropriate targeted regimen and duration based on culture, clinical response, and local guidance"
+        },
+        {
+          "id": "C",
+          "text": "Stop all antimicrobial therapy immediately regardless of the identified pathogen"
+        },
+        {
+          "id": "D",
+          "text": "Add additional agents solely because the patient remains intubated"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Antimicrobial stewardship in VAP includes obtaining appropriate cultures, reassessing the diagnosis and response, and narrowing or discontinuing unnecessary agents when microbiology and clinical status permit. Duration is individualized to organism, response, complications, and current guidance; ongoing intubation alone is not a reason to maintain broad-spectrum therapy.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Continuing all empiric agents increases toxicity and resistance without benefit when narrower therapy is appropriate."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "A susceptible pathogen in a clinically improving patient generally warrants targeted treatment rather than automatic cessation."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Intubation alone does not justify adding antibiotics or broadening coverage."
+          }
+        ]
+      },
+      "clinicalPearl": "Reassess empiric antibiotics when cultures return; de-escalate to targeted therapy when clinically appropriate.",
+      "references": [
+        {
+          "title": "Management of Adults With Hospital-acquired and Ventilator-associated Pneumonia: 2016 Clinical Practice Guidelines",
+          "organization": "Infectious Diseases Society of America/American Thoracic Society",
+          "year": 2016,
+          "url": "https://doi.org/10.1093/cid/ciw353"
+        },
+        {
+          "title": "Strategies to Prevent Ventilator-Associated Pneumonia, Ventilator-Associated Events, and Nonventilator Hospital-Acquired Pneumonia in Acute-Care Hospitals: 2022 Update",
+          "organization": "SHEA/IDSA/APIC/AHA/The Joint Commission",
+          "year": 2022,
+          "url": "https://doi.org/10.1017/ice.2022.88"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "VAP antimicrobial stewardship and culture-directed de-escalation",
+        "difficulty": "hard",
+        "clinicalJudgment": "Interpret microbiology and clinical response to support antimicrobial de-escalation in VAP.",
+        "learningObjective": "Use culture results and clinical response to narrow empiric VAP therapy when appropriate, avoiding unnecessary broad-spectrum exposure."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0095",
+      "number": 95,
+      "title": "Severe community-acquired pneumonia with septic shock",
+      "stem": "A patient admitted with severe pneumonia has hypotension, altered mentation, elevated lactate, and signs of poor peripheral perfusion. Which initial management principle is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Promptly escalate sepsis care, obtain cultures when feasible without delaying therapy, administer timely antimicrobials, and individualize resuscitation to perfusion response"
+        },
+        {
+          "id": "B",
+          "text": "Delay antimicrobial therapy until all cultures and imaging are finalized"
+        },
+        {
+          "id": "C",
+          "text": "Restrict all fluids regardless of perfusion or hemodynamic findings"
+        },
+        {
+          "id": "D",
+          "text": "Treat fever alone and reassess after the next shift"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Severe pneumonia with shock and organ dysfunction requires immediate sepsis recognition and escalation. Obtain appropriate cultures before antimicrobials when this does not cause a meaningful delay, give timely empiric therapy, assess source control, and resuscitate with frequent reassessment of fluid responsiveness, perfusion, and need for vasopressors.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Culture collection must not create a harmful delay in urgent antimicrobial therapy."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Blanket fluid restriction can worsen inadequate circulation in septic shock; resuscitation should be individualized to perfusion and fluid responsiveness, with frequent reassessment."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Treating fever alone ignores hypotension, altered mentation, elevated lactate, and poor perfusion—findings that require immediate sepsis escalation and treatment."
+          }
+        ]
+      },
+      "clinicalPearl": "In septic shock, cultures are valuable but must not delay timely antimicrobials and hemodynamic resuscitation.",
+      "references": [
+        {
+          "title": "Diagnosis and Management of Adults with Community-acquired Pneumonia: An Official Clinical Practice Guideline of the American Thoracic Society and Infectious Diseases Society of America",
+          "organization": "American Thoracic Society / Infectious Diseases Society of America",
+          "year": 2019,
+          "url": "https://doi.org/10.1164/rccm.201908-1581ST"
+        },
+        {
+          "title": "Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline",
+          "organization": "American Thoracic Society",
+          "year": 2026,
+          "url": "https://doi.org/10.1164/rccm.202507-1692ST"
+        },
+        {
+          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+          "organization": "Society of Critical Care Medicine / European Society of Intensive Care Medicine",
+          "year": 2026,
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Severe pneumonia with sepsis and septic shock",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize septic shock from pneumonia and prioritize time-sensitive infection treatment and individualized hemodynamic support.",
+        "learningObjective": "Recognize severe pneumonia with septic shock and prioritize timely cultures when feasible, prompt antimicrobials, source assessment, and perfusion-guided resuscitation."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0096",
+      "number": 96,
+      "title": "Severe hypoxemia with right-to-left shunt physiology",
+      "stem": "A patient with severe ARDS remains hypoxemic despite high inspired oxygen. Increasing FiO2 produces little improvement. Which physiologic explanation is most likely?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Perfusion of poorly ventilated or nonventilated alveoli creates substantial shunt, limiting response to supplemental oxygen alone"
+        },
+        {
+          "id": "B",
+          "text": "The pulse oximeter is necessarily malfunctioning"
+        },
+        {
+          "id": "C",
+          "text": "Oxygen toxicity has immediately eliminated all pulmonary gas exchange"
+        },
+        {
+          "id": "D",
+          "text": "The patient is hyperventilating and therefore cannot absorb oxygen"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Intrapulmonary shunt occurs when blood traverses perfused but poorly ventilated or nonventilated lung units. Because this blood does not contact adequately ventilated alveoli, increasing FiO2 alone may produce limited improvement. Management focuses on treating the cause and optimizing recruitment/ventilation strategies while avoiding ventilator-induced injury.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "A poor response to oxygen in severe ARDS can be physiologic; verify the signal but do not assume device failure."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Oxygen toxicity is not an immediate explanation for this pattern and does not account for shunt physiology."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Hyperventilation does not prevent oxygen absorption in ventilated alveoli."
+          }
+        ]
+      },
+      "clinicalPearl": "Severe shunt physiology may respond poorly to FiO2 alone; optimize lung recruitment and treat the underlying process.",
+      "references": [
+        {
+          "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
+          "organization": "American Thoracic Society",
+          "year": 2024,
+          "url": "https://doi.org/10.1164/rccm.202311-2011ST"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "ARDS intrapulmonary shunt and refractory hypoxemia",
+        "difficulty": "hard",
+        "clinicalJudgment": "Interpret limited oxygen response as intrapulmonary shunt and select strategies that improve alveolar recruitment while limiting ventilator injury.",
+        "learningObjective": "Explain refractory hypoxemia in severe ARDS through intrapulmonary shunt physiology and prioritize lung-protective recruitment strategies rather than oxygen escalation alone."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0097",
+      "number": 97,
+      "title": "Ventilator liberation readiness with spontaneous breathing trial",
+      "stem": "A patient recovering from pneumonia is awake, hemodynamically stable, has improving gas exchange, and requires low ventilator support. Which action is most appropriate to evaluate readiness for liberation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Extubate immediately without assessing airway protection or trial tolerance"
+        },
+        {
+          "id": "B",
+          "text": "Perform a spontaneous breathing trial using the unit's evidence-based protocol while monitoring respiratory effort, gas exchange, and hemodynamic tolerance"
+        },
+        {
+          "id": "C",
+          "text": "Increase sedation to prevent anxiety during the trial"
+        },
+        {
+          "id": "D",
+          "text": "Require a completely normal chest radiograph before considering liberation"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "A spontaneous breathing trial is a structured assessment of the patient's ability to breathe with minimal support. Evaluate readiness, perform the trial per protocol, and monitor work of breathing, oxygenation, hemodynamics, and mental status. Passing the trial is not the only extubation criterion; airway protection, cough, secretion burden, and overall clinical context also matter.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "A trial helps assess tolerance; extubation also requires evaluation of airway protection and secretion management."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Sedation can suppress respiratory drive and obscure readiness; optimize comfort while maintaining appropriate wakefulness."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Radiographic normalization is not required if clinical and physiologic criteria support liberation."
+          }
+        ]
+      },
+      "clinicalPearl": "A successful SBT supports—but does not alone determine—extubation; assess cough, secretions, and airway protection.",
+      "references": [
+        {
+          "title": "AARC Clinical Practice Guideline: Spontaneous Breathing Trials for Liberation From Adult Mechanical Ventilation",
+          "organization": "American Association for Respiratory Care",
+          "year": 2024,
+          "url": "https://doi.org/10.4187/respcare.11735"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Spontaneous breathing trial and ventilator liberation",
+        "difficulty": "hard",
+        "clinicalJudgment": "Integrate SBT tolerance with cough, secretion burden, mental status, and airway protection to assess extubation readiness.",
+        "learningObjective": "Evaluate ventilator-liberation readiness with a protocolized spontaneous breathing trial and assess airway protection, cough, secretions, and clinical tolerance before extubation."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0098",
+      "number": 98,
+      "title": "Extubation failure risk from secretion burden",
+      "stem": "A patient passes a spontaneous breathing trial but has a weak cough, copious thick secretions, and repeated need for deep suctioning. What is the best interpretation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Passing the trial guarantees safe extubation"
+        },
+        {
+          "id": "B",
+          "text": "The patient should be extubated immediately because oxygenation is adequate"
+        },
+        {
+          "id": "C",
+          "text": "The patient may remain at high risk for extubation failure; reassess airway protection, cough effectiveness, and secretion management before extubation"
+        },
+        {
+          "id": "D",
+          "text": "Secretions are irrelevant once spontaneous breathing is demonstrated"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "An SBT evaluates respiratory capability but does not fully assess airway protection. Weak cough and copious secretions increase risk for airway obstruction, aspiration, and reintubation. The team should reassess cough strength, secretion burden, mental status, and ability to protect the airway before proceeding.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "An SBT does not guarantee airway protection or successful extubation."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Adequate oxygenation does not compensate for ineffective cough and secretion clearance."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Secretion burden is a major component of extubation-readiness assessment."
+          }
+        ]
+      },
+      "clinicalPearl": "Passing an SBT is necessary in many protocols but not sufficient; airway protection and secretion clearance matter.",
+      "references": [
+        {
+          "title": "AARC Clinical Practice Guideline: Spontaneous Breathing Trials for Liberation From Adult Mechanical Ventilation",
+          "organization": "American Association for Respiratory Care",
+          "year": 2024,
+          "url": "https://doi.org/10.4187/respcare.11735"
+        },
+        {
+          "title": "AARC Clinical Practice Guidelines: Artificial Airway Suctioning",
+          "organization": "American Association for Respiratory Care",
+          "year": 2022,
+          "url": "https://doi.org/10.4187/respcare.09548"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Extubation readiness and secretion clearance",
+        "difficulty": "hard",
+        "clinicalJudgment": "Identify non-SBT determinants of extubation failure and prioritize airway clearance and protection assessment.",
+        "learningObjective": "Identify extubation-failure risk despite a passed SBT when cough is weak and secretion burden is high; reassess airway protection and secretion clearance before extubation."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0099",
+      "number": 99,
+      "title": "Acute pulmonary embolism with contraindication to systemic thrombolysis",
+      "stem": "A patient has high-risk pulmonary embolism with persistent shock. The patient also has a recent intracranial hemorrhage that makes systemic thrombolysis contraindicated. Which action should the nurse anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Urgent multidisciplinary evaluation for alternative reperfusion options, such as catheter-based therapy or surgical embolectomy, according to resources and risk"
+        },
+        {
+          "id": "B",
+          "text": "No further intervention because anticoagulation is contraindicated"
+        },
+        {
+          "id": "C",
+          "text": "Routine ambulation and oral hydration"
+        },
+        {
+          "id": "D",
+          "text": "Systemic thrombolysis at standard dose without discussing the bleeding history"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "High-risk PE with shock requires urgent reperfusion consideration. When systemic thrombolysis is contraindicated by recent intracranial hemorrhage, rapidly involve a multidisciplinary PE response team and evaluate alternative options such as catheter-directed intervention or surgical embolectomy, balancing procedural risk and available expertise. Anticoagulation decisions also require individualized specialist assessment.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "A contraindication to systemic thrombolysis or anticoagulation does not mean that no intervention is possible; catheter-based or surgical embolectomy may be considered urgently for life-threatening PE."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Ambulation and oral hydration do not treat obstructive shock from a high-risk pulmonary embolism and may be unsafe in a hemodynamically unstable patient."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Recent intracranial hemorrhage is a major contraindication to systemic thrombolysis; administering standard-dose lytic therapy could cause catastrophic recurrent intracranial bleeding."
+          }
+        ]
+      },
+      "clinicalPearl": "When systemic thrombolysis is contraindicated in high-risk PE, urgently assess catheter-based or surgical reperfusion options.",
+      "references": [
+        {
+          "title": "2026 AHA/ACC Multisociety Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults",
+          "organization": "American Heart Association/American College of Cardiology and partner societies",
+          "year": 2026,
+          "url": "https://doi.org/10.1161/CIR.0000000000001415"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "High-risk pulmonary embolism with major thrombolysis contraindication",
+        "difficulty": "hard",
+        "clinicalJudgment": "Prioritize alternative reperfusion pathways when life-threatening PE coexists with a contraindication to systemic thrombolysis.",
+        "learningObjective": "Recognize high-risk PE with persistent shock and a major contraindication to systemic thrombolysis; coordinate urgent PE-team evaluation for catheter-based or surgical reperfusion options."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0100",
+      "number": 100,
+      "title": "Acute respiratory failure with pulmonary edema and noninvasive support",
+      "stem": "A patient with acute cardiogenic pulmonary edema is alert, cooperative, and severely dyspneic with hypoxemia despite supplemental oxygen. Blood pressure is elevated and there is no evidence of shock. Which intervention should the nurse anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Noninvasive positive-pressure ventilation with close monitoring and concurrent treatment of the underlying cardiac cause"
+        },
+        {
+          "id": "B",
+          "text": "Routine immediate intubation without attempting appropriate noninvasive support"
+        },
+        {
+          "id": "C",
+          "text": "Large-volume IV fluid bolus"
+        },
+        {
+          "id": "D",
+          "text": "Withhold oxygen because positive pressure may reduce preload"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "In appropriately selected, cooperative patients with acute cardiogenic pulmonary edema, noninvasive positive-pressure ventilation can improve oxygenation, reduce work of breathing, and reduce intubation risk. Continue close monitoring for failure, protect airway, and coordinate treatment of the underlying cardiac condition, including carefully selected vasodilator/diuretic therapy as prescribed.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "NIV is appropriate in a cooperative patient without immediate airway or hemodynamic contraindication; intubation is reserved for failure or contraindication."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "A fluid bolus can worsen pulmonary congestion in a patient with cardiogenic edema and no evidence of hypovolemia."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Oxygen and positive pressure are not withheld categorically; assess hemodynamics and clinical response."
+          }
+        ]
+      },
+      "clinicalPearl": "For alert, cooperative patients with acute cardiogenic pulmonary edema, early NIV can reduce work of breathing and improve gas exchange.",
+      "references": [
+        {
+          "title": "Official ERS/ATS Clinical Practice Guidelines: Noninvasive Ventilation for Acute Respiratory Failure",
+          "organization": "European Respiratory Society/American Thoracic Society",
+          "year": 2017,
+          "url": "https://doi.org/10.1164/rccm.201703-0548ST"
+        },
+        {
+          "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+          "organization": "American Heart Association / American College of Cardiology / Heart Failure Society of America",
+          "year": 2022,
+          "url": "https://doi.org/10.1161/CIR.0000000000001063"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Acute cardiogenic pulmonary edema and noninvasive ventilation",
+        "difficulty": "hard",
+        "clinicalJudgment": "Select and monitor NIV for acute cardiogenic pulmonary edema while detecting clinical signs that require intubation.",
+        "learningObjective": "Select noninvasive positive-pressure ventilation for an alert, cooperative patient with acute cardiogenic pulmonary edema and no shock or immediate airway contraindication; monitor closely for failure."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0101",
+      "number": 101,
+      "title": "Ventilator circuit disconnection and loss of PEEP",
+      "stem": "A patient with severe ARDS is accidentally disconnected from the ventilator during repositioning. Oxygen saturation rapidly falls. What is the nurse's immediate priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reconnect the circuit or provide manual ventilation with appropriate oxygen/PEEP support per emergency protocol, assess the patient, and call for assistance"
+        },
+        {
+          "id": "B",
+          "text": "Silence the alarm and leave the patient disconnected while troubleshooting the monitor"
+        },
+        {
+          "id": "C",
+          "text": "Wait for respiratory therapy to arrive before restoring ventilation"
+        },
+        {
+          "id": "D",
+          "text": "Increase the ventilator alarm limits to prevent recurrence"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "An accidental disconnection in severe ARDS causes loss of ventilation and PEEP with rapid derecruitment and hypoxemia. Immediately restore a secure ventilatory connection or provide manual ventilation with appropriate oxygen and PEEP using the emergency setup and trained assistance, assess the patient, and then identify and correct the cause.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Silencing an alarm does not restore ventilation and delays treatment of hypoxemia."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Restoring ventilation and oxygenation is the immediate priority, followed by assessment and troubleshooting."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Do not delay basic life-support actions while waiting for another clinician."
+          }
+        ]
+      },
+      "clinicalPearl": "With ventilator disconnection, restore ventilation and oxygenation immediately; troubleshoot only after stabilizing the patient.",
+      "references": [
+        {
+          "title": "AARC Clinical Practice Guideline: Patient-Ventilator Assessment",
+          "organization": "American Association for Respiratory Care",
+          "year": 2024,
+          "url": "https://doi.org/10.4187/respcare.12007"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Ventilator circuit disconnection and acute loss of PEEP",
+        "difficulty": "hard",
+        "clinicalJudgment": "Prioritize immediate restoration of ventilation and PEEP during circuit disconnection before secondary troubleshooting.",
+        "learningObjective": "Respond to ventilator-circuit disconnection in severe ARDS by immediately restoring ventilation, oxygenation, and appropriate PEEP before troubleshooting the cause."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0102",
+      "number": 102,
+      "title": "Acute respiratory distress with suspected transfusion-related lung injury",
+      "stem": "A patient develops acute hypoxemia and bilateral pulmonary infiltrates during a blood transfusion. There is no evidence of circulatory overload. What is the immediate nursing action?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Stop the transfusion immediately, maintain IV access with appropriate fluid per protocol, notify the provider and transfusion service, and provide supportive respiratory care"
+        },
+        {
+          "id": "B",
+          "text": "Slow the transfusion and continue while obtaining a chest radiograph"
+        },
+        {
+          "id": "C",
+          "text": "Administer a diuretic and restart the same unit when symptoms improve"
+        },
+        {
+          "id": "D",
+          "text": "Document an expected reaction and complete the transfusion"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Acute hypoxemia and bilateral pulmonary edema during or shortly after transfusion without evidence of hydrostatic overload raises concern for transfusion-related acute lung injury (TRALI), though other causes must be assessed. Stop the transfusion, maintain IV access using compatible fluid per policy, notify the clinical team and transfusion service, and provide supportive care. Do not restart the implicated unit.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Continuing or merely slowing the transfusion risks further exposure to the implicated product."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Diuresis is not routine treatment for TRALI absent volume overload; restarting the implicated unit is unsafe."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Stopping the transfusion and escalating is the appropriate immediate response."
+          }
+        ]
+      },
+      "clinicalPearl": "Suspected TRALI: stop the transfusion, notify the transfusion service, and provide supportive respiratory care.",
+      "references": [
+        {
+          "title": "A Consensus Redefinition of Transfusion-Related Acute Lung Injury",
+          "organization": "International TRALI Consensus Panel",
+          "year": 2019,
+          "url": "https://doi.org/10.1111/trf.15311"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Transfusion-related acute lung injury and acute hypoxemia",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize a potentially life-threatening transfusion pulmonary reaction and initiate the transfusion-reaction response.",
+        "learningObjective": "Recognize suspected TRALI during transfusion and immediately stop the product, maintain IV access per protocol, notify the transfusion service, and provide supportive respiratory care."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    }
+  ]
+}

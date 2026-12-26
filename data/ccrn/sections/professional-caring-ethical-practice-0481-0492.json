@@ -1,0 +1,816 @@
+{
+  "sectionId": "professional-caring-ethical-practice",
+  "sectionLabel": "Professional Caring and Ethical Practice",
+  "targetQuestions": 120,
+  "completedQuestions": 12,
+  "questionRange": {
+    "start": 481,
+    "end": 492
+  },
+  "questions": [
+    {
+      "questionId": "CCRN-ADULT-0481",
+      "number": 481,
+      "title": "Advocacy when treatment conflicts with patient preferences",
+      "stem": "A competent ICU patient with decision-making capacity repeatedly refuses a recommended invasive procedure after receiving an explanation of risks and alternatives. The family demands that the procedure proceed. What is the nurse's best action?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ask the family to sign consent on the patient's behalf."
+        },
+        {
+          "id": "B",
+          "text": "Proceed because the family believes the procedure is necessary."
+        },
+        {
+          "id": "C",
+          "text": "Support the patient's informed decision, clarify understanding and goals, and communicate the refusal to the treating team."
+        },
+        {
+          "id": "D",
+          "text": "Document the refusal but avoid further discussion."
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "A patient with decision-making capacity has the right to accept or refuse treatment. Nursing advocacy includes supporting informed choice, ensuring concerns are addressed, and communicating the decision without coercion.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "A family member cannot provide substitute consent while this capable patient is able to decide; the refusal belongs to the patient."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Proceeding because relatives demand it would override the patient's expressed choice and violate informed refusal."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Documentation alone is insufficient when the patient needs advocacy; the team must clarify concerns, communicate the refusal, and support an informed plan."
+          }
+        ]
+      },
+      "clinicalPearl": "A capable patient's informed refusal takes precedence over family preference.",
+      "references": [
+        {
+          "title": "AMA Code of Medical Ethics: Informed Consent",
+          "organization": "American Medical Association",
+          "year": 2024,
+          "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/informed-consent"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "professional-caring-ethical-practice",
+        "subtopic": "Patient autonomy and advocacy",
+        "difficulty": "moderate",
+        "clinicalJudgment": "Support informed refusal by a patient with decision-making capacity",
+        "learningObjective": "Confirm the patient's understanding and voluntary choice, support the informed refusal, communicate it to the treating team, and prevent coercion by family or clinicians."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "professional-caring-ethical-practice",
+          "examPlanCategory": "Professional Caring and Ethical Practice"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0482",
+      "number": 482,
+      "title": "Moral distress and ethical consultation",
+      "stem": "An ICU nurse believes a treatment plan is prolonging suffering and conflicts with the patient's documented goals, but feels unable to challenge the attending physician. What is the most constructive next step?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Withdraw from the assignment without notifying anyone."
+        },
+        {
+          "id": "B",
+          "text": "Discuss the case publicly on social media without patient identifiers."
+        },
+        {
+          "id": "C",
+          "text": "Tell the family the physician is acting unethically."
+        },
+        {
+          "id": "D",
+          "text": "Use the chain of command and available ethics or palliative-care resources to raise the concern with patient goals and clinical facts."
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Structured escalation, interprofessional dialogue, and ethics consultation can address conflict while keeping discussion focused on patient values, clinical facts, and professional obligations.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Leaving without arranging a safe transition risks abandonment and does not address the ethical conflict."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "A private or closed social-media group is not an authorized care channel; contextual details can still identify the patient and breach confidentiality."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Accusing the physician to the family escalates conflict without resolving the patient's goals; use factual interprofessional escalation and ethics resources."
+          }
+        ]
+      },
+      "clinicalPearl": "Moral distress should prompt constructive escalation and team-based ethical deliberation, not abandonment or public disclosure.",
+      "references": [
+        {
+          "title": "AACN Position Statement: Moral Distress in Times of Crisis",
+          "organization": "American Association of Critical-Care Nurses",
+          "year": 2022,
+          "url": "https://www.aacn.org/nursing-excellence/healthy-work-environments/moral-distress"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "professional-caring-ethical-practice",
+        "subtopic": "Moral distress and ethical practice",
+        "difficulty": "moderate",
+        "clinicalJudgment": "Escalate moral distress through professional and ethics resources",
+        "learningObjective": "Use factual interprofessional communication, chain-of-command processes, and ethics or palliative-care consultation to address conflict while keeping the patient's documented goals central."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "professional-caring-ethical-practice",
+          "examPlanCategory": "Professional Caring and Ethical Practice"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0483",
+      "number": 483,
+      "title": "Interprofessional handoff using structured communication",
+      "stem": "A patient with septic shock is transferred from the emergency department to the ICU. Several infusions are running, cultures are pending, and the patient has a rapidly changing vasopressor requirement. Which handoff approach best reduces omission risk?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Provide only the current blood pressure and allow the receiving nurse to review the chart later."
+        },
+        {
+          "id": "B",
+          "text": "Use a structured handoff that includes illness severity, current assessment, treatment response, infusions and access, pending tests, anticipated risks, and opportunity for questions."
+        },
+        {
+          "id": "C",
+          "text": "Give an unstructured narrative focused on events from the prior shift."
+        },
+        {
+          "id": "D",
+          "text": "Transfer the patient before confirming infusion concentrations or access."
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "A structured handoff with standardized content and interactive confirmation supports continuity and reduces information loss during high-risk transitions.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "A blood pressure alone omits vasopressor changes, infusions, access, pending cultures, response, and anticipated risks needed for safe transfer."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "An unstructured account increases omission risk and makes it harder to verify priorities during a high-risk transition."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Transferring before checking concentrations and access can perpetuate a high-alert medication or line error at the point of handoff."
+          }
+        ]
+      },
+      "clinicalPearl": "High-risk handoffs should include current status, therapies, pending items, anticipated problems, and receiver questions.",
+      "references": [
+        {
+          "title": "AHRQ TeamSTEPPS 3.0",
+          "organization": "Agency for Healthcare Research and Quality",
+          "year": 2023,
+          "url": "https://www.ahrq.gov/teamstepps-program/index.html"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "professional-caring-ethical-practice",
+        "subtopic": "Structured interprofessional handoff",
+        "difficulty": "moderate",
+        "clinicalJudgment": "Complete a structured high-risk interprofessional handoff",
+        "learningObjective": "Communicate illness severity, current assessment, infusions/access, treatment response, pending tests, anticipated risks, and an opportunity for questions/closed-loop confirmation during transfer."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "professional-caring-ethical-practice",
+          "examPlanCategory": "Professional Caring and Ethical Practice"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0484",
+      "number": 484,
+      "title": "Disclosure and response after a medication error",
+      "stem": "A nurse discovers that a patient received a tenfold infusion-rate error. The patient is currently asymptomatic. What should the nurse do first?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Alter the medication record to match the intended infusion rate."
+        },
+        {
+          "id": "B",
+          "text": "Assess the patient, stop or correct the error as appropriate, notify the responsible clinician promptly, and follow the organization's safety-reporting and disclosure process."
+        },
+        {
+          "id": "C",
+          "text": "Wait to see whether symptoms develop before reporting."
+        },
+        {
+          "id": "D",
+          "text": "Discuss the event with coworkers but do not document it."
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Immediate patient assessment and mitigation take priority, followed by prompt clinical notification and transparent reporting through established safety systems. Documentation should be factual and should not be altered to conceal the event.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Changing the record to conceal the actual rate falsifies the medical record and obstructs patient-safety review."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Waiting for symptoms delays mitigation and clinician assessment after a potentially harmful tenfold dosing error."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Informal discussion does not replace factual clinical documentation, prompt notification, and the organization's safety-reporting process."
+          }
+        ]
+      },
+      "clinicalPearl": "A medication error requires immediate patient assessment, mitigation, timely escalation, and factual documentation.",
+      "references": [
+        {
+          "title": "AHRQ Patient Safety Network: Medication Errors and Adverse Drug Events",
+          "organization": "Agency for Healthcare Research and Quality",
+          "year": 2024,
+          "url": "https://psnet.ahrq.gov/primer/medication-errors-and-adverse-drug-events"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "professional-caring-ethical-practice",
+        "subtopic": "Medication error response and safety reporting",
+        "difficulty": "moderate",
+        "clinicalJudgment": "Respond to a medication error with immediate mitigation and transparent reporting",
+        "learningObjective": "Assess and protect the patient, stop or correct the error as appropriate, notify the responsible clinician, document factual information, and follow the organization's safety-reporting/disclosure process."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "professional-caring-ethical-practice",
+          "examPlanCategory": "Professional Caring and Ethical Practice"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0485",
+      "number": 485,
+      "title": "Evidence-based practice: evaluating a new ICU intervention",
+      "stem": "A unit proposes adopting a new delirium-screening tool based on a single vendor-sponsored study. Which action best reflects evidence-based practice before implementation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Adopt the tool immediately because it is commercially available."
+        },
+        {
+          "id": "B",
+          "text": "Reject the tool solely because the study received industry funding."
+        },
+        {
+          "id": "C",
+          "text": "Appraise the study's methods, validity, applicability, and potential bias; compare findings with broader evidence and patient/unit context."
+        },
+        {
+          "id": "D",
+          "text": "Implement it without staff training or outcome monitoring."
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Evidence-based practice integrates best available research, clinical expertise, and patient preferences. Critical appraisal considers methods, bias, applicability, and the totality of evidence rather than accepting or rejecting a study based on sponsorship alone.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Commercial availability is not evidence of validity, reliability, or fit for the ICU population; implementation requires critical appraisal."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Industry sponsorship warrants scrutiny for bias but does not by itself invalidate methods or findings; appraise the evidence rather than reject it automatically."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "A screening tool without training and outcome monitoring can be applied inconsistently and cannot be evaluated for effectiveness or unintended effects."
+          }
+        ]
+      },
+      "clinicalPearl": "Evidence-based decisions require critical appraisal and integration of evidence, expertise, and patient context.",
+      "references": [
+        {
+          "title": "AACN Evidence-Based Practice Resources",
+          "organization": "American Association of Critical-Care Nurses",
+          "year": 2024,
+          "url": "https://www.aacn.org/clinical-resources/evidence-based-practice"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "professional-caring-ethical-practice",
+        "subtopic": "Critical appraisal and evidence-based practice",
+        "difficulty": "moderate",
+        "clinicalJudgment": "Critically appraise research before adopting a new ICU intervention",
+        "learningObjective": "Evaluate study design, validity, bias, applicability, and the totality of evidence, then integrate findings with clinical expertise, patient preferences, and local context before implementation."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "professional-caring-ethical-practice",
+          "examPlanCategory": "Professional Caring and Ethical Practice"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0486",
+      "number": 486,
+      "title": "Facilitating family understanding during critical illness",
+      "stem": "A family member repeatedly asks the ICU nurse to explain a new diagnosis. The nurse notices the family member is overwhelmed and has difficulty recalling information. What approach is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Provide all available information rapidly to avoid repeated conversations."
+        },
+        {
+          "id": "B",
+          "text": "Use short, prioritized explanations, assess readiness and preferred learning approach, invite questions, and use teach-back for key points."
+        },
+        {
+          "id": "C",
+          "text": "Ask the family member to search online for the diagnosis."
+        },
+        {
+          "id": "D",
+          "text": "Avoid further teaching until the family member can repeat every detail."
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Critical illness can impair information processing. Short, staged communication with assessment of understanding and teach-back supports learning without overwhelming the family.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Rapidly delivering every detail overloads a stressed listener and reduces retention; information should be prioritized and paced."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Online searching shifts the teaching burden to an overwhelmed family member and may expose them to inaccurate or nonapplicable information."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Requiring complete recall before further teaching is unrealistic; use staged teaching and check understanding of essential points."
+          }
+        ]
+      },
+      "clinicalPearl": "Teach-back assesses how clearly information was explained; it is not a test of the learner.",
+      "references": [
+        {
+          "title": "AHRQ Health Literacy Universal Precautions Toolkit",
+          "organization": "Agency for Healthcare Research and Quality",
+          "year": 2024,
+          "url": "https://www.ahrq.gov/health-literacy/improve/precautions/index.html"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "professional-caring-ethical-practice",
+        "subtopic": "Family education and teach-back",
+        "difficulty": "moderate",
+        "clinicalJudgment": "Adapt family education to stress and verify understanding with teach-back",
+        "learningObjective": "Use short prioritized explanations, assess readiness and preferred learning approach, invite questions, and use teach-back to identify and correct gaps in understanding."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "professional-caring-ethical-practice",
+          "examPlanCategory": "Professional Caring and Ethical Practice"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0487",
+      "number": 487,
+      "title": "Culturally responsive care and interpreter use",
+      "stem": "A patient with limited English proficiency is critically ill. An adult relative offers to interpret complex discussions about a high-risk procedure. What should the nurse do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Use the relative as the sole interpreter because they know the patient best."
+        },
+        {
+          "id": "B",
+          "text": "Speak louder and use simplified English instead of an interpreter."
+        },
+        {
+          "id": "C",
+          "text": "Arrange a qualified medical interpreter and speak directly to the patient, involving family according to the patient's wishes and policy."
+        },
+        {
+          "id": "D",
+          "text": "Ask another patient who speaks the language to interpret."
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Qualified interpreters support accurate communication, confidentiality, and informed decision-making. The clinician should address the patient directly and include family as desired without relying on unqualified interpreters for complex clinical discussions.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "A relative may omit, filter, or misunderstand complex clinical information and may compromise the patient's privacy or autonomy."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Speaking louder does not resolve a language difference and can sound disrespectful; use a qualified interpreter."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Another patient is not a qualified confidential interpreter and should not be placed in that role."
+          }
+        ]
+      },
+      "clinicalPearl": "Use qualified interpreters for significant clinical communication; speak to the patient, not the interpreter.",
+      "references": [
+        {
+          "title": "HHS: National CLAS Standards",
+          "organization": "U.S. Department of Health and Human Services, Office of Minority Health",
+          "year": 2024,
+          "url": "https://thinkculturalhealth.hhs.gov/clas"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "professional-caring-ethical-practice",
+        "subtopic": "Language access and culturally responsive care",
+        "difficulty": "moderate",
+        "clinicalJudgment": "Use qualified interpreters for complex clinical discussions",
+        "learningObjective": "Arrange a qualified medical interpreter, speak directly to the patient, protect confidentiality, and involve family only according to the patient's preferences and policy."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "professional-caring-ethical-practice",
+          "examPlanCategory": "Professional Caring and Ethical Practice"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0488",
+      "number": 488,
+      "title": "Alarm fatigue and physiologic safety",
+      "stem": "An ICU nurse notices frequent nonactionable monitor alarms and begins silencing them without checking the patient. What is the best systems-level response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Disable alarms that occur frequently across the unit."
+        },
+        {
+          "id": "B",
+          "text": "Set all alarm limits to the widest possible range."
+        },
+        {
+          "id": "C",
+          "text": "Rely on central monitoring staff to identify every deterioration."
+        },
+        {
+          "id": "D",
+          "text": "Review alarm appropriateness, patient-specific parameters, equipment function, and escalation practices with the interprofessional team; continue responding to clinically significant alarms."
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Alarm fatigue is a systems safety problem. Individualized settings, equipment maintenance, staff education, and clear response processes reduce nonactionable alarms without compromising detection of deterioration.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Disabling frequently sounding alarms removes an important safety net and can conceal true deterioration."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Widening all limits indiscriminately may delay detection of clinically important changes; settings must be individualized and clinically appropriate."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Central monitoring supplements but does not replace bedside assessment and timely response by the assigned clinical team."
+          }
+        ]
+      },
+      "clinicalPearl": "Alarm reduction must preserve patient-specific safety limits and reliable response to actionable alarms.",
+      "references": [
+        {
+          "title": "The Joint Commission: National Patient Safety Goals, Hospital Program",
+          "organization": "The Joint Commission",
+          "year": 2025,
+          "url": "https://www.jointcommission.org/standards/national-patient-safety-goals/"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "professional-caring-ethical-practice",
+        "subtopic": "Alarm management and patient safety",
+        "difficulty": "moderate",
+        "clinicalJudgment": "Reduce alarm fatigue without compromising physiologic surveillance",
+        "learningObjective": "Individualize alarm limits, assess equipment and signal quality, review nonactionable alarm patterns, and maintain timely response to clinically significant alarms."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "professional-caring-ethical-practice",
+          "examPlanCategory": "Professional Caring and Ethical Practice"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0489",
+      "number": 489,
+      "title": "Just culture and near-miss reporting",
+      "stem": "A nurse catches a wrong-concentration infusion before it reaches the patient. The nurse worries that reporting the near miss will result in punishment. What is the most appropriate response by the unit leader?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Discourage reporting because no patient harm occurred."
+        },
+        {
+          "id": "B",
+          "text": "Publicly identify the nurse during staff meeting as a warning to others."
+        },
+        {
+          "id": "C",
+          "text": "Record the event only if the same error occurs again."
+        },
+        {
+          "id": "D",
+          "text": "Encourage prompt reporting, examine system contributors, and apply fair accountability based on behavior and risk rather than reflexively blaming the individual."
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "A just culture encourages reporting and learning while maintaining appropriate accountability. Near misses provide valuable information about system vulnerabilities before harm occurs.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Discouraging a near-miss report loses information about a system hazard before it causes patient harm."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Publicly shaming a nurse discourages reporting and undermines a fair learning culture without identifying system contributors."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Waiting for recurrence wastes an opportunity to correct a known vulnerability before an injury occurs."
+          }
+        ]
+      },
+      "clinicalPearl": "Near-miss reporting is a prevention tool; a fair culture distinguishes human error, at-risk behavior, and reckless behavior.",
+      "references": [
+        {
+          "title": "AHRQ Patient Safety Network: Just Culture",
+          "organization": "Agency for Healthcare Research and Quality",
+          "year": 2023,
+          "url": "https://psnet.ahrq.gov/primer/just-culture"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "professional-caring-ethical-practice",
+        "subtopic": "Just culture and near-miss learning",
+        "difficulty": "moderate",
+        "clinicalJudgment": "Use just culture to encourage near-miss reporting and system learning",
+        "learningObjective": "Encourage prompt reporting, analyze system contributors, and apply fair accountability based on behavior and risk rather than reflexive blame."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "professional-caring-ethical-practice",
+          "examPlanCategory": "Professional Caring and Ethical Practice"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0490",
+      "number": 490,
+      "title": "Shared decision-making during uncertain prognosis",
+      "stem": "A patient with capacity has a serious critical illness and asks whether continued invasive treatment is likely to restore an acceptable quality of life. The prognosis is uncertain. What is the best nursing contribution?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tell the patient that the team knows which outcome is best."
+        },
+        {
+          "id": "B",
+          "text": "Avoid discussing values because prognosis is uncertain."
+        },
+        {
+          "id": "C",
+          "text": "Ask the family to decide without the patient's participation."
+        },
+        {
+          "id": "D",
+          "text": "Elicit what outcomes matter most to the patient, clarify questions, and facilitate a goals-of-care discussion with the interprofessional team."
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Shared decision-making combines clinical evidence with the patient's values and preferences. Nurses help elicit goals, identify questions, and ensure the patient's voice is included when prognosis is uncertain.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Telling the patient what the team thinks is best substitutes clinician preference for the patient's own values and shared decision-making."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Avoiding values discussion leaves the patient's definition of acceptable outcome unrepresented, even when prognostic certainty is limited."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "A capable patient should remain central to decisions; transferring the choice to family unnecessarily displaces the patient's autonomy."
+          }
+        ]
+      },
+      "clinicalPearl": "When outcomes are uncertain, clarify the patient's values and acceptable outcomes rather than substituting clinician assumptions.",
+      "references": [
+        {
+          "title": "AHRQ SHARE Approach",
+          "organization": "Agency for Healthcare Research and Quality",
+          "year": 2024,
+          "url": "https://www.ahrq.gov/health-literacy/professional-training/shared-decision/index.html"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "professional-caring-ethical-practice",
+        "subtopic": "Shared decision-making and goals of care",
+        "difficulty": "moderate",
+        "clinicalJudgment": "Facilitate shared decision-making when prognosis is uncertain",
+        "learningObjective": "Elicit the patient's values and acceptable outcomes, clarify questions, communicate uncertainty honestly, and facilitate an interprofessional goals-of-care discussion."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "professional-caring-ethical-practice",
+          "examPlanCategory": "Professional Caring and Ethical Practice"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0491",
+      "number": 491,
+      "title": "Quality improvement using a unit safety measure",
+      "stem": "An ICU has an increase in unplanned extubations. The manager wants to determine whether a new restraint policy reduces events. Which measurement strategy is most useful?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Count only the number of restraints used."
+        },
+        {
+          "id": "B",
+          "text": "Compare one month's raw event count with the prior year without adjusting for ventilator exposure."
+        },
+        {
+          "id": "C",
+          "text": "Survey staff opinion once and treat it as proof of effectiveness."
+        },
+        {
+          "id": "D",
+          "text": "Define an outcome measure such as unplanned extubations per 1,000 ventilator-days, monitor balancing measures, and review trends over time."
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "A standardized rate using an exposure denominator supports meaningful comparison over time. Balancing measures help identify unintended consequences, and time-series review helps distinguish real change from random variation.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Counting restraints measures a process, not whether unplanned extubations decreased; it also misses potential restraint-related harms."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Raw counts cannot be compared fairly when ventilator exposure differs; use an exposure-adjusted rate and monitor trends."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "A one-time staff opinion survey is not an outcome measure and cannot establish that the policy changed extubation risk."
+          }
+        ]
+      },
+      "clinicalPearl": "Choose measures with clear operational definitions and appropriate denominators; include balancing measures.",
+      "references": [
+        {
+          "title": "AHRQ Quality Improvement Essentials Toolkit",
+          "organization": "Agency for Healthcare Research and Quality",
+          "year": 2024,
+          "url": "https://www.ahrq.gov/evidencenow/tools/qi-essentials-toolkit.html"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "professional-caring-ethical-practice",
+        "subtopic": "Selecting outcome and balancing measures for unplanned-extubation improvement",
+        "difficulty": "moderate",
+        "clinicalJudgment": "Evaluate a unit safety intervention with outcome, process, and balancing measures",
+        "learningObjective": "Define relevant measures, establish baseline and time-series monitoring, assess implementation fidelity and unintended consequences, and refine the intervention based on data."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "professional-caring-ethical-practice",
+          "examPlanCategory": "Professional Caring and Ethical Practice"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0492",
+      "number": 492,
+      "title": "Confidentiality during bedside team communication",
+      "stem": "During a multidisciplinary bedside round, a visitor who is not involved in the patient's care remains in the room. The team is about to discuss sensitive health information. What should the nurse do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Proceed because rounds are conducted in a clinical area."
+        },
+        {
+          "id": "B",
+          "text": "Ask the visitor to promise not to repeat what is heard."
+        },
+        {
+          "id": "C",
+          "text": "Share only the most sensitive details in a hallway."
+        },
+        {
+          "id": "D",
+          "text": "Protect privacy by confirming who the patient authorizes to be present and arranging a private discussion when needed."
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Confidentiality requires reasonable safeguards against disclosure to unauthorized individuals. The team should confirm the patient's preferences and use a private setting when appropriate.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "A clinical setting does not make every visitor authorized to hear protected health information; confirm the patient's wishes first."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "A visitor's promise does not establish authorization or prevent disclosure; limit discussion to those permitted by the patient or law."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "A hallway is not necessarily private and may expose sensitive information to passersby; use an appropriately private location."
+          }
+        ]
+      },
+      "clinicalPearl": "Before discussing protected information, verify who is authorized to hear it and respect the patient's privacy preferences.",
+      "references": [
+        {
+          "title": "HHS HIPAA Privacy Rule",
+          "organization": "U.S. Department of Health and Human Services",
+          "year": 2024,
+          "url": "https://www.hhs.gov/hipaa/for-professionals/privacy/index.html"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "professional-caring-ethical-practice",
+        "subtopic": "Confidentiality and privacy",
+        "difficulty": "moderate",
+        "clinicalJudgment": "Protect confidentiality during bedside team communication",
+        "learningObjective": "Verify who is authorized to receive information, obtain permission or ask visitors to step out before sensitive discussion, and share only information needed for care."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "professional-caring-ethical-practice",
+          "examPlanCategory": "Professional Caring and Ethical Practice"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    }
+  ]
+}

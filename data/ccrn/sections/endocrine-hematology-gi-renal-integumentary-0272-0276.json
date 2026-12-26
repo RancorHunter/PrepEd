@@ -1,0 +1,353 @@
+{
+  "sectionId": "endocrine-hematology-gi-renal-integumentary",
+  "sectionLabel": "Endocrine, Hematology, Gastrointestinal, Renal/Genitourinary, and Integumentary",
+  "targetQuestions": 126,
+  "completedQuestions": 126,
+  "questionRange": {
+    "start": 272,
+    "end": 276
+  },
+  "questions": [
+    {
+      "questionId": "CCRN-ADULT-0272",
+      "number": 272,
+      "title": "Acute severe hypomagnesemia with ventricular dysrhythmia",
+      "stem": "A patient with prolonged diarrhea and poor nutrition develops polymorphic ventricular tachycardia. Magnesium is 0.7 mg/dL and potassium is 3.0 mmol/L. Which intervention is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Give IV calcium as the only treatment"
+        },
+        {
+          "id": "B",
+          "text": "Withhold magnesium until potassium is normalized"
+        },
+        {
+          "id": "C",
+          "text": "Administer IV magnesium sulfate promptly and correct associated electrolyte deficits"
+        },
+        {
+          "id": "D",
+          "text": "Administer a potassium-wasting diuretic"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Severe hypomagnesemia can cause torsades de pointes and makes hypokalemia difficult to correct. IV magnesium is indicated promptly for ventricular dysrhythmia, with concurrent potassium repletion and continuous ECG monitoring.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Calcium does not correct magnesium deficiency or treat torsades as the primary intervention."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Magnesium deficiency should be corrected while potassium is replaced; delaying magnesium may perpetuate electrical instability."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "A potassium-wasting diuretic worsens both potassium and magnesium depletion."
+          }
+        ]
+      },
+      "clinicalPearl": "For torsades with severe hypomagnesemia, give IV magnesium promptly and correct potassium while monitoring the rhythm.",
+      "references": [
+        {
+          "title": "Part 9: Adult Advanced Life Support: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care",
+          "organization": "American Heart Association",
+          "year": 2025,
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "severe hypomagnesemia and ventricular dysrhythmia",
+        "difficulty": "hard",
+        "clinicalJudgment": "Correct severe magnesium depletion causing ventricular electrical instability",
+        "learningObjective": "Recognize severe hypomagnesemia associated with polymorphic ventricular tachycardia and hypokalemia, administer IV magnesium promptly, correct associated potassium deficit, and monitor rhythm and electrolyte response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0273",
+      "number": 273,
+      "title": "Acute liver failure: immediate rescue of symptomatic hypoglycemia",
+      "stem": "A patient with acute liver failure becomes diaphoretic and less responsive. Point-of-care glucose is 38 mg/dL. Which action should occur immediately?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Restrict carbohydrate intake to reduce hepatic workload"
+        },
+        {
+          "id": "B",
+          "text": "Administer IV dextrose and institute frequent glucose monitoring"
+        },
+        {
+          "id": "C",
+          "text": "Administer long-acting insulin to prevent rebound hyperglycemia"
+        },
+        {
+          "id": "D",
+          "text": "Wait for a laboratory glucose confirmation before treatment"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Acute liver failure impairs gluconeogenesis and glycogen storage, creating risk for profound hypoglycemia. Treat symptomatic severe hypoglycemia immediately with IV dextrose and monitor frequently because recurrence may occur.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Carbohydrate restriction increases risk of recurrent hypoglycemia and does not treat the acute episode."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Insulin would worsen hypoglycemia by driving glucose lower, so it is not appropriate until the low glucose is corrected and the patient's metabolic status is reassessed."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "A symptomatic glucose of 38 mg/dL is an emergency; treatment should not be delayed for confirmatory laboratory testing."
+          }
+        ]
+      },
+      "clinicalPearl": "Acute liver failure can cause recurrent hypoglycemia; treat immediately with IV glucose and monitor frequently because hepatic glycogen stores and gluconeogenesis are impaired.",
+      "references": [
+        {
+          "title": "Management of Acute Liver Failure: Update",
+          "organization": "American Association for the Study of Liver Diseases",
+          "year": 2022,
+          "url": "https://www.aasld.org/practice-guidelines/acute-liver-failure"
+        },
+        {
+          "title": "Defining and Managing Acute Liver Failure",
+          "organization": "American Association for the Study of Liver Diseases",
+          "year": 2025,
+          "url": "https://www.aasld.org/liver-fellow-network/core-series/back-basics/defining-and-managing-acute-liver-failure"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "Acute liver failure and immediate treatment of symptomatic hypoglycemia",
+        "difficulty": "moderate",
+        "clinicalJudgment": "Treat recurrent hypoglycemia caused by acute hepatic failure",
+        "learningObjective": "Recognize symptomatic severe hypoglycemia in acute liver failure, administer IV dextrose without waiting for confirmatory testing, and monitor glucose frequently for recurrence."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0274",
+      "number": 274,
+      "title": "HIT with urgent need for cardiac surgery",
+      "stem": "A patient with confirmed HIT requires urgent cardiac surgery. Which anticoagulation consideration is most appropriate for the multidisciplinary team?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Use routine unfractionated heparin because the platelet count is improving"
+        },
+        {
+          "id": "B",
+          "text": "Give prophylactic platelet transfusions to neutralize HIT antibodies"
+        },
+        {
+          "id": "C",
+          "text": "Avoid heparin when feasible and plan a specialist-directed non-heparin strategy such as bivalirudin"
+        },
+        {
+          "id": "D",
+          "text": "Use warfarin alone during cardiopulmonary bypass"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "HIT antibodies can activate platelets in the presence of heparin, creating substantial thrombotic risk. Urgent cardiac surgery requires coordinated hematology, cardiac surgery, anesthesia, and perfusion planning; a non-heparin anticoagulant such as bivalirudin may be used depending on procedure and institutional expertise.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "An improving platelet count does not by itself establish that heparin is safe; phase of HIT and antibody status matter."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Platelet transfusion does not neutralize HIT antibodies and is not routine prophylaxis."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Warfarin alone is not an appropriate anticoagulant for cardiopulmonary bypass and can be harmful in acute HIT."
+          }
+        ]
+      },
+      "clinicalPearl": "For cardiac surgery in a patient with HIT, anticoagulation must be planned with specialists; do not reflexively resume heparin based only on platelet recovery.",
+      "references": [
+        {
+          "title": "American Society of Hematology 2018 Guidelines for Management of Venous Thromboembolism: Heparin-Induced Thrombocytopenia",
+          "organization": "American Society of Hematology",
+          "year": 2018,
+          "url": "https://doi.org/10.1182/bloodadvances.2018024489"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "HIT and urgent cardiac surgery anticoagulation",
+        "difficulty": "hard",
+        "clinicalJudgment": "Plan non-heparin anticoagulation for urgent cardiac surgery in HIT",
+        "learningObjective": "Recognize persistent HIT-associated thrombotic risk despite platelet recovery and coordinate a procedure-specific non-heparin anticoagulation plan with hematology, cardiac surgery, anesthesia, and perfusion specialists."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0275",
+      "number": 275,
+      "title": "Acute urinary obstruction with infected hydronephrosis",
+      "stem": "A patient with a ureteral stone has fever, hypotension, pyuria, and imaging evidence of hydronephrosis. Which treatment is essential in addition to IV antibiotics and resuscitation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Delay intervention until the infection has completely resolved"
+        },
+        {
+          "id": "B",
+          "text": "Administer a loop diuretic to force urine past the obstruction"
+        },
+        {
+          "id": "C",
+          "text": "Urgent urinary tract decompression with ureteral stent or percutaneous nephrostomy"
+        },
+        {
+          "id": "D",
+          "text": "Treat pain and repeat imaging in 48 hours"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "An infected obstructed collecting system is a urologic emergency. Antibiotics and resuscitation are essential, but urgent decompression by stent or nephrostomy is required for source control and preservation of renal function.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Antibiotics alone may not control infection behind an obstruction; drainage should not be delayed."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Diuretics cannot reliably overcome mechanical obstruction and may worsen pressure or volume status."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Waiting 48 hours risks progression of obstructive urosepsis and renal injury."
+          }
+        ]
+      },
+      "clinicalPearl": "In obstructive pyelonephritis with sepsis, urgent drainage is source control; antibiotics alone are insufficient.",
+      "references": [
+        {
+          "title": "EAU Guidelines on Urological Infections",
+          "organization": "European Association of Urology",
+          "year": 2025,
+          "url": "https://uroweb.org/guidelines/urological-infections"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "infected obstructed urinary system",
+        "difficulty": "hard",
+        "clinicalJudgment": "Prioritize urgent source control for infected urinary obstruction",
+        "learningObjective": "Recognize an infected obstructed collecting system as a urologic emergency and coordinate urgent ureteral stenting or percutaneous nephrostomy in addition to antimicrobial therapy and hemodynamic resuscitation."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0276",
+      "number": 276,
+      "title": "Severe hypoglycemia in a patient receiving enteral nutrition",
+      "stem": "A critically ill patient receiving continuous insulin infusion for hyperglycemia has an unexpected interruption in enteral feeding. Point-of-care glucose is 48 mg/dL. What is the immediate response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Continue the insulin infusion unchanged because the prior glucose was elevated"
+        },
+        {
+          "id": "B",
+          "text": "Wait for the next scheduled glucose check"
+        },
+        {
+          "id": "C",
+          "text": "Administer glucagon and restart feeding without reassessment"
+        },
+        {
+          "id": "D",
+          "text": "Treat hypoglycemia with IV dextrose per protocol, stop or adjust insulin, and establish a glucose-monitoring plan while nutrition is interrupted"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "An interruption in carbohydrate delivery while insulin continues can rapidly cause hypoglycemia. Treat the low glucose immediately with IV dextrose according to protocol, pause or adjust insulin, and increase monitoring; coordinate a nutrition-interruption plan to prevent recurrence.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Continuing the same insulin rate during interrupted nutrition perpetuates the mismatch and can worsen hypoglycemia."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Waiting risks progression to seizure, coma, or dysrhythmia."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Glucagon may be less effective in depleted glycogen states and does not replace prompt IV treatment and insulin adjustment in an ICU patient."
+          }
+        ]
+      },
+      "clinicalPearl": "When enteral nutrition stops unexpectedly during insulin therapy, treat hypoglycemia immediately and reassess insulin delivery and monitoring frequency.",
+      "references": [
+        {
+          "title": "16. Diabetes Care in the Hospital: Standards of Care in Diabetes—2026",
+          "organization": "American Diabetes Association",
+          "year": 2026,
+          "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S339/163925/16-Diabetes-Care-in-the-Hospital-Standards-of"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "insulin-associated hypoglycemia during interrupted enteral feeding",
+        "difficulty": "moderate",
+        "clinicalJudgment": "Prevent insulin-nutrition mismatch during interruption of enteral feeding",
+        "learningObjective": "Treat insulin-associated hypoglycemia immediately when enteral nutrition is interrupted, adjust or pause insulin according to protocol, provide dextrose during active insulin effect when indicated, and increase glucose monitoring until nutrition and insulin delivery are safely reconciled."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    }
+  ]
+}

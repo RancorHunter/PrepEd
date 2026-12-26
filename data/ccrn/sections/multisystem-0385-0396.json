@@ -1,0 +1,834 @@
+{
+  "sectionId": "multisystem",
+  "sectionLabel": "Multisystem",
+  "targetQuestions": 96,
+  "completedQuestions": 12,
+  "questionRange": {
+    "start": 385,
+    "end": 396
+  },
+  "questions": [
+    {
+      "questionId": "CCRN-ADULT-0385",
+      "number": 385,
+      "title": "Noninfectious systemic inflammatory response in acute pancreatitis",
+      "stem": "A patient admitted with acute pancreatitis has a heart rate of 116/min, respiratory rate of 24/min, temperature of 38.2°C, and leukocytosis. Blood pressure, oxygenation, creatinine, and mental status remain stable; imaging shows no infected necrosis or other infection source. Which interpretation and monitoring plan is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The patient meets SIRS criteria, which can occur from sterile pancreatic inflammation; trend the response and monitor closely for evolving organ failure rather than assuming infection."
+        },
+        {
+          "id": "B",
+          "text": "The patient has septic shock and requires immediate vasopressors despite preserved blood pressure and perfusion."
+        },
+        {
+          "id": "C",
+          "text": "SIRS confirms infected pancreatic necrosis, so prophylactic broad-spectrum antibiotics are mandatory."
+        },
+        {
+          "id": "D",
+          "text": "The findings are expected and do not require reassessment unless hypotension develops."
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "The patient meets at least two SIRS criteria, and acute pancreatitis can produce a substantial sterile systemic inflammatory response. SIRS is not synonymous with infection or sepsis. Trend vital signs, oxygenation, urine output, renal function, BUN/hematocrit and other indicators of perfusion and organ dysfunction. Persistent SIRS, particularly beyond 48 hours, is associated with increased risk of severe pancreatitis and warrants close reassessment and escalation as indicated. Antibiotics are not given solely for sterile inflammation or prophylaxis in the absence of suspected or confirmed infection.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Vasopressors are not indicated solely because SIRS criteria are present; the patient has no hypotension or evidence of shock."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "SIRS can be sterile in acute pancreatitis and does not diagnose infected necrosis. Antibiotics are reserved for suspected or confirmed infection rather than routine prophylaxis."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Persistent SIRS can precede organ failure; serial assessment is essential even while current blood pressure and organ function remain preserved."
+          }
+        ]
+      },
+      "clinicalPearl": "SIRS is a systemic inflammatory pattern, not proof of infection; in acute pancreatitis, persistence beyond 48 hours signals increased risk and requires close organ-function monitoring.",
+      "references": [
+        {
+          "title": "International Association of Pancreatology Revised Guidelines on Acute Pancreatitis 2025",
+          "organization": "International Association of Pancreatology and partner societies",
+          "year": 2025,
+          "url": "https://www.sciencedirect.com/science/article/pii/S1424390325000857"
+        },
+        {
+          "title": "The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3)",
+          "organization": "Society of Critical Care Medicine/European Society of Intensive Care Medicine",
+          "year": 2016,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4968574/"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "Systemic inflammatory response syndrome (SIRS) in acute pancreatitis",
+        "difficulty": "hard",
+        "clinicalJudgment": "Differentiate sterile systemic inflammation from infection-related organ dysfunction and monitor for progression to critical illness.",
+        "learningObjective": "Recognize SIRS in acute pancreatitis as a potentially sterile inflammatory response, distinguish it from sepsis, and use persistent SIRS and serial organ-function assessment to identify risk of severe disease."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0386",
+      "number": 386,
+      "title": "Sepsis and blood culture timing",
+      "stem": "A patient with suspected septic shock has blood cultures and broad-spectrum antibiotics prescribed. Which action best balances diagnostic yield and timely treatment?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Obtain cultures promptly before antibiotics if this causes no substantial delay, then administer antibiotics immediately."
+        },
+        {
+          "id": "B",
+          "text": "Delay antibiotics until culture results are finalized."
+        },
+        {
+          "id": "C",
+          "text": "Withhold antibiotics if cultures cannot be drawn immediately."
+        },
+        {
+          "id": "D",
+          "text": "Collect cultures only after the first antibiotic dose."
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Cultures should be obtained before antibiotics when feasible, but treatment must not be meaningfully delayed in shock.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Waiting for final results can dangerously delay antimicrobial treatment."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "In septic shock, inability to obtain cultures promptly does not justify withholding urgent antimicrobials."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Antibiotics can reduce culture yield; obtain cultures first when this does not delay therapy."
+          }
+        ]
+      },
+      "clinicalPearl": "Cultures should be obtained before antibiotics when feasible, but treatment must not be meaningfully delayed in shock.",
+      "references": [
+        {
+          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+          "organization": "Society of Critical Care Medicine and European Society of Intensive Care Medicine",
+          "year": 2026,
+          "url": "https://www.survivingsepsis.org/guidelines-and-resources/surviving-sepsis-campaign-adult-guidelines"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "sepsis and blood culture timing",
+        "difficulty": "hard",
+        "clinicalJudgment": "Sequence sepsis diagnostics and antibiotics without delaying treatment",
+        "learningObjective": "Obtain blood cultures promptly before antimicrobial therapy when this does not delay treatment, then administer prescribed empiric antibiotics immediately in suspected septic shock."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0387",
+      "number": 387,
+      "title": "Anaphylactic shock and epinephrine",
+      "stem": "During an IV antibiotic infusion, a patient develops urticaria, wheezing, stridor, and profound hypotension. Which intervention is first-line?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Administer an H1 antihistamine and observe."
+        },
+        {
+          "id": "B",
+          "text": "Give an inhaled bronchodilator as the sole intervention."
+        },
+        {
+          "id": "C",
+          "text": "Stop the trigger and promptly administer IM epinephrine while supporting airway and circulation."
+        },
+        {
+          "id": "D",
+          "text": "Wait for tryptase results before treatment."
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Intramuscular epinephrine is first-line treatment for anaphylaxis; airway and circulatory support are concurrent priorities.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Antihistamines do not rapidly reverse airway obstruction or shock and must not replace epinephrine."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Bronchodilators may relieve bronchospasm but do not treat systemic vasodilation or upper-airway edema."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Anaphylaxis is a clinical emergency; treatment must not wait for laboratory confirmation."
+          }
+        ]
+      },
+      "clinicalPearl": "Intramuscular epinephrine is first-line treatment for anaphylaxis; airway and circulatory support are concurrent priorities.",
+      "references": [
+        {
+          "title": "Anaphylaxis: A 2023 Practice Parameter Update",
+          "organization": "American Academy of Allergy, Asthma & Immunology / American College of Allergy, Asthma & Immunology",
+          "year": 2024,
+          "url": "https://doi.org/10.1016/j.anai.2023.09.015"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "anaphylactic shock and epinephrine",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize anaphylactic shock and administer first-line epinephrine",
+        "learningObjective": "Recognize multisystem anaphylaxis with airway involvement and shock, stop the trigger, administer IM epinephrine promptly, and support airway, breathing, and circulation."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0388",
+      "number": 388,
+      "title": "Massive transfusion protocol for traumatic hemorrhagic shock",
+      "stem": "A patient with blunt polytrauma has an unstable pelvic fracture, ongoing hemorrhage, cool extremities, and persistent hypotension. The massive transfusion protocol has been activated. Which resuscitation approach should the nurse anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Large-volume crystalloid infusion until the hemoglobin returns to normal"
+        },
+        {
+          "id": "B",
+          "text": "Early balanced blood-component resuscitation or whole blood per protocol, with hemorrhage control and close monitoring of temperature, ionized calcium, and coagulation"
+        },
+        {
+          "id": "C",
+          "text": "Delay blood products until all coagulation studies and crossmatch results are finalized"
+        },
+        {
+          "id": "D",
+          "text": "Begin prophylactic anticoagulation to prevent trauma-associated thrombosis"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Traumatic hemorrhagic shock requires rapid hemostatic resuscitation and definitive hemorrhage control. When a massive transfusion protocol is activated, provide balanced blood components or whole blood according to the institutional protocol while minimizing unnecessary crystalloid. Monitor and correct hypothermia, hypocalcemia from citrate exposure, fibrinogen depletion, and coagulopathy; use laboratory or viscoelastic results to guide ongoing therapy.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Excessive crystalloid can worsen dilutional coagulopathy, hypothermia, tissue edema, and ongoing hemorrhage; blood-based resuscitation is prioritized in massive bleeding."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Waiting for complete laboratory results delays life-saving resuscitation in a patient with ongoing hemorrhagic shock."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Anticoagulation is inappropriate during uncontrolled life-threatening hemorrhage and does not address the immediate cause of shock."
+          }
+        ]
+      },
+      "clinicalPearl": "Massive transfusion requires early balanced blood-based resuscitation, rapid hemorrhage control, and active prevention/correction of hypothermia, hypocalcemia, and coagulopathy.",
+      "references": [
+        {
+          "title": "The European Guideline on Management of Major Bleeding and Coagulopathy Following Trauma: Sixth Edition",
+          "organization": "European Society of Intensive Care Medicine / European trauma societies",
+          "year": 2023,
+          "url": "https://doi.org/10.1186/s13054-023-04327-7"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "Massive transfusion and damage-control resuscitation",
+        "difficulty": "hard",
+        "clinicalJudgment": "Apply hemostatic resuscitation principles in traumatic hemorrhagic shock",
+        "learningObjective": "Prioritize early balanced blood-component or whole-blood resuscitation under a massive transfusion protocol, definitive hemorrhage control, and monitoring/correction of hypothermia, hypocalcemia, and coagulopathy."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0389",
+      "number": 389,
+      "title": "Burn injury and inhalation injury",
+      "stem": "A patient rescued from an enclosed-space fire has facial burns, soot in the mouth, hoarseness, and increasing work of breathing. What is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Observe until stridor develops."
+        },
+        {
+          "id": "B",
+          "text": "Urgently assess and secure the airway early with experienced support."
+        },
+        {
+          "id": "C",
+          "text": "Administer oral fluids to soothe the throat."
+        },
+        {
+          "id": "D",
+          "text": "Apply topical burn cream before airway assessment."
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Enclosed-space exposure, soot, hoarseness, and facial burns suggest inhalation injury with evolving edema; early airway planning is critical.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Stridor is a late sign; progressive airway edema can make later intubation difficult."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Oral intake is unsafe with evolving airway compromise and possible need for intubation."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Airway compromise takes priority over topical wound treatment."
+          }
+        ]
+      },
+      "clinicalPearl": "Enclosed-space exposure, soot, hoarseness, and facial burns suggest inhalation injury with evolving edema; early airway planning is critical.",
+      "references": [
+        {
+          "title": "Burn Care Clinical Practice Guideline",
+          "organization": "Joint Trauma System",
+          "year": 2025,
+          "url": "https://jts.health.mil/assets/docs/cpgs/Burn_Care_CPG_10_June_2025_ID12.pdf"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "burn injury and inhalation injury",
+        "difficulty": "hard",
+        "clinicalJudgment": "Anticipate evolving airway edema after inhalation injury",
+        "learningObjective": "Recognize inhalation injury from enclosed-space fire exposure, facial burns, soot, hoarseness, and increased work of breathing, and urgently coordinate early airway assessment and definitive airway protection before edema makes intubation more difficult."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0390",
+      "number": 390,
+      "title": "Malignant hyperthermia during anesthesia",
+      "stem": "During general anesthesia, a patient develops rapidly rising end-tidal CO2, muscle rigidity, tachycardia, and hyperthermia. What action is most urgent?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Stop triggering agents, call the malignant hyperthermia response, and administer dantrolene promptly."
+        },
+        {
+          "id": "B",
+          "text": "Give acetaminophen and wait for temperature response."
+        },
+        {
+          "id": "C",
+          "text": "Continue anesthesia while increasing minute ventilation only."
+        },
+        {
+          "id": "D",
+          "text": "Give succinylcholine to relieve rigidity."
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Early recognition, discontinuation of triggering agents, and rapid dantrolene treatment are essential to limit hypermetabolism.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Antipyretics do not treat the underlying skeletal-muscle hypermetabolic crisis."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Ventilation alone does not stop the triggering process or muscle hypermetabolism."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Succinylcholine is a triggering agent and may worsen the crisis."
+          }
+        ]
+      },
+      "clinicalPearl": "Early recognition, discontinuation of triggering agents, and rapid dantrolene treatment are essential to limit hypermetabolism.",
+      "references": [
+        {
+          "title": "MHAUS: Managing a Crisis",
+          "organization": "Malignant Hyperthermia Association of the United States",
+          "year": 2024,
+          "url": "https://www.mhaus.org/healthcare-professionals/managing-a-crisis/"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "malignant hyperthermia during anesthesia",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize malignant hyperthermia and initiate dantrolene response",
+        "learningObjective": "Identify malignant hyperthermia from rising end-tidal CO2, rigidity, tachycardia, and hyperthermia; stop triggering agents, activate the response, and administer dantrolene promptly."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0391",
+      "number": 391,
+      "title": "Heat stroke and central nervous system dysfunction",
+      "stem": "An outdoor worker arrives confused with a core temperature of 40.6°C after exertion. Skin is hot and the patient is tachycardic. What is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Begin rapid active cooling while supporting airway, circulation, and continuous temperature monitoring."
+        },
+        {
+          "id": "B",
+          "text": "Give an antipyretic and reassess in one hour."
+        },
+        {
+          "id": "C",
+          "text": "Cover the patient with warm blankets to prevent shivering."
+        },
+        {
+          "id": "D",
+          "text": "Wait for laboratory confirmation of rhabdomyolysis before cooling."
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Exertional heat stroke is a time-critical emergency; rapid cooling reduces duration of severe hyperthermia and organ injury.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Antipyretics do not correct thermoregulatory failure in heat stroke and delay effective cooling."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Insulation worsens hyperthermia; cooling is the immediate priority."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Cooling must begin based on clinical recognition, not delayed laboratory results."
+          }
+        ]
+      },
+      "clinicalPearl": "Exertional heat stroke is a time-critical emergency; rapid cooling reduces duration of severe hyperthermia and organ injury.",
+      "references": [
+        {
+          "title": "Society of Critical Care Medicine Guideline for the Treatment of Heat Stroke",
+          "organization": "Society of Critical Care Medicine",
+          "year": 2025,
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/guideline-for-the-treatment-of-heat-stroke"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "heat stroke and central nervous system dysfunction",
+        "difficulty": "hard",
+        "clinicalJudgment": "Treat heat stroke with rapid active cooling and organ support",
+        "learningObjective": "Recognize exertional heat stroke from severe core hyperthermia and CNS dysfunction, initiate the fastest available active whole-body cooling, support airway and circulation, and monitor core temperature and organ injury."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0392",
+      "number": 392,
+      "title": "Severe symptomatic hyponatremia: reassess after initial hypertonic-saline response",
+      "stem": "A patient with severe symptomatic hyponatremia received a protocol-directed 3% saline bolus. Seizure activity has stopped and serum sodium has risen by 5 mEq/L from baseline. What should the nurse anticipate next?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Continue repeated hypertonic-saline boluses until sodium reaches the normal range."
+        },
+        {
+          "id": "D",
+          "text": "Stop further boluses for now, continue frequent neurologic and sodium monitoring, and avoid exceeding the planned early correction and daily correction limits."
+        },
+        {
+          "id": "C",
+          "text": "Switch immediately to hypotonic fluid to force sodium below baseline."
+        },
+        {
+          "id": "B",
+          "text": "Stop all monitoring because seizure cessation confirms the sodium disorder is resolved."
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "The initial goal in severe symptomatic hyponatremia is a modest early sodium rise (often about 4–6 mEq/L) sufficient to reduce cerebral edema and control severe symptoms, not immediate normalization. Once symptoms improve and the early target is reached, stop additional boluses and monitor sodium frequently to avoid overcorrection and osmotic demyelination.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Continuing boluses after the early symptom-relieving target risks overly rapid correction and osmotic demyelination."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Rapidly lowering sodium below baseline can worsen cerebral edema and is not an appropriate response."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Serum sodium can continue to rise and neurologic status can change; close monitoring remains essential."
+          }
+        ]
+      },
+      "clinicalPearl": "For severe symptomatic hyponatremia, aim for a small early rise (approximately 4–6 mEq/L) to control severe symptoms, then stop boluses and prevent overcorrection with frequent monitoring.",
+      "references": [
+        {
+          "title": "Hyponatraemia—treatment standard 2024",
+          "organization": "European Renal Association / Nephrology Dialysis Transplantation",
+          "year": 2024,
+          "url": "https://doi.org/10.1093/ndt/gfae162"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "severe hyponatremia with seizure",
+        "difficulty": "hard",
+        "clinicalJudgment": "Limit initial sodium correction after neurologic improvement in severe hyponatremia",
+        "learningObjective": "After hypertonic saline controls seizures and produces the intended early sodium rise, stop repeated boluses and monitor sodium closely to prevent overcorrection."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0393",
+      "number": 393,
+      "title": "Disseminated intravascular coagulation in sepsis",
+      "stem": "A patient with septic shock develops oozing from venipuncture sites, thrombocytopenia, prolonged PT, and falling fibrinogen. What is the best response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assume isolated dilutional thrombocytopenia and continue invasive procedures."
+        },
+        {
+          "id": "B",
+          "text": "Administer prophylactic anticoagulation without assessing bleeding."
+        },
+        {
+          "id": "C",
+          "text": "Give vitamin K as the only treatment."
+        },
+        {
+          "id": "D",
+          "text": "Suspect DIC, urgently communicate findings, treat the underlying cause, and anticipate targeted component support for bleeding or procedures."
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "DIC causes systemic coagulation activation with consumption of platelets and factors; treat the trigger and guide component therapy by bleeding and clinical context.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "The combined coagulation abnormalities and bleeding suggest consumptive coagulopathy, increasing procedural risk."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Anticoagulation decisions in DIC require individualized assessment; active bleeding changes priorities."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Vitamin K alone does not correct the systemic consumptive process or treat sepsis."
+          }
+        ]
+      },
+      "clinicalPearl": "DIC causes systemic coagulation activation with consumption of platelets and factors; treat the trigger and guide component therapy by bleeding and clinical context.",
+      "references": [
+        {
+          "title": "Updated Definition and Scoring of Disseminated Intravascular Coagulation in 2025: Communication from the ISTH SSC Subcommittee on Disseminated Intravascular Coagulation",
+          "organization": "International Society on Thrombosis and Haemostasis",
+          "year": 2025,
+          "url": "https://doi.org/10.1016/j.jtha.2025.03.038"
+        },
+        {
+          "title": "Disseminated Intravascular Coagulation (DIC)",
+          "organization": "Merck Manual Professional Edition",
+          "year": 2026,
+          "url": "https://www.merckmanuals.com/professional/hematology/coagulation-disorders/disseminated-intravascular-coagulation-dic"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "disseminated intravascular coagulation in sepsis",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize sepsis-associated DIC and prioritize cause-directed treatment",
+        "learningObjective": "Identify consumptive coagulopathy in septic shock from bleeding and abnormal platelet/coagulation trends, escalate promptly, treat the underlying cause, and anticipate component support according to bleeding and procedural needs."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0394",
+      "number": 394,
+      "title": "Toxic alcohol ingestion and metabolic acidosis",
+      "stem": "An obtunded patient has high anion-gap acidosis, elevated osmolar gap, and visual complaints. Methanol ingestion is suspected. What should the nurse anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Administer activated charcoal as the only treatment."
+        },
+        {
+          "id": "B",
+          "text": "Urgent toxicology consultation and antidotal therapy with fomepizole, with evaluation for hemodialysis."
+        },
+        {
+          "id": "C",
+          "text": "Wait for the methanol level before notifying the team."
+        },
+        {
+          "id": "D",
+          "text": "Encourage oral ethanol without monitoring."
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Methanol metabolites are toxic; prompt alcohol dehydrogenase blockade and dialysis when indicated reduce severe toxicity.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Activated charcoal does not effectively bind methanol and is not definitive therapy."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Treatment decisions should be based on exposure history and clinical findings when suspicion is high."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Uncontrolled ethanol administration is unsafe; fomepizole is preferred where available."
+          }
+        ]
+      },
+      "clinicalPearl": "Methanol metabolites are toxic; prompt alcohol dehydrogenase blockade and dialysis when indicated reduce severe toxicity.",
+      "references": [
+        {
+          "title": "EXTRIP Workgroup: Methanol",
+          "organization": "EXTRIP Workgroup",
+          "year": 2015,
+          "url": "https://www.extrip-workgroup.org/methanol"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "toxic alcohol ingestion and metabolic acidosis",
+        "difficulty": "hard",
+        "clinicalJudgment": "Initiate antidotal therapy and assess dialysis indications in methanol poisoning",
+        "learningObjective": "Recognize suspected methanol poisoning from high-anion-gap metabolic acidosis, elevated osmolar gap, and visual or neurologic findings; urgently escalate for fomepizole, toxicology consultation, and hemodialysis when indicated."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0395",
+      "number": 395,
+      "title": "CRRT and hemodynamic instability",
+      "stem": "A patient with septic shock and acute kidney injury becomes hypotensive during intermittent hemodialysis. Which modality should the team consider?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Use rapid high-efficiency intermittent dialysis with aggressive ultrafiltration."
+        },
+        {
+          "id": "B",
+          "text": "Stop renal replacement therapy permanently."
+        },
+        {
+          "id": "C",
+          "text": "Administer potassium empirically before selecting a modality."
+        },
+        {
+          "id": "D",
+          "text": "Continuous renal replacement therapy, allowing slower fluid and solute shifts in an unstable patient."
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "CRRT permits gradual fluid removal and solute control and is often better tolerated with significant hemodynamic instability.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Rapid fluid and solute shifts may worsen hemodynamic instability."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Ongoing life-threatening electrolyte, acid-base, or volume problems may still require renal support."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Electrolyte replacement must be guided by measured levels and the selected therapy."
+          }
+        ]
+      },
+      "clinicalPearl": "CRRT permits gradual fluid removal and solute control and is often better tolerated with significant hemodynamic instability.",
+      "references": [
+        {
+          "title": "KDIGO Clinical Practice Guideline for Acute Kidney Injury",
+          "organization": "KDIGO",
+          "year": 2012,
+          "url": "https://kdigo.org/guidelines/acute-kidney-injury/"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "crrt and hemodynamic instability",
+        "difficulty": "hard",
+        "clinicalJudgment": "Select renal replacement modality for hemodynamic instability",
+        "learningObjective": "Recognize intolerance of intermittent hemodialysis in hemodynamically unstable AKI and coordinate consideration of continuous renal replacement therapy while monitoring perfusion and treatment response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0396",
+      "number": 396,
+      "title": "Failure to thrive and palliative care: assess nutritional decline and align support with goals",
+      "stem": "An adult with advanced chronic illness is admitted to the ICU after progressive functional decline. Family reports an unintentional 12% weight loss over 3 months and intake below half of usual for 2 weeks. The patient has visible muscle wasting and new difficulty swallowing but is hemodynamically stable. The patient wishes to continue disease-directed treatment and asks the palliative-care team to help with symptoms and decisions while avoiding burdensome interventions. Which nursing action is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Document the weight and intake trajectory, complete a structured nutrition and functional assessment, evaluate reversible contributors and swallowing safety, and coordinate an individualized plan with the patient, dietitian, and palliative-care team."
+        },
+        {
+          "id": "B",
+          "text": "Use the serum albumin level alone to diagnose malnutrition and immediately begin total parenteral nutrition."
+        },
+        {
+          "id": "C",
+          "text": "Attribute the decline to advanced illness and defer further assessment because weight loss is expected."
+        },
+        {
+          "id": "D",
+          "text": "Begin unrestricted oral feeding without assessing aspiration risk, refeeding risk, or the patient's goals."
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Failure to thrive is a clinical description of progressive nutritional and functional decline, not a reason to stop looking for treatable contributors. Assess the amount and timing of weight loss, intake, muscle loss, function, symptoms, swallowing, medication effects, mood, malabsorption, inflammation, and practical access to food. Use an appropriate nutrition-risk screen and arrange comprehensive assessment by a dietitian or qualified clinician; critical-illness guidance supports early evaluation of malnutrition risk. Albumin alone does not diagnose malnutrition because it is strongly affected by inflammation and illness. Palliative care can be integrated alongside disease-directed treatment to address symptoms, support decisions, and align interventions with the patient's goals. Select oral, enteral, or parenteral support only after assessing safety, gastrointestinal function, refeeding risk, likely benefit, and the patient's informed goals.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Serum albumin is influenced by inflammation and illness and should not be used alone to diagnose malnutrition; parenteral nutrition is not an automatic first response."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Progressive weight and functional loss require assessment for reversible causes and nutrition risk even in advanced illness; deferring evaluation can miss treatable problems."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Unrestricted oral intake may be unsafe when dysphagia is present and can overlook refeeding risk, gastrointestinal limitations, and the patient's preferences."
+          }
+        ]
+      },
+      "clinicalPearl": "Palliative care can be provided alongside disease-directed treatment; assess failure to thrive through weight and intake trends, muscle and functional loss, swallowing, and reversible causes, then coordinate nutrition and symptom support with the patient's goals.",
+      "references": [
+        {
+          "title": "Recognizing malnutrition in adults with critical illness: Guidance statements from the Global Leadership Initiative on Malnutrition",
+          "organization": "American Society for Parenteral and Enteral Nutrition / Global Leadership Initiative on Malnutrition",
+          "year": 2025,
+          "url": "https://doi.org/10.1002/jpen.2748"
+        },
+        {
+          "title": "Clinical Practice Guideline for Quality Palliative Care, Fourth Edition",
+          "organization": "National Coalition for Hospice and Palliative Care",
+          "year": 2018,
+          "url": "https://www.nationalcoalitionhpc.org/wp-content/uploads/2018/10/NCHPC-NCPGuidelines_4thED_web_FINAL.pdf"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "Failure to thrive and nutritional/functional decline in advanced illness",
+        "difficulty": "hard",
+        "clinicalJudgment": "Assess progressive nutritional and functional decline, identify reversible contributors and safety risks, and coordinate nutrition and palliative support consistent with the patient's goals.",
+        "learningObjective": "Recognize failure to thrive in a critically ill adult, assess weight and intake trends, muscle and functional loss, swallowing safety and reversible contributors, and integrate palliative care and nutrition support with disease-directed treatment and patient goals."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    }
+  ]
+}

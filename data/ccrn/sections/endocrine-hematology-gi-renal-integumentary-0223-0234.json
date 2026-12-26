@@ -1,0 +1,834 @@
+{
+  "sectionId": "endocrine-hematology-gi-renal-integumentary",
+  "sectionLabel": "Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary",
+  "targetQuestions": 126,
+  "completedQuestions": 84,
+  "questionRange": {
+    "first": 223,
+    "last": 234
+  },
+  "questions": [
+    {
+      "questionId": "CCRN-ADULT-0223",
+      "number": 223,
+      "title": "HHS with persistent hyperosmolality after initial resuscitation",
+      "stem": "A patient with HHS has received initial isotonic crystalloid and is now hemodynamically stable. Glucose remains 760 mg/dL, corrected sodium is 168 mEq/L, and measured osmolality has not fallen despite adequate positive fluid balance. Which fluid strategy should the nurse anticipate next?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Consider 0.45% sodium chloride to replace free water, with close monitoring of sodium, glucose, and osmolality"
+        },
+        {
+          "id": "B",
+          "text": "Continue rapid isotonic boluses without reassessing volume or osmolality"
+        },
+        {
+          "id": "C",
+          "text": "Switch to 3% hypertonic saline to lower serum osmolality"
+        },
+        {
+          "id": "D",
+          "text": "Stop all fluids until glucose normalizes"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "After initial circulation has been restored, fluid selection in HHS is guided by corrected sodium, volume status, and the trajectory of osmolality. When corrected sodium is elevated and osmolality is not declining despite adequate fluid balance, 0.45% sodium chloride may be used to provide more free water, with frequent reassessment to avoid overly rapid osmotic shifts.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Repeated isotonic boluses without reassessment can worsen fluid overload and do not address persistent free-water deficit once perfusion is restored."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Hypertonic saline increases sodium and osmolality and is inappropriate for hypernatremic HHS."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Ongoing fluid replacement is essential; withholding fluids worsens dehydration and hyperosmolality."
+          }
+        ]
+      },
+      "clinicalPearl": "In HHS, restore circulation with isotonic fluid first and monitor osmolality and electrolytes closely.",
+      "references": [
+        {
+          "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report",
+          "organization": "ADA and international diabetes organizations",
+          "year": 2024,
+          "url": "https://doi.org/10.2337/dci24-0032"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "HHS with persistent hyperosmolality after initial resuscitation",
+        "difficulty": "hard",
+        "clinicalJudgment": "Interpret corrected sodium and osmolality trajectory to select the next fluid after circulation has been restored.",
+        "learningObjective": "Adjust HHS fluid therapy after initial resuscitation using corrected sodium and osmolality trends, selecting hypotonic saline when free-water replacement is needed and monitoring for safe osmotic correction."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft",
+      "pearl": "In HHS, after initial perfusion restoration, select fluid according to corrected sodium and osmolality trajectory; consider hypotonic saline when hyperosmolality is not falling."
+    },
+    {
+      "questionId": "CCRN-ADULT-0224",
+      "number": 224,
+      "title": "DKA with potassium decline during treatment",
+      "stem": "A patient receiving protocolized DKA treatment has a potassium decline from 4.1 to 3.4 mEq/L after fluids and insulin. The patient remains on an insulin infusion. Which action is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Stop all potassium because the initial value was normal"
+        },
+        {
+          "id": "B",
+          "text": "Pause insulin temporarily, replace potassium according to protocol with ECG monitoring, and restart insulin when potassium is safely above 3.5 mmol/L."
+        },
+        {
+          "id": "C",
+          "text": "Increase insulin to accelerate closure of the anion gap without changing electrolyte replacement"
+        },
+        {
+          "id": "D",
+          "text": "Administer sodium polystyrene sulfonate for the falling potassium"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Insulin and correction of acidosis shift potassium intracellularly. A falling concentration requires prompt replacement and frequent reassessment; insulin is withheld if potassium falls below the protocol threshold, commonly 3.5 mEq/L in current consensus guidance.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "The current low and falling potassium requires replacement; the initial value does not reflect total-body stores."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Increasing insulin without addressing the potassium decline may precipitate severe hypokalemia and dysrhythmia."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "A potassium-binding agent lowers potassium further and is inappropriate for hypokalemia."
+          }
+        ]
+      },
+      "clinicalPearl": "During DKA treatment, anticipate a rapid fall in serum potassium and replace proactively using protocol thresholds.",
+      "references": [
+        {
+          "url": "https://doi.org/10.2337/dci24-0032",
+          "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report",
+          "organization": "American Diabetes Association and collaborating organizations",
+          "year": 2024
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "DKA treatment and potassium monitoring",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
+        "learningObjective": "Manage DKA with potassium decline during treatment by trending glucose, potassium, acid-base status, and neurologic or volume status; sequence insulin and electrolyte therapy safely and reassess for treatment complications."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0225",
+      "number": 225,
+      "title": "HIT after cardiac surgery with a biphasic platelet decline",
+      "stem": "A patient after CABG has the expected platelet decline immediately after cardiopulmonary bypass, followed by recovery by postoperative day 3. On day 7, the platelet count falls again by more than 50%, and a new lower-extremity DVT is diagnosed. Which interpretation and action are most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Attribute the second platelet fall to routine postoperative dilution and continue heparin"
+        },
+        {
+          "id": "B",
+          "text": "Suspect HIT from the biphasic platelet pattern, stop all heparin exposures, and initiate a non-heparin anticoagulant after urgent specialist evaluation"
+        },
+        {
+          "id": "C",
+          "text": "Transfuse platelets to normalize the count and continue heparin prophylaxis"
+        },
+        {
+          "id": "D",
+          "text": "Start warfarin alone before platelet recovery"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "After cardiopulmonary bypass, an early platelet decline is common, but recovery followed by a second fall around days 5–10 with new thrombosis is characteristic of HIT. Stop all heparin, including flushes, and initiate an appropriate non-heparin anticoagulant while confirmatory testing proceeds.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "The biphasic decline with new thrombosis after initial platelet recovery is not the expected transient post-bypass pattern and should raise strong concern for HIT."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Platelet transfusion is not routine in HIT without active bleeding or another specific indication; continuing heparin can worsen thrombosis."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Warfarin monotherapy during acute HIT can cause venous limb gangrene and is not started before platelet recovery with appropriate overlap."
+          }
+        ]
+      },
+      "clinicalPearl": "Suspected HIT is prothrombotic: stop every source of heparin and use an appropriate non-heparin anticoagulant.",
+      "references": [
+        {
+          "title": "American Society of Hematology 2018 Guidelines for Management of Venous Thromboembolism: Heparin-Induced Thrombocytopenia",
+          "organization": "American Society of Hematology",
+          "year": 2018,
+          "url": "https://doi.org/10.1182/bloodadvances.2018024489"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "HIT after cardiac surgery with biphasic platelet decline",
+        "difficulty": "hard",
+        "clinicalJudgment": "Differentiate expected post-bypass thrombocytopenia from HIT using platelet trajectory and thrombosis, then prioritize heparin cessation and alternative anticoagulation.",
+        "learningObjective": "Recognize HIT after cardiopulmonary bypass from a biphasic platelet decline and new thrombosis, and stop all heparin while initiating appropriate non-heparin anticoagulation."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft",
+      "pearl": "After cardiac surgery, a second platelet fall after initial recovery plus new thrombosis is a key clue to HIT."
+    },
+    {
+      "questionId": "CCRN-ADULT-0226",
+      "number": 226,
+      "title": "Acute promyelocytic leukemia with DIC and life-threatening bleeding risk",
+      "stem": "A patient with newly suspected acute promyelocytic leukemia has abnormal promyelocytes on the blood smear, platelets 18,000/mm³, fibrinogen 75 mg/dL, prolonged PT, and elevated D-dimer. Which action should the team anticipate immediately?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wait for molecular confirmation before initiating leukemia-specific treatment"
+        },
+        {
+          "id": "B",
+          "text": "Begin therapeutic anticoagulation to prevent all microthrombi"
+        },
+        {
+          "id": "C",
+          "text": "Start all-trans retinoic acid immediately on suspicion, provide urgent cryoprecipitate/platelet/plasma support to targets, and avoid invasive procedures while coagulopathy is active"
+        },
+        {
+          "id": "D",
+          "text": "Administer tranexamic acid routinely as the only hemostatic intervention"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Suspected APL is a hematologic emergency because early death is often due to severe coagulopathy. Start ATRA immediately without waiting for molecular confirmation, correct fibrinogen and platelet deficits with cryoprecipitate/fibrinogen and platelet support, use plasma as indicated, monitor coagulation frequently, and avoid invasive procedures while coagulopathy is active.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "ATRA must begin immediately when APL is suspected; waiting for PML-RARA confirmation risks fatal hemorrhage."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Routine anticoagulation is not recommended and may worsen active consumptive bleeding."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Routine antifibrinolytic therapy is not recommended outside trials and does not replace ATRA or targeted component support."
+          }
+        ]
+      },
+      "clinicalPearl": "DIC management centers on treating the trigger; tailor component replacement to bleeding and procedural risk.",
+      "references": [
+        {
+          "title": "Management of acute promyelocytic leukemia: updated recommendations from an expert panel of the European LeukemiaNet",
+          "organization": "European LeukemiaNet",
+          "year": 2019,
+          "url": "https://doi.org/10.1182/blood-2019-01-894980"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "Acute promyelocytic leukemia with DIC",
+        "difficulty": "hard",
+        "clinicalJudgment": "Identify APL-associated DIC as a time-critical hemorrhagic emergency and prioritize immediate differentiation therapy and hemostatic support.",
+        "learningObjective": "Recognize suspected APL with consumptive coagulopathy and initiate ATRA immediately with urgent targeted component support, frequent coagulation monitoring, and avoidance of invasive procedures."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft",
+      "pearl": "Suspected APL is an emergency: start ATRA immediately and aggressively support fibrinogen and platelet targets while avoiding invasive procedures."
+    },
+    {
+      "questionId": "CCRN-ADULT-0227",
+      "number": 227,
+      "title": "Hepatorenal syndrome-associated acute kidney injury",
+      "stem": "A patient with decompensated cirrhosis and ascites develops rising creatinine and oliguria despite treatment of infection and adequate volume resuscitation. There is no shock, nephrotoxic exposure, urinary obstruction, or evidence of another primary renal cause. Which therapy should the nurse anticipate after HRS-AKI is established?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Resume high-dose diuretics and restrict all albumin"
+        },
+        {
+          "id": "B",
+          "text": "Initiate terlipressin with carefully titrated 20%–25% albumin and monitor closely for ischemia and pulmonary edema"
+        },
+        {
+          "id": "C",
+          "text": "Start NSAIDs to improve renal blood flow"
+        },
+        {
+          "id": "D",
+          "text": "Delay vasoconstrictor therapy until creatinine doubles again"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "The presentation is consistent with HRS-AKI after exclusion of alternative causes and failure to improve with appropriate volume resuscitation. The 2024 ADQI-ICA consensus recommends prompt vasoconstrictor therapy, with terlipressin as first-line when appropriate, combined with 20%–25% albumin and close volume/respiratory monitoring. Liver-transplant evaluation is central to definitive care.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Diuretics and fluid restriction do not treat HRS-AKI and can worsen effective arterial underfilling; albumin is used with vasoconstrictor therapy but must be adjusted to volume status."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "NSAIDs impair renal perfusion and can worsen kidney injury in cirrhosis."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Delaying therapy after HRS-AKI is established risks progression; prompt treatment is recommended."
+          }
+        ]
+      },
+      "clinicalPearl": "Acute variceal bleeding requires early vasoactive therapy, antibiotics, careful resuscitation, and urgent endoscopic control.",
+      "references": [
+        {
+          "title": "Acute kidney injury in patients with cirrhosis: Acute Disease Quality Initiative (ADQI) and International Club of Ascites (ICA) joint multidisciplinary consensus meeting",
+          "organization": "ADQI/International Club of Ascites",
+          "year": 2024,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11193657/"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "Hepatorenal syndrome-associated acute kidney injury",
+        "difficulty": "hard",
+        "clinicalJudgment": "Differentiate HRS-AKI from alternative AKI causes in cirrhosis and prioritize vasoconstrictor therapy while avoiding albumin-related volume overload.",
+        "learningObjective": "Recognize HRS-AKI after cirrhosis with ascites and lack of response to adequate volume resuscitation, and anticipate prompt terlipressin plus carefully titrated albumin with transplant evaluation."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft",
+      "pearl": "Once HRS-AKI is established, initiate terlipressin plus carefully titrated concentrated albumin and monitor for respiratory/ischemic complications."
+    },
+    {
+      "questionId": "CCRN-ADULT-0228",
+      "number": 228,
+      "title": "Acute pancreatitis with severe symptomatic hypocalcemia",
+      "stem": "A patient with severe acute pancreatitis develops perioral tingling, carpopedal spasm, QTc prolongation, and ionized calcium of 0.78 mmol/L. Which intervention should the nurse anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Administer IV calcium gluconate with cardiac monitoring and reassess ionized calcium while treating the pancreatitis"
+        },
+        {
+          "id": "B",
+          "text": "Give phosphate supplementation to correct the calcium level"
+        },
+        {
+          "id": "C",
+          "text": "Withhold calcium because hypocalcemia is expected in pancreatitis"
+        },
+        {
+          "id": "D",
+          "text": "Administer a loop diuretic to increase serum calcium"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Severe symptomatic hypocalcemia with tetany and QT prolongation requires prompt IV calcium replacement with continuous cardiac monitoring and serial ionized-calcium reassessment. Treat the underlying pancreatitis and assess magnesium, phosphate, and renal function; calcium replacement is not routine for asymptomatic mild hypocalcemia.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Phosphate administration can worsen hypocalcemia and is not treatment for the symptomatic calcium deficit."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Although mild hypocalcemia can accompany pancreatitis, tetany and QT prolongation with ionized calcium 0.78 mmol/L indicate a dangerous symptomatic emergency."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Loop diuretics increase urinary calcium loss and can worsen hypocalcemia."
+          }
+        ]
+      },
+      "clinicalPearl": "In severe pancreatitis, monitor closely for acute lung injury and reassess fluid balance as respiratory status changes.",
+      "references": [
+        {
+          "title": "American College of Gastroenterology Guidelines: Management of Acute Pancreatitis",
+          "organization": "American College of Gastroenterology",
+          "year": 2024,
+          "url": "https://doi.org/10.1136/gutjnl-2024-333043"
+        },
+        {
+          "title": "Hypocalcemia",
+          "organization": "Endotext/NCBI Bookshelf",
+          "year": 2026,
+          "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK344077/"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "Acute pancreatitis with severe symptomatic hypocalcemia",
+        "difficulty": "hard",
+        "clinicalJudgment": "Distinguish asymptomatic biochemical hypocalcemia from severe symptomatic hypocalcemia and prioritize IV replacement when cardiac or neuromuscular manifestations occur.",
+        "learningObjective": "Recognize severe symptomatic hypocalcemia during acute pancreatitis from tetany, QT prolongation, and low ionized calcium, and initiate monitored IV calcium replacement while assessing associated electrolyte abnormalities."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft",
+      "pearl": "In acute pancreatitis, treat severe symptomatic hypocalcemia with IV calcium and cardiac monitoring; do not routinely replace mild asymptomatic reductions."
+    },
+    {
+      "questionId": "CCRN-ADULT-0229",
+      "number": 229,
+      "title": "Acute lower GI hemorrhage with hemodynamic instability",
+      "stem": "A patient develops repeated large-volume hematochezia, tachycardia, and hypotension despite initial crystalloid. CT angiography demonstrates active colonic contrast extravasation. Which intervention should the team anticipate next?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Urgent interventional radiology evaluation for catheter angiography and possible embolization while resuscitation continues."
+        },
+        {
+          "id": "B",
+          "text": "Urgent bowel preparation followed by immediate colonoscopy before stabilizing the circulation."
+        },
+        {
+          "id": "C",
+          "text": "Administer tranexamic acid routinely and defer further localization."
+        },
+        {
+          "id": "D",
+          "text": "Observe for spontaneous cessation because lower GI bleeding is usually self-limited."
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "With ongoing hemodynamically significant lower GI bleeding and active extravasation on CT angiography, prompt interventional radiology assessment for catheter angiography and possible embolization is appropriate while resuscitation and blood-product support continue.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Urgent colonoscopy has not shown improved key outcomes for most hospitalized lower GI bleeding patients and bowel preparation may delay treatment in an unstable patient with active CTA extravasation."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Routine tranexamic acid is not recommended for acute lower GI bleeding and may increase thromboembolic harm without proven benefit."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Persistent hypotension and active extravasation indicate ongoing significant hemorrhage; observation alone delays definitive hemostasis."
+          }
+        ]
+      },
+      "clinicalPearl": "In severe ongoing lower GI bleeding, CTA can localize active hemorrhage and guide prompt interventional radiology; routine urgent colonoscopy is not required for every inpatient.",
+      "references": [
+        {
+          "title": "Management of Patients With Acute Lower Gastrointestinal Bleeding: An Updated ACG Guideline",
+          "organization": "American College of Gastroenterology",
+          "year": 2023,
+          "url": "https://doi.org/10.14309/ajg.0000000000002130"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "Severe acute lower gastrointestinal bleeding and CTA-directed intervention",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
+        "learningObjective": "Prioritize resuscitation and CTA-directed interventional radiology for severe lower GI bleeding with active extravasation."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0230",
+      "number": 230,
+      "title": "Uremic encephalopathy requiring urgent dialysis",
+      "stem": "A patient with advanced kidney failure develops progressive confusion, asterixis, myoclonus, and a pericardial friction rub. BUN is markedly elevated, and there is no alternative neurologic explanation. Which intervention should the nurse anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Treat with oral iron and reassess cognition in one week"
+        },
+        {
+          "id": "B",
+          "text": "Administer a loop diuretic as the sole treatment for encephalopathy"
+        },
+        {
+          "id": "C",
+          "text": "Arrange urgent renal replacement therapy with nephrology; use a modality appropriate to hemodynamic status and monitor for dialysis-related neurologic shifts"
+        },
+        {
+          "id": "D",
+          "text": "Restrict protein only and defer dialysis until creatinine reaches a fixed value"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Uremic encephalopathy and uremic pericarditis are serious symptomatic uremic complications and are indications for urgent renal replacement therapy. Coordinate nephrology and critical-care management; choose CRRT or a gentler modality when hemodynamic instability or neurologic risk makes rapid intermittent dialysis poorly tolerated.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Iron replacement does not treat uremic toxin accumulation or encephalopathy."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Diuretics do not clear uremic toxins and cannot substitute for dialysis when symptomatic uremia is present."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Dialysis decisions are based on symptoms and refractory complications, not a fixed creatinine threshold; dietary restriction alone is inadequate."
+          }
+        ]
+      },
+      "clinicalPearl": "Uremic pericarditis generally calls for dialysis initiation or intensification and surveillance for tamponade.",
+      "references": [
+        {
+          "title": "Renal replacement therapy in an intensive care unit: guidelines from the SRLF-GFRUP consensus conference",
+          "organization": "French Society of Intensive Care Medicine",
+          "year": 2025,
+          "url": "https://doi.org/10.1186/s13613-025-01517-0"
+        },
+        {
+          "title": "KDIGO Clinical Practice Guideline for Acute Kidney Injury",
+          "organization": "Kidney Disease: Improving Global Outcomes",
+          "year": 2012,
+          "url": "https://kdigo.org/guidelines/acute-kidney-injury/"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "Uremic encephalopathy and symptomatic uremia",
+        "difficulty": "hard",
+        "clinicalJudgment": "Identify symptomatic uremia as an urgent dialysis indication and select a renal-replacement modality that accounts for hemodynamic and neurologic stability.",
+        "learningObjective": "Recognize uremic encephalopathy from progressive cognitive change, asterixis, or myoclonus in advanced kidney failure and arrange urgent renal replacement therapy based on symptoms and hemodynamic status."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft",
+      "pearl": "Uremic encephalopathy and pericarditis are clinical indications for urgent dialysis; do not wait for a numeric creatinine threshold."
+    },
+    {
+      "questionId": "CCRN-ADULT-0231",
+      "number": 231,
+      "title": "Acute kidney injury with severe metabolic acidosis",
+      "stem": "A patient with oliguric AKI has potassium 6.8 mEq/L, pH 7.08, pulmonary edema, and worsening ECG changes despite initial temporizing therapy. Which intervention should the team anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Continue observation because creatinine may improve spontaneously"
+        },
+        {
+          "id": "B",
+          "text": "Urgent renal replacement therapy while continuing immediate stabilization of hyperkalemia and cardiopulmonary status."
+        },
+        {
+          "id": "C",
+          "text": "Administer potassium-containing IV fluids"
+        },
+        {
+          "id": "D",
+          "text": "Use a loop diuretic as the only response despite refractory pulmonary edema and hyperkalemia"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Refractory hyperkalemia with ECG changes, severe metabolic acidosis, and fluid overload are urgent indications for renal replacement therapy. Temporizing therapies protect the patient while dialysis is arranged but do not remove total-body potassium.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Waiting is unsafe with refractory ECG changes, acidosis, and pulmonary edema."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Potassium administration worsens life-threatening hyperkalemia."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "A diuretic may be considered in selected patients but cannot replace urgent dialysis for refractory complications."
+          }
+        ]
+      },
+      "clinicalPearl": "Refractory hyperkalemia, severe acidosis, and pulmonary edema in AKI are urgent dialysis indications.",
+      "references": [
+        {
+          "url": "https://kdigo.org/guidelines/acute-kidney-injury/",
+          "title": "KDIGO Clinical Practice Guideline for Acute Kidney Injury",
+          "organization": "Kidney Disease: Improving Global Outcomes",
+          "year": 2012
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "AKI and renal replacement indications",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
+        "learningObjective": "Assess Acute kidney injury with severe metabolic acidosis through urine output, volume status, renal trends, medication exposure, and urgent complications; remove reversible causes, escalate renal-replacement indications, and monitor response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0232",
+      "number": 232,
+      "title": "Acute hemolysis with hyperkalemia after transfusion",
+      "stem": "During a transfusion, a patient develops fever, flank pain, hypotension, and dark urine. A repeat sample shows rapidly rising potassium with peaked T waves. What should occur immediately?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Slow the transfusion and recheck potassium in one hour"
+        },
+        {
+          "id": "B",
+          "text": "Stop the transfusion, initiate the acute reaction protocol, and treat the life-threatening hyperkalemia with continuous ECG monitoring."
+        },
+        {
+          "id": "C",
+          "text": "Flush remaining blood through the existing tubing"
+        },
+        {
+          "id": "D",
+          "text": "Treat fever only and continue the transfusion"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Suspected acute hemolytic transfusion reaction requires immediate cessation of the product and transfusion-service notification. Hemolysis can release potassium and precipitate lethal dysrhythmias; manage hyperkalemia urgently while supporting perfusion and renal function.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Even a slower rate continues exposure to incompatible blood and delays hyperkalemia treatment."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Flushing residual blood delivers more incompatible product and is unsafe."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Fever is not the only threat; the transfusion must stop and the hyperkalemia treated immediately."
+          }
+        ]
+      },
+      "clinicalPearl": "Stop a suspected hemolytic transfusion immediately and treat associated hyperkalemia as a cardiac emergency.",
+      "references": [
+        {
+          "url": "https://www.aabb.org/news-resources/resources/transfusion-reaction",
+          "title": "AABB Transfusion Reaction Resources",
+          "organization": "AABB",
+          "year": 2024
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "Transfusion complications",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
+        "learningObjective": "Evaluate Acute hemolysis with hyperkalemia after transfusion using serial electrolyte values, ECG, neurologic status, and renal function; prioritize immediate stabilization and controlled correction while preventing treatment-related shifts."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0233",
+      "number": 233,
+      "title": "Pressure injury with suspected deep tissue damage",
+      "stem": "An immobile critically ill patient has persistent deep maroon discoloration over the sacrum with intact skin and boggy tissue. Which nursing action is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Massage the area vigorously to restore circulation"
+        },
+        {
+          "id": "B",
+          "text": "Offload pressure immediately, document and stage the finding according to current pressure-injury definitions, and implement an individualized prevention and skin-surveillance plan."
+        },
+        {
+          "id": "C",
+          "text": "Apply a heating pad directly to the discolored tissue"
+        },
+        {
+          "id": "D",
+          "text": "Wait for skin breakdown before initiating pressure redistribution"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Persistent deep red, maroon, or purple discoloration with intact skin may indicate deep tissue pressure injury. Immediate pressure redistribution and careful assessment are essential; avoid massage and reassess surrounding skin and perfusion.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Massage can worsen tissue damage and is not recommended over pressure-injured tissue."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Direct heat can cause additional tissue injury, particularly in patients with impaired sensation or perfusion."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Pressure redistribution should begin immediately, not after tissue loss becomes visible."
+          }
+        ]
+      },
+      "clinicalPearl": "Deep tissue pressure injury can exist with intact skin; offload pressure and avoid massaging discolored tissue.",
+      "references": [
+        {
+          "title": "Prevention and Treatment of Pressure Ulcers/Injuries: Clinical Practice Guideline, Fourth Edition",
+          "organization": "National Pressure Injury Advisory Panel/European Pressure Ulcer Advisory Panel/Pan Pacific Pressure Injury Alliance",
+          "year": 2026,
+          "url": "https://www.internationalguideline.com/the-international-guideline"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "Pressure injury prevention and recognition",
+        "difficulty": "moderate",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
+        "learningObjective": "Assess Pressure injury with suspected deep tissue damage for tissue depth, progression, perfusion compromise, infection, and device or pressure contributors; implement protective measures and escalate threatened circulation or deep tissue injury."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0234",
+      "number": 234,
+      "title": "TACO after rapid blood-product administration",
+      "stem": "During rapid transfusion of multiple blood products, a patient develops acute dyspnea, hypertension, jugular venous distention, crackles, and elevated BNP. Which interpretation and response are most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Diagnose TRALI and give repeated fluid boluses"
+        },
+        {
+          "id": "B",
+          "text": "Continue transfusion because dyspnea is expected"
+        },
+        {
+          "id": "C",
+          "text": "Give hypotonic fluid to lower serum osmolality"
+        },
+        {
+          "id": "D",
+          "text": "Suspect transfusion-associated circulatory overload, stop or slow the transfusion as clinically indicated, support oxygenation, and treat hydrostatic volume overload."
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "TACO is hydrostatic pulmonary edema related to transfusion-associated circulatory overload. Hypertension, JVD, crackles, and elevated filling-pressure evidence support this diagnosis; provide respiratory support and diuresis when appropriate while notifying the transfusion service.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "The signs of hydrostatic overload favor TACO; fluid boluses worsen pulmonary edema."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "New dyspnea during transfusion is not expected and requires immediate evaluation and response."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Hypotonic fluid does not treat hydrostatic pulmonary edema and may worsen volume excess."
+          }
+        ]
+      },
+      "clinicalPearl": "Hypertension, JVD, and hydrostatic pulmonary edema during transfusion favor TACO; distinguish it from TRALI.",
+      "references": [
+        {
+          "title": "Revised International Surveillance Case Definition of Transfusion-Associated Circulatory Overload: A Classification Agreement Validation Study",
+          "organization": "International Society of Blood Transfusion/International Haemovigilance Network/AABB",
+          "year": 2019,
+          "url": "https://doi.org/10.1016/S2352-3026(19)30080-8"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "endocrine-hematology-gi-renal-integumentary",
+        "subtopic": "TACO during rapid massive transfusion",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
+        "learningObjective": "Recognize transfusion-associated circulatory overload during rapid multi-component transfusion and prioritize transfusion cessation, respiratory support, and volume management."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "endocrine-hematology-gi-renal-integumentary",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    }
+  ]
+}

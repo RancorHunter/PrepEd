@@ -1,5 +1,6 @@
 import { loadCmcQuestionBank } from "./cmc-question-adapter.js";
 import { loadBarkleyQuestionBank } from "./barkley-question-adapter.js";
+import { loadCcrnQuestionBank } from "./ccrn-question-adapter.js";
 
 export const CERTIFICATIONS = Object.freeze({
   "aanpcb-fnp-c": Object.freeze({
@@ -50,6 +51,9 @@ export const CERTIFICATIONS = Object.freeze({
     releaseStatuses: ["draft"],
     previewStatuses: ["draft"],
     loadQuestionBank: loadBarkleyQuestionBank
+  }),
+  "ccrn-adult-direct-care": Object.freeze({
+    id: "ccrn-adult-direct-care", productId: "aacn-ccrn-adult", name: "AACN CCRN Adult — Direct Care", shortName: "CCRN Adult", route: "./fnp.html?certification=ccrn-adult-direct-care", blueprintPath: "./data/ccrn/blueprint.json", bankPath: "./data/ccrn/questions.json", bankFormat: "ccrn-verified-json", releaseStatuses: ["evidence_based_verified", "release_approved"], previewStatuses: ["draft_needs_evidence_based_verification", "evidence_based_verified", "release_approved"], loadQuestionBank: loadCcrnQuestionBank
   })
 });
 

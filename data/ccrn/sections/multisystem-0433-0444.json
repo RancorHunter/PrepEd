@@ -1,0 +1,846 @@
+{
+  "sectionId": "multisystem",
+  "sectionLabel": "Multisystem",
+  "targetQuestions": 96,
+  "completedQuestions": 60,
+  "questionRange": {
+    "start": 433,
+    "end": 444
+  },
+  "questions": [
+    {
+      "questionId": "CCRN-ADULT-0433",
+      "number": 433,
+      "title": "Septic shock with peripheral hypoperfusion",
+      "stem": "A patient receiving norepinephrine for septic shock has a MAP of 68 mm Hg but worsening mottling, delayed capillary refill, and rising lactate. What is the best next step?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Stop vasopressors because MAP is above 65 mm Hg."
+        },
+        {
+          "id": "B",
+          "text": "Reassess the whole perfusion picture, cardiac output, volume responsiveness, and source control rather than relying on MAP alone."
+        },
+        {
+          "id": "C",
+          "text": "Treat the lactate number with bicarbonate without reassessing perfusion."
+        },
+        {
+          "id": "D",
+          "text": "Assume the mottling is benign if urine output is unchanged."
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "MAP is one target; persistent signs of hypoperfusion require reassessment of flow, volume status, cardiac function, and source control.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "A target MAP does not prove adequate tissue perfusion and does not justify abruptly stopping support."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Bicarbonate does not correct the cause of tissue hypoperfusion."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Mottling and delayed refill can signal ongoing circulatory compromise even before urine output changes."
+          }
+        ]
+      },
+      "clinicalPearl": "MAP is one target; persistent signs of hypoperfusion require reassessment of flow, volume status, cardiac function, and source control.",
+      "references": [
+        {
+          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+          "organization": "Society of Critical Care Medicine and European Society of Intensive Care Medicine",
+          "year": 2026,
+          "url": "https://www.survivingsepsis.org/guidelines-and-resources/surviving-sepsis-campaign-adult-guidelines"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "septic shock with peripheral hypoperfusion",
+        "difficulty": "hard",
+        "clinicalJudgment": "Assess tissue perfusion beyond the MAP target in septic shock",
+        "learningObjective": "Recognize persistent peripheral hypoperfusion despite an apparently adequate MAP and reassess cardiac output, volume responsiveness, vasopressor strategy, and infection source control rather than treating a single pressure target."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0434",
+      "number": 434,
+      "title": "Vasopressor extravasation",
+      "stem": "Norepinephrine infusing through a peripheral IV infiltrates and the site becomes pale, cool, and painful. What should the nurse do first?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Flush the IV rapidly to clear the medication."
+        },
+        {
+          "id": "B",
+          "text": "Apply a tight tourniquet proximal to the site."
+        },
+        {
+          "id": "C",
+          "text": "Remove the catheter immediately and apply ice."
+        },
+        {
+          "id": "D",
+          "text": "Stop the infusion, leave the catheter initially for aspiration/antidote per protocol, and establish alternate access."
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Stop delivery, follow extravasation protocol, aspirate through the catheter if indicated, administer prescribed antidote such as phentolamine, and obtain alternate access.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Flushing may drive more vasopressor into tissue and worsen ischemia."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "A tourniquet can worsen tissue ischemia and is not routine treatment."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Immediate removal may forfeit the opportunity to aspirate residual drug; warm compresses are generally preferred over ice for vasopressor extravasation."
+          }
+        ]
+      },
+      "clinicalPearl": "Stop delivery, follow extravasation protocol, aspirate through the catheter if indicated, administer prescribed antidote such as phentolamine, and obtain alternate access.",
+      "references": [
+        {
+          "title": "Association of Anaesthetists guidelines: safe vascular access 2025",
+          "organization": "Association of Anaesthetists",
+          "year": 2025,
+          "url": "https://doi.org/10.1111/anae.16727"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "vasopressor extravasation",
+        "difficulty": "hard",
+        "clinicalJudgment": "Manage peripheral vasopressor extravasation and prevent tissue injury",
+        "learningObjective": "Recognize peripheral norepinephrine extravasation, stop the infusion without flushing, retain the catheter initially for aspiration when feasible, activate the drug-specific antidote protocol, and establish alternate access."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0435",
+      "number": 435,
+      "title": "Acute right ventricular failure during ARDS ventilation",
+      "stem": "A patient with severe ARDS receiving high levels of PEEP develops new hypotension, rising central venous pressure, and reduced cardiac output. Echocardiography shows a dilated right ventricle with septal flattening. Which response should the team anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Increase PEEP further without reassessing lung mechanics or hemodynamics"
+        },
+        {
+          "id": "B",
+          "text": "Administer high-dose nitrates to reduce right-ventricular preload"
+        },
+        {
+          "id": "C",
+          "text": "Reassess PEEP, plateau pressure, oxygenation, ventilation, and acid-base status; reduce excessive intrathoracic pressure if appropriate while preserving lung-protective recruitment"
+        },
+        {
+          "id": "D",
+          "text": "Give a large empiric fluid bolus without assessing RV filling or volume responsiveness"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Severe lung injury, hypoxemia, hypercapnia, acidosis, and excessive intrathoracic pressure can increase pulmonary vascular resistance and strain the right ventricle. Reassess ventilator settings and lung mechanics, correct hypoxemia/hypercapnia/acidosis, avoid overdistension, and individualize PEEP while maintaining adequate recruitment. Assess RV preload and perfusion before giving fluid; neither indiscriminate volume nor abrupt PEEP withdrawal is appropriate.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Further PEEP without assessment may worsen overdistension, pulmonary vascular resistance, and RV afterload."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Nitrates can reduce preload and worsen RV filling in a patient with acute RV failure."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Excess fluid can worsen RV dilation and septal shift; volume should be individualized to measured filling and responsiveness."
+          }
+        ]
+      },
+      "clinicalPearl": "In ARDS, hypoxemia, hypercapnia, acidosis, and excessive PEEP can increase RV afterload; optimize gas exchange and avoid overdistension while individualizing PEEP and preload.",
+      "references": [
+        {
+          "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
+          "organization": "American Thoracic Society",
+          "year": 2024,
+          "url": "https://doi.org/10.1164/rccm.202311-2011ST"
+        },
+        {
+          "title": "2022 ESC/ERS Guidelines for the Diagnosis and Treatment of Pulmonary Hypertension",
+          "organization": "European Society of Cardiology / European Respiratory Society",
+          "year": 2022,
+          "url": "https://doi.org/10.1093/eurheartj/ehac237"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "RV failure from increased pulmonary vascular resistance during ARDS ventilation",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize ventilator-associated RV strain and adjust respiratory support without causing derecruitment",
+        "learningObjective": "Recognize RV failure during ARDS ventilation from rising CVP, reduced output, RV dilation, and septal flattening; reassess PEEP and gas exchange, avoid overdistension, and individualize preload."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0436",
+      "number": 436,
+      "title": "Cardiogenic shock and mechanical circulatory support",
+      "stem": "A patient with acute MI-related cardiogenic shock remains hypoperfused despite initial vasoactive therapy and revascularization. What is the most appropriate response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Continue escalating multiple vasopressors indefinitely without reassessment."
+        },
+        {
+          "id": "B",
+          "text": "Delay specialist consultation until multiorgan failure develops."
+        },
+        {
+          "id": "C",
+          "text": "Administer repeated empiric fluid boluses despite pulmonary edema."
+        },
+        {
+          "id": "D",
+          "text": "Escalate early to a multidisciplinary shock team to evaluate hemodynamics and suitability for temporary mechanical circulatory support."
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Selected patients may benefit from temporary mechanical support; decisions require individualized multidisciplinary assessment.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Indefinite vasoactive escalation without defining shock physiology can worsen injury and delay definitive support."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Early specialist involvement is important before irreversible organ injury."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Repeated fluid boluses can worsen pulmonary edema in cardiogenic shock."
+          }
+        ]
+      },
+      "clinicalPearl": "Selected patients may benefit from temporary mechanical support; decisions require individualized multidisciplinary assessment.",
+      "references": [
+        {
+          "title": "2025 Concise Clinical Guidance: An ACC Expert Consensus Statement on the Evaluation and Management of Cardiogenic Shock",
+          "organization": "American College of Cardiology",
+          "year": 2025,
+          "url": "https://doi.org/10.1016/j.jacc.2025.02.018"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "cardiogenic shock and mechanical circulatory support",
+        "difficulty": "hard",
+        "clinicalJudgment": "Escalate refractory cardiogenic shock for multidisciplinary mechanical support assessment",
+        "learningObjective": "Recognize persistent hypoperfusion despite initial revascularization and vasoactive therapy, activate a multidisciplinary shock team early, and assess hemodynamics and suitability for temporary mechanical circulatory support."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0437",
+      "number": 437,
+      "title": "Spinal cord ischemia after thoracic endovascular aortic repair",
+      "stem": "Several hours after thoracic endovascular aortic repair for descending aortic disease, a patient develops new bilateral leg weakness and decreased lower-extremity sensation. Blood pressure is 92/54 mm Hg. Which response is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lower mean arterial pressure to reduce stress on the aortic graft"
+        },
+        {
+          "id": "B",
+          "text": "Administer systemic thrombolysis for presumed spinal cord embolism"
+        },
+        {
+          "id": "C",
+          "text": "Wait for the next scheduled neurologic assessment because transient weakness is expected"
+        },
+        {
+          "id": "D",
+          "text": "Urgently notify the aortic/vascular team and support spinal cord perfusion with protocol-directed MAP augmentation and evaluation of cerebrospinal-fluid drainage"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "New lower-extremity weakness after TEVAR is concerning for spinal cord ischemia. Hypotension can reduce spinal cord perfusion pressure. Urgently notify the vascular/aortic team, maintain oxygenation and hemoglobin, augment MAP according to the institutional spinal-cord-protection protocol, and assess whether cerebrospinal-fluid drainage or other rescue measures are indicated. Do not delay for routine rounds.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Lowering MAP can further reduce spinal cord perfusion and worsen ischemic injury."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Systemic thrombolysis is not routine treatment for postoperative spinal cord ischemia and may cause catastrophic bleeding after aortic intervention."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "New neurologic deficits after TEVAR are time-sensitive and require immediate escalation."
+          }
+        ]
+      },
+      "clinicalPearl": "New leg weakness after TEVAR is spinal cord ischemia until proven otherwise; urgently escalate and restore spinal cord perfusion using the aortic team's rescue protocol.",
+      "references": [
+        {
+          "title": "2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease",
+          "organization": "American College of Cardiology / American Heart Association",
+          "year": 2022,
+          "url": "https://doi.org/10.1161/CIR.0000000000001106"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "Spinal cord ischemia after thoracic endovascular aortic repair",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize a time-critical neurologic complication after aortic repair and restore spinal cord perfusion",
+        "learningObjective": "Recognize new lower-extremity weakness after TEVAR as possible spinal cord ischemia and urgently coordinate MAP augmentation and evaluation for cerebrospinal-fluid drainage."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0438",
+      "number": 438,
+      "title": "Coronary no-reflow after primary PCI",
+      "stem": "After primary PCI for STEMI, the epicardial coronary artery appears patent with TIMI 3 flow, but the patient has persistent ST elevation, poor myocardial blush, and ongoing hypotension. Which complication should the team suspect and escalate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Coronary no-reflow from microvascular obstruction; alert the interventional team for intracoronary vasodilator and hemodynamic-support strategies"
+        },
+        {
+          "id": "B",
+          "text": "Successful reperfusion with no need for further assessment"
+        },
+        {
+          "id": "C",
+          "text": "A routine indication for systemic fibrinolysis after PCI"
+        },
+        {
+          "id": "D",
+          "text": "A benign post-procedure ECG change that requires no monitoring"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Coronary no-reflow is inadequate myocardial tissue perfusion despite restoration of epicardial vessel patency, often from microvascular obstruction, distal embolization, edema, or microvascular spasm. Promptly alert the interventional team, exclude mechanical epicardial obstruction, and anticipate operator-directed intracoronary arteriolar vasodilators and hemodynamic support to optimize coronary perfusion pressure.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "TIMI 3 epicardial flow does not guarantee myocardial tissue perfusion; poor blush and persistent ST elevation suggest no-reflow."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Systemic fibrinolysis is not routine treatment for no-reflow after successful PCI and creates substantial bleeding risk."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Persistent ST elevation, poor tissue blush, and hypotension indicate ongoing myocardial perfusion failure and require urgent treatment."
+          }
+        ]
+      },
+      "clinicalPearl": "No-reflow is microvascular failure despite epicardial patency; alert the interventional team, exclude mechanical obstruction, and anticipate intracoronary vasodilator and perfusion-support strategies.",
+      "references": [
+        {
+          "title": "2025 ACC/AHA Guideline for the Management of Patients With Acute Coronary Syndromes",
+          "organization": "American College of Cardiology / American Heart Association and partner societies",
+          "year": 2025,
+          "url": "https://doi.org/10.1161/CIR.0000000000001309"
+        },
+        {
+          "title": "SCAI Expert Consensus Statement on the Management of Patients With STEMI Referred for Primary PCI",
+          "organization": "Society for Cardiovascular Angiography and Interventions",
+          "year": 2024,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11624394/"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "Coronary no-reflow and microvascular obstruction after PCI",
+        "difficulty": "hard",
+        "clinicalJudgment": "Differentiate epicardial vessel patency from myocardial tissue reperfusion after PCI",
+        "learningObjective": "Recognize coronary no-reflow from persistent ischemia and poor myocardial blush despite epicardial patency and coordinate operator-directed intracoronary vasodilator and hemodynamic support."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0439",
+      "number": 439,
+      "title": "Acute pericardial tamponade",
+      "stem": "A patient after cardiac surgery develops hypotension, rising CVP, narrow pulse pressure, and diminished chest tube output. What should the nurse suspect?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cardiac tamponade from retained blood or clot and urgent surgical evaluation."
+        },
+        {
+          "id": "B",
+          "text": "Routine postoperative vasodilation."
+        },
+        {
+          "id": "C",
+          "text": "Hypovolemia as the only possible cause."
+        },
+        {
+          "id": "D",
+          "text": "Expected effects of analgesia."
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Postoperative tamponade is life-threatening and may require immediate surgical re-exploration; classic signs may be incomplete.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Vasodilation alone does not explain rising CVP and impaired filling pattern."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Hypovolemia usually lowers filling pressures; retained clot can cause regional tamponade even with low drain output."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Analgesia does not explain this hemodynamic pattern."
+          }
+        ]
+      },
+      "clinicalPearl": "Postoperative tamponade is life-threatening and may require immediate surgical re-exploration; classic signs may be incomplete.",
+      "references": [
+        {
+          "title": "2024 AHA/ACC guideline for perioperative cardiovascular management",
+          "organization": "AHA/ACC",
+          "year": 2024,
+          "url": "https://doi.org/10.1161/CIR.0000000000001285"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "acute pericardial tamponade",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize postoperative cardiac tamponade and activate urgent surgical evaluation",
+        "learningObjective": "Identify postoperative hypotension, rising CVP, narrow pulse pressure, and reduced chest-tube output as possible retained-blood tamponade and urgently escalate for surgical evaluation."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0440",
+      "number": 440,
+      "title": "Myocarditis with high-grade atrioventricular block",
+      "stem": "A patient with suspected acute myocarditis has elevated troponin and nonobstructive coronary arteries. The patient develops symptomatic complete atrioventricular block with presyncope and hypotension. Which action should the nurse anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Treat as uncomplicated viral illness and continue routine floor monitoring"
+        },
+        {
+          "id": "B",
+          "text": "Administer a rate-slowing beta blocker to suppress the ventricular response"
+        },
+        {
+          "id": "C",
+          "text": "Delay intervention until repeat troponin testing confirms myocardial injury"
+        },
+        {
+          "id": "D",
+          "text": "Prepare for urgent temporary pacing and monitored specialist evaluation for potentially fulminant myocarditis"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Myocarditis can involve the conduction system and cause high-grade AV block, ventricular arrhythmias, and rapidly progressive hemodynamic compromise. Symptomatic complete block with hypotension requires urgent pacing readiness and specialist cardiac evaluation. Assess for fulminant myocarditis and the need for advanced support or endomyocardial biopsy based on the clinical course.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Symptomatic complete AV block and hypotension are life-threatening and require immediate monitored intervention."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Rate-slowing medication can worsen bradycardia and conduction block."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Treatment is guided by the clinical instability and ECG findings; repeat troponin should not delay pacing or escalation."
+          }
+        ]
+      },
+      "clinicalPearl": "Myocarditis can cause high-grade AV block; symptomatic complete block with hypotension requires urgent pacing readiness and specialist escalation.",
+      "references": [
+        {
+          "title": "2024 ACC Expert Consensus Decision Pathway on Strategies and Criteria for the Diagnosis and Management of Myocarditis",
+          "organization": "American College of Cardiology",
+          "year": 2024,
+          "url": "https://doi.org/10.1016/j.jacc.2024.10.080"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "High-grade conduction block in acute myocarditis",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize myocarditis-related conduction-system involvement and prioritize pacing in unstable high-grade AV block",
+        "learningObjective": "Recognize symptomatic complete AV block in suspected myocarditis as a time-critical complication and prepare for temporary pacing and urgent specialist evaluation."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0441",
+      "number": 441,
+      "title": "Acute pulmonary embolism and anticoagulation",
+      "stem": "A hemodynamically stable patient has imaging-confirmed acute pulmonary embolism and no contraindication to anticoagulation. What is the usual immediate treatment approach?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Initiate therapeutic anticoagulation promptly and assess risk for deterioration."
+        },
+        {
+          "id": "B",
+          "text": "Withhold anticoagulation until repeat imaging in 48 hours."
+        },
+        {
+          "id": "C",
+          "text": "Give systemic thrombolysis to every patient with PE."
+        },
+        {
+          "id": "D",
+          "text": "Use an inferior vena cava filter instead of anticoagulation as first-line therapy."
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Therapeutic anticoagulation is foundational treatment for acute PE when not contraindicated; intensity and setting depend on risk.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Delaying anticoagulation exposes the patient to clot progression and recurrence."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Systemic thrombolysis is reserved for selected high-risk situations because of bleeding risk."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "IVC filters are generally reserved for selected patients unable to receive anticoagulation or with recurrence despite appropriate therapy."
+          }
+        ]
+      },
+      "clinicalPearl": "Therapeutic anticoagulation is foundational treatment for acute PE when not contraindicated; intensity and setting depend on risk.",
+      "references": [
+        {
+          "title": "2026 AHA/ACC multisociety guideline for acute pulmonary embolism",
+          "organization": "AHA/ACC",
+          "year": 2026,
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001415"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "acute pulmonary embolism and anticoagulation",
+        "difficulty": "hard",
+        "clinicalJudgment": "Initiate anticoagulation for acute pulmonary embolism when not contraindicated",
+        "learningObjective": "Recognize confirmed acute PE in a hemodynamically stable patient and anticipate prompt therapeutic anticoagulation with risk-based monitoring for deterioration."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0442",
+      "number": 442,
+      "title": "Acute ischemic stroke and blood pressure",
+      "stem": "A patient with acute ischemic stroke is not receiving thrombolysis or thrombectomy and has BP 196/108 mm Hg. Which approach is generally appropriate absent another hypertensive emergency?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rapidly lower systolic pressure below 120 mm Hg."
+        },
+        {
+          "id": "B",
+          "text": "Give a vasopressor to raise BP further."
+        },
+        {
+          "id": "C",
+          "text": "Administer thrombolytic therapy solely because the BP is elevated."
+        },
+        {
+          "id": "D",
+          "text": "Avoid routine acute BP reduction unless pressure exceeds the recommended threshold or another indication exists; monitor closely."
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "In patients not receiving reperfusion therapy, permissive hypertension is generally used unless BP is markedly elevated or another urgent indication exists.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Rapid reduction can compromise perfusion to ischemic penumbra."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Further elevation is not indicated without a specific perfusion strategy."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Blood pressure alone is not an indication for thrombolysis."
+          }
+        ]
+      },
+      "clinicalPearl": "In patients not receiving reperfusion therapy, permissive hypertension is generally used unless BP is markedly elevated or another urgent indication exists.",
+      "references": [
+        {
+          "title": "2026 AHA/ASA guideline for early management of acute ischemic stroke",
+          "organization": "AHA/ASA",
+          "year": 2026,
+          "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "acute ischemic stroke and blood pressure",
+        "difficulty": "hard",
+        "clinicalJudgment": "Use permissive hypertension appropriately in acute ischemic stroke",
+        "learningObjective": "Recognize that a patient not receiving reperfusion therapy and below the usual severe-hypertension threshold generally should not undergo routine acute BP reduction absent another urgent indication."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0443",
+      "number": 443,
+      "title": "Stable new-onset atrial fibrillation during sepsis",
+      "stem": "A patient being treated for sepsis develops new atrial fibrillation with a ventricular rate of 148 beats/min. Mean arterial pressure remains 72 mm Hg on an unchanged low-dose norepinephrine infusion, and there is no ischemic chest pain or new organ hypoperfusion. Which approach is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Perform immediate synchronized cardioversion in every patient with new AF during sepsis"
+        },
+        {
+          "id": "B",
+          "text": "Give a long-acting oral beta blocker before evaluating sepsis severity or perfusion"
+        },
+        {
+          "id": "C",
+          "text": "Start therapeutic anticoagulation automatically without assessing duration or bleeding risk"
+        },
+        {
+          "id": "D",
+          "text": "Treat sepsis-related triggers and correct hypoxemia, electrolyte abnormalities, and volume/perfusion problems; use individualized rate control if AF remains clinically significant"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "When the patient is not hemodynamically unstable, new AF during sepsis should prompt evaluation and treatment of reversible triggers, including infection, hypoxemia, electrolyte disturbance, pain, and catecholamine stress. If rate control remains necessary, select therapy based on ventricular function and hemodynamics, often favoring a titratable short-acting strategy in the ICU. Synchronized cardioversion is reserved for AF causing instability; anticoagulation is individualized.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Immediate cardioversion is indicated when AF is causing hemodynamic instability, not automatically for every stable patient with sepsis-associated AF."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Long-acting oral therapy may be poorly titratable and can worsen hypotension; address the underlying sepsis and assess hemodynamics first."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Anticoagulation decisions require assessment of AF duration, stroke risk, bleeding risk, and the acute critical-care context."
+          }
+        ]
+      },
+      "clinicalPearl": "In stable sepsis-associated AF, treat the underlying triggers and individualize rate control; reserve synchronized cardioversion for rhythm-related instability.",
+      "references": [
+        {
+          "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
+          "organization": "American College of Cardiology / American Heart Association and partner societies",
+          "year": 2023,
+          "url": "https://doi.org/10.1161/CIR.0000000000001193"
+        },
+        {
+          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+          "organization": "Society of Critical Care Medicine / European Society of Intensive Care Medicine",
+          "year": 2026,
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "Stable new-onset atrial fibrillation during sepsis",
+        "difficulty": "hard",
+        "clinicalJudgment": "Distinguish stable sepsis-associated AF from rhythm-caused hemodynamic instability",
+        "learningObjective": "In stable sepsis-associated AF, identify and treat reversible triggers, use individualized titratable rate control if needed, and reserve synchronized cardioversion for instability caused by the rhythm."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0444",
+      "number": 444,
+      "title": "Refractory in-hospital cardiac arrest and ECPR activation",
+      "stem": "A previously independent patient has a witnessed in-hospital ventricular fibrillation arrest from a potentially reversible acute coronary event. High-quality CPR and standard ACLS have not achieved sustained return of spontaneous circulation, the no-flow interval was minimal, and an experienced ECPR team is immediately available. Which action should the team consider?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Activate the institutional ECPR/VA-ECMO pathway for eligibility assessment while continuing high-quality CPR and standard resuscitation"
+        },
+        {
+          "id": "B",
+          "text": "Stop CPR and transport the patient without ongoing resuscitation"
+        },
+        {
+          "id": "C",
+          "text": "Wait until spontaneous circulation returns before contacting the ECMO team"
+        },
+        {
+          "id": "D",
+          "text": "Continue conventional resuscitation indefinitely without reassessing candidacy for advanced support"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "ECPR may be considered for carefully selected patients with refractory cardiac arrest when a potentially reversible cause, short no-flow interval, appropriate patient selection, and an experienced system are present. Activate the ECPR team early while maintaining high-quality CPR and standard ACLS; the decision is protocol- and resource-dependent and is not appropriate for every arrest.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Stopping CPR during transport without an established ECPR pathway interrupts life-sustaining resuscitation."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "ECPR cannulation and team mobilization are time-sensitive; consultation should occur during ongoing resuscitation when criteria are met."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Conventional ACLS should continue, but selected refractory arrests may benefit from early ECPR assessment rather than indefinite repetition without reassessment."
+          }
+        ]
+      },
+      "clinicalPearl": "ECPR is a rescue option for selected refractory arrests with reversible causes and an experienced system; activate the pathway early while continuing high-quality CPR.",
+      "references": [
+        {
+          "title": "Part 9: Adult Advanced Life Support: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care",
+          "organization": "American Heart Association",
+          "year": 2025,
+          "url": "https://doi.org/10.1161/CIR.0000000000001360"
+        },
+        {
+          "title": "Part 4: Systems of Care: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care",
+          "organization": "American Heart Association",
+          "year": 2025,
+          "url": "https://doi.org/10.1161/CIR.0000000000001378"
+        },
+        {
+          "title": "Extracorporeal Cardiopulmonary Resuscitation in Adults: Interim Guideline Consensus Statement From the Extracorporeal Life Support Organization",
+          "organization": "Extracorporeal Life Support Organization",
+          "year": 2021,
+          "url": "https://doi.org/10.1097/MAT.0000000000001344"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "Extracorporeal CPR for selected refractory in-hospital cardiac arrest",
+        "difficulty": "hard",
+        "clinicalJudgment": "Identify selected refractory arrest patients who may benefit from ECPR while maintaining conventional resuscitation",
+        "learningObjective": "Recognize a potentially reversible refractory in-hospital cardiac arrest with minimal no-flow time and an experienced ECPR system as a reason to activate ECPR assessment during ongoing high-quality CPR."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "multisystem",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    }
+  ]
+}

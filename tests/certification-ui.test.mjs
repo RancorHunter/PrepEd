@@ -2,12 +2,13 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 
-test("the shared certification selector exposes all four separate PrepEd options",async()=>{
+test("the shared certification selector exposes all five separate PrepEd options",async()=>{
   const html=await readFile(new URL("../fnp.html",import.meta.url),"utf8");
   assert.match(html,/<option value="aanpcb-fnp-c">AANPCB FNP-C<\/option>/);
   assert.match(html,/<option value="ancc-fnp-bc">ANCC FNP-BC<\/option>/);
   assert.match(html,/<option value="barkley-prep">Barkley Prep<\/option>/);
   assert.match(html,/<option value="cmc">AACN CMC<\/option>/);
+  assert.match(html,/<option value="ccrn-adult-direct-care">AACN CCRN Adult — Direct Care<\/option>/);
   const modes=[...html.matchAll(/data-mode="([^"]+)"/g)].map(match=>match[1]);
   assert.deepEqual(modes,["daily","quick","timed","missed","weakest","custom","level","mock","concept"]);
   assert.match(html,/id="reviewBookmarks"/);
@@ -31,7 +32,8 @@ test("the shared certification selector exposes all four separate PrepEd options
 test("the shared runtime loads Barkley separately and scopes learner state",async()=>{
   const app=await readFile(new URL("../js/fnp-app.js",import.meta.url),"utf8");
   assert.ok(app.includes("if(config.blueprintPath)state.blueprints[config.id]=await jsonFile(config.blueprintPath);"));
-  assert.ok(app.includes("if(config.id===state.examId&&config.loadQuestionBank)state.banks[config.id]=await config.loadQuestionBank();"));
+  assert.ok(app.includes('config.id==="ccrn-adult-direct-care"?await config.loadQuestionBank({reviewStatuses:statusesFor(config.id)}):await config.loadQuestionBank()'));
+  assert.ok(app.includes("if(config.id===state.examId&&config.loadQuestionBank)state.banks[config.id]=config.id===\"ccrn-adult-direct-care\"?await config.loadQuestionBank({reviewStatuses:statusesFor(config.id)}):await config.loadQuestionBank();"));
   assert.match(app,/barkleySubjectCategories/);
   assert.match(app,/Mock Exam · 100 Questions/);
   assert.match(app,/activeSessionKey\(state\.examId,scope\)/);

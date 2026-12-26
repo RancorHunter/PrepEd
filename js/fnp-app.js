@@ -1,6 +1,6 @@
 import { filterQuestions, shuffle, scoreAttempt, mappingKeyForCertification } from "./question-engine.js";
 import { getCertification, listCertifications } from "./certification-registry.js";
-import { buildMockExam, buildProportionalMockExam, scoreMockExam } from "./exam-engine.js";
+import { buildMockExam, buildProportionalMockExam, scoreMockExam, shouldRevealAnswer } from "./exam-engine.js";
 import { getBookmarkedQuestionIds, getProgressSummary, recordAttempt, setBookmarked, recordSessionResult, getExamHistory } from "./progress.js";
 import { readStored, writeStored, removeStored } from "./storage.js";
 import { getBarkleySubjectCategories } from "./barkley-subjects.js";
@@ -37,7 +37,7 @@ async function loadBank() {
     state.banks["ancc-fnp-bc"]=state.banks["aanpcb-fnp-c"];
     await Promise.all(listCertifications().map(async config=>{
       if(config.blueprintPath)state.blueprints[config.id]=await jsonFile(config.blueprintPath);
-      if(config.id===state.examId&&config.loadQuestionBank)state.banks[config.id]=await config.loadQuestionBank();
+      if(config.id===state.examId&&config.loadQuestionBank)state.banks[config.id]=config.id==="ccrn-adult-direct-care"?await config.loadQuestionBank({reviewStatuses:statusesFor(config.id)}):await config.loadQuestionBank();
     }));
     state.questions=state.banks[state.examId]||[];
     populateSubjectBrowser();updateMetrics();renderProgress();
@@ -75,8 +75,8 @@ function showSubjectDetail(subject){
 function populateSubjectBrowser(){
   const container=$("categories");container.replaceChildren();subjectProgressNodes.clear();
   const subject=$("customSubject");while(subject.options&&subject.options.length>1)subject.remove(1);
-  const isCmc=state.examId==="cmc",isBarkley=state.examId==="barkley-prep";
-  const categories=isCmc?state.blueprints.cmc.domains.map(domain=>({id:domain.id,label:domain.label})):isBarkley?barkleySubjectCategories():state.metadata.categories;
+  const isCmc=state.examId==="cmc",isBarkley=state.examId==="barkley-prep",isCcrn=state.examId==="ccrn-adult-direct-care";
+  const categories=isCmc||isCcrn?state.blueprints[state.examId].domains.map(domain=>({id:domain.id,label:domain.label})):isBarkley?barkleySubjectCategories():state.metadata.categories;
   categories.forEach(category=>{
     const row=document.createElement("button");row.type="button";row.className="cat";row.dataset.subjectId=category.id;
     row.setAttribute("aria-label","Open "+category.label+" subject");
@@ -197,7 +197,7 @@ function startMode(mode) {
 }
 function renderQuestion(){
   const item=state.session[state.index]; if(!item)return;
-  const question=item.question; state.selected=state.responses[question.questionId]??null; state.submitted=state.reviewMode||Object.hasOwn(state.responses,question.questionId);
+  const question=item.question; state.selected=state.responses[question.questionId]??null; state.submitted=state.reviewMode||Object.hasOwn(state.responses,question.questionId); const revealAnswer=shouldRevealAnswer({isMockExam:Boolean(state.mock),reviewMode:state.reviewMode,submitted:state.submitted});
   $("modePill").textContent=state.mode+(item.scoring==="simulated-pretest"?" · SIMULATED PRETEST":"");
   $("qMeta").textContent=question.taxonomy.subjectId+" · "+question.taxonomy.subtopic+" · "+question.taxonomy.difficulty;
   $("position").textContent=(state.index+1)+" / "+state.session.length;
@@ -210,15 +210,15 @@ function renderQuestion(){
     const button=document.createElement("button");button.className="option";button.dataset.optionId=option.id;
     button.textContent=label+". "+option.text;
     if(state.selected===option.id)button.classList.add("selected");
-    if(state.submitted){button.disabled=true;if(!state.mock||state.reviewMode){if(option.id===question.correctOptionId)button.classList.add("correct");else if(option.id===state.selected)button.classList.add("wrong");}}
+    if(state.submitted){button.disabled=true;if(revealAnswer){if(option.id===question.correctOptionId)button.classList.add("correct");else if(option.id===state.selected)button.classList.add("wrong");}}
     button.addEventListener("click",()=>{if(state.submitted)return;state.selected=option.id;document.querySelectorAll(".option").forEach(x=>x.classList.toggle("selected",x===button));saveActiveSession();});
     $("options").append(button);
   });
   const bookmarked=getBookmarkedQuestionIds(state.examId).includes(question.questionId);$("bookmark").textContent=bookmarked?"★ Bookmarked":"☆ Bookmark";
   $("previous").disabled=state.index===0;$("submit").hidden=state.reviewMode||state.submitted;$("next").hidden=false;
   $("next").textContent=state.reviewMode?(state.index===state.session.length-1?"Finish review":"Next review"):(state.index===state.session.length-1?"Finish session":state.submitted?"Next":"Skip");
-  $("feedback").classList.toggle("show",(!state.mock||state.reviewMode)&&state.submitted);
-  if((!state.mock||state.reviewMode)&&state.submitted)renderFeedback(question,state.selected);
+  $("feedback").classList.toggle("show",revealAnswer);
+  if(revealAnswer)renderFeedback(question,state.selected);
   saveActiveSession();
 }
 function renderFeedback(question,selected){
@@ -272,8 +272,8 @@ function finishSession(timeExpired=false){
 }
 function renderSubjectProgress(){
   const summary=getProgressSummary({examId:state.examId});
-  const categories=state.examId==="cmc"
-    ? (state.blueprints.cmc?.domains||[]).map(domain=>({id:domain.id,label:domain.label}))
+  const categories=state.examId==="cmc"||state.examId==="ccrn-adult-direct-care"
+    ? (state.blueprints[state.examId]?.domains||[]).map(domain=>({id:domain.id,label:domain.label}))
     : state.examId==="barkley-prep" ? barkleySubjectCategories() : (state.metadata?.categories||[]);
   for(const category of categories){
     const counter=subjectProgressNodes.get(category.id);
@@ -307,7 +307,7 @@ $("examSelect").addEventListener("change",async()=>{
   const config=getCertification(state.examId);
   try{
     if(config.blueprintPath&&!state.blueprints[state.examId])state.blueprints[state.examId]=await jsonFile(config.blueprintPath);
-    if(!state.banks[state.examId]&&config.loadQuestionBank)state.banks[state.examId]=await config.loadQuestionBank();
+    if(!state.banks[state.examId]&&config.loadQuestionBank)state.banks[state.examId]=config.id==="ccrn-adult-direct-care"?await config.loadQuestionBank({reviewStatuses:statusesFor(config.id)}):await config.loadQuestionBank();
     state.questions=state.banks[state.examId]||[];
     populateSubjectBrowser();updateMetrics();renderProgress();
   }catch(error){loadError=error;notice("The selected certification bank could not be loaded: "+error.message,"error");}
