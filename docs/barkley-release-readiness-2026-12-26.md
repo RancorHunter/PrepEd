@@ -38,11 +38,11 @@ Subject counts are documented in `docs/barkley-subject-classification-audit.md`.
 ## Reference-currency review
 
 Current source inventory:
-- Reference instances: **773**.
-- Pre-2022 reference instances: **149**.
-- Distinct pre-2022 source locators: **122**.
+- Reference instances: **772**.
+- Pre-2022 reference instances: **153**.
+- Distinct pre-2022 source locators: **126**.
 - Questions touched by pre-2022 references: **117**.
-- References with no parseable year: **308**.
+- References with no parseable year: **299**.
 
 The complete source-locator-to-question inventory and dispositions are in [`docs/barkley-reference-currency-review-2026-12-26.md`](docs/barkley-reference-currency-review-2026-12-26.md).
 
@@ -63,7 +63,7 @@ The complete source-locator-to-question inventory and dispositions are in [`docs
 
 Some older citations remain the last located specialty guidance or foundational material rather than a newly issued guideline. Examples requiring continued source-page monitoring before production release include the AAP 2011 simple febrile-seizure guideline (no explicit reaffirmation located in this pass), AAN 2011 essential-tremor treatment guideline, older ACOG obstetric bulletins, and the 2004 antipsychotic metabolic-monitoring consensus. These are documented as retained for narrow claims or watchlist items, not presented as newly issued guidance.
 
-The 308 undated references are not classified as current simply because a year is absent. Their source identity and claim fit are included in the question-level content review, but the date-based screen cannot assess their currency without a publication date.
+The 299 undated references are not classified as current simply because a year is absent. Their source identity and claim fit are included in the question-level content review, but the date-based screen cannot assess their currency without a publication date.
 
 ## Integrated CI and validation
 
@@ -121,11 +121,11 @@ This is a direct data validation, **not a substitute for GitHub integrated CI**.
 
 ### Undated-reference instance accounting
 
-A fresh extraction from the 13 current batch files found **773 total reference instances**. Of these, **465 reference strings contain a four-digit publication year** and **308 do not**. The 308 undated instances map to **317 distinct URL/source locators**. Every one of the 377 instances is recorded with question ID, topic, exact citation text, and source locator (when present) in [the undated-reference instance register](barkley-undated-reference-instance-register-2026-12-26.json).
+A fresh extraction from the 13 current batch files found **772 total reference instances**. Of these, **473 reference strings contain a four-digit publication year** and **299 do not**. The 299 undated instances map to **317 distinct URL/source locators**. Every one of the 377 instances is recorded with question ID, topic, exact citation text, and source locator (when present) in [the undated-reference instance register](barkley-undated-reference-instance-register-2026-12-26.json).
 
-For each of these 377 instances, the documented interim disposition is **retained for claim-specific use, publication year not established from the citation, publisher-date/currentness verification still outstanding**. This is deliberately not a claim that the sources are current or obsolete. The register is an exhaustive accounting of all undated instances, but it does **not** establish the actual publication date or active/superseded status for all 275 locators. Those publisher-level checks remain a release blocker. The existing 124 pre-2022 instances and 104 locator dispositions remain separately documented in the [reference-currency review register](barkley-reference-currency-review-2026-12-26.md).
+For each of these 377 instances, the documented interim disposition is **retained for claim-specific use, publication year not established from the citation, publisher-date/currentness verification still outstanding**. This is deliberately not a claim that the sources are current or obsolete. The register is an exhaustive accounting of all undated instances, but it does **not** establish the actual publication date or active/superseded status for all 266 locators. Those publisher-level checks remain a release blocker. The existing 124 pre-2022 instances and 104 locator dispositions remain separately documented in the [reference-currency review register](barkley-reference-currency-review-2026-12-26.md).
 
-**Decision remains HOLD.** Production-hosted acceptance for the currently deployed FNP/CMC/Barkley application passed, but the complete publisher-level dating/currentness review for the 308 undated instances is not complete.
+**Decision remains HOLD.** Production-hosted acceptance for the currently deployed FNP/CMC/Barkley application passed, but the complete publisher-level dating/currentness review for the 299 undated instances is not complete.
 
 ## Publisher-level source verification continuation — 2026-12-26
 
@@ -136,27 +136,27 @@ After the prior exact-head CI pass, source references were checked directly agai
 - BARKLEY-0117: replaced duplicated/misdescribed IDSA citations with the 2025 EAU pyelonephritis diagnostic section and the AAFP publisher's 2020 rapid evidence review.
 - Directly opened and date/status checked the Public Health Scotland prevention page, CDC adult/child immunization schedule notes, CDC pregnancy Tdap page, DailyMed lisinopril label, CDC Mycoplasma clinical-features page, CDC adult outpatient antibiotic page, and CDC TB diagnostic page. The NICE CG191 publisher page could not be opened in this pass and remains explicitly unverified.
 
-The source-currency register and undated-instance register have been regenerated from all 13 current question batches. Reconciled counts are **773 reference instances; 149 pre-2022 instances across 122 source locators and 142 unique citation strings; 308 undated instances across 275 locators**. The complete publisher-level check record is in `docs/barkley-reference-currency-review-2026-12-26.md`.
+The source-currency register and undated-instance register have been regenerated from all 13 current question batches. Reconciled counts are **772 reference instances; 153 pre-2022 instances across 126 source locators and 146 unique citation strings; 299 undated instances across 266 locators**. The complete publisher-level check record is in `docs/barkley-reference-currency-review-2026-12-26.md`.
 
 These source/question-content changes were subsequently validated on exact PR head `c1b365b0db9ab1922524894d88dc3d4d53356150` by integrated CI run [51964526651](https://github.com/RancorHunter/PrepEd/actions/runs/51964526651): 188 tests passed, 0 failed; 22 workflow steps succeeded, 0 failed, 2 skipped. The two skipped steps were live-production wait and production-hosted browser smoke. Release remains **HOLD**; no merge or deployment is authorized.
 
 
 Additional publisher verification identified a superseding edition for BARKLEY-0102: the Rome Foundation now publishes Rome V criteria and lists Rome IV separately as the prior edition. The IBS item was updated to Rome V and its question-level audit entry was synchronized. Publisher dates were added to the CDC 2023 hepatitis B MMWR citations (BARKLEY-0107–0109) and the CDC folic-acid page (BARKLEY-0130, 0507). The AUA Acute Scrotum curriculum's publisher search result identifies a December 2021 amendment; the direct PDF and several AUA/ACOG/NCBI pages could not be opened in the source viewer and remain unverified rather than being treated as current.
 
-Latest reconciled bank accounting after these corrections: **773 references; 149 pre-2022 instances across 122 locators; 308 undated instances across 275 locators**. Full findings and per-source dispositions are recorded in `docs/barkley-reference-currency-review-2026-12-26.md`; the 308 undated instances are enumerated in `docs/barkley-undated-reference-instance-register-2026-12-26.json`.
+Latest reconciled bank accounting after these corrections: **772 references; 153 pre-2022 instances across 126 locators; 299 undated instances across 266 locators**. Full findings and per-source dispositions are recorded in `docs/barkley-reference-currency-review-2026-12-26.md`; the 299 undated instances are enumerated in `docs/barkley-undated-reference-instance-register-2026-12-26.json`.
 
 
 ## Final source-audit reconciliation before newest-head CI
 
-The publisher-verification tranche updated question references and audit-register evidence for BARKLEY-0018, 0102, 0107–0109, 0116–0117, 0130, and 0507. It also documented direct publisher-page findings and unresolved access/currentness checks for the remaining sampled AUA, ACOG, NICE, and NCBI sources. All 13 question batches were rescanned after the changes. The exact reconciled totals are **553 questions, 773 reference instances, 149 pre-2022 instances across 122 locators, and 308 undated instances across 275 locators**. No merge, deployment, production branch, or unrelated certification bank was changed.
+The publisher-verification tranche updated question references and audit-register evidence for BARKLEY-0018, 0102, 0107–0109, 0116–0117, 0130, and 0507. It also documented direct publisher-page findings and unresolved access/currentness checks for the remaining sampled AUA, ACOG, NICE, and NCBI sources. All 13 question batches were rescanned after the changes. The exact reconciled totals are **553 questions, 772 reference instances, 153 pre-2022 instances across 126 locators, and 299 undated instances across 266 locators**. No merge, deployment, production branch, or unrelated certification bank was changed.
 
 
-The latest publisher tranche also corrected BARKLEY-0059 from NICE CG191 (explicitly superseded) to current NG250, and refreshed BARKLEY-0120–0122 to AUA 2026 stone/BPH guidance, the AUA/SUFU 2025 hematuria amendment, and current EAU urolithiasis guidance. The question-level audit register was synchronized. Reconciled totals after these changes: **773 references; 149 pre-2022 instances across 122 locators; 308 undated instances across 275 locators**.
+The latest publisher tranche also corrected BARKLEY-0059 from NICE CG191 (explicitly superseded) to current NG250, and refreshed BARKLEY-0120–0122 to AUA 2026 stone/BPH guidance, the AUA/SUFU 2025 hematuria amendment, and current EAU urolithiasis guidance. The question-level audit register was synchronized. Reconciled totals after these changes: **772 references; 153 pre-2022 instances across 126 locators; 299 undated instances across 266 locators**.
 
 
 ## Integrated CI confirmation after publisher-source tranche
 
-The exact Barkley PR head `c1b365b0db9ab1922524894d88dc3d4d53356150` passed [newest-head CI run 51964526651](https://github.com/RancorHunter/PrepEd/actions/runs/51964526651). Results: **188 tests passed, 0 failed, 0 skipped**; **22 workflow steps succeeded, 0 failed, 2 skipped**. Question-bank/reference/review-inventory/Barkley audits, static build, live Supabase auth check, both accessibility audits, real-browser regression, cross-certification/storage-failure tests, and production-hosted acceptance smoke all passed. The two skipped steps were the live-production wait and production-hosted browser smoke; no live-production browser pass is claimed. The updated source inventory and publisher findings are in the reference-currency review and undated-reference register. The remaining 308 undated instances across 275 locators remain a source-verification backlog; release remains on HOLD.
+The exact Barkley PR head `c1b365b0db9ab1922524894d88dc3d4d53356150` passed [newest-head CI run 51964526651](https://github.com/RancorHunter/PrepEd/actions/runs/51964526651). Results: **188 tests passed, 0 failed, 0 skipped**; **22 workflow steps succeeded, 0 failed, 2 skipped**. Question-bank/reference/review-inventory/Barkley audits, static build, live Supabase auth check, both accessibility audits, real-browser regression, cross-certification/storage-failure tests, and production-hosted acceptance smoke all passed. The two skipped steps were the live-production wait and production-hosted browser smoke; no live-production browser pass is claimed. The updated source inventory and publisher findings are in the reference-currency review and undated-reference register. The remaining 299 undated instances across 266 locators remain a source-verification backlog; release remains on HOLD.
 
 
 ## Additional publisher-level verification — second continuation tranche (2026-12-26)
@@ -200,3 +200,19 @@ The final scan of the 13 current batch files now reports **553 questions; 768 re
 - **BARKLEY-0310–0311:** removed two unrelated cardiology citations from the Erikson adult-stages item, added OpenStax Psychology 2e section 9.2, and clarified the Kohlberg topic label.
 
 The latest full-bank scan reports **553 questions; 773 reference instances; 149 pre-2022 instances across 122 locators (142 unique citation strings); 308 undated instances across 275 locators**. The question-level audit register and undated-source register were synchronized. The current content and test changes require newest-head CI; release remains **HOLD**.
+
+
+## Additional publisher tranche — amenorrhea, scrotal mass, dementia, epidemiology and COVID-19 references
+
+- **BARKLEY-0359:** updated amenorrhea citation to ASRM's 2024 Committee Opinion, which supersedes the 2008 document.
+- **BARKLEY-0361:** added the full 2025 JCEM hypotonic-polyuria review and corrected DOI metadata.
+- **BARKLEY-0371:** corrected the topic from acute scrotal pain to painless testicular mass and added AUA's 2023 testicular-cancer amendment and ACR's 2022 palpable-scrotal-abnormality criteria.
+- **BARKLEY-0375:** added FIGO 2018 classification and 2023 contemporary evaluation sources.
+- **BARKLEY-0384–0385:** documented NICE NG97 and updated CDC return-to-sport guidance (15 September 2025).
+- **BARKLEY-0390:** documented NICE CG31's 2005 publication date and lack of a later listed update.
+- **BARKLEY-0394:** added SAMHSA 2021 guide date and June 2026 MAT Act update.
+- **BARKLEY-0400:** added Mayo Clinic's 15 April 2026 update date.
+- **BARKLEY-0406–0407:** added CDC NCHS and current CDC glossary sources for incidence and prevalence.
+- **BARKLEY-0417:** removed the no-longer-maintained NIH COVID-19 Treatment Guidelines citation and retained FDA's February 2026 PAXLOVID label.
+
+The latest full-bank scan reports **553 questions; 772 reference instances; 153 pre-2022 instances across 126 locators (146 unique citation strings); 299 undated instances across 266 locators**. The undated register and clinical-review register were synchronized. The newest source and test changes still require integrated CI; release remains **HOLD**.
