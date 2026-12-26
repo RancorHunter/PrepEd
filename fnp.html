@@ -117,6 +117,15 @@ html[data-theme="dark"] .footnote,html[data-theme="dark"] .brand small{color:#b8
 html[data-theme="dark"] .option.correct{background:#29483d;color:#d5f0df;border-color:#6caa8b}
 html[data-theme="dark"] .option.wrong{background:#4a302e;color:#ffd0c6;border-color:#dc917b}
 .top-cert-controls{display:flex;align-items:center;gap:8px}.top-cert-controls[hidden]{display:none}
+
+/* Keep the certification selector inside the mobile header instead of letting
+   its longest option determine the flex item's intrinsic width. */
+@media(max-width:560px){
+  .top-controls{width:100%;min-width:0}
+  .top-cert-controls{width:100%;min-width:0;max-width:100%;flex:1 1 100%}
+  .top-cert-controls label{flex:0 0 auto}
+  .top-cert-controls select{width:0;min-width:0;max-width:100%;flex:1 1 0}
+}
 </style>
 </head>
 <body>
