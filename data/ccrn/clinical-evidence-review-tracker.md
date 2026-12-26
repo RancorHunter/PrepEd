@@ -12,9 +12,9 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **50 / 600**
-- Pending evidence review: **550 / 600**
-- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 learning objectives refined.
+- Evidence-reviewed: **60 / 600**
+- Pending evidence review: **540 / 600**
+- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–60 clinical metadata refined.
 - Reference claim-fit improvements in this pass: **6 additions** (questions 4–7, 10, and 17); 2026 PE and stroke guideline citations verified.
 - All questions remain draft; this tracker is not release approval.
 
@@ -72,16 +72,16 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0048 | Evidence-reviewed — 2022 AHA/ASA ICH and 2026 AHA/ASA ischemic-stroke guidelines support emergency neurologic assessment and imaging for new focal deficits during anticoagulation; interruption/reversal follows emergency protocol and diagnosis. |
 | CCRN-ADULT-0049 | Evidence-reviewed — 2025 ACC/AHA ACS guidance supports RV infarction recognition and caution with preload-reducing nitrates; duplicate distractor explanation corrected and objective made specific. Content or metadata refinement made in this commit. |
 | CCRN-ADULT-0050 | Evidence-reviewed — 2025 ACC/AHA ACS guideline supports risk-directed evaluation of recurrent ischemic symptoms with dynamic ST depression and rising troponin. Content or metadata refinement made in this commit. |
-| CCRN-ADULT-0051 | Pending evidence review |
-| CCRN-ADULT-0052 | Pending evidence review |
-| CCRN-ADULT-0053 | Pending evidence review |
-| CCRN-ADULT-0054 | Pending evidence review |
-| CCRN-ADULT-0055 | Pending evidence review |
-| CCRN-ADULT-0056 | Pending evidence review |
-| CCRN-ADULT-0057 | Pending evidence review |
-| CCRN-ADULT-0058 | Pending evidence review |
-| CCRN-ADULT-0059 | Pending evidence review |
-| CCRN-ADULT-0060 | Pending evidence review |
+| CCRN-ADULT-0051 | Evidence-reviewed — AHA temporary-MCS scientific statement supports close distal perfusion surveillance and urgent evaluation of access-related limb ischemia. Clinical objective and clinical-judgment metadata made question-specific where needed. |
+| CCRN-ADULT-0052 | Evidence-reviewed — 2025 ACS and 2022 AHA/ACC/HFSA HF guidance support immediate respiratory stabilization in acute cardiogenic pulmonary edema; added HF guideline for claim-fit. Clinical objective and clinical-judgment metadata made question-specific where needed. |
+| CCRN-ADULT-0053 | Evidence-reviewed — 2025 ACC cardiogenic-shock consensus supports systemic hypoperfusion markers and hemodynamic reassessment; added current shock guidance. Clinical objective and clinical-judgment metadata made question-specific where needed. |
+| CCRN-ADULT-0054 | Evidence-reviewed — 2024 AAST blunt-cardiac-injury review supports traumatic cardiac/pericardial injury assessment and echocardiography for tamponade/structural injury; removed the unrelated 2025 ESC pericarditis citation. Clinical objective and clinical-judgment metadata made question-specific where needed. |
+| CCRN-ADULT-0055 | Evidence-reviewed — 2025 AHA adult ALS guidance supports rhythm-specific management of stable wide-complex tachycardia with a pulse and synchronized cardioversion if instability develops. Clinical objective and clinical-judgment metadata made question-specific where needed. |
+| CCRN-ADULT-0056 | Evidence-reviewed — 2025 AHA adult ALS guidance supports ECG-based rhythm identification and selected monitored vagal/adenosine maneuvers in stable regular narrow-complex tachycardia. Clinical objective and clinical-judgment metadata made question-specific where needed. |
+| CCRN-ADULT-0057 | Evidence-reviewed — 2022 AHA LV-thrombus scientific statement supports embolic risk after large anterior MI with severe LV akinesis; acute pulseless limb requires emergency vascular evaluation. Clinical objective and clinical-judgment metadata made question-specific where needed. |
+| CCRN-ADULT-0058 | Evidence-reviewed — 2022 ACC/AHA aortic disease guideline supports immediate evaluation of suspected acute aortic syndrome and avoidance of potentially harmful empiric competing therapies. Clinical objective and clinical-judgment metadata made question-specific where needed. |
+| CCRN-ADULT-0059 | Evidence-reviewed — 2025 AHA adult ALS guidance supports immediate assessment and escalation for symptomatic bradycardia; failure to capture is correctly distinguished from failure to sense. Clinical objective and clinical-judgment metadata made question-specific where needed. |
+| CCRN-ADULT-0060 | Evidence-reviewed — 2025 ACC/AHA ACS guidance supports urgent evaluation of new ECG conduction abnormality with recurrent ischemic symptoms and hemodynamic deterioration. Clinical objective and clinical-judgment metadata made question-specific where needed. |
 | CCRN-ADULT-0061 | Pending evidence review |
 | CCRN-ADULT-0062 | Pending evidence review |
 | CCRN-ADULT-0063 | Pending evidence review |
