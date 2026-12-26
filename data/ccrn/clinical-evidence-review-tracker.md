@@ -12,8 +12,8 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **552 / 600**
-- Pending evidence review: **48 / 600**
+- Evidence-reviewed: **576 / 600**
+- Pending evidence review: **24 / 600**
 - Stem or answer-key changes in this pass: **0**; question-specific clinical-judgment and learning-objective metadata refined for questions 261–276 and 386–395, 397–408; question 388 terminology modernized to current high-risk PE classification.
 - Reference improvements in this pass: updated questions 409, 419, 424, and 432 to 2026 Surviving Sepsis Campaign guidance; updated 413 to the 2019 consensus TRALI definition; refreshed 420 to SCCM 2025 heat-stroke guidance; added KDIGO 2026 AKI/AKD public-review draft context to 418; corrected methanol/salicylate reference destinations for 427 and 428. Question 429 rationale was refined to avoid overstating a universal adult hypernatremia correction rate.
 - All questions remain draft; this tracker is not release approval.
@@ -574,30 +574,30 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0550 | Evidence-reviewed — ANA 2025 Code of Ethics supports professional boundaries and use of approved clinical channels after the therapeutic relationship ends. |
 | CCRN-ADULT-0551 | Evidence-reviewed — HHS Section 1557 nondiscrimination requirements and ANA 2025 ethics support equitable assessment, listening, documentation, and appropriate complaint escalation. |
 | CCRN-ADULT-0552 | Evidence-reviewed — Joint Commission 2025 alarm-safety goals support monitoring clinically significant alarms; balancing measures must capture delayed recognition and missed events. |
-| CCRN-ADULT-0553 | Pending evidence review |
-| CCRN-ADULT-0554 | Pending evidence review |
-| CCRN-ADULT-0555 | Pending evidence review |
-| CCRN-ADULT-0556 | Pending evidence review |
-| CCRN-ADULT-0557 | Pending evidence review |
-| CCRN-ADULT-0558 | Pending evidence review |
-| CCRN-ADULT-0559 | Pending evidence review |
-| CCRN-ADULT-0560 | Pending evidence review |
-| CCRN-ADULT-0561 | Pending evidence review |
-| CCRN-ADULT-0562 | Pending evidence review |
-| CCRN-ADULT-0563 | Pending evidence review |
-| CCRN-ADULT-0564 | Pending evidence review |
-| CCRN-ADULT-0565 | Pending evidence review |
-| CCRN-ADULT-0566 | Pending evidence review |
-| CCRN-ADULT-0567 | Pending evidence review |
-| CCRN-ADULT-0568 | Pending evidence review |
-| CCRN-ADULT-0569 | Pending evidence review |
-| CCRN-ADULT-0570 | Pending evidence review |
-| CCRN-ADULT-0571 | Pending evidence review |
-| CCRN-ADULT-0572 | Pending evidence review |
-| CCRN-ADULT-0573 | Pending evidence review |
-| CCRN-ADULT-0574 | Pending evidence review |
-| CCRN-ADULT-0575 | Pending evidence review |
-| CCRN-ADULT-0576 | Pending evidence review |
+| CCRN-ADULT-0553 | Evidence-reviewed — ANA 2025 Code of Ethics and AMA 2024 end-of-life guidance support following a current valid DNR while urgently verifying any reported newer capable patient decision; family request alone does not supersede the order. |
+| CCRN-ADULT-0554 | Evidence-reviewed — ISMP medication-safety guidance supports barcode medication administration and reporting workflow barriers rather than bypassing verification. |
+| CCRN-ADULT-0555 | Evidence-reviewed — AMA 2024 capacity guidance supports decision-specific assessment at the time consent is requested; nonurgent consent should be deferred during acute inattention. |
+| CCRN-ADULT-0556 | Evidence-reviewed — AHRQ TeamSTEPPS 3.0 supports approved downtime communication and read-back; personal texting is not an auditable substitute for institutional order processes. |
+| CCRN-ADULT-0557 | Evidence-reviewed — HIPAA Privacy Rule supports disclosure only to persons authorized by the capable patient; family relationship does not supersede the patient's express restriction. |
+| CCRN-ADULT-0558 | Evidence-reviewed — Joint Commission 2025 alarm-safety goals support individualized alarm parameters and prompt correction of settings associated with missed dysrhythmias. |
+| CCRN-ADULT-0559 | Evidence-reviewed — AMA 2024 informed-consent ethics supports noncoercive discussion and ethics consultation when conflict persists around a capable patient's informed refusal. |
+| CCRN-ADULT-0560 | Evidence-reviewed — AHRQ Just Culture guidance supports near-miss reporting and system learning; specimen correction must follow policy and not conceal the event. |
+| CCRN-ADULT-0561 | Evidence-reviewed — HHS CLAS standards support qualified sign-language interpreter access for complex informed consent and accessible interim communication for urgent care. |
+| CCRN-ADULT-0562 | Evidence-reviewed — HHS OHRP 2024 informed-consent guidance requires approved protocol and legally authorized representative consent; bedside nurse should not shortcut the process. |
+| CCRN-ADULT-0563 | Evidence-reviewed — AHRQ TeamSTEPPS 3.0 supports recovery of omitted critical handoff information through immediate clarification and closed-loop communication. |
+| CCRN-ADULT-0564 | Evidence-reviewed — AACN Healthy Work Environment standards support addressing incivility that suppresses speaking up; immediate patient-safety concerns take priority. |
+| CCRN-ADULT-0565 | Evidence-reviewed — AMA 2024 end-of-life ethics supports honoring a capable patient's stated treatment limits and urgently clarifying conflicting orders before implementation. |
+| CCRN-ADULT-0566 | Evidence-reviewed — ANA 2025 Code of Ethics supports truthful, objective peer review and disclosure of conflicts; omitting a missed assessment would compromise review integrity. |
+| CCRN-ADULT-0567 | Evidence-reviewed — ANA 2025 Code of Ethics supports immediate patient protection and objective reporting when a clinician shows signs of impairment. |
+| CCRN-ADULT-0568 | Evidence-reviewed — AMA 2024 informed-consent guidance supports capacity assessment, noncoercive risk explanation, and respect for a capable patient's AMA decision. |
+| CCRN-ADULT-0569 | Evidence-reviewed — HIPAA 2024 privacy guidance supports private handoff when requested while ensuring the receiving nurse receives all safety-critical information. |
+| CCRN-ADULT-0570 | Evidence-reviewed — DEA diversion guidance supports objective review of repeated medication-record/pain discrepancies and formal reporting; item revised to focus on patient-care signals rather than a simple count variance. |
+| CCRN-ADULT-0571 | Evidence-reviewed — ATS 2024 time-limited-trial workshop report supports measurable goals, responsible decision-makers, and a defined reassessment date. |
+| CCRN-ADULT-0572 | Evidence-reviewed — AHRQ 2024 patient-safety guidance supports immediate patient assessment, error mitigation, clinician notification, preservation of records, and safety reporting. |
+| CCRN-ADULT-0573 | Evidence-reviewed — ASPR 2024 crisis-standards resources support incident-command and authorized allocation processes; the 2012 NASEM framework was replaced with current preparedness resources. |
+| CCRN-ADULT-0574 | Evidence-reviewed — DOJ Elder Justice Initiative supports safety assessment and reporting; item revised to assess objective indicators when an older patient cannot provide a full disclosure. |
+| CCRN-ADULT-0575 | Evidence-reviewed — HHS CLAS standards support qualified medical interpreters for high-risk consent; emergency stabilization may proceed using approved interim communication while interpreter is arranged. |
+| CCRN-ADULT-0576 | Evidence-reviewed — CDC CAUTI guidance supports daily indication review and prompt removal when no longer clinically needed; fixed-time removal irrespective of indication is unsafe. |
 | CCRN-ADULT-0577 | Pending evidence review |
 | CCRN-ADULT-0578 | Pending evidence review |
 | CCRN-ADULT-0579 | Pending evidence review |
