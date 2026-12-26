@@ -11,59 +11,59 @@
     {
       "questionId": "CCRN-ADULT-0421",
       "number": 421,
-      "title": "Disseminated intravascular coagulation in sepsis",
-      "stem": "A patient with septic shock develops diffuse oozing from IV sites, falling platelets, prolonged PT, low fibrinogen, and elevated D-dimer. Which approach is most appropriate?",
+      "title": "Disseminated intravascular coagulation with life-threatening bleeding",
+      "stem": "A patient with septic shock develops diffuse oozing from vascular access sites, hematuria, platelets of 24,000/µL, prolonged PT, low fibrinogen, and markedly elevated D-dimer. Which management priority is most appropriate?",
       "options": [
         {
           "id": "A",
-          "text": "Administer prophylactic anticoagulation at full therapeutic dose to every patient."
+          "text": "Administer full-dose anticoagulation to every patient with DIC regardless of bleeding severity."
         },
         {
           "id": "B",
-          "text": "Correct the D-dimer value with plasma exchange."
+          "text": "Transfuse plasma and platelets solely to normalize laboratory values even if bleeding has stopped."
         },
         {
           "id": "C",
-          "text": "Withhold source control until coagulation tests normalize."
+          "text": "Delay infection source control until the coagulation profile has normalized."
         },
         {
           "id": "D",
-          "text": "Treat the underlying cause urgently and support bleeding or thrombosis according to clinical status and laboratory trends."
+          "text": "Treat the underlying cause and provide targeted blood-component support for clinically significant bleeding and procedures, guided by serial assessment."
         }
       ],
       "correctOptionId": "D",
       "rationale": {
-        "correctAnswer": "DIC management prioritizes treatment of the precipitating condition; blood components are guided by bleeding, procedures, and laboratory findings.",
+        "correctAnswer": "This patient has overt DIC with active bleeding. Treat the precipitating sepsis urgently and use targeted component therapy based on bleeding, fibrinogen, platelet count, and procedural needs; avoid treating laboratory values in isolation or delaying source control.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Therapeutic anticoagulation is not automatic and may worsen active bleeding."
+            "whyIncorrect": "Therapeutic anticoagulation is not routine in bleeding-predominant DIC and can worsen hemorrhage; decisions depend on whether thrombosis or bleeding predominates."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "D-dimer is a marker of fibrin turnover, not a target for plasma exchange."
+            "whyIncorrect": "Transfusion should be guided by active bleeding, procedures, and clinically meaningful thresholds, not a goal of normalizing every laboratory value."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Source control is urgent and should proceed alongside hemostatic support."
+            "whyIncorrect": "Source control and treatment of the underlying infection are central; waiting for coagulation tests to normalize allows the precipitating cause to continue."
           }
         ]
       },
-      "clinicalPearl": "DIC management prioritizes treatment of the precipitating condition; blood components are guided by bleeding, procedures, and laboratory findings.",
+      "clinicalPearl": "In bleeding-predominant DIC, treat the underlying cause and use targeted component therapy for clinically significant bleeding or procedures rather than correcting laboratory values in isolation.",
       "references": [
         {
-          "title": "ISTH guidance on diagnosis and management of DIC",
-          "organization": "International Society on Thrombosis and Haemostasis",
-          "year": 2020,
-          "url": "https://www.isth.org/page/guidance"
+          "title": "Disseminated Intravascular Coagulation: An Update on Pathogenesis, Diagnosis, and Treatment",
+          "organization": "Blood",
+          "year": 2021,
+          "url": "https://doi.org/10.1182/blood.2020006420"
         }
       ],
       "taxonomy": {
         "subjectId": "multisystem",
-        "subtopic": "disseminated intravascular coagulation in sepsis",
+        "subtopic": "DIC with active hemorrhage and targeted component support",
         "difficulty": "hard",
-        "clinicalJudgment": "Disseminated intravascular coagulation in sepsis: recognize multisystem instability, prioritize evidence-informed intervention, and reassess response.",
-        "learningObjective": "Recognize deterioration and prioritize evidence-based nursing interventions for disseminated intravascular coagulation in sepsis in adult critical care."
+        "clinicalJudgment": "Recognize overt consumptive coagulopathy and balance hemorrhage support with urgent treatment of the precipitating cause.",
+        "learningObjective": "Prioritize cause-directed treatment and targeted blood-component support in bleeding-predominant DIC."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
