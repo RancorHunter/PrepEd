@@ -8,9 +8,9 @@
 
 ## Method and scope
 
-The review compares the question topic, clinical stem, answer, rationale, clinical pearl, taxonomy subtopic, stated learning objective, and Barkley exam mapping. Keyword matches are screening signals only; comorbidities and contextual details do not override the primary learning objective.
+The review compares each question's topic, clinical stem, answer, rationale, clinical pearl, taxonomy subtopic, stated learning objective, and Barkley exam mapping. Keyword matches are screening signals only; comorbidities and contextual details do not override the primary learning objective.
 
-This pass found both subject classification errors and cross-record metadata contamination (topic/subtopic text unrelated to the actual stem). Corrections below are limited to clear, directly evidenced mismatches. It is not a declaration that all 553 items have completed a new independent clinical evidence review.
+This pass found subject-classification errors and cross-record metadata contamination, including topic/subtopic labels and clinical pearls unrelated to the actual question. Corrections below are limited to clear, directly evidenced mismatches. This is not a declaration that all 553 items have completed a new independent clinical evidence review.
 
 ## Documented corrections
 
@@ -19,7 +19,39 @@ This pass found both subject classification errors and cross-record metadata con
 | BARKLEY-0054 | Endocrine / Metabolic | Respiratory / Infectious | COPD controller escalation and inhaled corticosteroid use are respiratory-disease management objectives. |
 | BARKLEY-0058 | Endocrine / Metabolic | Respiratory / Infectious | The primary objective is outpatient community-acquired pneumonia treatment; diabetes and COPD are comorbidities. |
 | BARKLEY-0353 | Gastrointestinal / Hepatobiliary | Respiratory / Infectious | The question tests acute COPD exacerbation management. |
-| BARKLEY-0362 | Cardiovascular | 52 | 9.40% |
+| BARKLEY-0362 | Cardiovascular | Endocrine / Metabolic | The objective is eligibility for anti-obesity pharmacotherapy; hypertension is a qualifying comorbidity. |
+| BARKLEY-0401 | Endocrine / Metabolic; unrelated CYP3A4 topic, distractor explanation, and clinical pearl | Dermatology; pediatric atopic dermatitis | The clinical stem and answer concern atopic dermatitis. Repaired unrelated carryover metadata and aligned subject/exam mapping. |
+| BARKLEY-0403 | Renal / Genitourinary; unrelated acetaminophen-hepatotoxicity topic | General Primary Care; thermal burn depth classification | The stem tests classification of a superficial partial-thickness thermal burn. The corrected subject follows the existing clinical-review disposition. |
+| BARKLEY-0455 | Renal / Genitourinary; unrelated scarlet-fever subtopic | Renal / Genitourinary; Wilms tumor | Renal subject is correct; corrected unrelated subtopic and added an explicit learning objective. |
+| BARKLEY-0456 | Hematology / Immunology; unrelated dyslipidemia subtopic | Hematology / Immunology; neuroblastoma | Retained the pediatric oncology grouping and corrected the unrelated subtopic and learning objective. |
+| BARKLEY-0306 | Pediatrics / Development; unrelated Jones-criteria topic | Pediatrics / Development; Erikson autonomy stage | Corrected unrelated topic metadata; the stem tests toddler psychosocial development. |
+| BARKLEY-0409 | Hematology / Immunology; unrelated number-needed-to-treat subtopic | Hematology / Immunology; fever in sickle cell disease | Corrected unrelated subtopic and added an explicit fever-emergency learning objective. |
+| BARKLEY-0410 | Hematology / Immunology; unrelated motivational-interviewing subtopic | Hematology / Immunology; childhood leukemia workup | Corrected unrelated subtopic and aligned it to CBC/peripheral-smear evaluation. |
+| BARKLEY-0451 | GI / Hepatobiliary; unrelated hemochromatosis subtopic | GI / Hepatobiliary; Hirschsprung disease | Corrected unrelated subtopic and added explicit neonatal bowel-obstruction objective. |
+| BARKLEY-0452 | GI / Hepatobiliary; unrelated head-lice subtopic | GI / Hepatobiliary; physiologic infant reflux | Corrected unrelated subtopic and aligned it to conservative management of physiologic reflux. |
+| BARKLEY-0453 | Dermatology; unrelated onychomycosis subtopic | Dermatology; candidal diaper dermatitis | Corrected unrelated subtopic and aligned it to fold involvement and satellite lesions. |
+| BARKLEY-0454 | Respiratory / Infectious; unrelated pediatric lipid subtopic and hyponatremia pearl | Pediatrics / Development; aspirin and Reye syndrome | Reclassified the pediatric medication-safety objective and replaced the unrelated clinical pearl. |
+| BARKLEY-0457 | Renal / Genitourinary; unrelated hip-fracture subtopic and rubella pearl | Renal / Genitourinary; imaging after febrile UTI | Corrected subtopic and replaced the unrelated clinical pearl with UTI imaging follow-up. |
+| BARKLEY-0458 | Respiratory / Infectious; unrelated hordeolum subtopic | Respiratory / Infectious; preschool asthma reliever | Corrected unrelated subtopic and added an explicit SABA-reliever objective. |
+| BARKLEY-0459 | Respiratory / Infectious; unrelated chalazion subtopic | Respiratory / Infectious; preschool persistent-asthma controller | Corrected unrelated subtopic and added an explicit daily-ICS controller objective. |
+
+For each correction, question IDs and source records were preserved. Taxonomy and Barkley exam mappings were synchronized. Corresponding clinical-review register entries were reconciled. Clinical pearls on BARKLEY-0454 and BARKLEY-0457 were replaced because they described unrelated clinical subjects.
+
+## Reconciled inventory
+
+- Total: 553
+- Batches 01–10: 50 each (500)
+- Batch 11: 41
+- Batch 12: 9
+- Batch 13: 3
+- IDs: BARKLEY-0001 through BARKLEY-0553, unique and sequential
+- Taxonomy-to-exam-domain mapping mismatches: 0
+
+## Subject totals after corrections
+
+| Subject | Questions | Share |
+|---|---:|---:|
+| Cardiovascular | 52 | 9.40% |
 | Dermatology | 24 | 4.34% |
 | Endocrine / Metabolic | 26 | 4.70% |
 | Eyes / Ears / Nose / Throat | 32 | 5.79% |
@@ -35,6 +67,7 @@ This pass found both subject classification errors and cross-record metadata con
 | Respiratory / Infectious | 43 | 7.78% |
 | Women's Health / Pregnancy | 40 | 7.23% |
 | **Total** | **553** | **100.00%** |
+
 Percentages are calculated from 553 questions and rounded to two decimal places.
 
 ## Separation and validation
@@ -44,7 +77,8 @@ Percentages are calculated from 553 questions and rounded to two decimal places.
 - Targeted tests reject CCRN and CMC IDs at the Barkley normalizer.
 - CCRN-side reciprocal rejection tests are maintained on the separate CCRN development branch.
 - Automated validators confirm inventory, ID uniqueness, and taxonomy/exam-domain consistency.
+- Regression tests cover the documented topic/subtopic/learning-objective repairs and ensure unrelated clinical pearls are not reintroduced.
 
 ## Remaining limitation
 
-The 18 documented item and metadata corrections do not establish complete semantic validation of all 553 questions. The existing audit register's evidence-review status must not be interpreted as a new independent specialist sign-off. The full browser suite must pass after these changes before PR #22 is considered ready.
+The 18 documented item and metadata corrections do not establish complete semantic validation of all 553 questions. The existing audit register's evidence-review status must not be interpreted as a new independent specialist sign-off. Full CI and browser regression must pass after the latest corrections before PR #22 is considered ready.
