@@ -174,3 +174,20 @@ test("Barkley severe cross-record answer contamination is repaired", () => {
   assert.match(burn.clinicalPearl, /Rule of Nines/i);
   assert.doesNotMatch(burn.rationale.correctAnswer, /booster|seat belt|amiodarone/i);
 });
+
+test("Barkley developmental and infant-thrush rationales are not contaminated by unrelated records", () => {
+  const all = [];
+  for (let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const formal = all.find(q => q.questionId === "BARKLEY-0304");
+  assert.match(formal.rationale.correctAnswer, /formal operational/i);
+  assert.doesNotMatch(formal.rationale.correctAnswer, /precocious puberty/i);
+  assert.match(formal.clinicalPearl, /abstract and hypothetical reasoning/i);
+  const initiative = all.find(q => q.questionId === "BARKLEY-0307");
+  assert.match(initiative.rationale.correctAnswer, /initiative versus guilt/i);
+  assert.doesNotMatch(initiative.rationale.correctAnswer, /endocarditis/i);
+  assert.match(initiative.clinicalPearl, /preschool/i);
+  const thrush = all.find(q => q.questionId === "BARKLEY-0504");
+  assert.match(thrush.rationale.correctAnswer, /oral candidiasis/i);
+  assert.doesNotMatch(thrush.rationale.correctAnswer, /POLST|Medicare/i);
+  assert.match(thrush.clinicalPearl, /thrush/i);
+});
