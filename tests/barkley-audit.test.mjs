@@ -54,3 +54,23 @@ test("Barkley normalizer rejects question IDs belonging to other certification b
   assert.throws(() => normalizeBarkleyQuestion({ questionId: "CCRN-ADULT-0001", number: 1 }), /Invalid Barkley Prep question ID/);
   assert.throws(() => normalizeBarkleyQuestion({ questionId: "CMC-0001", number: 1 }), /Invalid Barkley Prep question ID/);
 });
+
+test("Barkley corrected items have coherent topic, learning objective, taxonomy, and exam mapping", () => {
+  const all = [];
+  for (let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const expected = {
+    "BARKLEY-0401": ["Atopic dermatitis", "dermatology"],
+    "BARKLEY-0403": ["thermal burn", "general-primary-care"],
+    "BARKLEY-0455": ["Wilms tumor", "renal-genitourinary"],
+    "BARKLEY-0456": ["Neuroblastoma", "hematology-immunology"]
+  };
+  for (const [id, [topic, subjectId]] of Object.entries(expected)) {
+    const q = all.find(item => item.questionId === id);
+    assert.ok(q, `missing ${id}`);
+    assert.match(q.topic, new RegExp(topic, "i"));
+    assert.match(q.taxonomy.subtopic, new RegExp(topic, "i"));
+    assert.ok(q.taxonomy.learningObjective?.trim(), `${id} has an explicit learning objective`);
+    assert.equal(q.taxonomy.subjectId, subjectId);
+    assert.equal(q.examMappings.barkleyPrep.contentDomain, subjectId);
+  }
+});
