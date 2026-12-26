@@ -12,9 +12,9 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **230 / 600**
-- Pending evidence review: **370 / 600**
-- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–230 clinical metadata refined.
+- Evidence-reviewed: **250 / 600**
+- Pending evidence review: **350 / 600**
+- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–250 clinical metadata refined.
 - Reference claim-fit improvements in this pass: **6 additions** (questions 4–7, 10, and 17); 2026 PE and stroke guideline citations verified.
 - All questions remain draft; this tracker is not release approval.
 
@@ -262,16 +262,16 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0238 | Pending evidence review |
 | CCRN-ADULT-0239 | Pending evidence review |
 | CCRN-ADULT-0240 | Pending evidence review |
-| CCRN-ADULT-0241 | Pending evidence review |
-| CCRN-ADULT-0242 | Pending evidence review |
-| CCRN-ADULT-0243 | Pending evidence review |
-| CCRN-ADULT-0244 | Pending evidence review |
-| CCRN-ADULT-0245 | Pending evidence review |
-| CCRN-ADULT-0246 | Pending evidence review |
-| CCRN-ADULT-0247 | Pending evidence review |
-| CCRN-ADULT-0248 | Pending evidence review |
-| CCRN-ADULT-0249 | Pending evidence review |
-| CCRN-ADULT-0250 | Pending evidence review |
+| CCRN-ADULT-0241 | Evidence-reviewed — 2017 IDSA/SHEA fulminant-CDI guidance supports high-dose enteral vancomycin plus IV metronidazole and early surgery; added 2026 AGA practice update and replaced the 2021 focused-update-only citation. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0242 | Evidence-reviewed — 2022 WSES acute mesenteric ischemia guideline supports urgent surgery when peritonitis suggests bowel infarction, with resuscitation and broad-spectrum antibiotics. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0243 | Evidence-reviewed — 2022 AASLD acute-liver-failure guidance and 2025 AASLD clinical review support early transfer to a transplant-capable center and avoidance of routine plasma solely to normalize INR. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0244 | Evidence-reviewed — 2023 CRRT regional-citrate review supports a rising total/ionized calcium ratio with acidosis and escalating calcium requirement as a pattern of citrate accumulation. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0245 | Evidence-reviewed — KDIGO AKI guideline supports monitoring and replacement after relief of obstruction; assess ongoing post-obstructive diuresis for hypovolemia and electrolyte loss. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0246 | Evidence-reviewed — 2014 IDSA skin/soft-tissue infection guideline remains the cited US guidance for immediate surgical consultation/debridement and broad empiric therapy in suspected necrotizing infection. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0247 | Evidence-reviewed — 2024 NHS National Wound Care Strategy Programme and BC nursing wound guidance support immediate protection of exposed viscera and urgent surgical management. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0248 | Evidence-reviewed — 2013 WSACS consensus supports ACS diagnosis at sustained IAP >20 mmHg with new organ dysfunction and urgent pressure-reduction/decompression assessment. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0249 | Evidence-reviewed — 2022 Baveno VII consensus supports early vasoactive therapy, antibiotic prophylaxis, careful resuscitation, and urgent endoscopic control for acute variceal hemorrhage. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0250 | Evidence-reviewed — 2024 ADQI-ICA consensus supports terlipressin plus carefully titrated 20%–25% albumin after HRS-AKI is established, with close respiratory/volume monitoring and transplant assessment. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0251 | Pending evidence review |
 | CCRN-ADULT-0252 | Pending evidence review |
 | CCRN-ADULT-0253 | Pending evidence review |
