@@ -4831,45 +4831,45 @@
     {
       "questionId": "CCRN-ADULT-0070",
       "number": 70,
-      "title": "Acute pericardial tamponade with pulsus paradoxus",
-      "stem": "A patient with a known large pericardial effusion becomes increasingly dyspneic and hypotensive. The systolic blood pressure falls noticeably during inspiration, and bedside echocardiography shows right atrial and right ventricular diastolic collapse. Which interpretation is most likely?",
+      "title": "Postpericardiotomy syndrome after cardiac surgery",
+      "stem": "Three weeks after coronary artery bypass surgery, a patient reports fatigue, low-grade fever, and sharp pleuritic chest pain that improves when sitting forward. A pericardial friction rub is heard; echocardiography shows a small pericardial effusion, chest imaging shows a small pleural effusion, and C-reactive protein is elevated. The patient is hemodynamically stable. Which diagnosis best explains this presentation?",
       "options": [
         {
           "id": "A",
-          "text": "Uncomplicated chronic pericardial effusion"
+          "text": "Acute coronary graft occlusion"
         },
         {
           "id": "B",
-          "text": "Left ventricular hypertrophy without hemodynamic effect"
+          "text": "Pulmonary embolism"
         },
         {
           "id": "C",
-          "text": "Cardiac tamponade with impaired diastolic filling"
+          "text": "Postpericardiotomy syndrome"
         },
         {
           "id": "D",
-          "text": "Acute pulmonary edema from isolated LV failure"
+          "text": "Acute hemorrhagic cardiac tamponade from ongoing surgical bleeding"
         }
       ],
       "correctOptionId": "C",
       "rationale": {
-        "correctAnswer": "Pulsus paradoxus and right-sided chamber collapse during diastole in a patient with hypotension and a pericardial effusion strongly support cardiac tamponade. Tamponade impairs ventricular filling and reduces cardiac output. This requires immediate escalation and preparation for urgent drainage when clinically indicated; do not delay for the full classic clinical triad.",
+        "correctAnswer": "Postpericardiotomy syndrome is an inflammatory post-cardiac injury syndrome that can develop days to weeks after cardiac surgery. Typical findings include otherwise unexplained fever, pleuritic or positional chest pain, a pericardial or pleural rub, pericardial effusion, pleural effusion, and elevated inflammatory markers. This stable patient has several compatible features. Continue assessment for hemodynamic compromise and alternative causes, including infection, ischemia, and pulmonary embolism, and notify the treating team for guideline-directed evaluation and treatment.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "A chronic effusion without hemodynamic effect would not explain hypotension and chamber collapse."
+            "whyIncorrect": "Graft occlusion more typically produces ischemic chest discomfort, dynamic ischemic ECG changes, biomarker elevation, or ventricular dysfunction rather than a positional pleuritic syndrome with inflammatory effusions."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "LV hypertrophy does not cause the described effusion-related chamber collapse and pulsus paradoxus."
+            "whyIncorrect": "Pulmonary embolism can cause pleuritic pain and dyspnea, but the combination of post-cardiac surgery timing, pericardial rub, pericardial and pleural effusions, and elevated CRP favors postpericardiotomy syndrome; PE must still be considered if clinical findings suggest it."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Isolated LV failure does not explain the echocardiographic signs of pericardial constraint."
+            "whyIncorrect": "The patient is hemodynamically stable and has a small effusion without evidence of impaired filling or shock; acute hemorrhagic tamponade would require urgent evaluation for hemodynamic compromise."
           }
         ]
       },
-      "clinicalPearl": "Effusion plus hemodynamic compromise and right-sided diastolic collapse indicates tamponade physiology.",
+      "clinicalPearl": "Postpericardiotomy syndrome may appear days to weeks after cardiac surgery with fever, pleuritic/positional pain, rub, effusions, and elevated inflammatory markers; assess for tamponade and competing diagnoses.",
       "references": [
         {
           "title": "2025 ESC Guidelines for the Management of Myocarditis and Pericarditis",
@@ -4880,10 +4880,10 @@
       ],
       "taxonomy": {
         "subjectId": "cardiovascular",
-        "subtopic": "Acute pericardial tamponade with pulsus paradoxus",
+        "subtopic": "Postpericardiotomy syndrome",
         "difficulty": "hard",
-        "clinicalJudgment": "Integrate clinical and echocardiographic findings to recognize tamponade and prioritize urgent decompression.",
-        "learningObjective": "Recognize cardiac tamponade from pericardial effusion, pulsus paradoxus, hypotension, and right-sided diastolic chamber collapse; escalate for urgent drainage."
+        "clinicalJudgment": "Recognize an inflammatory post-cardiac injury syndrome while distinguishing it from urgent postoperative complications",
+        "learningObjective": "Identify postpericardiotomy syndrome from delayed fever, pleuritic/positional pain, pericardial or pleural effusions, rub, and elevated inflammatory markers after cardiac surgery."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -4965,65 +4965,59 @@
     {
       "questionId": "CCRN-ADULT-0072",
       "number": 72,
-      "title": "Postoperative atrial fibrillation with hemodynamic instability",
-      "stem": "A patient on the first day after cardiac surgery develops atrial fibrillation with a ventricular rate of 170/min, new hypotension, altered mentation, and ischemic chest discomfort. What is the priority intervention?",
+      "title": "Vasoplegic syndrome after cardiopulmonary bypass",
+      "stem": "Four hours after coronary artery bypass surgery using cardiopulmonary bypass, a patient has persistent hypotension despite adequate volume replacement. Cardiac index is 3.3 L/min/m², systemic vascular resistance is 420 dyn·s/cm⁵, filling pressures are not elevated, and the extremities are warm. Which complication best explains this hemodynamic pattern?",
       "options": [
         {
           "id": "A",
-          "text": "Administer an oral beta blocker and reassess in one hour."
+          "text": "Cardiogenic shock from left-ventricular pump failure"
         },
         {
           "id": "B",
-          "text": "Prepare for immediate synchronized cardioversion while supporting airway and circulation."
+          "text": "Post-cardiopulmonary bypass vasoplegic syndrome"
         },
         {
           "id": "C",
-          "text": "Observe because postoperative atrial fibrillation is usually self-limited."
+          "text": "Obstructive shock from cardiac tamponade"
         },
         {
           "id": "D",
-          "text": "Begin anticoagulation as the only immediate intervention."
+          "text": "Hypovolemic shock from ongoing hemorrhage"
         }
       ],
       "correctOptionId": "B",
       "rationale": {
-        "correctAnswer": "Atrial fibrillation with rapid ventricular response causing hypotension, altered mentation, or ischemia is hemodynamically unstable. Synchronized cardioversion is the priority while supporting airway and circulation and addressing reversible causes. Anticoagulation and longer-term rhythm/rate management are considered after stabilization.",
+        "correctAnswer": "Vasoplegic syndrome after cardiopulmonary bypass is characterized by persistent hypotension with markedly reduced systemic vascular resistance despite adequate intravascular volume and preserved or increased cardiac output. The warm extremities and cardiac index of 3.3 L/min/m² support a vasodilatory rather than primary pump-failure pattern. Escalate for protocol-directed vasopressor support and reassessment while continuing to exclude bleeding, tamponade, and other causes of postoperative instability.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Oral rate control is too slow and may worsen hypotension in an unstable patient."
+            "whyIncorrect": "Primary cardiogenic shock usually produces reduced cardiac output/index with compensatory elevation in systemic vascular resistance, not a preserved cardiac index with very low SVR."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Postoperative AF may resolve, but instability requires immediate treatment rather than observation."
+            "whyIncorrect": "Tamponade typically impairs filling and lowers cardiac output, often with elevated filling pressures and obstructive-shock findings; the described profile is predominantly vasodilatory."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Anticoagulation does not promptly restore perfusion or correct unstable tachyarrhythmia."
+            "whyIncorrect": "Hypovolemia generally reduces filling pressures and cardiac output; the patient has already received adequate volume and has a preserved cardiac index with markedly low SVR."
           }
         ]
       },
-      "clinicalPearl": "Postoperative AF with hypotension, ischemia, or altered mentation is unstable; synchronized cardioversion takes priority over routine rate control.",
+      "clinicalPearl": "After cardiopulmonary bypass, persistent hypotension with low SVR and preserved/high cardiac output despite adequate volume suggests vasoplegia; do not mistake it for low-output cardiogenic shock.",
       "references": [
         {
-          "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
-          "organization": "American College of Cardiology/American Heart Association/American College of Chest Physicians/Heart Rhythm Society",
-          "year": 2023,
-          "url": "https://doi.org/10.1161/CIR.0000000000001193"
-        },
-        {
-          "title": "2024 EACTS Guidelines on Perioperative Medication in Adult Cardiac Surgery",
-          "organization": "European Association for Cardio-Thoracic Surgery",
-          "year": 2024,
-          "url": "https://doi.org/10.1093/ejcts/ezae355"
+          "title": "2024 EACTS/EACTAIC/EBCP Guidelines on Cardiopulmonary Bypass in Adult Cardiac Surgery",
+          "organization": "European Association for Cardio-Thoracic Surgery and partner societies",
+          "year": 2025,
+          "url": "https://doi.org/10.1093/ejcts/ezae354"
         }
       ],
       "taxonomy": {
         "subjectId": "cardiovascular",
-        "subtopic": "Cardiac surgery patient with new-onset postoperative atrial fibrillation",
+        "subtopic": "Post-cardiopulmonary bypass vasoplegic syndrome",
         "difficulty": "hard",
-        "clinicalJudgment": "Treat hemodynamically unstable postoperative atrial fibrillation",
-        "learningObjective": "Recognize instability from rapid AF after cardiac surgery and prioritize synchronized cardioversion with concurrent resuscitation."
+        "clinicalJudgment": "Differentiate vasodilatory shock from low-output cardiogenic, obstructive, and hypovolemic shock using invasive hemodynamics",
+        "learningObjective": "Recognize post-cardiopulmonary bypass vasoplegic syndrome from persistent hypotension, low systemic vascular resistance, and preserved or increased cardiac index despite adequate volume."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
