@@ -379,3 +379,8 @@ The current 13-batch bank contains 553 questions and 782 reference instances. A 
 - **BARKLEY-0012 — cervical cancer screening:** the CDC page is explicitly updated February 26, 2025. The reference now records the update date and the claim-specific support: Pap testing begins at 21, and HPV-based screening options are described for ages 30–65. This is CDC public guidance, not a formal USPSTF/ACOG guideline.
 - **BARKLEY-0017 — HPV vaccine schedule:** the CDC provider page is dated July 9, 2024 and confirms two doses for most persons starting before age 15, three doses for those starting at ages 15–26 and immunocompromised persons, and a third dose when the first two doses are less than five months apart.
 - The reference strings and question-level audit records now carry publisher dates and specific supported claims. No question wording or answer keys changed.
+
+
+### Inventory reconciliation after CDC source verification — December 26, 2026
+
+The current Barkley bank contains 553 questions and 782 reference instances. The undated-reference register now contains 276 instances across 253 unique source locators. The CDC cervical-screening and HPV-vaccine references were updated with explicit publisher dates and verified claims, reducing the undated queue. Undated entries remain unverified for date/status rather than automatically being considered obsolete.
