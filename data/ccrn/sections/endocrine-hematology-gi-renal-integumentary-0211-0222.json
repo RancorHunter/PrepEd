@@ -78,59 +78,59 @@
     {
       "questionId": "CCRN-ADULT-0212",
       "number": 212,
-      "title": "Adrenal crisis with refractory hypotension",
-      "stem": "A patient with primary adrenal insufficiency develops vomiting, abdominal pain, sodium 124, potassium 6.0, and shock during infection. What treatment is immediate?",
+      "title": "Hyperosmolar hyperglycemic state with severe dehydration",
+      "stem": "An older adult with type 2 diabetes and pneumonia presents with glucose 1,120 mg/dL, measured serum osmolality 354 mOsm/kg, pH 7.36, minimal ketones, hypotension, and acute confusion. Which initial treatment priority is most appropriate?",
       "options": [
         {
           "id": "A",
-          "text": "Wait for cosyntropin testing before treatment"
+          "text": "Begin a high-dose insulin infusion immediately before assessing volume status or serum potassium."
         },
         {
           "id": "B",
-          "text": "Give potassium and restrict sodium"
+          "text": "Administer IV sodium bicarbonate because the glucose concentration is markedly elevated."
         },
         {
           "id": "C",
-          "text": "Give IV hydrocortisone promptly with isotonic fluid resuscitation and treat the precipitating illness."
+          "text": "Begin isotonic crystalloid resuscitation, assess potassium and osmolality frequently, and add insulin after initial fluid and electrolyte assessment."
         },
         {
           "id": "D",
-          "text": "Use vasopressors alone and defer glucocorticoids"
+          "text": "Restrict IV fluid because hyperosmolality indicates excess total-body water."
         }
       ],
       "correctOptionId": "C",
       "rationale": {
-        "correctAnswer": "Suspected adrenal crisis is treated immediately with parenteral glucocorticoid and isotonic fluid; do not delay for confirmatory testing. Correct hypoglycemia and electrolyte abnormalities while treating the cause.",
+        "correctAnswer": "HHS causes profound free-water loss and circulatory depletion. Begin isotonic crystalloid resuscitation, assess potassium and corrected sodium/osmolality, and introduce insulin according to the hyperglycemic-crisis protocol after initial fluid and electrolyte evaluation; avoid rapid osmolar shifts.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Testing must not delay treatment in shock with suspected adrenal crisis."
+            "whyIncorrect": "Insulin before initial volume and potassium assessment can worsen intravascular depletion and precipitate dangerous hypokalemia. Initial fluid resuscitation and electrolyte assessment are essential."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Potassium is elevated, and sodium restriction worsens volume depletion."
+            "whyIncorrect": "The pH is not acidemic and bicarbonate is not indicated for isolated severe hyperglycemia. Treat the hyperosmolar volume-depleted state with fluids and protocolized insulin."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Vasopressors do not replace deficient cortisol or volume resuscitation."
+            "whyIncorrect": "HHS produces a major total-body water deficit despite high serum osmolality. Fluid restriction worsens hypovolemia and organ hypoperfusion."
           }
         ]
       },
-      "clinicalPearl": "In suspected adrenal crisis, give parenteral hydrocortisone and isotonic fluids without waiting for testing.",
+      "clinicalPearl": "In HHS, profound water deficit and hypoperfusion make initial fluid replacement and close electrolyte/osmolality monitoring central to safe treatment.",
       "references": [
         {
-          "url": "https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency",
-          "title": "Primary Adrenal Insufficiency: Clinical Practice Guideline",
-          "organization": "Endocrine Society",
-          "year": 2016
+          "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report",
+          "organization": "American Diabetes Association and partner societies",
+          "year": 2024,
+          "url": "https://doi.org/10.2337/dci24-0032"
         }
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "Adrenal crisis with refractory hypotension",
+        "subtopic": "Hyperosmolar hyperglycemic state and severe dehydration",
         "difficulty": "hard",
         "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Recognize adrenal crisis with refractory hypotension and prioritize safe, evidence-based nursing interventions in adult critical care."
+        "learningObjective": "Recognize HHS and prioritize initial fluid resuscitation, electrolyte surveillance, controlled osmolality correction, and protocolized insulin."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
