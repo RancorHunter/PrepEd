@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { buildMockExam, allocateDomainQuotas } from "../js/exam-engine.js";
+import { buildMockExam, allocateDomainQuotas, scoreMockExam, shouldRevealAnswer } from "../js/exam-engine.js";
 import { recordAttempt, getProgressSummary } from "../js/progress.js";
 import blueprint from "../data/ccrn/blueprint.json" with { type: "json" };
 
@@ -23,6 +23,8 @@ test("CCRN 150-item mock assembly uses 125 scored plus 25 simulated pretest item
  assert.equal(exam.scoredItems,125);assert.equal(exam.simulatedPretestItems,25);
  assert.equal(exam.items.filter(x=>x.scoring==="scored").length,125);
  assert.equal(exam.items.filter(x=>x.scoring==="simulated-pretest").length,25);
+ assert.equal(new Set(exam.items.map(x=>x.question.questionId)).size,150);
+ assert.equal(scoreMockExam(exam,Object.fromEntries(exam.items.map(x=>[x.question.questionId,x.question.correctOptionId]))).total,125);
  assert.match(exam.notice,/not actual or known board-exam pretest/);
 });
 test("CCRN progress is isolated from FNP and CMC namespaces",()=>{
@@ -33,4 +35,11 @@ test("CCRN progress is isolated from FNP and CMC namespaces",()=>{
  assert.equal(getProgressSummary({examId:"ccrn-adult-direct-care",storage}).attempts,1);
  assert.equal(getProgressSummary({examId:"cmc",storage}).attempts,0);
  assert.equal(getProgressSummary({examId:"aanpcb-fnp-c",storage}).attempts,0);
+});
+
+test("mock-exam answers remain concealed until final review",()=>{
+ assert.equal(shouldRevealAnswer({isMockExam:true,reviewMode:false,submitted:true}),false);
+ assert.equal(shouldRevealAnswer({isMockExam:true,reviewMode:true,submitted:true}),true);
+ assert.equal(shouldRevealAnswer({isMockExam:false,reviewMode:false,submitted:true}),true);
+ assert.equal(shouldRevealAnswer({isMockExam:true,reviewMode:true,submitted:false}),false);
 });
