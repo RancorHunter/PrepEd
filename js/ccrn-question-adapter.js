@@ -17,7 +17,7 @@ const DOMAIN_LABEL_TO_ID = Object.freeze({
   "Professional Caring and Ethical Practice": "professional-caring-ethical-practice"
 });
 
-export function normalizeCcrnQuestion(source) {
+export function normalizeCcrnQuestion(source, { reviewStatuses = ["evidence_based_verified", "release_approved"] } = {}) {
   if (!source || !/^CCRN-ADULT-[0-9]{4}$/.test(source.questionId || "")) throw new Error("Invalid CCRN Adult question ID");
   const number = Number(source.questionId.slice(-4));
   if (source.number !== number) throw new Error("CCRN Adult question number mismatch: " + source.questionId);
@@ -41,8 +41,8 @@ export function normalizeCcrnQuestion(source) {
   if (!DOMAIN_IDS.includes(subjectId)) throw new Error("Unknown CCRN Adult blueprint domain: " + subjectId);
   if (!source.taxonomy?.subtopic?.trim() || !source.taxonomy?.clinicalJudgment?.trim() || !source.taxonomy?.learningObjective?.trim() ||
       !["easy","moderate","hard"].includes(source.taxonomy?.difficulty)) throw new Error("CCRN Adult question " + source.questionId + " has incomplete taxonomy");
-  if (source.reviewStatus !== "evidence_based_verified" && source.reviewStatus !== "release_approved") {
-    throw new Error("CCRN Adult question " + source.questionId + " is not clinically verified");
+  if (!Array.isArray(reviewStatuses) || !reviewStatuses.includes(source.reviewStatus)) {
+    throw new Error("CCRN Adult question " + source.questionId + " is not eligible for the current review status");
   }
   if (source.authoringStatus !== "complete_draft") throw new Error("CCRN Adult question " + source.questionId + " is incomplete");
   const mappedDomain = source.examMappings?.ccrnAdultDirectCare?.domain;
@@ -62,15 +62,15 @@ export function normalizeCcrnQuestion(source) {
   };
 }
 
-export async function loadCcrnQuestionBank({ fetchImpl = globalThis.fetch, path = "./data/ccrn/questions.json", expectedCount = EXPECTED_QUESTIONS } = {}) {
+export async function loadCcrnQuestionBank({ fetchImpl = globalThis.fetch, path = "./data/ccrn/questions.json", expectedCount = EXPECTED_QUESTIONS, reviewStatuses = ["evidence_based_verified", "release_approved"] } = {}) {
   if (typeof fetchImpl !== "function") throw new Error("A fetch implementation is required to load CCRN Adult");
   const response = await fetchImpl(path);
   if (!response.ok) throw new Error("Unable to load CCRN Adult question bank (" + response.status + ")");
   const payload = await response.json();
   const sourceQuestions = Array.isArray(payload) ? payload : payload.questions;
   if (!Array.isArray(sourceQuestions)) throw new Error("CCRN Adult question bank has no question array");
-  const questions = sourceQuestions.map(normalizeCcrnQuestion);
-  if (questions.length !== expectedCount) throw new Error("Expected " + expectedCount + " verified CCRN Adult questions, loaded " + questions.length);
+  const questions = sourceQuestions.map(question => normalizeCcrnQuestion(question, { reviewStatuses }));
+  if (questions.length !== expectedCount) throw new Error("Expected " + expectedCount + " eligible CCRN Adult questions, loaded " + questions.length);
   const ids = new Set();
   const numbers = new Set();
   for (const question of questions) {
