@@ -21,10 +21,12 @@
 - Prior completed full run: [51956837729](https://github.com/RancorHunter/PrepEd/actions/runs/51956837729), success on older commit `4be4095081c7d852b594f1515e8536d2f9925cb3`; 22 successful steps, 0 failed, 2 skipped.
 - Run [51959034802](https://github.com/RancorHunter/PrepEd/actions/runs/51959034802) was cancelled during real-browser regression after newer commits superseded it.
 - Run [51959440434](https://github.com/RancorHunter/PrepEd/actions/runs/51959440434) was also cancelled when subsequent source-audit documentation and question-reference updates were committed while it was running. Neither cancelled run is counted as a pass.
-- This checkpoint is the final planned branch write. A fresh full integrated PR workflow is expected on the new checkpoint commit. No further source or question changes are planned while that run executes.
+- This checkpoint is the final planned branch write. [Run 51959601726](https://github.com/RancorHunter/PrepEd/actions/runs/51959601726) completed successfully on this exact checkpoint commit. Validation job: **22 succeeded, 0 failed, 2 skipped**; unit suite: **188 passed, 0 failed**; local and production-targeted accessibility audits: six views, **0 violations**. Real-browser regression and cross-certification/storage-failure smoke tests passed. Local hosted-preview smoke checks passed for FNP, CMC, Barkley, and mobile layout. The live-production wait and production-hosted browser smoke steps were skipped, so no production-hosted browser pass is claimed.
 
 ## Release decision
 
 **HOLD pending newest-head CI.** The question-level clinical and taxonomy review is complete, and all date-flagged pre-2022 references have a mapped retain/update disposition. The source-currentness watchlist and 393 undated references remain explicitly documented; do not infer currency from an absent date. Verify the exact checkpoint-commit CI result and inspect all skipped checks before release approval.
 
 No merge, deployment, or protected-branch modification was performed.
+
+This checkpoint's report-only follow-up commit does not change the source batches, question content, audit register, or application code; the final content checkpoint passed the integrated workflow above.
