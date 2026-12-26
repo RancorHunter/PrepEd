@@ -346,59 +346,65 @@
     {
       "questionId": "CCRN-ADULT-0180",
       "number": 180,
-      "title": "Acute sickle cell chest syndrome with hypoxemia",
-      "stem": "A patient hospitalized for vaso-occlusive pain develops fever, chest pain, new pulmonary infiltrate, and oxygen saturation of 86%. Which action is most appropriate?",
+      "title": "Transfusion threshold for anemia in a critically ill adult",
+      "stem": "A hemodynamically stable ICU patient has a hemoglobin of 6.7 g/dL on repeat testing. There is no active bleeding, acute coronary syndrome, or evidence of ongoing myocardial ischemia. Which plan should the nurse anticipate?",
       "options": [
         {
           "id": "A",
-          "text": "Treat as uncomplicated pain crisis and avoid oxygen"
+          "text": "Transfuse two units immediately and target a hemoglobin above 10 g/dL."
         },
         {
           "id": "B",
-          "text": "Encourage vigorous incentive spirometry only and defer escalation"
+          "text": "Withhold transfusion until the hemoglobin falls below 5 g/dL, regardless of clinical status."
         },
         {
           "id": "C",
-          "text": "Escalate care for acute chest syndrome with oxygen, antibiotics, incentive spirometry, analgesia, and evaluation for transfusion"
+          "text": "Anticipate a restrictive red-cell transfusion strategy, generally considering transfusion at this hemoglobin level, then reassess after a single unit if ordered."
         },
         {
           "id": "D",
-          "text": "Administer high-dose opioids and suppress respiratory assessment"
+          "text": "Administer iron intravenously as the immediate substitute for red-cell transfusion in this acute setting."
         }
       ],
       "correctOptionId": "C",
       "rationale": {
-        "correctAnswer": "New pulmonary infiltrate with fever, chest symptoms, and hypoxemia in sickle cell disease is acute chest syndrome. Provide oxygen and supportive care, evaluate and treat infection with appropriate antibiotics, use incentive spirometry, provide careful analgesia while monitoring ventilation, and assess severity for simple or exchange transfusion with hematology.",
+        "correctAnswer": "For most hemodynamically stable critically ill adults without acute coronary syndrome or active hemorrhage, a restrictive red-cell strategy is recommended; a hemoglobin threshold around 7 g/dL is commonly used. At 6.7 g/dL, anticipate transfusion after confirming the result and clinical plan. When transfusion is ordered, a single-unit approach with reassessment limits unnecessary exposure. The threshold is not a substitute for evaluating symptoms, perfusion, active bleeding, and relevant cardiac disease.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Acute chest syndrome is potentially life-threatening and requires treatment beyond routine pain-crisis management."
+            "whyIncorrect": "A routine target above 10 g/dL is not supported for most stable critically ill adults and exposes the patient to avoidable transfusion risk."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Incentive spirometry is useful but cannot replace oxygenation, infection evaluation, close monitoring, and escalation for hypoxemia."
+            "whyIncorrect": "Waiting for a hemoglobin below 5 g/dL is excessively restrictive and may allow inadequate oxygen-carrying capacity to persist."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Analgesia is important, but excessive sedation and inadequate respiratory monitoring can worsen hypoventilation and pulmonary complications."
+            "whyIncorrect": "Iron may address iron deficiency over time but does not provide the immediate oxygen-carrying capacity of red cells in a patient below a usual critical-care transfusion threshold."
           }
         ]
       },
-      "clinicalPearl": "In sickle cell disease, new infiltrate plus respiratory symptoms or fever should trigger acute chest syndrome management.",
+      "clinicalPearl": "Use a restrictive threshold as a guide, not an automatic rule; active hemorrhage, ischemia, symptoms, and patient context change the decision.",
       "references": [
         {
-          "title": "American Society of Hematology 2020 Guidelines for Sickle Cell Disease: Transfusion Support",
-          "organization": "American Society of Hematology",
-          "year": 2020,
-          "url": "https://doi.org/10.1182/bloodadvances.2019001142"
+          "title": "Red Blood Cell Transfusion in Critically Ill Adults: A Clinical Practice Guideline From the American College of Chest Physicians",
+          "organization": "American College of Chest Physicians",
+          "year": 2024,
+          "url": "https://journal.chestnet.org/article/S0012-3692(24)05272-3/fulltext"
+        },
+        {
+          "title": "Red Blood Cell Transfusion: 2023 AABB International Guidelines",
+          "organization": "AABB",
+          "year": 2023,
+          "url": "https://jamanetwork.com/journals/jama/article-abstract/2810754"
         }
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "Acute sickle cell chest syndrome with hypoxemia",
+        "subtopic": "Anemia and red-cell transfusion in critical illness",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Recognize deterioration in Acute sickle cell chest syndrome with hypoxemia by trending oxygenation, respiratory effort, pain, and evidence of infection or organ injury; escalate promptly and coordinate supportive and disease-directed treatment."
+        "clinicalJudgment": "Recognize impaired oxygen delivery, interpret hemoglobin trends in clinical context, and prioritize safe transfusion decisions.",
+        "learningObjective": "Apply restrictive red-cell transfusion guidance to a stable critically ill adult while distinguishing the usual threshold from active hemorrhage, acute coronary syndrome, ischemia, and symptomatic anemia."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
