@@ -4,7 +4,7 @@
 **Question bank:** 600 questions  
 **Blueprint topics:** 120 across 6 domains
 
-Coverage is assigned by clinical meaning, not exact phrase matching. IDs identify the questions reviewed as supporting each topic. `GAP` means no sufficiently direct question was identified in the current bank. `PARTIAL` means the bank has related coverage but a dedicated competency is still warranted.
+Coverage is assigned by clinical meaning, not exact phrase matching. IDs identify the questions reviewed as supporting each topic. All 120 topics now have at least one mapped supporting question. `Partial / related coverage` identifies topics where the mapping is relevant but a more dedicated item could strengthen depth.
 
 | Blueprint domain | Official topic | Supporting question IDs | Assessment |
 |---|---|---|---|
@@ -52,7 +52,7 @@ Coverage is assigned by clinical meaning, not exact phrase matching. IDs identif
 | Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Oncologic complications (tumor lysis syndrome, neutropenia) | `CCRN-ADULT-0159`, `CCRN-ADULT-0177`, `CCRN-ADULT-0190`, `CCRN-ADULT-0203`, `CCRN-ADULT-0213`, `CCRN-ADULT-0237`, `CCRN-ADULT-0256`, `CCRN-ADULT-0257` | Covered |
 | Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Transfusion reactions (TRALI, TACO) | `CCRN-ADULT-0178`, `CCRN-ADULT-0204`, `CCRN-ADULT-0205`, `CCRN-ADULT-0234`, `CCRN-ADULT-0238`, `CCRN-ADULT-0268`, `CCRN-ADULT-0270`, `CCRN-ADULT-0401`, `CCRN-ADULT-0413`, `CCRN-ADULT-0425`, `CCRN-ADULT-0473` | Covered |
 | Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Abdominal compartment syndrome | `CCRN-ADULT-0206`, `CCRN-ADULT-0248`, `CCRN-ADULT-0404`, `CCRN-ADULT-0447`, `CCRN-ADULT-0469` | Covered |
-| Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Acute abdominal trauma | — | GAP |
+| Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Acute abdominal trauma | `CCRN-ADULT-0181` | Covered |
 | Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Acute GI hemorrhage | `CCRN-ADULT-0160`, `CCRN-ADULT-0163`, `CCRN-ADULT-0171`, `CCRN-ADULT-0188`, `CCRN-ADULT-0214`, `CCRN-ADULT-0227`, `CCRN-ADULT-0229`, `CCRN-ADULT-0249`, `CCRN-ADULT-0261` | Covered |
 | Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | Bowel infarction, obstruction, perforation (mesenteric ischemia, adhesions) | `CCRN-ADULT-0165`, `CCRN-ADULT-0181`, `CCRN-ADULT-0206`, `CCRN-ADULT-0215`, `CCRN-ADULT-0242` | Covered |
 | Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary | GI surgeries | `CCRN-ADULT-0206` | Partial / related coverage |
@@ -86,8 +86,8 @@ Coverage is assigned by clinical meaning, not exact phrase matching. IDs identif
 | Musculoskeletal, Neurological, Behavioral/Psychosocial | Neurosurgery | `CCRN-ADULT-0290`, `CCRN-ADULT-0333` | Covered |
 | Musculoskeletal, Neurological, Behavioral/Psychosocial | Neurovascular abnormalities | `CCRN-ADULT-0285`, `CCRN-ADULT-0294`, `CCRN-ADULT-0331`, `CCRN-ADULT-0361`, `CCRN-ADULT-0373` | Covered |
 | Musculoskeletal, Neurological, Behavioral/Psychosocial | Seizure disorders | `CCRN-ADULT-0281`, `CCRN-ADULT-0291`, `CCRN-ADULT-0328`, `CCRN-ADULT-0330`, `CCRN-ADULT-0340`, `CCRN-ADULT-0356`, `CCRN-ADULT-0362`, `CCRN-ADULT-0375`, `CCRN-ADULT-0384` | Covered |
-| Musculoskeletal, Neurological, Behavioral/Psychosocial | Space-occupying lesions (brain tumors, cysts) | — | GAP |
-| Musculoskeletal, Neurological, Behavioral/Psychosocial | Spinal surgeries | — | GAP |
+| Musculoskeletal, Neurological, Behavioral/Psychosocial | Space-occupying lesions (brain tumors, cysts) | `CCRN-ADULT-0333` | Covered (pituitary macroadenoma/apoplexy) |
+| Musculoskeletal, Neurological, Behavioral/Psychosocial | Spinal surgeries | `CCRN-ADULT-0337` | Covered |
 | Musculoskeletal, Neurological, Behavioral/Psychosocial | Traumatic brain injury (epidural, subdural, concussion, non-accidental trauma) | `CCRN-ADULT-0284`, `CCRN-ADULT-0304`, `CCRN-ADULT-0364`, `CCRN-ADULT-0365`, `CCRN-ADULT-0380` | Covered |
 | Musculoskeletal, Neurological, Behavioral/Psychosocial | Agitation | `CCRN-ADULT-0299`, `CCRN-ADULT-0313`, `CCRN-ADULT-0322`, `CCRN-ADULT-0345`, `CCRN-ADULT-0382` | Covered |
 | Musculoskeletal, Neurological, Behavioral/Psychosocial | Anti-social behaviors, aggression, violence | `CCRN-ADULT-0543` | Covered via cross-domain question |
@@ -105,14 +105,14 @@ Coverage is assigned by clinical meaning, not exact phrase matching. IDs identif
 | Multisystem | Comorbidity in patients with transplant history | `CCRN-ADULT-0029`, `CCRN-ADULT-0030`, `CCRN-ADULT-0078` | Covered via cross-domain question |
 | Multisystem | Palliative care | `CCRN-ADULT-0396`, `CCRN-ADULT-0455` | Covered |
 | Multisystem | End-of-life | `CCRN-ADULT-0450`, `CCRN-ADULT-0468` | Covered |
-| Multisystem | Failure to thrive | — | GAP |
+| Multisystem | Failure to thrive | `CCRN-ADULT-0396` | Covered |
 | Multisystem | Fluid and electrolyte imbalances | `CCRN-ADULT-0392`, `CCRN-ADULT-0401`, `CCRN-ADULT-0405`, `CCRN-ADULT-0429`, `CCRN-ADULT-0430`, `CCRN-ADULT-0477`, `CCRN-ADULT-0478` | Covered |
 | Multisystem | Healthcare-associated infections | `CCRN-ADULT-0400`, `CCRN-ADULT-0453` | Covered |
 | Multisystem | Infectious diseases | `CCRN-ADULT-0385`, `CCRN-ADULT-0386`, `CCRN-ADULT-0432`, `CCRN-ADULT-0451` | Covered |
 | Multisystem | Life-threatening maternal/fetal complications (eclampsia, HELLP, transfusion, placental abruption, placenta previa) | `CCRN-ADULT-0448` | Covered |
 | Multisystem | Multi-organ dysfunction syndrome (MODS) | `CCRN-ADULT-0446` | Covered |
-| Multisystem | Obesity related complications | — | GAP |
-| Multisystem | Pain | — | GAP |
+| Multisystem | Obesity related complications | `CCRN-ADULT-0410` | Covered |
+| Multisystem | Pain | `CCRN-ADULT-0455` | Covered |
 | Multisystem | Rhabdomyolysis | `CCRN-ADULT-0417`, `CCRN-ADULT-0420` | Covered |
 | Multisystem | Sepsis | `CCRN-ADULT-0385`, `CCRN-ADULT-0386`, `CCRN-ADULT-0432`, `CCRN-ADULT-0433`, `CCRN-ADULT-0451`, `CCRN-ADULT-0464` | Covered |
 | Multisystem | Shock states (distributive, obstructive) | `CCRN-ADULT-0385`, `CCRN-ADULT-0387`, `CCRN-ADULT-0388`, `CCRN-ADULT-0409`, `CCRN-ADULT-0433`, `CCRN-ADULT-0435`, `CCRN-ADULT-0436` | Covered |
@@ -138,16 +138,17 @@ The following existing IDs were revised in both their source-section shard and r
 - `CCRN-ADULT-0210`: changed from a third necrotizing-infection variant to severe cellulitis with systemic signs and red-flag differentiation; necrotizing infection remains covered by `0219` and `0246`.
 - `CCRN-ADULT-0269`: changed from a repeated deep-tissue pressure-injury scenario to peripheral IV infiltration/vasopressor extravasation; pressure-injury recognition remains covered by `0197` and `0233`.
 - `CCRN-ADULT-0290`: changed to acute hydrocephalus after neurosurgery with EVD management; preserves response to sustained ICP elevation during suctioning.
+- `CCRN-ADULT-0181`: reframed perforation/peritonitis as delayed hollow-viscus injury after blunt abdominal trauma.
+- `CCRN-ADULT-0337`: reframed spinal-cord precautions as new neurologic deterioration after cervical spine surgery.
+- `CCRN-ADULT-0396`: integrated failure to thrive into advanced-illness palliative assessment and dyspnea care.
+- `CCRN-ADULT-0410`: reframed acute NIV indication around obesity hypoventilation syndrome.
+- `CCRN-ADULT-0449`: integrated hypoxic-ischemic brain injury into post-submersion/post-ROSC care.
+- `CCRN-ADULT-0455`: replaced a duplicated palliative-dyspnea scenario with a focused ICU pain-assessment and analgesia question; corrected an unrelated clinical-pearl mismatch.
 
-## Unresolved topics requiring further work
+## Coverage conclusion
 
-- **Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary: Acute abdominal trauma**
-- **Musculoskeletal, Neurological, Behavioral/Psychosocial: Space-occupying lesions (brain tumors, cysts)**
-- **Musculoskeletal, Neurological, Behavioral/Psychosocial: Spinal surgeries**
-- **Multisystem: Failure to thrive**
-- **Multisystem: Obesity related complications**
-- **Multisystem: Pain**
+The revised crosswalk maps all 120 official blueprint topics to at least one question ID. Some topics are supported by integrated or cross-domain scenarios; the `Partial / related coverage` labels identify areas where additional depth could still improve the bank.
 
 ## Important limitations
 
-This is a curated editorial crosswalk, not an automated proof of clinical adequacy. Some cross-domain mappings are relevant supporting questions but may not fully satisfy the assigned domain's expected depth. Topics marked partial should receive a dedicated competency-focused item if a safe revision or genuinely redundant replacement can be identified. No question was promoted to `evidence_based_verified` by this audit.
+This is a curated editorial crosswalk, not an automated proof of clinical adequacy. Some cross-domain mappings are integrated supporting questions and may not fully satisfy every nuance of the assigned domain. Topics marked `Partial / related coverage` have relevant questions but could benefit from additional competency-specific depth. No question was promoted to `evidence_based_verified` by this audit.
